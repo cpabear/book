@@ -50,6 +50,23 @@ A move between years is worth the difference between the tax it adds in one year
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On December 5, 2026, Hayden, who files as single, meets with a CPA to project 2026 income. Hayden's salary is \$8,000 a month, paid on the last day of each month, and pay stubs through November show \$88,000 of wages; a \$12,000 bonus will be paid on December 20. Hayden's consulting business shows \$44,000 of profit through November 30, and Hayden expects to collect \$30,000 for December projects and to pay \$6,000 of December expenses. Hayden's mutual fund has announced an estimated capital gain distribution of \$4,000 for December. Hayden's 2025 total income was \$165,000. What total income should the 2026 projection show before adjustments and deductions?
+
+- \$160,000
+  > This annualizes the business profit, \$44,000 × 12 ÷ 11 = \$48,000. Business income that arrives unevenly needs its actual December pattern: \$44,000 + \$30,000 - \$6,000.
+- \$172,000
+  > This uses wages to date and leaves out the December paycheck. The projection adds the remaining paychecks to the year-to-date figure.
+- \$176,000
+  > This leaves out the fund's estimated distribution. A judgment item still belongs in the projection, flagged as an estimate.
+- [o] \$180,000
+  > Wages of \$96,000, the \$12,000 bonus, \$68,000 of business profit, and the \$4,000 fund distribution estimate total \$180,000.
+
+The projection builds each line from year-to-date data, known events, and judgment items. Wages are \$88,000 to date plus the December paycheck, \$96,000, and the scheduled bonus adds \$12,000. The business bills unevenly, so instead of annualizing, the projection adds the expected December receipts and expenses to the books: \$44,000 + \$30,000 - \$6,000 = \$68,000. The fund's \$4,000 estimate is a judgment item, included and flagged. The total is \$180,000. The 2025 figure is useful for the safe harbor but not for this projection.
+
+</MultipleChoice>
+
 ---
 
 ## The Marginal Rate That Matters {/* #the-marginal-rate-that-matters */}
@@ -300,6 +317,23 @@ Ordinary income fills the brackets first, and long-term gains and qualified divi
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Emery and Sage, both age 50, file jointly and take the standard deduction. Their taxable income is \$70,000, including a \$20,000 long-term capital gain from a sale in May, and they have no other capital gains or losses. For 2026, the 12% bracket for joint filers ends at taxable income of \$100,800, and the 0% rate on long-term capital gains applies to taxable income up to \$98,900. They own a stock fund, held for three years, with a \$10,000 unrealized loss. How much 2026 federal income tax would they save by selling the fund in December?
+
+- [o] \$0
+  > The loss would offset part of the \$20,000 long-term gain, which already falls entirely in the 0% band, so it saves no tax.
+- \$360
+  > This lets \$3,000 of the loss offset ordinary income at 12%. A capital loss offsets capital gains first, and here the gains absorb all of it.
+- \$1,200
+  > This prices the loss at the 12% bracket rate. The loss offsets long-term gain, which is taxed at 0% at their income.
+- \$1,500
+  > This prices the loss at 15%, the usual long-term rate. Their gain falls within the 0% band, so the loss saves nothing.
+
+Their ordinary taxable income is \$50,000, and the \$20,000 long-term gain sits on top of it, between \$50,000 and \$70,000, well below the \$98,900 end of the 0% band. A \$10,000 long-term loss would net against that gain and reduce gain taxed at 0%, so it saves nothing. It would also reset the fund's basis lower if they bought it back. They would do better to keep the loss for a year when it offsets gain taxed at 15% or more, or to harvest gains instead: about \$28,900 more of long-term gain could be realized this year tax-free.
+
+</MultipleChoice>
+
 ### Which Loss to Harvest {/* #which-loss-to-harvest */}
 
 When a client holds more than one losing position, the holding period of each loss decides what it offsets, and so what it saves. Short-term losses net first against short-term gains, and long-term losses against long-term gains; only a net loss left in one group crosses over to the other (see [Netting Gains and Losses](../../reg/property-transactions/gains-and-losses.md#netting-gains-and-losses)). A short-term loss is therefore worth the ordinary rate as long as short-term gains remain to absorb it, while a long-term loss is worth only the capital gain rate as long as long-term gains remain.
@@ -320,6 +354,23 @@ In December 2026, Alex, who files as single, has realized a \$10,000 short-term 
   > The short-term loss first offsets the \$10,000 short-term gain (35.8%, \$3,580), then \$2,000 of the long-term gain (18.8%, \$376).
 
 Fund X's \$12,000 loss is short-term, so it nets first against the \$10,000 short-term gain, which would have been taxed at 32% plus 3.8% NIIT: a saving of \$3,580. The \$2,000 net short-term loss left over then offsets \$2,000 of the long-term gain, taxed at 15% plus 3.8%: another \$376. The total is \$3,956. Selling Fund Y instead would save only \$12,000 × 18.8% = \$2,256, because its long-term loss nets against the long-term gain first.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In December 2026, Peyton, who files as single, has realized a \$15,000 short-term capital gain and no long-term gains or losses. Peyton's ordinary income is taxed at 32% and long-term gains at 15%, and Peyton is not subject to the NIIT. Peyton's only losing position is Fund Y, bought three years ago, with a \$15,000 unrealized loss. How much federal income tax would Peyton save for 2026 by selling Fund Y and not buying it back?
+
+- \$0
+  > This assumes a long-term loss can offset only long-term gains. A net loss in one group crosses over to offset net gain in the other.
+- \$960
+  > This lets only \$3,000 of the loss cross over, at 32%. The \$3,000 limit applies to a net capital loss against ordinary income, not to netting between short-term and long-term.
+- \$2,250
+  > This prices the loss at the 15% long-term rate. With no long-term gains to absorb it, the loss offsets the short-term gain, which is taxed at 32%.
+- [o] \$4,800
+  > With no long-term gains, the \$15,000 net long-term loss offsets the \$15,000 short-term gain, which would have been taxed at 32%.
+
+Losses net within their own group first, and only a net loss crosses over. Peyton has no long-term gains, so Fund Y's \$15,000 long-term loss is a net long-term loss, and it offsets the \$15,000 net short-term gain in full. That gain would have been taxed at Peyton's 32% ordinary rate, so the saving is 32% × \$15,000 = \$4,800. A long-term loss is worth only the capital gain rate when long-term gains remain to absorb it; with none, it is worth the ordinary rate.
 
 </MultipleChoice>
 
@@ -448,6 +499,40 @@ Drew's \$160,000 salary is reduced by \$24,500 of pretax 401(k) deferrals and \$
 
 The Bruins also own Grizzly Inc. shares worth \$24,000 (basis \$6,000, held nine years) and a bond fund worth \$60,000 (basis \$80,000, held three years). Their 2025 tax was \$38,000 on AGI of \$231,000. Drew's 2026 federal withholding will total \$20,000, and Kelly paid estimates of \$5,000 each in April, June, and September.
 
+<MultipleChoice>
+
+In 2026, Sasha earns a \$120,000 salary. Through payroll, Sasha defers \$20,000 into a traditional 401(k) and, through the employer's cafeteria plan, contributes \$4,000 to an HSA and \$2,000 to a health FSA. Sasha has no other compensation. What are Sasha's 2026 Medicare wages?
+
+- \$94,000
+  > This subtracts the 401(k) deferral too, which gives the wages subject to income tax. Pretax 401(k) deferrals are still subject to FICA.
+- \$100,000
+  > This subtracts only the 401(k) deferral, reversing the rule. The HSA and FSA contributions through the cafeteria plan escape FICA, and the 401(k) deferral does not.
+- [o] \$114,000
+  > The cafeteria plan contributions to the HSA and health FSA are excluded from FICA wages, but the 401(k) deferral is not, so Medicare wages are \$120,000 - \$4,000 - \$2,000.
+- \$120,000
+  > This excludes nothing. Salary reductions for an HSA or a health FSA through a cafeteria plan are not subject to FICA.
+
+A pretax 401(k) deferral reduces wages for income tax but not for Social Security and Medicare tax. HSA and health FSA contributions made by salary reduction through a cafeteria plan escape both. Sasha's Medicare wages are \$120,000 - \$4,000 - \$2,000 = \$114,000, and wages for income tax are \$114,000 - \$20,000 = \$94,000. This is how the Bruins' case reaches Drew's \$154,000 of Medicare wages from a \$160,000 salary.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Lane and Sutton file jointly. Lane's Medicare wages are \$210,000, and Sutton, a sole proprietor, has \$60,000 of net earnings from self-employment (after the 92.35% adjustment). They have no other wages or self-employment income. The Additional Medicare Tax is 0.9% of combined wages and self-employment income over \$250,000 on a joint return. What is their Additional Medicare Tax for 2026?
+
+- \$0
+  > This tests each spouse separately against the threshold. On a joint return, the spouses' wages and self-employment income are combined.
+- \$90
+  > This is the amount Lane's employer must withhold, 0.9% of wages over \$200,000. Withholding is not the liability, which depends on the couple's combined income.
+- [o] \$180
+  > Their combined \$270,000 exceeds the \$250,000 joint threshold by \$20,000, and 0.9% × \$20,000 is \$180.
+- \$630
+  > This uses the \$200,000 threshold for a single filer. On a joint return, the threshold is \$250,000.
+
+The joint threshold applies to the couple's combined Medicare wages and self-employment income. Lane's \$210,000 of wages is under \$250,000, so the threshold for Sutton's self-employment income falls to \$250,000 - \$210,000 = \$40,000, and the \$20,000 above it is taxed at 0.9%, or \$180. Lane's employer withholds \$90 on the wages over \$200,000, and the rest is paid with the return or through estimates.
+
+</MultipleChoice>
+
 ### The Baseline Projection {/* #the-baseline-projection */}
 
 | Line | 2026 | 2027 |
@@ -483,6 +568,23 @@ In 2027, Pat, age 66, and Chris, age 63, file jointly with AGI and MAGI of \$140
   > The standard deduction of \$34,900, the \$2,000 non-itemizer charitable deduction, and Pat's \$6,000 senior deduction total \$42,900.
 
 Itemized deductions would be \$15,000 + \$9,000 + (\$12,000 - 0.5% × \$140,000) = \$35,300. The standard deduction is \$33,200 + \$1,700 for Pat = \$34,900, and a couple who does not itemize also deducts up to \$2,000 of cash given to public charities, for \$36,900. Pat's \$6,000 senior deduction applies either way, so the comparison is \$35,300 against \$36,900, and the couple should not itemize. Total deductions are \$36,900 + \$6,000 = \$42,900. Chris, at 63, gets neither the additional standard deduction nor a senior deduction.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Remy, a sole proprietor whose bakery is not a specified service business, has net profit of \$70,000 and self-employment tax of \$9,890. Remy files jointly with Quinn, whose wages are \$50,000. Their taxable income is below the threshold at which the QBI wage and property limits begin, and 20% of their taxable income is more than 20% of their QBI. Remy makes no retirement contributions and pays no health insurance premiums. What is their 2026 QBI deduction?
+
+- \$12,022
+  > This subtracts all of the self-employment tax from the profit. Only the deductible half, \$4,945, reduces qualified business income.
+- [o] \$13,011
+  > QBI is the \$70,000 profit less the \$4,945 deductible part of self-employment tax, \$65,055, and the deduction is 20% of that.
+- \$14,000
+  > This takes 20% of the profit without subtracting the deductible part of self-employment tax, which reduces QBI.
+- \$23,011
+  > This counts Quinn's wages as qualified business income. Wages earned as an employee are never QBI.
+
+Below the threshold, the QBI deduction is 20% of qualified business income, limited by 20% of taxable income, which does not bind here. A sole proprietor's QBI is the business profit less deductions attributable to the business, including the deductible half of self-employment tax: \$70,000 - \$4,945 = \$65,055. The deduction is 20% × \$65,055 = \$13,011, the same method the Bruins' projection uses for Den Cabinetry.
 
 </MultipleChoice>
 
@@ -688,6 +790,23 @@ Most year-end moves must be completed by December 31: 401(k) deferrals, sales to
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Marlowe, a calendar-year sole proprietor who files as single and has no employees, requests an automatic extension of the 2026 Form 1040 to October 15, 2027. Marlowe has not yet made a SEP-IRA contribution for 2026 and has room under the limit. What is the latest date Marlowe can make a SEP-IRA contribution that is deductible on the 2026 return?
+
+- December 31, 2026
+  > This treats the contribution like a 401(k) deferral, which must come out of pay by year end. An employer contribution to a SEP can be made after the year ends.
+- March 15, 2027
+  > This uses the due date of a partnership or S corporation return. Marlowe's business is reported on Form 1040, so that return's due date controls.
+- April 15, 2027
+  > This is the deadline for traditional IRA and HSA contributions, which an extension does not change. A SEP contribution can be made until the due date including extensions.
+- [o] October 15, 2027
+  > A SEP-IRA contribution for 2026 can be made until the due date of the 2026 return, including extensions, and Marlowe has extended to October 15, 2027.
+
+Deadlines differ by account. 401(k) deferrals must come out of pay by December 31, and traditional IRA and HSA contributions are due by April 15 whether or not the return is extended. A SEP-IRA contribution, made as the employer, can wait until the due date of the return including extensions. Because Marlowe filed for an extension, a contribution made by October 15, 2027, is still deductible for AGI on the 2026 return, which gives Marlowe time to size it once the year's profit is known.
+
+</MultipleChoice>
+
 ---
 
 ## Exam Tips and Common Traps {/* #exam-tips-and-common-traps */}
@@ -705,6 +824,40 @@ Most year-end moves must be completed by December 31: 401(k) deferrals, sales to
 - **Estimated tax.** Use 110% of last year's tax if last year's AGI exceeded \$150,000; extra withholding cures earlier installments, a large fourth-quarter estimate does not.
 
 :::
+
+<MultipleChoice>
+
+In December 2026, Finley sells shares of Fund A at an \$8,000 long-term gain and buys the same shares back the next day to raise their basis. Finley also sells shares of Fund B at a \$5,000 long-term loss and, the same day, buys shares of Fund C, which tracks a different index and is not substantially identical to Fund B. Finley's spouse and IRA make no purchases, and Finley has no other capital transactions in 2026. What is Finley's net capital gain or loss for 2026 from these trades?
+
+- [o] A \$3,000 net gain
+  > The \$8,000 gain is recognized despite the repurchase, and the \$5,000 loss is allowed because Fund C is not substantially identical to Fund B.
+- A \$5,000 net loss
+  > This treats the repurchase of Fund A as erasing the gain. The wash sale rule applies only to losses, so the gain is taxed.
+- An \$8,000 net gain
+  > This disallows the loss on Fund B. A wash sale requires buying substantially identical securities, and Fund C tracks a different index.
+- No net gain or loss
+  > This treats both sales as wash sales because Finley reinvested right away. The rule never reaches gains, and the Fund B loss was not followed by a substantially identical purchase.
+
+The wash sale rule disallows a loss when the taxpayer, the taxpayer's spouse, or the taxpayer's IRA buys substantially identical securities within 30 days before or after the sale. It does not apply to gains, so selling Fund A and buying it back right away recognizes the \$8,000 gain and gives the new shares a higher basis. The Fund B loss is allowed because Fund C is not substantially identical. The net result is \$8,000 - \$5,000 = a \$3,000 net long-term capital gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Dakota, who files as single and itemizes, wants to give \$10,000 to a public charity. Dakota owns Polar Inc. shares worth \$10,000, with a basis of \$16,000, held for four years, and has already realized \$20,000 of long-term capital gains this year. Dakota is in the 24% bracket, pays 15% on long-term capital gains, and is not subject to the NIIT. Ignore the 0.5% floor and the percentage-of-AGI limits. How much less 2026 federal income tax will Dakota owe by selling the shares and giving the \$10,000 of cash proceeds than by giving the shares?
+
+- \$0
+  > This assumes the choice does not matter because the deduction is \$10,000 either way. Selling also produces a \$6,000 capital loss, which is lost if the shares are given away.
+- \$720
+  > This treats the loss as usable only up to \$3,000 against ordinary income. A capital loss first offsets capital gains, and Dakota has \$20,000 of them.
+- [o] \$900
+  > Selling produces a \$6,000 long-term loss that offsets gain taxed at 15%, saving \$900, and the \$10,000 cash gift is deductible just as the shares would have been.
+- \$1,440
+  > This prices the \$6,000 loss at 24%. The loss offsets long-term gain, which Dakota would have paid only 15% on.
+
+A gift of property worth less than its basis is deductible only at its \$10,000 value, and the \$6,000 decline is never deducted by anyone. If Dakota sells the shares instead, the \$6,000 long-term capital loss offsets part of the \$20,000 of long-term gain, saving 15% × \$6,000 = \$900, and the \$10,000 cash gift earns the same \$2,400 deduction saving (24% × \$10,000) as the shares would have. Selling loss property and giving the cash is \$900 better.
+
+</MultipleChoice>
 
 ---
 

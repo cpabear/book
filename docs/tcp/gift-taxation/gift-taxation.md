@@ -40,6 +40,23 @@ A bargain sale is part sale and part gift: the gift to the son is \$200,000 - \$
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Each of the following individuals makes only the transfer described during 2026, and none of them elects to split gifts. No trust gives its beneficiary a right to withdraw contributions. The annual exclusion for 2026 is \$19,000. Which of them must file Form 709 for 2026?
+
+- [o] Pat, who puts \$5,000 in a trust that pays her niece in 10 years
+  > The trust gift is a future interest, which gets no annual exclusion, so Pat must file Form 709 however small the gift is.
+- Alex, who gives his nephew stock worth \$18,000 on his birthday
+  > This treats any sizable gift as reportable. Stock given outright is a present interest, and \$18,000 is within the \$19,000 annual exclusion, so Alex has no return to file.
+- Dana, who pays \$60,000 of her son's tuition directly to his college
+  > This treats the tuition as a gift over the annual exclusion. Tuition paid directly to a school is not a gift at all, so it requires no return.
+- Sam, who gives \$300,000 of cash to his wife, a U.S. citizen
+  > This applies the filing rule for gifts over the annual exclusion to a spouse. Gifts to a U.S. citizen spouse do not count toward that rule, however large.
+
+A donor must file Form 709 for a year in which gifts to any one donee other than a U.S. citizen spouse exceed the annual exclusion, the donor gives any future interest, or the donor and spouse elect to split gifts. Pat's niece has no right to use the trust property for 10 years, so the gift is a future interest, and any future interest requires a return. Alex's gift is within the exclusion, Dana's direct tuition payment is excluded from gifts entirely, and Sam's gift to his citizen wife is covered by the unlimited marital deduction and does not trigger a filing.
+
+</MultipleChoice>
+
 ---
 
 ## Exclusions {/* #exclusions */}
@@ -296,6 +313,23 @@ The daughter takes Morgan's \$400,000 basis, increased by the gift tax on the ap
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Taylor, a widow whose estate will stay well below the basic exclusion amount, owns land with an adjusted basis of \$100,000 and an FMV of \$400,000 in 2026. She is deciding whether to give the land to her son now or leave it to him in her will. Either way, she will pay no gift or estate tax. Assume Taylor dies in 2028, when the land is worth \$500,000, and her son sells it for \$500,000 soon after. How much more gain will the son recognize on the sale if Taylor gives him the land in 2026 than if he inherits it?
+
+- \$0
+  > This gives the son the same basis either way. A donee takes the donor's carryover basis, while an heir's basis is stepped up to FMV at death.
+- \$100,000
+  > This uses the land's \$400,000 FMV at the date of the gift as the son's basis. A donee of appreciated property takes the donor's basis, not FMV.
+- \$300,000
+  > This counts only the built-in gain at the date of the gift. The son's carryover basis means he is also taxed on the \$100,000 of growth after the gift, which a step-up would also have erased.
+- [o] \$400,000
+  > As a donee, the son takes Taylor's \$100,000 basis and recognizes \$400,000 of gain; as an heir, his basis is the \$500,000 FMV at her death, and he recognizes none.
+
+If Taylor gives the land in 2026, her son takes her \$100,000 carryover basis (no gift tax is paid, so there is no increase) and recognizes \$500,000 - \$100,000 = \$400,000 of gain when he sells. If he inherits it, his basis is the \$500,000 FMV at her death, and the sale produces no gain. The gift would move the land's future growth out of Taylor's estate, but her estate will owe no estate tax anyway, so the gift saves nothing and costs her son the step-up. For a donor below the basic exclusion amount, holding low-basis property until death is usually better.
+
+</MultipleChoice>
+
 ### Giving Property With a Loss {/* #giving-property-with-a-loss */}
 
 If property is worth less than the donor's basis, the donee's basis depends on what happens later. For computing **gain**, the donee uses the donor's basis. For computing **loss**, the donee uses the **lower FMV at the date of the gift**. A sale at a price between the two produces neither gain nor loss.
@@ -305,6 +339,23 @@ If property is worth less than the donor's basis, the donee's basis depends on w
 Giving away loss property usually wastes the loss: neither the donor nor, in most cases, the donee can deduct the decline that occurred before the gift. The donor should sell the property, deduct the loss, and give the cash.
 
 :::
+
+<MultipleChoice>
+
+In 2026, Kim's father gives her stock that he bought three years earlier for \$80,000. The stock is worth \$50,000 on the date of the gift, and the father pays no gift tax. In 2027, Kim sells the stock to an unrelated buyer for \$40,000. What amount of loss does Kim recognize on the sale?
+
+- \$0
+  > This assumes a donee can never deduct a loss on gifted loss property. Only the decline before the gift is lost; Kim can deduct the decline while she owns the stock.
+- [o] \$10,000
+  > For a loss, Kim's basis is the lower \$50,000 FMV at the date of the gift, so selling for \$40,000 produces a \$10,000 loss.
+- \$30,000
+  > This is the decline before the gift, which belonged to Kim's father. Neither he nor Kim can deduct it, because he gave the stock away instead of selling it.
+- \$40,000
+  > This uses the father's \$80,000 basis to compute a loss. The donor's basis applies only for computing gain; for a loss, the basis is the lower FMV at the date of the gift.
+
+When gifted property is worth less than the donor's basis at the time of the gift, the donee has two bases: the donor's \$80,000 basis for gain and the \$50,000 FMV at the gift date for loss. Kim's \$40,000 sale price is below both, so she uses the loss basis and recognizes a \$10,000 loss. The other \$30,000 of decline, which occurred while her father owned the stock, is never deductible. Had her father sold the stock for \$50,000 and given her the cash, he could have deducted a \$30,000 loss.
+
+</MultipleChoice>
 
 ### Choosing Property to Reduce a Future Estate {/* #choosing-property-to-reduce-a-future-estate */}
 

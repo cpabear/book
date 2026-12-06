@@ -189,9 +189,43 @@ Dana receives her shares only for services, so she is not a transferor, but Alex
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Riley transfers land (FMV \$500,000, adjusted basis \$300,000) to newly formed Polar Inc. in exchange for all of its stock, and Polar assumes a \$100,000 mortgage on the land. Riley borrowed the \$100,000 against the land a week before the transfer and spent it on a family vacation; the loan had no business purpose. Riley has owned the land for 12 years. What amount of gain does Riley recognize, and what is his basis in his Polar stock, respectively?
+
+- \$0; \$200,000
+  > This applies the general rule that an assumed liability is not boot unless it exceeds basis. A liability assumed with no business purpose is treated as boot in full under §357(b).
+- \$100,000; \$200,000
+  > This recognizes the gain but leaves it out of basis. Stock basis is reduced by the \$100,000 liability and increased by the \$100,000 of gain recognized.
+- [o] \$100,000; \$300,000
+  > Under §357(b), the whole \$100,000 liability is boot, so Riley recognizes \$100,000 of his \$200,000 realized gain, and his stock basis is \$300,000 - \$100,000 + \$100,000.
+- \$200,000; \$500,000
+  > This treats the tainted liability as disqualifying the whole exchange. The liability becomes boot, but §351 still covers the rest of the exchange.
+
+Riley owns all of Polar's stock after the transfer, so §351 applies. Normally a corporation's assumption of a liability is not boot, and gain arises only if liabilities exceed basis under §357(c), which they do not here. But Riley borrowed against the land just before the transfer for a personal purpose, so the assumption has no business purpose, and §357(b) treats the entire \$100,000 as boot. His realized gain is \$500,000 - \$300,000 = \$200,000, of which he recognizes the \$100,000 of boot. His stock basis is \$300,000 - \$100,000 liability + \$100,000 gain = \$300,000, and Polar's basis in the land is \$300,000 + \$100,000 = \$400,000.
+
+</MultipleChoice>
+
 ### S Corporation {/* #s-corporation */}
 
 Forming an S corporation is a §351 transaction exactly like forming a C corporation. The S election is a separate step, made on Form 2553 with the consent of every shareholder. To take effect for the current year, it must be filed no later than 2 months and 15 days after the start of that tax year (or at any time during the preceding year); a later election takes effect the following year. The two corporate forms differ only after formation, in how income, distributions, and liquidation are taxed.
+
+<MultipleChoice>
+
+Panda Industries, a calendar-year C corporation formed in 2019, wants to be taxed as an S corporation beginning January 1, 2027. All of its shareholders are U.S. citizens and will consent to the election. Panda's 2026 corporate return is due April 15, 2027, and it plans to extend that return. Without relief for a late election, what is the latest date Panda can file Form 2553 for the election to take effect for 2027?
+
+- December 31, 2026
+  > This assumes the election must be filed before the year it covers. Filing during the preceding year is allowed, but an election filed early in 2027 can still take effect for 2027.
+- [o] March 15, 2027
+  > An election takes effect for the current year if it is filed no later than 2 months and 15 days after the year begins, which for a calendar year is March 15.
+- April 15, 2027
+  > This ties the deadline to the due date of Panda's 2026 return. The election deadline runs from the start of the year the election is to cover, not from a return's due date.
+- October 15, 2027
+  > This uses the extended due date of Panda's 2026 return. Extending a return does not extend the time to make an S election.
+
+Form 2553, signed with every shareholder's consent, takes effect for the current tax year if it is filed at any time during the preceding year or no later than 2 months and 15 days after the current year begins. For a calendar-year corporation, that is March 15, so Panda must file by March 15, 2027, for S status to begin January 1, 2027. Without relief, an election filed after that date takes effect January 1, 2028. The due dates of Panda's returns, extended or not, play no part in the deadline.
+
+</MultipleChoice>
 
 ### Partnership (§721) {/* #partnership-721 */}
 
@@ -395,6 +429,23 @@ Taylor receives only cash and inventory, so the loss rule applies. The cash redu
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Riley joined Bruin Partners years ago by contributing only cash. Bruin, which has no liabilities, distributes \$70,000 of cash and land (inside basis \$45,000, FMV \$60,000) to Riley in complete liquidation of his interest. The land is not inventory, and the distribution is Riley's proportionate share of each of Bruin's assets. Riley's outside basis is \$100,000. What is Riley's basis in the land?
+
+- [o] \$30,000
+  > The \$70,000 of cash reduces Riley's \$100,000 outside basis to \$30,000, and in a liquidating distribution the land takes all of the basis that is left.
+- \$45,000
+  > This carries over Bruin's inside basis, the rule for a nonliquidating distribution when enough outside basis remains. In a liquidation, the land takes whatever outside basis is left after the cash.
+- \$60,000
+  > This gives the land an FMV basis, the rule for a corporate liquidation. A partnership liquidation gives the land the partner's remaining outside basis instead.
+- \$100,000
+  > This ignores the cash. Cash is applied against outside basis first, so only \$30,000 is left for the land.
+
+Bruin recognizes no gain or loss on the distribution. Riley recognizes no gain, because the \$70,000 of cash does not exceed his \$100,000 outside basis, and no loss, because he received land, not only cash, receivables, and inventory. The cash reduces his outside basis to \$30,000, which becomes his basis in the land, \$15,000 less than Bruin's inside basis. The \$30,000 by which the land's value exceeds that basis is deferred until Riley sells the land.
+
+</MultipleChoice>
+
 ### Comparing Liquidations {/* #comparing-liquidations */}
 
 | Factor | C corporation | S corporation | Partnership |
@@ -417,6 +468,23 @@ Taylor receives only cash and inventory, so the loss rule applies. The cash redu
 >
 > The S corporation taxes the same \$413,000 of total appreciation once instead of twice. The partnership taxes none of it now; the \$413,000 is deferred in the land's \$87,000 basis until the owner sells it.
 
+<MultipleChoice>
+
+Kodiak Inc., an S corporation that has never been a C corporation, has no liabilities and holds land (FMV \$400,000, adjusted basis \$150,000) and \$60,000 of cash. Its sole shareholder, Sam, has a stock basis of \$120,000, and every gain Sam reports is taxed at 23.8%. Kodiak has owned the land for eight years. It liquidates and distributes the land and the cash to Sam. What is the total federal income tax on the liquidation?
+
+- \$0
+  > This applies the partnership rule, under which a partner who receives property and less cash than outside basis recognizes nothing. An S corporation recognizes gain on distributed property, and the gain passes through to Sam.
+- \$21,420
+  > This taxes only Sam's \$90,000 gain on his stock. The \$250,000 gain that passes through from Kodiak raises his basis, but Sam is also taxed on it.
+- \$59,500
+  > This taxes only the \$250,000 pass-through gain, as if the higher basis absorbed everything Sam receives. He receives \$460,000 for stock with a \$370,000 basis, so \$90,000 more is taxed.
+- [o] \$80,920
+  > Sam is taxed once on all \$340,000 of appreciation, the \$250,000 pass-through gain plus the \$90,000 gain on his stock, at 23.8%.
+
+Kodiak recognizes a \$250,000 gain on distributing the land (\$400,000 - \$150,000), which passes through to Sam and raises his stock basis from \$120,000 to \$370,000. He receives \$460,000 of land and cash and recognizes a \$90,000 capital gain on his stock. His total gain is \$340,000, the same as the \$460,000 he receives less his original \$120,000 basis, and the tax is 23.8% × \$340,000 = \$80,920. Kodiak itself owes nothing, because it has never been a C corporation, so no built-in gains tax applies. Sam's basis in the land is its \$400,000 FMV.
+
+</MultipleChoice>
+
 ---
 
 ## Planning Strategies {/* #planning-strategies */}
@@ -433,6 +501,23 @@ Taylor receives only cash and inventory, so the loss rule applies. The cash redu
 | Business needing more than one class of equity | Partnership or C corporation | An S corporation is limited to one class of stock |
 | Business planning an initial public offering | C corporation | The standard structure for public companies |
 | Founders expecting to sell their stock at a large gain after 3 to 5 years | C corporation | Only C corporation stock can qualify for the §1202 exclusion |
+
+<MultipleChoice>
+
+Alex and Dana, both U.S. citizens, plan to form a home renovation business that both of them will work in full time. They expect it to be profitable from its first year, to borrow little, and to pay out most of its profit to them each year. They want limited liability, and they want to keep payroll and self-employment taxes as low as the law allows. Which form of business best fits these facts?
+
+- [o] An S corporation
+  > Owners who work in an S corporation pay payroll tax only on a reasonable salary, the rest of the profit comes out as distributions free of payroll tax, and the profit is taxed only once.
+- A C corporation
+  > A C corporation also limits payroll tax to salaries, but profit paid out each year is taxed twice: at 21% in the corporation and again as dividends.
+- A general partnership
+  > General partners pay self-employment tax on their whole distributive share, and each is personally liable for the partnership's debts.
+- An LLC taxed as a partnership
+  > Members who work full time in the business pay self-employment tax on their whole distributive share. Limited liability does not change that.
+
+The owners are active, the business is profitable, and the profit will be paid out, which is the table's case for an S corporation: Alex and Dana pay payroll tax only on reasonable salaries, and the rest of the profit passes through once, free of payroll tax. As U.S. citizens they are eligible shareholders, and the corporation gives them limited liability. A C corporation would tax the distributed profit twice. A partnership's chief advantage, basis from entity debt, matters little to a business that borrows little, and active partners and LLC members pay self-employment tax on their entire share of the profit.
+
+</MultipleChoice>
 
 ### Converting Between Entities {/* #converting-between-entities */}
 
