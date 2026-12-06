@@ -76,6 +76,73 @@ The test is whether the condition existed at the balance sheet date. The acciden
 
 </MultipleChoice>
 
+### Prices and Rates That Change After Year-End {/* #prices-and-rates-that-change-after-year-end */}
+
+Some balances are measured at a price or rate on the balance sheet date. Investments in equity securities are reported at their fair value on that date, receivables and payables in a foreign currency at that date's exchange rate, and deferred taxes at the tax rates enacted by that date. When the price or rate moves after year-end, the move is a new condition, not better evidence about the old one, so it is a nonrecognized event. A market decline in February does not reduce the December 31 fair values, a later exchange rate does not change the year-end measurement, and a tax rate enacted in February is reflected in the year that includes the enactment date, not in the year just ended. Each is disclosed if material.
+
+Inventory works differently, because its year-end measurement is an estimate. Most inventory is carried at the lower of cost and net realizable value, and a sale after year-end at a price below cost can show what the goods were really worth on December 31. If the low price reflects a condition that existed at year-end, such as obsolescence or damage, the sale is a recognized event and the inventory is written down. If the price fell because of something new, such as a competitor's product launched in February, the event is nonrecognized.
+
+**Example:** At December 31, 20X4, Bear Co. holds equity securities with a fair value of \$500,000 and obsolete inventory that cost \$80,000. In January, the securities fall to \$420,000 in a broad market decline, and the inventory sells for \$50,000, net of selling costs. Bear reports the securities at \$500,000, disclosing the decline if it is material, and writes the inventory down to \$50,000.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is evaluating subsequent events in its audit of Bear Co.'s financial statements for the year ended December 31, Year 1, and expects to date its report March 4, Year 2. At year-end, Bear held equity securities with a fair value of \$400,000, which had cost \$350,000, and discontinued models in inventory that cost \$90,000. In January, Year 2, the securities fell to a fair value of \$300,000 in a broad market decline, and Bear sold the discontinued models, which were already obsolete at year-end, for \$70,000, net of selling costs. What total amount should Bear report for the equity securities and the inventory in its December 31, Year 1, balance sheet?
+
+- \$370,000
+  > This uses the January fair value of \$300,000. The market decline arose after year-end, so it is a nonrecognized event: the securities stay at their December 31 fair value, and the decline is disclosed if material.
+- \$420,000
+  > This reports the securities at their \$350,000 cost. Equity securities are measured at their fair value on the balance sheet date, which was \$400,000.
+- [o] \$470,000
+  > The securities stay at their year-end fair value of \$400,000, and the inventory is written down to the \$70,000 net realizable value that the January sale confirmed.
+- \$490,000
+  > This keeps the inventory at its \$90,000 cost. The models were obsolete at year-end, so their sale below cost is evidence about their year-end value and is a recognized event.
+
+The test for each event is whether the condition existed at the balance sheet date. The January market decline is a new condition, so it does not change the December 31 fair value of \$400,000. The obsolescence of the discontinued models existed at year-end, so their sale for \$70,000 shows that their net realizable value was below their \$90,000 cost, and Bear writes them down. \$400,000 + \$70,000 = \$470,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. has a \$4,000,000 taxable temporary difference at December 31, Year 1, that will reverse in Year 3 and Year 4. At year-end, the enacted income tax rate for those years was 21%. On February 10, Year 2, before Honeycomb & Hollow LLP dated its report on Polar's Year 1 financial statements, a new law raised the rate for Year 3 and later years to 25%. The effect of the change is material, and Polar's Year 1 pretax income was \$1,500,000. What amount should Polar report as its deferred tax liability at December 31, Year 1, and how should its notes treat the new law, respectively?
+
+- [o] \$840,000; disclosed
+  > The liability is measured at the 21% rate enacted at year-end (\$4,000,000 × 21%). A rate change enacted after year-end is a nonrecognized event, which Polar discloses because its effect is material.
+- \$840,000; not disclosed
+  > The measurement is right, but a material nonrecognized event must be disclosed so that the statements are not misleading.
+- \$1,000,000; disclosed
+  > This applies the new 25% rate. The effect of a change in tax law is recognized in the period that includes the enactment date, which is Year 2.
+- \$1,000,000; not disclosed
+  > This treats the new law as a recognized event. The law was enacted after the balance sheet date, so the Year 1 liability stays at the rate enacted at year-end.
+
+Deferred taxes are measured at the tax rates enacted by the balance sheet date, and the effect of a change in tax law is recognized in the period that includes the date the law is enacted. The February law is therefore a nonrecognized subsequent event for Year 1: the liability stays at \$4,000,000 × 21% = \$840,000, and because the \$160,000 effect of the new rate is material, Polar discloses the new law. Pretax income does not enter the calculation.
+
+</MultipleChoice>
+
+### Disclosing Nonrecognized Events {/* #disclosing-nonrecognized-events */}
+
+For a nonrecognized event, disclosure is the only treatment, so the note has to tell readers enough. When an event is material enough that leaving it out would make the financial statements misleading, ASC 855 requires the entity to disclose the nature of the event and an estimate of its financial effect, or a statement that such an estimate cannot be made. Occasionally an event is so significant that the entity also presents pro forma financial data, giving effect to the event as if it had occurred on the balance sheet date.
+
+The auditor checks that the disclosure is there and complete. A note that describes the event but gives neither an estimate nor a statement that no estimate can be made is incomplete. If management will not include a required disclosure, the financial statements are misstated by the omission, and the auditor responds as it would to any uncorrected misstatement: a qualified opinion if the effect is material but not pervasive, or an adverse opinion if it is pervasive. An emphasis-of-matter paragraph is no substitute, because it can only draw attention to a matter that is already disclosed.
+
+**Example:** On February 12, 20X5, a flood closes Grizzly Industries' main plant for an unknown period, and its insurer has not yet said how much it will pay. Grizzly does not adjust its 20X4 statements. Its subsequent events note describes the flood and states that its financial effect cannot yet be estimated, and the auditor's opinion is unmodified.
+
+<MultipleChoice>
+
+Polar Inc., a nonissuer, is preparing its financial statements for the year ended December 31, Year 1, and Honeycomb & Hollow LLP expects to date its report March 6, Year 2. On February 9, Year 2, a fire destroyed Polar's largest distribution center. The loss is material, Polar's insurer has not yet decided how much of it is covered, and management cannot yet estimate Polar's net loss. Polar reported net income of \$2,400,000 for Year 1. What should Polar's Year 1 financial statements include about the fire?
+
+- An accrued loss for management's best guess of the damage
+  > The distribution center was intact at year-end, so the fire is a nonrecognized event. The Year 1 statements are not adjusted for a condition that arose after the balance sheet date.
+- [o] A note on the fire, saying its effect cannot yet be estimated
+  > A material nonrecognized event is disclosed with its nature and an estimate of its financial effect, or a statement that an estimate cannot be made. Polar can give that statement now.
+- Nothing until the insurer decides and the loss can be estimated
+  > Disclosure cannot wait for an estimate. When none can be made, the note says so, and the statements go out with that disclosure.
+- An emphasis-of-matter paragraph in the auditor's report instead
+  > An emphasis-of-matter paragraph can only draw attention to a matter already disclosed in the statements. It cannot take the place of a disclosure the framework requires.
+
+The fire arose after December 31, Year 1, so it is a nonrecognized subsequent event: Polar does not adjust its Year 1 statements, but because the loss is material, it must disclose the event. The note describes the nature of the event and gives an estimate of its financial effect or, as here, states that an estimate cannot be made. Polar's Year 1 net income of \$2,400,000 is unaffected, because nothing is recorded for the fire.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures to Identify Subsequent Events {/* #procedures-to-identify-subsequent-events */}
@@ -273,6 +340,48 @@ When a subsequently discovered fact leads management to revise statements that h
 
 </MultipleChoice>
 
+### Omitted Procedures Discovered After the Report Release Date {/* #omitted-procedures-discovered-after-the-report-release-date */}
+
+A subsequently discovered fact is new information about the financial statements. Sometimes the problem is in the auditor's own work instead: a post-issuance inspection or a peer review finds that a procedure the auditor considered necessary at the time of the audit was never performed, though nothing suggests that the statements are misstated. AU-C 585, *Consideration of Omitted Procedures After the Report Release Date* (AS 2901 for issuers), covers this case. The auditor has no duty to look back over released engagements for omissions; these steps apply once it learns of one.
+
+The auditor first assesses how important the omitted procedure is to its **present ability to support** the opinion it expressed. Other procedures may make up for the omission. If the team did not confirm receivables but traced cash received after year-end to the same accounts, the opinion may still be supported, and nothing more is needed. If the omission does impair the auditor's present ability to support the opinion, and the auditor believes people are relying, or likely to rely, on the report, it **promptly performs the omitted procedure or alternative procedures**. If that work reveals facts that existed at the report date and would have affected the report, the auditor follows the requirements for subsequently discovered facts described above. If the auditor cannot perform the procedures, it consults legal counsel about its responsibilities to the client, regulators, and the people relying on the report.
+
+**Example:** A year after releasing its report on Ursa Security's statements, the auditor's internal inspection finds that the team never tested the valuation of a material investment, and no other procedure covered it. Ursa's lender still relies on the report, so the auditor promptly obtains evidence about the investment's year-end value.
+
+<MultipleChoice>
+
+Six months after Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Kodiak Partners, a nonissuer, the firm's internal inspection finds that the engagement team never sent the confirmations of year-end accounts receivable that its audit plan called for. The audit file shows that the team traced cash received in January and February, Year 2, to every large year-end account and found no exceptions. Kodiak's bank relies on the report. What should the firm do?
+
+- [o] Assess whether the other tests still support the opinion
+  > The first step for an omitted procedure is to assess its importance to the firm's present ability to support the opinion. Here the tests of cash received after year-end may make up for the missing confirmations.
+- Send the confirmations now and dual date the report
+  > Dual dating applies when statements are revised before the report is released. And the firm performs an omitted procedure only if the omission impairs its present ability to support the opinion.
+- Tell the bank not to rely on the report until confirmations are done
+  > Acting to prevent reliance is a response to a subsequently discovered fact that management will not address. An omitted procedure, with no sign of misstatement, does not call for it.
+- Take no action, since an auditor need not review released work
+  > The auditor has no duty to search for omissions, but once it learns of one, it must assess what the omission means for its opinion.
+
+When an auditor concludes after the report release date that a procedure considered necessary at the time of the audit was omitted, it assesses the importance of the omission to its present ability to support the opinion it expressed. The results of other procedures may compensate: tracing cash received after year-end to every large account is strong evidence that the receivables existed. If the firm concludes that the opinion is still supported, nothing more is required. Only if the omission impairs that support, and people such as Kodiak's bank rely on the report, does the firm promptly perform the omitted procedure or alternative procedures.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Panda Industries, a nonissuer, in March, Year 2. In September, a peer reviewer finds that the engagement team did not observe Panda's year-end physical inventory count and performed no other procedures on inventory quantities. Inventory is material, the firm concludes that it can no longer support its opinion, and Panda's lenders rely on the report. Nothing suggests that inventory is misstated. What should the firm do?
+
+- Withdraw the report and tell Panda's lenders not to rely on it
+  > Preventing reliance is the response to a subsequently discovered fact that management will not address. Here no misstatement has been found; the firm needs evidence first.
+- Test the inventory quantities in the Year 2 audit instead
+  > Waiting for the next audit leaves the lenders relying on an opinion the firm cannot support. When people rely on the report, the firm acts promptly.
+- Consult legal counsel before taking any other step
+  > Consulting counsel is the step for when the firm cannot perform the omitted procedure or alternative procedures. Nothing suggests that it cannot test the inventory now.
+- [o] Promptly perform the omitted or alternative procedures
+  > When an omission impairs the auditor's present ability to support its opinion and people rely on the report, the auditor promptly performs the omitted procedure or alternative procedures.
+
+AU-C 585 applies when the auditor learns after the report release date that a necessary procedure was omitted. Because the firm concludes that it can no longer support its opinion, and Panda's lenders rely on the report, it promptly performs the omitted procedure or alternative procedures, such as counting the current inventory and testing the transactions between year-end and the count date. If that work shows that inventory was misstated at the report date, the firm follows the requirements for subsequently discovered facts. If it cannot do the work, it consults legal counsel.
+
+</MultipleChoice>
+
 ---
 
 ## Dual Dating {/* #dual-dating */}
@@ -310,6 +419,31 @@ Honeycomb & Hollow LLP completed its audit of Bear Co.'s Year 1 financial statem
   > The release date, March 24, does not extend the auditor's responsibility. Responsibility runs to the report date or dates, not to the date the report is delivered.
 
 When the auditor learns of an event after the report date but before release and management revises the statements, the report can be dated in two ways. Dual dating keeps the original date for the report as a whole and gives the later date only to the note about the new matter, so the auditor's responsibility after March 5 covers only the flood, through March 19. Redating the entire report March 19 would extend responsibility for all subsequent events through that date. The flood is a nonrecognized subsequent event, so Bear discloses it rather than adjusting its Year 1 statements.
+
+</MultipleChoice>
+
+### Updating Evidence for the Later Date {/* #updating-evidence-for-the-later-date */}
+
+The date on a report tells readers how far the auditor's work reaches, so each way of dating a revised report needs evidence that reaches as far as its date. With **dual dating**, the auditor's work after the original date is limited to the revised matter. It performs the procedures needed on the revision and the note that describes it, and it may obtain a written representation from management about that matter. Nothing else is updated, because the rest of the report still speaks as of the original date.
+
+With a **single later date**, the whole report speaks as of the new date, so the evidence must reach that date too. The auditor extends its subsequent events procedures (inquiry of management, reading minutes and the latest interim statements) to the new date and requests written representations from management **as of the new report date**, since written representations are dated as of the date of the auditor's report. Because the response from the entity's legal counsel should be dated close to the report date, the auditor usually obtains an update from counsel as well.
+
+**Example:** Polar Inc.'s report was dated March 5, 20X5. On March 18, before the report was released, Polar completed a stock issuance and added Note 12 to disclose it. If the auditor dual dates the report "March 5, 20X5, except for Note 12, as to which the date is March 20, 20X5," its added work covers only the issuance, perhaps with a representation from management about Note 12. If it instead dates the whole report March 20, it extends its subsequent events procedures to March 20 and obtains written representations from management dated March 20.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dated its report on Grizzly Industries' Year 1 financial statements March 5, Year 2, and management signed its representation letter that day. On March 19, before the report was released, Grizzly issued \$10,000,000 of bonds and added Note 16 to disclose the issuance. Rather than dual dating, the auditor dated the entire report March 22, Year 2, the day it finished its added work. Which written representations should the auditor obtain?
+
+- A new letter dated March 19, the date the bonds were issued
+  > Representations are dated as of the auditor's report date, not the date of the event. A March 19 letter would leave a gap before the March 22 report date.
+- [o] A new letter dated March 22 that covers every representation
+  > A single later date makes the whole report speak as of March 22, so the auditor requests written representations from management as of that date.
+- A representation dated March 22 about the bonds alone
+  > A representation limited to the revised matter fits dual dating, where the auditor's added work covers only that matter. Redating the whole report needs updated representations on everything.
+- No new representations, since management signed the letter on March 5
+  > The March 5 letter does not reach the new report date. Representations must be dated as of the date of the auditor's report.
+
+When the auditor redates the entire report instead of dual dating it, its responsibility for all subsequent events runs to the new date, March 22. It extends its subsequent events procedures to that date and requests written representations from management as of March 22, the new report date. A representation about Note 16 alone would be enough only if the auditor dual dated the report, because then its procedures after March 5 would be limited to the bond issuance. The \$10,000,000 issuance is a nonrecognized subsequent event, so Grizzly discloses it rather than adjusting its Year 1 statements.
 
 </MultipleChoice>
 
@@ -378,3 +512,94 @@ Under the Securities Act of 1933, the auditor can be liable for misleading state
 | **Dual dating** | Extends responsibility only for the specific matter |
 | **Single later date** | Extends responsibility for all matters through the later date |
 | **1933 Act registration statement** | Extend subsequent events procedures to the effective date; read the prospectus and obtain written representations from officers |
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer that is not an SEC filer, completes its Year 1 financial statements. Management approves them on March 10, Year 2, the date they are available to be issued, and Honeycomb & Hollow LLP dates its report the same day. Kodiak plans to mail the statements to its lenders on March 24. What must Kodiak's notes disclose about subsequent events, whether or not any occurred?
+
+- No date, because only SEC filers must disclose one
+  > The rule runs the other way. An entity that is not an SEC filer must disclose the date through which it evaluated subsequent events; an SEC filer need not.
+- The procedures its auditor used to find subsequent events
+  > The auditor's procedures are part of the audit, not the entity's financial statements. The notes describe Kodiak's own evaluation.
+- The date it will mail the statements to its lenders
+  > A planned distribution date is not a required disclosure. The notes disclose how far Kodiak's evaluation of subsequent events reached.
+- [o] The date through which it evaluated subsequent events
+  > An entity that is not an SEC filer discloses the date through which it evaluated subsequent events and whether that is the date the statements were issued or available to be issued.
+
+An entity evaluates subsequent events through the date its statements are issued (SEC filers) or available to be issued (other entities). Because readers of a nonissuer's statements cannot otherwise tell how far that evaluation went, an entity that is not an SEC filer must disclose the date through which it evaluated subsequent events, here March 10, Year 2, and whether that is the date the statements were issued or available to be issued. The disclosure is required even if no subsequent events occurred.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is auditing the Year 1 financial statements of Bear Co., a nonissuer. On February 3, Year 2, before the auditor's report is dated, Bear completes its \$30,000,000 acquisition of Polar Inc. Bear's management refuses to disclose the acquisition, saying it happened after year-end and does not change any Year 1 amount. The auditor concludes that the omission is material but not pervasive. What opinion should the auditor express on Bear's Year 1 financial statements?
+
+- Unmodified, because the acquisition occurred after year-end
+  > The timing means Bear does not adjust its Year 1 amounts, but a material nonrecognized event must still be disclosed. Leaving it out misstates the statements.
+- Unmodified, with an emphasis-of-matter paragraph on the acquisition
+  > An emphasis-of-matter paragraph can only draw attention to a matter that is already disclosed. It cannot replace a disclosure that management left out.
+- [o] Qualified, because a required disclosure is omitted
+  > Omitting a required disclosure is a misstatement. Because its effect is material but not pervasive, the auditor expresses a qualified opinion.
+- Adverse, because the year-end balances must be adjusted
+  > A business combination completed after year-end is a nonrecognized event, so the year-end balances are not adjusted. And a misstatement that is not pervasive does not call for an adverse opinion.
+
+The condition behind the acquisition arose after December 31, Year 1, so it is a nonrecognized subsequent event: Bear does not adjust its Year 1 statements, but it must disclose a material acquisition so that the statements are not misleading. When management refuses a required disclosure, the statements are misstated by the omission, and the auditor modifies the opinion as for any uncorrected misstatement. Because the effect is material but not pervasive, the opinion is qualified.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+While reading the minutes of Panda Industries' board meetings held after December 31, Year 1, Honeycomb & Hollow LLP finds two matters, both material. On January 20, Year 2, Panda issued \$5,000,000 of bonds. On February 14, Year 2, Panda accepted \$100,000 in full settlement of a \$300,000 receivable from a customer that was already in financial difficulty at year-end, with payments past due since September, Year 1. The auditor expects to date its report March 6, Year 2. How should Panda treat the bond issuance and the receivable settlement in its Year 1 financial statements, respectively?
+
+- Adjust; adjust
+  > The bonds were issued in January, Year 2. Issuing debt after year-end is a condition that arose after the balance sheet date, so Panda does not record it in Year 1.
+- Adjust; disclose only
+  > This reverses the two. The bond issuance is new after year-end, while the settlement is evidence about a receivable that was already impaired at year-end.
+- [o] Disclose only; adjust
+  > The bond issuance arose after year-end, so Panda discloses it. The customer's difficulty existed at year-end, so the settlement is evidence that the receivable was impaired, and Panda adjusts for it.
+- Disclose only; disclose only
+  > The settlement happened in February, but the condition behind it, the customer's financial difficulty, existed at the balance sheet date. That makes it a recognized event.
+
+Reading minutes of meetings held after year-end is one of the auditor's procedures to identify subsequent events, and each event it finds is sorted by whether the condition existed at the balance sheet date. The \$5,000,000 bond issuance is new in January, Year 2, so it is a nonrecognized event that Panda discloses. The customer's financial difficulty existed at December 31, Year 1, so accepting \$100,000 for a \$300,000 receivable is evidence of a year-end impairment of \$200,000, and Panda adjusts its Year 1 statements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Ursa Security, a nonissuer, in March, Year 2. In August, the firm finds that the engagement team never sent a letter of inquiry to Ursa's legal counsel, and no other procedure covered litigation. Because Ursa's bank relies on the report, the firm sends the inquiry now. Counsel's response describes a lawsuit filed against Ursa in November, Year 1, that will probably result in a material loss, which Ursa neither accrued nor disclosed. What should the firm do next?
+
+- [o] Discuss it with management and decide whether revision is needed
+  > The omitted procedure has revealed a fact that existed at the report date and would have changed the report, so the firm follows the steps for subsequently discovered facts, starting with management.
+- Assess whether other procedures made up for the omitted inquiry
+  > That assessment is the first step for an omitted procedure, and the firm has already moved past it: it performed the inquiry, and the inquiry found a problem.
+- Notify the bank at once that it should stop relying on the report
+  > Acting to prevent reliance comes only after management fails to revise the statements or inform users. The firm first discusses the matter with management.
+- Dual date the report for the lawsuit and send it to the bank again
+  > Dual dating applies to a report revised before it is released. After release, revised statements get a new report that refers to the revision and to the earlier report.
+
+When an omitted procedure is performed after the report release date and reveals facts that existed at the report date and would have affected the report, the auditor follows the requirements for subsequently discovered facts. The lawsuit was filed before year-end, and the probable loss was neither accrued nor disclosed, so the firm discusses the matter with management and those charged with governance, determines whether the statements need revision, and asks how management intends to address it. If management revises the statements, the firm audits the revision and issues a new report; if management does nothing, the firm takes steps to prevent reliance on the report.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Polar Inc. March 5, Year 2. Polar then filed a registration statement under the Securities Act of 1933 that includes those audited statements and its unaudited statements for the first quarter of Year 2. The registration statement is expected to become effective on June 1. Which procedure should the auditor perform at or near the effective date?
+
+- Audit the first-quarter interim statements in the prospectus
+  > Reading the latest interim statements is a subsequent events procedure, but the auditor is not required to audit them.
+- Send new confirmations of year-end receivable balances
+  > Confirmations test year-end balances, which the audit already covered. They are not designed to find events after the report date.
+- Audit Polar's transactions from March 5 through the effective date
+  > The auditor extends its subsequent events procedures to the effective date. That is a search for events that affect the audited statements, not an audit of the later period.
+- [o] Read the entire prospectus and pertinent parts of the filing
+  > For a Securities Act registration statement, the auditor reads the entire prospectus and other pertinent portions of the registration statement, along with its other subsequent events procedures.
+
+A registration statement speaks as of its effective date, so the auditor extends its subsequent events procedures from the March 5 report date to June 1, or as close to it as is reasonable and practicable. Besides the usual procedures (inquiring of management, reading minutes, and reading the latest interim statements), it reads the entire prospectus and other pertinent portions of the registration statement and obtains written representations from officers responsible for financial and accounting matters. It does not audit the later period or retest year-end balances.
+
+</MultipleChoice>
