@@ -182,7 +182,6 @@ const config: Config = {
       },
     },
     navbar: {
-      title: "CPA Bear",
       logo: {
         alt: "CPA Bear Logo",
         src: "img/cpabear-logo-040.svg",
