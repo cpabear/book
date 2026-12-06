@@ -68,6 +68,35 @@ The objective of general purpose financial reporting is to provide financial inf
 
 </MultipleChoice>
 
+### Limits of General Purpose Reports {/* #limits-of-general-purpose-reports */}
+
+Chapter 1 is just as clear about what general purpose financial reports cannot do, and some exam questions turn on these limits.
+
+First, the reports do not and cannot provide all of the information that investors, lenders, and other creditors need. Users also have to consider information from other sources, such as general economic conditions, political events, and the outlook for the industry and the company.
+
+Second, the reports are **not designed to show the value of the reporting entity**. They provide information that helps users estimate that value. Many assets are reported at cost or depreciated cost rather than at current prices, and some sources of value, such as a reputation built up over many years or a skilled workforce, are not recognized at all. So the equity on a balance sheet rarely matches the market value of the entity's shares, and a gap between the two is not a sign of an error.
+
+Third, the reports rest to a large extent on **estimates, judgments, and models** rather than exact depictions. Information can be useful even though it is an estimate, as long as it is faithfully represented.
+
+For example, Panda Industries reports total stockholders' equity of \$4,000,000 at a date when the market value of its shares is \$10,000,000. Panda's statements can be entirely correct. The \$6,000,000 difference reflects investors' own estimates of Panda's value, which the statements help them make but were never meant to report.
+
+<MultipleChoice>
+
+Polar Co.'s December 31, Year 2, balance sheet reports total stockholders' equity of \$3,000,000. On that date, the market value of Polar's outstanding common stock is \$8,000,000. Polar's auditor has issued an unmodified opinion on the statements. Under the FASB's conceptual framework, which of the following best explains the difference between the two amounts?
+
+- Polar's statements do not faithfully represent its financial position
+  > Faithful representation means depicting what the statements purport to depict, under GAAP's measurement attributes. They do not purport to show market value, so a gap between equity and market value is not evidence of a misstatement.
+- Polar should have remeasured all of its assets at fair value
+  > GAAP uses several measurement attributes. Many assets, such as inventory and equipment, stay at cost or depreciated cost, and nothing in the framework calls for remeasuring everything to fair value.
+- [o] General purpose reports are not designed to show Polar's value
+  > The reports provide information that helps investors estimate an entity's value, but they do not report that value. The market price of the shares reflects investors' own estimates.
+- Polar's equity includes only the amounts its owners have invested
+  > Equity is the residual interest, assets minus liabilities. It includes retained earnings and accumulated other comprehensive income as well as owners' investments, so this does not explain the gap.
+
+Chapter 1 says that general purpose financial reports are not designed to show the value of a reporting entity; they provide information that helps users estimate it. Because many assets are measured at cost and some sources of value, such as reputation, are not recognized at all, equity on the balance sheet usually differs from the market value of the shares. The auditor's unmodified opinion fits that conclusion: the difference is no sign of an error.
+
+</MultipleChoice>
+
 ---
 
 ## Qualitative Characteristics of Useful Information {/* #qualitative-characteristics-of-useful-information */}
@@ -138,6 +167,31 @@ Faithful representation has three components: complete, neutral, and free from e
 
 </MultipleChoice>
 
+#### Neutrality and Conservatism {/* #neutrality-and-conservatism */}
+
+Older study materials often present **conservatism** (also called prudence) as a guiding principle: when in doubt, choose the estimate that reports lower assets and lower income. The current framework does not include conservatism or prudence among the qualitative characteristics, and it does not treat it as a constraint either. The FASB's reasoning is that a deliberate tilt toward understatement is still a bias, so including conservatism would be inconsistent with neutrality. An understatement also tends to reverse: assets or income understated this year usually mean income overstated in a later year, when the item is used up, sold, or settled.
+
+That does not make every GAAP rule symmetrical. Some standards treat gains and losses differently on purpose. A loss contingency is accrued when a loss is probable and can be reasonably estimated, but a gain contingency is usually not recognized until it is realized, and inventory is written down below cost but never written up above it. Those are choices the FASB made in specific standards. They are not a general license for preparers to lean toward the lower number.
+
+For example, suppose Grizzly Inc.'s best estimate of its warranty obligation at year-end is \$100,000. If its controller records \$150,000 "to be safe," this year's income is understated by \$50,000, and a later year's income will be overstated by the same amount when the excess turns out not to be needed. Neutral reporting records the best estimate.
+
+<MultipleChoice>
+
+Bear Co.'s chief financial officer says that, whenever two estimates of an amount are equally well supported, the FASB's conceptual framework requires Bear to report the one that produces lower assets and lower net income. Bear's controller disagrees. Which of the following statements is consistent with the current framework?
+
+- Conservatism is part of faithful representation, so the CFO is right
+  > The framework lists three components of faithful representation: complete, neutral, and free from error. Conservatism is not one of them.
+- Conservatism is an enhancing characteristic, so lower estimates are preferred
+  > The enhancing characteristics are comparability, verifiability, timeliness, and understandability. Conservatism is not among them.
+- Conservatism is a constraint on reporting, like the cost constraint
+  > Some older materials list conservatism as a constraint. In the current framework, cost is the only pervasive constraint on what is reported.
+- [o] Leaning toward the lower estimate is a bias that impairs neutrality
+  > Neutral information is free from bias in selection or presentation, in either direction. A policy of always picking the lower of two equally supported estimates is a bias toward understatement.
+
+The current framework does not include conservatism or prudence as a qualitative characteristic or a constraint, because a deliberate tilt toward understatement would be inconsistent with neutrality. When two estimates are equally well supported, nothing in the framework favors the lower one. The asymmetric rules that do exist, such as not recognizing gain contingencies until they are realized, come from specific standards, not from a general principle of conservatism.
+
+</MultipleChoice>
+
 ### Enhancing Characteristics {/* #enhancing-characteristics */}
 
 | Characteristic | Description |
@@ -161,6 +215,33 @@ Grizzly Inc. estimates its liability for cleaning up a contaminated site at \$2,
   > Neutrality is the absence of bias in selecting or presenting information. Independent observers agreeing on an amount shows that it can be verified, a separate quality.
 
 Verifiability means that different knowledgeable and independent observers could reach consensus that a depiction is faithful. It may be direct (observing or counting) or indirect (checking the inputs of a model and recalculating the outputs with the same method), as the specialist and the engineering firm did here. It is an enhancing characteristic: it makes information that is already relevant and faithfully represented more useful.
+
+</MultipleChoice>
+
+#### Comparability and Consistency {/* #comparability-and-consistency */}
+
+Comparability is the one qualitative characteristic that never applies to a single item. A comparison needs at least two: two entities, or two periods of the same entity. Comparable information lets users see both the similarities and the differences.
+
+**Consistency** is related, but it is not the same thing. It means using the same methods for the same items, either from period to period within one entity or in a single period across entities. Comparability is the goal, and consistency helps achieve it. Comparability is also not **uniformity**. For information to be comparable, like things must look alike and different things must look different; forcing unlike items into one method would make them look alike when they are not. On the other hand, permitting different methods for the same kind of item makes comparison harder.
+
+Because consistency serves comparability, GAAP does not let an entity switch methods at will. An entity may change an accounting principle only when a new standard requires it or the new principle is preferable, and it generally applies the change retrospectively, so that every period presented uses the same method. The chapter on accounting changes covers the details.
+
+For example, Polar Co. has costed its inventory under first-in, first-out (FIFO) every year since it began operations, so its own statements are consistent from year to year. Grizzly Inc., a competitor, uses the weighted-average method for similar inventory. A reader comparing the two companies' cost of goods sold has to allow for that difference, which is why each discloses its inventory method in its accounting policies note.
+
+<MultipleChoice>
+
+Panda Industries has depreciated its delivery vehicles on the straight-line method since it was formed, and it discloses that policy each year. Kodiak Corp., a competitor of similar size, depreciates similar vehicles on the double-declining-balance method. Under the FASB's conceptual framework, which of the following statements is correct?
+
+- The two companies' statements are comparable, because each company is consistent
+  > Consistency within each company makes each company's own periods comparable. It does not make Panda comparable with Kodiak when the two use different methods for similar vehicles.
+- Comparability requires Kodiak to adopt the straight-line method next year
+  > Comparability is not uniformity. GAAP permits either method, and comparability does not require every entity to use the same one.
+- Consistency is the goal, and comparability is a means of achieving it
+  > This reverses the relationship. The framework calls comparability the goal and consistency a means of achieving it.
+- [o] Panda is consistent, but its statements are harder to compare with Kodiak's
+  > Panda uses the same method from period to period, which is consistency. Because Kodiak uses a different method for similar vehicles, a reader comparing the two must allow for the difference.
+
+Consistency means using the same methods for the same items, from period to period within an entity or across entities in a single period. Panda's unchanged policy makes its own statements consistent. Comparability is the goal that consistency serves, and permitting different methods for similar items diminishes it, so a reader comparing Panda with Kodiak must adjust for the two depreciation methods. Because comparability does not mean uniformity, neither company is required to change.
 
 </MultipleChoice>
 
@@ -198,6 +279,46 @@ Under the FASB's current conceptual framework (Concepts Statement No. 8, Chapter
   > Legal title is neither required nor enough. A lessee has an asset in its right to use leased property without owning it, and title to something with no economic benefit is not an asset.
 
 Chapter 4 defines an asset as a present right of an entity to an economic benefit, and a liability as a present obligation of an entity to transfer an economic benefit. The older SFAC No. 6 definitions spoke of "probable" future benefits and sacrifices, and that wording still appears in some study materials. Whether an asset is recognized, and at what amount, are separate questions for the recognition and measurement chapters.
+
+</MultipleChoice>
+
+#### When an Obligation Is Present {/* #when-an-obligation-is-present */}
+
+The word **present** in the asset and liability definitions does a lot of work. A liability exists only if, at the balance sheet date, the entity already has an obligation to transfer an economic benefit, usually because of something that has already happened: goods or services received, money borrowed, cash collected in advance, a dividend declared. A plan, a budget, or an expectation of future spending is not enough, because the entity can still change course and avoid the outflow. The same test applies to assets: hoping that a new advertising campaign will bring in sales is not a present right to an economic benefit.
+
+The obligation does not have to be due immediately, and its amount can be an estimate. What matters is that it exists now. Consider Bear Co. at December 31, Year 1:
+
+| Item | Liability at December 31? |
+|---|---|
+| Wages employees earned in late December, payable January 5 | Yes: the employees have already done the work |
+| A \$40,000 deposit from a customer for goods to ship in February | Yes: Bear must deliver the goods or return the cash |
+| A Year 2 advertising budget of \$200,000 approved by the board | No: Bear can cancel or change the budget |
+| Losses expected from operating a store in Year 2 | No: future operating losses are not a present obligation |
+
+<MultipleChoice>
+
+Polar Co. has the following items at December 31, Year 2:
+
+| Item | Amount |
+|---|---:|
+| Interest accrued since October 1 on a note payable, payable with the principal next year | \$6,000 |
+| Cash received from a customer for services Polar will perform in Year 3 | 18,000 |
+| Cash dividend declared on December 15, Year 2, payable on January 10, Year 3 | 10,000 |
+| Warehouse roof repairs approved by the board for Year 3; no contract has been signed | 40,000 |
+| Operating losses expected from a new store in Year 3 | 30,000 |
+
+What total amount should Polar report as liabilities for these items in its December 31, Year 2, balance sheet?
+
+- \$16,000
+  > This leaves out the customer's advance. Polar has not yet performed the services, so it owes the customer either the services or a refund, which is unearned revenue, a liability.
+- [o] \$34,000
+  > The accrued interest, the customer's advance, and the declared dividend are each a present obligation to transfer an economic benefit: \$6,000 + \$18,000 + \$10,000.
+- \$64,000
+  > This includes the expected store losses. Future operating losses are not an obligation that exists at the balance sheet date, so they are never accrued.
+- \$74,000
+  > This includes the approved roof repairs. No work has been done and Polar can still cancel the plan, so it has no present obligation.
+
+A liability is a present obligation of an entity to transfer an economic benefit. The accrued interest (\$6,000), the customer's advance (\$18,000), and the declared dividend (\$10,000) are all obligations that exist at December 31, Year 2, for a total of \$34,000. The approved roof repairs and the expected store losses are future spending that Polar can still avoid, so neither is a liability yet.
 
 </MultipleChoice>
 
@@ -396,6 +517,104 @@ The monetary unit assumption treats the dollar as a stable unit of measure. That
 
 </MultipleChoice>
 
+### Evaluating Substantial Doubt {/* #evaluating-substantial-doubt */}
+
+ASC 205-40 gives the going concern evaluation a defined threshold and a defined horizon. **Substantial doubt** exists when conditions and events, considered in the aggregate, indicate that it is **probable** that the entity will be unable to meet its obligations as they become due within **one year after the date the financial statements are issued** (or available to be issued). Probable means likely to occur, as in the contingencies guidance. Management makes this evaluation for every annual and interim reporting period.
+
+The horizon runs from the issuance date, not from the balance sheet date. Suppose Bear Co.'s December 31, Year 1, statements are issued on March 15, Year 2. Management looks ahead through March 15, Year 3, so a \$2,000,000 loan that matures on February 28, Year 3, falls inside the period even though it is due more than a year after the balance sheet date.
+
+Management's plans count only if two things are both probable: that the plans will be **effectively implemented** within that period, and that, once implemented, they will **mitigate** the conditions. Generally, a plan must have been approved before the statements are issued to be considered probable of being implemented, so a hoped-for stock offering with no approval and no committed investors does not count. When the plans fail either test, the doubt is not alleviated, and the notes must state that there is substantial doubt about the entity's ability to continue as a going concern.
+
+Substantial doubt does not change the basis of accounting. The statements are still prepared on the going concern basis; only when liquidation becomes imminent does an entity switch to the liquidation basis of accounting.
+
+<MultipleChoice>
+
+Polar Co., which files quarterly and annual reports with the SEC, issues its financial statements for the year ended December 31, Year 1, on March 10, Year 2. Polar's next quarterly reporting period ends on March 31, Year 2. In evaluating whether there is substantial doubt about Polar's ability to continue as a going concern, through what date must management consider whether Polar can meet its obligations as they become due?
+
+- March 10, Year 2, the issuance date
+  > The issuance date is where Polar's evaluation of subsequent events ends. The going concern evaluation looks a full year beyond it.
+- March 31, Year 2, the end of the next quarter
+  > Polar will evaluate going concern again for its quarterly statements, but each evaluation covers a full year after that set of statements is issued.
+- December 31, Year 2, one year after year-end
+  > This measures the year from the balance sheet date. ASC 205-40 measures it from the date the statements are issued, which here adds more than two months.
+- [o] March 10, Year 3, one year after issuance
+  > Management looks ahead one year after the date the financial statements are issued, so obligations due through March 10, Year 3, are part of the evaluation.
+
+Under ASC 205-40, substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within one year after the date the financial statements are issued (or available to be issued). Polar is an SEC filer, so the issuance date, March 10, Year 2, starts the period, and management must look through March 10, Year 3.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, conditions raise substantial doubt about Kodiak Corp.'s ability to continue as a going concern: \$4,000,000 of debt matures in Year 3, and Kodiak does not expect to have the cash to repay it. Management plans to raise \$5,000,000 by issuing new shares. When the statements are issued, Kodiak's board has not approved the offering, and no investor has committed to buy the shares. What should the notes to Kodiak's Year 2 financial statements include?
+
+- [o] The conditions, the plans, and a statement of substantial doubt
+  > The offering would cover the debt if it happened, but with no approval and no committed investors it is not probable of being effectively implemented, so it cannot alleviate the doubt. The notes must say that substantial doubt exists.
+- The conditions and the plans, with no statement of substantial doubt
+  > This is the disclosure when management's plans alleviate the doubt. Plans count only if it is probable that they will be effectively implemented, and this offering is not.
+- A statement that Kodiak has adopted the liquidation basis of accounting
+  > Substantial doubt does not change the basis of accounting. The statements stay on the going concern basis unless liquidation is imminent.
+- Nothing, because the planned offering would cover the maturing debt
+  > Disclosure is required whenever conditions raise substantial doubt. And because the offering is not probable of being implemented, it cannot be counted in deciding whether the doubt is alleviated.
+
+Management's plans can alleviate substantial doubt only if it is probable both that they will be effectively implemented within one year after the statements are issued and that they will mitigate the conditions. Generally, a plan must be approved before the statements are issued to meet the first test. Kodiak's offering has neither approval nor committed investors, so the doubt is not alleviated. The notes describe the principal conditions, management's evaluation of them, and its plans, and state that there is substantial doubt about Kodiak's ability to continue as a going concern. The statements are still prepared on the going concern basis.
+
+</MultipleChoice>
+
+### Economic Entity Versus Legal Entity {/* #economic-entity-versus-legal-entity */}
+
+The economic entity assumption draws a boundary around an economic unit, and that boundary does not always match the legal one.
+
+It can be narrower than the legal person. A **sole proprietorship** has no legal existence apart from its owner, who is personally liable for its debts, yet for accounting it is a separate entity. When the owner uses business cash for personal costs, the payment is a **withdrawal** (often recorded in a drawing account), a distribution to the owner rather than a business expense. It reduces the owner's capital, not net income. Likewise, an asset the owner moves into the business is an investment by the owner, not revenue or a gain.
+
+It can also be wider than one legal entity. A parent and the subsidiaries it controls are separate corporations, but they operate as one economic unit, so the parent presents **consolidated financial statements** that combine them as a single reporting entity. Sales, loans, and balances between members of the group are eliminated, because a single entity cannot earn revenue from itself or owe money to itself. The chapter on consolidated financial statements covers the mechanics.
+
+For example, Logan owns Brown Bear Landscaping, a sole proprietorship. During Year 1 the business earned \$250,000 of revenue and incurred \$140,000 of business expenses. It also paid \$12,000 of rent on Logan's apartment. The business reports net income of \$110,000, and the \$12,000 is a withdrawal that reduces Logan's capital.
+
+<MultipleChoice>
+
+Logan owns Brown Bear Landscaping, a sole proprietorship. His capital account was \$80,000 at January 1, Year 2. During Year 2, the business had the following:
+
+| Item | Amount |
+|---|---:|
+| Revenue from landscaping services | \$300,000 |
+| Wages, fuel, and other business expenses | 135,000 |
+| Rent on Logan's apartment, paid from the business bank account | 9,000 |
+| Cash Logan withdrew for living expenses | 40,000 |
+| Fair value of a truck Logan moved from personal use into the business | 20,000 |
+
+What amount should Brown Bear Landscaping report as net income for Year 2?
+
+- \$116,000
+  > This treats the apartment rent and the cash withdrawn as business expenses. Both are withdrawals by the owner, which reduce his capital but not net income.
+- \$156,000
+  > This deducts the apartment rent. The rent is Logan's personal cost, so paying it from the business account is a withdrawal, not a business expense.
+- [o] \$165,000
+  > Revenue of \$300,000 less business expenses of \$135,000. Logan's personal costs, withdrawals, and contributed truck are transactions with the owner.
+- \$185,000
+  > This counts the truck as income. An asset the owner contributes is an investment by the owner, which increases his capital but is neither revenue nor a gain.
+
+Under the economic entity assumption, the business is accounted for separately from Logan, even though a sole proprietorship is not a separate legal entity. Net income is revenue less business expenses: \$300,000 - \$135,000 = \$165,000. The apartment rent and the cash withdrawn (\$49,000 in total) are withdrawals that reduce Logan's capital, and the truck is an investment by the owner that increases it. The \$80,000 opening capital balance does not affect net income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries owns 100% of the voting stock of Polar Co. During Year 2, Panda lent Polar \$200,000 at 6% interest, and the loan is still outstanding at December 31, Year 2. On that date, Panda's separate balance sheet reports notes receivable of \$500,000, which includes the \$200,000 note from Polar. Polar's separate balance sheet reports notes receivable of \$150,000, all from outside parties, and a \$200,000 note payable to Panda. What amount should Panda report as notes receivable in its December 31, Year 2, consolidated balance sheet?
+
+- \$300,000
+  > This reports only Panda's notes from outside parties. Consolidated statements combine the parent with its subsidiary, so Polar's \$150,000 of notes from outside parties are included too.
+- [o] \$450,000
+  > The two companies' notes receivable, \$500,000 + \$150,000, less the \$200,000 note that one member of the group owes another.
+- \$500,000
+  > This is Panda's separate balance. It still includes the \$200,000 note from Polar and leaves out Polar's own notes from outside parties.
+- \$650,000
+  > This adds the two balances without eliminating the intercompany note. A single economic entity cannot have a receivable from itself.
+
+Consolidated statements present Panda and Polar as one economic entity, although they are separate legal entities. The \$200,000 intercompany note is eliminated against Polar's note payable: \$500,000 + \$150,000 - \$200,000 = \$450,000. The 6% interest rate does not affect the answer; the interest income and expense on the loan are eliminated as well.
+
+</MultipleChoice>
+
 ## Principles of Financial Reporting {/* #principles-of-financial-reporting */}
 
 ### Historical Cost {/* #historical-cost */}
@@ -582,3 +801,175 @@ Accrual-basis revenue is cash collected plus the increase in accounts receivable
 | **Principles**            | Historical cost, revenue recognition, matching (expense recognition), full disclosure |
 | **Constraint**            | Cost-benefit |
 | **Basis**                 | Accrual basis is GAAP; cash basis is not |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Grizzly Inc. reported Year 2 sales of \$5,000,000, up from \$4,000,000 in Year 1. Before Year 2 began, analysts had forecast Grizzly's Year 2 sales at \$4,800,000. The analysts now compare the reported figure with their forecast and use it to project Grizzly's Year 3 sales. Under the FASB's conceptual framework, which of the following describes the reported Year 2 sales figure?
+
+- It has predictive value but not confirmatory value
+  > The figure also lets the analysts check their earlier forecast, which is confirmatory value. Using it to project Year 3 is only half of its relevance.
+- It has confirmatory value but not predictive value
+  > A report of past results can still help users form expectations about the future. The analysts are using the Year 2 figure to project Year 3, so it has predictive value too.
+- [o] It has both predictive and confirmatory value
+  > It confirms or corrects the analysts' earlier forecast, and it helps them form expectations for Year 3. The same information often has both.
+- It lacks relevance, because it reports only past events
+  > Information about the past can be relevant. Past results make a difference to decisions by confirming earlier expectations and informing new ones.
+
+Information is relevant if it can make a difference in users' decisions, through predictive value, confirmatory value, or both. The reported sales figure gives feedback on the analysts' \$4,800,000 forecast (confirmatory value) and is an input to their Year 3 projection (predictive value). Information does not have to be a forecast itself to have predictive value.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. has a written policy of expensing any piece of equipment that costs less than \$1,000 when it is bought, even though most such items last several years. During Year 2, these purchases totaled \$12,000. Bear's Year 2 pretax income was \$4,000,000, and its total assets were \$30,000,000. Which concept best justifies the policy?
+
+- [o] Materiality, because the amounts are too small to affect decisions
+  > Capitalizing and depreciating each small item would not change a reasonable user's judgment about Bear, whose pretax income is \$4,000,000, so expensing them is acceptable.
+- Matching, because the cost is allocated to the periods the items benefit
+  > Systematic and rational allocation would capitalize the items and depreciate them over the several years they are used. The policy departs from that pattern.
+- Conservatism, because expensing the items reports lower assets
+  > The current framework does not include conservatism, and reporting lower assets for its own sake would conflict with neutrality.
+- Periodicity, because the items are used up within a single period
+  > The items last several years, so they are not used up in one period. Periodicity divides the entity's life into reporting periods; it does not justify expensing long-lived items.
+
+Under the matching principle, an item that benefits several years would normally be capitalized and depreciated. But an omission or misstatement matters only if it is material, that is, if it would probably change or influence the judgment of a reasonable person relying on the report. Expensing \$12,000 of small items against \$4,000,000 of pretax income would not, so the policy rests on materiality. The cost constraint points the same way: tracking and depreciating each small item would cost more than the information is worth.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. is a defendant in a lawsuit in a new area of law. At December 31, Year 2, Kodiak's attorneys conclude that Kodiak will probably have to pay damages, but no one can reasonably estimate the amount, even as a range. The lawsuit is material to Kodiak. How should Kodiak report the lawsuit in its Year 2 financial statements?
+
+- Recognize a liability at management's best guess, because a loss is probable
+  > A probable obligation is recognized only if it can also be measured. With no reasonable estimate, the item cannot be measured with faithful representation, so it fails the recognition criteria.
+- Recognize a liability, because a note cannot substitute for recognition
+  > Disclosure cannot replace recognition for an item that meets the recognition criteria. This one does not meet them, so disclosure is the right treatment.
+- [o] Do not recognize a liability, but describe the lawsuit in the notes
+  > The obligation cannot be measured with faithful representation, so it is not recognized. Because it is material, full disclosure requires the notes to describe it.
+- Neither recognize nor disclose it until the amount can be estimated
+  > An item that is not recognized may still need disclosure. Leaving out a material lawsuit would make the statements misleading.
+
+An item is recognized only when it meets the definition of an element, is measurable with a relevant measurement attribute, and can be depicted and measured with faithful representation. Kodiak's probable obligation may meet the definition of a liability, but with no reasonable estimate of the amount it fails the measurement criteria, so no liability is recognized. Under the full disclosure principle, a material item that is not recognized still belongs in the notes; the contingencies guidance requires Kodiak to describe the lawsuit and state that an estimate cannot be made.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 2, Polar Co. had the following:
+
+| Item | Amount |
+|---|---:|
+| Increase in the fair value of equity securities with readily determinable fair values | \$10,000 |
+| Write-down of FIFO inventory from cost to its lower net realizable value | 4,000 |
+| Proceeds from selling a delivery truck with a carrying amount of \$15,000 | 22,000 |
+| Increase in the appraised value of land held for a future plant | 20,000 |
+
+By what amount do these items increase Polar's Year 2 pretax income?
+
+- \$3,000
+  > This leaves the equity securities at cost. They are measured under an exit price system, remeasured to fair value at each reporting date, with the \$10,000 increase in net income.
+- [o] \$13,000
+  > The \$10,000 increase in the securities' fair value, less the \$4,000 inventory write-down, plus the \$7,000 gain on the truck.
+- \$17,000
+  > This leaves out the inventory write-down. An asset should not be reported above what it can recover, so FIFO inventory is written down to net realizable value, and the \$4,000 reduces income.
+- \$33,000
+  > This writes the land up to its appraised value. Land stays at historical cost, an entry price system, so the \$20,000 increase is not recognized.
+
+Each item follows its own measurement attribute. Equity securities with readily determinable fair values are remeasured to fair value, with the change in net income: +\$10,000. FIFO inventory is written down to net realizable value: -\$4,000. The truck sale is a gain, reported net: \$22,000 - \$15,000 = +\$7,000. The land stays at cost, so its appraisal is ignored. The net increase is \$10,000 - \$4,000 + \$7,000 = \$13,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 2, Grizzly Inc. sold land with a carrying amount of \$70,000 to Kodiak Corp. in exchange for a \$100,000 noninterest-bearing note due on December 31, Year 3. Neither the land nor the note has a readily determinable fair value, and the market rate of interest for a note of this kind is 10%. Present value factors at 10% are:
+
+| Periods | Present value of \$1 | Present value of an ordinary annuity of \$1 |
+|---:|---:|---:|
+| 1 | 0.909091 | 0.909091 |
+| 2 | 0.826446 | 1.735537 |
+
+What amount, if any, should Grizzly report as a gain on the sale of the land in Year 2?
+
+- \$0
+  > This waits until the note is collected, as the cash basis would. Under the accrual basis, the gain is recognized when the land is sold, measured using the present value of the note.
+- [o] \$12,645
+  > The note is measured at the present value of its single payment, \$100,000 × 0.826446 = \$82,645 (rounded), and the gain is the excess over the land's \$70,000 carrying amount.
+- \$20,909
+  > This discounts the note for one period. The \$100,000 is due two years after the sale, so the two-period factor applies.
+- \$30,000
+  > This measures the note at its face amount. A noninterest-bearing note due in two years is worth less than its face; the difference is interest Grizzly will earn over the two years.
+
+When no price is observable for the land or the note, the note is measured at the present value of its future cash flow at the market rate: \$100,000 × 0.826446 = \$82,645 (rounded). The gain is that amount less the land's carrying amount: \$82,645 - \$70,000 = \$12,645. The remaining \$17,355 of the face amount is interest income, earned over Year 2 and Year 3 as the discount is amortized. The annuity factors do not apply, because the note has one payment.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. issues quarterly financial statements. On October 1, Year 2, it paid \$12,000 for a one-year insurance policy, and it reported \$3,000 of insurance expense in its statements for the quarter ended December 31, Year 2. Which underlying assumption creates the need to divide the premium among reporting periods?
+
+- [o] Periodicity, because Grizzly reports on artificial time periods
+  > Dividing Grizzly's life into quarters and years is what requires the premium to be split among the periods the policy covers.
+- Going concern, because Grizzly expects to operate for the full policy term
+  > Going concern supports carrying the unexpired premium as an asset, but it is the division of time into reporting periods that requires the allocation.
+- Monetary unit, because the premium is measured in stable dollars
+  > The monetary unit assumption explains why amounts are not adjusted for changes in purchasing power. It has nothing to do with dividing a cost among periods.
+- Economic entity, because the policy is Grizzly's and not its owners'
+  > The economic entity assumption decides whose transactions are reported. The policy is clearly Grizzly's; the question is how to spread its cost over time.
+
+The periodicity assumption divides an entity's life into artificial time periods, such as quarters and years, so that it can report regularly. Because Grizzly reports quarterly, it must decide how much of the \$12,000 premium belongs to each period: \$1,000 a month, or \$3,000 for the quarter ended December 31, Year 2, with \$9,000 left as prepaid insurance. Without separate reporting periods, there would be nothing to allocate.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries had the following costs in Year 2:
+
+| Date | Cost | Amount |
+|---|---|---:|
+| April 1 | Rent paid in advance for three years on a warehouse, starting that day | \$36,000 |
+| July 1 | Equipment bought for cash; five-year useful life, no residual value, straight-line method | 50,000 |
+| September | Booth at a trade show held that month | 8,000 |
+
+What total amount of expense should Panda recognize for these costs in Year 2?
+
+- [o] \$22,000
+  > Nine months of rent (\$9,000), six months of depreciation (\$5,000), and the trade show booth (\$8,000).
+- \$25,000
+  > This charges a full year of rent, \$12,000. The lease started on April 1, so only nine months, \$9,000, belong to Year 2.
+- \$27,000
+  > This takes a full year of depreciation, \$10,000. The equipment was bought on July 1, so Year 2 has six months, \$5,000.
+- \$49,000
+  > This expenses all \$36,000 of rent when it is paid. Rent paid for later periods is a prepaid asset, allocated to the months it covers.
+
+Costs that benefit several periods are allocated in a systematic and rational way: rent of \$36,000 × 9/36 = \$9,000, and depreciation of \$50,000 / 5 × 6/12 = \$5,000. The trade show booth has no benefit beyond the September show, so its \$8,000 is expensed immediately. Total expense is \$9,000 + \$5,000 + \$8,000 = \$22,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sloth Security keeps its books on the cash basis. During Year 2, it collected \$420,000 from customers, paid \$290,000 for operating expenses, and paid \$50,000 of dividends. Its records show the following balances:
+
+| Item | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Accounts receivable | \$30,000 | \$45,000 |
+| Unearned revenue | 10,000 | 4,000 |
+| Accrued expenses payable | 12,000 | 20,000 |
+
+What amount should Sloth report as net income for Year 2 under the accrual basis?
+
+- \$130,000
+  > This is cash-basis income, \$420,000 - \$290,000. The accrual basis adjusts both revenue and expenses for the changes in the related balances.
+- \$137,000
+  > This leaves out the \$6,000 decrease in unearned revenue. Cash collected in Year 1 for services performed in Year 2 is Year 2 revenue.
+- [o] \$143,000
+  > Accrual revenue of \$441,000 (\$420,000 + \$15,000 + \$6,000) less accrual expenses of \$298,000 (\$290,000 + \$8,000).
+- \$159,000
+  > This subtracts the \$8,000 increase in accrued expenses. Costs incurred in Year 2 but not yet paid are Year 2 expenses, so the increase is added to cash paid.
+
+Accrual revenue is cash collected plus the increase in accounts receivable plus the decrease in unearned revenue: \$420,000 + \$15,000 + \$6,000 = \$441,000. Accrual expense is cash paid plus the increase in accrued expenses: \$290,000 + \$8,000 = \$298,000. Net income is \$441,000 - \$298,000 = \$143,000. The \$50,000 of dividends is a distribution to owners, not an expense.
+
+</MultipleChoice>
