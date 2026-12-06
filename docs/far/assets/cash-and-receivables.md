@@ -157,6 +157,23 @@ The book-side items are the ones the bank knew about and Polar did not, plus Pol
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s December 31, Year 2, bank reconciliation lists the following reconciling items. Which of them requires a journal entry in Bear's general ledger?
+
+- [o] Interest of \$85 that the bank credited to Bear's account in December
+  > Bear learned of the interest from the bank statement and has not recorded it. It is a book-side item, so Bear debits cash and credits interest income.
+- A \$6,200 deposit recorded December 31 and credited by the bank January 2
+  > This is a deposit in transit. Bear's books are right; it adjusts the balance per bank and clears on its own in January.
+- A \$3,400 check written December 29 that had not cleared the bank by year-end
+  > This is an outstanding check. Bear recorded it when it was written, so it adjusts the balance per bank, with no entry.
+- A \$500 check of another bank customer that the bank charged to Bear's account
+  > This is a bank error. Bear's books are right, so the \$500 is added back to the balance per bank, and Bear asks the bank to reverse the charge.
+
+Only book-side items need journal entries: the items the bank knew about and Bear did not, such as interest, service charges, NSF checks, and collections, plus errors in Bear's own books. Deposits in transit and outstanding checks clear when the bank catches up, and the bank corrects its own errors.
+
+</MultipleChoice>
+
 ## Trade Receivables {/* #trade-receivables */}
 
 Receivables are claims to cash arising from sales, loans, or other transactions. **Accounts receivable** are open-account customer balances. **Notes receivable** are written promises to pay, usually with interest and a specific maturity date. Other receivables include interest receivable, advances to employees, and tax refunds.
@@ -169,11 +186,45 @@ $$
 
 Expected sales returns are also estimated at the time of sale. Under ASC 606 that estimate reduces revenue and is recorded as a refund liability (with an asset for the right to recover the goods), not as part of the credit loss allowance. The [revenue recognition chapter](../special-topics-and-transactions/revenue-recognition.md#customer-right-of-return) works an example.
 
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly Inc.'s trade accounts receivable, at the amounts billed, total \$400,000, and its aging schedule calls for an allowance for credit losses of \$14,000. Grizzly also expects customers to return goods they bought in December for \$9,000. The goods cost Grizzly \$6,000, and Grizzly has recorded a refund liability and an asset for its right to recover them. What amount should Grizzly report as net accounts receivable in its December 31, Year 2, balance sheet?
+
+- \$377,000
+  > This also deducts the \$9,000 of expected returns, as if they were part of the allowance. Expected returns reduce revenue and are recorded as a refund liability, not as a reduction of receivables.
+- \$383,000
+  > This deducts the expected returns net of the \$6,000 asset for the goods Grizzly expects to get back. Neither the refund liability nor that asset is part of the measurement of receivables.
+- [o] \$386,000
+  > The \$400,000 billed, less the \$14,000 allowance for credit losses. The expected returns are a separate refund liability.
+- \$392,000
+  > This adds the \$6,000 asset for the right to recover goods to receivables. That asset is a claim on the returned goods, not on cash from customers, and it is reported separately.
+
+Trade receivables are reported at amortized cost, here the amount billed, less the allowance for credit losses: \$400,000 - \$14,000 = \$386,000. The expected returns were dealt with when the sales were made: revenue excludes the \$9,000, which is a refund liability, and the \$6,000 cost of the goods Grizzly expects to get back is a separate asset. Neither touches the receivable or the allowance for credit losses.
+
+</MultipleChoice>
+
 ## The Allowance for Credit Losses (CECL) {/* #the-allowance-for-credit-losses-cecl */}
 
 U.S. generally accepted accounting principles (GAAP) use the **current expected credit loss (CECL)** model in ASC 326 for trade receivables and most other financial assets measured at amortized cost. Under CECL, an entity records an allowance for the **lifetime expected credit losses** on its receivables, starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts. The goal is to show the expected loss in the period of the sale, before any specific account goes bad.
 
 The **direct write-off method**, which records expense only when a specific account proves uncollectible, is not acceptable under GAAP when credit losses are material. It recognizes the expense in the wrong period and overstates receivables until the write-off.
+
+<MultipleChoice>
+
+Bear Co. sells to retailers on 30-day terms. Under the current expected credit loss (CECL) model in ASC 326, when does Bear first recognize credit losses on a trade receivable, and for what losses?
+
+- When a loss on the receivable becomes probable, for that loss
+  > This is the incurred loss model that CECL replaced. Waiting until a loss is probable pushes the expense past the period of the sale.
+- When the customer fails to pay, for the amount written off
+  > This is the direct write-off method, which is not acceptable under GAAP when credit losses are material, because it records the expense in the wrong period.
+- When the receivable is recognized, for losses expected in the next 12 months
+  > This limits the allowance to losses expected over the next 12 months. CECL measures expected losses over the receivable's whole life.
+- [o] When the receivable is recognized, for its lifetime expected losses
+  > CECL requires an allowance for lifetime expected credit losses from the day the receivable is recognized, so the expense falls in the period of the sale.
+
+Under CECL, the allowance covers the lifetime expected credit losses on a receivable from the day it is recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts, so the expense is recognized in the period of the sale, before any specific account goes bad.
+
+</MultipleChoice>
 
 ### Estimating the Allowance {/* #estimating-the-allowance */}
 
@@ -272,6 +323,31 @@ Write-offs reduce the allowance and recoveries restore it, so the unadjusted bal
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Co. uses the allowance method for credit losses. On March 15, Year 2, it wrote off a \$4,000 account receivable from a customer that had gone out of business. Before the write-off, the allowance for credit losses had a credit balance of \$12,000. What effect did the entry recording the write-off have on Polar's net accounts receivable and on its Year 2 net income, respectively?
+
+- Decreases; decreases
+  > This treats the write-off as creating credit loss expense, as the direct write-off method would. Under the allowance method, the expense was recognized when the allowance was established.
+- Decreases; no effect
+  > This sees that gross receivables fall but misses that the allowance falls by the same amount, which leaves the net amount unchanged.
+- No effect; decreases
+  > This gets the balance sheet right but records an expense. The write-off debits the allowance, a balance sheet account, not credit loss expense.
+- [o] No effect; no effect
+  > The entry reduces gross receivables and the allowance by \$4,000 each, so net receivables do not change, and no expense is recorded.
+
+A write-off removes a specific account that the allowance already provided for:
+
+```journal
+Mar 15, Year 2
+Dr. Allowance for credit losses[ca] 4,000
+    Cr. Accounts receivable[a] 4,000
+```
+
+Gross receivables and the allowance fall together, so net receivables stay the same, and the entry touches no income statement account. Credit loss expense comes only from the adjustment that brings the allowance to its required balance.
+
+</MultipleChoice>
+
 ### Rollforwards and Reconciliations {/* #rollforwards-and-reconciliations */}
 
 A **rollforward** explains how a balance moved from the beginning of the period to the end, and it is a favorite simulation format because it can be used to solve for any one missing amount. The two rollforwards for receivables are:
@@ -303,6 +379,37 @@ Polar Co.'s accounts receivable were \$150,000 at January 1, Year 2, and \$170,0
   > This ignores the credit memos. Returns and allowances reduce what customers owe, so they are a decrease in receivables that is not a collection.
 
 Solve the receivables rollforward for the missing line. The increases are the credit sales and the reinstated account; the decreases are the credit memos, the write-offs, and the collections. Collections are \$150,000 + \$900,000 + \$2,000 - \$15,000 - \$7,000 - \$170,000 = \$860,000. The cash sales never passed through receivables.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Polar Co.'s accounts receivable control account shows \$86,500, and its customer subledger totals \$84,600. A review traces the difference to three items:
+
+| Item | Amount |
+|---|---:|
+| Approved credit memo entered in the subledger; never posted to the general ledger | \$1,500 |
+| Valid invoice recorded in the ledger by a manual entry; never entered in the subledger | 1,000 |
+| Invoice entered twice in the subledger and once in the ledger | 600 |
+
+By what amount should Polar reduce accounts receivable in its general ledger?
+
+- [o] \$1,500
+  > Only the credit memo is an error in the ledger. The missing invoice and the duplicate are errors in the subledger, corrected there with no ledger entry.
+- \$1,900
+  > This books the whole difference between the two records as a plug. Part of the difference comes from errors in the subledger, which the ledger does not share.
+- \$2,100
+  > This also takes the duplicated invoice out of the ledger. The ledger recorded that invoice once, correctly; the duplicate is deleted from the subledger.
+- \$2,500
+  > This also removes the valid invoice from the ledger to match the subledger. The ledger is right about that invoice; the customer's subledger account needs it added.
+
+Adjust the general ledger only for errors in the ledger itself, and correct subledger errors in the subledger. The ledger falls by the \$1,500 credit memo, to \$85,000. The subledger rises by the missing \$1,000 invoice and falls by the \$600 duplicate, to \$85,000 as well.
+
+```journal
+Dec 31, Year 2
+Dr. Sales returns and allowances[cr] 1,500
+    Cr. Accounts receivable[a] 1,500
+```
 
 </MultipleChoice>
 
@@ -338,6 +445,38 @@ On January 1, Year 1, Panda Industries sold merchandise and accepted a \$133,100
   > This applies 10% to the face amount. The face amount already includes the interest, so the market rate is applied to the note's present value, its carrying amount.
 
 Panda records the note at its present value of \$100,000, with a \$33,100 discount. Interest income each year is 10% of the carrying amount at the start of the year: \$10,000 for Year 1, \$11,000 for Year 2 (on \$110,000), and \$12,100 for Year 3 (on \$121,000), which brings the carrying amount to \$133,100 at maturity.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 2, Panda Industries sold merchandise that cost \$70,000 and accepted a \$100,000, two-year note from the customer. The note bears interest at 2%, payable each December 31, far below the 10% market rate for a note of this kind, and the merchandise has no established cash price. Present value factors at 10% for two periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of \$1 | 0.826446 |
+| Present value of an ordinary annuity of \$1 | 1.735537 |
+| Present value of an annuity due of \$1 | 1.909091 |
+
+What amount should Panda report as sales revenue from this sale?
+
+- \$82,645
+  > This discounts only the \$100,000 due at maturity. The customer also pays \$2,000 of interest each year, and the present value of those payments is part of what Panda receives.
+- [o] \$86,116
+  > The present value of the cash Panda will receive at the market rate: \$100,000 × 0.826446 + \$2,000 × 1.735537.
+- \$86,463
+  > This uses the annuity due factor for the interest. The interest is paid at the end of each year, so the payments are an ordinary annuity.
+- \$100,000
+  > This records the note at its face amount. A note with an unreasonably low stated rate is recorded at the present value of its cash flows at the market rate.
+
+When a note's stated rate is unreasonably low, the sale is measured at the present value of the note's cash flows, discounted at the market rate: \$100,000 × 0.826446 = \$82,645 for the principal, plus \$2,000 × 1.735537 = \$3,471 for the interest, or \$86,116. The \$13,884 difference from face value is a discount, amortized to interest income over the two years along with the stated interest.
+
+```journal
+Jan 1, Year 2
+Dr. Notes receivable[a] 100,000
+    Cr. Sales revenue[r] 86,116
+    Cr. Discount on notes receivable[ca] 13,884
+```
 
 </MultipleChoice>
 
@@ -435,5 +574,31 @@ Bear Co. transfers \$200,000 of trade receivables to a finance company for cash.
   > A holdback for returns and allowances is common in a sale, and Bear records it as a receivable from the factor. It does not affect whether control has passed.
 
 Under ASC 860, a transfer is a sale only if the receivables are legally isolated from the transferor, the transferee can pledge or exchange them, and the transferor does not keep effective control. A repurchase agreement keeps effective control with Bear, so Bear leaves the receivables on its balance sheet, records the cash received as a liability, and treats the finance company's charges as interest.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On October 1, Year 2, Grizzly Inc. factored \$80,000 of trade receivables with recourse. The factor charged a 3% fee and held back 10% of the receivables to cover sales returns and allowances, which it will pay Grizzly once the accounts are settled. The transfer meets all three conditions for a sale, and Grizzly's recourse obligation has a fair value of \$1,000. What amount should Grizzly report as a loss on the sale of the receivables?
+
+- \$0
+  > This treats the transfer as a secured borrowing because Grizzly gave recourse, with the fee recorded as interest. Recourse alone does not make a transfer a borrowing, and this one meets the sale conditions.
+- \$2,400
+  > This is the factor's fee alone. Grizzly must also record its recourse obligation as a liability at fair value, which adds \$1,000 to the loss.
+- [o] \$3,400
+  > The \$2,400 fee (3% of \$80,000) plus the \$1,000 recourse liability. The \$8,000 holdback is an amount due from the factor, not a cost.
+- \$11,400
+  > This treats the \$8,000 holdback as part of the loss. The factor will pay it once the accounts are settled, so Grizzly records it as a receivable from the factor.
+
+The transfer is a sale, so Grizzly removes the receivables and records what it received: \$69,600 of cash (\$80,000 less the \$2,400 fee and the \$8,000 holdback) and an \$8,000 receivable from the factor, less a \$1,000 recourse liability. The \$3,400 shortfall is the loss.
+
+```journal
+Oct 1, Year 2
+Dr. Cash[a] 69,600
+Dr. Due from factor[a] 8,000
+Dr. Loss on sale of receivables[lo] 3,400
+    Cr. Accounts receivable[a] 80,000
+    Cr. Recourse liability[l] 1,000
+```
 
 </MultipleChoice>

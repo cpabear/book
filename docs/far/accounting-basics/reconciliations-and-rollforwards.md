@@ -164,6 +164,29 @@ Classify each difference before deciding on a response. Errors in the general le
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc.'s fixed asset register computes depreciation each month, and the total is posted to the general ledger. A machine placed in service on July 1, Year 2, cost \$120,000, including \$30,000 of installation. The ledger recorded the full \$120,000, but the register recorded only the \$90,000 invoice price. Grizzly uses straight-line depreciation over 10 years with no salvage value, starting in the month an asset is placed in service, and its materiality for the financial statements is \$40,000. When Grizzly corrects the register at December 31, Year 2, what amount, if any, should it add to Year 2 depreciation expense in its general ledger?
+
+- \$0
+  > This treats the error as the register's alone because the ledger's cost is right. The ledger took its depreciation from the register, so the register's error flowed into the ledger's depreciation expense.
+- [o] \$1,500
+  > The register depreciated \$90,000 instead of \$120,000. Six months of depreciation on the missing \$30,000 is \$30,000 ÷ 10 × 6/12 = \$1,500.
+- \$3,000
+  > This takes a full year of depreciation on the \$30,000. The machine was placed in service on July 1, so Year 2 has six months.
+- \$6,000
+  > This is six months of depreciation on the whole \$120,000. The ledger already holds the \$4,500 the register computed on \$90,000, so only the missing \$1,500 is added.
+
+The register is corrected first, by adding the \$30,000 of installation cost. Then Grizzly checks what the ledger took from it: the register computed \$4,500 of depreciation (\$90,000 ÷ 10 × 6/12) against the correct \$6,000 (\$120,000 ÷ 10 × 6/12), so the ledger needs \$1,500 more.
+
+```journal
+Dec 31, Year 2
+Dr. Depreciation expense[x] 1,500
+    Cr. Accumulated depreciation[ca] 1,500
+```
+
+</MultipleChoice>
+
 ### Investigating an Unexplained Difference {/* #investigating-an-unexplained-difference */}
 
 An unexplained difference is not an answer; it is work not yet done. A few clues narrow the search. A difference equal to a single transaction suggests a posting made in one record and not the other. A difference equal to twice an item suggests that the item was added when it should have been subtracted. A difference evenly divisible by 9 suggests a transposition, such as \$2,930 recorded as \$2,390 (a \$540 difference, which is 9 × \$60). Comparing this period's reconciliation with earlier ones shows when the difference first appeared, and the control account's manual entries for that period are the first place to look, because they bypass the subledger. Check the reports themselves, too: two reports run on different days, or with different parameters, will not agree.
@@ -235,6 +258,23 @@ Panda Industries' November 30, Year 2, bank reconciliation listed deposits in tr
   > Panda's own deposits credited in December are \$86,800 (\$88,000 - \$1,200), so deposits in transit are \$5,000 + \$90,000 - \$86,800.
 
 Roll the list forward: beginning deposits in transit, plus receipts per books, less Panda's own deposits credited by the bank, \$5,000 + \$90,000 - \$86,800 = \$8,200. The service charge and the NSF check are charges to the account, not deposits, so they belong in the disbursements column.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. prepares a proof of cash for December, Year 2. Its November 30 reconciliation listed \$4,000 of deposits in transit and \$6,200 of outstanding checks. In the proof of cash, the beginning balance and receipts columns reconcile, but the disbursements and ending balance columns each show a \$450 difference between the bank and the books. Which of the following errors, if it were the only one, would explain this pattern?
+
+- [o] A December check recorded in the books at the wrong amount
+  > An error in a December disbursement misstates the books' disbursements for the month and carries into the ending book balance. The beginning balance and receipts are untouched.
+- A November check left off the November 30 list of outstanding checks
+  > This would throw off the beginning balance column. The check clears in December, so the disbursements column would be off too, but the ending balance column would reconcile.
+- A November receipt recorded in the books at the wrong amount
+  > A November error sits in the beginning book balance, so the beginning balance and ending balance columns would be off. December's receipts and disbursements columns would reconcile.
+- A December receipt recorded in the books at the wrong amount
+  > This would throw off the receipts column and the ending balance column. The disbursements column would reconcile.
+
+Each column of a proof of cash reconciles on its own, so the columns that fail show where the error arose. An error in December's disbursements misstates the disbursements column and, because the ending balance is the beginning balance plus receipts less disbursements, the ending balance column by the same \$450. The beginning balance and receipts columns are unaffected.
 
 </MultipleChoice>
 
@@ -310,6 +350,29 @@ Bear Co.'s November 30, Year 2, bank reconciliation listed outstanding checks of
   > This carries the \$1,200 check that cleared in November. A check stays on the list only until it clears, so November's list should have been \$8,400.
 
 Roll the list forward: outstanding checks at the start of the month, plus checks written, less Bear's own checks paid by the bank. Correcting November's list to \$8,400 and removing the bank's error gives \$8,400 + \$64,000 - \$60,800 = \$11,600. Each check on the list is compared with the checks paid on the statements; otherwise a check that cleared long ago stays on the list and hides a difference.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s check 3112 paid a \$1,870 invoice from Sloth Security that Bear had recorded in accounts payable. The check cleared the bank at \$1,870, its correct amount, but Bear recorded it in its cash disbursements journal as \$1,780. Bear's November 30, Year 2, bank reconciliation also lists \$9,600 of outstanding checks. Which entry corrects Bear's books?
+
+- Debit cash \$90; credit accounts payable \$90
+  > This runs the correction the wrong way. Bear recorded \$90 too little paid, so its cash is \$90 too high, and the invoice it paid still shows \$90 owed.
+- [o] Debit accounts payable \$90; credit cash \$90
+  > Bear's books understate the payment by \$90, so cash is \$90 too high and the invoice still carries a \$90 balance in payables. The entry completes the payment on the books.
+- Debit miscellaneous expense \$90; credit cash \$90
+  > The \$90 is part of an invoice already recorded, not a new expense. Charging it to expense would leave \$90 in accounts payable for an invoice that has been paid in full.
+- Debit accounts payable \$1,870; credit cash \$1,870
+  > This records the whole check again. Bear already recorded \$1,780 of it, so only the \$90 difference is missing.
+
+The check cleared at its correct amount, so the bank is right and the error is in the books. On the reconciliation, the \$90 is subtracted from the balance per books; in the books, the correction finishes paying the invoice. The \$90 is divisible by 9, the mark of a transposition.
+
+```journal
+Nov 30, Year 2
+Dr. Accounts payable[l] 90
+    Cr. Cash[a] 90
+```
 
 </MultipleChoice>
 
@@ -466,6 +529,48 @@ For the allowance, the staff applied Polar's loss rates to the aged trial balanc
 | **Total** | **\$210,500** | | **\$7,800** |
 
 The staff proposed credit loss expense of \$8,800, enough to turn the \$1,000 debit balance into a \$7,800 credit balance.
+
+<MultipleChoice>
+
+Polar Co.'s receivables control account shows \$318,000 at December 31, Year 2, and its aged trial balance totals \$311,000. The staff ran the aged trial balance on January 4, Year 3, without entering an as-of date, so it reflects \$7,000 of customer payments received and applied that day. No other differences exist, and Polar computes its allowance for credit losses from the aging. Which response is appropriate?
+
+- Write the \$7,000 off to credit loss expense as unreconciled
+  > The difference is explained: the report was run four days late. Writing it off would charge credit loss expense for balances that customers paid days after year-end.
+- Record the payments as collections in December, Year 2
+  > The customers paid in January. Recording the payments in Year 2 would understate receivables and overstate cash at December 31, a cutoff error.
+- Reverse the payments in the subledger to agree with the ledger
+  > The payments are real and were applied correctly. Reversing them would make the customers' accounts wrong; the report, not the subledger, needs to change.
+- [o] Make no entry, and rerun the aging as of December 31
+  > Both records are right as of their own dates, so neither needs an entry. The aging is rerun as of December 31 to complete the reconciliation and because the allowance is computed on it.
+
+This is a report-date difference: the ledger is as of December 31, and the aging as of January 4. Rerun as of December 31, the aging should total \$318,000 and agree with the ledger, and the \$7,000 of balances that were open at year-end return to their aging buckets, where the allowance for credit losses is computed on them.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During its year-end receivables reconciliation, Polar Co. finds a \$600 manual entry in the receivables control account, posted by the sales manager, that debits accounts receivable and credits sales revenue. It is labeled "pricing correction" for a customer. No invoice was issued, the customer's subledger account shows no such charge, and the credit department confirms that the customer was billed at the contract price. Polar's materiality for the financial statements is \$40,000. Which response is appropriate?
+
+- Enter a matching charge in the customer's subledger account
+  > This makes the two records agree by making both wrong. The customer owes nothing more, so the subledger is right.
+- Leave the entry, since it is far below materiality
+  > Size is not the only test. The entry is unsupported revenue, and it shows that someone outside accounting can post to a control account and to revenue.
+- [o] Reverse it against revenue and report it to the controller
+  > The entry has no support, so the receivable and the revenue are reversed. Because someone outside accounting could post it, it is also a control finding to report.
+- Reverse it to credit loss expense, as an uncollectible balance
+  > The \$600 was never owed, so it is not a credit loss. Charging it to expense would leave \$600 of unsupported revenue in place.
+
+The entry has no invoice behind it and no match in the subledger, and the customer was billed correctly, so the \$600 of receivables and revenue are unsupported. Polar reverses it:
+
+```journal
+Dec 31, Year 2
+Dr. Sales revenue[r] 600
+    Cr. Accounts receivable[a] 600
+```
+
+The amount is small, but the entry shows that someone outside accounting could post directly to a control account and to revenue. That is a control finding to report, not only an error to correct.
+
+</MultipleChoice>
 
 ### Review Findings {/* #review-findings-1 */}
 
@@ -697,6 +802,29 @@ Adjusting the count to the goods Kodiak owns and correcting the records are sepa
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Partners' general ledger shows inventory of \$148,500 at December 31, Year 2, and its perpetual records show \$146,000. The difference is a \$2,500 shipment of defective stoves returned to Panda Industries on December 18 under Kodiak's debit memo. The warehouse removed the stoves from the perpetual records, but the debit memo was recorded in neither the general ledger nor the payables subledger. Panda has not yet issued a credit memo. Which of the following should Kodiak do?
+
+- Add the stoves back to the perpetual records to agree with the ledger
+  > This fixes the wrong record. The stoves are gone, so the perpetual records are right, and changing them would make both records wrong.
+- Write the \$2,500 off to cost of goods sold as inventory shrinkage
+  > Shrinkage is goods lost or stolen. These goods were returned, and Panda owes Kodiak a credit for them, so the amount reduces payables, not income.
+- Wait for Panda's credit memo before recording the return
+  > Kodiak's debit memo is the source document for a return that has happened. Panda's delay is a timing difference on the vendor's side, not a reason to leave Kodiak's books wrong.
+- [o] Record the debit memo in the ledger and in Panda's payables account
+  > The ledger is wrong, so it needs the entry, and the debit memo must also post to Panda's account in the payables subledger, or the payables reconciliation will be off by \$2,500.
+
+When the perpetual records and the ledger disagree, the record that matches the source document is right. The debit memo shows the stoves went back to Panda, so the ledger is corrected, and the payables subledger with it:
+
+```journal
+Dec 31, Year 2
+Dr. Accounts payable[l] 2,500
+    Cr. Inventory[a] 2,500
+```
+
+</MultipleChoice>
+
 ### Corrected Reconciliation, Rollforward, and Entries {/* #corrected-reconciliation-rollforward-and-entries */}
 
 | Perpetual records | | Physical count | |
@@ -847,6 +975,46 @@ The staff built the rollforward from the ledger's activity:
 | **Ending balance per ledger** | **\$1,230,000** | **\$(401,000)** | **\$829,000** |
 
 and compared net book value with the register: "Ledger \$829,000, register \$821,000. The \$8,000 difference is under 1% of net PP&E and is immaterial. Update the register to agree with the ledger next year."
+
+<MultipleChoice>
+
+Grizzly Inc.'s fixed asset register is the subledger for its equipment, and Grizzly records impairment losses in accumulated depreciation. At December 31, Year 2, the register and the general ledger show the same net book value for equipment, \$412,000, but the ledger's cost and accumulated depreciation are each \$18,000 higher than the register's. Which of the following errors, if it were the only one, would explain the differences?
+
+- A new machine costing \$18,000 recorded only in the ledger
+  > This would raise the ledger's cost but not its accumulated depreciation, so the ledger's net book value would be \$18,000 higher than the register's.
+- An \$18,000 impairment loss recorded only in the ledger
+  > Recorded in accumulated depreciation, an impairment raises it without changing cost, so the ledger's net book value would be \$18,000 lower.
+- [o] A fully depreciated truck removed only from the register
+  > Retiring a fully depreciated asset removes equal amounts of cost and accumulated depreciation. Recorded only in the register, it leaves the ledger's cost and accumulated depreciation each \$18,000 higher, with the same net book value.
+- Depreciation of \$18,000 posted twice to the ledger
+  > This raises the ledger's accumulated depreciation without changing cost, so the ledger's net book value would be \$18,000 lower.
+
+Reconcile cost and accumulated depreciation separately, because a net comparison misses any error that moves both by the same amount. Of these errors, only the retirement of a fully depreciated asset does that. If the truck was in fact scrapped, the ledger is wrong and needs the entry:
+
+```journal
+Dec 31, Year 2
+Dr. Accumulated depreciation[ca] 18,000
+    Cr. Equipment[a] 18,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s fixed asset register is the subledger for its property, plant, and equipment, and it computes the depreciation that Grizzly posts to its general ledger. At December 31, Year 2, the register's net book value is \$8,000 less than the ledger's, under 1% of net property, plant, and equipment. Grizzly's materiality for the financial statements is \$60,000. What should Grizzly do about the difference?
+
+- [o] Trace it to individual assets and correct the record that is wrong
+  > A subledger is corrected item by item from source documents. Tracing the difference shows which record is wrong for each asset, and whether a register error has flowed into the ledger's depreciation.
+- Make no change, because the difference is below materiality
+  > A small net difference can be built from large differences in cost and accumulated depreciation running in both directions. It must be explained before its size means anything.
+- Adjust the register's totals so that they agree with the ledger
+  > Forcing the register to a total copies any ledger errors into it, such as a retired asset the ledger still carries, and spreads the rest over assets without knowing which ones they belong to.
+- Adjust the ledger to agree with the register, which holds the detail
+  > The register is not automatically right. Some differences may be ledger errors and others register errors; only tracing each one shows which record to fix.
+
+Never force one record to the other's total. Reconcile cost and accumulated depreciation separately, by class and by asset, trace each difference to its source documents, and correct the record that is wrong. Because the ledger takes its depreciation from the register, a register error found this way may also need a ledger entry for depreciation.
+
+</MultipleChoice>
 
 ### Review Findings {/* #review-findings-3 */}
 
@@ -1055,6 +1223,52 @@ The subledger reconciliation:
 
 The staff accrued GRNI of \$13,700 from the receiving report list and reported that a search of January payments over \$5,000 found no unrecorded liabilities.
 
+<MultipleChoice>
+
+Grizzly Inc. enters vendor invoices in its payables system, which posts each one to the vendor's account in the subledger and to the ledger account the clerk codes. At December 31, Year 2, the payables subledger exceeds the accounts payable control account by \$3,000, and the accrued liabilities account shows \$52,000 against a supporting schedule of accrued wages and interest totaling \$49,000. Both differences come from one \$3,000 invoice from Bruin Freight that the clerk coded to accrued liabilities. Which of the following should Grizzly do?
+
+- Make no entry, since both accounts are current liabilities
+  > Total current liabilities are right, but accounts payable and accrued liabilities are separate lines on the balance sheet, and each account must agree with its own support.
+- [o] Reclassify the invoice to accounts payable
+  > The invoice is an amount owed to a vendor, correctly in the subledger. The ledger is wrong, so one reclassification entry clears both differences.
+- Add the invoice to the accrued liabilities schedule
+  > This makes the schedule agree with the ledger by making both wrong. An invoiced amount owed to a vendor is a payable, not an accrual.
+- Delete the invoice from the payables subledger
+  > The subledger is right: Grizzly owes Bruin Freight \$3,000. Deleting the invoice would make the payables records agree by making both wrong.
+
+The same \$3,000 explains both reconciliations, and in each one the ledger is the record that is wrong. Reclassifying the invoice brings accounts payable into agreement with the subledger and accrued liabilities into agreement with the schedule:
+
+```journal
+Dec 31, Year 2
+Dr. Accrued liabilities[l] 3,000
+    Cr. Accounts payable[l] 3,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s staff searched for unrecorded liabilities at December 31, Year 2, by reviewing payments over \$5,000 made in January, Year 3, and found none. A reviewer later found an unpaid \$9,500 invoice from Ursa Legal LLP, dated January 14, Year 3, for services rendered in December, Year 2, that had not been accrued. Which of the following procedures would most likely have found it?
+
+- Reviewing all January payments, not only those over \$5,000
+  > The invoice was still unpaid, so no review of payments, however broad, would have reached it.
+- Reconciling the payables subledger to the general ledger
+  > The invoice was in neither record, so the two agree. A reconciliation finds only differences between the records it compares.
+- Recomputing the accrued wages and interest on the schedule
+  > Recomputing the items on the schedule tests their amounts, not whether the schedule is complete. The legal fees are not on it.
+- [o] Reviewing unpaid invoices received after year-end
+  > Invoices received after year-end, paid or not, show obligations for goods and services received by December 31. The Ursa Legal invoice is dated in January but is for December services.
+
+A search for unrecorded liabilities looks at both payments after year-end and unpaid invoices received after year-end, without a threshold that skips small items. The legal services were rendered in December, so the fees are a Year 2 expense:
+
+```journal
+Dec 31, Year 2
+Dr. Legal fees expense[x] 9,500
+    Cr. Accrued liabilities[l] 9,500
+```
+
+</MultipleChoice>
+
 ### Review Findings {/* #review-findings-4 */}
 
 **Check 8812 is a timing difference.** Grizzly paid on December 30; Sun Bear Packaging will record the payment when it arrives. The January 6 clearing confirms it. No entry.
@@ -1089,6 +1303,29 @@ Grizzly Inc. accrues goods received but not invoiced (GRNI) at year-end from a l
   > This adds the December 31 receipt but keeps the goods invoiced that day, which would count \$3,200 in both GRNI and accounts payable.
 
 A GRNI list must be run at the same cutoff as the payables balance it supplements. As of December 31, goods received and not invoiced are \$13,700 - \$3,200 + \$2,100 = \$12,600.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In December, Year 2, Grizzly Inc. stopped payment on a \$5,500 check to a supplier that was lost in the mail, voided it in its payables system, and issued a replacement check, which cleared the bank on December 28. The payables subledger shows the void, but the general ledger recorded both checks and not the void. Grizzly's current assets exceed its current liabilities. What is the effect of the error on Grizzly's December 31, Year 2, working capital and accounts payable, respectively?
+
+- Understated; no effect
+  > This sees the extra credit to cash but not the extra debit to payables. Each check recorded reduced both cash and accounts payable.
+- Understated; understated
+  > This sees that cash and payables are both understated but counts only the cash in working capital. Equal understatements of a current asset and a current liability offset.
+- No effect; overstated
+  > This runs the payables effect the wrong way. A void reinstates the payable the check paid; without it, the ledger shows the invoice paid twice, so payables are too low.
+- [o] No effect; understated
+  > Recording both checks without the void reduced cash and accounts payable by \$5,500 twice. Both are understated by \$5,500, so working capital is unchanged.
+
+Voiding a check reverses its entry. Without the void, the ledger shows two payments for one invoice, so cash and accounts payable are each understated by \$5,500. Current assets and current liabilities are understated by the same amount, so working capital is unaffected, though the current ratio is not.
+
+```journal
+Dec 31, Year 2
+Dr. Cash[a] 5,500
+    Cr. Accounts payable[l] 5,500
+```
 
 </MultipleChoice>
 
@@ -1233,6 +1470,23 @@ A reconciliation cannot find what is in neither record. Cutoff errors like this 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. uses a perpetual inventory system and counted its warehouse on December 31, Year 2. During its year-end payables review, it finds an unrecorded \$7,800 invoice for packaging film that was shipped FOB shipping point on December 29 and arrived January 4, Year 3. Grizzly records the invoice at December 31, debiting inventory and crediting accounts payable. Which other step does the correction require?
+
+- Accrue the film as goods received but not invoiced
+  > The invoice is now in accounts payable. Accruing the film as well would count the same \$7,800 liability twice, and the film was not received by year-end.
+- Record the invoice again when the film arrives in January
+  > The purchase is recorded once, when Grizzly took title on December 29. Recording it again on arrival would count it twice.
+- Disclose the purchase in the notes as a subsequent event
+  > The purchase is a Year 2 transaction, recognized in the Year 2 financial statements. It is not an event after the balance sheet date.
+- [o] Add the film to the year-end count as goods in transit
+  > The film was Grizzly's at year-end but was not in the warehouse to be counted. Unless it is added, comparing the count with the corrected records would show \$7,800 of false shrinkage.
+
+A correction found in one reconciliation can change another. Under FOB shipping point terms, Grizzly owned the film from December 29, so the liability and the inventory both belong in Year 2. The inventory records now include the film, so the count must include it too, as goods in transit, before the two are compared.
+
+</MultipleChoice>
+
 ## Common Traps {/* #common-traps */}
 
 The most common trap is the plug, in either form: a residual booked to miscellaneous expense, or a rollforward line solved for instead of sourced. Both make the schedule agree and destroy its value as evidence. Close behind is accepting a small net difference: in Exercises 4 and 5, net differences of \$8,000 and \$5,200 were built from errors of up to \$40,000, and the forklift had no net effect at all.
@@ -1260,6 +1514,29 @@ A check is a payment only when it leaves the company's control. Reversing the en
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. mailed a \$12,000 check to a supplier, in payment of an invoice on account, on December 30, Year 2, but recorded it in its cash disbursements journal on January 4, Year 3. The check cleared the bank on January 6. What is the effect of the error on Grizzly's December 31, Year 2, cash and accounts payable, respectively?
+
+- Overstated; no effect
+  > This sees that the payment is missing from cash but not that it also never reduced the payable. A payment on account reduces both.
+- No effect; overstated
+  > This takes cash as the bank's balance, which still included the \$12,000 at year-end. The balance sheet reports cash per the books, which should have recorded the check when it was mailed; at the bank, it is an outstanding check.
+- [o] Overstated; overstated
+  > The check left Grizzly's control on December 30, so it paid the supplier in Year 2. Recording it in January keeps \$12,000 in both cash and accounts payable at year-end.
+- Understated; understated
+  > This is the effect of the opposite error, a check recorded in December but held in the office until January. This check was mailed in December and recorded late.
+
+A check is a payment when it leaves the company's control, here when it was mailed on December 30. Grizzly's books should show it in Year 2, and on the December bank reconciliation it is an outstanding check, because it cleared in January.
+
+```journal
+Dec 31, Year 2
+Dr. Accounts payable[l] 12,000
+    Cr. Cash[a] 12,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -1277,6 +1554,23 @@ A check is a payment only when it leaves the company's control. Reversing the en
 | Inventory | Adjust the count to owned goods, correct the records, then shrinkage is the residual |
 | PP&E | Reconcile cost and accumulated depreciation separately; register errors can flow into depreciation |
 | Payables and accruals | Agreement does not prove completeness; accrue GRNI and search unpaid invoices for unrecorded liabilities |
+
+<MultipleChoice>
+
+Polar Co.'s staff prepared a rollforward of trade receivables for Year 2. The beginning balance agrees with the audited Year 1 financial statements, and credit sales, credit memos, and write-offs come from the sales journal, the credit memo register, and the approved write-off list. The staff entered collections on account as the amount that made the rollforward end at the general ledger balance of \$227,000. The cash receipts journal totals \$950,000. What does the rollforward's agreement with the ledger show about the ledger balance and the collections figure?
+
+- [o] Nothing, since the solved line makes them agree by construction
+  > A rollforward that solves for one of its lines agrees with the ledger by construction. Any error in the ledger is absorbed into the solved figure, so the agreement is evidence of nothing.
+- That the ledger balance is right, since every other line is sourced
+  > The sourced lines are only part of the test. The solved collections figure absorbs whatever difference exists, so the rollforward would agree whether the ledger is right or not.
+- That collections are right, since the rollforward ties to the ledger
+  > The collections figure was chosen to make the rollforward agree, so the agreement cannot confirm it. Collections on account come from the cash receipts journal.
+- That both are right, if collections are less than total cash receipts
+  > Total cash receipts include cash sales and other receipts that never touched receivables, so being smaller than the total does not show that a solved figure is right.
+
+Each rollforward line comes from its own source. Polar should take collections on account from the cash receipts journal, separated from cash sales and other receipts, and include any recoveries reinstated. The rollforward then produces an ending balance that can be compared with the ledger, and a difference is where the investigation starts.
+
+</MultipleChoice>
 
 ---
 
