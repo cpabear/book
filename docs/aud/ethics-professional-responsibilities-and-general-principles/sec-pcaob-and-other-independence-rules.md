@@ -16,7 +16,7 @@ The AICPA Code sets the baseline, but it is not the only independence rulebook. 
 | **SEC** | Auditors of issuers | Regulation S-X, Rule 2-01, amended in 2003 to implement the independence provisions of SOX |
 | **PCAOB** | Registered firms auditing issuers and SEC-registered broker-dealers | Ethics and independence rules (the Rule 3500 series) and ethics standards |
 | **GAO** | Audits and attestation engagements performed under Government Auditing Standards | GAGAS (the Yellow Book) |
-| **DOL** | Audits of employee benefit plans subject to ERISA | Interpretive Bulletin 29 CFR 2509.75-9 |
+| **DOL** | Audits of employee benefit plans subject to ERISA | Interpretive Bulletin 2022-01 (29 CFR 2509.2022-01) |
 
 The rules stack rather than replace each other. An AICPA member auditing an issuer must comply with the Code and with the SEC and PCAOB rules, so in practice the stricter requirement governs. For a nonissuer audit, the Code applies, plus any state board rules and, where relevant, GAO or DOL requirements.
 
