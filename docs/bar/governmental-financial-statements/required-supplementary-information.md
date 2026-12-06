@@ -91,6 +91,23 @@ Under GASB 103, a budgetary comparison is presented only as RSI. It shows the or
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City's general fund budget originally appropriated \$8,000,000 for Year 2, and the council later amended appropriations to \$8,400,000. Actual expenditures were \$8,250,000 on the budgetary basis, which counts the \$150,000 of encumbrances outstanding at year-end as expenditures, and \$8,100,000 on the GAAP basis. In its budgetary comparison schedule, by what amount should the final-to-actual variance column show that actual expenditures were under budget?
+
+- [o] \$150,000
+  > The final budget of \$8,400,000 less budgetary-basis actual expenditures of \$8,250,000.
+- \$250,000
+  > This compares actual expenditures with the original budget, which they exceeded by \$250,000. The final-to-actual column uses the final budget, after the \$400,000 amendment.
+- \$300,000
+  > This uses GAAP-basis expenditures. The actual column is on the budgetary basis so it can be compared with the budget; the difference from GAAP is shown in a reconciliation.
+- \$400,000
+  > This is the original-to-final variance, the amendment itself. GASB 103 requires it in its own column, separate from the final-to-actual variance.
+
+Under GASB 103, the budgetary comparison schedule shows the original budget, the final budget, and actual amounts on the budgetary basis, with two variance columns. The original-to-final column shows the \$400,000 amendment. The final-to-actual column compares the \$8,400,000 final budget with the \$8,250,000 of budgetary-basis expenditures, which include the outstanding encumbrances: actual expenditures were \$150,000 under budget. Because the budgetary basis differs from GAAP, the schedule is reconciled to the \$8,100,000 of GAAP-basis expenditures.
+
+</MultipleChoice>
+
 ---
 
 ## Pension Schedules (GASB 67 and 68) {/* #pension-schedules-gasb-67-and-68 */}
@@ -103,6 +120,23 @@ The net pension liability in the statement of net position is a single number at
 An employer in a **cost-sharing** plan reports its **proportionate share** of the collective net pension liability, so its first schedule shows its proportion and proportionate share instead of the full rollforward.
 
 Ten years of data are not required on day one. A government builds the schedules **prospectively**: it presents as many years as are available from when it first applied the standard until ten years have accumulated, and it does not restate earlier years for later changes in benefit terms or assumptions. Instead, the notes to RSI describe factors that significantly affect the trends, such as benefit changes or new assumptions.
+
+<MultipleChoice>
+
+Grizzly County, a single employer, first applied GASB 68 in Year 1 and is preparing its annual report for Year 4. In Year 3, its actuary adopted new mortality assumptions that increased the total pension liability. How should Grizzly present its schedule of changes in the net pension liability and related ratios?
+
+- Ten years, using actuarial estimates for years before Year 1
+  > The schedules are built prospectively from the year the standard was first applied. Earlier years are not estimated after the fact.
+- [o] Years 1 to 4, with the change described in the notes to RSI
+  > The schedule shows the four years available since the county first applied GASB 68, and the notes to RSI describe factors that significantly affect the trends, such as the new assumptions.
+- Years 1 to 4, restating Years 1 and 2 for the new assumptions
+  > Earlier years are not restated for later changes in assumptions or benefit terms. The change appears in the year it was made, and the notes to RSI describe it.
+- Year 4 only, until ten years of data have accumulated
+  > A government presents as many years as are available from when it first applied the standard, building toward ten. It does not wait for ten years of data.
+
+The pension schedules cover ten years, but a government builds them prospectively: it presents every year available from when it first applied the standard until ten years have accumulated. Grizzly presents Years 1 through 4. Earlier years are not restated when assumptions or benefit terms change; instead the notes to RSI describe factors, such as the new mortality assumptions, that significantly affect the trends.
+
+</MultipleChoice>
 
 ### Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated) {/* #example-schedule-of-changes-in-net-pension-liability-three-years-accumulated */}
 
@@ -166,6 +200,23 @@ The total pension liability rises by service cost and interest and falls by bene
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At the end of Year 5, Bear City's schedule of changes in the net pension liability and related ratios shows a total pension liability of \$60,000,000 and a net pension liability of \$18,000,000. Covered payroll for Year 5 was \$20,000,000. What should Bear City report as plan fiduciary net position as a percentage of the total pension liability?
+
+- 30.0%
+  > This divides the net pension liability by the total pension liability. The ratio uses plan fiduciary net position (\$42,000,000), which is the total pension liability less the net pension liability.
+- [o] 70.0%
+  > Plan fiduciary net position is \$60,000,000 - \$18,000,000 = \$42,000,000, which is 70% of the \$60,000,000 total pension liability.
+- 90.0%
+  > This is the net pension liability as a percentage of covered payroll (\$18,000,000 ÷ \$20,000,000), the other ratio in the schedule.
+- 142.9%
+  > This divides the total pension liability by plan fiduciary net position. The ratio puts plan fiduciary net position over the total pension liability.
+
+The net pension liability is the total pension liability less plan fiduciary net position, so plan fiduciary net position is \$60,000,000 - \$18,000,000 = \$42,000,000. The ratio in the schedule is \$42,000,000 ÷ \$60,000,000 = 70.0%. Covered payroll is used only in the other ratio, the net pension liability as a percentage of covered payroll, which is 90.0% here.
+
+</MultipleChoice>
+
 ---
 
 ## OPEB Schedules (GASB 74 and 75) {/* #opeb-schedules-gasb-74-and-75 */}
@@ -197,6 +248,23 @@ Grizzly County pays its retirees' health insurance premiums from the general fun
   > The sensitivity of the OPEB liability to the discount rate (and to the health care cost trend rate) is a note disclosure, not RSI.
 
 Grizzly has a pay-as-you-go plan: there is no trust whose assets are irrevocable, dedicated to providing benefits, and protected from creditors, and money a government sets aside on its own does not count as plan assets. So the county reports a total OPEB liability, and its RSI is a 10-year schedule of changes in the total OPEB liability and related ratios, built up prospectively, with a note that no assets are accumulated in a trust that meets GASB 75's criteria. No contribution schedule is presented, and the sensitivity analysis goes in the notes.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's retiree health plan is administered through a trust in which contributions are irrevocable, the assets are dedicated to paying benefits under the plan's terms, and the assets are legally protected from creditors. The city's contributions are actuarially determined. Which OPEB liability should Bear City report, and should it present a schedule of employer contributions as RSI, respectively?
+
+- Net OPEB liability; no
+  > The net OPEB liability is right, but a plan administered through a trust has a contribution schedule when an actuarially determined, statutory, or contractual contribution exists, as it does here.
+- Total OPEB liability; no
+  > This treats the plan as one without a qualifying trust. Because the trust meets GASB 75's criteria, its assets are subtracted, and the city's contributions to it are compared with the actuarially determined amount.
+- Total OPEB liability; yes
+  > The contribution schedule is right, but the trust's assets are plan fiduciary net position, so the city reports the net OPEB liability, not the total.
+- [o] Net OPEB liability; yes
+  > A qualifying trust's assets reduce the liability to a net OPEB liability, and because the contributions are actuarially determined, a schedule of employer contributions is RSI.
+
+A trust qualifies when contributions are irrevocable, the assets are dedicated to providing benefits, and the assets are protected from creditors, as Bear City's trust is. The city reports the net OPEB liability (the total OPEB liability less plan fiduciary net position) and presents a schedule of changes in the net OPEB liability and related ratios. Because an actuarially determined contribution exists, it also presents a schedule comparing that amount with what it actually contributed.
 
 </MultipleChoice>
 
@@ -233,6 +301,23 @@ Bear City elected the modified approach for its street network in Year 1 and has
   > The RSI shows the three most recent complete condition assessments, with their dates, and estimated versus actual preservation costs for each of the past five reporting periods.
 
 A government that uses the modified approach presents two schedules as RSI for each network or subsystem: the results of the three most recent complete condition assessments, with their dates (here Years 1, 3, and 5), and the estimated amount needed to preserve the network at the established condition level compared with the amount actually expensed, for each of the past five reporting periods (Years 2 through 6). No depreciation is recorded under the modified approach, so none is presented.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City has reported its bridge network under the modified approach for several years. In Year 6, the city concludes that it no longer meets the approach's requirements, because the bridges are not being preserved at the condition level it established. How should Bear City account for the bridges from Year 6 on?
+
+- Keep the modified approach and explain the shortfall in RSI
+  > The modified approach is available only while its requirements are met. Once they are not, the government must begin depreciating the network.
+- Restate prior years for the depreciation that was not recorded
+  > The change is not applied retroactively. Depreciation begins in the current period and continues from there.
+- [o] Depreciate them prospectively, as a change in estimate
+  > When the requirements are no longer met, the network is depreciated from that point on, and the switch is reported as a change in accounting estimate.
+- Write off the bridges' carrying amount as an impairment loss
+  > Failing to preserve the bridges at the established level ends the modified approach; it does not by itself mean they are impaired. The remedy is to start depreciating them.
+
+When a government no longer meets the modified approach requirements for a network, for example because the assets are not being preserved at the established condition level, it begins depreciating that network prospectively. The switch is accounted for as a change in accounting estimate, so prior years are not restated. Until then, the RSI shows the three most recent condition assessments and five years of estimated and actual preservation costs, which is where readers would see the decline.
 
 </MultipleChoice>
 

@@ -73,6 +73,32 @@ The summary of significant accounting policies gives the framework for the rest 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City's summary of significant accounting policies states that its general fund treats revenues as available if they are collected within 60 days after year-end for property taxes and within 90 days for state reimbursement grants. At June 30, Year 2, the end of its fiscal year, the general fund has the following receivables, all for taxes levied for Year 2 or for qualifying costs incurred in Year 2:
+
+| Receivable | Collected after year-end | Amount |
+|---|---|--:|
+| Property taxes | Within 45 days | \$400,000 |
+| Property taxes | In 75 days | 150,000 |
+| State reimbursement grants | In 80 days | 250,000 |
+| State reimbursement grants | In 160 days | 100,000 |
+
+What amount of these receivables should Bear City recognize as Year 2 revenue in its general fund?
+
+- \$400,000
+  > This applies the 60-day property tax period to the grants as well. Each government sets and discloses its own period for revenues other than property taxes, and Bear City's period for these grants is 90 days.
+- [o] \$650,000
+  > The property taxes collected within 60 days (\$400,000) and the grant reimbursements collected within 90 days (\$250,000) are available, so they are Year 2 revenue.
+- \$800,000
+  > This applies the 90-day grant period to the property taxes. For property taxes, available generally means collected within 60 days after year-end, which is the period Bear City uses.
+- \$900,000
+  > This recognizes every receivable, as the full accrual basis would. Under modified accrual, amounts collected after the availability period are deferred inflows of resources until they become available.
+
+Under modified accrual, revenue must be measurable and available, and the summary of significant accounting policies discloses the period used to define available. Bear City uses 60 days for property taxes, the general rule, and 90 days for reimbursement grants. The \$400,000 of property taxes and the \$250,000 of grants collected inside their periods are Year 2 revenue: \$400,000 + \$250,000 = \$650,000. The other \$250,000 is reported as receivables offset by deferred inflows of resources (unavailable revenue).
+
+</MultipleChoice>
+
 ---
 
 ## Capital Assets and Infrastructure {/* #capital-assets-and-infrastructure */}
@@ -131,11 +157,45 @@ The capital asset note rolls each class forward: beginning balance, increases, d
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly County leases an office building for its health department under a 10-year lease and reports a \$4,000,000 lease asset for governmental activities. The county also owns several office buildings, reported at a historical cost of \$45,000,000. Under GASB 104, how should the county present the lease asset in its capital asset note?
+
+- Within the buildings class, combined with owned buildings
+  > GASB 104 does not allow a right to use a building to be lumped in with the buildings the government owns.
+- In one total with subscription and other intangible assets
+  > Lease assets, subscription assets, and other intangible assets are each disclosed separately, and lease assets are also broken down by major class of underlying asset.
+- [o] As a lease asset, by major class of underlying asset
+  > GASB 104 requires lease assets to be disclosed separately from owned capital assets, by major class of underlying asset, here buildings.
+- Only in the long-term liabilities note, beside the lease liability
+  > The lease liability appears in the long-term liabilities note, but the lease asset is a capital asset, so it belongs in the capital asset rollforward.
+
+GASB 104 requires separate disclosure, by major class of underlying asset, of lease assets recognized under GASB 87 and of the intangible right-to-use assets an operator recognizes under GASB 94. Subscription assets and other intangible assets are also shown separately. So Grizzly reports the \$4,000,000 as a lease asset for buildings, with its own accumulated amortization, apart from the \$45,000,000 of buildings it owns.
+
+</MultipleChoice>
+
 ### The Modified Approach {/* #the-modified-approach */}
 
 A government may elect the **modified approach** for an infrastructure network or subsystem instead of depreciating it. It must keep an up-to-date inventory, assess condition at least every three years, estimate each year what it will cost to preserve the assets at a condition level it has set, and document that the assets are being preserved at or above that level. Preservation costs are then expensed, and only additions and improvements are capitalized. The accounting is covered in [Capital Assets and Infrastructure](../governmental-transactions-and-items/capital-assets-and-infrastructure.md).
 
 The notes describe the election in the accounting policies note. The detailed schedules (the results of the last three condition assessments, and estimated versus actual preservation spending for the past five years) are **RSI**, not notes.
+
+<MultipleChoice>
+
+Grizzly County uses the modified approach for its road network and has documented that the roads are preserved at or above the condition level it established. In Year 2, it spent \$3,000,000 resurfacing existing roads to keep them at that level and \$5,000,000 adding lanes that increase the network's capacity. Under the depreciation approach, depreciation on the network for Year 2 would have been \$4,000,000. What amount of expense should Grizzly County report for the road network in its Year 2 government-wide statement of activities?
+
+- \$0
+  > This capitalizes the resurfacing as well as the new lanes. Under the modified approach, only additions and improvements are capitalized; spending to preserve the roads is expensed.
+- [o] \$3,000,000
+  > The resurfacing that preserves the roads at the established condition level is expensed. The new lanes are an addition and are capitalized, and no depreciation is recorded.
+- \$4,000,000
+  > This records depreciation, which the modified approach replaces. A network reported under the modified approach is not depreciated.
+- \$7,000,000
+  > This expenses the resurfacing and also records depreciation. Under the modified approach, preservation costs are expensed in place of depreciation, not in addition to it.
+
+A government that meets the modified approach requirements does not depreciate the network. Instead, it expenses the costs of preserving the assets at the established condition level and capitalizes only additions and improvements. Grizzly County expenses the \$3,000,000 of resurfacing and capitalizes the \$5,000,000 of new lanes. The election is described in the accounting policies note, and the condition assessments and the comparison of estimated and actual preservation costs are RSI.
+
+</MultipleChoice>
 
 ---
 
@@ -200,6 +260,23 @@ What amount should Grizzly report as long-term liabilities due in more than one 
   > This is the total of the ending balances. The statement of net position splits long-term liabilities into the amount due within one year and the amount due in more than one year, so the \$5,800,000 due within one year goes on its own line.
 
 The statement of net position may show long-term liabilities on just two lines, and the note's due-within-one-year column is how the split is made. The ending balances are \$44,000,000 + \$3,400,000 + \$2,800,000 + \$16,000,000 = \$66,200,000, and the amounts due within one year are \$4,200,000 + \$700,000 + \$900,000 = \$5,800,000. Long-term liabilities due in more than one year are \$66,200,000 - \$5,800,000 = \$60,400,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County's compensated absences liability for governmental activities rose from \$2,500,000 to \$2,800,000 during Year 2: employees earned \$1,100,000 of leave and used \$800,000. Of the ending balance, \$900,000 is due within one year. Under GASB 101, which of the following presentations of compensated absences in the long-term liabilities note is acceptable?
+
+- Gross increases and decreases only, since a net change is not allowed
+  > GASB 101 allows a government to show only the net change in compensated absences, instead of gross increases and decreases.
+- Ending balance only, with the funds that typically liquidate it
+  > The liability still needs a rollforward row. GASB 101 also dropped the requirement to disclose which governmental funds have typically liquidated it.
+- Outside the rollforward, because leave is not long-term debt
+  > Compensated absences are a long-term liability of governmental activities, so they appear in the rollforward with the bonds and the other long-term liabilities.
+- [o] A \$300,000 increase, identified as a net change
+  > GASB 101 lets a government disclose the \$300,000 net change (the \$2,800,000 ending balance less the \$2,500,000 beginning balance), as long as it is labeled as a net change.
+
+The long-term liabilities note rolls each liability forward and shows the amount due within one year. GASB 101 eased two requirements for compensated absences: a government may present only the net change in the liability, as long as it is identified as a net change, and it no longer has to disclose which governmental funds have typically liquidated it. Grizzly can show a net increase of \$300,000 (or the gross \$1,100,000 and \$800,000), along with the \$900,000 due within one year.
 
 </MultipleChoice>
 

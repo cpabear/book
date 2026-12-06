@@ -71,6 +71,23 @@ Internal service funds are proprietary funds, but in the government-wide stateme
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly County has three discretely presented component units, two of which are major: a library district and a housing authority. Under GASB 103, how may Grizzly County present its major component units in its government-wide statements?
+
+- Combined with the governmental activities column
+  > Discretely presented component units are legally separate entities reported apart from the primary government. Combining them with governmental activities would treat them as part of it.
+- Added into the total primary government column
+  > The total primary government column adds only governmental and business-type activities. Component units go in their own columns, and a total column for the whole reporting entity is optional.
+- In condensed financial statements in the notes
+  > GASB 103 removed the option to present major component unit information in the notes.
+- [o] In one column backed by combining statements
+  > GASB 103 allows each major component unit in its own column or, if that would make the statements hard to read, one component units column supported by combining statements.
+
+Discretely presented component units are reported to the right of the total primary government column. Under GASB 103, each major component unit gets its own column, or the statements show a single column for the component units and combining statements present each major one after the fund financial statements. The old option of presenting condensed statements in the notes is gone.
+
+</MultipleChoice>
+
 ---
 
 ## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
@@ -91,6 +108,23 @@ The most common exam trap is mixing up modified accrual (fund level) and full ac
 
 :::
 
+<MultipleChoice>
+
+In Year 2, Bear City's capital projects fund issued \$6,000,000 of general obligation bonds at par to build a fire station, and it spent \$2,000,000 of the proceeds by year-end. How should Bear City report the bond issuance in its governmental fund statements and in its government-wide statements, respectively?
+
+- [o] Other financing source; liability
+  > The capital projects fund reports the proceeds as an other financing source, because governmental funds do not report long-term debt. The government-wide statements report the \$6,000,000 of bonds as a liability.
+- Liability; liability
+  > Governmental funds use the current financial resources focus and do not report long-term debt, so the fund reports the proceeds as an other financing source, not a liability.
+- Revenue; liability
+  > Bond proceeds are borrowed money, not revenue. In a governmental fund they are an other financing source, which changes fund balance without being a revenue.
+- Other financing source; other financing source
+  > The government-wide statements use the economic resources focus and full accrual basis, like a business. They have no other financing sources: borrowing creates a liability.
+
+Governmental funds report only current financial resources, so a bond issue brings cash into the fund as an other financing source and the debt itself is left out. The government-wide statements report all long-term debt, so the same \$6,000,000 is a liability of governmental activities. The \$2,000,000 spent by year-end does not change either answer; it affects only how much of the debt reduces net investment in capital assets.
+
+</MultipleChoice>
+
 ---
 
 ## Statement of Net Position {/* #statement-of-net-position */}
@@ -104,6 +138,23 @@ $$
 $$
 
 A balance sheet format (assets plus deferred outflows equal liabilities plus deferred inflows plus net position) is also allowed. Assets and liabilities may be listed in order of liquidity or classified as current and noncurrent. Long-term liabilities show separately the amounts due within one year and the amounts due later.
+
+<MultipleChoice>
+
+Grizzly County is preparing its government-wide statement of net position for Year 2. Which of the following presentations does GASB permit?
+
+- Long-term liabilities reported as one total, not split by due date
+  > Long-term liabilities must show separately the amounts due within one year and the amounts due in more than one year.
+- Net position reported as one total, without its components
+  > Net position is reported in three components: net investment in capital assets, restricted, and unrestricted.
+- Fiduciary fund assets reported in a separate column
+  > Fiduciary activities are never included in the government-wide statements, because those resources belong to others and cannot support the government's own programs.
+- [o] Assets and liabilities listed in order of their liquidity
+  > GASB allows assets and liabilities to be listed in order of liquidity or classified as current and noncurrent.
+
+GASB encourages the net position format (assets plus deferred outflows, less liabilities and deferred inflows, equals net position) but also allows a balance sheet format. In either, assets and liabilities may be listed in order of liquidity or classified as current and noncurrent, as long as long-term liabilities show the amounts due within one year separately from those due later. Net position is always split into its three components, and fiduciary activities are left out entirely.
+
+</MultipleChoice>
 
 ### Components of Net Position {/* #components-of-net-position */}
 
@@ -133,6 +184,32 @@ At December 31, Year 2, the governmental activities of Grizzly County report cap
   > This starts from capital assets at cost and ignores accumulated depreciation. The component uses capital assets net of depreciation.
 
 Net investment in capital assets is capital assets net of accumulated depreciation, less the outstanding debt used to acquire or build them. Debt whose proceeds are unspent is left out, because those proceeds are not yet in capital assets: \$50,000,000 - \$18,000,000 - (\$20,000,000 - \$4,000,000) = \$16,000,000. Compensated absences and the net pension liability are not capital-related debt, so they reduce unrestricted net position instead.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly County's governmental activities hold the following resources, with no related liabilities:
+
+| Resource | Amount |
+|---|---:|
+| Unspent federal grant that the grantor restricted to housing programs | \$1,200,000 |
+| Debt service reserve that the bond indenture requires the county to keep | 900,000 |
+| Vehicle fees levied under enabling legislation that requires their use for road maintenance | 600,000 |
+| Amount the county board committed by ordinance to a new park | 400,000 |
+
+What amount should Grizzly County report as restricted net position for governmental activities?
+
+- \$1,200,000
+  > This counts only the grant. Constraints imposed by creditors, such as the bond indenture's reserve requirement, and by enabling legislation also make net position restricted.
+- \$2,100,000
+  > This leaves out the vehicle fees. A legally enforceable requirement in the enabling legislation that created a revenue makes the resulting net position restricted, even though the government itself passed it.
+- [o] \$2,700,000
+  > The grant (\$1,200,000), the debt service reserve (\$900,000), and the vehicle fees (\$600,000) are constrained by a grantor, creditors, and enabling legislation.
+- \$3,100,000
+  > This includes the park amount. A constraint the board places on its own resources, even by ordinance, can be removed by the board, so that amount is part of unrestricted net position.
+
+Restricted net position is subject to constraints imposed externally, by creditors, grantors, contributors, or other governments' laws, or imposed by the government's constitution or enabling legislation. The housing grant, the bond indenture's reserve, and the vehicle fees meet that test: \$1,200,000 + \$900,000 + \$600,000 = \$2,700,000. The board's commitment to the park is internal, so the \$400,000 stays in unrestricted net position, even though the general fund would report it as committed fund balance.
 
 </MultipleChoice>
 
@@ -384,6 +461,33 @@ Dr. Interest Expense[x] 150,000
     Cr. Accrued Interest Payable[l] 150,000
 ```
 
+<MultipleChoice>
+
+For Year 2, Grizzly County's governmental funds report the following:
+
+| Item | Amount |
+|---|---:|
+| Expenditures: current (general government and public safety) | \$12,000,000 |
+| Expenditures: capital outlay | 3,000,000 |
+| Expenditures: debt service principal | 1,500,000 |
+| Expenditures: debt service interest | 600,000 |
+| Other financing sources: bond proceeds | 2,000,000 |
+
+Depreciation on the capital assets of governmental activities is \$1,800,000, and interest accrued on the bonds rose from \$100,000 to \$140,000 during the year. There are no other differences between the fund amounts and the full accrual amounts. What amount should Grizzly County report as total expenses of governmental activities in its Year 2 statement of activities?
+
+- \$12,640,000
+  > This leaves out the \$1,800,000 of depreciation. On the full accrual basis, depreciation is an expense of the functions that use the assets.
+- [o] \$14,440,000
+  > Current expenditures (\$12,000,000), interest paid (\$600,000), the \$40,000 increase in accrued interest, and depreciation (\$1,800,000).
+- \$15,640,000
+  > This expenses the \$3,000,000 of capital outlay instead of recording depreciation. The outlay is capitalized, and only depreciation becomes an expense.
+- \$15,940,000
+  > This keeps the \$1,500,000 of principal as an expense. Government-wide, a principal payment reduces the bond liability.
+
+Converting fund expenditures to full accrual expenses follows the same checklist as the example: capitalize the \$3,000,000 of capital outlay, remove the \$1,500,000 principal payment, add \$1,800,000 of depreciation, and accrue the \$40,000 increase in interest payable. \$12,000,000 + \$600,000 + \$40,000 + \$1,800,000 = \$14,440,000. The bond proceeds become a liability and never affect expenses.
+
+</MultipleChoice>
+
 ### Step 2: Statement of Activities {/* #step-2-statement-of-activities */}
 
 | Function | Fund Expenditures | Depreciation | Interest Accrual | Expense |
@@ -430,3 +534,32 @@ The two statements tie at \$30,050,000.
 When converting governmental fund data to government-wide amounts, run through the same checklist every time: (1) capitalize capital outlay, (2) add depreciation by function, (3) remove debt principal payments, (4) accrue interest and other expenses, and (5) turn bond proceeds into a liability.
 
 :::
+
+<MultipleChoice>
+
+At December 31, Year 2, the governmental activities of Bear County report the following. There are no deferred outflows or inflows of resources.
+
+| Item | Amount |
+|---|---:|
+| Cash and investments, including \$1,000,000 that the bond indenture requires be held for debt service | \$9,000,000 |
+| Taxes receivable (net) | 2,000,000 |
+| Capital assets, net of accumulated depreciation | 50,000,000 |
+| Accounts payable | 500,000 |
+| General obligation bonds payable, issued for capital assets, with all proceeds spent | 30,000,000 |
+| Compensated absences | 700,000 |
+| Net pension liability | 6,000,000 |
+
+No liabilities are payable from the debt service reserve. What amount should Bear County report as unrestricted net position?
+
+- [o] \$2,800,000
+  > Total net position of \$23,800,000 less net investment in capital assets of \$20,000,000 and restricted net position of \$1,000,000.
+- \$3,800,000
+  > This leaves the debt service reserve in unrestricted. A reserve the bond indenture requires is constrained by creditors, so it is restricted.
+- \$8,800,000
+  > This leaves out the net pension liability, as the governmental funds do. The government-wide statements report it as a long-term liability, and it reduces unrestricted net position.
+- \$9,500,000
+  > This subtracts the compensated absences and the net pension liability in computing net investment in capital assets. Only debt used to acquire capital assets belongs there; other liabilities reduce unrestricted net position.
+
+Total assets are \$9,000,000 + \$2,000,000 + \$50,000,000 = \$61,000,000, and total liabilities are \$500,000 + \$30,000,000 + \$700,000 + \$6,000,000 = \$37,200,000, so total net position is \$23,800,000. Net investment in capital assets is \$50,000,000 - \$30,000,000 = \$20,000,000, and restricted net position is the \$1,000,000 debt service reserve. Unrestricted net position is the residual: \$23,800,000 - \$20,000,000 - \$1,000,000 = \$2,800,000.
+
+</MultipleChoice>
