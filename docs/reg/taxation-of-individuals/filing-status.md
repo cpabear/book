@@ -72,6 +72,31 @@ A couple may file jointly only if neither spouse was a nonresident alien at any 
 
 </MultipleChoice>
 
+#### Joint Returns in the Year a Spouse Dies {/* #joint-returns-in-the-year-a-spouse-dies */}
+
+A taxpayer whose spouse dies during the year is treated as married for that year, because marital status is tested at the spouse's death rather than on December 31, and may file a joint return with the deceased spouse. The joint return reports the decedent's income and deductions from January 1 through the date of death and the survivor's for the whole year, and it gets the full MFJ brackets and standard deduction. The decedent's executor or other personal representative decides whether the decedent joins in the return; if none has been appointed by the return's due date, the survivor may file the joint return alone.
+
+Remarriage changes the result. A survivor who remarries before the end of the year may not file jointly with the deceased spouse (§6013(a)(2)). The survivor files with the new spouse instead, jointly or separately, and the decedent's final return is filed as married filing separately, because the decedent was married at death but has no joint return to join.
+
+> **Example:** Nell's husband, Abe, dies on April 10, 2026. If Nell is still unmarried on December 31, she may file a 2026 joint return that includes Abe's income through April 10 and her own for the full year. If she instead marries Gus on November 20, 2026, she may file jointly with Gus, and Abe's final 2026 return is married filing separately.
+
+<MultipleChoice>
+
+Vera's husband, Hugo, died on March 3, 2026, after earning \$40,000 of wages that year. On December 12, 2026, Vera married Ned, and the two of them want to file a joint return for 2026. Hugo's executor is preparing Hugo's final return. Which of the following describes Vera's 2026 return and Hugo's final 2026 return, respectively?
+
+- Joint return with Hugo; joint return with Vera
+  > This ignores Vera's remarriage. A survivor who remarries before the end of the year cannot file a joint return with the deceased spouse.
+- Joint return with Ned; single
+  > Hugo was married to Vera when he died, and a decedent's marital status is tested at death. With no joint return available, his final return is married filing separately, not single.
+- Married filing separately; married filing separately
+  > Nothing prevents Vera from filing jointly with Ned. They are married on December 31, and both want to file a joint return.
+- [o] Joint return with Ned; married filing separately
+  > Vera's remarriage before year-end lets her file jointly with Ned but not with Hugo, so Hugo's final return is married filing separately.
+
+A survivor may usually file a joint return with a spouse who died during the year, but not after remarrying before the year ends. Vera married Ned on December 12, so for 2026 she files jointly with him (or separately). Hugo's marital status is tested on the date of his death, when he was married to Vera. Because she cannot join him in a joint return, his executor files his final return as married filing separately, and Hugo's \$40,000 of wages appears only on that return.
+
+</MultipleChoice>
+
 ### 2. Qualifying Surviving Spouse (QSS) {/* #2-qualifying-surviving-spouse-qss */}
 
 QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the **two years after** the year of the spouse's death. In the year of death itself, the survivor files MFJ. The requirements are:
@@ -209,6 +234,31 @@ Filing separately can help a spouse with large medical expenses, because the 7.5
 
 </MultipleChoice>
 
+#### Switching Between Separate and Joint Returns {/* #switching-between-separate-and-joint-returns */}
+
+The choice between separate and joint returns can be changed later, but mostly in one direction. Spouses who filed separate returns may replace them with a joint return within **3 years after the original due date** of the returns, not counting any extension (§6013(b)). The window closes early if either spouse petitions the Tax Court after receiving a notice of deficiency for the year, sues for a refund, or settles the year's tax with the IRS. The switch often pays when the spouses later find that filing separately cost them credits or a lower bracket.
+
+Going from a joint return to separate returns is far more limited. Once spouses file a joint return, they cannot change to separate returns after the due date of the return. The one exception belongs to a decedent's personal representative, who may replace a joint return filed by the surviving spouse with a separate return for the decedent within one year after the due date, including extensions.
+
+> **Example:** Ivo and Jen file separate 2026 returns on April 15, 2027. In 2029 they learn that a joint return would have cost less. They may file a joint 2026 return as late as April 15, 2030. Had they filed jointly on March 1, 2027, they could have switched to separate returns only until April 15, 2027.
+
+<MultipleChoice>
+
+Gil and Hana are married. Each obtained an extension and filed a separate 2026 return on October 15, 2027. Neither spouse has received a notice of deficiency, sued for a refund, or settled the year with the IRS. In 2029 they learn that a joint return would have saved them \$3,000. What is the last day on which they may file a joint 2026 return in place of their separate returns?
+
+- October 15, 2027
+  > This applies the rule for leaving a joint return, which cannot be changed after the due date. Spouses moving from separate returns to a joint return have 3 years.
+- October 15, 2028
+  > This is the one-year period a decedent's personal representative has to replace a survivor's joint return with a separate return. It does not apply to living spouses.
+- [o] April 15, 2030
+  > Separate filers may switch to a joint return within 3 years after the original due date, April 15, 2027, without regard to their extensions.
+- October 15, 2030
+  > This counts the 3 years from the extended due date. The period runs from the original due date, and extensions do not lengthen it.
+
+Spouses who filed separately may file a joint return for the same year within 3 years after the last day for filing, determined without regard to any extension (§6013(b)). Gil and Hana's 2026 returns were originally due April 15, 2027, so they have until April 15, 2030, and none of the events that close the window early has happened. The rule runs one way: had they filed jointly, they could not have changed to separate returns after the due date.
+
+</MultipleChoice>
+
 ---
 
 ## Filing Status Selection Flowchart {/* #filing-status-selection-flowchart */}
@@ -302,6 +352,31 @@ When a child is the qualifying child of more than one person, the tiebreakers de
 
 </MultipleChoice>
 
+#### Birth or Death During the Year {/* #birth-or-death-during-the-year */}
+
+The residency test asks whether a child lived with the taxpayer for more than half the year, which a child born in October, or one who died in March, cannot literally meet. The rule measures the period differently for such a child: a child who was born or died during the year is treated as living with the taxpayer for more than half the year if the taxpayer's home was the child's home for more than half of the time the child was alive. A hospital stay required after birth counts as time in the home. A child who is born alive qualifies even if he or she lived only a moment, but a stillborn child cannot be claimed as a dependent.
+
+Head of household follows the same idea. A taxpayer whose qualifying person is born or dies during the year may file as HOH if the taxpayer paid more than half the cost of keeping up a home that was that person's main home for the part of the year he or she was alive.
+
+> **Example:** Gia is unmarried and pays all the costs of her home. Her daughter is born on November 2, 2026, spends four days in the hospital, and then comes home with Gia. The daughter lived with Gia for all of her life in 2026, so she is Gia's qualifying child, and Gia may file as head of household for 2026.
+
+<MultipleChoice>
+
+Each taxpayer below is unmarried, paid all the costs of keeping up his or her home for 2026, and has no other qualifying person. The person named lived in the taxpayer's home only during the period described, and no one else can claim that person. Which taxpayer may file as head of household for 2026?
+
+- [o] Ari, whose daughter was born on November 2 and came home with him
+  > A child born during the year is treated as living with the taxpayer for more than half the year if she lived with him for more than half of the time she was alive. Ari's daughter lived with him from birth.
+- Bo, whose son was stillborn on June 4
+  > A child must be born alive to be a dependent or a qualifying person. A stillborn child never qualifies the taxpayer for head of household.
+- Cy, whose nephew, 10, lived with him from August 1 to December 31
+  > The nephew was alive all year but lived with Cy for only 5 months. The shorter measuring period applies only to a person who was born or died during the year.
+- Di, whose son, 15, lived with her from January 1 until he moved out on May 31
+  > Di's son lived with her for 5 months, less than half the year. Moving out is not a temporary absence, and he was alive all year, so the usual test applies.
+
+A qualifying person generally must live with the taxpayer for more than half the year. For a child born or who dies during the year, the test is measured over the part of the year the child was alive, so Ari's daughter, who lived with him from birth to year-end, is his qualifying child and qualifies him as head of household. A stillborn child never qualifies, and the nephew and Di's son, who were alive all year, lived with the taxpayers for only 5 months.
+
+</MultipleChoice>
+
 ### Qualifying Relative {/* #qualifying-relative */}
 
 | Test | Requirement |
@@ -327,6 +402,73 @@ Four siblings provide all the support of their widowed mother, who lives alone a
   > The siblings together gave more than half, and Ann, Ben, and Carl each gave more than 10%. The group picks one of them, and the other members who gave over 10% sign statements that they will not claim her.
 
 No sibling gave more than half of the mother's support, so none passes the support test alone. A multiple support agreement (Form 2120) lets one member of a group that together gives more than half claim the dependent, if that member gave more than 10%. Ann, Ben, and Carl qualify; Dee, at 7%, does not. The one who claims her files Form 2120, and each other member who gave more than 10% signs a statement agreeing not to claim her for the year.
+
+</MultipleChoice>
+
+#### The Gross Income Test {/* #the-gross-income-test */}
+
+A qualifying relative's gross income must be less than the exemption amount (\$5,300 for 2026). Gross income here means income that is not exempt from tax, so the test ignores tax-exempt interest, gifts, and Social Security benefits that are not taxable, however large they are. A relative who lives on nontaxable Social Security benefits can pass easily, while one with modest taxable income may fail.
+
+Two kinds of income count before expenses. Rental income counts at its **gross receipts**, with no deduction for taxes, repairs, or depreciation, and business income counts at gross sales less the cost of goods sold. A partner counts his or her share of the partnership's gross income, not its net income. Gross income also includes taxable unemployment compensation, the taxable part of Social Security benefits, and the taxable part of a scholarship.
+
+> **Example:** Joy's aunt receives \$18,000 of Social Security benefits, none of them taxable, \$2,000 of interest on municipal bonds, and \$3,000 of interest on a savings account. Her gross income for the test is only the \$3,000 of savings interest, so she passes, and Joy may claim her if Joy provides more than half of her support and the other tests are met.
+
+<MultipleChoice>
+
+Leah provides more than half of the support of her father, Milo, who lives in his own home. In 2026, Milo receives \$16,000 of Social Security benefits, none of which is taxable, \$2,500 of interest on a savings account, and \$3,000 of interest on bonds issued by his state. He also rents a garage apartment to a tenant for \$4,800 for the year and pays \$4,200 of property taxes, repairs, and depreciation on it. The gross income limit for a qualifying relative is \$5,300 for 2026. What is Milo's gross income for purposes of the qualifying relative test?
+
+- \$3,100
+  > This counts the rental income net of expenses. For this test, rental income counts at its gross receipts, before taxes, repairs, and depreciation.
+- [o] \$7,300
+  > Milo's gross income is the \$2,500 of savings interest plus the \$4,800 of gross rents. The state bond interest and the nontaxable Social Security benefits are not gross income.
+- \$10,300
+  > This includes the interest on the state's bonds. Tax-exempt interest is not gross income, so it does not count toward the limit.
+- \$23,300
+  > This includes the Social Security benefits. Benefits that are not taxable are not gross income for the test.
+
+Gross income for the qualifying relative test is income that is not exempt from tax, with rents measured at gross receipts. Milo's is \$2,500 + \$4,800 = \$7,300. The \$3,000 of state bond interest and the \$16,000 of nontaxable benefits do not count, but the \$4,200 of rental expenses cannot be subtracted either. Because \$7,300 is not less than \$5,300, Milo fails the test, and Leah cannot claim him as a dependent even though she provides more than half of his support.
+
+</MultipleChoice>
+
+#### What Counts as Support {/* #what-counts-as-support */}
+
+Both dependency tests turn on support: a qualifying child must not provide more than half of his or her own support, and a qualifying relative must receive more than half of it from the taxpayer (or from a multiple support group). Total support is what is actually spent on the person during the year for food, lodging, clothing, education, medical and dental care (including health insurance premiums), recreation, and transportation. Lodging is measured at its **fair rental value**, not at the provider's actual costs. Some payments are not support at all: the person's own income and Social Security taxes, life insurance premiums, and funeral expenses. The person's own money counts only if it is actually spent on support, so Social Security benefits used for clothing are support the person provides, but benefits put into savings are not support.
+
+Scholarships get special treatment. When the person is the taxpayer's child and a full-time student, scholarships he or she receives are left out of the computation entirely, so a large scholarship does not make a student self-supporting.
+
+> **Example:** Hal's mother lives in his home, where her room has a fair rental value of \$6,000 a year. Hal also pays \$3,000 for her food and \$2,000 for her health insurance. She spends \$4,000 of her Social Security benefits on clothing and travel and saves another \$2,000. Her total support is \$6,000 + \$3,000 + \$2,000 + \$4,000 = \$15,000, of which Hal provides \$11,000, more than half.
+
+<MultipleChoice>
+
+Dev's father, Sal, lives in Dev's home all of 2026. Sal's room has a fair rental value of \$7,200 a year, and Dev's share of the mortgage interest, property taxes, and utilities for the room is \$5,000. Dev also pays \$3,600 for Sal's food, \$2,400 of premiums for Sal's health insurance, and \$1,000 of premiums on a policy insuring Sal's life. Sal receives \$15,000 of Social Security benefits; he spends \$4,800 of them on clothing, medical care, and recreation and deposits the rest in a savings account. What is Sal's total support for 2026?
+
+- \$15,800
+  > This measures the lodging at Dev's \$5,000 of costs. Lodging provided to a dependent is measured at its fair rental value, \$7,200.
+- [o] \$18,000
+  > Total support is the \$7,200 fair rental value of the room, \$3,600 of food, \$2,400 of health insurance premiums, and the \$4,800 Sal spends on himself.
+- \$19,000
+  > This includes the life insurance premiums. Premiums on a policy insuring the person's life are not support.
+- \$28,200
+  > This counts all of Sal's benefits. Only the \$4,800 he spends on his own support counts; the \$10,200 he saves is not support.
+
+Total support is what is actually spent on the person for necessities, with lodging at its fair rental value: \$7,200 + \$3,600 + \$2,400 + \$4,800 = \$18,000. The life insurance premiums are not support, and the benefits Sal deposits in savings are not spent on his support. Dev provides \$7,200 + \$3,600 + \$2,400 = \$13,200, more than half of \$18,000, so Sal passes the support test for Dev.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Tom, age 20, is Ada's son and a full-time student. He lives with Ada when school is not in session, and his time at school is a temporary absence. In 2026, Tom receives a \$16,000 scholarship that pays his tuition. He earns \$6,000 from a part-time job and spends \$4,000 of it on his own rent, food, and clothing. Ada pays \$3,000 of his support, and his grandmother pays \$2,000. Is Tom Ada's qualifying child for 2026?
+
+- He is not, because his scholarship is support he provides
+  > The scholarship of a child who is a full-time student is left out of the support computation altogether, so it is not support Tom provides.
+- He is not, because Ada provides less than half of his support
+  > This applies the support test for a qualifying relative. A qualifying child must not provide more than half of his own support; the parent need not provide more than half.
+- [o] He is, because the scholarship is left out of his support
+  > Without the scholarship, Tom's support is \$9,000, of which he provides only \$4,000, not more than half. He meets the other tests as well.
+- He is not, because his gross income is over \$5,300
+  > The gross income test applies only to a qualifying relative. A qualifying child can have any amount of income.
+
+A qualifying child must not provide more than half of his own support. Because Tom is Ada's child and a full-time student, his scholarship is left out of the computation. His support is then \$4,000 + \$3,000 + \$2,000 = \$9,000, and his \$4,000 share is less than half. Tom also meets the relationship, age (under 24 and a full-time student), and residency tests, and there is no gross income test for a qualifying child, so he is Ada's qualifying child.
 
 </MultipleChoice>
 
@@ -402,3 +544,111 @@ A married taxpayer is considered unmarried for head of household if the taxpayer
 | **HOH** | Unmarried or considered unmarried | Qualifying person in the home more than half the year (dependent parent may live elsewhere) | Better brackets than single |
 | **Single** | Unmarried | None | Default for an unmarried taxpayer |
 | **MFS** | Married on December 31 | None | Separate liability; can help with the medical floor |
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Jo and Ray have a 10-year-old daughter. Ray moved out of the family home on September 1, 2026, and a court entered a decree of separate maintenance on November 15, 2026. Their daughter lived with Jo all year, Jo paid all the costs of the home, and Jo claims the daughter as a dependent. What is Jo's filing status for 2026?
+
+- Married filing separately, because Ray lived in the home after June 30
+  > The six-month rule matters only for a married taxpayer trying to be considered unmarried. Jo is legally separated under a decree on December 31, so she is unmarried for the whole year.
+- [o] Head of household, because the decree made Jo unmarried
+  > A decree of separate maintenance in effect on December 31 makes Jo unmarried for the year, and she keeps up a home for her dependent daughter.
+- Married filing jointly, because they lived together for most of the year
+  > Marital status is determined on December 31, not by how much of the year the spouses lived together. Taxpayers who are legally separated under a decree cannot file a joint return.
+- Single, because the decree ended the marriage before year-end
+  > The decree does make Jo unmarried, but an unmarried taxpayer who keeps up a home for a qualifying child files as head of household, a better status than single.
+
+Marital status is determined on the last day of the year, and a taxpayer legally separated under a decree of separate maintenance is unmarried. Jo is therefore unmarried for all of 2026, even though Ray lived in the home until September. She paid all the costs of a home where her dependent daughter lived all year, so she files as head of household. The six-month test for being considered unmarried would have failed, but Jo does not need it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kim and Lee filed a joint return for 2026. Kim reported all of her own wages correctly, but Lee left out \$30,000 of consulting income that Kim knew he had earned. They divorced in 2027, and the divorce decree makes Lee responsible for any tax due on their joint returns. In 2028, the IRS assesses a \$7,200 deficiency for 2026. Which statement is correct?
+
+- [o] The IRS may collect the full \$7,200 from Kim
+  > Spouses who file jointly are jointly and severally liable for the tax on the return, so the IRS may collect all of it from either one.
+- Kim owes \$3,600, half of the deficiency
+  > Joint and several liability is not split between the spouses. Each is liable for the entire tax.
+- Kim owes nothing, because the unreported income was Lee's
+  > Liability on a joint return does not follow the income. Relief is available to a spouse who did not know about an understatement, but Kim knew about the income.
+- Kim owes nothing, because the divorce decree assigns the tax to Lee
+  > A divorce decree binds the former spouses, not the IRS. Kim may be able to recover from Lee under the decree, but the IRS can still collect from her.
+
+Both spouses on a joint return are jointly and severally liable for the entire tax, including a later deficiency, so the IRS may collect the full \$7,200 from either Kim or Lee. Innocent spouse relief under §6015 can protect a spouse who did not know about an understatement, but Kim knew about Lee's consulting income. The divorce decree that assigns the tax to Lee is an agreement between the former spouses and does not limit the IRS.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ivy's husband died in 2025. For 2026, she has not remarried, her dependent son, age 9, lives with her all year in the home whose costs she pays, and she files as a qualifying surviving spouse. For which of the following does Ivy use the amount for a single filer rather than the amount for a joint return?
+
+- The basic standard deduction
+  > A qualifying surviving spouse gets the same standard deduction as a joint return, twice the single amount.
+- [o] The child tax credit phase-out threshold
+  > The phase-out begins at \$400,000 of MAGI only on a joint return. A qualifying surviving spouse does not file a joint return, so the \$200,000 threshold applies.
+- The rate brackets for ordinary income
+  > Keeping the joint return brackets for two years is the main benefit of qualifying surviving spouse status.
+- The threshold for the net investment income tax
+  > The threshold is \$250,000 for both joint filers and qualifying surviving spouses, compared with \$200,000 for a single filer.
+
+A qualifying surviving spouse uses the joint return's brackets and standard deduction, and the net investment income tax uses the same \$250,000 threshold for both. The child tax credit is different: its phase-out begins at \$400,000 of MAGI only for a joint return and at \$200,000 for everyone else, including a qualifying surviving spouse. Ivy qualifies for the status because her husband died in the prior year, she has not remarried, and her dependent son lives with her all year.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Tia, age 22, is unmarried. Her brother, Sam, age 23, is a full-time student who lives with Tia all year; their parents have died. Sam's only income is \$4,000 of wages, and Tia provides more than half of his support. For 2026, the gross income limit for a qualifying relative is \$5,300. Which statement about Sam is correct?
+
+- He is Tia's qualifying child, because he is a full-time student under 24
+  > A qualifying child must also be younger than the taxpayer, unless permanently and totally disabled. Sam is older than Tia.
+- He is not Tia's dependent, because he fails the qualifying child age test
+  > Failing the qualifying child tests does not end the analysis. Sam can still be a qualifying relative.
+- He is not Tia's dependent, because a sibling cannot be a qualifying relative
+  > Siblings are among the relatives listed for the qualifying relative test, and Sam also lives with Tia all year.
+- [o] He is Tia's qualifying relative, not her qualifying child
+  > Sam is older than Tia, so he is not her qualifying child, but he is her brother, his gross income is under \$5,300, and she provides more than half of his support.
+
+Sam is a full-time student under 24, but a qualifying child must also be younger than the taxpayer (unless disabled), and Sam is older than Tia. He is not anyone else's qualifying child, so the qualifying relative test applies: he is a listed relative, his \$4,000 of gross income is under the \$5,300 limit, and Tia provides more than half of his support. He is Tia's dependent, and because he is a related dependent who lives with her for more than half the year, he is also a qualifying person for head of household if Tia pays more than half the cost of keeping up their home.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Max and Nia are not married to each other. They and their son, age 7, live together in Nia's home for all of 2026, and each pays part of the household costs. Max's AGI is \$48,000, and Nia's is \$39,000. The son is a qualifying child of both parents, and each claims him on a separate return. Who is entitled to claim the son?
+
+- [o] Max, because his AGI is higher
+  > The son lived with both parents for the same time, so the tiebreaker goes to the parent with the higher AGI.
+- Nia, because her AGI is lower
+  > This reverses the tiebreaker. Between two parents with equal time, the parent with the higher AGI wins.
+- Nia, because the son lives in her home
+  > Who owns the home does not matter. The son lived with both parents for the whole year, so the time test is a tie.
+- Whichever parent provides more of the son's support
+  > Providing support is part of the qualifying relative test. Between two parents claiming a qualifying child, the tiebreakers look at residence and then AGI.
+
+When both parents claim a qualifying child, the child is treated as the qualifying child of the parent he lived with longer. Max and Nia's son lived with both of them all year, so the tie is broken by AGI, and Max, with \$48,000 against Nia's \$39,000, is entitled to claim him. If Max does not claim the son, Nia may.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Lou and Pam are divorced. Their son, age 8, lived with Pam for 250 nights in 2026 and with Lou for the rest of the year. Pam signs Form 8332 releasing her claim to the son for 2026, and Lou attaches it to his return. Both parents work, and Pam pays all the costs of her home and of the son's after-school care. Which of the following may Lou claim for 2026 because of the son?
+
+- Head of household filing status
+  > The custodial parent keeps head of household status after a release. Lou's home was not the son's main home for more than half the year.
+- The earned income credit
+  > The earned income credit stays with the custodial parent, with whom the son lived for more than half the year.
+- [o] The child tax credit
+  > A release on Form 8332 lets the noncustodial parent claim the child as a dependent for the child tax credit.
+- The child and dependent care credit
+  > The child and dependent care credit stays with the custodial parent, who also paid for the care.
+
+The custodial parent is the one the child lived with for more nights, here Pam. When she releases the dependency claim on Form 8332, Lou may claim the son as a dependent and take the child tax credit. Pam keeps the benefits that depend on the child living with her: head of household status, the earned income credit, and the child and dependent care credit.
+
+</MultipleChoice>
