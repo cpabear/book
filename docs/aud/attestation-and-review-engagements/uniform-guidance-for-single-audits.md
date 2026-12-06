@@ -75,6 +75,88 @@ Federal awards expended include awards received directly from federal agencies a
 
 </MultipleChoice>
 
+### Subrecipients and Contractors {/* #subrecipients-and-contractors */}
+
+When a non-federal entity passes part of a federal award to another organization, the money is a federal award to that organization only if it is a **subrecipient**, not a **contractor**. The pass-through entity decides which it is, using judgment: the substance of the relationship matters more than the form of the agreement, and no single characteristic settles it.
+
+| Subrecipient | Contractor |
+|---|---|
+| Determines who is eligible for the program's assistance | Provides goods or services within its normal business operations |
+| Has its performance measured against the program's objectives | Provides similar goods or services to many different purchasers |
+| Makes programmatic decisions | Normally operates in a competitive environment |
+| Must follow the program's compliance requirements and carries out its public purpose | Provides goods or services ancillary to the program and is not subject to its compliance requirements |
+
+The classification matters on both sides. A subrecipient counts what it spends from the subaward as federal awards expended, toward its own \$1,000,000 threshold; a contractor counts nothing, because what it earns is payment for goods or services. The pass-through entity counts **both** kinds of payment as its own federal awards expended: disbursing funds to a subrecipient is an expenditure of the award, just as paying a contractor is. One organization can be a subrecipient under one agreement and a contractor under another.
+
+**Example:** Bear County, a county, spends a federal job training grant. It pays \$400,000 to Bruin Community Foundation, which selects the trainees, designs the courses, and must follow the program's rules, and \$90,000 to Polar Inc., which sells the same scheduling software to many governments. Bruin is a subrecipient and counts the \$400,000 toward its own threshold; Polar is a contractor and counts nothing. Bear County counts both payments, along with what it spends directly.
+
+<MultipleChoice>
+
+Grizzly County, a county, spends a federal housing grant partly through four outside organizations. Which of them is most likely a subrecipient, so that the money it receives is a federal award to it?
+
+- An accounting firm that bid against others to process the program's payroll
+  > Winning the work in a competition and providing a service the firm sells to many clients are characteristics of a contractor.
+- A builder that repairs homes at its usual rates for many public and private customers
+  > Providing goods or services within normal business operations, to many purchasers, marks a contractor, even when the work helps the program.
+- A software company that licenses its case-tracking system to many counties
+  > Selling the same product to many purchasers in a competitive market makes the company a contractor. Its fees are not federal awards to it.
+- [o] A nonprofit that decides which families qualify for rental assistance
+  > Determining who is eligible and making programmatic decisions under the program's rules are characteristics of a subrecipient, which counts its share as federal awards expended.
+
+The Uniform Guidance distinguishes subrecipients from contractors by the substance of the relationship. A subrecipient carries out part of the program: it determines eligibility, has its performance measured against the program's objectives, makes programmatic decisions, and must follow the program's compliance requirements. A contractor provides goods or services in its normal business, to many purchasers, in a competitive market, and is not subject to the program's requirements. Only the nonprofit that decides which families qualify fits the first description.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear County, a county, received a \$1,500,000 federal grant for a job training program. During the current fiscal year, it spent the following from the grant:
+
+| Item | Amount |
+|---|---:|
+| Salaries of county staff who run the program | \$450,000 |
+| Payments to Polar Inc. for scheduling software that Polar sells to many governments | 150,000 |
+| Disbursements to Bruin Community Foundation, a subrecipient that selects the trainees | 500,000 |
+
+The remaining \$400,000 of the grant was unspent at year-end. What amount of federal awards expended should Bear County count for this grant?
+
+- \$600,000
+  > This leaves out the disbursements to Bruin. They also count for Bruin as a subrecipient, but disbursing funds to a subrecipient is an expenditure of the award for Bear County too.
+- \$950,000
+  > This leaves out the payments to Polar. A contractor does not count what it earns as a federal award, but the pass-through entity's payments for goods and services are expenditures of its award.
+- [o] \$1,100,000
+  > Bear County counts its own program costs (\$450,000), its payments to the contractor (\$150,000), and its disbursements to the subrecipient (\$500,000).
+- \$1,500,000
+  > This counts the whole grant. The \$400,000 not spent by year-end is not an expenditure; the test is federal awards expended.
+
+A pass-through entity's federal awards expended include its own program costs, its payments to contractors for goods and services used in the program, and its disbursements to subrecipients: \$450,000 + \$150,000 + \$500,000 = \$1,100,000. The classification of Polar and Bruin decides what they count: Bruin counts the \$500,000 as federal awards it expends, while Polar counts nothing. The unspent \$400,000 is not expended.
+
+</MultipleChoice>
+
+### Program-Specific Audits {/* #program-specific-audits */}
+
+The table above allows a program-specific audit "in limited cases." The case is an auditee that expends federal awards under **only one federal program**. It may elect a program-specific audit instead of a single audit, but only if the program's statutes, regulations, and award terms **do not require a financial statement audit** of the auditee. Research and development is stricter: a program-specific audit of R&D is allowed only if all of the auditee's R&D awards come from the same federal agency (or the same agency and the same pass-through entity) and that agency or pass-through entity approves it in advance.
+
+A program-specific audit is narrower than a single audit. The auditor does not audit the entity's financial statements or select major programs. It reports on the one program: the program's financial statements (at a minimum, a schedule of its expenditures), internal control over the program, and compliance with the program's requirements.
+
+**Example:** Cub Arts Council expends \$1,300,000 under one federal arts education program, and its grant agreement does not require a financial statement audit, so it may elect a program-specific audit. Had the council also spent \$50,000 under a second federal program, it would need a single audit, because the election requires a single program.
+
+<MultipleChoice>
+
+Each of the following non-federal entities expended \$1,300,000 of federal awards in its current fiscal year. Which may elect a program-specific audit instead of a single audit?
+
+- [o] A nonprofit whose awards all come from one program that requires no financial statement audit
+  > The nonprofit expends awards under only one federal program, and the program does not require a financial statement audit, which are the two conditions for the election.
+- A nonprofit whose awards come from two programs, neither of which requires a financial statement audit
+  > The election is available only to an auditee that expends awards under one federal program. Expending awards under two programs calls for a single audit.
+- A nonprofit whose awards all come from one program that requires a financial statement audit
+  > When the program's statutes, regulations, or award terms require a financial statement audit, the auditee cannot elect a program-specific audit.
+- A university whose awards are research and development grants from three agencies, with no advance approval
+  > A program-specific audit of R&D requires that all of the R&D awards come from the same federal agency and that the agency approve it in advance.
+
+An auditee that expends \$1,000,000 or more of federal awards normally has a single audit. It may elect a program-specific audit only if it expends awards under one federal program and that program's statutes, regulations, and award terms do not require a financial statement audit. R&D carries a further condition: all the awards must come from the same agency (or the same agency and pass-through entity), which must approve the election in advance. Only the first nonprofit meets every condition.
+
+</MultipleChoice>
+
 ---
 
 ## Layers of Standards {/* #layers-of-standards */}
@@ -173,6 +255,41 @@ Polar University, a state university, expends \$60 million of federal awards acr
   > This is the flat threshold for total expenditures over \$100 million to \$1 billion.
 
 The Type A threshold depends on total federal awards expended. For totals over \$34 million up to \$100 million, it is 3% of total expenditures: 3% × \$60,000,000 = \$1,800,000. Programs that expend more than \$1,800,000 are Type A, and the rest are Type B. Low-risk auditee status affects only the coverage percentage in Step 4, and the size of the largest program does not enter the computation.
+
+</MultipleChoice>
+
+#### Clusters of Programs {/* #clusters-of-programs */}
+
+Some federal programs are so closely related that they share common compliance requirements. The Uniform Guidance groups them into a **cluster of programs**, of three kinds: **research and development (R&D)**, **student financial assistance (SFA)**, and **other clusters** that OMB defines in the Compliance Supplement or that a state designates for awards it passes through to subrecipients.
+
+A cluster counts as **one program** when the auditor determines major programs. The auditor adds up the expenditures of all the programs in the cluster to classify it as Type A or Type B, and a cluster selected as a major program is audited as one major program. R&D awards form a single cluster even when they come from several federal agencies.
+
+**Example:** Polar University, a state university, expends \$9,000,000 of federal awards, so its Type A threshold is \$1,000,000. Its three student aid programs expend \$600,000, \$500,000, and \$300,000. Taken one at a time, each would be Type B; as the SFA cluster, they total \$1,400,000, and the cluster is a single Type A program.
+
+<MultipleChoice>
+
+Kodiak College, a nongovernmental, not-for-profit college, expends \$12,000,000 of federal awards in the current fiscal year, to which the current Uniform Guidance applies:
+
+| Program | Expenditures |
+|---|---:|
+| Research and development cluster: 18 awards from four federal agencies, none over \$600,000 | \$5,800,000 |
+| Student financial assistance cluster: three programs of \$700,000, \$500,000, and \$400,000 | 1,600,000 |
+| Federal teacher training grant | 1,900,000 |
+| Federal library services grant | 900,000 |
+| Twelve other federal programs, none over \$300,000 | 1,800,000 |
+
+How many Type A programs does Kodiak College have?
+
+- 1
+  > This treats every award in both clusters as a separate program, so only the teacher training grant exceeds the threshold. A cluster counts as one program.
+- 2
+  > This counts the SFA cluster as one program but treats each R&D award separately. R&D awards form one cluster even when they come from several agencies.
+- [o] 3
+  > The R&D cluster (\$5,800,000), the SFA cluster (\$1,600,000), and the teacher training grant (\$1,900,000) each exceed the \$1,000,000 Type A threshold.
+- 4
+  > This also counts the \$900,000 library services grant, as if the threshold were the former \$750,000. Under the current table, the threshold for \$12,000,000 of expenditures is \$1,000,000.
+
+Total federal awards expended of \$12,000,000 fall in the \$1,000,000 to \$34 million tier, so the Type A threshold is \$1,000,000. Each cluster counts as one program, so the auditor adds its programs together: the R&D cluster totals \$5,800,000 and the SFA cluster \$1,600,000. With the \$1,900,000 teacher training grant, Kodiak has three Type A programs. The library services grant and the twelve small programs are Type B.
 
 </MultipleChoice>
 
@@ -395,6 +512,53 @@ A single audit produces four auditor's reports. Two carry opinions: the opinion 
 
 </MultipleChoice>
 
+#### Materiality and Modified Compliance Opinions {/* #materiality-and-modified-compliance-opinions */}
+
+Materiality works differently in the two halves of a single audit. For the financial statements, the auditor judges misstatements against the statements as a whole. For compliance, the auditor judges noncompliance against **each major program** separately. An amount too small to matter to the entity's financial statements can be material to one program, and because the report gives a **separate opinion on each major program**, a problem in one program does not change the opinions on the others.
+
+When the opinion on a program is modified, the type follows the same logic as an audit report:
+
+| Cause | Material, but not pervasive to the program | Material and pervasive to the program |
+|---|---|---|
+| Noncompliance with a direct and material compliance requirement | Qualified opinion | Adverse opinion |
+| Inability to obtain sufficient appropriate evidence | Qualified opinion | Disclaimer of opinion |
+
+**Example:** Grizzly County expends \$30,000,000 of federal awards, and materiality for its financial statements is \$2,500,000. In a \$600,000 major program, the auditor finds \$75,000 of costs charged after the period of performance ended, noncompliance that is material to that program but not pervasive. That program receives a qualified opinion, the county's other major programs keep their unmodified opinions, and the opinion on the financial statements is unaffected. The noncompliance is also reported as a federal award finding, with the \$75,000 as questioned costs.
+
+<MultipleChoice>
+
+Bear County, a county, expends \$40,000,000 of federal awards and has five major programs. Materiality for its financial statements is \$3,000,000. In one major program, which expended \$500,000, the auditor finds \$60,000 of unallowable costs. The auditor judges the noncompliance material to that program but not pervasive, and finds no material noncompliance in the other four programs. How should the auditor report on compliance?
+
+- An unmodified opinion on every program, since \$60,000 is immaterial to the statements
+  > Materiality for compliance is judged against each major program, not against the financial statements. \$60,000 is material to the \$500,000 program.
+- [o] A qualified opinion on that program and unmodified opinions on the other four
+  > Material noncompliance that is not pervasive leads to a qualified opinion on the program affected, and each major program receives its own opinion.
+- A qualified opinion on compliance for all five major programs
+  > The report gives a separate opinion on each major program, so noncompliance in one does not modify the opinions on the others.
+- An adverse opinion on that program and unmodified opinions on the other four
+  > An adverse opinion is for noncompliance that is material and pervasive to the program. The auditor judged this noncompliance not pervasive.
+
+In a single audit, materiality for compliance is judged separately for each major program, and the report on compliance gives a separate opinion on each. The \$60,000 of unallowable costs is far below the \$3,000,000 materiality for the financial statements but material to a \$500,000 program. Because it is not pervasive, that program receives a qualified opinion; the other four, with no material noncompliance, receive unmodified opinions.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In the single audit of Grizzly Foundation, a nongovernmental, not-for-profit entity, a flood destroys the participant files for one major program before the auditor can test the program's eligibility requirement. No other records show who was eligible, so the auditor cannot obtain sufficient appropriate evidence about eligibility, and it judges the possible effects material and pervasive to the program. How should the auditor report on compliance for that program?
+
+- An adverse opinion, because eligibility could not be shown
+  > An adverse opinion answers noncompliance the auditor has found. Here the auditor found no noncompliance; it could not obtain the evidence.
+- A qualified opinion, because only one requirement is affected
+  > A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. The auditor judged these effects pervasive to the program.
+- An unmodified opinion, with the lost files reported as a finding
+  > An unmodified opinion requires sufficient appropriate evidence about compliance, which the auditor could not obtain.
+- [o] A disclaimer of opinion on the program's compliance
+  > When the auditor cannot obtain sufficient appropriate evidence and the possible effects are material and pervasive to the program, the auditor disclaims an opinion on that program.
+
+A modified compliance opinion follows the logic of an audit report. Noncompliance the auditor finds leads to a qualified opinion, or an adverse opinion if it is pervasive to the program. An inability to obtain sufficient appropriate evidence leads to a qualified opinion, or a disclaimer if the possible effects are pervasive. The lost files are a scope limitation the auditor judged pervasive to the program, so the auditor disclaims an opinion on that program's compliance.
+
+</MultipleChoice>
+
 ### Schedule of Findings and Questioned Costs {/* #schedule-of-findings-and-questioned-costs */}
 
 The auditor also prepares the **schedule of findings and questioned costs**, which has three parts:
@@ -489,3 +653,109 @@ The reporting package is due by the earlier of 30 calendar days after the audite
 | **Reports** | Financial statement and SEFA opinions, GAGAS report, opinion on each major program, report on internal control over compliance |
 | **Schedule of findings** | Summary of results, financial statement findings, federal award findings and questioned costs |
 | **Submission** | Federal Audit Clearinghouse by the earlier of 30 days after receiving the reports or nine months after year-end |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is planning the single audit of Bear County, a county. Which AICPA standard sets the auditor's requirements for the audit of Bear County's compliance with the requirements of each major program?
+
+- [o] AU-C 935, for compliance audits
+  > GAAS is the foundation of a single audit, and AU-C 935 adds the requirements for the compliance audit of the major programs.
+- AU-C 806, for compliance reports in a financial statement audit
+  > AU-C 806 covers a report, given with audited financial statements, on compliance with aspects of contracts or regulations, in the form of negative assurance. A single audit gives an opinion on each major program.
+- AT-C 315, for compliance attestation
+  > AT-C 315 governs compliance examinations and agreed-upon procedures performed as attestation engagements. A single audit's compliance audit is performed under GAAS.
+- AR-C 90, for review engagements
+  > AR-C 90 governs reviews of financial statements, which give limited assurance. A single audit tests compliance to support an opinion on each major program.
+
+A single audit stacks three layers. GAAS is the foundation, with AU-C 935 for the compliance audit; Government Auditing Standards add ethics, competence, quality management, and the GAGAS reports; and the Uniform Guidance adds major program determination, the SEFA, and the schedule of findings and questioned costs. The audit of compliance with each major program's requirements therefore follows AU-C 935, not the attestation standards.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar University, a state university, expends \$50,000,000 of federal awards in the current fiscal year, to which the current Uniform Guidance applies. Last year's in-relation-to opinion on its SEFA was qualified, so it does not qualify as a low-risk auditee. What are the Type A threshold and the minimum amount of federal expenditures its major programs must cover, respectively?
+
+- \$1,000,000; \$20,000,000
+  > \$1,000,000 is the threshold for total expenditures of \$1,000,000 to \$34 million. Polar's \$50,000,000 falls in the next tier, where the threshold is 3% of the total.
+- \$1,500,000; \$10,000,000
+  > This applies 20% coverage, which is only for a low-risk auditee. The qualified SEFA opinion keeps Polar from qualifying, so it needs 40%.
+- [o] \$1,500,000; \$20,000,000
+  > The threshold is 3% of \$50,000,000, and an auditee that is not low risk needs major programs covering 40% of total federal awards expended.
+- \$3,000,000; \$20,000,000
+  > \$3,000,000 is the flat threshold for total expenditures over \$100 million to \$1 billion. Polar's total is lower.
+
+Total federal awards expended of \$50,000,000 fall in the over \$34 million to \$100 million tier, so the Type A threshold is 3% × \$50,000,000 = \$1,500,000. A low-risk auditee needs unmodified opinions on its financial statements and SEFA in each of the two preceding audit periods; Polar's qualified SEFA opinion fails that test, so its major programs must cover at least 40% × \$50,000,000 = \$20,000,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In the single audit of Bear County, a county, the auditor identifies 12 Type A programs, of which 8 are low risk. Six Type B programs exceed 25% of the Type A threshold, and the auditor's risk assessment suggests that five of them could be high risk. What is the maximum number of high-risk Type B programs the auditor is required to identify?
+
+- 1
+  > This is one-fourth of the 4 Type A programs that are not low risk. The limit is based on the number of low-risk Type A programs.
+- [o] 2
+  > The auditor need not identify more high-risk Type B programs than one-fourth of the number of low-risk Type A programs: 8 ÷ 4 = 2.
+- 3
+  > This is one-fourth of all 12 Type A programs. The limit counts only the low-risk Type A programs.
+- 5
+  > This ignores the limit. The auditor is not required to identify more high-risk Type B programs than one-fourth of the number of low-risk Type A programs.
+
+In Step 3, the auditor risk-assesses the Type B programs that exceed 25% of the Type A threshold, but is not required to identify more high-risk Type B programs than one-fourth of the number of low-risk Type A programs identified in Step 2. Bear County has 8 low-risk Type A programs, so the auditor must identify no more than 2 high-risk Type B programs, even though five could qualify.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In the single audit of Kodiak Partners, a nonprofit, the auditor concludes that internal control over the eligibility requirement of a major program is likely to be ineffective. The auditor does not test those controls, assesses control risk at the maximum, and concludes that the deficiency is a material weakness in internal control over compliance. How does the auditor report the material weakness?
+
+- In an adverse opinion on internal control over compliance
+  > The report on internal control over compliance expresses no opinion. It describes the scope of the testing and reports significant deficiencies and material weaknesses.
+- Only in the GAGAS report on internal control over financial reporting and on compliance
+  > That report covers matters from the financial statement audit. Deficiencies in internal control over a major program's compliance belong in the report on internal control over compliance and in the federal award findings.
+- Only in the corrective action plan the auditee prepares
+  > The auditee prepares the corrective action plan in response to the auditor's findings. The auditor must report the finding itself.
+- [o] In the report on internal control over compliance and as a federal award finding
+  > The report on internal control over compliance describes material weaknesses, and the schedule of findings and questioned costs includes them among the federal award findings.
+
+When controls over a compliance requirement are likely to be ineffective, the auditor need not test them but reports the problem as a significant deficiency or material weakness and assesses control risk at the maximum. The material weakness appears in the report on internal control over compliance, which gives no opinion, and in the schedule of findings and questioned costs, whose federal award findings include significant deficiencies and material weaknesses in internal control over major programs. Kodiak then prepares a corrective action plan.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County's summary schedule of prior audit findings reports that last year's finding on cash management was fully corrected. The auditor's follow-up shows that the county still draws federal cash weeks before it pays the related costs, so the schedule materially misrepresents the status of the finding. What should the auditor do?
+
+- [o] Report a current-year finding on the misrepresentation
+  > When the summary schedule materially misrepresents the status of a prior audit finding, the auditor reports that as a current-year audit finding.
+- Revise the summary schedule to show the correct status
+  > The auditee, not the auditor, prepares the summary schedule of prior audit findings.
+- Prepare a corrective action plan for the county
+  > The auditee prepares a corrective action plan for each current-year finding.
+- Mention it only in a separate letter to the county's management
+  > A material misrepresentation of a prior finding's status must be reported as a current-year audit finding, not left to an informal communication.
+
+The auditee prepares the summary schedule of prior audit findings and the corrective action plan. The auditor follows up on prior findings, and when the summary schedule materially misrepresents the status of a prior finding, the auditor reports that as a current-year finding. The county's continued early drawdowns also bear on the cash management requirement in the current year's compliance testing.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County's fiscal year ended September 30, Year 1. Its auditor's reports are dated May 12, Year 2, and the county receives them on May 20, Year 2. It submits its reporting package to the Federal Audit Clearinghouse on June 25, Year 2. Its earlier single audits were submitted on time and met every other condition for low-risk status. By what date was the package due, and can the county qualify as a low-risk auditee for its single audit of the fiscal year ending September 30, Year 2, respectively?
+
+- June 11, Year 2; no
+  > This counts 30 days from the date of the auditor's reports. The 30 days run from the date the auditee receives them.
+- [o] June 19, Year 2; no
+  > The package was due 30 days after the county received the reports, which is earlier than nine months after year-end. Filing on June 25 was late, which bars low-risk status for the next audit.
+- June 19, Year 2; yes
+  > The due date is right, but low-risk status requires that single audits were submitted on time in each of the two preceding audit periods. Last year's was late.
+- June 30, Year 2; yes
+  > June 30 is nine months after year-end, but the deadline is the earlier of that date and 30 days after the county received the reports.
+
+The reporting package is due by the earlier of 30 calendar days after the auditee receives the auditor's reports (June 19, Year 2) or nine months after the end of the audit period (June 30, Year 2), so it was due June 19 and the June 25 submission was late. An auditee is low risk only if, in each of the two preceding audit periods, its single audits were performed annually and submitted on time, among other conditions. For the fiscal year ending September 30, Year 2, the preceding periods include the late one, so the county does not qualify.
+
+</MultipleChoice>

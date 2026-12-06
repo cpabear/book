@@ -244,6 +244,38 @@ Benford's Law predicts the frequency of leading digits in many naturally occurri
 
 </MultipleChoice>
 
+#### When Benford's Law Fits {/* #when-benfords-law-fits */}
+
+Benford's Law describes amounts that arise naturally, so a departure from it means something only in data that would otherwise follow it. Before running the test, the auditor asks whether the population fits. It generally does when the amounts come from ordinary business activity (quantities times prices, say), span several orders of magnitude, from tens of dollars to hundreds of thousands, and are numerous, usually a thousand or more records, so that chance swings in the counts even out.
+
+Four kinds of data do not fit:
+
+- **Assigned numbers**, such as check, invoice, or employee numbers, which are labels issued in sequence rather than amounts
+- **Amounts with built-in limits**, such as meal claims capped at a daily allowance, which pile up at or just under the cap
+- **Amounts set by policy or price**, such as fixed fees or a price list, which cluster at a few values
+- **Small populations**, where the digit counts are too few to settle into any pattern
+
+In data like these, the leading digits reflect the numbering system, the cap, or the price list, so a departure from Benford's Law is not a sign of misstatement and the analysis produces false alarms instead of evidence.
+
+**Example:** Sloth Security's auditor considers two Year 2 populations for a Benford's Law test. Sloth's 30,000 vendor payments run from \$20 to \$400,000 and come from ordinary purchasing, so they suit the test. Its 4,800 monthly monitoring charges are billed at contract rates of \$250 or \$275, so every charge begins with the digit 2. That result reflects the price list, not a misstatement, and the test would tell the auditor nothing about the charges.
+
+<MultipleChoice>
+
+Planning the audit of Polar Inc., the auditor wants to run a Benford's Law analysis on one of Polar's Year 2 populations to look for signs of fabricated amounts. Polar's controller says each population below was extracted from the ERP system and reconciled to the general ledger. Which population is best suited to the analysis?
+
+- Check numbers of all 8,000 checks Polar issued during Year 2
+  > Check numbers are assigned in sequence, so their leading digits depend on where the numbering started, not on any natural process.
+- Amounts of 9,000 meal claims, each capped at a \$75 daily allowance
+  > A built-in limit shapes the amounts, which bunch at or just under the cap. Their leading digits will depart from Benford's Law whether or not anything is wrong.
+- [o] Amounts of all 60,000 vendor invoices, from \$12 to \$2.5 million
+  > A large population of amounts from ordinary purchasing, spanning several orders of magnitude with no cap or set price, is the kind of data Benford's Law describes.
+- Amounts of 3,000 monthly service fees, each billed at \$40 or \$90
+  > Fees set by a price list cluster at two values, so every amount begins with 4 or 9. The pattern reflects the prices, not a misstatement.
+
+Benford's Law is a useful benchmark only for data that would naturally follow it: numerous amounts from ordinary activity that span several orders of magnitude. Assigned numbers such as check numbers, amounts with built-in limits such as capped meal claims, and amounts set by policy or price such as fixed fees all have leading digits shaped by something other than chance, so a departure from Benford's Law would be a false alarm. The 60,000 vendor invoices, from \$12 to \$2.5 million, fit the law's conditions. That every population was reconciled to the general ledger supports its completeness but does not make it suitable for the test.
+
+</MultipleChoice>
+
 ### Tests of Controls {/* #tests-of-controls */}
 
 ADAs can test a control across the whole population instead of a sample: checking every purchase for a three-way match, confirming that every disbursement over the approval limit at Sloth Security carries the required authorization, or analyzing user access logs for conflicts in segregation of duties.
@@ -272,6 +304,50 @@ ADAs can provide direct evidence about assertions, and a full-population match u
 ### Analytical Procedures and the Overall Conclusion {/* #analytical-procedures-and-the-overall-conclusion */}
 
 ADAs sharpen analytical procedures: a regression of Polar Inc.'s monthly revenue on headcount, contract volume, and season gives a much more precise expectation than a simple trend. At the end of the audit, visualizing key ratios by quarter helps the auditor judge whether the statements as a whole fit what was learned during the audit.
+
+### Journal Entry Analytics {/* #journal-entry-analytics */}
+
+In every audit, AU-C 240 requires the auditor to test the appropriateness of journal entries, as a response to the risk of [management override](../audit-planning-and-risk-assessment/fraud-risk.md#management-override-a-fraud-risk-in-every-audit). Analytics let the auditor examine every entry in the year and pick out those with fraud characteristics, but two steps make the selection trustworthy.
+
+**First, prove the population is complete.** An analysis of a journal entry file that is missing entries could miss exactly the ones that matter. The usual check is a **roll-forward**: for each account, the beginning balance (agreed to the prior year's audited balances) plus the debits and minus the credits in the file should equal the ending balance in the trial balance. For an account with a credit balance, such as a liability, the credits add and the debits subtract. Any difference means entries are missing from the file or the file holds entries the ledger does not, and the auditor resolves it before selecting anything.
+
+**Example:** Bear Co.'s cash account began the year at \$400,000. The journal entry file shows debits to cash of \$2,150,000 and credits of \$2,300,000, which roll forward to \$400,000 + \$2,150,000 - \$2,300,000 = \$250,000. The trial balance shows \$310,000, so the file does not account for \$60,000 of net debits to cash, and the auditor asks why before testing.
+
+**Second, use both dates.** Each entry carries an **effective date**, the period it affects, and a **posting date**, the day it was entered, often with the user and time. Entries posted after the books were closed but dated back into the year under audit change that year's results after the fact, and post-closing entries are among the fraud characteristics the auditor looks for. A filter on either date alone cannot find them; the auditor selects entries whose posting date falls after the close and whose effective date falls in the year under audit.
+
+<MultipleChoice>
+
+Before testing journal entries at Polar Inc., the auditor rolls forward accounts receivable using Polar's journal entry file for Year 2. Receivables were \$820,000 at the beginning of the year, agreed to the prior year's audited statements. The file shows debits to receivables of \$5,400,000 and credits of \$5,150,000. The trial balance shows receivables of \$1,000,000 at December 31, Year 2, and an allowance for credit losses of \$45,000. By what amount does the file fail to reconcile to the trial balance?
+
+- [o] \$70,000
+  > The roll-forward gives \$820,000 + \$5,400,000 - \$5,150,000 = \$1,070,000, which is \$70,000 more than the \$1,000,000 in the trial balance.
+- \$180,000
+  > This is the change in the trial balance for the year (\$1,000,000 - \$820,000). The roll-forward compares that change with the file's net activity of \$250,000.
+- \$250,000
+  > This is the file's net activity (\$5,400,000 - \$5,150,000), not the difference. It leaves out the beginning balance and the trial balance.
+- \$430,000
+  > This treats the debits as decreases and the credits as increases. Receivables are an asset, so debits add. Reversing them gives \$820,000 - \$5,400,000 + \$5,150,000 = \$570,000, which is \$430,000 below the trial balance.
+
+The roll-forward checks that the journal entry file is complete before the auditor relies on it to select entries. Receivables, an asset, roll forward as beginning balance plus debits minus credits: \$820,000 + \$5,400,000 - \$5,150,000 = \$1,070,000. The trial balance shows \$1,000,000, so the file holds \$70,000 more net debits than the ledger reflects, whether from entries in the file that never posted or credits missing from the file. The auditor resolves the difference before selecting entries. The allowance is a separate account and does not enter the roll-forward of receivables.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. closed its books for Year 2 on January 10, Year 3. As part of testing journal entries for management override, the auditor wants to select entries that changed Year 2 results after the books were closed. The journal entry file shows each entry's posting date, effective date, user, and amount. Which entries should the auditor's filter select?
+
+- Entries with effective dates after December 31, Year 2
+  > Entries effective after year-end affect Year 3, not Year 2. A filter on effective date alone misses the point, which is when Year 2 entries were made.
+- [o] Entries posted after January 10, Year 3, with effective dates in Year 2
+  > Entries entered after the close but dated in Year 2 change Year 2 results after the fact, so the filter needs both the posting date and the effective date.
+- Entries posted after January 10, Year 3, with effective dates in Year 3
+  > These are ordinary Year 3 entries. They were made after the close but do not touch Year 2.
+- Entries posted before January 10, Year 3, with effective dates in Year 2
+  > These are the year's normal entries, including the closing entries made before the books were closed. They are not post-closing entries.
+
+Each journal entry has an effective date, the period it affects, and a posting date, the day it was entered. Post-closing entries are among the fraud characteristics auditors look for because they change the year's results after the books were closed. Finding them takes both dates: a posting date after January 10, Year 3, and an effective date in Year 2. A filter on effective date alone finds entries for the wrong year, and a filter on posting date alone mixes post-closing Year 2 entries with ordinary Year 3 activity.
+
+</MultipleChoice>
 
 ---
 
@@ -328,6 +404,52 @@ The auditor models Cub Entertainment's monthly revenue by regression on active s
   > This treats the entire gap between the model and the recorded amount as misstatement. The regression gives an expectation; the misstatement is what the investigation found and corroborated.
 
 Regression gives an expectation, here \$2,400,000, and the \$350,000 difference from recorded revenue exceeds the threshold, so the auditor investigates. The cause is memberships recorded in full when sold. With 12 months of access starting March 1, March earns \$300,000 / 12 = \$25,000, so March revenue is overstated by \$300,000 - \$25,000 = \$275,000, which belongs in a contract liability. After the correction, recorded revenue of \$2,475,000 is \$75,000 above the expectation, inside the threshold.
+
+</MultipleChoice>
+
+#### Judging a Regression Model {/* #judging-a-regression-model */}
+
+A regression's prediction is only as good as the model behind it, so before relying on one the auditor asks three questions.
+
+**How well does the model fit?** The **coefficient of determination**, $R^2$, runs from 0 to 1 and gives the share of the variation in the account that the drivers explain. An $R^2$ of 0.94 means the drivers explain 94% of the month-to-month variation. A low $R^2$ means the prediction can miss by a wide margin, so the expectation is too imprecise to detect much.
+
+**Are the drivers independent of the amount being audited?** A driver built from the same records, such as receivables used to model sales, moves with any misstatement: a fictitious sale raises both, so the model predicts the misstatement instead of revealing it. Nonfinancial operating data from outside the accounting records, such as attendance or units shipped, make the best drivers.
+
+**Are the drivers' data reliable?** A close fit built on untested data proves nothing, so the auditor tests the source of the drivers' data as for any expectation.
+
+To use the model, the auditor applies its intercept and coefficient to the period's actual drivers. **Example:** The auditor models Cub Entertainment's monthly ticket revenue on attendance, using three years of data from a turnstile system whose controls the auditor tested. The model is revenue = \$150,000 + (\$40 × attendance), with an $R^2$ of 0.94. For a month with 50,000 visitors, the expectation is \$150,000 + (\$40 × 50,000) = \$2,150,000, which the auditor compares with recorded ticket revenue.
+
+<MultipleChoice>
+
+The auditor of Polar Inc. models monthly freight-out expense by regression on units shipped, using 36 months of data from a shipping system whose controls the auditor tested. The model is freight-out expense = \$20,000 + (\$3.50 × units shipped). In December, Year 2, Polar shipped 60,000 units and received orders for 62,000 units; in December, Year 1, it shipped 50,000 units. Recorded freight-out expense for December, Year 2, is \$262,000. What is the auditor's expectation of freight-out expense for December, Year 2?
+
+- \$195,000
+  > This applies the model to December, Year 1's 50,000 units. The expectation for December, Year 2, uses that month's actual units shipped.
+- \$210,000
+  > This multiplies 60,000 units by \$3.50 but leaves out the \$20,000 intercept, the fixed part of the monthly cost.
+- [o] \$230,000
+  > The model gives \$20,000 + (\$3.50 × 60,000) = \$20,000 + \$210,000 = \$230,000.
+- \$237,000
+  > This applies the model to the 62,000 units ordered. Freight-out is driven by units shipped, the driver the model was built on.
+
+The auditor applies the model's intercept and coefficient to the period's actual driver: \$20,000 + (\$3.50 × 60,000) = \$230,000. Recorded expense of \$262,000 is \$32,000 above that expectation, which the auditor compares with the threshold set for the procedure. Units ordered and the prior year's shipments are not the driver the model uses for December, Year 2.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. runs 40 retail stores. As a substantive analytical procedure for sales, its auditor will build a regression model of monthly sales by store from 36 months of data. The auditor is choosing among four models, each with a different driver. Which model would give the most reliable expectation of sales?
+
+- Receivables from Bear's own sales ledger, with an $R^2$ of 0.97
+  > Receivables come from the same sales entries being audited, so a fictitious sale would raise both and the model would predict the misstatement instead of revealing it.
+- Store traffic counts, which the auditor tested, with an $R^2$ of 0.45
+  > The data are reliable, but traffic explains less than half the variation in sales in this model, so the expectation would be too imprecise to detect much.
+- Sales staff headcount from an untested spreadsheet, with an $R^2$ of 0.93
+  > A close fit does not help when the driver's data are untested. An expectation is only as good as the data behind it.
+- [o] Store traffic counts, which the auditor tested, with an $R^2$ of 0.91
+  > Traffic counts are independent of the sales records, the auditor tested them, and they explain 91% of the variation in sales, so the model meets all three tests.
+
+A regression model is judged on three questions: how well it fits ($R^2$, the share of the variation the drivers explain), whether the drivers are independent of the amount being audited, and whether the drivers' data are reliable. The receivables model fits best but fails independence, because receivables are built from the same sales entries. The headcount model rests on untested data, and the traffic model with an $R^2$ of 0.45 fits too poorly to give a precise expectation. Only the tested traffic counts with an $R^2$ of 0.91 pass all three.
 
 </MultipleChoice>
 
@@ -389,3 +511,92 @@ Grizzly Inc., a midsize manufacturer, reports revenue of \$48 million.
 | **Four categories** | Descriptive, diagnostic, predictive, prescriptive |
 | **Uses** | Risk assessment, tests of controls, tests of details, analytical procedures, overall conclusion |
 | **Zero exceptions** | Not proof of no misstatement; consider design, data reliability, and sensitivity |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Panda Industries' ERP system keeps a customers table, in which each record is identified by its customer number, and an invoices table, in which each record is identified by its invoice number. Each invoice record also carries the number of the customer billed. The auditor will join the two tables to compare each invoice with the customer's credit limit. As it appears in the invoices table, how is the customer number field best described?
+
+- A primary key, measured on a nominal scale
+  > The invoices table's primary key is the invoice number. A customer number repeats on every invoice to that customer, so it cannot identify each invoice uniquely.
+- [o] A foreign key, measured on a nominal scale
+  > On each invoice, the customer number refers to the primary key of the customers table, which makes it a foreign key, and as a label it is nominal data.
+- A foreign key, measured on an ordinal scale
+  > Ordinal data have a meaningful order, such as risk ratings. A customer number is a label whose digits rank nothing.
+- A foreign key, measured on a ratio scale
+  > Being made of digits does not make a field a quantity. Adding or averaging customer numbers produces a meaningless result.
+
+A primary key uniquely identifies each record in its own table, and a foreign key is a field in one table that refers to another table's primary key. The customer number is the primary key of the customers table; on each invoice it is a foreign key, which is what lets the auditor join an invoice to its customer's credit limit. As data, a customer number is a label, so it is nominal: useful for counting and grouping, such as invoices per customer, but not for arithmetic.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s auditor plans to compute, for every Year 2 invoice, the number of days between the shipment date and the invoice date, to look for sales billed before the goods shipped. In the file Grizzly provided, both date fields are stored as text, all in the same month/day/year format. On what scale are the dates measured, and what must the auditor do to the fields before computing the days, respectively?
+
+- [o] Interval; convert both fields from text to a date data type
+  > Dates are ordered with equal gaps but no true zero, so differences between them are meaningful, and a program can subtract them only once they are stored as dates.
+- Interval; standardize the text so every date reads the same way
+  > The dates already share one format. Consistent text is still text, and text cannot be subtracted; the fields must be converted to a date data type.
+- Nominal; convert both fields from text to a date data type
+  > Nominal data are labels with no order. Dates are ordered, with equal gaps between days, so they are not nominal.
+- Ratio; convert both fields from text to a date data type
+  > Dates have no true zero, so a ratio of two dates means nothing, though the difference between them does. That makes them interval data.
+
+Calendar dates are the standard example of interval data: they are ordered with equal gaps, so the days between two dates are meaningful, but there is no true zero. To compute those days, the fields must hold dates, not text, so the transform stage of ETL includes converting data types. Because the text already follows one format, standardizing it would change nothing. After the conversion, the auditor confirms that the prepared file still reconciles to the source totals.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries gives customers 90 days to return goods. To evaluate Panda's refund liability at December 31, Year 2, the auditor uses three years of sales and return data to estimate how many of the units Panda sold in the last 90 days of Year 2 customers will send back. Which category of data analytics is the auditor using?
+
+- Descriptive
+  > Descriptive analytics summarize what happened, such as last year's total returns. The auditor is estimating returns that have not happened yet.
+- Diagnostic
+  > Diagnostic analytics explain why something happened, such as drilling into a spike in returns. The auditor is estimating future returns, not explaining past ones.
+- [o] Predictive
+  > Estimating how many recent sales will be returned, from historical patterns, answers "What is likely to happen?", the question predictive analytics address.
+- Prescriptive
+  > Prescriptive analytics recommend what to do, such as where to concentrate testing. The auditor is estimating an outcome, not choosing a course of action.
+
+Descriptive analytics answer what happened, diagnostic analytics why it happened, predictive analytics what is likely to happen, and prescriptive analytics what to do about it. A model that uses historical sales and returns to estimate the returns still to come from recent sales is predictive, like the table's example of modeling expected bad debts from historical collections. The auditor compares the model's estimate with Panda's recorded refund liability.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Planning the audit of Kodiak Partners, the auditor wants to see at a glance whether any of Kodiak's 25 accounting staff posted unusual numbers of journal entries late at night, which could point to a risk of management override. The auditor has every entry's user, posting date, posting time, and amount. Which visualization best suits this objective?
+
+- A line chart of the number of entries posted each month
+  > A line chart shows trends over time, but monthly totals hide both the users and the hours of posting.
+- A histogram of entry amounts across all users and hours
+  > A histogram shows the distribution of one variable, here the amounts. It says nothing about who posted entries or when.
+- A scatter plot of each entry's amount against its user ID
+  > A scatter plot shows the relationship between two measured variables. A user ID is only a label, and the plot leaves out the time of posting.
+- [o] A heat map of entry counts by user and hour of posting
+  > A heat map shows concentrations of activity, so a user with many entries in late-night hours stands out at once.
+
+In risk assessment, ADAs look for journal entries posted at odd hours or by unusual users, two signs of possible management override. The objective is a concentration of activity across two categories, user and hour, which is what a heat map shows. Line charts show trends over time, histograms the distribution of one variable, and scatter plots the relationship between two variables. The auditor would then select the late-night entries for testing.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+As a test of controls, the auditor of Kodiak Corp., a nonissuer, uses an ADA to check all 9,000 of Kodiak's Year 2 disbursements over \$10,000 for the second approval Kodiak's policy requires. The auditor tested the data and found them reliable. The ADA flags 6 disbursements, totaling \$84,000, with no second approval recorded. Tolerable misstatement for disbursements is \$600,000, and the auditor had planned to rely on the control. What should the auditor do next?
+
+- Accept the control as effective, since \$84,000 is below tolerable misstatement
+  > Whether a control operated effectively depends on the deviations and their causes, not on comparing their dollar amount with tolerable misstatement.
+- [o] Investigate why each lacks approval and evaluate the effect on reliance
+  > Each flagged item may be a deviation, an approval recorded outside the system, or a data problem. Confirmed deviations call into question the planned reliance on the control.
+- Project the 6 deviations to the population and compare with the tolerable rate
+  > The ADA covered the whole population, so there is nothing to project. The 6 flagged items are all the exceptions there are.
+- Report the 6 disbursements to the audit committee as a material weakness
+  > The auditor first investigates the exceptions and then evaluates the severity of any deficiency. Six unapproved payments do not by themselves establish a material weakness.
+
+An ADA can test a control over the whole population, so the 6 flagged disbursements are every exception, not a sample. The auditor investigates the cause of each: a control deviation, an approval recorded somewhere the data did not capture, or a data problem. For confirmed deviations, the auditor makes specific inquiries to understand them and their potential consequences, then decides whether the tests still support the planned reliance, whether more tests of controls are needed, or whether the risk must be addressed with substantive procedures. Any deficiency is evaluated for severity before it is communicated.
+
+</MultipleChoice>
