@@ -65,6 +65,32 @@ graph TD
 
 The same test applies to materials and supplies (consumed materials are expensed) and to intangibles purchased from others, such as a patent or license bought for use in R&D.
 
+<MultipleChoice>
+
+At the start of Year 1, Kodiak Corp. acquired the following for its research department:
+
+| Item | Cost |
+|---|---:|
+| Laboratory building used for all of Kodiak's research projects, 20-year life | \$1,800,000 |
+| License to a patented process used in several current and future research projects, 5-year remaining life | 300,000 |
+| Testing rig built for one research project, with no other use, 4-year physical life | 160,000 |
+| Laboratory supplies (\$50,000 used in Year 1; the rest on hand for future projects) | 80,000 |
+
+Kodiak uses the straight-line method with no residual values. What amount should Kodiak report as research and development expense for Year 1 from these items?
+
+- \$240,000
+  > This depreciates the testing rig over its 4-year physical life (\$40,000). With no alternative future use, its full cost is R&D expense when it is acquired, however long it will last.
+- \$270,000
+  > This leaves out the building's depreciation. Facilities used for R&D that have an alternative future use are capitalized, and their depreciation for the period is R&D expense.
+- [o] \$360,000
+  > Depreciation of the building (\$90,000), amortization of the license (\$60,000), the full cost of the testing rig (\$160,000), and the supplies used (\$50,000).
+- \$600,000
+  > This expenses the license in full. A purchased intangible used in several research projects has an alternative future use, so it is capitalized and only its amortization (\$60,000) is R&D expense.
+
+Items acquired for R&D that have an alternative future use, in other research projects or in operations, are capitalized, and only their depreciation or amortization for the period is R&D expense: \$1,800,000 ÷ 20 = \$90,000 for the building and \$300,000 ÷ 5 = \$60,000 for the license. The testing rig has no other use, so its \$160,000 cost is expensed at once, and only the \$50,000 of supplies consumed is expensed. R&D expense is \$90,000 + \$60,000 + \$160,000 + \$50,000 = \$360,000.
+
+</MultipleChoice>
+
 ### Personnel, Contract Services, and Indirect Costs {/* #personnel-contract-services-and-indirect-costs */}
 
 R&D expense also includes:
@@ -149,6 +175,23 @@ ASC 730 covers the search for new knowledge and the work of turning it into a de
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp. manufactures industrial pumps. Which of the following Year 2 activities should Kodiak classify as research and development?
+
+- Designing a new factory to produce an approved pump model
+  > Designing and building production facilities adds production capacity rather than new knowledge. Only pilot plants and facilities used for a single R&D project are R&D.
+- Making a seasonal design change to an existing pump
+  > Seasonal or periodic design changes and routine efforts to refine an existing product are sustaining engineering, not R&D.
+- Troubleshooting a breakdown on the production line
+  > Troubleshooting breakdowns during commercial production is part of operations and maintenance, not R&D.
+- [o] Designing molds that involve a new casting technology
+  > Designing tools, jigs, molds, and dies that involve new technology is an R&D activity. Only the routine design of such tools is excluded.
+
+ASC 730 covers activities aimed at new knowledge or at turning knowledge into a design for a new product or process. Designing molds around a new casting technology does that. Designing production facilities, seasonal design changes, and troubleshooting on the production line all support commercial production of existing or approved products, so they are excluded from R&D and accounted for under other GAAP.
+
+</MultipleChoice>
+
 ---
 
 ## Example: Bear Co. Computes R&D Expense {/* #example-bear-co-computes-rd-expense */}
@@ -188,6 +231,34 @@ Cr. Accumulated Depreciation (Equipment)[ca] 60,000
 
 The two pieces of equipment show why the alternative future use test matters: the single-use equipment adds \$250,000 to R&D expense this year, while the multi-use equipment adds only \$60,000.
 
+<MultipleChoice>
+
+Panda Industries incurred the following costs in Year 2 while developing a new line of cookware:
+
+| Cost | Amount |
+|---|---:|
+| Salaries of research and development staff | \$300,000 |
+| Materials consumed in experiments | 60,000 |
+| Overhead clearly related to research and development | 40,000 |
+| Legal fees to file a patent application on the new cookware | 25,000 |
+| Market research on consumer demand for the new cookware | 35,000 |
+| General corporate administrative costs not clearly related to research | 55,000 |
+
+What amount should Panda report as research and development expense for Year 2?
+
+- [o] \$400,000
+  > The R&D salaries, materials consumed, and overhead clearly related to R&D: \$300,000 + \$60,000 + \$40,000.
+- \$425,000
+  > This adds the legal fees for the patent application. Legal work on patents is a legal cost, not R&D; patent application costs may be capitalized as part of the patent.
+- \$435,000
+  > This adds the market research. Market research and market testing are selling and marketing activities, not R&D.
+- \$455,000
+  > This adds the general administrative costs. Only a reasonable allocation of indirect costs clearly related to R&D is included.
+
+R&D expense includes the salaries of the people doing the work, materials consumed, and indirect costs clearly related to R&D: \$300,000 + \$60,000 + \$40,000 = \$400,000. The patent legal fees, the market research, and the general administrative costs are not R&D, even though they relate to the same new product.
+
+</MultipleChoice>
+
 ---
 
 ## R&D Performed for Others and Funded R&D {/* #rd-performed-for-others-and-funded-rd */}
@@ -198,6 +269,32 @@ A related case is an **R&D funding arrangement** (ASC 730-20), in which outside 
 
 - If the company is **obligated to repay** the funds regardless of the outcome, the funding is in substance a **borrowing**. The company records a liability for the amount it must repay, and it still charges its R&D costs to **R&D expense** as incurred.
 - If the company **does not have to repay** unless the project succeeds (the funders bear the risk), the company is in substance performing R&D **for others**, and it accounts for its obligation as a contract to perform services.
+
+<MultipleChoice>
+
+In Year 2, Grizzly Inc. worked on its own new-product research and also performed a research project for Bear Co. under a contract. Bear owns the results and pays Grizzly a fixed fee of \$300,000. Grizzly's Year 2 costs were:
+
+| Cost | Own research | Contract for Bear |
+|---|---:|---:|
+| Personnel | \$260,000 | \$140,000 |
+| Materials consumed | 70,000 | 50,000 |
+| Depreciation on shared research equipment | 30,000 | 10,000 |
+| Equipment bought for the contract only, with no alternative future use | 0 | 40,000 |
+
+What amount should Grizzly report as research and development expense for Year 2?
+
+- \$60,000
+  > This subtracts Bear's \$300,000 fee from Grizzly's own R&D. The fee is contract revenue for work Grizzly performs for Bear, not a recovery of Grizzly's R&D costs.
+- [o] \$360,000
+  > Only Grizzly's own research is R&D: \$260,000 + \$70,000 + \$30,000.
+- \$400,000
+  > This adds the equipment bought for the contract because it has no alternative future use. That test applies to Grizzly's own R&D; equipment bought for work performed for Bear is a cost of the contract.
+- \$600,000
+  > This includes the contract costs. R&D that a company performs under contract for another party, which owns the results, is a cost of contract services, not R&D expense.
+
+When a company performs R&D for someone else who owns the results, the work is not its own R&D. Its costs are contract costs matched with the contract revenue under the revenue guidance. Grizzly's R&D expense is its own research, \$260,000 + \$70,000 + \$30,000 = \$360,000. The \$240,000 spent on Bear's project is cost of contract services, matched against the \$300,000 fee.
+
+</MultipleChoice>
 
 ### Example: Contract R&D Alongside the Company's Own Projects {/* #example-contract-rd-alongside-the-companys-own-projects */}
 
@@ -270,6 +367,23 @@ While IPR&D from a business combination is indefinite-lived, it is not amortized
 IPR&D acquired in a **business combination** is capitalized even if it has no alternative future use. That is the main exception to the expense-as-incurred rule, and it does not extend to IPR&D bought in an asset acquisition.
 
 :::
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. acquired Kodiak Biotech in a business combination and recognized \$600,000 for Kodiak's in-process research and development project. The project was completed on January 1, Year 2, and the resulting technology has a 5-year useful life. Also on January 1, Year 1, in an asset acquisition, Grizzly paid \$200,000 for an unfinished research compound that it can use in several of its other research programs; it estimates the compound's useful life at 4 years. Grizzly uses the straight-line method with no residual values, and neither asset is impaired. What total carrying amount should Grizzly report for these two assets in its December 31, Year 2, balance sheet?
+
+- \$460,000
+  > This amortizes Kodiak's project from the acquisition date. While the project was in process, it was an indefinite-lived intangible and was not amortized; amortization began when it was completed.
+- \$480,000
+  > This expenses the compound. In-process R&D bought in an asset acquisition is expensed only when it has no alternative future use; this compound can be used in other programs, so it is capitalized and amortized.
+- [o] \$580,000
+  > Kodiak's project, \$600,000 less one year of amortization (\$120,000), plus the compound, \$200,000 less two years of amortization (\$100,000).
+- \$700,000
+  > This leaves Kodiak's project unamortized after completion. When the project is completed, the asset becomes finite-lived and is amortized over its useful life.
+
+In-process R&D acquired in a business combination is capitalized at fair value as an indefinite-lived intangible until the project is completed or abandoned. Kodiak's project was not amortized in Year 1, and Year 2 amortization is \$600,000 ÷ 5 = \$120,000, leaving \$480,000. In-process R&D bought in an asset acquisition is capitalized when it has an alternative future use, so the compound is amortized at \$200,000 ÷ 4 = \$50,000 a year, leaving \$100,000 after two years. The total is \$480,000 + \$100,000 = \$580,000.
+
+</MultipleChoice>
 
 ### Example: Polar Inc. Acquires a Biotech Company {/* #example-polar-inc-acquires-a-biotech-company */}
 
@@ -347,3 +461,20 @@ Total R&D expense is shown on the face of the income statement or disclosed in t
 | IPR&D acquired in an asset acquisition, no alternative future use? | Expense immediately |
 | Prototypes, pilot plants, tools involving new technology? | R&D expense |
 | Quality control, engineering follow-through, patent legal fees? | Not R&D |
+
+<MultipleChoice>
+
+At December 31, Year 2, Polar Inc. holds laboratory equipment that it uses in several research projects. It also holds an in-process research and development project that it acquired in a business combination and that is still under way. How should Polar report the equipment and the project in its balance sheet, respectively?
+
+- [o] Property, plant, and equipment; a separate intangible asset
+  > Equipment with an alternative future use is capitalized and reported with property, plant, and equipment, and acquired in-process R&D is a separate intangible asset until the project is completed or abandoned.
+- Property, plant, and equipment; included in goodwill
+  > In-process R&D acquired in a business combination is an identifiable intangible asset, recognized at fair value apart from goodwill.
+- Not an asset, because it was expensed; a separate intangible asset
+  > Equipment is expensed in full only when it has no alternative future use. Equipment used in several research projects is capitalized, and only its depreciation is R&D expense.
+- Property, plant, and equipment; not an asset, because it was expensed
+  > In-process R&D acquired in a business combination is capitalized even if it has no alternative future use. Immediate expensing applies to in-process R&D bought in an asset acquisition with no alternative future use.
+
+Few R&D items reach the balance sheet. Equipment with an alternative future use is reported in property, plant, and equipment, and its depreciation is R&D expense. In-process R&D acquired in a business combination is a separate intangible asset, not part of goodwill, until the project is completed (then amortized) or abandoned (then written off).
+
+</MultipleChoice>

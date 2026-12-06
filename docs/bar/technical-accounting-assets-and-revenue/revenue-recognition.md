@@ -22,6 +22,23 @@ ASC 606 applies one framework to every contract with a customer. The idea behind
 
 The five contract criteria in Step 1 are that the parties have approved the contract and are committed to it, each party's rights are identifiable, the payment terms are identifiable, the contract has commercial substance, and collection of substantially all of the consideration is probable. BAR questions rarely ask you to list the steps. They give you a contract and ask for the revenue figure, the recognition pattern, or the reason a company's treatment is wrong.
 
+<MultipleChoice>
+
+In Year 2, Polar Inc. and Grizzly Inc. sign a contract under which Polar will deliver equipment to Grizzly for \$500,000. Both parties have approved the contract and are committed to it, and it states each party's rights and the payment terms. Which of the following additional facts would keep the arrangement from qualifying as a contract with a customer under Step 1?
+
+- Grizzly has not yet paid any part of the price
+  > Payment is not one of the criteria. A contract can exist before the customer pays anything.
+- The price includes a bonus for early delivery
+  > A bonus is variable consideration, which Step 3 deals with when it determines the transaction price. It does not keep a contract from existing.
+- The deal bundles the equipment with two years of on-site service
+  > Several promises in one contract are sorted out in Step 2, which identifies the performance obligations. They do not keep a contract from existing.
+- [o] Collecting substantially all of the price is not probable
+  > Collection of substantially all of the consideration must be probable. Until it is, there is no contract to which the rest of the model applies.
+
+Step 1 requires five things: the parties have approved the contract and are committed to it, each party's rights are identifiable, the payment terms are identifiable, the contract has commercial substance, and collection of substantially all of the consideration is probable. Doubtful collection fails the last criterion. Unpaid amounts, variable consideration, and bundled promises are all normal features of contracts that the later steps handle.
+
+</MultipleChoice>
+
 ---
 
 ## Counting Performance Obligations {/* #counting-performance-obligations */}
@@ -42,6 +59,23 @@ graph TD
 ```
 
 The second test fails, and the promises are combined, when the seller provides a **significant integration service** that uses the items as inputs to one combined output, when one item **significantly modifies or customizes** another, or when the items are **highly interdependent** so that each significantly affects the other.
+
+<MultipleChoice>
+
+Bear Co. signs four contracts, each with a different customer. In which contract are the two promised items combined into a single performance obligation?
+
+- A machine plus routine installation that other vendors offer
+  > Routine installation that other vendors also perform does not modify the machine, so the machine and the installation are each distinct.
+- [o] Software plus implementation that heavily customizes it
+  > When one item significantly modifies or customizes another, the two are not separately identifiable within the contract, so they are combined.
+- A software license plus two years of standard support
+  > Standard support that is sold separately and not tied to any customization is distinct from the license.
+- Equipment plus an operator course sold separately
+  > A training course sold separately that does not change the equipment is distinct from it.
+
+A promised good or service is a separate performance obligation only if it is capable of being distinct and separately identifiable within the contract. Every item here passes the first test. The second fails when the seller provides a significant integration service, when one item significantly modifies or customizes another, or when the items are highly interdependent. Only the implementation that heavily customizes the software meets one of those conditions.
+
+</MultipleChoice>
 
 ### Example: Bear Co. Software Bundle {/* #example-bear-co-software-bundle */}
 
@@ -85,6 +119,32 @@ Many contracts include consideration that depends on future events: discounts, r
 | **Expected value** | Probability-weighted sum of the possible amounts | There are many possible outcomes, often across many similar contracts |
 | **Most likely amount** | The single most likely amount | There are only two possible outcomes, such as a bonus that is earned or not |
 
+<MultipleChoice>
+
+Kodiak Corp. agrees to redesign Panda Industries' supply chain for a fixed fee of \$500,000 plus an incentive fee based on the cost savings Panda achieves in the first year. Based on many similar contracts, Kodiak estimates the incentive fee as follows:
+
+| Incentive fee | Probability |
+|---:|---:|
+| \$0 | 10% |
+| 40,000 | 30% |
+| 80,000 | 40% |
+| 120,000 | 20% |
+
+Kodiak concludes that it is probable that a significant reversal of the estimated amount will not occur. What transaction price should Kodiak use for the contract?
+
+- \$500,000
+  > This leaves out the incentive fee. Kodiak has concluded that a significant reversal of its estimate probably will not occur, so the constraint does not exclude the estimated fee.
+- \$560,000
+  > This adds a simple average of the four possible fees (\$60,000), ignoring their probabilities. The expected value weights each outcome by its probability.
+- [o] \$568,000
+  > The fixed fee plus the expected value of the incentive fee: \$40,000 × 30% + \$80,000 × 40% + \$120,000 × 20% = \$68,000.
+- \$580,000
+  > This adds the most likely amount (\$80,000), the method suited to two possible outcomes. With a range of outcomes and many similar contracts, the expected value better predicts the fee.
+
+When variable consideration has many possible outcomes and the entity has many similar contracts, the expected value, a probability-weighted sum of the outcomes, is the better estimate: \$0 × 10% + \$40,000 × 30% + \$80,000 × 40% + \$120,000 × 20% = \$68,000. The constraint does not limit it, so the transaction price is \$500,000 + \$68,000 = \$568,000.
+
+</MultipleChoice>
+
 ### The Constraint {/* #the-constraint */}
 
 The estimate is then **constrained**: variable consideration is included in the transaction price only to the extent it is **probable that a significant reversal** of cumulative revenue will not occur once the uncertainty is resolved. The risk of a reversal is higher when the amount depends on factors outside the entity's influence (such as market prices or weather), when the uncertainty will last a long time, when the entity has limited experience with similar contracts, or when the range of possible outcomes is broad.
@@ -112,6 +172,23 @@ Bear Co. agrees to a consulting engagement with Polar Inc. for a base fee of \$2
 
 The expected value would be \$50,000 × 90% = \$45,000, but that amount cannot actually occur: Bear Co. will receive either \$50,000 or nothing. Because the outcome is binary, the **most likely amount** (\$50,000) is the better estimate. Given its track record, Bear Co. concludes that it is probable a significant reversal will **not** occur, so the constraint does not limit the estimate. Note which way the test runs: the entity must judge that a reversal probably will not happen, a higher bar than judging that a reversal is merely not probable. The transaction price is \$200,000 + \$50,000 = \$250,000.
 
+<MultipleChoice>
+
+Grizzly Inc. agrees to install a new inventory system for Polar Inc. for a fixed fee of \$300,000. Polar will pay a \$60,000 bonus if the system is running by June 30, and Grizzly will pay Polar a \$20,000 penalty if it is not. Based on a strong record on similar projects, Grizzly estimates an 85% chance of finishing by June 30 and concludes that the constraint does not limit its estimate. What transaction price should Grizzly use for the contract?
+
+- \$300,000
+  > This leaves out the variable consideration. Grizzly has concluded that the constraint does not limit its estimate, so the estimated outcome is included.
+- \$340,000
+  > This adds the bonus and subtracts the penalty, but only one of them can happen. The system is either running by June 30 or it is not.
+- \$348,000
+  > This is the expected value: \$360,000 × 85% + \$280,000 × 15%. With only two possible outcomes, the expected value is an amount Grizzly cannot actually receive, so the most likely amount is the better estimate.
+- [o] \$360,000
+  > The contract has two possible outcomes, \$360,000 or \$280,000, and finishing on time is the more likely one, so the most likely amount is \$300,000 + \$60,000.
+
+When variable consideration has only two possible outcomes, such as a bonus that is earned or a penalty that is paid, the most likely amount is usually the better estimate. Grizzly will receive either \$360,000 (on time) or \$280,000 (late), and on time is 85% likely. The constraint does not limit the estimate, so the transaction price is \$360,000.
+
+</MultipleChoice>
+
 ### Noncash Consideration and Consideration Payable to a Customer {/* #noncash-consideration-and-consideration-payable-to-a-customer */}
 
 **Noncash consideration**, such as goods, services, or shares received from the customer, is measured at fair value at contract inception. **Consideration payable to a customer**, such as a coupon, a slotting fee, or equity instruments the seller grants to the customer, reduces the transaction price unless it pays for a distinct good or service the customer provides to the seller. Even then, only the fair value of that good or service is a purchase; any payment above fair value reduces the transaction price, and if the seller cannot estimate the fair value, the whole payment does.
@@ -135,6 +212,23 @@ In Year 1, Bear Co. sells \$1,000,000 of products to Polar Inc., a retailer, and
   > This expenses both payments. A slotting fee buys no distinct good or service from the customer, so it reduces the transaction price, as does the advertising payment above fair value.
 
 Consideration payable to a customer reduces the transaction price unless it pays for a distinct good or service, and then only up to that good or service's fair value. Shelf space bought with a slotting fee is not a distinct service separate from the sale, so the \$30,000 reduces revenue. Of the \$60,000 advertising payment, \$40,000 buys a distinct service and is selling expense, and the \$20,000 excess reduces revenue. Revenue is \$1,000,000 - \$30,000 - \$20,000 = \$950,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries agrees to provide consulting services to Kodiak Corp. over six months in exchange for 10,000 shares of Kodiak's common stock, to be delivered when the work is complete. Panda's standalone selling price for the services is \$210,000. Kodiak's shares are worth \$20 each on January 1, Year 1; \$26 each on June 30, Year 1, when Panda completes the work and receives the shares; and \$23 each on December 31, Year 1. What amount of revenue should Panda recognize from the contract for Year 1?
+
+- [o] \$200,000
+  > Noncash consideration is measured at its fair value at contract inception: 10,000 shares × \$20.
+- \$210,000
+  > This uses the standalone selling price of the services. That is the fallback only when the fair value of the noncash consideration cannot be reasonably estimated; the shares' fair value is known.
+- \$230,000
+  > This measures the shares at their year-end fair value. Once Panda has received them, changes in their fair value are gains or losses on an investment, not revenue.
+- \$260,000
+  > This measures the shares when Panda receives them. The rise in their price after contract inception comes from the form of the consideration, not from Panda's performance, so it is not revenue.
+
+Noncash consideration, such as shares received from a customer, is measured at fair value at contract inception: 10,000 × \$20 = \$200,000. The shares are accounted for as noncash consideration under Topic 606 until Panda's right to them is unconditional. After that, changes in their fair value, up to \$260,000 on June 30 and back to \$230,000 at year-end, are reported as gains and losses on an equity investment, not as revenue.
 
 </MultipleChoice>
 
@@ -162,6 +256,23 @@ graph TD
     style PIT fill:#fef925,stroke:#333
 ```
 
+<MultipleChoice>
+
+Bear Co. signs four contracts with customers. Any equipment or furniture is built in Bear's own plant. For which contract should Bear recognize revenue over time?
+
+- [o] Making a custom machine, paid for work to date if canceled
+  > A machine built to one customer's specifications has no alternative use to Bear, and Bear has an enforceable right to payment for its performance to date, so the third criterion is met.
+- Making a custom machine, paid only when it is delivered
+  > The machine has no alternative use, but Bear has no enforceable right to payment for work done so far. No over-time criterion is met, so revenue is recognized when control passes at delivery.
+- Making standard desks that Bear could sell to any of its customers
+  > Bear could redirect the desks to another customer, so they have an alternative use. Revenue is recognized at the point in time control passes.
+- Shipping finished goods from stock to a distributor
+  > Goods shipped from stock are transferred at a point in time, when indicators such as title, possession, and the right to payment show that control has passed.
+
+A performance obligation is satisfied over time if the customer simultaneously receives and consumes the benefits, if the customer controls the asset as it is created, or if the asset has no alternative use to the seller and the seller has an enforceable right to payment for performance to date. Everything here is built in Bear's plant, so only the third criterion could apply, and only the custom machine with a right to payment for work to date meets both of its conditions.
+
+</MultipleChoice>
+
 ### Measuring Progress {/* #measuring-progress */}
 
 For an obligation satisfied over time, revenue follows a measure of progress toward complete satisfaction. **Input methods** measure the entity's efforts, most often costs incurred to date divided by total estimated costs (cost-to-cost). **Output methods** measure value transferred to the customer, such as units delivered, milestones reached, or surveys of work performed. Choose the method that best depicts the transfer of control; cost-to-cost works when costs track progress.
@@ -169,6 +280,31 @@ For an obligation satisfied over time, revenue follows a measure of progress tow
 $$
 \text{Cumulative revenue} = \text{Transaction price} \times \frac{\text{Costs incurred to date}}{\text{Total estimated costs}}
 $$
+
+<MultipleChoice>
+
+Grizzly Inc. builds a distribution center on Panda Industries' land for a fixed price of \$6,000,000 and measures its progress using cost-to-cost. The contract data are:
+
+| | Year 1 | Year 2 |
+|---|--:|--:|
+| Cumulative costs incurred | \$1,500,000 | \$3,600,000 |
+| Estimated total costs | 5,000,000 | 4,800,000 |
+| Billings to date | 2,000,000 | 4,000,000 |
+
+What amount of revenue should Grizzly recognize for Year 2?
+
+- \$2,100,000
+  > This recognizes revenue equal to the costs incurred in Year 2, a method used only when an entity cannot reasonably measure the outcome of its performance obligation. Grizzly can, and it measures progress with cost-to-cost.
+- \$2,520,000
+  > This keeps the original \$5,000,000 cost estimate (72% complete). Each year's percentage uses the latest estimate of total costs.
+- \$2,625,000
+  > This applies the revised estimate to Year 2's costs alone (\$2,100,000 ÷ \$4,800,000 × \$6,000,000). Cumulative revenue less revenue already recognized also picks up the effect of the revised estimate on Year 1's work.
+- [o] \$2,700,000
+  > Cumulative revenue of 75% × \$6,000,000 = \$4,500,000, less the \$1,800,000 recognized in Year 1.
+
+Under cost-to-cost, cumulative revenue is the transaction price times costs incurred to date over the latest estimate of total costs. In Year 1 Grizzly was 30% complete (\$1,500,000 ÷ \$5,000,000) and recognized \$1,800,000. At the end of Year 2 it is 75% complete (\$3,600,000 ÷ \$4,800,000), so cumulative revenue is \$4,500,000 and Year 2 revenue is \$4,500,000 - \$1,800,000 = \$2,700,000. Billings do not affect the amount.
+
+</MultipleChoice>
 
 ### Example: Polar Inc. Builds a Warehouse {/* #example-polar-inc-builds-a-warehouse */}
 
@@ -219,6 +355,23 @@ What amount of gross profit or loss should Polar recognize on the contract for Y
   > This keeps the original estimate of total costs (\$4,000,000), giving 97.5% complete and cumulative gross profit of \$975,000. The revised estimate must be used, and it shows a loss.
 
 In Year 1, Polar was 40% complete (\$1,600,000 ÷ \$4,000,000) and recognized gross profit of 40% × (\$5,000,000 - \$4,000,000) = \$400,000. In Year 2, the revised total cost of \$5,200,000 means the contract will lose \$200,000. The entire expected loss is recognized at once, so cumulative gross profit at the end of Year 2 must be a \$200,000 loss. Year 2 gross loss is \$200,000 + \$400,000 = \$600,000. Billings do not affect the amount.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. builds a warehouse on Polar Inc.'s land for \$4,000,000 and recognizes revenue over time using cost-to-cost. Estimated total costs are \$3,200,000. In Year 1, Kodiak incurs \$1,280,000 of costs, bills Polar \$1,800,000 under the contract's payment schedule, and collects \$1,500,000. What amount should Kodiak report as a contract liability in its December 31, Year 1, balance sheet?
+
+- \$0
+  > This compares revenue with the cash collected, which would suggest a contract asset. The contract position compares revenue with billings, and the billings not yet collected are a receivable.
+- [o] \$200,000
+  > Kodiak has billed \$1,800,000 but recognized only \$1,600,000 of revenue (40% × \$4,000,000), so it owes \$200,000 of performance for amounts already billed.
+- \$300,000
+  > This is the billings not yet collected. Those are an accounts receivable, because Kodiak has an unconditional right to the amounts billed.
+- \$520,000
+  > This compares billings with costs incurred. Under ASC 606, the contract position compares billings with revenue recognized.
+
+Kodiak is 40% complete (\$1,280,000 ÷ \$3,200,000), so it has recognized \$1,600,000 of revenue. It has billed \$1,800,000, which is \$200,000 more than it has earned, so it reports a \$200,000 contract liability. Of the billings, \$300,000 is uncollected and is reported as accounts receivable. When revenue runs ahead of billings, as in Polar's warehouse above, the difference is a contract asset instead.
 
 </MultipleChoice>
 
@@ -281,6 +434,23 @@ A modification is a separate contract only if it adds distinct goods at their st
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In Year 1, Polar Inc. contracts to build a factory for Bear Co. for \$3,000,000 and recognizes revenue over time using cost-to-cost. Estimated total costs are \$2,000,000. By December 31, Year 1, Polar has incurred \$800,000 of costs and recognized \$1,200,000 of revenue. On January 2, Year 2, the parties change the factory's design, adding \$900,000 to the price, and Polar estimates that the change adds \$500,000 to total costs. The added work is not distinct from the rest of the factory. By December 31, Year 2, Polar has incurred \$2,000,000 of costs in total. What amount of revenue should Polar recognize for Year 2?
+
+- \$1,200,000
+  > This uses the revised costs but leaves the \$900,000 price increase out of the transaction price (80% × \$3,000,000, less \$1,200,000). The modification changes both the price and the costs.
+- \$1,800,000
+  > This ignores the modification, so the original \$2,000,000 of estimated costs makes the project look complete. The modification is part of the existing contract, with a new price of \$3,900,000 and new costs of \$2,500,000.
+- \$1,872,000
+  > This applies the new price to Year 2's costs alone (\$1,200,000 ÷ \$2,500,000 × \$3,900,000). It misses the cumulative catch-up of \$48,000 for the higher price on work already done.
+- [o] \$1,920,000
+  > Cumulative revenue of 80% (\$2,000,000 ÷ \$2,500,000) × \$3,900,000 = \$3,120,000, less the \$1,200,000 recognized in Year 1.
+
+Because the added work is not distinct from the rest of the factory, the modification is treated as part of the existing contract. The price becomes \$3,900,000 and estimated costs \$2,500,000. On the modification date, Polar was 32% complete (\$800,000 ÷ \$2,500,000), so cumulative revenue should be \$1,248,000, and it records a \$48,000 catch-up. By year-end it is 80% complete, so cumulative revenue is \$3,120,000, and Year 2 revenue is \$3,120,000 - \$1,200,000 = \$1,920,000.
+
+</MultipleChoice>
+
 ### Licenses of Intellectual Property {/* #licenses-of-intellectual-property */}
 
 A license is either a **right to access** the entity's intellectual property (IP) as it exists throughout the license period, recognized **over time**, or a **right to use** the IP as it exists when the license is granted, recognized at the **point in time** the customer can first use it. Under U.S. GAAP, the answer depends on the nature of the IP:
@@ -326,6 +496,23 @@ On January 1, Year 1, Bear Co. licenses its well-known brand name to Polar Inc. 
   > This recognizes the whole fixed fee at signing, as for functional IP such as software. A brand has no standalone functionality, so the license is a right to access, recognized over time.
 
 A license of symbolic IP, such as a brand name, gives the customer a right to access the IP as it exists throughout the license period, so the fixed fee is recognized over time: \$400,000 ÷ 4 = \$100,000 for Year 1. The royalty falls under the exception for sales-based and usage-based royalties, so Bear does not estimate it at inception. It recognizes royalty revenue at the later of the customer's sale and the satisfaction of the performance obligation the royalty relates to, which here means as Polar sells: \$2,500,000 × 3% = \$75,000. Year 1 revenue is \$175,000, and Bear reports the \$300,000 of the fee not yet earned as a contract liability.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. licenses its accounting software to Kodiak Corp. for three years for \$360,000, paid at signing. The contract also promises Kodiak the updates Grizzly releases during the three years. The license and the updates are distinct performance obligations, with standalone selling prices of \$270,000 and \$90,000. Kodiak can use the software from January 1, Year 1, and Grizzly provides the updates evenly over the term. What amount of revenue should Grizzly recognize from the contract for Year 1?
+
+- \$120,000
+  > This spreads the whole fee over three years, as for symbolic IP. Software has standalone functionality, so the license is recognized when Kodiak can first use it.
+- \$270,000
+  > This recognizes the license but nothing for the updates. The updates are a separate performance obligation, provided evenly over the term, so one-third of their \$90,000 is Year 1 revenue.
+- [o] \$300,000
+  > The license at the point Kodiak can first use the software (\$270,000), plus one year of the updates (\$90,000 ÷ 3 = \$30,000).
+- \$360,000
+  > This recognizes everything at signing. The updates are a separate performance obligation, so their \$90,000 is recognized as Grizzly provides them over the three years.
+
+Software is functional IP, so a license to it is a right to use the software as it exists when the license is granted, recognized at the point in time the customer can first use it. Promised updates are usually a separate performance obligation. The \$360,000 equals the two standalone selling prices, so the license gets \$270,000, recognized on January 1, Year 1, and the updates get \$90,000, recognized evenly at \$30,000 a year. Year 1 revenue is \$300,000.
 
 </MultipleChoice>
 
@@ -497,6 +684,23 @@ Each quarter of maintenance
 Dr. Accounts Receivable[a] 23,250
 Cr. Service Revenue[r] 23,250
 ```
+
+<MultipleChoice>
+
+Kodiak Corp. signs a contract with Grizzly Inc. for a fixed price of \$900,000 that covers custom equipment, routine installation that other vendors could perform, and one year of maintenance. The three are distinct performance obligations with standalone selling prices of \$800,000, \$50,000, and \$150,000. The equipment has no alternative use to Kodiak, which has an enforceable right to payment for work completed to date, so Kodiak recognizes it over time using cost-to-cost. The contract also offers a \$60,000 bonus if the equipment reaches a target output level, but Kodiak has never built equipment of this type and has no basis for predicting whether it will. At December 31, Year 1, the equipment is 40% complete, and installation and maintenance have not begun. What amount of revenue should Kodiak recognize for Year 1?
+
+- [o] \$288,000
+  > The equipment's share of the \$900,000 price is 80% (\$800,000 of \$1,000,000), or \$720,000, and 40% of that is \$288,000.
+- \$312,000
+  > This adds the \$60,000 bonus to the equipment's allocation. With no experience on which to predict the outcome, Kodiak cannot conclude that a significant reversal is improbable, so the constraint excludes the bonus.
+- \$320,000
+  > This applies the 40% to the equipment's \$800,000 standalone selling price. The \$100,000 discount is allocated across all three obligations, leaving \$720,000 for the equipment.
+- \$360,000
+  > This applies the equipment's progress to the whole \$900,000 price. Installation and maintenance are separate obligations, and none of their work has been done.
+
+Step 3 sets the transaction price at \$900,000, because the bonus is constrained: Kodiak has no experience on which to base a conclusion that a significant reversal will not occur. Step 4 allocates the price by relative standalone selling price, giving the equipment \$900,000 × 80% = \$720,000. Step 5 recognizes the equipment over time: \$720,000 × 40% = \$288,000. Installation and maintenance have not started, so they add nothing for Year 1.
+
+</MultipleChoice>
 
 ---
 

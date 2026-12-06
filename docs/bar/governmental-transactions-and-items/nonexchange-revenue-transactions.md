@@ -19,6 +19,23 @@ The BAR blueprint asks you to calculate nonexchange revenue, with journal entrie
 | **Government-mandated nonexchange transactions** | One government requires another to carry out a program and provides the money for it | A state that requires counties to run a program and funds it |
 | **Voluntary nonexchange transactions** | Resources given by agreement, with no legal mandate | Most federal and state grants a government applies for, entitlements, private donations |
 
+<MultipleChoice>
+
+Bear City is sorting its Year 2 nonexchange revenues into the four GASB 33 classes so that it can apply the right recognition rule to each. Which of the following is an imposed nonexchange revenue?
+
+- [o] Traffic fines imposed by the municipal court
+  > Fines are assessed by the government on people, not on an exchange between other parties, so they are imposed nonexchange revenues, like property taxes.
+- A sales tax that retailers collect on their sales
+  > A sales tax is a derived tax revenue. It is imposed on an exchange between other parties, the retailer and its customer.
+- A grant from the state that the city applied for
+  > A grant that the city applies for and receives by agreement, with no legal mandate, is a voluntary nonexchange transaction.
+- State money for a program the state requires the city to run
+  > When one government requires another to carry out a program and provides the money for it, the transaction is government-mandated.
+
+GASB 33 classifies a nonexchange revenue by what gives rise to it. Derived tax revenues are taxes on exchanges between other parties (sales, income, and motor fuel taxes). Imposed nonexchange revenues are assessments on people or property that are not tied to an exchange: property taxes, fines, penalties, and forfeitures. Government-mandated transactions are programs that one government requires another to carry out and funds, and voluntary transactions are resources given by agreement, such as most grants and private donations. Of the four, only the traffic fines are imposed.
+
+</MultipleChoice>
+
 ---
 
 ## Recognition on the Accrual Basis {/* #recognition-on-the-accrual-basis */}
@@ -43,6 +60,23 @@ For the last two classes, the key is the **eligibility requirements**:
 **Purpose restrictions are not eligibility requirements.** A grant that must be spent on road repairs is recognized as revenue as soon as the eligibility requirements are met, even if no road has been repaired yet. The purpose restriction shows up as restricted net position (or restricted fund balance), not as delayed revenue.
 
 The **provider** of a government-mandated or voluntary transaction, such as a state that gives grants to its cities, applies the same eligibility requirements from the other side. It recognizes an expense (and a liability, if it has not yet paid) when all eligibility requirements are met, which is the same point at which the recipient recognizes revenue.
+
+<MultipleChoice>
+
+During fiscal Year 2, a private foundation promised Bear City \$1,000,000 toward a new public library. The foundation will pay the full amount only after the city has raised \$500,000 from other donors. By the end of fiscal Year 2, the city had raised \$300,000 of that amount. How should Bear City report the foundation's promise in its government-wide financial statements at the end of fiscal Year 2?
+
+- As a receivable and a deferred inflow of \$1,000,000
+  > This treats the matching requirement as a time requirement. A deferred inflow is used only when the passage of time is all that is missing; here the city has not yet taken the action the foundation requires.
+- As a receivable and revenue of \$600,000
+  > This recognizes the promise in proportion to the matching gifts raised so far (\$300,000 of \$500,000, applied to \$1,000,000). The foundation pays nothing until the full \$500,000 is raised, so no part of the contingency has been met.
+- [o] As neither a receivable nor revenue
+  > A contingency is an eligibility requirement of a voluntary nonexchange transaction. Until the city raises the \$500,000, it has no asset and no revenue to recognize.
+- As revenue of \$1,000,000, with restricted net position
+  > This treats the matching requirement as a purpose restriction. Using the money for a library is a purpose restriction, but raising \$500,000 first is a contingency, which delays recognition.
+
+A private donation is a voluntary nonexchange transaction, recognized when all eligibility requirements are met. A contingency, an action the recipient must take before the provider gives the resources, is one of those requirements. Bear City has not met it and has received no cash, so it reports nothing for the promise. Once the city has raised \$500,000, it will recognize a receivable and \$1,000,000 of revenue, and the library purpose will then show up as restricted net position.
+
+</MultipleChoice>
 
 ### What to Record When Cash Arrives Early {/* #what-to-record-when-cash-arrives-early */}
 
@@ -179,6 +213,23 @@ Sales tax is derived tax revenue. On the accrual basis, it belongs to the period
 
 Often the state imposes the sales tax and shares part of it with its cities. To the state, the tax is derived tax revenue. To a city receiving a share, it is a government-mandated or voluntary nonexchange transaction, but **GASB 36** makes the timing match the state's: the city recognizes its share in the period the underlying sales occur, estimating the amount if the state has not yet reported it. In the city's governmental funds, the share must also be available. So if Panda City, whose fiscal year ends December 31, is owed a \$90,000 share of December sales taxes and the state remits it in February, within the city's 60-day availability period, the city reports the \$90,000 as revenue of the year just ended on both bases.
 
+<MultipleChoice>
+
+Panda City's fiscal year ends December 31, and its availability period for shared revenues is 60 days. The state imposes a sales tax and remits part of it to the city. During Year 2, the state remitted \$1,900,000 to Panda City: \$300,000 for sales made in November and December, Year 1, which Panda had accrued as Year 1 revenue, and \$1,600,000 for sales made in January through October, Year 2. At year-end, the state had not yet reported the city's share of November and December, Year 2, sales. Panda estimated it at \$340,000, and the state remitted that amount on January 25 and February 25, Year 3. What amount should Panda City report as shared sales tax revenue in its Year 2 general fund statement of revenues, expenditures, and changes in fund balance?
+
+- \$1,600,000
+  > This leaves out the share of tax on November and December, Year 2, sales. Those sales occurred in Year 2, so the share is Year 2 revenue, estimated because the state had not reported it, and it was received within the 60-day availability period.
+- \$1,900,000
+  > This counts the cash the state remitted during Year 2, which includes \$300,000 for Year 1 sales. The city recognizes its share in the period of the underlying sales, so that \$300,000 was Year 1 revenue.
+- [o] \$1,940,000
+  > The city's share of tax on all Year 2 sales: \$1,600,000 remitted during the year plus the \$340,000 estimated at year-end and received within 60 days.
+- \$2,240,000
+  > This adds the year-end share to all the cash remitted during Year 2. The \$300,000 for Year 1 sales was already revenue of Year 1, so counting it again double counts it.
+
+To Panda City, a share of a state sales tax is a government-mandated or voluntary nonexchange transaction, but GASB 36 makes its timing match the state's: the city recognizes its share in the period the underlying sales occur, estimating it when the state has not yet reported it. In the general fund, the share must also be available. The \$340,000 arrived within 60 days after year-end, so Year 2 revenue is \$1,600,000 + \$340,000 = \$1,940,000.
+
+</MultipleChoice>
+
 ---
 
 ## Imposed Nonexchange Revenue: Property Taxes {/* #imposed-nonexchange-revenue-property-taxes */}
@@ -191,6 +242,23 @@ Property taxes are the most heavily tested nonexchange revenue. The rule has two
 | Levied for the current year but collected more than 60 days after year-end | Revenue | Deferred inflow (unavailable revenue) until collected |
 | Collected before the year for which levied | Deferred inflow | Deferred inflow |
 | Estimated uncollectible | Allowance; revenue is reported net | Allowance; revenue is reported net |
+
+<MultipleChoice>
+
+Bear City's fiscal year ends December 31. On November 1, Year 1, it levied \$5,000,000 of property taxes to finance its Year 2 operations and estimated that 2% would be uncollectible. Taxpayers paid \$600,000 of the levy by December 31, Year 1, and \$3,900,000 during Year 2. Bear City expects to collect \$200,000 of the rest within 60 days after December 31, Year 2, and another \$200,000 later in Year 3. What amount should Bear City report as property tax revenue from this levy in its government-wide statement of activities for Year 2?
+
+- \$0
+  > This recognizes the levy in Year 1, when it was adopted. Property tax revenue belongs to the period for which the taxes are levied, here Year 2, whenever the levy is adopted.
+- \$4,300,000
+  > This treats the \$600,000 paid in Year 1 as Year 1 revenue. Taxes received before the period for which they are levied are a deferred inflow of resources until that period, so they are Year 2 revenue.
+- \$4,700,000
+  > This applies the availability test, which belongs to the general fund's modified accrual basis. The government-wide statements use the accrual basis, so the \$200,000 to be collected after 60 days is also Year 2 revenue.
+- [o] \$4,900,000
+  > The Year 2 levy net of the 2% estimated to be uncollectible (\$100,000), all of it revenue of the year for which it was levied.
+
+On the accrual basis, property taxes are revenue of the period for which they are levied, net of estimated uncollectible amounts, whenever the levy is adopted or the cash is collected. The \$600,000 paid in Year 1 was a deferred inflow of resources at December 31, Year 1, and becomes revenue in Year 2. Year 2 revenue is \$5,000,000 - \$100,000 = \$4,900,000. In the general fund, the \$200,000 expected after the 60-day availability period would be a deferred inflow, so fund revenue would be \$4,700,000.
+
+</MultipleChoice>
 
 ### Example {/* #example */}
 
@@ -270,6 +338,23 @@ Property tax revenue belongs to the period for which the tax is levied, net of e
 
 Fines are imposed nonexchange revenues. They are recognized when the government has an **enforceable legal claim** (for example, when a court imposes the fine), net of estimated uncollectible amounts. In the governmental funds, they must also be available.
 
+<MultipleChoice>
+
+Bear City's municipal court imposed \$800,000 of fines during Year 2, and the city estimates that 25% of them will never be collected. Of the collectible fines, the city collected \$450,000 during Year 2 and expects to collect \$90,000 within its 60-day availability period after year-end and \$60,000 later in Year 3. At year-end, trials of other defendants were still under way, and the city expects the court to impose about \$70,000 of fines on them in Year 3. What amount should Bear City report as fines revenue in its government-wide statement of activities for Year 2?
+
+- \$540,000
+  > This applies the 60-day availability test, which gives the general fund's amount. The government-wide statements use the accrual basis, so the \$60,000 to be collected later is also Year 2 revenue.
+- [o] \$600,000
+  > The fines the court imposed in Year 2, net of the 25% estimated to be uncollectible: \$800,000 - \$200,000.
+- \$670,000
+  > This adds the fines expected from the trials still under way. The city has no enforceable legal claim to those fines until the court imposes them in Year 3.
+- \$800,000
+  > This reports the fines at their gross amount. Imposed nonexchange revenues are reported net of estimated uncollectible amounts.
+
+Fines are imposed nonexchange revenues, recognized when the government has an enforceable legal claim, here when the court imposes the fine, net of estimated uncollectible amounts. Year 2 revenue on the accrual basis is \$800,000 × 75% = \$600,000, however much of it was collected by year-end. In the general fund, the \$60,000 expected after the availability period would be a deferred inflow of resources, so fund revenue would be \$540,000.
+
+</MultipleChoice>
+
 ---
 
 ## Grants: Government-Mandated and Voluntary {/* #grants-government-mandated-and-voluntary */}
@@ -304,6 +389,23 @@ FY 20X6
 Dr. Cash[a] 700,000
 Cr. Intergovernmental Receivable[a] 700,000
 ```
+
+<MultipleChoice>
+
+Kodiak County was awarded a \$2,000,000 federal grant that reimburses allowable costs of a housing program. The county meets the required recipient characteristics, and the grant has no time requirement. In fiscal Year 1, the federal government advanced \$500,000, and the county incurred no allowable costs. In fiscal Year 2, the county incurred \$1,200,000 of allowable costs, applied the advance against them, and billed the federal government for the other \$700,000. It received \$450,000 of the billing within its 90-day availability period for grants and expects the remaining \$250,000 five months after year-end. What amount should Kodiak report as grant revenue in its fiscal Year 2 special revenue fund statement of revenues, expenditures, and changes in fund balance?
+
+- \$450,000
+  > This counts only the reimbursements received within the availability period and leaves out the advance, as if it had been revenue of fiscal Year 1. The advance was a liability until the county incurred allowable costs in fiscal Year 2.
+- [o] \$950,000
+  > The \$500,000 advance, earned when the county incurred allowable costs in fiscal Year 2, plus the \$450,000 of the billing received within the availability period.
+- \$1,200,000
+  > This is the accrual-basis revenue reported in the government-wide statements. In the fund, the \$250,000 expected five months after year-end is not available, so it is a deferred inflow of resources.
+- \$2,000,000
+  > This recognizes the whole award. On a cost-reimbursement grant, the eligibility requirements are met only as allowable costs are incurred.
+
+A reimbursement requirement is an eligibility requirement, so the advance was a liability (unearned revenue) in fiscal Year 1. Incurring \$1,200,000 of allowable costs in fiscal Year 2 meets the requirement for that amount, so on the accrual basis the advance and the \$700,000 billing become revenue. The fund also applies the availability test: the advance is already in hand and \$450,000 of the billing arrived within 90 days, but the \$250,000 due five months after year-end is a deferred inflow of resources (unavailable revenue). Fund revenue is \$500,000 + \$450,000 = \$950,000.
+
+</MultipleChoice>
 
 ### Example: A Time Requirement Only {/* #example-a-time-requirement-only */}
 
