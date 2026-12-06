@@ -91,7 +91,7 @@
   height: 1.5rem;
   display: flex;
   align-items: center;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1;
   color: var(--ifm-color-emphasis-700);
 }
@@ -104,13 +104,19 @@
   font-size: 1.15rem;
 }
 
+@media (min-width: 997px) {
+  .glyphLarge {
+    font-size: 1rem;
+  }
+}
+
 .sliderTrack {
   flex: 1;
   min-width: 0;
 }
 
 /* The range input. The filled part of the track runs up to the thumb
-   (--fill is set inline). Thumb: 18px. */
+   (--fill is set inline). Thumb: a plain 16px dot with no ring. */
 .slider {
   display: block;
   width: 100%;
@@ -145,48 +151,47 @@
 }
 
 .slider::-webkit-slider-thumb {
-  width: 18px;
-  height: 18px;
-  margin-top: -7px;
-  border: 2px solid var(--ifm-dropdown-background-color);
+  width: 16px;
+  height: 16px;
+  margin-top: -6px;
+  border: none;
   border-radius: 50%;
   background: var(--ifm-color-primary);
-  box-shadow: 0 0 0 1px var(--ifm-color-primary);
   -webkit-appearance: none;
   appearance: none;
 }
 
 .slider::-moz-range-thumb {
-  width: 14px;
-  height: 14px;
-  border: 2px solid var(--ifm-dropdown-background-color);
+  width: 16px;
+  height: 16px;
+  border: none;
   border-radius: 50%;
   background: var(--ifm-color-primary);
-  box-shadow: 0 0 0 1px var(--ifm-color-primary);
 }
 
 .slider:focus {
   outline: none;
 }
 
+/* Keyboard focus: a soft halo around the dot */
 .slider:focus-visible::-webkit-slider-thumb {
-  box-shadow:
-    0 0 0 1px var(--ifm-color-primary),
-    0 0 0 4px color-mix(in srgb, var(--ifm-color-primary) 30%, transparent);
+  box-shadow: 0 0 0 4px
+    color-mix(in srgb, var(--ifm-color-primary) 30%, transparent);
 }
 
 .slider:focus-visible::-moz-range-thumb {
-  box-shadow:
-    0 0 0 1px var(--ifm-color-primary),
-    0 0 0 4px color-mix(in srgb, var(--ifm-color-primary) 30%, transparent);
+  box-shadow: 0 0 0 4px
+    color-mix(in srgb, var(--ifm-color-primary) 30%, transparent);
 }
 
 /* One tick per stop, centered under each thumb position (the thumb's center
-   travels from 9px to the width minus 9px). The default stop is taller. */
+   travels from 8px to the width minus 8px), set a little below the thumb.
+   The default stop is taller. */
 .ticks {
   display: flex;
   justify-content: space-between;
-  padding: 0 8px;
+  margin-top: 4px;
+  padding: 0 7px;
 }
 
 .tick {
@@ -197,7 +202,7 @@
 }
 
 .tickDefault {
-  height: 8px;
+  height: 7px;
   background: var(--ifm-color-emphasis-700);
 }
 
