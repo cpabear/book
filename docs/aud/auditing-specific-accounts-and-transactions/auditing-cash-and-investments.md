@@ -212,7 +212,7 @@ Fair value is an accounting estimate, so AU-C 540 (as revised by SAS 143) and, f
 
 The auditor's responsibility is to evaluate fair value **as of the measurement date**, using conditions that existed at that date. The auditor is not responsible for predicting future market moves. A market decline in February does not make a December 31 fair value wrong, although a significant decline may call for a subsequent events disclosure.
 
-Disclosure is part of the measurement, not an afterthought. The auditor checks that the notes present the level of the hierarchy for each class of securities, the valuation techniques and significant inputs for Level 2 and Level 3 measurements, and (for Level 3) a reconciliation of the opening and closing balances.
+Disclosure is part of the measurement, not an afterthought. The auditor checks that the notes present the level of the hierarchy for each class of securities, the valuation techniques and significant inputs for Level 2 and Level 3 measurements, and the changes in Level 3 measurements during the year: a reconciliation of the opening and closing balances for a public business entity, or the purchases, issues, and transfers into and out of Level 3 for other entities.
 
 <MultipleChoice>
 
@@ -301,7 +301,7 @@ Grizzly Industries holds listed equity securities, corporate bonds, and a minori
 - Obtains an understanding of how the pricing service values the corporate bonds (Level 2) and compares a sample of its prices to a second pricing source.
 - Engages a valuation specialist to evaluate the discounted cash flow model for the private company stake (Level 3), tests the projected cash flows against the investee's budgets and history, and compares the discount rate to rates for similar companies.
 - Notes that a comparable private company was sold in January at a price consistent with Grizzly's valuation, which corroborates the year-end amount.
-- Reviews the fair value disclosures, including the Level 3 reconciliation.
+- Reviews the fair value disclosures, including the changes in the Level 3 measurement during the year.
 
 <MultipleChoice>
 
