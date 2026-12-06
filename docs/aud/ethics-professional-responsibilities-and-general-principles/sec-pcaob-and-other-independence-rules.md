@@ -79,6 +79,53 @@ The SEC's independence rules rest on four principles: an auditor should not have
 
 </MultipleChoice>
 
+### Covered Persons and Their Families {/* #covered-persons-and-their-families */}
+
+The SEC's rules on investments do not reach everyone at a large firm. Most of them apply to the firm itself and to **covered persons in the firm**, a defined group of four:
+
+1. the **audit engagement team**, including everyone who consults with the team on technical or industry issues;
+2. the **chain of command**: people who supervise the audit or have direct management responsibility for it, evaluate the audit engagement partner's performance or recommend his or her pay, or provide quality control or other oversight of the audit, up to the firm's chief executive;
+3. any other partner, principal, shareholder, or managerial employee who has provided, or expects to provide on a recurring basis, **ten or more hours of nonaudit services** to the audit client; and
+4. any other partner, principal, or shareholder in the **office where the lead audit engagement partner primarily practices** in connection with the audit.
+
+A covered person, or a covered person's **immediate family** (spouse, spousal equivalent, and dependents), may not hold any direct investment in the audit client, however small. A wider circle matters for employment. **Close family members** add parents, nondependent children, and siblings, and the firm is not independent if a close family member of a covered person holds an **accounting role** (more than minimal influence over the accounting records) or a **financial reporting oversight role** (influence over the financial statements, such as CFO or controller) at the audit client.
+
+**Example:** The lead partner on the Polar Inc. audit practices from the firm's Chicago office. A Chicago tax partner who has never served Polar may not own Polar stock, because she is a partner in the lead partner's office. A Chicago audit senior with no Polar work may, because the office category covers only partners, principals, and shareholders.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. Kodiak's lead audit engagement partner primarily practices from the firm's Chicago office. Each person below owns a small number of Kodiak shares, is not on the audit engagement team or in its chain of command, and has never worked on Kodiak's audit. Under the SEC's rules, whose holding impairs the firm's independence?
+
+- A tax manager in Denver who gave Kodiak 6 hours of tax help this year
+  > A partner or managerial employee becomes a covered person through nonaudit work only at ten or more hours. Six hours leaves the manager outside the group.
+- A senior associate in the Chicago office with no Kodiak work
+  > The office category reaches only partners, principals, and shareholders in the lead partner's office. A senior associate there who does not work on Kodiak is not a covered person.
+- A partner in the Denver office with no Kodiak work
+  > A partner in another office who has no role on the audit, no place in its chain of command, and no nonaudit work for Kodiak is not a covered person.
+- [o] A partner in the Chicago office with no Kodiak work
+  > Every partner in the office where the lead audit engagement partner primarily practices is a covered person, whether or not the partner works on the client, so any direct investment in Kodiak impairs independence.
+
+The SEC's investment rules apply to the firm and to covered persons in the firm: the audit engagement team, the chain of command, other partners and managerial employees who provide ten or more hours of nonaudit services to the client, and other partners in the office where the lead audit engagement partner primarily practices. A covered person and his or her immediate family may hold no direct investment in the audit client. Of the four people, only the Chicago partner falls in one of the groups.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Grizzly Industries, an issuer. Under the SEC's rules, which of the following relationships impairs the firm's independence?
+
+- The audit senior's cousin is Grizzly's chief financial officer
+  > A cousin is not a close family member under the SEC's rules, which cover spouses, spousal equivalents, parents, dependents, nondependent children, and siblings. The employment rule does not reach this relationship.
+- [o] The audit manager's sister is Grizzly's assistant controller
+  > The manager is a covered person, a sibling is a close family member, and an assistant controller has more than minimal influence over the accounting records, which is an accounting role.
+- The lead partner's nondependent son is a Grizzly regional sales manager
+  > A nondependent child is a close family member, but a regional sales manager holds neither an accounting role nor a financial reporting oversight role.
+- A staff auditor's father designs products in Grizzly's engineering group
+  > A parent is a close family member, but designing products gives him no influence over the accounting records or the financial statements.
+
+The firm is not independent if a close family member of a covered person holds an accounting role or a financial reporting oversight role at the audit client. Close family members are a person's spouse, spousal equivalent, parent, dependent, nondependent child, and sibling. An accounting role is one with more than minimal influence over the accounting records, and a financial reporting oversight role is one with influence over the financial statements. Only the manager's sister meets both tests.
+
+</MultipleChoice>
+
 ---
 
 ## Services an Issuer's Auditor May Not Provide {/* #services-an-issuers-auditor-may-not-provide */}
@@ -302,6 +349,36 @@ PCAOB Rule 3522 makes a firm not independent if it markets, plans, or opines in 
 
 </MultipleChoice>
 
+### When Someone Moves Into an Oversight Role {/* #when-someone-moves-into-an-oversight-role */}
+
+Rule 3523 turns on the person's role, so a hiring or a promotion can turn an ordinary tax client into a prohibited one. A firm may prepare the personal return of a plant manager at an issuer audit client, because a plant manager has no financial reporting oversight role. If she is promoted to CFO, the firm would normally have to stop. So that work already underway does not end abruptly, Rule 3523 makes an exception for a person who was not in a financial reporting oversight role before a hiring, promotion, or other change in employment, if the tax services are:
+
+1. provided under an engagement that was **in process** before the hiring or promotion; and
+2. **completed on or before 180 days** after the hiring or promotion.
+
+The PCAOB treats an engagement as in process only if the engagement letter has been signed and substantive work has begun. An engagement still being negotiated over scope and fee does not count. The exception covers only that engagement: once the person holds the oversight role, the firm may not take on new tax work for him or her, or for his or her immediate family.
+
+Rule 3523 has one more exception besides the one for directors: a person whose oversight role comes only from a relationship with an affiliate of the audit client, if the affiliate's financial statements are not material to the consolidated financial statements or are audited by another firm.
+
+**Example:** Honeycomb & Hollow LLP signed an engagement letter in January to prepare the personal return of Polar Inc.'s plant manager and began the work in February. On March 1, Polar promotes her to CFO. The firm may finish that return if it does so by August 28, 180 days after the promotion. It may not prepare her next year's return while she remains CFO.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. On April 1, Kodiak hires a longtime individual tax client of the firm as its controller; before that date, she held no role at Kodiak. Under PCAOB Rule 3523, which engagement to prepare her personal tax return may the firm perform without impairing its independence?
+
+- An engagement signed and begun in May and completed in August
+  > The engagement was not in process before April 1, so the exception does not apply. Once she is controller, the firm may not start new tax work for her.
+- An engagement signed and begun in March and completed in November
+  > The engagement was in process before the hire, but the exception also requires completion within 180 days of the hire, which ends September 28.
+- [o] An engagement signed and begun in March and completed in July
+  > The engagement was in process before she was hired, because its letter was signed and work had begun, and it was completed within 180 days of April 1.
+- An engagement discussed in March, signed in mid-April, and completed in July
+  > Discussions about scope and fee do not make an engagement in process. The letter was signed after the hire, so the exception does not apply.
+
+Rule 3523 bars tax services to a person in a financial reporting oversight role at an issuer audit client, such as a controller. A person hired or promoted into that role is an exception only if the tax services are provided under an engagement in process before the hire (an executed engagement letter and substantive work begun) and are completed on or before 180 days after it. Counting from April 1, the 180 days end September 28, so only the engagement begun in March and completed in July qualifies.
+
+</MultipleChoice>
+
 ---
 
 ## PCAOB Ethics: EI 1000 {/* #pcaob-ethics-ei-1000 */}
@@ -332,6 +409,34 @@ Bear City's auditor, who audits the city under Government Auditing Standards, is
   > Preparing financial statements in their entirety is a significant threat under GAGAS, but that does not bar the service. The auditor documents the threat and the safeguards applied.
 
 GAGAS uses a conceptual framework for independence and adds specific requirements for nonaudit services. Before agreeing to provide one, the auditor must determine that the audited entity's management will assume all management responsibilities and has designated an individual with suitable skill, knowledge, or experience to oversee the service, and must document that determination. Because preparing financial statements in their entirety from the trial balance is a significant threat, the auditor also documents the threat and the safeguards that reduce it.
+
+</MultipleChoice>
+
+### Threats Under GAGAS {/* #threats-under-gagas */}
+
+The GAGAS conceptual framework sorts threats to independence into seven categories. Five match the AICPA Code's: self-interest, self-review, familiarity, undue influence, and management participation. In place of the Code's adverse interest and advocacy threats, GAGAS has two of its own, shaped by work inside and for governments:
+
+- A **bias threat** is the threat that an auditor will, as a result of political, ideological, social, or other convictions, take a position that is not objective. A team member whose loyalty to a political group or a particular level of government is strong enough to color the audit of a program creates one.
+- A **structural threat** is the threat that an audit organization's placement within a government entity, together with the structure of the government entity being audited, will affect its ability to perform work and report results objectively. Placing an audit function within the reporting line of the areas it audits creates one, and so does administrative direction of an internal audit function by the audited entity's management.
+
+Structural threats are usually addressed by how the government is organized rather than by the auditor's own procedures. For an external government audit organization, GAGAS recognizes safeguards such as being at a different level of government from the audited entity (federal auditors auditing a state program), being in a different branch (legislative auditors auditing an executive agency), or having a head who is elected by the voters or appointed by, accountable to, and removable by the legislature.
+
+**Example:** Bear City's city auditor is elected by the city's voters and reports her results to the city council. Her office can audit the departments that report to the mayor without the structural threat that would arise if she worked for the mayor.
+
+<MultipleChoice>
+
+Bear City's internal audit division reports to the city's director of finance, who also sets the division's annual work plan. The city council asks the division to audit the finance department's procurement process under Government Auditing Standards. Under GAGAS, which threat to independence does the division's placement create?
+
+- [o] Structural threat
+  > A structural threat arises when an audit organization's placement affects its ability to report objectively. Sitting within the reporting line of the area under audit, and taking administrative direction from its management, are GAGAS's own examples.
+- Self-review threat
+  > A self-review threat arises when auditors evaluate the results of their own earlier nonaudit services. Nothing suggests the division did the procurement work it is auditing.
+- Adverse interest threat
+  > Adverse interest is one of the AICPA Code's threat categories, not one of GAGAS's. The problem here comes from where the division sits in the city's organization.
+- Undue influence threat
+  > Undue influence comes from pressures by sources external to the audit organization, such as interference with the scope of an engagement. The stem describes the division's permanent placement, which GAGAS treats as a structural threat.
+
+GAGAS sorts threats into seven categories: self-interest, self-review, bias, familiarity, undue influence, management participation, and structural. A structural threat is the threat that an audit organization's placement within a government entity, together with the structure of the entity being audited, will affect its ability to perform work and report results objectively. Placement within the reporting line of the area under audit, and administrative direction from the audited entity's management, are GAGAS's examples.
 
 </MultipleChoice>
 
@@ -385,6 +490,66 @@ Under the AICPA Code, a firm may provide bookkeeping services to a nonissuer att
 
 </MultipleChoice>
 
+### Who Is a Member of the Firm {/* #who-is-a-member-of-the-firm */}
+
+The DOL's prohibitions reach the accountant, the firm, and any **member of the firm**, and the DOL defines that term broadly. Members are:
+
+- **all partners and shareholder employees** of the firm, wherever they work and whether or not they have anything to do with the plan;
+- **professional employees** who participate in the audit, or who work in an office of the firm that participates in a significant portion of the audit;
+- the firm's own employee benefit plans; and
+- any entity whose operating, financial, or accounting policies any of these people or plans can control, alone or together.
+
+An office is a reasonably distinct subgroup of the firm whose people generally serve the same clients or work on the same kinds of matters, so substance, not street address, decides which office someone belongs to.
+
+For partners, this is wider than the SEC's rule. A partner of an issuer's auditor who works in another office and has nothing to do with the audit is not a covered person and may own the client's stock. A partner of a plan's auditor is a member of the firm wherever he or she works, so a direct financial interest in the plan sponsor during the engagement, at the opinion date, or during the period covered by the financial statements impairs independence. Staff are treated more narrowly: a professional employee who does not work on the audit, in an office that has no significant part in it, is not a member.
+
+**Example:** Honeycomb & Hollow LLP's Chicago office audits the Panda Industries 401(k) plan. A tax partner in the firm's Miami office owns Panda shares. She has never worked on Panda, but as a partner she is a member of the firm, so her holding impairs the firm's independence of the plan. A Miami staff accountant with the same shares is not a member, because neither he nor his office takes part in the audit.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP's Chicago office has audited the Cub Entertainment 401(k) plan, which is subject to ERISA, for several years. The firm's Denver office has no part in the audit. Each person below owned a small number of shares of Cub Entertainment, the plan sponsor, during the year covered by the plan's financial statements, and none of them works on the plan audit. Under the DOL's rules, whose holding impairs the firm's independence?
+
+- A senior associate in the Denver office who works only on other clients
+  > A professional employee is a member of the firm only if he or she works on the audit or is in an office that participates in a significant portion of it. The Denver office has no part in the audit.
+- An audit manager in the Denver office who works only on other clients
+  > A manager is a professional employee, not a partner, so the same office test applies, and the Denver office takes no part in the audit.
+- A tax manager in the Denver office who prepares returns for other clients
+  > Neither the tax manager nor the Denver office participates in the audit, so the manager is not a member of the firm.
+- [o] A senior associate in the Chicago office who works only on other clients
+  > Professional employees located in an office that participates in a significant portion of the audit are members of the firm even if they do not work on it, and a member may not hold a direct financial interest in the plan sponsor.
+
+Under the DOL's rules, members of the firm are all partners and shareholder employees, wherever they work, and the professional employees who participate in the audit or are located in an office of the firm that participates in a significant portion of it. A member's direct financial interest in the plan or the plan sponsor during the period covered by the financial statements impairs independence. The Chicago office performs the audit, so the Chicago senior associate is a member; the Denver staff are not.
+
+</MultipleChoice>
+
+### A New Auditor and Publicly Traded Sponsor Stock {/* #a-new-auditor-and-publicly-traded-sponsor-stock */}
+
+Because the DOL's rules look back over the whole period covered by the financial statements, a firm whose partners had owned the sponsor's stock during that period could not become a plan's new auditor, even if they sold before the engagement began. The DOL's current guidance includes an exception for that case. Holding **publicly traded securities of the plan sponsor** during the period covered by the financial statements does not impair independence if:
+
+1. the firm did **not audit** the plan's financial statements for the **immediately preceding** fiscal year; and
+2. the firm, its partners, shareholder employees, and professional employees, and their immediate families **disposed of** every such holding before the earlier of signing the initial engagement letter and beginning any audit, review, or attest procedures, including planning.
+
+Publicly traded securities are those listed on a registered stock exchange with published daily quotations, regularly traded over the counter with published quotations, or traded on an officially recognized foreign exchange where the SEC deems the security to have a ready market. The exception covers only the look-back period. A holding during the engagement or at the opinion date still impairs independence, and the exception does not help a continuing auditor or cover stock that is not publicly traded.
+
+**Example:** Polar Inc., a listed company, engages Honeycomb & Hollow LLP for the first time to audit its 401(k) plan's Year 4 financial statements; another firm audited Year 3. A Honeycomb & Hollow partner owned Polar shares throughout Year 4. If she sells them before the firm signs the engagement letter or starts planning, whichever comes first, her Year 4 holding does not impair the firm's independence.
+
+<MultipleChoice>
+
+Kodiak Corp., whose stock trades on a national stock exchange, sponsors a 401(k) plan subject to ERISA. The plan changes auditors and engages Honeycomb & Hollow LLP for the first time to audit its Year 2 financial statements. A partner of the firm owned Kodiak shares throughout Year 2. Under the DOL's rules, by when must the partner dispose of the shares for the firm to be independent of the plan?
+
+- [o] Before the engagement letter is signed or planning begins
+  > Because the firm did not audit the prior year and the shares are publicly traded, a Year 2 holding does not impair independence if it is sold before the earlier of signing the initial engagement letter and starting any audit procedures, including planning.
+- Before the firm begins fieldwork at the plan's offices
+  > Planning counts as starting the audit. Waiting until fieldwork would leave the partner holding sponsor stock during the period of the engagement.
+- Before the firm dates its report on the plan's financial statements
+  > Independence is also required throughout the period of the engagement, which begins when the engagement letter is signed or audit work starts, whichever is earlier.
+- No sale cures it, because the partner held the shares during Year 2
+  > The look-back to the period covered by the financial statements is the general rule, but the DOL makes an exception for a new auditor whose people sell publicly traded sponsor stock in time.
+
+The DOL's independence rules apply during the engagement, at the opinion date, and during the period covered by the financial statements, and they reach every partner of the firm. For a firm that did not audit the plan's immediately preceding year, though, holdings of the sponsor's publicly traded securities during the period covered do not impair independence if they are disposed of before the earlier of signing the initial engagement letter and beginning any audit, review, or attest procedures, including planning.
+
+</MultipleChoice>
+
 ---
 
 ## State Boards of Accountancy {/* #state-boards-of-accountancy */}
@@ -413,3 +578,109 @@ State boards license CPAs and may impose independence rules beyond those of the 
 Start every independence question by identifying the client. A public company means SOX, the SEC, and the PCAOB: look for prohibited services, missing preapproval, rotation, and cooling-off. A government or federal award recipient means GAGAS. An ERISA plan means the DOL rules. Otherwise, apply the AICPA Code and its conceptual framework.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. Kodiak proposes an arrangement with the firm that none of the specific provisions of the SEC's independence rule addresses. How does the SEC judge whether the arrangement impairs the firm's independence?
+
+- By whether the rule lists it, since unlisted arrangements are allowed
+  > The specific provisions are not a complete list. The SEC applies its general standard to circumstances the rule does not describe.
+- By whether Kodiak's audit committee approved the arrangement in advance
+  > Audit committee approval cannot make acceptable an arrangement that impairs independence under the general standard, just as it cannot permit a prohibited service.
+- [o] By whether a reasonable investor knowing all the facts would doubt its objectivity
+  > The SEC's general standard asks whether the auditor is, or a reasonable investor with knowledge of all relevant facts and circumstances would conclude it is not, capable of objective and impartial judgment on all issues in the engagement.
+- By whether the safeguards the firm applies reduce the threat it creates to an acceptable level
+  > Reducing threats to an acceptable level with safeguards is the AICPA Code's conceptual framework. The SEC asks how the relationship looks to a reasonable investor, guided by its four principles.
+
+The SEC's rule lists specific relationships and services that impair independence, but the list is not exhaustive. For anything else, the general standard applies: the auditor is not independent if it is not, or a reasonable investor with knowledge of all relevant facts and circumstances would conclude that it is not, capable of exercising objective and impartial judgment on all issues in the engagement. The four principles (no mutual or conflicting interest, no auditing one's own work, no acting as management or an employee, and no advocacy) guide that judgment.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is about to accept an initial engagement to audit Kodiak Partners, an issuer. Under PCAOB Rule 3526, what must the firm do before accepting the engagement?
+
+- [o] Describe relevant relationships to the audit committee in writing and discuss them
+  > Before accepting an initial engagement, Rule 3526 requires the firm to describe in writing to the audit committee all relationships that may reasonably be thought to bear on independence, discuss their potential effects, and document the discussion.
+- Confirm its independence orally to management at the planning meeting
+  > Rule 3526 communications go to the audit committee, not management, and the description of relationships must be in writing.
+- File a statement affirming its independence with the PCAOB
+  > Rule 3526 is a communication with the audit committee. Even the annual written affirmation of independence goes to the audit committee, not to the PCAOB.
+- Obtain written confirmation of the firm's independence from Kodiak's chief financial officer
+  > The firm, not the client's management, is responsible for its independence, and the communication runs from the firm to the audit committee.
+
+SOX puts the audit committee in charge of the auditor relationship, and PCAOB Rule 3526 makes independence part of that dialogue. Before accepting an initial engagement, and at least annually afterward, the firm describes in writing all relationships between the firm or its affiliates and the company or people in financial reporting oversight roles there that may reasonably be thought to bear on independence, discusses their potential effects with the audit committee, and documents the discussion. The annual communication also affirms in writing that the firm is independent.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Polar Inc., an issuer. A tax partner who works in the office where Polar's lead audit partner practices has never served Polar, never worked on its audit, and is not in the audit's chain of command. She retires from the firm, keeps no capital balance in it or influence over it, and receives only fixed payments from a fully funded retirement plan. Polar immediately hires her as its CFO. Which of the following is accurate?
+
+- The firm is not independent, because she was a covered person in the lead partner's office
+  > Her office made her a covered person for the investment rules while she was a partner. The employment cooling-off rule looks only at former members of the audit engagement team.
+- The firm is not independent until one year has passed since she left
+  > The one-year cooling-off period applies to people who were on the audit engagement team during the year before audit procedures began. She never was.
+- The firm is not independent unless Polar's audit committee approves the hire
+  > The SEC's rule does not make this hire depend on audit committee approval. What matters is that she never served on the audit team and has cut her financial ties to the firm.
+- [o] The firm is independent, because she was never on Polar's audit engagement team
+  > The cooling-off rule applies only to former members of the audit engagement team, and she has no influence over the firm, no capital balance, and only fixed retirement payments, as the SEC requires of a former partner in such a role.
+
+This question combines covered persons with the employment cooling-off period. Partners in the lead partner's office are covered persons for the SEC's investment rules, but the one-year cooling-off period for a former firm member who takes a financial reporting oversight role at an issuer applies only to people who were members of the audit engagement team during the year before audit procedures began. Any former partner in such a role must also have no influence over the firm, no capital balance, and no financial arrangement other than fixed payments, such as from a fully funded retirement plan. The retired tax partner meets those conditions and never served on the audit, so the firm remains independent.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners' audit committee is considering whether to preapprove tax compliance services from its auditor, Honeycomb & Hollow LLP. Under PCAOB Rule 3524, which of the following must the firm do before the committee preapproves the services?
+
+- Show that tax fees will not exceed 5% of the total fees for the year
+  > The 5% figure is the de minimis exception for services that were not recognized as nonaudit services at the start. It is not a cap on tax fees.
+- [o] Describe the scope and fees in writing and discuss the effects on independence
+  > Rule 3524 requires the firm to describe the scope of the service and its fee structure in writing, discuss with the committee the potential effects of the service on independence, and document the discussion.
+- Have the engagement quality reviewer approve the services before the committee
+  > The engagement quality reviewer evaluates the audit's significant judgments, not proposed services. Preapproval belongs to the audit committee.
+- Obtain the CFO's written agreement to take responsibility for overseeing the services
+  > Management oversight of a nonaudit service is what GAGAS requires before an auditor provides one. Rule 3524 concerns the firm's communication with the audit committee.
+
+This question combines the audit committee's preapproval role with the PCAOB's tax rules. Tax services are permitted for an issuer audit client within the PCAOB's limits, but the audit committee must preapprove them, and Rule 3524 governs what comes first: the firm describes in writing the scope of the service and its fee structure, discusses with the audit committee the potential effects of the service on the firm's independence, and documents the substance of that discussion. Rule 3525 sets the same steps for nonaudit services related to internal control over financial reporting.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is auditing Bear City's affordable housing program under Government Auditing Standards. A senior on the engagement team has campaigned publicly for years, as a private citizen, for the program to be abolished. Under GAGAS, which threat to independence does the senior's involvement create?
+
+- [o] Bias threat
+  > A bias threat is the threat that an auditor will, as a result of political, ideological, social, or other convictions, take a position that is not objective. Strong public opposition to the program under audit is that kind of conviction.
+- Advocacy threat
+  > Advocacy is one of the AICPA Code's categories, and it concerns promoting a client's interests. GAGAS has no advocacy category, and the senior opposes the program rather than promoting it.
+- Self-interest threat
+  > A self-interest threat comes from a financial or other interest in the outcome. The senior's problem is a conviction about the program, which GAGAS treats as a separate category.
+- Undue influence threat
+  > Undue influence comes from pressures by sources external to the audit organization. The convictions here are the senior's own.
+
+GAGAS sorts threats into seven categories. Five match the AICPA Code's: self-interest, self-review, familiarity, undue influence, and management participation. GAGAS replaces the Code's adverse interest and advocacy threats with bias and structural threats. A team member whose political, ideological, or social convictions about the program under audit are strong enough to affect objectivity creates a bias threat, which the auditor evaluates and, if it is significant, addresses, for example by removing the senior from the engagement.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, and has audited the Grizzly Industries 401(k) plan, which is subject to ERISA, for several years. Both audits are led from the firm's Chicago office. A tax partner in the firm's Denver office, who has never provided services to Grizzly or its plan and is not in the chain of command for either audit, owned Grizzly shares throughout the year. Is the firm independent of Grizzly under the SEC's rules and of the plan under the DOL's rules, respectively?
+
+- Yes; yes
+  > This applies the SEC's covered person test to the plan. The DOL's rules reach every partner of the firm, wherever he or she works.
+- [o] Yes; no
+  > Under the SEC's rules, a partner outside the lead partner's office with no role on the audit and no nonaudit work for Grizzly is not a covered person. Under the DOL's rules, every partner is a member of the firm, and her holding in the plan sponsor impairs independence.
+- No; yes
+  > This reverses the rules. The SEC limits its investment rules to covered persons, while the DOL reaches all partners.
+- No; no
+  > This treats every partner as a covered person under the SEC's rules. Only partners in the lead partner's office, along with the team, the chain of command, and people providing ten or more hours of nonaudit services, are covered.
+
+This question combines the SEC's covered persons with the DOL's definition of a member of the firm. The SEC's investment rules apply to the firm and its covered persons: the audit engagement team, the chain of command, others who provide ten or more hours of nonaudit services to the client, and partners in the lead partner's office. The Denver partner is none of these. The DOL's rules apply to every partner and shareholder employee of the firm, wherever they work, and reach the plan sponsor. Because the firm is a continuing auditor, the exception for a new auditor does not apply.
+
+</MultipleChoice>

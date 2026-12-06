@@ -188,6 +188,48 @@ Financial close and reporting is significant in every audit because every accoun
 
 </MultipleChoice>
 
+### Processes Behind Accounting Estimates {/* #processes-behind-accounting-estimates */}
+
+Some significant accounts come from an estimate rather than a stream of transactions: the allowance for credit losses, a warranty reserve, an inventory write-down. An estimate has a process too, and AU-C 540 (as revised by SAS 143) requires the auditor to understand it: how management identifies the need for estimates, how it selects the **methods**, **assumptions**, and **data** it uses, how it addresses estimation uncertainty, the controls over the process, and how management reviews the outcomes of past estimates. PCAOB AS 2501 has a similar requirement for issuers.
+
+The three inputs map neatly to what could go wrong. The **method** is the measurement technique, such as a spreadsheet model that applies a loss rate to each aging category; it can be the wrong technique or contain a broken formula. The **data** are the facts the method works on, such as the balances and invoice dates in the aging report; they can be incomplete or inaccurate. The **assumptions** are management's judgments about uncertain matters, such as how a coming slowdown will change loss rates; they can be unreasonable or biased. A well-designed process has a control over each: approval and protection of the model, agreement of the data to the ledger, and review of the assumptions by someone with the authority and expertise to challenge them. Comparing last year's estimate with what actually happened tells management, and the auditor, how good the process is.
+
+**Example:** Sloth Security's allowance spreadsheet applies a loss rate to each aging category. A staff accountant agrees the aging report's total to the receivables control account before using it, the formulas are locked, the CFO approves the loss rates and their adjustment for the economic forecast each quarter, and the controller compares last year's allowance with the write-offs that followed.
+
+<MultipleChoice>
+
+Bear Co. estimates its allowance for credit losses in a spreadsheet by applying a loss rate to each aging category of the receivables aging report that its ERP produces at month-end. Which control most directly addresses the risk that the data used in the estimate are incomplete?
+
+- [o] Agreeing the aging report's total to the receivables control account
+  > Agreeing the report's total to the general ledger shows that every receivable reached the aging, which addresses the completeness of the data the method uses.
+- The controller's review of the allowance as a percentage of receivables
+  > A ratio review looks at the result. A report missing some customers could still produce a ratio that looks reasonable, so it does not address the data directly.
+- The CFO's annual approval of the loss rates
+  > The loss rates rest on management's judgments, so approving them addresses the assumptions, not whether the aging is complete.
+- Locking the spreadsheet's formulas against changes
+  > Protecting the formulas addresses the method. A locked model still produces a wrong answer from incomplete data.
+
+AU-C 540 requires the auditor to understand how management makes its estimates, including the methods, assumptions, and data it uses and the controls over them. Each input has its own risk and its own control: the method (protected and approved formulas), the assumptions (review and approval of the loss rates management selects), and the data (agreeing the aging report to the receivables control account). Only the last addresses whether the data are complete.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries estimates its allowance for credit losses by sorting receivables into aging categories, applying a historical loss rate to each category in a spreadsheet, and adjusting the rates for management's forecast of economic conditions. In understanding this process under AU-C 540, which of the following is an assumption?
+
+- The receivables balances in each aging category
+  > The balances are data: facts the method works on, drawn from the receivables records.
+- The spreadsheet that multiplies each category by its rate
+  > The spreadsheet calculation is the method, the measurement technique that turns data and assumptions into an estimate.
+- [o] The adjustment for the forecast of economic conditions
+  > A forecast of future conditions is a judgment by management, which is what an assumption is. It is also the input most open to bias.
+- The invoice dates that determine each balance's age
+  > Invoice dates are data recorded in the system. They decide which category a balance falls in, but no judgment is involved.
+
+AU-C 540 has the auditor understand the methods, assumptions, and data management uses in making an estimate. The method is the measurement technique (here, the spreadsheet that applies rates to aging categories), the data are the facts it works on (balances and invoice dates), and assumptions are management's judgments about matters such as future conditions. The forecast adjustment is an assumption, and controls over it, such as review by someone with authority to challenge it, matter because judgments are where bias enters.
+
+</MultipleChoice>
+
 ---
 
 ## Documenting a Process {/* #documenting-a-process */}
@@ -394,6 +436,48 @@ A walkthrough confirms the auditor's understanding and supports conclusions on d
 
 </MultipleChoice>
 
+### When the Process Changes During the Year {/* #when-the-process-changes-during-the-year */}
+
+A walkthrough of one current transaction shows the process as it runs today. If the entity replaced a system or redesigned a process during the year, today's process is not the one that recorded the earlier months. Transactions processed under both versions end up in the financial statements, so the auditor's understanding has to cover each version that processed a significant class of transactions during the period, and the evaluation of design and implementation applies to the identified controls in each. The auditing standards list the installation of significant new IT systems related to financial reporting among the events and conditions that may indicate risks of material misstatement.
+
+The changeover is a step of its own. Data moved from the old system to the new one, such as open invoices, customer and vendor master records, inventory quantities, and ledger balances, can be lost, duplicated, or changed in the move. Typical **conversion controls** reconcile record counts and control totals from the old system to the new one at cutover, compare account balances before and after, clear the exception reports from the data load, and have someone independent of the project approve the results before the old system is retired.
+
+**Example:** Polar Inc. moved its billing from an old system to a new ERP on July 1. The auditor walks a November sale through the new ERP, updates its understanding of the old system by inquiry and by inspecting a March sale and the evidence of its controls, and inspects the July 1 reconciliation showing that the 4,812 open invoices and \$9,630,000 of receivables in the old system agreed to the new one.
+
+<MultipleChoice>
+
+Kodiak Corp., a nonissuer, replaced its purchasing and payables system on June 1. In October, the auditor walks a current purchase through the new system and concludes that its identified controls are effectively designed and implemented. Purchases are a significant class of transactions for the year ending December 31, and the auditor plans a substantive approach to them. What else should the auditor do about the process?
+
+- Nothing more, because the walkthrough shows the process now in use
+  > The walkthrough shows how purchases are processed since June 1. Purchases from January through May were processed in the old system, and they are in the financial statements too.
+- [o] Understand the old process and its controls for January through May
+  > The understanding must cover each version of the process that handled significant transactions during the period, so the auditor also understands the old system and evaluates the design and implementation of its identified controls.
+- Test the operating effectiveness of the old controls for January through May
+  > Tests of operating effectiveness are needed only if the auditor plans to rely on controls or substantive procedures alone are not enough. The auditor plans a substantive approach.
+- Treat January through May as a scope limitation, since the old system is retired
+  > The records of the old system, and the people who used it, are still available. Retiring a system does not by itself prevent the auditor from obtaining evidence.
+
+A walkthrough of a current transaction shows the process as it runs now. When the entity changes a system or process during the year, the transactions recorded before the change are processed differently, so the auditor's understanding and its evaluation of design and implementation cover each version that processed significant transactions during the period. The auditor also understands how data were moved from the old system to the new one, because the conversion is itself a point where misstatements can arise.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+When Ursa Security moved its receivables to a new ERP, the project team loaded 6,200 open invoices from the old billing system. Which control most directly addresses the risk that invoices were lost or changed in the conversion?
+
+- Training customer service clerks on the new ERP before go-live
+  > Training helps people use the new system correctly from the start. It does nothing to show that the invoices already in the old system arrived intact.
+- Restricting access to the new ERP to the employees who need it
+  > Access restrictions protect data once it is in the new system. They do not compare what was loaded with what was in the old one.
+- Having users sign off on test results for the new ERP's invoice layouts and reports
+  > Testing invoice layouts and reports checks how the new system works, not whether the converted data are complete and accurate.
+- [o] Reconciling invoice counts and totals from the old system to the new
+  > Agreeing the number of invoices and their total amount loaded into the new system to the same figures from the old system shows whether any were lost, duplicated, or changed in the move.
+
+A system change needs controls over the conversion of data as well as over the new system itself. The risk here lies in the move: invoices dropped, duplicated, or altered on their way from the old system to the new one. Reconciling record counts and control totals from the old system to the new one at cutover, and investigating every difference, addresses that risk directly. Training, access restrictions, and user testing all matter, but none of them would detect a missing invoice.
+
+</MultipleChoice>
+
 ---
 
 ## What Could Go Wrong {/* #what-could-go-wrong */}
@@ -441,6 +525,31 @@ At Grizzly Inc., accounts payable clerks choose the general ledger account for e
   > Grizzly does owe the law firm, so the liability is its obligation. Only the expense account the invoice was charged to is wrong.
 
 A what-could-go-wrong analysis links each step to an assertion. At posting, a purchase can be coded to the wrong account (classification) or the wrong period (cutoff). Here the amount, the period, and the purchase itself are all right; only the account is wrong, so classification is at risk. A sound design would add a control, such as default account coding by vendor or a review of the coding on invoices over a set amount.
+
+</MultipleChoice>
+
+### Nonroutine Transactions {/* #nonroutine-transactions */}
+
+The processes in this chapter handle **routine** transactions: thousands of sales, purchases, and payroll runs that pass through the same steps and controls every day. Some transactions do not. The sale of a building, the settlement of a lawsuit, a business acquisition, or a contract with unusual terms happens rarely, often at management's initiative, and is usually recorded by a manual journal entry outside the systems that process routine transactions.
+
+**Nonroutine transactions** are unusual in size or nature, so they occur infrequently, and they are more likely to be misstated. They involve more management intervention in choosing the accounting, more manual handling of the data, and more complex calculations or accounting principles, and their nature can make it hard for the entity to build effective controls over them. The routine controls the walkthrough examined never touch them. For each kind of nonroutine transaction the entity had during the year, the auditor asks how it is identified, who decides the accounting, how the entry is prepared, and who reviews it. Most of the controls that answer those questions are part of the financial close and the controls over journal entries described earlier, such as review of the supporting agreement and the proposed entry by someone with the expertise and independence to challenge it.
+
+**Example:** Ursa Security's revenue process is automated from order to ledger. This year Ursa also received \$2,000,000 to settle a patent lawsuit. The settlement never passed through the revenue process: the controller drafted the entry from the settlement agreement, and the CFO reviewed the agreement and the entry before it posted. That review is the control the auditor evaluates for the settlement.
+
+<MultipleChoice>
+
+Grizzly Inc. sold a warehouse building this year, its first property sale in a decade, and the controller recorded the sale and the gain with a manual journal entry. Grizzly's routine controls include the ERP's three-way match for purchases, a credit check on sales orders, and a monthly reconciliation of the receivables subledger. Which control would most directly address the risk that the sale is misstated?
+
+- The ERP's three-way match of invoices, receipts, and purchase orders
+  > The match works on vendor invoices in the purchasing process. The building sale never passes through it.
+- The credit check the ERP applies to every sales order
+  > The credit check applies to customer orders for goods. A property sale recorded by journal entry is outside the order-to-cash process.
+- The monthly reconciliation of the receivables subledger to the ledger
+  > The reconciliation compares two records of receivables. It says nothing about whether the gain on a building sale was computed and recorded correctly.
+- [o] The CFO's review of the sale agreement and the entry before posting
+  > Nonroutine transactions bypass the routine process controls. A review of the agreement and the proposed entry by someone with the expertise and independence to challenge it addresses the risk directly.
+
+Nonroutine transactions are unusual in size or nature and occur infrequently. They involve more management intervention, manual handling, and complex accounting, and they pass outside the routine processes and their controls. The controls that matter for them are usually in the financial close: review of the supporting documents and the proposed entry before it posts. None of Grizzly's routine controls touches the building sale.
 
 </MultipleChoice>
 
@@ -498,6 +607,162 @@ Preventive controls stop an error before it is recorded; detective controls find
 
 </MultipleChoice>
 
+### Controls in the Cash Receipts Process {/* #controls-in-the-cash-receipts-process */}
+
+Cash is the asset most easily stolen, so the cash receipts process leans hardest on segregation of duties: the people who handle customers' payments should not post them to customer accounts or reconcile the bank account. Many entities take custody out of their own hands with a **lockbox**: customers mail payments to a post office box the bank controls, and the bank deposits them and sends the entity a file of the remittances to apply. Where checks still arrive at the entity, the classic design is:
+
+1. Someone with no access to the accounting records opens the mail, lists each check on a **remittance list** (a prelisting), and restrictively endorses it "for deposit only" at once.
+2. The checks go to the cashier, who deposits them intact each day. The remittance advices go to accounts receivable, which posts the customer accounts from them and never handles the checks.
+3. Someone independent of both compares the remittance list with the validated deposit slip and with the postings, and someone who neither handles cash nor posts receivables reconciles the bank account.
+4. Customer statements are sent by someone outside receivables, and customers' questions about their balances go to that person.
+
+Each step answers a what-could-go-wrong. Listing and endorsing checks on arrival makes a stolen check visible before it is recorded anywhere. Depositing intact each day lets the bank's record serve as a check on the list. Comparing the list with the deposit and the postings exposes [lapping](../auditing-specific-accounts-and-transactions/auditing-cash-and-investments.md#lapping), in which a clerk steals one customer's payment and covers it with the next customer's. Independent statements bring out payments a customer made that never reached its account.
+
+**Example:** At Honey Entertainment, the receptionist opens the mail, lists and endorses each check, and sends the checks to the cashier and the remittance advices to the receivables clerk. Each afternoon the assistant controller compares the list with the bank's deposit record and the day's postings. No one person could take a check and hide it.
+
+<MultipleChoice>
+
+At Kodiak Corp., a mailroom employee lists each customer check received and restrictively endorses it. The checks go to the cashier for deposit, and the list goes to the receivables clerk for posting. Each day, the assistant controller, who handles neither cash nor receivables, compares the list with the validated deposit slip. Which misstatement is this comparison most likely to detect?
+
+- [o] A check listed in the mailroom but missing from the day's deposit
+  > The list records every check when it arrives, and the deposit slip records what reached the bank. A check that the cashier, or anyone after the mailroom, diverted shows up as a difference between the two.
+- A payment the receivables clerk posted to the wrong customer's account in the subledger
+  > The comparison covers the list and the deposit, not the postings. Catching a misposting would take a comparison with the postings or customer statements sent independently.
+- A customer check that the bank returns unpaid after the deposit
+  > A check returned for insufficient funds was listed and deposited, so the list and the deposit agree. The bank's notice of the returned check reveals it.
+- A shipment that was never billed to the customer
+  > An unbilled sale produces no payment to list or deposit. Completeness of billing is addressed by a review of shipments with no matching invoice.
+
+The cash receipts process relies on segregation of duties: the mailroom lists and endorses checks, the cashier deposits them intact, receivables posts from the remittance advices, and someone independent compares the records. Comparing the remittance list with the validated deposit slip shows whether every check received reached the bank. A comparison of the list with the postings, and statements sent to customers by someone outside receivables, address errors in posting.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. has its customers mail their payments to a lockbox at its bank. The bank deposits the checks and sends Polar a daily file of the remittances, which the ERP uses to apply payments to open invoices. Which risk does the lockbox most directly reduce?
+
+- Payments applied to the wrong customer invoices
+  > Payments still have to be applied from the bank's file, and an application error can occur with or without a lockbox. The lockbox changes who receives the checks.
+- [o] Employees diverting customer checks before they are recorded
+  > With a lockbox, checks go straight to the bank, and Polar's employees never handle them. That removes custody of incoming cash from the entity, the point at which checks are most easily stolen.
+- Customers failing to pay balances that are past due
+  > How customers pay does not make them pay on time. Collection risk is addressed by credit approval and follow-up on past-due accounts.
+- Receivables being reported at more than their collectible amount
+  > Collectibility is a valuation matter addressed by credit controls and the allowance. A lockbox speeds and protects collections but does not make the balances more collectible.
+
+Cash is the asset most easily stolen, so the cash receipts process separates custody of receipts from recording them and reconciling the bank account. A lockbox goes further: customers pay the bank directly, the bank deposits the checks, and the entity receives a file of remittances to apply. No employee handles the checks, so the risk that receipts are diverted before they are recorded drops sharply. Controls over applying the payments and over collectibility are still needed.
+
+</MultipleChoice>
+
+### Controls in the Payroll Process {/* #controls-in-the-payroll-process */}
+
+Payroll divides into four functions, and a sound design keeps them apart:
+
+| Function | Performed by | Key controls |
+|---|---|---|
+| Personnel | Human resources | Approves hires, pay rates, and terminations; alone can change the employee master file |
+| Timekeeping | Employees and supervisors | Hours captured by the timekeeping system; supervisors approve their staff's hours |
+| Payroll preparation | Payroll department | Pay calculated from approved hours and master-file rates; payroll cannot change the master file |
+| Payment | Treasury | Releases the net pay transfer; reconciles the payroll bank account; follows up on unclaimed pay |
+
+Two risks drive most of the design. Pay can go to **people who do not work for the entity**: a fictitious employee added to the file, or a terminated employee never removed, which misstates the occurrence of payroll expense. HR's exclusive control of the master file, prompt processing of terminations, and a periodic comparison of the payroll register with HR's list of active employees address that risk. Pay can also be **wrong in amount**, through unapproved hours or unauthorized rate changes. Supervisors' approval of hours, and review of the master file's change log by someone outside payroll, address that one. A department manager's review of each pay run's register for her own staff catches both after the fact, because she knows who works for her and roughly what each person earns.
+
+**Example:** Cub Entertainment's HR system sends hires, rate changes, and terminations to payroll electronically, and payroll staff have read-only access to the master file. Each quarter, an HR analyst compares the payroll register with HR's list of active employees and investigates every name that appears on one but not the other.
+
+<MultipleChoice>
+
+Human resources at Sloth Security recorded an employee's resignation in March, but the notice to the payroll department was lost, and the former employee kept receiving direct deposits through June. Which control would most directly have detected the problem?
+
+- Recalculation of gross pay and withholdings for a sample of employees each period
+  > Recalculation checks the arithmetic. A former employee's pay is computed correctly from the rate and hours in the file, so it would pass.
+- Approval of pay rate changes by human resources before they take effect
+  > Rate approval addresses the amount paid to employees. No rate changed here; the problem is paying someone who is no longer an employee.
+- Monthly reconciliation of the payroll bank account to the bank statement
+  > The bank paid exactly what payroll sent, so the reconciliation would show no difference.
+- [o] Comparison of the payroll register with HR's list of active employees
+  > The former employee is on the payroll register but not on HR's list of active employees. Comparing the two finds exactly that kind of difference.
+
+Payroll's main risks are paying people who do not work for the entity and paying the wrong amounts. A terminated employee left on the payroll misstates the occurrence of payroll expense. Prompt processing of terminations prevents it, and a periodic comparison of the payroll register with HR's active employee list, or a manager's review of the register for her own staff, detects it when the notice goes astray.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' hourly employees record their time in a timekeeping system, and the payroll department calculates pay from the hours recorded and the rates in the employee master file. Which control most directly addresses the risk that employees are paid for hours they did not work?
+
+- [o] Supervisors approve each employee's recorded hours before payroll runs
+  > A supervisor knows who worked and for how long. Approving the hours before pay is calculated prevents payment for time that was not worked.
+- Human resources approves each employee's pay rate before it enters the master file
+  > Rate approval addresses whether the rate is authorized. Pay for unworked hours can be calculated at a properly approved rate.
+- Treasury reconciles the payroll bank account each month
+  > The reconciliation shows that the bank paid what payroll sent. It cannot tell whether the hours behind each payment were worked.
+- Payroll recalculates net pay from gross pay and withholdings
+  > Recalculating net pay checks the deductions, not the hours that produced gross pay.
+
+Payroll divides into personnel, timekeeping, payroll preparation, and payment, with controls in each. The amount paid is right only if both the hours and the rate are right. Supervisors' approval of hours addresses the hours, and HR's approval of rates and its exclusive control of the master file address the rate. Each control addresses only its own part of the calculation.
+
+</MultipleChoice>
+
+### Controls in the Inventory and Production Process {/* #controls-in-the-inventory-and-production-process */}
+
+For a manufacturer, the inventory process follows goods as they move: received into the storeroom, issued to production, completed as finished goods, and shipped. Each move should leave a record, and each record is only as good as the authority behind the move.
+
+- **Materials requisitions.** The storeroom releases materials only against an approved, prenumbered requisition tied to a production order, so nothing leaves without being charged to a job.
+- **Move tickets and production reports.** Completed units go to the finished goods warehouse on prenumbered move tickets or system scans, the warehouse acknowledges receipt, and accounting accounts for the numerical sequence, so no completed units go unrecorded.
+- **Perpetual records and counts.** The perpetual records are kept by people without custody of the goods, and people independent of both compare them with physical counts. Differences are investigated and approved before the records are adjusted.
+- **Standard costs.** Production is costed from approved standards, and significant variances are investigated, which can reveal wrong quantities or costs.
+- **Physical safeguards.** Storerooms are locked, and only storeroom staff may enter.
+
+**Example:** Grizzly Inc.'s ERP lets the storekeeper issue raw materials only against a supervisor's approved requisition that names an open production order. The storekeeper scans each item as it leaves, and the ERP charges the order automatically, so the materials used and the costs recorded come from the same transaction.
+
+<MultipleChoice>
+
+At Panda Industries, the storekeeper issues raw materials to the production floor whenever a supervisor phones in a request, and records the day's issues from memory at the end of each shift. Which control would most directly address the risk that materials leave the storeroom without being charged to production?
+
+- Locking the finished goods warehouse and limiting access to it
+  > This protects completed goods. The risk is in the raw materials storeroom, where materials leave on a phone call.
+- Investigating material usage variances from standard each month
+  > A variance analysis works on the quantities charged to production. It is too broad and too late to make sure each issue is recorded when the materials leave.
+- [o] Issuing materials only against approved, prenumbered requisitions
+  > An approved requisition authorizes each issue and documents it as it happens, and accounting for the prenumbered forms shows that every issue was charged to production.
+- Comparing the raw materials perpetual records with a physical count at year-end
+  > A count would reveal a shortage at year-end, long after the fact, and could not show which jobs the missing materials went to.
+
+In the inventory and production process, each movement of goods should be authorized and recorded when it happens. Materials requisitions authorize issues from the storeroom and charge them to production orders; move tickets record transfers to finished goods; perpetual records kept apart from custody are compared with counts; and variances from standard are investigated. Panda's phone requests leave no record at the moment of issue, so an approved, prenumbered requisition is the direct fix.
+
+</MultipleChoice>
+
+### Controls Over Property and Equipment {/* #controls-over-property-and-equipment */}
+
+Property and equipment transactions are few but large, so the process relies less on automated transaction controls and more on authorization and periodic checks:
+
+- **Capital budget and approval.** Purchases over a threshold need approval against an approved capital budget, with the largest going to the board.
+- **Capitalization policy.** A written threshold and criteria decide what is capitalized and what is expensed, and accounting reviews the coding of large repair and maintenance invoices.
+- **Fixed asset register.** A subledger lists each asset's cost, location, tag number, useful life, and accumulated depreciation, and is reconciled to the general ledger.
+- **Disposals.** Sales and retirements need written authorization, and a notice of each goes to accounting, which removes the asset from the register.
+- **Physical verification.** Periodically, someone independent of the people who use the assets compares the register with the assets on hand, in both directions.
+
+The last control catches what the others miss. An asset scrapped or stolen without a disposal notice stays on the register and goes on being depreciated, a problem of **existence**. Tracing from the floor to the register finds assets that were bought but never recorded, often because their cost was expensed, a problem of **completeness**. The reconciliation of the register to the general ledger finds neither, because the register and the ledger still agree with each other.
+
+**Example:** Honey Entertainment tags each asset when it arrives. Each year, internal audit visits two locations, traces register entries to tagged assets and tagged assets back to the register, and sends every difference to accounting to investigate.
+
+<MultipleChoice>
+
+Sloth Security's fixed asset register lists 2,400 tagged items. Plant staff sometimes scrap worn-out equipment without telling accounting. Which control most directly addresses the risk that the register includes assets that no longer exist?
+
+- Approval of capital purchases under the annual capital budget
+  > Capital budget approval controls what is bought. It does nothing about assets that leave without a record.
+- A written policy setting the threshold for capitalizing purchases
+  > A capitalization policy decides what goes on the register in the first place, not whether recorded assets are still there.
+- [o] Periodically tracing assets on the register to the plant floor
+  > Comparing the register with the assets actually on hand finds items that were scrapped without a disposal notice, which addresses the existence of property and equipment.
+- Reconciling the fixed asset register to the general ledger monthly
+  > The scrapped assets remain in both the register and the ledger, so the two still agree. A reconciliation finds differences between two records, not an error that both records share.
+
+Property and equipment controls rely on authorization and periodic checks: a capital budget, a capitalization policy, a fixed asset register reconciled to the ledger, authorized disposals, and physical verification. When disposals go unreported, only a comparison of the register with the assets on hand will catch them, and the auditor's own existence procedures follow the same direction, from the register to the floor.
+
+</MultipleChoice>
+
 ---
 
 ## The Risk and Control Matrix {/* #the-risk-and-control-matrix */}
@@ -537,6 +802,48 @@ Kodiak Corp.'s policy manual says the controller approves every manual journal e
   > A control that exists, even with a narrower reach than documented, belongs in the matrix with an accurate description. Leaving it out would hide both the control and the gap.
 
 A risk and control matrix links each what-could-go-wrong and its assertion to the control that addresses it, described well enough to evaluate and test: who performs it, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. Each control should be described as it actually operates. Kodiak's approval covers only entries over \$50,000, so the matrix should say so, and the auditor evaluates whether the unreviewed entries leave a risk unaddressed.
+
+</MultipleChoice>
+
+### Choosing the Controls to Test {/* #choosing-the-controls-to-test */}
+
+A matrix often shows more than one control for a risk, and one control can appear on several rows. When the auditor tests controls, it does not test everything on the matrix. AS 2201 states the rule for an integrated audit: the auditor tests the controls that are **important to its conclusion** about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. It is not necessary to test every control related to a relevant assertion, or to test **redundant** controls, unless redundancy is itself a control objective. Auditors often call the controls they select **key controls**.
+
+Three habits guide the choice. Prefer a control that addresses the risk directly and precisely over one that touches it only broadly, such as a review of totals against budget. Prefer a control that covers several assertions or locations at once, which makes the testing more efficient. And weigh the evidence each would need: an automated control backed by effective general IT controls may need only one test, while a manual control needs a sample across the period. In a financial statement audit the logic is the same, applied to the controls the auditor plans to rely on.
+
+**Example:** Grizzly's matrix shows two controls over invoices paid for goods not received: the automated three-way match and a monthly review of purchases by department against budget. The match addresses each invoice directly and precisely; the budget review would catch only large, sustained overbilling. The auditor selects the match as the key control, tests it and the general IT controls behind it, and does not test the budget review.
+
+<MultipleChoice>
+
+In its integrated audit of Polar Inc., an issuer, the auditor's risk and control matrix shows three controls over the occurrence of purchases: an automated three-way match on every invoice, the AP supervisor's weekly review of payments over \$100,000, and a monthly comparison of purchases by department with budget. The auditor concludes that the match, supported by effective general IT controls, sufficiently addresses the risk by itself. Under AS 2201, which controls must the auditor test for this assertion?
+
+- All three, because each is mapped to the assertion in the matrix
+  > AS 2201 does not require testing every control related to an assertion. Controls that are redundant to the one the conclusion rests on need not be tested.
+- [o] The match, because it is the control important to the conclusion
+  > The auditor tests the controls important to its conclusion that the risk is sufficiently addressed. Here the conclusion rests on the match, so the match, along with the general IT controls that support it, is what the auditor tests.
+- The two manual controls, because an automated control needs no testing
+  > An automated control still needs testing, though often less of it when general IT controls are effective. Its being automated is a reason to choose it, not to skip it.
+- The budget comparison, because it covers every department's purchases
+  > Breadth is not precision. A comparison of totals with budget would catch only large patterns, so it is a weak basis for concluding on each invoice.
+
+AS 2201 directs the auditor to test the controls that are important to its conclusion about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. It is neither necessary to test all controls related to an assertion nor to test redundant controls, unless redundancy is itself a control objective. A precise automated control with effective general IT controls behind it is often the most efficient key control to test.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honey Entertainment's auditor plans to rely on controls to reduce substantive testing of the accuracy of sales prices. The risk and control matrix maps four controls to that assertion. Which should the auditor select as the key control to test?
+
+- [o] The ERP's pricing of every order from the approved price master
+  > The automated pricing control addresses the accuracy of every price directly and precisely, and with effective general IT controls it may need only one test.
+- The CFO's quarterly review of gross margin by product line
+  > A margin review is broad and indirect. Many pricing errors would be too small, or too scattered, to move the margin enough to be noticed.
+- The controller's monthly review of total sales against budget
+  > A comparison of totals with budget is the least precise of the four. It would not find individual pricing errors.
+- The monthly reconciliation of the receivables subledger to the ledger
+  > A wrong price flows into both the subledger and the ledger, so the reconciliation does not address price accuracy at all.
+
+When several controls are mapped to the same assertion, the auditor selects the ones that matter to its conclusion, preferring controls that address the risk directly and precisely and that are efficient to test. The automated pricing control acts on every order at the exact price; the reviews of margin and budget operate on totals and would miss most errors; and the reconciliation does not address price accuracy at all.
 
 </MultipleChoice>
 
@@ -1063,3 +1370,177 @@ When clerks can both change customer records and issue credits, a clerk could gi
 7. **Not on its own.** The auditor can evaluate the new setting's design and implementation, for example by inspecting it and walking an established customer's over-limit order through, and relying on it would also take a test of its operation in December. But a check that started on December 1 does nothing about balances customers had already run up, including amounts past due from earlier in the year. And the design stays weak while clerks can change the limits it checks against (C3): a check against a limit the clerk can raise is not independent. Control risk for valuation stays at the maximum, and the planned substantive work on the balances and the allowance goes ahead.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+In Bear Co.'s order-to-cash process, which of the following steps is the authorization stage of a sale?
+
+- A customer emails a purchase order for 120 tents
+  > The customer's order is the event that starts the transaction, which is initiation.
+- [o] The credit manager releases an order held over the credit limit
+  > Releasing a held order approves the sale on credit. Credit approval is the authorization stage of order to cash.
+- A clerk enters the order as a sales order in the ERP
+  > Entering the order in the system is recording the transaction.
+- The ERP prices the order, posts the invoice, and summarizes sales in the ledger
+  > Pricing, posting, and summarizing are the system's processing of a transaction that has already been authorized and recorded.
+
+Every business process has the same skeleton. A transaction is initiated (the customer's order), authorized (credit is approved), recorded (the sales order and invoice are entered), processed (the system prices, posts, and summarizes it), and reported (it reaches the general ledger, the financial statements, and the disclosures). Identifying the stage of each step tells the auditor what could go wrong there: an authorization step guards against transactions the entity should not accept.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ursa Security's purchase-to-pay process passes through purchasing, receiving, accounts payable, and treasury, and through three separate IT systems. The auditor wants documentation that shows at a glance where each hand-off between departments and systems occurs. Which form of documentation is best suited?
+
+- [o] A process diagram with a lane for each department and system
+  > A process diagram with a lane for each department or system shows every activity in its lane, so each hand-off appears where the flow crosses from one lane to another.
+- A narrative that describes each step of the process in the order it occurs
+  > A narrative is easy to write but hard to scan, and a hand-off can hide in the middle of a paragraph. It suits simple processes better than one that crosses four departments.
+- A list of the general ledger accounts the process affects
+  > A list of accounts shows where the process ends up, not how transactions move or who handles them along the way.
+- The policy manual's description of the purchasing approvals
+  > A policy manual describes how the process is supposed to work, and only part of it. The documentation should show the process as it actually operates.
+
+Narratives, flowcharts, and process diagrams each have a use. A narrative suits simple processes and judgment-heavy steps; a flowchart shows sequence and decisions at a glance; and a process diagram, often with a lane for each department or system, suits processes that cross several departments and systems. Whatever the form, the documentation should run from initiation to the statements and show the IT applications, the interfaces, and the points where controls operate.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s auditor plans to test the allowance for credit losses by recomputing it from the ERP's year-end receivables aging report and selecting past-due balances from the report for further testing. Before using the report as audit evidence, what should the auditor do?
+
+- Nothing, because the report comes directly from the ERP system
+  > A system report is only as reliable as its data and logic. A report that leaves out some customers or ages balances wrongly would mislead every test built on it.
+- Ask the credit manager whether the report is accurate
+  > Inquiry of the people who use the report does not show that it is complete and accurate.
+- Compare the allowance with the prior year's allowance
+  > A comparison with last year tests the result for reasonableness. It does not validate the report the recomputation and the sample are drawn from.
+- [o] Obtain evidence that the report is complete and accurate
+  > Before using information produced by the entity, the auditor obtains evidence of its completeness and accuracy, for example by agreeing the report's total to the receivables control account and testing how it ages balances, or by testing the controls over it.
+
+This question combines information produced by the entity with the process behind an estimate. The aging report is the data in Bear's allowance process, and the auditor plans to use it twice: to recompute the estimate and to select items to test. Before doing either, the auditor needs evidence that the report is complete and accurate, either directly (agreeing its total to the ledger and testing its aging logic) or through the controls that produce it, such as management's own agreement of the aging to the receivables control account.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Honey Entertainment's cash receipts process, which combination of duties for a single employee creates the greatest risk that a customer's payment is stolen and concealed?
+
+- Depositing checks and preparing the bank deposit slip
+  > Preparing the deposit slip is part of making the deposit, so both duties are custody. The remittance list and the bank's record still check them.
+- Opening the mail, listing each check, and endorsing it for deposit only
+  > Listing and endorsing checks on arrival is itself a control. The mail opener has no access to the records, so a stolen check would surface when the customer's account showed it unpaid.
+- [o] Depositing checks and posting payments to customer accounts
+  > Custody of receipts combined with recordkeeping lets one person take a payment and hide the theft in the customer accounts, for example by lapping.
+- Reviewing the aging and following up on past-due accounts
+  > Reviewing the aging and pursuing past-due accounts is a credit function with no custody of cash.
+
+This question combines the cash receipts process with segregation of duties. Separating authorization, recordkeeping, and custody keeps any one person from both taking an asset and hiding it. In cash receipts, the critical split is between handling customers' payments and posting them to customer accounts: an employee who does both can divert a check and conceal it by lapping or by recording a false credit.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Which of the following controls in Cub Entertainment's payroll process is detective and addresses payments to people who do not work for Cub?
+
+- Only human resources can add employees to the payroll master file
+  > Restricting additions to the master file stops a fictitious employee from being set up, so it is preventive.
+- Supervisors approve each employee's hours before payroll runs
+  > Approving hours before pay is calculated is preventive, and it addresses the hours paid more than whether the person is an employee.
+- The system rejects any week's hours above 80 for one employee
+  > A limit check stops an unreasonable entry before it is processed, so it is a preventive control over accuracy.
+- [o] Managers review each pay run's register for their own staff
+  > The review takes place after the pay run, so it is detective, and a manager would notice a name on the register that does not belong to her department.
+
+This question combines payroll controls with the difference between preventive and detective controls. Preventive controls stop an error before it is recorded, as HR's exclusive control of the master file, supervisors' approval of hours, and limit checks do. Detective controls find errors afterward, in time to correct them. A manager's review of the register for her own staff after each pay run is detective and catches both fictitious and terminated employees.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At Kodiak Corp.'s plant, completed units move to the finished goods warehouse on prenumbered move tickets, and each week accounting accounts for the numerical sequence of the tickets and investigates any missing number. Which assertion about finished goods inventory does this control most directly address?
+
+- Existence
+  > Existence is about whether recorded goods are really there, which a comparison of the records with a physical count addresses. Accounting for the sequence looks for transfers that were never recorded.
+- [o] Completeness
+  > A missing ticket number means a transfer may never have been recorded. Investigating every gap makes sure all completed units reach the finished goods records.
+- Accuracy, valuation, and allocation
+  > The sequence check does not test the quantities or costs on each ticket. Standard costs and variance reviews address those.
+- Rights and obligations
+  > Whether Kodiak owns the goods is not in question. The control is about whether each transfer is recorded.
+
+This question combines the inventory and production process with what-could-go-wrong analysis. Prenumbered documents are a completeness control: when someone independent accounts for the full sequence and investigates gaps, every movement the documents represent reaches the records. Existence is addressed in the other direction, by comparing the records with the goods on hand.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP performs an integrated audit of Polar Inc., an issuer, and a financial statement audit of Panda Industries, a nonissuer. For Panda, the firm plans a fully substantive approach, and substantive procedures alone can provide sufficient evidence for every assertion. For the controls over revenue, what must the firm evaluate or test on the Polar audit and on the Panda audit, respectively?
+
+- Design and implementation only; design and implementation only
+  > This understates the integrated audit. AS 2201 requires the auditor to test the operating effectiveness of the controls important to its conclusion for each relevant assertion.
+- Design and implementation only; design and operating effectiveness of key controls
+  > This reverses the two audits. Testing operating effectiveness is required in the integrated audit, not in a fully substantive nonissuer audit.
+- [o] Design and operating effectiveness of key controls; design and implementation only
+  > In the integrated audit, the auditor tests the design and operating effectiveness of the controls important to its conclusion for each relevant assertion. In Panda's audit, the auditor evaluates the design and implementation of the identified controls and need not test their operation.
+- Design and operating effectiveness of key controls; design and operating effectiveness of key controls
+  > This applies the integrated audit's requirement to Panda. A nonissuer auditor tests operating effectiveness only when relying on controls or when substantive procedures alone are not enough.
+
+This question combines the standards on walkthroughs, the choice of key controls, and the line between design and implementation and operating effectiveness. In every audit, the auditor evaluates the design and implementation of the controls it identifies. Testing operating effectiveness is required when the auditor relies on controls, when substantive procedures alone are not enough, and in an integrated audit, where AS 2201 calls for tests of the controls important to the conclusion on each relevant assertion.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Each night, Kodiak Corp.'s interface sends the day's shipments from its warehouse system to its ERP for invoicing and writes any rejected shipment to an error log. The billing supervisor, who is independent of shipping, reviews the log and corrects every rejected record, but she does so about three weeks after each month's books are closed, and the corrections are recorded in the following month. On which design question is the control weakest?
+
+- Coverage
+  > The log captures every rejected shipment, and the supervisor reviews all of them, so the control reaches the whole population.
+- Performer
+  > The supervisor is independent of shipping, so she is not checking her own work.
+- [o] Timing
+  > Corrections arrive after each month is closed, so shipments rejected in late December would be missing from the year-end statements, misstating the completeness and cutoff of revenue and receivables.
+- Follow-up
+  > Every rejected record is investigated and corrected, so follow-up is sound. The problem is when that happens.
+
+This question combines hand-offs between systems with the design questions. An interface is a hand-off, where transactions can be lost, so a review of its error log is a sensible control. But a control is effectively designed only if it operates early and often enough for errors to be corrected before they reach the statements. Kodiak's review covers every rejected record and is performed by an independent supervisor, but it runs too late: errors from the last weeks of the year are corrected only in the next year.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' monthly review of slow-moving inventory is properly designed: the reviewer is to compare each item's recent sales with its quantity on hand and propose write-downs. Since a staff change, the review has been performed by a newly hired clerk with no training in inventory valuation. She signs the review each month but cannot judge which items are obsolete. How should the auditor classify the finding?
+
+- [o] A deficiency in operation, because the performer lacks the needed competence
+  > A deficiency in operation includes a properly designed control performed by someone who lacks the authority or competence to perform it effectively.
+- A deficiency in design, because the control assigns the review to the wrong person
+  > The design is sound: the review is assigned to a reviewer who is expected to judge obsolescence. The problem is who actually performs it.
+- No deficiency, because the review is signed each month as designed
+  > A signature shows that someone looked at the review, not that the review was effective. A performer who cannot judge obsolescence leaves the control ineffective.
+- No deficiency, because obsolescence is tested substantively at year-end
+  > Substantive procedures respond to the deficiency; they do not remove it. The control itself does not operate effectively.
+
+AU-C 265 distinguishes two kinds of deficiency. A deficiency in design exists when a necessary control is missing or an existing control would not meet its objective even if it operated as designed. A deficiency in operation exists when a properly designed control does not operate as designed, or when the person performing it lacks the authority or competence to perform it effectively. Panda's review is well designed but is performed by someone who cannot do it, so it is a deficiency in operation, and control risk for the valuation of inventory stays at the maximum.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In the Bear Co. case, the billing supervisor's review of the shipments-not-invoiced report (C5) has not been performed since August 21. Which year-end procedure most directly addresses the risk that this control was meant to cover?
+
+- Vouching a sample of recorded sales invoices to shipping documents
+  > Vouching from invoices to shipments tests whether recorded sales occurred. It starts from the recorded population, so it cannot find shipments that were never billed.
+- [o] Matching the year's warehouse shipments to ERP invoices with data analytics
+  > The risk is unbilled shipments, a completeness and cutoff risk. Starting from every shipment in the warehouse system and looking for a matching invoice tests in the right direction and covers the whole population.
+- Confirming a sample of receivables balances with customers
+  > A confirmation asks customers about the balances Bear recorded. An unbilled shipment is not in any recorded balance, so customers are unlikely to report it.
+- Testing the controller's monthly receivables reconciliations for the last quarter of the year
+  > An unbilled sale is in neither the subledger nor the ledger, so the reconciliation cannot detect it, as the case itself points out.
+
+This question combines the Bear Co. case with the direction of testing for completeness. C5 was designed to catch shipments lost between the warehouse system and the ERP, and with the review not performed, control risk for completeness and cutoff is at the maximum. The substantive response must start from the population that should have been recorded, the warehouse system's shipments (after testing the completeness of that data), and look for a matching invoice for each. Procedures that start from recorded sales or balances cannot find what was never recorded.
+
+</MultipleChoice>
