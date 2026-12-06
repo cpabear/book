@@ -1,27 +1,25 @@
-/* Search button in the navbar: no border or fill at rest, for a clean bar.
-   Its icon and label take the navbar link color, like the round "Aa", color
-   mode, and GitHub buttons beside it, and it takes the same soft gray on
-   hover. On phones, where the label is hidden, it is one of those round
-   buttons. */
+/* Search button in the navbar: a round 2rem icon button, like the "Aa",
+   color mode, and GitHub buttons beside it, in the navbar link color with
+   the same soft gray on hover. The keyboard shortcut is shown in the search
+   window instead. */
 :global(.navbar__items--right) > :global([class*="navbarSearchContainer"]) {
   padding-left: 0.25rem;
 }
 
 .searchButton {
+  -webkit-tap-highlight-color: transparent;
   display: flex;
   align-items: center;
-  gap: 6px;
+  justify-content: center;
+  width: 2rem;
   height: 2rem;
-  padding: 0 10px;
+  padding: 0;
   background: transparent;
   border: none;
-  border-radius: 1rem;
+  border-radius: 50%;
   cursor: pointer;
   color: var(--ifm-navbar-link-color);
-  font-family: inherit;
-  font-size: 0.875rem;
   transition: background-color var(--ifm-transition-fast);
-  white-space: nowrap;
 }
 
 .searchButton:hover {
@@ -31,52 +29,6 @@
 .searchButton:focus-visible {
   outline: 2px solid var(--ifm-color-primary);
   outline-offset: 2px;
-}
-
-.searchIcon {
-  flex-shrink: 0;
-}
-
-.searchLabel {
-  display: none;
-}
-
-@media (max-width: 767px) {
-  .searchButton {
-    width: 2rem;
-    padding: 0;
-    justify-content: center;
-  }
-
-  .searchIcon {
-    width: 20px;
-    height: 20px;
-  }
-}
-
-@media (min-width: 768px) {
-  .searchLabel {
-    display: inline;
-  }
-}
-
-/* The shortcut hint is quiet text, with no box around it */
-.searchKbd {
-  display: none;
-  padding: 0;
-  border: none;
-  background: none;
-  box-shadow: none;
-  color: var(--ifm-color-emphasis-600);
-  font-family: inherit;
-  font-size: 0.75rem;
-}
-
-@media (min-width: 900px) {
-  .searchKbd {
-    display: inline;
-    margin-left: 4px;
-  }
 }
 
 /* Modal overlay */
@@ -141,6 +93,27 @@
   display: none;
 }
 
+/* The shortcut that opens search (Ctrl K, or the Command key on Apple
+   devices): quiet text with no box, so it does not read as a button like Esc.
+   Hidden on touch screens, which have no keyboard to press it on. */
+.shortcut {
+  flex-shrink: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  box-shadow: none;
+  color: var(--ifm-color-emphasis-600);
+  font-family: inherit;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+@media (hover: none) {
+  .shortcut {
+    display: none;
+  }
+}
+
 .closeButton {
   flex-shrink: 0;
   background: transparent;
@@ -197,8 +170,11 @@
   margin-bottom: 4px;
 }
 
+/* Excerpts are chapter text, so they are set in the body serif like the
+   chapters, at 14.5px. Titles stay in Inter. */
 .resultExcerpt {
-  font-size: 0.825rem;
+  font-family: var(--cpab-font-body);
+  font-size: 0.90625rem;
   color: var(--ifm-color-emphasis-700);
   line-height: 1.5;
   overflow: hidden;
