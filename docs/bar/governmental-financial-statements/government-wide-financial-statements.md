@@ -88,6 +88,31 @@ Discretely presented component units are reported to the right of the total prim
 
 </MultipleChoice>
 
+### Balances With Fiduciary Funds {/* #balances-with-fiduciary-funds */}
+
+Because fiduciary activities are left out of the government-wide statements, a balance between one of the government's own funds and a fiduciary fund has no partner inside those statements. The general fund may owe the pension trust fund employer contributions for the last month of the year, or a custodial fund may owe the general fund a fee for collecting taxes on behalf of other governments. In the fund statements, these appear as amounts due to or from other funds.
+
+In the government-wide statement of net position, GASB 34 reports amounts receivable from or payable to fiduciary funds as receivables from and payables to **external parties**, not as internal balances. They are not eliminated, because the fiduciary fund on the other side is not in the statements.
+
+For example, at June 30 Bear City's general fund owes its employees' pension trust fund \$300,000 of employer contributions for June. The general fund reports a \$300,000 liability due to the pension trust fund. In the government-wide statement of net position, governmental activities report the \$300,000 as a payable to an outside party, and nothing offsets it, because the pension trust fund's \$300,000 receivable appears only in the fiduciary fund statements. Compare a \$300,000 balance between the general fund and the water utility, an enterprise fund: that one is an internal balance, which offsets to zero in the total column.
+
+<MultipleChoice>
+
+At June 30, Year 2, Bear City's general fund owes the city's employees' pension trust fund \$300,000 of employer contributions for June, which it will pay in July. The general fund also owes the water utility, an enterprise fund, \$120,000 for water service. How should Bear City report the \$300,000 owed to the pension trust fund in its June 30, Year 2, government-wide statement of net position?
+
+- As internal balances, offset by the trust fund's receivable
+  > Internal balances are amounts owed between governmental and business-type activities, such as the \$120,000 owed to the water utility. The pension trust fund is not in the government-wide statements, so no receivable there offsets the payable.
+- Eliminated, because both funds belong to Bear City
+  > Elimination removes balances between funds that are both inside one activity column. The pension trust fund is a fiduciary fund, left out of the government-wide statements, so the payable is not internal.
+- Reported only in the pension trust fund's statements
+  > The receivable is reported only in the fiduciary fund statements, but the payable is the general fund's obligation, which governmental activities report.
+- [o] As a liability to external parties
+  > Balances with fiduciary funds are reported as receivables from and payables to external parties, because the fiduciary funds are outside the government-wide statements.
+
+Fiduciary funds are left out of the government-wide statements, so amounts owed to or by them are treated as balances with external parties. Governmental activities report the \$300,000 as a payable, not as an internal balance, and it is not eliminated. The \$120,000 owed to the water utility, by contrast, is an internal balance between governmental and business-type activities.
+
+</MultipleChoice>
+
 ---
 
 ## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
@@ -213,6 +238,58 @@ Restricted net position is subject to constraints imposed externally, by credito
 
 </MultipleChoice>
 
+#### Liabilities Related to Restricted Assets {/* #liabilities-related-to-restricted-assets */}
+
+Restricted net position is not simply the total of the restricted assets. Under GASB Statement No. 63, the restricted component is restricted assets **reduced by the liabilities and deferred inflows of resources related to those assets**. A liability relates to restricted assets if it arose from the same resource flow, or if it will be paid with those restricted assets.
+
+For example, Grizzly County holds \$800,000 of unspent cash from a state grant restricted to public health. It owes vendors \$120,000 for public health supplies, which it will pay from the grant cash. Restricted net position for the grant is \$800,000 - \$120,000 = \$680,000. Liabilities that will be paid from other resources do not reduce restricted net position; they reduce unrestricted net position.
+
+The same idea settles where debt goes when bond proceeds are still unspent. Debt whose proceeds have not yet been spent on capital assets is left out of net investment in capital assets, as the definition above says. Instead, that portion of the debt is included in the same component as the unspent proceeds. If \$4,000,000 of unspent bond proceeds is restricted by the bond covenants to construction, the \$4,000,000 of debt attributable to it is subtracted within restricted net position, so the two offset and add nothing to the component. If the proceeds were not restricted, both would fall in unrestricted net position.
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's governmental activities report the following:
+
+| Item | Amount |
+|---|---:|
+| Unspent cash from a federal grant restricted to job training | \$900,000 |
+| Accounts payable for job training costs, to be paid from the grant cash | 150,000 |
+| Debt service reserve that a bond indenture requires | 600,000 |
+| Accrued interest payable on the bonds, to be paid from the debt service reserve | 100,000 |
+| Other accounts payable, to be paid from general resources | 400,000 |
+
+What amount should Bear City report as restricted net position?
+
+- \$750,000
+  > This counts only the grant, net of its payable. A reserve that a bond indenture requires is restricted by creditors, and it too is reported net of the interest to be paid from it.
+- \$850,000
+  > This also subtracts the \$400,000 of other accounts payable. Only liabilities related to the restricted assets reduce restricted net position; the rest reduce unrestricted net position.
+- [o] \$1,250,000
+  > The grant cash less its payable (\$750,000) plus the reserve less the interest to be paid from it (\$500,000).
+- \$1,500,000
+  > This reports the restricted assets gross. Restricted net position is restricted assets reduced by the liabilities related to them.
+
+Restricted net position is restricted assets less the liabilities related to them. The grant cash is restricted by the grantor and will pay the job training payables: \$900,000 - \$150,000 = \$750,000. The debt service reserve is restricted by creditors and will pay the accrued interest: \$600,000 - \$100,000 = \$500,000. Restricted net position is \$750,000 + \$500,000 = \$1,250,000. The \$400,000 of other payables will be paid from general resources, so it reduces unrestricted net position.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 2, Grizzly County issued \$3,000,000 of general obligation bonds to build a new jail. At December 31, Year 2, none of the proceeds had been spent, and the bond covenants restrict the \$3,000,000 of cash to construction of the jail. How do the unspent proceeds and the related debt affect the components of net position of governmental activities?
+
+- [o] Both go in restricted net position, which they leave unchanged
+  > Debt attributable to unspent proceeds goes in the same component as the proceeds. The restricted cash and the \$3,000,000 of debt offset, adding nothing to restricted net position.
+- The proceeds are restricted, and the debt reduces net investment in capital assets
+  > Debt whose proceeds are unspent is left out of net investment in capital assets, because nothing has yet been invested in capital assets.
+- The proceeds are restricted, and the debt reduces unrestricted net position
+  > This would overstate restricted net position by \$3,000,000 and understate unrestricted net position by the same amount. The debt goes in the same component as the restricted proceeds.
+- Both go in net investment in capital assets, which they leave unchanged
+  > Unspent proceeds are cash, not capital assets, so neither they nor the debt attributable to them belong in net investment in capital assets yet.
+
+Debt whose proceeds have not been spent on capital assets is excluded from net investment in capital assets and included in the same component as the unspent proceeds. The covenants restrict the proceeds, so the \$3,000,000 of cash and the \$3,000,000 of debt both go in restricted net position and offset. As the proceeds are spent on the jail, the jail and the related debt move into net investment in capital assets.
+
+</MultipleChoice>
+
 ### Example: Bear City Statement of Net Position {/* #example-bear-city-statement-of-net-position */}
 
 | | Governmental Activities | Business-Type Activities | Total |
@@ -312,6 +389,127 @@ What amount should Bear City report as the net expense of the public works funct
   > This leaves out the federal bridge grant. A capital grant restricted to a function is program revenue of that function, reported in its own column.
 
 The statement of activities subtracts each function's program revenues (charges for services, operating grants and contributions, and capital grants and contributions) from its expenses. Public works has expenses of \$9,000,000 and program revenues of \$600,000 + \$1,500,000 + \$2,000,000 = \$4,100,000, so its net expense is \$4,900,000. The gasoline tax is reported with the other taxes as a general revenue, below the net (expense) revenue of the functions.
+
+</MultipleChoice>
+
+#### Classifying Program Revenues {/* #classifying-program-revenues */}
+
+Two rules decide which function a program revenue belongs to. Charges for services belong to the function that **generates** them. Grants and contributions belong to the function whose purposes they are **restricted** to.
+
+**Charges for services** is broader than its name suggests. Besides fees for specific services, it includes licenses and permits, operating special assessments, fines and forfeitures (charged to those directly affected by a program, even though they receive no benefit from it), and payments from other governments for services, such as a neighboring county paying a city to house its prisoners.
+
+**Grants and contributions** are program revenues only when they are restricted to a particular function or program. A grant restricted to several programs (a multipurpose grant) is program revenue only if the amount for each program is identified in the grant award or the grant application; otherwise it is a general revenue. A grant the government may use for any purpose is a general revenue, and so are investment earnings, unless they are legally restricted to a program.
+
+For example, Bear City receives a \$900,000 state grant whose award specifies \$600,000 for police training and \$300,000 for road repairs. The city reports \$600,000 as an operating grant of public safety and \$300,000 as an operating grant of public works. A \$500,000 state grant that the city may spend as it chooses is reported with general revenues, below the functions.
+
+<MultipleChoice>
+
+Grizzly County's public safety function, which includes the sheriff's office, the county jail, and ambulance service, reports the following inflows for Year 2:
+
+| Inflow | Amount |
+|---|---:|
+| Ambulance fees | \$700,000 |
+| Payments from Bear City for housing city prisoners in the county jail | 400,000 |
+| Fines from traffic citations issued by sheriff's deputies | 300,000 |
+| State grant restricted to jail operations | 500,000 |
+| Property tax levy that voters approved for public safety | 2,000,000 |
+
+What amount should Grizzly County report as charges for services of the public safety function in its Year 2 statement of activities?
+
+- \$1,100,000
+  > This leaves out the traffic fines. Fines and forfeitures are charges for services, because they are charged to those directly affected by a program, even though they receive no benefit from it.
+- [o] \$1,400,000
+  > Ambulance fees (\$700,000), payments from Bear City for housing its prisoners (\$400,000), and traffic fines (\$300,000).
+- \$1,900,000
+  > This adds the state grant. A grant restricted to jail operations is program revenue of public safety, but it goes in the operating grants and contributions column, not charges for services.
+- \$3,400,000
+  > This adds the property tax levy. All taxes are general revenues, even a levy that voters dedicated to public safety.
+
+Charges for services include fees, payments from other governments for services, and fines and forfeitures: \$700,000 + \$400,000 + \$300,000 = \$1,400,000. The \$500,000 state grant is program revenue of public safety, reported in the operating grants and contributions column, and the \$2,000,000 property tax levy is a general revenue.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 2, Bear City received three state grants:
+
+| Grant | Amount | Terms |
+|---|---:|---|
+| Training and roads grant | \$1,000,000 | The award specifies \$700,000 for police training and \$300,000 for road repairs |
+| General aid grant | 400,000 | May be used for any purpose |
+| Health and parks grant | 600,000 | Restricted to health and parks programs, with no amount specified for either |
+
+What total amount of these grants should Bear City report as general revenues in its Year 2 statement of activities?
+
+- \$0
+  > This treats every grant as program revenue. A grant the city may use for any purpose is not tied to a function, so it is a general revenue.
+- \$400,000
+  > This treats the health and parks grant as program revenue. A multipurpose grant is program revenue only if the award or application identifies the amount for each program.
+- [o] \$1,000,000
+  > The general aid grant (\$400,000) and the health and parks grant (\$600,000), whose amounts for each program are not identified.
+- \$2,000,000
+  > This also includes the training and roads grant. A multipurpose grant whose award identifies the amount for each program is program revenue of those functions.
+
+A grant is program revenue only when it is restricted to a function or program. The training and roads grant is a multipurpose grant, but its award identifies the amounts, so \$700,000 is program revenue of public safety and \$300,000 of public works. The health and parks grant is restricted, but without amounts for each program it is reported as a general revenue, as is the general aid grant. General revenues from these grants are \$400,000 + \$600,000 = \$1,000,000.
+
+</MultipleChoice>
+
+#### Direct and Indirect Expenses {/* #direct-and-indirect-expenses */}
+
+The expenses column of the statement of activities must show, at a minimum, each function's **direct expenses**: the expenses specifically associated with a service, program, or department, and so clearly identifiable to a particular function. The salaries, supplies, and contracted services of the police department are direct expenses of public safety. Depreciation takes more judgment:
+
+| Capital asset | Where its depreciation goes |
+|---|---|
+| Used by one function, such as a fire station | A direct expense of that function |
+| Shared by several functions, such as a building that houses the police department and the parks office | Divided ratably among the functions that use it |
+| Serving all functions, such as city hall | Need not be spread among the functions: a separate line, or part of general government |
+| General infrastructure, such as streets and bridges | Not allocated to the functions: a direct expense of the function that builds and maintains it (such as public works), or a separate line |
+
+**Interest on general long-term debt** is generally an indirect expense, reported on its own line, as in Bear City's statement of activities below. It is included in a function's direct expenses only in the limited cases where borrowing is essential to creating or continuing the program and leaving the interest out would be misleading.
+
+A government may also allocate indirect expenses, such as the costs of central administration, to the functions. If it does, the allocated amounts appear in a column of their own, separate from direct expenses, so readers can still see each function's direct expenses.
+
+<MultipleChoice>
+
+Bear City's public safety function reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Police and fire salaries, supplies, and contracted services | \$8,000,000 |
+| Depreciation of fire stations and fire trucks | 600,000 |
+| Depreciation of a building shared by the police department (70% of the space) and the parks office (30%) | 200,000 |
+| Interest on general obligation bonds issued to build fire stations | 250,000 |
+| Depreciation of city hall, reported in general government | 300,000 |
+
+What amount should Bear City report as direct expenses of public safety in its Year 2 statement of activities?
+
+- \$8,000,000
+  > This leaves out depreciation. Depreciation of capital assets identified with a function is a direct expense of that function.
+- \$8,600,000
+  > This leaves out the shared building. Depreciation of a capital asset shared by several functions is divided ratably among them, so 70% belongs to public safety.
+- [o] \$8,740,000
+  > \$8,000,000 + \$600,000 of fire station and truck depreciation + 70% of the \$200,000 of shared building depreciation.
+- \$8,990,000
+  > This adds the bond interest. Interest on general long-term debt is generally an indirect expense, reported on its own line.
+
+Direct expenses are those clearly identifiable to the function: \$8,000,000 of operating costs, \$600,000 of depreciation on assets used only by public safety, and 70% × \$200,000 = \$140,000 of depreciation on the shared building, for \$8,740,000. Interest on the general obligation bonds goes on the interest on long-term debt line, and city hall depreciation stays in general government.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City reports \$1,500,000 of depreciation on its streets, sidewalks, and storm drains, general infrastructure assets that serve every function. How should Bear City report this depreciation in its statement of activities?
+
+- Allocated among the functions that use the streets
+  > General infrastructure depreciation is not allocated to the various functions, even though every function uses the streets.
+- As part of general government's direct expenses
+  > General government may include depreciation of assets such as city hall that serve all functions. Infrastructure depreciation goes with the function that builds and maintains the infrastructure, or on its own line.
+- As an indirect expense in a separate allocation column
+  > Infrastructure depreciation is not allocated, in a separate column or otherwise. It is a direct expense of the function associated with infrastructure, or a separate line.
+- [o] In public works, or on a separate line
+  > General infrastructure depreciation is a direct expense of the function that the government normally associates with building and maintaining infrastructure, such as public works, or it is reported on a separate line.
+
+Depreciation of general infrastructure is not allocated among the functions. It is reported as a direct expense of the function that the government normally associates with capital outlays for and maintenance of infrastructure, such as public works or transportation, or as a separate line in the statement of activities.
 
 </MultipleChoice>
 
@@ -561,5 +759,138 @@ No liabilities are payable from the debt service reserve. What amount should Bea
   > This subtracts the compensated absences and the net pension liability in computing net investment in capital assets. Only debt used to acquire capital assets belongs there; other liabilities reduce unrestricted net position.
 
 Total assets are \$9,000,000 + \$2,000,000 + \$50,000,000 = \$61,000,000, and total liabilities are \$500,000 + \$30,000,000 + \$700,000 + \$6,000,000 = \$37,200,000, so total net position is \$23,800,000. Net investment in capital assets is \$50,000,000 - \$30,000,000 = \$20,000,000, and restricted net position is the \$1,000,000 debt service reserve. Unrestricted net position is the residual: \$23,800,000 - \$20,000,000 - \$1,000,000 = \$2,800,000.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Which of the following should Bear City include in its government-wide statement of net position?
+
+- [o] The vehicles and garage of its fleet internal service fund
+  > Internal service funds are proprietary funds of the primary government. Their assets and liabilities are folded into the activities they mainly serve, usually governmental activities.
+- The assets of its employees' pension plan, a fiduciary component unit
+  > A fiduciary component unit is reported only in the fiduciary fund statements. Its resources belong to the plan's members, so they are left out of the government-wide statements.
+- Property taxes held in its custodial fund for school districts
+  > Custodial funds are fiduciary funds. The taxes belong to the school districts, so they are never included in the government-wide statements.
+- The school districts' share of its trust investment pool
+  > The external portion of an investment pool held in trust is reported in an investment trust fund, a fiduciary fund, which is left out of the government-wide statements.
+
+The government-wide statements report the primary government's governmental and business-type activities, including internal service funds, which are folded into the activities they mainly serve, and its discretely presented component units. Fiduciary activities, including custodial funds, investment trust funds, and fiduciary component units, are never included, because those resources belong to others.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On July 1, Year 2, Bear City's general fund paid \$600,000 for a fire truck with a 10-year useful life and no salvage value. Bear City's fiscal year ends December 31, and it uses straight-line depreciation, computed for the months an asset is in service. What amounts should Bear City report as general fund expenditures for the fire truck and as depreciation expense of public safety in its government-wide statement of activities for Year 2, respectively?
+
+- \$30,000; \$30,000
+  > This applies the government-wide treatment to the general fund. Under the current financial resources focus, the fund reports the whole purchase price as a capital outlay expenditure.
+- [o] \$600,000; \$30,000
+  > The general fund reports the \$600,000 purchase as an expenditure, and the government-wide statements capitalize it and report six months of depreciation.
+- \$600,000; \$60,000
+  > This takes a full year of depreciation. The truck was in service for only six months of Year 2.
+- \$600,000; \$600,000
+  > This carries the fund's expenditure into the government-wide statements. On the full accrual basis, the truck is capitalized, and only depreciation is an expense.
+
+The general fund uses the current financial resources measurement focus, so the \$600,000 purchase is an expenditure (capital outlay). The government-wide statements use the economic resources focus: the truck is a capital asset, and depreciation for July through December is \$600,000 / 10 × 6/12 = \$30,000. Depreciation of an asset used only by the fire department is a direct expense of public safety.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly County's governmental activities report the following liabilities:
+
+| Liability | Amount |
+|---|---:|
+| General obligation bonds payable, of which \$800,000 is due in Year 3 | \$10,000,000 |
+| Compensated absences, of which \$300,000 is expected to be paid in Year 3 | 1,000,000 |
+| Accrued interest payable on the bonds | 150,000 |
+
+What amount should Grizzly County report as long-term liabilities due within one year in its December 31, Year 2, statement of net position?
+
+- [o] \$1,100,000
+  > The \$800,000 of bonds and the \$300,000 of compensated absences due in Year 3.
+- \$1,250,000
+  > This adds the accrued interest. Accrued interest payable is a current liability reported on its own line, not part of the long-term liabilities.
+- \$1,800,000
+  > This treats all of the compensated absences as due within one year. Only the \$300,000 expected to be paid in Year 3 is.
+- \$9,900,000
+  > This is the amount of long-term liabilities due in more than one year: \$9,200,000 of bonds and \$700,000 of compensated absences.
+
+The statement of net position shows long-term liabilities in two parts, the amounts due within one year and the amounts due in more than one year. Due within one year: \$800,000 of bonds + \$300,000 of compensated absences = \$1,100,000. The remaining \$9,900,000 is due in more than one year, and the \$150,000 of accrued interest is reported with the other current liabilities.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's governmental activities report capital assets, net of accumulated depreciation, of \$60,000,000. Their \$25,000,000 of outstanding general obligation bonds were issued to refund bonds that had financed capital assets, and the refunding produced a deferred outflow of resources (a deferred loss on refunding) of \$500,000. Governmental activities also report \$2,000,000 of deferred outflows of resources related to pensions. What amount should Bear City report as net investment in capital assets?
+
+- \$34,500,000
+  > This subtracts the deferred loss on refunding. A deferred outflow increases net position, so a capital-related deferred outflow is added to this component.
+- \$35,000,000
+  > This leaves out the deferred loss on refunding. Deferred outflows related to capital assets or capital-related debt are included in this component.
+- [o] \$35,500,000
+  > Net capital assets of \$60,000,000, less the \$25,000,000 of capital-related bonds, plus the \$500,000 deferred outflow related to that debt.
+- \$37,500,000
+  > This also adds the pension deferred outflows. They do not relate to capital assets or capital-related debt, so they are part of unrestricted net position.
+
+Net investment in capital assets is capital assets net of accumulated depreciation, less the outstanding debt used to acquire them, adjusted for deferred outflows and inflows related to those assets or that debt. The refunding bonds replaced capital-related debt, so they and the deferred loss on refunding belong here: \$60,000,000 - \$25,000,000 + \$500,000 = \$35,500,000. The pension deferred outflows are not capital-related.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 2, a resident gave Bear City \$1,000,000 to create a permanent endowment. The gift must be kept intact, and its earnings must be used to buy library books. Bear City reports the endowment in a permanent fund. How should Bear City report the \$1,000,000 gift in its Year 2 government-wide statement of activities?
+
+- As a general revenue, with property taxes
+  > Contributions to permanent endowments are reported in the same manner as general revenues but separately from them, on their own line.
+- As a capital grant of culture and recreation
+  > The principal must be kept intact and can never be spent, so it is not a grant for the capital purposes of a function. Contributions to permanent endowments are reported on their own line.
+- As an operating grant of culture and recreation
+  > The principal is not available to the library program. Only the endowment's future earnings, which are restricted to buying books, will be program revenue.
+- [o] On its own line, after general revenues
+  > Contributions to permanent endowments are reported separately, below the general revenues, together with the other items the statement places there.
+
+Below the general revenues, the statement of activities reports, in order, contributions to term and permanent endowments and to permanent fund principal, transfers, and unusual or infrequent items. The \$1,000,000 gift is a contribution to a permanent endowment, so it is reported on its own line after general revenues. The endowment's future earnings, restricted to buying library books, will be program revenue of culture and recreation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+For Year 2, the functions of Bear City's governmental activities report total net expense of \$14,000,000, and governmental activities report general revenues of \$15,500,000. During the year, the general fund transferred \$700,000 to the city's transit system, an enterprise fund, and \$400,000 to the debt service fund. There were no other items. What amount should Bear City report as the change in net position of governmental activities?
+
+- \$400,000
+  > This also subtracts the \$400,000 transfer to the debt service fund. Both funds are within governmental activities, so that transfer is eliminated.
+- [o] \$800,000
+  > General revenues of \$15,500,000, less net expense of \$14,000,000, less the \$700,000 transfer to business-type activities.
+- \$1,500,000
+  > This leaves out the transfer to the transit system. Transfers between governmental and business-type activities are reported on the transfers line, after general revenues.
+- \$2,200,000
+  > This adds the \$700,000 transfer instead of subtracting it. A transfer out of governmental activities reduces their change in net position.
+
+The change in net position of governmental activities is net (expense) revenue plus general revenues plus or minus transfers: \$15,500,000 - \$14,000,000 - \$700,000 = \$800,000. The transfer to the transit system crosses activity types, so it appears on the transfers line, negative for governmental activities and positive for business-type activities. The transfer to the debt service fund is between two governmental funds and is eliminated.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's governmental funds report total fund balances of \$5,000,000. Governmental activities also have capital assets with a cost of \$55,000,000 and accumulated depreciation of \$15,000,000, general obligation bonds payable of \$18,000,000, and accrued interest payable on the bonds of \$200,000, none of which the governmental funds report. There are no other differences. What amount should Bear City report as total net position of governmental activities?
+
+- [o] \$26,800,000
+  > Fund balances of \$5,000,000, plus net capital assets of \$40,000,000, less bonds of \$18,000,000 and accrued interest of \$200,000.
+- \$27,000,000
+  > This leaves out the accrued interest. On the full accrual basis, interest owed at year-end is a liability even though it is not yet due.
+- \$41,800,000
+  > This adds capital assets at cost. Government-wide statements report capital assets net of accumulated depreciation.
+- \$44,800,000
+  > This leaves out the bonds. The government-wide statements report all long-term debt, which the governmental funds leave out.
+
+Converting fund balances to net position adds the full accrual items that the funds leave out: \$5,000,000 + (\$55,000,000 - \$15,000,000) - \$18,000,000 - \$200,000 = \$26,800,000. Capital assets are reported net of depreciation, and the bonds and the accrued interest are liabilities of governmental activities.
 
 </MultipleChoice>
