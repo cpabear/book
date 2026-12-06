@@ -33,8 +33,8 @@ graph TD
     A -->|"FV not<br/>concentrated"| C["Evaluate whether a<br/>business was acquired"]
     C -->|"Input and substantive<br/>process"| D["Business combination<br/>ASC 805"]
     C -->|"No substantive<br/>process"| B
-    style B fill:#f4cccc,stroke:#333
-    style D fill:#d9ead3,stroke:#333
+    style B fill:#ffd2cc,stroke:#333
+    style D fill:#b4efbf,stroke:#333
 ```
 
 | Feature | Business combination (ASC 805) | Asset acquisition |

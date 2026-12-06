@@ -17,11 +17,11 @@
   font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: -0.01em;
-  color: var(--land-honey-text);
+  color: var(--land-accent);
 }
 
 .kickerOnDark {
-  color: var(--land-honey);
+  color: var(--land-highlight);
 }
 
 .sectionHead {
@@ -49,7 +49,7 @@
 
 /* Buttons */
 
-.btnHoney,
+.btnHighlight,
 .btnGhost,
 .btnInk {
   display: inline-flex;
@@ -67,16 +67,16 @@
     border-color 0.15s ease;
 }
 
-.btnHoney {
-  background: var(--land-honey);
-  color: var(--land-honey-ink);
+.btnHighlight {
+  background: var(--land-highlight);
+  color: var(--land-highlight-ink);
 }
 
-.btnHoney:hover {
-  color: var(--land-honey-ink);
+.btnHighlight:hover {
+  color: var(--land-highlight-ink);
   text-decoration: none;
   transform: translateY(-1px);
-  background: color-mix(in srgb, var(--land-honey) 88%, white);
+  background: color-mix(in srgb, var(--land-highlight) 88%, white);
 }
 
 .btnGhost {
@@ -101,11 +101,11 @@
   transform: translateY(-1px);
 }
 
-.btnHoney:focus-visible,
+.btnHighlight:focus-visible,
 .btnGhost:focus-visible,
 .btnInk:focus-visible,
 .tocRow:focus-visible {
-  outline: 3px solid var(--land-honey);
+  outline: 3px solid var(--land-highlight);
   outline-offset: 3px;
 }
 
@@ -115,8 +115,8 @@
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(55% 70% at 82% 55%, rgba(233, 168, 60, 0.16), transparent 70%),
-    var(--land-forest);
+    radial-gradient(55% 70% at 82% 55%, rgba(254, 249, 37, 0.1), transparent 70%),
+    var(--land-hero);
   color: var(--land-on-dark);
 }
 
@@ -150,7 +150,7 @@
 }
 
 .heroHighlight {
-  color: var(--land-honey);
+  color: var(--land-highlight);
 }
 
 .nowrap {
@@ -224,8 +224,8 @@
   aspect-ratio: 1;
   transform: translateX(-50%);
   border-radius: 50%;
-  background: var(--land-honey);
-  box-shadow: 0 0 0 18px color-mix(in srgb, var(--land-honey) 18%, transparent);
+  background: var(--land-highlight);
+  box-shadow: 0 0 0 18px color-mix(in srgb, var(--land-highlight) 18%, transparent);
 }
 
 .heroBear {
@@ -304,7 +304,7 @@
   font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: -0.01em;
-  color: var(--land-honey-text);
+  color: var(--land-accent);
 }
 
 .partTitle {
@@ -440,8 +440,8 @@
   width: 2.5rem;
   height: 2.5rem;
   border-radius: 50%;
-  background: var(--land-honey-soft);
-  color: var(--land-honey-text);
+  background: var(--land-accent-soft);
+  color: var(--land-accent);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
@@ -732,14 +732,14 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .btnHoney,
+  .btnHighlight,
   .btnInk,
   .tocRow,
   .tocArrow {
     transition: none;
   }
 
-  .btnHoney:hover,
+  .btnHighlight:hover,
   .btnInk:hover,
   .tocRow:hover .tocArrow {
     transform: none;

@@ -179,10 +179,10 @@
   -webkit-box-orient: vertical;
 }
 
-/* Highlight matches from pagefind */
+/* Highlight matches from pagefind in the book's yellow, with dark text */
 .resultExcerpt :global(mark) {
-  background: var(--ifm-color-primary-lightest);
-  color: var(--ifm-color-primary-darkest);
+  background: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
   border-radius: 2px;
   padding: 0 1px;
 }

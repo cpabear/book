@@ -24,8 +24,8 @@ graph TD
     D --> H{"Is the entity the<br/>primary beneficiary?"}
     H -->|Yes| F
     H -->|No| G
-    style F fill:#d9ead3,stroke:#333
-    style G fill:#f4cccc,stroke:#333
+    style F fill:#b4efbf,stroke:#333
+    style G fill:#ffd2cc,stroke:#333
 ```
 
 A few terms recur throughout. The **parent** holds a controlling financial interest in a **subsidiary**. The **noncontrolling interest (NCI)** is the part of a subsidiary's equity not owned by the parent. **Elimination entries** remove intercompany balances and transactions so the consolidated statements show only dealings with outsiders.
@@ -89,8 +89,8 @@ graph LR
     P["Power to direct the<br/>most significant activities"] --- PB["Primary<br/>beneficiary"]
     E["Exposure to significant<br/>losses or benefits"] --- PB
     PB --> C["Consolidates<br/>the VIE"]
-    style PB fill:#cfe2f3,stroke:#333
-    style C fill:#d9ead3,stroke:#333
+    style PB fill:#c2e2ff,stroke:#333
+    style C fill:#b4efbf,stroke:#333
 ```
 
 Only one party can be the primary beneficiary. Ownership percentages do not decide it, and a small equity holder can be required to consolidate.

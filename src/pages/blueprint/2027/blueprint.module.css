@@ -17,7 +17,7 @@
   font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: -0.01em;
-  color: var(--land-honey-text);
+  color: var(--land-accent);
 }
 
 /* Hero: blueprint paper with a fine and a coarse grid */
@@ -26,7 +26,7 @@
   color: var(--land-on-dark);
   background-color: var(--land-blueprint);
   background-image:
-    radial-gradient(60% 80% at 85% 40%, rgba(233, 168, 60, 0.12), transparent 70%),
+    radial-gradient(60% 80% at 85% 40%, rgba(254, 249, 37, 0.08), transparent 70%),
     linear-gradient(var(--land-grid-major) 1px, transparent 1px),
     linear-gradient(90deg, var(--land-grid-major) 1px, transparent 1px),
     linear-gradient(var(--land-grid) 1px, transparent 1px),
@@ -70,7 +70,7 @@
 }
 
 .heroAccent {
-  color: var(--land-honey);
+  color: var(--land-highlight);
 }
 
 .heroSubtitle {
@@ -103,12 +103,12 @@
 }
 
 .primaryCta {
-  background: var(--land-honey);
-  color: var(--land-honey-ink);
+  background: var(--land-highlight);
+  color: var(--land-highlight-ink);
 }
 
 .primaryCta:hover {
-  color: var(--land-honey-ink);
+  color: var(--land-highlight-ink);
   text-decoration: none;
   transform: translateY(-1px);
 }
@@ -130,7 +130,7 @@
 .tocLink:focus-visible,
 .pathItem:focus-visible,
 .panelLink:focus-visible {
-  outline: 3px solid var(--land-honey);
+  outline: 3px solid var(--land-highlight);
   outline-offset: 3px;
 }
 
@@ -227,7 +227,7 @@
 }
 
 .tocActive {
-  border-left-color: var(--land-honey);
+  border-left-color: var(--land-highlight);
   color: var(--land-ink);
   font-weight: 600;
 }
@@ -277,7 +277,7 @@
   align-items: center;
   padding: 1.75rem 2rem 1.75rem 1.5rem;
   border-radius: 20px;
-  background: var(--land-honey-soft);
+  background: var(--land-accent-soft);
 }
 
 .calloutArt {
@@ -752,7 +752,7 @@
   width: 0.8rem;
   height: 0.8rem;
   border-radius: 50%;
-  background: var(--land-honey);
+  background: var(--land-highlight);
   box-shadow: 0 0 0 4px var(--land-bg);
 }
 
@@ -761,7 +761,7 @@
   font-size: 0.85rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
-  color: var(--land-honey-text);
+  color: var(--land-accent);
 }
 
 .timelineTitle {
@@ -848,7 +848,7 @@
   color: var(--land-ink-3);
 }
 
-/* Skill levels as rising steps: each level is taller and a deeper honey */
+/* Skill levels as rising steps: each level is taller and a deeper yellow */
 
 .stairs {
   display: grid;
@@ -863,7 +863,7 @@
 .stair {
   padding: calc(1.1rem + var(--level) * 1.6rem) 1.1rem 1.25rem;
   border-radius: 14px 14px 4px 4px;
-  background: color-mix(in srgb, var(--land-honey) calc(14% + var(--level) * 9%), var(--land-bg));
+  background: color-mix(in srgb, var(--land-highlight) calc(14% + var(--level) * 9%), var(--land-bg));
   color: var(--land-ink);
 }
 
@@ -871,7 +871,7 @@
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: -0.01em;
-  color: var(--land-honey-text);
+  color: var(--land-accent);
 }
 
 .stair h3 {

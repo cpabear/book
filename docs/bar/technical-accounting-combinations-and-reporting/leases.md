@@ -46,9 +46,9 @@ graph TD
     B -->|No| D{"PV of payments and lessee<br/>or third-party guarantee<br/>at least 90% of FV, and<br/>collection probable?"}
     D -->|"Both met"| E["Direct financing lease"]
     D -->|"Either not met"| F["Operating lease"]
-    style C fill:#cfe2f3,stroke:#333
-    style E fill:#d9ead3,stroke:#333
-    style F fill:#fff2cc,stroke:#333
+    style C fill:#c2e2ff,stroke:#333
+    style E fill:#b4efbf,stroke:#333
+    style F fill:#fef925,stroke:#333
 ```
 
 Because both parties apply the same five criteria, a lease that is a finance lease to the lessee is usually a sales-type lease to the lessor. The answers can differ when the two use different discount rates (a lessee often uses its incremental borrowing rate) or different estimates.
@@ -376,8 +376,8 @@ graph TD
     A["Sale and leaseback"] --> B{"Is the transfer a sale<br/>under ASC 606?"}
     B -->|Yes| C["Seller-lessee: derecognize asset,<br/>recognize gain or loss,<br/>account for the leaseback"]
     B -->|No| D["Failed sale: keep the asset,<br/>record a financial liability"]
-    style C fill:#d9ead3,stroke:#333
-    style D fill:#f4cccc,stroke:#333
+    style C fill:#b4efbf,stroke:#333
+    style D fill:#ffd2cc,stroke:#333
 ```
 
 ### When the Transfer Is a Sale {/* #when-the-transfer-is-a-sale */}

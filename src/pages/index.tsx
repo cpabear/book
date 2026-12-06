@@ -133,7 +133,7 @@ export default function Home(): React.JSX.Element {
                 example.
               </p>
               <div className={styles.heroActions}>
-                <a href="#contents" className={styles.btnHoney}>
+                <a href="#contents" className={styles.btnHighlight}>
                   Start reading <ArrowRight size={18} aria-hidden="true" />
                 </a>
                 <Link to="/blueprint/2027" className={styles.btnGhost}>
@@ -307,7 +307,7 @@ export default function Home(): React.JSX.Element {
                 of tasks without changing the format, weights, or skill levels, so this
                 book applies whether you test in 2026 or 2027.
               </p>
-              <Link to="/blueprint/2027" className={styles.btnHoney}>
+              <Link to="/blueprint/2027" className={styles.btnHighlight}>
                 Read the blueprint guide <ArrowRight size={18} aria-hidden="true" />
               </Link>
             </div>

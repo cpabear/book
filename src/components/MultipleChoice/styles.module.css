@@ -1,9 +1,12 @@
 /* Multiple-choice question card, copied from Dataslope's
    MultipleChoiceQuestion.module.css (github.com/dataslope/dataslope, MIT).
-   The rules and colors are Dataslope's; three things are adapted to the book:
+   The rules are Dataslope's; four things are adapted to the book:
 
    - Dataslope's brand palette (--ds-*, from its app/brand.css) is defined
      here on the shell, since the book does not load it.
+   - Its green, red, and blue come from the book's palette (custom.css): the
+     right and wrong colors, and the link color for the Question badge. The
+     solid green and red pass 4.5:1 with white text on the verdict banner.
    - Fonts come from the book (Inter through --ifm-font-family-base), and the
      dark card takes the page background (--ifm-background-color).
    - Font sizes are in em, so the card follows the reader's text size (the
@@ -21,23 +24,23 @@
   --ds-gray-700: #374151;
   --ds-gray-900: #111827;
   --ds-green: var(--ds-green-500);
-  --ds-green-50: #e8f9e6;
-  --ds-green-100: #d4f3d1;
-  --ds-green-200: #b4eaaf;
-  --ds-green-300: #93e08e;
-  --ds-green-500: #20c621;
-  --ds-green-600: #0aa80f;
-  --ds-green-700: #008b03;
+  --ds-green-50: #ddfbe2; /* --cpab-right-fill */
+  --ds-green-100: #c8f6d0;
+  --ds-green-200: #a9ecb6;
+  --ds-green-300: #30c162; /* dark --cpab-right */
+  --ds-green-500: #00843b; /* --cpab-right-solid */
+  --ds-green-600: #00843b;
+  --ds-green-700: #006e30;
   --ds-red: var(--ds-red-500);
-  --ds-red-50: #ffedec;
-  --ds-red-100: #ffdcda;
-  --ds-red-200: #ffc2bf;
-  --ds-red-300: #ffa6a3;
-  --ds-red-500: #ff4f59;
-  --ds-red-600: #dc3f49;
-  --ds-red-700: #ba303a;
-  --ds-blue-500: #148cff;
-  --ds-blue-600: #0878dd;
+  --ds-red-50: #ffedeb; /* --cpab-wrong-fill */
+  --ds-red-100: #ffe0db;
+  --ds-red-200: #ffcbc4;
+  --ds-red-300: #ff7f73; /* dark --cpab-wrong */
+  --ds-red-500: #e3121e; /* --cpab-wrong-solid */
+  --ds-red-600: #e3121e;
+  --ds-red-700: #ad0010;
+  --ds-blue-500: var(--ifm-color-primary);
+  --ds-blue-600: var(--ifm-color-primary);
 }
 
 .card {

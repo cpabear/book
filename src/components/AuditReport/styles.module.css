@@ -1,33 +1,36 @@
 /* Sample auditor's report. On wide screens the report sits on a sheet marked
    only by a soft shadow; on phones it flows with the page, set off by its
-   letterhead rule and spacing rather than a box. */
+   letterhead rule and spacing rather than a box. Its ink and rules are the
+   book's neutral grays; the letterhead mark and the Sample label are in the
+   text color; and changed wording is highlighted in the book's yellow
+   (--cpab-highlight in custom.css), with dark text in both modes. */
 
 .frame {
-  --report-ink: #1f2421;
-  --report-ink-soft: #5d665f;
-  --report-rule: #dcdfd9;
-  --report-accent: #8a5a0b;
-  --report-shadow: 0 1px 2px rgba(20, 32, 25, 0.05),
-    0 10px 32px -12px rgba(20, 32, 25, 0.22);
-  --report-button: rgba(20, 32, 25, 0.06);
-  --report-mark: #fdeb8f;
-  --report-mark-block: rgba(253, 235, 143, 0.45);
-  --report-mark-edge: #e3b507;
+  --report-ink: #1c1e21;
+  --report-ink-soft: #5c6169;
+  --report-rule: #dadde1;
+  --report-accent: #1c1e21;
+  --report-shadow: 0 1px 2px rgba(28, 30, 33, 0.05),
+    0 10px 32px -12px rgba(28, 30, 33, 0.22);
+  --report-button: rgba(28, 30, 33, 0.06);
+  --report-mark: var(--cpab-highlight);
+  --report-mark-text: var(--cpab-highlight-text);
+  --report-mark-block: rgba(254, 249, 37, 0.3);
+  --report-mark-edge: #d9cf00;
 
   margin: 0 0 calc(var(--ifm-leading) * 2);
 }
 
 [data-theme="dark"] .frame {
-  --report-ink: #e6e9e6;
-  --report-ink-soft: #a3aca5;
-  --report-rule: #343a36;
-  --report-accent: #e9a83c;
+  --report-ink: #e3e3e3;
+  --report-ink-soft: #a5abb3;
+  --report-rule: #3a3c40;
+  --report-accent: #e3e3e3;
   --report-shadow: 0 1px 2px rgba(0, 0, 0, 0.5),
     0 12px 36px -10px rgba(0, 0, 0, 0.85);
   --report-button: rgba(255, 255, 255, 0.08);
-  --report-mark: rgba(234, 179, 8, 0.32);
-  --report-mark-block: rgba(234, 179, 8, 0.12);
-  --report-mark-edge: #ca8a04;
+  --report-mark-block: rgba(241, 235, 0, 0.12);
+  --report-mark-edge: #c9c400;
 }
 
 /* Label and highlight control above the report */
@@ -76,7 +79,7 @@
 
 .highlightToggle[aria-pressed="true"] {
   background: var(--report-mark);
-  color: var(--report-ink);
+  color: var(--report-mark-text);
 }
 
 .highlightToggle:focus-visible {
@@ -289,6 +292,7 @@
 
 .highlightOn .changed {
   background: var(--report-mark);
+  color: var(--report-mark-text);
 }
 
 .changedBlock {
@@ -312,6 +316,7 @@
    would double up. */
 .highlightOn .changedBlock .changed {
   background: transparent;
+  color: inherit;
 }
 
 @media (max-width: 996px) {

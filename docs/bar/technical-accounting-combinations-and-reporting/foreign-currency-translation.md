@@ -41,12 +41,12 @@ graph TD
     C --> G["Translation adjustment<br/>to OCI"]
     D --> H["Remeasurement gain<br/>or loss to net income"]
     E --> I["Gain or loss to net income,<br/>then adjustment to OCI"]
-    style C fill:#cfe2f3,stroke:#333
-    style D fill:#fff2cc,stroke:#333
-    style E fill:#fff2cc,stroke:#333
-    style G fill:#d9ead3,stroke:#333
-    style H fill:#f4cccc,stroke:#333
-    style I fill:#d9ead3,stroke:#333
+    style C fill:#c2e2ff,stroke:#333
+    style D fill:#fef925,stroke:#333
+    style E fill:#fef925,stroke:#333
+    style G fill:#b4efbf,stroke:#333
+    style H fill:#ffd2cc,stroke:#333
+    style I fill:#b4efbf,stroke:#333
 ```
 
 <MultipleChoice>

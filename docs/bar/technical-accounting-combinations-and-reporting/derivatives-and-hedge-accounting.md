@@ -75,8 +75,8 @@ graph TD
     C -->|No| D{"Would the feature be<br/>a derivative if it<br/>stood alone?"}
     D -->|No| NB
     D -->|Yes| BIF["Bifurcate and carry<br/>at fair value"]
-    style BIF fill:#fff2cc,stroke:#333
-    style NB fill:#d9ead3,stroke:#333
+    style BIF fill:#fef925,stroke:#333
+    style NB fill:#b4efbf,stroke:#333
 ```
 
 The second condition is a common trap. If the whole hybrid is already carried at fair value through earnings, its derivative-like changes are already captured, so there is nothing to separate. An entity can also elect fair value for the entire hybrid instead of bifurcating.

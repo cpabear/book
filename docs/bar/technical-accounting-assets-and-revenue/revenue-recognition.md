@@ -37,8 +37,8 @@ graph TD
     A -->|No| D["Combine with other<br/>promises into a single<br/>performance obligation"]
     B -->|Yes| C["Separate<br/>performance obligation"]
     B -->|No| D
-    style C fill:#d9ead3,stroke:#333
-    style D fill:#f4cccc,stroke:#333
+    style C fill:#b4efbf,stroke:#333
+    style D fill:#ffd2cc,stroke:#333
 ```
 
 The second test fails, and the promises are combined, when the seller provides a **significant integration service** that uses the items as inputs to one combined output, when one item **significantly modifies or customizes** another, or when the items are **highly interdependent** so that each significantly affects the other.
@@ -158,8 +158,8 @@ graph TD
     B -->|No| C["No alternative use AND<br/>enforceable right to payment to date?"]
     C -->|Yes| OT
     C -->|No| PIT["Recognize at a point in time"]
-    style OT fill:#d9ead3,stroke:#333
-    style PIT fill:#fff2cc,stroke:#333
+    style OT fill:#b4efbf,stroke:#333
+    style PIT fill:#fef925,stroke:#333
 ```
 
 ### Measuring Progress {/* #measuring-progress */}
@@ -423,8 +423,8 @@ graph TD
     D -->|Yes| E["No adjustment<br/>needed"]
     D -->|No| F["Investigate and<br/>propose an adjustment"]
     F --> G["Recalculate revenue<br/>using the five-step model"]
-    style E fill:#d9ead3,stroke:#333
-    style F fill:#f4cccc,stroke:#333
+    style E fill:#b4efbf,stroke:#333
+    style F fill:#ffd2cc,stroke:#333
 ```
 
 <MultipleChoice>

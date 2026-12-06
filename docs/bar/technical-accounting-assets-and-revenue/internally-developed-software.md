@@ -22,9 +22,9 @@ An internal-use project moves through three stages, and the stage in which a cos
 graph LR
     A["Preliminary project<br/>Expense"] --> B["Application development<br/>Capitalize"]
     B --> C["Post-implementation<br/>Expense"]
-    style A fill:#f4cccc,stroke:#333
-    style B fill:#d9ead3,stroke:#333
-    style C fill:#f4cccc,stroke:#333
+    style A fill:#ffd2cc,stroke:#333
+    style B fill:#b4efbf,stroke:#333
+    style C fill:#ffd2cc,stroke:#333
 ```
 
 | Stage | Typical activities | Treatment |
@@ -219,9 +219,9 @@ Capitalization then continues until the product is **available for general relea
 graph LR
     A["Before technological<br/>feasibility<br/>Expense as R&D"] --> B["Feasibility to<br/>general release<br/>Capitalize"]
     B --> C["After general<br/>release<br/>Amortize"]
-    style A fill:#f4cccc,stroke:#333
-    style B fill:#d9ead3,stroke:#333
-    style C fill:#cfe2f3,stroke:#333
+    style A fill:#ffd2cc,stroke:#333
+    style B fill:#b4efbf,stroke:#333
+    style C fill:#c2e2ff,stroke:#333
 ```
 
 In practice, many companies reach technological feasibility only at the working-model stage, very close to release, so little is capitalized. On the exam, your job is to place each cost on the correct side of the two milestones.

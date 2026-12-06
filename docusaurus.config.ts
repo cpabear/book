@@ -143,8 +143,8 @@ const config: Config = {
       id: "blueprint-2027",
       content:
         'Updated for the 2027 CPA Exam Blueprints. Testing before January 1, 2027? <a href="/blueprint/2027#testing-in-2026">This book still applies.</a>',
-      backgroundColor: "#f7fee7",
-      textColor: "#1a2e05",
+      backgroundColor: "#fef925",
+      textColor: "#1c1e21",
       isCloseable: true,
     },
     mermaid: {

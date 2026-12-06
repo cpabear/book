@@ -16,9 +16,9 @@ ASC 718 applies whenever an entity acquires goods or services by issuing, or off
 graph LR
     A["Grant date<br/>Measure fair value"] --> B["Vesting period<br/>Recognize cost"]
     B --> C["Settlement<br/>Exercise or expiration"]
-    style A fill:#cfe2f3,stroke:#333
-    style B fill:#d9ead3,stroke:#333
-    style C fill:#fff2cc,stroke:#333
+    style A fill:#c2e2ff,stroke:#333
+    style B fill:#b4efbf,stroke:#333
+    style C fill:#fef925,stroke:#333
 ```
 
 A few terms carry most of the weight:
@@ -163,8 +163,8 @@ graph TD
     A -->|"No, cash settlement"| L["Liability-classified"]
     E --> E1["Measure once<br/>at grant date"]
     L --> L1["Remeasure at each<br/>reporting date"]
-    style E fill:#d9ead3,stroke:#333
-    style L fill:#f4cccc,stroke:#333
+    style E fill:#b4efbf,stroke:#333
+    style L fill:#ffd2cc,stroke:#333
 ```
 
 The difference in measurement drives everything else. Because the company will pay cash based on the share price at settlement, a liability award is **remeasured at fair value at each reporting date until it is settled**. At each date, the cumulative cost equals the current fair value times the portion of the service period completed, and the period's expense is whatever brings the liability up (or down) to that amount:

@@ -58,9 +58,9 @@ graph TD
     B -->|Yes| C["Capitalize the asset"]
     C --> D["Depreciation or amortization<br/>for the period is R&D expense"]
     B -->|No| F["Expense the full cost<br/>as R&D now"]
-    style B fill:#fff2cc,stroke:#333
-    style C fill:#d9ead3,stroke:#333
-    style F fill:#f4cccc,stroke:#333
+    style B fill:#fef925,stroke:#333
+    style C fill:#b4efbf,stroke:#333
+    style F fill:#ffd2cc,stroke:#333
 ```
 
 The same test applies to materials and supplies (consumed materials are expensed) and to intangibles purchased from others, such as a patent or license bought for use in R&D.
