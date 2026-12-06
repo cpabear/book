@@ -39,6 +39,54 @@ Step 1 requires five things: the parties have approved the contract and are comm
 
 </MultipleChoice>
 
+### Arrangements That Fail Step 1 {/* #arrangements-that-fail-step-1 */}
+
+When an arrangement fails one of the five criteria, most often because collection is not probable, the rest of the model does not apply, and cash the seller receives is not revenue just because it is in hand. The seller recognizes consideration it has received as revenue only when one of three events has occurred:
+
+1. The seller has no remaining obligation to transfer goods or services, and all, or substantially all, of the promised consideration has been received and is nonrefundable.
+2. The contract has been terminated, and the consideration received is nonrefundable.
+3. The seller has transferred control of the goods or services the consideration relates to, has stopped transferring goods or services and has no obligation to transfer more, and the consideration received is nonrefundable.
+
+Until one of these occurs, any consideration received is a liability. The seller keeps reassessing the arrangement, and if the criteria are met later, it applies the five-step model from that date.
+
+The test also works in the other direction. Once a contract meets the criteria, the seller does not reassess them unless there is a significant change in facts and circumstances, such as a sharp deterioration in the customer's ability to pay. If collection of the consideration for the remaining goods or services is then no longer probable, the seller stops recognizing revenue for future transfers. Revenue already recognized is not reversed; the related receivable is evaluated for credit losses instead.
+
+Suppose Bear Co. agrees to provide monthly maintenance to a struggling customer for \$10,000 a month, and collection is not probable from the start. Bear performs for three months and collects \$12,000, which is nonrefundable. Bear is still obligated to keep servicing the customer and has received only part of the consideration, so none of the three events has occurred, and Bear reports the \$12,000 as a liability.
+
+<MultipleChoice>
+
+In Year 1, Panda Industries agrees to sell 10 machines to Kodiak Corp. for \$50,000 each. Because Kodiak is in financial difficulty, Panda concludes at contract inception that it is not probable that it will collect substantially all of the price. Panda delivers 4 machines. Kodiak pays \$50,000 toward them, which is nonrefundable, plus a \$10,000 deposit that Panda must refund if it does not deliver all 10 machines. In December, Year 1, after Kodiak misses several payments, Panda stops delivering; under the contract, it has no obligation to deliver more while Kodiak is in default. What amount of revenue should Panda recognize for Year 1?
+
+- \$0
+  > This waits until substantially all of the consideration is received or the contract is terminated. Revenue is also recognized when the seller has transferred the goods the payment relates to, has stopped transferring and has no obligation to transfer more, and the payment is nonrefundable.
+- [o] \$50,000
+  > Panda has transferred the 4 machines, has stopped delivering with no obligation to deliver more, and the \$50,000 it received for them is nonrefundable.
+- \$60,000
+  > This includes the deposit. Panda has stopped delivering, so it must refund the deposit, which remains a liability.
+- \$200,000
+  > This recognizes revenue for the 4 machines delivered as if the arrangement were a contract. Because collection is not probable, it fails Step 1, and only nonrefundable consideration received can become revenue.
+
+Because collection was not probable at inception, the arrangement fails Step 1, and Panda can recognize consideration received as revenue only when one of three events occurs. The third has: Panda has transferred control of the machines the payment relates to, has stopped transferring goods and has no obligation to transfer more, and the \$50,000 it received is nonrefundable. The refundable \$10,000 deposit is a liability.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. contracts to clean Polar Inc.'s offices for two years at \$20,000 a month, and collection is probable. Grizzly performs each month, and Polar pays for January through June. On October 1, Year 1, Polar loses its largest customer, and its ability to pay deteriorates significantly. Grizzly concludes that collection of the consideration for the remaining services is no longer probable. It expects to collect only \$15,000 of the \$60,000 Polar owes for July through September. Grizzly keeps cleaning through December, but Polar pays nothing more in Year 1. What amount of revenue should Grizzly recognize from the contract for Year 1?
+
+- \$120,000
+  > This reverses the revenue for July through September. Revenue already recognized is not reversed when collectibility changes; the unpaid receivable is evaluated for credit losses instead.
+- \$135,000
+  > This reduces revenue by the expected credit loss on the receivable (\$60,000 - \$15,000). A credit loss on a receivable is reported as an expense, not as a reduction of revenue.
+- [o] \$180,000
+  > Revenue for January through September, nine months at \$20,000. From October 1, the arrangement no longer meets Step 1, so Grizzly stops recognizing revenue for further services.
+- \$240,000
+  > This keeps recognizing revenue for October through December. After the significant change, collection is no longer probable, so Grizzly stops recognizing revenue for future services.
+
+A contract that met the Step 1 criteria is reassessed only after a significant change in facts and circumstances, such as Polar's sudden loss of its ability to pay. Grizzly then stops recognizing revenue for the remaining services, because collection of that consideration is no longer probable. The \$180,000 recognized for January through September stands, and Grizzly evaluates the \$60,000 receivable for credit losses, recognizing a \$45,000 credit loss expense rather than reducing revenue.
+
+</MultipleChoice>
+
 ---
 
 ## Counting Performance Obligations {/* #counting-performance-obligations */}
@@ -145,6 +193,31 @@ When variable consideration has many possible outcomes and the entity has many s
 
 </MultipleChoice>
 
+#### Implicit Price Concessions {/* #implicit-price-concessions */}
+
+The stated price is not always the price. If the seller's customary business practices, published policies, or specific statements lead the customer to expect that the seller will accept less than the contract price, or other facts show that the seller intends to offer a concession when it enters into the contract, the consideration is variable even though the contract states a fixed amount. The concession the seller expects to grant is an implicit price concession, and it reduces the transaction price.
+
+The distinction matters because a shortfall in collections can have two causes that are reported in different places. An amount the seller expects not to collect because it will grant a concession reduces revenue. An amount it expects not to collect because the customer may be unable to pay is credit risk: revenue is recognized at the transaction price, and the expected shortfall is a credit loss under ASC 326, reported as an expense. The Step 1 collectibility test is also applied to the price after expected concessions, so a planned concession does not by itself make collection doubtful.
+
+Suppose Grizzly Inc. sells \$500,000 of equipment to a customer in a new market. Grizzly knows the customer will ask for a price reduction and plans to accept \$400,000 to build the relationship. Grizzly also expects that 5% of the \$400,000 may not be collected because of the customer's finances. Grizzly recognizes \$400,000 of revenue and a \$20,000 credit loss.
+
+<MultipleChoice>
+
+Polar Inc. sells \$800,000 of equipment to a distributor in a new region. Polar's practice in new markets is to accept less than the invoiced price to build relationships, and it expects to accept \$720,000 from this distributor. Separately, because of the distributor's finances, Polar expects that 2% of the amount it will accept may not be collected. Collection of substantially all of the amount Polar expects to accept is probable. What amount of revenue should Polar recognize on the sale?
+
+- \$705,600
+  > This also deducts the expected credit loss (2% × \$720,000 = \$14,400). Amounts not expected to be collected because of the customer's credit risk are a credit loss expense, not a reduction of revenue.
+- [o] \$720,000
+  > The invoiced price less the implicit price concession Polar expects to grant. The expected credit loss is reported separately as an expense.
+- \$784,000
+  > This reverses the two effects: it reduces revenue for the credit risk (2% × \$800,000) and treats the concession as a credit loss. The concession reduces the transaction price, and the credit risk does not.
+- \$800,000
+  > This recognizes the invoiced price and treats the expected \$80,000 shortfall as a credit loss. Polar intends to accept less as a business practice, so the shortfall is an implicit price concession that reduces the transaction price.
+
+Polar's practice of accepting less than the invoiced price makes the consideration variable: the \$80,000 it expects to concede is an implicit price concession, so the transaction price is \$720,000. The 2% it may not collect because of the distributor's finances is credit risk, not a concession, so Polar recognizes \$720,000 of revenue and a separate credit loss of \$14,400.
+
+</MultipleChoice>
+
 ### The Constraint {/* #the-constraint */}
 
 The estimate is then **constrained**: variable consideration is included in the transaction price only to the extent it is **probable that a significant reversal** of cumulative revenue will not occur once the uncertainty is resolved. The risk of a reversal is higher when the amount depends on factors outside the entity's influence (such as market prices or weather), when the uncertainty will last a long time, when the entity has limited experience with similar contracts, or when the range of possible outcomes is broad.
@@ -163,6 +236,36 @@ On January 1, Year 1, Kodiak Corp. agrees to manage an investment fund for Polar
   > This treats the incentive fee measured at the end of Year 1 as earned. The fee is not known until the end of Year 2, and until then it is variable consideration subject to the constraint.
 
 Variable consideration goes into the transaction price only to the extent it is probable that a significant reversal of cumulative revenue will not occur. An incentive fee based on a fund's market return is the standard case that fails that test: the amount depends on market prices outside Kodiak's influence, the uncertainty lasts until the end of Year 2, and the possible outcomes range from \$0 to well above \$400,000. Kodiak's transaction price is the \$500,000 base fee, and it recognizes \$250,000 in Year 1. It adds the incentive fee when the uncertainty resolves.
+
+</MultipleChoice>
+
+#### Updating the Estimate Each Period {/* #updating-the-estimate-each-period */}
+
+The estimate of variable consideration is not fixed at contract inception. At the end of each reporting period, the seller updates it, including its assessment of the constraint, to reflect the facts at that date. The part of a change that relates to goods or services already transferred is recognized as revenue, or as a reduction of revenue, in the period of the change. The result is a cumulative catch-up in the current period; earlier periods are not restated.
+
+Retroactive volume rebates show how this works. Suppose Bear Co. sells a product to Polar Inc. for \$100 a unit, and if Polar buys more than 1,000 units in the year, the price of every unit bought that year falls to \$90. Bear invoices \$100 a unit and will pay any rebate after year-end. In the first quarter Polar buys 150 units, and Bear expects Polar to fall short of 1,000 units, so it recognizes 150 × \$100 = \$15,000. In the second quarter Polar buys 500 units, and after acquiring another company it is now expected to pass 1,000 units. Bear recognizes second-quarter revenue of 500 × \$90 = \$45,000, less \$1,500 (150 × \$10) for the first-quarter units now expected to earn the rebate, or \$43,500. It also records a refund liability for the rebate it expects to pay on all 650 units sold so far:
+
+```journal
+Second quarter
+Dr. Accounts Receivable[a] 50,000
+Cr. Sales Revenue[r] 43,500
+Cr. Refund Liability[l] 6,500
+```
+
+<MultipleChoice>
+
+Kodiak Corp. sells a part to Grizzly Inc. for \$200 a unit. If Grizzly buys more than 5,000 units in the calendar year, the price of every unit it bought that year falls to \$180. Kodiak invoices \$200 a unit and will pay any rebate in January. In the first quarter, Grizzly bought 1,000 units, and Kodiak, expecting Grizzly to pass 5,000 units, recognized revenue at \$180 a unit and a refund liability for the difference. In the second quarter, Grizzly bought 2,000 units, but after it lost a major customer, Kodiak now expects Grizzly to buy only 4,000 units for the year, and it concludes that it is probable that a significant reversal will not occur at the \$200 price. What amount of revenue should Kodiak recognize for the second quarter?
+
+- \$340,000
+  > This makes the first-quarter catch-up in the wrong direction (2,000 × \$180 - \$20,000). Kodiak now expects to keep the full \$200 on the first-quarter units, so their revenue increases.
+- \$360,000
+  > This keeps the original estimate and recognizes \$180 a unit. The estimate of variable consideration is updated at the end of each period.
+- \$400,000
+  > This applies the \$200 price to the second-quarter units only. The \$20 a unit no longer expected to be refunded on the 1,000 first-quarter units is also recognized in the period of the change.
+- [o] \$420,000
+  > The 2,000 second-quarter units at \$200 (\$400,000) plus a catch-up of 1,000 × \$20 = \$20,000 for the first-quarter units, whose refund liability is reversed.
+
+Kodiak updates its estimate of the transaction price at the end of each period. Grizzly is no longer expected to earn the rebate, so every unit is now priced at \$200. The change for units already delivered is recognized in the period of the change, not by restating the first quarter: \$400,000 for the second-quarter units plus \$20,000 for the first-quarter units, or \$420,000. The \$20,000 refund liability recorded in the first quarter is reversed.
 
 </MultipleChoice>
 
@@ -306,6 +409,50 @@ Under cost-to-cost, cumulative revenue is the transaction price times costs incu
 
 </MultipleChoice>
 
+#### Costs That Do Not Depict Progress {/* #costs-that-do-not-depict-progress */}
+
+Cost-to-cost assumes that every dollar spent moves the work forward. Two kinds of cost break that assumption, and ASC 606 adjusts the measure for both.
+
+The first is waste. Costs of significant inefficiencies that were not reflected in the contract price, such as materials ruined by a mistake or labor spent redoing defective work, transfer nothing to the customer. They are expensed as incurred and left out of both costs incurred to date and total estimated costs.
+
+The second is uninstalled materials. When the seller buys a significant item from a supplier, such as elevators for a building, and the customer obtains control of it well before the seller installs it, counting its full cost at delivery would overstate progress. If the item is not distinct, the customer is expected to obtain control of it significantly before receiving the services related to it, its cost is significant relative to the total expected costs, and the seller is not significantly involved in designing or manufacturing it, the seller recognizes revenue for the item equal to its cost, with no margin, and measures progress on the rest of the contract without it.
+
+Suppose Polar Inc. contracts to renovate a building for \$5,000,000. Expected costs are \$4,000,000, including \$1,500,000 for elevators bought from a manufacturer. The customer obtains control of the elevators when they arrive at the site at the end of Year 1, although they will not be installed until Year 2, and Polar's other costs to date are \$500,000. Progress excluding the elevators is \$500,000 ÷ \$2,500,000 = 20%, so Polar recognizes 20% × \$3,500,000 = \$700,000 for the rest of the contract plus \$1,500,000 for the elevators at cost, \$2,200,000 of revenue for Year 1.
+
+<MultipleChoice>
+
+Bear Co. contracts to build a laboratory on Kodiak Corp.'s land for \$8,000,000 and measures progress using cost-to-cost. At inception, Bear estimated total costs at \$5,000,000. In Year 1, Bear incurs \$3,000,000 of costs, including \$600,000 to tear out and rebuild a floor that its crew poured incorrectly, a significant inefficiency not reflected in the contract price. At December 31, Year 1, Bear estimates total contract costs, excluding the wasted work, at \$6,000,000. What amount of revenue should Bear recognize for Year 1?
+
+- \$2,600,000
+  > This deducts the wasted costs from revenue (\$3,200,000 - \$600,000). Wasted costs are expensed as incurred; they are left out of the progress measure but do not reduce revenue.
+- [o] \$3,200,000
+  > Progress excludes the \$600,000 of waste: \$2,400,000 ÷ \$6,000,000 = 40%, and 40% × \$8,000,000 = \$3,200,000.
+- \$3,840,000
+  > This uses the original estimate of total costs (\$2,400,000 ÷ \$5,000,000 = 48%). Progress is measured against the latest estimate.
+- \$4,000,000
+  > This counts the wasted costs as progress (\$3,000,000 ÷ \$6,000,000 = 50%). Costs of significant inefficiencies transfer nothing to the customer, so they are excluded from costs incurred to date.
+
+Costs of significant inefficiencies that were not reflected in the contract price do not depict progress, so Bear expenses the \$600,000 as incurred and excludes it from the cost-to-cost measure. Progress is \$2,400,000 ÷ \$6,000,000 = 40%, using the latest estimate of total costs, and Year 1 revenue is 40% × \$8,000,000 = \$3,200,000. Bear's Year 1 costs, including the waste, total \$3,000,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. contracts to renovate a hospital wing for Polar Inc. for \$10,000,000 and measures progress using cost-to-cost. Expected costs are \$8,000,000, including \$2,000,000 for a specialized boiler that Grizzly buys from a manufacturer and is not involved in designing or making. The boiler is not distinct from the renovation. Polar obtains control of the boiler when it is delivered to the site in December, Year 1, months before Grizzly installs it in Year 2. Grizzly's other costs incurred by December 31, Year 1, are \$1,800,000. What amount of revenue should Grizzly recognize for Year 1?
+
+- \$2,400,000
+  > This measures progress correctly on the rest of the contract but recognizes nothing for the boiler. Polar controls the boiler, so Grizzly recognizes revenue for it equal to its \$2,000,000 cost.
+- \$3,800,000
+  > This leaves the boiler's cost in total estimated costs, so progress on the rest of the contract is \$1,800,000 ÷ \$8,000,000 = 22.5%, or \$1,800,000, plus \$2,000,000 for the boiler. Progress on the rest of the contract excludes the boiler from total costs as well as from costs incurred.
+- [o] \$4,400,000
+  > The boiler at cost (\$2,000,000) plus 30% (\$1,800,000 ÷ \$6,000,000) of the remaining \$8,000,000 price, \$2,400,000.
+- \$4,750,000
+  > This counts the boiler's cost as progress (\$3,800,000 ÷ \$8,000,000 = 47.5% of \$10,000,000). An uninstalled item bought from a supplier would overstate progress, so it is recognized at cost with no margin.
+
+The boiler meets the conditions for uninstalled materials: it is not distinct, Polar controls it well before installation, its cost is significant, and Grizzly did not design or make it. Grizzly recognizes revenue for the boiler equal to its \$2,000,000 cost and measures progress on the rest of the contract without it: \$1,800,000 ÷ (\$8,000,000 - \$2,000,000) = 30% of the remaining \$8,000,000 price, or \$2,400,000. Year 1 revenue is \$2,000,000 + \$2,400,000 = \$4,400,000.
+
+</MultipleChoice>
+
 ### Example: Polar Inc. Builds a Warehouse {/* #example-polar-inc-builds-a-warehouse */}
 
 Polar Inc. agrees to build a warehouse on Bear Co.'s land for a fixed price of \$3,000,000, with total estimated costs of \$2,400,000. Because Bear Co. controls the asset as it is built (the second criterion), Polar Inc. recognizes revenue over time using cost-to-cost.
@@ -375,6 +522,39 @@ Kodiak is 40% complete (\$1,280,000 ÷ \$3,200,000), so it has recognized \$1,60
 
 </MultipleChoice>
 
+### Customer Acceptance Clauses {/* #customer-acceptance-clauses */}
+
+Many contracts let the customer accept or reject what it receives. Customer acceptance is one of the indicators that control has passed, but whether an acceptance clause delays revenue depends on whether the seller can tell, without waiting for the customer, that the goods meet the agreed specifications.
+
+If the seller can objectively determine that the goods meet the specifications in the contract, for example because acceptance depends only on size and weight that the seller measures before shipping, acceptance is a formality. Control can pass, and revenue can be recognized, before the customer formally accepts. If the seller cannot objectively determine it, for example because the goods must reach an output level in the customer's own facility under conditions the seller cannot test, the customer does not obtain control until it accepts. Goods delivered for a trial or evaluation, when the customer is not committed to pay until it decides to keep them, follow the same idea: control passes when the customer accepts the goods or when the trial period ends without a rejection.
+
+Suppose Bear Co. ships two machines on December 20, Year 1, and control would otherwise pass on shipment. The first must meet dimension and weight specifications that Bear verified before shipping, so Bear recognizes its revenue in Year 1. The second must reach an output rate on the customer's production line that Bear cannot test in its own plant. The customer accepts it on January 10, Year 2, and Bear recognizes its revenue then.
+
+<MultipleChoice>
+
+Kodiak Corp. made three shipments in late December, Year 1. Under each contract, control passes on shipment unless an acceptance clause delays it.
+
+| Shipment | Price | Acceptance terms |
+|---|---:|---|
+| Standard pumps | \$300,000 | The customer may reject pumps that fail size and pressure specifications, which Kodiak tested before shipping |
+| Custom filtration system | 500,000 | The customer accepts the system once it meets output targets in the customer's plant, which Kodiak cannot test in advance; it accepted on January 12, Year 2 |
+| Pumps shipped for a 30-day trial | 200,000 | The customer pays only if it decides to keep the pumps; the trial ends January 25, Year 2 |
+
+What amount of revenue should Kodiak recognize from these shipments for Year 1?
+
+- [o] \$300,000
+  > Only the standard pumps. Kodiak could objectively determine before shipping that they met the specifications, so acceptance was a formality.
+- \$500,000
+  > This adds the trial pumps. The customer is not committed to pay until it decides to keep them, so control passes only at acceptance or when the trial ends.
+- \$800,000
+  > This adds the custom system. Kodiak cannot objectively determine that it meets the output targets until it runs in the customer's plant, so control passes on acceptance in Year 2.
+- \$1,000,000
+  > This recognizes all three shipments when they leave Kodiak's plant. An acceptance clause delays control when the seller cannot objectively determine that the specifications are met, and goods on trial are not sold until the trial ends or the customer accepts them.
+
+An acceptance clause is a formality when the seller can objectively determine that the goods meet the agreed specifications, as Kodiak did for the standard pumps, so their \$300,000 is Year 1 revenue. The custom system's acceptance depends on tests Kodiak cannot perform itself, so control passes on January 12, Year 2. The trial pumps are not sold until the customer accepts them or the trial ends, also in Year 2.
+
+</MultipleChoice>
+
 ---
 
 ## Common Contract Scenarios {/* #common-contract-scenarios */}
@@ -406,6 +586,29 @@ Bear Co. sells products A, B, and C to Polar Inc. for \$112,000. Bear regularly 
   > This spreads the discount over all three products: \$112,000 × (\$60,000 ÷ \$140,000). Observable evidence shows the whole discount belongs to B and C.
 
 The standalone selling prices total \$140,000, so the contract carries a \$28,000 discount. Bear regularly sells B and C together for \$72,000, a \$28,000 discount from their \$100,000 of standalone selling prices, and sells A at full price. That is observable evidence that the whole discount belongs to B and C. A is allocated \$40,000, and the remaining \$72,000 is split between B and C by standalone selling price: B gets \$72,000 × (\$60,000 ÷ \$100,000) = \$43,200 and C gets \$28,800.
+
+</MultipleChoice>
+
+#### Changes in the Transaction Price {/* #changes-in-the-transaction-price */}
+
+The transaction price can change after inception, most often because an estimate of variable consideration is updated. ASC 606 allocates the change to the performance obligations on the same basis as at contract inception, using the original standalone selling prices; the seller does not reallocate for changes in standalone selling prices after inception. The part allocated to an obligation already satisfied is recognized as revenue, or as a reduction of revenue, in the period the price changes. A change in variable consideration that relates entirely to one obligation, like the bonus in the multi-element contract later in this chapter, goes entirely to that obligation instead.
+
+Suppose Grizzly Inc. sells Polar Inc. equipment and two years of service for \$400,000, plus a bonus based on Polar's cost savings that relates to both promises and is constrained to \$0 at inception. The standalone selling prices at inception are \$300,000 for the equipment and \$200,000 for the service, so the price is allocated 60% and 40%. The equipment is delivered at inception. At the end of Year 1, Grizzly concludes that \$50,000 of the bonus is no longer constrained, although the equipment's standalone selling price has risen since inception. Grizzly allocates the \$50,000 at 60% and 40%. The equipment's \$30,000 is revenue at once, because the equipment has already been delivered. Of the service's \$20,000, half (\$10,000) is recognized in Year 1 for the year of service already performed, and the rest in Year 2.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. sells Polar Inc. equipment and two years of support for \$600,000, plus a bonus of up to \$100,000 that depends on Polar's cost savings over the two years and does not relate specifically to either promise. At inception, Bear constrains the bonus to \$0. Its standalone selling prices at inception are \$480,000 for the equipment and \$240,000 for the support. Bear delivers the equipment on January 1, Year 1, and provides the support evenly over Years 1 and 2. At December 31, Year 1, Bear concludes that \$60,000 of the bonus is no longer constrained. By then, its standalone selling prices have changed to \$560,000 for the equipment and \$140,000 for the support. What amount of revenue should Bear recognize from the contract for Year 1?
+
+- \$500,000
+  > This ignores the updated estimate of the bonus. The \$60,000 that is no longer constrained enters the transaction price at December 31, Year 1.
+- \$530,000
+  > This spreads the whole \$60,000 evenly over the two-year contract. The part of the change allocated to the equipment, which has already been delivered, is recognized at once.
+- [o] \$550,000
+  > The original \$500,000 for Year 1 (\$400,000 for the equipment and \$100,000 of support) plus the bonus allocated at the inception ratio: \$40,000 for the equipment and half of the support's \$20,000.
+- \$554,000
+  > This allocates the bonus using the current standalone selling prices (80% to the equipment). A change in the transaction price is allocated on the same basis as at contract inception.
+
+At inception, the \$600,000 is allocated by standalone selling price: two-thirds (\$400,000) to the equipment and one-third (\$200,000) to the support. Year 1 revenue before the change is \$400,000 + \$100,000 = \$500,000. The \$60,000 increase is allocated on the same basis: \$40,000 to the equipment, recognized at once because the equipment has been delivered, and \$20,000 to the support, half of which relates to the year of support already provided. Year 1 revenue is \$500,000 + \$40,000 + \$10,000 = \$550,000.
 
 </MultipleChoice>
 
@@ -548,6 +751,31 @@ A principal controls the goods before they pass to the customer and reports reve
 
 </MultipleChoice>
 
+### Nonrefundable Upfront Fees {/* #nonrefundable-upfront-fees */}
+
+Many contracts begin with a fee charged at or near inception: a joining fee at a health club, an activation fee for a phone plan, a setup fee for a data service. The question is whether the fee pays for a good or service the customer receives. Usually the activity it covers, such as setting up the customer's account, is an administrative task that transfers nothing to the customer. Then the fee is not revenue when it is charged, even though it is nonrefundable. It is an advance payment for the future goods or services in the contract and is recognized as those are provided.
+
+The recognition period can run past the contract term. If the customer can renew without paying the fee again and that option is a material right, the fee also pays in part for the renewals, so it is recognized over the period the customer is expected to keep buying. If the activity the fee covers does transfer a distinct good or service, that is a separate performance obligation, and the transaction price is allocated to it in the usual way.
+
+Suppose Bear Co. charges Polar Inc. a nonrefundable \$24,000 setup fee plus \$5,000 a month for a two-year data service starting January 1, Year 1, with no renewal option. Setting up Polar's account transfers nothing to Polar, so Bear defers the fee and recognizes it over the 24 months, \$1,000 a month. Year 1 revenue is 12 × (\$5,000 + \$1,000) = \$72,000.
+
+<MultipleChoice>
+
+On July 1, Year 1, Grizzly Inc. begins providing payroll processing to Kodiak Corp. under a one-year contract for \$4,000 a month. Grizzly also charges a nonrefundable \$36,000 setup fee at signing for setting up Kodiak's account, an activity that transfers no service to Kodiak. Kodiak may renew each year at the same monthly fee without paying the setup fee again. Grizzly concludes that this renewal option is a material right and expects Kodiak to renew twice, for three years of service in all. What amount of revenue should Grizzly recognize from the contract for Year 1?
+
+- \$24,000
+  > This recognizes the monthly fees but none of the setup fee. The setup fee is an advance payment for the services, so part of it is recognized as the services are provided.
+- [o] \$30,000
+  > Six months of service at \$4,000 (\$24,000) plus six of the 36 months over which the setup fee is recognized (\$36,000 × 6/36 = \$6,000).
+- \$42,000
+  > This spreads the setup fee over the one-year initial term (\$18,000 for six months). Because the renewal option is a material right, the fee is recognized over the three years Kodiak is expected to buy the service.
+- \$60,000
+  > This recognizes the whole setup fee at signing. Setting up the account transfers no service to Kodiak, so the fee is not revenue when it is charged.
+
+A nonrefundable upfront fee for an activity that transfers nothing to the customer is an advance payment for the future services. Because the option to renew without paying the fee again is a material right, the fee is recognized over the three years Kodiak is expected to buy the service, \$1,000 a month. Year 1 revenue for July through December is 6 × (\$4,000 + \$1,000) = \$30,000.
+
+</MultipleChoice>
+
 ---
 
 ## Using Data Analytics to Detect Revenue Errors {/* #using-data-analytics-to-detect-revenue-errors */}
@@ -641,6 +869,39 @@ For subscriptions billed in advance, billings flow into the contract liability, 
 
 </MultipleChoice>
 
+### Reading Credit Memos After Year-End {/* #reading-credit-memos-after-year-end */}
+
+Some of the best evidence about December revenue arrives in January. A report of credit memos issued in the first weeks of the new year, matched to the invoices they cancel or reduce, is a standard cutoff analytic. A cluster of January credit memos against late-December invoices suggests that some December revenue should never have been recorded, or should have been recorded at a lower amount. The usual explanations are goods shipped without an order, side agreements that let customers return goods they cannot sell, and price reductions promised at the time of sale.
+
+The credit memo is only the signal. The correction depends on what the documents show about conditions at year-end. If the customer never ordered the goods, there was no contract, and the December revenue is reversed. If a side agreement gave the customer a right of return, the consideration was variable: revenue is recognized only for goods not expected to be returned, with a refund liability for the rest, and if the seller has no basis for estimating returns under such terms, the constraint excludes the revenue on those goods entirely. Returns under the seller's normal policy that its year-end estimate already covered need no further adjustment, and a credit for a problem that first arose in January, such as goods damaged in the customer's own warehouse after delivery, does not change December revenue.
+
+Suppose Bear Co.'s report shows \$90,000 of January credit memos: \$60,000 for goods shipped on December 29 to a customer that had not ordered them, and \$30,000 for returns under Bear's normal policy, within the estimate Bear recorded at year-end. Bear reverses \$60,000 of December revenue and makes no adjustment for the other \$30,000.
+
+<MultipleChoice>
+
+Polar Inc. records revenue net of its estimate of returns under its standard 30-day return policy. Its analytics report lists credit memos issued in January, Year 2, against December, Year 1, invoices. Tracing them to documents shows:
+
+| Credit memo | Amount |
+|---|---:|
+| Goods shipped December 30 to a customer that had not ordered them, returned in January | \$120,000 |
+| Goods returned by a distributor under a side letter, signed in December by a sales manager, that let it return any goods it could not resell; Polar has no basis for estimating returns under such terms | 80,000 |
+| Returns under the standard 30-day policy, within the amount Polar estimated at year-end | 40,000 |
+
+By what amount is Polar's Year 1 revenue overstated?
+
+- \$0
+  > This treats the credit memos as Year 2 events. They show that conditions existing at December 31 made some December revenue wrong.
+- \$80,000
+  > This corrects only the side-letter sale. The goods shipped without an order were never under a contract, so their revenue is reversed too.
+- \$120,000
+  > This corrects only the goods shipped without an order. The side letter gave the distributor a right of return that Polar cannot estimate, so the constraint excludes the revenue on those goods.
+- [o] \$200,000
+  > The unordered goods (\$120,000) and the side-letter goods (\$80,000). The standard returns were already covered by Polar's year-end estimate.
+
+The January credit memos are evidence about December. The \$120,000 of goods shipped without an order never had a contract, so that revenue is reversed. The side letter gave the distributor a right to return unsold goods, which makes the consideration variable, and because Polar has no basis for estimating such returns, the constraint excludes the \$80,000 of revenue. The \$40,000 of standard returns fell within Polar's year-end estimate, so they need no adjustment. Revenue is overstated by \$120,000 + \$80,000 = \$200,000.
+
+</MultipleChoice>
+
 ---
 
 ## Putting It Together: A Multi-Element Contract {/* #putting-it-together-a-multi-element-contract */}
@@ -718,3 +979,169 @@ Step 3 sets the transaction price at \$900,000, because the bonus is constrained
 | Data analytics | Identify the anomaly, explain it with a revenue error, trace it to documents, correct it |
 
 BAR revenue questions reward interpretation more than memorization. Read the contract, map each term to a step in the model, and be ready to explain why revenue belongs in a particular amount and period. When a dashboard and the contracts disagree, find the gap and say how to fix it.
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co. sells Polar Inc. a software license, implementation services that significantly customize the software, and two years of post-contract support (PCS) for \$1,000,000. Bear's standalone selling prices are \$600,000 for the license, \$300,000 for the implementation, and \$100,000 for the PCS. Bear delivers the license on October 1, Year 1, and the PCS begins when the customized software goes live in Year 2. The customized software has no alternative use to Bear, and Bear has an enforceable right to payment for its work to date, so it recognizes the customized software over time using cost-to-cost. At December 31, Year 1, that work is 40% complete. What amount of revenue should Bear recognize for Year 1?
+
+- [o] \$360,000
+  > The license and implementation form one performance obligation with a \$900,000 allocation, and 40% of it is earned: \$900,000 × 40%.
+- \$400,000
+  > This applies the 40% to the whole \$1,000,000 price. The PCS is a separate performance obligation that has not begun.
+- \$720,000
+  > This treats the license as a distinct license of functional IP, recognized at delivery (\$600,000), plus 40% of the implementation. The customization makes the license and implementation one combined obligation.
+- \$900,000
+  > This recognizes the combined obligation in full when the license is delivered. Because the license is not distinct, the combined obligation follows the over-time criteria and is recognized as the work progresses.
+
+The implementation significantly customizes the software, so the license and implementation are not separately identifiable and form one performance obligation, with standalone selling prices totaling \$900,000; the PCS is distinct. The price equals the total standalone selling prices, so the combined obligation is allocated \$900,000. A license that is not distinct follows the over-time or point-in-time criteria of the combined obligation, which here is satisfied over time: \$900,000 × 40% = \$360,000. The PCS adds nothing for Year 1.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. agrees to redesign Grizzly Inc.'s distribution network for a fixed fee of \$1,000,000 plus a success fee based on the savings Grizzly achieves over the next year. Based on many similar contracts, Kodiak estimates the success fee as follows:
+
+| Success fee | Probability |
+|---:|---:|
+| \$0 | 10% |
+| 150,000 | 30% |
+| 300,000 | 40% |
+| 400,000 | 20% |
+
+Kodiak concludes that it is probable that a significant reversal of cumulative revenue will not occur if it includes \$150,000 of the success fee in the transaction price, but not if it includes more. What transaction price should Kodiak use for the contract?
+
+- [o] \$1,150,000
+  > The fixed fee plus the \$150,000 of the success fee that the constraint allows.
+- \$1,245,000
+  > This includes the full expected value of the success fee (\$245,000). Variable consideration is included only to the extent it is probable that a significant reversal will not occur, here \$150,000.
+- \$1,300,000
+  > This includes the most likely success fee (\$300,000), and it also ignores the constraint. The constraint limits the amount included to \$150,000.
+- \$1,400,000
+  > This includes the maximum success fee. Variable consideration is estimated and then constrained, never included at its highest possible amount.
+
+With many possible outcomes, the expected value of the success fee is \$0 × 10% + \$150,000 × 30% + \$300,000 × 40% + \$400,000 × 20% = \$245,000. The constraint then limits the variable consideration included to the amount for which a significant reversal of cumulative revenue is not probable, \$150,000. The transaction price is \$1,000,000 + \$150,000 = \$1,150,000, and Kodiak updates it as the uncertainty resolves.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In December, Year 1, Panda Industries sells \$800,000 of snack products to Polar Inc., a grocery chain, and control passes to Polar. At the same time, Panda distributes 100,000 coupons to consumers, each worth \$1 off Panda's products at Polar's stores. Panda will reimburse Polar \$1 for each coupon redeemed plus a \$0.10 handling fee, which does not pay for a distinct good or service. Based on experience, Panda expects 30% of the coupons to be redeemed, and 10,000 had been redeemed by December 31, Year 1. What amount of revenue should Panda recognize on the sale for Year 1?
+
+- [o] \$767,000
+  > The sale less the expected payments to Polar for 30,000 coupons at \$1.10 each, \$33,000.
+- \$770,000
+  > This leaves out the handling fee. Like the coupon reimbursement, it is paid to the customer for no distinct good or service, so it reduces revenue.
+- \$789,000
+  > This deducts only the coupons redeemed by year-end (10,000 × \$1.10). The payments Panda expects to make are variable consideration, estimated when the sale is recognized.
+- \$800,000
+  > This treats the coupons as a marketing expense. Payments to a customer that do not buy a distinct good or service reduce the transaction price.
+
+Coupons that Panda reimburses to Polar are consideration payable to a customer, and so is the handling fee, because neither buys a distinct good or service. The amount Panda expects to pay is variable consideration, estimated from its experience: 100,000 × 30% = 30,000 coupons at \$1.10, or \$33,000. Revenue is \$800,000 - \$33,000 = \$767,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. provides four services under separate contracts. For which service does the customer simultaneously receive and consume the benefits of Kodiak's performance as Kodiak performs?
+
+- Preparing a tax return delivered only when finished
+  > If Kodiak stopped partway, another preparer would have to substantially redo the work, because the customer receives nothing until the finished return is delivered.
+- Building a custom machine in Kodiak's own plant
+  > The customer receives nothing while the machine is built in Kodiak's plant. Such a contract is satisfied over time only under the third criterion, if the machine has no alternative use and Kodiak has a right to payment for work to date.
+- Licensing finished software for one year
+  > Software is functional IP. A license to it is a right to use the software as it exists when granted, recognized at the point in time the customer can first use it.
+- [o] Carrying a customer's freight across the country
+  > If Kodiak stopped partway, another carrier would not have to redo the distance already covered, so the customer receives and consumes the benefit of the transport as Kodiak performs.
+
+The first over-time criterion is met when the customer simultaneously receives and consumes the benefits as the seller performs. The test is whether another provider taking over the remaining work would have to substantially redo the work done so far. A carrier taking over a shipment midway would not, so transport is satisfied over time. Work whose benefit reaches the customer only at the end, such as a finished return or a machine built in the seller's plant, fails this criterion.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 1, Panda Industries contracts to sell Grizzly Inc. 800 units of a product at \$25 each, its standalone selling price. Each unit is distinct, and control passes on delivery. Panda delivers 300 units in Year 1. On January 3, Year 2, the parties add 500 units at \$19 each; because Grizzly now buys in much larger volumes, \$19 is Panda's standalone selling price for the added units. In Year 2, Panda delivers the remaining 500 original units and 100 of the added units. What amount of revenue should Panda recognize from the contract for Year 2?
+
+- \$11,400
+  > This prices all 600 units at the new \$19. The original units keep their \$25 price, because the added units are a separate contract.
+- \$13,200
+  > This spreads the remaining consideration over all 1,000 remaining units at \$22 each. That prospective approach applies when the added units are not priced at their standalone selling price.
+- [o] \$14,400
+  > The added units are a separate contract, so the 500 original units are recognized at \$25 (\$12,500) and the 100 added units at \$19 (\$1,900).
+- \$15,000
+  > This prices all 600 units at the original \$25. The added units carry their own price of \$19 under the separate contract.
+
+A modification is a separate contract when it adds distinct goods at their standalone selling price. Panda's added units are distinct and priced at \$19, their standalone selling price for Grizzly's larger volumes, so the original contract continues unchanged and the added units form a new contract. Year 2 revenue is 500 × \$25 + 100 × \$19 = \$12,500 + \$1,900 = \$14,400.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. licensed its payroll software to Kodiak Corp. for three years for a fee paid at signing. The contract includes no updates or other services. On October 1, Year 3, Kodiak renewed the license for Years 4 and 5 and paid a \$100,000 renewal fee. When should Grizzly recognize the \$100,000 as revenue?
+
+- On October 1, Year 3, when Kodiak signs the renewal
+  > Revenue for a renewal of a license cannot be recognized before the renewal period begins, even though the fee is paid at signing.
+- Evenly over Years 4 and 5, as the license period passes
+  > This treats the software as symbolic IP. Software has standalone functionality, so a license to it is recognized at a point in time.
+- On December 31, Year 5, when the renewal period ends
+  > A right to use functional IP is recognized when the customer can first use and benefit from the license, not when the license expires.
+- [o] On January 1, Year 4, when the renewal period begins
+  > Software is functional IP, recognized at the point in time the customer can use and benefit from the license, and a renewal cannot be recognized before its period begins.
+
+A license to software, which is functional IP, is a right to use the IP as it exists when the license is granted, recognized at a point in time. For a renewal, that point cannot come before the renewal period begins, because Kodiak cannot use and benefit from the renewed rights until then. Grizzly reports the \$100,000 as a contract liability from October 1, Year 3, and recognizes it on January 1, Year 4.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s fourth-quarter dashboard shows revenue of \$9,000,000 and gross profit of \$2,700,000, a gross margin of 30%, down from 36% in the third quarter. Investigating the drop, Grizzly's controller finds that in the fourth quarter Grizzly began selling a line of furniture that its suppliers price, ship directly to customers, and take back if returned; Grizzly keeps 10% of each sale. Grizzly recorded the \$2,000,000 that customers paid for the furniture as revenue and the \$1,800,000 it remitted to suppliers as cost of sales. What is Grizzly's fourth-quarter gross margin after the error is corrected?
+
+- 30.0%
+  > This is the gross margin before the correction. Reporting the furniture net changes revenue, though not gross profit.
+- 35.7%
+  > This removes the furniture line entirely, including Grizzly's \$200,000 fee (\$2,500,000 ÷ \$7,000,000). As an agent, Grizzly still reports its fee as revenue.
+- [o] 37.5%
+  > Revenue falls to \$7,200,000 (\$9,000,000 - \$2,000,000 + \$200,000), and gross profit stays \$2,700,000: \$2,700,000 ÷ \$7,200,000.
+- 38.6%
+  > This removes the \$2,000,000 of furniture sales but leaves Grizzly's \$200,000 fee out of revenue while keeping it in gross profit (\$2,700,000 ÷ \$7,000,000).
+
+The suppliers set the price, fulfill the orders, and bear the inventory risk, so Grizzly is an agent for the furniture and reports only its \$200,000 fee as revenue. Corrected revenue is \$9,000,000 - \$2,000,000 + \$200,000 = \$7,200,000. Gross profit does not change, because the fee was already the difference between the \$2,000,000 and the \$1,800,000. The corrected gross margin is \$2,700,000 ÷ \$7,200,000 = 37.5%, so most of the apparent drop came from reporting the agency sales gross.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries sells one-year software subscriptions, billed in full at the start of each term and recognized evenly over the term. Its Year 2 general ledger shows a contract liability of \$500,000 at January 1, billings of \$1,200,000, revenue of \$1,250,000, and a contract liability of \$450,000 at December 31. A recomputation from the subscription contracts shows that \$600,000 of the subscriptions billed is still unearned at December 31, Year 2. What amount of subscription revenue should Panda report for Year 2?
+
+- [o] \$1,100,000
+  > The beginning contract liability plus billings, less the \$600,000 still unearned at year-end: \$500,000 + \$1,200,000 - \$600,000.
+- \$1,200,000
+  > This reports the year's billings as revenue. Subscriptions billed in advance are revenue only as the service is provided over each term.
+- \$1,250,000
+  > This is the revenue recorded in the ledger. The recomputation shows that \$150,000 of it is for service not yet provided.
+- \$1,300,000
+  > This reverses the beginning and ending balances (\$600,000 + \$1,200,000 - \$500,000). Revenue is the beginning balance plus billings less the ending balance.
+
+For a business that bills in advance, the ending contract liability equals the beginning balance plus billings minus the revenue recognized from it. With the correct ending balance of \$600,000, revenue is \$500,000 + \$1,200,000 - \$600,000 = \$1,100,000. Panda's ledger shows \$1,250,000 and an ending liability of \$450,000, so it recognized \$150,000 too much revenue and should move it back to the contract liability.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. signs a contract with Kodiak Corp. for a fixed price of \$760,000 that covers custom equipment and two years of maintenance, distinct performance obligations with standalone selling prices of \$600,000 and \$200,000. Kodiak will also pay an \$80,000 bonus if the equipment reaches a target output level, a payment that depends only on how the equipment performs. Based on its record with similar equipment, Bear concludes that the constraint does not limit the bonus. Bear recognizes the equipment over time using cost-to-cost, and at December 31, Year 1, the equipment is 50% complete; maintenance has not begun. What amount of revenue should Bear recognize for Year 1?
+
+- \$285,000
+  > This leaves out the bonus (\$570,000 × 50%). The constraint does not limit it, so it is part of the transaction price.
+- \$315,000
+  > This allocates the bonus by standalone selling price along with the fixed price ((\$760,000 + \$80,000) × 75% × 50%). A variable payment that relates only to the equipment is allocated entirely to it.
+- [o] \$325,000
+  > The equipment's 75% share of the fixed price (\$570,000) plus the whole \$80,000 bonus, times 50%.
+- \$340,000
+  > This uses the equipment's standalone selling price of \$600,000 instead of its allocated share of the discounted fixed price ((\$600,000 + \$80,000) × 50%).
+
+The \$40,000 discount on the fixed price is spread over both obligations by standalone selling price, so the equipment receives \$760,000 × (\$600,000 ÷ \$800,000) = \$570,000. The bonus depends only on the equipment's performance, so it is allocated entirely to the equipment, giving \$650,000. The equipment is recognized over time, so Year 1 revenue is \$650,000 × 50% = \$325,000. Maintenance has not begun and adds nothing.
+
+</MultipleChoice>

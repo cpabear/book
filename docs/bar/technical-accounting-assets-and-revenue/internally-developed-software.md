@@ -31,6 +31,40 @@ ASC 350-40 applies to software developed or obtained solely to meet the entity's
 
 </MultipleChoice>
 
+#### Software Used to Provide a Hosted Service {/* #software-used-to-provide-a-hosted-service */}
+
+Many software companies never hand their customers a copy of the product. They sell subscriptions to software that runs on their own servers, and customers use it over the internet. The company markets a service, but the software itself never leaves its hands, so the development costs usually follow ASC 350-40 rather than ASC 985-20.
+
+The dividing line comes from the scope of ASC 985-20. Software in a hosting arrangement falls under ASC 985-20 only if both of these are true: the customer has a contractual right to take possession of the software at any time during the hosting period without significant penalty, and it is feasible for the customer to run the software on its own hardware or to have an unrelated party host it. If either condition fails, the arrangement is a service contract, and the vendor accounts for the software it uses to provide the service as internal-use software. Its costs are capitalized during the application development stage, and amortization begins when the software is ready for its intended use.
+
+The difference matters because the two models start capitalizing at different points. Suppose Polar Inc. builds an online payroll service that its customers cannot download. Once the preliminary project stage is complete and management commits to funding a project it judges probable of completion, Polar capitalizes its coding and testing costs, including those incurred before the software would have reached technological feasibility. Under ASC 985-20, those early costs would have been research and development expense.
+
+<MultipleChoice>
+
+Kodiak Corp. is building an online scheduling service that dental offices will subscribe to and use over the internet. Subscribers cannot take possession of the software. During Year 1, Kodiak incurred these costs:
+
+| Cost | Amount |
+|---|---:|
+| Evaluating alternative technologies, before management approved the project | \$50,000 |
+| Coding and testing after management committed to funding the project, which it judged probable of completion, and before a working model was complete | 300,000 |
+| Coding and testing after the working model was complete, before the service was ready to launch | 100,000 |
+| Training Kodiak's customer support staff | 20,000 |
+
+What amount should Kodiak capitalize for the software in Year 1?
+
+- \$100,000
+  > This applies ASC 985-20 and capitalizes only the costs after the working model, the point of technological feasibility. Subscribers cannot take possession of the software, so it is internal-use software under ASC 350-40.
+- [o] \$400,000
+  > All of the coding and testing after the funding commitment is application development work, capitalized under ASC 350-40: \$300,000 + \$100,000.
+- \$420,000
+  > This adds the training of support staff. Training costs are expensed under ASC 350-40, even when they are incurred during development.
+- \$450,000
+  > This adds the evaluation of alternative technologies. That is preliminary project stage work, which is expensed.
+
+Software used to provide a service that the customer cannot take possession of is outside ASC 985-20: the arrangement is a service contract, and Kodiak's software is internal-use software under ASC 350-40. Capitalization begins once the preliminary project stage is complete and management commits to funding a project it judges probable of completion, so the working model does not matter. Kodiak capitalizes the coding and testing from that point until the service is ready for its intended use, \$300,000 + \$100,000 = \$400,000, and expenses the \$50,000 of preliminary work and the \$20,000 of training.
+
+</MultipleChoice>
+
 ### The Three Stages {/* #the-three-stages */}
 
 An internal-use project moves through three stages, and the stage in which a cost is incurred decides whether it is expensed or capitalized. The logic is simple: until management has chosen a path and committed money to it, the project is still an idea, so its costs are expensed. Once the company is actually building the software, the costs create an asset. Once the software is running, the remaining costs keep it running and are expensed.
@@ -260,6 +294,48 @@ Internal-use software is amortized from the date it is ready for its intended us
 
 </MultipleChoice>
 
+#### Software Completed in Modules {/* #software-completed-in-modules */}
+
+Large systems are often built and switched on in pieces: an order-entry module in the spring, a billing module in the fall. ASC 350-40 looks at each module or component of a project separately. Amortization of a module begins when that module is ready for its intended use, meaning all substantial testing of it is complete, even if the company plans to place the whole system in service later, in stages that may run past the end of a reporting period.
+
+The exception is a module that cannot do anything on its own. If a module's functionality depends entirely on the completion of other modules, its amortization begins only when both that module and the modules it depends on are ready for their intended use.
+
+Suppose Bear Co. capitalizes \$240,000 for an inventory module that is ready on March 1, Year 1, and works on its own, and \$120,000 for a forecasting module that is ready on June 1 but can run only on data from a purchasing module that is ready on September 1. Each is amortized on a straight-line basis over 4 years. The inventory module is amortized from March 1: \$240,000 ÷ 4 × 10/12 = \$50,000 for Year 1. The forecasting module waits for the purchasing module and is amortized from September 1: \$120,000 ÷ 4 × 4/12 = \$10,000.
+
+<MultipleChoice>
+
+Grizzly Inc. is developing a sales system for its own use in two modules, each of which works on its own. It capitalized \$600,000 for the order-entry module, which was ready for its intended use on April 1, Year 1, and \$300,000 for the billing module, which was ready on October 1, Year 1. To avoid disrupting its year-end close, Grizzly plans to place the whole system in service on January 1, Year 2. Grizzly amortizes each module on a straight-line basis over 5 years with no residual value. What amount of amortization should Grizzly report for Year 1?
+
+- \$0
+  > This waits until the system is placed in service. Amortization begins when software is ready for its intended use, whether or not it is in service.
+- \$45,000
+  > This treats the system as one asset and starts amortizing both modules on October 1, when the last one was ready (\$900,000 ÷ 5 × 3/12). A module that works on its own is amortized from its own ready date.
+- [o] \$105,000
+  > The order-entry module for nine months (\$600,000 ÷ 5 × 9/12 = \$90,000) and the billing module for three months (\$300,000 ÷ 5 × 3/12 = \$15,000).
+- \$135,000
+  > This amortizes both modules from April 1 (\$900,000 ÷ 5 × 9/12). The billing module was not ready for its intended use until October 1.
+
+ASC 350-40 applies the amortization rule module by module: each module is amortized from the date it is ready for its intended use, even if the system will be placed in service later. Both of Grizzly's modules work on their own, so the order-entry module is amortized for April through December, \$90,000, and the billing module for October through December, \$15,000. Year 1 amortization is \$90,000 + \$15,000 = \$105,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries is building a production planning system for its own use. Its scheduling module, capitalized at \$240,000, was ready for its intended use on May 1, Year 1, but it can operate only on data from the plant monitoring module, which was ready on September 1, Year 1. Panda will place the whole system in service on January 2, Year 2. Panda amortizes each module on a straight-line basis over 4 years with no residual value. What amount of amortization should Panda report for the scheduling module for Year 1?
+
+- \$0
+  > This waits until the system is placed in service in Year 2. Amortization begins when the module and the module it depends on are both ready for their intended use, September 1, Year 1.
+- [o] \$20,000
+  > The scheduling module depends entirely on the plant monitoring module, so its amortization begins on September 1, when both are ready: \$240,000 ÷ 4 × 4/12.
+- \$40,000
+  > This starts amortization on May 1, when the scheduling module itself was ready. A module whose functionality depends entirely on another module is not amortized until that module is ready too.
+- \$60,000
+  > This takes a full year of amortization. The module could not be used until the module it depends on was ready on September 1.
+
+A module that works on its own is amortized from the date it is ready for its intended use. A module whose functionality depends entirely on other modules is amortized only once it and those modules are all ready. The scheduling module cannot run without the plant monitoring module, so its amortization begins on September 1: \$240,000 ÷ 4 = \$60,000 a year, times 4/12, or \$20,000 for Year 1. The planned in-service date does not matter.
+
+</MultipleChoice>
+
 ### Impairment and Abandonment {/* #impairment-and-abandonment */}
 
 Internal-use software is a finite-lived asset, so it is tested for impairment under the **ASC 360** model for long-lived assets held and used. The test runs only when events suggest the carrying amount may not be recoverable, for example when the software is no longer expected to provide substantive service or when its use changes significantly. It has two steps:
@@ -314,6 +390,38 @@ Internal-use software in service is tested under ASC 360: first recoverability, 
 
 </MultipleChoice>
 
+### Marketing Software Built for Internal Use {/* #marketing-software-built-for-internal-use */}
+
+Sometimes a company finishes a system for its own use and then finds that other companies would pay to use it too. If a substantive plan to market the software exists or is being developed while the software is being built, the project falls under ASC 985-20 instead, as the scope section explains. But when the decision to market comes only after development is complete, the software remains internal-use software, and ASC 350-40 limits the profit the company can report on licensing it.
+
+The rule is that the proceeds from licensing the software, net of the direct incremental costs of marketing it (such as commissions, software reproduction costs, warranty and service obligations, and installation costs), are applied against the software's carrying amount. No profit is recognized until the net proceeds and amortization together have reduced the carrying amount to zero. After that, further proceeds are recognized as revenue as they are earned.
+
+Suppose Grizzly Inc.'s warehouse system has a carrying amount of \$200,000 when Grizzly licenses it to another company for \$150,000 and pays a \$10,000 sales commission. The \$140,000 of net proceeds reduces the carrying amount to \$60,000, and Grizzly reports no revenue:
+
+```journal
+Dr. Cash[a] 140,000
+Cr. Software (Internal Use)[a] 140,000
+```
+
+Grizzly keeps amortizing the remaining \$60,000 over the rest of the system's useful life.
+
+<MultipleChoice>
+
+Panda Industries finished a logistics system for its own use several years ago and had no plan to market it while developing it. The system's carrying amount was \$600,000 on January 1, Year 3, and Panda recorded \$150,000 of amortization for Year 3. On December 31, Year 3, after recording that amortization, Panda licensed the system to three other companies for \$520,000 in total and paid \$40,000 of sales commissions and reproduction costs. What amount of revenue should Panda recognize from the licenses in Year 3?
+
+- \$0
+  > This compares the net proceeds with the carrying amount at the start of the year. Year 3 amortization had already reduced the carrying amount to \$450,000, so the net proceeds more than cover it.
+- [o] \$30,000
+  > Net proceeds of \$480,000 (\$520,000 - \$40,000) first reduce the \$450,000 carrying amount to zero, and the remaining \$30,000 is revenue.
+- \$70,000
+  > This applies the gross proceeds against the carrying amount. The direct incremental costs of marketing, such as commissions and reproduction costs, are deducted first.
+- \$480,000
+  > This reports the net proceeds as revenue, as for software developed to be sold. Proceeds from licensing internal-use software first reduce its carrying amount to zero.
+
+When a company decides to market internal-use software only after development is complete, the license proceeds, net of direct incremental marketing costs, are applied against the software's carrying amount, and no profit is recognized until net proceeds and amortization have reduced the carrying amount to zero. After Year 3 amortization, the carrying amount is \$600,000 - \$150,000 = \$450,000. Net proceeds of \$520,000 - \$40,000 = \$480,000 reduce it to zero and leave \$30,000 of revenue.
+
+</MultipleChoice>
+
 ---
 
 ## Part 2: Software to Be Sold, Leased, or Marketed (ASC 985-20) {/* #part-2-software-to-be-sold-leased-or-marketed-asc-985-20 */}
@@ -364,6 +472,37 @@ What amount should Grizzly capitalize as software development costs?
   > This adds the cost of preparing the detailed program design. Costs incurred to establish technological feasibility are research and development expense.
 
 Under ASC 985-20, technological feasibility is established by a completed detailed program design or, if the company does not use one, a working model. Grizzly uses a detailed program design, so feasibility came on May 31. Costs from then until general release on December 1 are capitalized: \$300,000 + \$120,000 = \$420,000. The \$150,000 of planning and design work before May 31 is research and development expense, and customer support after release is expensed.
+
+</MultipleChoice>
+
+#### Purchased Software to Be Sold {/* #purchased-software-to-be-sold */}
+
+A company that sells software does not always write every line itself. It may buy a finished component from another developer to build into its product, or buy an unfinished program to complete and sell. ASC 985-20 treats the cost of purchased software that has no alternative future use the same way it treats internal development costs: if technological feasibility has been established when the company buys the software, the cost is capitalized; if it has not, the cost is research and development expense. If the purchased software does have an alternative future use, in other projects or in the company's operations, its cost is capitalized when it is bought and accounted for according to that use.
+
+So a price paid to an outsider does not escape the milestone test. Suppose Bear Co. pays \$80,000 for a tax-calculation engine that has been fully designed, coded, and tested against its specifications, to build into a product it sells. Technological feasibility already exists, so the \$80,000 is capitalized with Bear's other software costs and amortized after the product's general release. If Bear had instead paid \$80,000 for a half-finished prototype with no other use, the payment would be research and development expense, just as Bear's own coding of a prototype would be. Costs Bear incurs afterward to finish the product follow the usual rule: expensed until technological feasibility, capitalized from then until general release.
+
+<MultipleChoice>
+
+Grizzly Inc. develops accounting software to sell. During Year 1 it made three purchases:
+
+| Purchase | Cost |
+|---|---:|
+| A reporting component, already designed, coded, and tested against its specifications, to build into Grizzly's product | \$200,000 |
+| An early prototype of a payroll program that has not reached technological feasibility and has no other use | 150,000 |
+| A testing tool that Grizzly will use on all of its current and future development projects | 90,000 |
+
+What amount of these purchases should Grizzly capitalize?
+
+- \$0
+  > This charges every purchase to research and development. Purchased software is research and development expense only when it has no alternative future use and has not reached technological feasibility.
+- \$90,000
+  > This capitalizes the testing tool but expenses the reporting component. Purchased software that had reached technological feasibility when it was bought is capitalized, like internal costs incurred after feasibility.
+- \$200,000
+  > This expenses the testing tool. Purchased software with an alternative future use, such as a tool used on many projects, is capitalized when bought and accounted for according to its use.
+- [o] \$290,000
+  > The reporting component, which had reached technological feasibility when bought, and the testing tool, which has an alternative future use: \$200,000 + \$90,000.
+
+Purchased software to be sold that has no alternative future use is accounted for like internally developed software: capitalized if technological feasibility has been established at purchase, and research and development expense if it has not. Purchased software with an alternative future use is capitalized and accounted for according to its use. Grizzly capitalizes the component and the testing tool, \$200,000 + \$90,000 = \$290,000, and charges the \$150,000 prototype to research and development expense.
 
 </MultipleChoice>
 
@@ -480,6 +619,29 @@ In Year 1, the revenue-based amount, \$900,000 × (\$1,200,000 ÷ \$3,000,000) =
 
 </MultipleChoice>
 
+#### When the Revenue Estimate Changes {/* #when-the-revenue-estimate-changes */}
+
+Estimates of future revenue rarely hold still. A competitor's launch can cut them, and a strong first year can raise them. ASC 985-20 absorbs a change through the revenue-based ratio, prospectively: each year's ratio is current gross revenue divided by current gross revenue plus the anticipated future gross revenue under the latest estimate, and it is applied to the unamortized cost at the start of the year. The straight-line floor still applies, using the remaining estimated economic life. Amortization already recorded in earlier years is not restated.
+
+Return to Bear Co.'s tax product. At the start of Year 2 its unamortized cost is \$144,000, with three years of economic life left. Suppose Year 2 revenue is \$360,000, as expected, but at the end of Year 2 Bear cuts its estimate of revenue for Years 3 and 4 from \$360,000 to \$240,000. The Year 2 ratio becomes \$360,000 ÷ (\$360,000 + \$240,000) = 60%, so the revenue-based amount is \$144,000 × 60% = \$86,400. That exceeds the straight-line \$48,000, so Year 2 amortization is \$86,400, and \$57,600 remains. A lower revenue estimate speeds up amortization, but it does not by itself mean the asset is impaired; the net realizable value test below still applies at each balance sheet date.
+
+<MultipleChoice>
+
+Kodiak Corp. capitalized \$700,000 of costs for a software product that it sells, which became available for general release on January 1, Year 1. At release, Kodiak estimated an economic life of 4 years and total gross revenue of \$2,000,000. Revenue was \$800,000 in Year 1 and \$300,000 in Year 2. At the end of Year 2, after a competitor released a similar product, Kodiak lowered its estimate of revenue for Years 3 and 4 to \$300,000. Kodiak expects future costs of completing and disposing of the product to be \$40,000. What amount of amortization should Kodiak recognize for Year 2?
+
+- \$140,000
+  > This keeps the original estimate, under which \$1,200,000 of revenue was still expected at the start of Year 2. The revenue-based amount would then be 25%, below the straight-line floor of \$420,000 ÷ 3. The ratio uses the latest estimate of future revenue.
+- \$175,000
+  > This is straight-line amortization of the original cost over the original life, the method for internal-use software. Software to be sold is amortized at the greater of the revenue-based and straight-line amounts, applied to the unamortized cost.
+- [o] \$210,000
+  > The unamortized cost at the start of Year 2 is \$420,000 (\$700,000 less Year 1's \$280,000). Year 2 revenue is 50% of current and expected future revenue (\$300,000 ÷ \$600,000), and \$420,000 × 50% exceeds the straight-line \$140,000.
+- \$350,000
+  > This applies the Year 2 ratio to the original \$700,000 cost. The ratio is applied to the unamortized cost at the start of the year.
+
+In Year 1, the revenue-based amount, \$700,000 × (\$800,000 ÷ \$2,000,000) = \$280,000, exceeds the straight-line \$175,000, leaving \$420,000. In Year 2, the ratio uses the revised estimate: \$300,000 ÷ (\$300,000 + \$300,000) = 50%, so the revenue-based amount is \$420,000 × 50% = \$210,000. The straight-line amount is \$420,000 ÷ 3 = \$140,000. Amortization is the greater, \$210,000. The remaining \$210,000 is below the net realizable value of \$300,000 - \$40,000 = \$260,000, so no write-down is needed.
+
+</MultipleChoice>
+
 ### Impairment: The Net Realizable Value Test {/* #impairment-the-net-realizable-value-test */}
 
 At **each balance sheet date**, the company compares the unamortized capitalized cost with the product's **net realizable value (NRV)**: the estimated future gross revenue from the product, minus the estimated future costs of completing and disposing of it (including maintenance and customer support). Any excess of cost over NRV is written off. The reduced amount becomes the new cost basis and is not written back up later.
@@ -544,3 +706,156 @@ Amortization of capitalized internal-use software is reported with the function 
 | Can impairment be reversed? | No | No |
 
 The deciding question is always **purpose**. Software built for the company's own use follows ASC 350-40 and is capitalized during application development. Software built to sell follows ASC 985-20 and is capitalized only after technological feasibility.
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Polar Inc. is developing a purchasing system for its own use and has no plan to market it. The preliminary project stage ended on March 31, Year 1, and on April 1 management with the relevant authority committed to funding the project, which it judged probable of completion. The system was ready for its intended use on October 1, Year 1. Polar's Year 1 payroll costs included:
+
+| Payroll cost | Amount |
+|---|---:|
+| Programmer, evaluating alternative technologies, January through March | \$30,000 |
+| Programmer, coding the system, April through September | 60,000 |
+| Systems analyst, April through September; she spent half her time testing the system and half on unrelated work | 48,000 |
+| Trainer, training users in October | 5,000 |
+| IT director, managing all of Polar's IT operations | 150,000 |
+
+What amount of payroll cost should Polar capitalize for the system in Year 1?
+
+- [o] \$84,000
+  > The programmer's coding from April through September (\$60,000) and the half of the analyst's time spent testing the system (\$48,000 × 50% = \$24,000).
+- \$89,000
+  > This adds the trainer's salary. Training is always expensed, and this training also came after the system was ready for its intended use.
+- \$108,000
+  > This capitalizes all of the analyst's salary for April through September. Payroll is capitalized only to the extent of the time an employee spends directly on the project.
+- \$114,000
+  > This adds the programmer's January through March salary. Evaluating alternative technologies is preliminary project stage work, which is expensed.
+
+Payroll of employees who work directly on internal-use software is capitalized during the application development stage, to the extent of the time they spend on the project. Polar's application development stage ran from April 1, when management committed to funding, to October 1, when the system was ready for its intended use. Coding and testing in that period qualify: \$60,000 + \$24,000 = \$84,000. The preliminary stage payroll, the training, the analyst's unrelated work, and the IT director's general oversight are expensed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. capitalized \$900,000 of costs for a customer service system for its own use. The system was ready for its intended use on January 1, Year 1, and Bear amortizes it on a straight-line basis over 6 years with no residual value. At December 31, Year 3, after recording Year 3 amortization, a change in how Bear uses the system indicates that its carrying amount may not be recoverable. The system's expected undiscounted future cash flows are \$390,000, and its fair value is \$300,000. Its remaining useful life is still 3 years. What amount of amortization should Bear recognize for Year 4?
+
+- \$50,000
+  > This spreads the new cost basis over the original 6-year life. After an impairment, the written-down amount is amortized over the remaining useful life, 3 years.
+- [o] \$100,000
+  > The system is written down to its \$300,000 fair value at the end of Year 3, and that new cost basis is amortized over the 3 remaining years.
+- \$130,000
+  > This writes the system down to its undiscounted cash flows (\$390,000 ÷ 3). Undiscounted cash flows only decide whether the asset is impaired; the loss is measured against fair value.
+- \$150,000
+  > This continues the original amortization. The carrying amount of \$450,000 exceeds the \$390,000 of undiscounted cash flows, so the system is impaired and written down.
+
+Annual amortization was \$900,000 ÷ 6 = \$150,000, so the carrying amount at December 31, Year 3, is \$900,000 - \$450,000 = \$450,000. It exceeds the undiscounted cash flows of \$390,000, so the system fails the recoverability test, and Bear recognizes a loss of \$450,000 - \$300,000 = \$150,000. The \$300,000 fair value becomes the new cost basis, amortized over the remaining 3 years: \$100,000 a year.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries is developing a video game to sell to consumers. It does not prepare a detailed program design. Which of the following events establishes technological feasibility for the game, so that Panda begins capitalizing its development costs?
+
+- Management commits to funding the game's development
+  > A funding commitment starts capitalization for internal-use software under ASC 350-40. Software to be sold is capitalized only after technological feasibility.
+- Coding of the game's main features begins
+  > Coding done to establish technological feasibility is research and development expense. Starting to code does not show that the product can be built to its design.
+- The finished game becomes available for general release
+  > General release is when capitalization stops and amortization begins, not when capitalization starts.
+- [o] A tested working model matches the product design
+  > Without a detailed program design, technological feasibility is established when a working model has been completed and tested and found consistent with the product design.
+
+Under ASC 985-20, all costs incurred to establish technological feasibility are research and development expense. Feasibility is established by a completed detailed program design or, for a company that does not use one, by a working model that has been tested and confirmed to be consistent with the product design. Costs are then capitalized until the product is available for general release.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries develops software both for its own use and to sell. In Year 1, it incurred these costs:
+
+| Cost | Amount |
+|---|---:|
+| Payroll of employees coding a human resources system for Panda's own use, during the application development stage | \$250,000 |
+| Training Panda's human resources staff to use the new system | 30,000 |
+| Coding a product to sell, before technological feasibility | 100,000 |
+| Coding and testing the product after technological feasibility, before general release | 400,000 |
+| Documentation and training materials for the product masters, before general release | 50,000 |
+| Customer support for the product after general release | 40,000 |
+
+What total amount should Panda capitalize as software in Year 1?
+
+- [o] \$700,000
+  > The human resources system's development payroll and the product master costs incurred between technological feasibility and general release: \$250,000 + \$400,000 + \$50,000.
+- \$730,000
+  > This adds the training of human resources staff. Training costs for internal-use software are expensed, even during the application development stage.
+- \$740,000
+  > This adds customer support. Maintenance and customer support after general release are expensed.
+- \$800,000
+  > This adds the coding before technological feasibility, as if the product followed the internal-use rules. Under ASC 985-20, costs before feasibility are research and development expense.
+
+The two kinds of software follow different rules. For the internal-use system, direct payroll during application development is capitalized and training is expensed: \$250,000. For the product, costs of the product masters between technological feasibility and general release are capitalized, and the masters include documentation and training materials: \$400,000 + \$50,000 = \$450,000. Training materials that are part of a product to be sold are capitalized, while training employees to use internal software is expensed. Total capitalized: \$700,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. capitalized costs for an inventory system it developed for its own use and for a tax preparation product it developed to sell. When should Bear begin amortizing the inventory system and the tax product, respectively?
+
+- When placed in service; at general release
+  > Internal-use software is amortized from the date it is ready for its intended use, whether or not it has been placed in service.
+- When ready for its intended use; at technological feasibility
+  > Technological feasibility is when capitalization of software to be sold begins. Amortization waits until the product is available for general release.
+- When ready for its intended use; at the first sale
+  > Amortization of software to be sold begins when the product is available for general release, not when the first copy is sold.
+- [o] When ready for its intended use; at general release
+  > Internal-use software is amortized from the date it is ready for its intended use, and software to be sold from the date the product is available for general release.
+
+Amortization starts when each kind of software's capitalization period ends. Internal-use software stops capitalizing and starts amortizing when it is substantially complete and ready for its intended use, even if it is placed in service later. Software to be sold stops capitalizing and starts amortizing when the product is available for general release.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. capitalized \$1,000,000 of costs for a software product it sells, which became available for general release on January 1, Year 1. At release, Polar estimated an economic life of 4 years and total gross revenue of \$1,250,000. Year 1 revenue was \$500,000. At December 31, Year 1, after recording Year 1 amortization, a competitor's new product led Polar to cut its estimate of revenue for Years 2 through 4 to \$500,000, with \$140,000 of future costs of completing and disposing of the product, including customer support. Year 2 revenue was \$300,000, and Polar's estimate of \$200,000 of revenue for Years 3 and 4 did not change. What amount of amortization should Polar recognize for Year 2?
+
+- \$120,000
+  > This is the straight-line amount, \$360,000 ÷ 3. Amortization is the greater of that amount and the revenue-based amount.
+- \$144,000
+  > This uses the original estimate, under which \$750,000 of revenue was still expected at the start of Year 2 (40%). The ratio uses the latest estimate, \$500,000.
+- [o] \$216,000
+  > The cost is written down to its \$360,000 net realizable value at the end of Year 1, and Year 2 revenue is 60% of the \$500,000 then expected: \$360,000 × 60%, more than the straight-line \$120,000.
+- \$300,000
+  > This writes the cost down only to the \$500,000 of expected revenue (\$500,000 × 60%). Net realizable value also deducts the \$140,000 of future costs.
+
+Year 1 amortization is the greater of \$1,000,000 × (\$500,000 ÷ \$1,250,000) = \$400,000 and \$1,000,000 ÷ 4 = \$250,000, leaving \$600,000. Net realizable value at December 31, Year 1, is \$500,000 - \$140,000 = \$360,000, so Polar writes off \$240,000, and \$360,000 becomes the new cost basis. In Year 2, the revenue-based amount is \$360,000 × (\$300,000 ÷ \$500,000) = \$216,000, and the straight-line amount is \$360,000 ÷ 3 = \$120,000. Amortization is the greater, \$216,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. sells a tax preparation product and uses an expense-reporting system it developed for its own administrative staff. Its Year 2 software-related costs included:
+
+| Cost | Amount |
+|---|---:|
+| Amortization of the tax product's capitalized software costs | \$120,000 |
+| Duplicating and packaging 4,000 copies of the tax product at \$10 a copy; 3,000 copies were sold in Year 2 | 40,000 |
+| Amortization of the expense-reporting system | 45,000 |
+| Coding a new product before it reached technological feasibility | 80,000 |
+
+What amount of these costs should Bear include in cost of sales for Year 2?
+
+- [o] \$150,000
+  > The tax product's amortization and the duplication cost of the 3,000 copies sold: \$120,000 + \$30,000.
+- \$160,000
+  > This includes the duplication cost of all 4,000 copies. Duplication and packaging costs are inventory, and the 1,000 unsold copies (\$10,000) stay in inventory until they are sold.
+- \$195,000
+  > This adds the expense-reporting system's amortization. Amortization of internal-use software follows the function the software supports, here administration.
+- \$230,000
+  > This adds the coding before technological feasibility. Those costs are research and development expense, not cost of sales.
+
+Amortization of capitalized software to be sold is charged to cost of sales, and duplication and packaging costs are inventory costs that become cost of sales when the units are sold: 3,000 × \$10 = \$30,000. Cost of sales includes \$120,000 + \$30,000 = \$150,000. The internal-use system's amortization is an administrative expense, and the coding before technological feasibility is research and development expense.
+
+</MultipleChoice>

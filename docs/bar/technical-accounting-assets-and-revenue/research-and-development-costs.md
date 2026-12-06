@@ -127,6 +127,62 @@ R&D expense includes the salaries and benefits of the people doing the work, con
 
 </MultipleChoice>
 
+### Nonrefundable Advance Payments {/* #nonrefundable-advance-payments */}
+
+Contract research often starts with a check. A laboratory or contract research organization may require a nonrefundable payment up front before it begins work that will take months. Because the money cannot be returned, it is tempting to expense it when paid, but ASC 730-20 does not allow that. A nonrefundable advance payment for goods or services that will be used or rendered in future R&D activities is deferred and capitalized as an asset, then recognized as R&D expense as the goods are delivered or the services are performed.
+
+The asset has to keep earning its place. If the company no longer expects the goods to be delivered or the services to be rendered, for example because it cancels the project or the supplier can no longer perform, it charges the remaining capitalized advance to expense at once.
+
+Suppose that on October 1, Year 1, Bear Co. pays a contract laboratory a nonrefundable \$240,000 to run tests on a new product over the next year. By December 31, the laboratory has performed \$60,000 of the tests. Bear records the payment as an asset and expenses only the work performed:
+
+```journal
+Oct 1, Year 1
+Dr. Prepaid Research and Development[a] 240,000
+Cr. Cash[a] 240,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Research and Development Expense[x] 60,000
+Cr. Prepaid Research and Development[a] 60,000
+```
+
+Bear's balance sheet shows \$180,000 of prepaid research and development at December 31, Year 1. The rule changes only the timing: all of the advance becomes expense, either as the tests are run or when Bear stops expecting them.
+
+<MultipleChoice>
+
+On September 1, Year 1, Kodiak Corp. paid a contract research organization a nonrefundable \$450,000 advance to run laboratory tests for one of Kodiak's own research projects over the next 18 months. The organization had performed \$150,000 of the tests by December 31, Year 1, and expects to finish the rest by February 28, Year 3. Kodiak also paid \$500,000 of salaries to its own research staff in Year 1. What amount should Kodiak report as prepaid research and development in its December 31, Year 1, balance sheet?
+
+- \$0
+  > This expenses the advance when it is paid. A nonrefundable advance for services to be rendered in future R&D activities is capitalized and expensed as the services are performed.
+- [o] \$300,000
+  > The \$450,000 advance less the \$150,000 of tests performed by December 31, which is R&D expense for Year 1.
+- \$350,000
+  > This expenses the advance evenly over the 18 months (\$450,000 × 4/18 = \$100,000). The advance is expensed as the services are actually performed, \$150,000 in Year 1.
+- \$450,000
+  > This keeps the whole advance as an asset until the tests are finished. The part of the advance for tests already performed is R&D expense now.
+
+Under ASC 730-20, a nonrefundable advance payment for goods or services to be used or rendered in future R&D activities is deferred and capitalized, then expensed as the goods are delivered or the services are performed. Kodiak expenses the \$150,000 of tests performed in Year 1 and reports the remaining \$450,000 - \$150,000 = \$300,000 as prepaid research and development. The staff salaries are R&D expense and do not affect the prepaid amount.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 1, Polar Inc. paid a contract research organization a nonrefundable \$400,000 advance for clinical trial services on one of its drug projects. The organization performed \$120,000 of the services in Year 1 and \$100,000 more in Year 2 before Polar halted the project on June 30, Year 2. Polar does not expect the remaining services to be performed and cannot recover any of the advance. What amount of expense related to the advance should Polar recognize for Year 2?
+
+- \$100,000
+  > This expenses only the services performed in Year 2 and keeps the rest of the advance as an asset. When services are no longer expected to be rendered, the remaining capitalized advance is charged to expense.
+- \$180,000
+  > This writes off the remaining advance but leaves out the \$100,000 of services performed in Year 2 before the project was halted, which is also Year 2 expense.
+- [o] \$280,000
+  > The \$100,000 of services performed in Year 2 plus the \$180,000 of the advance that will never be used (\$400,000 - \$120,000 - \$100,000).
+- \$400,000
+  > This charges the whole advance to Year 2. The \$120,000 for services performed in Year 1 was already expensed in Year 1.
+
+The advance was capitalized when paid and expensed as services were performed: \$120,000 in Year 1 and \$100,000 in Year 2. When Polar halted the project, it no longer expected the remaining services to be rendered, so the remaining \$180,000 is charged to expense at once. Year 2 expense is \$100,000 + \$180,000 = \$280,000, and no asset remains.
+
+</MultipleChoice>
+
 ---
 
 ## Costs That Are Not R&D {/* #costs-that-are-not-rd */}
@@ -348,6 +404,41 @@ Under ASC 730-20, the question is who bears the risk that the project fails. Pol
 
 </MultipleChoice>
 
+### When Repayment Is Presumed {/* #when-repayment-is-presumed */}
+
+The written agreement is not the last word in a funding arrangement. ASC 730-20 looks at substance: a company avoids recording a liability only if the financial risk of the research has really passed to the funders. So even when the contract says the funds are repaid only if the project succeeds, the company is presumed to have an obligation to repay when surrounding conditions make it probable that it will repay regardless of the outcome. Conditions that lead to this presumption include:
+
+1. The company has indicated that it intends to repay all or part of the funds regardless of the outcome.
+2. The company would suffer a severe economic penalty if it did not repay, one serious enough that in the normal course of business it would probably choose to pay rather than bear it.
+3. A significant related party relationship exists between the company and the funders when the company enters into the arrangement.
+4. The company has essentially completed the project before entering into the arrangement.
+
+The presumption can be overcome only by substantial evidence to the contrary. When it applies, the company accounts for the funds as a borrowing: it records a liability and charges its R&D costs to expense as incurred.
+
+Suppose Bear Co. receives \$500,000 from a limited partnership to develop a new adhesive, and the agreement says Bear repays the partners only if the adhesive succeeds. The partnership is controlled by Bear's chief executive, who is also Bear's majority shareholder. That related party relationship creates the presumption that Bear will repay, and nothing rebuts it, so Bear records a liability, and the \$420,000 it spends on the adhesive during the year is R&D expense.
+
+```journal
+Dr. Cash[a] 500,000
+Cr. Obligation Under R&D Funding Arrangement[l] 500,000
+```
+
+<MultipleChoice>
+
+Kodiak Corp. had essentially completed the development of a new filtration process when, on July 1, Year 1, it entered into an arrangement under which unrelated investors provided \$800,000. The written agreement requires Kodiak to repay the investors only if the process is commercially successful, and no evidence rebuts the presumption that Kodiak will repay. During Year 1, Kodiak spent \$100,000 finishing the process and \$400,000 on its other research projects. What amounts should Kodiak report as research and development expense for Year 1 and as a liability for the funding at December 31, Year 1, respectively?
+
+- \$400,000; \$0
+  > This follows the written terms and treats the arrangement as R&D performed for others. Because Kodiak had essentially completed the project before entering into it, Kodiak is presumed to have an obligation to repay.
+- \$400,000; \$800,000
+  > This records the liability but treats the cost of finishing the funded process as a contract cost. When the funding is a borrowing, the project is Kodiak's own R&D, and its costs are R&D expense.
+- \$500,000; \$0
+  > This expenses the project costs but records no liability for the funds. Because repayment is presumed, the \$800,000 is a liability.
+- [o] \$500,000; \$800,000
+  > Kodiak is presumed to repay, so the \$800,000 is a liability, and all of its R&D costs, \$100,000 + \$400,000, are R&D expense.
+
+A company that had essentially completed the project before entering into a funding arrangement is presumed to have an obligation to repay the funders, whatever the written terms say, unless substantial evidence shows otherwise. Kodiak therefore accounts for the \$800,000 as a borrowing and reports it as a liability. Its own R&D costs, including the \$100,000 spent finishing the funded process, are R&D expense: \$100,000 + \$400,000 = \$500,000.
+
+</MultipleChoice>
+
 ---
 
 ## Acquired In-Process R&D {/* #acquired-in-process-rd */}
@@ -444,6 +535,94 @@ Three rules apply. In-process R&D acquired in a business combination is recogniz
 
 </MultipleChoice>
 
+### Impairment Testing and Costs to Complete {/* #impairment-testing-and-costs-to-complete */}
+
+In-process R&D recognized in a business combination stays on the balance sheet as an indefinite-lived intangible asset while the project is under way, and two more rules govern it in that period.
+
+The first is how it is tested for impairment. Like other indefinite-lived intangibles, the asset is tested at least annually, and sooner if events suggest it may be impaired, such as a failed clinical trial, a competitor's breakthrough, or a cut in the project's budget. The quantitative test is a single step: compare the asset's fair value with its carrying amount, and recognize a loss for any excess of carrying amount over fair value. There is no recoverability step using undiscounted cash flows, as there is for finite-lived assets under ASC 360. The written-down amount becomes the new basis, and the loss is never reversed.
+
+The second is what happens to the work done after the acquisition. Recognizing the acquired project as an asset does not change the accounting for the buyer's own effort. Salaries, materials, and other costs the buyer incurs to continue or complete the project are R&D expense as incurred under ASC 730; they are not added to the asset.
+
+Return to Polar Inc.'s \$1,200,000 drug project. In Year 2, Polar spends \$400,000 on further trials, all R&D expense. At December 31, Year 2, delays in the trials cut the project's fair value to \$900,000, although its undiscounted expected cash flows are still \$2,000,000. Polar recognizes a \$300,000 impairment loss, and the asset's carrying amount becomes \$900,000:
+
+```journal
+Dec 31, Year 2
+Dr. Impairment Loss (IPR&D)[lo] 300,000
+Cr. In-Process R&D[a] 300,000
+```
+
+<MultipleChoice>
+
+In Year 1, Grizzly Inc. acquired a medical device company in a business combination and recognized \$1,000,000 for an in-process research and development project. During Year 2, Grizzly spent \$250,000 to continue the project. At December 31, Year 2, after a competitor launched a similar device, Grizzly estimated the project's fair value at \$600,000 and its undiscounted expected future cash flows at \$1,400,000. Grizzly will continue the project. What impairment loss should Grizzly recognize on the project for Year 2?
+
+- \$0
+  > This applies the recoverability step of the ASC 360 model for finite-lived assets. In-process R&D is indefinite-lived, so its fair value is compared directly with its carrying amount.
+- [o] \$400,000
+  > The carrying amount of \$1,000,000 less the \$600,000 fair value.
+- \$650,000
+  > This adds the Year 2 costs to the asset (\$1,250,000 - \$600,000). Costs to continue an acquired project are R&D expense as incurred, so the carrying amount stays \$1,000,000.
+- \$1,000,000
+  > This writes off the whole project as if it had been abandoned. Grizzly will continue the project, so the asset is written down only to its fair value.
+
+In-process R&D acquired in a business combination is an indefinite-lived intangible until the project is completed or abandoned, and it is tested for impairment by comparing its fair value with its carrying amount, with no recoverability step. The \$250,000 spent in Year 2 is R&D expense, so the carrying amount is still \$1,000,000. The impairment loss is \$1,000,000 - \$600,000 = \$400,000, and \$600,000 becomes the asset's new basis.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries acquired a biotech company in a business combination and recognized \$750,000 for an in-process research and development project with no alternative future use. During Year 1, Panda spent \$200,000 to complete the project, and on December 31, Year 1, the project was completed. The resulting technology has a 5-year useful life with no residual value. What amount should Panda report as the carrying amount of the technology in its December 31, Year 1, balance sheet?
+
+- \$0
+  > This applies the asset acquisition rule and expenses the project because it has no alternative future use. In-process R&D acquired in a business combination is capitalized whether or not it has an alternative future use.
+- \$600,000
+  > This amortizes the project from the acquisition date (\$750,000 ÷ 5). In-process R&D is not amortized while the project is under way; amortization begins when the project is completed on December 31.
+- [o] \$750,000
+  > The acquisition-date fair value of the project, with no amortization yet because it was completed on the last day of Year 1.
+- \$950,000
+  > This adds the \$200,000 spent to complete the project. Costs incurred after the acquisition to continue or complete the project are R&D expense as incurred.
+
+Panda recognized the project at its \$750,000 fair value as an indefinite-lived intangible asset, so it was not amortized during Year 1. The \$200,000 Panda spent to finish the project is R&D expense, not part of the asset. The project became a finite-lived asset when it was completed on December 31, Year 1, so amortization of \$750,000 ÷ 5 = \$150,000 a year begins in Year 2. The carrying amount at December 31, Year 1, is \$750,000.
+
+</MultipleChoice>
+
+### In-Process R&D Bought with Other Assets {/* #in-process-rd-bought-with-other-assets */}
+
+An asset acquisition rarely brings a single asset. A buyer may pay one price for a research project together with laboratory equipment and a patent on a finished process, and the deal is still an asset acquisition if the group is not a business. An asset acquisition is measured at cost: the consideration paid plus the transaction costs, such as legal and appraisal fees. That total cost is allocated to the assets acquired in proportion to their relative fair values, and no goodwill arises, even when the price exceeds the total fair value. The in-process R&D then follows the rule in the table above: the cost allocated to it is R&D expense at once if the project has no alternative future use.
+
+Suppose Polar Inc. pays \$2,900,000 plus \$100,000 of legal fees for a group of assets that is not a business. The fair values are \$750,000 for equipment, \$500,000 for a patent, and \$1,250,000 for a research project with no alternative future use, \$2,500,000 in all. Each asset receives 120% of its fair value (\$3,000,000 ÷ \$2,500,000):
+
+```journal
+Dr. Equipment[a] 900,000
+Dr. Patent[a] 600,000
+Dr. Research and Development Expense[x] 1,500,000
+Cr. Cash[a] 3,000,000
+```
+
+<MultipleChoice>
+
+Kodiak Corp. paid \$2,880,000 in cash and \$120,000 of legal and appraisal fees to buy a group of assets from a biotech company. The group is not a business. The acquisition-date fair values of the assets were:
+
+| Asset | Fair value |
+|---|---:|
+| Laboratory equipment | \$400,000 |
+| Patent on a finished manufacturing process | 400,000 |
+| In-process research project with no alternative future use | 1,600,000 |
+
+What amount should Kodiak report as research and development expense from the acquisition?
+
+- \$0
+  > This capitalizes the project as if it had been acquired in a business combination. In-process R&D bought in an asset acquisition is expensed at once when it has no alternative future use.
+- \$1,600,000
+  > This expenses the project's fair value and leaves the excess of cost over fair value unallocated, as if it were goodwill. An asset acquisition gives rise to no goodwill; the whole cost is allocated by relative fair value.
+- \$1,920,000
+  > This leaves out the legal and appraisal fees (\$2,880,000 ÷ \$2,400,000 = 120%). Transaction costs are part of the cost of an asset acquisition.
+- [o] \$2,000,000
+  > The total cost of \$3,000,000 is 125% of the \$2,400,000 total fair value, so the project receives \$1,600,000 × 125%, all of it R&D expense.
+
+An asset acquisition is measured at cost, including transaction costs: \$2,880,000 + \$120,000 = \$3,000,000. The cost is allocated by relative fair value, \$3,000,000 ÷ \$2,400,000 = 125% of each asset's fair value, and no goodwill is recognized. The equipment and the patent are capitalized at \$500,000 each, and the \$2,000,000 allocated to the in-process project, which has no alternative future use, is R&D expense.
+
+</MultipleChoice>
+
 ---
 
 ## Presentation and Summary {/* #presentation-and-summary */}
@@ -476,5 +655,139 @@ At December 31, Year 2, Polar Inc. holds laboratory equipment that it uses in se
   > In-process R&D acquired in a business combination is capitalized even if it has no alternative future use. Immediate expensing applies to in-process R&D bought in an asset acquisition with no alternative future use.
 
 Few R&D items reach the balance sheet. Equipment with an alternative future use is reported in property, plant, and equipment, and its depreciation is R&D expense. In-process R&D acquired in a business combination is a separate intangible asset, not part of goodwill, until the project is completed (then amortized) or abandoned (then written off).
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Grizzly Inc. incurred the following costs in Year 1:
+
+| Cost | Amount |
+|---|---:|
+| Coding a software product to sell, before technological feasibility | \$150,000 |
+| Coding the software product after technological feasibility, before general release | 200,000 |
+| Designing, building, and testing preproduction prototypes of a new sensor | 120,000 |
+| Equipment built for the sensor project only, with no alternative future use and a 4-year physical life | 80,000 |
+| Legal fees to defend Grizzly's existing patents | 40,000 |
+
+What amount should Grizzly report as research and development expense for Year 1?
+
+- \$200,000
+  > This capitalizes the coding before technological feasibility. For software to be sold, costs incurred before feasibility are R&D expense; only the later costs are capitalized under ASC 985-20.
+- \$230,000
+  > This leaves out the prototypes. Designing, building, and testing preproduction prototypes comes before commercial production, so it is R&D.
+- \$290,000
+  > This depreciates the equipment over its 4-year physical life (\$20,000). Equipment with no alternative future use is R&D expense in full when acquired.
+- [o] \$350,000
+  > The software coding before technological feasibility, the prototypes, and the single-use equipment: \$150,000 + \$120,000 + \$80,000.
+
+R&D costs are expensed as incurred, and only a few related costs reach the balance sheet. Software coding after technological feasibility is capitalized under ASC 985-20, but the \$150,000 before feasibility is R&D. Prototypes are a classic R&D activity, and equipment with no alternative future use is expensed in full. Legal work on patents is not R&D. R&D expense is \$150,000 + \$120,000 + \$80,000 = \$350,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. explores for and produces oil and gas, and its laboratory develops new battery technology. Polar incurred the following costs in Year 2:
+
+| Cost | Amount |
+|---|---:|
+| Geological and geophysical studies to find new oil and gas reserves | \$500,000 |
+| Salaries of laboratory staff researching new battery chemistry | 300,000 |
+| Designing jigs that involve a new battery assembly technology | 90,000 |
+| Routine design of dies for an existing battery model | 40,000 |
+| Laboratory building used for all of Polar's battery research, bought January 1, Year 2, with a 20-year life and no residual value | 1,200,000 |
+
+What amount should Polar report as research and development expense for Year 2?
+
+- [o] \$450,000
+  > The laboratory salaries, the jig design involving new technology, and a year's depreciation on the laboratory building: \$300,000 + \$90,000 + \$60,000.
+- \$490,000
+  > This adds the routine die design. Designing tools, jigs, molds, and dies is R&D only when it involves new technology; routine design is part of manufacturing.
+- \$950,000
+  > This adds the geological and geophysical studies. Activities unique to the extractive industries, such as oil and gas exploration, are outside ASC 730.
+- \$1,590,000
+  > This expenses the full cost of the building. A facility used in all of Polar's research has an alternative future use, so it is capitalized and only its depreciation (\$1,200,000 ÷ 20 = \$60,000) is R&D expense.
+
+ASC 730 excludes activities unique to the extractive industries, so the exploration studies are accounted for under the oil and gas rules. Within the battery work, laboratory research and the design of tools involving new technology are R&D, while routine die design is not. The laboratory building has an alternative future use, so only its \$60,000 of depreciation is R&D expense. The total is \$300,000 + \$90,000 + \$60,000 = \$450,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' engineering department paid salaries of \$800,000 in Year 2. Its engineers spent 50% of their time designing and testing preproduction prototypes of a new product line, 30% on engineering follow-through in an early phase of commercial production of an existing product, and 20% on routine quality control testing of products in commercial production. Depreciation on the department's building was \$100,000, which Panda reasonably allocates on the basis of the engineers' time. Materials consumed in building the prototypes cost \$60,000. What amount should Panda report as research and development expense for Year 2?
+
+- \$460,000
+  > This leaves out the building depreciation. R&D includes a reasonable allocation of indirect costs clearly related to it, here 50% of the \$100,000.
+- [o] \$510,000
+  > Half of the salaries (\$400,000) and of the depreciation (\$50,000) for the prototype work, plus the \$60,000 of materials consumed.
+- \$690,000
+  > This adds the quality control share of salaries and depreciation (\$160,000 + \$20,000). Routine quality control testing during commercial production supports operations and is not R&D.
+- \$780,000
+  > This adds the engineering follow-through share of salaries and depreciation (\$240,000 + \$30,000). Engineering follow-through in an early phase of commercial production is not R&D.
+
+Only the prototype work is R&D. Its share of salaries is \$800,000 × 50% = \$400,000, its share of the building depreciation is \$100,000 × 50% = \$50,000, and the materials it consumed cost \$60,000, for a total of \$510,000. Engineering follow-through and quality control testing support commercial production, so their shares are production costs, not R&D.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. incurred the following research costs in Year 2:
+
+| Cost | Amount |
+|---|---:|
+| Salaries of Bear's research staff working on Bear's own projects | \$400,000 |
+| Fees paid to a university for research on one of Bear's own projects | 150,000 |
+| Costs of research Bear performed for Polar Inc. under a contract; Polar owns the results | 200,000 |
+
+Polar paid Bear a fixed fee of \$250,000 for the contract research. What amount should Bear report as research and development expense for Year 2?
+
+- \$300,000
+  > This subtracts Polar's \$250,000 fee from Bear's own R&D. The fee is revenue from the contract, matched with the contract costs, not a recovery of Bear's R&D.
+- \$400,000
+  > This leaves out the university's fees. Contract services that outside parties perform for the entity's own R&D are R&D expense.
+- [o] \$550,000
+  > Bear's own research staff and the university's work on Bear's project: \$400,000 + \$150,000.
+- \$750,000
+  > This adds the research Bear performed for Polar. R&D performed under contract for another party that owns the results is a cost of contract services, not R&D expense.
+
+Who owns the results decides the treatment. Research that others perform for Bear's own projects is Bear's R&D, so the university's fees are R&D expense along with Bear's staff salaries: \$400,000 + \$150,000 = \$550,000. Research Bear performs for Polar, which owns the results, is a contract cost matched with the \$250,000 of contract revenue.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. acquired a drug developer in a business combination and recognized two in-process research and development projects: Project North at \$900,000 and Project South at \$400,000. During Year 2, Kodiak spent \$150,000 to complete Project North, which was completed on July 1, Year 2; the resulting technology has a 5-year useful life with no residual value. Kodiak abandoned Project South in Year 2. What total carrying amount should Kodiak report for the two projects in its December 31, Year 2, balance sheet?
+
+- [o] \$810,000
+  > Project North less six months of amortization (\$900,000 ÷ 5 × 6/12 = \$90,000); Project South was written off when it was abandoned.
+- \$900,000
+  > This leaves Project North unamortized after completion. When a project is completed, the asset becomes finite-lived and is amortized over its useful life.
+- \$945,000
+  > This adds the \$150,000 spent to complete Project North and amortizes \$1,050,000. Costs incurred after the acquisition to complete a project are R&D expense.
+- \$1,210,000
+  > This keeps Project South on the books. When a project is abandoned, its carrying amount is written off.
+
+In-process R&D acquired in a business combination is an indefinite-lived intangible until the project is completed or abandoned. Project North was not amortized until July 1, Year 2, and then was amortized for six months: \$900,000 ÷ 5 × 6/12 = \$90,000, leaving \$810,000. The \$150,000 spent to complete it is R&D expense. Project South's \$400,000 was written off when Kodiak abandoned it. The total carrying amount is \$810,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries charges all of its research and development costs to expense as incurred. Which of the following must Panda disclose in its financial statements for each period for which it presents an income statement?
+
+- [o] The total R&D costs charged to expense
+  > ASC 730 requires disclosure of the total research and development costs charged to expense in each period for which an income statement is presented.
+- R&D costs capitalized as assets during the period
+  > R&D costs within ASC 730 are expensed as incurred, so there is no capitalized amount to disclose. Items with an alternative future use are reported as ordinary assets.
+- Expected future revenue from each R&D project
+  > ASC 730 does not require a forecast of revenue from research projects. The future benefits of R&D are too uncertain to measure, which is why the costs are expensed.
+- Research costs and development costs separately
+  > Research and development are accounted for the same way, and the required disclosure is a single total of R&D costs charged to expense.
+
+Because R&D costs are expensed as incurred, the balance sheet says little about a company's research effort. ASC 730 fills the gap with one disclosure: the total research and development costs charged to expense for each period for which an income statement is presented, shown on the face of the income statement or in the notes.
 
 </MultipleChoice>
