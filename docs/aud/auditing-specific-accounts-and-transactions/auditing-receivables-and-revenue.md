@@ -68,6 +68,38 @@ Under AU-C 240 and AS 2401, the auditor presumes risks of fraud in revenue recog
 
 </MultipleChoice>
 
+### Bill-and-Hold Arrangements {/* #bill-and-hold-arrangements */}
+
+In a bill-and-hold arrangement, the seller bills the customer for goods but keeps them in its own warehouse until the customer asks for delivery. Such arrangements have legitimate uses, such as a customer that has bought ahead but has no room to store the goods yet. They are also a classic way to pull next year's sales into this year, because the goods never leave the building.
+
+Under ASC 606, the seller recognizes revenue on a bill-and-hold arrangement only when the customer has obtained control of the goods, which requires all four of these:
+
+1. The reason for the arrangement is substantive, for example because the customer requested it.
+2. The goods are identified separately as belonging to the customer.
+3. The goods are ready for physical transfer to the customer.
+4. The seller cannot use the goods or direct them to another customer.
+
+The auditor tests each criterion with evidence from outside the sales records. It reads the customer's written request and the contract, inspects the goods to see that they are finished, set apart, and tagged with the customer's name, confirms the terms directly with the customer, and checks that the goods were later delivered and paid for. An arrangement proposed by the seller's sales staff to meet a target, or goods still mixed into general stock, means the revenue belongs in a later period.
+
+**Example.** On December 28, Panda Industries billed Cub Entertainment \$300,000 for display units. Cub's letter asks Panda to hold the units until its new store opens in March. The auditor finds the units finished, crated, tagged for Cub, and stored apart from other stock, and Panda's contract bars it from selling them to anyone else. The arrangement meets all four criteria, so Panda may recognize revenue for the units in December.
+
+<MultipleChoice>
+
+In testing Panda Industries' Year 1 revenue, the auditor examines four bill-and-hold sales that Panda recorded in late December. In each case the customer has been billed and the goods remain in Panda's warehouse at year-end. For which arrangement may Panda recognize revenue in Year 1?
+
+- Units the customer asked Panda to hold, still awaiting final assembly
+  > Goods must be ready for physical transfer to the customer. Units that still need assembly are not, so revenue waits until they are finished and the other criteria are met.
+- Units held at the request of Panda's sales manager to meet a quota
+  > The reason for the arrangement must be substantive, such as the customer's request. A hold arranged by Panda's own sales staff to meet a target is the kind of scheme the fraud presumption addresses.
+- Units the customer asked Panda to hold, used to fill other orders as needed
+  > Goods that Panda can ship to other customers are neither identified as this customer's nor beyond Panda's control, so the customer has not obtained control.
+- [o] Units the customer asked Panda to hold, finished and set aside for it
+  > The customer requested the arrangement, and the units are finished and set aside as the customer's, so they are ready for transfer and not available to fill other orders.
+
+Under ASC 606, revenue on a bill-and-hold arrangement is recognized only when the customer obtains control, which requires a substantive reason for the arrangement (such as the customer's request), goods identified separately as the customer's, goods ready for physical transfer, and no ability for the seller to use the goods or direct them to another customer. Only the finished units set aside for the customer meet all four. The auditor would support that conclusion by reading the customer's request, inspecting the goods, and confirming the terms with the customer.
+
+</MultipleChoice>
+
 ---
 
 ## Testing in Both Directions {/* #testing-in-both-directions */}
@@ -131,6 +163,39 @@ By what amount is Panda's Year 1 revenue overstated?
   > This uses the delivery date for every sale. Under FOB shipping point, control passed when Sale 1 was shipped on December 28, so it is Year 1 revenue.
 
 Control of shipped goods passes at shipment under FOB shipping point and at delivery under FOB destination. Sales 1 and 4 passed control by December 31 and are properly recorded in Year 1. Sale 2 was still in transit to the customer at year-end, and Sale 3 had not shipped, so \$25,000 + \$30,000 = \$55,000 of revenue, and the related receivables, belong to Year 2. The auditor would also review January credit memos and returns for signs of other December sales that should not have been recorded.
+
+</MultipleChoice>
+
+### Consignment Shipments {/* #consignment-shipments */}
+
+Not every shipment is a sale. When goods are shipped **on consignment**, the consignee, such as a dealer, holds them and sells them for the consignor, but the consignor keeps control: the dealer can usually return unsold goods and does not have to pay for them until it sells them. Under ASC 606, the consignor recognizes no revenue when it ships the goods. It recognizes revenue when the dealer sells them to an end customer, and until then the goods stay in the consignor's inventory.
+
+Consignment shipments look like sales in the shipping records, so a cutoff test that compares only shipping dates and terms can pass one recorded as a sale. The auditor reads distribution agreements for consignment terms, confirms with major dealers both the goods they hold and the terms on which they hold them, and watches for large year-end shipments to dealers followed by returns in January. An entity that records consignment shipments as sales overstates revenue and receivables and understates inventory.
+
+**Example.** On December 20, Bear Co. shipped goods priced at \$100,000, with a cost of \$60,000, to a dealer on consignment and recorded a \$100,000 sale. By December 31, the dealer had sold \$30,000 of the goods to its customers. Bear's revenue from the shipment for the year is \$30,000, so the auditor proposes reducing revenue and receivables by \$70,000 and moving the \$42,000 cost of the unsold goods (70% of \$60,000) from cost of goods sold back to inventory.
+
+<MultipleChoice>
+
+Polar Inc.'s fiscal year ends December 31, Year 1. In testing sales cutoff, the auditor examines three December shipments to dealers, each recorded as a sale when shipped:
+
+| Shipment | Price | Terms | Date shipped | Status at December 31 |
+|---|---:|---|---|---|
+| 1 | \$80,000 | Sale, FOB shipping point | Dec. 22 | Delivered Dec. 26 |
+| 2 | 50,000 | Consignment | Dec. 18 | Dealer has sold \$20,000 of the goods |
+| 3 | 40,000 | Consignment | Dec. 29 | Dealer has sold none of the goods |
+
+By what amount, if any, is Polar's Year 1 revenue overstated?
+
+- \$0
+  > This treats a consignment shipment as a sale once the goods leave Polar. Under consignment, Polar keeps control until the dealer sells the goods to its customers.
+- \$40,000
+  > This removes only Shipment 3, as if all of Shipment 2 became a sale once the dealer began selling it. Only the \$20,000 the dealer actually sold is Year 1 revenue.
+- [o] \$70,000
+  > Shipment 2 is revenue only to the extent of the \$20,000 the dealer sold, leaving \$30,000 overstated, and none of Shipment 3 is revenue: \$30,000 + \$40,000.
+- \$90,000
+  > This removes both consignment shipments in full. The \$20,000 of Shipment 2 that the dealer sold to its customers before year-end is Year 1 revenue.
+
+Shipment 1 is an outright sale under FOB shipping point terms, so control passed at shipment on December 22 and the revenue belongs in Year 1. Shipments 2 and 3 are consignments, so Polar recognizes revenue only as the dealers sell the goods to their customers. Of Shipment 2, \$20,000 was sold by year-end and \$30,000 was not; none of Shipment 3 was sold. Revenue is overstated by \$30,000 + \$40,000 = \$70,000, receivables are overstated by the same amount, and inventory is understated by the cost of the unsold goods.
 
 </MultipleChoice>
 
@@ -231,6 +296,37 @@ The allowance for credit losses is an accounting estimate, and the most direct e
 
 </MultipleChoice>
 
+### Rolling the Allowance Forward {/* #rolling-the-allowance-forward */}
+
+The auditor ties the year's activity in the allowance together with a rollforward:
+
+$$
+\text{Beginning Allowance} + \text{Credit Loss Expense} - \text{Write-offs} + \text{Recoveries} = \text{Ending Allowance}
+$$
+
+A write-off removes an account judged uncollectible from both receivables and the allowance, so it changes neither net receivables nor expense. A recovery, cash later collected on an account already written off, reinstates the account and puts the amount back into the allowance. Credit loss expense is then whatever amount brings the allowance to management's year-end estimate of expected credit losses.
+
+The auditor agrees the beginning balance to last year's audited statements, vouches a sample of write-offs to their approval by someone independent of cash receipts and receivables and to evidence that collection efforts failed, traces recoveries to the cash receipts records, evaluates the ending balance as an accounting estimate, and recalculates the expense. An expense that does not reconcile can reveal write-offs charged directly to expense or recoveries recorded as income.
+
+**Example.** Kodiak Partners' allowance was \$50,000 at the start of Year 1. During the year, Kodiak wrote off \$42,000 of accounts and recovered \$5,000 of accounts written off in earlier years. Management's year-end estimate of expected credit losses, which the auditor accepts, is \$60,000. Credit loss expense for Year 1 should be \$60,000 - \$50,000 + \$42,000 - \$5,000 = \$47,000.
+
+<MultipleChoice>
+
+Grizzly Industries' allowance for credit losses was \$80,000 at January 1, Year 2. During Year 2, Grizzly wrote off \$65,000 of customer accounts and collected \$9,000 on accounts it had written off in Year 1. Management's estimate of expected credit losses at December 31, Year 2, is \$95,000, and the auditor has concluded that it is reasonable. Gross receivables at that date are \$1,900,000. What credit loss expense should the auditor expect Grizzly to report for Year 2?
+
+- \$56,000
+  > This is net write-offs (\$65,000 - \$9,000), as if Grizzly used the direct write-off method. Under the allowance method, expense is whatever brings the allowance to the year-end estimate.
+- [o] \$71,000
+  > The allowance must rise from \$80,000 to \$95,000 after losing \$65,000 to write-offs and regaining \$9,000 from recoveries: \$95,000 - \$80,000 + \$65,000 - \$9,000.
+- \$80,000
+  > This ignores the recoveries. Cash collected on accounts written off in Year 1 goes back into the allowance, which reduces the expense needed to reach the year-end estimate.
+- \$89,000
+  > This treats the recoveries as reducing the allowance, like write-offs. A recovery reinstates the account and adds back to the allowance.
+
+The rollforward is beginning allowance plus credit loss expense, less write-offs, plus recoveries, equals ending allowance: \$80,000 + expense - \$65,000 + \$9,000 = \$95,000, so expense is \$71,000. The \$1,900,000 of gross receivables matters for evaluating management's estimate, which the auditor has already done; it does not enter the rollforward.
+
+</MultipleChoice>
+
 ---
 
 ## Presentation and Disclosure {/* #presentation-and-disclosure */}
@@ -251,5 +347,135 @@ In December, Year 1, Kodiak Partners sold \$400,000 of its receivables to a fact
   > Receivables sold without recourse belong to the factor, and pledged receivables are subject to the bank's claim. Both go to whether Kodiak holds the rights to the receivables it reports.
 
 The auditor checks that receivables that have been pledged, factored, or sold are reported and disclosed properly, which also bears on the rights assertion. Receivables sold to the factor without recourse no longer belong to Kodiak and should not be reported as its assets, and the receivables pledged to the bank remain Kodiak's but must be disclosed as collateral. Agreements, minutes, and bank confirmations are the usual sources of this evidence.
+
+</MultipleChoice>
+
+### Credit Balances in Customer Accounts {/* #credit-balances-in-customer-accounts */}
+
+A customer account sometimes ends the year with a credit balance: the customer overpaid, paid the same invoice twice, or paid in advance for goods not yet shipped, or a credit memo exceeded the amount owed. A credit balance is not a smaller receivable. It is an amount the entity owes the customer, so when credit balances are material in total, they are reported as a liability (for advance payments, a contract liability under ASC 606) rather than netted against the debit balances.
+
+The total of the aged trial balance of customer accounts nets debit and credit balances together, so agreeing it to the general ledger does not reveal them. The auditor sorts the trial balance, which data analytics makes easy, to list the credit balances, asks why the large ones arose, and proposes reclassifying them. An unexplained credit balance can also point to a payment posted to the wrong customer's account.
+
+**Example.** Bear Co.'s aged trial balance totals \$480,000: debit balances of \$500,000 less credit balances of \$20,000, mostly customer prepayments. Bear should report accounts receivable of \$500,000, before the allowance, and a \$20,000 liability, not a single net receivable of \$480,000. The auditor proposes this reclassification:
+
+```journal
+December 31
+Dr. Accounts Receivable[a] 20,000
+Cr. Amounts Due to Customers[l] 20,000
+```
+
+<MultipleChoice>
+
+Panda Industries' aged trial balance of customer accounts at December 31, Year 1, lists debit balances of \$800,000 and credit balances of \$20,000 that arose from customer prepayments and overpayments. The general ledger shows accounts receivable of \$780,000, which agrees with the trial balance, and an allowance for credit losses of \$30,000. Panda's draft balance sheet reports accounts receivable, net, of \$750,000. The auditor considers the \$20,000 material. What should the auditor propose?
+
+- [o] Reclassifying the \$20,000 as a liability owed to customers
+  > Credit balances are amounts Panda owes its customers. Reported as a liability, they no longer reduce receivables, which are \$800,000 before the allowance and \$770,000 net.
+- Increasing the allowance by \$20,000 for the credit balances
+  > Credit balances are not expected credit losses; these customers have overpaid or paid in advance. The allowance measures balances Panda may not collect.
+- Making no adjustment, since the ledger agrees with the trial balance
+  > The agreement shows that the ledger and the trial balance were posted consistently. It does not show that netting the credit balances against the receivables is proper presentation.
+- Recognizing \$20,000 of revenue for the prepayments received
+  > Prepayments for goods not yet delivered are contract liabilities under ASC 606. Revenue waits until control of the goods passes to the customer.
+
+A credit balance in a customer account is a liability: Panda owes the customer a refund or the goods it paid for. Netting \$20,000 of credit balances against \$800,000 of debit balances understates both receivables and liabilities. Because the amount is material, the auditor proposes reclassifying it, so Panda reports accounts receivable of \$800,000 less the \$30,000 allowance, or \$770,000, and a \$20,000 liability for amounts due to customers.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+At Kodiak Partners, a mail clerk lists incoming customer checks on a remittance list, sends the checks to the cashier for deposit, sends one copy of the list to accounts receivable for posting, and sends another copy to general accounting. The cashier, who has no access to the accounting records, keeps one check listed on a day's remittance list and deposits the rest. Which control would most likely detect the theft?
+
+- Accounts receivable's posting of the remittance list to customer accounts
+  > The customer's account is credited from the remittance list, so it shows the payment and looks correct. Posting does not compare the list with the cash deposited.
+- The monthly reconciliation of the subsidiary ledger to the general ledger
+  > Both ledgers are posted from the same remittance list, so they still agree. The difference is between the list and the cash in the bank.
+- [o] General accounting's comparison of the remittance list with the deposit
+  > The deposit is short by the amount of the stolen check, so it does not agree with the remittance list. Because the cashier never records cash, the theft shows up as that difference.
+- Monthly statements mailed to customers by someone outside receivables
+  > The customer's account was credited from the remittance list, so its statement shows the payment and the customer has nothing to report.
+
+The revenue cycle separates handling cash from recording it. The mail clerk's remittance list goes to accounts receivable for posting and to general accounting, which compares it with the deposit. A cashier who keeps a check cannot change the list or the postings, so the deposit falls short of the list, and the comparison reveals the theft. Customer statements and the ledger reconciliation both rely on the postings, which were made from the full list and are correct.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In planning the audit of Bear Co.'s Year 1 financial statements, the auditor identifies a fraud risk that sales staff, whose bonuses depend on annual sales, recorded fictitious sales in December. Which procedure responds most directly to this risk?
+
+- Tracing December bills of lading from the shipping file to the sales journal
+  > Tracing from shipping documents tests completeness. A fictitious sale has no bill of lading, so a sample drawn from the shipping file can never select it.
+- Recalculating the aging schedule and testing the age of sample invoices
+  > The aging test bears on the allowance for credit losses. It treats every recorded balance as real and checks only how old it is.
+- Reviewing the reconciliation of the subsidiary ledger to the general ledger
+  > A fictitious sale posted to both the customer's account and the general ledger leaves them in agreement, so the reconciliation would not reveal it.
+- [o] Vouching recorded December sales to orders and shipping documents
+  > Starting with recorded sales and looking for the customer order and shipping document behind each tests occurrence, which is the assertion a fictitious sale violates.
+
+The auditor presumes a risk of fraud in revenue recognition and designs procedures aimed at the assertion at risk. Fictitious sales violate occurrence, and occurrence is tested by starting with the recorded entries and vouching them back to source documents: a December sale with no customer order or shipping document behind it is a red flag. Tracing from shipping documents runs the other way and tests completeness. Confirming the related receivables with customers and comparing December sales with other months would also help.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners estimates its allowance for credit losses by applying expected loss rates to its aged receivables at December 31, Year 1:
+
+| Age | Balance | Expected loss rate |
+|---|---:|---:|
+| 0 to 30 days | \$500,000 | 2% |
+| 31 to 90 days | 100,000 | 10% |
+| Over 90 days | 40,000 | 50% |
+
+The 0 to 30 days category includes a \$50,000 sale that Kodiak recorded on December 30 for goods shipped FOB shipping point on January 2, Year 2. The auditor accepts the loss rates. After the cutoff error is corrected, what amount should Kodiak report as accounts receivable, net of the allowance, at December 31, Year 1?
+
+- \$550,000
+  > This removes the \$50,000 sale from receivables but leaves the allowance at \$40,000. With the sale gone, the 2% allowance on the newest balances falls by \$1,000.
+- [o] \$551,000
+  > Gross receivables fall to \$590,000. The allowance is recomputed as \$9,000 + \$10,000 + \$20,000 = \$39,000, leaving \$551,000.
+- \$590,000
+  > This is gross receivables after the correction. The allowance for credit losses is deducted to report the net amount.
+- \$600,000
+  > This leaves the January shipment in receivables. Under FOB shipping point, control passed when the goods shipped on January 2, so the sale belongs in Year 2.
+
+Goods shipped FOB shipping point pass control at shipment, so the \$50,000 sale shipped on January 2 is Year 2 revenue, and its receivable comes out of the December 31 balance. The 0 to 30 days category becomes \$450,000, and the allowance is \$450,000 × 2% + \$100,000 × 10% + \$40,000 × 50% = \$9,000 + \$10,000 + \$20,000 = \$39,000. Net receivables are \$590,000 - \$39,000 = \$551,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries, a nonissuer, has accounts receivable of \$5,000,000. Four distributors owe \$3,200,000 in total, and two of them disputed invoices last year. About 3,000 retail customers owe the rest in small, similar balances. For the retail balances, the auditor has assessed the risk of material misstatement as low, has tested the related controls and found them effective, expects very few exceptions, and has no reason to think customers will ignore requests. Which confirmation plan is most appropriate?
+
+- [o] Positive requests to distributors and negative requests to retail customers
+  > Large balances with a history of disputes call for positive requests, which require a reply. The retail balances meet all four conditions for negative requests, which suit many small, similar balances where few exceptions are expected.
+- Negative requests to the distributors and blank requests to the retail customers
+  > This reverses the fit. The distributors' large balances and past disputes call for positive requests, and blank requests to thousands of small balances would bring low response rates where negative requests are enough.
+- Negative requests to all customers, because the retail balances are low risk
+  > The low risk of the retail balances does not extend to the distributors, whose large balances and past disputes call for positive requests that require a reply.
+- No requests, because the controls over receivables have been tested
+  > AU-C 330 presumes confirmation of material receivables. Effective controls over the retail balances do not make the distributors' risk low, so no condition for overcoming the presumption is met for them.
+
+Under AU-C 330, the auditor confirms receivables unless a condition overcomes the presumption. Positive requests fit large balances, higher assessed risk, and expected disputes, so the distributors get positive requests. Negative requests fit many small, homogeneous balances when the risk is low and controls are effective, few exceptions are expected, and recipients are not expected to ignore them. Because Grizzly is a nonissuer and the retail group meets all four conditions, negative requests may even be the only substantive procedure for that group.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 1, 65% of Polar Inc.'s accounts receivable is owed by Cub Entertainment, a distributor that is not a related party of Polar. Cub confirmed its balance without exception and paid it in full in January, Year 2. What should the auditor expect Polar's Year 1 financial statements to include about Cub's balance?
+
+- An allowance covering the full amount of the balance
+  > Concentration is not collectibility. Cub confirmed the balance and paid it after year-end, which is direct evidence that it was collectible, so there is nothing to reserve.
+- [o] A note disclosing the concentration of credit risk
+  > When one customer owes most of the receivables, Polar's results depend on that customer's credit, and significant concentrations of credit risk are disclosed in the notes.
+- A note presenting it as a related party receivable
+  > Economic importance does not make a customer a related party. Cub is a major customer, which is a concentration, not a related party relationship.
+- No disclosure, because Cub paid the balance in January
+  > Payment after year-end shows that the balance was collectible, which bears on valuation. It does not change the fact that Polar's receivables were concentrated in one customer at the balance sheet date.
+
+The auditor checks that the notes tell users what they need to know about receivables, including concentrations of credit risk. Cub's confirmation supports existence, and its January payment is the most direct evidence that the balance was collectible, so no allowance is needed for it. Neither changes the fact that at December 31, Year 1, 65% of Polar's receivables depended on one customer, which Polar discloses as a concentration. Cub is not a related party, so no related party disclosure applies.
 
 </MultipleChoice>
