@@ -205,6 +205,6 @@ GitHub shows a transparent avatar on the page background, so in its dark theme a
 | Typeface | Used for |
 |---|---|
 | [Inter](https://rsms.me/inter/) | Headings and interface text on the website; the wordmark (Inter Display, its large-size cut) |
-| [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website |
+| [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs, search excerpts, and the navbar's exam section links |
 
 Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. Both typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.

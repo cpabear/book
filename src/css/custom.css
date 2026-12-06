@@ -485,6 +485,23 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   margin-right: 0;
 }
 
+/* Phone navbar: the drawer toggle is a 2rem round icon button like the
+   others, with lucide's menu icon at 20px (src/theme/Icon/Menu) in place of
+   Docusaurus's 30px one. Infima shows it only on phones. */
+.navbar__toggle {
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.navbar__toggle:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
 /* Sidebar and mobile drawer menu items: a touch lighter than Infima's 500 */
 .menu__link {
   font-weight: 450;

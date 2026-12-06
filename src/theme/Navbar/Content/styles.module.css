@@ -1,0 +1,38 @@
+/* Hide color mode toggle in small viewports (it moves to the drawer) */
+@media (max-width: 996px) {
+  .colorModeToggle {
+    display: none;
+  }
+}
+
+/* Restore some Infima style that broke with CSS Cascade Layers
+   See https://github.com/facebook/docusaurus/pull/11142 */
+:global(.navbar__items--right) > :last-child {
+  padding-right: 0;
+}
+
+/* Desktop: three columns, with the exam section links in the middle one.
+   The two outer columns share the leftover width equally, so the links sit
+   in the center of the navbar whatever the widths of the logo and the
+   buttons. */
+@media (min-width: 997px) {
+  .inner {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+  }
+}
+
+/* Phones: the links live in the drawer, and Infima hides them here */
+@media (max-width: 996px) {
+  .center {
+    display: none;
+  }
+}
+
+/* Exam section links: Source Serif 4 at 400, like chapter text, rather than
+   Infima's Inter at 500 */
+.center :global(.navbar__link) {
+  font-family: var(--cpab-font-body);
+  font-weight: 400;
+}
