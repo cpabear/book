@@ -63,7 +63,7 @@ Section 501(c)(3) lists the qualifying purposes: religious, charitable, scientif
 |---|---|
 | **Form 1023** | The standard application for recognition of §501(c)(3) status |
 | **Form 1023-EZ** | A shorter online application for small organizations that meet the IRS eligibility worksheet |
-| **Timing** | If filed within **27 months** after the organization is formed, recognition is retroactive to the date of formation |
+| **Timing** | If filed within **27 months** from the end of the month in which the organization was formed, recognition is retroactive to the date of formation |
 | **Who need not apply** | Churches, and organizations (other than private foundations) whose gross receipts are normally \$5,000 or less |
 | **Result** | An IRS determination letter recognizing the exemption |
 
@@ -82,7 +82,7 @@ Each of the following organizations was formed in 2026 and meets the organizatio
 - A public charity whose gross receipts are normally \$4,000
   > An organization other than a private foundation whose gross receipts are normally \$5,000 or less need not apply.
 
-A §501(c)(3) organization generally must apply on Form 1023, or on Form 1023-EZ if it is small enough, and an application filed within 27 months after formation makes the recognition retroactive to the date the organization was formed. Two kinds of organizations need not apply: churches, whatever their size, and organizations other than private foundations whose gross receipts are normally \$5,000 or less. The private foundation falls outside both exceptions, so it must apply even though its receipts are small.
+A §501(c)(3) organization generally must apply on Form 1023, or on Form 1023-EZ if it is small enough, and an application filed within 27 months from the end of the month of formation makes the recognition retroactive to the date the organization was formed. Two kinds of organizations need not apply: churches, whatever their size, and organizations other than private foundations whose gross receipts are normally \$5,000 or less. The private foundation falls outside both exceptions, so it must apply even though its receipts are small.
 
 </MultipleChoice>
 
