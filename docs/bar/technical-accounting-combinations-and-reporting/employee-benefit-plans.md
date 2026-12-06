@@ -21,6 +21,23 @@ The difference between the two plan types comes down to what is promised and who
 
 Keep the plan-level statements separate in your mind from the sponsor's own pension accounting under ASC 715, which reports the employer's pension cost and funded status. The statements in this chapter report on the plan itself as a separate entity. The blueprint's tasks for this group cover only the plan's statements, so this chapter does not teach the sponsor's side (net periodic pension cost, the funded status on the sponsor's balance sheet, and the related amounts in OCI). Health and welfare plans (ASC 965) follow a similar framework but are outside the blueprint's tasks.
 
+<MultipleChoice>
+
+Polar Inc. sponsors a profit-sharing plan. Each year Polar contributes 5% of each employee's salary to an individual account, and each employee chooses how the account is invested. In Year 2, the plan's investments lose 8% of their value, and Polar's contribution for the year does not change. Who bears the investment loss, and do the plan's financial statements report a benefit obligation, respectively?
+
+- [o] The participants; no
+  > Polar promised a contribution, not a benefit, so poor returns simply mean smaller accounts. Each participant is entitled only to his or her account balance, so the plan reports no separate obligation.
+- The participants; yes
+  > The participants do bear the loss, but a defined contribution plan reports no benefit obligation. Each participant's benefit is whatever is in his or her account.
+- Polar; no
+  > The sponsor bears investment risk only in a defined benefit plan, where poor returns mean it must contribute more. Polar's contribution is fixed at 5% of salary.
+- Polar; yes
+  > This describes a defined benefit plan, which promises a specified future benefit and reports the actuarial present value of accumulated plan benefits. A profit-sharing plan is a defined contribution plan.
+
+A profit-sharing plan is a defined contribution plan under ASC 962: the sponsor promises a specified contribution into individual accounts, not a specified benefit. The participants bear the investment risk, so the 8% loss reduces their account balances, and because each participant is entitled only to the account balance, the plan reports no benefit obligation. A defined benefit plan is the opposite on both counts.
+
+</MultipleChoice>
+
 ---
 
 ## Required Financial Statements {/* #required-financial-statements */}
@@ -53,6 +70,23 @@ Bear Co. sponsors a defined benefit pension plan, and Polar Inc. sponsors a 401(
   > Neither plan's statements list individual account balances. In a defined contribution plan, each participant's benefit is simply the account balance, so there is no separate obligation to report.
 
 Both kinds of plan present a statement of net assets available for benefits and a statement of changes in net assets available for benefits. A defined benefit plan also reports its obligation: the actuarial present value of accumulated plan benefits at the beginning or end of the year, and the significant effects of the factors that changed it, presented as separate statements, combined with the other statements, or in the notes. A defined contribution plan has no such obligation, because each participant is entitled only to the balance in his or her account.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The Kodiak Corp. Pension Plan, a defined benefit plan, presents the actuarial present value of its accumulated plan benefits as of January 1, Year 3, the beginning of its plan year, rather than as of December 31, Year 3. Besides its statement of net assets available for benefits at December 31, Year 3, and its statement of changes in net assets available for benefits for Year 3, which of the following must the plan present?
+
+- A statement of accumulated plan benefits at December 31, Year 3
+  > This is the end-of-year benefit information the plan chose not to present. A plan may present its benefit information as of the beginning of the year instead, as long as it adds the prior year's net asset statements.
+- [o] Prior-year statements of net assets and of changes in net assets
+  > With benefit information as of January 1, Year 3, the plan also presents net assets at that date and the changes in net assets for Year 2, so the assets and the obligation are compared at the same date.
+- No other statements, because the beginning of the year is the preferred date
+  > The end of the year is the preferred benefit date. A plan that uses the beginning of the year must add the prior year's statement of net assets and statement of changes in net assets.
+- A reconciliation of the funded status the sponsor reports under ASC 715
+  > The sponsor's funded status under ASC 715 belongs in the sponsor's own financial statements. The plan's statements report on the plan as a separate entity.
+
+A defined benefit plan presents its accumulated plan benefit information as of either the beginning or the end of the plan year, and the end is preferred. If it uses the beginning, it must also present a statement of net assets as of that date and a statement of changes in net assets for the preceding year. Kodiak therefore adds net assets at January 1, Year 3 (the end of Year 2) and the changes in net assets for Year 2, so its net assets and its obligation can be compared at the same date.
 
 </MultipleChoice>
 
@@ -98,6 +132,23 @@ Plan investments are generally reported at fair value, with two exceptions in a 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+The Bear Co. Pension Plan measures its investments at fair value, using net asset value as a practical expedient where it is permitted. In its fair value disclosures, which of the following investments does the plan report outside the three levels of the fair value hierarchy?
+
+- [o] A hedge fund measured at net asset value per share
+  > Investments measured at net asset value as a practical expedient are not categorized in the hierarchy. They are shown separately so the total still agrees with the statement of net assets.
+- A mutual fund with a published daily price
+  > A published daily price is a quoted price in an active market, so the fund is a Level 1 investment.
+- Corporate bonds priced from observable market inputs
+  > Bonds priced from observable market inputs other than quoted prices for the same bonds are Level 2 investments.
+- A real estate partnership valued with unobservable inputs
+  > An investment valued with unobservable inputs is still in the hierarchy, as a Level 3 investment.
+
+Plan investments are reported at fair value under ASC 820, and the plan discloses them by level: quoted prices in active markets (such as mutual funds with published daily prices) are Level 1, observable inputs (such as most corporate bond prices) are Level 2, and unobservable inputs (such as those for real estate partnerships) are Level 3. Investments measured at net asset value as a practical expedient, such as hedge funds and collective trusts, are not categorized in the hierarchy.
+
+</MultipleChoice>
+
 ---
 
 ## Statement of Net Assets Available for Benefits {/* #statement-of-net-assets-available-for-benefits */}
@@ -127,6 +178,35 @@ This statement lists the plan's assets (investments, receivables, and cash) and 
 | **Total liabilities** | **300,000** |
 | **Net assets available for benefits** | **\$17,850,000** |
 
+<MultipleChoice>
+
+At December 31, Year 2, the Kodiak Corp. Pension Plan, a defined benefit plan, reports the following:
+
+| Item | Amount |
+|---|---:|
+| Investments at fair value | \$12,000,000 |
+| Employer contributions receivable | 300,000 |
+| Accrued interest and dividends | 80,000 |
+| Cash | 50,000 |
+| Accrued administrative expenses | 60,000 |
+| Due to broker for securities purchased | 140,000 |
+| Actuarial present value of accumulated plan benefits | 11,500,000 |
+
+What amount should the plan report as net assets available for benefits?
+
+- \$730,000
+  > This also deducts the actuarial present value of accumulated plan benefits. The obligation is not a liability on this statement; comparing it with net assets shows the plan's funded status.
+- \$12,150,000
+  > This leaves out the accrued interest and dividends. Investment income earned but not yet received is an asset of the plan.
+- [o] \$12,230,000
+  > Total assets of \$12,430,000 (investments, the contributions receivable, accrued interest and dividends, and cash) less liabilities of \$200,000 (accrued expenses and the amount due to the broker).
+- \$12,370,000
+  > This leaves out the amount due to the broker. Securities bought but not yet paid for are already in investments, so the amount owed for them is a liability.
+
+The statement of net assets available for benefits lists the plan's assets and subtracts its liabilities. Assets are \$12,000,000 + \$300,000 + \$80,000 + \$50,000 = \$12,430,000, and liabilities are \$60,000 + \$140,000 = \$200,000, so net assets are \$12,230,000. The \$11,500,000 benefit obligation is reported separately, not as a liability; the plan's net assets exceed it by \$730,000.
+
+</MultipleChoice>
+
 ---
 
 ## Statement of Changes in Net Assets Available for Benefits {/* #statement-of-changes-in-net-assets-available-for-benefits */}
@@ -137,6 +217,32 @@ This statement explains why net assets changed during the year. It groups activi
 - **Deductions**: benefits paid to participants and administrative expenses (trustee, recordkeeping, audit, and legal fees).
 
 **Net appreciation in fair value** combines the realized gains and losses on investments sold during the year with the unrealized gains and losses on investments still held, and plans generally report it as a single line. Ending net assets always equal beginning net assets plus additions minus deductions.
+
+<MultipleChoice>
+
+The Grizzly Inc. Pension Plan, a defined benefit plan, reports the following investment results for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Increase in fair value of investments sold during the year, up to the date of sale | \$150,000 |
+| Increase in fair value of investments still held at year-end | 400,000 |
+| Decrease in fair value of other investments still held at year-end | 100,000 |
+| Interest and dividends | 200,000 |
+
+What amount should the plan report as net appreciation in fair value of investments for Year 2?
+
+- \$300,000
+  > This includes only the net unrealized appreciation on investments still held. Net appreciation also includes the realized gains on investments sold during the year.
+- [o] \$450,000
+  > The realized \$150,000 on investments sold plus the \$400,000 of unrealized appreciation, less the \$100,000 of unrealized depreciation.
+- \$550,000
+  > This leaves out the \$100,000 decrease in fair value. Net appreciation nets the losses on investments that fell in value against the gains on those that rose.
+- \$650,000
+  > This adds the \$200,000 of interest and dividends. They are investment income, but they are reported on their own lines, apart from net appreciation.
+
+Net appreciation in fair value combines the realized gains and losses on investments sold during the year with the unrealized gains and losses on investments still held, and plans generally report it as one line: \$150,000 + \$400,000 - \$100,000 = \$450,000. Interest and dividends are separate additions, so total investment income is \$450,000 + \$200,000 = \$650,000.
+
+</MultipleChoice>
 
 ### Example: Bear Co. Pension Plan (Defined Benefit) {/* #example-bear-co-pension-plan-defined-benefit-1 */}
 
@@ -212,6 +318,32 @@ Additions are \$1,200,000 + \$2,000,000 + \$2,500,000 = \$5,700,000, and deducti
 | **Actuarial present value of accumulated plan benefits** | **\$16,500,000** |
 
 Comparing the two amounts at the same date shows the plan's funded status: net assets of \$17,850,000 exceed accumulated plan benefits of \$16,500,000, so the plan is **overfunded** by \$1,350,000. If the obligation were larger, the plan would be underfunded.
+
+<MultipleChoice>
+
+The Panda Industries Pension Plan, a defined benefit plan, reports net assets available for benefits of \$21,000,000 at January 1, Year 3, and \$24,000,000 at December 31, Year 3. Its actuary reports the following as of December 31, Year 3:
+
+| Item | Amount |
+|---|---:|
+| Vested benefits of participants currently receiving payments | \$11,000,000 |
+| Other vested benefits | 9,500,000 |
+| Nonvested benefits | 2,000,000 |
+| Projected benefit obligation, including future salary increases, used in Panda's own statements | 26,000,000 |
+
+Based on the plan's own financial statements, what is the plan's funded status at December 31, Year 3?
+
+- Underfunded by \$2,000,000
+  > This uses the projected benefit obligation, which the sponsor uses in its own statements under ASC 715. The plan measures accumulated plan benefits, based on service and pay to date.
+- Underfunded by \$1,500,000
+  > This compares the obligation with net assets at the beginning of the year. The funded status compares the two amounts at the same date.
+- Overfunded by \$3,500,000
+  > This counts only the vested benefits. Accumulated plan benefits also include nonvested benefits.
+- [o] Overfunded by \$1,500,000
+  > Net assets of \$24,000,000 exceed accumulated plan benefits of \$22,500,000 (vested benefits of \$20,500,000 plus nonvested benefits of \$2,000,000) at the same date.
+
+The actuarial present value of accumulated plan benefits is the total of the three categories: \$11,000,000 + \$9,500,000 + \$2,000,000 = \$22,500,000. Comparing it with net assets available for benefits at the same date, December 31, Year 3, gives the funded status: \$24,000,000 - \$22,500,000, an overfunding of \$1,500,000. The projected benefit obligation belongs to the sponsor's own pension accounting, not to the plan's statements.
+
+</MultipleChoice>
 
 ### Example: Statement of Changes in Accumulated Plan Benefits {/* #example-statement-of-changes-in-accumulated-plan-benefits */}
 

@@ -72,6 +72,23 @@ Because the set is not a business, Polar accounts for an asset acquisition rathe
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On March 1, Year 1, Kodiak Corp. pays \$20,500,000 in cash for a set of assets and activities: an office building with a fair value of \$19,400,000, office furniture with a fair value of \$600,000, and the building's property management staff, who carry out its leasing and maintenance processes. Kodiak also pays \$300,000 of legal and closing costs. Which of the following describes how Kodiak should account for the purchase?
+
+- A business combination, with \$500,000 of goodwill and the costs expensed
+  > This skips the screen test and treats the staff and their processes as making the set a business. The screen comes first, and with 97% of the fair value in one building, the set is not a business.
+- [o] An asset acquisition, with no goodwill and the costs capitalized
+  > Substantially all of the fair value of the gross assets is in a single identifiable asset, so the set is not a business. The \$20,800,000 cost, including the transaction costs, is allocated to the assets by relative fair value.
+- An asset acquisition, with no goodwill and the costs expensed
+  > This applies the business combination rule for transaction costs. In an asset acquisition, transaction costs are part of the cost of the assets acquired.
+- An asset acquisition, with \$500,000 of goodwill and the costs capitalized
+  > An asset acquisition recognizes no goodwill. The excess of the price over the assets' fair values is spread over the assets with the rest of the cost.
+
+The screen test is applied first. The building's \$19,400,000 is 97% of the \$20,000,000 fair value of the gross assets acquired, so substantially all of the value is in a single identifiable asset, and the set is not a business, whatever processes the staff perform. Kodiak accounts for an asset acquisition: its cost of \$20,500,000 + \$300,000 = \$20,800,000 is allocated by relative fair value, \$20,176,000 (97%) to the building and \$624,000 (3%) to the furniture, with no goodwill.
+
+</MultipleChoice>
+
 ---
 
 ## Identifying the Acquirer and the Acquisition Date {/* #identifying-the-acquirer-and-the-acquisition-date */}
@@ -96,6 +113,23 @@ On July 1, Year 1, Bear Co. acquires all of the equity of Polar Inc. by issuing 
   > Nothing in the facts gives two or more parties joint control. One group of former owners controls the combined entity, so this is a business combination with an acquirer.
 
 The acquirer is the entity that obtains control. In a deal effected mainly by exchanging equity interests, the issuer is usually, but not always, the acquirer; the factors include which group of former owners holds the larger share of the voting rights, which controls the board and senior management, and which entity is significantly larger. The amendment described above applies these factors when the legal acquiree is a VIE that is a business, instead of automatically naming the primary beneficiary. All three factors point to Polar, so Polar is the accounting acquirer and Bear the legal acquirer: a reverse acquisition, in which Bear's assets and liabilities are the ones measured at fair value.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On March 1, Year 1, Grizzly Inc. announces an agreement to acquire all of the shares of Panda Industries for \$500,000 in cash and 40,000 shares of Grizzly's \$1 par common stock. The number of shares was set using Grizzly's average share price of \$32 for the 20 days before the announcement, and the share price is \$34 on March 1. The deal closes on June 30, Year 1, when Grizzly obtains control, pays the cash, and issues the shares; the share price that day is \$30. Grizzly pays \$60,000 of legal fees for the deal. What amount should Grizzly report as the consideration transferred?
+
+- [o] \$1,700,000
+  > The \$500,000 of cash plus the 40,000 shares at their \$30 fair value on June 30, the acquisition date, when Grizzly obtains control.
+- \$1,760,000
+  > This adds the \$60,000 of legal fees. Acquisition-related costs are expensed as incurred; they are not part of the price paid for the business.
+- \$1,780,000
+  > This values the shares at the \$32 average price used to set the number of shares. Shares issued are measured at their fair value on the acquisition date.
+- \$1,860,000
+  > This values the shares at the \$34 price on the announcement date. Every fair value in the acquisition is measured on the date control passes, June 30.
+
+The acquisition date is the date the acquirer obtains control, usually the closing date, and it is the measurement date for the consideration transferred. On June 30, the shares are worth 40,000 × \$30 = \$1,200,000, so the consideration is \$500,000 + \$1,200,000 = \$1,700,000. The \$60,000 of legal fees is expensed.
 
 </MultipleChoice>
 
@@ -140,6 +174,23 @@ An intangible asset is recognized apart from goodwill if it arises from contract
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On July 1, Year 1, Bear Co. acquires all of the shares of Polar Inc. in a business combination. Polar sells annual software support contracts. Its remaining performance obligations under them total \$250,000, of which customers have paid \$100,000 in advance; the rest has not yet been billed. Polar applies ASC 606 correctly and reports a contract liability of \$100,000, the same amount Bear would have recognized had it originated the contracts. The fair value of the support Polar still owes for the advance payments, based on the cost to provide it plus a normal profit margin, is \$60,000. What amount should Bear recognize as a contract liability for the support contracts on July 1, Year 1?
+
+- \$0
+  > This assumes nothing is owed because Polar, not Bear, received the cash. Bear has taken on Polar's obligation to provide the support that customers have already paid for, so it recognizes the contract liability.
+- \$60,000
+  > This measures the contract liability at fair value, as for most liabilities assumed. Contract liabilities from the acquiree's revenue contracts are measured under ASC 606, as if the acquirer had originated the contracts.
+- [o] \$100,000
+  > Measured under ASC 606 as if Bear had originated the contracts, the liability equals the \$100,000 customers paid in advance for support not yet provided.
+- \$250,000
+  > This includes the support customers have not yet been billed for or paid. A contract liability arises only for consideration received before the performance it pays for.
+
+The acquirer generally measures assets acquired and liabilities assumed at fair value, but contract assets and contract liabilities from the acquiree's revenue contracts are an exception: they are measured under ASC 606 as if the acquirer had originated the contracts. Had Bear originated them, it would report a contract liability for the \$100,000 received in advance, so it recognizes \$100,000, not the \$60,000 fair value. The \$150,000 not yet billed is a remaining performance obligation but not a liability.
+
+</MultipleChoice>
+
 ---
 
 ## Measuring the Consideration Transferred {/* #measuring-the-consideration-transferred */}
@@ -155,6 +206,23 @@ The **consideration transferred** is the sum of the acquisition-date fair values
 | Contingent consideration | Fair value on the acquisition date |
 
 Transaction costs are **never** part of the consideration. They are expensed, with one exception: costs to **issue shares** reduce additional paid-in capital, and costs to **issue debt** reduce the carrying amount of the debt.
+
+<MultipleChoice>
+
+On October 1, Year 1, Panda Industries acquires all of the shares of Kodiak Corp. Panda pays \$400,000 in cash and issues the sellers a 3-year note with a face amount of \$500,000 and an acquisition-date fair value of \$460,000. Panda pays \$15,000 of costs to issue the note and \$35,000 of legal fees for the acquisition. What amount should Panda report as the consideration transferred?
+
+- [o] \$860,000
+  > The \$400,000 of cash plus the note to the sellers at its \$460,000 acquisition-date fair value.
+- \$875,000
+  > This adds the \$15,000 cost of issuing the note. Debt issue costs reduce the carrying amount of the debt; they are not part of the consideration.
+- \$895,000
+  > This adds the \$35,000 of legal fees. Acquisition-related costs are expensed as incurred, not added to the price paid for the business.
+- \$900,000
+  > This measures the note at its \$500,000 face amount. A liability incurred to the former owners is measured at its fair value on the acquisition date.
+
+The consideration transferred is the acquisition-date fair value of what Panda gives up: \$400,000 of cash and a note worth \$460,000, or \$860,000. The \$35,000 of legal fees is expensed, and the \$15,000 of issue costs reduces the note's carrying amount.
+
+</MultipleChoice>
 
 ### Example: Bear Co. Acquires Cub Entertainment {/* #example-bear-co-acquires-cub-entertainment */}
 
@@ -216,6 +284,23 @@ Cr. Additional Paid-In Capital[e] 580,000
 Cr. Contingent Consideration Liability[l] 80,000
 ```
 
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp., a private company, pays \$2,000,000 in cash for all of the shares of Cub Entertainment. Cub's identifiable net assets have a fair value of \$1,520,000 and a book value of \$1,100,000. Kodiak has elected the private company alternative to amortize goodwill and uses a 10-year life, and goodwill is not impaired in Year 1 or Year 2. What carrying amount of goodwill should Kodiak report in its December 31, Year 2, balance sheet?
+
+- [o] \$384,000
+  > Goodwill of \$480,000 (\$2,000,000 - \$1,520,000) less two years of amortization at \$48,000 a year.
+- \$432,000
+  > This records only one year of amortization. By December 31, Year 2, goodwill has been amortized for two years.
+- \$480,000
+  > This leaves goodwill unamortized, as a public business entity would. Kodiak elected the private company alternative, so it amortizes goodwill over 10 years.
+- \$720,000
+  > This measures goodwill against the \$1,100,000 book value of Cub's net assets (\$900,000, less two years of amortization). Goodwill is the excess over the fair value of the identifiable net assets.
+
+Goodwill is the consideration transferred less the fair value of the identifiable net assets: \$2,000,000 - \$1,520,000 = \$480,000. A public business entity would not amortize it and would only test it for impairment, but a private company may elect to amortize goodwill over 10 years or less. Kodiak amortizes \$48,000 a year, so goodwill is \$480,000 - \$96,000 = \$384,000 at the end of Year 2.
+
+</MultipleChoice>
+
 ---
 
 ## Bargain Purchase {/* #bargain-purchase */}
@@ -251,6 +336,23 @@ A bargain purchase gain is the excess of the fair value of the identifiable net 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On May 1, Year 1, Panda Industries pays \$800,000 in cash for all of the shares of Kodiak Corp., whose owner must sell quickly. Panda's first measurement puts the fair value of Kodiak's identifiable net assets at \$900,000. Because that exceeds the price, Panda reassesses its work and finds two items it missed: a registered trademark that Kodiak never recorded, with a fair value of \$30,000, and a warranty obligation that Kodiak never recorded, with a fair value of \$40,000. Panda also pays \$20,000 of legal fees for the acquisition. What amount should Panda recognize as a gain on bargain purchase?
+
+- \$60,000
+  > This adds the warranty obligation but leaves out the trademark. A registered trademark arises from legal rights, so it is recognized at fair value even though Kodiak never recorded it.
+- [o] \$90,000
+  > The reassessed identifiable net assets of \$890,000 (\$900,000 + \$30,000 - \$40,000) exceed the \$800,000 price by \$90,000.
+- \$100,000
+  > This uses the first measurement and ignores what the reassessment found. The reassessment exists to catch missed assets and liabilities, and the gain is only the excess that remains after it.
+- \$130,000
+  > This adds the trademark but leaves out the warranty obligation. Liabilities assumed reduce the identifiable net assets, whether or not the acquiree recorded them.
+
+Before recognizing a bargain purchase gain, the acquirer must reassess whether it has identified every asset acquired and liability assumed and review how it measured them. Here the reassessment adds a \$30,000 trademark and a \$40,000 warranty obligation, so identifiable net assets are \$900,000 + \$30,000 - \$40,000 = \$890,000, and the gain is \$890,000 - \$800,000 = \$90,000, recognized in earnings on the acquisition date. The \$20,000 of legal fees is expensed separately and does not affect the gain.
+
+</MultipleChoice>
+
 ---
 
 ## Noncontrolling Interest {/* #noncontrolling-interest */}
@@ -277,6 +379,23 @@ Cr. Noncontrolling Interest[e] 175,000
 ```
 
 Of the \$45,000 of goodwill, \$40,000 belongs to Bear Co. (\$720,000 - 80% × \$850,000) and \$5,000 to the NCI (\$175,000 - 20% × \$850,000). IFRS also permits measuring NCI at its proportionate share of identifiable net assets, which records only the parent's goodwill, but U.S. GAAP does not allow that method.
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Inc. pays \$1,200,000 in cash, or \$16 a share, for 75,000 of the 100,000 outstanding shares of Kodiak Corp. and obtains control. The other 25,000 shares trade at \$14 a share, so the fair value of the noncontrolling interest is \$350,000. Kodiak's identifiable net assets have a fair value of \$1,240,000. How much of the goodwill Polar recognizes is attributable to the noncontrolling interest?
+
+- \$0
+  > This treats all of the goodwill as Polar's, as when the noncontrolling interest is measured at its share of the identifiable net assets, a method IFRS permits. U.S. GAAP measures it at fair value, so goodwill includes a noncontrolling portion.
+- [o] \$40,000
+  > The noncontrolling interest's \$350,000 fair value less its 25% share of the identifiable net assets, \$310,000.
+- \$77,500
+  > This splits the \$310,000 of total goodwill by ownership percentage. Polar paid a premium for control, so each party's goodwill is its own fair value less its share of the identifiable net assets.
+- \$90,000
+  > This values the noncontrolling shares at the \$16 Polar paid per share (\$400,000). Polar's price includes a premium for control that the noncontrolling shares do not carry.
+
+Total goodwill is (\$1,200,000 + \$350,000) - \$1,240,000 = \$310,000. Polar's portion is \$1,200,000 - 75% × \$1,240,000 = \$270,000, and the noncontrolling interest's portion is \$350,000 - 25% × \$1,240,000 = \$40,000. Because Polar paid \$16 a share and the noncontrolling shares are worth \$14, the goodwill is not split 75% and 25%.
+
+</MultipleChoice>
 
 ---
 
@@ -407,6 +526,29 @@ Cr. Contingent Consideration Liability[l] 25,000
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, Year 1, Polar Inc. acquires all of Panda Industries. Part of the consideration is an earn-out, classified as a liability: Polar will pay the sellers \$90,000 in cash if Panda's Year 2 revenue exceeds a target. The earn-out's fair value is \$50,000 on January 1, Year 1, and \$65,000 on December 31, Year 1. Panda's Year 2 revenue falls short of the target, so Polar pays nothing. What amount of gain should Polar recognize in its Year 2 earnings on the earn-out?
+
+- \$0
+  > This takes the unpaid earn-out out of goodwill. Changes in the fair value of contingent consideration after the acquisition date go to earnings and never adjust goodwill.
+- \$15,000
+  > This reverses only the Year 1 increase in fair value through earnings and takes the \$50,000 acquisition-date amount out of goodwill. Goodwill is not adjusted, so the whole liability is released to earnings.
+- \$50,000
+  > This releases only the acquisition-date fair value. The liability was remeasured to \$65,000 at the end of Year 1, and that is the amount released when the target is missed.
+- [o] \$65,000
+  > The \$65,000 liability carried at the end of Year 1 falls to zero when the target is missed, and the whole decrease is a gain in earnings.
+
+Liability-classified contingent consideration is remeasured to fair value at each reporting date until it is settled, with the changes in earnings, and it never adjusts goodwill after the acquisition date. Polar recorded a \$15,000 loss in Year 1 as the liability rose from \$50,000 to \$65,000. When the target is missed in Year 2, the liability's fair value falls to zero, and Polar recognizes a \$65,000 gain:
+
+```journal
+Year 2
+Dr. Contingent Consideration Liability[l] 65,000
+Cr. Gain on Contingent Consideration[g] 65,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Measurement Period Adjustments {/* #measurement-period-adjustments */}
@@ -418,6 +560,23 @@ Only new information about **facts and circumstances that existed at the acquisi
 A measurement period adjustment changes the provisional asset or liability and **adjusts goodwill**. It is recognized in the reporting period in which the adjustment is determined, **not** by restating prior periods. If the adjustment changes depreciation, amortization, or other income effects, the acquirer records in current-period earnings the full amount, calculated as if the accounting had been completed on the acquisition date, and discloses (or presents) the portion that relates to earlier periods.
 
 After the measurement period ends, the acquisition accounting is revised only to correct an error under ASC 250.
+
+<MultipleChoice>
+
+On October 1, Year 1, Bear Co. acquires all of Sloth Security and records Sloth's equipment at a provisional fair value of \$300,000, depreciated by the straight-line method over a 5-year remaining life with no residual value. Bear issues its Year 1 financial statements using the provisional amounts. On March 31, Year 2, the appraisal Bear ordered for the acquisition shows that the equipment was worth \$340,000 on October 1, Year 1. Bear reports annually on a calendar year. What amount of depreciation on the \$40,000 increase should Bear recognize in its Year 2 earnings?
+
+- \$6,000
+  > This depreciates the increase only from April 1, Year 2, after the appraisal. The effect on earnings is calculated as if the accounting had been completed on the acquisition date, so the increase is depreciated from October 1, Year 1.
+- \$8,000
+  > This records only Year 2's depreciation on the increase, as if Year 1 were restated for its \$2,000 share. Prior periods are not restated; that \$2,000 is recognized in Year 2.
+- [o] \$10,000
+  > A full year of depreciation on the increase for Year 2 (\$8,000) plus the \$2,000 for October 1 to December 31, Year 1, all recognized in the period the adjustment is determined.
+- \$16,000
+  > This catches up a full year of depreciation for Year 1. Bear owned the equipment for only the last three months of Year 1, so the catch-up is \$2,000.
+
+The appraisal gives new information about the equipment's value on the acquisition date and arrives within one year of it, so it is a measurement period adjustment: equipment rises by \$40,000 and goodwill falls by \$40,000. Prior periods are not restated. Instead, Bear records in Year 2 the full effect on earnings calculated as if the accounting had been complete on October 1, Year 1. The increase is depreciated at \$40,000 / 5 = \$8,000 a year, so Year 2 includes \$2,000 for the three months of Year 1 plus \$8,000 for Year 2, or \$10,000.
+
+</MultipleChoice>
 
 ### Example: Grizzly Inc. Patent Appraisal {/* #example-grizzly-inc-patent-appraisal */}
 
@@ -523,6 +682,32 @@ Dec 31
 Dr. Loss on Contingent Consideration[lo] 12,000
 Cr. Contingent Consideration Liability[l] 12,000
 ```
+
+<MultipleChoice>
+
+On April 1, Year 1, Polar Inc. acquires 80% of the shares of Sun Bear Sporting. It pays \$1,000,000 in cash, agrees to an earn-out with an acquisition-date fair value of \$50,000, and pays \$30,000 of advisory fees. The fair value of the 20% noncontrolling interest is \$250,000. Sun Bear's balance sheet on that date shows:
+
+| Item | Book value | Fair value |
+|---|---:|---:|
+| Cash and receivables | \$400,000 | \$400,000 |
+| Inventory | 200,000 | 240,000 |
+| Property, plant, and equipment | 500,000 | 600,000 |
+| Liabilities | 300,000 | 300,000 |
+
+Polar also identifies customer relationships that Sun Bear never recorded, with a fair value of \$80,000. What amount should Polar recognize as goodwill?
+
+- \$230,000
+  > This leaves out the earn-out. Contingent consideration is part of the consideration transferred, at its acquisition-date fair value.
+- [o] \$280,000
+  > The \$1,050,000 of consideration plus the \$250,000 noncontrolling interest, less identifiable net assets of \$1,020,000 at fair value.
+- \$310,000
+  > This adds the \$30,000 of advisory fees to the consideration. Acquisition-related costs are expensed, so they do not affect goodwill.
+- \$500,000
+  > This uses Sun Bear's book values (net assets of \$800,000). Goodwill is measured against the fair values of the identifiable assets and liabilities, including the unrecorded customer relationships.
+
+Identifiable net assets at fair value are \$400,000 + \$240,000 + \$600,000 + \$80,000 - \$300,000 = \$1,020,000. The consideration is the \$1,000,000 of cash plus the \$50,000 earn-out, or \$1,050,000. Goodwill is (\$1,050,000 + \$250,000) - \$1,020,000 = \$280,000. The \$30,000 of advisory fees is expensed.
+
+</MultipleChoice>
 
 ---
 

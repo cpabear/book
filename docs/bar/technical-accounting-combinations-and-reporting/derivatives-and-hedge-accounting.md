@@ -28,6 +28,23 @@ ASU 2025-07 (eligible for testing starting January 1, 2027) adds a scope excepti
 
 :::
 
+<MultipleChoice>
+
+Grizzly Inc., a bakery, signs a contract with a mill to buy 50,000 bushels of wheat at a fixed price for delivery in four months. The contract required no initial payment, and because wheat trades on a commodity exchange, it is readily convertible to cash. Grizzly expects to take delivery and use the wheat in its bread, and it has documented the contract as a normal purchase. How should Grizzly account for the contract before the wheat is delivered?
+
+- At fair value as a derivative, with changes in earnings
+  > The contract meets the definition of a derivative, but a contract to buy goods the entity will take delivery of and use in its business can be excluded as a normal purchase.
+- At fair value as a derivative, with changes in OCI
+  > Changes in fair value go to OCI only for a designated cash flow or net investment hedge. This contract is excluded from ASC 815 altogether.
+- [o] Not at fair value, because it is a normal purchase
+  > The normal purchases and normal sales exception excludes the contract from ASC 815, so it is not recognized at fair value. Grizzly records the wheat when it is delivered.
+- As inventory, recorded at the contract price when signed
+  > Grizzly does not own the wheat until it is delivered. Signing a contract to buy inventory does not create inventory.
+
+The contract has an underlying (the price of wheat) and a notional amount (50,000 bushels), required no initial net investment, and can be settled by delivering an asset readily convertible to cash, so it meets the definition of a derivative. But it is a contract to buy something Grizzly will take delivery of and use in the normal course of business, and Grizzly has documented it as such, so the normal purchases and normal sales exception keeps it out of ASC 815.
+
+</MultipleChoice>
+
 ### Common Derivatives {/* #common-derivatives */}
 
 | Instrument | What it is | Typical use |
@@ -51,6 +68,23 @@ Which of the following must Bear Co. account for as a derivative, measured at fa
   > The contract cannot be settled net, and a building is not readily convertible to cash, so it fails the net settlement test.
 
 A contract is a derivative only if it has an underlying and a notional amount (or a payment provision), requires no or little initial net investment, and can be settled net. The forward has all three. The note and the shares require a full initial investment, and the building contract cannot be settled net. Because Bear has not designated the forward as a hedge, every change in its fair value goes to earnings.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries grows corn and will sell its harvest in six months. It wants protection if corn prices fall before then, but it wants to keep the benefit if prices rise, and it is willing to pay an amount up front for that. Which of the following instruments meets Panda's goal?
+
+- A forward contract to sell corn at a fixed price
+  > A forward locks in the selling price, so it protects against a fall in prices but gives up the gain if prices rise. It is an obligation, not a right.
+- [o] A purchased put option on corn at a set strike price
+  > A put gives Panda the right, but not the obligation, to sell at the strike price. Panda uses it if prices fall and lets it lapse if they rise, at the cost of the premium.
+- A purchased call option on corn at a set strike price
+  > A call is the right to buy. It protects a buyer against rising prices, not a seller against falling ones.
+- A futures contract to buy corn at a fixed price
+  > A futures contract to buy gains when prices rise and loses when they fall, which adds to Panda's exposure instead of offsetting it.
+
+An option is the right, but not the obligation, to buy (a call) or sell (a put) at a strike price, in exchange for a premium. Panda will sell corn, so it is hurt by falling prices. A purchased put limits that loss while leaving the upside open. A forward or futures contract to sell would also protect against a fall, but as an obligation it would give up the benefit of a rise.
 
 </MultipleChoice>
 
@@ -108,6 +142,23 @@ The default is simple. A derivative that is not designated as a hedge is carried
 
 The problem with the default is mismatched timing. Suppose a company uses a swap to fix the interest on a variable-rate loan. The swap's fair value changes hit earnings now, while the higher or lower interest on the loan hits earnings in later years. Earnings swing even though the company has reduced its economic risk. Hedge accounting exists to fix that mismatch.
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. borrows \$1,000,000 for 3 years at a variable rate equal to SOFR, reset at the start of each year, with interest paid each December 31. SOFR is 5% for Year 1. Grizzly also enters a 3-year interest rate swap with a notional amount of \$1,000,000, under which it pays 5% fixed and receives SOFR, settled each December 31. Grizzly does not designate the swap as a hedge. On December 31, Year 1, SOFR resets to 4% for Year 2, and the swap's fair value is a liability of \$19,000. What total amount of interest expense and swap loss should Grizzly recognize in its Year 1 income statement?
+
+- \$31,000
+  > This treats the swap's change in value as a gain. Grizzly pays fixed and receives SOFR, so when SOFR falls below 5%, it expects to pay more than it receives, and the swap becomes a liability.
+- \$50,000
+  > This leaves out the swap's \$19,000 loss, as if the swap were a designated cash flow hedge with its change in fair value in OCI. Without a hedge designation, every change in fair value goes to earnings.
+- [o] \$69,000
+  > Interest of \$50,000 on the loan at 5%, plus the \$19,000 loss from the swap's change in fair value, which goes to earnings because the swap is not designated as a hedge.
+- \$70,000
+  > This measures the swap at the \$20,000 of net payments Grizzly expects to make in Years 2 and 3 (1% × \$1,000,000 each year), without discounting. The swap is carried at fair value, the present value of those payments.
+
+A derivative that is not designated as a hedge is carried at fair value, and every change in its fair value goes to earnings when it occurs. Year 1 interest on the loan is \$1,000,000 × 5% = \$50,000, and the swap's two legs cancel, so there is no Year 1 settlement. The swap's fair value falls from zero to a \$19,000 liability, a \$19,000 loss, so Year 1 earnings bear \$69,000. The lower interest on the loan that offsets the swap's loss comes only in Years 2 and 3, which is the mismatch hedge accounting fixes.
+
+</MultipleChoice>
+
 ---
 
 ## Qualifying for Hedge Accounting {/* #qualifying-for-hedge-accounting */}
@@ -142,6 +193,23 @@ Hedge accounting is elective, and it must be earned. The entity must formally de
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co., an airline, wants cash flow hedge accounting for each of the following relationships. In each, Bear documents the hedge at inception, and unless stated otherwise, the hedging instrument is a fuel swap expected to be highly effective. Under current U.S. GAAP, which relationship qualifies for hedge accounting?
+
+- A forecasted fuel purchase that is reasonably possible but not probable
+  > A forecasted transaction can be hedged only if it is probable. A reasonably possible purchase is not an eligible hedged item.
+- [o] A group of probable fuel purchases that share a similar risk exposure
+  > A group of forecasted transactions may now be hedged together if they share a similar risk exposure, rather than the same one, as long as each is probable and specifically identified.
+- A probable fuel purchase hedged with a swap expected to offset about 60%
+  > An expected offset of about 60% is well below the 80% to 125% range commonly used to judge whether a hedge is highly effective, so the hedge does not qualify.
+- A probable fuel purchase hedged with a fixed-rate note payable
+  > The hedging instrument must generally be a derivative. Only a few foreign currency hedges may use nonderivative instruments, and a note cannot hedge fuel price risk.
+
+Hedge accounting requires formal documentation at inception, an eligible hedged item, an eligible hedging instrument, and an expectation that the hedge will be highly effective. A forecasted transaction must be probable, the instrument must generally be a derivative, and the expected offset should fall within about 80% to 125%. The recent amendment to the hedging guidance allows a group of forecasted transactions to be hedged together when they share a similar, rather than identical, risk exposure, so only the group of fuel purchases qualifies.
+
+</MultipleChoice>
+
 ---
 
 ## Three Kinds of Hedges {/* #three-kinds-of-hedges */}
@@ -153,6 +221,23 @@ Hedge accounting is elective, and it must be earned. The entity must formally de
 | **Net investment hedge** | Foreign currency exposure of a **net investment in a foreign operation** | OCI, as part of the cumulative translation adjustment | No adjustment |
 
 The rest of the chapter works through the two interest rate swap hedges the blueprint names. In both examples, each year's variable rate is set at the start of the year, and the swap settles at the end of the year.
+
+<MultipleChoice>
+
+Grizzly Inc. enters into three derivatives and designates each as a hedge. The first is a receive-fixed, pay-variable interest rate swap that hedges the change in the fair value of its fixed-rate bonds payable caused by changes in the benchmark interest rate. The second is a forward contract to buy jet fuel that hedges a probable forecasted fuel purchase in six months. The third is a euro forward contract that hedges the foreign currency exposure of its net investment in a German subsidiary. Which kind of hedge is each of the three, respectively?
+
+- [o] Fair value; cash flow; net investment
+  > The swap offsets changes in the bonds' fair value, the forward hedges the variable cash outflow for a transaction that has not yet happened, and the euro forward hedges the exposure of a net investment in a foreign operation.
+- Cash flow; cash flow; net investment
+  > The bonds pay fixed interest, so their cash flows do not vary with market rates. What changes is their fair value, so a swap that converts them to variable rate is a fair value hedge.
+- Fair value; fair value; net investment
+  > A forecasted purchase is not a recognized asset, liability, or firm commitment, so it has no fair value to hedge. Hedging its uncertain cost is a cash flow hedge.
+- Fair value; cash flow; cash flow
+  > A hedge of the foreign currency exposure of a net investment in a foreign operation is a kind of its own. Its gains and losses go to the cumulative translation adjustment.
+
+A fair value hedge covers changes in the fair value of a recognized asset or liability or a firm commitment, such as fixed-rate debt. A cash flow hedge covers variability in future cash flows, such as those of a forecasted purchase. A net investment hedge covers the foreign currency exposure of a net investment in a foreign operation. The swap, the fuel forward, and the euro forward fit those three, in that order.
+
+</MultipleChoice>
 
 ---
 
@@ -242,6 +327,23 @@ In a cash flow hedge:
 3. Amounts in AOCI are **reclassified** into earnings when the hedged transaction (here, each interest payment) affects earnings, and they are presented in the same line as the hedged item.
 
 Before ASU 2017-12, the "ineffective portion" of a cash flow hedge was measured and recorded in earnings separately. That is no longer done: the entire change in the fair value of the hedging instrument (other than any components excluded from the effectiveness assessment) goes to OCI.
+
+<MultipleChoice>
+
+Panda Industries designates a pay-fixed, receive-variable interest rate swap as a cash flow hedge of the interest payments on its variable-rate loan, and no component of the swap is excluded from the assessment of effectiveness. During Year 1, the swap's fair value rises by \$40,000, while the present value of the change in Panda's expected interest payments from the hedged risk is \$36,000. The hedge remains highly effective, and no amounts are reclassified from AOCI in Year 1. What amounts should Panda report from the swap in its Year 1 other comprehensive income and Year 1 earnings, respectively?
+
+- \$0; \$4,000
+  > This accounts for the hedge as a fair value hedge, with the swap's \$40,000 gain and a \$36,000 loss on the hedged item both in earnings. In a cash flow hedge, the hedged item is not adjusted, and the swap's change in fair value goes to OCI.
+- \$0; \$40,000
+  > This puts the swap's whole change in fair value in earnings, as for a derivative that is not designated as a hedge. A designated cash flow hedge reports the change in OCI.
+- \$36,000; \$4,000
+  > This splits off a \$4,000 ineffective portion and records it in earnings, as the older hedging rules required. The ineffective portion of a cash flow hedge is no longer measured separately.
+- [o] \$40,000; \$0
+  > The entire change in the swap's fair value goes to OCI. It is reclassified into earnings later, when the hedged interest payments affect earnings.
+
+Under the current rules, the entire change in the fair value of a cash flow hedging instrument, other than any excluded components, goes to OCI, even when it does not exactly match the change in the hedged cash flows. Panda reports the \$40,000 gain in OCI and nothing in Year 1 earnings. The amount in AOCI is reclassified into interest expense as the hedged interest payments affect earnings.
+
+</MultipleChoice>
 
 ### Example: Polar Inc. Hedges Variable-Rate Debt {/* #example-polar-inc-hedges-variable-rate-debt */}
 
@@ -412,5 +514,22 @@ None of the forecasted transactions has affected earnings yet. What amount shoul
   > This reclassifies every hedge whose accounting has stopped. Ending hedge accounting leaves the AOCI amount in place; only a forecasted transaction that is probable not to occur releases it immediately.
 
 When a cash flow hedge is discontinued, the amount in AOCI generally stays there and is reclassified when the hedged transaction affects earnings. The exception is a forecasted transaction that is probable not to occur by the end of the originally specified period or within two months after it: its AOCI amount is reclassified into earnings immediately. Only the canceled equipment sale fits. The \$12,000 and \$18,000 stay in AOCI until the gas and copper purchases affect earnings, for example when the inventory made with them is sold.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. has designated a receive-fixed, pay-variable interest rate swap as a fair value hedge of its \$2,000,000 fixed-rate note payable. By December 31, Year 2, the hedge adjustments have increased the note's carrying amount to \$2,030,000. On that date, Grizzly terminates the swap and settles it in cash. Three years remain until the note matures. How should Grizzly account for the \$30,000 adjustment to the note's carrying amount?
+
+- Recognize it in earnings at once, as a gain or loss
+  > Ending hedge accounting stops further adjustments to the note; it does not release the adjustments already made. They remain part of the note's carrying amount.
+- Move it to AOCI and reclassify it when the note is repaid
+  > AOCI holds the gains and losses of cash flow and net investment hedges. A fair value hedge adjustment is part of the hedged item's carrying amount, not of AOCI.
+- Keep it in the carrying amount until the note is repaid
+  > The adjustment does stay in the carrying amount, but it is not left there unchanged. Like the rest of the carrying amount, it is amortized to earnings over the note's remaining life.
+- [o] Amortize it to earnings over the note's remaining life
+  > The adjustment stays in the note's carrying amount and, like any other part of it, is amortized to earnings over the three years until maturity.
+
+Hedge accounting stops prospectively when the derivative is terminated. For a fair value hedge, no further adjustments are made to the hedged item, and the adjustments already made stay in its carrying amount, where they are amortized to earnings over the item's remaining life. Grizzly therefore amortizes the \$30,000 over the three years until the note matures, which reduces its interest expense, and the note's carrying amount returns to \$2,000,000 by maturity.
 
 </MultipleChoice>
