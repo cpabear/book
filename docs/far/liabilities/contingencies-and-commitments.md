@@ -38,6 +38,23 @@ A contingency is an existing condition involving uncertainty about a possible ga
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At December 31, Year 1, Polar Co. has each of the following. Which of them is a gain contingency?
+
+- Interest accrued on a customer's note receivable that is not yet due
+  > Interest accrues with time under the note's terms, and nothing about it awaits a future event. Polar reports it as interest receivable; it is not a contingency.
+- An increase expected next year in the market price of Polar's products
+  > A hoped-for price increase is a general business expectation. No condition exists at year-end whose outcome is uncertain, so it is not a contingency.
+- An unrealized holding gain on equity securities with a readily determinable fair value
+  > This gain has already happened and is recognized in net income under the fair value rules for equity securities. It does not depend on a future event.
+- [o] A pending lawsuit in which Polar seeks damages from a former supplier
+  > The suit is a condition that exists at year-end, and whether Polar collects depends on a future event, a judgment or a settlement. That makes it a gain contingency.
+
+A contingency is an existing condition involving uncertainty about a possible gain or loss, resolved when a future event occurs or fails to occur. Polar's suit exists at year-end, and only its outcome is uncertain, so it is a gain contingency: Polar does not recognize it until the gain is realized, though it may disclose it. Accrued interest and fair value changes involve no uncertain future event, and an expected price increase is not tied to any existing condition.
+
+</MultipleChoice>
+
 ---
 
 ## Three Likelihood Categories {/* #three-likelihood-categories */}
@@ -69,6 +86,23 @@ The treatment of gains and losses is deliberately asymmetric. A loss is accrued 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Under ASC 450, which of the following describes a future event that is reasonably possible?
+
+- The chance of the future event occurring is slight
+  > This is the definition of remote. A remote loss is generally neither accrued nor disclosed, except for guarantees of the debts of others.
+- [o] The chance of the event is more than remote but less than likely
+  > Reasonably possible is the middle category. A reasonably possible loss is disclosed with an estimate or range, and a reasonably possible gain may be disclosed, but neither is recognized.
+- The future event is likely to occur, though it is not certain
+  > This is the definition of probable, the highest category. A probable loss is accrued if its amount can be reasonably estimated.
+- The loss has occurred, but its amount cannot be reasonably estimated
+  > This describes a measurement problem, not a likelihood. A loss that has occurred is probable; because it cannot be estimated, it is disclosed rather than accrued.
+
+ASC 450 sorts future events into three categories: probable (likely to occur), reasonably possible (more than remote but less than likely), and remote (the chance is slight). For losses, probable and estimable means accrual, reasonably possible means disclosure, and remote generally means neither. Whether an amount can be estimated is a separate question that matters once a loss is probable.
+
+</MultipleChoice>
+
 ---
 
 ## Loss Contingencies {/* #loss-contingencies */}
@@ -94,6 +128,23 @@ Kodiak Corp. is the defendant in a suit filed in Year 1 that seeks \$3,000,000 i
   > Failing the estimation test rules out accrual, not disclosure. A probable loss that cannot be estimated must be disclosed.
 
 Accrual needs both conditions: the loss is probable, and its amount can be reasonably estimated. Kodiak meets the first but not the second, so it records nothing and discloses the nature of the suit with a statement that an estimate of the loss cannot be made. It may mention the \$3,000,000 claimed, but that figure is not an accrual. Once a reasonable estimate becomes possible, Kodiak accrues the loss in that period.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. was sued in Year 1 over a contract dispute. At December 31, Year 1, counsel advised that a loss was reasonably possible but not probable and estimated it at \$200,000 to \$600,000. Bear issued its Year 1 financial statements on March 1, Year 2. In September, Year 2, after new evidence emerged, counsel advised that a loss was now probable and named \$400,000 as the best estimate. In April, Year 3, after issuing its Year 2 statements, Bear settled the suit for \$450,000. What amounts should Bear report as litigation loss for Year 1 and for Year 2, respectively?
+
+- [o] \$0; \$400,000
+  > In Year 1 the loss was only reasonably possible, so Bear disclosed it. Both conditions for accrual were met in Year 2, so Bear accrued its best estimate then.
+- \$0; \$450,000
+  > This uses the Year 3 settlement. It came after the Year 2 statements were issued, so Year 2 reports the \$400,000 best estimate, and the extra \$50,000 is a Year 3 loss.
+- \$200,000; \$200,000
+  > This accrues the minimum of the range in Year 1. A loss that is only reasonably possible is disclosed with its range, not accrued, even when a range is available.
+- \$400,000; \$0
+  > This reaches back to Year 1 with information from September, Year 2. The Year 1 statements were issued before the loss became probable, and their treatment was not an error.
+
+A loss contingency is accrued in the period in which it becomes both probable and reasonably estimable. At December 31, Year 1, the loss was reasonably possible, so Bear disclosed the suit and its \$200,000 to \$600,000 range and recorded nothing. In Year 2 the loss became probable with a best estimate of \$400,000, so Bear recorded a \$400,000 litigation loss and liability. The \$50,000 by which the Year 3 settlement exceeds the accrual is a change in estimate, reported in Year 3.
 
 </MultipleChoice>
 
@@ -176,6 +227,23 @@ General or unspecified business risks are not contingencies, so ASC 450 permits 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At December 31, Year 1, Kodiak Corp. is the defendant in a suit seeking \$900,000. Counsel advises that a loss is probable, estimates it at \$150,000 to \$600,000, and names \$250,000 as the most likely amount. Kodiak accrues \$250,000 and reports it as an estimated litigation liability. What amount should Kodiak disclose as the reasonably possible loss in excess of the amount accrued?
+
+- \$100,000
+  > This is the excess of the best estimate over the minimum of the range. The disclosure looks above the accrual, up to the top of the range.
+- [o] \$350,000
+  > The range runs to \$600,000, so the loss could exceed the \$250,000 accrual by up to \$350,000.
+- \$450,000
+  > This is the width of the whole range, measured from the \$150,000 minimum. Kodiak has already accrued \$250,000, so only the amount above the accrual is additional.
+- \$650,000
+  > This measures from the \$900,000 the plaintiff seeks. A plaintiff's demand is not an estimate of the loss; the disclosure uses counsel's range.
+
+For an accrued loss, the note describes the nature of the accrual and, if it is reasonably possible that the loss will exceed the amount accrued, gives an estimate of the additional loss or range. Kodiak accrues counsel's best estimate of \$250,000 and discloses a reasonably possible additional loss of up to \$600,000 - \$250,000 = \$350,000. The accrual carries a descriptive name such as "estimated litigation liability," not "reserve."
+
+</MultipleChoice>
+
 ### Unasserted Claims {/* #unasserted-claims */}
 
 An **unasserted claim** is one that no one has made yet, although the event behind it has already happened: a defect the company has found but customers have not, or an injury the victim has not yet reported. Two questions are asked in order. First, is it **probable that a claim will be asserted**? If not, the matter is neither accrued nor disclosed, even if a claim would probably succeed. If assertion is probable, apply the usual test to the outcome: accrue a probable, estimable loss, and disclose a reasonably possible one.
@@ -198,6 +266,29 @@ In December, Year 1, Polar Co. discovers that a faulty switch in electric kettle
   > An unasserted claim is left out only when assertion is not probable. Here counsel expects claims, so the matter is judged like any other loss contingency.
 
 An unasserted claim is evaluated in two steps. First, is it probable that a claim will be asserted? If not, Polar neither accrues nor discloses it. Here assertion is probable, so the second step applies the usual likelihood test to the outcome. The loss is reasonably possible but not probable, so Polar discloses the nature of the matter and the \$40,000 to \$120,000 range and records no entry.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In December, Year 1, Kodiak Corp. discovers that the brakes on 600 e-bikes it sold during Year 1, for \$1,800 each, can fail. Before year-end it had already replaced the brakes on 100 of them, brought in for routine service, at \$150 each and expensed the cost. No customer has made a claim. Counsel expects claims once owners learn of the defect and expects Kodiak to lose them, and Kodiak plans to replace the brakes on every remaining e-bike at \$150 each. What amount should Kodiak accrue for this matter at December 31, Year 1?
+
+- \$0
+  > This waits for a claim. An unasserted claim is accrued when its assertion is probable and, once asserted, a loss is probable and reasonably estimable, as here.
+- [o] \$75,000
+  > The 500 e-bikes not yet repaired will cost \$150 each to fix, and both the assertion of claims and the loss are probable.
+- \$90,000
+  > This includes the 100 e-bikes already repaired. Their \$15,000 cost was paid and expensed in Year 1, so no obligation remains for them.
+- \$900,000
+  > This measures the loss at the e-bikes' selling price, as if Kodiak would refund every remaining sale. Kodiak plans to repair them, so the loss is the cost of the repairs.
+
+An unasserted claim is evaluated in two steps. First, is it probable that a claim will be asserted? Counsel expects claims, so it is. Second, the usual test applies to the outcome: a loss is probable, and the planned repair cost is a reasonable estimate of it. Kodiak accrues 500 × \$150 = \$75,000:
+
+```journal
+Dec 31, Year 1
+Dr. Loss from product defects[lo] 75,000
+    Cr. Estimated liability for product defects[l] 75,000
+```
 
 </MultipleChoice>
 
@@ -231,6 +322,23 @@ Dr. Insurance receivable[a] 350,000
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At December 31, Year 1, Grizzly Inc. is the defendant in a product liability suit over a Year 1 accident. Counsel advises that a loss is probable and estimates it at \$400,000 to \$1,000,000, with no amount in that range a better estimate than any other. Before year-end, Grizzly's insurer accepted coverage of the claim in writing, with no deductible and a \$2,000,000 policy limit. What amount should Grizzly report as an insurance receivable in its December 31, Year 1, balance sheet?
+
+- \$0
+  > This leaves out the recovery. The insurer's written acceptance makes it probable, so Grizzly recognizes it as a separate asset, neither ignored nor netted against the liability.
+- [o] \$400,000
+  > Grizzly accrues the \$400,000 minimum of the range, and a probable recovery is recognized only up to the amount of the loss recognized.
+- \$700,000
+  > This is the midpoint of the range. With no best estimate, Grizzly accrues the minimum, and the receivable cannot exceed the loss recognized.
+- \$1,000,000
+  > This is what the insurer would pay if the loss reached the top of the range. A recovery expected above the \$400,000 loss recognized is a gain contingency, not an asset.
+
+With no best estimate, Grizzly accrues the \$400,000 minimum and discloses a reasonably possible additional loss of up to \$600,000. A probable recovery is recognized as a separate asset, but only up to the loss recognized, so the receivable is \$400,000; any larger recovery if the loss grows is a gain contingency. The liability and the receivable are reported gross, and the net loss in the income statement is \$0.
+
+</MultipleChoice>
+
 ### Events After the Balance Sheet Date {/* #events-after-the-balance-sheet-date */}
 
 The likelihood test is applied as of the balance sheet date, but evidence keeps arriving until the statements are issued (or, for an entity that is not an SEC filer, available to be issued). Information in that window about a condition that **existed at year-end** is used to decide whether to accrue and how much. If Kodiak settles its lawsuit on February 10 for \$260,000, before its statements are issued, the settlement is the best evidence of the year-end loss: Kodiak accrues \$260,000, an increase of \$60,000 over the \$200,000 minimum. A loss from an event **after** year-end, such as a lawsuit over a January accident, is never accrued in the year-end statements. It is disclosed if leaving it out would make the statements misleading.
@@ -251,6 +359,23 @@ Cub Entertainment's financial statements for the year ended December 31, Year 1,
   > This is an unexecuted commitment. Neither party has performed, so Cub discloses the commitment if it is significant but records no liability.
 
 Information that arrives after year-end but before the statements are issued is used to measure conditions that existed at the balance sheet date. The settlement of a suit over a Year 1 accident shows the loss that existed at December 31, Year 1, so Cub accrues the settlement amount. A suit over an accident after year-end is a nonrecognized subsequent event, a reasonably possible loss is disclosed only, and an unexecuted purchase commitment is disclosed rather than recorded.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' Year 1 financial statements will be issued on March 15, Year 2. At December 31, Year 1, Panda was the defendant in a suit over a Year 1 injury; counsel advised that a loss was probable and estimated it at \$100,000 to \$300,000, with no amount in the range a better estimate than any other. On February 10, Year 2, Panda settled the suit for \$240,000. Separately, on January 25, Year 2, a fire destroyed an uninsured Panda warehouse with a carrying amount of \$500,000. What total loss should Panda report for these matters in its Year 1 income statement?
+
+- \$100,000
+  > This accrues the minimum of counsel's year-end range. The February settlement, reached before the statements are issued, is better evidence of the loss that existed at year-end.
+- \$200,000
+  > This is the midpoint of counsel's range. A midpoint is never accrued just because it is in the middle, and here the settlement gives the actual amount of the year-end loss.
+- [o] \$240,000
+  > The injury happened in Year 1, so the settlement measures the loss that existed at year-end. The fire happened after year-end and is not accrued.
+- \$740,000
+  > This adds the fire loss. The fire occurred after December 31, Year 1, so Panda discloses it if leaving it out would mislead, but it does not recognize it in Year 1.
+
+The likelihood test is applied at the balance sheet date, but information received before the statements are issued about a condition that existed at year-end is used to measure it. The injury existed at December 31, Year 1, and the \$240,000 settlement is the best evidence of the loss, so Panda accrues \$240,000 rather than the \$100,000 minimum. The fire is an event after year-end, so its loss belongs to Year 2.
 
 </MultipleChoice>
 
@@ -283,6 +408,23 @@ At December 31, Year 1, Polar Co. was the defendant in a suit over a Year 1 acci
   > This restates Year 1 with hindsight. The settlement came after the Year 1 statements were issued, so it is new information, accounted for in Year 2 as a change in estimate.
 
 At December 31, Year 1, the loss was probable and the range gave no best estimate, so Polar accrued the \$300,000 minimum. Because the July settlement came after the statements were issued, it is not used to adjust Year 1. Polar records the payment against the \$300,000 liability and reports the \$150,000 difference as a Year 2 loss. Had the suit settled before March 1, Year 2, the settlement would have been evidence of the year-end condition, and Polar would have accrued \$450,000 in Year 1.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. issued its Year 1 financial statements on March 1, Year 2, with a \$300,000 litigation accrual. In August, Year 2, the suit settled for \$500,000. Which of the following facts would require Polar to restate its Year 1 financial statements rather than report the \$200,000 difference as a Year 2 loss?
+
+- [o] The accrual ignored counsel's year-end estimate of a \$500,000 loss
+  > An accrual that ignored information available when the statements were prepared is an error, and an error is corrected by restating the Year 1 statements.
+- The settlement amount was above the top of counsel's year-end range
+  > A settlement outside the range is still new information that arose after the statements were issued. The accrual was the best estimate then available, so the difference is a change in estimate.
+- The accrual was the minimum of a range with no better estimate in it
+  > Accruing the minimum when no amount in the range is a better estimate is what ASC 450 requires. A higher settlement later is a change in estimate.
+- The suit settled after a witness changed testimony in July, Year 2
+  > A witness's new testimony in Year 2 is new information. The difference is recognized in Year 2, the period of the settlement.
+
+When a matter settles after the statements are issued for an amount different from the accrual, the difference is normally a change in accounting estimate, recognized in income in the period of the settlement, because the accrual was the best estimate the information then allowed. Restatement is reserved for an error, such as an accrual that ignored information available when the statements were prepared. Only the ignored estimate from counsel makes Polar's \$300,000 accrual an error.
 
 </MultipleChoice>
 
@@ -377,6 +519,23 @@ Gain contingencies are not recognized until realized. Of the three suits, only t
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. was the plaintiff in two lawsuits during Year 1. On December 18, Year 1, Bear signed a final settlement agreement under which a competitor will pay Bear \$150,000 on January 15, Year 2; the competitor is creditworthy. In the other suit, against a supplier, counsel considers a judgment of \$400,000 in Bear's favor probable, and trial is set for May, Year 2. What amount should Bear report as gain from litigation in its Year 1 income statement?
+
+- \$0
+  > This waits for the cash. The signed settlement ended the uncertainty in December, so the gain was realized in Year 1, with a receivable for the January payment.
+- [o] \$150,000
+  > The final settlement resolved the first suit in Year 1. The probable judgment in the second suit is still a gain contingency at year-end.
+- \$400,000
+  > This recognizes the probable judgment instead of the settlement. A gain contingency is never accrued, however likely, while a settled claim is no longer contingent.
+- \$550,000
+  > This adds the probable judgment to the settlement. Gains are not recognized before they are realized, so the supplier suit can at most be disclosed.
+
+A gain is recognized when it is realized, typically when a court judgment is final or a settlement is reached, not when the cash arrives. Bear's settlement was final in December, Year 1, so Bear records a \$150,000 receivable and gain. The supplier suit is a gain contingency: however probable the judgment, Bear may only disclose it, with care not to mislead readers about the likelihood of collecting.
+
+</MultipleChoice>
+
 ---
 
 ## Commitments {/* #commitments */}
@@ -427,6 +586,23 @@ The contract is noncancelable, was negotiated as part of the supplier's financin
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At December 31, Year 1, Grizzly Inc. has four unrecorded take-or-pay contracts with suppliers. Which of them must Grizzly disclose as an unconditional purchase obligation under ASC 440?
+
+- A noncancelable contract with 8 months left, negotiated so the supplier could finance its plant
+  > The remaining term must be more than one year. With 8 months left, the contract falls outside the disclosure requirement for unconditional purchase obligations.
+- A noncancelable contract with 30 months left, negotiated as part of Grizzly's ordinary supply arrangements
+  > An unconditional purchase obligation must have been negotiated as part of arranging financing for the facilities that provide the goods. This one was not, though it may still need disclosure as a significant commitment.
+- A contract with 30 months left that Grizzly may cancel at any time without penalty
+  > A contract Grizzly can walk away from freely is not unconditional. The obligation must be noncancelable, or cancelable only in remote or costly circumstances.
+- [o] A noncancelable contract with 18 months left, negotiated so the supplier could finance its plant
+  > This contract has all three features: it is noncancelable, it was negotiated as part of the supplier's financing, and more than one year remains.
+
+ASC 440 requires disclosure of an unrecorded unconditional purchase obligation that is noncancelable (or cancelable only on a remote contingency or with a penalty large enough that continuing is reasonably assured), was negotiated as part of arranging financing for the facilities that will provide the goods or services, and has a remaining term of more than one year. Only the 18-month contract has all three. Grizzly discloses its nature and term, the fixed and determinable portion in total and for each of the next five years, any variable components, and the amounts purchased in each year presented.
+
+</MultipleChoice>
+
 ### Losses on Firm Purchase Commitments {/* #losses-on-firm-purchase-commitments */}
 
 There is one important exception to not recording commitments. When the market price of goods covered by a firm, non-cancelable purchase commitment falls below the contract price, and the loss will not be recovered through firm sales contracts, the buyer recognizes the expected loss and a liability in the current period, measured the way inventory losses are. In the [Inventory](../assets/inventory.md#firm-purchase-commitments) chapter's example, Polar Co. has committed to pay \$90,000 for materials now worth \$74,000, so it recognizes a \$16,000 loss and liability before delivery and records the materials at \$74,000 when they arrive. A commitment priced below market produces no gain.
@@ -453,6 +629,30 @@ Dec 31, Year 1
 Dr. Loss on purchase commitment[lo] 24,000
     Cr. Liability on purchase commitment[l] 24,000
 ```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 1, Kodiak Corp. had two firm, noncancelable commitments to buy raw materials for delivery in Year 2. Neither is covered by firm sales contracts.
+
+| Commitment | Units | Contract price per unit | Market price per unit at December 31, Year 1 |
+|---|---:|---:|---:|
+| A | 8,000 | \$25 | \$21 |
+| B | 3,000 | 40 | 44 |
+
+What amount should Kodiak report as loss on purchase commitments in its Year 1 income statement?
+
+- \$0
+  > This treats both contracts as unexecuted commitments. A firm purchase commitment whose market price has fallen below the contract price is the exception: the loss is recognized now.
+- \$20,000
+  > This offsets A's loss with the \$12,000 by which B's market price exceeds its contract price. A commitment priced below market produces no gain, so nothing offsets the loss.
+- [o] \$32,000
+  > Commitment A has lost \$4 a unit on 8,000 units. Commitment B is priced below market, which produces no gain.
+- \$44,000
+  > This treats B's \$12,000 difference as a loss too. B's market price is above its contract price, so Kodiak has lost nothing on it.
+
+Kodiak recognizes a loss on a firm, noncancelable purchase commitment when the market price falls below the contract price and firm sales contracts do not protect it: 8,000 × (\$25 - \$21) = \$32,000, with a matching liability. Commitment B lets Kodiak buy materials worth \$44 for \$40, but a commitment priced below market produces no gain, so nothing is recorded for B.
 
 </MultipleChoice>
 
@@ -641,6 +841,31 @@ Premium expense for Year 1 is the full expected net cost, 15,000 × \$3 = \$45,0
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+During Year 1, Panda Industries sold 240,000 cans of soup and offered a mug, which costs Panda \$3, for every 4 labels returned. Panda estimates that 50% of the labels will be redeemed, and it accrues the expected cost of premiums in the period of sale. During Year 1, Panda bought 20,000 mugs and sent 18,000 of them to customers, who returned 72,000 labels. What amounts should Panda report as premiums inventory and as estimated premium liability, respectively, in its December 31, Year 1, balance sheet?
+
+- \$6,000; \$30,000
+  > This accrues only for the 10,000 expected mugs Panda has not yet bought. The liability covers all 12,000 mugs still to be claimed; the 2,000 on hand are a separate asset.
+- [o] \$6,000; \$36,000
+  > Panda has 2,000 of the 20,000 mugs it bought left on hand, and it still expects 12,000 mugs to be claimed (30,000 expected less 18,000 sent), each costing \$3.
+- \$6,000; \$90,000
+  > This is the cost of all 30,000 mugs expected to be claimed, which is Panda's premium expense for Year 1. The 18,000 mugs already sent are no longer owed.
+- \$60,000; \$36,000
+  > This leaves premiums inventory at the cost of every mug bought. The 18,000 mugs sent to customers left inventory and were charged to premium expense.
+
+| Premium computation | Amount |
+|---|---:|
+| Mugs expected to be claimed (240,000 × 50% ÷ 4) | 30,000 |
+| Mugs already sent (72,000 ÷ 4) | 18,000 |
+| Mugs still to be claimed | 12,000 |
+| **Estimated premium liability (12,000 × \$3)** | **\$36,000** |
+| **Premiums inventory ((20,000 - 18,000) × \$3)** | **\$6,000** |
+
+Premium expense for Year 1 is the full expected cost, 30,000 × \$3 = \$90,000: \$54,000 for the mugs sent plus the \$36,000 accrued for those still to be claimed.
+
+</MultipleChoice>
+
 ---
 
 ## Decision Framework for Loss Contingencies {/* #decision-framework-for-loss-contingencies */}
@@ -657,6 +882,23 @@ graph TD
     G -- Yes --> F
     G -- No --> H[No entry or disclosure]
 ```
+
+<MultipleChoice>
+
+At December 31, Year 1, Bear Co.'s counsel and management judge the chance of loss on each of the following matters to be remote. Which matter must Bear disclose in the notes to its Year 1 financial statements?
+
+- A pending suit by a former employee seeking \$400,000 in back pay and damages
+  > A remote loss contingency is generally neither accrued nor disclosed. The size of the plaintiff's demand does not change that.
+- A regulator's inquiry into Bear's past emissions reports
+  > Like other remote loss contingencies, a remote regulatory matter needs neither accrual nor disclosure.
+- A customer's threatened claim over a late delivery
+  > A threatened claim with only a remote chance of loss is treated like any other remote contingency: no entry and no disclosure.
+- [o] A guarantee of a \$2,000,000 bank loan of an unrelated distributor
+  > Guarantees of the debts of others are the exception: they are disclosed even when the chance of paying is remote.
+
+The decision framework ends in "no entry or disclosure" for a remote loss, with one exception: guarantees of the indebtedness of others are disclosed even when the chance of paying is remote. Bear discloses the guarantee's nature and term, the \$2,000,000 maximum potential amount of future payments, and the carrying amount of its guarantee liability. The remote suit, inquiry, and claim need neither accrual nor disclosure.
+
+</MultipleChoice>
 
 ---
 
@@ -708,6 +950,31 @@ What total amount should Panda report as liabilities for these matters in its De
   > This adds the \$250,000 reserve. A possible price war is a general business risk with no present obligation, so nothing is accrued, whatever the board directs.
 
 Read each document for the condition, the likelihood, and the amount. The injury suit is probable with a best estimate, so Panda accrues \$180,000 and discloses up to \$120,000 more as reasonably possible. The guarantee is recognized at the \$30,000 fee received and disclosed with its \$1,000,000 maximum, even though default is remote. The remote suit needs neither accrual nor disclosure, and the price war is not a contingency at all. The total is \$180,000 + \$30,000 = \$210,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+While reviewing documents for Kodiak Corp.'s December 31, Year 1, financial statements, the controller finds the following about a suit over a Year 1 accident:
+
+| Source | Information |
+|---|---|
+| Lawyer's letter | A loss is probable, estimated at \$200,000 to \$500,000, with \$300,000 the most likely amount |
+| Insurance policy | Covers product liability claims above a \$50,000 deductible, up to \$2,000,000 |
+| Insurer's letter, received in January, Year 2 | Denies coverage, citing an exclusion for products sold outside the United States; counsel believes the denial will stand |
+
+What amounts should Kodiak report as a litigation liability and as an insurance receivable, respectively, in its December 31, Year 1, balance sheet?
+
+- \$50,000; \$0
+  > This nets an expected recovery against the liability and reports only the deductible. A recovery is never netted against the liability, and this one is not even probable.
+- \$200,000; \$0
+  > This accrues the minimum of the range. The minimum is used only when no amount is a better estimate; counsel names \$300,000.
+- [o] \$300,000; \$0
+  > The probable loss is accrued at counsel's best estimate. With coverage denied and the denial expected to stand, a recovery is not probable, so no receivable is recognized.
+- \$300,000; \$250,000
+  > This recognizes a recovery the insurer has denied. A recovery is recognized only when it is probable, and counsel expects the denial to stand.
+
+Read each document for its part. The lawyer's letter makes the loss probable with a best estimate, so Kodiak accrues \$300,000 and discloses a reasonably possible additional loss of up to \$200,000. The policy would cover the loss above the deductible, but the insurer's letter, received before the statements are issued, shows that a recovery is not probable, so Kodiak recognizes no receivable. If the insurer later accepts the claim, Kodiak recognizes the receivable then, reported separately from the liability.
 
 </MultipleChoice>
 
@@ -818,6 +1085,29 @@ Dr. Gain on litigation[g] 500,000
     Cr. Litigation receivable[a] 500,000
 ```
 
+<MultipleChoice>
+
+At December 31, Year 1, Polar Co.'s counsel advised that a loss on a product liability suit was probable and estimated it at \$300,000 to \$700,000, with no amount in that range a better estimate than any other. Before year-end, Polar's insurer accepted coverage of the claim in writing above a \$100,000 deductible. Polar's draft financial statements record a litigation loss and a litigation liability of \$100,000, and nothing else, for the suit. Compared with correct accounting, what is the effect of the draft's treatment on Polar's total liabilities and pretax income, respectively?
+
+- No effect; no effect
+  > This accepts the netting. The liability is measured on its own and the recovery is a separate asset, so netting them leaves the balance sheet short on both sides.
+- Understated by \$200,000; overstated by \$200,000
+  > This treats the whole \$300,000 as Polar's expense. In the income statement the probable recovery reduces the loss, so the draft's net loss of \$100,000 is right.
+- Understated by \$600,000; no effect
+  > This measures the liability at the top of the range. With no best estimate, Polar accrues the \$300,000 minimum, so the draft is short by \$200,000.
+- [o] Understated by \$200,000; no effect
+  > The liability should be the \$300,000 minimum, with a separate \$200,000 receivable. Netting leaves income unchanged but understates liabilities, and assets, by \$200,000.
+
+Polar accrues the \$300,000 minimum of the range and recognizes the probable recovery as a separate asset, limited to the loss recognized less the deductible: \$300,000 - \$100,000 = \$200,000. The draft netted the two. Pretax income is right, because the net loss is \$100,000 either way, but liabilities and assets are each understated by \$200,000. The correcting entry grosses them up:
+
+```journal
+Dec 31, Year 1
+Dr. Insurance receivable[a] 200,000
+    Cr. Litigation liability[l] 200,000
+```
+
+</MultipleChoice>
+
 ### Corrected Accruals and Note {/* #corrected-accruals-and-note */}
 
 The corrections change the statements as follows (increases are positive):
@@ -885,6 +1175,38 @@ By what amount should correcting these items decrease Kodiak's Year 1 pretax inc
 | **Total decrease** | **(\$370,000)** |
 
 Each draft error overstated income. Warranty costs belong in the year of sale, a gain under appeal is not realized, and what matters for the cleanup is when the contamination happened, not when the notice arrived: information received before the statements are issued about a condition that existed at year-end is used to measure that condition.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. began selling its products in Year 1. In reviewing the draft December 31, Year 1, balance sheet, the controller finds three items:
+
+| Item | Draft treatment |
+|---|---|
+| The board's direction to set aside \$200,000 for losses from a possible recession in Year 2 | Recorded an expense and a liability of \$200,000 |
+| An arm's-length fee of \$48,000, received July 1, Year 1, for guaranteeing an unrelated dealer's four-year bank loan; default is remote | Credited the full fee to other income |
+| Assurance-type warranties: expected claims on Year 1 sales are \$90,000 | Expensed the \$60,000 of claims paid in Year 1; recorded no accrual |
+
+By what amount should correcting these items decrease Bear's total liabilities?
+
+- \$68,000
+  > This accrues the full \$90,000 of expected warranty claims. The \$60,000 already paid settled part of the obligation, so the warranty liability is \$30,000.
+- \$122,000
+  > This keeps the whole \$48,000 fee as a guarantee liability. Six of the 48 months had passed by December 31, so \$6,000 has been earned and \$42,000 remains.
+- [o] \$128,000
+  > Removing the \$200,000 reserve, offset by the \$42,000 guarantee liability and the \$30,000 warranty liability that the draft left out.
+- \$170,000
+  > This records no guarantee liability because default is remote. A guarantee of an unrelated party's debt is recognized at inception at the fee received, however unlikely payment is.
+
+| Correction | Effect on liabilities |
+|---|---:|
+| Recession reserve reversed | (\$200,000) |
+| Guarantee liability: \$48,000 less 6/48 earned | 42,000 |
+| Warranty liability: \$90,000 expected less \$60,000 paid | 30,000 |
+| **Net decrease** | **(\$128,000)** |
+
+A possible recession is a general business risk, not a contingency, so the draft's reserve is removed. The guarantee fee is a liability first, earned as Bear is released from risk, and warranty costs belong to the year of sale, with claims paid charged against the liability.
 
 </MultipleChoice>
 

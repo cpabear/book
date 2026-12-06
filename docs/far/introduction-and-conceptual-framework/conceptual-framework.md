@@ -51,6 +51,23 @@ The key word is **decision-usefulness**, and the key audience is **capital provi
 
 Consider Polar Co., which is deciding whether to extend a \$500,000 line of credit to Panda Industries. Polar will look at whether Panda has enough assets to cover its existing obligations, whether its revenue trends suggest it can repay, and whether its operating cash flow is positive and stable. That is exactly the kind of decision the framework is designed to support.
 
+<MultipleChoice>
+
+Under the FASB's conceptual framework, which of the following is a primary user of Panda Industries' general purpose financial statements?
+
+- Panda's chief financial officer, who prepares the annual budget
+  > Management can get the information it needs internally, so it does not need to rely on general purpose reports. It is not the audience they are directed to.
+- A state agency that regulates Panda's factory emissions
+  > Regulators may find the reports useful, but the reports are not primarily directed to them. The framework aims at those who provide resources to the entity.
+- [o] A bank deciding whether to renew Panda's line of credit
+  > Lenders are capital providers. General purpose reports are meant to help existing and potential investors, lenders, and other creditors decide whether to provide resources to the entity.
+- A local newspaper writing about Panda's hiring plans
+  > Members of the public may read the reports, but the framework does not direct them to the general public. Its audience is capital providers.
+
+The objective of general purpose financial reporting is to provide financial information that is useful to existing and potential investors, lenders, and other creditors in making decisions about providing resources to the entity. A bank deciding whether to renew a line of credit is making exactly that decision. Management, regulators, and the public may use the reports too, but they are not the primary users.
+
+</MultipleChoice>
+
 ---
 
 ## Qualitative Characteristics of Useful Information {/* #qualitative-characteristics-of-useful-information */}
@@ -167,6 +184,23 @@ The framework defines **ten elements**, the building blocks of every financial s
 
 These definitions replaced the SFAC No. 6 versions, which described assets and liabilities as "probable" future economic benefits and sacrifices. You may still see the older wording in some study materials.
 
+<MultipleChoice>
+
+Under the FASB's current conceptual framework (Concepts Statement No. 8, Chapter 4), which of the following is the definition of an asset?
+
+- Probable future economic benefits obtained or controlled as a result of past events
+  > This is the older SFAC No. 6 wording, which Chapter 4 replaced. The current definition drops the word "probable."
+- [o] A present right of an entity to an economic benefit
+  > This is the Chapter 4 definition. It looks at a right that exists now; how likely the benefit is affects recognition and measurement, not the definition.
+- The residual interest in an entity's assets after deducting its liabilities
+  > This defines equity (net assets), the element that remains after liabilities are subtracted from assets.
+- A resource to which the entity holds legal title
+  > Legal title is neither required nor enough. A lessee has an asset in its right to use leased property without owning it, and title to something with no economic benefit is not an asset.
+
+Chapter 4 defines an asset as a present right of an entity to an economic benefit, and a liability as a present obligation of an entity to transfer an economic benefit. The older SFAC No. 6 definitions spoke of "probable" future benefits and sacrifices, and that wording still appears in some study materials. Whether an asset is recognized, and at what amount, are separate questions for the recognition and measurement chapters.
+
+</MultipleChoice>
+
 ### Income Statement Elements {/* #income-statement-elements */}
 
 | Element      | Definition |
@@ -177,6 +211,23 @@ These definitions replaced the SFAC No. 6 versions, which described assets and l
 | **Losses**   | Decreases in equity from transactions and other events and circumstances, except those that result from expenses or distributions to owners |
 
 Chapter 4 dropped two phrases from the SFAC No. 6 definitions: "ongoing major or central operations" for revenues and expenses, and "peripheral or incidental" for gains and losses. Gains and losses are now defined by what they are not. The older phrases still appear in many study materials, and the Codification's definition of revenue in ASC 606 still refers to an entity's ongoing major or central operations, so the familiar distinction holds. The difference between revenue and a gain is the nature of the activity, not the effect on net assets. For Bear Co., a retailer, selling merchandise produces **revenue**, while selling a delivery truck at a profit produces a **gain**.
+
+<MultipleChoice>
+
+Panda Industries manufactures and sells kitchen appliances, and it also installs and repairs the appliances it sells. Which of the following should Panda report as a gain rather than as revenue?
+
+- Amounts billed for installing appliances in customers' homes
+  > Installation is one of the services Panda provides as part of its central operations, so the amounts billed are revenue.
+- Fees for repairing appliances under service contracts
+  > Repair services are one of Panda's regular activities, so the fees are revenue.
+- [o] Profit on selling a forklift used in its warehouse
+  > Selling equipment is not one of Panda's central operations. The excess of the price over the forklift's carrying amount is a gain, reported net.
+- Proceeds from selling toasters to retail stores
+  > Selling appliances is Panda's main business, so these proceeds are revenue.
+
+The difference between revenue and a gain is the nature of the activity, not its effect on net assets. Revenues come from delivering goods, rendering services, or other activities that make up the entity's ongoing major or central operations; gains are increases in equity from other transactions and events. For Panda, selling, installing, and repairing appliances produce revenue, while selling a warehouse forklift at a profit produces a gain, reported as the net amount.
+
+</MultipleChoice>
 
 ### Other Elements {/* #other-elements */}
 
@@ -328,6 +379,23 @@ Under ASC 205-40, management evaluates whether conditions raise substantial doub
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. reports a warehouse it bought many years ago at its original cost of \$400,000 less accumulated depreciation, although general price levels have more than doubled since the purchase. Which assumption underlying financial reporting explains why Bear makes no adjustment for the change in the dollar's purchasing power?
+
+- Economic entity
+  > The economic entity assumption separates the business from its owners and other entities. It says nothing about changes in purchasing power.
+- Going concern
+  > Going concern explains why assets are reported at cost rather than at liquidation value. It does not address changes in the value of the dollar.
+- Periodicity
+  > Periodicity lets the entity divide its life into reporting periods. It does not explain why inflation is ignored.
+- [o] Monetary unit
+  > Financial statements are expressed in a stable monetary unit and ignore changes in its purchasing power, so the warehouse stays at its original cost less depreciation.
+
+The monetary unit assumption treats the dollar as a stable unit of measure. That is why Bear still reports the warehouse at its \$400,000 cost less accumulated depreciation, with no adjustment for inflation. Going concern explains why Bear uses cost rather than liquidation value, but only the monetary unit assumption explains why it ignores the change in purchasing power.
+
+</MultipleChoice>
+
 ## Principles of Financial Reporting {/* #principles-of-financial-reporting */}
 
 ### Historical Cost {/* #historical-cost */}
@@ -366,6 +434,23 @@ July 31
 Dr. Unearned Revenue[l]        10
     Cr. Service Revenue[r]         10
 ```
+
+<MultipleChoice>
+
+On October 1, Year 1, Cub Entertainment sold 600 annual streaming subscriptions at \$120 each and collected the cash. Each subscription runs for 12 months from October 1, and Cub provides the service evenly over that period. Cub spent \$9,000 on the marketing campaign that sold the subscriptions. What amounts should Cub report as subscription revenue for Year 1 and as unearned revenue at December 31, Year 1, respectively?
+
+- \$0; \$72,000
+  > This recognizes no revenue until the subscriptions end. Cub satisfies its performance obligation as it provides the service each month, so revenue is recognized over time.
+- [o] \$18,000; \$54,000
+  > Three of the twelve months, October through December, have passed: \$72,000 × 3/12 = \$18,000 earned, and \$54,000 is still owed in service.
+- \$54,000; \$18,000
+  > This reverses the two amounts, recognizing the nine months still to come as revenue. Only the months of service already provided are earned.
+- \$72,000; \$0
+  > This recognizes revenue when the cash is collected. Under ASC 606, revenue is recognized as the performance obligation is satisfied, not when the customer pays.
+
+Cub collects \$72,000 (600 × \$120) and records it as unearned revenue, then recognizes \$6,000 a month as it provides the service. By December 31, Year 1, three months have passed, so Year 1 revenue is \$18,000 and the remaining \$54,000 is unearned revenue, a liability. The \$9,000 of marketing costs is an expense; it does not change the revenue.
+
+</MultipleChoice>
 
 ### Expense Recognition (Matching) {/* #expense-recognition-matching */}
 
@@ -454,6 +539,30 @@ What amount should Polar report as operating expenses for Year 2 under the accru
   > This adds the \$6,000 increase in prepaid expenses. Cash spent on prepayments that are still unused at year-end is an asset, not a Year 2 expense, so the increase is subtracted.
 
 Accrual-basis expense is cash paid, adjusted for the changes in the related prepaid and accrued balances: \$250,000 - (\$18,000 - \$12,000) + (\$9,000 - \$5,000) = \$248,000. The \$410,000 collected from customers relates to revenue, not expenses, and is not used.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners keeps its books on the cash basis. During Year 2, it collected \$500,000 from customers and paid \$300,000 for operating expenses. Its records show the following balances:
+
+| Item | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Accounts receivable | \$60,000 | \$45,000 |
+| Unearned revenue | 8,000 | 20,000 |
+
+What amount should Kodiak report as revenue for Year 2 under the accrual basis?
+
+- [o] \$473,000
+  > Cash collected of \$500,000, less the \$15,000 decrease in receivables (cash for revenue earned in Year 1) and the \$12,000 increase in unearned revenue (cash for services not yet performed).
+- \$497,000
+  > This adds the \$12,000 increase in unearned revenue. Cash collected for services Kodiak has not yet performed is a liability, not revenue, so the increase is subtracted.
+- \$503,000
+  > This adds the \$15,000 decrease in receivables. Part of the cash collected in Year 2 paid for revenue earned in Year 1, so a decrease in receivables is subtracted.
+- \$527,000
+  > This reverses both adjustments, adding the decrease in receivables and the increase in unearned revenue.
+
+Accrual-basis revenue is cash collected plus the increase in accounts receivable plus the decrease in unearned revenue. Here receivables fell by \$15,000 and unearned revenue rose by \$12,000, so both adjustments are subtracted: \$500,000 - \$15,000 - \$12,000 = \$473,000. The \$300,000 paid for operating expenses relates to expenses, not revenue.
 
 </MultipleChoice>
 
