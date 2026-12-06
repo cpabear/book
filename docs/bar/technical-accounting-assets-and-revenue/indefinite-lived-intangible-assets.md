@@ -55,6 +55,31 @@ An intangible asset is indefinite-lived when no legal, regulatory, contractual, 
 
 </MultipleChoice>
 
+### Defensive Intangible Assets {/* #defensive-intangible-assets */}
+
+An acquirer sometimes buys an intangible it has no plan to use. When Bear Co. buys a competitor, it may retire the competitor's trade name so that customers move to Bear's own brand, while keeping the rights so that no one else can revive the name. An intangible held this way, to keep others from using it rather than to use it actively, is a **defensive intangible asset**.
+
+Two rules apply. First, the asset is still recognized and measured at **fair value**, based on how market participants would use it, not at zero because the acquirer will not use it (ASC 805-20-30-6). It is a separate asset, not part of the cost of the acquirer's own trade name, and it is not treated as abandoned on the acquisition date. Second, its useful life is the period over which the entity expects the asset's **fair value to diminish** as it disappears from the market, because that is the period over which keeping it from competitors benefits the entity. A defensive intangible is therefore **rarely indefinite-lived**, even when the same asset would have an indefinite life in the hands of a market participant that kept using it.
+
+Suppose a trade name that Bear acquires and retires has a fair value of \$500,000, and Bear expects its value to fade over 5 years. Bear records the trade name at \$500,000 and amortizes it at \$100,000 a year, rather than carrying it unamortized as it would an active brand with no foreseeable end.
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. acquired 100% of Sun Bear Co., a competitor. Sun Bear's trade name has a fair value of \$800,000, measured on the basis that market participants would keep using it indefinitely. Grizzly plans to stop selling products under the name and to hold the rights so that no competitor can use them. It expects the trade name's fair value to decline over 4 years as the name fades from the market. The registration has 5 years left and can be renewed at little cost. Grizzly amortizes finite-lived intangible assets on a straight-line basis with no residual value. What amount should Grizzly report as the trade name's carrying amount in its December 31, Year 1, balance sheet?
+
+- \$0
+  > This treats the trade name as worthless to Grizzly, or as abandoned on the acquisition date. An acquired asset is measured at fair value even if the acquirer will not use it, and a defensive intangible asset is not treated as abandoned.
+- [o] \$600,000
+  > The \$800,000 fair value less one year of amortization (\$200,000) over the 4 years in which the name's fair value is expected to decline.
+- \$640,000
+  > This amortizes the trade name over the 5 years left on its registration. A defensive intangible asset's useful life is the period over which its fair value is expected to diminish, here 4 years.
+- \$800,000
+  > This treats the trade name as indefinite-lived because market participants would use it indefinitely. Grizzly holds it defensively, and its fair value will decline as it leaves the market, so it has a finite life.
+
+A defensive intangible asset, one the acquirer holds to keep others from using it rather than to use itself, is recognized at its fair value, measured as market participants would use it: \$800,000. Its useful life is the period over which its fair value is expected to diminish, which makes an indefinite life rare. Year 1 amortization is \$800,000 ÷ 4 = \$200,000, leaving a carrying amount of \$600,000.
+
+</MultipleChoice>
+
 ---
 
 ## Goodwill and Its Initial Measurement {/* #goodwill-and-its-initial-measurement */}
@@ -384,6 +409,31 @@ Cr. Goodwill[a] 350,000
 
 </MultipleChoice>
 
+### Market Capitalization and the Control Premium {/* #market-capitalization-and-the-control-premium */}
+
+When a reporting unit is a whole public company, its stock market value looks like the obvious measure of its fair value. Quoted prices in active markets are the best evidence of fair value, but a quoted share price is the price of a single share, a noncontrolling interest. A buyer of the whole unit would gain control, with the synergies and other benefits that come with it, and is often willing to pay more per share than an investor buying a few shares. That **control premium** can make a reporting unit's fair value higher than its **market capitalization** (the share price times the shares outstanding).
+
+So the market capitalization need not be the only basis for the unit's fair value in the goodwill test (ASC 350-20). An entity may measure the unit's fair value with a control premium that a buyer would pay, or with income or other market approaches, as long as the result reflects what market participants would pay for the unit as a whole. A market capitalization below the carrying amount still deserves attention: a sustained decrease in share price is an impairment indicator, and a large gap between the two needs a reasonable explanation.
+
+For example, Kodiak Corp. is a single reporting unit with a carrying amount of \$60,000,000. Its 2,000,000 shares trade at \$27, a market capitalization of \$54,000,000. A valuation that includes a control premium measures the unit's fair value at \$63,000,000, above the carrying amount, so there is no impairment, even though the market capitalization is \$6,000,000 short.
+
+<MultipleChoice>
+
+Panda Industries, a public business entity, is a single reporting unit. At its annual goodwill test date, the carrying amount of its net assets is \$46,000,000, including \$8,000,000 of goodwill. Panda's 1,000,000 shares trade at \$40 each. A valuation that reflects the 10% control premium a buyer would pay for the whole company measures the reporting unit's fair value at \$44,000,000. Panda skips the optional qualitative assessment. What amount should Panda report as goodwill immediately after the test?
+
+- \$0
+  > This writes off all of the goodwill because the unit failed the test. The loss is the amount by which the carrying amount exceeds fair value, \$2,000,000, with goodwill only as a cap.
+- \$2,000,000
+  > This uses the \$40,000,000 market capitalization as the unit's fair value, a \$6,000,000 loss. A share price reflects a noncontrolling interest; the fair value of the unit as a whole can include a control premium.
+- [o] \$6,000,000
+  > The \$46,000,000 carrying amount exceeds the \$44,000,000 fair value by \$2,000,000, which is less than the \$8,000,000 of goodwill.
+- \$8,000,000
+  > This compares fair value with the carrying amount excluding goodwill (\$38,000,000). The test compares the unit's fair value with its carrying amount including goodwill.
+
+A reporting unit's market capitalization (here 1,000,000 × \$40 = \$40,000,000) need not be its fair value, because a buyer of the whole unit would pay a control premium for the benefits of control. Using the \$44,000,000 fair value, the shortfall is \$46,000,000 - \$44,000,000 = \$2,000,000, below the \$8,000,000 cap, so goodwill falls to \$6,000,000.
+
+</MultipleChoice>
+
 ---
 
 ## The Private Company Alternative for Goodwill {/* #the-private-company-alternative-for-goodwill */}
@@ -420,6 +470,29 @@ Grizzly Inc., a private company, elected the accounting alternative for goodwill
   > This writes off all of the remaining goodwill because a triggering event occurred. The loss is the excess of carrying amount over fair value, capped at goodwill.
 
 Under the private company alternative, goodwill is amortized and is tested for impairment only when a triggering event occurs, here at the entity level. After amortization, goodwill is \$1,200,000 - (3 × \$120,000) = \$840,000, so the entity's carrying amount is \$5,840,000. The loss is \$5,840,000 - \$5,600,000 = \$240,000, leaving goodwill of \$600,000 to amortize over the remaining seven years.
+
+</MultipleChoice>
+
+### Revising the Amortization Period {/* #revising-the-amortization-period */}
+
+A private company that elects the alternative chooses a life for goodwill when it recognizes it: 10 years, or less if it can show that a shorter life is more appropriate. That choice is not locked in. When events and changes in circumstances warrant, the company may revise the **remaining** life, shortening or lengthening it, but the **cumulative** amortization period for the goodwill from any one business combination can never exceed **10 years**. A revision is a change in estimate, so the remaining carrying amount is amortized prospectively, on a straight-line basis, over the revised remaining life; past amortization is not restated. The goodwill from each business combination is amortized as a separate unit, so a company with goodwill from two acquisitions tracks each one's remaining life on its own.
+
+For example, Grizzly Inc. recognizes \$900,000 of goodwill on January 1, Year 1, and amortizes it over 10 years, \$90,000 a year. At the start of Year 4, the acquired business's main product is losing ground faster than expected, and Grizzly shortens the remaining life to 3 years. The carrying amount of \$900,000 - (3 × \$90,000) = \$630,000 is amortized at \$210,000 a year for Years 4 through 6. Had Grizzly instead wanted to extend the remaining life to 9 years, it could not: 3 years already used plus 9 more would exceed the 10-year limit, so 7 years is the most it could use.
+
+<MultipleChoice>
+
+Polar Inc., a private company, elected the accounting alternative for goodwill. On January 1, Year 1, it recognized \$1,000,000 of goodwill in an acquisition and, having shown that a shorter life was more appropriate, began amortizing it on a straight-line basis over 8 years. On January 1, Year 3, after events that warrant a revision, Polar estimates that the goodwill will benefit the business for 10 more years. Polar has recognized no goodwill impairment. What amount should Polar report as goodwill amortization for Year 3?
+
+- \$75,000
+  > This spreads the \$750,000 carrying amount over the full 10 more years. The cumulative amortization period cannot exceed 10 years, and 2 have passed, so the remaining life can be no more than 8 years.
+- [o] \$93,750
+  > The \$750,000 carrying amount at January 1, Year 3, spread over the 8 years that remain under the 10-year limit.
+- \$100,000
+  > This amortizes the original \$1,000,000 over 10 years from the acquisition, as if the new life had applied from the start. A revision is prospective: the carrying amount at the date of the revision is spread over the revised remaining life.
+- \$125,000
+  > This keeps the original 8-year life (\$750,000 over the 6 years left). Polar may revise the remaining life when events warrant, up to the 10-year limit.
+
+After two years at \$125,000, goodwill is \$1,000,000 - \$250,000 = \$750,000. Polar may lengthen the remaining life, but the cumulative amortization period cannot exceed 10 years, so the revised remaining life is at most 10 - 2 = 8 years. Year 3 amortization is \$750,000 ÷ 8 = \$93,750.
 
 </MultipleChoice>
 
@@ -465,6 +538,31 @@ When an indefinite-lived intangible turns out to have a finite life, the entity 
 
 </MultipleChoice>
 
+### From Finite to Indefinite Life {/* #from-finite-to-indefinite-life */}
+
+The yearly reassessment of useful lives can also point the other way. An intangible that was being amortized may turn out to have no foreseeable limit, as when a regulator adopts a policy of renewing a license routinely at little cost, or a change in the law lets an owner renew a registration that could not be renewed before.
+
+When an amortized intangible is found to have an indefinite useful life, the entity **stops amortizing** it and **tests it for impairment** under the indefinite-lived test (fair value against carrying amount). From then on, it is accounted for like any other indefinite-lived intangible: no amortization, and an impairment test at least annually. The change is prospective. Amortization already recognized is not reversed, and the asset is not written up to fair value, so its carrying amount on the date of the change becomes its basis.
+
+For example, Kodiak Corp. bought a broadcast license on January 1, Year 1, for \$800,000. Because renewal was uncertain, Kodiak amortized it over its 4-year term, \$200,000 a year. On January 1, Year 3, the regulator begins renewing such licenses routinely at little cost, and Kodiak plans to keep renewing the license. Its carrying amount is \$400,000 and its fair value is \$700,000. Kodiak recognizes no impairment, stops amortizing, and carries the license at \$400,000, subject to annual impairment tests.
+
+<MultipleChoice>
+
+Panda Industries bought a broadcast license on January 1, Year 1, for \$1,000,000. Because renewal was uncertain, Panda amortized the license on a straight-line basis over its 5-year term. On January 1, Year 3, the regulator adopted a policy of renewing such licenses routinely at little cost, and Panda plans to keep renewing the license indefinitely. The license's fair value was \$1,100,000 on January 1, Year 3, and \$850,000 at Panda's annual impairment test on December 31, Year 3. What total amount of amortization expense and impairment loss should Panda recognize on the license for Year 3?
+
+- [o] \$0
+  > The license stops being amortized on January 1, Year 3, and its \$600,000 carrying amount is below its fair value at both tests, so there is no expense.
+- \$150,000
+  > This restores the license to its \$1,000,000 cost, as if it had been indefinite-lived from the start, before testing it against the \$850,000 fair value. The change is prospective, so amortization already recognized is not reversed.
+- \$200,000
+  > This keeps amortizing the license over the rest of its 5-year term. Once its life is indefinite, it is no longer amortized.
+- \$250,000
+  > This remeasures the license to its \$1,100,000 fair value when its life becomes indefinite and then records a loss when that falls to \$850,000. The license keeps its carrying amount; it is not written up.
+
+On January 1, Year 3, the license's carrying amount is \$1,000,000 - (2 × \$200,000) = \$600,000. When an amortized intangible is found to have an indefinite life, amortization stops and the asset is tested for impairment as an indefinite-lived asset. Its \$1,100,000 fair value exceeds \$600,000, so there is no loss, and at the December 31 test the \$850,000 fair value still exceeds it. Year 3 expense is \$0, and the license stays at \$600,000.
+
+</MultipleChoice>
+
 ---
 
 ## Disposal of Part of a Reporting Unit {/* #disposal-of-part-of-a-reporting-unit */}
@@ -500,6 +598,50 @@ Polar Inc. has a reporting unit with \$900,000 of goodwill. Polar sells a busine
   > This leaves goodwill out of the carrying amount disposed of. When a business within a reporting unit is sold, part of the unit's goodwill is included in the business's carrying amount.
 
 Goodwill is allocated to the business sold based on relative fair values: \$900,000 × \$1,800,000 ÷ (\$1,800,000 + \$4,200,000) = \$270,000. The carrying amount disposed of is \$1,300,000 + \$270,000 = \$1,570,000, so the gain is \$1,800,000 - \$1,570,000 = \$230,000. The \$630,000 of goodwill left with the reporting unit is then tested for impairment.
+
+</MultipleChoice>
+
+### When Goodwill Does Not Follow Relative Fair Values {/* #when-goodwill-does-not-follow-relative-fair-values */}
+
+The relative fair value allocation has two limits.
+
+**Only a business takes goodwill with it.** Goodwill is included in the carrying amount of what is sold only when what is sold is a business. When an entity sells assets that are not a business, such as a single warehouse or a fleet of trucks, no goodwill is allocated to them, even though they belong to a reporting unit with goodwill. The gain or loss is the price less the assets' own carrying amount, and the unit keeps all of its goodwill.
+
+**A business never integrated takes its own goodwill.** The relative fair value rule assumes that the goodwill benefits the whole reporting unit. If the business sold was never integrated into the unit after it was acquired, because it was run as a stand-alone operation or sold soon after the acquisition, the rest of the unit never realized the benefits of its goodwill. In that case, the current carrying amount of the goodwill acquired with that business goes with it in full.
+
+For example, Bear Co. bought Cub Diner for \$2,000,000, recognized \$500,000 of goodwill, and assigned it to its restaurant reporting unit, but ran Cub Diner on its own. Eighteen months later, Bear sells it for \$2,100,000, when its identifiable net assets have a carrying amount of \$1,450,000 and it represents 20% of the unit's fair value. Bear includes the full \$500,000 of goodwill, not 20% of the unit's goodwill, and recognizes a gain of \$2,100,000 - \$1,450,000 - \$500,000 = \$150,000.
+
+<MultipleChoice>
+
+Grizzly Inc.'s manufacturing reporting unit has \$800,000 of goodwill and identifiable net assets with a carrying amount of \$6,000,000. During Year 2, Grizzly sold one of the unit's warehouses, which is not a business, for \$1,200,000, its fair value. The warehouse's carrying amount was \$900,000, and its fair value was 10% of the reporting unit's fair value. What amount of gain (loss) should Grizzly recognize on the sale?
+
+- (\$500,000)
+  > This includes all of the unit's goodwill in the carrying amount of the warehouse. Goodwill goes with a disposal only when what is sold is a business, and even then only an allocated share.
+- \$180,000
+  > This allocates goodwill using relative carrying amounts (15% of \$800,000). No goodwill goes with assets that are not a business, and an allocation to a business would use relative fair values.
+- \$220,000
+  > This allocates 10% of the unit's goodwill (\$80,000), the relative fair value rule for selling a business. The warehouse is not a business, so no goodwill goes with it.
+- [o] \$300,000
+  > The \$1,200,000 price less the warehouse's \$900,000 carrying amount, with no goodwill, because the warehouse is not a business.
+
+Goodwill is included in the carrying amount of what is sold only when it is a business. The warehouse is a single asset, not a business, so the gain is \$1,200,000 - \$900,000 = \$300,000, and the unit keeps all \$800,000 of its goodwill.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On March 1, Year 1, Panda Industries acquired Cub Outfitters for \$3,000,000, recognized \$600,000 of goodwill, and assigned it to its retail reporting unit. Panda ran Cub Outfitters as a stand-alone business and never integrated it into the unit's other operations. On December 1, Year 2, Panda sold Cub Outfitters for \$3,200,000. At that date, Cub Outfitters' identifiable net assets had a carrying amount of \$2,500,000, its fair value was 40% of the retail unit's fair value, and the unit's goodwill totaled \$2,000,000, including the \$600,000 from the Cub Outfitters acquisition. Panda had recognized no goodwill impairment. What amount of gain (loss) should Panda recognize on the sale?
+
+- (\$1,300,000)
+  > This includes all of the reporting unit's goodwill in the carrying amount of the business sold. Only the goodwill acquired with Cub Outfitters goes with it.
+- (\$100,000)
+  > This allocates 40% of the unit's goodwill (\$800,000) using relative fair values. Because Cub Outfitters was never integrated, the rest of the unit never benefited from its goodwill, so the \$600,000 acquired with it goes with it instead.
+- [o] \$100,000
+  > The \$3,200,000 price less the \$2,500,000 of identifiable net assets and the \$600,000 of goodwill acquired with the business.
+- \$700,000
+  > This leaves goodwill out of the carrying amount disposed of. When a business is sold from a reporting unit, goodwill is included in its carrying amount.
+
+When a business that was never integrated into its reporting unit is sold, the current carrying amount of the goodwill acquired with it goes with it, rather than a share based on relative fair values. The carrying amount disposed of is \$2,500,000 + \$600,000 = \$3,100,000, so the gain is \$3,200,000 - \$3,100,000 = \$100,000. The unit keeps \$1,400,000 of goodwill.
 
 </MultipleChoice>
 
@@ -544,3 +686,143 @@ Goodwill impairment losses are reported as a separate line item in the income st
 | Optional qualitative step | Yes | Yes |
 | Loss | Carrying amount less fair value, capped at goodwill | Carrying amount less fair value |
 | Reversal of losses | Never | Never |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+On April 1, Year 2, Kodiak Corp. paid \$2,000,000 in cash for 80% of the voting stock of Cub Mining, whose owners needed to sell quickly. On that date, the fair value of the 20% noncontrolling interest was \$500,000, and the fair value of Cub Mining's identifiable net assets was \$2,800,000. After reassessing whether it had identified and measured all of the assets acquired and liabilities assumed, Kodiak confirmed these amounts. What amount should Kodiak recognize as a gain on the acquisition?
+
+- \$0
+  > This treats the excess as negative goodwill that reduces the amounts assigned to the acquired assets. After the reassessment, any remaining excess is a bargain purchase gain in earnings.
+- \$240,000
+  > This measures the gain against Kodiak's 80% share of the identifiable net assets (\$2,240,000), leaving out the noncontrolling interest. The comparison is for all of Cub Mining: the identifiable net assets against the consideration plus the noncontrolling interest.
+- [o] \$300,000
+  > The \$2,800,000 of identifiable net assets exceeds the \$2,000,000 paid plus the \$500,000 noncontrolling interest by \$300,000.
+- \$800,000
+  > This leaves out the noncontrolling interest. Like goodwill, a bargain purchase is measured for the whole acquiree, so the \$500,000 fair value of the noncontrolling interest is added to the consideration.
+
+Goodwill is the consideration transferred, plus the fair value of the noncontrolling interest and of any previously held interest, less the fair value of the identifiable net assets. Here that amount is negative: \$2,000,000 + \$500,000 - \$2,800,000 = (\$300,000). Once Kodiak has rechecked that every asset and liability was identified and measured correctly, the \$300,000 is a bargain purchase gain in earnings, and no goodwill is recognized.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. carries a broadcast license as an indefinite-lived intangible asset because the regulator has always renewed it at little cost without material changes. Polar's annual impairment test date is December 31. In August, Year 3, the regulator announces that future renewals will require a substantial fee and new service conditions. What should Polar do?
+
+- [o] Test the license for impairment now and reassess its life
+  > The higher cost of renewal is an impairment indicator, so Polar cannot wait for its annual test, and it also calls into question whether renewals still count toward an indefinite life.
+- Wait for the December test date, as the license is indefinite-lived
+  > Indefinite-lived intangibles are tested between annual dates when events suggest they may be impaired. A rise in the cost of renewal is such an event.
+- Start amortizing the license now, with no impairment test first
+  > If the license's life is no longer indefinite, Polar must first test it for impairment as an indefinite-lived asset and then amortize the new carrying amount prospectively.
+- Write the license off, since renewal no longer costs little
+  > A costlier renewal may shorten the license's life, but it does not make the license worthless. Any impairment loss is the excess of its carrying amount over its fair value.
+
+A rise in the cost of renewal is one of the asset-specific indicators that an indefinite-lived intangible may be impaired, so Polar tests the license between annual dates. It must also reassess the license's useful life, as it does every period: renewals count toward the life only if they can be made at little cost without material changes. If the life is now finite, Polar tests the license for impairment first and then amortizes the remaining carrying amount over the remaining life.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a public business entity, skips the optional qualitative assessment in its annual goodwill test. At the test date, its three reporting units show:
+
+| Reporting unit | Carrying amount, including goodwill | Goodwill | Fair value |
+|---|---:|---:|---:|
+| Retail | \$5,000,000 | \$800,000 | \$4,600,000 |
+| Wholesale | 3,000,000 | 300,000 | 2,500,000 |
+| Online | 2,000,000 | 400,000 | 2,600,000 |
+
+What total goodwill impairment loss should Bear recognize?
+
+- \$300,000
+  > This tests goodwill for the company as a whole (\$10,000,000 carrying amount against \$9,700,000 fair value), letting the online unit's excess offset the others' shortfalls. Only a private company that elects the accounting alternative may test at the entity level; Bear tests each reporting unit.
+- [o] \$700,000
+  > Retail's \$400,000 shortfall plus wholesale's \$500,000 shortfall capped at its \$300,000 of goodwill. Online's fair value exceeds its carrying amount.
+- \$900,000
+  > This recognizes wholesale's full \$500,000 shortfall. The loss in each unit is capped at that unit's goodwill, \$300,000.
+- \$1,100,000
+  > This writes off all of the goodwill in each unit that failed the test. The loss is the shortfall, capped at goodwill, so retail keeps \$400,000 of its goodwill.
+
+A public business entity tests goodwill at the reporting unit level, and each unit stands alone. Retail: \$5,000,000 - \$4,600,000 = \$400,000, less than its \$800,000 of goodwill. Wholesale: \$3,000,000 - \$2,500,000 = \$500,000, capped at its \$300,000 of goodwill. Online: no impairment. The total loss is \$400,000 + \$300,000 = \$700,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a private company, elected the accounting alternative for goodwill and amortizes its goodwill over 10 years. In the same business combination that produced the goodwill, it acquired a trade name that it does not amortize because the name has an indefinite useful life. During Year 3, no event or change in circumstances suggested that the goodwill or the trade name might be impaired. Which impairment testing must Grizzly perform for Year 3?
+
+- Test both the goodwill and the trade name
+  > This applies the annual test to the goodwill. Under the private company alternative, goodwill is tested only when a triggering event occurs.
+- Test the goodwill but not the trade name
+  > This reverses the two rules. Goodwill under the alternative needs a triggering event; the trade name is tested at least annually.
+- Test neither the goodwill nor the trade name
+  > This extends the alternative to the trade name. The alternative changes the accounting for goodwill only; other indefinite-lived intangibles are still tested at least annually.
+- [o] Test the trade name but not the goodwill
+  > The alternative removes the annual test for goodwill, which is tested only on a triggering event. The trade name, an indefinite-lived intangible, is still tested at least annually.
+
+The private company alternative replaces the annual goodwill test with amortization and testing only when a triggering event occurs. It does not change the accounting for other indefinite-lived intangibles, which are not amortized and are tested for impairment at least annually, at the individual asset level. With no triggering event in Year 3, Grizzly tests the trade name but not the goodwill.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Inc., a private company, paid \$3,000,000 for 100% of Cub Holdings. Polar has elected the accounting alternative for goodwill, amortizing goodwill on a straight-line basis over 10 years, and the alternative for identifiable intangible assets acquired in a business combination. The fair value of Cub Holdings' identifiable net assets is \$2,200,000, including these intangible assets:
+
+| Intangible asset | Fair value |
+|---|---:|
+| Customer relationships that cannot be sold or licensed apart from the business | \$300,000 |
+| Customer list that could be sold or licensed separately | 200,000 |
+| Noncompetition agreement with the former owner of Cub Holdings | 100,000 |
+| Trade name | 400,000 |
+
+What amount should Polar report as goodwill amortization for Year 1?
+
+- [o] \$120,000
+  > Goodwill of \$800,000, plus the \$300,000 of customer relationships and the \$100,000 noncompetition agreement subsumed into it, is \$1,200,000, amortized over 10 years.
+- \$140,000
+  > This also subsumes the customer list. Customer-related intangibles that can be sold or licensed separately are still recognized apart from goodwill.
+- \$160,000
+  > This also subsumes the trade name. The election covers only customer-related intangibles that cannot be sold or licensed separately and noncompetition agreements.
+- \$180,000
+  > This subsumes every identifiable intangible into goodwill. The customer list and the trade name are still recognized separately under the election.
+
+Without the intangibles election, goodwill would be \$3,000,000 - \$2,200,000 = \$800,000. The election subsumes into goodwill the customer-related intangibles that cannot be sold or licensed apart from the business and noncompetition agreements: \$300,000 + \$100,000 = \$400,000. Goodwill is \$1,200,000, and Year 1 amortization is \$1,200,000 ÷ 10 = \$120,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s distribution reporting unit has \$1,000,000 of goodwill. On June 30, Year 2, Bear sold a business within the unit for \$2,000,000, its fair value. The business had been integrated into the unit, and its identifiable net assets had a carrying amount of \$1,500,000. The part of the unit that Bear kept has a fair value of \$3,000,000 and identifiable net assets with a carrying amount of \$2,700,000. Immediately after the sale, Bear tested the unit's remaining goodwill for impairment. What amounts should Bear report as gain (loss) on the sale and as goodwill impairment loss, respectively?
+
+- (\$500,000); \$0
+  > This includes all of the unit's goodwill in the carrying amount of the business sold, leaving none to test. Only the business's share, based on relative fair values, goes with it.
+- \$100,000; \$0
+  > This compares the retained unit's fair value with the carrying amount of its identifiable net assets alone. The goodwill test compares fair value with the carrying amount including the \$600,000 of remaining goodwill.
+- [o] \$100,000; \$300,000
+  > The business is 40% of the unit's fair value, so \$400,000 of goodwill goes with it. The retained unit's \$3,300,000 carrying amount then exceeds its \$3,000,000 fair value by \$300,000.
+- \$500,000; \$700,000
+  > This leaves goodwill out of the sale, so all \$1,000,000 stays with the unit and the shortfall grows to \$700,000. A business sold from a reporting unit takes a share of its goodwill.
+
+Goodwill is allocated to the business sold by relative fair values: \$1,000,000 × \$2,000,000 ÷ (\$2,000,000 + \$3,000,000) = \$400,000. The gain is \$2,000,000 - \$1,500,000 - \$400,000 = \$100,000. The remaining \$600,000 of goodwill is then tested: the retained unit's carrying amount is \$2,700,000 + \$600,000 = \$3,300,000, which exceeds its \$3,000,000 fair value by \$300,000, less than the goodwill. The impairment loss is \$300,000, leaving goodwill of \$300,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a public business entity with three reportable segments, acquired two businesses during Year 3 and recognized a goodwill impairment loss in one of its reporting units. Which of the following must Bear disclose in the notes to its Year 3 financial statements?
+
+- The fair value of the goodwill in each reporting unit
+  > Goodwill cannot be measured on its own, and the notes are not required to give a fair value for it. They give its carrying amount and the changes in it.
+- The amortization goodwill would have had over 10 years
+  > Only a private company that elects the alternative amortizes goodwill. A public business entity neither amortizes goodwill nor discloses what amortization would have been.
+- The undiscounted cash flows of each reporting unit
+  > Undiscounted cash flows belong to the ASC 360 recoverability test for long-lived assets, which the goodwill test does not use.
+- [o] The year's changes in goodwill by reportable segment
+  > The notes reconcile goodwill acquired, impaired, and disposed of during the year, for each reportable segment.
+
+The notes reconcile the changes in goodwill during the year (acquisitions, impairment losses, and disposals) by reportable segment, describe the facts and amounts of any impairment, and give the carrying amounts of indefinite-lived intangibles by major class. The impairment loss itself is a separate line item in the income statement, within continuing operations.
+
+</MultipleChoice>
