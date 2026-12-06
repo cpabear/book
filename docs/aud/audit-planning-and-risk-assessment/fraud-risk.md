@@ -169,6 +169,31 @@ AU-C 240 requires the auditor to incorporate an element of unpredictability in s
 
 </MultipleChoice>
 
+#### Responding to the Risk of Misappropriation {/* #responding-to-the-risk-of-misappropriation */}
+
+When the assessed fraud risk is misappropriation of assets, the responses aim at the assets at risk and at the records used to hide their loss. AU-C 240's examples include counting cash or securities at or near year-end; confirming account activity, including credit memos and sales returns, directly with customers; analyzing recoveries of written-off accounts; analyzing inventory shortages by location or product type; reviewing the level and propriety of senior management's expense reports; and reviewing the authorization and carrying value of loans to senior management and related parties. Computer searches are common for schemes that create fake payees: matching the vendor list against the employee list for shared addresses or phone numbers, and searching payroll records for duplicate addresses, identification numbers, or bank accounts.
+
+The response should fit the scheme the auditor is worried about. A risk that a clerk is diverting customer payments and covering the loss with false credit memos calls for confirming credits with customers, not for observing inventory.
+
+**Example:** The auditor of Sloth Security assesses a risk that someone in purchasing has set up a fictitious vendor. It matches the addresses and bank accounts in the vendor master file against the employee master file and finds a vendor whose remittance address is an accounts payable clerk's home.
+
+<MultipleChoice>
+
+The auditor of Polar Inc., a nonissuer, assesses a risk that a payroll clerk, who can add employees to the payroll system, has added fictitious employees and diverted their pay to accounts he controls. Which procedure best responds to this risk?
+
+- Recomputing gross pay for a sample of employees listed in the payroll register
+  > A fictitious employee's pay is computed correctly from the rate the clerk entered. Recomputation tests accuracy, not whether the employees exist.
+- Confirming year-end accrued wages with the payroll processing company
+  > The processor pays whoever is in the payroll file, fictitious employees included, so its confirmation would agree with Polar's records.
+- Comparing total payroll expense with the prior year and with the budget
+  > A few fictitious employees among many would barely move total payroll, so a comparison at this level is unlikely to reveal them.
+- [o] Searching payroll records for employees who share bank accounts or addresses
+  > Pay diverted to accounts the clerk controls leaves duplicate bank accounts or addresses in the payroll records, which a computer search can find.
+
+Responses to a misappropriation risk aim at the assets at risk and the records used to hide the loss. For fictitious employees, AU-C 240's examples include a computer search of payroll records for duplicate addresses, identification numbers, or bank accounts. A fictitious employee's pay is computed and processed like anyone else's, so recomputing pay, confirming with the payroll processor, and comparing totals with last year or the budget would not reveal it.
+
+</MultipleChoice>
+
 ### 6. Evaluate the Evidence {/* #6-evaluate-the-evidence */}
 
 The auditor considers whether analytical procedures performed near the end of the audit indicate a previously unrecognized fraud risk. When a misstatement is found, the auditor considers whether it may be **intentional**. If it may be, the auditor evaluates the implications, especially for management's integrity and the reliability of its representations, because a fraud is unlikely to be an isolated event. If a fraud or suspected fraud raises doubts about whether the auditor can continue the audit (for example, because management will not take appropriate action), the auditor considers its legal and professional responsibilities, including whether to withdraw from the engagement.
@@ -246,6 +271,50 @@ Fraud risk factors are events or conditions that indicate an incentive or pressu
 
 </MultipleChoice>
 
+### Opportunities for Misappropriation {/* #opportunities-for-misappropriation */}
+
+Most of the risk factors in the table above point to fraudulent financial reporting. Misappropriation has its own opportunity factors, and AU-C 240 describes two kinds.
+
+The first is the **assets themselves**. The more easily an asset can be carried off and turned into cash, the more susceptible it is to theft. Large amounts of cash on hand or processed; inventory items that are small in size, high in value, or in high demand; easily convertible assets such as bearer bonds, diamonds, or computer chips; and fixed assets that are small, marketable, or lack observable identification of ownership all invite theft.
+
+The second is **weak control over those assets**: inadequate segregation of duties or independent checks; inadequate oversight of senior management's expenditures, such as travel and other reimbursements; inadequate supervision of employees responsible for assets, for example at remote locations; inadequate screening of job applicants who will have access to assets; inadequate recordkeeping and physical safeguards; reconciliations that are incomplete or late; and no mandatory vacations for employees who perform key control functions.
+
+**Example:** Grizzly Inc. stores steel beams in an open yard at its main plant. At a remote plant that its manager seldom visits, it keeps boxes of programmable controllers, each worth \$2,000 and small enough to fit in a backpack, in an unlocked supply room. The auditor assesses a higher risk of misappropriation for the controllers than for the beams, because both the asset and the controls over it invite theft.
+
+<MultipleChoice>
+
+In planning the audit of Panda Industries, the auditor considers which of Panda's assets are most susceptible to misappropriation. Each of the four is material to Panda's balance sheet. Which is most susceptible?
+
+- Steel coils weighing 20 tons each, stored in an open yard
+  > Bulky, heavy items are hard to remove unnoticed and hard to sell. Their size works against theft, even without a fence.
+- Delivery vans painted with Panda's name and fitted with GPS trackers
+  > Fixed assets that carry observable identification of ownership, and can be tracked, are less susceptible than small, unmarked, marketable items.
+- [o] Boxes of computer chips, each small, valuable, and easy to resell
+  > Inventory that is small in size, high in value, and in high demand, and easily convertible assets such as computer chips, are the most susceptible to misappropriation.
+- A warehouse building that Panda owns and leases to a tenant
+  > A building cannot be carried off, and its ownership is a matter of public record. It offers little opportunity for misappropriation.
+
+Assets are more susceptible to misappropriation when they are easy to take and easy to turn into cash: large amounts of cash; inventory that is small, valuable, or in high demand; easily convertible assets such as computer chips; and fixed assets that are small, marketable, or lack observable identification of ownership. The materiality of each balance does not change how easily it can be stolen. Computer chips combine every one of these features, while heavy coils, marked and tracked vans, and a building offer little opportunity.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In planning the audit of Bear Co., the auditor identifies the four conditions below. Which one most directly gives someone an opportunity to misappropriate Bear's assets?
+
+- A cashier at one of Bear's stores is known to have large gambling debts
+  > Personal debts create a pressure, a reason to steal. They do not give the cashier a way to do it.
+- [o] The CFO's travel expenses are reimbursed without anyone reviewing them
+  > Inadequate oversight of senior management's expenditures, such as travel and other reimbursements, is one of the control weaknesses that give an opportunity to misappropriate assets.
+- A warehouse clerk often complains that Bear underpays its hourly staff
+  > A belief that the company underpays its staff is a rationalization, the attitude side of the fraud triangle, not an opportunity.
+- Customers mail their payments to a bank lockbox rather than to Bear's office
+  > A bank lockbox keeps customer payments away from employees. It reduces the opportunity to steal receipts rather than creating one.
+
+The fraud triangle separates incentives or pressures (the cashier's debts), opportunities, and attitudes or rationalizations (the clerk's complaints). For misappropriation, opportunities come from susceptible assets and from weak control over them, including inadequate oversight of senior management's expenditures such as travel and other reimbursements. Unreviewed reimbursements let the CFO charge personal costs to Bear without anyone noticing. A lockbox is a control that removes an opportunity.
+
+</MultipleChoice>
+
 ---
 
 ## Revenue Recognition: A Presumed Fraud Risk {/* #revenue-recognition-a-presumed-fraud-risk */}
@@ -277,6 +346,48 @@ Bear Co. earns all of its revenue from one type of transaction: monthly rent und
   > The conclusion is the auditor's professional judgment. No approval from those charged with governance is required.
 
 AU-C 240 requires the auditor to presume a risk of fraud in revenue recognition and to evaluate which types of revenue, revenue transactions, or assertions give rise to it. The presumption can be overcome, as it may be for a single stream of simple rental revenue, but the auditor must document the reasons. The risk of management override is different: it is present in every audit, and the procedures that respond to it are always required.
+
+</MultipleChoice>
+
+### Analytical Procedures That Point to Revenue Fraud {/* #analytical-procedures-that-point-to-revenue-fraud */}
+
+Step 3 above requires the auditor to evaluate unusual or unexpected relationships found in analytical procedures, especially those involving revenue. AU-C 240 gives two examples. Comparing the sales volume implied by recorded revenue with the entity's **production capacity** can expose fictitious sales, because an entity cannot sell more units than it could make or buy. And a **trend analysis of revenue and sales returns by month**, shortly before and after year-end, can reveal undisclosed side agreements that let customers return goods, which, if known, would preclude recognizing the revenue: a spike in December sales followed by a wave of January returns is the classic pattern.
+
+Revenue and receivables move together in the same way. Fictitious or premature sales are usually recorded on account and never collected, so receivables grow faster than revenue and **days sales outstanding** (receivables ÷ revenue × 365) climbs.
+
+**Example:** Polar Inc.'s revenue rose 5%, from \$40,000,000 to \$42,000,000, while its year-end receivables rose from \$4,000,000 to \$7,000,000. Days sales outstanding rose from \$4,000,000 ÷ \$40,000,000 × 365 = 36.5 days to \$7,000,000 ÷ \$42,000,000 × 365 = 60.8 days, although Polar's credit terms and customers did not change. The auditor treats the change as a possible sign of fictitious or premature sales and responds, for example by confirming balances and terms with customers and testing sales recorded near year-end.
+
+<MultipleChoice>
+
+Panda Industries makes a single product at one plant, which can produce at most 500,000 units a year, and it does not buy finished goods from others. For Year 2 it recorded revenue of \$66,000,000 at an average selling price of \$120 per unit. Finished goods inventory was 20,000 units at the start of Year 2 and 30,000 units at the end. Panda's gross margin is 35%. By what amount does Panda's recorded revenue exceed the most it could have earned from units it was able to produce and sell?
+
+- \$4,800,000
+  > This reverses the inventory change: it subtracts beginning inventory and adds ending inventory, giving 510,000 units available instead of 490,000.
+- \$6,000,000
+  > This compares recorded units with production capacity alone and ignores the inventory change. Units that went into ending inventory could not also have been sold.
+- [o] \$7,200,000
+  > Recorded revenue implies 550,000 units sold, but at most 20,000 + 500,000 - 30,000 = 490,000 units were available to sell, an excess of 60,000 units × \$120.
+- \$9,600,000
+  > This subtracts ending inventory but leaves out the 20,000 units on hand at the start of the year, which were also available to sell.
+
+Comparing the sales volume implied by recorded revenue with production capacity is one of the analytical procedures AU-C 240 cites for detecting fictitious sales. Recorded revenue of \$66,000,000 at \$120 per unit implies 550,000 units sold. The most Panda could have sold is beginning inventory plus maximum production less ending inventory: 20,000 + 500,000 - 30,000 = 490,000 units. The 60,000-unit excess × \$120 = \$7,200,000 of revenue that Panda could not have earned, a strong sign of fictitious sales. The gross margin is not needed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor of Kodiak Corp., a nonissuer, performs a trend analysis of revenue and sales returns by month. Sales in December, the last month of the year, were 60% higher than in any other month, and returns of December shipments recorded in January were five times Kodiak's normal monthly returns. Kodiak's business is not seasonal. Which of the following does this pattern most likely indicate?
+
+- [o] Side agreements allowing customers to return December shipments
+  > A trend analysis of sales and returns by month around year-end can reveal undisclosed side agreements giving customers a right of return, which, if known, would preclude recognizing the revenue.
+- Strong seasonal demand for Kodiak's products during the holiday season
+  > Kodiak's business is not seasonal, and genuine holiday sales would not come back at five times the normal rate in January.
+- Weak credit controls over December sales to new and risky customers
+  > Weak credit controls would show up as uncollected receivables and write-offs, not as goods coming back.
+- Revenue understated by December shipments recorded in January
+  > Recording December shipments in January would lower December sales, the opposite of the spike the auditor sees.
+
+AU-C 240 gives a trend analysis of revenue and sales returns by month, shortly before and after year-end, as an example of an analytical procedure that can reveal undisclosed side agreements with customers to return goods. A December spike in sales in a business that is not seasonal, followed by unusually heavy January returns of December shipments, fits that pattern: goods were pushed to customers who could send them back, and the revenue should not have been recognized. The auditor responds, for example by confirming sales terms, including any rights of return, with customers.
 
 </MultipleChoice>
 
@@ -334,3 +445,92 @@ The AICPA's Auditing Standards Board has approved **SAS 151**, *The Auditor's Re
 | **Auditor's responsibility** | Reasonable (not absolute) assurance; skepticism; team discussion; fraud risks are significant risks |
 | **Revenue recognition** | Presumed fraud risk; rebuttable with documentation |
 | **Management override** | Present in every audit; not rebuttable; journal entries, estimates, unusual transactions |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Which of the following misstatements in the financial statements of Kodiak Corp. results from error rather than fraud?
+
+- A clerk records fictitious invoices from a vendor he secretly controls and keeps the payments
+  > Paying invoices to a vendor he controls is a deliberate theft of Kodiak's cash: misappropriation of assets, hidden by false records.
+- [o] An accountant misreads a contract and recognizes revenue before control has passed
+  > Misreading a contract is unintentional. Intent is what distinguishes fraud from error, so this misstatement, however large, is an error.
+- The CFO delays recording a known loss so that Kodiak meets a loan covenant
+  > Deliberately delaying a known loss to meet a covenant is an intentional misstatement designed to deceive users: fraudulent financial reporting.
+- The controller omits a guarantee from the notes to avoid alarming lenders
+  > Intentionally omitting significant information from the notes is fraudulent financial reporting, even though no amount in the statements changes.
+
+Fraud is an intentional act involving deception that results in a misstatement; intent is what separates it from error. Fraudulent financial reporting includes intentionally misstating amounts and intentionally omitting significant information, and misappropriation of assets is theft, often hidden by false records. An accountant who misreads a contract makes an error. The auditor's responsibility covers both: reasonable assurance that the statements are free of material misstatement, whether caused by fraud or error.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At the planning meeting for the audit of Polar Inc., a nonissuer, the engagement partner leads the team's discussion of fraud risks. A senior who has worked on the engagement for eight years says that Polar's CFO has always been honest and cooperative, so the team need not discuss how management could commit fraudulent financial reporting. How should the partner respond?
+
+- Agree, and limit the discussion to how employees could misappropriate assets
+  > Management fraud is harder to detect than employee fraud, and the discussion must cover how management could commit and conceal fraudulent financial reporting.
+- Agree, but document the senior's long experience with Polar's management
+  > Past experience is not a basis for skipping part of the discussion, and documenting it does not satisfy the requirement to consider how management could commit fraud.
+- Invite the CFO to join the discussion so the team can hear management's view
+  > The discussion is held within the engagement team. Discussing with the CFO how management could commit and conceal fraud would defeat its purpose and make the audit predictable.
+- [o] Have the team set aside beliefs about the CFO's honesty in the discussion
+  > The discussion sets aside any belief that management is honest, and professional skepticism recognizes that fraud could exist regardless of past experience with management's honesty and integrity.
+
+The engagement partner and key team members discuss how and where the statements could be materially misstated due to fraud, including how management could commit and conceal fraudulent financial reporting. The discussion sets aside any belief that management is honest, and professional skepticism recognizes that a material misstatement due to fraud could exist regardless of past experience with management's honesty and integrity. Eight years of good experience with the CFO does not remove the need to consider management fraud, which is harder to detect than employee fraud.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor of Cub Entertainment, a nonissuer, has identified risks of material misstatement due to fraud. Which of the following is an overall response to those risks rather than an assertion-level response?
+
+- [o] Assigning staff with more experience and providing closer supervision
+  > Assigning more experienced staff and supervising them more closely responds to fraud risk across the audit, not to one assertion, so it is an overall response.
+- Confirming the terms of film licensing contracts directly with the licensees
+  > Confirming contract terms with the other parties changes the nature of the procedures on licensing revenue, an assertion-level response.
+- Testing merchandise sales recorded on either side of year-end
+  > Testing sales on either side of year-end targets the cutoff of merchandise revenue, an assertion-level response.
+- Counting merchandise inventory at year-end at locations chosen without notice
+  > Counting inventory at year-end at locations chosen without notice changes the timing and nature of the procedures for one account, an assertion-level response.
+
+AU-C 240 responses work at two levels. Overall responses affect the whole audit: assigning more experienced staff and closer supervision, evaluating whether management's choice of accounting policies suggests fraudulent reporting, and building unpredictability into the audit. Assertion-level responses change the nature, timing, and extent of procedures for particular accounts and assertions, such as confirming contract terms, testing cutoff, or counting inventory at year-end at locations chosen without notice.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During the audit of Grizzly Inc., a nonissuer with an audit committee, the auditor discovers that Grizzly's sales manager, a member of management, has charged \$9,000 of personal travel to the company over the year. Overall materiality is \$350,000, and Grizzly's controls over expense reports otherwise appear effective. To whom must the auditor communicate the matter?
+
+- Only an appropriate level of management, because the amount is immaterial
+  > Size matters only for fraud by people outside management and outside significant control roles. Fraud involving management goes to those charged with governance whatever the amount.
+- [o] Those charged with governance, in addition to management
+  > Fraud involving management must be communicated to those charged with governance, even when the amount is immaterial, as well as to an appropriate level of management.
+- The relevant taxing authority, because personal costs were deducted
+  > The auditor's duty of confidentiality ordinarily prevents reporting to outside parties, and no legal or regulatory requirement described here creates an exception.
+- The sales manager alone, so that he can repay the company before year-end
+  > Fraud is communicated to an appropriate level of management, usually at least one level above the people involved, not only to the person who committed it.
+
+When the auditor identifies fraud, it communicates the matter on a timely basis to an appropriate level of management, usually at least one level above the people involved. Fraud involving management, employees with significant roles in internal control, or others when it causes a material misstatement must also be communicated to those charged with governance. The sales manager is part of management, so the \$9,000, about 2.6% of overall materiality, goes to Grizzly's audit committee. It is misappropriation of assets by management, and the auditor also evaluates what it says about management's integrity and its representations.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has assessed the risk of material misstatement in the accounting estimates of Bear Co., a nonissuer, as low, and it plans to rely on Bear's controls over them. Which procedure must Honeycomb still perform, regardless of that assessment?
+
+- Engaging a specialist to develop an independent estimate of each one
+  > A specialist may help with a complex estimate, but AU-C 240 does not require one. The override procedure on estimates is a review for bias.
+- Testing every manual journal entry recorded during the year
+  > Journal entry testing is required, but the auditor selects entries with fraud characteristics, focusing on the end of the period. It need not test every manual entry.
+- Documenting why the risk of management override does not apply to Bear
+  > The risk of management override is present in every audit and cannot be rebutted, so there is no basis for concluding that it does not apply.
+- [o] Reviewing how the prior year's significant estimates turned out
+  > A retrospective review of the prior year's significant estimates is part of reviewing estimates for bias, one of the three procedures that respond to management override in every audit.
+
+Management override is a fraud risk in every audit and cannot be rebutted. Whatever its other assessments, the auditor tests journal entries and other adjustments, focusing on the end of the period; reviews accounting estimates for bias, including a retrospective review of how the prior year's significant estimates turned out; and evaluates the business rationale for significant unusual transactions. A low assessed risk for Bear's estimates and effective controls do not remove these procedures.
+
+</MultipleChoice>

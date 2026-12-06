@@ -38,6 +38,50 @@ AU-C 250 sets two levels of responsibility. For laws generally recognized to hav
 
 </MultipleChoice>
 
+### Noncompliance and the Limits of an Audit {/* #noncompliance-and-the-limits-of-an-audit */}
+
+It is **management**, with the oversight of those charged with governance, that is responsible for making sure the entity's operations comply with laws and regulations. The auditor's responsibilities for the two categories exist to support the opinion on the financial statements, not to police the entity's compliance.
+
+AU-C 250 defines **noncompliance** broadly: acts of omission or commission, intentional or unintentional, that are contrary to laws or regulations, including acts carried out by the entity or on its behalf by those charged with governance, management, or employees. It does not include personal misconduct unrelated to the entity's business. AS 2405 draws the same line for illegal acts.
+
+Even a well-run audit may not detect material noncompliance, for reasons the standard spells out. Many laws relate to operations, do not affect the statements, and leave no trace in the information system that produces them. Noncompliance may be concealed through collusion, forgery, deliberate failure to record transactions, management override of controls, or misrepresentations to the auditor. And whether an act is noncompliance is ultimately a legal determination. The further an act is from the events and transactions reflected in the statements, the less likely the auditor is to become aware of it or to recognize it as noncompliance.
+
+**Example:** A plant manager at Kodiak Corp. dumps used solvent illegally to save disposal costs, and Kodiak's purchasing director is fined for evading income tax on his own rental properties. The dumping is noncompliance carried out on Kodiak's behalf, and it could bring fines against Kodiak. The director's tax evasion is personal misconduct unrelated to Kodiak's business, so it is not noncompliance by Kodiak.
+
+<MultipleChoice>
+
+During the audit of Polar Inc., a nonissuer, the auditor learns of four matters involving Polar or people connected with it. Which of them is noncompliance by Polar as AU-C 250 defines the term?
+
+- The sales director's failure to report her own gambling winnings for income tax
+  > A director's personal tax return has nothing to do with Polar's business. Personal misconduct unrelated to the entity's business is not noncompliance by the entity.
+- A customer's violation of import rules on goods it bought from Polar
+  > The customer, not Polar, broke the import rules. Noncompliance covers acts by the entity or on its behalf, not acts of the entity's customers.
+- [o] A payables clerk's unintentional late filing of Polar's sales tax returns
+  > Filing Polar's returns late breaks a tax law on Polar's behalf. Noncompliance includes unintentional acts, so the clerk's lack of intent does not matter.
+- Polar's misapplication of GAAP in measuring the cost of its inventory
+  > Misapplying the reporting framework is an error (or, if intentional, fraud) in the financial statements. GAAP is not a law or regulation.
+
+AU-C 250 treats as noncompliance acts of omission or commission, intentional or unintentional, that are contrary to laws or regulations, including acts carried out by the entity or on its behalf by those charged with governance, management, or employees. Filing Polar's sales tax returns late breaks a tax law on Polar's behalf, even though the clerk did not intend it. A director's personal tax return is personal misconduct unrelated to Polar's business, a customer's import violation is not Polar's act, and a misapplication of GAAP is a misstatement of the statements, not a breach of law.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In the audit of Bear Co., a nonissuer, which of the following instances of noncompliance would the auditor be **least** likely to detect?
+
+- [o] A failure to keep the injury logs that workplace safety rules require
+  > Safety recordkeeping rules govern operations and leave no trace in the accounting records. The further an act is from the transactions reflected in the statements, the less likely the auditor is to become aware of it.
+- An underpayment of the payroll taxes withheld from employees' wages
+  > Payroll tax law has a direct effect on amounts in the statements, and the auditor tests compliance as part of its procedures on payroll and the related liabilities.
+- Unallowable costs charged to a federal research grant Bear received
+  > Grant terms that determine revenue have a direct effect. The auditor tests whether costs charged to the grant are allowable, as it would any other material amount.
+- Income tax expense computed with a tax rate other than the enacted rate
+  > Tax law determines income tax expense directly, so the auditor recalculates the provision under the law and would expect to find this.
+
+AU-C 250 recognizes that inherent limitations weigh more heavily on detecting noncompliance than on detecting other misstatements. Many laws relate to the entity's operations, do not affect the statements, and are not captured by the information system that produces them; noncompliance may be concealed; and whether an act is noncompliance is ultimately a legal question. The further an act is from the transactions reflected in the statements, the less likely the auditor is to notice it. Payroll taxes, grant costs, and income taxes are direct-effect matters tested in the normal course of the audit. A missing injury log is not.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures the Auditor Performs {/* #procedures-the-auditor-performs */}
@@ -73,6 +117,38 @@ Panda Industries, a nonissuer, operates chemical plants that are subject to envi
   > For other laws and regulations, AU-C 250 requires inquiry of management and those charged with governance and inspection of any correspondence with the relevant licensing or regulatory authorities.
 
 Environmental regulations are other laws and regulations: they do not determine amounts in the statements, but noncompliance could bring material fines. For these laws, AU-C 250 requires two specified procedures, inquiring of management and those charged with governance about compliance and inspecting correspondence with the relevant licensing or regulatory authorities, and the auditor stays alert for noncompliance throughout the audit. It does not require procedures designed to detect all noncompliance.
+
+</MultipleChoice>
+
+### Indicators of Possible Noncompliance {/* #indicators-of-possible-noncompliance */}
+
+Staying alert means knowing what noncompliance looks like when it surfaces in ordinary audit work. AU-C 250 lists information that may indicate noncompliance, and AS 2405 gives a similar list for issuers. Some indicators come from outside: investigations by regulators or government departments, payments of fines or penalties, and adverse media comment. Others show up in the transactions the auditor tests:
+
+- Payments for unspecified services, or loans to consultants, related parties, employees, or government employees
+- Sales commissions or agent's fees that appear excessive compared with those the entity or its industry ordinarily pays, or with the services actually received
+- Purchases at prices well above or below market
+- Unusual payments in cash, purchases by cashier's checks payable to bearer, or transfers to numbered bank accounts
+- Unusual transactions with companies registered in tax havens, or payments for goods or services to a country other than the one they came from
+- Unauthorized or improperly recorded transactions, and an information system that fails to provide an adequate audit trail
+
+An indicator is not proof. It is a reason to apply the steps in the next section: understand the matter and gather the information needed to evaluate its possible effect.
+
+**Example:** Testing Panda Industries' selling expenses, the auditor finds that Panda paid a consultant in a foreign country a "success fee" of 15% of a government contract, three times the 5% Panda usually pays its sales agents, and that the invoice does not describe any services. The size of the fee compared with Panda's normal rate and the missing description are indicators of possible bribery, so the auditor follows up.
+
+<MultipleChoice>
+
+While testing the expenses of Grizzly Inc., a nonissuer, the auditor notes four payments. Which payment is most likely an indicator of possible noncompliance with laws and regulations?
+
+- A \$40,000 legal fee paid to the law firm that drafted Grizzly's new credit agreement
+  > Legal fees for a documented service, drafting a credit agreement, are an ordinary business expense with nothing unusual about them.
+- A \$25,000 license fee paid to the state agency that regulates Grizzly's trucks
+  > A routine license fee is a normal cost of operating under regulation. Payments of fines or penalties, not license fees, would be an indicator.
+- A \$60,000 sales commission at Grizzly's usual 3% rate, paid to its regular agent
+  > A commission at the entity's usual rate, paid to its regular agent, is not excessive. The indicator is a fee well above what the entity or its industry ordinarily pays, or above the services received.
+- [o] A \$90,000 cash payment to a consultant for unspecified services
+  > Unusual payments in cash and payments to consultants for unspecified services are both indicators of possible noncompliance, such as bribery, that call for follow-up.
+
+AU-C 250 lists information that may indicate noncompliance, including payments for unspecified services or loans to consultants, related parties, employees, or government employees; sales commissions or agent's fees that appear excessive; unusual payments in cash; purchases at prices well above or below market; and payments of fines or penalties. A cash payment to a consultant with no description of the services has two of these features. An indicator is not proof, so the auditor obtains an understanding of the matter and further information to evaluate its possible effect.
 
 </MultipleChoice>
 
@@ -222,6 +298,55 @@ The effect of noncompliance on the report depends on what the auditor knows. If 
 
 </MultipleChoice>
 
+### Evaluating the Accounting for Fines and Penalties {/* #evaluating-the-accounting-for-fines-and-penalties */}
+
+Before deciding on the opinion, the auditor has to know whether the statements reflect the noncompliance properly, and that is an accounting question. A possible fine, penalty, or damages award is a **loss contingency**, so the auditor compares management's accounting with what ASC 450 requires:
+
+| Likelihood of the loss | Required accounting |
+|---|---|
+| **Probable**, and the amount can be reasonably estimated | Accrue the best estimate within the range, or the **minimum** of the range if no amount is a better estimate than another; disclose any reasonably possible loss above the accrual |
+| **Probable**, but the amount cannot be reasonably estimated | Disclose it, with an estimate of the possible loss or range, or a statement that no estimate can be made |
+| **Reasonably possible** | Disclose it the same way, without accruing |
+| **Remote** | No accrual or disclosure required |
+
+The difference between what management recorded or disclosed and what ASC 450 requires is a misstatement, and an omitted disclosure counts as much as a missing accrual. If management will not correct a material misstatement, the opinion is qualified or adverse, as the table above shows.
+
+**Example:** A state environmental agency has cited Bear Co. for discharges from its plant. Bear's lawyers say a fine is probable and will fall between \$300,000 and \$900,000, with no amount in the range more likely than another. Bear has recorded nothing. ASC 450 requires an accrual of the minimum, \$300,000, and disclosure that the fine could be up to \$600,000 more, so Bear's liability is understated by \$300,000.
+
+<MultipleChoice>
+
+Kodiak Corp., a nonissuer, is negotiating with a federal agency over shipments that violated export control laws. At December 31, Year 2, Kodiak's legal counsel concludes that a penalty is probable and estimates it at between \$200,000 and \$700,000, with \$450,000 the most likely amount. Kodiak has accrued \$200,000, the low end of the range. Overall materiality is \$180,000. By what amount is Kodiak's accrued liability for the penalty understated?
+
+- \$0
+  > Accruing the minimum is right only when no amount in the range is a better estimate than another. Counsel has a best estimate, \$450,000.
+- [o] \$250,000
+  > When a loss is probable and one amount in the range is the best estimate, that amount is accrued: \$450,000 - \$200,000 already accrued = \$250,000.
+- \$450,000
+  > This is the full best estimate. Kodiak has already accrued \$200,000, so the understatement is the difference.
+- \$500,000
+  > This accrues the top of the range (\$700,000 - \$200,000). ASC 450 accrues the best estimate, not the maximum.
+
+A probable penalty that can be reasonably estimated is accrued under ASC 450 at the best estimate within the range, or at the minimum only if no amount is a better estimate than another. Counsel's best estimate is \$450,000 and Kodiak has accrued \$200,000, so the liability is understated by \$450,000 - \$200,000 = \$250,000, which exceeds overall materiality of \$180,000. Kodiak must also disclose the reasonably possible loss above the accrual, up to \$250,000 more. If Kodiak will not correct the misstatement, the auditor considers a qualified or adverse opinion.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries, a nonissuer, is being investigated for violating state wage laws. Panda's legal counsel concludes that a fine of about \$500,000 is reasonably possible but not probable. Panda has neither accrued nor disclosed the matter and refuses to add a disclosure. The auditor concludes that the omission is material but not pervasive. Which opinion should the auditor express?
+
+- An unmodified opinion, because a reasonably possible fine is not accrued
+  > Not accruing is right, but a reasonably possible loss must still be disclosed. The missing disclosure is a misstatement.
+- An unmodified opinion with an emphasis-of-matter paragraph on the fine
+  > An emphasis-of-matter paragraph draws attention to a matter already properly presented or disclosed. It cannot stand in for a disclosure that management left out.
+- A disclaimer of opinion, because the outcome of the investigation is uncertain
+  > A disclaimer responds to an inability to obtain sufficient appropriate evidence whose possible effects are pervasive. Here the auditor has the evidence and has found a misstatement.
+- [o] A qualified opinion, because the required disclosure is omitted
+  > A reasonably possible fine must be disclosed. Its omission is a material misstatement that management will not correct, and because it is not pervasive, the opinion is qualified.
+
+Under ASC 450, a loss contingency that is reasonably possible is not accrued but must be disclosed, with an estimate of the possible loss or range or a statement that no estimate can be made. Panda's omission is therefore a misstatement, and the auditor has the evidence to evaluate it. Because management will not correct a material misstatement whose effects are not pervasive, the opinion is qualified. An emphasis-of-matter paragraph applies only to matters already properly disclosed, and a disclaimer responds to a lack of evidence, not to an uncertainty the auditor can evaluate.
+
+</MultipleChoice>
+
 ---
 
 ## Related Procedures {/* #related-procedures */}
@@ -241,3 +366,92 @@ Two other parts of the audit often surface noncompliance. The **letter of audit 
 | **Communication** | To those charged with governance unless clearly inconsequential; next higher level if management is involved |
 | **Section 10A** | Auditor reports to the board; board notifies the SEC within one business day; otherwise the auditor does |
 | **PCAOB** | AS 2405 remains the issuer standard |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+During the audit of Kodiak Corp., a nonissuer, the auditor asks management for written representations about laws and regulations. Which representation does AU-C 250 call for?
+
+- [o] That it has disclosed all known or suspected noncompliance to the auditor
+  > AU-C 250 has the auditor request a written representation that all known or suspected noncompliance whose effects should be considered in preparing the statements has been disclosed to the auditor.
+- That Kodiak has complied with all laws and regulations that apply to it
+  > Representations are about what management knows. The standard asks management to confirm that it has disclosed known or suspected noncompliance, not to guarantee compliance with every law.
+- That Kodiak's lawyers have found no violations of law during the year
+  > Lawyers' views come from the letter of audit inquiry, which the lawyer answers directly to the auditor. Management cannot represent on the lawyers' behalf.
+- That the auditor has tested Kodiak's compliance with every law that applies to it
+  > Written representations concern management's own responsibilities and knowledge. And the auditor tests compliance only with direct-effect laws, not every law.
+
+Among its procedures for laws and regulations, the auditor obtains written representations: AU-C 250 has the auditor ask management, and where appropriate those charged with governance, to state in writing that all known or suspected noncompliance whose effects should be considered in preparing the statements has been disclosed to the auditor. Representations support, but do not replace, the other procedures: inquiry, inspection of regulatory correspondence, reading minutes and contracts, and the letter of audit inquiry to the client's lawyers.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a nonissuer, asks Honeycomb & Hollow LLP to replace its auditor. As SAS 147 requires, before accepting the engagement Honeycomb asks the predecessor auditor about any identified or suspected fraud and noncompliance with laws and regulations at Grizzly. What must happen before the predecessor answers?
+
+- Honeycomb must first accept the engagement and sign the engagement letter
+  > SAS 147 requires the inquiries before the successor accepts the engagement, so that what it learns can affect the decision to accept.
+- [o] Grizzly must give the predecessor permission to respond
+  > The predecessor's duty of confidentiality still applies. It responds to the successor's inquiries once the client gives permission.
+- The predecessor must first report any noncompliance to the relevant regulator
+  > Confidentiality ordinarily prevents reporting noncompliance outside the entity, and a successor's inquiry creates no duty to go to a regulator.
+- Honeycomb must sign a letter limiting its use of the predecessor's working papers
+  > A letter like that may be requested when a successor reviews the predecessor's working papers after accepting. It is not a condition for answering the required inquiries.
+
+Under SAS 147, a successor must ask the predecessor about identified or suspected fraud and noncompliance with laws and regulations before accepting the engagement, and must document the inquiries. The predecessor's duty of confidentiality means it answers once the client gives permission; the successor's inquiries are one of the recognized ways information about noncompliance leaves the entity. If Grizzly refused permission, Honeycomb would consider what the refusal means for accepting the engagement.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sloth Security, a nonissuer, is owned and managed by its founder, who is also its only director; it has no audit committee or other level of authority above him. The auditor finds evidence that the founder has intentionally underreported Sloth's sales tax collections to the state for two years, and the unpaid taxes and penalties are material. Which action should the auditor consider?
+
+- Reporting the matter directly to the state's taxing authority
+  > The auditor's duty of confidentiality ordinarily prevents reporting to outside parties. No law, regulation, or type of engagement described here creates an exception.
+- Communicating the matter to Sloth's CFO instead of the founder
+  > The CFO reports to the founder. When management may be involved, the auditor goes to a higher level of authority, not a lower one.
+- [o] Obtaining legal advice on how to proceed
+  > When the auditor suspects that those at the top are involved and there is no higher level of authority, the auditor considers obtaining legal advice.
+- Holding the matter for the written communications after the audit
+  > Noncompliance the auditor believes is intentional and material is communicated as soon as practicable, not held until the end of the audit.
+
+AU-C 250 requires the auditor to communicate noncompliance to those charged with governance, as soon as practicable when it appears intentional and material. When the auditor suspects that management or those charged with governance are involved, it goes to the next higher level of authority, such as an audit committee. Sloth has none: its founder is both management and the whole board, so the auditor considers obtaining legal advice. Confidentiality still rules out reporting to outside parties unless law, regulation, or the type of engagement requires it, and the auditor reconsiders management's integrity and its representations.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In the audit of Polar Inc., an issuer, the auditor finds that Polar's sales staff made improper payments to foreign officials, an illegal act whose effects are material. The auditor informs management and the audit committee. Polar's senior management and board then take timely and appropriate remedial action, and the financial statements properly reflect the matter. What further step does Section 10A of the Securities Exchange Act require of the auditor?
+
+- Report its conclusions directly to Polar's full board of directors
+  > Reporting to the board is required only if senior management and the board fail to take timely and appropriate remedial action and that failure is expected to lead to a modified report or the auditor's resignation.
+- Furnish a report on the illegal act to the SEC within one business day
+  > The auditor reports to the SEC only after reporting to the board and receiving no copy of the board's notice to the SEC. That sequence never starts here.
+- Resign from the engagement and explain the reasons to the SEC
+  > Resignation is a possible consequence when remedial action is not taken. Polar's timely remedial action removes the reason for it.
+- [o] No step beyond informing management and the audit committee
+  > Section 10A escalates beyond informing management and the audit committee only when remedial action is not taken. Here it was, so no report to the board or the SEC is required.
+
+Section 10A begins with informing management and the audit committee of an illegal act unless it is clearly inconsequential. The auditor reports directly to the board only if the act is material, senior management and the board fail to take timely and appropriate remedial action, and that failure is expected to lead to a modified report or the auditor's resignation. Polar took remedial action, so the escalation to the board, and from there to the SEC, does not start. The auditor still evaluates the effect on the statements, which here properly reflect the matter.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Entertainment, a nonissuer, earns most of its revenue from concert venues whose operations depend on a state liquor license. Near year-end, the state liquor commission moves to revoke the license for repeated violations of liquor laws. The auditor concludes that there is substantial doubt about Cub's ability to continue as a going concern for a reasonable period of time, and Cub's notes describe the matter and management's plans adequately. What should the auditor's report include?
+
+- A qualified opinion, because the license may be revoked after year-end
+  > A qualified opinion responds to a material misstatement or a scope limitation. The statements, including the disclosures about the license, are fairly presented.
+- [o] An unmodified opinion with a separate going concern section
+  > When noncompliance raises substantial doubt about going concern and the disclosures are adequate, the opinion is unmodified, and the report adds a separate section on the substantial doubt.
+- An unmodified opinion with an emphasis-of-matter paragraph on the license
+  > Substantial doubt about going concern calls for a separate going concern section with its own heading, not an emphasis-of-matter paragraph, which the auditor adds at its discretion.
+- A disclaimer of opinion, because the outcome of the hearing is uncertain
+  > A disclaimer responds to an inability to obtain sufficient appropriate evidence whose possible effects are pervasive. An adequately disclosed uncertainty does not prevent the auditor from forming an opinion.
+
+Noncompliance can threaten an entity's survival, as when a regulator moves to revoke a license the business depends on. The auditor evaluates whether there is substantial doubt about going concern, as the Going Concern chapter describes. When there is, and the notes disclose the matter adequately, the statements are fairly presented, so the opinion is unmodified and the report adds a separate going concern section. A material misstatement would call for a qualified or adverse opinion, and a scope limitation for a qualified opinion or disclaimer; neither is present here.
+
+</MultipleChoice>
