@@ -228,6 +228,66 @@ Cr. Appropriations[bud] 250,000
 
 </MultipleChoice>
 
+### Transfers Between Appropriations {/* #transfers-between-appropriations */}
+
+Not every budget change adds money. Often the governing body simply moves spending authority from one appropriation to another, say from the parks department, which has finished its projects, to the police department, which faces unexpected overtime. Whether that move needs legislative action depends on the **legal level of budgetary control**. If control is at the department level, moving amounts between line items within one department is a management decision. Moving amounts between departments crosses the legal level, so it needs the same legislative approval as any other amendment.
+
+In the ledger, a transfer between appropriations changes only the detail. Appropriations is a control account, supported by a subsidiary ledger with an account for each department, and the transfer debits one department's appropriation and credits another's. Total appropriations do not change, and neither does Budgetary Fund Balance, because the planned surplus or deficit is the same.
+
+The Bear City council moves \$80,000 from parks to police:
+
+```journal
+Dr. Appropriations (Parks)[bud] 80,000
+Cr. Appropriations (Police)[bud] 80,000
+```
+
+Both departments' final budgets reflect the transfer, so the police department's spending is measured against its higher appropriation and the parks department's against its lower one.
+
+<MultipleChoice>
+
+Grizzly County's legal level of budgetary control for its general fund is the department. Midyear, the county's managers propose four changes to the budget, each of which leaves total appropriations unchanged. Which change requires approval by the county board?
+
+- Moving \$20,000 from police supplies to police overtime
+  > Both line items are in the police department. With control at the department level, management can move amounts within a department without the board.
+- Moving \$20,000 from fire equipment to fire supplies
+  > Both line items are in the fire department, so the department's total appropriation does not change and no board action is needed.
+- [o] Moving \$20,000 from fire supplies to police overtime
+  > This moves authority from the fire department to the police department. Appropriations by department are set at the legal level of control, so changing them takes the board's approval.
+- Moving \$20,000 from parks salaries to parks maintenance
+  > Both line items are in the parks department, so the move stays within the legal level of control.
+
+The legal level of budgetary control is the level at which spending cannot exceed appropriations without legislative approval. Grizzly controls spending by department, so management may shift amounts among line items within a department, but moving appropriations from one department to another is an amendment that the board must approve. Either way, total appropriations and Budgetary Fund Balance do not change.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 2, the Bear City council made three changes to its general fund budget: it moved \$150,000 of appropriations from the streets department to the police department, raised the fire department's appropriation by \$60,000, and raised estimated revenues by \$40,000 for a new inspection fee. What amount should Bear City debit to Budgetary Fund Balance in recording these changes?
+
+- [o] \$20,000
+  > Total appropriations rise by \$60,000 and estimated revenues by \$40,000, so the planned surplus falls by \$20,000. The \$150,000 move changes no totals.
+- \$60,000
+  > This records the fire department's increase but not the higher revenue estimate, which offsets \$40,000 of it.
+- \$100,000
+  > This treats the revenue increase as adding to the debit. A higher revenue estimate raises the planned surplus, so it reduces the debit to Budgetary Fund Balance.
+- \$170,000
+  > This treats the \$150,000 moved to police as new appropriations. A transfer between departments debits one appropriation and credits another, leaving the total unchanged.
+
+A transfer between appropriations changes only the subsidiary ledger. The other two changes are recorded for their net effect: Estimated Revenues is debited \$40,000, Appropriations is credited \$60,000, and Budgetary Fund Balance is debited the \$20,000 difference.
+
+```journal
+Dr. Appropriations (Streets)[bud] 150,000
+Cr. Appropriations (Police)[bud] 150,000
+```
+
+```journal
+Dr. Estimated Revenues[bud] 40,000
+Dr. Budgetary Fund Balance[bud] 20,000
+Cr. Appropriations (Fire)[bud] 60,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Encumbrances {/* #encumbrances */}
@@ -309,6 +369,108 @@ The remaining purchase orders were still open at year-end. What amount of the pu
   > This ignores the \$200,000 of purchase orders still open. Outstanding encumbrances reduce the available appropriation even though they are not expenditures.
 
 Available appropriation = appropriations - expenditures - outstanding encumbrances. The final appropriation is \$2,500,000. Expenditures are the actual invoices of \$690,000 plus \$1,300,000 of costs that were not encumbered, or \$1,990,000. Outstanding encumbrances are the orders not yet filled, at their estimated cost: \$900,000 - \$700,000 = \$200,000. So \$2,500,000 - \$1,990,000 - \$200,000 = \$310,000 remains available.
+
+</MultipleChoice>
+
+### Partial Deliveries and Canceled Orders {/* #partial-deliveries-and-canceled-orders */}
+
+Purchase orders do not always arrive in one piece. When only part of an order is received, the government reverses the encumbrance for the **estimated cost of the part received** and leaves the rest open. The expenditure, as always, is the actual invoice for what arrived. When an order is **canceled**, the government reverses the remaining encumbrance, and that part of the appropriation becomes available again. No expenditure is recorded for goods that never arrive.
+
+Bear City orders 50 radios at an estimated \$800 each, encumbering \$40,000. Thirty arrive with an invoice of \$24,600.
+
+```journal
+Dr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 24,000
+Cr. Encumbrances[bud] 24,000
+```
+
+```journal
+Dr. Expenditures[xp] 24,600
+Cr. Vouchers Payable[l] 24,600
+```
+
+The reversal is 30 × \$800 = \$24,000, the estimate for the radios received, not the invoice amount. The remaining \$16,000 stays encumbered for the 20 radios still on order. If the city later cancels those 20, it reverses the rest:
+
+```journal
+Dr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 16,000
+Cr. Encumbrances[bud] 16,000
+```
+
+In the end the order has used \$24,600 of the appropriation, the actual cost of what arrived, and the other \$15,400 of the \$40,000 first set aside is free to spend.
+
+<MultipleChoice>
+
+Grizzly County's general fund issued a purchase order for 200 laptops at an estimated \$1,100 each. During Year 2, 120 laptops arrived with invoices totaling \$129,600, and the other 80 were still on order at December 31, Year 2. What amount should the county report as outstanding encumbrances for this order at December 31, Year 2?
+
+- \$86,400
+  > This prices the 80 laptops still on order at the actual cost of the first shipment (\$1,080 each). The open part of an order stays encumbered at its original estimate.
+- [o] \$88,000
+  > The 80 laptops still on order at the estimated \$1,100 each. The encumbrance for the 120 received was reversed at their estimated cost of \$132,000.
+- \$90,400
+  > This reverses the encumbrance at the invoice amount of \$129,600. The encumbrance is reversed at the estimated cost of the items received, \$132,000.
+- \$220,000
+  > This keeps the whole order encumbered until it is complete. The encumbrance for each part of an order is reversed when that part arrives.
+
+The order was encumbered at 200 × \$1,100 = \$220,000. When 120 laptops arrived, the county reversed the encumbrance for their estimated cost, 120 × \$1,100 = \$132,000, and recorded expenditures at the \$129,600 invoiced. The remaining encumbrance is \$220,000 - \$132,000 = \$88,000, the estimate for the 80 laptops still on order.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's parks department had a final appropriation of \$600,000 for Year 2. During the year it spent \$380,000 on items that were not encumbered. It also issued a \$90,000 purchase order for playground equipment. Equipment estimated at \$50,000 arrived with an invoice of \$52,000, and the city then canceled the rest of the order. What amount of the parks department's appropriation remained available at the end of Year 2?
+
+- \$128,000
+  > This leaves the canceled \$40,000 encumbered. Canceling an order reverses its remaining encumbrance, which frees that part of the appropriation.
+- \$130,000
+  > This subtracts the whole \$90,000 purchase order as if it had all been spent. Only the \$52,000 invoice became an expenditure; the rest of the order was canceled.
+- [o] \$168,000
+  > \$600,000 less expenditures of \$432,000 (\$380,000 + \$52,000), with no encumbrance left outstanding.
+- \$170,000
+  > This records the equipment at its \$50,000 estimate. The expenditure is the \$52,000 invoice, so the overrun uses \$2,000 more of the appropriation.
+
+Available appropriation = appropriations - expenditures - outstanding encumbrances. Expenditures are \$380,000 + \$52,000 = \$432,000. The encumbrance was reversed for \$50,000 when the equipment arrived and for the remaining \$40,000 when the order was canceled, so none is outstanding. \$600,000 - \$432,000 - \$0 = \$168,000.
+
+</MultipleChoice>
+
+### Encumbrances on Construction Contracts {/* #encumbrances-on-construction-contracts */}
+
+Large projects, such as a fire station built through a capital projects fund, are encumbered when the construction contract is signed, for the full contract price. As the contractor finishes work, it sends **progress billings**. Each billing is an expenditure, because the work has been done and the government owes for it, so the government reverses the encumbrance for the amount billed and records the expenditure.
+
+Construction contracts usually let the government hold back part of each payment, often 5 or 10 percent, until the project is finished and accepted. This **retainage** (or retained percentage) protects the government if the contractor fails to finish the job or fix defects. Retainage does not reduce the expenditure. The government still owes the full billing and simply pays part of it later, so the amount withheld stays a liability, Contracts Payable (Retained Percentage), until the project is accepted.
+
+Bear City signs a \$2,000,000 contract for a fire station and encumbers it in full. The first progress billing is \$500,000, and the city pays it less 10% retainage.
+
+```journal
+Dr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 500,000
+Cr. Encumbrances[bud] 500,000
+```
+
+```journal
+Dr. Expenditures (Capital Outlay)[xp] 500,000
+Cr. Contracts Payable[l] 500,000
+```
+
+```journal
+Dr. Contracts Payable[l] 500,000
+Cr. Cash[a] 450,000
+Cr. Contracts Payable (Retained Percentage)[l] 50,000
+```
+
+After the billing, \$1,500,000 remains encumbered, the city has \$500,000 of expenditures, and it owes the contractor \$50,000 of retainage.
+
+<MultipleChoice>
+
+In Year 2, Grizzly County signed a \$4,500,000 contract to build a library, accounted for in a capital projects fund, and encumbered the full amount. By December 31, Year 2, the contractor had submitted progress billings of \$1,800,000. The county paid the billings less 5% retainage, which it will pay when the library is finished and accepted. What amounts should the capital projects fund report as expenditures for Year 2 and as outstanding encumbrances at December 31, Year 2, respectively?
+
+- \$1,710,000; \$2,700,000
+  > This reports expenditures net of the retainage. The county owes the full \$1,800,000 for the work done; the \$90,000 withheld is a liability, not a reduction of the expenditure.
+- \$1,710,000; \$2,790,000
+  > This bases both amounts on the cash paid. The encumbrance is reversed, and the expenditure recorded, for the full amount billed, including the retainage.
+- [o] \$1,800,000; \$2,700,000
+  > The progress billings of \$1,800,000 are expenditures, and the encumbrance is reversed by the same amount, leaving \$2,700,000 for work not yet billed.
+- \$1,800,000; \$4,500,000
+  > This leaves the whole contract encumbered. Each progress billing reverses the encumbrance for the amount billed.
+
+When the contractor bills for completed work, the county reverses \$1,800,000 of the encumbrance and records \$1,800,000 of capital outlay expenditures and a contract payable. It paid \$1,710,000 and holds the \$90,000 of retainage (5% of \$1,800,000) as Contracts Payable (Retained Percentage), a liability until the library is accepted. Outstanding encumbrances are \$4,500,000 - \$1,800,000 = \$2,700,000.
 
 </MultipleChoice>
 
@@ -400,6 +562,39 @@ Bear City's general fund budget treats encumbrances outstanding at year-end as e
   > This treats the outstanding encumbrances as GAAP expenditures. An open purchase order is not an expenditure or a liability in the GAAP statements.
 
 An outstanding encumbrance is never an expenditure in the GAAP-basis statement of revenues, expenditures, and changes in fund balances, so that statement reports \$6,300,000. The budgetary comparison schedule reports actual amounts on the budgetary basis, and Bear City's budget counts open orders as expenditures, so the schedule shows \$6,300,000 + \$200,000 = \$6,500,000. The \$200,000 difference is one of the items in the reconciliation of budgetary amounts to GAAP.
+
+</MultipleChoice>
+
+### Closing the Actual Accounts {/* #closing-the-actual-accounts */}
+
+The budgetary closing entry removes the plan. A separate entry closes what actually happened. Revenues, expenditures, and other financing sources and uses are temporary accounts, closed to fund balance at year-end, so fund balance changes by the actual excess of inflows over outflows. In this chapter's entries, that excess is closed to unassigned fund balance, and the entry that reports open purchase orders within assigned fund balance then moves the encumbered amount out of unassigned. That second entry only moves amounts between classifications, so it leaves total fund balance unchanged.
+
+For Year 2, Bear City's general fund had revenues of \$5,300,000 and expenditures of \$4,900,000, and it received a \$100,000 transfer in from a special revenue fund.
+
+```journal
+Dec 31
+Dr. Revenues[r] 5,300,000
+Dr. Other Financing Sources (Transfer In)[ofs] 100,000
+Cr. Expenditures[xp] 4,900,000
+Cr. Fund Balance (Unassigned)[e] 500,000
+```
+
+If \$30,000 of purchase orders payable from ordinary general fund resources are open at year-end, the city then moves \$30,000 from unassigned to assigned fund balance, as in Step 5 of the worked example below. Total fund balance rises by \$500,000: \$470,000 in unassigned and \$30,000 in assigned. The budgetary accounts play no part, because their closing entry only reverses the budget.
+
+<MultipleChoice>
+
+Grizzly County's general fund reports revenues of \$8,200,000, expenditures of \$7,900,000, and a transfer out to the debt service fund of \$250,000 for Year 2. Before closing, Budgetary Fund Balance has a credit balance of \$120,000, the planned surplus. At December 31, Year 2, purchase orders of \$40,000, payable from general fund resources with no other constraints, are open; appropriations lapse, and the county intends to honor the orders in Year 3. By what amount does unassigned fund balance increase as a result of the year-end entries?
+
+- [o] \$10,000
+  > Actual inflows exceed actual outflows by \$50,000, which is closed to unassigned fund balance, and the \$40,000 of open orders is then moved from unassigned to assigned.
+- \$50,000
+  > This is the increase in total fund balance. The open purchase orders are reported within assigned fund balance, so \$40,000 moves out of unassigned.
+- \$130,000
+  > This also adds the \$120,000 planned surplus. Budgetary Fund Balance is closed by reversing the budget and never reaches the fund balance reported in the statements.
+- \$260,000
+  > This leaves out the transfer out. Other financing uses are closed to fund balance along with revenues and expenditures.
+
+Actual revenues, expenditures, and other financing sources and uses are closed to fund balance: \$8,200,000 - \$7,900,000 - \$250,000 = \$50,000. The \$40,000 of open purchase orders is then moved from unassigned to assigned fund balance, so unassigned fund balance rises by \$10,000 and assigned by \$40,000. The budgetary accounts, including the \$120,000 in Budgetary Fund Balance, are closed by reversing the budget and have no effect on fund balance.
 
 </MultipleChoice>
 
@@ -509,3 +704,137 @@ Because appropriations lapse, the county closes the encumbrance at the end of Ye
 | Close budgetary accounts | Appropriations; Budgetary Fund Balance (if a surplus) | Estimated Revenues; Budgetary Fund Balance (if a deficit) |
 
 When you work a budget or encumbrance problem, ask three questions. Is this a budgetary entry or an actual one? Is the amount the estimate (encumbrances) or the actual cost (expenditures)? And do appropriations lapse, which decides the year-end treatment?
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear City prepares several budgets each year. Which of the following does the city record in its general fund ledger through budgetary integration?
+
+- [o] The annual operating budget adopted by the council
+  > The legally adopted annual operating budget is recorded in the ledger, through Estimated Revenues, Appropriations, and the other budgetary accounts, because its appropriations are the legal limit on spending.
+- The budget requests submitted by each department
+  > Department requests are proposals. Only the budget the council adopts becomes law, so only it is recorded.
+- The five-year capital improvement plan for the city
+  > A multiyear plan for long-term projects is not the general fund's legal authority to spend. Long-term projects are controlled through a capital budget, often one for the life of each project in a capital projects fund.
+- The flexible budget prepared for the water utility
+  > The water utility is an enterprise fund, not part of the general fund, and proprietary funds generally do not record their budgets, because their revenues rather than appropriations control their spending.
+
+Budgetary integration builds the legally adopted annual operating budget, usually for the general fund and special revenue funds, into the accounting records. Its appropriations are the legal ceiling on spending, so the city records them along with estimated revenues and any estimated other financing sources and uses. Department requests and multiyear plans are not legal authority to spend, and the water utility's flexible budget is a management tool for a proprietary fund.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Township recorded an original general fund budget for Year 2 with estimated revenues of \$9,000,000, appropriations of \$8,600,000, and an estimated transfer out to the debt service fund of \$200,000. Midyear, the township board amended the budget to raise estimated revenues by \$300,000 and appropriations by \$450,000, and to add an estimated transfer in of \$100,000 from a special revenue fund. After the amendment is recorded, what is the balance in Budgetary Fund Balance?
+
+- \$50,000
+  > This leaves out the transfer in added by the amendment. Estimated other financing sources are planned inflows, so the \$100,000 offsets part of the higher appropriations.
+- [o] \$150,000
+  > The original planned surplus of \$200,000 falls by \$50,000, because the amendment adds \$400,000 of planned inflows and \$450,000 of appropriations.
+- \$200,000
+  > This is the original planned surplus. The amendment is also recorded in the ledger, so the balance reflects the final budget.
+- \$350,000
+  > This leaves out the original transfer out. Estimated other financing uses are planned outflows, so they reduce the planned surplus along with appropriations.
+
+The original budget entry credits Budgetary Fund Balance for the planned surplus: \$9,000,000 - (\$8,600,000 + \$200,000) = \$200,000. The amendment is recorded for its net change. Planned inflows rise by \$300,000 + \$100,000 = \$400,000 and appropriations by \$450,000, so Budgetary Fund Balance is debited \$50,000:
+
+```journal
+Dr. Estimated Revenues[bud] 300,000
+Dr. Estimated Other Financing Sources[bud] 100,000
+Dr. Budgetary Fund Balance[bud] 50,000
+Cr. Appropriations[bud] 450,000
+```
+
+The balance is a credit of \$200,000 - \$50,000 = \$150,000, the final planned surplus: (\$9,300,000 + \$100,000) - (\$9,050,000 + \$200,000) = \$150,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's general fund has the following items, all payable from general fund resources with no other constraints. Appropriations lapse at year-end, and the city intends to honor its open orders and contracts in Year 3.
+
+| Item | Amount |
+|---|--:|
+| Supplies received on purchase orders, invoices not yet paid | \$100,000 |
+| Purchase orders for office equipment, not yet filled | 60,000 |
+| Signed contract for building repairs, no work yet performed | 120,000 |
+
+What amounts should Bear City report for these items as liabilities and as assigned fund balance, respectively, in its December 31, Year 2, general fund balance sheet?
+
+- \$0; \$280,000
+  > This keeps the supplies encumbered until the invoices are paid. When goods arrive, the encumbrance is reversed and the expenditure and liability are recorded, whether or not the invoice has been paid.
+- [o] \$100,000; \$180,000
+  > The supplies have been received, so their invoices are owed. The open purchase orders and the unstarted contract are encumbrances, reported within assigned fund balance.
+- \$220,000; \$60,000
+  > This treats the signed contract as a liability. A contract is an encumbrance like a purchase order: until work is performed, nothing is owed.
+- \$280,000; \$0
+  > This treats every open commitment as a liability. An encumbrance is not a liability, because nothing has been received.
+
+A liability arises when goods or services are received, not when they are ordered or when they are paid for. The \$100,000 of supplies has arrived, so the city has reversed the encumbrance and recorded expenditures and vouchers payable of \$100,000. The \$60,000 of purchase orders and the \$120,000 contract are encumbrances, which are never liabilities. Because appropriations lapse, the city closes them at year-end and reports \$60,000 + \$120,000 = \$180,000 within fund balance, and because the resources have no other constraint, the classification is assigned.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Township's final general fund budget for Year 2 included estimated revenues of \$5,600,000, an estimated transfer in of \$200,000, appropriations of \$5,700,000, and an estimated transfer out of \$300,000. Actual revenues for Year 2 were \$5,750,000. In the entry to close the budgetary accounts at December 31, Year 2, should Polar Township debit or credit Budgetary Fund Balance, and by what amount, respectively?
+
+- Debit; \$100,000
+  > This leaves out the estimated transfer out, which turns the planned deficit into a \$100,000 planned surplus. Estimated other financing uses are planned outflows, just like appropriations.
+- Debit; \$200,000
+  > This repeats the direction of the budget entry. A planned deficit is debited when the budget is recorded, so the closing entry, which reverses the budget, credits it.
+- Credit; \$100,000
+  > This compares only estimated revenues with appropriations. The estimated transfers in and out are budgetary accounts too, and they are reversed in the closing entry.
+- [o] Credit; \$200,000
+  > Planned outflows of \$6,000,000 exceed planned inflows of \$5,800,000, so Budgetary Fund Balance carries a \$200,000 debit balance, and the closing entry reverses it with a credit.
+
+The final budget planned inflows of \$5,600,000 + \$200,000 = \$5,800,000 and outflows of \$5,700,000 + \$300,000 = \$6,000,000, a planned deficit of \$200,000, which left Budgetary Fund Balance with a debit balance. The closing entry reverses the final budget, so it credits Budgetary Fund Balance \$200,000. Actual revenues are closed in a separate entry.
+
+```journal
+Dec 31
+Dr. Appropriations[bud] 5,700,000
+Dr. Estimated Other Financing Uses[bud] 300,000
+Cr. Estimated Revenues[bud] 5,600,000
+Cr. Estimated Other Financing Sources[bud] 200,000
+Cr. Budgetary Fund Balance[bud] 200,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's public works department had an open \$70,000 purchase order for a street sweeper. Appropriations lapse at year-end, and the city intends to honor the order, so it re-established the encumbrance against the department's Year 3 appropriation of \$3,000,000. In March, Year 3, the sweeper arrived with an invoice of \$72,000. The department's other Year 3 expenditures were \$2,600,000, and purchase orders of \$50,000 issued in Year 3 were still open at December 31, Year 3. What amount of the department's Year 3 appropriation remained available at the end of Year 3?
+
+- [o] \$278,000
+  > \$3,000,000 less expenditures of \$2,672,000 (\$72,000 + \$2,600,000) and outstanding encumbrances of \$50,000.
+- \$280,000
+  > This charges the sweeper at its \$70,000 estimate. The expenditure is the \$72,000 invoice, so the sweeper uses \$2,000 more of the appropriation than was set aside.
+- \$328,000
+  > This leaves out the \$50,000 of Year 3 purchase orders still open. Open orders tie up part of the appropriation even though they are not yet expenditures.
+- \$350,000
+  > This charges the sweeper to Year 2. Because appropriations lapsed, the order was re-established against the Year 3 appropriation, and the sweeper's cost uses that appropriation.
+
+Because Year 2 appropriations lapsed, the open order was closed at the end of Year 2 and re-established against the Year 3 appropriation. When the sweeper arrived, the city reversed the \$70,000 encumbrance and recorded a \$72,000 expenditure. Available appropriation = \$3,000,000 - (\$72,000 + \$2,600,000) - \$50,000 = \$278,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 2, Bear City's general fund recorded the following events, among others. Which one reduces the total fund balance reported in the general fund's balance sheet?
+
+- Issuing a purchase order for office furniture
+  > A purchase order is an encumbrance, recorded only in budgetary accounts. Even if it is still open at year-end, it moves an amount within fund balance to assigned without changing the total.
+- Recording an amendment that raises appropriations
+  > An amendment changes only budgetary accounts, Appropriations and Budgetary Fund Balance. Authority to spend is not spending.
+- Closing the budgetary accounts at year-end
+  > The closing entry reverses the budget and touches only budgetary accounts, so it has no effect on the fund balance reported in the statements.
+- [o] Receiving encumbered consulting services
+  > When the services are received, the encumbrance is reversed and an expenditure is recorded, and the expenditure is closed to fund balance at year-end.
+
+Budgetary accounts (Estimated Revenues, Appropriations, Encumbrances, and Budgetary Fund Balance, including its reserve for encumbrances) record plans and commitments, and they are reversed or closed without reaching the fund balance reported in the statements. Only actual revenues, expenditures, and other financing sources and uses change total fund balance. Receiving the services creates an expenditure, which reduces fund balance when the actual accounts are closed.
+
+</MultipleChoice>
