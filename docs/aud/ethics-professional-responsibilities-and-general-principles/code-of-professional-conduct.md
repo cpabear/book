@@ -55,6 +55,23 @@ The Contingent Fees Rule prohibits contingent fees for any service to a client f
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s financial statements depart materially from a GAAP requirement, and a note describes the departure, its approximate effects, and the reason for it. Polar's management asks Honeycomb & Hollow LLP, its auditor, to state in its report that the statements are presented in conformity with GAAP. Under the Accounting Principles Rule of the AICPA Code of Professional Conduct, which of the following reasons for the departure would allow the firm to do so?
+
+- Polar's competitors use the same treatment as Polar does
+  > Industry practice does not justify a departure from GAAP. Only unusual circumstances in which following GAAP would make the statements misleading do.
+- Polar's lender has agreed in writing to the departure
+  > A user's agreement does not change what GAAP requires. The exception depends on whether following GAAP would be misleading, not on who accepts the departure.
+- [o] Unusual circumstances would make following GAAP misleading
+  > The rule allows a member to state that statements with a material departure conform to GAAP only when unusual circumstances would make following GAAP misleading, with the departure, its effects, and the reason disclosed.
+- Following GAAP would be costly for a company of Polar's size
+  > The cost of complying is not an unusual circumstance that makes GAAP misleading, so it does not permit the departure.
+
+The Accounting Principles Rule prohibits a member from stating that financial statements conform to GAAP if they contain a material departure from it, unless the member can show that, because of unusual circumstances, following GAAP would have made the statements misleading. Then the departure, its approximate effects, and the reasons it was necessary must be disclosed. Industry practice, a lender's agreement, and the cost of compliance are not such circumstances.
+
+</MultipleChoice>
+
 ---
 
 ## The Six Principles {/* #the-six-principles */}
@@ -62,6 +79,23 @@ The Contingent Fees Rule prohibits contingent fees for any service to a client f
 The principles describe the kind of professional the rules are trying to produce. Members should exercise sensitive professional and moral judgment in all their activities (**Responsibilities**) and act in a way that serves the public, which includes clients, investors, creditors, employers, and governments (**The Public Interest**). They should perform their work with **Integrity**, which means being honest and candid within the limits of client confidentiality and never putting personal gain ahead of the public trust. They should be objective and free of conflicts of interest and, in public practice, independent when providing attest services (**Objectivity and Independence**). They should follow technical and ethical standards and keep improving their competence (**Due Care**). Finally, members in public practice should consider all of these principles when deciding which services to offer a client (**Scope and Nature of Services**).
 
 Independence has two sides, and the exam tests both. **Independence of mind** (sometimes called independence in fact) is the auditor's actual state of mind: free of influences that would compromise judgment. **Independence in appearance** means avoiding circumstances that would lead a reasonable, informed third party to conclude that the auditor's objectivity has been compromised. An auditor who is perfectly objective but owns stock in the client still lacks independence in appearance.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Panda Industries, a nonissuer, and is deciding whether to offer Panda a new information technology consulting service. Which principle of the AICPA Code of Professional Conduct specifically calls on members in public practice to consider all of the principles when deciding which services to provide to a client?
+
+- Due Care
+  > Due Care calls for following technical and ethical standards and continually improving competence. It is not the principle about choosing which services to offer.
+- Objectivity and Independence
+  > This principle calls for objectivity, freedom from conflicts of interest, and independence when providing attest services. Independence bears on the decision, but another principle tells members to weigh all the principles in choosing services.
+- The Public Interest
+  > The Public Interest principle asks members to act in a way that serves the public, including clients, investors, creditors, employers, and governments. It does not specifically address which services to offer.
+- [o] Scope and Nature of Services
+  > This principle calls on members in public practice to consider all of the principles when deciding the scope and nature of the services they provide to a client.
+
+The six principles are Responsibilities, The Public Interest, Integrity, Objectivity and Independence, Due Care, and Scope and Nature of Services. They are not enforceable on their own, but they guide the rules. The last of them applies directly to Honeycomb's decision: members in public practice consider all the principles, including objectivity and independence, when deciding whether to offer a service such as consulting to an audit client.
+
+</MultipleChoice>
 
 ---
 
@@ -92,6 +126,23 @@ The wife of the engagement partner on Honeycomb & Hollow LLP's audit of Grizzly 
   > Client approval does not change the independence rules. The prohibition on direct financial interests applies whatever the client thinks of the arrangement.
 
 The conceptual framework fills the gaps between the rules. The first step in any independence question is to check whether a specific rule or interpretation addresses the relationship. Here one does: a covered member's immediate family, including a spouse, is generally subject to the Independence Rule, and a direct financial interest in an attest client impairs independence no matter how small. Because a rule prohibits the interest, a second-partner review cannot cure it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a nonissuer, hires as its controller the first cousin of the senior on Honeycomb & Hollow LLP's audit engagement. The senior and her cousin grew up together and see each other often. The senior has told the engagement partner about the relationship. Under the AICPA Code of Professional Conduct, how should the firm treat the relationship?
+
+- [o] It is evaluated for threats, with safeguards applied as needed
+  > No specific rule addresses a cousin, so the firm applies the conceptual framework: it identifies the familiarity threat, evaluates its significance, and applies safeguards, such as moving the senior off the engagement, if needed.
+- It impairs independence, because the controller holds a key position
+  > The key-position rules reach a covered member's immediate family and a team member's close relatives (parents, siblings, and nondependent children). A cousin is neither.
+- It does not affect independence, because no rule addresses cousins
+  > The absence of a specific rule is what sends the relationship to the conceptual framework. A close relationship can still create a threat that must be evaluated.
+- It does not affect independence unless the cousin owns Bear stock
+  > This applies the close-relative test for financial interests to a cousin, who is not a close relative. The relationship is evaluated under the conceptual framework whether or not the cousin owns stock.
+
+When a relationship is not addressed by a specific rule or interpretation, the member applies the conceptual framework: identify the threats, evaluate their significance, apply safeguards to eliminate them or reduce them to an acceptable level, and decline or end the service if no safeguard works. A cousin is neither immediate family nor a close relative, so the senior's close tie to Bear's controller creates a familiarity threat that the firm must evaluate, not an automatic impairment and not a matter it can ignore.
 
 </MultipleChoice>
 
@@ -127,6 +178,23 @@ Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer. Kodiak Partners is s
   > Self-review arises when the firm audits the results of its own earlier work. The testimony supports Kodiak's claim against a third party; it does not put the firm in the position of evaluating work it performed.
 
 An advocacy threat is the threat that a member will promote an attest client's interests or position to the point that objectivity or independence is compromised. Serving as an expert witness for the client, like promoting its securities, places the firm on the client's side of a dispute. Naming the threat is the first step of the conceptual framework; the firm then checks whether a specific interpretation addresses the service and, if none does, evaluates the threat's significance and whether safeguards can reduce it to an acceptable level.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. Last year, at Panda's request, the firm's valuation group valued the customer relationships Panda acquired in a business combination, and Panda recorded the intangible asset at that value. The asset is material, and this year's audit team will audit it. The valuation fee was a fixed amount and has been paid in full. Which threat to independence does the valuation most likely create?
+
+- Advocacy
+  > Advocacy arises when the firm promotes the client's position to others, such as promoting its shares or testifying for it in a lawsuit. Valuing an asset for the client's own records does not do that.
+- [o] Self-review
+  > The audit team will evaluate an amount that the firm's own valuation group produced. Auditing the results of the firm's own earlier work is a self-review threat.
+- Familiarity
+  > Familiarity arises from a long or close relationship with the client that makes the member too sympathetic to it. Nothing in the facts describes such a relationship.
+- Self-interest
+  > A self-interest threat would arise if the firm stood to gain from the result, for example through a fee based on the value. The fee was fixed and has been paid.
+
+A self-review threat arises whenever the firm will later audit something its own people produced, such as a depreciation schedule, a valuation, or a system. Here the audit team must evaluate an intangible asset recorded at the value the firm's valuation group determined. Naming the threat is the first step; the firm then checks whether a specific interpretation addresses the service and, if not, evaluates the threat and any safeguards.
 
 </MultipleChoice>
 
@@ -168,6 +236,23 @@ Covered members are the people whose relationships with an attest client can imp
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP belongs to a network of firms that share a brand name and common quality management policies. Other firms in the network serve several clients that Honeycomb & Hollow does not. Under the AICPA Code of Professional Conduct, of which of the following clients must Honeycomb & Hollow be independent?
+
+- [o] A client whose financial statements a network firm audits for general use
+  > Each network firm must be independent of the financial statement audit and review clients of the other network firms when the use of the audit or review report is not restricted.
+- A client for which a network firm only prepares tax returns
+  > Tax preparation is not an attest service, so the client is not an attest client of the network, and the network independence requirement does not reach it.
+- A client whose debt covenant compliance a network firm examines
+  > This is an attest client, but not a financial statement audit or review client. Honeycomb considers any threats it knows of from the network firm's relationships, but it is not required to be independent.
+- A client whose financial statements a network firm reviews for its lender's use only
+  > The requirement covers audit and review clients only when the report's use is not restricted. Here it is restricted to the lender, so Honeycomb only considers threats it knows of.
+
+Independence can reach beyond the firm to its network. Each network firm must be independent of the financial statement audit and review clients of the other network firms when the use of the audit or review report is not restricted. For other attest clients of network firms, the firm considers any threats it knows or has reason to believe the network firms' interests and relationships create. Only the general-use audit client meets the first test.
+
+</MultipleChoice>
+
 ### Financial Interests {/* #financial-interests */}
 
 A **direct financial interest** in an attest client, such as stock, bonds, or a partnership interest held by a covered member or the member's immediate family, impairs independence no matter how small. An **indirect financial interest**, held through an intermediary like a diversified mutual fund, impairs independence only if it is material to the covered member.
@@ -190,6 +275,23 @@ Honeycomb & Hollow LLP audits Cub Savings Bank, a nonissuer. A senior on the eng
   > Credit card balances reduced to \$10,000 or less by the payment due date are a permitted loan, so this card does not impair independence.
 
 Loans between a covered member and an attest client generally impair independence. Two exceptions apply to loans from a financial institution client made under its normal lending procedures, terms, and requirements. Grandfathered loans, such as a home mortgage obtained before the lender became an attest client, may be kept if they stay current under their original terms. Permitted loans, such as auto loans collateralized by the vehicle and credit cards paid down to \$10,000 or less by the due date, may be obtained at any time. A home mortgage obtained after the bank became an audit client is neither, so independence is impaired.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A partner on Honeycomb & Hollow LLP's audit of Grizzly Industries, a nonissuer, is left 10 shares of Grizzly stock in his aunt's will. His aunt dies on June 10, Year 2. The partner learns of the bequest on July 1, and the estate transfers the shares to him, giving him the right to sell them, on July 20. The firm expects to date its report on Grizzly's financial statements for the year ended June 30, Year 2, on September 15, Year 2. To keep the firm's independence, what is the latest date by which the partner must dispose of the shares?
+
+- July 10, Year 2
+  > This counts 30 days from the aunt's death. The period runs from when the partner both knows of the shares and has the right to sell them, and on June 10 he had neither.
+- July 31, Year 2
+  > This counts 30 days from the day he learned of the bequest, but he could not sell the shares until July 20. The period starts once he both knows of them and can sell them.
+- [o] August 19, Year 2
+  > An unsolicited interest must be disposed of as soon as practicable and no later than 30 days after the partner knows of it and has the right to sell it. Both were true on July 20, and 30 days later is August 19.
+- September 15, Year 2
+  > The report date is the deadline for paying old fees, not for disposing of an unsolicited financial interest. Holding the shares until then would impair independence.
+
+A direct financial interest in an attest client normally impairs independence no matter how small. An unsolicited interest, such as an inheritance, does not impair independence if the covered member disposes of it as soon as practicable and no later than 30 days after learning of it and gaining the right to sell it. The partner learned of the shares on July 1 but gained the right to sell on July 20, so the 30 days run from July 20 to August 19, Year 2.
 
 </MultipleChoice>
 
@@ -219,6 +321,23 @@ A senior auditor on Honeycomb & Hollow LLP's audit of Bear Co., a nonissuer, has
   > A parent is a close relative, and the CFO holds a key position. A close relative of an engagement team member in a key position at the client impairs independence.
 
 The Code treats immediate family (spouse, spousal equivalent, and dependents) almost like the covered member, and close relatives (parents, siblings, and nondependent children) more leniently. For a member of the engagement team, a close relative impairs independence only by holding a key position at the client or by having a financial interest that is material to the relative and known to the team member (or that lets the relative significantly influence the client). The mother's role as CFO meets that test. The wife's indirect, immaterial interest, the brother's immaterial holding, and the sister's job outside a key position do not.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A senior manager at Honeycomb & Hollow LLP leaves the firm and, two months later, becomes the controller of Honey Entertainment, a nonissuer audit client of the firm. She has no further role in the firm's business and is not in a position to influence it. Which of the following additional facts would impair the firm's independence?
+
+- She joined Honey less than one year after leaving the firm
+  > The AICPA Code sets no waiting period before a former professional employee joins a nonissuer attest client. A one-year cooling-off period applies to audits of issuers under SEC rules.
+- [o] Her retirement payments vary with the firm's annual profits
+  > Amounts owed to a former employee who joins an attest client in a key position must be paid under a fixed formula. Payments that move with the firm's profits keep her tied to the firm, so independence is impaired.
+- She was a senior manager on the Honey audit until she left
+  > Her knowledge of the audit creates a familiarity threat that the firm considers, for example by changing the engagement team or modifying the audit plan. It does not impair independence by itself.
+- The firm owes her a fixed, immaterial balance paid on a set schedule
+  > Fixed, immaterial amounts paid on a set schedule are what the rule permits, so this arrangement does not impair independence.
+
+When a former partner or professional employee joins an attest client in a key position, the firm's independence is impaired unless the individual has truly separated from the firm: amounts owed must be immaterial to the firm, the formula for the payments must stay fixed during the payout period, and the individual may not participate, or appear to participate, in the firm's business or be able to influence it. Payments tied to the firm's profits fail the fixed-formula test. The firm also considers the familiarity threat from her knowledge of the audit and may need safeguards.
 
 </MultipleChoice>
 
@@ -293,6 +412,23 @@ Independence is impaired if, when the current-year report is issued, fees remain
 
 A covered member who accepts a **gift** from an attest client impairs independence unless the value is **clearly insignificant** to the recipient, meaning trivial and inconsequential. **Entertainment**, such as a dinner or a sporting event attended with client personnel, does not impair independence as long as it is reasonable in the circumstances. The member considers its nature, cost, frequency, and the occasion, and whether client representatives attend.
 
+<MultipleChoice>
+
+Members of Honeycomb & Hollow LLP's engagement team on the audit of Polar Inc., a nonissuer, receive the following from Polar during the year. Which of them impairs the firm's independence?
+
+- A dinner with Polar's CFO after the year-end planning meeting
+  > Entertainment with client personnel does not impair independence when it is reasonable in the circumstances, as an occasional business dinner after a meeting is.
+- Tickets to a baseball game the team attends with Polar's managers
+  > A sporting event attended with client representatives is entertainment, which is acceptable when its nature, cost, and frequency are reasonable.
+- A Polar-branded umbrella given to every visitor to its offices
+  > A trivial and inconsequential gift is clearly insignificant to the recipient, so accepting it does not impair independence.
+- [o] A \$1,200 watch given to the engagement senior as a holiday gift
+  > A gift impairs independence unless its value is clearly insignificant to the recipient. A \$1,200 watch is not trivial and inconsequential.
+
+The Code treats gifts and entertainment differently. A covered member who accepts a gift from an attest client impairs independence unless the gift is clearly insignificant, meaning trivial and inconsequential, to the recipient. Entertainment attended with client personnel, such as a business dinner or a ballgame, does not impair independence as long as it is reasonable in the circumstances, considering its nature, cost, frequency, the occasion, and whether client representatives attend.
+
+</MultipleChoice>
+
 ---
 
 ## Integrity and Objectivity: Responding to Noncompliance With Laws and Regulations {/* #integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations */}
@@ -321,6 +457,23 @@ During the audit of Ursa Security, a nonissuer, a senior on Honeycomb & Hollow L
   > The member discusses the matter with the appropriate level of management and communicates it, as appropriate, to those charged with governance, after first understanding it.
 
 Under the NOCLAR interpretations, a member in public practice who becomes aware of actual or suspected noncompliance with laws and regulations, other than clearly inconsequential matters, first obtains an understanding of the matter. The member then discusses it with the appropriate level of management and communicates it, as appropriate, to those charged with governance, and finally decides whether further action is needed, such as disclosure to an authority where law or regulation requires it, or withdrawal. The interpretations do not override the Confidential Client Information Rule.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP's consulting group advises Polar Inc. on its planned purchase of Kodiak Partners. Kodiak, also a client of the firm, asks the firm's transaction group to advise it on the sale. Neither engagement is an attest engagement. The firm judges the conflict of interest significant but concludes that safeguards, including separate teams and information barriers, can reduce the threat to an acceptable level. Under the Integrity and Objectivity Rule, what must the firm do before advising both clients?
+
+- Decline the Kodiak engagement, because advising both sides is prohibited
+  > The rule does not ban serving clients on opposite sides of a transaction. The firm declines only if safeguards cannot reduce the threat to an acceptable level.
+- Proceed without telling either client, because the safeguards are in place
+  > Safeguards reduce the threat, but a significant conflict must still be disclosed to the affected clients, and their consent obtained.
+- Obtain consent from Polar only, because Polar became a client first
+  > Both clients are affected by the conflict, so both must be told and must consent. Which one became a client first does not matter.
+- [o] Disclose the conflict to both clients and obtain their consent
+  > When a conflict of interest creates a significant threat, the member discloses it to the affected clients and obtains their consent, in addition to applying safeguards.
+
+The Integrity and Objectivity Rule requires a member to identify and evaluate conflicts of interest, such as advising two clients on opposite sides of a transaction. If the threat is significant, the member discloses the conflict to the affected clients and obtains their consent; if safeguards cannot reduce the threat to an acceptable level, the member declines or ends the service. Here safeguards work, so the firm may advise both Polar and Kodiak once both have been told and have consented.
 
 </MultipleChoice>
 
@@ -353,6 +506,23 @@ A manager at Honeycomb & Hollow LLP wants to use a cloud-based generative AI too
   > Uploading less data still discloses confidential client information to a third party that may retain and use it.
 
 Before disclosing confidential client information to a third-party service provider, including a generative AI tool whose provider can retain, view, or train on what users enter, the member should inform the client and either have a contract requiring the provider to keep the information confidential (and be reasonably assured that the provider has procedures to do so) or obtain the client's specific consent. Here there is no such contract, so Polar's specific consent is required. Reviewing the output is still necessary, but for due care, not confidentiality.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Bear Co., a nonissuer. Without Bear's consent, the firm takes each of the following actions. Which of them violates the Confidential Client Information Rule?
+
+- Producing Bear's audit documentation under a valid, enforceable subpoena
+  > Complying with a validly issued and enforceable subpoena or summons is one of the rule's exceptions, so no consent is needed.
+- Letting the firm's peer reviewer examine the Bear audit documentation
+  > Having the firm's work reviewed in a peer review or similar quality review is an exception to the rule.
+- [o] Giving Bear's projections to its bank at the bank's request
+  > A lender's request is not one of the rule's exceptions. The firm needs Bear's specific consent before giving the bank confidential client information.
+- Answering a state board of accountancy's inquiry about the Bear audit
+  > Responding to an inquiry by a board of accountancy, the AICPA, or a state society is an exception to the rule.
+
+A member in public practice may not disclose confidential client information without the client's specific consent. The rule does not prevent the member from complying with professional standards, a validly issued and enforceable subpoena or summons, or applicable laws and regulations; from having work reviewed in a peer review; or from responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy. Sharing Bear's projections with its bank fits none of these, so it requires Bear's consent.
 
 </MultipleChoice>
 

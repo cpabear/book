@@ -59,6 +59,23 @@ The test for every subsequent event is whether the condition existed at the bala
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At December 31, Year 1, Bear Co., a nonissuer, accrued \$100,000 for a lawsuit over an October, Year 1, accident at its plant, its best estimate of a probable loss. On February 10, Year 2, Bear settled the lawsuit for \$160,000. On February 20, Year 2, a fire destroyed uninsured inventory that cost \$80,000. Bear's financial statements will be available to be issued on March 10, Year 2, the date Honeycomb & Hollow LLP expects to date its report. What amount should Bear report as its liability for the lawsuit in its December 31, Year 1, balance sheet?
+
+- \$60,000
+  > This is the increase in the accrual that Bear records, not the liability. The adjusted balance is the full settlement amount.
+- \$100,000
+  > This keeps the year-end estimate. The accident happened before year-end, so the settlement is better evidence about a condition that existed at the balance sheet date, and the accrual is adjusted to it.
+- [o] \$160,000
+  > The lawsuit arose from an accident before year-end, so the February settlement is a recognized subsequent event and the liability is adjusted to the settlement amount.
+- \$240,000
+  > This adds the fire loss. The fire arose after year-end, so it is a nonrecognized event that Bear discloses if material, and it is a loss of inventory, not a liability.
+
+The test is whether the condition existed at the balance sheet date. The accident that caused the lawsuit occurred in October, Year 1, so the February settlement gives better evidence of the year-end liability: Bear increases the accrual by \$160,000 - \$100,000 = \$60,000 and reports a liability of \$160,000. The February fire is a condition that arose after year-end, so Bear does not adjust for it and discloses it if material.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures to Identify Subsequent Events {/* #procedures-to-identify-subsequent-events */}
@@ -103,6 +120,23 @@ Subsequent events procedures cover the period from the balance sheet date to the
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP expects to date its report on Polar Inc.'s Year 1 financial statements March 8, Year 2. In January, Polar sent its outside legal counsel a letter of inquiry about litigation, claims, and assessments, and counsel replied in a letter dated January 25, Year 2, describing two pending lawsuits. Polar's management will sign a representation letter that covers litigation. What should the auditor do about counsel's response?
+
+- [o] Obtain an updated response from counsel dated close to March 8
+  > The inquiry of legal counsel supports the subsequent events period, so the response should be dated close to the report date. A January 25 letter leaves six weeks of developments uncovered.
+- Rely on the January 25 letter, since it covers the year-end balances
+  > The letter speaks only through January 25. The search for subsequent events, including developments in the two lawsuits, runs to the report date.
+- Ask counsel to make its response effective as of December 31, Year 1
+  > A year-end response would miss developments after the balance sheet date, such as a settlement, which may be recognized subsequent events.
+- Use management's representation on litigation in place of an update
+  > Written representations support other evidence but do not replace it. Counsel's response is a separate piece of evidence that the auditor needs to be current.
+
+Two procedures outside the core subsequent events list are timed to cover the same period: the inquiry of the entity's legal counsel about litigation, claims, and assessments should be dated close to the report date, and management's written representations are dated as of the report date. Counsel's January 25 response leaves a gap before March 8, so the auditor obtains an update dated close to March 8.
+
+</MultipleChoice>
+
 ---
 
 ## The Report Date Ends the Search {/* #the-report-date-ends-the-search */}
@@ -110,6 +144,40 @@ Subsequent events procedures cover the period from the balance sheet date to the
 The auditor's report is dated **no earlier than** the date on which the auditor has obtained sufficient appropriate evidence to support the opinion, including evidence that the complete financial statements (with notes) have been prepared and that management has taken responsibility for them. That date matters because it marks the end of the auditor's responsibility to search for subsequent events. After the report date, the auditor has **no obligation to perform any audit procedures** on the financial statements. The auditor responds only to facts that come to the auditor's attention.
 
 Those facts, known as **subsequently discovered facts**, are facts that become known to the auditor after the report date and that, had they been known at that date, might have caused the auditor to revise the report. How the auditor responds depends on whether the report has been released.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the financial statements of Panda Industries, a nonissuer, for the year ended December 31, Year 1. The auditor finished its fieldwork on February 26, Year 2. Panda's management finished the notes and approved the complete set of financial statements, taking responsibility for them, on March 4, and the auditor completed its work on the notes that day. The auditor gave Panda permission to use its report on March 8, and Panda issued the financial statements on March 15. What is the earliest date the auditor may date its report?
+
+- February 26, Year 2
+  > Fieldwork was finished, but the complete financial statements, with notes, had not been prepared and management had not taken responsibility for them. The report cannot be dated before then.
+- [o] March 4, Year 2
+  > This is the first date on which the auditor had sufficient appropriate evidence, including evidence that the complete statements had been prepared and that management had taken responsibility for them.
+- March 8, Year 2
+  > This is the report release date, when the auditor gave permission to use the report. The report date depends on when the evidence was obtained, not when the report was released.
+- March 15, Year 2
+  > This is the date Panda issued its statements. The auditor's report date is not tied to issuance, and dating it this late would extend the search for subsequent events for no reason.
+
+The auditor's report is dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence to support the opinion, including evidence that the complete financial statements, with notes, have been prepared and that management has taken responsibility for them. Both conditions were met on March 4, Year 2. That date also ends the auditor's responsibility to search for subsequent events.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Grizzly Industries, a nonissuer, March 5, Year 2, and released it March 12. In April, Year 2, the auditor learns of each of the following matters, and each is material. Which of them is a subsequently discovered fact that the auditor must respond to?
+
+- A fire on April 2 destroyed Grizzly's main warehouse
+  > The fire occurred after the report date, so it did not exist when the report was dated and could not have changed the report. The auditor has no duty to act on it.
+- Grizzly lost its largest customer to a competitor in April
+  > The loss of the customer is a new event after the report date. It is not a fact that existed at the report date.
+- A new tariff in April raised the cost of Grizzly's main materials
+  > The tariff is a condition that arose after the report date, so it is not a subsequently discovered fact about the audited statements.
+- [o] Year-end inventory included goods already sold and shipped
+  > This error existed at the report date, and had the auditor known of it then, it might have caused the auditor to revise the report. That makes it a subsequently discovered fact.
+
+Subsequently discovered facts are facts that become known to the auditor after the report date and that, had they been known at that date, might have caused the auditor to revise the report. They must have existed at the report date. An inventory overstatement in the year-end balances qualifies, so the auditor discusses it with management and determines whether the statements need revision. Events that occur after the report date, such as the fire, the lost customer, and the tariff, are not, and the auditor has no duty to search for or act on them.
+
+</MultipleChoice>
 
 ### Before the Report Is Released {/* #before-the-report-is-released */}
 
@@ -135,6 +203,23 @@ Honeycomb & Hollow LLP dates its report on the Year 1 financial statements of Gr
   > The customer's weakness existed at year-end, so the allowance is understated. If management will not revise the statements before release, the auditor modifies the opinion and then releases the report.
 
 A fact that becomes known after the report date but before the report release date is handled before the report goes out. The auditor discusses it with management, decides whether the statements need revision, and, if management revises them, audits the revision and redates or dual dates the report. If management refuses a revision the auditor believes is necessary, the auditor modifies the opinion, here a qualified opinion because the misstatement is material but not pervasive. Notifying users to prevent reliance is reserved for refusals after the report has been released.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Kodiak Partners, a nonissuer, March 4, Year 2, and has not yet released it. On March 10, the auditor learns that a large year-end receivable from a customer already in financial difficulty at December 31, Year 1, is uncollectible. Kodiak's management increases its allowance for credit losses and revises the statements and the related note. What should the auditor do before releasing the report?
+
+- [o] Audit the revision and dual date the report or date it later
+  > When management revises the statements before release, the auditor performs the necessary procedures on the revision and either dual dates the report for it or dates the whole report as of a later date.
+- Release the report as dated, because the search ended on March 4
+  > The report date ends the search for new information, but the statements have changed since then. The auditor must cover the revision before the report goes out.
+- Modify the opinion, because the statements were misstated on March 4
+  > A modified opinion is the response when management refuses a necessary revision. Kodiak has revised the statements, so they are no longer misstated.
+- Add an emphasis-of-matter paragraph that refers to the earlier report
+  > A paragraph referring to the revision and to the earlier report belongs in a new report issued after the original has been released. This report has not been released.
+
+When a fact comes to light after the report date but before release, the auditor discusses it with management, determines whether the statements need revision, and asks how management intends to address it. Kodiak's customer was already in difficulty at year-end, so the allowance needed revision, and management made it. The auditor then performs procedures on the revision and either dual dates the report, limiting its added responsibility to the revised matter, or dates the entire report later and extends its subsequent events procedures to that date.
 
 </MultipleChoice>
 
@@ -168,6 +253,23 @@ Honeycomb & Hollow LLP dated its report on Panda Industries' Year 1 financial st
   > When management will neither revise the statements nor inform users, the auditor notifies management and those charged with governance that it will seek to prevent future reliance on its report.
 
 For a fact discovered after the report is released, the auditor first discusses it with management and those charged with governance and determines whether the financial statements need revision. If management revises them, the auditor audits the revision and issues a new report that refers to the revision. If management will neither revise the statements nor inform the people relying on them, the auditor notifies management and those charged with governance (here, Panda's board) that it will seek to prevent future reliance on its report. If they still do not act, the auditor takes appropriate action, which may include notifying regulators and known users, usually after consulting legal counsel.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Bear Co., a nonissuer, in March, Year 2. In May, the auditor learns that Bear's year-end inventory included \$700,000 of goods it held on consignment for another company, a fact that existed at the report date and would have changed the report. Bear's management agrees to revise the statements and to notify the bank and others who received them, and the auditor audits the revision. What should the auditor's new report on the revised statements include?
+
+- No new report, because the original report has already been released to users
+  > Once management revises the statements, the auditor issues a new report on them. The original report covers statements that are no longer the ones Bear presents.
+- [o] A paragraph citing the note on the revision and the earlier report
+  > The new report includes an emphasis-of-matter or other-matter paragraph that refers to the note explaining the revision and to the auditor's earlier report.
+- The original report's wording, redated to the date of the revision
+  > Redating alone would not tell readers that the statements were revised. The new report must refer to the note on the revision and to the earlier report.
+- A qualified opinion, because the original statements were misstated
+  > The revised statements correct the misstatement, so a qualified opinion is not warranted. The earlier problem is explained, not held against the corrected statements.
+
+When a subsequently discovered fact leads management to revise statements that have already been released, the auditor performs the necessary procedures on the revision, issues a new report on the revised statements, and assesses whether management's steps to inform those who received the original statements are timely and appropriate. The new report includes an emphasis-of-matter or other-matter paragraph that refers to the note explaining the revision and to the earlier report.
 
 </MultipleChoice>
 
@@ -240,6 +342,23 @@ Panda Industries, an issuer, files a registration statement under the Securities
   > Representations from the officers near the effective date are part of the current auditor's procedures. The predecessor's representation letter comes from the successor auditor.
 
 When audited statements appear in a Securities Act registration statement, the auditor of the latest statements extends its subsequent events procedures to the effective date: it reads the entire prospectus, performs the usual subsequent events procedures, and obtains written representations from officers. A predecessor auditor whose report on earlier years is included has a narrower duty. It reads the pertinent portions of the prospectus and registration statement and obtains a letter of representations from the successor auditor stating whether the successor's audit revealed any matters that might have a material effect on the statements the predecessor reported on.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Polar Inc. March 5, Year 2. Polar filed a registration statement under the Securities Act of 1933 for a stock offering on April 10, Year 2. The registration statement became effective on May 20, and the offering closed on June 3. Through what date should the auditor extend its subsequent events procedures?
+
+- March 5, Year 2
+  > The report date ends the search in an ordinary audit. A registration statement speaks as of its effective date, so the search must go further.
+- April 10, Year 2
+  > The filing date is not the date the registration statement speaks as of. Events between filing and effectiveness can still make it misleading.
+- [o] May 20, Year 2
+  > The registration statement speaks as of its effective date, so the auditor extends its subsequent events procedures to that date, or as close to it as is reasonable and practicable.
+- June 3, Year 2
+  > The closing of the offering comes after the effective date. The auditor's duty under the Securities Act is tied to the effective date.
+
+Under the Securities Act of 1933, the auditor can be liable for misleading statements as of the registration statement's effective date unless it made a reasonable investigation. So the auditor extends its subsequent events procedures from the report date to the effective date, May 20, reading the entire prospectus and obtaining written representations from officers responsible for financial and accounting matters at or near that date.
 
 </MultipleChoice>
 
