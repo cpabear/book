@@ -60,6 +60,42 @@ Horizontal analysis measures each change against the prior period: (\$3,240,000 
 
 </MultipleChoice>
 
+#### Trend Indexes and a Base Year {/* #trend-indexes-and-a-base-year */}
+
+Over three or more periods, a string of year-to-year percentages is hard to read, so analysts often express each year's amount as an **index** of a base year, usually the first year shown:
+
+$$
+\text{Trend Index} = \frac{\text{Current Year Amount}}{\text{Base Year Amount}} \times 100
+$$
+
+With 20X1 as the base, Bear Co.'s revenue indexes are 100.0, 115.0 (\$920,000 ÷ \$800,000), and 126.5 (\$1,012,000 ÷ \$800,000). Indexing every line to the same base shows which items grew faster than others. Bear Co.'s cost of goods sold was \$460,000 in 20X1 and \$607,000 in 20X3, an index of 132.0 against revenue's 126.5. Cost of goods sold grew faster than revenue, so the gross margin fell, from 42.5% to 40.0%.
+
+Two cautions. First, a change in an index is measured in points of the base year, not as a percentage of the prior year. Bear Co.'s revenue index rose 11.5 points from 20X2 to 20X3, but revenue grew 10.0% that year (\$92,000 ÷ \$920,000). Only a change from the base year reads directly as a percentage. Second, a base year with a zero or negative amount, such as a net loss, makes the indexes meaningless, so the base year should be a typical one with a positive amount.
+
+<MultipleChoice>
+
+Panda Industries reported the following:
+
+| Item | Year 1 | Year 2 | Year 3 |
+|---|---:|---:|---:|
+| Sales | \$500,000 | \$560,000 | \$640,000 |
+| Operating expenses | 200,000 | 236,000 | 270,000 |
+
+Using Year 1 as the base year, what is Panda's Year 3 trend index for operating expenses?
+
+- 35.0
+  > This is the percentage increase since Year 1. A trend index expresses the whole Year 3 amount against the base, so it includes the base's 100.
+- 42.2
+  > This is operating expenses as a percentage of Year 3 sales (\$270,000 ÷ \$640,000), a common-size figure from vertical analysis. A trend index compares the same item across years.
+- 114.4
+  > This uses Year 2 as the base (\$270,000 ÷ \$236,000). The question sets Year 1 as the base year.
+- [o] 135.0
+  > Year 3 operating expenses of \$270,000 are 1.35 times the Year 1 base of \$200,000, an index of 135.0.
+
+The trend index is the current amount divided by the base year amount, times 100: \$270,000 ÷ \$200,000 × 100 = 135.0. Sales have an index of 128.0 in Year 3 (\$640,000 ÷ \$500,000), so operating expenses grew faster than sales. The same was true in Year 2, when the indexes were 118.0 for operating expenses and 112.0 for sales.
+
+</MultipleChoice>
+
 ### Vertical Analysis (Common-Size Statements) {/* #vertical-analysis-common-size-statements */}
 
 Vertical analysis expresses every line item as a **percentage of a base amount** in the same period. On the income statement the base is net revenue. On the balance sheet the base is total assets.
@@ -329,6 +365,57 @@ Average inventory is (\$170,000 + \$230,000) ÷ 2 = \$200,000. Inventory turnove
 
 </MultipleChoice>
 
+### Comparing LIFO and FIFO Companies {/* #comparing-lifo-and-fifo-companies */}
+
+Ratios built on inventory depend on the cost flow method. When prices are rising, LIFO charges the newest, highest costs to cost of goods sold and leaves the oldest, lowest costs in inventory. Compared with an identical FIFO company, a LIFO company reports higher cost of goods sold, a lower gross margin, and lower inventory, so its inventory turnover looks faster and its current ratio weaker, though nothing about its operations differs.
+
+To compare the two, an analyst restates the LIFO company on a FIFO basis with the **LIFO reserve** it discloses, the excess of inventory at FIFO (or current cost) over inventory at LIFO. FIFO inventory is LIFO inventory plus the reserve. FIFO cost of goods sold is LIFO cost of goods sold minus the year's increase in the reserve (or plus a decrease), and pretax income on a FIFO basis is higher by the same increase.
+
+Grizzly Inc. uses LIFO. Its inventory was \$460,000 at the start of 20X3 and \$500,000 at the end, and its cost of goods sold was \$2,400,000, an inventory turnover of \$2,400,000 ÷ \$480,000 = 5.0. Its LIFO reserve grew from \$60,000 to \$140,000 during the year.
+
+| Restated on a FIFO basis | Amount |
+|---|---:|
+| Beginning inventory: \$460,000 + \$60,000 | \$520,000 |
+| Ending inventory: \$500,000 + \$140,000 | \$640,000 |
+| Cost of goods sold: \$2,400,000 - \$80,000 | \$2,320,000 |
+| Inventory turnover: \$2,320,000 ÷ \$580,000 | 4.0 |
+
+On a FIFO basis Grizzly turns its inventory 4.0 times, not 5.0. Comparing its reported 5.0 with a FIFO competitor's turnover would credit Grizzly with an efficiency that comes only from its accounting method.
+
+<MultipleChoice>
+
+Kodiak Partners uses LIFO. For Year 2 it reported sales of \$5,000,000, cost of goods sold of \$3,800,000, and operating expenses of \$700,000. Its notes disclose a LIFO reserve of \$250,000 at the start of Year 2 and \$350,000 at the end. What would Kodiak's gross margin percentage for Year 2 have been on a FIFO basis?
+
+- 22.0%
+  > This adds the \$100,000 increase in the reserve to cost of goods sold. When the reserve grows, LIFO has charged more cost to cost of goods sold than FIFO would, so FIFO cost of goods sold is lower.
+- 24.0%
+  > This is the gross margin Kodiak reported under LIFO (\$1,200,000 ÷ \$5,000,000). Restating to FIFO changes cost of goods sold by the change in the reserve.
+- [o] 26.0%
+  > FIFO cost of goods sold is \$3,800,000 - \$100,000 = \$3,700,000, which leaves gross profit of \$1,300,000, or 26.0% of sales.
+- 31.0%
+  > This subtracts the whole ending reserve of \$350,000 from cost of goods sold. The reserve built up over many years; only this year's \$100,000 increase passed through this year's cost of goods sold.
+
+FIFO cost of goods sold is LIFO cost of goods sold less the increase in the LIFO reserve during the year: \$3,800,000 - (\$350,000 - \$250,000) = \$3,700,000. Gross profit on a FIFO basis is \$5,000,000 - \$3,700,000 = \$1,300,000, or 26.0% of sales, against 24.0% as reported. Operating expenses do not affect the gross margin.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. uses LIFO, and a competitor that is identical in every other way uses FIFO. Prices of their inventory have risen steadily for several years, and both companies' inventory quantities have been stable. Ignore income taxes. Compared with the competitor's, how will Polar's inventory turnover and current ratio compare, respectively?
+
+- Higher; higher
+  > The turnover is right, but LIFO leaves Polar's inventory at older, lower costs, which lowers its current assets and its current ratio.
+- [o] Higher; lower
+  > LIFO puts the newest, highest costs in cost of goods sold and the oldest, lowest costs in inventory, which raises turnover. The lower inventory also lowers current assets and the current ratio.
+- Lower; higher
+  > This reverses both effects. With rising prices, LIFO raises the turnover's numerator, cost of goods sold, and lowers its denominator, inventory, while the lower inventory weakens the current ratio.
+- Lower; lower
+  > The current ratio is right, but turnover is higher under LIFO, because cost of goods sold is higher and inventory is lower.
+
+When prices rise, LIFO charges the most recent costs to cost of goods sold and leaves older, lower costs in inventory. Polar's cost of goods sold is higher and its inventory lower than its competitor's, so its inventory turnover is higher. With taxes ignored, current liabilities are the same for both companies, so Polar's lower inventory gives it a lower current ratio. Restating Polar on a FIFO basis with its LIFO reserve removes both differences.
+
+</MultipleChoice>
+
 ---
 
 ## DuPont Analysis {/* #dupont-analysis */}
@@ -437,6 +524,54 @@ For Year 2, Kodiak Partners reported revenue of \$2,000,000, earnings before int
   > Earnings before taxes are \$300,000 - \$60,000 = \$240,000, and \$240,000 ÷ \$300,000 of EBIT = 0.80.
 
 The interest burden is EBT ÷ EBIT: Kodiak keeps 80% of its operating income after paying interest. The full decomposition is tax burden 0.75 (\$180,000 ÷ \$240,000) × interest burden 0.80 × operating margin 15% (\$300,000 ÷ \$2,000,000) × asset turnover 1.25 (\$2,000,000 ÷ \$1,600,000) × financial leverage 2.0 (\$1,600,000 ÷ \$800,000) = 22.5%, which matches net income of \$180,000 ÷ average equity of \$800,000. A lower interest burden ratio means more of operating income goes to lenders, which offsets part of the boost that leverage gives ROE.
+
+</MultipleChoice>
+
+### Return on Investment and Residual Income {/* #return-on-investment-and-residual-income */}
+
+Companies apply the first two DuPont terms to their divisions. A division's **return on investment (ROI)** is its operating income divided by its average operating assets, and it splits into margin and turnover:
+
+$$
+\text{ROI} = \frac{\text{Operating Income}}{\text{Sales}} \times \frac{\text{Sales}}{\text{Average Operating Assets}}
+$$
+
+ROI uses operating income, before interest and taxes, and operating assets, because a division manager controls operations but usually not how the company is financed or taxed. The split shows the two ways to raise ROI: earn more on each dollar of sales, or make more sales with the same assets, for example by holding less inventory or selling idle equipment.
+
+Polar Inc.'s Frozen Desserts division earns operating income of \$600,000 on sales of \$4,000,000, with average operating assets of \$3,000,000. Its margin of 15% times its turnover of 1.33 gives an ROI of 20%. If the division cut its operating assets by \$500,000 without losing sales or income, its turnover would rise to 1.6 and its ROI to 24%.
+
+**Residual income** measures the same performance in dollars: operating income minus a minimum required return on average operating assets. If Polar requires 12%, the division's residual income is \$600,000 - (12% × \$3,000,000) = \$240,000. A project that earns more than 12% raises residual income even when it earns less than the division's 20%, and so lowers its ROI. [Economic Value Added](../business-analysis-prospective/investment-alternatives.md#economic-value-added-eva) applies the same idea with after-tax operating profit and the cost of capital.
+
+<MultipleChoice>
+
+Grizzly Inc.'s Eastern division had Year 2 sales of \$8,000,000, operating income of \$800,000, and average operating assets of \$5,000,000. Grizzly also charges the division \$200,000 of interest on corporate debt. For Year 3, the division plans to cut its average operating assets to \$4,000,000 by reducing inventory and selling idle equipment, with no change in sales or operating income. What return on investment, based on operating income and average operating assets, will the division earn in Year 3?
+
+- 10.0%
+  > This is the operating margin alone (\$800,000 ÷ \$8,000,000). ROI is the margin times asset turnover, and turnover rises to 2.0.
+- 15.0%
+  > This deducts the \$200,000 of interest. A division's ROI is measured on operating income, before interest, because the division manager does not control how the company is financed.
+- 16.0%
+  > This is the Year 2 ROI, a 10% margin times a turnover of 1.6. Cutting operating assets raises turnover and with it ROI.
+- [o] 20.0%
+  > The margin stays at 10%, and turnover rises to \$8,000,000 ÷ \$4,000,000 = 2.0, so ROI is 10% × 2.0.
+
+ROI is operating margin times asset turnover. The margin is \$800,000 ÷ \$8,000,000 = 10% in both years. Turnover rises from \$8,000,000 ÷ \$5,000,000 = 1.6 to \$8,000,000 ÷ \$4,000,000 = 2.0, so ROI rises from 16.0% to 20.0%, which is also \$800,000 ÷ \$4,000,000. Interest on corporate debt is left out, because ROI measures operating performance.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners' Western division has an operating margin of 8% and an asset turnover of 2.0 times, measured on average operating assets of \$3,000,000. Its sales grew 5% from the prior year. Kodiak requires each division to earn at least 10% on its average operating assets. What is the Western division's residual income?
+
+- (\$60,000)
+  > This subtracts the 10% required return from the 8% operating margin, as if the margin were the return on assets. ROI is the margin times turnover, 16%.
+- [o] \$180,000
+  > Sales are 2.0 × \$3,000,000 = \$6,000,000, so operating income is 8% of that, \$480,000. The required return is 10% × \$3,000,000 = \$300,000, which leaves \$180,000.
+- \$300,000
+  > This is the minimum required return, the charge for the division's assets. Residual income is what operating income earns above that charge.
+- \$480,000
+  > This is operating income before the charge for the division's assets. Residual income subtracts the minimum required return on average operating assets.
+
+Residual income is operating income minus the minimum required return on average operating assets. Sales are asset turnover times assets, 2.0 × \$3,000,000 = \$6,000,000, and operating income is 8% × \$6,000,000 = \$480,000, an ROI of 16%. The charge is 10% × \$3,000,000 = \$300,000, so residual income is \$180,000, which is also (16% - 10%) × \$3,000,000. Last year's sales growth does not enter the calculation.
 
 </MultipleChoice>
 
@@ -562,6 +697,36 @@ Interest expense on bonds issued at a discount equals the cash coupon plus the d
 
 </MultipleChoice>
 
+### Events Reported Only in the Notes {/* #events-reported-only-in-the-notes */}
+
+Step 4 of the routine matters because some events change no amount in the statements and appear only in the notes, where a ratio computed from the statements will never find them. Two rules decide most cases. Under ASC 450, a loss contingency is accrued when the loss is probable and can be reasonably estimated, disclosed without accrual when it is reasonably possible, and generally not reported when it is remote. Under ASC 855, an event after the balance sheet date but before the statements are issued (or available to be issued) is **recognized** if it gives evidence about a condition that existed at the balance sheet date, such as a customer's bankruptcy that follows a financial decline already under way at year-end. It is **disclosed but not recognized** if the condition arose after that date, such as a fire, a bond issue, or an acquisition.
+
+| Item | Reporting |
+|---|---|
+| Loss contingency, probable and reasonably estimable | Accrued, and disclosed |
+| Loss contingency, reasonably possible | Disclosed only |
+| Subsequent event, condition existed at the balance sheet date | Recognized in the statements |
+| Subsequent event, condition arose after the balance sheet date | Disclosed only, when needed to keep the statements from being misleading |
+
+Bear Co.'s year ends December 31. On February 10, before its statements are issued, a flood destroys a warehouse holding \$300,000 of inventory. The flood came after year-end, so the December 31 balance sheet still shows the warehouse and the inventory, and Bear discloses the nature of the event and an estimate of the loss. An analyst who computes Bear's current ratio from that balance sheet should read the note: unless insurance covers the loss, \$300,000 of those current assets no longer exists.
+
+<MultipleChoice>
+
+Polar Inc.'s financial statements for the year ended December 31, Year 2, will be issued in March, Year 3. Which of the following should Polar disclose in the notes to its Year 2 statements without recognizing it in them?
+
+- [o] A February bond issue to finance a new plant
+  > The bonds were issued after the balance sheet date, so they are a condition that arose after year-end. Polar discloses the issue but records nothing in its Year 2 statements.
+- A Year 2 lawsuit loss judged probable, estimated at \$200,000
+  > A loss contingency that is probable and can be reasonably estimated is accrued as a liability and a loss in Year 2, not just disclosed.
+- A customer's January bankruptcy after years of losses
+  > The customer's financial decline was under way at year-end, so the bankruptcy is evidence about a condition at the balance sheet date. Polar adjusts its Year 2 allowance for credit losses.
+- Inventory damaged in a December fire, found in January
+  > The damage happened before year-end. Finding it in January gives evidence about the inventory's condition at the balance sheet date, so Polar writes the inventory down in Year 2.
+
+Events after the balance sheet date are recognized when they give evidence about conditions that existed at that date and are disclosed only when the conditions arose afterward. The customer's bankruptcy and the December fire both reflect conditions at December 31, Year 2, and the probable, estimable lawsuit loss is accrued under ASC 450. Only the February bond issue, a new condition, is a nonrecognized subsequent event that Polar discloses without changing the Year 2 amounts.
+
+</MultipleChoice>
+
 ---
 
 ## Data Analytics in Financial Statement Analysis {/* #data-analytics-in-financial-statement-analysis */}
@@ -609,6 +774,31 @@ Analytics supports judgment; it does not replace it. A scatter plot can show tha
 
 </MultipleChoice>
 
+### Checking Data Before the Analysis {/* #checking-data-before-the-analysis */}
+
+An analysis is only as good as its data, so before working with an extract from a system, the analyst tests two things. **Completeness** means every record that should be there is there, once: no invoices dropped by a filter or a cutoff, and none counted twice. **Accuracy** means the values in each record are right: the amounts, dates, customers, and codes match what happened.
+
+Completeness is tested against something outside the extract. The analyst agrees the extract's record count and dollar total to an independent control total, such as the general ledger account it should support, looks for gaps in document numbers, and searches for duplicates. Accuracy is tested record by record: by comparing a sample of records with source documents, recomputing amounts, and running format and range checks that flag, for example, dates outside the period or negative quantities. A test that starts from the records in the extract can show that they are right, but it cannot find records that are missing.
+
+Bear Co.'s analyst extracts all of its 20X3 sales invoices from the billing system to analyze sales by customer. The extract totals \$9,850,000, but the sales account in the general ledger shows \$9,910,000. Before going further, the analyst traces the \$60,000 difference: a gap in the invoice numbers shows that the extract stopped a day early and missed the invoices of December 31. Analyzed as it was, the extract would have understated sales to every customer billed that day.
+
+<MultipleChoice>
+
+Polar Inc.'s analyst extracts all of Polar's Year 2 sales invoices from its billing system to analyze sales by region. Which of the following procedures best tests whether the extract is complete?
+
+- [o] Agree the extract's total to the ledger's sales account
+  > The sales account is an independent control total for the same invoices. If any were left out of the extract, its total would fall short of the ledger's.
+- Check that every invoice date falls within Year 2
+  > A range check finds records that do not belong in the extract, such as invoices from another year, and errors in dates. It cannot find invoices that are missing.
+- Compare a sample of extracted invoices with shipping records
+  > This tests whether invoices in the extract are real and accurate. It starts from records already in the extract, so it cannot find invoices that were left out.
+- Recompute each invoice's total from quantity and price
+  > Recomputing tests the accuracy of each record's amount. It says nothing about invoices that never reached the extract.
+
+Completeness is tested against a source outside the extract: a control total, a record count, or a numbered sequence. Agreeing the extract's total to the general ledger sales account shows whether the extract holds all of the year's invoices. The other three procedures test the accuracy or validity of records already in the extract, which cannot reveal records that are missing.
+
+</MultipleChoice>
+
 ---
 
 ## Common Pitfalls {/* #common-pitfalls */}
@@ -624,3 +814,134 @@ Analytics supports judgment; it does not replace it. A scatter plot can show tha
 - **Skipping the reasonableness check.** If a current ratio comes out at 15.0, recheck the inputs before you move on.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Panda Industries' common-size balance sheet at December 31, Year 2, shows current assets equal to 40% of total assets, current liabilities equal to 20%, and total liabilities equal to 60%. What were Panda's current ratio and debt-to-equity ratio at that date, respectively?
+
+- 0.50; 1.50
+  > This divides current liabilities by current assets, which inverts the current ratio. The current ratio puts current assets over current liabilities.
+- 2.00; 0.60
+  > This is the debt-to-assets ratio, total liabilities over total assets. Debt-to-equity divides total liabilities by stockholders' equity, which is 40% of total assets.
+- 2.00; 0.67
+  > This divides stockholders' equity by total liabilities, which inverts the debt-to-equity ratio. Liabilities go in the numerator.
+- [o] 2.00; 1.50
+  > Current assets of 40% over current liabilities of 20% give 2.00, and total liabilities of 60% over equity of 40% (100% - 60%) give 1.50.
+
+Every line of a common-size balance sheet is a percentage of the same base, total assets, so ratios between lines can be computed from the percentages alone. The current ratio is 40% ÷ 20% = 2.00. Stockholders' equity is 100% - 60% = 40% of total assets, so debt-to-equity is 60% ÷ 40% = 1.50, and the equity multiplier is 100% ÷ 40% = 2.5.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Entertainment's days sales outstanding rose from 30 days in Year 1 to 42 days in Year 2, while its credit sales were about the same in both years. Which of the following most likely explains the increase?
+
+- More of Cub's sales were made for cash
+  > Cash sales never pass through receivables, and credit sales did not change, so a shift toward cash sales cannot lengthen the time it takes to collect credit sales.
+- [o] Customers paid their invoices more slowly
+  > With credit sales unchanged, a longer collection period means average receivables grew, which is what happens when customers take longer to pay.
+- Cub tightened the credit standards for new customers
+  > Tighter credit standards screen out slow payers, which shortens the collection period rather than lengthening it.
+- A lockbox system sped up the collection of payments
+  > A lockbox gets customers' payments into the bank faster, which lowers receivables and days sales outstanding.
+
+Days sales outstanding is 365 divided by receivables turnover, and turnover is net credit sales divided by average receivables. With credit sales flat, a rise from 30 to 42 days means average receivables grew by 40%: customers are paying more slowly. An analyst would next look at the aging schedule and ask whether the allowance for credit losses has kept pace.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. had total liabilities of \$600,000 and total stockholders' equity of \$400,000. It then declared and paid a cash dividend of \$50,000. What is Grizzly's debt-to-equity ratio after the dividend?
+
+- 1.38
+  > This reduces liabilities by the \$50,000 paid and leaves equity unchanged. The payment settles the payable that the declaration created, so liabilities end where they began, and the dividend reduces retained earnings.
+- 1.50
+  > This is the ratio before the dividend. A cash dividend reduces retained earnings, so equity falls to \$350,000.
+- [o] 1.71
+  > Liabilities stay at \$600,000, and equity falls to \$350,000, so the ratio is \$600,000 ÷ \$350,000.
+- 1.86
+  > This records the declaration but not the payment, adding a \$50,000 dividend payable to liabilities. Grizzly has also paid the dividend, which settles the payable.
+
+Declaring the dividend debits retained earnings and credits dividends payable; paying it debits dividends payable and credits cash. Together, the two entries reduce cash and stockholders' equity by \$50,000 and leave liabilities unchanged. Debt-to-equity rises from 1.50 to \$600,000 ÷ \$350,000 = 1.71, and debt-to-assets from 0.60 to \$600,000 ÷ \$950,000 = 0.63.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. used \$200,000 of cash to buy back shares of its own common stock, which it holds as treasury stock. Its net income, revenue, and total liabilities did not change. What is the effect of the repurchase on Bear's return on average equity and its debt-to-equity ratio, respectively?
+
+- [o] Increase; increase
+  > The repurchase reduces equity. The same net income over less equity raises ROE, and the same liabilities over less equity raise debt-to-equity.
+- Increase; no effect
+  > Liabilities did not change, but equity is the ratio's denominator, and the repurchase reduced it, so debt-to-equity rises.
+- No effect; increase
+  > Net income did not change, but average equity fell, so the same income is a larger return on the owners' investment.
+- Decrease; no effect
+  > Paying cash to shareholders does not reduce net income, and the smaller equity raises ROE rather than lowering it. Debt-to-equity also rises as equity falls.
+
+Treasury stock is a reduction of stockholders' equity, so the repurchase lowers both cash and equity by \$200,000 and leaves liabilities unchanged. With net income unchanged and average equity lower, ROE rises; with liabilities unchanged and equity lower, debt-to-equity rises. In DuPont terms the equity multiplier went up: the higher ROE comes from more leverage, not from better margins or asset use.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sloth Security prepared the following budget for Year 2 and reported these results:
+
+| Line item | Budget | Actual |
+|---|---:|---:|
+| Service revenue | \$500,000 | \$480,000 |
+| Labor costs | 300,000 | 285,000 |
+| Other operating expenses | 120,000 | 126,000 |
+
+What was Sloth Security's operating income variance for Year 2?
+
+- \$1,000 favorable
+  > This treats the \$6,000 overrun in other operating expenses as favorable. Spending more than budget reduces income, so it is unfavorable.
+- \$11,000 favorable
+  > The amount is right, but operating income came in below budget, \$69,000 against \$80,000, so the variance is unfavorable.
+- [o] \$11,000 unfavorable
+  > Budgeted operating income is \$80,000 and actual is \$69,000. Revenue was \$20,000 short and other expenses \$6,000 over, partly offset by \$15,000 of labor savings.
+- \$41,000 unfavorable
+  > This adds the three variances as if all were unfavorable. Labor costs came in \$15,000 under budget, which increases income and offsets part of the other two.
+
+Each variance is favorable if it raises income and unfavorable if it lowers it: service revenue \$20,000 unfavorable, labor costs \$15,000 favorable, and other operating expenses \$6,000 unfavorable, a net \$11,000 unfavorable. That matches the change in operating income, from \$80,000 budgeted (\$500,000 - \$300,000 - \$120,000) to \$69,000 actual (\$480,000 - \$285,000 - \$126,000). The lower labor cost may be linked to the lower revenue, so the two should be explained together.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Entertainment has current assets of \$160,000 and current liabilities of \$200,000. It then pays \$40,000 of accounts payable in cash. What is the effect of the payment on Cub's current ratio and working capital, respectively?
+
+- Decrease; decrease
+  > The current ratio is right, but working capital does not change. Current assets and current liabilities both fall by \$40,000, so their difference stays at negative \$40,000.
+- [o] Decrease; no effect
+  > The current ratio falls from 0.80 to 0.75 (\$120,000 ÷ \$160,000), because an equal decrease on both sides pushes a ratio below 1.0 further down. Working capital stays at negative \$40,000.
+- Increase; no effect
+  > Paying a payable raises the current ratio only when the ratio is above 1.0 to begin with. Cub's ratio is 0.80, so the same payment lowers it.
+- No effect; no effect
+  > Equal decreases in current assets and current liabilities leave working capital unchanged, but they change the current ratio unless it is exactly 1.0.
+
+Before the payment, the current ratio is \$160,000 ÷ \$200,000 = 0.80 and working capital is \$160,000 - \$200,000 = negative \$40,000. Paying \$40,000 of payables reduces both sides equally: the current ratio becomes \$120,000 ÷ \$160,000 = 0.75, and working capital stays at negative \$40,000. A payment that would flatter a current ratio above 1.0 makes a ratio below 1.0 look worse.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s analyst is combining sales data from two subsidiaries. One subsidiary's system records the date 03/04 as March 4, and the other's records it as April 3. Which attribute of the data must the analyst reconcile before combining the two files?
+
+- [o] Format
+  > Format covers data types and encoding, including how dates are written. The dates must be converted to one format, or March 4 and April 3 will be confused.
+- Source
+  > The two systems are different sources, but where the data comes from is not the problem. The problem is how each system writes its dates.
+- Structure
+  > Structure is how the data is organized, such as tables or time series. Two files with the same layout can still write their dates differently.
+- Timeliness
+  > Timeliness is whether data is current enough for the analysis. The problem here is how the dates are encoded, not how old the data is.
+
+Data is described by its structure (how it is organized), its format (data types and encoding), and its source (where it comes from). Writing day and month in different orders is a format difference. Unless the analyst converts both files to one date format, such as YYYY-MM-DD, sales will land in the wrong months and any trend analysis will be wrong.
+
+</MultipleChoice>

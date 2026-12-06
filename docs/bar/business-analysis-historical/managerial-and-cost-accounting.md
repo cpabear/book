@@ -112,6 +112,52 @@ A cost is relevant only if it differs between the alternatives. Making the brack
 
 </MultipleChoice>
 
+### Traceable and Common Fixed Costs {/* #traceable-and-common-fixed-costs */}
+
+The direct and indirect distinction matters most for fixed costs when a company reports by segment, such as a product line, a division, or a store. A **traceable fixed cost** exists because of the segment and would go away in time if the segment did: the product line's advertising, its manager's salary, equipment used only for it. A **common fixed cost** supports several segments and would remain if any one of them were dropped, such as headquarters rent or the chief executive's salary. A segment income statement in contribution format subtracts only the segment's traceable fixed costs:
+
+$$
+\text{Segment Margin} = \text{Contribution Margin} - \text{Traceable Fixed Costs}
+$$
+
+Segment margin is the best measure of a segment's long-run profitability, because it charges the segment only with costs it causes. Allocating common costs as well can make a profitable segment look like a loser. Bear Co.'s canoe line has sales of \$400,000 and variable costs of \$260,000, a contribution margin of \$140,000. Its traceable fixed costs are \$90,000, so its segment margin is \$50,000. After \$70,000 of allocated common costs, the line shows a loss of \$20,000, but dropping it would cost Bear \$140,000 of contribution margin to save at most \$90,000, and the \$70,000 of common costs would simply be allocated to the other lines.
+
+A traceable cost is not always avoidable. Depreciation on equipment used only by the line is traceable, but if the equipment has no other use and no resale value, the cost is sunk and continues whether the line is kept or dropped. For a keep-or-drop decision, compare the contribution margin lost with the fixed costs that would actually be avoided.
+
+<MultipleChoice>
+
+Panda Industries reports its results by product line. In Year 2, its Outdoor line had sales of \$900,000, variable manufacturing costs of \$420,000, and sales commissions of \$60,000. Fixed costs traceable to the line were \$250,000, and Panda allocated \$150,000 of common corporate costs to it. What was the Outdoor line's segment margin for Year 2?
+
+- \$20,000
+  > This also deducts the \$150,000 of allocated common costs. Those costs would remain if the line were dropped, so segment margin stops after the traceable fixed costs.
+- [o] \$170,000
+  > The contribution margin is \$900,000 - \$420,000 - \$60,000 = \$420,000, and subtracting the \$250,000 of traceable fixed costs leaves \$170,000.
+- \$230,000
+  > This leaves out the sales commissions. Commissions vary with sales, so they are deducted, with the variable manufacturing costs, to reach the contribution margin.
+- \$420,000
+  > This is the line's contribution margin. Segment margin also deducts the \$250,000 of fixed costs that exist because of the line.
+
+Segment margin is the contribution margin less the fixed costs traceable to the segment. The Outdoor line's variable costs are the \$420,000 of manufacturing costs and the \$60,000 of commissions, so its contribution margin is \$420,000, and its segment margin is \$420,000 - \$250,000 = \$170,000. After the \$150,000 of allocated common costs, the line would show \$20,000 of operating income, but that figure depends on how Panda chose to allocate costs it would incur anyway.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s cooler line reported Year 2 sales of \$300,000, variable costs of \$180,000, traceable fixed costs of \$100,000, and allocated common costs of \$45,000, an operating loss of \$25,000. The traceable fixed costs include \$30,000 of depreciation on equipment used only for coolers, which has no other use and no resale value; the rest of the traceable fixed costs would be eliminated if the line were dropped. Grizzly's common costs would not change. What would be the effect on Grizzly's total operating income if it dropped the cooler line?
+
+- (\$120,000)
+  > This counts the contribution margin lost but no costs saved. The \$70,000 of traceable fixed costs other than depreciation would be eliminated with the line.
+- [o] (\$50,000)
+  > Grizzly would lose \$120,000 of contribution margin and save \$70,000 of avoidable fixed costs. The depreciation and the common costs would continue.
+- (\$20,000)
+  > This is the line's segment margin, which assumes all \$100,000 of traceable fixed costs would be saved. The \$30,000 of depreciation on equipment with no other use or resale value continues either way.
+- \$25,000
+  > This assumes the reported loss would disappear with the line. The \$45,000 of allocated common costs would be charged to the other lines, and the line's \$50,000 of contribution margin above its avoidable costs would be lost.
+
+Dropping the line gives up its contribution margin, \$300,000 - \$180,000 = \$120,000, and avoids only the fixed costs that would actually go away, \$100,000 - \$30,000 = \$70,000. Total operating income falls by \$50,000. The equipment's depreciation is traceable to the line but not avoidable, and the common costs stay with the company whatever it decides about the line.
+
+</MultipleChoice>
+
 ---
 
 ## Separating Mixed Costs: The High-Low Method {/* #separating-mixed-costs-the-high-low-method */}
@@ -179,6 +225,29 @@ Using the high-low method, what amount should Cub budget for maintenance cost in
   > This uses March and May, the months with the highest and lowest cost, which gives \$4.00 per hour and \$1,500 of fixed cost. The high-low method uses the months with the highest and lowest activity.
 
 The high and low points are chosen by activity: April (9,000 hours, \$32,500) and February (4,000 hours, \$20,000). The variable rate is \$12,500 ÷ 5,000 = \$2.50 per machine hour, and fixed cost is \$32,500 - (\$2.50 × 9,000) = \$10,000, which the low point confirms: \$20,000 - (\$2.50 × 4,000) = \$10,000. A month with 7,000 hours should cost \$10,000 + \$17,500 = \$27,500. March has the highest cost, perhaps because of a repair, but not the highest activity, which is why the method picks its points by hours rather than by cost.
+
+</MultipleChoice>
+
+### High-Low With Per-Unit Data {/* #high-low-with-per-unit-data */}
+
+Cost data sometimes comes as an average cost per unit at each activity level rather than as a total. The averages cannot go into the high-low formula directly. Average cost per unit falls as volume rises, because the fixed cost is spread over more units, so the difference between two averages is not the variable rate. Convert each average back to a total cost by multiplying it by its activity level, and then apply the high-low method to the totals.
+
+Bear Co.'s maintenance cost averaged \$5.00 per machine hour in a month with 10,000 hours and \$4.40 per hour in a month with 15,000 hours, its lowest and highest months of activity. The totals are \$50,000 and \$66,000, so the variable rate is \$16,000 ÷ 5,000 = \$3.20 per hour, and fixed cost is \$50,000 - (\$3.20 × 10,000) = \$18,000 a month. A month with 12,000 hours should cost \$18,000 + (\$3.20 × 12,000) = \$56,400, or \$4.70 an hour. Neither average is the variable rate, and multiplying 12,000 hours by either of them would misstate the budget.
+
+<MultipleChoice>
+
+Sun Bear Co.'s shipping cost averaged \$9.00 per order in a month in which it shipped 2,000 orders and \$7.50 per order in a month in which it shipped 3,200 orders. These were its lowest and highest months of activity, and both fall within its relevant range. Sun Bear's average sale is \$120 per order. Using the high-low method, what amount should Sun Bear budget for shipping cost in a month with 2,800 orders?
+
+- [o] \$22,000
+  > The totals are \$18,000 and \$24,000, so the variable rate is \$6,000 ÷ 1,200 = \$5.00 an order, and fixed cost is \$18,000 - \$10,000 = \$8,000. The budget is \$8,000 + (\$5.00 × 2,800).
+- \$22,400
+  > This interpolates the average cost per order between \$9.00 and \$7.50, which gives \$8.00 at 2,800 orders. Average cost does not change in a straight line with volume; the high-low method works with total cost.
+- \$23,100
+  > This multiplies 2,800 orders by the mean of the two averages, \$8.25. Each average includes a share of fixed cost, so neither one, nor their mean, is a variable rate.
+- \$25,200
+  > This treats the \$9.00 average at 2,000 orders as a variable rate. That average includes \$4.00 an order of fixed cost, which does not grow with the number of orders.
+
+Convert the averages to totals first: 2,000 × \$9.00 = \$18,000 and 3,200 × \$7.50 = \$24,000. The variable rate is (\$24,000 - \$18,000) ÷ (3,200 - 2,000) = \$5.00 an order, and fixed cost is \$18,000 - (\$5.00 × 2,000) = \$8,000 a month, which the high point confirms: \$24,000 - \$16,000 = \$8,000. A month with 2,800 orders should cost \$8,000 + \$14,000 = \$22,000, about \$7.86 an order. The average sale per order is not needed.
 
 </MultipleChoice>
 
@@ -274,6 +343,68 @@ The contribution margin is \$45 - \$27 = \$18 a lantern. To earn the target, the
 
 </MultipleChoice>
 
+### The Contribution Format Income Statement {/* #the-contribution-format-income-statement */}
+
+A traditional income statement groups costs by function: cost of goods sold, then selling and administrative expenses, with gross margin as the key subtotal. Each line mixes fixed and variable costs, so the statement cannot show how income responds to volume. The **contribution format** groups costs by behavior instead: sales less all variable costs, manufacturing and nonmanufacturing, gives the contribution margin, and the contribution margin less all fixed costs gives operating income. Here are both formats for Polar Inc. at 10,000 units, with production equal to sales. Its \$30 of variable cost per unit is \$24 of manufacturing cost and a \$6 sales commission, and its \$160,000 of fixed costs is \$100,000 of manufacturing overhead and \$60,000 of selling and administrative cost.
+
+| Traditional format | Amount |
+|---|---:|
+| Sales | \$500,000 |
+| Cost of goods sold (\$240,000 variable, \$100,000 fixed) | 340,000 |
+| **Gross margin** | **\$160,000** |
+| Selling and administrative (\$60,000 variable, \$60,000 fixed) | 120,000 |
+| **Operating income** | **\$40,000** |
+
+| Contribution format | Amount |
+|---|---:|
+| Sales | \$500,000 |
+| Variable costs (\$240,000 manufacturing, \$60,000 commissions) | 300,000 |
+| **Contribution margin** | **\$200,000** |
+| Fixed costs (\$100,000 manufacturing, \$60,000 selling and administrative) | 160,000 |
+| **Operating income** | **\$40,000** |
+
+Within the relevant range, and with the price and fixed costs unchanged, the change in operating income is the CM ratio times the change in sales. If Polar's sales rise by \$50,000, its operating income rises by 40% × \$50,000 = \$20,000. The 32% gross margin ratio cannot be used that way, because cost of goods sold includes fixed overhead that does not grow with sales, and selling expenses include commissions that do.
+
+<MultipleChoice>
+
+Kodiak Partners' income statement for Year 2 showed sales of \$1,000,000, cost of goods sold of \$600,000, selling and administrative expenses of \$250,000, and operating income of \$150,000. Cost of goods sold included \$200,000 of fixed manufacturing overhead, and the only variable selling and administrative cost was \$100,000 of sales commissions. Kodiak expects to sell 10% more units in Year 3 at the same price, with no change in variable cost per unit or fixed costs, and production will equal sales. By how much should Kodiak's operating income increase in Year 3?
+
+- \$15,000
+  > This raises operating income by 10%, as if every cost were variable. Fixed costs do not grow with sales, so operating income grows faster than 10%.
+- \$30,000
+  > This treats all of cost of goods sold as variable, giving a CM ratio of 30%. The \$200,000 of fixed manufacturing overhead does not grow with sales.
+- \$40,000
+  > This uses the 40% gross margin ratio, which treats all of cost of goods sold as variable and all of selling and administrative expense as fixed. The fixed overhead and the commissions are both misclassified.
+- [o] \$50,000
+  > Variable costs are \$400,000 of manufacturing cost and \$100,000 of commissions, so the CM ratio is 50%, and 50% × \$100,000 of added sales = \$50,000.
+
+Regroup the costs by behavior. Variable costs are \$600,000 - \$200,000 = \$400,000 of manufacturing cost plus \$100,000 of commissions, so the contribution margin is \$500,000 and the CM ratio 50%. A 10% increase in volume at the same price adds \$100,000 of sales and 50% × \$100,000 = \$50,000 of operating income, which rises to \$200,000. Fixed costs of \$200,000 + \$150,000 = \$350,000 do not change.
+
+</MultipleChoice>
+
+### Breakeven When Fixed Costs Step Up {/* #breakeven-when-fixed-costs-step-up */}
+
+The breakeven and target profit formulas assume one level of fixed costs. When a step-fixed cost, such as a second shift or another machine, raises fixed costs above some volume, compute the answer at each level of fixed costs and keep only a result that falls inside the range where that level applies. A result outside its own range is not a solution, and a company can have more than one breakeven point.
+
+Suppose Polar Inc. can make only 10,000 units a year on one shift, and a second shift would raise its fixed costs from \$160,000 to \$220,000. Breakeven on one shift is \$160,000 ÷ \$20 = 8,000 units, inside the one-shift range, so it holds. The \$60,000 target profit needs (\$160,000 + \$60,000) ÷ \$20 = 11,000 units on one shift, but one shift cannot make 11,000. With the second shift, it needs (\$220,000 + \$60,000) ÷ \$20 = 14,000 units, which is inside the two-shift range, so that is the answer. Note also that the second shift has its own breakeven point, \$220,000 ÷ \$20 = 11,000 units: at volumes just above 10,000, adding the shift would turn a \$40,000 profit into a loss.
+
+<MultipleChoice>
+
+Moon Bear Outdoors sells a paddleboard for \$40, and its variable cost is \$25 a board. Its plant can make up to 10,000 boards a year on one shift with fixed costs of \$120,000. Above 10,000 boards, it must add a second shift, which raises fixed costs to \$165,000 a year. Moon Bear's target operating income is \$60,000. How many boards must Moon Bear sell to earn its target operating income?
+
+- 8,000
+  > This is the breakeven point on one shift, \$120,000 ÷ \$15. It leaves out the \$60,000 target, which the contribution margin must also cover.
+- 11,000
+  > This is the breakeven point with two shifts, \$165,000 ÷ \$15. It leaves out the \$60,000 target operating income.
+- 12,000
+  > This uses one shift's fixed costs: \$180,000 ÷ \$15. But 12,000 boards is more than one shift can make, so the result falls outside the range where \$120,000 applies.
+- [o] 15,000
+  > One shift tops out at 10,000 boards and \$30,000 of operating income. With two shifts, (\$165,000 + \$60,000) ÷ \$15 = 15,000 boards, which is inside the two-shift range.
+
+The contribution margin is \$40 - \$25 = \$15 a board. On one shift, the target would need (\$120,000 + \$60,000) ÷ \$15 = 12,000 boards, more than the 10,000 one shift can make; at 10,000 boards, operating income is only \$150,000 - \$120,000 = \$30,000. With two shifts, the target needs (\$165,000 + \$60,000) ÷ \$15 = 15,000 boards, which lies above 10,000, inside the range where fixed costs are \$165,000. Check: 15,000 × \$15 = \$225,000, less \$165,000, leaves \$60,000.
+
+</MultipleChoice>
+
 ---
 
 ## Costing Methods {/* #costing-methods */}
@@ -304,3 +435,101 @@ Budgets and standard costs become control tools when actual results are compared
 | Margin of safety % | Margin of safety ÷ Budgeted (or actual) sales |
 
 The formulas for overhead rates, equivalent units, and absorption and variable costing are summarized in [Costing Methods](./costing-methods.md#summary-of-key-formulas), and the variance formulas in [Variance Analysis](./variance-analysis.md#summary-of-key-formulas).
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Panda Industries makes wooden chairs, tables, and desks, and it costs each product line separately. Which of the following is a variable cost that is indirect to each product line?
+
+- Wood that becomes part of each chair
+  > The wood rises with the number of chairs made, so it is variable, but it can be traced to the chairs, so it is a direct cost of that line.
+- Salary of the factory's plant manager
+  > The plant manager's salary is indirect to each line, because it supports all of them, but it is fixed: it does not change with the number of units made.
+- Rent on a machine that only one product uses
+  > Rent on a machine used by one product line is traceable to that line, so it is direct, and it is fixed, because it does not change with volume.
+- [o] Glue used in small amounts on all products
+  > Glue use rises with production, so it is variable, but tracing small amounts to each line is not worth the effort, so it is treated as an indirect cost, part of overhead.
+
+Cost behavior and traceability are separate classifications, so a cost can be variable and indirect at the same time. Glue increases with the number of units made, which makes it variable, but it is used in small amounts across every product, so it is not traced to any one line and is allocated with overhead as an indirect material. Wood is variable and direct, the plant manager's salary fixed and indirect, and the machine rent fixed and direct to the one line that uses it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. makes camp tables and has idle capacity. Its cost per table at normal volume is direct materials of \$10, direct labor of \$8, variable manufacturing overhead of \$4, fixed manufacturing overhead of \$10 (allocated on normal volume), and a sales commission of \$3. A retailer offers to buy 2,000 tables at a special price. No commission would be paid on the order, and it would not affect Grizzly's regular sales or its fixed costs. What is the lowest price per table Grizzly could accept without lowering its operating income?
+
+- [o] \$22
+  > Only the costs that the order would add are relevant: direct materials, direct labor, and variable overhead, \$10 + \$8 + \$4.
+- \$25
+  > This adds the \$3 commission. No commission would be paid on this order, so that cost would not be incurred.
+- \$32
+  > This adds the \$10 of allocated fixed overhead. Total fixed costs would not change, so the allocation only spreads costs Grizzly incurs anyway.
+- \$35
+  > This is the full cost per table, which includes the allocated fixed overhead and a commission that would not be paid. Neither would change if Grizzly took the order.
+
+A cost is relevant only if it differs between accepting and rejecting the order. With idle capacity, the order adds only its variable manufacturing costs: \$10 + \$8 + \$4 = \$22 a table. Fixed manufacturing overhead stays the same in total, so the \$10 allocated to each table is not relevant, and the \$3 commission would not be paid. Any price above \$22 adds to operating income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners sells paddles, among other products. Paddles sell for \$30 each and have variable costs of \$18 each. Fixed costs traceable to the paddle line are \$96,000 a year, and Kodiak allocates \$40,000 of common corporate costs to the line. How many paddles must Kodiak sell each year for the paddle line's segment margin to be zero?
+
+- 3,200
+  > This divides the traceable fixed costs by the \$30 selling price. Each paddle covers fixed costs with its contribution margin, \$30 - \$18 = \$12.
+- 5,333
+  > This divides the traceable fixed costs by the \$18 variable cost. The amount each paddle contributes toward fixed costs is its \$12 contribution margin.
+- [o] 8,000
+  > The paddle line's segment margin is zero when its contribution margin covers its traceable fixed costs: \$96,000 ÷ \$12 = 8,000 paddles.
+- 11,333
+  > This also covers the \$40,000 of allocated common costs. Those costs would remain if the line were dropped, so segment margin does not include them.
+
+Segment margin is the contribution margin less the fixed costs traceable to the segment, so it is zero when the contribution margin equals the traceable fixed costs. Each paddle contributes \$30 - \$18 = \$12, and \$96,000 ÷ \$12 = 8,000 paddles. Above 8,000 paddles, the line helps pay the common costs; below it, the line does not even cover the costs it causes.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sun Bear Co. makes one product, which sells for \$50 a unit. Its total costs for four months were:
+
+| Month | Units made and sold | Total cost |
+|---|---:|---:|
+| January | 10,000 | \$480,000 |
+| February | 14,000 | 600,000 |
+| March | 13,000 | 615,000 |
+| April | 11,000 | 510,000 |
+
+March's costs include an unusual repair. Using the high-low method to separate Sun Bear's costs into fixed and variable parts, what is its monthly breakeven point in units?
+
+- 3,600
+  > This divides the \$180,000 of fixed cost by the \$50 selling price. Each unit covers fixed cost only with its contribution margin, \$50 - \$30 = \$20.
+- 6,000
+  > This uses March and January, the months with the highest and lowest cost, which gives a variable cost of \$45 a unit and fixed cost of \$30,000. The high-low method picks the months with the highest and lowest activity.
+- [o] 9,000
+  > February and January give a variable cost of \$120,000 ÷ 4,000 = \$30 a unit and fixed cost of \$480,000 - \$300,000 = \$180,000, so breakeven is \$180,000 ÷ \$20.
+- 15,000
+  > This finds the \$30 rate but computes fixed cost as February's total cost less January's variable cost (\$600,000 - \$300,000). Fixed cost must come from a single month: its total cost less the rate times its own volume.
+
+The high and low points are chosen by activity: February (14,000 units, \$600,000) and January (10,000 units, \$480,000). The variable cost is \$120,000 ÷ 4,000 = \$30 a unit, and fixed cost is \$600,000 - (\$30 × 14,000) = \$180,000 a month, which January confirms. With a contribution margin of \$50 - \$30 = \$20 a unit, breakeven is \$180,000 ÷ \$20 = 9,000 units. April fits the same cost formula exactly; March does not, because of the repair.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s budget shows sales of \$800,000, a contribution margin ratio of 40%, and a margin of safety of 25% of budgeted sales. What is Bear's budgeted operating income?
+
+- [o] \$80,000
+  > The margin of safety is 25% × \$800,000 = \$200,000 of sales above breakeven, and only the contribution margin on those sales is profit: 40% × \$200,000.
+- \$200,000
+  > This is the margin of safety in sales dollars. Sales above breakeven still carry their variable costs, so only 40% of them is operating income.
+- \$240,000
+  > This is total fixed costs, the contribution margin at breakeven sales of \$600,000 (40% × \$600,000). Operating income is what remains after them.
+- \$320,000
+  > This is the total contribution margin, 40% × \$800,000. Operating income is what remains after the \$240,000 of fixed costs.
+
+Breakeven sales are 75% of budgeted sales, or \$600,000, so fixed costs equal the contribution margin at breakeven, 40% × \$600,000 = \$240,000. Total contribution margin is 40% × \$800,000 = \$320,000, and operating income is \$320,000 - \$240,000 = \$80,000. The shortcut gives the same answer: every dollar of sales above breakeven adds its contribution margin to operating income, so operating income is the margin of safety times the CM ratio, \$200,000 × 40% = \$80,000.
+
+</MultipleChoice>

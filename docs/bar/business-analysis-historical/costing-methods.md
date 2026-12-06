@@ -91,6 +91,29 @@ Manufacturing overhead is every factory cost other than direct materials and dir
 
 </MultipleChoice>
 
+### Overtime Premium and Idle Time {/* #overtime-premium-and-idle-time */}
+
+Not every dollar paid to the people who build the products is direct labor. When a furniture maker works overtime at time and a half, the extra half, the **overtime premium**, is usually charged to manufacturing overhead rather than to the job that happened to be on the bench after hours. Jobs are scheduled more or less at random, and the overtime was caused by the total volume of work, so every job should share its cost through the overhead rate. The exception is a rush order: when one customer's demand for early delivery causes the overtime, the premium is charged to that customer's job. **Idle time**, paid hours in which workers wait for materials, a repair, or the next order, is also overhead, because no job caused it. Pay at the regular rate for the hours actually spent on jobs stays direct labor.
+
+Suppose a Bear Co. furniture maker paid \$20 an hour works 50 hours in a week, 10 of them overtime at time and a half, and spends 2 of the 50 hours waiting for a late delivery of walnut. Her pay is (50 × \$20) + (10 × \$10) = \$1,100. Direct labor is the 48 hours spent on jobs at the regular rate, \$960. Manufacturing overhead gets the other \$140: the \$100 premium and \$40 for the 2 idle hours. Had the overtime been worked to finish one customer's rush order, the \$100 premium would have gone to that order's job instead.
+
+<MultipleChoice>
+
+Grizzly Inc. builds custom cabinets and pays its cabinetmakers \$24 an hour, with time and a half for overtime. In one week its crew was paid for 500 hours, 60 of them overtime. Twenty of the 500 hours were idle time while the crew waited for a saw to be repaired. The overtime was needed to work through Grizzly's general backlog, not to rush any particular order. Grizzly applies overhead to jobs at \$15 per direct labor hour. What amount of the crew's pay for the week should Grizzly charge to manufacturing overhead?
+
+- \$480
+  > This counts only the idle time and charges the overtime premium to the jobs worked during the overtime hours. The overtime came from the general backlog, so every job should share the premium through overhead.
+- \$720
+  > This counts only the overtime premium and treats the 20 idle hours as direct labor. No job caused the idle time, so its cost is overhead.
+- [o] \$1,200
+  > Overhead gets the overtime premium, 60 hours × \$12 = \$720, and the idle time, 20 hours × \$24 = \$480.
+- \$2,640
+  > This charges all of the overtime pay, 60 hours × \$36 = \$2,160, to overhead, plus the idle time. Only the premium, the extra \$12 an hour, is overhead; the regular pay for overtime hours spent on jobs is direct labor.
+
+The crew earned 500 × \$24 = \$12,000 at the regular rate plus an overtime premium of 60 × \$12 = \$720, or \$12,720 in all. Manufacturing overhead receives the \$720 premium, because the overtime came from the overall volume of work rather than from one job, and the cost of the 20 idle hours, 20 × \$24 = \$480, because no job caused them: \$1,200 in all. The other 480 hours at \$24, or \$11,520, are direct labor charged to the jobs. The \$15 rate is how overhead is applied to jobs; it does not change how the payroll itself is classified.
+
+</MultipleChoice>
+
 ---
 
 ## Job Order Costing {/* #job-order-costing */}
@@ -399,6 +422,94 @@ Cost of goods sold becomes \$1,600,000 - \$21,000 = \$1,579,000.
 
 </MultipleChoice>
 
+### Plantwide and Departmental Rates {/* #plantwide-and-departmental-rates */}
+
+Bear Co. applies all of its overhead with one **plantwide rate**. That works when overhead throughout the plant is driven by the same base. Many plants are not like that: a machining department's overhead (equipment depreciation, power, maintenance) follows machine hours, while an assembly department's overhead (supervision, small tools) follows labor hours. Such a plant can compute a **departmental rate** for each production department, from that department's own estimated overhead and allocation base, and charge each job at each department's rate for the base the job used there.
+
+Kodiak Corp. builds custom trailers in two departments. For the year it estimates:
+
+| Department | Estimated overhead | Allocation base | Estimated base | Rate |
+|---|---:|---|---:|---:|
+| Machining | \$480,000 | Machine hours | 16,000 | \$30 per machine hour |
+| Assembly | \$240,000 | Direct labor hours | 30,000 | \$8 per direct labor hour |
+
+Machining also expects 10,000 direct labor hours, so a plantwide rate on direct labor hours would be \$720,000 ÷ 40,000 = \$18. Job 640 uses 50 machine hours and 10 direct labor hours in Machining and 40 direct labor hours in Assembly. Departmental rates charge it (50 × \$30) + (40 × \$8) = \$1,820 of overhead. The plantwide rate would charge only 50 × \$18 = \$900, because it spreads Machining's costly overhead over every labor hour in the plant, and Job 640 uses far more machine time for its labor hours than the average job does. A job that spent all its hours in Assembly would be overcharged instead.
+
+The two approaches give about the same job costs when every job uses the departments in about the same proportions. When jobs differ in how they use the departments, and the departments' rates differ, departmental rates cost the jobs more accurately. Activity-based costing, later in this chapter, takes the same idea further.
+
+<MultipleChoice>
+
+Panda Industries builds custom store fixtures in two departments and applies overhead with departmental rates. For Year 2 it estimated:
+
+| Department | Estimated overhead | Allocation base | Estimated base |
+|---|---:|---|---:|
+| Cutting | \$600,000 | Machine hours | 20,000 |
+| Finishing | 360,000 | Direct labor hours | 24,000 |
+
+Cutting also expected 6,000 direct labor hours. Job 88 used \$2,500 of direct materials, 40 machine hours and 8 direct labor hours in Cutting, and 30 direct labor hours in Finishing. How much overhead should Panda apply to Job 88?
+
+- \$690
+  > This applies Cutting's \$30 rate to the job's 8 labor hours in Cutting. Cutting's rate is per machine hour, so it is applied to the job's 40 machine hours there.
+- \$1,216
+  > This uses a plantwide rate, \$960,000 ÷ 30,000 total direct labor hours = \$32, on all 38 of the job's labor hours. Panda applies overhead with departmental rates.
+- [o] \$1,650
+  > Cutting charges 40 machine hours × \$30 = \$1,200, and Finishing charges 30 direct labor hours × \$15 = \$450.
+- \$1,770
+  > This charges Finishing's \$15 rate on the 8 labor hours in Cutting as well. Each department's rate applies only to the base the job used in that department, and Cutting's overhead reaches the job through machine hours.
+
+The departmental rates are \$600,000 ÷ 20,000 = \$30 per machine hour in Cutting and \$360,000 ÷ 24,000 = \$15 per direct labor hour in Finishing. Job 88 is charged (40 × \$30) + (30 × \$15) = \$1,200 + \$450 = \$1,650. Direct materials are traced to the job separately and play no part in applying overhead. A plantwide rate would charge Job 88 only \$1,216, because the job uses much more machine time for its labor hours than Panda's average job.
+
+</MultipleChoice>
+
+### Allocating Service Department Costs {/* #allocating-service-department-costs */}
+
+Departmental rates are computed for **production departments**, the ones that work on jobs. **Service departments**, such as maintenance and personnel, support production but never touch a job. Their costs are still product costs, so before computing departmental rates, a plant allocates each service department's costs to the production departments on a base that reflects the service used: maintenance hours for maintenance, number of employees for personnel.
+
+Service departments also serve one another. The **direct method** ignores that and allocates each service department's costs only to the production departments, in proportion to their use. The **step-down (sequential) method** allocates the service departments one at a time, usually starting with the one that serves the other service departments most. Its costs go to the remaining service departments as well as to production, and once a department's costs are allocated, nothing comes back to it. A third method, the reciprocal method, recognizes all the services among service departments by solving simultaneous equations.
+
+Kodiak Corp.'s plant has two service departments. Maintenance costs \$100,000 and is allocated on maintenance hours: 1,000 for Personnel, 3,000 for Machining, and 1,000 for Assembly. Personnel costs \$60,000 and is allocated on employees: 10 in Maintenance, 20 in Machining, and 30 in Assembly.
+
+| Method | Machining | Assembly |
+|---|---:|---:|
+| Direct: Maintenance 3/4 and 1/4, Personnel 20/50 and 30/50 | \$99,000 | \$61,000 |
+| Step-down, Maintenance first | \$92,000 | \$68,000 |
+
+Under the step-down method, Maintenance sends \$20,000 (1,000 of its 5,000 hours) to Personnel, \$60,000 to Machining, and \$20,000 to Assembly. Personnel then allocates \$80,000, its own \$60,000 plus the \$20,000 it received, to Machining and Assembly alone, 20/50 and 30/50, or \$32,000 and \$48,000. Either way, all \$160,000 reaches the two production departments; the methods differ only in how it is split.
+
+<MultipleChoice>
+
+Sun Bear Co. builds custom display cases in two production departments, Fabrication and Finishing, supported by two service departments, Maintenance and Information Technology (IT). It allocates service department costs with the direct method. For Year 2, Maintenance's costs of \$120,000 are allocated on maintenance hours: 500 for IT, 2,700 for Fabrication, and 1,800 for Finishing. IT's costs of \$80,000 are allocated on help desk tickets: 40 from Maintenance, 60 from Fabrication, and 100 from Finishing. What total service department cost should Sun Bear allocate to Fabrication?
+
+- \$88,800
+  > This divides by each service department's total usage, including the other service department's (54% of Maintenance and 30% of IT). The direct method ignores service between service departments and divides by the production departments' usage alone, so all of the cost reaches production.
+- [o] \$102,000
+  > Fabrication used 2,700 of the 4,500 maintenance hours worked for production, 60% of \$120,000 or \$72,000, and sent 60 of the 160 production tickets, 37.5% of \$80,000 or \$30,000.
+- \$105,600
+  > This is the step-down method, starting with IT: IT sends \$16,000 to Maintenance, and Fabrication then gets 60% of Maintenance's \$136,000 plus 30% of IT's \$80,000. Sun Bear uses the direct method.
+- \$120,000
+  > This applies Fabrication's 60% share of maintenance hours to both service departments' costs. Each service department is allocated on its own base, and Fabrication sent only 37.5% of the production departments' help desk tickets.
+
+The direct method allocates each service department's costs to the production departments only, in proportion to their use. Maintenance: 2,700 ÷ (2,700 + 1,800) = 60%, so Fabrication gets \$72,000 and Finishing \$48,000. IT: 60 ÷ (60 + 100) = 37.5%, so Fabrication gets \$30,000 and Finishing \$50,000. Fabrication receives \$102,000 and Finishing \$98,000, which accounts for all \$200,000. The 500 hours Maintenance worked for IT and the 40 tickets Maintenance sent to IT are ignored.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Co. builds custom boats in two production departments, Hull and Rigging, supported by two service departments, Personnel and Maintenance. It uses the step-down method and allocates Personnel first. Personnel's costs of \$40,000 are allocated on employees: 20 in Maintenance, 30 in Hull, and 50 in Rigging. Maintenance's own costs of \$152,000 are allocated on maintenance hours: 1,000 for Personnel, 3,000 for Hull, and 2,000 for Rigging. What total service department cost should Cub allocate to the Hull Department?
+
+- \$92,000
+  > This spreads Maintenance's \$160,000 over all 6,000 maintenance hours, including Personnel's 1,000, which gives Hull only half. Personnel's costs are already allocated, and under the step-down method nothing comes back to it, so Maintenance's costs go to Hull and Rigging alone.
+- \$103,200
+  > This allocates only Maintenance's own \$152,000 and leaves out the \$8,000 it received from Personnel in the first step. Maintenance passes on everything it holds, \$160,000.
+- \$106,200
+  > This is the direct method, which ignores the service Personnel gives Maintenance: Hull gets 30/80 of Personnel's \$40,000 (\$15,000) and 60% of Maintenance's \$152,000 (\$91,200).
+- [o] \$108,000
+  > Hull gets 30% of Personnel's \$40,000, or \$12,000, and 60% of Maintenance's \$160,000 after the first step, or \$96,000.
+
+In the first step, Personnel's \$40,000 is allocated on the 100 employees outside Personnel: \$8,000 to Maintenance (20%), \$12,000 to Hull (30%), and \$20,000 to Rigging (50%). In the second step, Maintenance has \$152,000 + \$8,000 = \$160,000 to allocate, and it goes to Hull and Rigging on their 5,000 hours: \$96,000 and \$64,000. Hull receives \$12,000 + \$96,000 = \$108,000 and Rigging \$84,000, which accounts for all \$192,000.
+
+</MultipleChoice>
+
 ---
 
 ## Process Costing {/* #process-costing */}
@@ -681,6 +792,106 @@ The two methods account for the same physical units and the same total cost; the
 
 </MultipleChoice>
 
+### Spoiled Units in Process Costing {/* #spoiled-units-in-process-costing */}
+
+Some units fail inspection and are scrapped. Process costing splits this **spoilage** into two kinds. **Normal spoilage** is what an efficient process produces anyway, such as the few gallons lost each time a line starts up. It is part of the cost of making good units, so its cost is added to the cost of the good units that pass inspection. **Abnormal spoilage** is spoilage beyond that level, from a machine breakdown or careless work. It is not part of what a good unit should cost, so U.S. GAAP charges it to expense in the period as a loss rather than carrying it in inventory.
+
+Spoilage is identified at the inspection point. Spoiled units count in equivalent units for the work done on them up to that point, and normal spoilage is usually stated as a percentage of the good units that pass inspection. When inspection is at the end of the process, spoiled units are complete, and units still in process have not been inspected, so all of the normal spoilage cost goes to the units completed.
+
+Polar Inc.'s Freezing Department inspects gallons at the end of its process and expects spoilage of 2% of the good gallons. In August, 20,000 gallons reached inspection: 19,000 passed and 1,000 were spoiled. Normal spoilage is 2% × 19,000 = 380 gallons, and the other 620 are abnormal. August's cost per equivalent unit, transferred-in cost and conversion together, was \$20.00, and every spoiled gallon is complete:
+
+| Assignment of costs | Amount |
+|---|---:|
+| Good gallons: 19,000 × \$20.00 | \$380,000 |
+| Normal spoilage: 380 × \$20.00 | \$7,600 |
+| **Transferred to Finished Goods (\$20.40 per good gallon)** | **\$387,600** |
+| Abnormal spoilage, a loss: 620 × \$20.00 | \$12,400 |
+
+```journal
+August 31
+Dr. Finished Goods[a] 387,600
+Dr. Loss from Abnormal Spoilage[lo] 12,400
+Cr. Work in Process (Freezing)[a] 400,000
+```
+
+<MultipleChoice>
+
+Grizzly Industries' Finishing Department inspects units at the end of its process and uses the weighted average method. Normal spoilage is 2.5% of the good units that pass inspection. In March, Year 2, 26,000 units reached inspection: 25,000 passed and 1,000 were spoiled. On March 31, another 3,000 units were in process, 40% complete. The department's cost per equivalent unit for March was \$12.00. What amount should Grizzly report as a loss from abnormal spoilage for March?
+
+- \$4,200
+  > This computes normal spoilage on all 26,000 units that reached inspection (650 units), which leaves only 350 abnormal. Normal spoilage is stated as a percentage of the good units, 25,000.
+- [o] \$4,500
+  > Normal spoilage is 2.5% × 25,000 = 625 units, so the other 375 spoiled units are abnormal, at \$12.00 each.
+- \$7,500
+  > This is the cost of the normal spoilage, 625 × \$12.00. Normal spoilage is added to the cost of the good units; only the spoilage beyond it is a loss.
+- \$12,000
+  > This charges all 1,000 spoiled units to the loss. The 625 units of normal spoilage are part of the cost of making good units and go with them to finished goods.
+
+Normal spoilage is 2.5% × 25,000 good units = 625 units, so abnormal spoilage is 1,000 - 625 = 375 units. Inspection is at the end, so every spoiled unit is complete and carries the full \$12.00: the loss is 375 × \$12.00 = \$4,500. The normal spoilage, 625 × \$12.00 = \$7,500, is added to the cost of the 25,000 good units. The 3,000 units in ending work in process have not reached inspection, so none of the spoilage cost goes to them.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' Assembly Department, the last step in its process, inspects units at the end of the process. Normal spoilage is 5% of the good units that pass inspection. In October, Year 2, 12,000 units passed inspection and 800 were spoiled. The department's cost per equivalent unit for October was \$15.00, and its October 31 work in process held \$21,000 of cost. What cost should the department transfer to Finished Goods for October?
+
+- \$180,000
+  > This transfers only the good units' own cost. Normal spoilage of 600 units, or \$9,000, is part of the cost of making them and goes with them to Finished Goods.
+- \$183,000
+  > This adds the 200 units of abnormal spoilage instead of the 600 units of normal spoilage. Abnormal spoilage is a loss of the period, not a cost of the good units.
+- [o] \$189,000
+  > The good units carry their own cost, 12,000 × \$15.00 = \$180,000, plus normal spoilage of 5% × 12,000 = 600 units at \$15.00, or \$9,000.
+- \$192,000
+  > This adds all 800 spoiled units to the good units. Only the 600 units of normal spoilage are a product cost; the other 200 are abnormal and go to a loss.
+
+Normal spoilage is 5% × 12,000 = 600 units, and the other 200 spoiled units are abnormal. The cost transferred to Finished Goods is (12,000 + 600) × \$15.00 = \$189,000, or \$15.75 per good unit. Abnormal spoilage, 200 × \$15.00 = \$3,000, is charged to a loss. Ending work in process has not reached inspection, so its \$21,000 is not affected.
+
+</MultipleChoice>
+
+### Joint Products and By-Products {/* #joint-products-and-by-products */}
+
+Some processes make several products from one input at once. A dairy separates raw milk into cream and skim milk; a refinery gets gasoline and diesel from the same crude. Products that come out of one process together, each with significant value, are **joint products**. They become separately identifiable at the **split-off point**. The costs incurred up to that point, the **joint costs**, benefit all the products and cannot be traced to any one of them, so for inventory costing they are allocated. Costs incurred after split-off to process one product further are **separable costs** and belong to that product alone.
+
+Joint costs are allocated in one of three ways: by **physical units** (pounds or gallons), by **relative sales value at split-off**, or, when a product has no market at split-off, by **net realizable value (NRV)**, its final sales value less its separable costs. Suppose Polar Inc. spends \$60,000 to separate milk into 2,000 gallons of cream and 8,000 gallons of skim milk. It spends \$10,000 to process the cream into a mix that sells for \$100,000, an NRV of \$90,000, and sells the skim milk at split-off for \$30,000. By NRV, cream receives \$60,000 × 90/120 = \$45,000 of joint cost and skim milk \$15,000. By physical units, cream would receive \$12,000 and skim milk \$48,000, more than it sells for, which is why value-based methods are preferred when the products' values differ.
+
+A **by-product** has a small sales value compared with the main products. Under the **production method**, its NRV is recorded as inventory when it is produced and deducted from the joint cost, and only the rest is allocated to the main products. Under the **sales method**, nothing is recorded until it is sold, and its net proceeds are reported as other income or a reduction of cost of goods sold.
+
+Joint costs are sunk by the time the products split off, so they play no part in deciding whether to sell a product at split-off or process it further. Process it further only if the added revenue exceeds the separable costs.
+
+<MultipleChoice>
+
+Panda Industries makes two joint products, Alpha and Beta, in one process. In Year 2 the joint process cost \$250,000 and yielded 4,000 pounds of Alpha and 6,000 pounds of Beta, neither of which can be sold at the split-off point. Panda processed Alpha further at a cost of \$80,000 and sold it for \$320,000, and processed Beta further at a cost of \$20,000 and sold it for \$180,000. Its selling and administrative expenses were \$45,000. Panda allocates joint costs by the net realizable value method and had no inventories at the start or end of the year. What gross profit should Panda report on Alpha for Year 2?
+
+- \$80,000
+  > This allocates the joint cost by final sales value, so Alpha receives 64% (\$320,000 ÷ \$500,000), or \$160,000. The NRV method first deducts each product's separable costs.
+- [o] \$90,000
+  > Alpha's NRV is \$240,000 of the \$400,000 total, so it receives 60% of the joint cost, \$150,000. Its gross profit is \$320,000 - \$150,000 - \$80,000.
+- \$140,000
+  > This allocates the joint cost by pounds, so Alpha receives 40%, or \$100,000. Panda uses the NRV method, which weighs the products by value.
+- \$170,000
+  > This leaves out Alpha's \$80,000 of separable costs. Costs incurred after split-off to process Alpha further are part of Alpha's cost of goods sold.
+
+The NRVs are \$320,000 - \$80,000 = \$240,000 for Alpha and \$180,000 - \$20,000 = \$160,000 for Beta, \$400,000 in all. Alpha receives \$250,000 × 240/400 = \$150,000 of joint cost and Beta \$100,000. Alpha's cost of goods sold is \$150,000 + \$80,000 = \$230,000, so its gross profit is \$320,000 - \$230,000 = \$90,000; Beta's is \$180,000 - \$120,000 = \$60,000. Selling and administrative expenses are deducted after gross profit. The allocation method changes how the total gross profit of \$150,000 is split, not the total.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sun Bear Co.'s joint process cost \$120,000 in June, Year 2, and yielded two main products and a by-product. Product M, 7,000 pounds, had a sales value at split-off of \$100,000, and Product N, 3,000 pounds, had a sales value at split-off of \$60,000. The by-product, a residue, will sell for \$8,000 after \$2,000 of selling and delivery costs. Sun Bear records its by-product in inventory when it is produced and allocates the rest of the joint cost by relative sales value at split-off. How much joint cost should Sun Bear allocate to Product M for June?
+
+- \$70,000
+  > This deducts the by-product's full \$8,000 sales value from the joint cost. The production method deducts its net realizable value, \$8,000 less \$2,000 of costs to sell.
+- [o] \$71,250
+  > The joint cost less the by-product's \$6,000 NRV leaves \$114,000, and Product M has \$100,000 of the \$160,000 sales value at split-off, or 62.5%.
+- \$75,000
+  > This allocates the full \$120,000 with no deduction for the by-product, as the sales method would. Sun Bear records the by-product when it is produced, which reduces the joint cost.
+- \$79,800
+  > This allocates by pounds: 7,000 of the 10,000 pounds, or 70%. Sun Bear allocates by relative sales value at split-off.
+
+Under the production method, the by-product goes into inventory at its NRV, \$8,000 - \$2,000 = \$6,000, which reduces the joint cost to be allocated to \$120,000 - \$6,000 = \$114,000. By relative sales value at split-off, Product M receives \$114,000 × 100/160 = \$71,250 and Product N \$114,000 × 60/160 = \$42,750.
+
+</MultipleChoice>
+
 ---
 
 ## Activity-Based Costing (ABC) {/* #activity-based-costing-abc */}
@@ -838,6 +1049,46 @@ Which of the following companies would most likely benefit from replacing a sing
   > Products made in very different batch sizes consume setups and other batch-level activities in proportions far from their volumes, so a single volume-based rate distorts their costs.
 
 ABC earns its cost when overhead is a large share of total cost, when products consume activities in proportions that differ from their volumes (because of batch sizes, complexity, or the support they need), and when decisions such as pricing and product mix rely on product cost. A one-product company, a plant where overhead is small, or a plant whose products use every activity in proportion to volume would get about the same answer from a single rate.
+
+</MultipleChoice>
+
+### Activity-Based Costing for Customers {/* #activity-based-costing-for-customers */}
+
+The activity rates that cost products can also cost customers. **Customer profitability analysis** starts with the gross margin on each customer's purchases and subtracts the cost of the activities that customer causes: processing its orders, making its deliveries, answering its service calls. Two customers that buy the same amount can earn very different profits, because one orders in large, planned lots and the other in small rush orders. These are selling and administrative costs, so they never enter inventory. The analysis serves internal decisions about prices, minimum order sizes, and service levels.
+
+Polar Inc. sells ice cream to two grocery chains, Northway and Southway. Each buys \$500,000 a year, at a gross margin of \$150,000. Polar's customer activity rates are \$60 per order, \$150 per delivery, and \$50 per service call.
+
+| Customer profitability | Northway | Southway |
+|---|---:|---:|
+| Gross margin | \$150,000 | \$150,000 |
+| Orders: 50 and 400 at \$60 | (3,000) | (24,000) |
+| Deliveries: 50 and 300 at \$150 | (7,500) | (45,000) |
+| Service calls: 10 and 120 at \$50 | (500) | (6,000) |
+| **Customer profit** | **\$139,000** | **\$75,000** |
+
+Spreading the \$86,000 of customer costs in proportion to sales would charge each chain \$43,000 and make them look equally profitable. Activity-based costing shows that Southway's frequent small orders cost Polar \$64,000 more a year than Northway's. Polar might respond with a minimum order size, a delivery fee, or a discount for larger orders. Dropping Southway is another matter: it still earns \$75,000 after its activity costs, and some of those costs would not go away without it.
+
+<MultipleChoice>
+
+Moon Bear Outdoors sells camping gear to two retailers, Trailhead and Summit. In Year 2, each bought \$300,000 of goods at a gross margin of \$90,000. Moon Bear assigns its customer-related costs with activity-based costing:
+
+| Activity pool | Cost | Cost driver | Total driver volume |
+|---|---:|---|---:|
+| Order processing | \$30,000 | Orders | 600 |
+| Deliveries | 42,000 | Deliveries | 350 |
+
+Trailhead placed 100 orders and received 100 deliveries. Summit placed 500 orders and received 250 deliveries. Moon Bear's office rent of \$60,000 is not related to either customer. What was Summit's customer profit for Year 2?
+
+- [o] \$35,000
+  > Summit's 500 orders at \$50 cost \$25,000 and its 250 deliveries at \$120 cost \$30,000, so its profit is \$90,000 - \$55,000.
+- \$54,000
+  > This splits the \$72,000 of customer costs in proportion to sales, \$36,000 to each retailer. Activity-based costing assigns them by orders and deliveries, and Summit caused most of both.
+- \$65,000
+  > This charges Summit only for order processing (\$25,000) and leaves out its deliveries. Each activity the customer causes is charged at its own rate.
+- \$90,000
+  > This is Summit's gross margin, before the costs of serving it. Customer profitability analysis subtracts the activity costs the customer causes.
+
+The activity rates are \$30,000 ÷ 600 = \$50 per order and \$42,000 ÷ 350 = \$120 per delivery. Summit causes (500 × \$50) + (250 × \$120) = \$55,000 of activity cost, so its customer profit is \$90,000 - \$55,000 = \$35,000. Trailhead causes (100 × \$50) + (100 × \$120) = \$17,000, so it earns \$73,000 on the same sales. The office rent is not caused by either customer and is left unassigned.
 
 </MultipleChoice>
 
@@ -1029,6 +1280,46 @@ Absorption income rises with production even when sales do not, because each uni
 
 </MultipleChoice>
 
+### Normal Capacity and Abnormal Costs {/* #normal-capacity-and-abnormal-costs */}
+
+If fixed overhead were simply divided by the units made, a bad year would load each unit with more fixed overhead, and inventory would carry the cost of an idle plant. U.S. GAAP (ASC 330) prevents that. Fixed production overhead is allocated to units on the basis of the plant's **normal capacity**, the production expected on average over a number of periods under normal circumstances, allowing for planned maintenance. Actual production may be used if it approximates normal capacity. The fixed overhead per unit is not increased because production is abnormally low or the plant is idle; the **unallocated overhead** is expensed in the period it is incurred. When production is abnormally high, the fixed overhead per unit is decreased, so inventory is not carried above cost. For the same reason, abnormal amounts of idle facility expense, freight, handling costs, and spoilage are charged to expense in the current period rather than included in inventory.
+
+Kodiak Partners' normal capacity is 10,000 units a year, and its fixed overhead is \$200,000, so it inventories \$20 of fixed overhead per unit. Suppose a strike cuts Year 3 production to 6,000 units. The 6,000 units still carry \$20 each, \$120,000 in all, and the other \$80,000 is expensed in Year 3 as unallocated overhead, however many of the units are sold. Spreading the \$200,000 over 6,000 units, about \$33.33 each, would carry the cost of the strike forward in inventory. In an abnormally strong year of 12,500 units, the rate would instead fall to \$16 a unit, so that the units absorb no more than the \$200,000 actually incurred.
+
+<MultipleChoice>
+
+Panda Industries' plant has a normal capacity of 50,000 units a year, and its fixed manufacturing overhead is \$400,000 a year. In Year 2, an unusual equipment failure cut production to 40,000 units, an abnormally low level. Panda sold 36,000 units, and its variable manufacturing cost was \$12 a unit. It had no inventory at the start of Year 2. Under U.S. GAAP, how much fixed manufacturing overhead should Panda expense in Year 2?
+
+- \$288,000
+  > This expenses only the fixed overhead in the 36,000 units sold, at \$8 each. The \$80,000 that the 10,000 units not produced would have absorbed is unallocated overhead, expensed in Year 2.
+- \$360,000
+  > This spreads the \$400,000 over the 40,000 units actually produced, \$10 each. When production is abnormally low, the rate per unit stays at the normal-capacity rate of \$8.
+- [o] \$368,000
+  > The 36,000 units sold carry \$8 each, \$288,000, and the \$80,000 of overhead not allocated to production is expensed as incurred.
+- \$400,000
+  > This expenses all of the year's fixed overhead, as variable costing would. Under absorption costing, the 4,000 units in ending inventory carry \$32,000 of it.
+
+The rate per unit is based on normal capacity: \$400,000 ÷ 50,000 = \$8. The 40,000 units produced absorb \$320,000, and the remaining \$80,000 is unallocated overhead, expensed in Year 2. Of the absorbed amount, the 36,000 units sold carry \$288,000 into cost of goods sold, and the 4,000 units in ending inventory carry \$32,000. The year's expense is \$288,000 + \$80,000 = \$368,000. The variable cost of \$12 a unit does not affect fixed overhead.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries reports under U.S. GAAP. Which of the following costs should Grizzly include in the cost of its inventory?
+
+- Air freight to rush materials after a purchasing error
+  > Freight caused by an error is an abnormal amount of freight, which is charged to expense in the current period rather than included in inventory.
+- Materials ruined in an unusual machine breakdown
+  > Materials wasted in an unusual breakdown are abnormal spoilage, which is a current-period loss, not part of the cost of good units.
+- Depreciation on a plant idled for months by a strike
+  > Depreciation of a plant that a strike has idled is idle facility expense. Fixed overhead per unit is not increased for abnormally low production, so the cost is expensed as unallocated overhead.
+- [o] Freight on materials bought from its usual supplier
+  > Normal freight on materials is a cost of bringing them to the plant, so it is part of the cost of the materials and of the products made from them.
+
+Inventory includes the costs normally incurred to bring goods to their present condition and location, such as the materials themselves and the usual freight to receive them. Under ASC 330, abnormal amounts of freight, handling costs, spoilage, and idle facility expense are charged to expense in the current period, and fixed overhead per unit is not increased because production is abnormally low. Rush freight after an error, materials ruined in an unusual breakdown, and depreciation on a plant idled by a strike are all abnormal costs.
+
+</MultipleChoice>
+
 ---
 
 ## Comparing the Methods {/* #comparing-the-methods */}
@@ -1057,6 +1348,31 @@ Panda Industries issues financial statements under U.S. GAAP to its lenders. Int
   > GAAP requires absorption costing in external statements, and variable costing, which expenses fixed overhead as incurred, gives an income that moves only with sales.
 
 What to inventory is a separate choice from how costs are accumulated and how overhead is assigned, and a company can make it differently for different purposes. External statements under GAAP must use absorption costing, which inventories fixed manufacturing overhead. Internal reports often use variable costing, whose income depends on sales rather than production, so a plant manager cannot raise reported income by overproducing.
+
+</MultipleChoice>
+
+### Operation Costing {/* #operation-costing */}
+
+Some products are made in batches that differ in their materials but go through the same standard operations. A clothing maker cuts and sews every jacket the same way, but a wool jacket and a nylon one use very different cloth, and only some jackets are waterproofed. **Operation costing** is the hybrid built for this. Like job order costing, it traces direct materials to each batch, or work order, because materials differ from batch to batch. Like process costing, it accumulates conversion costs (direct labor and overhead) by operation, computes one conversion cost per unit for each operation, and charges that amount to every unit that passes through the operation. A batch's cost is its own materials plus the conversion cost of each operation it goes through.
+
+Panda Industries makes jackets in batches. Its conversion cost per jacket is \$6 in Cutting, \$14 in Sewing, and \$5 in Waterproofing. A batch of 500 rain jackets uses \$15,000 of materials and goes through all three operations, so it costs \$15,000 + 500 × (\$6 + \$14 + \$5) = \$27,500, or \$55 a jacket. A batch of 500 fleece jackets uses \$10,000 of materials and skips Waterproofing, so it costs \$10,000 + 500 × (\$6 + \$14) = \$20,000, or \$40 a jacket.
+
+Process costing would average the two batches at \$47.50 a jacket, hiding the differences in materials and operations. Job order costing would track the labor and overhead on each batch separately, more record keeping than identical operations need.
+
+<MultipleChoice>
+
+Moon Bear Outdoors makes tents in batches and uses operation costing. Its conversion costs per tent are \$8 in Cutting, \$20 in Sewing, and \$6 in Seam Sealing. In March, Year 2, Batch 41, 200 backpacking tents, used \$9,000 of materials and went through all three operations. Batch 42, 300 family tents, used \$12,000 of materials and went through Cutting and Sewing only. Moon Bear's selling costs are \$5 per tent sold. What is the cost of one tent in Batch 42?
+
+- [o] \$68.00
+  > Batch 42's own materials are \$12,000 ÷ 300 = \$40 a tent, and its two operations add \$8 + \$20 = \$28 of conversion cost.
+- \$70.00
+  > This averages the materials of both batches, \$21,000 ÷ 500 = \$42 a tent. Operation costing traces materials to each batch because they differ from batch to batch.
+- \$72.40
+  > This averages all the costs of both batches over all 500 tents, as process costing would. Operation costing keeps each batch's materials and operations separate.
+- \$74.00
+  > This also charges Seam Sealing's \$6 to Batch 42. A batch is charged only for the operations it goes through.
+
+Under operation costing, Batch 42 carries its own materials, \$12,000, plus the conversion cost of the two operations it went through, 300 × (\$8 + \$20) = \$8,400. That is \$20,400, or \$68.00 a tent. Batch 41 costs \$9,000 + 200 × (\$8 + \$20 + \$6) = \$15,800, or \$79.00 a tent. Selling costs are period costs and are not part of the tents' cost.
 
 </MultipleChoice>
 
@@ -1116,3 +1432,207 @@ What to inventory is a separate choice from how costs are accumulated and how ov
 8. (a) **Job order**: each engagement is distinct and its costs, mainly staff hours, are tracked by client. (b) **Process**: identical units in continuous production. (c) **Job order**: each ferry is a separate contract. (d) **Process**: paint is mixed in continuous batches of identical product.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Kodiak Corp. builds custom trailers and applies manufacturing overhead to jobs at \$25 per direct labor hour. Its records for Year 2 show:
+
+| Item | Amount |
+|---|---:|
+| Direct materials used | \$300,000 |
+| Direct labor (10,000 hours) | 200,000 |
+| Actual manufacturing overhead | 262,000 |
+| Work in process, January 1 | 40,000 |
+| Work in process, December 31 | 55,000 |
+| Finished goods, January 1 | 80,000 |
+| Finished goods, December 31 | 65,000 |
+| Selling and administrative expenses | 90,000 |
+
+Kodiak closes over- or underapplied overhead to cost of goods sold. What amount should Kodiak report as cost of goods sold for Year 2?
+
+- \$732,000
+  > This subtracts the \$15,000 decrease in finished goods from cost of goods manufactured. Finished goods fell because more was sold than was finished, so the decrease adds to cost of goods sold.
+- \$738,000
+  > This treats the \$12,000 balance as overapplied and subtracts it. Actual overhead of \$262,000 exceeded the \$250,000 applied, so overhead was underapplied.
+- \$750,000
+  > This is cost of goods sold before the overhead adjustment. Jobs were charged \$12,000 less overhead than Kodiak incurred, and closing that balance adds it to cost of goods sold.
+- [o] \$762,000
+  > Cost of goods manufactured is \$735,000 with applied overhead of \$250,000, cost of goods sold before adjustment is \$750,000, and the \$12,000 of underapplied overhead raises it to \$762,000.
+
+Applied overhead is 10,000 hours × \$25 = \$250,000. Cost of goods manufactured is \$40,000 + \$300,000 + \$200,000 + \$250,000 - \$55,000 = \$735,000, and cost of goods sold before adjustment is \$735,000 + \$80,000 - \$65,000 = \$750,000. Actual overhead of \$262,000 exceeds applied overhead by \$12,000, an underapplied balance that is closed to cost of goods sold: \$750,000 + \$12,000 = \$762,000. Selling and administrative expenses are period costs and never enter the inventory accounts.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries applies manufacturing overhead with a predetermined rate per direct labor hour, set at the start of the year from its estimates of overhead and direct labor hours. Which of the following, by itself, would cause Panda's overhead to be overapplied at year-end?
+
+- [o] Actual hours above the estimate, with overhead as estimated
+  > Each extra hour applies another hour's worth of the rate, so applied overhead exceeds the estimate, while actual overhead equals it. Applied overhead above actual overhead is overapplied.
+- Actual overhead above the estimate, with hours as estimated
+  > With hours as estimated, applied overhead equals the estimate, so overhead spent above the estimate exceeds the amount applied. The balance is underapplied.
+- Actual hours below the estimate, with overhead as estimated
+  > Fewer hours apply less than the estimated overhead, while actual overhead equals the estimate, so the balance is underapplied.
+- Actual overhead and actual hours both equal to the estimates
+  > When both match the estimates, applied overhead equals actual overhead, and there is no balance to close.
+
+Applied overhead is the predetermined rate times actual hours, so it rises and falls with hours, while actual overhead is whatever was spent. Overhead is overapplied when applied overhead exceeds actual overhead. If overhead comes in as estimated and hours exceed the estimate, applied overhead exceeds the estimate, which is also actual overhead, so the balance is overapplied. Overhead above the estimate, or hours below it, each make the balance underapplied.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. builds custom cabinets in two production departments, Machining and Assembly, supported by two service departments, Maintenance and Personnel. It allocates service department costs with the direct method and then computes a rate for each production department. For Year 2, Maintenance's \$120,000 of cost is allocated on maintenance hours: 2,000 for Personnel, 4,000 for Machining, and 2,000 for Assembly. Personnel's \$50,000 is allocated on employees: 10 in Maintenance, 20 in Machining, and 30 in Assembly. Assembly's own estimated overhead is \$300,000, and it applies overhead on 20,000 estimated direct labor hours. Job 75 used 80 machine hours in Machining and 120 direct labor hours in Assembly. How much Assembly Department overhead should Grizzly apply to Job 75?
+
+- \$1,800
+  > This uses Assembly's own overhead alone, \$300,000 ÷ 20,000 = \$15 an hour. Service department costs are product costs too, and they reach jobs through the production departments' rates.
+- \$2,040
+  > This adds only Maintenance's \$40,000 to Assembly's overhead and leaves out Personnel. Assembly also receives 30 of the 50 production employees' share of Personnel's cost, \$30,000.
+- \$2,130
+  > This divides by each service department's total usage, including the other service department's, so Assembly gets 25% of Maintenance's cost and 50% of Personnel's. The direct method uses the production departments' usage alone.
+- [o] \$2,220
+  > Assembly receives \$40,000 from Maintenance (2,000 of 6,000 hours) and \$30,000 from Personnel (30 of 50 employees), so its rate is \$370,000 ÷ 20,000 = \$18.50, and 120 hours × \$18.50 = \$2,220.
+
+Under the direct method, Maintenance's cost is allocated on the 6,000 hours worked for the production departments, so Assembly gets 2,000/6,000 × \$120,000 = \$40,000. Personnel's cost is allocated on the 50 production employees, so Assembly gets 30/50 × \$50,000 = \$30,000. Assembly's overhead is \$300,000 + \$40,000 + \$30,000 = \$370,000, or \$18.50 per direct labor hour, and Job 75 is charged 120 × \$18.50 = \$2,220 there. Its 80 machine hours are charged at Machining's own rate.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sun Bear Co.'s Pressing Department adds all materials at the start of the process and conversion costs evenly, and it uses the weighted average method. On April 1, Year 2, it had 2,000 units in process, 50% converted, carrying \$8,800 of materials cost and \$4,400 of conversion cost. In April it started 20,000 units and added \$101,200 of materials cost and \$166,600 of conversion cost. On April 30, 4,000 units were in process, 25% converted. What cost should the department transfer out for April?
+
+- [o] \$252,000
+  > The 18,000 units completed cost \$14.00 each: \$5.00 of materials (\$110,000 ÷ 22,000) and \$9.00 of conversion (\$171,000 ÷ 19,000).
+- \$265,200
+  > This adds the \$13,200 of beginning inventory cost to the units transferred out a second time. Weighted average already includes it in the cost per equivalent unit.
+- \$280,000
+  > This costs the 20,000 units started instead of the 18,000 completed. Of the units started, 4,000 are still in process.
+- \$281,000
+  > This transfers out all the costs to account for and leaves nothing in ending work in process, which holds \$29,000.
+
+The department completed 2,000 + 20,000 - 4,000 = 18,000 units. Weighted average equivalent units are 18,000 + 4,000 = 22,000 for materials and 18,000 + (4,000 × 25%) = 19,000 for conversion. The costs per equivalent unit are (\$8,800 + \$101,200) ÷ 22,000 = \$5.00 and (\$4,400 + \$166,600) ÷ 19,000 = \$9.00. Units transferred out cost 18,000 × \$14.00 = \$252,000, and ending work in process holds (4,000 × \$5.00) + (1,000 × \$9.00) = \$29,000, which accounts for all \$281,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries' Plating Department adds conversion costs evenly. On June 1, Year 2, it had 10,000 units in process that were 30% complete as to conversion, and on June 30 it had 8,000 units in process that were 60% complete. Its equivalent units of conversion for June under the weighted average method were 52,000. How many equivalent units of conversion did the department produce in June under the FIFO method?
+
+- [o] 49,000
+  > FIFO equivalent units are the weighted average count less the work already in beginning inventory when June began, 10,000 × 30% = 3,000.
+- 52,000
+  > This is the weighted average count, which includes the 3,000 equivalent units of work done on beginning inventory in May. FIFO counts only June's work.
+- 55,000
+  > This adds the 3,000 equivalent units done in May instead of subtracting them. They are in the weighted average count, but they are not June's work.
+- 59,000
+  > This adds the 7,000 equivalent units needed to finish the beginning units. The weighted average count already includes that work, as part of the units completed.
+
+Weighted average counts all the work in the units completed and in ending work in process, including the 10,000 × 30% = 3,000 equivalent units done on beginning inventory in May. FIFO counts only June's work, so it is 52,000 - 3,000 = 49,000. As a check, the department completed 52,000 - (8,000 × 60%) = 47,200 units, and FIFO's count is 7,000 to finish the beginning units, plus 37,200 started and completed, plus 4,800 in ending work in process, or 49,000. Ending work in process enters both counts the same way.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Co.'s Tinting Department uses the weighted average method, adds conversion costs evenly, and inspects units at the end of the process. In May, Year 2, 9,000 units passed inspection and 500 were spoiled. Normal spoilage is 4% of the good units. On May 31, 1,000 units were in process, 40% complete as to conversion. How many equivalent units of conversion did the department have for May?
+
+- 9,400
+  > This leaves out the 500 spoiled units. They received all of their conversion before they failed inspection, so they count in equivalent units.
+- 9,500
+  > This leaves out ending work in process. The 1,000 units in process are 40% converted, which is 400 equivalent units.
+- 9,600
+  > This counts the spoiled units at 40%, the completion of ending work in process. Inspection is at the end of the process, so the spoiled units were complete.
+- [o] 9,900
+  > The 9,000 good units and the 500 spoiled units are complete, and ending work in process holds 1,000 × 40% = 400 equivalent units.
+
+Spoiled units count in equivalent units for the work done on them up to the inspection point. With inspection at the end, they are complete: 9,000 + 500 + 400 = 9,900. The split between normal spoilage (4% × 9,000 = 360 units) and abnormal spoilage (140 units) decides where the spoiled units' cost goes, to the good units or to a loss, not how many equivalent units there are.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries uses activity-based costing. Its rates are \$600 per setup and \$150 per inspection, both batch-level activities, and \$20 per machine hour. Each unit of Product Q needs 0.25 machine hours. Grizzly makes 12,000 units of Product Q a year in batches of 300, with one setup and one inspection per batch, and it plans to make the same 12,000 units in batches of 1,200. Assuming batch-level costs change with the number of batches, by what amount, if any, would the overhead assigned to Product Q decrease?
+
+- \$0
+  > This treats all the overhead as driven by volume. The units and machine hours stay the same, but batch-level costs fall with the number of batches.
+- \$18,000
+  > This counts only the setups saved (30 × \$600). Each batch also needs an inspection, another \$150 of batch-level cost.
+- [o] \$22,500
+  > The number of batches falls from 40 to 10, and each batch saved removes \$600 of setup cost and \$150 of inspection cost: 30 × \$750.
+- \$30,000
+  > This removes the batch-level cost of all 40 batches. The 10 larger batches still need a setup and an inspection each.
+
+Batch-level costs depend on the number of batches, not the number of units. Product Q now takes 12,000 ÷ 300 = 40 batches, and in batches of 1,200 it would take 10. The 30 batches saved each remove \$600 + \$150 = \$750, a decrease of \$22,500. Machining cost is unit-level: 12,000 × 0.25 × \$20 = \$60,000 either way.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. builds custom furniture. It has replaced its plantwide rate of \$15 per direct labor hour with activity-based rates: \$250 per setup, \$80 per design engineering hour, and \$30 per machine hour. Job 512, an order for 20 dining tables, used \$6,000 of direct materials and 200 direct labor hours at \$20 an hour. It needed 3 setups, 10 design engineering hours, and 40 machine hours. What is the cost of one table in Job 512?
+
+- [o] \$637.50
+  > Overhead is (3 × \$250) + (10 × \$80) + (40 × \$30) = \$2,750, and with \$6,000 of materials and \$4,000 of labor the job costs \$12,750, or \$637.50 a table.
+- \$650.00
+  > This applies the old plantwide rate, 200 hours × \$15 = \$3,000. Bear Co. now applies overhead with activity rates.
+- \$850.00
+  > This charges a setup for each of the 20 tables, as if setups were a unit-level activity. A setup is done once per batch, and Job 512 needed 3.
+- \$877.50
+  > This applies the \$30 machine hour rate to the job's 200 direct labor hours. Each activity rate is applied to its own driver, and the job ran 40 machine hours.
+
+The job cost sheet collects the actual direct costs and the overhead applied at each activity rate. Direct materials are \$6,000 and direct labor is 200 × \$20 = \$4,000. Overhead is \$750 for setups, \$800 for design engineering, and \$1,200 for machining, or \$2,750. The job costs \$12,750, or \$12,750 ÷ 20 = \$637.50 a table. The old plantwide rate would have charged \$3,000 of overhead, because Job 512 uses a lot of labor but few setups and little machine time.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries began Year 2 with no inventory. It produced 40,000 units and sold 32,000 at \$45 each. Variable manufacturing cost was \$18 a unit, fixed manufacturing overhead was \$240,000, variable selling and administrative cost was \$3 per unit sold, and fixed selling and administrative cost was \$90,000. What amounts should Panda report as contribution margin under variable costing and as gross margin under absorption costing, respectively?
+
+- \$768,000; \$576,000
+  > This gross margin also deducts the \$3 variable selling cost in cost of goods sold. Selling costs are period costs, deducted after gross margin.
+- [o] \$768,000; \$672,000
+  > Contribution margin deducts all variable costs, \$21 a unit, from the \$45 price. Gross margin deducts the absorption cost of \$24 a unit, \$18 plus \$6 of fixed overhead.
+- \$768,000; \$864,000
+  > This gross margin deducts only variable manufacturing cost, as the variable costing format does. Absorption cost of goods sold also carries \$6 a unit of fixed overhead.
+- \$864,000; \$672,000
+  > This contribution margin leaves out the \$3 variable selling cost. Contribution margin deducts every variable cost, whether manufacturing or selling.
+
+Sales are 32,000 × \$45 = \$1,440,000. Contribution margin deducts all variable costs: 32,000 × (\$18 + \$3) = \$672,000, leaving \$768,000. Under absorption costing, fixed overhead is \$240,000 ÷ 40,000 = \$6 a unit, so a unit costs \$24, cost of goods sold is 32,000 × \$24 = \$768,000, and gross margin is \$672,000. Fixed selling and administrative cost is deducted after both margins.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries' plant has a normal capacity of 20,000 units a year, and its fixed manufacturing overhead is \$400,000 a year. It had no inventory at the start of Year 2. A strike cut Year 2 production to 16,000 units, an abnormally low level, and Grizzly sold 13,000 units. Its Year 2 operating income under variable costing was \$300,000. What was Grizzly's Year 2 operating income under absorption costing, as U.S. GAAP applies it?
+
+- \$240,000
+  > This subtracts the \$60,000 deferred in ending inventory. Inventory grew, so absorption costing expenses less fixed overhead than variable costing, and its income is higher.
+- \$280,000
+  > This also deducts the \$80,000 of unallocated overhead. Variable costing income already reflects all \$400,000 of fixed overhead, so only the amount deferred in inventory separates the two incomes.
+- [o] \$360,000
+  > The 3,000 units in ending inventory carry \$20 each of fixed overhead at the normal-capacity rate, so absorption costing defers \$60,000 that variable costing expenses.
+- \$375,000
+  > This spreads the fixed overhead over the 16,000 units actually produced, \$25 each, and defers \$75,000. When production is abnormally low, the rate stays at the normal-capacity rate of \$20.
+
+The rate per unit is based on normal capacity: \$400,000 ÷ 20,000 = \$20. Production absorbs 16,000 × \$20 = \$320,000, and the other \$80,000 is unallocated overhead, expensed in Year 2. The 13,000 units sold carry \$260,000 into cost of goods sold, and the 3,000 units in ending inventory carry \$60,000. Absorption costing expenses \$260,000 + \$80,000 = \$340,000 of fixed overhead against variable costing's \$400,000, so its income is \$60,000 higher: \$360,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. prepares its internal reports under variable costing. In September, Year 2, its Freezing Department added direct labor of \$70,000, variable overhead of \$30,000, and fixed overhead of \$50,000, and its equivalent units of conversion under the FIFO method were 20,000. Transferred-in cost, measured under variable costing, was \$15.00 per equivalent unit. On September 30, Freezing had 4,000 gallons in process, 50% complete as to conversion. What amount should Polar's internal reports show for Freezing's September 30 work in process?
+
+- \$67,000
+  > This costs conversion at direct labor alone, \$3.50 per equivalent unit. Variable overhead is a product cost under variable costing too.
+- [o] \$70,000
+  > Each of the 4,000 gallons holds \$15.00 of transferred-in cost, \$60,000, and the 2,000 equivalent units of conversion cost \$5.00 each, \$10,000.
+- \$75,000
+  > This includes fixed overhead in conversion cost, \$7.50 per equivalent unit, as absorption costing does. Variable costing expenses fixed overhead as it is incurred.
+- \$80,000
+  > This counts the 4,000 gallons as fully converted. They are 50% complete, so they hold 2,000 equivalent units of conversion.
+
+Under variable costing, conversion cost includes only the variable costs: (\$70,000 + \$30,000) ÷ 20,000 = \$5.00 per equivalent unit. Transferred-in cost is treated like a material added at the start, so each gallon in process has all of it: 4,000 × \$15.00 = \$60,000. Conversion is 4,000 × 50% = 2,000 equivalent units at \$5.00, or \$10,000. Ending work in process is \$70,000. Under absorption costing, conversion would cost \$7.50 per equivalent unit, and ending work in process would be \$75,000.
+
+</MultipleChoice>
