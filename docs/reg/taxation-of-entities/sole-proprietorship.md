@@ -93,6 +93,58 @@ Jamie deducts \$3,000 + \$2,000 + (50% × \$400) + \$1,500 = \$6,700 on Schedule
 
 </MultipleChoice>
 
+#### Home office deduction {/* #home-office-deduction */}
+
+The table above allows a home office used regularly and exclusively for the business. The space must also be the owner's principal place of business, which includes a room where the owner does the business's administrative and management work if there is no other fixed location for it, or a place where the owner regularly meets clients. The owner then chooses between two methods each year.
+
+The **simplified method** allows \$5 per square foot of office space, up to 300 square feet, for a maximum of \$1,500. It replaces the actual expenses of the home, including depreciation, so an owner who itemizes deducts all of the mortgage interest and real estate taxes on Schedule A.
+
+The **regular method** deducts the business percentage (the office's square feet over the home's) of the actual expenses, on Form 8829, in a set order: first the business share of mortgage interest and real estate taxes, then operating expenses such as utilities, insurance, and repairs, and last depreciation on the home. Operating expenses and depreciation are allowed only up to the business's gross income less the business share of interest and taxes and the business's other expenses, and any amount disallowed carries forward to the next year. The simplified method has a similar income limit, but an amount it disallows is lost.
+
+> **Example:** Jamie's office is 200 of her home's 2,000 square feet. Under the simplified method she deducts 200 × \$5 = \$1,000. Under the regular method she would deduct 10% of her mortgage interest, real estate taxes, utilities, insurance, and depreciation, subject to the income limit.
+
+<MultipleChoice>
+
+Sarah operates Polar Co., a consulting business, as a sole proprietorship from an office in her home that she uses regularly and exclusively for the business and that is her principal place of business. The office is 400 square feet of her 2,000-square-foot home. For 2026 she pays mortgage interest of \$12,000, real estate taxes of \$6,000, and utilities and insurance of \$4,000 on the home, and Polar Co.'s gross income is far above its expenses. If Sarah uses the simplified method, what home office deduction may she take on Schedule C?
+
+- [o] \$1,500
+  > The simplified method allows \$5 per square foot for up to 300 square feet. Sarah's office is larger, so she deducts the \$1,500 maximum.
+- \$2,000
+  > This applies \$5 to all 400 square feet. The simplified method counts no more than 300 square feet.
+- \$4,400
+  > This applies the regular method's 20% business percentage to the home's expenses. The simplified method replaces those actual expenses with a flat rate.
+- \$5,100
+  > This adds the business share of the mortgage interest and real estate taxes (20% × \$18,000) to the simplified amount. Under the simplified method, those go on Schedule A instead.
+
+The simplified method allows \$5 per square foot of office space, counting no more than 300 square feet: \$5 × 300 = \$1,500. It takes the place of the actual home expenses, including depreciation, so Sarah deducts none of the interest, taxes, utilities, or insurance on Schedule C. If she itemizes, she deducts all of the mortgage interest and real estate taxes on Schedule A.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ana runs a bookkeeping business as a sole proprietorship from a home office that qualifies for the deduction, and she uses the regular method. For 2026, the business's gross income is \$6,000, and its expenses other than the home office are \$3,500. The business share of her home expenses is as follows:
+
+| Expense | Business share |
+|---|---:|
+| Mortgage interest and real estate taxes | \$2,000 |
+| Utilities, insurance, and repairs | 1,000 |
+| Depreciation on the home | 1,500 |
+
+What home office deduction may Ana take for 2026, and what amount carries forward to 2027, respectively?
+
+- \$2,500; \$0
+  > This applies the income limit but treats the disallowed amounts as lost, which is the simplified method's rule. Under the regular method, they carry forward.
+- [o] \$2,500; \$2,000
+  > The interest and taxes (\$2,000) come first. Only \$500 of income is left for the rest, so \$500 of operating expenses is allowed, and \$500 of operating expenses and \$1,500 of depreciation carry forward.
+- \$3,000; \$1,500
+  > This allows all of the operating expenses and limits only the depreciation. Operating expenses are also limited by the remaining income, and only \$500 remains.
+- \$4,500; \$0
+  > This ignores the income limit. Operating expenses and depreciation cannot create or increase a loss from the business.
+
+The limit for operating expenses and depreciation is the business's gross income less its other expenses and the business share of interest and taxes: \$6,000 - \$3,500 - \$2,000 = \$500. Ana deducts the \$2,000 of interest and taxes, then \$500 of the \$1,000 of operating expenses, and no depreciation, for a deduction of \$2,500 that brings the business to zero. The remaining \$500 of operating expenses and \$1,500 of depreciation, \$2,000 in all, carry forward to 2027.
+
+</MultipleChoice>
+
 ### Business meals and entertainment {/* #business-meals-and-entertainment */}
 
 Business meals are **50% deductible** when the meal has a clear business purpose, is not lavish, and the owner or an employee is present.
@@ -134,6 +186,48 @@ What total amount may Jamie deduct for these items on Schedule C?
   > This deducts every meal in full and excludes only the tickets. Client and travel meals are 50% deductible, and the on-premises lunches are not deductible at all.
 
 Client meals and meals while traveling are 50% deductible: \$1,500 + \$600 = \$2,100. A holiday party for all employees is fully deductible: \$2,500. Entertainment, such as sports tickets for clients, is never deductible, and from 2026 meals provided on the premises for the employer's convenience are not deductible either (§274(o)). The deduction is \$2,100 + \$2,500 = \$4,600.
+
+</MultipleChoice>
+
+#### Business gifts and recordkeeping {/* #business-gifts-and-recordkeeping */}
+
+Gifts to clients and customers are deductible, but only up to \$25 per recipient per year, however many gifts the recipient receives. Costs incidental to a gift, such as engraving, packaging, and shipping, do not count toward the \$25. Items that cost \$4 or less, have the business's name permanently imprinted, and are handed out widely, such as pens or calendars, are not treated as gifts at all and are fully deductible, as are signs and display racks given to a retailer to use on its premises.
+
+Travel, gifts, and the use of a car also face strict substantiation rules under §274(d). The owner needs adequate records, such as a log or account book kept at or near the time, showing the amount, the time and place, and the business purpose (for a gift, also the business relationship with the recipient). A receipt or other documentary evidence is also required for every lodging expense and for any other expense of \$75 or more. An estimate made later, however reasonable, does not meet these rules, and an expense that fails them is not deductible at all.
+
+> **Example:** Jamie sends each of 20 clients a holiday gift basket that costs \$40, plus \$6 to ship it. She deducts \$25 + \$6 = \$31 per client, or \$620.
+
+<MultipleChoice>
+
+Jamie operates Bear Co. as a sole proprietorship. In December 2026 she gives each of 10 clients a gift basket that costs \$60 and ships each basket for \$8. She also gives each of the same 10 clients a \$30 restaurant gift card. Separately, she hands out 300 wall calendars with Bear Co.'s name imprinted on them, which cost \$3 each. What amount may Jamie deduct for these items?
+
+- \$1,005
+  > This applies a single \$25 limit to all of the client gifts together. The limit is \$25 for each recipient, so each of the 10 clients supports its own \$25.
+- \$1,150
+  > This counts the shipping toward the \$25 limit. Incidental costs such as shipping and packaging are deductible in addition to the \$25.
+- [o] \$1,230
+  > Each client's gifts are limited to \$25, plus the \$8 of shipping: \$33 × 10 = \$330. The imprinted calendars are fully deductible: \$900.
+- \$1,880
+  > This deducts every gift in full. Gifts to each client are limited to \$25 a year, however many the client receives.
+
+Business gifts are deductible up to \$25 per recipient per year. Each client received \$90 of gifts (\$60 + \$30), so each supports a \$25 deduction, plus the \$8 of shipping, which is an incidental cost outside the limit: 10 × \$33 = \$330. The calendars cost \$4 or less, carry the business's name, and were handed out widely, so they are not gifts at all, and all \$900 is deductible. Jamie deducts \$330 + \$900 = \$1,230.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sarah operates Polar Co. as a sole proprietorship. Each log entry described below was made when the expense was paid. Which of the following 2026 expenses is adequately substantiated for a deduction?
+
+- A \$180 hotel bill on a business trip, logged but with no receipt
+  > Lodging requires a receipt or other documentary evidence, whatever its amount, so a log entry alone is not enough.
+- Business miles estimated at year end, with no mileage log
+  > Car expenses need records made at or near the time showing the miles, dates, places, and business purpose. A later estimate is not enough, however reasonable.
+- A \$120 airline receipt, with no record of the trip's purpose
+  > The receipt shows the amount, time, and place, but travel also requires a record of its business purpose.
+- [o] A \$60 cab fare on a business trip, logged with its purpose
+  > An expense under \$75, other than lodging, needs no receipt. A log made at the time showing the amount, date, place, and business purpose substantiates it.
+
+Under §274(d), travel, gifts, and car expenses need adequate records, made at or near the time, of the amount, the time and place, and the business purpose. A receipt is also required for all lodging and for any other expense of \$75 or more. The \$60 cab fare, logged when it was paid, meets every requirement. The hotel bill lacks a receipt, the mileage lacks records made at the time, and the airfare lacks a business purpose, so none of them is deductible.
 
 </MultipleChoice>
 
@@ -296,6 +390,31 @@ Net earnings from self-employment are 92.35% of Schedule C net profit: \$80,000 
 
 Schedule C net profit from a qualified trade or business is **qualified business income**, so a sole proprietor may claim the §199A deduction of up to 20% of it on the same return. The deduction does not reduce net profit for SE tax purposes. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md).
 
+### Figuring QBI from Schedule C {/* #figuring-qbi-from-schedule-c */}
+
+For a sole proprietor, qualified business income is not simply Schedule C net profit. It is net profit reduced by the deductions attributable to the business that are taken elsewhere on the return: the deductible half of self-employment tax, the self-employed health insurance deduction, and contributions to a self-employed retirement plan such as a SEP. QBI also leaves out investment items, such as capital gains and interest not earned in the business, and any wages the owner earns as someone else's employee.
+
+Below the taxable income threshold at which the specified service trade or business and W-2 wage limits begin, the deduction is the lesser of 20% of QBI or 20% of taxable income before the QBI deduction, minus net capital gain. The deduction reduces taxable income but not AGI, and it does not reduce self-employment tax.
+
+> **Example:** Jamie's Schedule C shows net profit of \$100,000. She deducts \$7,065 for half of her SE tax and \$4,935 of self-employed health insurance. Her QBI is \$100,000 - \$7,065 - \$4,935 = \$88,000. If her taxable income before the deduction is \$120,000 with no capital gains, her deduction is the lesser of 20% × \$88,000 = \$17,600 or 20% × \$120,000 = \$24,000, so \$17,600.
+
+<MultipleChoice>
+
+Lee operates Cub Landscaping, a lawn care business, as a sole proprietorship. For 2026, its Schedule C net profit is \$80,000. Lee deducts \$5,652 for half of his self-employment tax, \$6,348 of self-employed health insurance, and an \$8,000 contribution to his SEP plan. He also earns \$3,000 of interest on a personal savings account. Lee and his spouse, who has wages, file jointly, and their taxable income before the QBI deduction is \$75,000, with no net capital gain, which is below the threshold at which the SSTB and W-2 wage limits begin. What is Lee's QBI deduction for 2026?
+
+- \$10,870
+  > This subtracts the full \$11,304 of self-employment tax. Only the deductible half reduces QBI.
+- [o] \$12,000
+  > QBI is \$80,000 - \$5,652 - \$6,348 - \$8,000 = \$60,000, and 20% of that is less than 20% of taxable income.
+- \$13,600
+  > This leaves the SEP contribution in QBI. Contributions to a self-employed retirement plan are attributable to the business, so they reduce QBI.
+- \$16,000
+  > This is 20% of Schedule C net profit. QBI is net profit reduced by the business-related deductions taken elsewhere on the return.
+
+Lee's QBI starts with \$80,000 of net profit and is reduced by the deductions attributable to the business that he takes as adjustments to income: half of his SE tax, his self-employed health insurance, and his SEP contribution. That leaves \$60,000. The savings account interest and his spouse's wages are not QBI. The deduction is the lesser of 20% × \$60,000 = \$12,000 or 20% × \$75,000 = \$15,000, so \$12,000.
+
+</MultipleChoice>
+
 ---
 
 ## Losses and hobby activities {/* #losses-and-hobby-activities */}
@@ -402,3 +521,108 @@ The sale is treated as a sale of each asset. The inventory's \$10,000 gain is or
 ## Bottom line {/* #bottom-line */}
 
 A sole proprietorship is easy to start and easy to report, but it offers no liability protection and no way to bring in investors. On the REG exam, expect Schedule C deductions, the meals rules, SE tax, the hobby rules, and the line between deductible and nondeductible expenses.
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Jamie operates Bear Co., a design studio, as a sole proprietorship and has no wages. Her 2026 records show \$60,000 of fees reported to her on Forms 1099-NEC, \$25,000 of fees from clients that issued no Form 1099, a used car worth \$5,000 that a client gave her in exchange for design work, \$10,000 of proceeds from a business loan, and \$20,000 of deductible business expenses. The Social Security wage base for 2026 is \$184,500. What is Jamie's 2026 self-employment tax?
+
+- \$4,945
+  > This is half of the self-employment tax, the part Jamie deducts as an adjustment to income. She owes the whole tax.
+- \$9,184
+  > This leaves out the car received in exchange for services. Property received in barter is income at its fair market value, and it is self-employment income too.
+- [o] \$9,891
+  > Net profit is \$60,000 + \$25,000 + \$5,000 - \$20,000 = \$70,000. SE tax is \$70,000 × 92.35% × 15.3%.
+- \$11,304
+  > This counts the \$10,000 of loan proceeds as income. Borrowed money must be repaid, so it is not income.
+
+Jamie's gross income includes every fee, whether or not a Form 1099 was issued, and the \$5,000 fair market value of the car received for her services, but not the loan proceeds: \$90,000. Less \$20,000 of expenses, net profit is \$70,000. Net earnings from self-employment are \$70,000 × 92.35% = \$64,645, below the wage base, so SE tax is \$64,645 × 15.3% = \$9,891. She deducts half, \$4,945, as an adjustment to income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Marcus operates Salmon Entertainment as a sole proprietorship. He uses 250 square feet of his home regularly and exclusively as his principal place of business and uses the simplified method for the home office. In 2026 he also pays the following, all adequately documented:
+
+| Item | Amount |
+|---|---:|
+| Meals with clients, with Marcus present | \$2,000 |
+| Basketball tickets for clients | 1,500 |
+| Gift baskets for 12 clients, \$50 each | 600 |
+| Dues to a professional association in his field | 400 |
+| Dues to a country club where he meets clients | 1,200 |
+
+Salmon Entertainment's gross income is far above its expenses. What total amount may Marcus deduct on Schedule C for the home office and these items?
+
+- \$1,950
+  > This disallows the client meals along with the tickets. Entertainment is not deductible, but business meals with clients remain 50% deductible.
+- \$2,550
+  > This disallows the professional association dues along with the country club dues. Only club dues are specifically disallowed; dues to professional and trade associations are ordinary business expenses.
+- \$2,650
+  > This disallows the gifts entirely. Business gifts are deductible up to \$25 per recipient per year.
+- [o] \$2,950
+  > Home office \$1,250 (250 × \$5), half of the meals \$1,000, gifts \$300 (12 × \$25), and the professional dues \$400.
+
+The simplified method gives 250 × \$5 = \$1,250 for the home office. Client meals are 50% deductible (\$1,000), entertainment such as basketball tickets is not deductible, and gifts are limited to \$25 for each of the 12 clients (\$300). Professional association dues are deductible (\$400), but country club dues are disallowed whatever their business use. The total is \$1,250 + \$1,000 + \$300 + \$400 = \$2,950.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sarah operates Polar Co. as a sole proprietorship and uses the accrual method. During 2026, the following occur:
+
+1. A client that owes Polar Co. \$10,000 for services, which Sarah included in income in 2025, settles its debts in bankruptcy for 70 cents on the dollar. Sarah charges off the \$3,000 that will not be paid.
+2. A \$5,000 loan Sarah made to a key supplier to keep it in business becomes wholly worthless.
+3. A \$2,000 personal loan Sarah made to a friend becomes wholly worthless.
+
+What amounts may Sarah deduct for 2026 as business bad debts on Schedule C and as a short-term capital loss on Schedule D, respectively?
+
+- \$5,000; \$2,000
+  > This allows no deduction for the receivable because it is only partly worthless. A business bad debt is deductible when it becomes wholly or partly worthless, to the extent charged off.
+- \$8,000; \$0
+  > This disallows the loan to the friend. A nonbusiness bad debt is deductible once it is wholly worthless, as a short-term capital loss.
+- [o] \$8,000; \$2,000
+  > The \$3,000 charged off and the \$5,000 supplier loan are business bad debts. The wholly worthless personal loan is a short-term capital loss.
+- \$10,000; \$0
+  > This treats the loan to the friend as a business bad debt. A personal loan is a nonbusiness bad debt, which never goes on Schedule C.
+
+Because Sarah uses the accrual method, the \$10,000 receivable was included in income and has basis, so the \$3,000 she charged off when it became partly worthless is a business bad debt. The supplier loan was made for a business reason, so its \$5,000 is a business bad debt as well, for \$8,000 on Schedule C. The \$2,000 personal loan is a nonbusiness bad debt; because it is wholly worthless, it is a \$2,000 short-term capital loss on Schedule D. Had it been only partly worthless, it would not be deductible yet.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ana operates Panda Cleaning, a cleaning service, as a sole proprietorship. For 2026, its Schedule C net profit is \$100,000, and Ana deducts \$7,065 for half of her self-employment tax; she has no other business-related adjustments. Her taxable income before the QBI deduction is \$80,000, which includes \$30,000 of net long-term capital gain from selling stock and is below the threshold at which the SSTB and W-2 wage limits begin. What is Ana's QBI deduction for 2026?
+
+- [o] \$10,000
+  > The taxable income limit binds: 20% × (\$80,000 - \$30,000 of net capital gain) is less than 20% of her \$92,935 of QBI.
+- \$12,587
+  > This subtracts the net capital gain from QBI: 20% × (\$92,935 - \$30,000). The capital gain was never part of QBI; it is subtracted from taxable income in computing the limit.
+- \$16,000
+  > This applies 20% to taxable income without first removing the net capital gain. The limit is 20% of taxable income minus net capital gain.
+- \$18,587
+  > This is 20% of QBI (\$100,000 - \$7,065 = \$92,935) with no limit. The deduction cannot exceed 20% of taxable income minus net capital gain.
+
+Ana's QBI is her net profit reduced by the deductible half of her SE tax: \$100,000 - \$7,065 = \$92,935, and 20% of that is \$18,587. The deduction cannot exceed 20% of taxable income before the deduction, minus net capital gain: 20% × (\$80,000 - \$30,000) = \$10,000. Her deduction is the lesser amount, \$10,000. The capital gain is taxed at its own rates and is never part of QBI.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Nora breeds and sells show dogs as a sole proprietorship and materially participates in the activity. Over the five years 2022 through 2026, the activity had net profits in 2022, 2024, and 2025 and net losses in 2023 and 2026, and no other facts show that she lacks a profit motive. In 2026 the activity has \$9,000 of income and \$12,000 of expenses. Nora's other income is \$150,000, and the at-risk and excess business loss limits do not restrict her. What amount of the 2026 expenses may Nora deduct?
+
+- \$0
+  > This treats the activity as a hobby, whose expenses are not deductible. A profit in 3 of the last 5 years creates a presumption that the activity is engaged in for profit.
+- \$3,000
+  > This deducts only the net loss. On Schedule C, all \$12,000 of expenses is deducted against the \$9,000 of income, which produces the \$3,000 net loss.
+- \$9,000
+  > This limits the expenses to the activity's income, as if the hobby rules allowed expenses up to hobby income. A business's expenses are deductible in full, even when they create a loss.
+- [o] \$12,000
+  > The activity is presumed to be a business, so all of its expenses are deducted on Schedule C, and the \$3,000 net loss offsets Nora's other income.
+
+The activity showed a profit in 3 of the 5 years ending with 2026, so it is presumed to be engaged in for profit, and nothing rebuts the presumption. It is therefore a business reported on Schedule C, not a hobby. Nora reports the \$9,000 of income and deducts all \$12,000 of expenses, and the \$3,000 net loss offsets her other income because she materially participates and neither the at-risk nor the excess business loss limit applies. Had the activity been a hobby, she would have reported the \$9,000 of income and deducted nothing.
+
+</MultipleChoice>

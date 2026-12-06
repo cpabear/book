@@ -78,6 +78,64 @@ An S corporation may have no more than 100 shareholders, and members of one fami
 
 </MultipleChoice>
 
+### Trusts as shareholders {/* #trusts-as-shareholders */}
+
+A trust is a separate taxpayer, so letting any trust own S corporation stock would open a way around the shareholder rules. Only a few kinds of trust can hold the stock, and for each the Code names who is treated as the shareholder:
+
+| Trust | Treated as the shareholder |
+|---|---|
+| Grantor trust, such as a revocable living trust | The grantor, who is taxed on the trust's income |
+| Trust that receives the stock under a will | The estate, but only for 2 years after the transfer |
+| Qualified subchapter S trust (QSST) | The one income beneficiary |
+| Electing small business trust (ESBT) | The trust, but each potential current beneficiary counts toward the 100-shareholder limit |
+
+A **QSST** may have only one income beneficiary, a U.S. citizen or resident, and must distribute all of its income to that beneficiary currently. The beneficiary elects QSST treatment and reports the S corporation items as if he or she owned the stock. An **ESBT** suits a trust with several beneficiaries or one that accumulates income. Its trustee makes the election, its beneficiaries must be individuals, estates, or certain charities, and the trust itself pays tax on its share of the S corporation's income at the highest rate that applies to trusts. For the 100-shareholder limit, every potential current beneficiary (anyone entitled to, or eligible at the trustee's discretion for, a distribution) counts, but a remainder beneficiary who can receive nothing yet does not. An IRA is not an eligible shareholder at all.
+
+> **Example:** Polar Co. has 80 unrelated individual shareholders. A QSST for Nora and an ESBT whose trustee may distribute income to any of three unrelated individuals also own stock. Polar has 80 + 1 + 3 = 84 shareholders.
+
+<MultipleChoice>
+
+Bear Co. is an S corporation. Each of the following wants to buy some of its stock. Where a trust's income beneficiary can elect QSST treatment, the beneficiary has done so, but no trust has made an ESBT election. Which of them can hold Bear's stock without terminating its election?
+
+- A trust that accumulates its income for two grandchildren
+  > A trust with two beneficiaries that accumulates income cannot be a QSST. It could qualify only as an ESBT, and its trustee has made no ESBT election.
+- A trust that pays all of its income to a nonresident alien
+  > A QSST's income beneficiary must be a U.S. citizen or resident. A nonresident alien cannot hold S stock directly or through a trust.
+- A traditional IRA that holds the stock for its owner
+  > An IRA is not one of the trusts allowed to hold S stock, even though its owner could hold the shares directly.
+- [o] A trust that pays all of its income to one U.S. citizen
+  > A trust with one income beneficiary who is a U.S. citizen or resident and receives all of the income currently can be a QSST, and the beneficiary has elected.
+
+Only a few kinds of trust can hold S stock: grantor trusts, trusts that receive stock under a will (for 2 years), QSSTs, and ESBTs. A QSST has one income beneficiary, a U.S. citizen or resident, who receives all of its income currently and elects QSST treatment, so the trust for one U.S. citizen qualifies. The accumulation trust could qualify only by electing ESBT status, the trust for a nonresident alien cannot qualify, and an IRA is not an eligible shareholder.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., an S corporation, has the following shareholders on December 31, 2026. No individual named or described is related to any other, and none of the trusts' grantors or beneficiaries owns stock directly.
+
+| Shareholder | Number |
+|---|---:|
+| Individuals who are U.S. citizens | 90 |
+| A revocable living trust whose grantor is living | 1 |
+| A QSST whose one income beneficiary has made the QSST election | 1 |
+| An ESBT whose trustee may distribute income or principal to any of 6 individuals, with 4 other individuals entitled to the remainder after those 6 die | 1 |
+
+How many shareholders does Grizzly have for purposes of the 100-shareholder limit?
+
+- 93
+  > This counts each trust as one shareholder. That is right for the grantor trust and the QSST, but each potential current beneficiary of an ESBT counts separately.
+- [o] 98
+  > The 90 individuals, the grantor, the QSST's income beneficiary, and the ESBT's 6 potential current beneficiaries: 90 + 1 + 1 + 6 = 98.
+- 99
+  > This counts the ESBT itself as well as its 6 potential current beneficiaries. For the 100-shareholder limit, the beneficiaries take the trust's place.
+- 102
+  > This also counts the ESBT's 4 remainder beneficiaries. Only beneficiaries who may receive distributions now count; the remainder beneficiaries can receive nothing yet.
+
+For the 100-shareholder limit, a grantor trust counts as its grantor, a QSST as its income beneficiary, and an ESBT as each of its potential current beneficiaries. Grizzly has 90 individuals, 1 grantor, 1 QSST beneficiary, and 6 ESBT beneficiaries, or 98 shareholders. Remainder beneficiaries of the ESBT do not count until they become eligible for distributions, so if the 6 current beneficiaries died and the 4 took their place, the count would fall to 96.
+
+</MultipleChoice>
+
 ---
 
 ## Election process {/* #election-process */}
@@ -327,6 +385,38 @@ Because Maya owns more than 2% of the stock, she is treated like a partner for f
 
 </MultipleChoice>
 
+#### Who is a more-than-2% shareholder {/* #who-is-a-more-than-2-shareholder */}
+
+The 2% test looks through the family and across the whole year. A person is a more-than-2% shareholder if he or she owns, or is treated as owning under the constructive ownership rules of §318, more than 2% of the stock on any day of the year (§1372(b)). Section 318 treats an individual as owning the stock owned by his or her spouse, children, grandchildren, and parents, but not by siblings or grandparents. So the son of a 40% shareholder who works for the corporation is a more-than-2% shareholder even though he owns no stock himself, and the health insurance premiums the corporation pays for him go into his W-2 wages. A shareholder who sold down to 1% in June is still a more-than-2% shareholder for that whole year. An employee who owns exactly 2%, with no relatives who own stock, is not, because the test is more than 2%; his premiums remain a tax-free fringe benefit.
+
+> **Example:** Lin owns 30% of Panda Industries. His daughter owns no stock but works for Panda, which pays \$6,000 of premiums for her under its health plan for employees. She is treated as owning Lin's 30%, so the \$6,000 is included in her W-2 wages, and she may deduct it as self-employed health insurance if she is not eligible for another employer's plan.
+
+<MultipleChoice>
+
+Polar Co., an S corporation, pays health insurance premiums under the plan it maintains for all of its employees. Ana owns 40% of Polar's stock, and unrelated individuals own the rest. In 2026, Polar pays premiums for the following employees:
+
+| Employee | Stock owned throughout 2026 | Premiums |
+|---|---|---:|
+| Ana | 40% | \$9,000 |
+| Ben, Ana's son | None | 7,000 |
+| Nora, Ana's sister | None | 6,000 |
+| Lee, who is unrelated to Ana | 2% | 5,000 |
+
+What total amount of these premiums must Polar include in the employees' W-2 wages?
+
+- \$9,000
+  > This includes only Ana's premiums. Ben is treated as owning his mother's 40% under the family attribution rules, so he is a more-than-2% shareholder too.
+- [o] \$16,000
+  > Ana owns 40%, and her son Ben is treated as owning her stock, so both are more-than-2% shareholders: \$9,000 + \$7,000.
+- \$21,000
+  > This also includes Lee's premiums. Lee owns exactly 2%, and only a shareholder who owns more than 2% is treated like a partner.
+- \$22,000
+  > This also includes Nora's premiums. The attribution rules reach a shareholder's spouse, children, grandchildren, and parents, but not her siblings.
+
+A more-than-2% shareholder is anyone who owns, directly or through §318 attribution, more than 2% of the stock on any day of the year. Ana owns 40%. Ben, her son, is treated as owning her shares. Nora, her sister, is not, because §318 does not attribute stock between siblings, and Lee's 2% is not more than 2%. Polar includes Ana's and Ben's premiums, \$16,000, in their W-2 wages; Nora's and Lee's premiums are tax-free fringe benefits.
+
+</MultipleChoice>
+
 ---
 
 ## Accumulated adjustments account (AAA) {/* #accumulated-adjustments-account-aaa */}
@@ -498,6 +588,37 @@ For an S corporation shareholder, only a loan the shareholder makes directly to 
 
 </MultipleChoice>
 
+#### Payments on a guarantee and back-to-back loans {/* #payments-on-a-guarantee-and-back-to-back-loans */}
+
+Two refinements of the guarantee rule come up often. First, a shareholder who actually pays on a guarantee, with his or her own money, gets debt basis for the amount paid. Signing the guarantee creates nothing, but once the shareholder pays the lender, the corporation owes the shareholder, who now stands in the lender's place as its creditor. The part of the loan the shareholder has not paid still adds nothing.
+
+Second, what matters is to whom the corporation owes the money, not where the money came from. If a shareholder borrows from a bank personally and lends the proceeds to the corporation, the corporation's debt runs to the shareholder, so the loan creates debt basis even though a bank supplied the cash. The reverse arrangement, a bank loan to the corporation that the shareholder guarantees, does not. A loan to the corporation from anyone else, such as a relative of the shareholder or another company the shareholder owns, creates no basis for the shareholder either.
+
+> **Example:** Grizzly Inc. owes a bank \$60,000, and Lee, its sole shareholder, guaranteed the loan. When Grizzly misses payments, Lee pays the bank \$25,000 from his savings. His debt basis increases by \$25,000; the \$35,000 that Grizzly still owes the bank adds nothing.
+
+<MultipleChoice>
+
+Lee owns all of the stock of Grizzly Inc., an S corporation, and had no debt basis at the start of 2026. During 2026, the following occur:
+
+1. Grizzly defaults on a \$100,000 bank loan that Lee had personally guaranteed, and Lee pays the bank \$30,000 from his own savings.
+2. Lee borrows \$40,000 from his own bank on a personal loan and lends the money to Grizzly in exchange for Grizzly's note payable to him.
+3. Lee's brother lends Grizzly \$25,000 in exchange for Grizzly's note payable to the brother.
+
+Before taking into account Grizzly's 2026 income or loss, what is Lee's debt basis at the end of 2026?
+
+- \$30,000
+  > This leaves out the \$40,000 Lee lent Grizzly because the money came from a bank. Grizzly owes Lee, so the loan creates debt basis.
+- \$40,000
+  > This leaves out the \$30,000 Lee paid on the guarantee. A guarantee alone creates no basis, but paying on it makes Lee the corporation's creditor for the amount paid.
+- [o] \$70,000
+  > Lee's payment on the guarantee (\$30,000) and his own loan to Grizzly (\$40,000) both leave Grizzly owing Lee.
+- \$95,000
+  > This also counts the brother's loan. Debt basis comes only from debt the corporation owes the shareholder himself, not a relative.
+
+An S corporation shareholder has debt basis only in debt the corporation owes directly to him. Lee's \$30,000 payment on the guarantee makes him Grizzly's creditor for that amount, and the \$40,000 he lent Grizzly is owed to him even though he borrowed it from his bank. The \$70,000 still owed to the bank on the guaranteed loan and the brother's \$25,000 loan add nothing. Lee's debt basis is \$30,000 + \$40,000 = \$70,000.
+
+</MultipleChoice>
+
 ### Losses limited to stock and debt basis {/* #losses-limited-to-stock-and-debt-basis */}
 
 A shareholder can deduct passed-through losses only up to **stock basis plus debt basis**. Losses first reduce stock basis to zero and then reduce debt basis. Any excess is **suspended** and carries forward indefinitely, to be used when basis is restored. When debt basis has been reduced, later net income restores **debt basis first**, before it increases stock basis.
@@ -535,6 +656,79 @@ Marcus owns 100% of Cub Entertainment, an S corporation. He lent Cub \$15,000 in
   > This puts the whole increase into debt basis. Debt basis is restored only up to the \$15,000 that losses took away, and the rest goes to stock basis.
 
 Cub's income items for 2027 total \$40,000 + \$3,000 = \$43,000, with nothing to subtract, so the net increase is \$43,000. Because losses reduced Marcus's debt basis, the net increase restores debt basis first, but only to its \$15,000 face amount. The remaining \$43,000 - \$15,000 = \$28,000 increases his stock basis. With his debt basis fully restored, a later repayment of the note would be a tax-free return of basis.
+
+</MultipleChoice>
+
+#### Allocating a loss that exceeds basis {/* #allocating-a-loss-that-exceeds-basis */}
+
+When a shareholder's losses and deductions for the year exceed his or her stock and debt basis, the limit does not fall on the ordinary loss first. The basis available is spread over all of the year's loss and deduction items in proportion to their size, separately stated items included: the ordinary loss, capital and §1231 losses, the §179 deduction, and charitable contributions. Each item is allowed in the ratio of total basis to total losses and deductions. The disallowed part of each item is suspended and keeps its character, so a suspended capital loss comes back in a later year as a capital loss, not as an ordinary loss. Nondeductible expenses are not part of the proration; they reduce basis before the losses, as the ordering table shows.
+
+> **Example:** Kodiak Inc. passes through to Derek, its sole shareholder, a \$30,000 ordinary loss and a \$10,000 long-term capital loss. Derek's stock and debt basis total \$20,000, half of the \$40,000 of losses. He deducts \$15,000 of the ordinary loss and \$5,000 of the capital loss. The other \$15,000 of ordinary loss and \$5,000 of capital loss are suspended.
+
+<MultipleChoice>
+
+Jamie owns all of the stock of Honey Security, an S corporation, and materially participates in its business. After adjusting for 2026 income items and distributions, her stock basis is \$18,000, and she has \$12,000 of debt basis from a loan she made directly to the corporation. For 2026, Honey Security passes through the following:
+
+| Item | Amount |
+|---|---:|
+| Ordinary business loss | \$36,000 |
+| Net §1231 loss | 12,000 |
+| Cash charitable contributions | 12,000 |
+
+Before the at-risk and passive activity limits, what amount of the ordinary business loss may Jamie deduct for 2026?
+
+- [o] \$18,000
+  > Jamie's \$30,000 of basis is half of the \$60,000 of losses and deductions, so half of the \$36,000 ordinary loss is allowed.
+- \$22,500
+  > This prorates the basis over the two losses but leaves out the charitable contributions: \$30,000 × \$36,000 ÷ \$48,000. Separately stated deductions share in the proration too.
+- \$30,000
+  > This applies all of Jamie's basis to the ordinary loss first. The basis limit is spread over all of the loss and deduction items in proportion to their size.
+- \$36,000
+  > This ignores the basis limit. Losses and deductions are deductible only up to stock basis plus debt basis, here \$30,000.
+
+Jamie's losses and deductions total \$36,000 + \$12,000 + \$12,000 = \$60,000, and her basis is \$18,000 + \$12,000 = \$30,000. The limit is allocated pro rata, so 50% of each item is allowed: \$18,000 of the ordinary loss, \$6,000 of the §1231 loss, and \$6,000 of the contributions. The other half of each is suspended, keeps its character, and carries forward until she has basis to absorb it.
+
+</MultipleChoice>
+
+#### Suspended losses after a sale or termination {/* #suspended-losses-after-a-sale-or-termination */}
+
+A suspended loss belongs to the shareholder personally and carries forward only while he or she still owns stock in the corporation. If the shareholder sells or gives away all of the stock, any loss still suspended is lost for good: it does not pass to the buyer or the donee, and it neither increases the seller's basis nor reduces the gain on the sale. The one exception is a transfer to a spouse, or to a former spouse incident to a divorce, where the suspended loss moves with the stock to the new owner.
+
+When the S election ends, the shareholder gets one last chance. Losses still suspended at the end of the last S year are treated as incurred on the last day of the **post-termination transition period**, which generally ends one year after the last day of the S year or, if later, on the due date (with extensions) of the last Form 1120-S. They are deductible then, but only up to the shareholder's **stock** basis on that day. Debt basis does not count, so a shareholder who wants the deduction contributes capital during the period rather than lending money.
+
+> **Example:** Derek's stock and debt basis in Kodiak Inc. are zero, and \$15,000 of his losses are suspended, when Kodiak's S election ends at the close of 2026. If he contributes \$10,000 to Kodiak's capital during 2027, he deducts \$10,000 of the suspended losses on December 31, 2027, the end of the period. The other \$5,000 is lost.
+
+<MultipleChoice>
+
+Derek bought all of the stock of Kodiak Inc., an S corporation, several years ago for \$50,000. Losses have since reduced his stock basis and debt basis to zero, and \$15,000 of losses remain suspended. On January 2, 2027, Derek sells all of his stock to Nora, an unrelated individual, for \$40,000. Kodiak has no income or loss for 2027 before the sale. What are Derek's recognized gain (loss) on the sale and the amount of the suspended losses he may deduct for 2027, respectively?
+
+- (\$10,000); \$0
+  > This measures the gain from Derek's original \$50,000 cost. Losses passed through over the years reduced his basis to zero, so the whole \$40,000 is gain.
+- \$25,000; \$0
+  > This adds the suspended losses back to basis, or nets them against the gain. Suspended losses do not increase basis; they are simply lost when the stock is sold.
+- [o] \$40,000; \$0
+  > Derek's basis is zero, so the \$40,000 price is all gain, and the suspended losses disappear with the sale.
+- \$40,000; \$15,000
+  > This frees the suspended losses on the sale, as a fully taxable disposition frees suspended passive activity losses. Losses suspended for lack of basis are personal to the shareholder and are lost when the stock is sold.
+
+Derek's stock basis is zero, so he recognizes a \$40,000 gain. Losses suspended under the basis limit carry forward only while the shareholder still owns stock. They do not transfer to Nora, they do not increase Derek's basis, and they are not freed by the sale. Only a transfer to a spouse, or to a former spouse incident to a divorce, would have carried them over to the new owner.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ana owns all of the stock of Polar Co., a calendar-year S corporation. On December 31, 2026, her stock basis and debt basis are both zero, and \$30,000 of losses are suspended. Polar's S election is revoked effective January 1, 2027, and Polar files its 2026 Form 1120-S by the original due date. During 2027, Ana contributes \$20,000 of cash to Polar's capital and lends Polar \$8,000 in exchange for a written note. What amount of the suspended losses may Ana deduct?
+
+- \$0
+  > This treats the suspended losses as lost when the election ends. They are treated as incurred on the last day of the post-termination transition period and are deductible up to stock basis on that day.
+- [o] \$20,000
+  > On December 31, 2027, the end of the post-termination transition period, Ana's stock basis is the \$20,000 she contributed, so \$20,000 of the losses is deductible.
+- \$28,000
+  > This counts the \$8,000 loan. After the election ends, suspended losses are deductible only up to stock basis; debt basis does not count.
+- \$30,000
+  > This deducts all of the suspended losses. They are deductible only up to Ana's stock basis at the end of the period, and the other \$10,000 is lost.
+
+Polar's last S year ended December 31, 2026. The post-termination transition period runs to the later of one year after that day (December 31, 2027) or the due date of the last S return (March 15, 2027), so it ends December 31, 2027. Ana's suspended losses are treated as incurred on that day, and she may deduct them up to her stock basis then: the \$20,000 she contributed. The \$8,000 loan does not help, because after the election ends the limit is stock basis alone, and the remaining \$10,000 of losses is lost.
 
 </MultipleChoice>
 
@@ -599,3 +793,139 @@ An S corporation suits a closely held business that wants liability protection, 
 ## Bottom line {/* #bottom-line */}
 
 An S corporation gives owners corporate liability protection without corporate-level income tax, but the election comes with strict eligibility limits. On REG, know the qualification and election rules, the termination triggers, the AAA computation and distribution ordering, the stock and debt basis rules (especially the direct-loan-only rule for debt basis), and the line between wages and distributions.
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co., a calendar-year S corporation, begins 2027 with 99 shareholders, all unrelated individuals who are U.S. citizens. Jamie, one of them, dies on March 1, 2027, and her shares pass to her estate. On August 1, 2027, the estate distributes the shares in equal parts to three of Jamie's friends, none of whom is related to another or already owns Bear stock. On what date does Bear's C corporation year begin?
+
+- January 1, 2027
+  > This reaches back to the start of the year, as a revocation filed by the 15th day of the 3rd month does. A disqualifying event ends the election on the day it occurs.
+- March 1, 2027
+  > This treats Jamie's death, or her estate, as disqualifying. An estate is an eligible shareholder and counts as one, so Bear still has 99 shareholders.
+- July 31, 2027
+  > This is the last day of Bear's S short year. The C corporation year begins the next day, the date of the disqualifying event.
+- [o] August 1, 2027
+  > The distribution replaces one shareholder, the estate, with three, giving Bear 101. The election ends that day, and the C corporation year begins.
+
+An estate is an eligible shareholder, so Jamie's death changes nothing: her estate takes her place, and Bear still has 99 shareholders. The estate's distribution to three unrelated friends replaces one shareholder with three, for 101, which breaks the 100-shareholder limit. The election terminates on the date of the disqualifying event, August 1, 2027. Bear's S short year runs from January 1 through July 31, its C short year from August 1 through December 31, and it generally cannot elect S status again for five years without IRS consent.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. converted from a C corporation to an S corporation in 2020 and still has accumulated E&P from its C corporation years. Its passive investment income exceeded 25% of its gross receipts in 2024, 2025, and 2026, and it expects the same in 2027. Its shareholders have not revoked the election. Which of the following describes Polar's S election?
+
+- [o] The election ends on January 1, 2027
+  > After three consecutive years of excess passive investment income with C corporation E&P, the election ends at the start of the fourth year.
+- The election ends on December 31, 2026
+  > This ends the election on the last day of the third year. It ends at the start of the following year, the fourth.
+- The election ends on January 1, 2028
+  > This waits for a fourth year of excess passive income. Three consecutive years are enough, and the election ends as the fourth begins.
+- The election continues, with a tax due
+  > The tax on excess net passive income applies in each year the test is failed, but it does not replace termination. After three consecutive years, the election ends.
+
+An S corporation with accumulated E&P from C corporation years loses its election if its passive investment income exceeds 25% of gross receipts for three consecutive tax years. Polar's third such year is 2026, so the election ends at the start of the fourth, January 1, 2027, and Polar is a C corporation for 2027. In each of the three years it also owed the tax on excess net passive income. A corporation that has always been an S corporation has no C corporation E&P and cannot lose its election this way.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Jamie owns all of the stock of Honey Security, an S corporation, and works for it full time. Its 2026 records show the following:
+
+| Item | Amount |
+|---|---:|
+| Gross profit | \$400,000 |
+| Wages to employees who own no stock | 120,000 |
+| Salary to Jamie (reasonable compensation) | 90,000 |
+| Health insurance premiums for Jamie, under the plan for all employees | 12,000 |
+| Health insurance premiums for the other employees, under the same plan | 18,000 |
+| MACRS depreciation | 30,000 |
+| Cash charitable contributions | 5,000 |
+| Distributions to Jamie | 50,000 |
+
+What amounts should Honey Security report as ordinary business income and as Jamie's wages in box 1 of her Form W-2, respectively?
+
+- \$80,000; \$102,000
+  > This also deducts the \$50,000 of distributions. Distributions are not deductible; they reduce Jamie's stock basis.
+- \$125,000; \$102,000
+  > This deducts the charitable contributions on page 1. An S corporation's contributions are separately stated so that Jamie applies her own limits.
+- \$130,000; \$90,000
+  > This treats Jamie's premiums as a tax-free fringe benefit. She owns more than 2% of the stock, so they are included in her W-2 wages, although Honey Security deducts them either way.
+- [o] \$130,000; \$102,000
+  > Ordinary business income deducts all of the wages and premiums and the depreciation, and Jamie's box 1 wages are her \$90,000 salary plus her \$12,000 of premiums.
+
+Honey Security deducts the wages, all of the health insurance premiums, and the depreciation: \$400,000 - \$120,000 - \$90,000 - \$12,000 - \$18,000 - \$30,000 = \$130,000. The contributions are separately stated, and the distributions are not deductible. Because Jamie owns more than 2% of the stock, she is treated like a partner for fringe benefits: the \$12,000 of premiums paid for her is added to her W-2 wages, for \$102,000 in box 1, and she may deduct it as self-employed health insurance if she qualifies. The other employees exclude their premiums from income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. converted from a C corporation to an S corporation several years ago. On December 31, 2026, after adjusting for the year's income and before distributions, its AAA is \$20,000 and its accumulated E&P from C corporation years is \$10,000, and Derek, its sole shareholder, has a stock basis of \$45,000. That day Kodiak distributes \$70,000 to Derek. What amounts of dividend income and capital gain does Derek recognize, respectively?
+
+- [o] \$10,000; \$15,000
+  > \$20,000 from AAA is tax free and reduces basis to \$25,000, \$10,000 from E&P is a dividend, \$25,000 returns the rest of the basis, and \$15,000 is capital gain.
+- \$10,000; \$25,000
+  > This reduces stock basis by the dividend. A distribution out of accumulated E&P is a dividend that does not reduce basis, so \$25,000 of basis remains for the return-of-capital layer.
+- \$25,000; \$0
+  > This treats the amount by which the distribution exceeds basis as a dividend. The dividend layer is limited to accumulated E&P, and an amount beyond basis is capital gain.
+- \$50,000; \$0
+  > This treats everything beyond AAA as a dividend. Only \$10,000 of accumulated E&P is available, so the dividend layer stops there.
+
+With accumulated E&P, a distribution comes first from AAA, then from E&P, then from remaining stock basis, and any excess is capital gain. The first \$20,000 comes from AAA: tax free, reducing Derek's basis from \$45,000 to \$25,000. The next \$10,000 comes from E&P and is a dividend that does not reduce basis. The next \$25,000 is a tax-free return of the remaining basis, and the last \$15,000 is capital gain. Derek's stock basis ends at zero.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Nora owns all of the stock of Kodiak Inc., an S corporation. Over the years she advanced Kodiak \$10,000 on open account, with no written note, and losses passed through in earlier years reduced her stock basis to zero and her basis in the advances to \$4,000. In 2027, Kodiak has no income or loss, and it repays \$5,000 of the advances. What does Nora recognize on the repayment?
+
+- \$1,000 of ordinary income
+  > This lets the repayment recover all of the basis first and taxes only the excess. Once debt basis has been reduced, each repayment is part gain and part return of basis.
+- \$2,000 of ordinary income
+  > This inverts the ratio, using basis over face (40%) to measure the gain. The gain fraction is the face amount minus the debt basis, over the face amount.
+- \$3,000 of capital gain
+  > The amount is right, but capital gain treatment requires a loan evidenced by a written note. Repayment of an open account produces ordinary income.
+- [o] \$3,000 of ordinary income
+  > The advances carry 60% built-in gain (\$6,000 ÷ \$10,000), so \$3,000 of the \$5,000 is gain, and because there is no written note, it is ordinary income.
+
+The gain on repaying a shareholder loan with reduced basis is the repayment times (face amount - debt basis) ÷ face amount: \$5,000 × (\$10,000 - \$4,000) ÷ \$10,000 = \$3,000. The other \$2,000 recovers basis, leaving \$2,000 of basis in the remaining \$5,000 of advances. Because the advances are an open account rather than a loan evidenced by a written note, the gain is ordinary income, not capital gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sarah owns all of the stock of Bear Co., an S corporation, and works for it full time. Bear paid her no salary in 2026, distributed \$100,000 to her, and reported \$200,000 of ordinary business income. On examination, the IRS successfully recharacterizes \$60,000 of the distributions as wages, which is reasonable compensation for her work. Ignoring the employer's share of payroll taxes, what are Bear's corrected 2026 ordinary business income and distributions to Sarah, respectively?
+
+- [o] \$140,000; \$40,000
+  > The \$60,000 becomes deductible wages, which reduces ordinary business income, and it is no longer a distribution.
+- \$140,000; \$100,000
+  > This deducts the wages but still counts the \$60,000 as a distribution. A payment recharacterized as wages is no longer a distribution.
+- \$200,000; \$40,000
+  > This reclassifies the payment but does not deduct it. Wages paid to a shareholder-employee are deductible like any other employee's.
+- \$200,000; \$100,000
+  > This treats the recharacterization as affecting only payroll taxes. The \$60,000 is now wages: deductible by Bear and taxed to Sarah as compensation rather than distributed.
+
+A shareholder who works for an S corporation must be paid reasonable compensation before taking distributions. When the IRS recharacterizes distributions as wages, the corporation deducts them, so ordinary business income falls to \$200,000 - \$60,000 = \$140,000, and distributions fall to \$100,000 - \$60,000 = \$40,000. Sarah reports \$60,000 of wages and \$140,000 of pass-through income, the same \$200,000 in total, but the wages now bear Social Security and Medicare taxes.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Lin owns all of the stock of Panda Industries, an S corporation. For 2026, Panda's income before any pay to Lin is \$200,000. Panda pays Lin \$90,000 of wages, which is reasonable compensation, and distributes the remaining \$110,000 to him. Ignoring the employer's share of payroll taxes, what amount of Lin's income from Panda is subject to Social Security and Medicare taxes?
+
+- \$0
+  > This treats all of an S corporation's payments to its owner as free of employment taxes. Wages paid to a shareholder-employee are subject to Social Security and Medicare taxes like any employee's.
+- [o] \$90,000
+  > Only the wages bear employment taxes. The \$110,000 of ordinary business income that passes through to Lin does not.
+- \$110,000
+  > This taxes the pass-through income instead of the wages. Ordinary business income that passes through to a shareholder, and its distribution, are not subject to employment taxes.
+- \$200,000
+  > This treats Lin like a sole proprietor, whose entire net earnings are subject to self-employment tax. An S corporation's pass-through income is not self-employment income.
+
+An S corporation's owner-employee pays Social Security and Medicare taxes only on wages. The rest of the income, \$200,000 - \$90,000 = \$110,000, passes through as ordinary business income, which is taxed to Lin but is not self-employment income, and its distribution is tax free to the extent of his stock basis. That difference is the payroll tax advantage that leads many closely held businesses to choose S status, and it is why the IRS insists on reasonable compensation.
+
+</MultipleChoice>
