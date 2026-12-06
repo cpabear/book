@@ -20,6 +20,23 @@ The AICPA Code sets the baseline, but it is not the only independence rulebook. 
 
 The rules stack rather than replace each other. An AICPA member auditing an issuer must comply with the Code and with the SEC and PCAOB rules, so in practice the stricter requirement governs. For a nonissuer audit, the Code applies, plus any state board rules and, where relevant, GAO or DOL requirements.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP, whose partners are AICPA members, audits Bear City under Government Auditing Standards, as the terms of the city's federal awards require. Which independence requirements must the firm meet on the engagement?
+
+- GAGAS only, because it replaces the AICPA Code for this audit
+  > The rules stack rather than replace each other. An AICPA member performing an audit under Government Auditing Standards still follows the Code.
+- The AICPA Code and the SEC and PCAOB rules for public entities
+  > SEC and PCAOB rules apply to auditors of issuers and SEC-registered broker-dealers. A city is a nonissuer.
+- [o] The AICPA Code and GAGAS, so the stricter rule governs
+  > An AICPA member auditing under Government Auditing Standards must comply with both the Code and GAGAS, so in practice the stricter requirement governs.
+- The AICPA Code only, because the city is a nonissuer
+  > For a nonissuer, the Code applies plus state board rules and, where relevant, GAO or DOL requirements. An audit under Government Auditing Standards makes the GAO's requirements relevant.
+
+Independence rules stack rather than replace each other. The AICPA Code applies to AICPA members in all engagements, and an audit performed under Government Auditing Standards adds the GAO's independence requirements. Because the firm must satisfy both, the stricter requirement governs in practice. The SEC and PCAOB rules apply only to auditors of issuers (and of SEC-registered broker-dealers), and a city is not an issuer.
+
+</MultipleChoice>
+
 ---
 
 ## SEC Independence Rules {/* #sec-independence-rules */}
@@ -44,6 +61,23 @@ Those four principles explain most of the differences between the SEC and AICPA 
 | **Independence communications** | No required written communication | Written communication to the audit committee before the engagement and at least annually |
 
 **Example:** Bear Co. is a public company. Its audit firm offers to run Bear Co.'s internal audit function. Under the AICPA Code, a firm can perform some internal audit services for a nonissuer attest client if management keeps responsibility for the function. For an issuer, internal audit outsourcing is one of the prohibited services, and no safeguard makes it acceptable.
+
+<MultipleChoice>
+
+Polar Inc., an issuer, asks its auditor to serve as an expert witness in a patent lawsuit unrelated to the audit, testifying in support of the damages Polar claims from a competitor. Polar's audit committee is willing to approve the service. Which of the SEC's four principles of auditor independence would the service most directly violate?
+
+- Having a mutual or conflicting interest with the client
+  > A mutual or conflicting interest arises from relationships such as a financial interest in the client. Testifying for the client's position is a different problem: advocacy.
+- Auditing its own work for the client
+  > Self-review arises when the auditor would later audit something it produced, such as records, systems, or valuations. Testimony in a lawsuit is not a product the audit evaluates.
+- Functioning as management or an employee of the client
+  > Functioning as management means making decisions or performing management functions for the client. An expert witness supports the client's position rather than running its business.
+- [o] Acting as an advocate for the client
+  > Supporting the client's claim in a lawsuit makes the auditor its advocate. That is why legal services and expert services unrelated to the audit are prohibited for issuer audit clients.
+
+The SEC's independence rules rest on four principles: an auditor should not have a mutual or conflicting interest with the audit client, audit its own work, function as management or as an employee of the client, or act as an advocate for the client. Testifying as an expert in support of Polar's damages claim makes the auditor Polar's advocate. For an issuer, the service is prohibited outright, and audit committee approval cannot permit it.
+
+</MultipleChoice>
 
 ---
 
@@ -82,6 +116,23 @@ SOX Section 201 and the SEC's rules prohibit nine categories of nonaudit service
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. is an issuer. Its audit committee preapproved tax compliance services from Bear's auditor, Honeycomb & Hollow LLP, after the communications that PCAOB Rule 3524 requires. The partner who leads Bear's audit receives an annual bonus based partly on the tax fees she brings in from Bear. Which of the following is accurate?
+
+- [o] The firm is not independent, because of how the partner is paid
+  > The firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client.
+- The firm is independent, because tax compliance is a permitted service
+  > Tax compliance is permitted, but a separate rule looks at how audit partners are paid. A bonus tied to selling nonaudit services to the audit client impairs independence.
+- The firm is independent, because the audit committee preapproved the services
+  > Preapproval makes the tax service itself acceptable. It does not cure the problem with the partner's compensation.
+- The firm is independent if the bonus is disclosed to the audit committee
+  > The SEC's rule is a prohibition, not a disclosure requirement. Telling the audit committee about the bonus does not restore independence.
+
+Tax compliance is not a prohibited service, and Bear's audit committee preapproved it, so the service itself is allowed. A separate SEC rule keeps audit partners from pushing nonaudit services: the firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client. Neither preapproval nor disclosure cures it.
+
+</MultipleChoice>
+
 ---
 
 ## The Audit Committee's Role {/* #the-audit-committees-role */}
@@ -108,6 +159,23 @@ Grizzly Industries is an issuer. Its audit committee meets quarterly, and betwee
   > Letting the auditor approve its own services would defeat the purpose of preapproval, which is the audit committee's oversight of the auditor.
 
 The audit committee must preapprove every audit service and every permitted nonaudit service, either engagement by engagement or through detailed preapproval policies. It may delegate that authority to one or more of its own members, who present their decisions to the full committee, but it may never delegate it to management.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+For Year 2, Grizzly Industries, an issuer, paid its auditor total fees of \$3,000,000: \$2,200,000 for the audit, \$660,000 for preapproved tax compliance services, and \$140,000 for two advisory projects that were not recognized as nonaudit services when the engagement began and so were not preapproved. When the firm identified them, it promptly brought them to Grizzly's audit committee, which approved them before the audit was completed. Do the advisory projects qualify for the de minimis exception to preapproval?
+
+- No, because \$140,000 exceeds 5% of the \$800,000 of nonaudit fees
+  > This uses only the nonaudit fees as the base. The 5% test uses the total fees the client paid the auditor for the year; 5% of \$800,000 would be only \$40,000.
+- [o] Yes, because \$140,000 is not over 5% of the \$3,000,000 total fees
+  > 5% of the \$3,000,000 of total fees is \$150,000. The \$140,000 is within that limit, the services were not recognized as nonaudit services at the start, and the committee approved them promptly and before the audit was completed.
+- No, because \$140,000 exceeds 5% of the \$2,200,000 audit fee
+  > This uses the audit fee alone as the base, giving a limit of \$110,000. The base is the total fees paid to the auditor for the year, \$3,000,000.
+- No, because every nonaudit service must be preapproved before it begins
+  > Preapproval is the rule, but the de minimis exception covers services not recognized as nonaudit services at the start that meet the 5% limit and are promptly approved before the audit is completed.
+
+The audit committee must preapprove every audit and permitted nonaudit service. A narrow de minimis exception covers nonaudit services that were not recognized as nonaudit services when the engagement began, if their total is no more than 5% of the fees the client paid the auditor for the year and they are promptly brought to the committee and approved before the audit is completed. Total fees are \$2,200,000 + \$660,000 + \$140,000 = \$3,000,000, and 5% of that is \$150,000, so the \$140,000 of advisory projects qualifies.
 
 </MultipleChoice>
 
@@ -145,6 +213,23 @@ Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. This year two partners
   > This applies the lead partner's time-out to every audit partner. Other audit partners with significant responsibility need only two years off.
 
 The SEC's rotation rules pair 5 and 5 for the lead engagement partner and the engagement quality review (concurring) partner, and 7 and 2 for other audit partners with significant responsibility for the engagement. Rotation limits the familiarity threat that long association creates. The AICPA Code has no rotation requirement for nonissuer audits.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A partner of Honeycomb & Hollow LLP has served as lead engagement partner on the audits of Kodiak Partners, an issuer, and Panda Industries, a nonissuer, for the past five consecutive years. The firm's quality management system addresses the familiarity threat from long association. From which audits must the partner rotate off for the coming year?
+
+- [o] The Kodiak audit only, because Kodiak is an issuer
+  > The SEC requires the lead engagement partner on an issuer audit to rotate off after five consecutive years. The AICPA has no mandatory rotation, so the partner may continue on Panda's audit.
+- Both audits, because each has five years of service
+  > This applies the SEC's rotation rule to Panda. The AICPA has no mandatory rotation requirement for nonissuer engagements.
+- Neither audit, until the partner reaches seven years
+  > Seven years is the limit for other audit partners with significant responsibility. The lead engagement partner of an issuer audit rotates off after five.
+- Neither audit, because rotation is a firm policy choice
+  > For an issuer, rotation is not optional: the SEC requires it. A firm's own policies on long association add to that rule; they cannot replace it.
+
+To limit the familiarity threat, the SEC requires the lead engagement partner and the engagement quality review partner on an issuer audit to rotate off after five consecutive years and stay off for five, and other audit partners with significant responsibility to rotate off after seven years for a two-year time-out. The AICPA has no mandatory rotation for nonissuer audits, although a firm's system of quality management must address the familiarity threat that long association creates. The partner rotates off Kodiak's audit but may stay on Panda's.
 
 </MultipleChoice>
 
@@ -200,6 +285,23 @@ Tax services are not among the services SOX prohibits, so the auditor of an issu
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP initially recommended to Grizzly Industries, an issuer audit client, a restructuring transaction that has a significant purpose of tax avoidance. The transaction is neither a listed transaction nor a confidential transaction, and the firm concludes that the proposed tax treatment is at least more likely than not to be allowed. Grizzly's audit committee will preapprove the service after the communications that PCAOB Rule 3524 requires. May the firm plan the transaction without impairing its independence?
+
+- No, because the firm initially recommended the transaction
+  > Being recommended by the firm is only part of the definition. A transaction the firm recommended with a significant purpose of tax avoidance is not an aggressive tax position transaction if its proposed treatment is at least more likely than not to be allowed.
+- No, because tax avoidance is a significant purpose
+  > A significant purpose of tax avoidance does not by itself make the transaction aggressive. The more-likely-than-not exception applies here.
+- [o] Yes, since it meets the more-likely-than-not threshold
+  > A non-listed transaction that the firm initially recommended, with a significant purpose of tax avoidance, is an aggressive tax position transaction unless the proposed tax treatment is at least more likely than not to be allowed. This one meets that threshold.
+- Yes, because the audit committee may preapprove any tax service
+  > Preapproval is needed for every tax service, but it cannot cure a Rule 3522 violation. If the transaction were an aggressive tax position transaction, planning it would impair independence whatever the committee approved.
+
+PCAOB Rule 3522 makes a firm not independent if it markets, plans, or opines in favor of the tax treatment of a confidential transaction or an aggressive tax position transaction. An aggressive tax position transaction is a listed transaction, or a transaction the firm initially recommended that has a significant purpose of tax avoidance, unless the proposed tax treatment is at least more likely than not to be allowed. Grizzly's transaction is neither listed nor confidential, and its treatment meets the more-likely-than-not threshold, so with audit committee preapproval after the Rule 3524 communications, the firm may plan it.
+
+</MultipleChoice>
+
 ---
 
 ## PCAOB Ethics: EI 1000 {/* #pcaob-ethics-ei-1000 */}
@@ -248,6 +350,40 @@ Under the DOL rules, an accountant is not independent of a plan if, during any o
 Some relationships are expressly allowed. The firm may be engaged by the plan sponsor for other professional services, and actuarial services provided by an actuary associated with the firm do not by themselves impair independence. A former officer or employee of the plan or sponsor may work for the firm if the person has completely disassociated from the plan and sponsor and does not work on the plan's audit for any period during which the person was employed by them.
 
 **Example:** Bear Co. sponsors a 401(k) plan, and Bear Co.'s audit firm keeps the plan's accounting records. Under the AICPA Code, bookkeeping for an attest client can be acceptable if management oversees it. Under the DOL rules, maintaining the plan's financial records means the firm is not independent of the plan and cannot audit its financial statements.
+
+<MultipleChoice>
+
+In January, Year 3, Honeycomb & Hollow LLP is engaged to audit the Year 2 financial statements of the Ursa Security 401(k) plan, which is subject to ERISA. Ursa Security, the plan sponsor, is a nonissuer. Which of the following would impair the firm's independence under the Department of Labor's rules?
+
+- The firm also prepares Ursa Security's corporate income tax return
+  > The DOL rules expressly allow the firm to be engaged by the plan sponsor for other professional services.
+- An actuary associated with the firm provides actuarial services to the plan
+  > Actuarial services provided by an actuary associated with the firm do not by themselves impair independence under the DOL rules.
+- A former Ursa employee, now fully disassociated, works only on other clients
+  > A former employee of the sponsor may work for the firm if the person has completely disassociated from the plan and sponsor and does not work on the plan's audit for any period of his or her employment there.
+- [o] The engagement partner owned Ursa Security stock until June, Year 2
+  > The DOL rules reach the plan sponsor and apply during the period covered by the financial statements. A direct financial interest in Ursa Security during Year 2 impairs independence even though the partner sold before the engagement began.
+
+The DOL's independence rules for ERISA plan audits are stricter than the AICPA Code: they apply during the engagement, at the date of the opinion, and during the period covered by the financial statements; they reach the plan sponsor as well as the plan; and they prohibit maintaining the plan's financial records. A member of the firm with a direct financial interest in the plan or the sponsor during any of those periods impairs independence. Other professional services to the sponsor, actuarial services, and a fully disassociated former employee are expressly allowed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP maintains the accounting records of two audit clients: Panda Industries, a nonissuer, and the Panda Industries 401(k) plan, which is subject to ERISA. For both, a Panda manager with suitable skill, knowledge, and experience oversees the work, management takes responsibility for the records, and the firm meets the AICPA Code's other requirements for nonattest services. Is the firm independent for the audit of Panda's financial statements and for the audit of the plan's financial statements, respectively?
+
+- Yes; yes
+  > This applies only the AICPA Code. The plan's audit is also subject to the DOL rules, which prohibit maintaining the plan's financial records.
+- [o] Yes; no
+  > The AICPA Code allows bookkeeping for an attest client when management oversees it and the Code's requirements are met. The DOL rules prohibit an accountant who maintains a plan's financial records from auditing the plan.
+- No; yes
+  > This reverses the rules. The AICPA Code allows bookkeeping for Panda with management oversight, while the DOL rules prohibit it for the plan.
+- No; no
+  > This applies the DOL's prohibition to Panda's own audit. Under the AICPA Code, bookkeeping for a nonissuer attest client is acceptable when management oversees it and the Code's requirements are met.
+
+Under the AICPA Code, a firm may provide bookkeeping services to a nonissuer attest client if management assumes responsibility, oversees the service through a person with suitable skill, knowledge, and experience, and the Code's other requirements for nonattest services are met. The DOL's rules for ERISA plan audits are stricter: an accountant who maintains the plan's financial records is not independent of the plan, whatever the oversight. The firm may audit Panda but not the plan.
+
+</MultipleChoice>
 
 ---
 

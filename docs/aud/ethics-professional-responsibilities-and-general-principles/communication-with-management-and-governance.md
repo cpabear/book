@@ -49,9 +49,43 @@ The communication of planned scope and timing gives those charged with governanc
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At the planning meeting for the audit of Kodiak Partners, a nonissuer, the engagement partner gives the audit committee an overview of the significant risks the audit will address and the planned timing of interim and year-end work. The audit senior has already sent Kodiak's controller a list of the schedules the team will need. Which of the following should the partner also do at the meeting?
+
+- Ask the committee to approve the materiality amount the team will use
+  > Materiality is the auditor's judgment. The auditor explains how it applies the concept of materiality, focusing on the factors considered, and usually does not share specific amounts, let alone ask the committee to set them.
+- [o] Ask the committee about its knowledge of fraud and its view of risks
+  > The communication runs both ways: the auditor asks those charged with governance about their views on risks, known or suspected fraud, significant communications with regulators, and other matters relevant to the audit.
+- Give the committee the detailed audit program to review in advance
+  > The overview is meant for coordination, not a detailed audit program. Sharing detailed procedures would make them predictable and easier to circumvent.
+- Ask the committee to prepare the schedules on the client assistance list
+  > The client assistance (PBC) list is a practical matter the auditor coordinates with management, which prepares the schedules and documents. It is not part of the communication with those charged with governance.
+
+The communication of planned scope and timing is two-way. The auditor gives those charged with governance an overview of the audit (significant risks, the approach to internal control, how materiality is applied, the use of others, and timing) without details, such as specific materiality amounts or the audit program, that would make its procedures predictable. In return, the auditor asks those charged with governance about their views on risks, any known or suspected fraud, significant communications with regulators, and other matters relevant to the audit. Practical arrangements such as the PBC list are coordinated with management, as the senior has done.
+
+</MultipleChoice>
+
 ### Presentation Materials and Supporting Schedules {/* #presentation-materials-and-supporting-schedules */}
 
 The blueprint expects candidates to be able to prepare the materials used in these communications. For an audit committee meeting, these usually include a summary of the engagement terms, a short presentation of the audit plan (key risks, approach, team, and timeline), a packet of the communications the standards require, and supporting schedules, such as a summary of corrected and uncorrected misstatements with their individual and aggregate effects. Significant findings must be communicated in writing when, in the auditor's judgment, oral communication would not be adequate. When the auditor communicates something orally, the auditor documents what was said, when, and to whom.
+
+<MultipleChoice>
+
+At the year-end meeting with the audit committee of Panda Industries, a nonissuer, the engagement partner presents a summary of corrected and uncorrected misstatements and discusses orally her views on the qualitative aspects of Panda's accounting practices and the significant difficulties the team encountered. She judges that oral communication of these matters is adequate. What must the auditor do about the matters communicated orally?
+
+- [o] Document what was communicated, when, and to whom
+  > When the auditor communicates required matters orally, the auditor includes them in the audit documentation, including when and to whom they were communicated.
+- Confirm the matters in writing within 60 days after release
+  > The 60-day deadline applies to the written communication of significant deficiencies and material weaknesses. Significant findings may be communicated orally when the auditor judges that oral communication is adequate.
+- Include the matters in management's representation letter
+  > The representation letter is management's written confirmation to the auditor, not the auditor's communication with those charged with governance. It does not record what the auditor told the committee.
+- Nothing further, because the matters were discussed orally
+  > Communicating orally satisfies the communication requirement here, but the auditor must still document the communication in the audit file.
+
+Significant findings from the audit, such as the auditor's views on the qualitative aspects of accounting practices and significant difficulties encountered, must be communicated in writing only when, in the auditor's judgment, oral communication would not be adequate. Because the partner judged oral communication adequate, discussing the matters at the meeting is acceptable. Whenever a required matter is communicated orally, though, the auditor documents what was communicated, when, and to whom. The 60-day written deadline belongs to significant deficiencies and material weaknesses under AU-C 265.
+
+</MultipleChoice>
 
 ---
 
@@ -85,6 +119,23 @@ During the audit of Grizzly Industries, a nonissuer, the auditor identifies two 
   > This also evaluates the deficiencies one at a time. Their combined effect meets the definition of a material weakness, a more severe classification than a significant deficiency.
 
 The severity of a deficiency depends on the likelihood and magnitude of the misstatement that could result, not on whether one actually occurred, and the auditor evaluates deficiencies in combination as well as one by one. Letting a clerk add vendors and signing checks without reviewing support together leave the door open to payments to fictitious vendors. Because the combination creates a reasonable possibility of a material misstatement, it is a material weakness, which the auditor communicates in writing to those charged with governance and to management.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During the audit of Ursa Security, a nonissuer, the auditor finds that the cash clerk prepares the monthly bank reconciliations and that no one reviews them. The auditor finds no compensating control. The auditor judges that the chance this deficiency could lead to a material misstatement of cash that is not prevented, or detected and corrected, on a timely basis is more than remote, although it is not probable. How should the auditor classify the deficiency?
+
+- Not a deficiency, because the reconciliations are prepared
+  > Preparing the reconciliations is only part of the control. With no review, the control's design does not allow misstatements to be prevented, or detected and corrected, on a timely basis, which is a deficiency.
+- A deficiency that merits only management's attention
+  > This treats the problem as minor. The auditor judged that a material misstatement is reasonably possible, which puts the deficiency at the most severe level.
+- A significant deficiency, because a misstatement is not probable
+  > This reads "reasonable possibility" as "probable". A reasonable possibility means more than remote, so a material misstatement need not be probable for the deficiency to be a material weakness.
+- [o] A material weakness, because the risk is more than remote
+  > A material weakness is a deficiency that creates a reasonable possibility, meaning more than remote, that a material misstatement will not be prevented, or detected and corrected, on a timely basis. No compensating control reduces the risk here.
+
+Severity depends on the likelihood and the magnitude of the misstatement that could result. In the definition of a material weakness, "reasonable possibility" means more than remote; it does not require a material misstatement to be probable. The auditor judges the chance of a material misstatement of cash to be more than remote and finds no compensating control, so the deficiency is a material weakness, which the auditor communicates in writing to those charged with governance and to management.
 
 </MultipleChoice>
 
@@ -122,6 +173,23 @@ In September, during interim work on the audit of Polar Inc., a nonissuer, the a
   > The auditor may not issue a written communication stating that no significant deficiencies were identified, because the audit is not designed to find them all. Here, one was found.
 
 Under AU-C 265, the auditor communicates in writing to those charged with governance the significant deficiencies and material weaknesses identified during the audit, including those remediated during the audit, and also communicates them in writing to management. The written communication is best made by the report release date and is due no later than 60 days after it. Remediation does not erase the deficiency; it existed for part of the year, and those charged with governance need to know about it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is drafting its written communication to the audit committee of Panda Industries, a nonissuer, describing two significant deficiencies it identified during the audit. The letter will define the terms and describe each deficiency and its potential effects. Which of the following should the letter also include?
+
+- Management's plan for correcting each deficiency
+  > AU-C 265 does not require the auditor's communication to include management's planned responses. Its required content is the definitions, the descriptions and potential effects, context about the limits of the audit, and a restricted-use alert.
+- A statement that no other significant deficiencies were found
+  > The auditor may not state in writing that no significant deficiencies were identified, because the audit was not designed to find them. Saying that no others were found gives the same unwarranted assurance.
+- [o] A statement that the audit was not designed to find every deficiency
+  > The letter must explain that the audit was performed to express an opinion on the financial statements, that internal control was considered only to design audit procedures, and that this consideration was not designed to identify all deficiencies.
+- A statement that Panda may share the letter with its lenders and investors
+  > The letter carries an alert restricting its use to management, those charged with governance, others within the organization, and any governmental authority to which the auditor must report.
+
+AU-C 265's written communication includes the definition of a material weakness and, where relevant, of a significant deficiency; a description of the deficiencies and their potential effects; context explaining that the audit was performed to express an opinion on the financial statements, that the auditor considered internal control only to design audit procedures and expresses no opinion on its effectiveness, and that the consideration was not designed to identify all deficiencies; and an alert restricting the letter's use. A statement that no (other) significant deficiencies were identified is not allowed, because it could be read as assurance on internal control.
 
 </MultipleChoice>
 
@@ -187,6 +255,23 @@ Honeycomb & Hollow LLP audits Bear Co., an issuer that is not an emerging growth
   > Uncorrected misstatements are communicated to those charged with governance in audits of issuers and nonissuers alike.
 
 The AICPA and PCAOB communication requirements overlap heavily: both cover the planned scope and timing, significant findings, uncorrected misstatements, and significant deficiencies and material weaknesses. Critical audit matters are a PCAOB requirement for most issuers (emerging growth companies are among the exceptions), and AS 1301 has the auditor provide and discuss a draft of the auditor's report, including the critical audit matters, with the audit committee. For a nonissuer, key audit matters arise only if the auditor is engaged to report them.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP performs an integrated audit of Bear Co., an issuer that is an accelerated filer. The firm identifies a material weakness in Bear's controls over revenue. After Bear records the audit adjustments the firm proposed, its financial statements are presented fairly in all material respects. Besides communicating the material weakness in writing to the audit committee before the report is issued, how does the material weakness affect the auditor's reporting?
+
+- [o] An adverse opinion on internal control over financial reporting
+  > A material weakness means internal control over financial reporting is not effective, and in an integrated audit the auditor expresses an adverse opinion on it in the public report.
+- A qualified opinion on the financial statements as a whole
+  > The opinion on the financial statements depends on whether they are fairly presented, and after the adjustments they are. A control weakness does not by itself modify that opinion.
+- A qualified opinion on internal control over financial reporting
+  > This treats the material weakness as an "except for" matter. A material weakness leads to an adverse opinion on internal control, not a qualified one.
+- No change to the report, because the communication is private
+  > That describes a nonissuer audit with no engagement to report on internal control. In an integrated audit of an issuer, a material weakness also appears in the auditor's public report on internal control.
+
+In an integrated audit, the auditor reports publicly on internal control over financial reporting as well as on the financial statements. A material weakness leads to an adverse opinion on internal control, in addition to the written communication to the audit committee before the report is issued. The opinion on the financial statements can still be unmodified, because Bear corrected the misstatements and the statements are fairly presented. For a nonissuer that has not engaged its auditor for an integrated audit under AU-C 940, a material weakness is communicated privately and does not appear in the auditor's report.
 
 </MultipleChoice>
 

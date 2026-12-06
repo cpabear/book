@@ -43,6 +43,23 @@ Professional skepticism includes a critical assessment of audit evidence, whethe
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has audited Panda Industries for eight years and has never found evidence of dishonesty by Panda's management. Panda's revenue and profit margins have been stable, and the team is planning the current-year audit. Which of the following attitudes toward management's representations reflects professional skepticism?
+
+- Rely on them, given management's honesty in prior audits
+  > This understates skepticism. A record of honesty does not let the auditor accept representations without the evidence the audit needs.
+- Assume management may be dishonest and doubt every statement
+  > This overstates skepticism. A skeptical auditor does not assume that management is dishonest.
+- [o] Assume neither honesty nor dishonesty; let evidence decide
+  > Skepticism is a questioning mind and a critical assessment of evidence. The auditor assumes neither that management is dishonest nor that it is unquestionably honest.
+- Apply skepticism only once a fraud risk factor is identified
+  > Skepticism applies throughout the audit, from planning, when the team asks how the statements could be misstated, through the final review. It does not wait for a red flag.
+
+Professional skepticism is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence. A long, clean history with a client does not justify accepting management's representations at face value, and it does not call for treating management as dishonest either. The auditor stays neutral and lets the evidence decide, from planning through the final review.
+
+</MultipleChoice>
+
 ---
 
 ## Professional Judgment {/* #professional-judgment */}
@@ -63,6 +80,23 @@ The areas that call for the most judgment are the ones that shape the whole audi
 | **Forming the opinion** | Concluding whether the financial statements are free of material misstatement |
 
 **Example:** Polar Inc. records a large warranty reserve using an internal model. The engagement partner must decide whether to test management's model, engage an auditor's specialist, or develop an independent estimate. The decision depends on the model's complexity, how accurate management's past estimates have been, and how close the reserve is to materiality. Whatever the choice, the reasons go in the workpapers.
+
+<MultipleChoice>
+
+Grizzly Industries, a nonissuer, estimates its environmental remediation liability with an internal model. After considering the model's complexity, the accuracy of Grizzly's past estimates, and how close the liability is to materiality, the engagement partner decides to develop an independent estimate rather than test management's model. The workpapers show the independent estimate and the team's conclusion but not why the partner chose that approach. Which of the following is accurate?
+
+- [o] The file should also record the reasons for choosing that approach
+  > A professional judgment must be documented well enough that an experienced auditor with no connection to the engagement could understand its basis. Without the reasons, the decision is not supported.
+- The file is adequate, because choosing procedures is a matter of judgment
+  > Judgment is not a license. A judgment must be grounded in the facts, consistent with the standards, and documented so that its basis can be understood.
+- The approach is improper, because GAAS requires testing management's model
+  > Testing management's model, engaging a specialist, and developing an independent estimate are all acceptable responses to an estimate. Choosing among them is the judgment the partner made.
+- The approach must first be approved by Grizzly's audit committee
+  > Deciding the nature, timing, and extent of procedures is the auditor's judgment. Those charged with governance do not approve the auditor's procedures.
+
+Professional judgment is the application of training, knowledge, and experience within the standards to make informed decisions in the circumstances of the engagement. Deciding how to audit an accounting estimate is one of the areas that call for the most judgment, and the partner's choice is acceptable. But a judgment must be grounded in the facts, consistent with the standards, and documented well enough that an experienced auditor with no connection to the engagement could understand its basis. A decision without that support is a deficiency.
+
+</MultipleChoice>
 
 ---
 
@@ -131,6 +165,23 @@ Confirmation bias is the tendency to seek or favor evidence that supports what o
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP's internal inspection finds that on several audits, teams evaluating the allowance for credit losses started from the prior year's allowance and adjusted it too little for sharp changes in customers' credit. Which of the following responses would most likely be effective in countering this bias?
+
+- Send staff a memo reminding them to avoid bias in estimates
+  > Because biases are unconscious, telling auditors to be less biased does not work. A reminder leaves the team's process unchanged.
+- Keep the same senior on each client so knowledge carries over
+  > Long association invites overconfidence and familiarity, and a senior who knows last year's allowance well is even more likely to start from it.
+- Require larger samples of customer accounts in each test
+  > More testing does not change how the team weighs what it finds. The bias lies in the starting point, not in the amount of evidence.
+- [o] Assign someone to argue the opposite view on each allowance
+  > Structure counters unconscious bias. Someone assigned to argue the opposite view pushes the team to build the estimate from current conditions rather than adjust last year's figure.
+
+Starting from last year's allowance and adjusting too little for new conditions is anchoring bias. Because biases are unconscious, reminders do not work; structure does. Effective safeguards include brainstorming sessions that invite alternative explanations, assigning someone to argue the opposite view, explicit criteria for decisions, consultation on difficult matters, and review by someone outside the team, such as an engagement quality reviewer.
+
+</MultipleChoice>
+
 ### Threats {/* #threats */}
 
 The threats described in the [Code of Professional Conduct](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct) erode skepticism as well as independence. A **self-interest threat**, such as heavy fee dependence on Grizzly Industries, makes the team reluctant to raise contentious issues. A **familiarity threat**, such as a long friendship with the CFO, makes management's explanations easier to accept. An **undue influence threat** (other frameworks call it intimidation), such as Ursa Security's CEO hinting that the firm will be replaced, pressures the auditor to back down. A **self-review threat** arises when the firm audits its own earlier work, because people rarely look hard for their own mistakes.
@@ -159,6 +210,23 @@ Some impediments come from the way audits are run. **Fee pressure** and tight bu
 ### Judgment-Making Shortcuts {/* #judgment-making-shortcuts */}
 
 Under time or cognitive pressure, auditors fall back on mental shortcuts: accepting management's first explanation without corroboration, rolling forward last year's workpapers without asking whether conditions have changed, or assuming this engagement is "just like" another one. The standards push back in a specific way: if the auditor identifies information that is inconsistent with the auditor's final conclusion on a significant matter, the auditor must document how the inconsistency was addressed. That requirement forces the auditor to confront contrary evidence instead of setting it aside.
+
+<MultipleChoice>
+
+Near the end of the audit of Ursa Security, a nonissuer, the team concludes that inventory, a significant account, is not materially misstated. A staff accountant then finds an email from Ursa's warehouse manager describing a large quantity of obsolete product, which is inconsistent with that conclusion. The team investigates and finds that Ursa wrote the product off before year-end, so the conclusion stands. What must the auditor do about the email?
+
+- Nothing further, because the final conclusion did not change
+  > Even when the conclusion stands, the auditor must document how information inconsistent with the final conclusion on a significant matter was addressed.
+- [o] Document how the team addressed the inconsistency
+  > If the auditor identifies information inconsistent with the auditor's final conclusion on a significant matter, the auditor must document how the inconsistency was addressed.
+- Remove the email from the file, because it was resolved
+  > Setting contrary evidence aside is exactly what the requirement is meant to prevent. The file shows the inconsistency and how the team resolved it.
+- Report the email to Ursa's audit committee as a deficiency
+  > Nothing in the facts points to a control deficiency: the product was written off before year-end. The requirement concerns the audit file, not a communication to governance.
+
+Under time or cognitive pressure, auditors may set aside evidence that does not fit a conclusion they have already reached. The standards push back: when the auditor identifies information that is inconsistent with the final conclusion on a significant matter, the auditor must document how the inconsistency was addressed. The team's investigation resolved the email, so the conclusion stands, but the file must show how the team dealt with it.
+
+</MultipleChoice>
 
 ---
 
