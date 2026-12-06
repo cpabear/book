@@ -93,6 +93,23 @@ Automated controls behave consistently, so the auditor can test one or a few ope
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Partners separates its cash receipts duties: one employee opens the mail and lists the checks received, and a different employee records the receipts in the accounting system. The separation leaves no documentary evidence. Which procedure, combined with inquiry, would best test whether the separation of duties operated as designed?
+
+- [o] Observing the employees as they open the mail and record the receipts
+  > A control that leaves no documentation is tested by watching it performed, together with inquiry. Observation covers only the times observed, so the auditor may observe on more than one occasion.
+- Inspecting the daily check listings for the initials of the employee who prepared them
+  > Initials on a listing show who prepared it, not that a different person recorded the receipts, so inspection cannot show that the duties were separated.
+- Reperforming the posting of a sample of the listed checks to customer accounts
+  > Reperformance tests whether the postings were correct, not who performed each duty. It says nothing about the separation.
+- Asking each employee to describe the duties that the other one performs
+  > This is more inquiry. Inquiry alone is never sufficient to test operating effectiveness, however many people are asked.
+
+Each procedure suits different controls. Inquiry is never sufficient alone. Observation shows that a control operated at the moment observed and suits controls that leave no documentation, such as segregation of duties. Inspection suits controls that leave evidence, such as signatures and approvals, and reperformance suits calculations, reconciliations, and automated controls. Because this separation leaves no trail, the auditor combines inquiry with observation, keeping in mind that people tend to follow procedures more carefully while the auditor is watching.
+
+</MultipleChoice>
+
 ---
 
 ## Evaluating Operating Effectiveness and Deviations {/* #evaluating-operating-effectiveness-and-deviations */}
@@ -109,6 +126,40 @@ A **deviation** occurs when the control was not performed as designed. When devi
 **Example:** The auditor selects 40 purchase orders at Sloth Security and tests whether each was approved by an authorized manager before ordering. Three lack approval, a sample deviation rate of 7.5% (3 ÷ 40). The tolerable rate is 5%. Because the sample rate already exceeds the tolerable rate, the auditor cannot rely on the control as planned, even though all three were small supply orders. Control risk for the related assertions goes up, substantive testing is expanded, and the deviations are evaluated as a possible control deficiency.
 
 The statistics behind sample sizes and deviation rates (attribute sampling) are covered in the [Sampling for Tests of Controls](../audit-sampling/sampling-for-tests-of-controls.md) chapter.
+
+<MultipleChoice>
+
+The auditor of Grizzly Inc. plans to rely on a control that requires a manager's approval of every credit memo, and set a tolerable deviation rate of 6% during planning. The auditor tests 50 credit memos issued during the year and finds 4 without approval. Each of the 4 was for a legitimate return of less than \$500 and was recorded correctly. What should the auditor conclude?
+
+- Reliance is supported, because the four memos involved small amounts
+  > The size of the transactions does not change the deviation rate. A control that was skipped on small memos may be skipped on large ones too.
+- Reliance is supported, because none of the four memos was misstated
+  > A deviation is a failure to perform the control, whether or not a misstatement resulted. The control test is evaluated on its deviation rate.
+- Reliance is not supported, so the auditor must modify the opinion
+  > Control deviations do not by themselves call for a modified opinion. The auditor responds by assessing control risk higher and expanding substantive procedures.
+- [o] Reliance is not supported, so control risk is assessed higher
+  > The sample deviation rate is 4 ÷ 50 = 8%, above the 6% tolerable rate, so the control cannot be relied on as planned. Control risk goes up and substantive testing expands.
+
+The auditor compares the sample deviation rate with the tolerable rate set during planning, considering sampling risk. Here 4 ÷ 50 = 8%, which already exceeds 6%, so the control cannot be relied on as planned, however small or correctly recorded the memos were. Control risk for the related assertions is assessed higher, substantive procedures are expanded, and the deviations are evaluated as a possible control deficiency after the auditor determines their nature and cause.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Each month, Cub Entertainment's assistant controller reconciles the cash account in the general ledger to the bank statement, and the controller reviews and initials the reconciliation. About 3,000 checks and transfers clear Cub's bank account each month. The auditor plans to rely on the controller's review for the whole year. How should the auditor select items to test the control?
+
+- [o] A sample of the monthly reconciliations, from across the year
+  > The control operates once a month, so the population is the twelve monthly reconciliations. The auditor tests a sample of those periods for evidence of the controller's review.
+- A sample of the checks and transfers that cleared the bank during the year
+  > Individual transactions are the population for a control applied to each transaction, such as an approval. This control operates once each period.
+- The December reconciliation only, since it supports the year-end balance
+  > Testing December alone gives evidence about the year-end balance, a substantive purpose. Reliance for the year needs evidence that the control operated throughout the period.
+- A sample of the reconciling items on the year-end bank reconciliation
+  > Testing reconciling items is a substantive test of the cash balance, not a test of whether the monthly review operated.
+
+The auditor evaluates how a control was applied at relevant times during the period, how consistently, by whom, and by what means. For a control that operates on every transaction, such as an approval, the auditor samples transactions. For a periodic control, such as a monthly reconciliation and its review, the auditor samples the periods. The 3,000 monthly transactions are not the population for this control, and the December reconciliation alone covers only one month of the year of reliance.
+
+</MultipleChoice>
 
 ---
 
@@ -162,6 +213,23 @@ Under AU-C 330, the auditor may use evidence about operating effectiveness from 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Polar Inc., a nonissuer, every year. In the Year 1 audit, it tested Polar's control over approving new vendors and found it operating effectively. Honeycomb plans to rely on the control in each later audit. The control does not address a significant risk, and in each audit, inquiry combined with inspection is expected to show that it has not changed. Under AU-C 330, what is the latest audit in which Honeycomb must test the control's operating effectiveness again?
+
+- The Year 2 audit
+  > Testing every relied-on control every year is the PCAOB approach for issuers. For a nonissuer, AU-C 330 lets the auditor use prior-audit evidence about an unchanged control that does not address a significant risk.
+- The Year 3 audit
+  > This allows only one audit without testing. Under the rule of at least once in every third audit, the Year 1 test can support reliance in both the Year 2 and Year 3 audits.
+- [o] The Year 4 audit
+  > Testing at least once in every third audit lets the Year 1 evidence be used in the next two audits, Year 2 and Year 3, so the control must be tested again no later than the Year 4 audit.
+- The Year 5 audit
+  > This allows three audits without testing. After the Year 1 test, an unchanged control may go untested for only the next two audits.
+
+Under AU-C 330, the auditor may use evidence from a prior audit about an unchanged control that does not address a significant risk, after confirming through inquiry combined with observation or inspection that it has not changed. Such a control must still be tested at least once in every third audit, so a test in Year 1 can support the Year 2 and Year 3 audits, and the next test comes no later than Year 4. The auditor should also test some controls in each audit, so that the testing of all relied-on controls does not fall in a single year.
+
+</MultipleChoice>
+
 ---
 
 ## Using the Results: Control Risk and Substantive Testing {/* #using-the-results-control-risk-and-substantive-testing */}
@@ -178,6 +246,23 @@ Under SAS 145, the auditor assesses inherent risk and control risk **separately*
 
 Even with excellent controls, substantive procedures can be reduced but never eliminated for material classes of transactions, account balances, and disclosures. The [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md) chapter shows how control risk fits into the audit risk model.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP decides not to test Panda Industries' controls over payroll, because a substantive approach is more efficient for Panda's small, stable workforce. Honeycomb evaluated the design of the payroll controls and determined that they have been implemented, and it assessed inherent risk for payroll as moderate. How should Honeycomb assess the risk of material misstatement for payroll?
+
+- Below inherent risk, because the controls are designed well and implemented
+  > Design and implementation show that a control exists, not that it worked. Without tests of operating effectiveness, control risk cannot be assessed below the maximum.
+- Above inherent risk, because untested controls must be treated as deficient
+  > Choosing not to test controls is not a finding that they are deficient. Control risk at the maximum leaves the risk of material misstatement equal to inherent risk, not above it.
+- At the maximum, whatever inherent risk is, because no controls were tested
+  > This confuses control risk with the combined risk. Control risk is at the maximum, but the risk of material misstatement still reflects the moderate inherent risk.
+- [o] Equal to inherent risk, because control risk is at the maximum
+  > When controls are not tested, control risk is assessed at the maximum, so the risk of material misstatement equals inherent risk, and substantive procedures carry the full load.
+
+Under SAS 145, the auditor assesses inherent risk and control risk separately. Tests of operating effectiveness can support control risk below the maximum; without them, control risk is at the maximum, so the risk of material misstatement equals inherent risk, here moderate, and substantive procedures are designed for that level. Evaluating design and implementation is part of every audit's risk assessment, but it does not by itself support a lower control risk.
+
+</MultipleChoice>
+
 ---
 
 ## Dual-Purpose Tests {/* #dual-purpose-tests */}
@@ -190,6 +275,23 @@ A **dual-purpose test** uses the same sample of transactions for a test of contr
 - **Tests the details:** agrees the invoice amount, date, and customer to the shipping document and customer order
 
 Two rules apply. The sample must be large enough for **both** objectives. And the results must be **evaluated separately**: a missing credit approval is a control deviation, while a wrong price is a monetary misstatement. One can occur without the other, and they have different consequences. If the control test reveals deviations, the auditor also reconsiders whether the planned substantive testing is still enough.
+
+<MultipleChoice>
+
+For a dual-purpose test at Panda Industries, the auditor selects 50 sales invoices. For each one, it inspects for evidence that a supervisor approved the customer's credit before shipment and agrees the invoice amount to the shipping document and customer order. Four invoices lack evidence of credit approval. Two invoices were billed at the wrong price: one of the four without approval, and one that was approved. What is the sample deviation rate for the test of the credit approval control?
+
+- 4%
+  > This counts the two pricing errors (2 ÷ 50). A wrong price is a monetary misstatement in the test of details; the control deviations are the missing approvals.
+- [o] 8%
+  > Four of the 50 invoices lack credit approval, so the deviation rate is 4 ÷ 50 = 8%. Whether an invoice was also mispriced does not affect the control test.
+- 10%
+  > This counts every invoice with any exception (5 ÷ 50), adding the approved invoice with a pricing error. That error is a misstatement, not a control deviation.
+- 12%
+  > This adds the 4 missing approvals and the 2 pricing errors (6 ÷ 50), mixing the two tests and counting one invoice twice.
+
+A dual-purpose test uses one sample for two objectives, and the results are evaluated separately. The control deviations are the invoices without credit approval, 4 of 50, or 8%, which the auditor compares with the tolerable rate. The two pricing errors are monetary misstatements, evaluated in the test of details. One can occur without the other, as the approved but mispriced invoice shows.
+
+</MultipleChoice>
 
 ---
 

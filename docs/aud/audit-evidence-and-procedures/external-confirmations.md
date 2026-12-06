@@ -50,6 +50,23 @@ The PCAOB replaced AS 2310 with a new standard for audits of fiscal years ending
 
 If the auditor responds to a significant risk involving cash or receivables without confirming or using direct access, the auditor must communicate that response to the audit committee.
 
+<MultipleChoice>
+
+Polar Inc. is an issuer with a December 31, Year 2, year-end. It holds cash at two banks and invests its excess cash in a money market account with a broker. The auditor has assessed the risk of material misstatement of cash as low. Under PCAOB AS 2310, which procedure would meet the auditor's requirement for these balances?
+
+- Inspecting the year-end statements that Polar's treasurer downloads and sends to the auditor
+  > Statements that pass through Polar's hands do not come directly from the bank or the broker. AS 2310 requires confirmation or the auditor's own direct access to the information the external source holds.
+- Omitting confirmation, since the risk is low and analytical procedures address it
+  > A low-risk exception exists only in the AICPA's presumption to confirm receivables for a nonissuer. AS 2310 has no such exception for cash held by third parties.
+- [o] Retrieving the balances from each institution's system through access the auditor controls
+  > Directly accessing the information a knowledgeable external source holds, with the auditor rather than Polar retrieving it, is an accepted alternative to confirmation under AS 2310.
+- Agreeing the balances to Polar's bank reconciliations and its general ledger
+  > Reconciliations and the ledger are Polar's own records, so agreeing them to each other provides no evidence from outside Polar.
+
+AS 2310 requires the auditor of an issuer to confirm cash and cash equivalents held by third parties, or to obtain the evidence by directly accessing information held by a knowledgeable external source, as when the auditor, not the company, retrieves the institution's records. Documents that pass through the company's hands and the company's own reconciliations do not meet the requirement. The AICPA exceptions for an immaterial balance, ineffective procedures, or low risk apply to the presumption to confirm receivables in a nonissuer audit, not to cash under AS 2310, so the low assessed risk does not change the answer.
+
+</MultipleChoice>
+
 ---
 
 ## Forms of Confirmation Requests {/* #forms-of-confirmation-requests */}
@@ -60,6 +77,23 @@ A **positive confirmation** asks the confirming party to respond **in every case
 
 - A **blank (open) form** gives no amount and asks the respondent to fill in the balance. It is **more reliable**, because the respondent cannot simply sign next to the auditor's number, but it usually gets **fewer responses** because it takes more effort.
 - A **formatted (closed) form** shows the recorded balance and asks the respondent to agree or describe any difference. It gets more responses, but a busy respondent may sign without checking.
+
+<MultipleChoice>
+
+Kodiak Corp.'s auditor is choosing between two forms of positive confirmation for Kodiak's receivables. A blank form asks each customer to fill in the balance it owes; a formatted form shows Kodiak's recorded balance and asks the customer to agree or explain any difference. Compared with the formatted form, how does the blank form affect the reliability of each response and the expected response rate, respectively?
+
+- Lower; lower
+  > A blank form is the more reliable of the two positive forms, because the customer must supply the balance from its own records rather than agree to Kodiak's figure.
+- Lower; higher
+  > This reverses both effects. It describes the formatted form compared with the blank one: easier to answer, but a busy respondent may sign without checking.
+- [o] Higher; lower
+  > The customer cannot simply sign next to the auditor's number, so each reply is more reliable, but the extra effort means fewer customers respond.
+- Higher; higher
+  > A blank form is more reliable, but it takes the respondent more effort to look up and write in the balance, so it usually draws fewer responses, not more.
+
+Both forms are positive confirmations, so the auditor expects a reply in every case and follows up on nonresponses. A blank (open) form gives no amount, so a reply reflects the customer's own records and is more reliable, but it takes more effort and usually gets fewer responses. A formatted (closed) form gets more responses, but a respondent may agree to the amount shown without checking it.
+
+</MultipleChoice>
 
 ### Negative Confirmations {/* #negative-confirmations */}
 
@@ -144,9 +178,43 @@ The value of a confirmation depends on management having no opportunity to inter
 
 A client who insists on mailing the requests, or a response that arrives at the client's office, undermines the evidence.
 
+<MultipleChoice>
+
+While preparing confirmation requests for Grizzly Inc.'s receivables, the auditor notices that Grizzly's customer list gives a post office box in the same city as Grizzly's headquarters as the address of a large new customer, whose balance is \$260,000. Grizzly's controller offers to mail all the requests to save the auditor time. Which action is most appropriate?
+
+- [o] Verify the customer's address independently, such as from its website or public records
+  > Management could supply an address it controls. Checking the address against a source outside Grizzly keeps the request from being intercepted and the response from being fabricated.
+- Send the request to the address on Grizzly's list, since Grizzly authorized the request
+  > The client may authorize a request, but the auditor does not rely only on management's list for contact details, especially when an address looks unusual.
+- Accept the controller's offer, provided the auditor prepares and signs each request
+  > Preparing the requests is not enough. The auditor sends them directly, because a client who mails them has a chance to intercept or alter them.
+- Ask Grizzly's sales manager to confirm that the address belongs to the customer
+  > The sales manager works for Grizzly, so the answer is not independent of management and does nothing to rule out an address that Grizzly controls.
+
+The value of a confirmation depends on the auditor controlling the process from start to finish: selecting the items, preparing the requests, verifying addresses and contact details independently, sending the requests directly, and receiving the responses directly. A post office box near the client's own office, given for a large new customer, could route the request back to someone at Grizzly, as it would for a fictitious sale. The auditor checks the address against a source outside Grizzly before sending, and mails the request itself rather than accepting the controller's offer.
+
+</MultipleChoice>
+
 ### Electronic Confirmations and Intermediaries {/* #electronic-confirmations-and-intermediaries */}
 
 Most bank confirmations, and many receivable confirmations, now go through **secure electronic platforms** operated by **intermediaries**. These are fast, leave a complete audit trail, and reduce the risk of interception. They do not remove the auditor's responsibility. The auditor evaluates the intermediary's controls over the process (often using its SOC report), how it authenticates respondents, and whether it has any relationship with the entity that could compromise the responses.
+
+<MultipleChoice>
+
+Bear Co.'s auditor sends its bank confirmation requests through a secure electronic platform operated by an intermediary, which forwards each request to the bank and returns the bank's response to the auditor. The platform keeps a complete record of every request and response. Which of the following is the auditor's responsibility for these confirmations?
+
+- None beyond reading the responses, since the intermediary is responsible for the process
+  > Using an intermediary does not shift responsibility for the evidence. The auditor still has to be satisfied that the process produces reliable responses.
+- Mailing paper confirmations to each bank as well, to corroborate the electronic responses
+  > Paper requests are for respondents that are not on a platform. Nothing requires sending both, and a well-controlled platform reduces the risk of interception.
+- Having Bear's management evaluate the platform, since Bear authorized the requests
+  > Bear may authorize the requests, but evaluating whether the evidence is reliable is the auditor's job, not management's.
+- [o] Evaluating the intermediary's controls, such as by using its SOC report
+  > The auditor evaluates the intermediary's controls over the process, how it authenticates respondents, and whether it has any relationship with Bear that could compromise the responses.
+
+Electronic platforms are fast, leave a complete audit trail, and reduce the risk of interception, but they do not remove the auditor's responsibility. The auditor evaluates the intermediary's controls over the confirmation process, often using a SOC report on the intermediary, along with how it authenticates respondents and whether it has any relationship with the entity that could compromise the responses. The audit trail is useful, but it does not show that the responses came from the banks.
+
+</MultipleChoice>
 
 ### Paper Confirmations {/* #paper-confirmations */}
 
@@ -191,6 +259,23 @@ When management refuses to let the auditor confirm a balance, AU-C 505 requires 
 
 Before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly. A response from an unexpected email address, a reply routed through the client, or signs of alteration call for follow-up, such as contacting the confirming party directly. An **oral** response is not an external confirmation. Restrictive language or a disclaimer in a response may also limit how much the auditor can rely on it.
 
+<MultipleChoice>
+
+Panda Industries' auditor emails a positive confirmation request to a customer's accounts payable department, at an address the auditor took from the customer's website. A reply agreeing with Panda's recorded balance of \$85,000 arrives a day later from a free webmail account whose name resembles the customer's, not from the customer's own domain. What should the auditor do next?
+
+- [o] Contact the customer directly to verify that it sent the reply
+  > A reply from an unexpected address may not have come from the confirming party. Contacting the customer through contact details the auditor verified independently resolves the doubt.
+- Accept the reply, because it agrees with Panda's recorded balance
+  > Agreement with the records says nothing about who sent the reply. A fabricated response would be written to agree.
+- Ask Panda's credit manager to call the customer and confirm the balance by phone
+  > The client would control the contact, and an oral response is not an external confirmation.
+- Treat the reply as a nonresponse and examine Panda's copies of the invoices
+  > The auditor first tries to resolve its doubts about the reply's source. Panda's own invoices are internal documents and weaker evidence than a reliable reply from the customer.
+
+Before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly. A reply from an unexpected email address is a warning sign, because anyone can open a webmail account with a similar name. The auditor obtains further evidence to resolve the doubt, for example by contacting the customer through independently verified contact details. Agreement with the recorded balance does not help, and a phone call arranged by the client is neither independent nor a written response.
+
+</MultipleChoice>
+
 ### Exceptions {/* #exceptions */}
 
 An **exception** is a response that differs from the entity's records. Not every exception is a misstatement.
@@ -203,6 +288,32 @@ An **exception** is a response that differs from the entity's records. Not every
 | **Respondent error** | The confirming party made a mistake | Resolve with the respondent |
 
 **Example:** Bear Co.'s auditor sends positive confirmations to 30 customers. Twenty-five agree without exception. Three report payments mailed before year-end that arrived in January, which the auditor verifies in the January cash receipts records. One customer disputes a \$12,000 invoice for goods it returned as defective in November; receiving records show the return arrived but was never recorded, so the auditor proposes a \$12,000 reduction of receivables. The last customer reports owing nothing on a recorded \$45,000 balance, and investigation shows that a sales manager recorded a fictitious sale. That finding triggers expanded fraud procedures.
+
+<MultipleChoice>
+
+Polar Inc.'s auditor sends positive confirmations of December 31, Year 1, receivable balances to 20 customers. Sixteen agree with Polar's records. The other four report the differences below, which the auditor has investigated:
+
+| Difference reported by the customer | Amount |
+|---|---:|
+| Payment mailed December 30, Year 1, received and recorded by Polar on January 3, Year 2 | \$8,000 |
+| Goods shipped December 30, Year 1, under terms passing control to the customer on delivery; delivered January 4, Year 2; recorded by Polar as a December sale | 6,000 |
+| Invoice disputed for goods the customer returned in December; Polar's receiving records show the return arrived but was never recorded | 10,000 |
+| Balance reported too low because the customer posted a payment meant for another supplier to Polar's account; the customer agrees it erred | 3,000 |
+
+What is the total misstatement of Polar's receivables shown by these responses?
+
+- \$10,000
+  > This treats the shipment as a timing difference without checking cutoff. Control passed on delivery in January, so Polar recorded the sale and the receivable a period early.
+- [o] \$16,000
+  > The unrecorded return (\$10,000) and the early-recorded sale (\$6,000) overstate Polar's receivables. The other two differences are not errors in Polar's records.
+- \$19,000
+  > This also counts the customer's own posting error. A respondent error is resolved with the customer; Polar's balance is correct.
+- \$24,000
+  > This also counts the payment in transit. Polar had not received the cash at December 31, so its receivable was correctly stated at year-end.
+
+Not every exception is a misstatement. The payment mailed December 30 is a timing difference: Polar correctly carried the receivable until the cash arrived. The customer's misposted payment is a respondent error. The other two are misstatements: a return that arrived but was never recorded (\$10,000), and a sale recorded in December although control passed on delivery in January, a cutoff error (\$6,000). Together they overstate receivables by \$16,000, and the auditor also asks why the return and the cutoff were missed.
+
+</MultipleChoice>
 
 ### Nonresponses {/* #nonresponses */}
 

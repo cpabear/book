@@ -90,6 +90,23 @@ When the auditor becomes aware of possible noncompliance, the auditor:
 
 If management or those charged with governance appear to be **involved** in the noncompliance, the auditor must question the integrity of management and the reliability of every representation it has made, and consider whether to withdraw from the engagement.
 
+<MultipleChoice>
+
+While reading the board minutes of Kodiak Corp., a nonissuer, the auditor learns that a state agency has begun investigating whether Kodiak failed to pay overtime required by state wage laws. Management tells the auditor it believes Kodiak complied. The possible back pay and penalties could be material. What should the auditor do?
+
+- [o] Understand the matter and gather information to evaluate its possible effect
+  > When the auditor becomes aware of possible noncompliance, it obtains an understanding of the act and the circumstances, and further information to evaluate the possible effect on the statements, such as back pay, penalties, and required disclosures.
+- Decide, as a legal matter, whether Kodiak violated the state wage laws
+  > Whether an act is noncompliance is ultimately a legal determination, outside the auditor's expertise. The auditor may suggest that Kodiak consult legal counsel.
+- Accept management's view that Kodiak complied and document the conversation
+  > Management's assurance is not enough. The auditor needs further information to evaluate the possible effect on the statements.
+- Withdraw from the engagement, since possible noncompliance has been identified
+  > Withdrawal is considered when, for example, management is involved in the noncompliance or will not act, not as an automatic response to an investigation.
+
+When the auditor becomes aware of possible noncompliance, it obtains an understanding of the nature of the act and the circumstances, obtains further information to evaluate the possible effect on the financial statements (back pay, penalties, contingent liabilities, and disclosures), and discusses the matter with management and, where appropriate, those charged with governance, possibly suggesting that Kodiak consult legal counsel. It also considers the implications for the rest of the audit and documents the matter. The auditor does not decide the legal question itself.
+
+</MultipleChoice>
+
 ### The AICPA Code's NOCLAR Requirements {/* #the-aicpa-codes-noclar-requirements */}
 
 Since June 30, 2023, the AICPA Code of Professional Conduct has included interpretations on **Responding to Noncompliance With Laws and Regulations (NOCLAR)**, under the Integrity and Objectivity Rule, for members in public practice and members in business. A member who encounters NOCLAR during an audit must obtain an understanding of the matter, discuss it with the appropriate level of management and, where appropriate, those charged with governance, and then consider whether further action is needed. Further action can include withdrawing from the engagement.
@@ -132,6 +149,23 @@ The auditor's duty of confidentiality ordinarily prevents reporting noncomplianc
 | **GAGAS and single audits** | Government auditing requirements may require reporting to the funding agency or other outside parties |
 | **Issuer audits (Section 10A)** | A specific escalation process under the Securities Exchange Act, described below |
 
+<MultipleChoice>
+
+The auditor of Bruin Community Foundation, a nongovernmental, not-for-profit entity, identifies material noncompliance with the terms of a federal grant and communicates it to Bruin's board. Which of the following circumstances could require the auditor to report the noncompliance to a party outside Bruin?
+
+- Bruin's board decides not to repay the grant funds it spent improperly
+  > Without a legal or regulatory requirement, the duty of confidentiality still applies. The Section 10A escalation process applies to issuers, not to a not-for-profit.
+- A major donor asks the auditor whether Bruin complies with its grant terms
+  > Answering a donor's question would breach confidentiality. Outside inquiries are not an exception, apart from a successor auditor's, answered with the client's permission.
+- [o] The audit is a single audit performed under Government Auditing Standards
+  > Government auditing requirements may require reporting noncompliance to the funding agency or other outside parties, one of the exceptions to confidentiality.
+- The auditor concludes that Bruin's management acted intentionally
+  > Intent affects how quickly the auditor communicates with those charged with governance, not whether it reports outside the entity.
+
+The auditor's duty of confidentiality ordinarily prevents reporting noncompliance outside the entity. Exceptions arise from law, regulation, or the type of engagement: a predecessor responding to a successor's inquiries with the client's permission, a subpoena or legal proceedings, government audit requirements such as GAGAS and single audits, which may require reporting to the funding agency, and the Section 10A process for issuers. A donor's question, the board's inaction, and evidence of intent are none of these.
+
+</MultipleChoice>
+
 ### Section 10A for Issuer Audits {/* #section-10a-for-issuer-audits */}
 
 Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illegal acts found in an audit of an issuer:
@@ -170,6 +204,23 @@ Section 10A sets a sequence for illegal acts found in an audit of an issuer. The
 | Material misstatement from noncompliance (for example, an unrecorded liability for fines) and management will not correct it | **Qualified** or **adverse** opinion |
 | The auditor cannot obtain enough evidence to evaluate whether noncompliance occurred or its effect | **Qualified** opinion or **disclaimer** (scope limitation) |
 | Noncompliance raises substantial doubt about going concern (for example, loss of an operating license) | A separate going concern section in the report (an explanatory paragraph under PCAOB standards) |
+
+<MultipleChoice>
+
+The auditor of Grizzly Inc., a nonissuer, learns that Grizzly may have shipped products to a foreign customer in violation of export control laws. Management refuses to let the auditor speak with the lawyers handling the matter or see their files, and no other evidence is available about whether a violation occurred or what penalties might follow. The possible penalties could be material. Which opinion is appropriate?
+
+- An unmodified opinion, because no violation has been proven
+  > A violation need not be proven to affect the report. Without evidence about whether it occurred or what it would cost, the auditor cannot conclude that the statements are fairly presented.
+- [o] A qualified opinion or a disclaimer of opinion
+  > Management has kept the auditor from obtaining evidence to evaluate whether noncompliance occurred or its effect. That scope limitation leads to a qualified opinion, or a disclaimer if the possible effects are pervasive.
+- A qualified opinion or an adverse opinion
+  > These respond to a material misstatement the auditor has identified, such as an unrecorded liability for fines. Here the auditor cannot tell whether there is a misstatement.
+- An unmodified opinion with an emphasis-of-matter paragraph
+  > An emphasis-of-matter paragraph draws attention to a matter that is properly presented and disclosed. It cannot make up for evidence the auditor could not obtain.
+
+The effect of noncompliance on the report depends on what the auditor knows. If the noncompliance is properly recorded and disclosed, the opinion is unmodified; if it causes a material misstatement that management will not correct, the opinion is qualified or adverse. Here management has prevented the auditor from obtaining evidence about whether noncompliance occurred or its effect, a scope limitation, so the opinion is qualified or disclaimed, depending on whether the possible effects are pervasive. A refusal like this also calls management's integrity into question.
+
+</MultipleChoice>
 
 ---
 
