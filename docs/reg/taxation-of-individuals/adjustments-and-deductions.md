@@ -194,7 +194,7 @@ OBBBA permanently repealed the moving expense deduction, along with the exclusio
 
 <MultipleChoice>
 
-In 2026, Erin, an active-duty member of the Army, moves from Texas to Virginia under military orders for a permanent change of station. The Army does not reimburse any of her costs. She pays \$4,000 to movers for her household goods, \$900 for lodging on the drive to Virginia, and \$300 for meals on the drive. Before the move, she paid \$1,200 for a trip to Virginia to look for a house. What amount may Ana deduct as moving expenses?
+In 2026, Erin, an active-duty member of the Army, moves from Texas to Virginia under military orders for a permanent change of station. The Army does not reimburse any of her costs. She pays \$4,000 to movers for her household goods, \$900 for lodging on the drive to Virginia, and \$300 for meals on the drive. Before the move, she paid \$1,200 for a trip to Virginia to look for a house. What amount may Erin deduct as moving expenses?
 
 - \$0
   > This applies the repeal of the moving expense deduction to Erin. Active-duty members of the Armed Forces who move under orders for a permanent change of station keep the deduction.
