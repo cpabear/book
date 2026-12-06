@@ -40,6 +40,23 @@ The organizational test looks only at the governing documents. They must limit t
 
 Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.** "Charitable" is broad. It includes relieving the poor, advancing education or religion, and lessening the burdens of government.
 
+<MultipleChoice>
+
+Four newly formed nonprofit corporations are each organized and operated for the single purpose described below, and each expects an annual budget of about \$300,000. Which one is organized for a purpose listed in §501(c)(3)?
+
+- A trade association that promotes its members' industry
+  > Promoting the business interests of an industry's members serves private interests and is not a listed purpose. Such a group may be exempt as a business league under §501(c)(6) instead.
+- A social club that provides recreation for its members
+  > Recreation for members serves the members themselves, not a public purpose. Social clubs are exempt, if at all, under §501(c)(7).
+- A civic group that campaigns for candidates for city council
+  > Campaigning for or against candidates is absolutely prohibited for a §501(c)(3) organization, so it cannot be its purpose.
+- [o] A group fostering national amateur sports competition
+  > Fostering national or international amateur sports competition is one of the purposes §501(c)(3) lists by name.
+
+Section 501(c)(3) lists the qualifying purposes: religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals. The amateur sports group's purpose is on the list. The trade association and the social club serve their own members, and political campaign activity is prohibited outright for a §501(c)(3) organization. The size of the budget does not matter.
+
+</MultipleChoice>
+
 ### Applying for Recognition {/* #applying-for-recognition */}
 
 | Item | Rule |
@@ -51,6 +68,23 @@ Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scient
 | **Result** | An IRS determination letter recognizing the exemption |
 
 Every §501(c)(3) organization is presumed to be a **private foundation** unless it shows that it is a public charity, typically by showing broad public support. The distinction matters because private foundations are subject to additional excise taxes and stricter rules.
+
+<MultipleChoice>
+
+Each of the following organizations was formed in 2026 and meets the organizational and operational tests of §501(c)(3). Which one must apply to the IRS for recognition of its exemption?
+
+- A church with 3,000 members and annual receipts of \$2,000,000
+  > Churches need not apply for recognition, however large they are.
+- A new church that meets in a rented school gymnasium
+  > Churches need not apply for recognition, however new or small they are.
+- [o] A private foundation whose gross receipts are normally \$4,000
+  > The exception for organizations whose gross receipts are normally \$5,000 or less does not extend to private foundations, so this one must apply.
+- A public charity whose gross receipts are normally \$4,000
+  > An organization other than a private foundation whose gross receipts are normally \$5,000 or less need not apply.
+
+A §501(c)(3) organization generally must apply on Form 1023, or on Form 1023-EZ if it is small enough, and an application filed within 27 months after formation makes the recognition retroactive to the date the organization was formed. Two kinds of organizations need not apply: churches, whatever their size, and organizations other than private foundations whose gross receipts are normally \$5,000 or less. The private foundation falls outside both exceptions, so it must apply even though its receipts are small.
+
+</MultipleChoice>
 
 ---
 
@@ -200,6 +234,31 @@ An exempt organization pays tax on its **unrelated business taxable income (UBTI
 
 > **Example:** The Bear Museum, an educational §501(c)(3) organization, runs a gift shop. Sales of art books and reproductions of works in its collection further its educational purpose and are not unrelated business income. Regular sales of souvenir apparel and novelty items with no educational connection are unrelated business income.
 
+<MultipleChoice>
+
+The Bear Museum, an educational §501(c)(3) organization, runs a gift shop that is staffed by paid employees and open six days a week. All of the shop's profits pay for the museum's school programs. Its sales for 2026 are:
+
+| Item | Sales |
+|---|---:|
+| Art books about works in the museum's collection | \$120,000 |
+| Reproductions of paintings in the collection | 90,000 |
+| Souvenir apparel and novelty items with no educational connection | 60,000 |
+
+What amount of the shop's 2026 sales is gross unrelated business income?
+
+- \$0
+  > This treats the whole shop as related because its profits fund school programs. Using the profits for exempt purposes is not enough; the goods sold must themselves contribute importantly to the educational purpose.
+- [o] \$60,000
+  > Only the souvenir apparel and novelty items, sold regularly and with no educational connection, produce unrelated business income.
+- \$150,000
+  > This also counts the reproductions. Reproductions of works in the collection further the museum's educational purpose, just as the art books do.
+- \$270,000
+  > This treats all sales as unrelated because the shop is a regularly carried on business. Income is unrelated only if the activity is also not substantially related to the exempt purpose.
+
+Income is unrelated business income only if it comes from a trade or business that is regularly carried on and not substantially related to the exempt purpose. The shop is a business carried on regularly, so the question is whether each line of goods is related. The art books and the reproductions of works in the collection contribute importantly to the museum's educational purpose; the souvenir apparel and novelty items do not. Gross unrelated business income is the \$60,000 of souvenir sales, against which the museum deducts the expenses directly connected with them. How the profits are spent does not change the answer.
+
+</MultipleChoice>
+
 ### Types of Unrelated Business Income {/* #types-of-unrelated-business-income */}
 
 The blueprint asks you to recall the kinds of income that are taxed. The most common are:
@@ -227,6 +286,32 @@ Grizzly Foundation, a §501(c)(3) organization with no debt, leases a building i
   > This taxes all of the rent, which happens only when the personal property share exceeds 50% or the rent depends on the tenant's income or profits.
 
 Rent from real property is excluded from UBTI, and rent from personal property leased with it is excluded too if it is incidental, 10% or less of the total. Here \$40,000 / \$200,000 = 20%, so the personal property rent is unrelated business income, and the \$160,000 attributable to the building is still excluded. In computing UBTI, Grizzly deducts the expenses directly connected with the furniture and equipment, such as their depreciation, and the \$1,000 specific deduction.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Charitable Foundation, a §501(c)(3) organization with no debt, has the following investment income for 2026:
+
+| Source | Amount |
+|---|---:|
+| Dividends on publicly traded stock | \$50,000 |
+| Interest from Panda Holdings Inc., an 80%-owned subsidiary that deducts all of it | 30,000 |
+| Share of the ordinary income of Kodiak Corp., an S corporation in which Panda owns stock | 20,000 |
+| Royalties from an unrelated publisher for the use of Panda's name | 15,000 |
+
+What amount of this income is gross unrelated business income?
+
+- \$20,000
+  > This leaves out the subsidiary's interest. Interest from a controlled entity, one Panda owns more than 50%, is unrelated business income to the extent it reduces that entity's taxable income.
+- \$30,000
+  > This leaves out the S corporation income, treating it like dividends. All income from S corporation stock that an exempt organization owns is unrelated business income.
+- [o] \$50,000
+  > The \$30,000 of interest from the controlled subsidiary and the \$20,000 of S corporation income are unrelated business income; the dividends and royalties are excluded.
+- \$65,000
+  > This adds the royalties. Royalties are excluded passive income unless they come from a controlled entity, and the publisher is unrelated to Panda.
+
+Passive investment income is generally excluded from UBTI, but some of it is taxed anyway. Interest, rents, royalties, and annuities from a controlled entity are unrelated business income to the extent they reduce its taxable income, and Panda Holdings deducts all \$30,000. All income from S corporation stock is unrelated business income, so Panda's \$20,000 share is too. The dividends on publicly traded stock bought without debt and the royalties from an unrelated publisher stay excluded. Gross unrelated business income is \$30,000 + \$20,000 = \$50,000.
 
 </MultipleChoice>
 
@@ -271,6 +356,23 @@ Income is unrelated business income only if it comes from a trade or business th
 | = **UBTI** | Taxed at 21% for a corporation |
 
 > **Example:** Grizzly Foundation, a §501(c)(3) organization, runs a public parking garage that is not related to its exempt purpose. The garage has \$150,000 of revenue and \$90,000 of directly connected expenses. UBTI is \$150,000 - \$90,000 - \$1,000 = **\$59,000**, and the tax is 21% × \$59,000 = **\$12,390**.
+
+<MultipleChoice>
+
+Grizzly Foundation, a §501(c)(3) organization formed as a nonprofit corporation, runs a parking garage open to the public that is not related to its exempt purpose, and it has no other unrelated business. For 2026 the garage has \$120,000 of revenue, \$40,000 of attendants' wages, and \$15,000 of depreciation. Grizzly also spends \$12,000 on a general fundraising campaign for its exempt programs and earns \$25,000 of interest on bank deposits. What is Grizzly's tax on its unrelated business taxable income for 2026?
+
+- \$10,920
+  > This deducts the \$12,000 of fundraising costs. They serve the exempt programs, not the garage, so they are not directly connected with the unrelated business.
+- [o] \$13,440
+  > UBTI is \$120,000 - \$55,000 of directly connected expenses - \$1,000 specific deduction = \$64,000, taxed at 21%.
+- \$13,650
+  > This leaves out the \$1,000 specific deduction, which the organization takes once against its UBTI.
+- \$24,990
+  > This deducts only the specific deduction. The attendants' wages and the depreciation are directly connected with the garage, so they are deductible.
+
+UBTI is gross unrelated business income less the deductions directly connected with it and the \$1,000 specific deduction. The garage's wages and depreciation are directly connected, so UBTI is \$120,000 - \$40,000 - \$15,000 - \$1,000 = \$64,000. Grizzly is a corporation, so its tax is 21% × \$64,000 = \$13,440. The fundraising costs serve the exempt programs and cannot be deducted against the garage income, and the bank interest is passive investment income excluded from UBTI.
+
+</MultipleChoice>
 
 ### Debt-Financed Property {/* #debt-financed-property */}
 

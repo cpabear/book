@@ -77,6 +77,23 @@ The year's income items come first: \$40,000 + \$30,000 + \$2,000 = \$72,000. Th
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Sam owns all of the stock of Panda Industries, an S corporation that has never been a C corporation, and he works full time in its business. His stock basis at the start of 2026 is \$20,000, and he has made no loans to Panda. For 2026, Panda reports a \$30,000 ordinary business loss and \$4,000 of tax-exempt interest, and in June it distributes \$15,000 of cash to Sam. What amount of the ordinary loss can Sam deduct for 2026 under the basis limitation?
+
+- [o] \$9,000
+  > The tax-exempt interest raises Sam's basis to \$24,000, the distribution comes out next and leaves \$9,000, and the loss is limited to that.
+- \$20,000
+  > This uses Sam's beginning basis without the year's adjustments. Tax-exempt income increases basis, and the distribution reduces it, before any loss is deducted.
+- \$24,000
+  > This deducts the loss before the distribution. Distributions reduce basis before losses, so the loss gets only the basis left after the \$15,000 comes out.
+- \$30,000
+  > This deducts the whole loss. A loss is limited to stock basis plus debt basis, and Sam has no debt basis.
+
+Stock basis is adjusted in a fixed order: increases first, then distributions, then nondeductible expenses, then losses. The \$4,000 of tax-exempt interest raises Sam's basis from \$20,000 to \$24,000. The \$15,000 distribution is tax-free and reduces basis to \$9,000. The loss comes last, so Sam deducts \$9,000, his basis falls to zero, and the other \$21,000 is suspended until he has basis again. Had the loss come first, it would have used all \$24,000 of basis, and the whole \$15,000 distribution would have been capital gain.
+
+</MultipleChoice>
+
 ### Contributions of Noncash Property {/* #contributions-of-noncash-property */}
 
 A shareholder who contributes property to an S corporation follows the same **§351** rules as for a C corporation. If the contributing shareholders have at least 80% control immediately afterward, no gain or loss is recognized, except to the extent of boot.
@@ -105,6 +122,23 @@ Pat contributes land she has held as an investment (adjusted basis \$30,000, FMV
   > Without 80% control, §351 does not apply, so Pat recognizes her \$70,000 gain and takes the shares at their \$100,000 FMV.
 
 Section 351 applies only if the transferors of property control at least 80% of the corporation immediately after the exchange. Pat is the only transferor and owns 25%, so the exchange is taxable: she recognizes a \$70,000 long-term capital gain (\$100,000 - \$30,000), her shares take a \$100,000 basis, and Kodiak's basis in the land is also \$100,000. The S election does not change this, because contributions to an S corporation follow the same §351 rules as contributions to a C corporation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Jordan owns all of the stock of Bear Co., an S corporation, and his stock basis is \$40,000. He contributes a warehouse he has owned for 10 years (adjusted basis \$90,000, FMV \$200,000) to Bear Co. in exchange for 100 more shares, and Bear Co. assumes the \$120,000 mortgage on the warehouse. What gain does Jordan recognize, and by what amount does the contribution increase his stock basis, respectively?
+
+- \$0; \$0
+  > This treats the contribution as wholly tax-free under §351 and simply stops the added basis at zero. When the liabilities assumed exceed the property's basis, §357(c) taxes the excess.
+- \$0; \$90,000
+  > This ignores the mortgage. Bear Co.'s assumption of it is treated as money received, which reduces the basis Jordan adds and is gain to the extent it exceeds his basis in the warehouse.
+- [o] \$30,000; \$0
+  > The \$120,000 liability exceeds Jordan's \$90,000 basis by \$30,000, which is gain, and \$90,000 - \$120,000 + \$30,000 adds nothing to his stock basis.
+- \$30,000; \$120,000
+  > This adds the gain to the warehouse's basis but does not subtract the liability Bear Co. assumed, which reduces stock basis like money received.
+
+Jordan controls Bear Co., so §351 applies, but under §357(c) he recognizes gain to the extent the liability assumed exceeds his basis in the property: \$120,000 - \$90,000 = \$30,000. The basis he adds to his stock is the warehouse's basis, less the liability assumed, plus the gain recognized: \$90,000 - \$120,000 + \$30,000 = \$0, so his stock basis stays at \$40,000. Bear Co.'s basis in the warehouse is \$90,000 + \$30,000 = \$120,000. The warehouse's FMV enters neither computation.
 
 </MultipleChoice>
 
@@ -170,6 +204,23 @@ Debt basis is \$8,000 on a \$20,000 balance, so each dollar repaid carries 40 ce
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Dana owns all of the stock of Bear Co., an S corporation. In 2024 she lent Bear Co. \$25,000, evidenced by a note that pays 6% interest. Losses in 2025 reduced her stock basis to zero and her debt basis to \$5,000. For 2026, Bear Co. has \$12,000 of ordinary business income and no other items or distributions, and in December it repays the \$25,000 of principal in full. What gain does Dana recognize on the repayment of the principal?
+
+- \$0
+  > This treats the repayment of principal as tax-free. Dana's debt basis is less than the \$25,000 repaid even after the year's income restores it, and the difference is gain.
+- [o] \$8,000
+  > The \$12,000 of income restores debt basis to \$17,000 immediately before the repayment, so \$25,000 - \$17,000 is gain.
+- \$13,000
+  > This restores debt basis by the year's income but starts from zero, leaving out the \$5,000 of debt basis Dana still had.
+- \$20,000
+  > This adds the year's income to stock basis, or restores debt basis only after the repayment. Net income restores debt basis first, effective immediately before the repayment.
+
+In a year when the loan is repaid, the year's net income restores debt basis first, effective immediately before the repayment. Bear Co.'s \$12,000 of income raises Dana's debt basis from \$5,000 to \$17,000, still below the note's \$25,000 face, so none of it goes to stock basis. The \$25,000 repayment then produces \$25,000 - \$17,000 = \$8,000 of gain, capital gain because the loan is evidenced by a note. Her stock basis stays at zero, and the interest on the note is ordinary income reported separately.
+
+</MultipleChoice>
+
 ---
 
 ## Distributions {/* #distributions */}
@@ -231,11 +282,45 @@ Polar recognizes gain as if it sold the land for its \$70,000 FMV (§311(b)), a 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co., an S corporation that has never been a C corporation, is owned entirely by Jordan, whose stock basis is \$70,000. Bear Co. distributes to Jordan a parcel of land it has held as an investment for three years, which has fallen in value (FMV \$30,000, adjusted basis \$50,000). Bear Co. has no other items for the year. What are Jordan's stock basis immediately after the distribution and his basis in the land, respectively?
+
+- \$20,000; \$30,000
+  > This lets Bear Co. recognize the \$20,000 loss, which then passes through and reduces Jordan's stock basis. A corporation does not recognize a loss on distributing property.
+- \$20,000; \$50,000
+  > This applies the partnership rules: a carryover basis for the land and stock basis reduced by Bear Co.'s basis. An S corporation shareholder takes distributed property at FMV.
+- [o] \$40,000; \$30,000
+  > Bear Co. recognizes no loss, the distribution reduces Jordan's stock basis by the land's \$30,000 FMV, and he takes the land at FMV.
+- \$40,000; \$50,000
+  > This keeps Bear Co.'s basis in the land, as if the unrecognized loss were saved in it. A shareholder's basis in distributed property is its FMV, so the loss disappears.
+
+An S corporation recognizes gain, but not loss, when it distributes property. Bear Co.'s \$20,000 decline in value goes unrecognized, so nothing passes through to Jordan. The distribution reduces his stock basis by the land's \$30,000 FMV, from \$70,000 to \$40,000, and he takes the land at its \$30,000 FMV. No one ever deducts the \$20,000 loss; Bear Co. could have kept it by selling the land and distributing the cash.
+
+</MultipleChoice>
+
 ### Liquidating Distributions {/* #liquidating-distributions */}
 
 In a complete liquidation, the S corporation recognizes gain and loss on its assets as if it sold them at FMV (§336). That gain or loss passes through and adjusts stock basis first. Then each shareholder treats the distribution as payment for the stock and recognizes **capital gain or loss** equal to the FMV received minus the adjusted stock basis (§331). The shareholder's basis in the property received is FMV. If the corporation converted from C status within the last 5 years, the built-in gains tax may also apply at the entity level (see [Tax Planning for S Corporations](../entity-tax-planning/tax-planning-for-s-corporations.md)).
 
 > **Example:** Polar Inc., an S corporation owned entirely by Alex, liquidates by distributing land (FMV \$300,000, basis \$120,000). Alex's stock basis is \$100,000. Polar's \$180,000 gain passes through and raises Alex's basis to \$280,000. Alex then receives land worth \$300,000 and recognizes a **\$20,000 capital gain**. In total Alex is taxed on \$200,000, which is exactly the land's value minus his original basis. There is one level of tax, not two.
+
+<MultipleChoice>
+
+Bear Co., an S corporation since it was formed, is owned entirely by Jordan, whose stock basis is \$250,000. In 2026 Bear Co. liquidates, distributing to Jordan \$30,000 of cash and land it has held as an investment for eight years (FMV \$200,000, adjusted basis \$120,000). Bear Co. has no liabilities and no other assets or items for the year. What amounts of gain passed through from Bear Co. and of capital loss on his stock should Jordan report, respectively?
+
+- \$0; \$20,000
+  > This treats the liquidation as if Bear Co. recognized no gain, as a partnership would not. A liquidating S corporation recognizes gain as if it sold the land at FMV, and the gain passes through.
+- \$80,000; \$0
+  > This recognizes no loss on the stock, as in a partnership liquidation that includes land. A shareholder's gain or loss in a corporate liquidation is recognized under §331, whatever property is received.
+- \$80,000; \$20,000
+  > This passes the gain through but does not add it to Jordan's stock basis before measuring the loss. The pass-through gain increases basis first.
+- [o] \$80,000; \$100,000
+  > Bear Co.'s \$80,000 gain on the land passes through and raises Jordan's basis to \$330,000, and he receives \$230,000 for stock with that basis.
+
+Bear Co. recognizes gain as if it sold the land for its \$200,000 FMV (§336): \$80,000 of long-term capital gain, which passes through to Jordan and raises his stock basis from \$250,000 to \$330,000. Jordan then treats the \$230,000 he receives, \$30,000 of cash and land worth \$200,000, as payment for his stock (§331) and recognizes a \$100,000 capital loss. Together, the \$80,000 gain and the \$100,000 loss equal what he received less his original basis: \$230,000 - \$250,000, a \$20,000 net loss. His basis in the land is its \$200,000 FMV.
+
+</MultipleChoice>
 
 ---
 
