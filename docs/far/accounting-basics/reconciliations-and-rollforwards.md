@@ -341,7 +341,7 @@ Before reading on, decide what the \$2,980 is made of.
 Bear Co.'s November 30, Year 2, bank reconciliation listed outstanding checks of \$9,600, but that list included a \$1,200 check that had cleared the bank in November. Bear's checks written in December total \$64,000. The December bank statement shows total charges of \$63,395: checks paid of \$61,500, a \$45 service charge, and a \$1,850 customer check returned for insufficient funds. The checks paid include every check that was in fact outstanding at November 30, and a \$700 check of another bank customer that the bank charged to Bear's account in error. What amount should Bear list as outstanding checks at December 31, Year 2?
 
 - \$9,705
-  > This subtracts all of the bank's charges. The service charge and the NSF check are not checks Bear wrote; they are book-side items that Bear records.
+  > This subtracts the \$45 service charge and the \$1,850 NSF check along with Bear's own checks paid (\$63,395 - \$700 = \$62,695). Neither is a check Bear wrote; both are book-side items that Bear records.
 - \$10,900
   > This treats the \$700 check charged in error as one of Bear's. It is a bank error, added back to the balance per bank, and not one of Bear's checks paid.
 - [o] \$11,600
