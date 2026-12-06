@@ -267,6 +267,23 @@ The amount realized is the building's \$780,000 FMV plus the \$120,000 mortgage 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc., a calendar-year corporation, transferred a warehouse to a qualified intermediary on November 15, 2026, to begin a deferred like-kind exchange, and it identified a replacement building in writing on December 20, 2026. The closing on the replacement building is set for May 10, 2027. In March 2027, the reviewer finds that the draft 2026 return reports the exchange on Form 8824 with no gain recognized and that Grizzly plans to file it on April 15, 2027, without an extension. If Grizzly extends its 2026 return instead, what is the last day on which it can receive the replacement building and still defer the gain?
+
+- December 30, 2026
+  > This is the 45th day after the transfer, the deadline for identifying the replacement, which Grizzly met on December 20. The deadline for receiving it is later.
+- April 15, 2027
+  > This is the unextended due date of the 2026 return, the deadline if Grizzly files without an extension. An extension moves it to the 180th day after the transfer.
+- [o] May 14, 2027
+  > With the return extended to October 15, 2027, the 180th day after the transfer comes first, so it is the deadline.
+- October 15, 2027
+  > This is the extended due date of the return. The replacement must also be received within 180 days after the transfer, whichever comes first.
+
+In a deferred exchange, the replacement property must be received within 180 days after the transfer or by the due date of the return, with extensions, for the year of the transfer, whichever is earlier. Filed on April 15, 2027, without an extension, the return's due date would end the period before the May 10 closing, and the exchange would fail. If Grizzly extends the return to October 15, 2027, the 180-day limit controls: 180 days after November 15, 2026, is May 14, 2027, so the May 10 closing qualifies.
+
+</MultipleChoice>
+
 ### Casualties and Thefts on Form 4684 {/* #casualties-and-thefts-on-form-4684 */}
 
 A casualty or theft of business property is measured from the insurance file: the adjuster's report, the settlement letter, and any appraisal of the property's value before and after. Two rules set the [loss on business property](../../reg/taxation-of-entities/c-corporation.md#business-casualty-losses). Property that is only damaged has a loss equal to the lesser of its decline in FMV or its adjusted basis. Property that is stolen or completely destroyed has a loss equal to its adjusted basis, less any salvage value, even if its value had fallen below basis. Either way, insurance and other reimbursements reduce the loss, including a claim still pending at year-end if recovery is reasonably expected; any difference when the claim settles goes on the return for the year it settles. A business casualty loss has no \$100 floor and no 10%-of-AGI limit.
@@ -325,6 +342,23 @@ Taylor, who is single, received a 2026 Schedule K-1 from Kodiak Partners reporti
   > This is the draft's figure. A §1231 gain from a K-1 is netted on the partner's own Form 4797 before any of it becomes capital gain.
 
 A partnership's net §1231 gain passes through as a separately stated item, and Taylor nets it with her own §1231 transactions on Form 4797, Part I. The land was used in her business and held more than one year, so its \$10,000 loss is a §1231 loss, not an ordinary loss outside the netting. The net §1231 gain is \$30,000. The lookback then makes \$15,000 of it ordinary income, recapturing the 2023 loss, and the remaining \$15,000 is long-term capital gain on Schedule D.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Avery owns 50% of the stock of Sun Bear Outfitters Inc., an S corporation in whose business she materially participates. Her 2026 Schedule K-1 reports a net §1231 loss of \$30,000 and no other items, and her stock basis before the loss is \$12,000. She has made no loans to the corporation. In 2026, Avery also sold land used in her own business, held for five years, at a \$20,000 gain. The draft return nets the whole \$30,000 K-1 loss against the land gain and reports a \$10,000 ordinary loss. What amount of the K-1 loss is suspended and carried forward to 2027?
+
+- \$0
+  > This is the draft's treatment, which uses the whole K-1 loss. A loss passes through only to the extent of Avery's \$12,000 stock basis.
+- \$10,000
+  > This lets the K-1 loss offset Avery's \$20,000 land gain in full and suspends only the excess, as if her other §1231 gains were the limit. The limit is her stock basis.
+- \$12,000
+  > This is the part of the loss that Avery can use in 2026, not the part that is suspended.
+- [o] \$18,000
+  > Avery's \$12,000 stock basis allows \$12,000 of the \$30,000 loss, and the other \$18,000 is suspended until she has more basis.
+
+A §1231 loss from a K-1 enters the owner's netting only to the extent the owner's basis, at-risk, and passive activity limits allow it. Avery materially participates, so the passive activity rules do not limit the loss, but her stock basis does: \$12,000 of the loss enters her Form 4797 netting, and the other \$18,000 is suspended. Netting the \$20,000 land gain with the \$12,000 loss gives an \$8,000 net §1231 gain, not a \$10,000 ordinary loss, and that gain is long-term capital gain unless the lookback applies.
 
 </MultipleChoice>
 
@@ -649,6 +683,23 @@ Tax software runs its validation checks and diagnostics on a client's draft Form
   > Software cannot read a purchase agreement to see who the buyer is, so a related party sale entered like any other sale raises no message.
 
 Software checks forms against each other, against information returns, and against the fixed-asset ledger, so mismatches in amounts and asset types usually surface as messages. What it cannot do is read the source documents. A buyer who is the owner's controlled company, a §1231 loss on a return prepared in another program, or depreciation that was allowable but never claimed raises no message, which is why the reviewer reads the purchase agreements and prior returns rather than relying on a clean diagnostic report.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Morgan, who is single, sold a rental property that he had held for 12 years and used in his rental business to an unrelated buyer in 2026 for \$900,000. The contract allocates \$250,000 of the price to the land and \$650,000 to the building. The land cost \$150,000, and the building cost \$600,000 and has \$180,000 of straight-line depreciation. The draft return reports the property on one line in Form 4797, Part I, coded as land, with a \$330,000 gain and no unrecaptured §1250 gain. Morgan had no other §1231 transactions in 2026 and none in the prior five years. What amount of unrecaptured §1250 gain should Morgan report?
+
+- [o] \$180,000
+  > The building's gain is \$650,000 - \$420,000 = \$230,000, and the part that reflects its \$180,000 of depreciation is taxed at up to 25%.
+- \$230,000
+  > This treats the building's whole gain as unrecaptured §1250 gain. It is limited to the \$180,000 of depreciation, and the rest of the building's gain is taxed at 0%, 15%, or 20%.
+- \$280,000
+  > This adds the land's \$100,000 gain to the depreciation. Land is not depreciable, so its gain is taxed at 0%, 15%, or 20%.
+- \$330,000
+  > This treats the whole gain as unrecaptured §1250 gain. Only the part of the building's gain that reflects depreciation is taxed at up to 25%.
+
+The sale must be split between land and building, using the contract allocation. The land's gain is \$250,000 - \$150,000 = \$100,000. The building's adjusted basis is \$600,000 - \$180,000 = \$420,000, so its gain is \$650,000 - \$420,000 = \$230,000. The building was depreciated straight-line, so it has no §1250 recapture, and the lesser of its gain or its depreciation, \$180,000, is unrecaptured §1250 gain. The total \$330,000 is a net §1231 gain, so all of it is long-term capital gain: \$180,000 taxed at up to 25%, entered on Schedule D, line 19, and \$150,000 taxed at 0%, 15%, or 20%.
 
 </MultipleChoice>
 
