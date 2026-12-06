@@ -25,3 +25,7 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Lecture videos: rendered output and Hyperframes working files
+/videos/**/renders/
+/videos/**/.hyperframes/
