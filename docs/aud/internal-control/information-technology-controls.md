@@ -56,6 +56,23 @@ GITCs are the foundation for application controls. An automated control can be t
 
 **Example:** Polar Inc.'s ERP system performs an automated three-way match of purchase orders, receiving reports, and vendor invoices before releasing payments. If Polar Inc. has no effective control over program changes, a programmer could alter the matching logic without anyone knowing, so the auditor could not rely on the three-way match even though it appears well designed.
 
+<MultipleChoice>
+
+Kodiak Corp.'s auditor plans to rely on several automated controls in Kodiak's ERP system. Which of the following is a general IT control that the auditor would test to support that reliance?
+
+- [o] Managers review each user's ERP access every quarter
+  > Periodic access reviews are part of managing access, one of the three IT processes that general IT controls address. They support every application on the system rather than one class of transactions.
+- The ERP rejects any vendor invoice that lacks a valid vendor number
+  > A validity check on vendor invoices works inside one application on one class of transactions, so it is an application control.
+- The ERP matches each invoice to its purchase order and receiving report
+  > The three-way match operates on purchases in a specific application. It is an application control, one of the controls the general IT controls must support.
+- The billing system calculates the sales tax on each customer invoice
+  > An automated calculation on each invoice is a processing control within one application, not a general IT control.
+
+General IT controls support the continued proper operation of the IT environment, including the effective functioning of application controls and the integrity of data, and they apply across many applications and the infrastructure beneath them. They are organized around managing access, managing program and other changes, and managing IT operations. Application controls work within a specific application on a particular class of transactions, such as edit checks, matches, and automated calculations, and they can be trusted only if the general IT controls behind them are effective.
+
+</MultipleChoice>
+
 ---
 
 ## General IT Controls {/* #general-it-controls */}
@@ -91,11 +108,45 @@ Change management controls make sure that changes to applications, databases, an
 
 **Example:** Grizzly Industries requires every change to its revenue module to go through a written change request, testing in a separate environment, sign-off by the IT manager and the controller, and migration to production by a different IT staff member, with each step recorded in a change log.
 
+<MultipleChoice>
+
+Ursa Security's change process for its billing system requires a written change request, testing in a separate environment, and approval by the IT manager and the controller. After approval, the programmer who wrote each change moves it into the live system herself; apart from that step, programmers have no access to the live system. Which feature of this process should concern the auditor most?
+
+- Changes are tested in an environment separate from the live system
+  > Testing in a separate environment is one of the key elements of change management, not a weakness.
+- [o] The programmer who wrote a change also moves it into production
+  > The person who writes a change should not be the one who moves it into production. Otherwise the programmer could move code other than what was tested and approved, and no one would know.
+- The controller, a business user, approves changes along with IT
+  > Approval by both IT and the business owner is a key element of change management. The controller knows whether a change to billing does what the business needs.
+- Programmers have no other access to the live billing system
+  > Restricting programmers' access to production supports the separation of development and production. The gap is the migration step they still perform.
+
+Change management controls make sure that changes to applications, databases, and infrastructure are authorized, tested, approved, and documented before they reach production. Key elements are formal change requests, testing in a separate environment, approval by IT and the business owner, separation of the development, testing, and production environments, and a rule that the person who wrote a change is not the person who moves it into production. Ursa's process has every element but the last, so the code that runs in production may not be the code that was tested and approved.
+
+</MultipleChoice>
+
 ### Managing IT Operations {/* #managing-it-operations */}
 
 IT operations controls keep systems running as intended day to day: **job scheduling** so that batch processes run on time and in the right order, **monitoring** that alerts staff to failures, **backup and recovery** procedures that are periodically tested, and **incident management** for identifying and resolving problems.
 
 **Example:** Bear Co. runs a nightly job that posts all subledger activity to the general ledger. Operations controls make sure the job runs every night, send an automated alert to IT if it fails, and require IT to confirm that a failed job was rerun completely before the next business day.
+
+<MultipleChoice>
+
+Panda Industries runs a nightly batch job that posts the day's subledger activity to the general ledger. Last year the job failed on three nights, and no one noticed until the month-end close, when the ledger did not agree with the subledgers. Which control would best address this risk?
+
+- Restricting the job scheduler to authorized IT operations staff
+  > Restricting who can change the schedule is an access control. It does nothing to detect a job that fails while running as scheduled.
+- Requiring approval and testing of changes to the posting program
+  > Change management keeps the program from being altered without authorization. The failures here occurred in an unchanged program.
+- [o] Alerting IT to failed jobs and confirming each complete rerun
+  > IT operations controls include monitoring that alerts staff to failures and procedures to make sure a failed job is rerun completely, so the ledger is current before the next business day.
+- Backing up the general ledger database to a second site each night
+  > Backups let Panda recover lost data. They do not reveal that a posting job never ran.
+
+IT operations controls keep systems running as intended day to day: job scheduling, so batch processes run on time and in order; monitoring that alerts staff to failures; backup and recovery procedures that are periodically tested; and incident management for identifying and resolving problems. An alert on each failed job, with confirmation that it was rerun completely, would have caught Panda's failures the next day instead of at month-end, protecting the completeness of the ledger.
+
+</MultipleChoice>
 
 ---
 
@@ -138,6 +189,31 @@ Transposition errors in identification numbers are what a check digit is designe
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s payroll clerk enters each week's time cards in a batch. Before entry, a supervisor computes three control totals for the batch, and the system computes the same totals after entry:
+
+| Control total | Before entry | After entry |
+|---|---:|---:|
+| Number of time cards | 40 | 40 |
+| Total hours | 1,620 | 1,620 |
+| Sum of employee numbers | 186,402 | 186,429 |
+
+What does the difference most likely indicate?
+
+- A time card was left out of the batch
+  > A missing time card would reduce the number of time cards and, almost certainly, the total hours. Both agree.
+- A time card was entered twice
+  > A duplicate would raise the number of time cards and the total hours. Both agree.
+- [o] An employee number was keyed wrong
+  > Only the sum of employee numbers, a hash total, differs. The count and the hours agree, so the error is in an employee number, such as 1047 keyed as 1074, a transposition that adds 27.
+- The hours on a time card were keyed wrong
+  > A keying error in hours would change the total hours, which agree.
+
+Batch totals compare record counts, dollar or quantity totals, and hash totals of a batch before and after entry. A hash total is the sum of a field that has no meaning of its own, such as employee numbers; it exists only to show that the identifying data was entered exactly. Here the count and the hours agree and the hash total is off by 27, so an employee number was keyed wrong. A difference divisible by 9, like 27, often points to transposed digits. Left uncorrected, the error would pay one employee's hours to another employee.
+
+</MultipleChoice>
+
 ---
 
 ## Automated and Manual Controls {/* #automated-and-manual-controls */}
@@ -153,6 +229,23 @@ Transposition errors in identification numbers are what a check digit is designe
 Because an automated control performs consistently, an auditor who tests it once can rely on it for the whole period, but only if GITCs show that the program was not changed and the control was not bypassed. If GITCs are weak, the auditor cannot simply rely on the automated control and must either test it more extensively or obtain the evidence some other way.
 
 Manual controls depend on IT more often than they seem to. A manager who reviews an aging report for unusual balances is performing a manual control, but the review is only as good as the report. When a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate, for example by testing the report's logic and the GITCs over the application that produces it. [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md) shows how the auditor finds automated and manual controls in the flow of a process, records them in a risk and control matrix, and concludes on their design and implementation.
+
+<MultipleChoice>
+
+Kodiak Corp. is deciding whether to use an automated or a manual control for several risks. For which of the following would a manual control be better suited than an automated one?
+
+- [o] Evaluating whether a nonroutine contract changes the accounting
+  > Automated controls cannot handle situations they were not programmed for. Judging an unusual or complex item calls for a person with the right knowledge.
+- Applying the approved price to each of 200,000 sales orders a month
+  > Large volumes of routine transactions are where automated controls excel: they perform the same way every time, while manual controls become less reliable as volume grows.
+- Rejecting any invoice whose number duplicates one already entered
+  > A duplicate check is a simple, programmable rule that an automated control applies consistently to every invoice.
+- Recalculating the sales tax on each invoice the billing system creates
+  > An automated calculation applies the same formula to every invoice without fatigue or error, which suits a control over routine calculations.
+
+Automated controls perform the same way every time, handle large volumes efficiently, and leave an electronic trail, but they cannot handle situations they were not programmed for, and they depend directly on effective general IT controls. Manual controls are subject to error, fatigue, and inconsistency and become less reliable as volume grows, but a person can deal with unusual or complex items. Routine, high-volume checks suit automation; judgments about nonroutine transactions suit people.
+
+</MultipleChoice>
 
 ---
 
@@ -211,6 +304,23 @@ An AI tool is another IT application, and one of its distinctive risks is a mode
 Cyber incidents such as data breaches, ransomware, and unauthorized access can affect the financial statements directly. Financial data can be lost or corrupted, unauthorized transactions can be processed, operations can be disrupted (affecting the completeness of recorded transactions), and the entity may face losses, contingent liabilities, and disclosure obligations. The auditor considers whether the entity has assessed its cybersecurity risks, how its access and network controls protect financial systems, whether any significant incidents occurred during the period, and how they were reflected in the financial statements.
 
 **Example:** Panda Records suffers a ransomware attack in November that locks its billing system for two weeks. The auditor asks how transactions were recorded during the outage and how the data was restored, tests the completeness of billings for that period, and evaluates whether the company has properly accounted for and disclosed the costs, any customer claims, and any insurance recoveries.
+
+<MultipleChoice>
+
+In November, a ransomware attack locks Bear Co.'s billing system for two weeks. Sales staff keep taking orders and shipping goods, recording each sale on paper forms to be entered once the system is restored. The system is restored in early December, well before Bear's December 31 year-end. Which assertion about revenue is most directly at risk because of the attack?
+
+- Classification
+  > Sales entered from the paper forms still post to the revenue accounts. Nothing about the outage makes misclassification the main risk.
+- [o] Completeness
+  > When transactions are recorded by hand during an outage and entered later, some can be lost or never entered, so recorded revenue may be incomplete. The auditor tests the completeness of billings for the outage period.
+- Cutoff
+  > The outage and the recovery both fall well within the year, so sales entered late are still recorded in the right year.
+- Occurrence
+  > The attack did not create fictitious sales. The risk is that real sales recorded on paper never reach the system.
+
+Cyber incidents can affect the financial statements directly: data can be lost or corrupted, unauthorized transactions can be processed, and operations can be disrupted, which affects the completeness of recorded transactions. After an outage like Bear's, the auditor asks how transactions were recorded while the system was down and how the data was restored, tests the completeness of billings for that period, for example by matching shipping records with invoices, and evaluates the accounting for and disclosure of the incident's costs, any customer claims, and any insurance recoveries.
+
+</MultipleChoice>
 
 ---
 

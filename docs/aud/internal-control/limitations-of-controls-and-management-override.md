@@ -41,6 +41,23 @@ Segregation of duties works because committing and concealing a fraud requires p
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Sloth Security, a small company, has two accounting employees, too few to separate authorization, recordkeeping, and custody fully. To compensate, its owner-manager reviews every bank reconciliation and approves every disbursement over \$1,000. Which risk does this compensating control leave unaddressed?
+
+- Errors in the bank reconciliations the employees prepare
+  > The owner's review of every reconciliation is aimed at exactly these errors.
+- Theft of cash by one of the employees acting alone
+  > Reviewing the reconciliations and approving disbursements makes it hard for one employee to take cash and hide it, which is the point of the compensating control.
+- Disbursements over \$1,000 made without anyone's approval
+  > The owner approves every disbursement over \$1,000, so this risk is addressed directly.
+- [o] Override of the controls by the owner-manager
+  > The control relies on the owner, who is involved in so much that the owner is also in a position to override the controls. No control the owner performs can stop the owner.
+
+Small entities often cannot separate duties fully, so they rely on compensating controls such as an owner's review of reconciliations and approval of disbursements. Those controls reduce the risk of employee error and theft, but they cannot catch everything, and they bring a different risk: the owner-manager who performs them is in a position to override them. That is one reason the auditor treats management override as a risk on every audit, including audits of small, owner-managed companies.
+
+</MultipleChoice>
+
 ---
 
 ## Effect on the Risk of Material Misstatement {/* #effect-on-the-risk-of-material-misstatement */}
@@ -102,6 +119,23 @@ AU-C 240 and AS 2401 treat the risk of management override as present in every e
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Ursa Security's auditor tested the controls over revenue and journal entries during the year and found that they operated effectively, with no exceptions. Ursa's CEO has broad authority over the accounting staff. What should the auditor conclude about the risk of management override of controls?
+
+- The risk is removed, because the relevant controls operated effectively
+  > Override means going around controls that otherwise appear to operate effectively, so clean test results do not remove it. The controls work for everyone except the person who bypasses them.
+- [o] The risk remains, because override goes around such controls
+  > Management override is management's ability to manipulate records by overriding controls that otherwise appear to be operating effectively. The control system cannot prevent it, because management sits above the system.
+- The risk is addressed by retesting the same controls at year-end
+  > Retesting the controls shows again that they work for ordinary transactions. It does not show whether management went around them.
+- The risk applies only to revenue, the area of presumed fraud risk
+  > The presumed fraud risk in revenue recognition is a separate presumption. Override can affect any account, through entries, estimates, or unusual transactions.
+
+Management override is different from a control deficiency. A deficiency means a control is poorly designed or not operating; override means the control works for everyone else and management deliberately goes around it. Because management controls the system and knows its weaknesses, effective controls over ordinary transactions do not remove the risk. The auditor treats it as a significant risk on every audit and performs the required procedures: testing journal entries, reviewing estimates for bias, and evaluating the business rationale for significant unusual transactions.
+
+</MultipleChoice>
+
 ---
 
 ## How Management Override Happens {/* #how-management-override-happens */}
@@ -113,6 +147,31 @@ The standards identify three common methods, and each corresponds to one of the 
 Management may record fictitious or unsupported journal entries, often near the end of a reporting period, to inflate revenue, capitalize costs that should be expenses, or understate liabilities. Such entries are often made outside the normal process, by people who do not usually make entries, or with little explanation.
 
 **Example:** At the CFO's direction, a Grizzly Industries accountant records a \$2.4 million entry on December 31, debiting accounts receivable and crediting revenue. The entry has no invoice, customer order, or shipping record behind it. Its only purpose is to reach the annual revenue target.
+
+<MultipleChoice>
+
+On December 31, Year 2, at the CFO's direction, a Grizzly Industries accountant records the following entry with no explanation. The \$800,000 had been charged to repairs and maintenance expense during the year for routine repairs.
+
+```journal
+Dec 31, Year 2
+Dr. Equipment[a] 800,000
+Cr. Repairs and Maintenance Expense[x] 800,000
+```
+
+Ignore depreciation and income taxes. What is the effect of the entry on Grizzly's Year 2 net income and its total assets at December 31, Year 2, respectively?
+
+- No effect; overstated
+  > This treats the entry as a balance sheet reclassification. Crediting repairs expense removes \$800,000 of expense, which raises net income.
+- Overstated; no effect
+  > The debit to equipment adds \$800,000 to assets. The entry changes both statements, not just income.
+- [o] Overstated; overstated
+  > Routine repairs are expenses. Moving them to equipment removes \$800,000 of expense, overstating net income, and adds \$800,000 to equipment, overstating total assets.
+- Understated; overstated
+  > This reverses the effect of the credit. A credit to an expense account reduces expense, so net income goes up, not down.
+
+Management may record unsupported journal entries near the end of a period to inflate revenue, capitalize costs that should be expenses, or understate liabilities. Grizzly's entry capitalizes \$800,000 of routine repairs, so Year 2 net income and total assets are each overstated by \$800,000. The entry has the marks of override: it was made at year-end, at the CFO's direction, with no explanation, outside the normal flow of transactions.
+
+</MultipleChoice>
 
 ### Biased Accounting Estimates {/* #biased-accounting-estimates */}
 
@@ -130,11 +189,45 @@ Bias often shows up as a pattern rather than in a single estimate. Each estimate
 
 **Example:** For three years, Polar Inc.'s controller has chosen useful lives at the top of the acceptable range for every new asset class. Each choice is defensible on its own, but the consistent direction, always toward lower expense, suggests possible management bias.
 
+<MultipleChoice>
+
+Polar Inc.'s auditor finds that each of Polar's significant estimates for Year 2 falls within the auditor's range of reasonable amounts. The allowance for credit losses and the warranty liability are both near the low end of their ranges, the useful lives chosen for new equipment are near the long end, and the write-down of slow-moving inventory is near the small end of its range. What should the auditor conclude?
+
+- The estimates raise no concern, because each one is within a reasonable range
+  > Bias often shows up as a pattern rather than in any single estimate. Judging each estimate alone misses the fact that all of them lean the same way.
+- Each estimate is misstated by its distance from the midpoint of its range
+  > An estimate within the auditor's range is not misstated just because it differs from the midpoint. The concern here is the direction the estimates share.
+- The statements are materially misstated, so the opinion must be qualified
+  > Indicators of possible bias are not misstatements in themselves. They call for more skepticism and a reevaluation of the estimates taken as a whole, not an automatic modification.
+- [o] The estimates may show management bias, since all of them raise income
+  > Each choice is defensible on its own, but every one moves toward lower expense and higher income. That consistent direction is an indicator of possible management bias.
+
+Bias often shows up as a pattern rather than in a single estimate: each estimate may fall within a reasonable range, yet together they all lean the same way. Polar's low allowance, low warranty liability, long useful lives, and small inventory write-down all increase income. The auditor evaluates whether the judgments taken together indicate possible management bias and, if they do, reevaluates the estimates taken as a whole, considers the effect on the risk assessment, and applies more skepticism to the evidence supporting them.
+
+</MultipleChoice>
+
 ### Significant Unusual Transactions {/* #significant-unusual-transactions */}
 
 Management may enter into transactions outside the normal course of business, or otherwise unusual, that achieve a reporting result or hide the substance of what happened. Warning signs include an overly complex structure, little discussion with the board, more attention to the accounting result than to the economics, and counterparties that are related parties or have little substance.
 
 **Example:** In December, Ursa Security sells its headquarters building to an entity controlled by the CEO's brother-in-law, at a price well above market value. The sale produces a large gain that offsets the year's operating losses, and there is no apparent business reason for it.
+
+<MultipleChoice>
+
+In the last week of Year 2, Kodiak Corp. sells a parcel of land for \$6 million and records a gain that turns a loss for the year into a small profit. Which of the following facts most strongly suggests that the sale may have been arranged to achieve a reporting result?
+
+- The land had been held for eight years and was not used in operations
+  > Selling idle land is an ordinary reason for a sale. Nothing about the holding period suggests the transaction lacks substance.
+- [o] The buyer was formed in December and is controlled by the CFO's brother
+  > A related party with little substance as the counterparty is a classic warning sign, especially when the transaction produces exactly the result management needed.
+- The buyer paid the full price in cash when the sale closed
+  > Full payment in cash supports the substance of the sale. Seller financing to a buyer with no resources would be more worrying.
+- The board approved the sale after discussing it and reviewing an independent appraisal
+  > Board discussion and an independent appraisal are signs of a transaction with a business purpose. Little discussion with the board would be the warning sign.
+
+Significant unusual transactions are outside the normal course of business or otherwise unusual, and management may use them to achieve a reporting result or hide what happened. Warning signs include an overly complex structure, little discussion with the board, more attention to the accounting result than to the economics, and counterparties that are related parties or have little substance. A newly formed buyer controlled by the CFO's brother, in a year-end sale that rescues the year's results, calls for the auditor to evaluate the business rationale closely.
+
+</MultipleChoice>
 
 ---
 
@@ -215,6 +308,23 @@ These three procedures are **required on every audit**. The auditor cannot skip 
 
 :::
 
+<MultipleChoice>
+
+In December, Honey Entertainment records \$5 million of revenue from a consulting contract with a newly formed customer. The customer has no employees and shares an office address with Honey's chief operating officer. After evaluating the transaction, the auditor concludes that it has no apparent business rationale and appears designed to inflate revenue. What should the auditor do?
+
+- Accept the revenue, because Honey has a signed contract and an invoice
+  > Documents can be created for a transaction that lacks substance. A signed contract does not answer the auditor's conclusion that the transaction appears designed to inflate revenue.
+- [o] Evaluate the effect and tell those charged with governance
+  > When the business rationale, or its absence, suggests fraudulent financial reporting, the auditor evaluates the effect on the financial statements and communicates the matter to those charged with governance.
+- Rely on management's written representation that the contract is genuine
+  > A representation cannot substitute for evidence, and it would come from the management whose transaction is in question.
+- Withdraw from the engagement without performing further procedures
+  > Withdrawal may become appropriate in rare cases, but the auditor first evaluates the effect on the statements and communicates with those charged with governance.
+
+For significant transactions outside the normal course of business, the auditor evaluates whether the business rationale, or its absence, suggests that they were entered into to engage in fraudulent financial reporting or to conceal misappropriation of assets, considering whether the terms are arm's-length and whether related parties or entities with little substance are involved. Honey's contract fails on every count, so the auditor evaluates the effect on the financial statements and communicates the matter to those charged with governance.
+
+</MultipleChoice>
+
 ---
 
 ## Effect on the Overall Audit Strategy {/* #effect-on-the-overall-audit-strategy */}
@@ -255,6 +365,23 @@ The auditor documents the fraud risk assessment and the response to it, includin
 - communications about fraud with management, those charged with governance, and others.
 
 **Example:** Bear Co.'s audit file includes a memo describing the risk of management override and the team's response, the data analytics report showing the journal entry selection criteria and results, a schedule comparing last year's five largest estimates with actual outcomes, and an evaluation of the three significant unusual transactions identified during the year.
+
+<MultipleChoice>
+
+Bear Co.'s audit file includes a memo describing the risk of management override, the data analytics report showing the journal entry selection criteria and results, and a schedule comparing the prior year's largest estimates with actual outcomes. Which of the following must the auditor also document about fraud?
+
+- [o] The significant decisions from the team's discussion of fraud
+  > The auditor documents the significant decisions reached in the engagement team's discussion of fraud risks, along with the assessed risks, the responses, the results, and communications about fraud.
+- A list of every journal entry posted during the year, with its support
+  > The auditor documents its selection criteria and the results of testing the selected entries, not every entry in the population with its support.
+- Management's written assertion on the effectiveness of internal control
+  > A written assertion on internal control belongs to an integrated audit or an examination of internal control, not to the required fraud documentation.
+- A signed code of conduct for every employee in the accounting department
+  > Codes of conduct are part of the entity's control environment. The auditor may consider them, but collecting them is not a documentation requirement.
+
+The auditor documents the fraud risk assessment and the response to it: the significant decisions reached in the engagement team's discussion of fraud risks; the identified and assessed risks of material misstatement due to fraud, including management override, at the financial statement and assertion levels; the overall responses and the specific procedures performed, linked to those risks; the results, including the journal entry selection criteria, the estimates reviewed for bias, and the unusual transactions evaluated; and communications about fraud with management, those charged with governance, and others.
+
+</MultipleChoice>
 
 ---
 

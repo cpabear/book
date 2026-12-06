@@ -24,6 +24,23 @@ The framework groups objectives into three categories:
 
 A financial statement auditor cares mainly about the reporting objective, specifically internal control over financial reporting. Some operations and compliance controls matter too, when they affect the financial statements. A control that restricts access to the warehouse is an operations control that also protects the existence of inventory.
 
+<MultipleChoice>
+
+Grizzly Industries installs badge readers and security cameras at its warehouse so that inventory cannot be removed without authorization. Under the COSO framework, which category of objectives does this control mainly serve?
+
+- Compliance
+  > Compliance objectives concern adherence to the laws and regulations that apply to the entity. The control is aimed at protecting inventory, not at meeting a legal requirement.
+- [o] Operations
+  > COSO places safeguarding assets against loss within the operations objectives. The control also matters to the auditor because it protects the existence of inventory.
+- Reporting
+  > The control supports reliable reporting indirectly, by protecting inventory, but COSO treats safeguarding assets against loss as mainly an operations objective.
+- Strategic
+  > Strategic objectives appear in COSO's enterprise risk management framework. The internal control framework has three categories: operations, reporting, and compliance.
+
+COSO groups an entity's objectives into three categories: operations (effective and efficient operations, including financial performance goals and safeguarding assets against loss), reporting (reliable internal and external reporting), and compliance (adherence to applicable laws and regulations). A financial statement auditor cares mainly about reporting, but an operations control matters too when it affects the financial statements, as restricted access to the warehouse does for the existence of inventory.
+
+</MultipleChoice>
+
 ### Why Assurance Is Only Reasonable {/* #why-assurance-is-only-reasonable */}
 
 No system of internal control can provide absolute assurance. People make mistakes and use poor judgment, two or more people can collude to get around a control, management can override controls, and an entity will not spend more on a control than the risk it addresses is worth. These **inherent limitations**, and the risk of management override in particular, are the subject of the next chapter, [Limitations of Controls and Management Override](/aud/internal-control/limitations-of-controls-and-management-override).
@@ -57,6 +74,23 @@ The COSO framework has three layers: 5 components, 17 principles, and points of 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s management is assessing internal control over financial reporting under the COSO framework. Control activities over every significant process are well designed and operating. However, no one evaluates whether those controls continue to function, and after considering the system as a whole, management judges this gap to be a major deficiency in the monitoring activities component. Can management conclude that internal control is effective?
+
+- Yes, because strong control activities can make up for weak monitoring
+  > Other components can sometimes mitigate a deficiency, but management weighed them before judging this one major. A major deficiency is not offset by strength elsewhere.
+- Yes, because four of the five components are present and functioning
+  > Effectiveness requires all five components and every relevant principle to be present and functioning, and the components to operate together. Four out of five is not enough.
+- [o] No, because a major deficiency rules out that conclusion
+  > A deficiency that severely reduces the likelihood that the entity can achieve its objectives is a major deficiency, and management cannot conclude that internal control is effective while one exists.
+- No, because every point of focus under monitoring must be present
+  > Points of focus are guidance for judging whether a principle is present and functioning, not requirements. The conclusion rests on the major deficiency.
+
+COSO requires each of the five components and each relevant principle to be present and functioning, and the five components to operate together as an integrated system. A deficiency that severely reduces the likelihood that the entity can achieve its objectives is a major deficiency, and while one exists management cannot conclude that internal control is effective, however strong the other components are.
+
+</MultipleChoice>
+
 ---
 
 ## Control Environment {/* #control-environment */}
@@ -87,6 +121,23 @@ Which of the following at Bear Co. is part of the control environment component 
   > A periodic evaluation of whether controls are present and functioning is a separate evaluation, part of the monitoring activities component.
 
 The control environment is the foundation of internal control, often called the tone at the top. Its five principles cover integrity and ethical values, the board's independence and oversight, structures and authorities, competence, and accountability. An audit committee of independent directors that oversees financial reporting and internal control is evidence of Principle 2.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At Panda Records, each manager's annual performance review rates how well the controls in his or her area operated, part of each manager's bonus depends on that rating, and managers who ignore their control duties are disciplined. Which control environment principle does this practice most directly support?
+
+- Integrity and ethical values
+  > This principle concerns standards of conduct and the tone at the top. Panda's practice is aimed at holding people answerable for their control duties.
+- Board independence and oversight
+  > This principle concerns the board's independence from management and its oversight of internal control, not how managers are evaluated and rewarded.
+- Competence of personnel
+  > This principle concerns attracting, developing, and retaining people with the skills they need. Rating and rewarding control performance is a matter of accountability.
+- [o] Individual accountability
+  > Principle 5 calls for holding individuals accountable for their internal control responsibilities, for example through performance measures, incentives, and discipline.
+
+The control environment has five principles: commitment to integrity and ethical values, board independence and oversight, structures and authorities, commitment to competence, and accountability. Building control responsibilities into performance reviews and bonuses, and disciplining those who ignore them, holds people accountable for internal control, which is Principle 5.
 
 </MultipleChoice>
 
@@ -148,6 +199,23 @@ Control activities can be **preventive** (stopping an error before it is recorde
 
 **Physical** controls protect tangible assets and locations: locks, badge readers, cameras, safes. **Logical access** controls protect systems and data: user authentication, role-based permissions, encryption. Both matter, but because most financial data now lives in systems, weak logical access can undo strong physical security. A locked office does not help if anyone can log into the accounting system from home. The [Information Technology Controls](/aud/internal-control/information-technology-controls) chapter covers IT controls in detail.
 
+<MultipleChoice>
+
+Polar Inc. keeps its accounting servers in a locked room that only IT staff can enter with a badge, and cameras record everyone who goes in. The accounting system itself can be reached from any computer with a user name and a password that the accounting staff share. Which statement best describes Polar's controls?
+
+- Strong physical security makes up for the shared password, so the data is protected
+  > The locked room protects the hardware, not the data. Anyone with the shared password can reach the data without going near the room.
+- [o] Weak logical access can undo the protection the locked server room provides
+  > Most financial data now lives in systems, so a password that the whole staff shares and can use from anywhere leaves the data exposed, however well the room is locked.
+- The shared password is a weakness in physical controls rather than logical ones
+  > Passwords, user authentication, and role-based permissions are logical access controls. Physical controls are locks, badge readers, cameras, and safes.
+- The badge readers are logical access controls because they are electronic
+  > Badge readers control entry to a place, so they are physical controls even though they are electronic. Logical access controls protect systems and data.
+
+Physical controls protect tangible assets and locations: locks, badge readers, cameras, and safes. Logical access controls protect systems and data: user authentication, role-based permissions, and encryption. Both matter, but because most financial data lives in systems, weak logical access can undo strong physical security. A shared password also makes it impossible to tell who did what, so Polar should give each user a unique login and access matched to the job.
+
+</MultipleChoice>
+
 ### Segregation of Duties {/* #segregation-of-duties */}
 
 **Segregation of duties** keeps any one person from being able to both commit and conceal an error or fraud. Three functions should be separated: **authorization** of transactions, **recordkeeping**, and **custody** of the related assets (sometimes remembered as **ARC**).
@@ -173,6 +241,23 @@ Segregation of duties separates authorization, recordkeeping, and custody of ass
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honey Entertainment has one bookkeeper, who receives customer checks, deposits them, records cash receipts, and reconciles the bank account. The company is too small to hire a second accounting employee. Which of the following would best compensate for the lack of segregation of duties?
+
+- [o] The owner reviews the bank statements and approves all payments
+  > An owner who is independent of the bookkeeping and reviews the bank activity and every payment can spot missing deposits or improper payments. That is the usual compensating control in a small entity.
+- The bookkeeper reconciles the bank account weekly instead of monthly
+  > More frequent reconciliations by the same person add no independent check. The bookkeeper could hide a theft in a weekly reconciliation as easily as in a monthly one.
+- The bookkeeper signs the company's code of conduct every year
+  > A signed code supports the control environment, but it gives no one a way to detect a theft the bookkeeper has concealed.
+- The external auditor counts the cash on hand at year-end
+  > The external auditor is not part of the entity's internal control, and a year-end count does not reveal receipts diverted during the year.
+
+Segregation of duties separates authorization, recordkeeping, and custody so that no one person can both commit and conceal an error or fraud. Honey's bookkeeper has custody of the receipts and keeps the records, so a theft could be hidden in the books. When an entity is too small to separate these duties, it relies on compensating controls, typically an owner or manager who is independent of the bookkeeping, reviews the bank statements, and approves disbursements.
+
+</MultipleChoice>
+
 ---
 
 ## Information and Communication {/* #information-and-communication */}
@@ -186,6 +271,23 @@ Segregation of duties separates authorization, recordkeeping, and custody of ass
 | 15 | The organization **communicates with external parties** about matters affecting internal control |
 
 **Example:** Honey Entertainment's ERP system captures every ticket sale and produces a daily revenue report that managers use to spot unusual activity (Principle 13). Accounting policies are posted on the company intranet and new staff are trained on them, and employees can report concerns through an anonymous hotline (Principle 14). The company also has procedures for responding to inquiries from regulators and for communicating with its external auditors (Principle 15).
+
+<MultipleChoice>
+
+Which of the following at Bear Co. is part of the information and communication component of internal control?
+
+- Management assesses how a planned ERP upgrade could affect its controls
+  > Identifying and assessing changes that could significantly affect internal control is Principle 9, in the risk assessment component.
+- Internal audit reports the control deficiencies it finds to the audit committee
+  > This is a communication, but communicating deficiencies to those responsible for corrective action is Principle 17, in the monitoring activities component.
+- The audit committee meets privately with the external auditor each quarter
+  > Board and audit committee oversight of internal control is Principle 2, in the control environment.
+- [o] Managers use a daily ERP sales report to spot unusual activity
+  > Obtaining or generating relevant, quality information and using it to support internal control is Principle 13, in the information and communication component.
+
+The information and communication component covers the systems that capture and process transactions and the channels that share expectations and problems. Its principles are using relevant, quality information (Principle 13), communicating internally (Principle 14), and communicating with external parties (Principle 15). Not every communication belongs to this component: reporting deficiencies to those who must correct them is Principle 17, part of monitoring.
+
+</MultipleChoice>
 
 ---
 
@@ -235,6 +337,23 @@ Understanding a control is different from testing whether it worked all year:
 **Example:** Bear Co.'s auditor walks through the revenue cycle, inspects the credit policy, and observes the order entry process. The walkthrough shows that credit memos are issued without anyone's approval. Rather than rely on controls that do not exist, the auditor treats credit memos as a higher-risk area and performs extensive substantive testing of credit memos issued near year-end.
 
 For issuers subject to SOX Section 404(b) (accelerated and large accelerated filers), the auditor goes further and tests the operating effectiveness of controls over all relevant assertions in order to give an opinion on internal control over financial reporting. See [Reporting on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
+
+<MultipleChoice>
+
+Bear Co. is a nonissuer. Its auditor plans to take a substantive approach to every account and does not intend to test the operating effectiveness of any control. Why must the auditor still obtain an understanding of Bear's system of internal control?
+
+- To express an opinion on the effectiveness of Bear's internal control
+  > An opinion on internal control is given in an integrated audit, such as for an issuer subject to SOX Section 404(b), not in a financial statement audit of a nonissuer.
+- [o] To identify and assess the risks of material misstatement
+  > The understanding of all five components is required on every audit so that the auditor can identify and assess the risks of material misstatement and design further procedures that respond to them.
+- To reduce substantive testing by relying on Bear's controls
+  > Reducing substantive testing through reliance requires tests of operating effectiveness, which the auditor does not plan.
+- To give management a list of deficiencies to fix before year-end
+  > The auditor communicates significant deficiencies and material weaknesses it identifies, but finding them for management is not the purpose of the understanding.
+
+The auditor obtains an understanding of internal control on every audit, under both AU-C 315 and AS 2110, not to grade the client's controls but to identify and assess the risks of material misstatement and to design further audit procedures that respond to them. That includes evaluating the design and implementation of identified controls with procedures beyond inquiry. Testing operating effectiveness is a separate step, required only when the auditor relies on controls, when substantive procedures alone are not enough, or in an integrated audit.
+
+</MultipleChoice>
 
 ---
 
