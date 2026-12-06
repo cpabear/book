@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { useHistory } from "@docusaurus/router";
+import { Search } from "lucide-react";
 import styles from "./styles.module.css";
 
 interface PagefindResult {
@@ -33,6 +34,22 @@ async function getPagefind(): Promise<PagefindInstance | null> {
   }
 }
 
+// The shortcut as the reader's keyboard labels it: Command on Apple devices,
+// Ctrl everywhere else. The handler below accepts either key on every system.
+// The label starts as "Ctrl K" on the server and on first render, then
+// switches after mount, so hydration matches.
+function useShortcutLabel(): string {
+  const [label, setLabel] = useState("Ctrl K");
+  useEffect(() => {
+    const nav = navigator as Navigator & {
+      userAgentData?: { platform?: string };
+    };
+    const platform = nav.userAgentData?.platform || nav.platform || "";
+    if (/mac|iphone|ipad|ipod/i.test(platform)) setLabel("\u2318K");
+  }, []);
+  return label;
+}
+
 export default function SearchBar(): React.ReactElement {
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -40,6 +57,7 @@ export default function SearchBar(): React.ReactElement {
   const [isLoading, setIsLoading] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const history = useHistory();
+  const shortcut = useShortcutLabel();
 
   const openModal = useCallback(() => {
     setIsOpen(true);
@@ -110,28 +128,14 @@ export default function SearchBar(): React.ReactElement {
   return (
     <>
       <button
+        type="button"
         className={styles.searchButton}
         onClick={openModal}
         aria-label="Search"
+        aria-keyshortcuts="Control+K Meta+K"
+        title="Search"
       >
-        <svg
-          className={styles.searchIcon}
-          xmlns="http://www.w3.org/2000/svg"
-          width="16"
-          height="16"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-        >
-          <circle cx="11" cy="11" r="8" />
-          <line x1="21" y1="21" x2="16.65" y2="16.65" />
-        </svg>
-        <span className={styles.searchLabel}>Search</span>
-        <kbd className={styles.searchKbd}>⌘K</kbd>
+        <Search size={20} strokeWidth={2} aria-hidden="true" />
       </button>
 
       {isOpen && (
@@ -172,6 +176,9 @@ export default function SearchBar(): React.ReactElement {
                 autoComplete="off"
                 spellCheck={false}
               />
+              <kbd className={styles.shortcut} aria-hidden="true">
+                {shortcut}
+              </kbd>
               <button
                 className={styles.closeButton}
                 onClick={closeModal}

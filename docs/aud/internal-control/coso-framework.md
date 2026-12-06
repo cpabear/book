@@ -24,9 +24,68 @@ The framework groups objectives into three categories:
 
 A financial statement auditor cares mainly about the reporting objective, specifically internal control over financial reporting. Some operations and compliance controls matter too, when they affect the financial statements. A control that restricts access to the warehouse is an operations control that also protects the existence of inventory.
 
+<MultipleChoice>
+
+Grizzly Industries installs badge readers and security cameras at its warehouse so that inventory cannot be removed without authorization. Under the COSO framework, which category of objectives does this control mainly serve?
+
+- Compliance
+  > Compliance objectives concern adherence to the laws and regulations that apply to the entity. The control is aimed at protecting inventory, not at meeting a legal requirement.
+- [o] Operations
+  > COSO places safeguarding assets against loss within the operations objectives. The control also matters to the auditor because it protects the existence of inventory.
+- Reporting
+  > The control supports reliable reporting indirectly, by protecting inventory, but COSO treats safeguarding assets against loss as mainly an operations objective.
+- Strategic
+  > Strategic objectives appear in COSO's enterprise risk management framework. The internal control framework has three categories: operations, reporting, and compliance.
+
+COSO groups an entity's objectives into three categories: operations (effective and efficient operations, including financial performance goals and safeguarding assets against loss), reporting (reliable internal and external reporting), and compliance (adherence to applicable laws and regulations). A financial statement auditor cares mainly about reporting, but an operations control matters too when it affects the financial statements, as restricted access to the warehouse does for the existence of inventory.
+
+</MultipleChoice>
+
 ### Why Assurance Is Only Reasonable {/* #why-assurance-is-only-reasonable */}
 
 No system of internal control can provide absolute assurance. People make mistakes and use poor judgment, two or more people can collude to get around a control, management can override controls, and an entity will not spend more on a control than the risk it addresses is worth. These **inherent limitations**, and the risk of management override in particular, are the subject of the next chapter, [Limitations of Controls and Management Override](/aud/internal-control/limitations-of-controls-and-management-override).
+
+### Who Is Responsible for Internal Control {/* #who-is-responsible-for-internal-control */}
+
+Because internal control is carried out by people, COSO gives each group a role. **Management**, led by the CEO, is responsible for designing, implementing, and maintaining internal control; in an audit, management acknowledges that responsibility as part of the terms of the engagement. The **board of directors**, often through its audit committee, oversees internal control (Principle 2) but does not run it. **Internal auditors** evaluate whether controls are present and functioning and recommend improvements, which is part of monitoring. And **other personnel** perform controls as part of their daily work, so internal control is, in some measure, everyone's job.
+
+Parties outside the entity are a different matter. External auditors, regulators, and others may supply information that is useful to internal control, but they are not part of the entity's system of internal control and are not responsible for it. The auditor's procedures are designed to support an opinion on the financial statements, not to operate as one of the entity's controls. So when the auditor finds a misstatement that the entity's controls missed, the finding does not show that the controls worked. It reveals a deficiency, and a material misstatement found this way is an indicator of a material weakness.
+
+**Example:** During the audit of Polar Inc., the auditor finds that a \$90,000 sales invoice was recorded twice. Polar corrects the error before issuing its statements. The correction fixes the statements, but Polar's own controls did not catch the duplicate, so the auditor evaluates the control deficiency that the error reveals.
+
+<MultipleChoice>
+
+During its audit of Grizzly Industries, the external auditor finds that a \$75,000 vendor invoice was paid and recorded twice. Grizzly's controller corrects the error before the financial statements are issued and tells the audit committee that Grizzly's internal control worked, because the error was caught in time. Which of the following is correct?
+
+- The controller is right, because the error was corrected before the statements were issued
+  > Correcting the statements fixes the misstatement, not the control. Grizzly's controls let the duplicate payment through, and only the auditor's procedures found it.
+- The controller is right, because the auditor's procedures served as a detective control
+  > The external auditor is not part of the entity's internal control. Its procedures support an opinion on the statements; they are not one of Grizzly's controls.
+- [o] The controller is wrong, because the auditor is not part of Grizzly's internal control
+  > Internal control is carried out by the entity's board, management, and other personnel. An error found only by the external auditor is one that Grizzly's own controls failed to prevent or detect.
+- The controller is wrong, because any error the auditor finds must be reported as a material weakness
+  > The auditor evaluates how severe the deficiency is. A material misstatement found by the auditor is an indicator of a material weakness, but not every error the auditor finds is one.
+
+COSO gives each group within the entity a role in internal control: management designs, implements, and maintains it, the board oversees it, internal auditors evaluate it, and other personnel carry it out. External auditors and regulators may provide useful information, but they are not part of the entity's system of internal control. The duplicate payment got past Grizzly's controls and was found only by the auditor, so the correction fixes the statements but reveals a control deficiency, which the auditor evaluates for severity.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Records has a board of directors with an audit committee and an internal audit department, and an outside CPA firm audits its financial statements. Under the COSO framework, which party is responsible for designing, implementing, and maintaining Panda's internal control?
+
+- [o] Panda's management, led by the CEO
+  > Management designs, implements, and maintains internal control, and in an audit it acknowledges that responsibility in the terms of the engagement. The board oversees what management does.
+- The audit committee of Panda's board
+  > The board, often through its audit committee, oversees internal control (Principle 2). Oversight is not the same as designing and running the system.
+- The CPA firm that audits Panda's statements
+  > The external auditor is not part of Panda's internal control. Designing or maintaining a client's controls is a management responsibility, and taking it on would impair the firm's independence.
+- The internal audit department
+  > Internal audit evaluates whether controls are present and functioning, as part of monitoring. It reviews the system; management owns it.
+
+Internal control is effected by the board, management, and other personnel, each in a different role. Management, led by the CEO, designs, implements, and maintains it; the board and its audit committee oversee it; internal auditors evaluate it; and other personnel carry out controls in their daily work. Outside parties, including the external auditor, are not part of the system.
+
+</MultipleChoice>
 
 ---
 
@@ -54,6 +113,23 @@ In assessing internal control over financial reporting under the COSO framework,
   > Points of focus are guidance that helps management judge whether a principle is present and functioning. Management may decide that some do not suit its entity.
 
 The COSO framework has three layers: 5 components, 17 principles, and points of focus. Effective internal control requires each component and each relevant principle to be present and functioning, and the components to operate together. Points of focus are characteristics that help management make that judgment; they are not a checklist, and management may conclude that some do not apply to its entity.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s management is assessing internal control over financial reporting under the COSO framework. Control activities over every significant process are well designed and operating. However, no one evaluates whether those controls continue to function, and after considering the system as a whole, management judges this gap to be a major deficiency in the monitoring activities component. Can management conclude that internal control is effective?
+
+- Yes, because strong control activities can make up for weak monitoring
+  > Other components can sometimes mitigate a deficiency, but management weighed them before judging this one major. A major deficiency is not offset by strength elsewhere.
+- Yes, because four of the five components are present and functioning
+  > Effectiveness requires all five components and every relevant principle to be present and functioning, and the components to operate together. Four out of five is not enough.
+- [o] No, because a major deficiency rules out that conclusion
+  > A deficiency that severely reduces the likelihood that the entity can achieve its objectives is a major deficiency, and management cannot conclude that internal control is effective while one exists.
+- No, because every point of focus under monitoring must be present
+  > Points of focus are guidance for judging whether a principle is present and functioning, not requirements. The conclusion rests on the major deficiency.
+
+COSO requires each of the five components and each relevant principle to be present and functioning, and the five components to operate together as an integrated system. A deficiency that severely reduces the likelihood that the entity can achieve its objectives is a major deficiency, and while one exists management cannot conclude that internal control is effective, however strong the other components are.
 
 </MultipleChoice>
 
@@ -90,6 +166,23 @@ The control environment is the foundation of internal control, often called the 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At Panda Records, each manager's annual performance review rates how well the controls in his or her area operated, part of each manager's bonus depends on that rating, and managers who ignore their control duties are disciplined. Which control environment principle does this practice most directly support?
+
+- Integrity and ethical values
+  > This principle concerns standards of conduct and the tone at the top. Panda's practice is aimed at holding people answerable for their control duties.
+- Board independence and oversight
+  > This principle concerns the board's independence from management and its oversight of internal control, not how managers are evaluated and rewarded.
+- Competence of personnel
+  > This principle concerns attracting, developing, and retaining people with the skills they need. Rating and rewarding control performance is a matter of accountability.
+- [o] Individual accountability
+  > Principle 5 calls for holding individuals accountable for their internal control responsibilities, for example through performance measures, incentives, and discipline.
+
+The control environment has five principles: commitment to integrity and ethical values, board independence and oversight, structures and authorities, commitment to competence, and accountability. Building control responsibilities into performance reviews and bonuses, and disciplining those who ignore them, holds people accountable for internal control, which is Principle 5.
+
+</MultipleChoice>
+
 ---
 
 ## Risk Assessment {/* #risk-assessment */}
@@ -122,6 +215,40 @@ Risk assessment is the entity's process for identifying and analyzing risks to a
 
 </MultipleChoice>
 
+### Analyzing Risks and Choosing a Response {/* #analyzing-risks-and-choosing-a-response */}
+
+Identifying a risk is only the start. Under Principle 7, management also **analyzes** each risk it identifies, estimating how likely it is to occur and how large its impact would be, so that it can concentrate on the risks that matter most. A risk that is both unlikely and small may deserve no action at all; one that is likely and large calls for a strong response.
+
+Management then decides how to **respond**. COSO groups the responses into four kinds:
+
+| Response | What management does | Example |
+|---|---|---|
+| **Accept** | Takes no action, because the risk is tolerable or a response would cost more than it is worth | Living with small differences in petty cash |
+| **Avoid** | Exits the activity that gives rise to the risk | Discontinuing a product line or leaving a market |
+| **Reduce** | Acts to lower the likelihood or the impact of the risk, usually through control activities | Requiring a second approval for wire transfers |
+| **Share** | Transfers part of the risk to another party | Buying insurance, outsourcing an activity, or hedging |
+
+The choice links risk assessment to the next component. When management decides to reduce a risk, control activities are the way it carries out that decision.
+
+**Example:** Polar Inc. identifies the risk that a fire at its only warehouse could destroy its inventory. A fire is unlikely, but its impact would be severe. Polar installs sprinklers and alarms (reduce) and buys property insurance for the loss that remains (share). For minor theft of office supplies, it decides that any control would cost more than it would save (accept).
+
+<MultipleChoice>
+
+Honey Entertainment's cashiers handle large amounts of cash at its box offices. Management concludes that theft by a cashier is unlikely but would be costly, and it buys a fidelity bond, an insurance policy that reimburses Honey for losses from employee theft. Under the COSO framework, which type of risk response is the fidelity bond?
+
+- Accept
+  > Accepting a risk means taking no action on it. Honey has acted, by transferring part of the possible loss to an insurer.
+- Avoid
+  > Avoiding a risk means exiting the activity that gives rise to it, such as no longer selling tickets for cash. Honey still handles cash.
+- Reduce
+  > Reducing a risk means acting on the risk itself, usually through control activities such as surprise cash counts. The bond does not make a theft any less likely.
+- [o] Share
+  > Sharing transfers part of a risk to another party. Insurance, including a fidelity bond, is the usual example, along with outsourcing and hedging.
+
+After analyzing a risk's likelihood and impact, management chooses a response: accept it, avoid it by exiting the activity, reduce it through actions such as control activities, or share it with another party. A fidelity bond leaves the chance of a theft unchanged but moves part of the loss to the insurer, so COSO classifies it as sharing. Honey might pair it with a reduce response, such as surprise cash counts, for the part of the risk it keeps.
+
+</MultipleChoice>
+
 ---
 
 ## Control Activities {/* #control-activities */}
@@ -148,6 +275,23 @@ Control activities can be **preventive** (stopping an error before it is recorde
 
 **Physical** controls protect tangible assets and locations: locks, badge readers, cameras, safes. **Logical access** controls protect systems and data: user authentication, role-based permissions, encryption. Both matter, but because most financial data now lives in systems, weak logical access can undo strong physical security. A locked office does not help if anyone can log into the accounting system from home. The [Information Technology Controls](/aud/internal-control/information-technology-controls) chapter covers IT controls in detail.
 
+<MultipleChoice>
+
+Polar Inc. keeps its accounting servers in a locked room that only IT staff can enter with a badge, and cameras record everyone who goes in. The accounting system itself can be reached from any computer with a user name and a password that the accounting staff share. Which statement best describes Polar's controls?
+
+- Strong physical security makes up for the shared password, so the data is protected
+  > The locked room protects the hardware, not the data. Anyone with the shared password can reach the data without going near the room.
+- [o] Weak logical access can undo the protection the locked server room provides
+  > Most financial data now lives in systems, so a password that the whole staff shares and can use from anywhere leaves the data exposed, however well the room is locked.
+- The shared password is a weakness in physical controls rather than logical ones
+  > Passwords, user authentication, and role-based permissions are logical access controls. Physical controls are locks, badge readers, cameras, and safes.
+- The badge readers are logical access controls because they are electronic
+  > Badge readers control entry to a place, so they are physical controls even though they are electronic. Logical access controls protect systems and data.
+
+Physical controls protect tangible assets and locations: locks, badge readers, cameras, and safes. Logical access controls protect systems and data: user authentication, role-based permissions, and encryption. Both matter, but because most financial data lives in systems, weak logical access can undo strong physical security. A shared password also makes it impossible to tell who did what, so Polar should give each user a unique login and access matched to the job.
+
+</MultipleChoice>
+
 ### Segregation of Duties {/* #segregation-of-duties */}
 
 **Segregation of duties** keeps any one person from being able to both commit and conceal an error or fraud. Three functions should be separated: **authorization** of transactions, **recordkeeping**, and **custody** of the related assets (sometimes remembered as **ARC**).
@@ -173,6 +317,48 @@ Segregation of duties separates authorization, recordkeeping, and custody of ass
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honey Entertainment has one bookkeeper, who receives customer checks, deposits them, records cash receipts, and reconciles the bank account. The company is too small to hire a second accounting employee. Which of the following would best compensate for the lack of segregation of duties?
+
+- [o] The owner reviews the bank statements and approves all payments
+  > An owner who is independent of the bookkeeping and reviews the bank activity and every payment can spot missing deposits or improper payments. That is the usual compensating control in a small entity.
+- The bookkeeper reconciles the bank account weekly instead of monthly
+  > More frequent reconciliations by the same person add no independent check. The bookkeeper could hide a theft in a weekly reconciliation as easily as in a monthly one.
+- The bookkeeper signs the company's code of conduct every year
+  > A signed code supports the control environment, but it gives no one a way to detect a theft the bookkeeper has concealed.
+- The external auditor counts the cash on hand at year-end
+  > The external auditor is not part of the entity's internal control, and a year-end count does not reveal receipts diverted during the year.
+
+Segregation of duties separates authorization, recordkeeping, and custody so that no one person can both commit and conceal an error or fraud. Honey's bookkeeper has custody of the receipts and keeps the records, so a theft could be hidden in the books. When an entity is too small to separate these duties, it relies on compensating controls, typically an owner or manager who is independent of the bookkeeping, reviews the bank statements, and approves disbursements.
+
+</MultipleChoice>
+
+### Preventive and Detective Controls {/* #preventive-and-detective-controls */}
+
+The control types in the table can also be sorted by when they act. A **preventive** control is designed to stop an error or fraud before it occurs or is recorded: a manager approves a purchase order before it is sent, the system refuses to pay an invoice that does not match a purchase order, or segregation of duties keeps the person who handles cash from recording it. A **detective** control is designed to find an error or fraud after it has occurred, in time to correct it: a monthly bank reconciliation, a comparison of a physical count with the records, or a supervisor's review of an exception report.
+
+Neither kind is enough alone. Preventive controls keep many errors out of the records, but they cannot anticipate every error, and people can get around them. Detective controls catch what gets through, but only after the fact, and only if someone investigates what they find and corrects it. COSO therefore expects a **mix** of control types, preventive and detective, manual and automated, chosen to fit the risks (Principle 10). The same activity can fall on either side depending on its timing: a review of a vendor payment before it is released is preventive, while a review of last month's payments is detective.
+
+**Example:** Bear Co.'s system will not release a payment to a vendor that is not in the approved vendor master file, a preventive control. Each month, the controller also reviews a report of every change made to the vendor master file and follows up on any change she did not expect, a detective control.
+
+<MultipleChoice>
+
+Panda Industries uses several controls over cash disbursements. Which of the following is a detective control?
+
+- The system blocks payment of any invoice that has no matching receiving report
+  > Blocking the payment stops the error before it happens, so the control is preventive.
+- [o] The controller reviews last month's payments for duplicates
+  > A review of payments already made finds errors after they have occurred, in time to recover the money and correct the records. That makes it detective.
+- A manager approves each check request over \$5,000 before a check is issued
+  > Approval before the check is issued stops an improper payment from being made, so the control is preventive.
+- Two authorized officers must sign every check over \$10,000
+  > The signatures are required before the check is valid, so the control is meant to stop an improper payment. It is preventive.
+
+Preventive controls are designed to stop an error or fraud before it occurs or is recorded: approvals, matching before payment, and required signatures. Detective controls are designed to find errors after they occur, in time to correct them: reconciliations, counts compared with records, and reviews of completed transactions. COSO expects a mix of the two, because preventive controls cannot anticipate every error and detective controls work only after the fact.
+
+</MultipleChoice>
+
 ---
 
 ## Information and Communication {/* #information-and-communication */}
@@ -186,6 +372,23 @@ Segregation of duties separates authorization, recordkeeping, and custody of ass
 | 15 | The organization **communicates with external parties** about matters affecting internal control |
 
 **Example:** Honey Entertainment's ERP system captures every ticket sale and produces a daily revenue report that managers use to spot unusual activity (Principle 13). Accounting policies are posted on the company intranet and new staff are trained on them, and employees can report concerns through an anonymous hotline (Principle 14). The company also has procedures for responding to inquiries from regulators and for communicating with its external auditors (Principle 15).
+
+<MultipleChoice>
+
+Which of the following at Bear Co. is part of the information and communication component of internal control?
+
+- Management assesses how a planned ERP upgrade could affect its controls
+  > Identifying and assessing changes that could significantly affect internal control is Principle 9, in the risk assessment component.
+- Internal audit reports the control deficiencies it finds to the audit committee
+  > This is a communication, but communicating deficiencies to those responsible for corrective action is Principle 17, in the monitoring activities component.
+- The audit committee meets privately with the external auditor each quarter
+  > Board and audit committee oversight of internal control is Principle 2, in the control environment.
+- [o] Managers use a daily ERP sales report to spot unusual activity
+  > Obtaining or generating relevant, quality information and using it to support internal control is Principle 13, in the information and communication component.
+
+The information and communication component covers the systems that capture and process transactions and the channels that share expectations and problems. Its principles are using relevant, quality information (Principle 13), communicating internally (Principle 14), and communicating with external parties (Principle 15). Not every communication belongs to this component: reporting deficiencies to those who must correct them is Principle 17, part of monitoring.
+
+</MultipleChoice>
 
 ---
 
@@ -217,6 +420,31 @@ Monitoring activities determine whether each component of internal control, and 
 
 </MultipleChoice>
 
+### Adjusting Monitoring to Risk {/* #adjusting-monitoring-to-risk */}
+
+COSO leaves the mix of ongoing and separate evaluations to management's judgment, but it says what should drive the choice. Ongoing evaluations, built into routine operations, give timely information and catch problems as they arise. Separate evaluations, performed periodically by people outside the process, give a fresh and objective look. The more effective an entity's ongoing evaluations are, the less often it needs separate ones, and management varies the **scope and frequency** of separate evaluations with the **risk** involved and the **rate of change** in the business. A process that is stable and well monitored day to day may need an outside look only occasionally. A new system, a reorganization, new people in key roles, or a history of problems calls for separate evaluations that come sooner and go deeper. Evaluations also need a starting point: management first establishes a baseline understanding of how the system is designed, against which later evaluations measure it.
+
+Monitoring does not end with a report. Under Principle 17, management tracks whether the deficiencies it has communicated are corrected on a timely basis, because a deficiency that is reported but never fixed leaves the risk in place.
+
+**Example:** Panda Records' internal audit department tests the controls over its stable royalty process every three years. In the year Panda moves its payroll to a new system, internal audit tests the payroll controls twice, once just after the conversion and again at year-end, and reports to the audit committee on whether the fixes it recommended were made.
+
+<MultipleChoice>
+
+Bear Co.'s internal audit department is planning next year's separate evaluations of controls. Which of the following would most likely lead it to evaluate a process's controls more often and in more depth?
+
+- Supervisors in the process review and clear its exception reports every day
+  > Effective ongoing evaluations reduce the need for separate ones. Daily supervisory review is a reason to evaluate less often, not more.
+- [o] The process moved to a new ERP system and lost two experienced supervisors
+  > A new system and new people in key roles raise the risk that controls stop working. COSO has management vary the scope and frequency of separate evaluations with risk and the rate of change.
+- The process has had no control deficiencies in the past five years
+  > A clean history lowers the risk. It supports less frequent separate evaluations, not more frequent ones.
+- The process's volume and procedures have not changed for several years
+  > A stable process changes slowly, so its controls need an outside look less often.
+
+COSO leaves the mix of ongoing and separate evaluations to management's judgment, guided by risk. The more effective the ongoing evaluations, the less often separate evaluations are needed, and the scope and frequency of separate evaluations rise with the risk involved and the rate of change in the business. A new ERP system and the loss of experienced supervisors are both significant changes, so internal audit should look at that process sooner and more deeply.
+
+</MultipleChoice>
+
 ---
 
 ## Why the Auditor Obtains an Understanding of Internal Control {/* #why-the-auditor-obtains-an-understanding-of-internal-control */}
@@ -236,6 +464,23 @@ Understanding a control is different from testing whether it worked all year:
 
 For issuers subject to SOX Section 404(b) (accelerated and large accelerated filers), the auditor goes further and tests the operating effectiveness of controls over all relevant assertions in order to give an opinion on internal control over financial reporting. See [Reporting on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
 
+<MultipleChoice>
+
+Bear Co. is a nonissuer. Its auditor plans to take a substantive approach to every account and does not intend to test the operating effectiveness of any control. Why must the auditor still obtain an understanding of Bear's system of internal control?
+
+- To express an opinion on the effectiveness of Bear's internal control
+  > An opinion on internal control is given in an integrated audit, such as for an issuer subject to SOX Section 404(b), not in a financial statement audit of a nonissuer.
+- [o] To identify and assess the risks of material misstatement
+  > The understanding of all five components is required on every audit so that the auditor can identify and assess the risks of material misstatement and design further procedures that respond to them.
+- To reduce substantive testing by relying on Bear's controls
+  > Reducing substantive testing through reliance requires tests of operating effectiveness, which the auditor does not plan.
+- To give management a list of deficiencies to fix before year-end
+  > The auditor communicates significant deficiencies and material weaknesses it identifies, but finding them for management is not the purpose of the understanding.
+
+The auditor obtains an understanding of internal control on every audit, under both AU-C 315 and AS 2110, not to grade the client's controls but to identify and assess the risks of material misstatement and to design further audit procedures that respond to them. That includes evaluating the design and implementation of identified controls with procedures beyond inquiry. Testing operating effectiveness is a separate step, required only when the auditor relies on controls, when substantive procedures alone are not enough, or in an integrated audit.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -251,3 +496,92 @@ For issuers subject to SOX Section 404(b) (accelerated and large accelerated fil
 | **Monitoring activities (16-17)** | Ongoing and separate evaluations; communicating deficiencies |
 | **Segregation of duties** | Separate authorization, recordkeeping, and custody |
 | **Auditor's understanding** | Required on every audit to assess risks; testing operating effectiveness is required only to rely on controls, when substantive procedures alone are not enough, or in an integrated audit |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Grizzly Industries publishes a voluntary sustainability report each year that includes its greenhouse gas emissions. No law requires the report. Before it is published, Grizzly's sustainability team reconciles the emissions figures to meter readings from each plant. Under the COSO framework, which category of objectives does this reconciliation mainly serve?
+
+- Compliance
+  > Compliance objectives concern adherence to laws and regulations. No law requires Grizzly's report, so the reconciliation does not serve a compliance objective.
+- Operations
+  > Operations objectives concern effective and efficient operations and safeguarding assets. The reconciliation checks the accuracy of a published report.
+- [o] Reporting
+  > COSO's reporting objectives cover reliable internal and external reporting, both financial and nonfinancial, so they include an external report on emissions.
+- Safeguarding of assets
+  > COSO places safeguarding assets against loss within the operations objectives rather than in a category of its own, and the reconciliation protects no asset.
+
+COSO groups objectives into three categories: operations, reporting, and compliance. Reporting is broader than the financial statements: it covers internal and external reporting, financial and nonfinancial. A control that makes a voluntary emissions report reliable serves a reporting objective. If a law required the report, the same control would also serve a compliance objective.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. pays its sales staff large bonuses for meeting quarterly targets. In identifying and analyzing risks to reliable reporting, management considers whether the bonus plan could lead salespeople to record sales early or to invent them, and how they might do it. Which COSO principle does this most directly reflect?
+
+- [o] Considering the potential for fraud
+  > Principle 8, in risk assessment, calls for considering the potential for fraud in assessing risks, including the incentives and pressures that could lead people to commit it and the ways they could do so.
+- Demonstrating commitment to integrity and ethical values
+  > Principle 1, in the control environment, concerns standards of conduct and the tone at the top. Bear's analysis assesses a specific fraud risk.
+- Selecting and developing control activities
+  > Principle 10, in control activities, is the response to a risk once it is assessed, such as matching recorded sales to shipping records. The analysis comes first.
+- Performing ongoing and separate evaluations
+  > Principle 16, in monitoring, concerns evaluating whether existing controls are present and functioning, not analyzing risks.
+
+Risk assessment has four principles: specifying objectives, identifying and analyzing risks, considering the potential for fraud, and assessing significant changes. Principle 8 asks management to consider how fraud could occur, including the incentives and pressures that a bonus plan can create. The controls Bear designs in response, such as matching sales to shipping records, would be control activities, and later evaluations of whether they work would be monitoring.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s IT department limits who can change programs in the accounting system and tests every change before it goes live. Under the COSO framework, selecting and developing general controls over technology such as these is a principle of which component?
+
+- Control environment
+  > The control environment covers integrity, board oversight, structure, competence, and accountability. General controls over technology are actions that mitigate specific risks.
+- Information and communication
+  > This component covers obtaining and using quality information and communicating it. General controls protect the systems that produce information, but COSO places them in control activities.
+- Monitoring activities
+  > Monitoring evaluates whether the components are present and functioning. Restricting and testing program changes are controls in their own right.
+- [o] Control activities
+  > Principle 11 calls for selecting and developing general control activities over technology, alongside Principle 10 (control activities in general) and Principle 12 (policies and procedures).
+
+The control activities component has three principles: selecting and developing control activities that mitigate risks (Principle 10), selecting and developing general control activities over technology (Principle 11), and deploying them through policies and procedures (Principle 12). Controls over program changes, access, and IT operations are general controls over technology, so they belong to control activities even though they protect the information systems.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At Honey Entertainment, the payroll clerk adds new employees to the payroll master file without anyone's approval, enters each week's hours, and hands out the paychecks. Which change would best reduce the risk that the clerk adds a fictitious employee and keeps that employee's paychecks?
+
+- [o] Have human resources approve each new employee
+  > Moving the authorization of new employees to a department independent of payroll means the clerk can no longer create a fictitious employee alone.
+- Pay all employees by direct deposit rather than by check
+  > The clerk could enter his or her own bank account as the fictitious employee's, so direct deposit does not separate the incompatible duties.
+- Have a supervisor recompute gross pay on a sample of paychecks
+  > Recomputing gross pay tests the arithmetic. A fictitious employee's pay can be computed correctly from the hours the clerk entered.
+- Require the clerk to take an annual two-week vacation
+  > A required vacation can bring a scheme to light while someone else does the work, but the rest of the year the clerk can still authorize, record, and collect pay for a fictitious employee.
+
+Segregation of duties separates authorization, recordkeeping, and custody. Honey's clerk performs all three for payroll: adding employees with no one's approval (in effect, authorizing them), entering hours (recordkeeping), and handing out paychecks (custody). Having human resources, which is independent of payroll, approve every addition to the master file removes the clerk's ability to create a fictitious employee. Having someone other than the clerk hand out paychecks would also help, by separating custody.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. is a nonissuer. Its auditor plans a substantive approach to every account and does not intend to rely on any control. In understanding Kodiak's control activities, the auditor identifies the controller's review of all nonstandard journal entries as a control that addresses a risk of material misstatement. What must the auditor do with respect to this control?
+
+- Nothing further, because no controls will be relied on
+  > Even with a fully substantive approach, the auditor evaluates the design of identified controls and determines whether they have been implemented. That work is part of understanding internal control on every audit.
+- [o] Evaluate its design and determine whether it is implemented
+  > For each identified control, the auditor evaluates whether it is designed to address the risk and determines whether it has been implemented, using inquiry together with observation, inspection, or a walkthrough.
+- Ask the controller how the review works and document her answer
+  > Inquiry alone is not enough to evaluate design and implementation. The auditor adds observation, inspection, or a walkthrough.
+- Test whether it operated effectively throughout the year
+  > Tests of operating effectiveness are needed only when the auditor relies on the control, when substantive procedures alone are not enough, or in an integrated audit.
+
+On every audit, the auditor obtains an understanding of all five components of internal control. Within control activities, it identifies the controls that address risks of material misstatement at the assertion level, including controls over journal entries, and for each one evaluates its design and determines whether it has been implemented, using procedures beyond inquiry. Testing whether the control operated effectively throughout the year is a separate step that Kodiak's auditor need not take, because it does not plan to rely on the control.
+
+</MultipleChoice>

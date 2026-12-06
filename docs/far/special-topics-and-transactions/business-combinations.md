@@ -19,6 +19,30 @@ In most FAR questions the acquirer is obvious: it is the company that pays for a
 
 The guiding idea is that the acquirer has bought the acquiree's assets and liabilities at current prices. Identifiable assets acquired and liabilities assumed are therefore measured at **fair value (FV)** on the acquisition date, with limited exceptions such as deferred taxes and employee benefits, which follow their own standards. The acquiree's old book values do not carry over.
 
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 100% of the voting stock of Polar Co. for \$900,000 in cash. On that date, the two companies' land had the following values:
+
+| | Carrying amount | Fair value |
+|---|---:|---:|
+| Bear Co. | \$400,000 | \$600,000 |
+| Polar Co. | 200,000 | 350,000 |
+
+Polar bought its land 10 years earlier. What amount should Bear report as land in its consolidated balance sheet immediately after the acquisition?
+
+- \$600,000
+  > This adds the two carrying amounts. The acquirer has bought Polar's land at its current price, so Polar's land enters the consolidated balance sheet at its \$350,000 fair value.
+- [o] \$750,000
+  > Bear's own land stays at its \$400,000 carrying amount, and Polar's land is measured at its \$350,000 acquisition-date fair value.
+- \$800,000
+  > This reverses the roles of the two companies, measuring Bear's land at fair value and Polar's at its carrying amount. Only the acquiree's assets are remeasured.
+- \$950,000
+  > This measures both companies' land at fair value. The acquisition method remeasures the assets acquired, not the acquirer's own assets, which stay at their carrying amounts.
+
+The acquisition method treats Bear as having bought Polar's identifiable assets and assumed its liabilities at their acquisition-date fair values, so Polar's \$200,000 book value does not carry over. Bear has bought nothing of its own, so its land stays at \$400,000. Consolidated land is \$400,000 + \$350,000 = \$750,000. When Polar bought its land does not matter.
+
+</MultipleChoice>
+
 ---
 
 ## Goodwill and Bargain Purchases {/* #goodwill-and-bargain-purchases */}
@@ -58,6 +82,48 @@ Goodwill is (\$560,000 + \$240,000) - \$650,000 = \$150,000. It is recorded in t
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. acquired 80% of the voting stock of Sloth Security for \$340,000 in cash. The fair value of the noncontrolling interest was \$85,000. Grizzly first measured Sloth's identifiable net assets at a fair value of \$540,000. Because the price looked like a bargain, Grizzly reassessed its measurements and found a \$40,000 warranty obligation for past sales that Sloth had assumed but not recorded. The carrying amount of Sloth's net assets was \$380,000. What amount should Grizzly recognize as a gain on bargain purchase?
+
+- [o] \$75,000
+  > After the reassessment, the identifiable net assets are worth \$500,000, which exceeds the \$425,000 of consideration and noncontrolling interest by \$75,000.
+- \$115,000
+  > This uses the fair value before the reassessment. The warranty obligation is a liability assumed in the combination, so it reduces the identifiable net assets to \$500,000.
+- \$120,000
+  > This is the excess of the net assets' fair value over Sloth's carrying amount. That excess is the step-up to fair value; the gain compares fair value with the consideration plus the noncontrolling interest.
+- \$160,000
+  > This compares Grizzly's \$340,000 price with 100% of Sloth's identifiable net assets and leaves out the \$85,000 noncontrolling interest.
+
+A bargain purchase arises when the fair value of the identifiable net assets exceeds the consideration transferred plus the fair value of the noncontrolling interest. Before recognizing a gain, the acquirer reassesses whether it has identified all assets acquired and liabilities assumed, and here it found an unrecorded \$40,000 obligation. Identifiable net assets are \$540,000 - \$40,000 = \$500,000, and the gain is \$500,000 - (\$340,000 + \$85,000) = \$75,000, recognized in earnings on the acquisition date. Sloth's carrying amount plays no part.
+
+</MultipleChoice>
+
+### Measuring the Noncontrolling Interest {/* #measuring-the-noncontrolling-interest */}
+
+Under U.S. GAAP the noncontrolling interest enters the goodwill formula at its acquisition-date fair value. When the acquiree's shares trade in an active market, that fair value is usually the quoted price of the shares the acquirer did not buy, times the number of those shares. When they do not trade, the acquirer uses another valuation technique.
+
+The fair value of a noncontrolling share is often lower than the price the acquirer paid per share. The acquirer's price includes a **control premium**, an amount paid for the power to direct the business, and a noncontrolling share carries no such power. So the noncontrolling interest is not found by grossing up the acquirer's price to 100% of the shares.
+
+Panda Industries buys 90,000 of the 100,000 outstanding shares of Kodiak Corp. for \$12 per share, \$1,080,000 in total. On the acquisition date, Kodiak's remaining shares trade at \$10, and the fair value of its identifiable net assets is \$1,000,000. The noncontrolling interest is 10,000 × \$10 = \$100,000, and goodwill is (\$1,080,000 + \$100,000) - \$1,000,000 = \$180,000. Grossing up Panda's price would have valued the noncontrolling interest at \$120,000 and overstated goodwill by \$20,000.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 60,000 of the 80,000 outstanding shares of Polar Co.'s common stock for \$25 per share in cash. On that date, Polar's remaining shares traded in an active market at \$21 per share. The carrying amount of Polar's net assets was \$1,400,000, and the fair value of its identifiable net assets was \$1,700,000. What amount should Bear report as goodwill in its consolidated balance sheet immediately after the acquisition?
+
+- [o] \$220,000
+  > Bear's \$1,500,000 price plus the \$420,000 fair value of the 20,000 noncontrolling shares at their quoted price, less the \$1,700,000 fair value of Polar's identifiable net assets.
+- \$225,000
+  > This values the noncontrolling interest at its 25% share of the identifiable net assets, \$425,000. U.S. GAAP measures it at fair value, which here is the quoted price of the shares Bear did not buy.
+- \$300,000
+  > This grosses up Bear's \$25 price to all 80,000 shares, valuing the noncontrolling interest at \$500,000. Bear's price includes a control premium that the noncontrolling shares, quoted at \$21, do not carry.
+- \$520,000
+  > This measures goodwill against the \$1,400,000 carrying amount of Polar's net assets. Goodwill is the excess over the fair value of the identifiable net assets.
+
+Bear paid 60,000 × \$25 = \$1,500,000. The noncontrolling interest is measured at its acquisition-date fair value, the quoted price of the 20,000 shares Bear did not buy: 20,000 × \$21 = \$420,000. Goodwill is (\$1,500,000 + \$420,000) - \$1,700,000 = \$220,000. The \$4 per share by which Bear's price exceeds the market price is the premium Bear paid for control, and it is not part of the noncontrolling interest's fair value.
+
+</MultipleChoice>
+
 ---
 
 ## Example: Acquisition with a Noncontrolling Interest {/* #example-acquisition-with-a-noncontrolling-interest */}
@@ -79,6 +145,23 @@ $$
 $$
 
 The assets must also be stepped up from book value to fair value: \$850,000 - \$700,000 = \$150,000. Assume \$50,000 of that step-up is a customer relationship intangible that Polar never recorded (internally developed intangibles are not on the acquiree's books), and \$100,000 relates to Polar's equipment.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 80% of the voting stock of Polar Co. for \$720,000 in cash. The fair value of the 20% noncontrolling interest was \$180,000. On that date, Bear's own equipment had a carrying amount of \$900,000, and Polar's equipment had a carrying amount of \$300,000 and a fair value of \$380,000. What amount should Bear report as equipment in its consolidated balance sheet immediately after the acquisition?
+
+- \$1,200,000
+  > This adds the two carrying amounts. Polar's equipment is measured at its acquisition-date fair value, not at Polar's book value.
+- \$1,204,000
+  > This includes only Bear's 80% share of Polar's equipment at fair value. Consolidation brings in all of a subsidiary's assets, and the noncontrolling interest's share is shown in equity.
+- \$1,264,000
+  > This steps Polar's equipment up for only Bear's 80% share of the \$80,000 excess over book value. Under U.S. GAAP, the subsidiary's assets are stepped up to 100% of fair value.
+- [o] \$1,280,000
+  > Bear's equipment at its \$900,000 carrying amount plus all of Polar's equipment at its \$380,000 fair value, even though Bear owns only 80% of Polar.
+
+Because Bear controls Polar, the consolidated balance sheet includes all of Polar's assets, not 80% of them, and the acquisition method measures them at their full fair value. Polar's equipment is stepped up by \$80,000 to \$380,000, and consolidated equipment is \$900,000 + \$380,000 = \$1,280,000. The noncontrolling interest's 20% claim appears in equity at its \$180,000 fair value, which together with Bear's \$720,000 measures 100% of Polar.
+
+</MultipleChoice>
 
 ### The Elimination Entry {/* #the-elimination-entry */}
 
@@ -142,6 +225,117 @@ Dr. Goodwill[a] 100,000
     Cr. Investment in Polar[a] 600,000
     Cr. Noncontrolling interest[e] 200,000
 ```
+
+</MultipleChoice>
+
+### When Fair Value Reduces Net Assets {/* #when-fair-value-reduces-net-assets */}
+
+Polar's adjustments are all increases, but remeasurement to fair value works in both directions. An acquired asset worth less than its carrying amount, such as a building in a weak property market or inventory that has become hard to sell, is written down to fair value, so line B of the elimination entry credits that asset. Liabilities assumed are measured at fair value too. Fixed-rate debt is worth more than its carrying amount when market interest rates have fallen since it was issued, and less when they have risen, so the elimination entry records a premium or a discount on it.
+
+A write-down of an asset and a write-up of a liability both reduce the fair value of the identifiable net assets. With the consideration and the noncontrolling interest unchanged, each one raises goodwill by the same amount.
+
+Suppose instead that one of Polar's buildings had been worth \$30,000 less than its carrying amount and its notes payable \$20,000 more. Polar's identifiable net assets would be \$650,000 - \$30,000 - \$20,000 = \$600,000, and goodwill would be \$800,000 - \$600,000 = \$200,000. The elimination entry would add credits of \$30,000 to the building and \$20,000 to a premium on the notes, and its debit to goodwill would rise by \$50,000, so it would still balance.
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. acquired 100% of the voting stock of Sloth Security for \$900,000 in cash. On that date, Sloth's balances were:
+
+| | Carrying amount | Fair value |
+|---|---:|---:|
+| Current assets | \$250,000 | \$250,000 |
+| Building | 600,000 | 540,000 |
+| Equipment | 150,000 | 230,000 |
+| Notes payable | 200,000 | 230,000 |
+
+Sloth's notes bear interest at a fixed 8%, and market rates for similar notes have since fallen to 6%. What amount should Grizzly report as goodwill in its consolidated balance sheet immediately after the acquisition?
+
+- \$50,000
+  > This writes assets up but not down, leaving the building at its \$600,000 carrying amount. An asset worth less than its carrying amount is written down to fair value, which reduces the identifiable net assets.
+- \$80,000
+  > This leaves the notes payable at their \$200,000 carrying amount. Liabilities assumed are measured at fair value too, and the \$30,000 increase reduces the identifiable net assets.
+- \$100,000
+  > This measures goodwill against the \$800,000 carrying amount of Sloth's net assets. Goodwill is the excess over their fair value.
+- [o] \$110,000
+  > The \$900,000 price less the \$790,000 fair value of Sloth's identifiable net assets, with the building written down and the notes written up to fair value.
+
+Sloth's identifiable net assets at fair value are \$250,000 + \$540,000 + \$230,000 - \$230,000 = \$790,000. The building's \$60,000 write-down and the notes' \$30,000 increase both reduce the net assets, and the equipment's \$80,000 step-up increases them, a net decrease of \$10,000 from their \$800,000 carrying amount. Goodwill is \$900,000 - \$790,000 = \$110,000.
+
+</MultipleChoice>
+
+### The Consolidated Balance Sheet on the Acquisition Date {/* #the-consolidated-balance-sheet-on-the-acquisition-date */}
+
+A question that asks for consolidated amounts "immediately after the acquisition" needs only the elimination entry: the subsidiary has earned nothing for the group yet, and there are no intercompany transactions to remove. Start from the parent's own balance sheet after it has recorded the acquisition. The cash it paid has already left its books, any shares it issued are already in its equity, and its investment in the subsidiary is an asset. Then remove the investment, add all of the subsidiary's assets and liabilities at fair value (including identifiable intangibles the subsidiary never recorded), add goodwill, and add the noncontrolling interest to equity. The parent's own assets and liabilities stay at their carrying amounts.
+
+Back in the original example, suppose Bear paid cash for its 80% of Polar, and after recording the payment, Bear's own balance sheet shows total assets of \$2,000,000, including the \$640,000 investment in Polar, liabilities of \$700,000, and equity of \$1,300,000. Consolidated total assets are \$2,000,000 - \$640,000 + \$850,000 of Polar's assets at fair value (including the customer relationships) + \$150,000 of goodwill = \$2,360,000. Consolidated liabilities are \$700,000 + \$200,000 = \$900,000, and consolidated equity is Bear's \$1,300,000 plus the \$160,000 noncontrolling interest, \$1,460,000. The two sides balance at \$2,360,000, a useful check on the work.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 90% of the voting stock of Polar Co. for \$540,000 in cash. The fair value of the noncontrolling interest was \$60,000. After recording the payment and its investment, Bear's own balance sheet showed total assets of \$1,800,000, including the investment in Polar, and total liabilities of \$600,000. Polar's assets had a carrying amount of \$520,000 and a fair value of \$620,000, and its liabilities had a carrying amount and fair value of \$150,000. What amount should Bear report as total assets in its consolidated balance sheet immediately after the acquisition?
+
+- \$1,860,000
+  > This adds Polar's \$470,000 of net assets at fair value instead of its \$620,000 of assets. The consolidated balance sheet reports all of the subsidiary's assets and all of its liabilities, each in full.
+- \$1,880,000
+  > This leaves out goodwill. Bear's \$540,000 price plus the \$60,000 noncontrolling interest exceeds the \$470,000 fair value of Polar's identifiable net assets by \$130,000, which is reported as goodwill.
+- [o] \$2,010,000
+  > Bear's assets without the \$540,000 investment, \$1,260,000, plus Polar's assets at their \$620,000 fair value, plus \$130,000 of goodwill.
+- \$2,550,000
+  > This keeps Bear's \$540,000 investment alongside Polar's assets and goodwill. The elimination entry replaces the investment with what it paid for, so keeping both counts Polar twice.
+
+Goodwill is (\$540,000 + \$60,000) - (\$620,000 - \$150,000) = \$130,000. Bear's balance sheet already reflects the cash it paid, so the only change to its own assets is removing the \$540,000 investment. Consolidated total assets are \$1,800,000 - \$540,000 + \$620,000 + \$130,000 = \$2,010,000. As a check, consolidated liabilities are \$600,000 + \$150,000 = \$750,000, and consolidated equity is Bear's \$1,200,000 plus the \$60,000 noncontrolling interest, \$1,260,000, which together also total \$2,010,000.
+
+</MultipleChoice>
+
+### Fair Value Adjustments in Later Years {/* #fair-value-adjustments-in-later-years */}
+
+The subsidiary keeps its own books at its old carrying amounts unless it elects pushdown accounting, so the fair value adjustments exist only in the consolidation worksheet. Each year the worksheet records them again and then records the expense they have caused, because a stepped-up asset costs the group more as it is used up than it cost the subsidiary.
+
+Each adjustment is expensed the way its asset is used. An inventory step-up becomes cost of goods sold when the goods are sold, usually in the first year. A step-up on a building or equipment is depreciated over the asset's remaining useful life, and an identifiable intangible with a finite life, such as a customer list, is amortized over its useful life. A step-up on land is never depreciated. Indefinite-lived intangibles are not amortized, and neither is goodwill for a public business entity; both are tested for impairment instead. In each later year the worksheet reduces the step-ups by all the depreciation and amortization since the acquisition, not just the current year's.
+
+Panda Industries acquired all of Sloth Security on January 1, Year 1. Sloth's inventory was stepped up by \$40,000 and its equipment by \$150,000, with a remaining life of 5 years, and Panda recognized a customer list worth \$60,000 with a useful life of 6 years, plus goodwill. All of the inventory was sold in Year 1. The Year 1 worksheet adds \$80,000 of expense:
+
+```journal
+Dec 31, Year 1
+Dr. Cost of goods sold[x] 40,000
+Dr. Depreciation expense[x] 30,000
+Dr. Amortization expense[x] 10,000
+    Cr. Inventory[a] 40,000
+    Cr. Accumulated depreciation[ca] 30,000
+    Cr. Customer list[a] 10,000
+```
+
+In Year 2 only the depreciation and amortization recur, \$40,000 in all, and by December 31, Year 2, the equipment step-up has been reduced to \$90,000 and the customer list to \$40,000.
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc., a public business entity, acquired 100% of the voting stock of Kodiak Corp. On that date, the fair values of Kodiak's assets exceeded their carrying amounts as follows: inventory, \$40,000; land, \$70,000; and building, \$180,000. The building had a remaining useful life of 20 years with no residual value, and both companies use the straight-line method. Three-quarters of the acquired inventory was sold in Year 1 and the rest in Year 2. Goodwill of \$120,000 was recognized and was not impaired in Year 1. What total amount of expense from these fair value adjustments should be included in Grizzly's Year 1 consolidated income statement?
+
+- \$9,000
+  > This records depreciation on the building step-up but leaves out the inventory step-up. The \$30,000 of it on the goods sold in Year 1 becomes cost of goods sold.
+- [o] \$39,000
+  > Cost of goods sold on the three-quarters of the inventory step-up sold in Year 1, \$30,000, plus a year's depreciation on the building step-up, \$9,000.
+- \$42,500
+  > This also depreciates the land step-up over 20 years. Land is not depreciated, so its step-up stays at \$70,000 for as long as the group holds the land.
+- \$49,000
+  > This expenses the whole inventory step-up in Year 1. A quarter of the goods were still on hand at year-end, so \$10,000 of the step-up stays in inventory until they are sold in Year 2.
+
+The step-ups exist only in the consolidation worksheet, which expenses each one as its asset is used. Three-quarters of the inventory step-up, \$30,000, goes to cost of goods sold with the goods sold in Year 1. The building step-up is depreciated over its 20-year remaining life, \$180,000 ÷ 20 = \$9,000 a year. Land is not depreciated, and a public business entity does not amortize goodwill. The Year 1 expense is \$30,000 + \$9,000 = \$39,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 80% of the voting stock of Polar Co. On that date, Polar's equipment had a carrying amount of \$400,000 and a fair value of \$500,000, with a remaining useful life of 10 years and no residual value, and both companies use the straight-line method. Polar did not elect pushdown accounting. At December 31, Year 2, Bear's own equipment has a carrying amount of \$1,000,000, and Polar's books show its equipment at \$320,000. Neither company bought or sold equipment after the acquisition. What amount should be reported as equipment, net of accumulated depreciation, in the December 31, Year 2, consolidated balance sheet?
+
+- [o] \$1,400,000
+  > Bear's \$1,000,000, plus Polar's \$320,000 carrying amount, plus the \$100,000 step-up less the \$20,000 of depreciation on it for two years.
+- \$1,410,000
+  > This deducts only Year 2's \$10,000 of depreciation on the step-up. The step-up exists only in the worksheet, so each year's worksheet must also record the depreciation of earlier years.
+- \$1,420,000
+  > This adds the full \$100,000 step-up without depreciating it. The step-up is depreciated over the equipment's 10-year remaining life, \$10,000 a year.
+- \$1,500,000
+  > This carries Polar's equipment at its \$500,000 acquisition-date fair value. That amount is depreciated after the acquisition: Polar's own depreciation is in its books, and the step-up's is recorded in the worksheet.
+
+Polar's books carry the equipment at its old basis, \$400,000 less two years of depreciation at \$40,000 a year, \$320,000. The \$100,000 step-up is added in the worksheet and depreciated over the same 10-year life, \$10,000 a year, so \$80,000 of it remains at the end of Year 2. Consolidated equipment is \$1,000,000 + \$320,000 + \$80,000 = \$1,400,000, which equals Bear's own equipment plus Polar's \$500,000 fair value less two years of depreciation at \$50,000 a year. Bear's 80% ownership does not change the amount: all of Polar's equipment is consolidated.
 
 </MultipleChoice>
 
@@ -233,3 +427,111 @@ Two features of ASC 805 can change the acquisition-date numbers after the deal c
 **Contingent consideration**, such as an earn-out tied to future revenue targets, is measured at **fair value** on the acquisition date and included in the consideration transferred. If it is classified as a liability, it is remeasured to fair value each period, with changes reported in **earnings**, not goodwill. If it is classified as equity, it is not remeasured.
 
 **Measurement period adjustments** fix provisional amounts. The acquirer has up to **one year** from the acquisition date to finalize its accounting for facts and circumstances that existed at that date. An adjustment, for example discovering that an acquired building was undervalued, usually changes goodwill. It is recorded in the period it is determined, without restating prior periods, and includes any catch-up effect on earnings, such as extra depreciation since the acquisition date.
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 100% of the voting stock of Polar Co. for \$1,000,000 in cash and paid \$30,000 of legal and advisory fees for the acquisition. On that date, Polar's identifiable assets had a carrying amount of \$900,000 and a fair value of \$1,050,000, and its liabilities had a carrying amount and fair value of \$250,000. Polar's balance sheet also showed \$70,000 of goodwill from its own acquisition of a supplier several years earlier. What amount should Bear report as goodwill in its consolidated balance sheet immediately after the acquisition?
+
+- [o] \$200,000
+  > The \$1,000,000 price less the \$800,000 fair value of Polar's identifiable net assets. Polar's old goodwill is not an identifiable asset, and the fees are expensed.
+- \$230,000
+  > This adds the \$30,000 of legal and advisory fees to the price. Acquisition-related costs are expensed as incurred and never become part of goodwill.
+- \$270,000
+  > This carries over Polar's \$70,000 of old goodwill alongside the new goodwill. Polar's goodwill is not an identifiable asset, so it is not recognized; the new goodwill, measured as a residual, takes its place.
+- \$350,000
+  > This measures goodwill against the \$650,000 carrying amount of Polar's identifiable net assets. Goodwill is the excess over their fair value.
+
+Goodwill is measured as a residual against the fair value of the identifiable net assets, \$1,050,000 - \$250,000 = \$800,000. Polar's \$70,000 of goodwill from its own earlier acquisition is not an identifiable asset: it arises from no contract and cannot be sold apart from Polar's business. Bear does not recognize it, and whatever value it still has is part of the new goodwill, \$1,000,000 - \$800,000 = \$200,000. The \$30,000 of legal and advisory fees is an acquisition-related cost, expensed in Year 1.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired 75% of the voting stock of Polar Co. for \$660,000 in cash. The fair value of the noncontrolling interest was \$210,000. Immediately after the acquisition, Bear's own liabilities totaled \$1,100,000. Polar's liabilities consisted of accounts payable of \$150,000 and bonds payable with a carrying amount of \$400,000. Because market interest rates had risen since Polar issued the bonds, their fair value was \$380,000. What amount should Bear report as total liabilities in its consolidated balance sheet immediately after the acquisition?
+
+- \$1,497,500
+  > This includes only 75% of Polar's liabilities. Consolidation brings in all of a subsidiary's liabilities, whatever the parent's ownership share.
+- [o] \$1,630,000
+  > Bear's \$1,100,000, plus Polar's \$150,000 of accounts payable, plus its bonds at their \$380,000 fair value. The noncontrolling interest is equity.
+- \$1,650,000
+  > This carries Polar's bonds at their \$400,000 carrying amount. Liabilities assumed in a business combination are measured at their acquisition-date fair value.
+- \$1,840,000
+  > This reports the \$210,000 noncontrolling interest as a liability. It is the ownership interest of Polar's other shareholders and is presented within equity.
+
+Consolidation includes all of the subsidiary's liabilities at their acquisition-date fair values and the parent's own liabilities at their carrying amounts. Polar's bonds are worth \$20,000 less than their carrying amount because rates have risen, so they enter at \$380,000, with the \$20,000 recorded as a discount in the elimination entry. Consolidated liabilities are \$1,100,000 + \$150,000 + \$380,000 = \$1,630,000. The noncontrolling interest is presented within equity, not with the liabilities.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries acquired all of the voting stock of Sloth Security. Sloth had a research and development project in process with a fair value of \$300,000 at the acquisition date. Sloth had spent \$150,000 on the project before the acquisition, all of which it had expensed. During Year 1, Sloth spent another \$120,000 on the project, which was still in process at December 31, Year 1. Panda expects the resulting product, once completed, to have a useful life of 5 years. What amount should Panda report as in-process research and development in its December 31, Year 1, consolidated balance sheet?
+
+- \$0
+  > This expenses the project as research and development, the rule for an entity's own research. In-process research and development acquired in a business combination is recognized at fair value as an intangible asset.
+- \$150,000
+  > This uses what Sloth spent on the project before the acquisition. Assets acquired in a business combination are measured at their acquisition-date fair value, whatever the acquiree spent on them.
+- \$240,000
+  > This amortizes the asset over the product's expected 5-year life. In-process research and development is indefinite-lived until the project is completed or abandoned, so it is not amortized while still in process.
+- [o] \$300,000
+  > Its acquisition-date fair value, not amortized while the project is still in process. The \$120,000 spent after the acquisition is research and development expense.
+
+In-process research and development acquired in a business combination is recognized at its acquisition-date fair value, \$300,000, even though Sloth expensed its own costs. It is an indefinite-lived intangible until the project is completed or abandoned, so it is not amortized in Year 1. Once the project is completed, Panda will amortize it over the product's useful life. The \$120,000 spent on the project after the acquisition is research and development expense in the consolidated income statement; it is not added to the asset.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc., a public business entity, acquired all of the voting stock of Kodiak Corp. Grizzly measured the following items at their acquisition-date fair values. Kodiak had recorded none of them.
+
+| Item | Fair value | Useful life |
+|---|---:|---|
+| Customer list | \$120,000 | 6 years |
+| Noncompete agreement that bars Kodiak's former president from competing with it | 60,000 | 3 years |
+| Registered trademark, renewable every 10 years at little cost, which Grizzly expects to use indefinitely | 200,000 | Indefinite |
+
+Grizzly also recognized goodwill of \$300,000. No asset was impaired. What amount of amortization expense on these items and goodwill should Grizzly report in its Year 2 consolidated income statement?
+
+- \$20,000
+  > This treats the noncompete agreement as part of goodwill. It arises from a contract, so it meets the contractual-legal criterion and is recognized and amortized separately, \$20,000 a year.
+- [o] \$40,000
+  > A year's amortization of the customer list, \$20,000, and of the noncompete agreement, \$20,000. The trademark has an indefinite life, and a public business entity does not amortize goodwill.
+- \$60,000
+  > This also amortizes the trademark over its 10-year registration term. Because it can be renewed at little cost and Grizzly expects to use it indefinitely, its life is indefinite and it is not amortized.
+- \$70,000
+  > This also amortizes goodwill over 10 years, an alternative open to private companies and not-for-profit entities but not to a public business entity.
+
+The consolidation worksheet expenses each acquisition-date fair value the way the asset is used up. The customer list and the noncompete agreement have finite lives, so they are amortized: \$120,000 ÷ 6 = \$20,000 and \$60,000 ÷ 3 = \$20,000 a year. The trademark has an indefinite life, and a public business entity tests goodwill for impairment rather than amortizing it, so neither is amortized. Year 2 amortization is \$20,000 + \$20,000 = \$40,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. acquired all of the voting stock of Polar Co. in exchange for \$1,000,000 face amount of Bear's 10-year bonds, issued at their fair value, which equaled their face amount. Bear paid \$40,000 to register and issue the bonds and \$25,000 of legal and advisory fees for the acquisition. What amounts should Bear report as acquisition expense and as the carrying amount of the bonds immediately after the acquisition, respectively?
+
+- \$0; \$960,000
+  > This adds the \$25,000 of legal and advisory fees to the cost of the investment, where they would end up in goodwill. Acquisition-related costs are expensed as incurred.
+- \$0; \$1,000,000
+  > This adds both the fees and the bond issue costs to the cost of the investment. Neither is part of the consideration: the fees are expensed, and the issue costs reduce the bonds' carrying amount.
+- [o] \$25,000; \$960,000
+  > The legal and advisory fees are expensed, and the \$40,000 of issue costs reduces the bonds' carrying amount, as for any debt issue.
+- \$25,000; \$1,000,000
+  > This expenses the fees but adds the bond issue costs to the investment, leaving the bonds at face. Costs of issuing debt reduce the debt's carrying amount.
+
+Acquisition-related costs such as legal and advisory fees are expensed as incurred, so Bear reports \$25,000 of acquisition expense. The exception is the cost of issuing the securities used to pay for the acquisition, which follows the related standard: debt issue costs reduce the carrying amount of the debt. The bonds are reported at \$1,000,000 - \$40,000 = \$960,000, and the \$40,000 is amortized to interest expense over their 10-year term. The investment, and the consideration used to measure goodwill, is the bonds' \$1,000,000 fair value.
+
+```journal
+Jan 1, Year 1
+Dr. Investment in Polar[a] 1,000,000
+Dr. Debt issue costs[cl] 40,000
+Dr. Acquisition expense[x] 25,000
+    Cr. Bonds payable[l] 1,000,000
+    Cr. Cash[a] 65,000
+```
+
+</MultipleChoice>

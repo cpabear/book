@@ -22,6 +22,101 @@ When a probable loss is estimated as a range and no amount in the range is a bet
 
 To evaluate this accounting, the auditor needs evidence about three things for each matter: the period in which the underlying cause occurred (a matter that arose from events before year-end can require an accrual even if the suit was filed later), the likelihood of an unfavorable outcome, and the amount or range of the potential loss.
 
+<MultipleChoice>
+
+Bear Co.'s Year 1 financial statements will be issued on March 15, Year 2. On February 10, Year 2, a customer sues Bear for \$600,000 over injuries suffered in December, Year 1, from a product Bear sold in November, Year 1. Bear's lawyer concludes that a loss is probable and estimates it at \$250,000. Bear's Year 1 statements say nothing about the suit. What should the auditor conclude?
+
+- No accrual or disclosure is needed, because the suit was filed after year-end
+  > The filing date does not decide the period. The injury and the sale behind it occurred in Year 1, so the underlying cause existed at year-end.
+- Disclosure is needed, but no accrual, because the suit was filed after year-end
+  > Disclosure without accrual fits an event whose cause arose after year-end. Here the cause arose in Year 1, and the loss is probable and can be estimated.
+- [o] An accrual of \$250,000 is needed, because the cause arose before year-end
+  > A matter that arose from events before year-end can require an accrual even if the suit was filed later. The loss is probable and reasonably estimable, so Bear accrues \$250,000 and discloses the suit.
+- An accrual of \$600,000 is needed, because that is the amount the customer seeks
+  > The amount claimed is not the measure of the loss. Bear accrues its reasonable estimate, \$250,000, based on the lawyer's evaluation.
+
+For each legal matter, the auditor needs evidence about the period in which the underlying cause occurred, the likelihood of an unfavorable outcome, and the amount or range of the potential loss. The injury occurred in Year 1, so the lawsuit, though filed in February, gives evidence about a liability that existed at December 31, Year 1. Because the loss is probable and can be reasonably estimated before the statements are issued, Bear should accrue \$250,000 and disclose the matter. If Bear refused, the auditor would consider the effect on the opinion.
+
+</MultipleChoice>
+
+### Unasserted Claims and Assessments {/* #unasserted-claims-and-assessments */}
+
+Some exposures have not turned into claims yet. An **unasserted claim** is one that no one has made, such as a product defect the entity knows about but no customer has complained of, or a tax position the authorities have not yet challenged. When the potential claimant has shown no awareness of the claim, ASC 450 adds a first question: is it **probable that the claim will be asserted**?
+
+- If assertion is **not probable**, nothing is accrued or disclosed, however large the potential loss.
+- If assertion is probable, the matter is evaluated like any other loss contingency: accrued if a loss is probable and can be reasonably estimated, and disclosed if a loss is at least reasonably possible.
+
+So an unasserted claim is disclosed only when assertion is probable and an unfavorable outcome is at least reasonably possible. The rule keeps an entity from having to announce claims that no one may ever make, which is also why the letter of audit inquiry treats unasserted claims so carefully, as described below.
+
+**Example.** Polar Inc. learns in December that a batch of its heaters has a wiring defect. No customer has complained yet, but Polar has started a recall and expects buyers who suffered damage to come forward, so assertion is probable. Its lawyers consider a loss reasonably possible and estimate it at \$200,000 to \$500,000. Polar discloses the matter and the range but accrues nothing. Had Polar no reason to expect anyone to come forward, it would disclose nothing.
+
+<MultipleChoice>
+
+Bear Co.'s management gives its auditor the following list of unasserted claims at December 31, Year 1. No potential claimant has yet shown any awareness of the claims, and Bear's lawyers agree with management's assessments.
+
+| Matter | Likelihood of assertion | Likelihood of loss if asserted | Estimated loss |
+|---|---|---|---:|
+| Possible patent infringement | Probable | Reasonably possible | \$400,000 |
+| Possible environmental fine | Remote | Probable | 900,000 |
+| Possible warranty class action | Probable | Probable | 250,000 |
+
+What total amount should Bear accrue for these matters in its December 31, Year 1, balance sheet?
+
+- \$0
+  > This treats an unasserted claim as never accrued. Once assertion is probable, the claim is evaluated like any loss contingency, and a probable, estimable loss is accrued.
+- [o] \$250,000
+  > Only the warranty claim is both probable of assertion and probable of loss, with an estimate, so it alone is accrued.
+- \$650,000
+  > This also accrues the patent claim. Its assertion is probable, but a loss is only reasonably possible, so it is disclosed, not accrued.
+- \$1,150,000
+  > This accrues the environmental fine because a loss would be probable if it were asserted. Assertion is remote, so the fine is neither accrued nor disclosed.
+
+For an unasserted claim, the first question is whether assertion is probable. The environmental fine fails that test, so it is neither accrued nor disclosed. The other two pass it and are evaluated like any loss contingency: the warranty claim's loss is probable and estimated at \$250,000, so it is accrued, and the patent claim's loss is reasonably possible, so it is disclosed with its \$400,000 estimate but not accrued.
+
+</MultipleChoice>
+
+### Settlements and Rulings After Year-End {/* #settlements-and-rulings-after-year-end */}
+
+Legal matters often move between the balance sheet date and the date the statements are issued, and the auditor's subsequent events review is how it learns of the change. Which way the matter moves decides the accounting.
+
+When a lawsuit that was pending at year-end **settles** before the statements are issued, the settlement is evidence about a condition that existed at year-end: the lawsuit. It is a recognized subsequent event, so the entity adjusts its year-end accrual to the settlement amount. Bear Co., for example, accrued \$300,000 at December 31 for a suit it expected to lose. In February, before its statements are issued, it settles for \$420,000, so it reports a \$420,000 liability at December 31.
+
+A **gain contingency** follows a different rule. When the entity is the plaintiff, ASC 450-30 does not let it recognize a gain before the gain is realized, because doing so could recognize income that is never received. A favorable verdict that the defendant is appealing is still a gain contingency, even if the verdict comes before the statements are issued. The entity discloses it, taking care to avoid misleading implications about the likelihood of collecting. Here the auditor's concern runs the other way from losses: management may want to record such a gain too early.
+
+<MultipleChoice>
+
+At December 31, Year 1, Kodiak Corp. was the defendant in a breach of contract suit over a shipment it made in Year 1. Kodiak's lawyer considered a loss probable, and Kodiak accrued \$300,000, its best estimate. On February 20, Year 2, before Kodiak's Year 1 statements were issued, Kodiak agreed to settle the suit for \$450,000, payable in April. The plaintiff had sought \$1,000,000. What amount should Kodiak report as a liability for the suit in its December 31, Year 1, balance sheet?
+
+- \$0
+  > This treats the settlement as a Year 2 event. The suit existed at year-end, and a loss was probable then, so a liability belongs in the Year 1 balance sheet.
+- \$300,000
+  > This keeps the year-end estimate. A settlement before the statements are issued is better evidence of the amount owed at year-end, so the accrual is adjusted to it.
+- [o] \$450,000
+  > The settlement is a recognized subsequent event: it gives evidence about a liability that existed at year-end, so Kodiak adjusts its accrual to the settlement amount.
+- \$1,000,000
+  > The amount the plaintiff sought is not the measure of the loss. The settlement fixes the amount Kodiak owes.
+
+The lawsuit arose from a Year 1 shipment and was pending at December 31, Year 1, so the settlement in February provides additional evidence about a condition that existed at the balance sheet date. That makes it a recognized subsequent event, and Kodiak adjusts the liability from its \$300,000 estimate to the \$450,000 settlement. The April payment date does not change the amount owed at year-end. The auditor learns of the settlement through its subsequent events procedures and an updated response from counsel.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries sued a competitor for patent infringement in Year 1. On January 25, Year 2, before Panda's Year 1 financial statements were issued, a jury awarded Panda \$2,000,000. The competitor has appealed, and Panda's lawyer believes the award will probably be upheld. Panda's management wants to record a \$2,000,000 receivable and gain in its Year 1 statements. What should the auditor conclude?
+
+- [o] Panda should not record the gain but should disclose the contingency
+  > The award is a gain contingency while the appeal is pending. Panda discloses it, taking care not to imply that collection is assured, and recognizes nothing.
+- Panda should record the gain, because the lawyer expects the award to stand
+  > A probable gain is still a gain contingency. A gain is not recognized until it is realized, whatever the lawyer's view of the appeal.
+- Panda should record the gain, because the verdict came before issuance
+  > A ruling after year-end can confirm a loss that existed at year-end, but gains follow a different rule: an award under appeal is not realized, so it is not recognized.
+- Panda should neither record nor mention the award in its statements
+  > Gain contingencies are not recognized, but they are disclosed, with care to avoid misleading implications about the likelihood of realization.
+
+ASC 450-30 does not allow a gain contingency to be recognized before it is realized, because doing so could recognize income that is never received. A jury award under appeal remains a gain contingency, even when the verdict comes before the statements are issued and the lawyer expects it to stand. Panda discloses the award and the appeal, carefully, and records the gain when it is realized. The auditor watches for exactly this: management may be eager to recognize gains early even while it is slow to recognize losses.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures to Detect Litigation {/* #procedures-to-detect-litigation */}
@@ -56,6 +151,23 @@ Management may leave out unfavorable legal matters, so the auditor does not rely
 ## The Letter of Audit Inquiry {/* #the-letter-of-audit-inquiry */}
 
 The **letter of audit inquiry** (often called the attorney letter or legal letter) is the auditor's primary means of corroborating management's information. Unless the other procedures show that no actual or potential legal matters exist, the auditor seeks direct communication with each external lawyer the entity consulted about litigation, claims, or assessments. **Management prepares** the letter, on its own letterhead, because the attorney-client relationship belongs to the client. Under AU-C 501 the auditor then sends it; under AS 2505 the auditor asks management to send it. Either way, the letter asks the lawyer to reply **directly to the auditor**, so the response does not pass through management's hands.
+
+<MultipleChoice>
+
+Bear Co., a nonissuer, consulted an outside law firm during Year 1 about a pending lawsuit, and Bear's auditor plans to obtain a letter of audit inquiry from the firm. Under AU-C 501, who should prepare the letter, and to whom should the lawyer send the response, respectively?
+
+- The auditor; the auditor
+  > The response does go to the auditor, but management prepares the letter, because the attorney-client relationship belongs to the client.
+- The auditor; Bear's management
+  > This reverses both roles. Management prepares the letter, and the response must not pass through management's hands.
+- Bear's management; Bear's management
+  > Management prepares the letter, but a response routed through management could be altered or withheld. The lawyer replies directly to the auditor.
+- [o] Bear's management; the auditor
+  > Management prepares the letter on its own letterhead, because the attorney-client relationship is Bear's, and the lawyer replies directly to the auditor.
+
+The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, claims, and assessments. Management prepares it, on its own letterhead, because the attorney-client relationship belongs to the client. Under AU-C 501 the auditor then sends it; under AS 2505 the auditor asks management to send it. Either way, the lawyer is asked to reply directly to the auditor, so the response does not pass through management's hands.
+
+</MultipleChoice>
 
 ### What the Letter Contains {/* #what-the-letter-contains */}
 
@@ -111,6 +223,56 @@ Not every limit in a lawyer's response restricts the audit. Limits to matters gi
 
 Grizzly Industries is defending two lawsuits: a patent infringement claim seeking \$2,000,000 and a personal injury claim seeking \$150,000. The lawyer's response assesses the patent claim as **reasonably possible**, with a possible loss of \$500,000 to \$2,000,000, and the injury claim as **probable**, with an estimated loss of \$120,000. The auditor checks that Grizzly has **accrued** \$120,000 for the injury claim and **disclosed** the patent claim and its range in the notes, without an accrual.
 
+<MultipleChoice>
+
+The response from Kodiak Corp.'s outside counsel describes three matters pending at December 31, Year 1:
+
+| Matter | Lawyer's assessment | Estimated loss |
+|---|---|---|
+| Breach of contract suit seeking \$1,200,000 | Probable | \$400,000 to \$1,000,000 |
+| Environmental claim by a state agency | Reasonably possible | \$250,000 |
+| Customer suit seeking \$2,000,000 | Remote | Not estimated |
+
+For the breach of contract suit, no amount in the range is a better estimate than any other. Management agrees with each assessment. What total amount should the auditor expect Kodiak to accrue for these matters in its December 31, Year 1, balance sheet?
+
+- [o] \$400,000
+  > The probable suit's range has no better estimate, so Kodiak accrues the minimum, \$400,000, and discloses the possible additional loss. The other two matters are not accrued.
+- \$650,000
+  > This also accrues the reasonably possible environmental claim. A reasonably possible loss is disclosed, with its estimate, but not accrued.
+- \$700,000
+  > This accrues the midpoint of the range. When no amount in the range is a better estimate than any other, the entity accrues the minimum.
+- \$1,000,000
+  > This accrues the top of the range. The amount above the minimum is disclosed as a possible additional loss, not accrued.
+
+A loss that is probable and can be reasonably estimated is accrued; when the estimate is a range with no better amount in it, the accrual is the minimum of the range. A reasonably possible loss is disclosed but not accrued, and a remote one generally needs no disclosure. The auditor checks that Kodiak accrues \$400,000, discloses the contract suit with the possible additional loss of up to \$600,000, and discloses the environmental claim with its \$250,000 estimate. The amounts the plaintiffs seek are not the measure of the loss.
+
+</MultipleChoice>
+
+### Reading the Lawyer's Evaluation {/* #reading-the-lawyers-evaluation */}
+
+Lawyers choose their words carefully, and not every comment in a response is an evaluation the auditor can use. To accept that a loss is **remote**, the auditor needs wording that says so clearly, for example: "We are of the opinion that this action will not result in any liability to the company," or "We believe that the plaintiff's case against the company is without merit."
+
+Other common phrases sound reassuring but say much less. A statement that the company "will be able to assert meritorious defenses" means only that its defenses are substantial enough not to be dismissed out of hand, not that it will win. "A substantial chance of prevailing" or "a reasonable opportunity to succeed" admits more uncertainty than an opinion that the company will prevail. "The action can be settled for less than the damages claimed" says nothing about whether a loss is likely. None of these supports treating a matter as remote.
+
+When the evaluation is unclear, the auditor asks the lawyer to clarify it, in a follow-up letter or in a meeting that includes management, and documents the result. If the lawyer still cannot give a clear evaluation, the matter is an inherent uncertainty, as described above: the auditor evaluates whether it is adequately disclosed, rather than treating it as remote and leaving it out.
+
+<MultipleChoice>
+
+Grizzly Industries' outside counsel responds to the letter of audit inquiry about four pending lawsuits. Management has evaluated each suit as remote and plans no accrual or disclosure for any of them. For which suit does the lawyer's wording support management's evaluation?
+
+- "Grizzly will be able to assert meritorious defenses to this action."
+  > Meritorious defenses are defenses substantial enough not to be dismissed out of hand. The phrase does not say that Grizzly will win, so it does not support remote.
+- "Grizzly has a substantial chance of prevailing in this action."
+  > A substantial chance of prevailing admits more uncertainty than an opinion that Grizzly will prevail. It does not support treating the suit as remote.
+- "We believe this action can be settled for less than the damages claimed."
+  > This speaks to the amount of a settlement, not the likelihood of a loss. If anything, it suggests that Grizzly may pay something.
+- [o] "We believe that the plaintiff's case against Grizzly is without merit."
+  > An opinion that the plaintiff's case is without merit is a clear evaluation that an unfavorable outcome is remote, so it supports management's conclusion.
+
+The auditor can rely on a lawyer's evaluation that a loss is remote only when the wording is clear, as in a statement that the plaintiff's case is without merit or that the action will not result in any liability. Phrases such as "meritorious defenses", "a substantial chance of prevailing", and "can be settled for less than the damages claimed" leave the likelihood open. For those three suits, the auditor asks the lawyer to clarify the evaluation and does not accept management's conclusion of remote until the evidence supports it.
+
+</MultipleChoice>
+
 ---
 
 ## Management's Written Representations {/* #managements-written-representations */}
@@ -118,6 +280,23 @@ Grizzly Industries is defending two lawsuits: a patent infringement claim seekin
 The management representation letter states that management has disclosed all known actual or possible litigation and claims whose effects should be considered in preparing the financial statements, and that they have been accounted for and disclosed in accordance with the framework. The representations **supplement** the lawyer's response; they do not replace it. Management's word and the lawyer's independent corroboration serve different purposes, and the auditor needs both.
 
 **Example.** During the subsequent events review, the auditor of Honey Entertainment learns of a \$5,000,000 lawsuit filed in mid-January over products sold in November. The matter appears in neither management's list nor the lawyer's response. The auditor asks management why it was omitted and obtains an updated response from counsel. Because the suit arises from sales made before year-end, the auditor evaluates whether information available before the financial statements are issued shows that a loss is probable and estimable, which would require an accrual, or whether disclosure is enough. The auditor also considers what the omission says about the reliability of management's other representations.
+
+<MultipleChoice>
+
+Grizzly Industries' management signs a representation letter stating that it has disclosed all known actual or possible litigation and claims and that they are properly accounted for and disclosed. Grizzly's outside counsel, who handles its pending lawsuits, has not yet replied to the letter of audit inquiry. How should the auditor regard management's representation?
+
+- As a replacement for the lawyer's reply if the lawyer does not respond
+  > Management's word cannot substitute for independent corroboration. If the lawyer does not reply, the auditor follows up, and a refusal to furnish the information is a scope limitation.
+- [o] As a supplement to the lawyer's reply that does not replace it
+  > Management's representation and the lawyer's independent corroboration serve different purposes, and the auditor needs both.
+- As needed only if the lawyer's reply reports a probable loss
+  > The representation is obtained in every audit and covers all known actual or possible litigation and claims, whatever their likely outcome.
+- As unnecessary once the lawyer's reply has been received
+  > The lawyer's reply covers only the matters that lawyer handles. Management's representation covers every known matter and is obtained whether or not the lawyer replies.
+
+The management representation letter states that management has disclosed all known actual or possible litigation and claims and that they have been accounted for and disclosed in accordance with the framework. The representation supplements the lawyer's response but does not replace it: management's word and the lawyer's independent corroboration serve different purposes, and the auditor needs both before dating the report.
+
+</MultipleChoice>
 
 ---
 
@@ -154,3 +333,144 @@ The letter of audit inquiry is the auditor's primary means of corroborating mana
 ### Issuers {/* #issuers */}
 
 For issuers, the procedures under AS 2505 are the same, and an integrated audit adds a controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness. A large, judgmental litigation reserve is also a common **critical audit matter** in an issuer's report.
+
+<MultipleChoice>
+
+Polar Inc., an issuer, is the defendant in several lawsuits, and Honeycomb & Hollow LLP performs an integrated audit of its financial statements and internal control over financial reporting. Compared with an audit of a nonissuer's financial statements, what additional work does the auditor perform on Polar's legal matters?
+
+- Sending the letter of audit inquiry itself instead of through management
+  > This reverses the two standards. Under AS 2505 the auditor asks management to send the letter; under AU-C 501 the auditor sends it. Either way, the lawyer replies directly to the auditor.
+- Obtaining a legal opinion from the firm's own counsel on each lawsuit
+  > Neither standard calls for the auditor's own legal opinion on the lawsuits. The auditor corroborates management's information through the company's lawyers.
+- [o] Testing Polar's controls over identifying and accruing legal matters
+  > An integrated audit adds a controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates any deficiencies found.
+- Relying on management's representations in place of a lawyer's letter
+  > Under both standards, management's representations supplement the lawyer's response; they never replace it.
+
+For issuers, the procedures under AS 2505 are the same in substance as those under AU-C 501. An integrated audit adds the controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness. A large, judgmental litigation reserve is also a common critical audit matter in an issuer's report.
+
+</MultipleChoice>
+
+### Litigation That Threatens Going Concern {/* #litigation-that-threatens-going-concern */}
+
+A lawsuit or claim large enough to exceed the entity's resources is one of the conditions that can raise substantial doubt about its ability to continue as a going concern for a reasonable period, which under U.S. GAAP is one year after the date the financial statements are issued (or available to be issued). The auditor then works under AU-C 570 as well as AU-C 501. It considers management's plans, such as insurance coverage, a settlement, or new financing, and whether they alleviate the doubt.
+
+Two separate questions then shape the report. The litigation question is whether the contingency is properly accounted for and disclosed and whether the auditor has the evidence it needs. The going concern question is whether substantial doubt remains after management's plans. If substantial doubt remains and the notes disclose it adequately, the opinion is unmodified, and the report includes a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern". A lawyer's inability to predict the outcome does not turn this into a scope limitation; it is the uncertainty that the section describes. If the disclosure is inadequate, the opinion is qualified or adverse for a departure from the framework.
+
+**Example.** Sloth Security faces a suit seeking more than its total assets, and its lawyer cannot predict the outcome. Its insurer has denied coverage, and its lender will not extend credit. The auditor concludes that substantial doubt remains, finds the notes adequate, and issues an unmodified opinion with a going concern section.
+
+<MultipleChoice>
+
+Cub Entertainment, a nonissuer, is the defendant in a lawsuit seeking damages of several times its total equity. Cub's lawyer responds fully to the letter of audit inquiry but states that the outcome is too uncertain to evaluate. Management describes the suit and its possible effects in the notes. After evaluating management's plans, the auditor concludes that substantial doubt about Cub's ability to continue as a going concern remains and that the disclosures are adequate. How should the auditor report?
+
+- [o] An unmodified opinion with a separate going concern section
+  > The lawsuit is properly disclosed, so there is no misstatement, and the lawyer's inability to predict the outcome is an uncertainty, not a scope limitation. Substantial doubt that remains calls for the separate going concern section.
+- An unmodified opinion with an emphasis-of-matter paragraph only
+  > Under current AICPA standards, substantial doubt is reported in its own going concern section, not in an emphasis-of-matter paragraph.
+- A qualified opinion because of the uncertain outcome of the suit
+  > An uncertainty that is properly accounted for and disclosed is not a departure from GAAP, so it does not call for a qualified opinion.
+- A disclaimer because the lawyer cannot evaluate the outcome
+  > A lawyer's inability to evaluate the outcome is an inherent uncertainty, not a refusal to provide information. The auditor has the evidence it needs about the suit.
+
+Litigation large enough to threaten Cub's survival is a condition that can raise substantial doubt about going concern, so the auditor evaluates it under AU-C 570 as well as AU-C 501. The lawyer answered the inquiry, so there is no scope limitation; the outcome is simply uncertain. With the suit and the going concern matter adequately disclosed, the opinion is unmodified, and because substantial doubt remains, the report includes a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern". Inadequate disclosure would instead lead to a qualified or adverse opinion.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+The response from Panda Industries' outside counsel describes three lawsuits pending at December 31, Year 1, and management agrees with each assessment:
+
+| Lawsuit | Lawyer's assessment | Estimated loss |
+|---|---|---|
+| Product liability suit | Probable | \$200,000 to \$600,000, with \$350,000 the best estimate |
+| Employment suit | Probable | Cannot be reasonably estimated |
+| Supplier contract suit | Reasonably possible | \$150,000 |
+
+What total amount should the auditor expect Panda to accrue for these lawsuits in its December 31, Year 1, balance sheet?
+
+- \$200,000
+  > This accrues the minimum of the range. The minimum applies only when no amount in the range is a better estimate than any other; here \$350,000 is the best estimate.
+- [o] \$350,000
+  > The product liability loss is probable, and \$350,000 is the best estimate within the range, so it is accrued. The other two suits are disclosed, not accrued.
+- \$500,000
+  > This also accrues the reasonably possible supplier suit. A reasonably possible loss is disclosed, with its estimate, but not accrued.
+- \$600,000
+  > This accrues the top of the range. The accrual is the best estimate when one exists, and any reasonably possible additional loss is disclosed.
+
+A probable loss that can be reasonably estimated is accrued at the best estimate within the range; only when no amount is better than another does the entity accrue the minimum. The product liability suit is accrued at \$350,000. The employment suit's loss is probable but cannot be estimated, so Panda discloses the suit and states that an estimate cannot be made. The supplier suit is reasonably possible, so it is disclosed with its \$150,000 estimate. The total accrual is \$350,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In October, Year 1, Kodiak Partners received a notice from its state tax department proposing a \$400,000 assessment of additional sales tax. Kodiak has disputed the assessment itself and has not consulted a lawyer about it. Management left the matter off its list of legal matters. Which procedure would most likely bring the assessment to the auditor's attention?
+
+- Sending letters of audit inquiry to the outside lawyers Kodiak consulted
+  > The letters reach only lawyers Kodiak consulted, and no lawyer has worked on this matter, so no response would mention it.
+- Examining the invoices charged to legal expense during the year
+  > Legal invoices identify lawyers and the matters they handled. With no lawyer involved, no invoice would refer to the assessment.
+- [o] Reading Kodiak's correspondence with taxing authorities
+  > The notice of proposed assessment is correspondence from a taxing authority. Reading that correspondence finds disputed assessments that never reached a lawyer.
+- Obtaining a bank confirmation of Kodiak's deposits and loans
+  > A bank confirmation may report guarantees and other contingent liabilities involving the bank, but a state tax dispute is not one of them.
+
+The letter of audit inquiry and the legal expense invoices are aimed at matters lawyers have handled. An assessment that management is disputing on its own never reaches a lawyer, so the auditor finds it by reading correspondence with regulators and taxing authorities, reading minutes, and framing inquiries of management broadly enough to cover tax disputes, which management may not think of as litigation. Once the auditor finds it, it evaluates whether a loss is probable or reasonably possible and how the assessment should be accrued or disclosed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s outside counsel replied to the letter of audit inquiry with a response effective February 1, Year 2, reporting no changes in Bear's pending lawsuits. Because of delays in completing the audit, the auditor will not obtain sufficient appropriate evidence for the opinion until March 25, Year 2. Management's written representations about litigation will be dated March 25. What should the auditor do about the lawyer's response?
+
+- Date the report February 1, Year 2, to match the response
+  > The report is dated when the auditor has obtained sufficient appropriate evidence for the opinion, not on the date of one piece of that evidence.
+- Rely on management's representations for the period after February 1
+  > Management's representations supplement the lawyer's response; they do not replace the lawyer's corroboration for the weeks the response does not cover.
+- Accept the response, because it reported no changes in the lawsuits
+  > A response covers matters only through its effective date. Developments between February 1 and March 25 are not covered.
+- [o] Obtain an updated response from the lawyer close to March 25
+  > The response should be effective close to the date of the auditor's report. When significant time passes before the report is dated, the auditor obtains an update.
+
+The letter asks the lawyer to state the date as of which the response is effective, which should be close to the date of the auditor's report. Nearly two months separate Bear's response from the report date, so the auditor obtains an updated response, often by a short letter asking whether anything has changed since February 1. Management's representations, dated with the report, supplement that corroboration but cannot replace it, and the report itself is dated when the auditor has sufficient appropriate evidence, March 25.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During the audit of Polar Inc.'s Year 1 financial statements, the auditor learns that the law firm that had handled Polar's product liability litigation for years resigned in November, Year 1, and that a new firm now handles the cases. Management says the change was routine. What should the auditor most likely do?
+
+- [o] Inquire about the reasons the former law firm resigned
+  > A lawyer may be required to resign when the client disregards the lawyer's advice on accounting for or disclosing a legal matter, so the auditor considers asking why the firm left.
+- Send the letter of audit inquiry only to the new law firm
+  > The new firm knows only what it has handled since November. The former firm handled the cases for most of the year, and the reason it left may matter more than anything the new firm can report.
+- Treat the resignation as a scope limitation on the audit
+  > A resignation is not a refusal to provide information. It is a signal to investigate, not a limit on the evidence the auditor can obtain.
+- Rely on management's representation that the change was routine
+  > Management's explanation is what the auditor needs to corroborate. Representations supplement other evidence; they do not replace the auditor's own inquiry.
+
+When the auditor learns that the entity has changed law firms or that its lawyer has resigned, it considers asking why, because a lawyer may be required to resign when the client disregards the lawyer's advice on accounting for or disclosing a legal matter. A resignation over such a disagreement would point to a litigation matter that is misstated or left out. Management's assurance that the change was routine does not settle the question, and the resignation by itself does not limit the scope of the audit.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries is an issuer and not an emerging growth company. Its litigation reserve is material, and evaluating management's estimate of it involved especially subjective auditor judgment, which the auditor discussed with the audit committee. Grizzly's accounting for and disclosure of the litigation are appropriate, and the auditor obtained sufficient appropriate evidence. How does the litigation affect the auditor's report?
+
+- A qualified opinion, because the reserve depends on estimates
+  > Subjective judgment is not a misstatement or a lack of evidence. The accounting and disclosure are appropriate and supported, so the opinion is not modified.
+- [o] An unqualified opinion that describes the reserve as a CAM
+  > The reserve was communicated to the audit committee, is material, and involved especially subjective judgment, so it is a critical audit matter, reported in the CAM section of an unqualified report.
+- An unqualified opinion with an emphasis paragraph in its place
+  > An emphasis paragraph is optional and cannot replace a required CAM. A matter that meets the CAM definition is communicated in the CAM section.
+- A disclaimer, because the outcome cannot be predicted
+  > An uncertain outcome is not a scope limitation. The auditor obtained sufficient appropriate evidence, so there is no basis for a disclaimer.
+
+For an issuer that is not an emerging growth company, the report must communicate critical audit matters: matters communicated to the audit committee that relate to material accounts or disclosures and involved especially challenging, subjective, or complex auditor judgment. A large, judgmental litigation reserve is a common CAM. Because the reserve is properly accounted for and disclosed and the auditor has the evidence it needs, the opinion is unqualified; the CAM section identifies the reserve, describes why it was a CAM and how it was addressed, and refers to the litigation note.
+
+</MultipleChoice>

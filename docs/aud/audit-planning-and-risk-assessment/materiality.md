@@ -19,6 +19,23 @@ A few features of the concept matter for the exam:
 - Materiality is set in the context of the **financial statements as a whole**.
 - Setting materiality is a matter of **professional judgment**, not a formula.
 
+<MultipleChoice>
+
+Polar Inc., a nonissuer, has outside shareholders and a bank loan. The loan officer at Polar's bank reads every line of Polar's statements and has told the auditor that she would reconsider the loan if any single expense changed by more than \$5,000. The auditor has set overall materiality at \$150,000, based on 5% of pretax income. From whose viewpoint should the auditor judge materiality?
+
+- Polar's management, because it prepares and is responsible for the statements
+  > Management is responsible for the statements, but materiality is judged by the effect of a misstatement on the decisions of the people who use them.
+- The loan officer, because the bank is a user of Polar's financial statements
+  > The bank is a user, but the possible effect on one user whose needs are unusually specific is not ordinarily considered. Materiality looks to users as a group.
+- Polar's audit committee, because it oversees Polar's financial reporting
+  > The audit committee oversees financial reporting, but materiality is judged from the viewpoint of the users who rely on the statements to make decisions.
+- [o] Users as a group, with reasonable knowledge of business and diligence
+  > Materiality is judged from the viewpoint of users as a group, such as investors and lenders who have a reasonable knowledge of business and study the statements with reasonable diligence.
+
+Misstatements are material if there is a substantial likelihood that, individually or in the aggregate, they would influence the judgment of a reasonable user. The auditor judges this from the viewpoint of users as a group, investors, lenders, and others who have a reasonable knowledge of business and study the statements with reasonable diligence, not from the possible effect on one user whose needs are unusually specific. Setting materiality remains a matter of professional judgment that considers both size and nature, in the context of the statements as a whole.
+
+</MultipleChoice>
+
 ### Qualitative Materiality {/* #qualitative-materiality */}
 
 A small misstatement can be material because of what it does. Examples include a misstatement that:
@@ -98,6 +115,65 @@ Sometimes users care about certain amounts or disclosures at a level **below** o
 
 **Example:** Grizzly Inc.'s overall materiality is \$500,000. Its shareholders pay close attention to dealings with officers, so the auditor sets a materiality level of \$40,000 for related party transactions and their disclosure. An undisclosed \$60,000 purchase of supplies from a company owned by the CFO is only 12% of overall materiality, but it is material to that disclosure.
 
+<MultipleChoice>
+
+The auditor of Panda Industries, a nonissuer, has set overall materiality at \$600,000. In which of the following situations should the auditor also set a lower materiality level for a particular account or disclosure?
+
+- [o] Users would be influenced by smaller misstatements of executive pay
+  > When misstatements smaller than overall materiality could reasonably influence users' decisions about a particular item, the auditor sets a lower materiality level for it, with a performance materiality lower still.
+- Panda's prepaid insurance balance is only \$90,000, well below overall materiality
+  > The size of a balance does not call for its own materiality level. A small balance is simply less likely to be materially misstated.
+- Last year's audit found many misstatements in Panda's accrued liabilities
+  > Expected misstatements are a reason to set performance materiality lower, not a separate materiality level for an item users care about.
+- The auditor will use audit sampling to test Panda's accounts receivable
+  > Applying performance materiality to a sampling procedure gives tolerable misstatement. It does not create a lower materiality level for the account.
+
+Sometimes users care about particular amounts or disclosures at a level below overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower materiality level for those classes of transactions, account balances, or disclosures, and a performance materiality for each that is lower still; AS 2105 has the same requirement for issuers. A small balance, a history of misstatements, and the use of sampling call for other responses: no special level, a lower performance materiality, and tolerable misstatement.
+
+</MultipleChoice>
+
+### Normalized and Annualized Benchmarks {/* #normalized-and-annualized-benchmarks */}
+
+Choosing a benchmark is half the decision; the other half is choosing the figure to apply the percentage to. Materiality is set during planning, before the year's results are final, so the auditor works from the relevant financial data available: prior years' results, results for the year to date, and budgets or forecasts, adjusted for significant changes in the entity's circumstances (such as an acquisition) and in its industry or the economy.
+
+Two adjustments come up often. When results are available for only part of the year, the auditor **annualizes** them, or uses the budget, so that materiality reflects a full year. And when the current year's earnings are exceptionally high or low because of an unusual event, the auditor may conclude that a **normalized** figure, such as pretax income excluding a one-time item or an average of recent years, better reflects what users focus on.
+
+**Example:** Planning the audit of Kodiak Corp. in October, the auditor has pretax income of \$2,700,000 for the nine months ended September 30. Kodiak's business is not seasonal, so annualized pretax income is \$2,700,000 ÷ 9 × 12 = \$3,600,000, and 5% gives planning materiality of \$180,000. Kodiak's pretax income in each of the past three years was between \$3,400,000 and \$3,800,000, so the annualized figure fits its history. Had a one-time loss wiped out most of this year's earnings, the auditor might instead have used a normalized figure, such as average pretax income for recent years.
+
+<MultipleChoice>
+
+Planning the audit of Polar Inc., a nonissuer, in October, the auditor has Polar's pretax income of \$3,000,000 for the nine months ended September 30. That amount includes a one-time \$600,000 gain on the sale of a building in March. Polar's business is not seasonal, and its revenue for the nine months was \$45,000,000. The auditor decides to set overall materiality at 5% of annualized pretax income, excluding the one-time gain. What amount should the auditor use?
+
+- \$120,000
+  > This removes the gain but does not annualize: 5% × \$2,400,000 covers only nine months.
+- \$150,000
+  > This applies 5% to the nine months' reported pretax income of \$3,000,000, without removing the one-time gain or annualizing.
+- [o] \$160,000
+  > Pretax income without the gain is \$2,400,000 for nine months, or \$2,400,000 ÷ 9 × 12 = \$3,200,000 for a full year, and 5% of that is \$160,000.
+- \$200,000
+  > This annualizes the reported \$3,000,000 with the gain included (\$4,000,000). A one-time gain does not recur in the remaining months, and the auditor has decided to exclude it.
+
+Materiality is set from the relevant financial data available at planning, adjusted so that it reflects a full year and what users focus on. Removing the one-time gain leaves \$3,000,000 - \$600,000 = \$2,400,000 for nine months. Annualizing gives \$2,400,000 ÷ 9 × 12 = \$3,200,000, and 5% of that is \$160,000. Revenue is not the benchmark the auditor chose, so it is not used.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is planning four audits. For which client would it most likely base overall materiality on a normalized amount rather than on the current year's results?
+
+- [o] A one-time lawsuit settlement has sharply cut this year's pretax income
+  > When an unusual event makes the current year's earnings exceptionally low or high, a normalized figure, such as pretax income before the settlement or an average of recent years, may better reflect what users focus on.
+- Pretax income has grown steadily, by about 5% a year, for the past decade
+  > Steady, predictable earnings are exactly when current-year pretax income works well as a benchmark. Nothing needs normalizing.
+- The entity is a not-for-profit whose donors focus on its program spending
+  > A not-for-profit calls for a different benchmark, such as total expenses, not a normalized version of income.
+- Prior audits of the entity found many misstatements in accrued liabilities
+  > A history of misstatements is a reason to set performance materiality lower, not to change the figure the benchmark percentage is applied to.
+
+Materiality is based on relevant financial data, adjusted for significant changes in circumstances. When an exceptional event makes the current year's earnings unusually high or low, the auditor may conclude that a normalized figure better reflects what users focus on, such as pretax income excluding the one-time item or an average of recent years. Steady earnings need no adjustment, a not-for-profit calls for a different benchmark, and expected misstatements affect performance materiality instead.
+
+</MultipleChoice>
+
 ---
 
 ## Performance Materiality {/* #performance-materiality */}
@@ -150,6 +226,48 @@ Performance materiality is set below overall materiality to reduce to an appropr
 
 At the other end of the scale, the auditor also sets an amount below which misstatements are **clearly trivial**. Clearly trivial is not another way of saying immaterial: it is a much smaller amount, for misstatements that would be inconsequential even added together. Misstatements above that amount are accumulated and evaluated with the others found during the audit.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP set overall materiality for Kodiak Corp., a nonissuer, at \$500,000, performance materiality at \$350,000, and the threshold for clearly trivial misstatements at \$20,000. During the audit, it finds four misstatements, of \$8,000, \$15,000, \$45,000, and \$70,000. What total should Honeycomb accumulate for evaluation?
+
+- \$0
+  > This treats clearly trivial as another way of saying immaterial and accumulates only misstatements above materiality or performance materiality. Every misstatement above the much smaller clearly trivial amount is accumulated.
+- \$75,000
+  > This subtracts the \$20,000 threshold from each misstatement above it, as if it were a deductible. A misstatement above the threshold is accumulated in full.
+- [o] \$115,000
+  > The \$45,000 and \$70,000 misstatements exceed the \$20,000 clearly trivial threshold, so both are accumulated in full.
+- \$138,000
+  > This also includes the \$8,000 and \$15,000 misstatements, which are below the clearly trivial threshold and so are not accumulated.
+
+The auditor sets an amount below which misstatements are clearly trivial, meaning inconsequential even when added together. It is not another word for immaterial: it is much smaller than materiality. Every misstatement above it is accumulated and evaluated with the others found during the audit, so Honeycomb accumulates \$45,000 + \$70,000 = \$115,000, and at the end of the audit it evaluates the uncorrected total against overall materiality of \$500,000.
+
+</MultipleChoice>
+
+### Materiality in an Integrated Audit {/* #materiality-in-an-integrated-audit */}
+
+In an integrated audit of an issuer, the auditor gives two opinions, one on the financial statements and one on internal control over financial reporting, but it does not set two materialities. AS 2201 requires the auditor, in planning the audit of internal control, to use the same materiality considerations it would use in planning the audit of the company's annual financial statements. The logic is simple: internal control over financial reporting matters because it prevents or detects material misstatements in those statements, so the yardstick is the same.
+
+The same yardstick runs through the control work. The auditor identifies significant accounts and disclosures, those with a reasonable possibility of containing a material misstatement, using that materiality, and it applies the same idea of materiality when it judges whether a control deficiency is a material weakness.
+
+**Example:** For the integrated audit of Grizzly Industries, an issuer, the auditor sets materiality for the annual financial statements at \$2,000,000. It uses the same \$2,000,000 when it decides which accounts are significant for the audit of internal control, rather than setting a lower or higher amount for the opinion on internal control.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP performs an integrated audit of Polar Inc., an issuer. It sets materiality for the annual financial statements at \$1,200,000 and tolerable misstatement for receivables at \$800,000. Polar's pretax income averages \$6,000,000 a quarter, and Honeycomb also reviews its quarterly financial information. What amount should Honeycomb use as materiality in planning the audit of internal control over financial reporting?
+
+- \$0
+  > Materiality still applies in the audit of internal control: the auditor uses it to identify significant accounts and to judge whether a deficiency is a material weakness.
+- \$300,000
+  > This applies 5% to one quarter's pretax income. AS 2201 uses the same materiality considerations as the audit of the annual financial statements.
+- \$800,000
+  > This is tolerable misstatement for one account, used in planning the procedures on receivables. It is not materiality for the audit as a whole.
+- [o] \$1,200,000
+  > AS 2201 requires the auditor to use the same materiality considerations in planning the audit of internal control as in planning the audit of the annual financial statements.
+
+In an integrated audit, the auditor uses one set of materiality considerations. AS 2201 requires the materiality considerations used in planning the audit of internal control over financial reporting to be the same as those used in planning the audit of the annual financial statements, here \$1,200,000, which is 5% of annual pretax income of about \$24,000,000. Tolerable misstatement is set below that amount for individual accounts, and a quarter's results do not set materiality for the annual audit.
+
+</MultipleChoice>
+
 ---
 
 ## Revising Materiality During the Audit {/* #revising-materiality-during-the-audit */}
@@ -187,6 +305,53 @@ The auditor revises materiality when information comes to light that would have 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP set planning materiality for Panda Industries, a nonissuer, at 5% of Panda's estimated pretax income for Year 2. Which of the following events during fieldwork should lead Honeycomb to revise overall materiality?
+
+- Panda's CFO asks Honeycomb to use a higher amount so the audit can finish sooner
+  > A client's request is not information that would have changed the amount at the start. Materiality reflects users' needs, not the client's schedule.
+- Tests of Panda's sales controls find more deviations than Honeycomb expected
+  > Deviations change the assessment of control risk and the substantive procedures needed. They do not change the amount that would influence users' decisions.
+- [o] Panda sells a division, and its pretax income turns out far below the estimate
+  > Actual results that differ significantly from the planning estimate, and changed circumstances such as a major disposal, would have led to a different amount at the start, so materiality is revised.
+- Honeycomb finds a small misstatement in prepaid expenses, which Panda corrects
+  > A small corrected misstatement is accumulated and evaluated, but it is not information that would have changed the amount set at the start.
+
+Materiality is often set from estimated or interim figures, so the auditor revises it whenever information comes to light that would have led to a different amount had it been known at the start: actual results that differ significantly from the estimates, new information, or changed circumstances such as a major acquisition, disposal, or restructuring. When materiality is lowered, the auditor also reconsiders performance materiality and the further procedures. Control deviations, a client's preferences, and a small corrected misstatement do not change what amount would influence users.
+
+</MultipleChoice>
+
+### Documenting Materiality {/* #documenting-materiality */}
+
+Materiality rests on judgment, so the working papers have to show what the auditor decided and why. AU-C 320 requires the auditor to document the following amounts and the factors considered in determining each one:
+
+- Materiality for the financial statements as a whole
+- Materiality for particular classes of transactions, account balances, or disclosures, if any
+- Performance materiality
+- Any revision of these amounts as the audit progressed
+
+The factors matter as much as the numbers. A reviewer should be able to see the benchmark chosen and why it suits the users, the percentage applied, and the reasons performance materiality sits where it does, such as the misstatements found in prior audits. When an amount is revised, the file keeps both the original and the revised amounts, with the reason for the change. The amount below which misstatements are clearly trivial is documented too, under the standard on evaluating misstatements, along with the misstatements accumulated during the audit. Materiality is the auditor's judgment, and nothing in the standard asks management to approve the amounts.
+
+**Example:** Honeycomb & Hollow LLP sets materiality for Bear Co. at \$400,000, which is 5% of estimated pretax income of \$8,000,000, because Bear's lenders focus on earnings. It sets performance materiality at \$300,000 (75%) because past audits found few misstatements, and the clearly trivial amount at \$20,000. When actual pretax income comes in at \$6,000,000, it revises materiality to \$300,000 and performance materiality to \$225,000. The file shows each amount, the reasons behind it, and both the planning and the revised figures.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is auditing Grizzly Inc., a nonissuer. It set overall materiality at 5% of estimated pretax income and performance materiality at 60% of that amount, because last year's audit found several misstatements. During fieldwork, actual results came in well below the estimate, and Honeycomb lowered both amounts. Which of the following must Honeycomb include in its audit documentation?
+
+- [o] The factors it considered in setting performance materiality
+  > AU-C 320 requires the auditor to document each materiality amount and the factors considered in determining it, and performance materiality is one of those amounts.
+- Management's written agreement with the materiality amounts it used
+  > Materiality is the auditor's judgment. The standard does not require management to agree to or approve the amounts.
+- A separate materiality level for every account in the trial balance
+  > A lower materiality level is set, and documented, only for particular items that users would judge at a smaller amount. Materiality is not set account by account.
+- The revised materiality only, replacing the amounts set in planning
+  > The documentation covers any revision as the audit progressed, so the file keeps the planning amounts alongside the revised ones and the reason for the change.
+
+Because materiality is a matter of judgment, AU-C 320 requires the auditor to document the amounts and the factors considered in determining them: materiality for the financial statements as a whole, materiality for particular items if any, performance materiality, and any revision of these as the audit progressed. For Grizzly, the file shows the 5% benchmark, the 60% performance materiality and the prior-year misstatements that justified it, and both the planning and the revised amounts. Management does not approve materiality, and separate levels are set only for particular items that need them.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -199,3 +364,101 @@ The auditor revises materiality when information comes to light that would have 
 | **Performance materiality** | Below overall materiality; leaves a cushion for undetected misstatements |
 | **Tolerable misstatement** | Performance materiality applied to a sample; the PCAOB's account-level counterpart to performance materiality |
 | **Revision** | Required when new information would have changed the original amount |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Panda Industries, a nonissuer, has hovered near break-even for several years, and its owners and lenders follow its sales closely. For the current year it reports the following:
+
+| Item | Amount |
+|---|---:|
+| Total revenue | \$80,000,000 |
+| Pretax income | 40,000 |
+| Total assets | 60,000,000 |
+| Total equity | 20,000,000 |
+
+The auditor's firm guidelines call for 5% of pretax income, 0.5% of total revenue, 0.5% of total assets, or 1% of total equity, depending on the benchmark chosen. What amount should the auditor most likely use as overall materiality?
+
+- \$2,000
+  > This applies 5% to pretax income near zero. A percentage of near-zero earnings gives an amount too small to be meaningful, so the auditor uses another benchmark.
+- \$200,000
+  > This applies 1% to total equity, a benchmark for entities whose users focus on net assets. Panda's users follow its sales.
+- \$300,000
+  > This applies 0.5% to total assets, a benchmark for asset-based entities such as banks and investment funds.
+- [o] \$400,000
+  > Total revenue is the usual benchmark for an entity with volatile or near-zero earnings, and 0.5% × \$80,000,000 = \$400,000.
+
+The auditor chooses the benchmark with the primary users in mind. Pretax income of \$40,000 would give materiality of only \$2,000, and averaging recent years would not help, since Panda has been near break-even for several years. Firm guidelines turn to total revenue for entities with volatile or near-zero earnings: 0.5% × \$80,000,000 = \$400,000. Because pretax income is so small, the auditor also keeps in mind that a far smaller misstatement could turn the profit into a loss, which would make it qualitatively material.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor of Sloth Security, a nonissuer, sets overall materiality at \$600,000 and performance materiality at 70% of that amount. Sloth's shareholders pay close attention to dealings with its officers, so the auditor also sets a materiality level of \$50,000 for related party transactions and their disclosure, with performance materiality for that level at the same 70%. What amount should the auditor use as performance materiality in designing its procedures on related party transactions?
+
+- \$15,000
+  > This is the cushion between the related party materiality level and its performance materiality (\$50,000 - \$35,000), not the performance materiality itself.
+- [o] \$35,000
+  > Each particular-item materiality level has its own performance materiality, lower still: 70% × \$50,000 = \$35,000.
+- \$50,000
+  > This is the materiality level for related party transactions. Procedures are designed around a lower performance materiality, which leaves room for misstatements that go undetected.
+- \$420,000
+  > This is performance materiality for the financial statements as a whole (70% × \$600,000). Users care about related party transactions at a much smaller amount.
+
+When users would be influenced by smaller misstatements of particular items, the auditor sets a lower materiality level for those items and a performance materiality for each that is lower still, for the same reason it sets performance materiality below overall materiality: to leave room for misstatements it does not detect. Here that amount is 70% × \$50,000 = \$35,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, under PCAOB standards. After setting materiality for the financial statements as a whole, it sets a lower amount for each account and disclosure, which it uses to design its procedures and which leaves room for misstatements it does not detect. What does AS 2105 call this amount?
+
+- Performance materiality
+  > This is the AICPA term for the amount set below overall materiality to design procedures. AS 2105 does not use it.
+- [o] Tolerable misstatement
+  > AS 2105 requires the auditor to set tolerable misstatement at the account or disclosure level, below materiality for the financial statements as a whole, where it plays the role of performance materiality.
+- Materiality for particular items
+  > A separate, lower materiality level applies only to accounts or disclosures where smaller misstatements would influence a reasonable investor. It is not the amount set for every account.
+- The clearly trivial threshold
+  > This is the amount below which misstatements are inconsequential even when added together. It is far smaller than the amount used to design procedures.
+
+The PCAOB's terminology differs from the AICPA's. AS 2105 does not use "performance materiality"; it requires tolerable misstatement at the account or disclosure level, set below materiality for the financial statements as a whole, which plays the same role. For an issuer, expect "tolerable misstatement"; for a nonissuer, expect "performance materiality."
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The auditor of Kodiak Corp., a nonissuer, set overall materiality at \$400,000, performance materiality at \$280,000, and the threshold for clearly trivial misstatements at \$15,000. During fieldwork, it finds that Kodiak's controller deliberately understated an accrued liability by \$6,000 so that Kodiak's income would just reach the level that triggers his bonus. Should the auditor accumulate this misstatement for evaluation?
+
+- No, because \$6,000 is below the \$15,000 clearly trivial threshold
+  > The threshold measures size, but a clearly trivial misstatement must also be inconsequential by its nature. A deliberate misstatement that triggers a bonus is not.
+- No, because \$6,000 is far below performance materiality of \$280,000
+  > Performance materiality is used to design procedures, not to decide which misstatements to accumulate. A small misstatement can still matter because of what it does.
+- [o] Yes, because its nature keeps it from being clearly trivial
+  > Clearly trivial means clearly inconsequential by size, nature, or circumstances. A deliberate misstatement that increases management's bonus is not inconsequential, however small it is.
+- Yes, but only if other misstatements bring the total above \$15,000
+  > Whether this misstatement is accumulated does not depend on the others. Its nature alone keeps it from being clearly trivial.
+
+The clearly trivial amount is for misstatements that are inconsequential even when added together, judged by their nature and circumstances as well as their size. The same qualities that can make a small misstatement material, such as fraud or an increase in management's bonus, keep it from being clearly trivial. The auditor accumulates the \$6,000 understatement and evaluates it with the other misstatements found during the audit.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Near the end of fieldwork on the audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP learns that Bear's actual pretax income is well below the estimate it used in planning. It lowers overall materiality from \$300,000 to \$180,000. What should Honeycomb do next?
+
+- Keep performance materiality as planned, since it was set at the start of the audit
+  > Performance materiality is set below overall materiality. When overall materiality is lowered, the auditor reconsiders performance materiality too.
+- [o] Reconsider performance materiality and the adequacy of its procedures
+  > When materiality is lowered, the auditor reconsiders performance materiality and whether the nature, timing, and extent of further procedures are still adequate.
+- Reduce the remaining procedures, since most of the work is already done
+  > A lower materiality means more audit work, not less. Procedures designed around \$300,000 may no longer be enough.
+- Return to the original \$300,000 at the end to evaluate the uncorrected misstatements
+  > The revised amount replaces the original because it reflects information that would have led to a different amount at the start. The uncorrected misstatements are evaluated against \$180,000.
+
+The auditor revises materiality when information comes to light that would have led to a different amount at the start, such as actual results well below the planning estimate. Procedures designed around \$300,000 may not be enough at \$180,000, so Honeycomb reconsiders performance materiality and the nature, timing, and extent of its further procedures, usually expanding them, and evaluates the uncorrected misstatements against the revised amount.
+
+</MultipleChoice>

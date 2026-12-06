@@ -40,6 +40,23 @@ Disaster recovery tests trade realism against disruption. A tabletop exercise an
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. is preparing a business continuity plan and a disaster recovery plan for its sales operations. Which item belongs in the business continuity plan rather than in the disaster recovery plan?
+
+- Steps to restore the ERP database from the latest backup
+  > Restoring a database is restoring technology, which is the subject of the disaster recovery plan.
+- [o] Where staff will take customer orders if the office is closed
+  > Keeping a critical business function running, with people, processes, and facilities, is the job of the business continuity plan. The DRP covers bringing back the systems the function uses.
+- The recovery site where replacement servers will be started
+  > The disaster recovery plan says where processing will resume if the primary site is lost, as part of restoring IT systems and data.
+- The order in which network devices and servers are brought back
+  > The sequence for restoring network devices and servers is technology recovery, which the disaster recovery plan covers.
+
+Business resiliency is the broad goal, and two plans put it into practice. The business continuity plan covers the whole organization and keeps critical business functions running during and after a disruption, so it deals with people, processes, and facilities, such as where staff will work. The disaster recovery plan, usually a component of the BCP, restores the IT systems and data behind those functions: the backups, the recovery site, and the order in which servers and networks come back.
+
+</MultipleChoice>
+
 ### Alternate Processing Sites {/* #alternate-processing-sites */}
 
 A DRP also says **where** processing will resume if the primary site is lost. The choice of recovery site is a trade-off between cost and recovery speed:
@@ -67,6 +84,37 @@ Kodiak Corp.'s business impact analysis sets a recovery time objective of 4 hour
   > Replicated virtual servers can be started at a cloud provider in minutes to hours, and until then Kodiak pays mainly for storage. It meets the objective at the lowest cost.
 
 The recovery site must meet the recovery time objective first, and the cheapest option that does is the best fit. Only a hot site and cloud-based recovery can bring a system back within hours. Of the two, a hot site carries the full cost of a second facility all the time, while cloud-based recovery, sometimes sold as disaster recovery as a service, costs mainly storage until a disaster starts the servers. Kodiak should still test it, because a recovery that has never been started cannot be counted on to finish in 4 hours.
+
+</MultipleChoice>
+
+### Protecting the Primary Site {/* #protecting-the-primary-site */}
+
+A recovery site is the answer to losing the primary site. **Environmental protections** make that loss less likely, and the SOC 2® availability criteria list them beside backups and recovery infrastructure. Power failures are among the most common causes of outages, so the core protections are layered:
+
+| Protection | What It Does |
+|---|---|
+| **Uninterruptible power supply (UPS)** | Batteries that take over the instant utility power fails and smooth out surges and dips. They last minutes, long enough to ride out a brief interruption, start a generator, or shut systems down in an orderly way |
+| **Backup generator** | A fuel-powered generator that starts within seconds to a minute after an outage and can carry the load for hours or days, as long as its fuel lasts |
+| **Redundant power paths** | Two utility feeds, or two power supplies in each server on separate circuits, so that one failed component does not stop the equipment |
+
+The UPS and the generator work as a pair. The generator needs time to start, and the UPS carries the load until it does; a UPS alone cannot last through a long outage, and a generator alone leaves a gap in which unprotected servers go down. Other protections deal with heat (redundant cooling and temperature monitoring), fire (smoke detection and suppression, often a clean-agent gas, or sprinklers that keep water out of the pipes until a fire is confirmed), and water (leak sensors and raised floors). Like a recovery plan, each needs testing: a generator that has never run under load, or whose fuel has gone stale, gives the same false comfort as an untested plan.
+
+**Example:** **Bear Co.**'s server room has a UPS that can carry its load for 15 minutes and a generator that starts within 30 seconds. When utility power fails for six hours, the UPS carries the servers for the first 30 seconds and the generator for the rest. Without the generator, the servers would go down after 15 minutes; without the UPS, they would go down the moment the power failed.
+
+<MultipleChoice>
+
+Kodiak Corp.'s data center loses utility power two or three times a year, usually for several hours, and its billing servers must keep running through each outage without interruption. Which arrangement meets that need?
+
+- A UPS whose batteries carry the load for 30 minutes
+  > Batteries bridge brief interruptions and allow an orderly shutdown, but 30 minutes cannot cover an outage of several hours.
+- A generator that starts within 30 seconds of an outage
+  > The generator can run for hours, but the servers lose power during the seconds it takes to start, which is an interruption.
+- [o] A UPS that carries the load until a generator starts
+  > The UPS takes over instantly and covers the generator's start-up, and the generator then runs for as long as the outage lasts, so power never drops.
+- Two power supplies in each server, both on utility power
+  > Dual power supplies protect against the failure of one supply in a server. When the utility fails, both supplies lose power at once.
+
+A UPS and a generator solve different halves of the problem. The UPS has no gap but limited time; the generator has nearly unlimited time but a gap while it starts. Together they keep the servers running from the first instant of an outage to the last. Kodiak should also test the generator under load and keep its fuel supply current, because an untested generator is no more reliable than an untested recovery plan.
 
 </MultipleChoice>
 
@@ -102,6 +150,73 @@ Grizzly Inc. mirrors its accounting database to a second data center in real tim
   > The mirror is an exact, real-time copy, so it lost the table when the primary did. There is nothing to copy.
 
 Mirroring and replication protect against the loss of a disk, a server, or a whole site, because a current copy is ready to take over. They do not protect against a bad change: a deletion, a corrupting program, or ransomware is copied to the mirror as faithfully as a good transaction. Only a backup taken before the event lets the organization go back in time, which is why mirroring supplements backups and never replaces them. The day's work lost between the last backup and the error is also why the backup frequency must meet the recovery point objective.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. copies its order database to a secondary data center 1,500 miles away. To keep order entry fast, each change is sent to the secondary site shortly after it is saved at the primary, and transactions do not wait for the secondary to confirm it. Which technique is Kodiak using, and what is its main drawback, respectively?
+
+- Synchronous replication; each transaction waits for the distant site
+  > Synchronous replication confirms each change at the secondary before the transaction completes. Kodiak's transactions do not wait for confirmation, which makes its replication asynchronous.
+- [o] Asynchronous replication; the latest changes can be lost
+  > Copying changes shortly after they occur, without waiting for confirmation, is asynchronous replication. It suits long distances, but changes not yet copied when the primary fails are lost.
+- Asynchronous replication; each transaction waits for the distant site
+  > The technique is right, but waiting for the distant site is the drawback of synchronous replication. Asynchronous replication avoids that delay.
+- Mirroring; a mistaken deletion is copied to the second site
+  > Mirroring writes every change to both copies at the same moment. Kodiak's copies are made shortly after each change, so this is replication, not mirroring.
+
+Mirroring keeps an exact, real-time copy. Synchronous replication confirms each change at the secondary before the transaction completes, so no data is lost, but every transaction waits, which suits shorter distances. Asynchronous replication copies changes shortly after they occur, which keeps transactions fast and suits long distances, at the cost of losing the most recent changes if the primary fails. If Kodiak's primary site loses power, the secondary can take over within minutes, missing only the orders saved in the moments before the outage. All three techniques copy mistakes too, which is why none replaces backups.
+
+</MultipleChoice>
+
+### Redundant Disks: RAID {/* #redundant-disks-raid */}
+
+Mirroring can also happen inside a single server. A **redundant array of independent disks (RAID)** spreads data across several disks so that the failure of one disk does not stop the system or lose data. The common levels trade protection against usable space:
+
+| Level | How It Works | Disk Failures It Survives | Space Given Up for Protection |
+|---|---|---|---|
+| **RAID 0** | Striping: data is split across the disks for speed, with no redundant copy | None | None |
+| **RAID 1** | Mirroring: every write goes to two disks | One of the pair | Half |
+| **RAID 5** | Striping with parity: parity information spread across the disks lets the array rebuild any one failed disk from the others | Any one | One disk's worth |
+| **RAID 6** | Striping with two sets of parity | Any two | Two disks' worth |
+| **RAID 10** | Mirrored pairs, striped together | One in each mirrored pair | Half |
+
+**Example:** **Kodiak Corp.** builds an array from five 4 TB disks. As RAID 5 it holds (5 - 1) × 4 TB = 16 TB and keeps running if any one disk fails. As RAID 6 it holds (5 - 2) × 4 TB = 12 TB and survives any two failures. As RAID 0 it would hold all 20 TB and survive none.
+
+Two cautions follow. While a failed disk is being replaced and rebuilt, a RAID 5 array has no protection left, so a second failure before the rebuild finishes loses the data; this is one reason large arrays often use RAID 6. And RAID is a form of mirroring, so it is not a backup either: a deleted table or an encrypted file is deleted or encrypted on every disk of the array at once.
+
+<MultipleChoice>
+
+Panda Industries builds a storage array for its accounting database from six 2 TB disks and configures it as RAID 6. How much usable space does the array provide, and how many disks can fail at the same time without losing data, respectively?
+
+- 6 TB; 1
+  > This treats RAID 6 as mirrored pairs, which give up half the space and are sure to survive only one failure. RAID 6 uses two disks' worth of parity instead.
+- [o] 8 TB; 2
+  > RAID 6 gives up two disks' worth of space to its two sets of parity, (6 - 2) × 2 TB = 8 TB, and can rebuild any two failed disks.
+- 10 TB; 1
+  > This is RAID 5: one disk's worth of parity, (6 - 1) × 2 TB, and protection against one failure. RAID 6 keeps a second set of parity.
+- 12 TB; 0
+  > This is RAID 0, striping with no parity, which uses all six disks for data and loses everything if any disk fails.
+
+RAID 5 and RAID 6 stripe data across all the disks and add parity: one disk's worth for RAID 5 and two for RAID 6. Panda's six 2 TB disks give 12 TB of raw space, of which RAID 6 uses 4 TB for parity, leaving 8 TB, and any two disks can fail without losing data. The extra protection matters most during a rebuild, when a RAID 5 array would have none left.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+One disk in Grizzly Inc.'s four-disk RAID 5 array fails on Monday, and the replacement disk arrives on Thursday. Which statement describes the array from Monday to Thursday?
+
+- [o] It runs, but a second failure would lose the data.
+  > RAID 5's single set of parity lets the array rebuild the failed disk's data from the other three. With the parity already in use, nothing is left to cover a second failure.
+- It runs and can survive one more disk failure.
+  > Surviving two failures takes RAID 6, which keeps two sets of parity. RAID 5 can lose only one disk.
+- It stops until the new disk is installed and rebuilt.
+  > RAID exists so that a disk failure does not stop the system. The array keeps serving data, working out the missing disk's share from parity.
+- It has lost the data stored on the failed disk.
+  > That would be true of RAID 0, which has no redundancy. RAID 5 can rebuild a failed disk's data from parity on the others.
+
+A RAID 5 array runs on after one disk fails, working out the missing data from parity as it is read, but it runs without protection until a new disk is installed and rebuilt. For three days Grizzly's database depends on all three remaining disks, and a second failure would lose the array. That exposure is why spare disks are often kept on hand, why large arrays use RAID 6, and why the array still needs backups, which also protect against the deletions and corruption that RAID copies to every disk.
 
 </MultipleChoice>
 
@@ -216,6 +331,54 @@ Availability is (agreed service time - downtime) ÷ agreed service time. The SLA
 
 </MultipleChoice>
 
+### Availability from MTBF and MTTR {/* #availability-from-mtbf-and-mttr */}
+
+MTBF and MTTR combine into another way to state availability. Over a long period, a system alternates between running, on average for the MTBF, and being repaired, on average for the MTTR, so the share of time it is up is:
+
+$$
+\text{Availability} = \frac{\text{MTBF}}{\text{MTBF} + \text{MTTR}}
+$$
+
+**Example:** **Kodiak Corp.**'s order system runs an average of 396 hours between failures and takes an average of 4 hours to restore. Its availability is 396 ÷ (396 + 4) = 396 ÷ 400 = 99%.
+
+The formula shows the two ways to raise availability. Fewer failures raise the MTBF: more reliable hardware, redundant components, and disciplined change management. Faster repairs lower the MTTR: monitoring that detects a failure at once, spare parts on hand, documented recovery procedures, and automatic failover. Halving Kodiak's repair time to 2 hours raises availability to 396 ÷ 398, about 99.50%, roughly what doubling the MTBF to 800 hours would achieve (800 ÷ 804, also about 99.50%). Cutting repair time is often the cheaper route.
+
+This figure describes how reliable a system is over time. Whether a provider met its SLA in a given month is still measured as shown above, from the downtime that fell within the agreed service time.
+
+<MultipleChoice>
+
+Polar Inc.'s payroll server runs an average of 950 hours between failures, and each failure takes an average of 50 hours to repair, mostly while waiting for parts. Using these averages, what is the server's availability?
+
+- 5.00%
+  > This is the share of time the server is down, 50 ÷ 1,000. Availability is the share of time it is up.
+- 90.00%
+  > This subtracts the repair time from the running time as well as adding it to the cycle, (950 - 50) ÷ 1,000. All 950 hours are running time.
+- 94.74%
+  > This applies the SLA formula with the MTBF as the agreed service time, (950 - 50) ÷ 950. The repair hours are not part of the 950 running hours; each cycle lasts 950 + 50 = 1,000 hours.
+- [o] 95.00%
+  > Each cycle is 950 hours up and 50 hours down, so the server is available 950 ÷ (950 + 50) = 95.00% of the time.
+
+Availability from reliability measures is MTBF ÷ (MTBF + MTTR). Polar's server runs 950 hours, then is down 50 hours, so it is up 950 of every 1,000 hours, or 95.00%. The detail that most of the repair time is spent waiting for parts points to the cheapest fix: keeping spare parts on hand would cut the MTTR, and cutting it to 10 hours would raise availability to 950 ÷ 960, about 98.96%.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s warehouse system runs an average of 490 hours between failures and takes an average of 10 hours to repair, for availability of 98%. IT can fund one of four projects. Which project would raise the system's availability the most?
+
+- Raise the MTBF from 490 to 990 hours
+  > Doubling the time between failures sounds like the biggest change, but it gives 990 ÷ 1,000 = 99.00%, less than cutting each repair to 4 hours.
+- [o] Cut the MTTR from 10 to 4 hours
+  > Availability becomes 490 ÷ (490 + 4) = 490 ÷ 494, about 99.19%, the highest of the four.
+- Raise the MTBF from 490 to 740 hours
+  > This gives 740 ÷ 750, about 98.67%. A 50% gain in MTBF removes less downtime than cutting each repair by 6 hours.
+- Cut the MTTR from 10 to 7 hours
+  > This gives 490 ÷ 497, about 98.59%, the smallest of the four improvements.
+
+Availability is MTBF ÷ (MTBF + MTTR), so work out each option: 990 ÷ 1,000 = 99.00%; 490 ÷ 494, about 99.19%; 740 ÷ 750, about 98.67%; and 490 ÷ 497, about 98.59%. Cutting the repair time to 4 hours wins, even though doubling the MTBF sounds like the bigger change. Doubling the MTBF halves the share of time spent on repairs, from 2% to 1%, but cutting each repair from 10 hours to 4 brings it lower still, to about 0.81%.
+
+</MultipleChoice>
+
 ---
 
 ## Data Backup Types {/* #data-backup-types */}
@@ -256,6 +419,23 @@ An incremental backup copies only what changed since the last backup of any type
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s accounting database holds 400 GB of data. Polar takes a full backup every Sunday night and a differential backup every other night. Users change 10 GB of data on Monday, 6 GB on Tuesday, and 8 GB on Wednesday, each day in records not changed earlier in the week, and the database stays at 400 GB. How much data does Wednesday night's differential backup copy?
+
+- 8 GB
+  > This is what an incremental backup would copy: the changes since the last backup of any type, Tuesday night's. A differential copies everything changed since the last full backup.
+- 16 GB
+  > This is Tuesday night's differential, the changes through Tuesday. Wednesday night's also includes Wednesday's 8 GB.
+- [o] 24 GB
+  > A differential copies all data changed since the last full backup, Sunday's: 10 GB + 6 GB + 8 GB = 24 GB.
+- 400 GB
+  > This is the size of a full backup. A differential copies only the data changed since the last full backup.
+
+A differential backup copies everything changed since the last full backup, so it grows each night until the next full backup: 10 GB on Monday, 16 GB on Tuesday, and 24 GB on Wednesday. An incremental backup copies only the changes since the previous backup of any type, 8 GB on Wednesday, which is quicker to take but means restoring every incremental in order. To restore the database on Thursday morning, Polar needs only Sunday's full backup and Wednesday's 24 GB differential.
+
+</MultipleChoice>
+
 ### Recovery Considerations {/* #recovery-considerations */}
 
 Choosing a backup type is only part of the design. When evaluating a backup strategy, ask:
@@ -282,6 +462,58 @@ Panda Industries' business impact analysis sets a recovery point objective of 4 
   > Regular testing matters, but the last test restored the system in 6 hours, within the 12-hour objective. More frequent tests do not shorten the gap between backups.
 
 Evaluate a backup strategy against each recovery objective in turn. The recovery point objective is the most data the business can afford to lose, measured in time, so backups must run at least that often: nightly backups miss a 4-hour objective, however well they are protected. The rest of Panda's strategy is sound: the backups are encrypted, kept off site in another region, and tested, and the tested restore time of 6 hours meets the 12-hour recovery time objective.
+
+</MultipleChoice>
+
+### Backup Retention and the 3-2-1 Rule {/* #backup-retention-and-the-3-2-1-rule */}
+
+Two more questions shape a backup design: how many copies exist, and how far back they reach.
+
+A widely used rule of thumb, the **3-2-1 rule**, calls for at least **three** copies of important data (the production data and two backups), on at least **two** different types of storage, with at least **one** copy off site. Each number guards against a different failure: any single backup can turn out to be unusable, one type of storage can fail in the same way everywhere it is used, and one building can be lost. Many organizations now also keep one copy offline or immutable, meaning it cannot be changed or deleted for a set period, because ransomware looks for backups it can reach and encrypts them too.
+
+**Retention** is how long each backup is kept, and it decides how far back the organization can go. A common rotation scheme, **grandfather-father-son**, keeps daily backups (the sons) for a week or two, weekly backups (the fathers) for a month or so, and monthly backups (the grandfathers) for a year or more, so a few dozen backup sets cover a long history. Retention must outlast the time it takes to **detect** a problem. If corrupted data goes unnoticed for three weeks and only seven daily backups are kept, every backup holds the corrupted data, and the last clean copy is gone.
+
+**Example:** **Polar Inc.** keeps 14 daily backups, 5 weekly backups, and 12 monthly backups. Data that was corrupted 20 days ago and is noticed today cannot come from any daily backup, since all 14 were taken after the corruption began, but a weekly backup taken before it can restore the data. The work entered since that backup must then be entered again.
+
+<MultipleChoice>
+
+Grizzly Inc.'s accounting database runs on disks in its headquarters data center. Grizzly is comparing four backup designs. Which design meets the 3-2-1 rule?
+
+- Two backups, on a disk appliance and on tape, both kept at headquarters
+  > This gives three copies on two types of storage, but all at one site. A fire or flood at headquarters would destroy the database and both backups.
+- One backup, on tape stored in an off-site vault
+  > The tape is a different type of storage and is off site, but with the production data it makes only two copies. If the tape cannot be read, nothing is left.
+- Two backups, on disk appliances at headquarters and at a second site
+  > This gives three copies with one off site, but all on disk. The rule calls for at least two types of storage, so that a failure common to one type cannot reach every copy.
+- [o] Two backups, on a disk appliance at headquarters and on tape off site
+  > The production data and two backups make three copies, disk and tape are two types of storage, and the tape is off site.
+
+The 3-2-1 rule calls for at least three copies of the data, on at least two types of storage, with at least one copy off site. Counting the production data as one copy, Grizzly needs two backups. The disk appliance at headquarters gives a fast restore for everyday problems, and the tape off site survives the loss of the building. Keeping the off-site copy offline, as a tape in a vault is, also protects it from ransomware that reaches the network.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries keeps backups of its inventory database on this schedule:
+
+| Backup set | Ages of the backups kept |
+|---|---|
+| Daily | 1 to 7 days |
+| Weekly | 7, 14, 21, 28, and 35 days |
+| Monthly | 20, 50, 81, 111, 142, and 173 days |
+
+Today Panda finds that a faulty program change began corrupting inventory records 45 days ago. Which backup should Panda restore to recover clean data with the least work to redo?
+
+- The daily backup taken 1 day ago
+  > The newest backup was taken after the corruption began, so it holds corrupted records. Restoring it would bring the problem back.
+- The weekly backup taken 35 days ago
+  > This is the oldest weekly backup, but the corruption began 45 days ago, so this backup already holds corrupted records.
+- [o] The monthly backup taken 50 days ago
+  > It is the most recent backup taken before the corruption began, so its data is clean and the fewest days of work must be redone.
+- The monthly backup taken 173 days ago
+  > It is clean, but far older than needed. Restoring it would mean redoing about four more months of work than the 50-day backup.
+
+A backup is usable only if it was taken before the problem began, and among those, the most recent one loses the least work. Every daily and weekly backup, and the 20-day monthly backup, was taken after the corruption began 45 days ago. The monthly backup from 50 days ago is the newest clean copy, and Panda must then redo, from source documents or other records, the changes made since it was taken. The case also shows why retention must outlast detection: had Panda kept only daily and weekly backups, no clean copy would exist.
 
 </MultipleChoice>
 
@@ -348,3 +580,126 @@ In a SOC 2® engagement, a design deficiency means a control is missing or would
 3. An **operating deviation**. The control (quarterly recovery testing) is suitably designed, but it was performed only once instead of four times. If the plan had never required testing at all, that would be a design deficiency.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Polar Inc. moved its ERP system from its own servers to a cloud provider last year. Its disaster recovery plan, last revised before the move, still lists the steps for restoring the old servers from tape, though it names the recovery team and says how employees and customers will be told of an outage. Which weakness does this most directly show?
+
+- [o] The plan is not updated when systems change.
+  > The plan describes a recovery for servers Polar no longer runs. A plan must be revised when systems or personnel change, or it fails the first time it is used.
+- The plan does not assign specific recovery tasks.
+  > The plan names its recovery team. The problem is that the tasks it gives the team restore the wrong systems.
+- The plan has no communication protocol.
+  > The plan says how employees and customers will be told of an outage, so communication is covered.
+- The plan does not cover all critical systems.
+  > The ERP system is in the plan. What is wrong is how the plan would restore it.
+
+When evaluating a continuity or recovery plan, ask whether it covers all critical functions and systems, assigns specific people to specific tasks, includes a communication protocol, is updated when systems or personnel change, and has been tested. Polar's plan covers the ERP system, names its team, and has a communication protocol, but its restore steps are for servers that no longer exist, so it has not been kept current. A test of the plan would have exposed the gap at once, which is one more reason to test a plan after every major change.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s business impact analysis sets a recovery point objective of zero and a recovery time objective of 15 minutes for its payments system. Grizzly has a second data center 20 miles from the first. Which technique best meets both objectives?
+
+- Asynchronous replication to the second data center
+  > It allows fast failover, but changes not yet copied when the primary fails are lost, so it cannot meet a recovery point objective of zero.
+- Nightly full backups stored at the second data center
+  > Backups taken once a night could lose up to a day of payments, and restoring them would take far longer than 15 minutes.
+- [o] Synchronous replication to the second data center
+  > Each change is confirmed at the second site before the transaction completes, so nothing is lost, and the copy can take over within minutes. At 20 miles, the added delay is small.
+- A warm site loaded from the latest backups
+  > A warm site needs hours to days to load systems and data, and its data is only as current as the last backup.
+
+A recovery point objective of zero means no completed transaction may be lost, which rules out any copy made after the fact: nightly backups, asynchronous replication, and a warm site loaded from backups. Synchronous replication confirms every change at the secondary before the transaction completes, so the second data center always holds every completed payment, and failover to it can finish within the 15-minute recovery time objective. Its drawback, the wait for confirmation, is small over 20 miles. Grizzly would still need backups, because replication copies mistakes too.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. is performing a business impact analysis. It has identified its critical business functions and the systems each one depends on. What should it establish for each function before setting recovery time and recovery point objectives?
+
+- [o] How the impact of a disruption grows over time
+  > Recovery objectives come from the impact assessment: how much a disruption costs, financially, operationally, legally, and in reputation, as hours and days pass.
+- Which recovery site vendor will host its systems
+  > Choosing resources to meet the objectives is a later step. A vendor cannot be chosen until the objectives say how fast recovery must be.
+- Which backup type each system will use
+  > The backup design must meet the recovery point objective, so it follows the objectives rather than shaping them.
+- The availability percentage in its SLAs
+  > Availability percentages measure how a provider performed against an agreement. They do not tell Kodiak how long a function can be down.
+
+A business impact analysis moves in order: identify critical functions and their systems, assess the impact of a disruption on each and how that impact grows over time, set recovery objectives, identify the resources needed to meet them, and prioritize recovery. The objectives depend on the impact assessment: a function whose losses become severe within hours needs a short recovery time objective, while one that can wait a week does not. Recovery sites and backup types are resources chosen afterward to meet the objectives.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' business impact analysis sets a recovery time objective of 36 hours and a recovery point objective of 4 hours for its sales system. Its disaster recovery plan relies on a warm site, where a test showed that IT can load the system and restore the latest backup within 24 hours. Backups run every night at midnight and are copied to the warm site. Does the design meet the recovery time objective and the recovery point objective, respectively?
+
+- Yes; yes
+  > The recovery time objective is met, but nightly backups can leave up to 24 hours of data unprotected, six times the 4-hour recovery point objective.
+- [o] Yes; no
+  > Recovery in 24 hours, as tested, meets the 36-hour recovery time objective. Nightly backups can lose up to 24 hours of sales data, which misses the 4-hour recovery point objective.
+- No; yes
+  > A warm site often takes days, but this one was tested at 24 hours, within the 36-hour objective. And nightly backups cannot meet a 4-hour recovery point objective.
+- No; no
+  > The recovery point objective is missed, but the tested 24-hour recovery fits within the 36-hour recovery time objective.
+
+Test each objective separately. The recovery time objective concerns how fast the system comes back: the warm site's tested recovery of 24 hours meets the 36-hour objective, so the site type is acceptable here even though warm sites can take days. The recovery point objective concerns how much data can be lost: with backups only at midnight, a failure late in the day loses nearly 24 hours of sales, far beyond 4 hours. Panda needs backups or replication at least every 4 hours; its recovery site can stay as it is.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s SLA with its hosting provider covers its order system 24 hours a day. During a 30-day month, the system failed 4 times and was down for a total of 6 hours, and the provider's monthly report shows an average response time of 2 seconds. What were the system's availability for the month and its mean time to repair, respectively?
+
+- [o] 99.17%; 1.5 hours
+  > Availability is (720 - 6) ÷ 720 = 99.17%, and the 6 hours of repairs spread over 4 failures average 1.5 hours each.
+- 99.17%; 6.0 hours
+  > The availability is right, but 6 hours is the total downtime. The mean time to repair is the average per failure, 6 ÷ 4.
+- 99.17%; 178.5 hours
+  > The availability is right, but 178.5 hours, the 714 hours of running time divided by 4 failures, is the mean time between failures, not the mean time to repair.
+- 99.79%; 1.5 hours
+  > The mean time to repair is right, but this availability counts only one average outage, (720 - 1.5) ÷ 720. Downtime is the total of all 4 outages.
+
+A 30-day month of round-the-clock service is 720 hours of agreed service time. Downtime is the 6 hours the system was unavailable, so availability is (720 - 6) ÷ 720 = 714 ÷ 720 = 99.17%. The mean time to repair is the total repair time divided by the number of failures, 6 ÷ 4 = 1.5 hours, and the mean time between failures is the running time divided by the failures, 714 ÷ 4 = 178.5 hours. Response time measures performance, not availability, so it enters neither calculation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s billing system has a recovery point objective of 15 minutes, and management is also worried about ransomware that encrypts every file it can reach on the network. Which design best addresses both concerns?
+
+- Real-time mirroring to a second data center
+  > Mirroring meets the recovery point objective, but it copies everything at once, including the files the ransomware encrypts, so the mirror is encrypted too.
+- Nightly full backups to immutable cloud storage
+  > Immutable backups survive ransomware, but backing up once a night can lose up to 24 hours of billing data, far beyond 15 minutes.
+- Incremental backups every hour, kept on the production server
+  > Hourly backups miss a 15-minute objective, and backups on the production server are within the ransomware's reach.
+- [o] Replication to a second site plus nightly immutable backups
+  > Replication keeps the second site within minutes of production for an ordinary outage, and the immutable backups give a clean copy to go back to after ransomware.
+
+No single technique covers both risks. Replication or mirroring keeps a current copy for failover, which meets a 15-minute recovery point objective, but it copies the ransomware's damage as faithfully as good data. Backups that cannot be changed or deleted for a set period survive the attack, but on their own they run too seldom for the objective. Together they give Kodiak a fast failover for ordinary outages and a clean point to go back to after an attack, though a recovery from ransomware would go back to the last clean backup.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Each quarter, Panda Industries' IT staff restore a sample of backups to a test server and compare record counts and totals with production. In a SOC 2® examination that includes the availability category, which criterion does this control most directly address?
+
+- A1.2, backup processes and recovery infrastructure
+  > A1.2 covers putting backups, environmental protections, and recovery infrastructure in place. Showing that the backups can actually be restored is the subject of A1.3.
+- [o] A1.3, testing of recovery plan procedures
+  > A1.3 calls for testing the recovery procedures, including whether backup data is complete and can be restored, which is what the quarterly restores show.
+- A1.1, monitoring and managing processing capacity
+  > A1.1 concerns capacity to meet demand. A test restore says nothing about whether the system can handle its workload.
+- The common criteria, which apply in every SOC 2® examination
+  > The common criteria apply throughout, but testing whether backups can be restored is named in the availability criteria themselves, in A1.3.
+
+The three availability criteria divide the work: A1.1 monitors and manages capacity, A1.2 puts backups and recovery infrastructure in place, and A1.3 tests the recovery procedures, including whether backup data is complete and restorable. Panda's quarterly test restores, with record counts and totals compared to production, test completeness and restorability, so they map to A1.3. The backups themselves map to A1.2, and a required quarterly restore test that was skipped would be an operating deviation.
+
+</MultipleChoice>

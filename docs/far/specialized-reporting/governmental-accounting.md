@@ -106,6 +106,95 @@ Dr. Property taxes receivable[a] 8,000,000
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City pays the principal and interest on its general obligation bonds from its General Fund, and its fiscal year ends December 31. On January 1, Year 1, \$4,000,000 of the bonds were outstanding. They bear interest at 6%, payable each April 1 and October 1, and \$200,000 of principal is due each October 1. The city paid every amount due in Year 1 on time. What amount should Bear City report in its General Fund as expenditures for the bonds for Year 1?
+
+- \$237,000
+  > This is the interest expense the government-wide statements report on the accrual basis, nine months on \$4,000,000 and three months on \$3,800,000. The General Fund uses modified accrual, which reports interest when due and repayments of principal as expenditures.
+- \$240,000
+  > This leaves out the \$200,000 of principal. The bonds are not a liability of the General Fund, so repaying their principal is an expenditure of the fund.
+- [o] \$440,000
+  > The two interest payments of \$120,000 each (\$4,000,000 × 6% × 6/12) and the \$200,000 of principal, all due and paid in Year 1.
+- \$497,000
+  > This also accrues \$57,000 of interest for October through December (\$3,800,000 × 6% × 3/12). Interest on general long-term debt is generally recognized when due, and that interest is not due until April 1, Year 2.
+
+Under modified accrual, principal and interest on general long-term debt are generally recognized as expenditures when they are due. In Year 1, interest of \$120,000 was due on April 1 and again on October 1, and \$200,000 of principal was due on October 1: \$120,000 + \$120,000 + \$200,000 = \$440,000. The interest that accrued after October 1 is not due until April 1, Year 2, so the General Fund does not report it for Year 1; the government-wide statements, on the accrual basis, do.
+
+</MultipleChoice>
+
+### Property Taxes Collected in Advance {/* #property-taxes-collected-in-advance */}
+
+Property taxes are revenue of the year **for which they are levied**, whenever the cash arrives. The governmental funds and the government-wide statements share this rule; where they differ is the availability test, which the funds apply and the government-wide statements do not. Many governments mail their tax bills before the year the taxes are meant to finance, and some owners pay early. Taxes collected before the year for which they are levied are not yet revenue in either view. Both report them as a **deferred inflow of resources** until that year begins.
+
+Suppose Bear City mails its Year 2 tax bills in November, Year 1, and owners pay \$300,000 of them by December 31, Year 1. The General Fund records the cash this way, and the government-wide statements report the same deferred inflow:
+
+```journal
+Dr. Cash[a]                             300,000
+    Cr. Deferred inflows of resources[di]      300,000
+```
+
+In Year 2, the year for which the taxes were levied, Bear City reclassifies the \$300,000 as property tax revenue in both views. A deferred inflow for taxes paid early is easy to confuse with the one for taxes not yet available. The first appears in both views and arises before the levy year; the second appears only in the governmental funds and arises after it.
+
+<MultipleChoice>
+
+Grizzly County levied \$6,000,000 of property taxes for its fiscal year ended December 31, Year 1, and expects \$100,000 of them to be uncollectible. By year-end it had collected \$5,500,000 of the levy. It expects to collect \$250,000 more in the first 60 days of Year 2 and \$150,000 later in Year 2. In December, Year 1, owners also paid \$120,000 of the taxes levied for Year 2. What amount should Grizzly County report as property tax revenue in its government-wide statement of activities for Year 1?
+
+- \$5,750,000
+  > This applies the 60-day availability test, which belongs to the General Fund's modified accrual basis. The government-wide statements use the accrual basis, which has no availability test.
+- [o] \$5,900,000
+  > This is all of the collectible Year 1 levy, \$6,000,000 less the \$100,000 the county does not expect to collect, whenever the cash arrives.
+- \$6,000,000
+  > This is the gross levy. The \$100,000 the county does not expect to collect goes to an allowance for uncollectible taxes and is never revenue.
+- \$6,020,000
+  > This adds the \$120,000 paid early for Year 2. Taxes collected before the year for which they are levied are a deferred inflow of resources, not revenue, in both views.
+
+The government-wide statements use the economic resources focus and the accrual basis, so property taxes are revenue of the year for which they are levied, net of the amount not expected to be collected, with no availability test: \$6,000,000 - \$100,000 = \$5,900,000. The \$120,000 paid early is a deferred inflow of resources at December 31, Year 1, and becomes revenue of Year 2. In the General Fund, Year 1 revenue would be \$5,750,000, because the \$150,000 expected after 60 days is not yet available.
+
+</MultipleChoice>
+
+### Liabilities That Are Not Yet Due {/* #liabilities-that-are-not-yet-due */}
+
+The when-due rule for bond principal and interest is one case of a broader principle (GASB Interpretation 6). A governmental fund reports a liability, and the matching expenditure, only to the extent the liability will be paid from the fund's current financial resources, and a government is normally expected to use those resources for liabilities that have **matured**, meaning they have come due for payment. The same rule therefore covers **claims and judgments**, **compensated absences** such as unused vacation, and similar long-term obligations. The fund reports what came due during the year, including any amount due but still unpaid at year-end, such as vacation pay owed to an employee who retired in December. The rest waits for the years it comes due. The government-wide statements, on the accrual basis, report the whole obligation as an expense and a liability when it is incurred.
+
+Suppose a court orders Bear City in Year 1 to pay \$900,000 to settle a claim, in three yearly installments of \$300,000, the first due and paid in December, Year 1. The General Fund reports a \$300,000 expenditure for Year 1 and no liability. Governmental activities report a \$900,000 expense and a \$600,000 liability at year-end.
+
+The rule has one exception, and it runs the other way. When a government has provided resources to a **debt service fund** during the year for principal and interest due early in the next year, a short period of no more than a month, it may report the expenditure and the liability in the year it provided the resources. The choice is optional, and it does not reach payments due later in the next year, even if their resources are already in the fund.
+
+<MultipleChoice>
+
+In Year 1, a court ordered Grizzly County to pay \$1,200,000 to settle a claim against its road department, in four yearly installments of \$300,000 without interest. The first installment was due and paid from the General Fund on December 15, Year 1, and the others are due each December 15 from Year 2 through Year 4. Ignore the time value of money. What amounts should Grizzly County report for the judgment as expenditures in its General Fund and as expenses of governmental activities in its government-wide statement of activities for Year 1, respectively?
+
+- \$300,000; \$300,000
+  > This applies the when-due rule in the government-wide statements too. They use the accrual basis, so the whole judgment is an expense of the year the loss is incurred.
+- \$300,000; \$900,000
+  > The \$900,000 is the liability governmental activities report at year-end, after the first installment is paid. The expense for Year 1 is the whole \$1,200,000 judgment.
+- [o] \$300,000; \$1,200,000
+  > The General Fund reports only the installment that came due in Year 1. Governmental activities report the whole judgment as an expense when it is incurred.
+- \$1,200,000; \$1,200,000
+  > This puts the General Fund on the accrual basis. A governmental fund reports a judgment only as its installments come due, because only matured amounts are paid from current financial resources.
+
+Under modified accrual, claims and judgments become fund liabilities and expenditures only as they mature: here the \$300,000 due and paid on December 15, Year 1. The other \$900,000 is not due until Years 2 through 4, so the General Fund does not report it yet. The government-wide statements use the accrual basis: Grizzly County reports the whole \$1,200,000 as an expense of Year 1 and, after paying the first installment, a \$900,000 liability of governmental activities.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City pays its general obligation bonds from a debt service fund, and its fiscal year ends December 31. In December, Year 1, the General Fund transferred \$750,000 to the debt service fund for two payments due in Year 2: \$500,000 of principal and interest on one issue, due January 10, and \$250,000 of principal and interest on another, due April 1. Of the April 1 payment, \$37,500 is interest that accrued from April 1 to December 31, Year 1. Bear City recognizes debt service expenditures early whenever GASB standards allow it. What amount should the debt service fund report as liabilities for the bonds at December 31, Year 1?
+
+- \$0
+  > This applies the when-due rule without the exception. The fund already held the resources for the payment due January 10, only 10 days after year-end, so Bear City may recognize it in Year 1, and its policy is to do so.
+- [o] \$500,000
+  > The January 10 payment is due early in the next year, and its resources were in the debt service fund at year-end, so Bear City may report it as a Year 1 expenditure and liability.
+- \$537,500
+  > This also accrues the interest on the April 1 payment, as the government-wide statements would. In the fund, the exception covers only payments due early in the next year, no more than a month after year-end.
+- \$750,000
+  > This recognizes the April 1 payment because its resources were also transferred. The exception is limited to payments due no more than a month after year-end, and April 1 is three months away.
+
+A governmental fund generally reports principal and interest on general long-term debt when they are due. The exception: if resources were provided to the debt service fund during the year for a payment due early in the next year, no more than a month later, the government may report the expenditure and the liability in the current year. The January 10 payment qualifies, so the fund reports a \$500,000 liability. The April 1 payment is due too far into Year 2, so the fund reports it when it is due, even though its resources are already there.
+
+</MultipleChoice>
+
 ---
 
 ## Accrual Accounting in Proprietary and Fiduciary Funds {/* #accrual-accounting-in-proprietary-and-fiduciary-funds */}
@@ -190,6 +279,23 @@ Governmental funds account for the government's general activities, which are fi
 | **Capital Projects Fund** | Resources restricted, committed, or assigned to capital outlays, such as acquiring or constructing capital facilities and other capital assets (other than those of proprietary or trust funds) |
 | **Permanent Fund** | Resources legally restricted so that only earnings, not principal, may be used to support the government's own programs (for example, a cemetery perpetual-care endowment) |
 
+<MultipleChoice>
+
+The state awards Bear City a \$2,000,000 grant that may be spent only to build a new branch library for the city. In which fund should Bear City report the grant?
+
+- [o] Capital projects fund
+  > Resources restricted to acquiring or constructing a capital facility, such as a library branch, are reported in a capital projects fund.
+- General fund
+  > The general fund reports resources that are not required to be reported in another fund. This grant is restricted to a capital project.
+- Private-purpose trust fund
+  > A private-purpose trust fund holds resources in trust for individuals, private organizations, or other governments. The library will be the city's own facility, so the grant belongs in a governmental fund.
+- Special revenue fund
+  > A special revenue fund reports revenue restricted to purposes other than debt service or capital projects. Building a library is a capital project.
+
+Each governmental fund type is defined by what its resources may be used for. Resources restricted, committed, or assigned to acquiring or constructing capital facilities belong in a capital projects fund. A special revenue fund holds specific revenue sources restricted to other purposes, such as running the library once it is built, and a restriction imposed by the grantor does not turn the grant into a trust for others.
+
+</MultipleChoice>
+
 ### Proprietary Funds (SE) {/* #proprietary-funds-se */}
 
 Proprietary funds account for business-type activities financed mainly by user charges.
@@ -218,6 +324,29 @@ An activity that charges external users for goods or services may be reported in
 
 </MultipleChoice>
 
+#### Internal Service or Enterprise Fund {/* #internal-service-or-enterprise-fund */}
+
+An internal service fund and an enterprise fund can do the same kind of work. Both charge for goods or services, and both use the economic resources focus and the accrual basis. What separates them is who the customers are. An internal service fund may serve other governments as well as the government's own departments, on a cost-reimbursement basis, but only if the reporting government itself is the **predominant participant** in the activity. If outside customers predominate, the activity is reported in an **enterprise fund**, even when it charges them only enough to recover its costs.
+
+Grizzly County's printing office prints forms and reports for county departments. In Year 1 it began selling printing at cost to five towns and the local school district, which together bought 30% of its output. The county is still the predominant participant, so the internal service fund remains the right choice. If the outside governments came to buy most of the office's work, the county would report the office in an enterprise fund instead. The choice matters beyond the fund statements: an internal service fund is generally folded into governmental activities in the government-wide statements, while an enterprise fund is reported in business-type activities.
+
+<MultipleChoice>
+
+Bear City's information technology department provides computing services on a cost-reimbursement basis. In Year 1 it billed \$2,000,000: \$600,000 to the city's own departments and \$1,400,000 to four neighboring towns, which are separate governments. The department's equipment cost \$3,000,000. In which fund should Bear City report the department?
+
+- [o] Enterprise fund
+  > The towns buy 70% of the department's services, so Bear City is not the predominant participant, and the activity is reported in an enterprise fund.
+- Custodial fund
+  > A custodial fund holds resources that belong to others. The fees the towns pay belong to Bear City, in return for the services it provides.
+- General fund
+  > The general fund reports resources not required to be reported elsewhere. An activity that sells services at cost mainly to outside governments is reported in an enterprise fund.
+- Internal service fund
+  > An internal service fund may serve other governments, but only if the reporting government is the predominant participant. Here the towns buy most of the services.
+
+An internal service fund reports an activity that provides goods or services to the government's own departments, and possibly to other governments, on a cost-reimbursement basis, but only when the government itself is the predominant participant. Bear City's departments account for \$600,000 of the \$2,000,000 billed, or 30%, so the towns predominate, and the department is reported in an enterprise fund. In the government-wide statements it is then part of business-type activities.
+
+</MultipleChoice>
+
 ### Fiduciary Funds (CIPPOE) {/* #fiduciary-funds-cippoe */}
 
 Fiduciary funds account for resources the government holds **in a trust or custodial capacity** for others. Because the resources belong to others, fiduciary funds are **excluded** from the government-wide statements.
@@ -229,6 +358,23 @@ Fiduciary funds account for resources the government holds **in a trust or custo
 | **Private-Purpose Trust Fund** | Trust arrangements whose principal and income benefit individuals, private organizations, or other governments |
 | **Pension Trust Fund** | Resources held in trust for employee pension plans |
 | **Other Employee Benefit Trust Fund** | Resources held in trust for other postemployment benefit (OPEB) plans and similar plans |
+
+<MultipleChoice>
+
+Grizzly County administers a pension plan for its employees. The plan's assets are held in a qualifying trust, and the county reports them in a pension trust fund. Where should Grizzly County report the net position of the pension trust fund in its basic financial statements?
+
+- In governmental activities in the government-wide statements
+  > Fiduciary funds are excluded from the government-wide statements. The plan's assets are held in trust for the employees and cannot be used to support the county's programs.
+- [o] In the fiduciary fund statements only
+  > Fiduciary funds hold resources for others, so they appear only in the fiduciary fund statements and are left out of the government-wide statements.
+- In business-type activities in the government-wide statements
+  > Business-type activities are mainly the county's enterprise funds, which charge the public for services. A pension trust fund is a fiduciary fund, excluded from the government-wide statements.
+- In the governmental fund statements, beside the General Fund
+  > Governmental funds account for the county's own general activities, financed mainly by taxes and grants. A pension trust fund is a fiduciary fund, reported with the other fiduciary funds.
+
+Because fiduciary resources belong to others, here the employees in the pension plan, a government reports its fiduciary funds only in the fiduciary fund statements. The government-wide statements, which show the governmental and business-type activities of the government itself, exclude them.
+
+</MultipleChoice>
 
 ---
 
@@ -268,6 +414,53 @@ Two questions sort out the fund: may the principal be spent, and who benefits? W
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly County collects property taxes for the Grizzly School District, a separate government, along with its own taxes. It holds the school district's share until it remits it each month, and no trust agreement covers the money. In which fund should Grizzly County report the taxes it collects for the school district?
+
+- General fund
+  > The general fund reports the county's own resources that are not required to be reported elsewhere. These taxes belong to the school district; the county only holds them.
+- Private-purpose trust fund
+  > A private-purpose trust fund can benefit another government, but only under a trust arrangement. Resources held for others outside a qualifying trust go in a custodial fund.
+- Special revenue fund
+  > A special revenue fund reports the government's own revenue restricted to a purpose. The school district's taxes are not Grizzly County's revenue at all.
+- [o] Custodial fund
+  > The county holds the taxes for another government, outside a qualifying trust, until it passes them on. That is what a custodial fund reports.
+
+A government that holds resources for others reports them in a fiduciary fund. When the resources are not held in a qualifying trust, as with taxes a county collects for a school district and remits each month, the fund is a custodial fund. The taxes are not the county's revenue, so they do not belong in any of its governmental funds.
+
+</MultipleChoice>
+
+### Special Assessment Projects {/* #special-assessment-projects */}
+
+Some capital improvements benefit only one neighborhood: new sidewalks, streetlights, or sewer lines along a few streets. A government often charges their cost to the owners of the property that benefits, through **special assessments**, and finances the work with special assessment bonds that the assessments repay. Such a project has two phases, and they can land in different funds.
+
+The construction is reported like any other capital improvement, usually in a capital projects fund. The fund for the debt service depends on whether the government is **obligated in some manner** for the debt:
+
+| Government's obligation for the debt | Debt service reported in | The debt in the government-wide statements |
+|---|---|---|
+| Obligated in some manner (for example, it must cover delinquent assessments from its own resources) | Debt service fund | Reported as a liability |
+| Not obligated in any manner | Custodial fund | Not reported; disclosed in the notes |
+
+"Obligated in some manner" is read broadly. It covers almost any promise to step in if the assessments fall short, so most special assessment debt is serviced through a debt service fund and reported as general long-term debt. Only when the government has no obligation at all, for example because the law bars it from paying the bonds, is its role limited to collecting the assessments and passing them to the bondholders. It then acts as an agent for the property owners and the bondholders, and a custodial fund, which holds resources for others, reports the debt service.
+
+<MultipleChoice>
+
+Grizzly County built sidewalks in the Kodiak Hills neighborhood for \$1,000,000, financed by special assessment bonds that the owners of the benefiting properties repay through assessments over ten years. State law bars the county from paying the bonds, and it is not obligated in any manner for them. In which fund should Grizzly County report the collection of the assessments and the payments to the bondholders?
+
+- Capital projects fund
+  > This fund reports the construction of the sidewalks. Collecting the assessments and paying the bondholders is the debt service phase, which is reported elsewhere.
+- Debt service fund
+  > A debt service fund reports special assessment debt service only when the government is obligated in some manner for the debt. Grizzly County is not.
+- [o] Custodial fund
+  > The county is not obligated in any manner for the bonds, so it only collects the assessments and passes them on, as an agent for others.
+- Special revenue fund
+  > A special revenue fund reports the government's own revenue restricted to a purpose. The assessments go to the bondholders, not to the county's programs.
+
+A special assessment project has two phases. The construction is reported like other capital improvements, here in a capital projects fund. The debt service depends on the government's obligation: when it is obligated in some manner, it reports the debt service in a debt service fund and the bonds as a liability. When it is not obligated in any manner, its role is limited to collecting the assessments and paying the bondholders, so it reports the debt service in a custodial fund and only discloses the bonds.
+
+</MultipleChoice>
+
 ---
 
 ## Government-Wide and Fund Financial Statements {/* #government-wide-and-fund-financial-statements */}
@@ -297,8 +490,146 @@ A governmental fund uses the current financial resources focus and the modified 
 
 </MultipleChoice>
 
+### Bond Premiums and Issuance Costs {/* #bond-premiums-and-issuance-costs */}
+
+A bond issue shows how differently the two views treat the same cash. In a governmental fund, the face amount of the bonds is an **other financing source**. A premium is an additional other financing source and a discount an other financing use, and issuance costs are **debt service expenditures**, whether the government pays them itself or the underwriter withholds them from the proceeds. Nothing is deferred or amortized, because the fund reports no debt. In the government-wide statements, the bonds are a liability reported with their unamortized premium or discount, which is amortized over the life of the bonds, and issuance costs, other than any prepaid bond insurance, are expensed when incurred.
+
+Bear City issues \$4,000,000 of general obligation bonds at 102 to build a fire station, and the underwriter withholds \$60,000 of issuance costs, so the city receives \$4,020,000. In the capital projects fund:
+
+```journal
+Dr. Cash[a]                                        4,020,000
+Dr. Expenditures (bond issuance costs)[xp]            60,000
+    Cr. Other financing sources (bonds issued)[ofs]         4,000,000
+    Cr. Other financing sources (premium on bonds)[ofs]        80,000
+```
+
+In the government-wide statements, Bear City reports the \$4,000,000 of bonds plus the \$80,000 unamortized premium, a liability of \$4,080,000, and a \$60,000 expense for the issuance costs.
+
+<MultipleChoice>
+
+On July 1, Year 1, Bear City issued \$5,000,000 of 20-year general obligation bonds at 103 to finance a new library, and it paid \$75,000 of issuance costs from the proceeds. The bonds pay 4% interest each January 1 and July 1. The city reports the proceeds in a capital projects fund. What amount should the capital projects fund report as other financing sources from the bond issue for Year 1?
+
+- \$0
+  > This treats the bonds as a liability of the fund, as the government-wide statements do. A governmental fund reports no long-term debt; the proceeds are an other financing source.
+- \$5,000,000
+  > This reports only the face amount. In a governmental fund, the \$150,000 premium is also an other financing source; it is not deferred and amortized there.
+- \$5,075,000
+  > This nets the issuance costs against the proceeds. Issuance costs are reported separately, as debt service expenditures, even when they are paid from the proceeds.
+- [o] \$5,150,000
+  > The face amount of \$5,000,000 and the \$150,000 premium (\$5,000,000 × 3%) are both other financing sources.
+
+In a governmental fund, the face amount of debt issued and any premium are other financing sources, a discount is an other financing use, and issuance costs are debt service expenditures. The fund reports \$5,000,000 + \$150,000 = \$5,150,000 of other financing sources and \$75,000 of expenditures. The government-wide statements instead report a liability of \$5,150,000, the bonds plus the unamortized premium, amortize the premium over the 20 years, and expense the issuance costs. The interest rate does not affect the proceeds.
+
+</MultipleChoice>
+
 ---
 
 ## Looking Ahead to BAR {/* #looking-ahead-to-bar */}
 
 The BAR section builds on this foundation with budgetary accounting and encumbrances, fund balance classifications (nonspendable, restricted, committed, assigned, and unassigned), interfund activity, and the full financial reporting model, including the changes made by GASB Statement No. 103. Start with [Budgetary Accounting and Encumbrances](../../bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md) and [Deriving Government-Wide Financial Statements](../../bar/governmental-transactions-and-items/deriving-government-wide-financial-statements.md).
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear City's General Fund balance sheet reports none of the city's police stations and none of the general obligation bonds that the General Fund repays. Which of the following explains why?
+
+- [o] The fund measures only current financial resources
+  > A governmental fund uses the current financial resources measurement focus. It reports what it can spend in the near term and the near-term claims against it, so capital assets and long-term debt are left out.
+- GASB does not allow governments to capitalize buildings
+  > Governments do capitalize and depreciate capital assets, in the government-wide statements and in proprietary funds. Only the governmental funds leave them out.
+- The stations and bonds belong in an internal service fund
+  > An internal service fund reports an activity that sells goods or services to other departments. Police stations serve the public through a department financed by the General Fund.
+- Long-term items are reported only in the notes
+  > The government-wide statements report the stations as capital assets and the bonds as a liability. Long-term items are not left to the notes.
+
+The measurement focus decides which resources a statement reports. The General Fund, like every governmental fund, uses the current financial resources focus and the modified accrual basis, so buying a police station is an expenditure and issuing bonds is an other financing source; neither the building nor the debt stays in the fund. The government-wide statements, on the economic resources focus, report both.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The state shares a motor fuel tax with Bear City, and state law requires the city to spend its share on road maintenance. During its fiscal year ended December 31, Year 1, the city received \$1,100,000 for fuel sold from January through November. On January 20, Year 2, it received \$100,000 for fuel sold in December, Year 1. Bear City treats revenues other than property taxes as available if they are collected within 60 days after year-end. In which fund, and in what amount, should Bear City report motor fuel tax revenue for Year 1?
+
+- Capital projects fund; \$1,200,000
+  > A capital projects fund reports resources for acquiring or building capital assets. Maintaining existing roads is an operating purpose.
+- General fund; \$1,200,000
+  > The general fund reports resources not required to be reported elsewhere. State law restricts this tax to road maintenance, so it goes in a special revenue fund.
+- Special revenue fund; \$1,100,000
+  > This counts only the cash received during Year 1. The December share was measurable at year-end and was collected within the city's 60-day availability period.
+- [o] Special revenue fund; \$1,200,000
+  > A tax restricted to road maintenance belongs in a special revenue fund, and the December share is measurable and available, so it is Year 1 revenue.
+
+A specific revenue source restricted to a purpose other than debt service or capital projects is reported in a special revenue fund. That fund uses modified accrual, so revenue is recognized when it is measurable and available. The December share was known at year-end and collected within Bear City's 60-day availability period: \$1,100,000 + \$100,000 = \$1,200,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City Electric, an enterprise fund of Bear City, bills its customers in the month after it delivers power. During Year 1 it sent bills totaling \$2,800,000, including \$220,000 for power delivered in December of the prior year. Power delivered in December, Year 1, will be billed in January, Year 2, for \$250,000. Customers paid \$2,700,000 during Year 1. What amount should the utility report as charges for services for Year 1?
+
+- \$2,700,000
+  > This is the cash collected. An enterprise fund uses the accrual basis, so it recognizes revenue when it delivers the power, not when customers pay.
+- \$2,800,000
+  > This is the bills sent in Year 1. They include \$220,000 for power delivered in the prior year and leave out the \$250,000 delivered in December, Year 1, but not yet billed.
+- [o] \$2,830,000
+  > The Year 1 bills, less the \$220,000 for the prior year's deliveries, plus the \$250,000 of December, Year 1, deliveries not yet billed.
+- \$3,050,000
+  > This adds the unbilled December, Year 1, deliveries but keeps the \$220,000 billed for the prior year's deliveries, which was revenue of that year.
+
+An enterprise fund uses the economic resources focus and the accrual basis, so it recognizes revenue when it delivers the service, not when it bills or collects. Year 1 revenue is the bills sent in Year 1, less the \$220,000 for power delivered in the prior year, plus the \$250,000 delivered in December, Year 1, but not yet billed: \$2,800,000 - \$220,000 + \$250,000 = \$2,830,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's central warehouse buys supplies in bulk and sells them at cost to the city's police, fire, and parks departments. The city reports the warehouse in an internal service fund. In its government-wide statement of net position, where does Bear City generally report the warehouse's assets and liabilities?
+
+- [o] In governmental activities
+  > The warehouse mainly serves governmental departments, so its balances are generally folded into governmental activities, the activities it supports.
+- In business-type activities
+  > Business-type activities report enterprise funds, which charge outside users. An internal service fund that serves governmental departments is folded into governmental activities.
+- In a separate internal service column
+  > The government-wide statements present governmental activities and business-type activities, not individual fund types. Internal service balances are merged into one of the two.
+- Nowhere; they are excluded like fiduciary funds
+  > Only fiduciary funds are excluded from the government-wide statements, because their resources belong to others. The warehouse's resources belong to the city.
+
+Internal service funds are proprietary funds, but because they mainly serve the government's own departments, their assets and liabilities are generally reported in governmental activities in the government-wide statements. Only an internal service fund that mainly serves enterprise funds is folded into business-type activities instead.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County runs an investment pool for its own funds and for four school districts, which are separate governments outside the county's reporting entity. The pool is held in a trust that meets GASB's criteria for a fiduciary trust. At December 31, Year 1, the pool's net position was \$50,000,000, of which \$18,000,000 belonged to the school districts. In which fund, and in what amount, should Grizzly County report the pool's net position held for the school districts?
+
+- Custodial fund; \$18,000,000
+  > A custodial fund reports resources held for others outside a qualifying trust. The external portion of an investment pool held in a trust has a fund type of its own.
+- [o] Investment trust fund; \$18,000,000
+  > The external portion of an investment pool that the county manages for other governments is reported in an investment trust fund, a fiduciary fund.
+- Investment trust fund; \$50,000,000
+  > This includes the county's own \$32,000,000 share. That internal portion belongs to the county's own funds and is reported in them, not in a fiduciary fund.
+- Private-purpose trust fund; \$18,000,000
+  > A private-purpose trust fund holds trust arrangements that benefit others and are not reported in another kind of trust fund. The external portion of an investment pool has its own fund type.
+
+An investment trust fund reports the external portion of an investment pool that a government manages for other governments: here the school districts' \$18,000,000. The county's own \$32,000,000 share is the internal portion, reported as investments of the county funds that own it. Because the investment trust fund is a fiduciary fund, it appears only in the fiduciary fund statements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City had the following transactions in Year 1. Which of them should Bear City report as an expense of governmental activities in its government-wide statement of activities?
+
+- Repaying \$200,000 of general obligation bond principal
+  > Repaying principal reduces the bonds payable reported in governmental activities. It is an expenditure in a governmental fund, but not an expense.
+- Paying \$900,000 for new fire trucks on January 2
+  > Government-wide, the trucks are capital assets. The purchase is an expenditure in a governmental fund, but in the statement of activities only depreciation is an expense.
+- Remitting \$500,000 of taxes it collected for the school district
+  > Taxes collected for another government pass through a custodial fund, a fiduciary fund that the government-wide statements exclude. They are never the city's expense.
+- [o] Depreciating the fire trucks by \$90,000
+  > The government-wide statements use the accrual basis and capitalize the trucks, so their depreciation is an expense of governmental activities.
+
+The government-wide statements use the economic resources focus and the accrual basis, and they exclude fiduciary funds. Capital assets are capitalized and depreciated, so the \$90,000 of depreciation is an expense, while buying the trucks and repaying principal only change assets and liabilities. In the General Fund, by contrast, the truck purchase and the principal repayment are expenditures, and depreciation is not reported. The school district's taxes are not Bear City's resources at all.
+
+</MultipleChoice>

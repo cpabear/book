@@ -55,6 +55,48 @@ Integration is the strength of an ERP system: one entry updates every module it 
 
 </MultipleChoice>
 
+### Master Data Controls {/* #master-data-controls */}
+
+Every module of an ERP system draws on the same **master data**: the relatively permanent records about customers, vendors, employees, products, prices, and the chart of accounts. Transactions come and go, but each one picks up its details from the master records. A vendor's bank account is entered once and used for every payment to that vendor, and a customer's credit limit is set once and checked against every order. That makes a single change to master data as powerful as thousands of transactions: change one vendor's bank account, and every later payment to that vendor goes to the new account.
+
+Master data therefore gets controls of its own. Only a small group, often a master data team, can add or change master records, and that group does not also process the transactions that use them: a clerk who can both add vendors and enter vendor invoices can create a fictitious vendor and bill the company. Each change needs approval and support, and changes that invite fraud are verified independently. A request to change a vendor's bank account, for instance, is confirmed by calling the vendor at a phone number already on file, never one given in the request. Finally, someone independent reviews a system-generated report of master data changes and traces each change to its approval.
+
+**Example:** Bear Co.'s controller reviews the ERP system's weekly report of master data changes. One line shows a customer's credit limit raised from \$50,000 to \$500,000 by a sales clerk. Sales clerks should not be able to change credit limits at all, so the controller has IT remove the access and asks the credit manager to review the customer's orders since the change.
+
+<MultipleChoice>
+
+Kodiak Corp.'s ERP system assigns access by role, and Kodiak's purchases run through its procurement and payables modules. Which combination of access rights in one employee's role creates the greatest risk of payments to a fictitious vendor?
+
+- [o] Adding new vendors and entering vendor invoices
+  > With both rights, the employee can set up a vendor that does not exist and then enter invoices from it, which the system will schedule for payment.
+- Entering vendor invoices and viewing the open payables report
+  > Viewing a report adds no ability to create a vendor or change a payment, and an invoice clerk normally sees open payables.
+- Entering sales orders and viewing customer credit limits
+  > These rights belong to the sales process and involve no vendors or payments.
+- Approving purchase requisitions and viewing the vendor master file
+  > Read-only access to the vendor file cannot create a vendor, and approving requisitions does not enter or pay invoices.
+
+Master data is used by every transaction that draws on it, so the people who maintain it should not also process those transactions. An employee who can add a vendor and enter that vendor's invoices can invent a supplier and bill the company, and the ERP system will pay the invoices like any others. Separating vendor master maintenance from invoice processing, and reviewing a system report of new vendors, addresses the risk. The other combinations pair a transaction right with read-only access or involve no payments.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s accounts payable department receives an email on what appears to be Panda Industries' letterhead. Panda is one of Polar's regular suppliers. The email asks Polar to send all future payments to a new bank account and gives a phone number to call with questions. Polar's master data clerk has authority to change vendor records. Which control best prevents a fraudulent change to Panda's bank account?
+
+- Calling the phone number in the email to confirm the request
+  > The number came with the request, so it may reach the fraudster. Verification has to use contact details Polar already has.
+- Comparing the letterhead and signature with Panda's earlier letters
+  > Letterhead and signatures are easy to copy, and anyone imitating Panda would copy them.
+- Reviewing a monthly report of vendor master file changes
+  > A monthly review is detective and may come after payments have already gone to the new account. It supports, but cannot replace, verification before the change.
+- [o] Calling Panda at a phone number already in the vendor file
+  > Contact details Polar already has reach the real Panda, which can confirm or deny the request before any payment is redirected.
+
+A change to a vendor's bank account redirects every later payment to that vendor, which makes it a favorite request of fraudsters. The defense is independent verification before the change is made: Polar calls Panda using contact details already on file, never ones supplied with the request, and changes the record only if Panda confirms. A later review of the master data change report is a useful detective control, but it may find the change only after money has been lost.
+
+</MultipleChoice>
+
 ---
 
 ## Accounting Information Systems (AIS) {/* #accounting-information-systems-ais */}
@@ -90,6 +132,75 @@ The purchase-to-pay cycle spans two AIS business processes. Purchasing ends when
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+At Panda Industries, the warehouse releases raw materials to the factory floor only against a material requisition that cites an open work order, and the hours of factory workers are charged to the same work order. A separate buying department issues purchase orders to vendors when stock runs low. In which AIS business process does the release of materials to the factory floor take place?
+
+- Purchasing
+  > Purchasing covers buying from vendors: purchase requisitions, purchase orders, and receiving. A material requisition asks the warehouse for goods Panda already owns, not a vendor.
+- [o] Production
+  > Production covers work orders, material issues, labor tracking, and cost allocation, and its documents include work orders and material requisitions. Issuing materials against a work order is a production activity.
+- Sales
+  > Sales covers order entry, credit approval, shipping, and billing to customers. The materials leave the warehouse for Panda's own factory, not for a customer.
+- Human resources and payroll
+  > Payroll covers timesheets and paying employees. The labor hours charged to the work order are a cost-tracking fact, and the question asks about the release of materials.
+
+Each AIS business process has its own activities and documents. A material requisition is an internal request that moves materials from the warehouse into work in process against a work order, so it belongs to production, along with labor tracking and cost allocation. Buying from vendors, with its purchase requisitions and purchase orders, is purchasing, and shipping to customers is sales. The buying department in the facts is part of purchasing, but it plays no part in releasing materials to the factory.
+
+</MultipleChoice>
+
+### Batch and Real-Time Processing {/* #batch-and-real-time-processing */}
+
+An AIS records transactions in one of two ways. In **batch processing**, transactions are collected over a period and processed together in a single run: a week of time cards becomes a payroll run, and a day's customer checks become a cash receipts run. Batch processing is efficient for large volumes of similar transactions that do not need an immediate response, and it suits batch totals, because each batch has a clear beginning and end. Its drawback is timing. Between runs the master files are out of date, so a customer's balance does not reflect payments received since the last run.
+
+In **online real-time processing**, each transaction updates the master files as soon as it is entered. An ERP system's order entry works this way: when a clerk enters an order, inventory is reserved and the customer's available credit changes at once, so the next clerk sees current figures. Without a batch to total, real-time processing relies on edit checks at the point of entry, access controls over who can enter transactions, and logs that record each transaction, user, and time. Because the files change continuously, it also needs a way to rebuild them after a failure, such as a backup plus the log of transactions since the backup.
+
+Many systems mix the two: orders are entered and edited online, while posting to the general ledger runs in a nightly batch.
+
+**Example:** Polar Inc.'s web store checks inventory in real time, so a customer cannot order an item that is out of stock. Its payroll, by contrast, runs every two weeks as a batch of approved time records.
+
+<MultipleChoice>
+
+Grizzly Inc.'s cashier keys customer checks into its cash receipts application as they arrive during the day, and the application posts the payments to customer accounts in one run each night. At 3 p.m., a credit clerk looks up a customer's balance to decide whether to release a large order. The customer's check for \$40,000 was keyed that morning, and the bank will not clear it for two days. Which statement about the balance the clerk sees is correct?
+
+- It reflects the payment, since each check updates the account when keyed
+  > Updating the account as each check is keyed is real-time processing. Grizzly's application posts payments in a nightly batch.
+- It omits the payment, since the bank has not yet cleared the check
+  > The AIS does not wait for the bank to clear checks before posting. The balance omits the payment because of when the batch runs.
+- [o] It omits the payment, since payments post only in the nightly run
+  > In batch processing, master files are updated only when the batch runs, so the customer's balance at 3 p.m. still shows the \$40,000 as owed.
+- It omits the payment, since credit clerks cannot see cash receipts
+  > What the clerk sees is the customer's balance in the master file. Access to the cash receipts application has nothing to do with whether that balance is current.
+
+Grizzly collects payments during the day and posts them together each night, which is batch processing. Between runs, the customer master file is out of date: the \$40,000 keyed in the morning will not reduce the customer's balance until the nightly run. The credit clerk is therefore looking at a balance that overstates what the customer owes. Real-time posting would keep the balance current, at the cost of relying on edit checks at entry rather than batch totals.
+
+</MultipleChoice>
+
+### The Audit Trail {/* #the-audit-trail */}
+
+An **audit trail** links every amount in the financial statements back to the transactions that make it up, and every transaction forward to where it was recorded and reported. In a paper system the trail was physical: source documents, journals, and ledgers. In an AIS it is electronic, and it exists only if the system is built to keep it. Its elements are a unique identifier for each transaction (a document number assigned by the system), a record of who entered and approved it and when (user IDs and timestamps), links between related records (the sales order, shipping document, invoice, and journal entry for one sale), and logs of any changes to data after entry.
+
+The design choice that most often breaks the trail is letting users change or delete posted entries. A sound AIS does not allow a posted transaction to be deleted or edited in place. An error is corrected with new entries, such as a reversing entry followed by the correct one, so the original, the correction, and who made each stay visible. Logs must also be protected from alteration and kept long enough to support audits.
+
+**Example:** A Bear Co. clerk posts a \$12,000 utility bill to rent expense by mistake. Bear's ERP system will not let her edit the posted entry, so she records a reversing entry and then a new entry to utilities expense. Anyone tracing the utility bill later sees all three entries, each with her user ID and the time.
+
+<MultipleChoice>
+
+Kodiak Corp. is choosing settings for the general ledger module of its new ERP system. The module will post about 40,000 entries a month, and Kodiak closes its books within five days after month-end. Which setting best preserves the audit trail?
+
+- Letting accountants edit posted entries while the period is open
+  > Editing a posted entry in place overwrites the original, so no one can later see what was first recorded or who changed it.
+- Letting the controller delete posted entries that contain errors
+  > Deleting an entry erases it from the trail, whoever does it. Seniority does not preserve the record.
+- Purging the log of data changes every 30 days to save storage
+  > The change log is part of the audit trail. It must be kept long enough to support audits, not purged each month.
+- [o] Requiring errors in posted entries to be fixed with new entries
+  > Correcting with new entries keeps the original entry, the correction, and who made each visible, which is what the audit trail needs.
+
+The audit trail links each reported amount to its transactions and each transaction to where it was recorded, with user IDs, timestamps, and change logs along the way. It survives only if posted entries are never edited in place or deleted: errors are corrected with reversing and correcting entries, and logs are protected and retained. Editing, deleting, or purging each destroys part of the trail, whatever the volume of entries or the speed of the close.
+
+</MultipleChoice>
+
 ---
 
 ## Systems That Interact with ERP and AIS {/* #systems-that-interact-with-erp-and-ais */}
@@ -97,6 +208,23 @@ The purchase-to-pay cycle spans two AIS business processes. Purchasing ends when
 An ERP system rarely works alone. It receives orders from e-commerce sites, sends payment files to banks, exchanges documents with customers and suppliers, sends data to payroll providers and data warehouses, and in some industries reads from or writes to a blockchain. The blueprint asks you to **recognize** these other systems, and it names two: electronic data interchange and blockchain.
 
 Every one of these connections is an **interface**, and interfaces are control points. Data must arrive complete, accurate, and authorized, and it must not be duplicated or lost on the way. Typical interface controls include record counts and control totals compared on both sides, edit checks on incoming data, error queues that someone reviews, and reconciliations between the two systems.
+
+<MultipleChoice>
+
+Bear Co.'s e-commerce site sends each web order to its ERP system through an interface. Orders that fail the ERP system's edit checks, such as an order with an unknown product code or a missing shipping address, are held in an error queue for a clerk to correct and resubmit. The interface encrypts each order in transit. The clerk who worked the queue left, and for three weeks nobody reviewed it, while 140 orders built up there. What is the most likely effect?
+
+- Invalid orders post to revenue and receivables uncorrected
+  > The edit checks keep a rejected order out of the ERP system. It sits in the queue and posts nothing until someone corrects and resubmits it.
+- Orders already filled are processed a second time
+  > Duplicate processing comes from an order sent or entered twice. An unreviewed queue holds orders back rather than repeating them.
+- [o] Customer orders go unfilled and unbilled
+  > Many orders in the queue are real orders with fixable errors. Until someone corrects and resubmits them, they never reach the ERP system, so they are not shipped, invoiced, or recorded.
+- Order details are altered on the way to the ERP system
+  > Alteration in transit is a different interface risk, addressed here by encryption. The queued orders arrived intact but failed the edit checks.
+
+An interface must deliver data complete, accurate, and authorized, without losing or duplicating it. Edit checks protect accuracy and validity by stopping bad records at the interface, but the records they stop are not discarded: they wait in an error queue. The queue is a control only if someone reviews it. Left alone, it becomes a place where transactions disappear, so completeness fails: Bear's customers do not get their goods, and Bear does not record the sales or receivables.
+
+</MultipleChoice>
 
 ### Electronic Data Interchange (EDI) {/* #electronic-data-interchange-edi */}
 
@@ -120,6 +248,23 @@ Bear Co. receives customer purchase orders by EDI through a value-added network,
   > The agreement assigns responsibilities, which supports the other controls, but it does not detect any particular lost transmission.
 
 EDI removes the rekeying and the paper trail, so the controls must be built into the exchange itself. Completeness of transmission is shown by comparing what was sent with what was received: record counts or control totals agreed between the partners, and acknowledgments confirming that each transmission arrived. Encryption addresses confidentiality and tampering in transit, validity and edit checks address the orders that do arrive, and the trading partner agreement assigns responsibilities. Only the count comparison would reveal an order that never arrived.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. sends purchase orders to Bear Co. by EDI through a value-added network, and each order becomes a sales order in Bear's ERP system. Bear checks each incoming order against its customer master file and approved price list. An outsider who has gained access to the network begins sending Bear orders formatted as if they came from Polar, using Polar's customer number and products on the approved price list. Which control would best prevent Bear from accepting these orders?
+
+- [o] Authenticating each trading partner that sends documents
+  > Authentication confirms that a document really comes from the partner it claims to come from, so orders from the outsider are rejected before they become sales orders.
+- Checking each order against the customer master file and price list
+  > Bear already performs this validity check, and the fictitious orders pass it because they carry Polar's real customer number and approved products and prices.
+- Encrypting each transmission between Bear and its trading partners
+  > Encryption keeps documents confidential and protects them from tampering in transit. It does not establish who sent a document.
+- Logging every document Bear sends and receives
+  > A log records the fictitious orders along with the real ones. It helps later investigation but does not stop Bear from accepting them.
+
+EDI lets orders flow into the ERP system with little human review, so the risk of unauthorized or fictitious transactions must be met by controls built into the exchange. A validity check confirms that the details on a document are acceptable, but an impostor can copy valid details. Only authentication of the sending partner addresses who sent the document. Encryption protects documents in transit, and logs and acknowledgments help detect problems afterward, but none of them keeps an impostor's orders out.
 
 </MultipleChoice>
 
@@ -149,6 +294,33 @@ Polar Inc. and its suppliers record each shipment of raw materials on a permissi
   > The hash links make a change to an old block obvious, but a shipment recorded wrongly in the first place stays wrong, and the import can still drop or duplicate records.
 
 A blockchain is good at showing that its records have not been altered since they were added. It does not make those records accurate, and it does nothing for the interface that carries them into the ERP system. Polar still needs the usual interface controls (record counts or control totals compared on both sides, edit checks, and an error queue someone reviews), a reconciliation of the imported data with its ledger, and control over the private keys that authorize its own transactions.
+
+</MultipleChoice>
+
+### Integrated Suites and Best-of-Breed Systems {/* #integrated-suites-and-best-of-breed-systems */}
+
+Not every company runs one ERP suite for everything. Some choose the best application for each function: a specialized e-commerce platform, a separate payroll system, a planning tool for production, and an ERP or accounting system at the center. This **best-of-breed** approach buys stronger features in each area at the cost of more connections. Each separately bought application keeps its own database, so the same data (a customer, a product, an employee) may be held in several places, and every connection between applications is another interface that must deliver data complete and accurate.
+
+An **integrated suite** makes the opposite trade. Its modules share one database, so data is entered once and there are few interfaces to control, but a module may do less than a specialized product would. Many companies land in between, with an ERP suite at the core and a few specialized systems connected to it.
+
+For control purposes, the difference shows up in the interfaces and the master data. Moving from a suite toward best-of-breed systems adds interface controls (counts and totals compared on both sides, error queues, reconciliations), and it requires deciding which system holds the authoritative copy of each master record, so that the copies do not drift apart.
+
+**Example:** Kodiak Corp. replaces its ERP suite's payroll module with a specialized payroll system. Employee records now live in both the human resources module and the payroll system, and each pay period's results come back to the general ledger through an interface. Kodiak names the human resources module as the source of employee master data, sends its changes to payroll automatically, and reconciles each payroll posting to the payroll register.
+
+<MultipleChoice>
+
+Panda Industries plans to replace the sales module of its ERP suite with a specialized order management system from another vendor, chosen for its stronger online pricing tools. The new system will keep its own database and send each order to the ERP system for billing and posting to the general ledger. Which control consideration does this change create most directly?
+
+- Panda will no longer need edit checks on incoming orders
+  > Orders still need edit checks wherever they are entered. Moving order entry to another system does not remove the need.
+- [o] Every order will cross a new interface to the ERP system
+  > A separate system with its own database sends each order to the ERP system through an interface, a new control point where orders can be lost, duplicated, or altered.
+- The remaining ERP modules will stop sharing a single database
+  > The ERP modules that stay, such as billing and the general ledger, still share their database. What changes is that order entry moves outside it.
+- The new system will make the ERP general ledger unnecessary
+  > The general ledger stays in the ERP system, and the new system sends it orders for billing and posting.
+
+An integrated suite keeps its modules on one shared database, with few interfaces to control. Choosing a best-of-breed application for one function buys better features but adds a connection: Panda's orders will now be entered in one database and sent to another. That interface needs the usual controls, such as record counts and control totals compared on both sides, an error queue that someone reviews, and a reconciliation of orders sent with orders billed, and Panda must decide which system holds the authoritative customer and product records.
 
 </MultipleChoice>
 
@@ -261,6 +433,77 @@ The processing integrity criteria follow the flow of data. PI1.1 comes first: th
 
 </MultipleChoice>
 
+### Run-to-Run Totals and Sequence Checks {/* #run-to-run-totals-and-sequence-checks */}
+
+Input controls stop errors at entry. Two of the processing controls in the first table catch what happens afterward, as data moves through the system.
+
+A **run-to-run total** carries a control total from one processing step to the next. Payroll is the usual example. The time entry run closes with total hours; the pay calculation run must open with the same total hours, and the posting run must post the same total gross pay that the calculation produced. If a run's opening total differs from the previous run's closing total, records were lost, duplicated, or altered between the runs, even though each run worked correctly on whatever it received. A batch total cannot see this, because it compares a control figure with what was keyed and stops at entry.
+
+A **sequence check** confirms that records are in order and that a series of prenumbered documents or system-assigned numbers has no gaps and no duplicates. A gap in check numbers may be a check that was voided, lost, or stolen. A gap in shipping document numbers may be a shipment that was never billed. The check works only if someone investigates every gap and duplicate it reports.
+
+**Example:** Bear Co.'s time entry run for one week closes with 310 time cards and 12,480 hours. The pay calculation run opens with 309 cards and 12,440 hours. The run-to-run comparison shows that one card with 40 hours was lost between the runs, and payroll stops until the card is found and processed.
+
+<MultipleChoice>
+
+Panda Industries' payroll clerk prepares a control slip showing the total hours on each batch of time cards, and after the cards are keyed, the time entry run compares the hours entered with the slip. The time entry run then passes the records to a separate run that calculates gross pay. Which control would detect a time card that was keyed correctly but lost between the time entry run and the pay calculation run?
+
+- A batch total of hours checked against the control slip
+  > The batch total compares the slip with what was keyed, and those agreed. It checks entry, so it cannot see a record lost afterward.
+- [o] A run-to-run total of hours between the two runs
+  > A run-to-run total compares the time entry run's closing hours with the pay calculation run's opening hours, so a card lost between the runs shows up as a difference.
+- A hash total of employee numbers checked at entry
+  > A hash total checked at entry also stops at entry. Like the batch total, it agreed when the cards were keyed.
+- A range check on the hours keyed for each employee
+  > A range check tests one value as it is entered. A card lost after entry leaves no value to test.
+
+Each control total works between two specific points. Batch totals and hash totals checked at entry compare a figure prepared before keying with what was keyed, so they confirm the input. A run-to-run total compares the closing totals of one processing run with the opening totals of the next, so it is the control that sees records lost, duplicated, or altered between runs. Panda's card was keyed correctly and lost later, so only the run-to-run total would catch it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s accounts payable system prints prenumbered checks and records each check in the disbursements journal. Grizzly wants a daily report listing any check number that is missing from the journal or appears in it twice, since a missing number could mean a blank check was lost, stolen, or used without being recorded. Which control produces this report?
+
+- [o] A sequence check
+  > A sequence check confirms that a series of prenumbered documents has no gaps and no duplicates, and it reports each one for investigation.
+- A duplicate check
+  > A duplicate check rejects a transaction already entered, such as a second payment of the same invoice. It works on each entry as it is made, so it might stop a repeated number, but it cannot see a check that was never recorded.
+- A limit check
+  > A limit check confirms that a value falls within set bounds. A missing check has no amount to test.
+- A completeness check
+  > A completeness check confirms that the required fields of a record are filled in. It works on records that exist, not on a record that is missing from a series.
+
+Prenumbered documents are a control only if someone accounts for the numbers. A sequence check does that automatically: it lists the gaps and duplicates in a series, here the check numbers in the disbursements journal, so that someone can find out whether a missing check was voided, lost, stolen, or used without being recorded. Duplicate, limit, and completeness checks all test entries as they are made, and none of them can notice an entry that was never made.
+
+</MultipleChoice>
+
+### Output Controls {/* #output-controls */}
+
+Output is where processing reaches people: reports, payroll registers, checks, invoices, and files sent to banks and customers. Output controls make sure it is complete and accurate and that it reaches only the people entitled to it.
+
+For completeness and accuracy, output is reconciled to input and to control totals before it is released: the payroll register's total gross pay agrees with the pay calculation run, and the number of direct deposits agrees with the number of employees paid. Someone also scans the output for reasonableness, since a register that matches its control totals can still contain a figure no one would expect. Error and exception reports are output too, and they work only if someone reviews each item and follows it up.
+
+For distribution, sensitive output goes only to authorized recipients. Reports are delivered through access-controlled folders or portals rather than shared printers or open email, a distribution list says who receives each report, and an output log records what was sent to whom. When output is no longer needed, it is kept for its required retention period and then destroyed securely, by shredding paper or securely deleting files.
+
+**Example:** Kodiak Corp.'s payroll register lists every employee's pay rate, gross pay, and bank account. It used to print on a shared printer in the office. Kodiak now posts it to a folder that only the payroll manager and the controller can open, and the system logs each time the file is opened.
+
+<MultipleChoice>
+
+Kingfisher Industries runs payroll for client companies. After each pay calculation run, it produces the client's payroll register and a direct deposit file for the client's bank. Which procedure, performed before the file is sent, gives the best assurance that the file is complete and accurate?
+
+- Encrypting the file before sending it to the bank
+  > Encryption protects the file's confidentiality in transit. It says nothing about whether the payments in it are complete and correct.
+- Sending the file only to addresses on a distribution list
+  > A distribution list controls who receives output, not whether the output is complete and accurate.
+- [o] Agreeing the file's count and total to the payroll register
+  > Reconciling output to control totals before release shows that the file holds the same number of payments, for the same total, as the register it came from.
+- Keeping a copy of the file for the required retention period
+  > Retention supports later review and audit, but it does not check the file before it is sent.
+
+Output controls cover two things: whether output is complete and accurate, and whether it reaches only authorized recipients. Completeness and accuracy come from reconciling output to input and control totals before release, here agreeing the direct deposit file's record count and dollar total to the payroll register. Encryption and distribution lists protect who sees the file, and retention keeps it for later, but none of them would catch a payment missing from the file or an amount that changed.
+
+</MultipleChoice>
+
 ---
 
 ## Reconciling Actual Processes to Documented Procedures {/* #reconciling-actual-processes-to-documented-procedures */}
@@ -281,6 +524,23 @@ In a walkthrough of Bear Co.'s purchasing process, the auditor compares each ste
   > A deviation is a documented control that was not performed. Here the receiving control was performed, just in a different form than the narrative describes.
 
 A walkthrough compares the observed process with the documentation, and each difference is sorted by what it means. When the process has changed but still achieves the same control, the documentation is out of date and should be revised. A deviation means a control was not performed, a design gap means a needed control does not exist, and an inefficient step is work that adds no control. The auditor would also note that the walkthrough shows the electronic control is implemented, not that it operated all year.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In a walkthrough of Kodiak Corp.'s sales process, the auditor traces an order from a new customer from order entry through shipping and billing. Each step, document, and person matches Kodiak's flowchart. Neither the flowchart nor the process includes any check of a new customer's credit before goods ship, and the order traced was shipped on open account to a customer with no credit history. How should the auditor classify this finding?
+
+- Out-of-date documentation
+  > Documentation is out of date when the process has changed but the flowchart has not. Here the flowchart and the process agree step for step.
+- An inefficient step
+  > An inefficient step is work that adds no control. The finding is not an extra step but a step that does not exist.
+- A deviation from a documented control
+  > A deviation is a documented control that was not performed. No credit check is documented, so none was skipped.
+- [o] A control missing from the design
+  > Neither the documentation nor the process addresses the risk of shipping to customers who cannot pay, so the design lacks a needed control.
+
+A walkthrough sorts each finding by what it means. When the process and its documentation agree but neither includes a control the risks call for, the gap is in the design: performing the documented steps perfectly would still let goods ship to customers who cannot pay. A deviation needs a documented control that was skipped, out-of-date documentation needs a process that has moved away from its flowchart, and an inefficient step is work that adds nothing. Kodiak should add a credit check for new customers before shipment.
 
 </MultipleChoice>
 
@@ -371,3 +631,143 @@ Outsourcing can lower cost and bring in specialized skills, but the entity keeps
 4. The orders arrive through **electronic data interchange (EDI)**. A duplicate check on incoming documents (for example, rejecting a second order with the same customer purchase order number), together with comparing daily counts of orders received with the counts the customer reports sending, would catch the duplicates.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co.'s ERP system prices every sales order from the product master file. A clerk updating prices mistakenly changes one product's list price from \$400 to \$40. The error is noticed two weeks later, after 120 orders for the product have been entered and shipped. What was the effect of the error?
+
+- Only the first order entered after the change was priced at \$40
+  > A master record is used by every transaction that draws on it, not only the next one.
+- [o] All 120 orders were billed at \$40, flowing into revenue
+  > Every order picked up its price from the master file, and in an integrated system each order's price flowed into its invoice, the receivable, and revenue.
+- The orders show \$40, but revenue was posted at the \$400 price
+  > ERP modules share one database, so the invoice and the revenue posting use the same price as the order.
+- No order was affected, since the change was never posted to the ledger
+  > A master data change is not a journal entry. It takes effect in every later transaction as soon as it is saved.
+
+Master data is used by every transaction that draws on it, so one change to it acts like thousands of transactions. Bear's ERP system priced all 120 orders at \$40, and integration carried that price into the invoices, receivables, revenue, and margin reports. The controls that would have prevented or caught the error are master data controls: approval of each price change by someone other than the person entering it, and an independent review of the system's report of master data changes.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s cash collections clerk keys each customer payment from its remittance advice, entering the customer's six-digit account number and the amount. Bear has about 4,000 active customers, and every payment is deposited the day it arrives. Last month the clerk transposed two digits of an account number, and the payment was applied to another customer's valid account. Which input control would most likely have caught the error at entry?
+
+- A validity check against the customer master file
+  > The transposed number belonged to another customer, so it was in the master file and passed the validity check.
+- A completeness check on the required fields
+  > Every required field was filled in. The account number was wrong, not missing.
+- A batch total of the dollar amounts deposited
+  > The amount was keyed correctly, so a dollar total would agree. It cannot show which account received the payment.
+- [o] A check digit in the customer account numbers
+  > A check digit is computed by formula from the other digits, so transposing two digits almost always produces a number that fails the formula and is rejected.
+
+Applying payments to customer accounts is part of the cash collections process, and keying account numbers is where it is most exposed to error. A validity check confirms only that a number exists, and a transposition that lands on another customer's number passes it. A check digit, built into every account number when the number is assigned, catches the transposition itself, because the rearranged digits no longer satisfy the formula. The completeness check and the dollar total test other things.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. receives customer purchase orders by EDI, and each becomes a sales order in its ERP system. Kodiak authenticates each trading partner, encrypts every transmission, and acknowledges each order it receives. A customer whose orders for one product have never exceeded 500 units sends an order for 50,000 units because of a keying error in its own system. Which control would best keep Kodiak from processing the order as received?
+
+- [o] A limit check on the quantity ordered
+  > A limit (range) check holds any quantity outside set bounds, so an order 100 times larger than any before would be stopped for review.
+- Authentication of the trading partner sending the order
+  > Authentication confirms that the order came from the real customer, and it did. The error was in what the customer sent.
+- An acknowledgment confirming that the order was received
+  > Acknowledgments confirm receipt, which supports completeness. Kodiak would acknowledge an order that contains an error.
+- Encryption of each transmission between the partners
+  > Encryption keeps the order confidential and protects it from tampering in transit. The order arrived exactly as the customer's system sent it.
+
+EDI lets orders flow into the ERP system with little human review, so the edit checks that a clerk would once have applied by eye must be built into the system. Authentication, encryption, and acknowledgments protect the exchange itself: who sent the document, whether it was changed in transit, and whether it arrived. None of them questions the content. A limit check on incoming orders does, holding a quantity far outside the customer's normal range until someone confirms it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A service organization engages Honeycomb & Hollow LLP for a SOC 2® examination of its claims processing system, and processing integrity is one of the categories in scope. Against which criteria does the service auditor evaluate the controls?
+
+- [o] The common criteria plus PI1.1 through PI1.5
+  > The common criteria apply to every SOC 2® engagement, and including processing integrity adds its five criteria on top of them.
+- PI1.1 through PI1.5 only, because processing integrity is in scope
+  > The processing integrity criteria are added to the common criteria, not used in their place.
+- The common criteria only, because they already cover processing integrity
+  > The common criteria do not address processing integrity's specific concerns, which is why the category has five criteria of its own.
+- PI1.1 through PI1.5 plus the criteria of every other category
+  > Only the categories in scope add criteria. Availability, confidentiality, and privacy criteria apply only if those categories are included.
+
+Every SOC 2® engagement uses the common criteria. Each additional Trust Services category in scope adds its own criteria, and processing integrity adds PI1.1 through PI1.5: defining and communicating specifications, and controls over inputs, processing, outputs, and storage. The service auditor maps the entity's input, processing, and output controls to those five criteria and its other controls to the common criteria.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kingfisher Industries' payroll processing system is the subject of a SOC 2® Type 2 examination that includes processing integrity. Kingfisher's clients pay their hourly employees between \$15 and \$90 an hour. Kingfisher's input control, as described, rejects any hourly rate above \$5,000, and the service auditor's tests show that the system rejected every rate above \$5,000 during the period. Several clients' payrolls nevertheless included rates keyed as \$650 instead of \$65. How should the service auditor classify the finding?
+
+- No finding, because the control rejected every rate above its limit
+  > The control did what it was set to do, but a \$5,000 limit cannot catch the errors it exists to catch.
+- An operating deviation, because rates of \$650 were processed
+  > An operating deviation is a suitably designed control that was not performed as designed. This control performed exactly as designed.
+- [o] A design deficiency, because the limit is too high to catch likely errors
+  > Even performed perfectly, a \$5,000 limit lets through rates many times the highest real rate, so the control would not meet the criterion over accurate inputs.
+- A design deficiency, because the check should be manual rather than automated
+  > An automated range check is a sound design. The problem is where its limit is set, not that a system performs it.
+
+A range (limit) check confirms that a value falls within set bounds, and it is only as good as the bounds. With real rates between \$15 and \$90, a \$5,000 ceiling stops almost nothing, so the control would not provide reasonable assurance of accurate inputs (PI1.2) even if it operated perfectly all period. That makes the finding a design deficiency, not an operating deviation: the system did exactly what the control says. Setting the ceiling near the highest real rate would have rejected the \$650 entries.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In a walkthrough of Polar Inc.'s disbursements process, the auditor compares each step with Polar's flowchart. The ERP system routes each vendor invoice for approval and records the approver's user ID and the time, as the flowchart shows. The auditor also observes that after each approval, an accounts payable clerk prints the approval screen and files the printout in a cabinet. The flowchart does not show this step, and no one ever retrieves the printouts. How should the auditor classify the printing step?
+
+- Out-of-date documentation
+  > The flowchart describes the approval control correctly. The fix is to drop the printing, not to add it to the flowchart.
+- [o] An inefficient step
+  > Printing and filing a record the ERP system already keeps adds work without adding control, so the step can be removed.
+- A control missing from the design
+  > Nothing is missing: the electronic approval, with the approver's user ID and the time, is the control, and it is documented and performed.
+- A deviation from a documented control
+  > A deviation is a documented control that was not performed. The approval was performed; the printout is an extra step.
+
+A walkthrough compares each observed step with the documentation and sorts every difference by what it means. The approval control matches the flowchart and was performed, so there is no deviation and no gap in the design. The printing step is a difference, but it adds no control: the ERP system already records who approved each invoice and when, and nobody uses the paper. Work that adds nothing is an inefficient step, and removing it is the kind of improvement the blueprint asks candidates to identify.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s accounts payable clerks match 1,500 vendor invoices a month to purchase orders and receiving reports by hand. Kodiak's ERP system already holds the purchase orders and receiving reports, and it includes an automatic three-way match feature that was never switched on. Kodiak is considering several changes. Which is likely to be the least costly improvement?
+
+- Building a software bot to perform the invoice matching
+  > A bot would work, but it must be built, given credentials, maintained when systems change, and monitored, all to do what the ERP system can already do.
+- Outsourcing accounts payable to a service organization
+  > Outsourcing brings fees, a SOC report to obtain and evaluate, and complementary user entity controls for Kodiak to perform.
+- Replacing the ERP system with one that matches invoices
+  > Replacement is the most expensive option, brings conversion risk, and would buy a feature Kodiak already owns.
+- [o] Switching on the ERP system's own matching feature
+  > Turning on a feature the ERP system already has, configured and tested under change management, adds no new system, vendor, or bot.
+
+The blueprint names RPA, outsourcing, and system changes as ways to improve an AIS, but often the cheapest improvement is none of them: turning on features the ERP system already has, such as automatic matching and workflow approval. Kodiak's system holds all three documents and can match them, so configuring and testing the feature, approved through change management, replaces most of the manual matching. The clerks would then work only the invoices that do not match.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s RPA bot matches vendor invoices to purchase orders and receiving reports. To get the bot running quickly, IT let it sign in with the accounts payable supervisor's user ID, which can also approve payments and change vendor master records. The bot's matching rules were approved and tested, and a clerk works its exceptions every day. Which weakness does this setup create?
+
+- The bot's matching rules are not under change management
+  > The rules were approved and tested before the bot went live, which is what change management requires.
+- The bot's exceptions are not reviewed by a person
+  > A clerk works the exception queue every day.
+- [o] The bot has more access than its task requires
+  > A bot needs its own credentials with only the access its task requires. Under the supervisor's ID, the bot, and anyone who controls it, can approve payments and change vendor records, and its actions are logged under the supervisor's name.
+- Invoice matching is too judgmental a task for a bot
+  > Matching invoices to purchase orders and receiving reports is repetitive and rule-based, the kind of task RPA suits.
+
+RPA needs controls of its own: change management over the bot's logic, monitoring of its output, and least-privilege access. Bear has the first two. The third fails because the bot runs under a supervisor's ID that combines matching with approving payments and maintaining vendor master data, rights that should be separated even for people. Bear should give the bot its own account that can match invoices and route exceptions but cannot approve payments or change vendor records, so that the log also shows which actions the bot took.
+
+</MultipleChoice>

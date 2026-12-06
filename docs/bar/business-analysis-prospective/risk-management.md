@@ -36,6 +36,23 @@ Risk appetite and tolerance work at different levels. The board sets the **risk 
 
 **Example (Bear Co.):** Bear Co.'s board adopts this risk appetite statement: "We accept moderate financial risk to pursue organic revenue growth of 8% to 12% a year." The CFO sets a tolerance for currency exposure: "Receivables denominated in foreign currencies shall not exceed 15% of total receivables."
 
+<MultipleChoice>
+
+Kodiak Partners' board has adopted this statement: "We accept moderate risk in pursuit of steady revenue growth." Kodiak's CFO then sets a limit for the treasury department: "Variable-rate borrowing shall not exceed 30% of total debt." Kodiak estimates that it could absorb a loss of up to \$40,000,000 before it would have to abandon its strategy. Under the COSO Enterprise Risk Management framework, the CFO's limit is an example of which of the following?
+
+- [o] Tolerance
+  > The limit is a specific, measurable range for one objective, set by management to put the board's broad appetite into practice. That is a tolerance.
+- Risk appetite
+  > The risk appetite is the board's broad statement about the types and amount of risk the entity as a whole will accept. The CFO's limit translates that statement into a measure for one area.
+- Risk capacity
+  > Risk capacity is the most risk the entity is able to absorb in pursuing its strategy, here a \$40,000,000 loss. The CFO's limit is a chosen limit well inside that capacity.
+- Inherent risk
+  > Inherent risk is the risk before management takes any action to change its likelihood or impact. It describes an exposure, not a limit that management sets.
+
+The framework sets limits at two levels. The board sets the risk appetite, a broad statement about the entity as a whole: here, moderate risk in pursuit of revenue growth. Management translates the appetite into tolerances, specific and measurable limits on variation around individual objectives, such as the 30% cap on variable-rate debt. Risk capacity, the \$40,000,000 loss Kodiak could absorb, is the outer boundary that both must stay within.
+
+</MultipleChoice>
+
 ---
 
 ## The COSO ERM Framework (2017) {/* #the-coso-erm-framework-2017 */}
@@ -43,6 +60,23 @@ Risk appetite and tolerance work at different levels. The board sets the **risk 
 The Committee of Sponsoring Organizations of the Treadway Commission (COSO) published *Enterprise Risk Management: Integrating with Strategy and Performance* in 2017. Its central message is in the title. Risk is managed as part of setting and carrying out strategy, not as a separate compliance exercise. The framework's purpose is to help an organization create, preserve, and realize value by considering risk when it chooses a strategy and when it measures performance. COSO accordingly defines ERM as "the culture, capabilities, and practices, integrated with strategy-setting and its performance, that organizations rely on to manage risk in creating, preserving, and realizing value." ERM is not a department or a checklist; it is how the whole organization makes decisions. (COSO's separate *Internal Control* framework addresses the narrower subject of internal control over operations, reporting, and compliance.)
 
 COSO lists the benefits an organization can expect: a wider range of opportunities, risks identified and managed entity-wide, more positive outcomes with fewer negative surprises, less variability in performance, better deployment of resources, and greater resilience (the ability to anticipate and respond to change).
+
+<MultipleChoice>
+
+Polar Inc.'s board asks its new chief risk officer to describe enterprise risk management (ERM) as COSO's framework *Enterprise Risk Management: Integrating with Strategy and Performance* defines it. Which of the following descriptions should the chief risk officer give?
+
+- A compliance function that checks business plans after they are adopted
+  > COSO says ERM is not a department or a checklist. Risk is considered when the strategy is chosen and as it is carried out, not reviewed afterward.
+- [o] Practices integrated with strategy and performance to create value
+  > COSO defines ERM as the culture, capabilities, and practices, integrated with strategy-setting and its performance, that organizations rely on to manage risk in creating, preserving, and realizing value.
+- A system of internal control over operations, reporting, and compliance
+  > This is the subject of COSO's separate *Internal Control* framework, which addresses a narrower subject than ERM.
+- A process for removing the risks that threaten the entity's objectives
+  > The aim is to keep risk within limits the entity has chosen, not to remove it, which would mean doing nothing. COSO's definition of risk also includes positive effects.
+
+The framework's central message is in its title: risk is managed as part of setting and carrying out strategy, not as a separate compliance exercise. ERM is how the whole organization makes decisions, and its purpose is to help the entity create, preserve, and realize value. COSO's *Internal Control* framework covers the narrower subject of internal control, and no framework aims to eliminate risk, since every strategy carries some.
+
+</MultipleChoice>
 
 ### Five Components and Twenty Principles {/* #five-components-and-twenty-principles */}
 
@@ -56,6 +90,23 @@ The framework has five interrelated components, supported by 20 principles. You 
 | **Review and Revision** | Whether the approach is still working | 15-17: assessing substantial change, reviewing risk and performance, pursuing improvement in ERM |
 | **Information, Communication, and Reporting** | Whether the right people get the right risk information | 18-20: leveraging information and technology, communicating risk information, reporting on risk, culture, and performance |
 
+<MultipleChoice>
+
+Panda Industries' board forms a risk committee to oversee enterprise risk management, and management adopts a code of conduct that states the company's core values and the behavior it expects from employees. Under the COSO ERM framework, to which component do these actions belong?
+
+- [o] Governance and Culture
+  > Board risk oversight, the desired culture, and commitment to core values are principles 1, 3, and 4, all part of Governance and Culture.
+- Strategy and Objective-Setting
+  > This component analyzes the business context, defines risk appetite, and formulates business objectives. Board oversight and core values set the tone for all of that from Governance and Culture.
+- Performance
+  > This component identifies, assesses, prioritizes, and responds to specific risks. Forming an oversight committee and stating values do not assess any risk.
+- Information, Communication, and Reporting
+  > A code of conduct must be communicated, but stating core values is a Governance and Culture principle. This component covers information systems, communicating risk information, and reporting on risk.
+
+The framework's five components are supported by 20 principles. Governance and Culture (principles 1-5) covers board risk oversight, operating structures, the desired culture, commitment to core values, and attracting, developing, and retaining capable individuals. Panda's risk committee is board oversight, and its code of conduct states its core values and desired behavior, so both belong to this component.
+
+</MultipleChoice>
+
 ### Identifying and Assessing Risks {/* #identifying-and-assessing-risks */}
 
 Within the Performance component, management first identifies the events that could affect its objectives, using techniques such as brainstorming, scenario analysis, process flow analysis, and industry benchmarking. It then assesses each risk's severity on two dimensions: **likelihood** (how probable the event is) and **impact** (how much it would matter). A **heat map** plots the two to show where attention is needed most:
@@ -67,6 +118,56 @@ Within the Performance component, management first identifies the events that co
 | **Low Likelihood** | Low | Low | Monitor |
 
 The framework also asks for a **portfolio view**: looking at risks together, because several moderate risks that move together can add up to more than the entity's appetite.
+
+<MultipleChoice>
+
+Grizzly Industries' risk team rates the likelihood and the impact of each risk as low, medium, or high and plots them on a heat map to set priorities. Which of the following risks should the team rate as the most severe?
+
+- A strike at a supplier, rated high likelihood and low impact
+  > A likely event that would matter little is worth monitoring, but likelihood is only one of the two dimensions. Its low impact keeps its severity low.
+- A flood at the main plant, rated low likelihood and high impact
+  > A high impact alone does not make a risk the most severe. Its low likelihood puts it in the same band as the supplier strike.
+- [o] A product recall, rated medium likelihood and high impact
+  > This risk is at least medium on both dimensions and high on one, which places it in the significant band of the heat map, above the other three.
+- A departure of key staff, rated medium likelihood and medium impact
+  > This risk is in the middle on both dimensions. The product recall is just as likely and would matter more, so it is more severe.
+
+COSO assesses a risk's severity on two dimensions, likelihood and impact, and a heat map combines them. A risk that is high on one dimension and low on the other, like the strike and the flood, falls in the monitor band, as does a risk that is medium on both. Medium likelihood with high impact is significant, so the product recall needs attention first. Only a risk that is high on both dimensions would rank as critical.
+
+</MultipleChoice>
+
+#### Prioritizing Risks {/* #prioritizing-risks */}
+
+Severity shows how large a risk is, but it does not settle which risk to deal with first. Two risks can land in the same cell of the heat map and still deserve different attention. COSO's principle 12 asks the organization to prioritize risks using criteria it agrees on in advance, and the framework suggests five:
+
+| Criterion | What it considers |
+|---|---|
+| **Adaptability** | The entity's capacity to adapt and respond to the risk |
+| **Complexity** | The scope and nature of the risk to the entity's success |
+| **Velocity** | The speed at which the risk affects the entity |
+| **Persistence** | How long the risk affects the entity |
+| **Recovery** | The entity's capacity to return to tolerance |
+
+Velocity and persistence are both about time: how fast the effect arrives and how long it lasts. Recovery is different. It asks whether the entity can get back within tolerance at all, and COSO counts the time that takes as part of persistence, not recovery.
+
+**Example (Panda Industries):** Panda's heat map rates two risks as significant: a gradual shift in customer taste toward lighter tents, and a ransomware attack on its order system. The attack would stop orders within hours, so its velocity is high, and Panda would have no time to react once it began. The shift in taste would build over several years, giving Panda time to adapt its product line. Panda ranks the attack first and funds its response, offline backups and staff training, before it commissions new tent designs. The ranked list then guides the choice of responses, the next step in the Performance component.
+
+<MultipleChoice>
+
+Grizzly Industries' risk team rates two risks as equally likely. Each would halt production at its main plant at once and cost about the same in the first month, and either way Grizzly would shift what work it could to its second plant. A fire would keep the main plant closed for a year while it is rebuilt. A strike at a key supplier would end within a few weeks. Grizzly could return to normal output after either event. The team ranks the fire first. Which COSO prioritization criterion best explains the ranking?
+
+- Velocity
+  > Velocity is the speed at which a risk affects the entity. Both events would halt production at once, so velocity does not separate them.
+- [o] Persistence
+  > Persistence is how long a risk affects the entity. The fire's effect would last a year and the strike's a few weeks, which is the only real difference between them.
+- Recovery
+  > Recovery is the entity's capacity to return to tolerance at all. Grizzly could recover from either event, and COSO counts the time recovery takes as part of persistence.
+- Adaptability
+  > Adaptability is the entity's capacity to adapt and respond to a risk. Grizzly would respond to either event the same way, by shifting work to its second plant.
+
+COSO's principle 12 prioritizes risks using agreed criteria: adaptability, complexity, velocity, persistence, and recovery. The facts make Grizzly's two risks equal in likelihood, first-month cost, speed of onset, the response available, and Grizzly's ability to recover. They differ only in how long the effect lasts, a year against a few weeks, which is persistence.
+
+</MultipleChoice>
 
 ### Risk Responses {/* #risk-responses */}
 
@@ -96,6 +197,70 @@ Kodiak Partners has agreed to pay a Canadian supplier 5,000,000 Canadian dollars
   > The forward contract transfers the currency risk to the bank, which takes the other side of the exchange. COSO lists hedging, along with insurance and outsourcing, as ways to share a risk.
 
 COSO's ERM framework names five risk responses: accept, avoid, pursue, reduce, and share. Kodiak keeps the purchase but passes the effect of currency movements to a counterparty, which is sharing. The risk does not disappear: the bank bears it, and Kodiak gives up any gain if the Canadian dollar falls. What remains is the residual risk, which the hedge brings back within Kodiak's tolerance.
+
+</MultipleChoice>
+
+#### Weighing the Costs and Benefits of a Response {/* #weighing-the-costs-and-benefits-of-a-response */}
+
+Every response has a cost. COSO lists the factors management weighs when it selects a response, among them the risk's severity, the entity's risk appetite, and the response's costs and benefits, which should be in proportion to the severity of the risk. The aim is a residual risk within the entity's appetite, at a sensible cost. A first way to compare responses in numbers is the **expected loss**: likelihood × impact. Add each response's annual cost to the expected loss that remains after it, and compare the total with the expected loss of accepting the risk.
+
+**Example (Bear Co.):** Bear estimates a 10% chance each year that a data breach will cost it \$2,000,000, an expected loss of \$200,000. Security upgrades costing \$70,000 a year would cut the likelihood to 4%. Cyber insurance would cost \$230,000 a year and pay any loss above a \$100,000 deductible.
+
+| Response | Annual cost | Expected loss retained | Total expected cost | Largest possible loss |
+|---|---:|---:|---:|---:|
+| Accept | \$0 | \$200,000 | \$200,000 | \$2,000,000 |
+| Reduce (upgrades) | 70,000 | 80,000 | 150,000 | 2,000,000 |
+| Share (insurance) | 230,000 | 10,000 | 240,000 | 100,000 |
+
+The upgrades have the lowest expected cost. The insurance costs more than accepting the risk, which is normal: the premium must cover the insurer's expected payouts, \$190,000 here (10% × \$1,900,000), plus its own costs and profit. But expected cost is not the whole test. After the upgrades, Bear still faces a 4% chance of a \$2,000,000 loss. If its tolerance for any single loss is \$500,000, only a response that caps the loss, such as the insurance, brings the residual risk within it. In practice Bear might combine the two, since an insurer charges less to cover a company with stronger security.
+
+<MultipleChoice>
+
+Polar Inc. estimates a 5% chance each year that a flood at its main warehouse will cause a loss of \$4,000,000. Flood barriers would cost \$60,000 a year and cut the likelihood to 2%. The warehouse holds about \$6,000,000 of inventory, and Polar's risk capacity is \$40,000,000. Compared with accepting the risk, by how much would the barriers reduce Polar's total expected annual cost of the flood risk?
+
+- [o] \$60,000
+  > Accepting the risk has an expected cost of \$200,000 a year (5% × \$4,000,000). With the barriers, the expected loss falls to \$80,000, and adding their \$60,000 cost gives \$140,000.
+- \$80,000
+  > This is the expected loss that remains with the barriers, 2% × \$4,000,000. The saving compares the total expected cost with and without the barriers.
+- \$120,000
+  > This is the drop in the expected loss, from \$200,000 to \$80,000, but it leaves out the \$60,000 a year the barriers cost.
+- \$140,000
+  > This is the total expected cost with the barriers, their \$60,000 cost plus the \$80,000 expected loss that remains. The saving is its difference from the \$200,000 of accepting the risk.
+
+The expected loss is likelihood × impact. Accepting the risk costs 5% × \$4,000,000 = \$200,000 a year on average. Reducing it with the barriers costs \$60,000 + 2% × \$4,000,000 = \$140,000, a saving of \$60,000, so the barriers pass the cost-benefit test. The inventory value and the risk capacity do not enter the calculation, though Polar should still check that a \$4,000,000 loss, still possible at 2%, is within its tolerance.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners estimates a 10% chance each year of a product liability claim of \$3,000,000. Its board's tolerance is that no single loss may exceed \$1,000,000. Kodiak is considering four responses:
+
+| Response | Annual cost | Effect |
+|---|---:|---|
+| Accept the risk | \$0 | None |
+| Quality program | 100,000 | Cuts the likelihood to 5% |
+| Liability insurance | 340,000 | Pays any loss above a \$250,000 deductible |
+| Drop the product line | 500,000 | Removes the risk; the cost is lost contribution margin |
+
+Under the COSO ERM framework, which response should Kodiak choose?
+
+- Accept the risk and absorb any claims
+  > Accepting has an expected cost of \$300,000 a year (10% × \$3,000,000), but it leaves a possible \$3,000,000 loss, three times the tolerance.
+- Reduce the risk with the quality program
+  > This has the lowest expected cost, \$250,000 (\$100,000 plus 5% × \$3,000,000), but a \$3,000,000 claim is still possible, outside the \$1,000,000 tolerance.
+- [o] Share the risk by buying the insurance
+  > At an expected \$365,000 a year (\$340,000 plus 10% × \$250,000), it costs more than accepting, but it caps any loss at \$250,000, within tolerance, for less than dropping the line.
+- Avoid the risk by dropping the product line
+  > This also keeps every loss within tolerance, but it gives up \$500,000 a year, more than the insurance's expected cost of \$365,000.
+
+| Response | Total expected cost | Largest possible loss |
+|---|---:|---:|
+| Accept | \$300,000 | \$3,000,000 |
+| Reduce | 250,000 | 3,000,000 |
+| Share | 365,000 | 250,000 |
+| Avoid | 500,000 | 0 |
+
+COSO weighs a response's costs and benefits, but the response must also bring the residual risk within the entity's appetite and tolerance. Only the insurance and dropping the line keep any single loss at or below \$1,000,000, and the insurance is the cheaper of the two. The quality program has the lowest expected cost, but it leaves a claim three times the tolerance possible.
 
 </MultipleChoice>
 
@@ -150,6 +315,23 @@ Market risk is the risk of loss from changes in market prices, such as commodity
 
 **Example (Grizzly Industries):** Grizzly Industries uses 50,000 barrels of crude oil a quarter. To protect against rising prices, it buys futures contracts at \$75 a barrel. If the spot price rises to \$85, the hedge saves \$10 a barrel, or \$500,000. If the price falls to \$70, Grizzly effectively pays \$5 a barrel more than the market price. Either way, it has locked in a cost of \$75.
 
+<MultipleChoice>
+
+Panda Industries expects to buy 100,000 barrels of crude oil next quarter. To protect against rising prices, it buys futures contracts for 60,000 barrels at \$70 a barrel, on a day when the spot price is \$68. When Panda buys the oil, the spot price is \$80, and Panda settles the futures contracts at that price. What is Panda's net cost for the 100,000 barrels, after the gain or loss on the futures?
+
+- \$7,000,000
+  > This treats all 100,000 barrels as hedged at \$70. Only 60,000 barrels are covered, so the other 40,000 cost the \$80 spot price.
+- [o] \$7,400,000
+  > Panda pays \$8,000,000 at the spot price and gains \$600,000 on the futures (60,000 barrels × \$10), the same as paying \$70 for 60,000 barrels and \$80 for the rest.
+- \$8,000,000
+  > This is the cost at the spot price, without the \$600,000 gain on the futures that offsets the higher price.
+- \$8,600,000
+  > This treats the futures as a loss when prices rise. Panda agreed to buy at \$70, so a rise to \$80 makes the contracts worth \$10 a barrel to it.
+
+Panda buys all 100,000 barrels at the \$80 spot price, \$8,000,000. Its futures contracts let it buy 60,000 barrels at \$70 when the market is at \$80, a gain of \$10 × 60,000 = \$600,000, so its net cost is \$7,400,000. Put another way, the hedged 60,000 barrels cost \$70 each (\$4,200,000) and the unhedged 40,000 cost \$80 each (\$3,200,000). The \$68 spot price on the day Panda bought the futures does not enter the calculation: the hedge locks in the futures price, not the spot price at that time.
+
+</MultipleChoice>
+
 ### Interest Rate Risk {/* #interest-rate-risk */}
 
 Interest rate risk is the risk that rate changes will raise borrowing costs (on variable-rate debt) or change the fair value of fixed-rate instruments.
@@ -195,6 +377,61 @@ The net cost is 5.50% × \$6,000,000 = \$330,000. Whatever SOFR does, Polar now 
 
 </MultipleChoice>
 
+#### Interest Rate Caps and Collars {/* #interest-rate-caps-and-collars */}
+
+A swap fixes the borrower's rate, so the borrower gives up the benefit if rates fall. An **interest rate cap** is an option on a rate. The borrower pays a premium, and for each period in which the reference rate (here SOFR) is above the cap rate, the seller pays the borrower the difference times the notional amount. The borrower keeps the benefit of falling rates and has a ceiling on its cost. An **interest rate floor** is the mirror image: its holder is paid whenever the reference rate is below the floor rate. A borrower that buys a cap and sells a floor has a **collar**. The premium it receives for the floor pays for part or all of the cap (a zero-cost collar when the two premiums are equal), but the borrower gives up the benefit of rates below the floor, because it must pay the floor's buyer the shortfall.
+
+**Example (Bear Co.):** Return to Bear's \$10,000,000 loan at SOFR + 2%. Instead of the swap, Bear could buy a one-year cap at 5% for a premium of \$60,000 (0.6%), or enter a zero-cost collar, buying the 5% cap and selling a 3% floor. Its all-in cost at three levels of SOFR:
+
+| SOFR | Unhedged | Swap | Cap at 5% | Collar (3% to 5%) |
+|---|---:|---:|---:|---:|
+| 2% | 4.0% | 7.0% | 4.6% | 5.0% |
+| 4% | 6.0% | 7.0% | 6.6% | 6.0% |
+| 6% | 8.0% | 7.0% | 7.6% | 7.0% |
+
+With SOFR at 6%, the cap pays Bear 1% (\$100,000), so Bear pays 8% on the loan, less 1%, plus the 0.6% premium: 7.6%. With SOFR at 2%, the cap pays nothing, but under the collar Bear must pay the floor's buyer 1% (3% - 2%), which brings its cost to 5%. The cap costs a premium and keeps all of the benefit of falling rates; the collar costs nothing up front and keeps the benefit only down to the floor. As with swaps, add every rate the borrower pays, including the premium, and subtract every rate it receives.
+
+<MultipleChoice>
+
+Polar Inc. has an \$8,000,000 loan at SOFR plus 1.5%, with the rate reset and interest paid once a year. To limit its cost, Polar buys a one-year interest rate cap on an \$8,000,000 notional amount with a cap rate of 4.5%, paying a premium of \$40,000. SOFR is 4% when Polar buys the cap and turns out to be 6% for the year. What is Polar's net interest cost for the year, including the premium?
+
+- \$480,000
+  > This counts the cap's \$120,000 payment but leaves out the \$40,000 premium, which is part of the cost of the protection.
+- [o] \$520,000
+  > Polar pays 7.5% on the loan (\$600,000), receives 1.5% under the cap (\$120,000), and paid the \$40,000 premium, a net 6.5% of \$8,000,000.
+- \$640,000
+  > This adds the premium but leaves out the payment Polar receives. SOFR ends 1.5 percentage points above the cap rate, so the cap pays Polar \$120,000.
+- \$760,000
+  > This treats the cap payment as a cost to Polar. Polar bought the cap, so when SOFR rises above 4.5%, the seller pays Polar the difference.
+
+| Item | Rate | Amount |
+|---|---:|---:|
+| Loan interest (6% + 1.5%) | 7.5% | \$600,000 |
+| Received under the cap (6% - 4.5%) | (1.5%) | (120,000) |
+| Premium | 0.5% | 40,000 |
+| Net cost | 6.5% | \$520,000 |
+
+However high SOFR goes, the cap holds Polar's cost at no more than 4.5% + 1.5% + 0.5% = 6.5%, and if SOFR had fallen, Polar would have paid less. The 4% SOFR on the day Polar bought the cap does not enter the calculation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries has a \$5,000,000 loan at SOFR plus 2.5%. To limit its interest cost, it enters into a zero-cost collar on a \$5,000,000 notional amount: it buys an interest rate cap at 5.5% and sells an interest rate floor at 3.5%, and the two premiums offset. Both settle once a year, along with the loan's interest. If SOFR averages 2.5% for the year, what is Grizzly's net interest cost?
+
+- \$200,000
+  > This treats Grizzly as receiving the floor payment. Grizzly sold the floor, so when SOFR falls below 3.5%, Grizzly pays the floor's buyer the difference.
+- \$250,000
+  > This is the interest on the loan alone, as if Grizzly held only the cap. The floor it sold obliges it to pay 1% when SOFR is 2.5%.
+- [o] \$300,000
+  > Grizzly pays 5% on the loan (\$250,000) and 1% under the floor it sold (\$50,000), a net 6% of \$5,000,000.
+- \$400,000
+  > This applies the cap rate plus the spread, 5.5% + 2.5% = 8%. The cap pays only when SOFR is above 5.5%; at 2.5%, the floor is the side that matters.
+
+With SOFR at 2.5%, the loan costs 2.5% + 2.5% = 5%, or \$250,000. The cap pays nothing, and the floor Grizzly sold requires it to pay (3.5% - 2.5%) × \$5,000,000 = \$50,000. The net cost is \$300,000, or 6%, the floor rate plus the spread. The collar keeps Grizzly's cost between 6% and 8% whatever SOFR does, with no premium, but gives up the savings from SOFR below 3.5%.
+
+</MultipleChoice>
+
 ### Currency Risk {/* #currency-risk */}
 
 Currency risk arises when an entity has assets, liabilities, or expected cash flows in a foreign currency.
@@ -223,6 +460,23 @@ Grizzly Industries expects to receive €2,000,000 from a European customer in 9
   > This is the result of the forward contract at \$1.09. Grizzly chose the option, so the forward rate does not apply.
 
 An option to sell gives Grizzly the right, but not the obligation, to sell at \$1.08. With the spot rate at \$1.02, it exercises: €2,000,000 × \$1.08 = \$2,160,000, less the \$40,000 premium, nets \$2,120,000. In this outcome the forward contract would have done \$60,000 better. Had the euro risen above \$1.11, the option would have done better, because Grizzly could let it lapse, sell at the market rate, and keep the gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners sells about €10,000,000 of products a year to European customers, who pay in euros, and it buys all of its materials and services in U.S. dollars. Kodiak wants to reduce its exposure to a fall in the euro. Which of the following actions would create a natural hedge?
+
+- [o] Buying materials from European suppliers, payable in euros
+  > Euro costs offset part of the euro revenue: when the euro falls, both shrink in dollars. Matching revenues and expenses in the same currency is a natural hedge.
+- Entering into forward contracts with its bank to sell euros
+  > A forward contract locks in an exchange rate, but it is a derivative with a counterparty, not a hedge built from Kodiak's own operations.
+- Buying options that give it the right to sell euros at a set rate
+  > A currency option protects against a fall while keeping the upside, for a premium. It is a derivative, not a natural hedge.
+- Requiring its European customers to pay in U.S. dollars
+  > This moves the currency risk to the customers, who may buy less as a result, rather than offsetting euro inflows with euro outflows.
+
+A natural hedge matches revenues and expenses, or assets and liabilities, in the same foreign currency so that their changes in value offset. Buying materials in euros gives Kodiak euro outflows to set against its euro inflows. Forward contracts and options also reduce the exposure, but they use derivatives. Invoicing in dollars does not hedge the risk; it shifts it to the customers.
 
 </MultipleChoice>
 
@@ -277,6 +531,43 @@ SWOT sorts factors on two dimensions: internal or external, and favorable or unf
 
 </MultipleChoice>
 
+### From SWOT to Strategy: The TOWS Matrix {/* #from-swot-to-strategy-the-tows-matrix */}
+
+A SWOT list describes the situation; it does not yet say what to do. To turn it into options, analysts pair the internal factors with the external ones in a **TOWS matrix** (SWOT read backward), which produces four kinds of strategy:
+
+| | Opportunities | Threats |
+|---|---|---|
+| **Strengths** | **SO:** use strengths to pursue opportunities | **ST:** use strengths to counter threats |
+| **Weaknesses** | **WO:** use opportunities to overcome weaknesses | **WT:** limit weaknesses and avoid threats |
+
+SO strategies are usually the most attractive, because they build on what the entity does well where its market is moving in its favor. WT strategies are defensive: retrenching, partnering, or exiting where a weakness meets a threat.
+
+Sloth Security's analysis yields one option in each cell:
+
+- **SO:** Bid for government contracts with its proprietary threat-detection software, in a market where few competitors hold the required federal authorizations.
+- **WO:** Partner with an experienced government contractor, using the growing market to gain the procurement know-how it lacks.
+- **ST:** Use its 95% client retention to sign its commercial clients to multiyear contracts before the large defense contractors arrive.
+- **WT:** Cross-train staff to reduce its dependence on three key engineers, whom the large contractors entering the market could hire away.
+
+An exam question may describe one option and ask which kind it is, or ask which option best fits the factors. Identify the internal factor and the external factor the option uses; together they name the cell.
+
+<MultipleChoice>
+
+Panda Industries' SWOT analysis finds that it has the lowest production costs in its industry and a strong brand, but a small distribution network in Canada. Online sales of outdoor gear are growing, and a large competitor has announced deep price cuts to win market share. Panda decides to match the competitor's price cuts, relying on its cost advantage to stay profitable. In a TOWS matrix, what type of strategy has Panda chosen?
+
+- A strength-opportunity (SO) strategy
+  > The competitor's price cuts are an external development that works against Panda, a threat, not an opportunity. Growing online sales would be the opportunity.
+- A weakness-opportunity (WO) strategy
+  > Panda's low production costs are a strength. A WO strategy would use an opportunity, such as online sales, to fix a weakness, such as the small Canadian network.
+- A weakness-threat (WT) strategy
+  > WT strategies are defensive moves that limit a weakness while avoiding a threat. Panda is meeting the threat head-on with one of its strengths.
+- [o] A strength-threat (ST) strategy
+  > Panda uses an internal strength, its low costs, to counter an external threat, the competitor's price cuts.
+
+A TOWS matrix pairs internal factors (strengths and weaknesses) with external ones (opportunities and threats). Panda's industry-low costs are a strength, and a large competitor's price cuts are a threat, so using the first to withstand the second is a strength-threat (ST) strategy. The brand, the Canadian network, and online sales are factors this strategy does not use.
+
+</MultipleChoice>
+
 ---
 
 ## Impact of Transactions on Key Performance Measures {/* #impact-of-transactions-on-key-performance-measures */}
@@ -317,5 +608,178 @@ Polar Inc. has total assets of \$8,000,000, total liabilities of \$3,000,000, eq
   > This divides the original \$600,000 of net income by the smaller equity. The cash used for the repurchase was earning interest, so net income falls too.
 
 Apply the transaction to every affected account. The repurchase removes \$1,000,000 of cash and \$1,000,000 of equity, leaving equity of \$4,000,000. It also removes the interest that cash earned: \$40,000 before tax, or \$30,000 after tax, so net income falls to \$570,000. ROE rises from 12.00% (\$600,000 ÷ \$5,000,000) to 14.25%, because the cash earned only 3% after tax, far less than the 12% return on equity. ROA rises too, from 7.5% to about 8.1% (\$570,000 ÷ \$7,000,000), because the idle cash earned less than the other assets. The cost is liquidity: Polar's current ratio falls, and it has less cash to absorb a bad quarter.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries has current assets of \$2,400,000, current liabilities of \$1,200,000, total liabilities of \$3,000,000, and equity of \$4,000,000. It proposes to issue \$1,000,000 of five-year notes at 7%, with no principal due within the next year, and to use \$600,000 of the proceeds to pay accounts payable, keeping the rest as cash. Its income tax rate is 25%. What would Grizzly's current ratio be immediately after the transaction?
+
+- 1.75
+  > This classifies the new notes as current liabilities. No principal is due within a year, so the notes are long-term debt.
+- 2.83
+  > This adds the \$1,000,000 of proceeds to current assets but leaves out the payment to suppliers, which lowers both cash and accounts payable by \$600,000.
+- 3.00
+  > This records the payment of accounts payable but not the \$1,000,000 of cash the notes bring in.
+- [o] 4.67
+  > Current assets become \$2,800,000 (\$2,400,000 + \$1,000,000 - \$600,000) and current liabilities \$600,000 (\$1,200,000 - \$600,000): \$2,800,000 ÷ \$600,000 = 4.67.
+
+Apply the transaction to every affected account. The notes add \$1,000,000 of cash and \$1,000,000 of long-term debt, and paying suppliers removes \$600,000 of cash and \$600,000 of accounts payable. Current assets are then \$2,800,000 and current liabilities \$600,000, so the current ratio rises from 2.00 to 4.67, and working capital rises by the \$1,000,000 borrowed long term, to \$2,200,000. The added liquidity has a price: total liabilities rise to \$3,400,000, so debt-to-equity rises from 0.75 to 0.85, and the \$70,000 of annual interest, \$52,500 after tax, lowers net income.
+
+</MultipleChoice>
+
+### Earnings per Share After a Debt-Financed Buyback {/* #earnings-per-share-after-a-debt-financed-buyback */}
+
+The worked example said Bear's EPS would likely rise. Whether it does turns on a comparison like the one for ROE. Borrowing to buy back stock lowers net income by the after-tax interest and lowers the shares outstanding by the shares bought. EPS rises when the after-tax interest rate is below the **earnings yield** on the shares bought, EPS divided by the price paid (the inverse of the price-earnings ratio), and falls when it is above.
+
+**Example (Bear Co.):** Suppose Bear has 150,000 shares outstanding, so its EPS is \$3.00 (\$450,000 ÷ 150,000), and the shares trade at \$40, an earnings yield of 7.5%. The \$1,000,000 raised buys 25,000 shares.
+
+| | Before | After |
+|---|---:|---:|
+| Net income | \$450,000 | \$405,000 |
+| Shares outstanding | 150,000 | 125,000 |
+| EPS | \$3.00 | \$3.24 |
+
+The bonds cost 4.5% after tax, below the 7.5% earnings yield, so EPS rises by 8%. If Bear's shares traded at \$80 instead, an earnings yield of 3.75%, the same \$1,000,000 would buy only 12,500 shares, and EPS would fall to \$2.95 (\$405,000 ÷ 137,500). Higher EPS does not by itself make shareholders better off: the added leverage makes each share riskier, as the jump in debt-to-equity shows. These figures assume the buyback happens at the start of the year. Reported EPS uses the weighted-average shares outstanding, so a buyback during the year counts the retired shares for the part of the year they were outstanding.
+
+<MultipleChoice>
+
+Grizzly Industries has net income of \$1,200,000 and 400,000 common shares outstanding, which trade at \$40 a share. Its debt-to-equity ratio is 0.60. It proposes to issue \$2,000,000 of bonds at par at 8% at the start of the year and use the proceeds to repurchase its own shares at the market price. Its income tax rate is 25%. If nothing else changes, what would Grizzly's EPS be for the year after the transaction?
+
+- \$2.70
+  > This lowers net income by the after-tax interest but divides by the original 400,000 shares. The \$2,000,000 retires 50,000 shares.
+- \$2.97
+  > This subtracts the \$160,000 of interest before tax. Interest is deductible, so net income falls by only \$120,000.
+- [o] \$3.09
+  > Net income falls by the after-tax interest, \$2,000,000 × 8% × (1 - 25%) = \$120,000, to \$1,080,000, and the shares fall to 350,000: \$1,080,000 ÷ 350,000 = \$3.09.
+- \$3.43
+  > This divides the original \$1,200,000 of net income by the smaller share count. The new bonds add \$120,000 of after-tax interest.
+
+At \$40 a share, \$2,000,000 buys 50,000 shares, leaving 350,000. Net income falls by \$160,000 × (1 - 25%) = \$120,000, to \$1,080,000, so EPS rises from \$3.00 to \$3.09. The rule predicts the direction: the bonds cost 6% after tax, below the 7.5% earnings yield (\$3.00 ÷ \$40). The debt-to-equity ratio, which will rise, does not enter the calculation.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Polar Inc. buys a key component from a single supplier. Before taking any action, management estimates a 10% chance each year that a disruption at the supplier would halt Polar's production. Polar then qualifies a second supplier, which lowers the chance to 3%. Polar's CFO has also set a limit that no supply disruption may halt production for more than five days. Under the COSO ERM framework, what is the 3% chance that remains?
+
+- [o] Residual risk
+  > Residual risk is the risk that remains after management's response, here the 3% chance left after Polar adds a second supplier.
+- Inherent risk
+  > Inherent risk is the risk before management acts to change its likelihood or impact: the 10% chance with a single supplier.
+- Tolerance
+  > Tolerance is the acceptable range of variation around an objective, such as the CFO's five-day limit. It is a limit management sets, not the exposure that remains.
+- Risk appetite
+  > Risk appetite is the board's broad statement of the types and amount of risk the entity will accept. It does not measure a specific remaining exposure.
+
+Inherent risk is the 10% chance before Polar acts. Adding a second supplier is a reduce response, because it lowers the likelihood of the event, and the 3% chance that remains is residual risk. Management then compares the residual risk with its tolerance, here the five-day limit, to decide whether a further response is needed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries acquires a competitor, doubling its size. Over the following months, Grizzly's risk committee considers whether the acquisition, a substantial change, affects its strategy and the way it manages risk, reviews how well its enterprise risk management practices worked during the year, and recommends improvements. Under the COSO ERM framework, to which component does this work belong?
+
+- Strategy and Objective-Setting
+  > This component analyzes the business context, defines risk appetite, and evaluates strategies before one is chosen. Checking afterward whether a change affects the strategy and whether ERM still works is a later step.
+- Performance
+  > This component identifies, assesses, prioritizes, and responds to specific risks. The committee is reviewing the ERM process as a whole, not assessing an individual risk.
+- [o] Review and Revision
+  > Assessing substantial change, reviewing risk and performance, and pursuing improvement in ERM are principles 15-17, the Review and Revision component.
+- Information, Communication, and Reporting
+  > This component covers the systems and channels that carry risk information and the reports on risk, culture, and performance. The committee may report its findings, but the review itself belongs elsewhere.
+
+The Review and Revision component asks whether enterprise risk management is still working. Principle 15 assesses substantial change, and an acquisition that doubles Grizzly's size is one; principle 16 reviews risk and performance; and principle 17 pursues improvement in ERM. All three describe the committee's work.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries runs a fabric dyeing plant, which uses large amounts of water, in a region with chronic water shortages. After assessing the risk, Panda closes the plant and moves the dyeing work to its plants in regions with ample water. Its competitors in the region have installed water recycling equipment instead. How should Panda classify the water risk among environmental, social, and governance (ESG) risks, and which COSO risk response has it chosen, respectively?
+
+- Environmental; reduce
+  > Reducing would keep the plant and lower the risk's likelihood or impact, as the competitors' water recycling does. Panda left the region instead.
+- [o] Environmental; avoid
+  > Water scarcity is an environmental risk, and closing the plant exits the activity that creates the exposure, which is avoidance.
+- Social; avoid
+  > The response is right, but water scarcity is an environmental risk. Social risks include labor practices, data privacy, and community relations.
+- Environmental; share
+  > Sharing transfers part of a risk to another party, as insurance or hedging does. Panda removed the exposure rather than passing it on.
+
+The COSO and WBCSD guidance brings ESG risks into the same ERM process as other risks, with the same five responses. Water scarcity is an environmental risk. Avoiding a risk means exiting the activity that creates it, which is what closing the plant does; installing water recycling, as Panda's competitors did, would have been a reduce response.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners produces crude oil and expects to sell 40,000 barrels next quarter at the market price. To protect against falling prices, it sells futures contracts for 40,000 barrels at \$72 a barrel, on a day when the spot price is \$68. When Kodiak sells its oil, the spot price is \$65, and it settles the futures contracts at that price. What are Kodiak's net proceeds for the 40,000 barrels, after the gain or loss on the futures?
+
+- \$2,320,000
+  > This treats the futures as a loss when prices fall. Kodiak agreed to sell at \$72, so a fall to \$65 makes the contracts worth \$7 a barrel to it.
+- \$2,600,000
+  > This is the proceeds at the \$65 spot price, without the \$280,000 gain on the futures that offsets the lower price.
+- \$2,720,000
+  > This locks in the \$68 spot price on the day Kodiak sold the futures. The hedge locks in the futures price, \$72.
+- [o] \$2,880,000
+  > Kodiak sells its oil for \$2,600,000 and gains \$280,000 on the futures (40,000 barrels × \$7), the same as selling at \$72.
+
+A producer that fears falling prices hedges by selling futures, the reverse of a buyer's hedge against rising prices. Kodiak sells 40,000 barrels at the \$65 spot price for \$2,600,000. Its futures let it sell at \$72 when the market is at \$65, a gain of \$7 × 40,000 = \$280,000, so it nets \$2,880,000, or \$72 a barrel. Had prices risen instead, the loss on the futures would have offset the higher sales price, leaving the same \$72.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. owes a European supplier €1,000,000, payable in 90 days. To protect against a stronger euro, it buys an option to buy €1,000,000 at \$1.10 per euro in 90 days and pays a premium of \$0.02 per euro. A 90-day forward contract at \$1.11 was also available, but Bear chose the option. When the payable is due, the spot rate is \$1.06. What is Bear's total cost, in dollars, of settling the payable, including the premium?
+
+- \$1,060,000
+  > This buys the euros at the \$1.06 spot rate but leaves out the \$20,000 premium, which is part of the option's cost.
+- [o] \$1,080,000
+  > Bear lets the option lapse and buys euros at the \$1.06 spot rate for \$1,060,000, and it has already paid the \$20,000 premium.
+- \$1,110,000
+  > This is the cost under the forward contract at \$1.11. Bear chose the option, so the forward rate does not apply.
+- \$1,120,000
+  > This exercises the option at \$1.10 and adds the premium. Bear has the right, not the obligation, to buy at \$1.10, and the market rate is lower.
+
+An option to buy sets a ceiling on what Bear pays while keeping the benefit if the euro falls. With the euro at \$1.06, buying at the market is cheaper than exercising at \$1.10, so Bear lets the option lapse: €1,000,000 × \$1.06 = \$1,060,000, plus the \$20,000 premium (€1,000,000 × \$0.02), is \$1,080,000. The forward would have cost \$1,110,000. Had the euro ended above \$1.09, the forward would have been cheaper, and the most the option can cost is \$1,120,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. learns that a new government subsidy will sharply raise demand for electric snowmobiles, a product it does not yet make. Polar's board decides to enter the market quickly with a large investment, judging that the added risk is within its risk appetite. How should Polar classify the subsidy in its SWOT analysis, and which COSO risk response has the board chosen, respectively?
+
+- [o] Opportunity; pursue
+  > The subsidy is an external development in Polar's favor, an opportunity, and accepting more risk to achieve better performance is the pursue response.
+- Opportunity; accept
+  > The subsidy is an opportunity, but accepting a risk means taking no action because it is within appetite. Polar is acting to take on more risk.
+- Opportunity; share
+  > Sharing transfers part of a risk to another party, as insurance or hedging does. Polar is taking on the new market's risk itself.
+- Strength; pursue
+  > Strengths are internal. A government subsidy comes from Polar's environment, so it is an opportunity.
+
+SWOT sorts factors as internal or external and favorable or unfavorable; a subsidy that raises demand is external and favorable, so it is an opportunity. COSO's five responses include pursue, accepting more risk to achieve better performance, which describes a large, quick investment in a new market judged to be within appetite. A TOWS analysis would go on to ask which of Polar's strengths it can bring to the opportunity.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries has current assets of \$6,000,000, current liabilities of \$4,000,000, and equity of \$10,000,000. Expecting a cash squeeze, it draws \$2,000,000 on its revolving credit facility, classified as a current liability, and holds the cash as a reserve. What is the effect of the draw on Grizzly's working capital and its current ratio, respectively?
+
+- Increase; increase
+  > This treats the draw as long-term debt, which would add to current assets without adding to current liabilities. Grizzly's draw is a current liability.
+- No effect; increase
+  > Equal additions to current assets and current liabilities raise a ratio only when it is below 1.0. Grizzly's current ratio is 1.50, so it falls.
+- No effect; no effect
+  > Working capital does not change, but a ratio does when equal amounts are added to its numerator and denominator, unless it is exactly 1.0.
+- [o] No effect; decrease
+  > Current assets rise to \$8,000,000 and current liabilities to \$6,000,000, so working capital stays at \$2,000,000 and the current ratio falls from 1.50 to 1.33.
+
+Apply the transaction to every affected account. The draw adds \$2,000,000 of cash and \$2,000,000 of current liabilities, so working capital stays at \$2,000,000 while the current ratio falls from 1.50 to 1.33. The ratio looks weaker, yet the cash reserve is what lowers Grizzly's liquidity risk: a credit facility is one of the main defenses against being unable to meet obligations as they come due. The draw also adds interest cost and raises Grizzly's debt-to-equity ratio.
 
 </MultipleChoice>

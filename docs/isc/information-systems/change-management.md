@@ -84,6 +84,23 @@ The population a test starts from decides what it can find. Tickets list the cha
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+A new release of Panda Industries' billing application introduced an error in its discount calculation. Panda's developers need to see exactly which lines of source code changed between the last two releases and to restore the earlier version of that code. Which tool supports this most directly?
+
+- [o] A version control system
+  > Version control keeps every version of the source code, so developers can compare two versions line by line and reverse a change.
+- A change tracking and ticketing system
+  > A ticketing system records each change request, its approvals, and its status. It shows that the discount change was requested and approved, not which lines of code changed.
+- A test library
+  > A test library stores test cases, scripts, and results. It helps confirm that a fix works, but it holds no history of the code.
+- A build automation tool
+  > Build automation compiles, packages, and deploys code. It deploys whichever version it is given; keeping and comparing versions is the job of version control.
+
+Each change management tool has its own job. Ticketing systems track requests and approvals, version control keeps every version of the source code, test libraries store the tests used for regression and acceptance testing, build automation compiles and deploys, and monitoring tools watch the system after a change. Comparing two releases and reversing a change is what version control is for, and the release's rollback procedure sets out how the restored version goes back into production.
+
+</MultipleChoice>
+
 ---
 
 ## Environments {/* #environments */}
@@ -129,6 +146,23 @@ A controlled process separates writing a change from approving it and from movin
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc.'s developers want realistic data for testing changes to its payroll system. The database administrator copies the full production payroll database, including employees' Social Security numbers and bank account numbers, into the staging environment, where testers and several developers have access. Which control should Polar apply?
+
+- Restrict the staging copy to the testers and remove developers' access
+  > Fewer people would see the data, but the testers would still have Social Security and bank account numbers that testing does not need.
+- Refresh the staging copy every night so that it matches production
+  > A nightly refresh keeps the copy current but exposes even more real data. It does nothing to protect the sensitive fields.
+- Log every query that is run against the staging copy
+  > Logging records who looked at the data after the fact. It does not keep the numbers out of an environment that does not need them.
+- [o] Mask or anonymize the sensitive fields before the data is copied
+  > Production data should not be copied into a test environment unless it has been masked or anonymized. Masked records keep testing realistic while the real numbers stay in production.
+
+Keeping development, staging, and production separate is a control in its own right, and it extends to data. A staging environment is built for testing, and more people can reach it than can reach production, so production data should not be copied into it unless it has been masked or anonymized. Polar can still test with realistic data: masked records keep the format and volume of the real ones, with fictitious values in place of the Social Security and bank account numbers.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Testing {/* #types-of-testing */}
@@ -161,6 +195,48 @@ Testing moves from unit to integration to system to acceptance testing as its sc
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s developers have rewritten the sales tax module of its billing system and tested the module on its own. Next, the quality assurance team checks whether the module passes each invoice's tax amount correctly to the accounts receivable and general ledger modules. Which type of testing is the quality assurance team performing?
+
+- Unit testing
+  > Unit testing checks one component on its own, which the developers have already done. The team is now checking how components work together.
+- [o] Integration testing
+  > Integration testing confirms that components work correctly when combined, such as a tax amount passing from one module to the next.
+- System testing
+  > System testing checks the entire system against its specifications. This test focuses on the connections between three modules.
+- User acceptance testing
+  > Acceptance testing confirms that the system meets users' business requirements, usually as the last step before deployment. This test checks how modules pass data to each other.
+
+Testing widens in scope as a change moves toward production: unit testing checks one component, integration testing checks components working together, system testing checks the entire system against its specifications, and acceptance testing confirms that the system meets users' needs. A tax amount handed from the billing module to receivables and the ledger is a question of integration, because each module can work correctly alone and still pass the wrong figure to the next.
+
+</MultipleChoice>
+
+### Acceptance Criteria and User Sign-Off {/* #acceptance-criteria-and-user-sign-off */}
+
+Each level of testing has a natural owner. Developers run unit tests on their own code, a quality assurance (QA) or test team runs integration and system testing, and the users or the business owner of the system run acceptance testing, usually called **user acceptance testing (UAT)**. The owner matters most at the last step. Acceptance testing asks whether the change does what the business needs, and only the people who asked for the change can answer that. An IT employee who signs off on acceptance is grading IT's own work.
+
+UAT is measured against **acceptance criteria**: the conditions a change must meet, agreed with the business owner when the change is requested, before anyone builds it. Criteria set in advance keep the test honest, because criteria written afterward tend to describe whatever was built. When the tests pass, the business owner signs off that the criteria were met, and the sign-off and the test results are kept with the change ticket. That record is the evidence an auditor inspects when testing the acceptance criteria policy.
+
+**Example:** Grizzly Inc. asks for a change so that its billing system gives a 2% discount only on invoices paid within 10 days. When the request is approved, the billing manager writes the acceptance criteria in the ticket: an invoice paid on day 10 gets the discount, an invoice paid on day 11 does not, and the discount posts to the sales discounts account. After the QA team's system tests pass, the billing staff run those cases in staging, and the billing manager records the acceptance in the ticket.
+
+<MultipleChoice>
+
+Polar Inc.'s policy requires user acceptance testing before any change to its payroll application is promoted to production. For a change to the overtime calculation, the ticket shows that the developer wrote and passed unit tests, the QA team passed integration and system tests in staging, and the IT project manager ran the acceptance tests in staging and signed the acceptance, because the payroll staff were busy with year-end processing. Which weakness does this change show?
+
+- The acceptance tests were run in staging rather than in production
+  > Staging is the right place for acceptance tests, because it mirrors production without putting live payroll data at risk.
+- The system tests were finished before the acceptance tests began
+  > System testing normally comes before acceptance testing, which is usually the last step before deployment. The order was right.
+- The developer wrote and ran the unit tests on the change
+  > Unit testing is the developer's job. The independence that matters here comes at the later levels of testing, above all at acceptance.
+- [o] The acceptance was signed by IT rather than by payroll users
+  > Acceptance testing asks whether the change meets the business's needs, so the users or the business owner must perform and approve it. An IT project manager who signs off is grading IT's own work.
+
+Each level of testing has a natural owner: developers for unit tests, the QA team for integration and system tests, and the users or business owner for acceptance. Polar's change went through every level, in the right order and the right environment, but the last step was performed and approved by IT. The payroll department never confirmed that the new overtime calculation meets its acceptance criteria, so the policy's requirement of user acceptance was not met.
+
+</MultipleChoice>
+
 ---
 
 ## System Conversion Approaches {/* #system-conversion-approaches */}
@@ -190,6 +266,58 @@ Panda Industries is replacing the inventory system at its five plants. It instal
   > A pilot conversion puts the new system into use for one group or location first, then everywhere. The first plant was Panda's pilot.
 
 The four approaches differ in how much is exposed at once. A direct cutover switches everything at once, the riskiest approach. A parallel conversion runs both systems side by side, the safest and most expensive. A phased conversion introduces the system in stages, such as one module at a time, and a pilot conversion introduces it for one group or location first. Panda's approach is a pilot: problems surface at one plant, where they can be fixed before the other four depend on the system. The distinction to remember is that a pilot limits where the new system goes live, and a phased conversion limits which parts of it go live.
+
+</MultipleChoice>
+
+### Data Conversion Controls {/* #data-conversion-controls */}
+
+Whatever the approach, converting to a new system means moving data into it: master files such as customers, vendors, and employees, and the open balances and transactions the business still needs. Records lost, altered, or duplicated on the way in corrupt the new system from its first day, so the move needs controls of its own.
+
+Before the move, the old data is cleaned: duplicate and obsolete records are removed and known errors fixed, so problems are not carried over. During the move, the team compares control totals from the old system with the same totals computed in the new one, as with batch controls over any input. A **record count** that differs means records were dropped or duplicated. If the count agrees but the **dollar total** differs, amounts were altered. If both agree but a **hash total** differs (the sum of a field with no meaning as a total, such as customer numbers), identifying fields were changed. Before go-live, the business owners reconcile key balances, such as the old system's closing trial balance and subledger totals, to the new system's opening balances and sign off on the conversion. The old data is kept, read-only, so converted records can be checked later.
+
+The work does not end at go-live. A **post-implementation review**, held a few months later, asks whether the new system meets the objectives in its business case, whether its controls work as designed, and what the project can teach the next one.
+
+**Example:** Bear Co. converts 4,800 open receivable invoices totaling \$2,150,000. The new system shows 4,800 invoices totaling \$2,150,000, but the hash total of customer numbers differs. No invoice was lost and no amount changed, but some invoices now carry the wrong customer number, so Bear cannot sign off on the conversion until they are found and corrected.
+
+<MultipleChoice>
+
+Panda Industries is converting its open accounts payable to a new ERP system. Before go-live, the conversion team compares totals from the old and new systems:
+
+| Total | Old System | New System |
+|---|---:|---:|
+| Number of open invoices | 1,250 | 1,250 |
+| Dollar total of open invoices | \$3,480,000 | \$3,435,000 |
+| Hash total of vendor numbers | 9,876,540 | 9,876,540 |
+
+The team also notes that 40 of the invoices are more than 90 days past due. Which conclusion do the totals best support?
+
+- Some invoices were dropped
+  > A dropped invoice would lower the record count, and both systems show 1,250 invoices.
+- Some invoices were duplicated
+  > A duplicated invoice would raise the record count above 1,250, and the counts agree.
+- [o] Some invoice amounts were altered
+  > The record count and the hash total of vendor numbers agree, so the same invoices arrived for the same vendors. Only the dollar total differs, by \$45,000, so amounts changed on the way in.
+- Some invoices went to the wrong vendors
+  > Invoices moved to the wrong vendors would almost always change the hash total of vendor numbers, and the hash totals agree.
+
+Each total answers a different question. The equal record counts (1,250) rule out dropped or duplicated invoices, and the equal hash totals of vendor numbers show that the identifying fields arrived intact. The dollar totals differ by \$3,480,000 - \$3,435,000 = \$45,000, so the amounts on some invoices were altered during the conversion. Panda's team must find and correct those invoices before the business owners sign off and the system goes live. How many invoices are past due has nothing to do with whether the conversion was accurate.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Six months after Kodiak Corp.'s new purchasing system went live, a team from internal audit and the purchasing department compares the system's actual costs and benefits with the approved business case, tests whether the approval controls configured in the system operate as designed, and records lessons for Kodiak's next system project. Which activity is the team performing?
+
+- [o] A post-implementation review
+  > A post-implementation review, held after go-live, asks whether the system meets the objectives in its business case, whether its controls work as designed, and what the project can teach the next one.
+- A parallel run of the old and new systems
+  > A parallel run keeps the old and new systems side by side before the old one is retired. Kodiak's new system has been the only one in use for six months.
+- A user acceptance test of the new system
+  > User acceptance testing comes before go-live and asks whether the system meets users' requirements. It does not look back at costs, benefits, and lessons learned.
+- A regression test of the new system
+  > Regression testing reruns earlier tests after a change to confirm that nothing that used to work is broken. No change is being tested here.
+
+Controls over a new system do not stop at go-live. A post-implementation review, held a few months later, compares the results with the business case, checks that the controls work as designed, and records lessons for future projects. Kodiak's team is doing all three, six months after the conversion.
 
 </MultipleChoice>
 
@@ -226,6 +354,31 @@ Patch management runs from monitoring and prioritizing through testing, scheduli
 
 </MultipleChoice>
 
+### When a Patch Cannot Be Applied {/* #when-a-patch-cannot-be-applied */}
+
+Sometimes the normal process cannot finish. The vendor may have stopped supporting the software, so no patch will ever come. A patch may break an application the business depends on. Or a medical device or factory controller may be certified by its maker only in its current configuration. Leaving the system exposed and saying nothing is not an acceptable answer.
+
+The accepted response is a documented **exception**. IT records the vulnerability, why the patch cannot be applied, and the risk that remains, and the system's business owner, or another manager with authority to accept the risk, approves the exception for a limited time. Meanwhile, **compensating controls** reduce the exposure: isolating the system on its own network segment, blocking the ports or services the vulnerability uses, limiting who can reach the system, adding an intrusion prevention rule that blocks known attacks on the flaw (sometimes called a virtual patch), and monitoring the system more closely. The exception carries an expiration date and a plan to patch, upgrade, or replace the system, and it is reviewed again when it expires.
+
+**Example:** Grizzly Inc.'s warehouse scanners run an operating system the vendor no longer supports, and a critical vulnerability has been published for it. Grizzly moves the scanners to a separate network segment that can reach only the inventory server, blocks the vulnerable service at the firewall, and has the operations director approve a six-month exception while it buys new scanners.
+
+<MultipleChoice>
+
+Polar Inc.'s packaging line is run by a control computer whose operating system the vendor no longer supports. A critical vulnerability in that operating system has been published, and the vendor has said it will not release a patch. Replacing the computer and the line's software will take about a year and is in next year's budget. Which response is most appropriate in the meantime?
+
+- Leave the computer as it is, since there is no patch to test or deploy
+  > The patch process cannot finish, but the risk remains. Doing nothing leaves a known critical vulnerability open for a year, with no one accountable for it.
+- Install a fix published on an independent security website
+  > An unofficial fix comes from an untrusted source and has not been tested with the line's software. It could add malware or stop the line.
+- Shut down the packaging line until the replacement system is installed
+  > Stopping production for a year is far out of proportion to the risk when compensating controls can reduce the exposure.
+- [o] Isolate the computer under an approved, time-limited exception
+  > When a patch cannot be applied, management approves a documented, time-limited exception, and compensating controls such as network isolation reduce the exposure until the system is replaced.
+
+When the normal patch process cannot finish, the risk still has to be managed. Polar should document the vulnerability and why it cannot be patched, have the business owner approve an exception that expires when the replacement is due, and reduce the exposure with compensating controls: put the computer on its own network segment, block the vulnerable services, limit who can reach it, and monitor it closely. The replacement plan is part of the exception, and the exception is reviewed again when it expires.
+
+</MultipleChoice>
+
 ---
 
 ## Emergency Changes {/* #emergency-changes */}
@@ -253,6 +406,48 @@ Testing design asks whether the policy, if followed, would control emergency cha
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc.'s emergency change policy defines what counts as an emergency, names the managers who may approve one by phone, and requires documented testing and formal approval of each emergency change by the next business day. So that urgent fixes are never delayed, every developer keeps permanent update access to the production system. Which change would best correct the policy's design?
+
+- Require written approval from two managers before any emergency fix
+  > An emergency cannot wait for written sign-offs, which is why approval by phone, documented the next business day, is acceptable. The weakness is the developers' standing access.
+- Require approval after the fact on the same day, not the next
+  > A shorter deadline tightens the follow-up, but every developer could still change production at any time, emergency or not.
+- [o] Use a temporary, logged emergency account for production access
+  > A sound policy grants the access an emergency fix needs through a temporary, logged account rather than standing developer access, so the access exists only during an emergency and every use is recorded.
+- Review a sample of the year's emergency changes at year-end
+  > Reviewing a sample tests whether the policy was followed. It does not change a design that leaves every developer able to change production.
+
+A sound emergency change policy defines what qualifies as an emergency, says who may authorize one, grants access through a temporary, logged emergency account (a firefighter or break-glass account), and requires documentation, testing, and formal approval after the fact. Grizzly's policy has every element but one. Permanent developer access to production is a segregation of duties weakness that lets any developer change production with no emergency at all, and replacing it with an emergency account closes that back door.
+
+</MultipleChoice>
+
+### Standard Changes {/* #standard-changes */}
+
+Emergency changes are one of three categories that many organizations use, following the ITIL service management framework, to match the review a change gets to its risk. A **normal change** follows the full process described in this chapter: it is requested, assessed, approved, tested, and scheduled. Higher-risk normal changes often go to a **change advisory board (CAB)**, a group drawn from IT operations, security, development, and the business areas affected, which weighs the change's risk, timing, and effect on other systems before it is authorized. An **emergency change** takes the expedited route described above.
+
+A **standard change** is a low-risk change that is made often, follows a documented procedure, and has a known outcome, such as adding storage to a virtual server or installing a vendor's routine anti-malware signature updates. Management assesses and approves each type of standard change once, in advance, and lists it in a catalog. Each instance is then pre-authorized: it is still logged in a ticket and must follow the documented procedure, but it needs no approval of its own.
+
+Pre-authorization changes the auditor's question. A standard change with no individual approval is not an exception if its type is in the approved catalog and its documented procedure was followed. It is an exception if the change did not qualify, such as a change to the three-way match tolerance logged as "standard" to avoid review. When testing, the auditor inspects the approval of the catalog itself, then checks each sampled standard change against it.
+
+<MultipleChoice>
+
+Kodiak Corp.'s change policy, approved by its IT steering committee, lists three pre-authorized standard changes: adding storage to a virtual server, applying the vendor's daily anti-malware signature updates, and replacing a failed disk in the storage array. A standard change must be logged in a ticket and follow its written procedure, but it needs no approval of its own. An auditor's sample includes 5 changes logged as standard with no individual approval. Four added storage to virtual servers and followed the written procedure. The fifth raised the dollar amount above which the ERP system requires a second approval of a payment. How should the auditor evaluate the 5 changes?
+
+- No exceptions, because all 5 were logged as standard changes
+  > Logging a change as standard does not make it one. Only change types in the approved catalog are pre-authorized, and the payment threshold is not among them.
+- [o] One exception, because the threshold change is not in the catalog
+  > The four storage changes are a pre-authorized type and followed the procedure. Changing a payment approval threshold alters a control and is not a standard change, so it needed its own approval.
+- Four exceptions, because storage changes need advisory board review
+  > A change advisory board reviews higher-risk normal changes. Adding storage is in the approved catalog, so each instance is pre-authorized.
+- Five exceptions, because every change needs an approval of its own
+  > Standard changes are approved once, as a type, when the catalog is approved. Requiring a separate approval for each one is what the category exists to avoid.
+
+Organizations match the review a change gets to its risk. Standard changes are low-risk, routine, and documented, so management approves each type once and each instance is pre-authorized, though still logged and done by the written procedure. The auditor therefore checks each sampled standard change against the approved catalog. The four storage changes pass. The threshold change does not qualify: it changes a payment control for every transaction, so it was a normal change that reached production with no approval, and it is the one exception.
+
+</MultipleChoice>
+
 ---
 
 ## Configuration Parameters {/* #configuration-parameters */}
@@ -277,6 +472,31 @@ Polar Inc.'s ERP system blocks payment of any invoice that differs from its purc
   > The baseline is the reference point a detective comparison needs, but writing it down does not by itself reveal a change to the live setting.
 
 Controls over configuration parameters combine prevention and detection. Restricting who can change parameters and requiring an approved change request make an unauthorized change less likely, but they cannot reveal one that happens anyway. Comparing the live settings with the documented baseline, often with an automated tool, catches any difference, and tracing each difference to an approved change request separates authorized changes from unauthorized ones.
+
+</MultipleChoice>
+
+### Selecting Parameters for Acquired Software {/* #selecting-parameters-for-acquired-software */}
+
+The blueprint's first verb, *select*, matters most when software is bought. A purchased ERP system or cloud application arrives with **vendor default settings**, chosen to make installation easy and to suit as many customers as possible, not to fit any one company's controls. Defaults may leave the duplicate invoice check off, set wide match tolerances, let users post journal entries without a second approval, leave audit logging off, or include an administrator account with a published password. A company that goes live on the defaults has let the vendor design its application controls.
+
+Sound practice treats each control-relevant setting as a decision. During implementation, the project team lists the settings that affect controls, and the business process owner for each area decides its values: the controller for posting and approval rules, say, and the payables manager for match tolerances. The decisions are approved and documented, the approved values become the baseline configuration, and the setup is tested before go-live to confirm that the system behaves as the documented settings say. Settings need attention again when the vendor releases an upgrade, because an upgrade can add new parameters with default values or reset existing ones, so testing an upgrade includes comparing the settings afterward with the baseline.
+
+**Example:** Panda Industries implements a purchased payables application whose default allows two invoices with the same vendor and invoice number. The payables manager decides to block duplicates, the controller approves the decision, the setting is recorded in the baseline, and the team tests it by entering a duplicate invoice in staging, which the system rejects.
+
+<MultipleChoice>
+
+Grizzly Inc. is implementing a purchased accounts payable application. To meet the go-live date, the implementation consultant proposes keeping the vendor's default settings, noting that the vendor has tested them with hundreds of customers. Which approach to the application's control-relevant settings is most appropriate?
+
+- [o] Have process owners decide and approve each setting and record it in a baseline
+  > Each control-relevant setting is a decision about Grizzly's controls, so the people who own those processes should make it, and the approved values become the baseline configuration.
+- Keep the vendor's defaults, since the vendor has tested them with many customers
+  > Defaults are chosen to make installation easy and to suit every customer. Testing shows that the software works, not that its settings fit Grizzly's controls.
+- Have the consultant choose each setting, since the consultant knows the application best
+  > The consultant knows the software but does not own Grizzly's processes or answer for its controls. The settings should be decided by Grizzly's process owners.
+- Keep the defaults at go-live, then compare the live settings with them every week
+  > A weekly comparison detects changes from a baseline, but a baseline built from the defaults would only confirm that the unexamined defaults are still in place.
+
+Purchased software arrives with vendor defaults that suit as many customers as possible, not any one company's controls. Selecting parameters means deciding each control-relevant setting deliberately during implementation: Grizzly's process owners choose the values, management approves them, the approved values become the baseline configuration, and the setup is tested before go-live. Monitoring against that baseline then keeps the settings from drifting.
 
 </MultipleChoice>
 
@@ -377,6 +597,50 @@ A walkthrough traces one transaction, here one change, through the process and c
 
 </MultipleChoice>
 
+### Compensating Controls in Small IT Departments {/* #compensating-controls-in-small-it-departments */}
+
+Segregation of duties assumes there are enough people to split the work. A company with a one- or two-person IT department often cannot keep the person who writes or installs a change from also moving it into production. When duties cannot be separated, the answer is a **compensating control**: usually a detective control, performed by someone independent of IT, that would catch an unauthorized change after the fact.
+
+The usual design has three parts. The system itself records every change to production, including program changes, parameter changes, and new or changed user accounts, in a log that the IT staff cannot edit or switch off without that, too, being recorded. Someone outside IT with enough authority, such as the controller or the CFO, receives a report generated from that log each month and matches every change on it to an approved change request. The reviewer follows up on any change that has no match and documents the review, so there is evidence that it happened.
+
+The source of the report is the point. A list of changes prepared by the IT administrator who made them shows only the changes that person chose to list, so reviewing it compensates for nothing.
+
+**Example:** Kodiak Corp.'s only IT administrator installs and configures every change to its accounting system. Each month the system emails its change log directly to the controller, who ties each entry to a request she approved, asks the administrator about any entry without one, and signs and files the log.
+
+<MultipleChoice>
+
+Bear Co.'s IT department has two employees, and both write changes to Bear's accounting application and move them into production. Bear cannot hire a third IT employee this year. Which control best compensates for the lack of segregation of duties?
+
+- The two employees review each other's changes before deploying them to production
+  > Both reviewers work in IT and both can still deploy whatever they like, so a peer review is not independent and cannot catch a change one of them chose not to show the other.
+- The two employees sign an annual statement that they followed the change policy
+  > A signed statement is an assertion, not evidence. It would not reveal an unauthorized change.
+- [o] The controller ties a system log of production changes to approved requests
+  > A detective review by someone outside IT, using the system's own record of every production change, would catch a change that no one approved.
+- The external auditor inspects a sample of change tickets at year-end
+  > The external auditor's work is not one of Bear's controls, and tickets show only the changes that were ticketed, not the ones that bypassed the process.
+
+When a small IT staff cannot separate writing changes from moving them into production, the compensating control is a detective review performed outside IT. The reviewer, here the controller, works from a log the system itself produces, which the IT employees cannot edit or switch off without a trace, and matches each change to an approved request, following up on any without one. Peer review inside IT, signed statements, and year-end inspection of tickets do none of this.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. has one IT administrator, who makes every change to its accounting system. As a compensating control, each month the administrator prepares a spreadsheet listing the changes he made, and the controller checks that each change on the list has an approved request and signs the spreadsheet. An auditor reperforms the controller's review for three months and finds that every listed change was approved. What is the main weakness in this control?
+
+- The controller is not independent of the IT function
+  > The controller works outside IT, which is what a compensating review needs. Her independence is not the problem.
+- [o] The list comes from the person whose changes are reviewed
+  > A spreadsheet prepared by the administrator shows only the changes he chose to list. An unauthorized change would simply be left off, so the review cannot catch it.
+- The review happens monthly rather than before each deployment
+  > A compensating control for a small IT staff is usually detective and performed after the fact. A monthly review is a reasonable frequency.
+- The controller lacks the technical knowledge to evaluate each change
+  > The reviewer's job is to confirm that each change was authorized, not to evaluate the code, and that does not take programming expertise.
+
+A compensating review is only as good as the population it starts from. The changes should come from a report the system generates from its own log, which the administrator cannot edit, delivered straight to the reviewer. Polar's controller reviews a list the administrator wrote himself, so the clean result of the auditor's reperformance shows only that the listed changes were approved. A change the administrator left off the list would never be seen.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -412,3 +676,151 @@ A walkthrough traces one transaction, here one change, through the process and c
 3. A **segregation of duties** deficiency. Developing, approving, and deploying a change should be split among different people so that no one person can put an unauthorized or untested change into production.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Grizzly Inc. plans to deploy a change on Saturday night that restructures the customer table in its order processing database. The change has been approved, and it passed its tests in staging. Grizzly's change policy requires every change to be reversible. Which document should Grizzly prepare before the deployment to meet that requirement?
+
+- A baseline configuration showing the server's approved settings
+  > A baseline records a system's approved configuration so that later changes can be measured against it. It does not say how to undo this change.
+- A system component inventory listing the affected hardware
+  > The inventory lists the hardware, software, and configuration items in the environment. It does not set out how to reverse a change.
+- A change request describing the change's purpose and risk
+  > The change request supports approval, which Grizzly already has. It describes the change, not how to back it out.
+- [o] A rollback procedure for restoring the earlier version
+  > Rollback procedures set out the steps for reversing a change that causes problems after deployment, which is what makes a change reversible.
+
+A sound process makes every change authorized, tested, documented, segregated, and reversible. Reversibility comes from a rollback procedure prepared before deployment; for a database change like this one, it would typically include a backup taken just before the change and the steps for restoring the earlier structure if the change fails. The other documents serve other purposes: the baseline configuration is the yardstick for later changes, the component inventory lists what exists, and the change request supports approval.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s QA team ran system tests on a change to its billing application in staging, using masked copies of production data, and every test passed. The release manager then promoted the change to production, where invoices failed to print, because production runs a newer version of the database software than staging does. Which weakness does this show?
+
+- The change was promoted by the release manager, not the developer
+  > Promotion by someone other than the developer is the control the environments are built around, not a weakness.
+- [o] The staging environment did not mirror production
+  > Staging exists to test changes in conditions that mirror production as closely as possible. A different database version meant the tests could not show how the change would behave in production.
+- The test data in staging was masked rather than copied as is
+  > Production data should be masked before it is copied into a test environment. The failure came from the database software, not the data.
+- The system tests were run by QA staff rather than by users
+  > System testing is normally the QA team's job; users take part at acceptance. Who ran the tests did not cause the failure.
+
+Changes move from development to staging to production, and staging is meant to mirror production as closely as possible so that a change that passes there will work in production. Polar's staging ran an older version of the database software, so its clean test results said little about production. Keeping staging's software versions and configuration in step with production fixes the weakness. The other facts describe sound practice: independent promotion, masked test data, and system testing by QA.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. will replace its payroll system over a holiday weekend: the old system is turned off on Friday, and the new system processes the first payroll on Monday. Compared with a parallel conversion, which risk is greater under Kodiak's approach?
+
+- [o] The new system may fail with no old system to fall back on
+  > In a direct cutover the old system is gone once the new one goes live, so an error in the new system reaches employees' paychecks with nothing to fall back on.
+- Payroll staff must enter every transaction in both systems at once
+  > Duplicate entry is a cost of a parallel conversion, in which both systems run on the same work. Kodiak runs only one system at a time.
+- Some problems may surface only once the system reaches every location
+  > That is a limitation of a pilot conversion, which goes live at one location first. Kodiak switches everything at once.
+- Differences between the two systems' results must be reconciled
+  > Comparing results is how a parallel conversion catches errors. Under a direct cutover there is no second set of results to compare.
+
+Kodiak is using a direct cutover: the old system is turned off and the new one goes live at once. It is the cheapest approach and the riskiest, because if the new system fails or produces wrong results, there is nothing to fall back on and nothing to compare its output with. A parallel conversion costs more, since both systems run on the same work and their results must be compared, but it keeps the old system as a fallback, which is why it suits systems such as payroll, where an error affects every employee.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. learns that attackers are actively exploiting a critical vulnerability in its web server software, and the vendor has just released a patch. Under Bear's emergency change policy, the on-call manager approves the patch by phone, and IT deploys it to production within hours after a brief test. A scan the next morning confirms that the patch installed on every web server. What does a sound policy still require?
+
+- No further steps, since emergency changes are exempt from review
+  > Emergency status shortens the process but does not remove it. An emergency route with no follow-up would be a back door around the controls.
+- Removal of the patch until it completes the normal testing cycle
+  > Removing the patch would reopen a vulnerability that attackers are exploiting. The remaining testing is done after the fact, with the patch left in place.
+- [o] Documentation, testing, and formal approval after the fact
+  > Even when an exploited vulnerability justifies the emergency process, the change must be documented, tested, and formally approved within a set period, and reviewed to confirm that it was a genuine emergency.
+- Written certification from the vendor that the patch is safe
+  > A vendor's assurance is not one of Bear's change controls and does not replace Bear's own documentation, testing, and approval.
+
+A critical vulnerability that attackers are already exploiting may justify the emergency change process, which shortens testing before deployment. The emergency policy then requires the change to be documented, tested, and formally approved after the fact within a set period, such as the next business day, with a review of whether it was a genuine emergency. The next-morning scan is the validation step of patch management; it confirms the installation but does not replace the after-the-fact approval and review.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' monitoring tool compares the live settings of its ERP system with the approved baseline configuration each week. This week it reports three differences:
+
+| Setting | Baseline | Live | Change Request |
+|---|---|---|---|
+| Three-way match tolerance | 2% | 5% | Approved; baseline not yet updated |
+| Duplicate invoice check | On | Off | None |
+| Failed sign-ins before lockout | 5 | 10 | None |
+
+How many of the differences are unauthorized changes?
+
+- 0
+  > This treats every difference as harmless drift, which defeats the purpose of the comparison. A difference with no approved change request is an unauthorized change.
+- 1
+  > This counts only the duplicate invoice check. Password and lockout rules are configuration parameters too, and the lockout change has no approved request.
+- [o] 2
+  > The duplicate invoice check and the lockout threshold were changed with no approved request. The tolerance change was approved; only the baseline is out of date.
+- 3
+  > The tolerance change has an approved request, so it was authorized. The baseline needs updating, but the change itself is not an exception.
+
+Configuration parameters include match tolerances, approval thresholds, password and lockout rules, and which checks are switched on, and every change to them should go through change management. Comparing the live settings with the baseline flags every difference, and tracing each to an approved change request separates authorized changes from unauthorized ones. Two of Panda's three differences have no approved request. The approved tolerance change shows a smaller problem: the baseline should be updated when an approved change alters a setting, or the comparison will keep flagging it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A programmer at Grizzly Inc. changed the interest calculation in its loan servicing application. The change passed unit, integration, system, and regression tests, and the business owner signed the acceptance. The programmer had also added a few lines of code that move fractions of a cent from each customer's interest to an account he controls, amounts too small for the tests to flag. Which change control policy is most likely to detect such code before deployment?
+
+- Acceptance criteria agreed in advance with the business owner
+  > Acceptance criteria say what the change must do. The change met them; the extra lines do something no criterion asks about.
+- Restriction of production access to the release manager
+  > The release manager would deploy the change as approved, hidden lines and all. Access restrictions stop unauthorized deployment, not unauthorized code inside an approved change.
+- Monitoring of the application's logs after deployment
+  > Monitoring watches the system once the change is live, so it cannot detect the code before deployment, and the transfers are built to look routine.
+- [o] Review of the code by someone other than the programmer
+  > An independent code review reads what the code actually does, so it can find logic that no test was designed to look for.
+
+Tests confirm that a change does what it is supposed to do. They rarely reveal something extra that it also does, especially when the extra effect is designed to stay below notice. That is why change control policies include code review by someone other than the developer: a reviewer reading the change can see lines that have nothing to do with the requested interest calculation. Acceptance criteria, access restrictions, and monitoring each address other risks.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. moves its order management system to continuous deployment: any change that passes the automated tests in the pipeline is released to production automatically, with no manual release step. Polar's auditor wants to confirm that each change is still authorized by someone other than its author before it reaches production. Where should the auditor expect that authorization to occur?
+
+- In a weekly meeting that approves the changes already deployed
+  > Approval after deployment does not authorize a change before it reaches production. In continuous deployment, a change can be live within minutes of passing the tests.
+- [o] When the code is merged, by a reviewer other than its author
+  > With no manual release step, authorization moves earlier: the repository blocks a merge until someone other than the author has reviewed and approved the change.
+- At release, when operations staff press the deployment button
+  > Continuous deployment has no such button. Code that passes the automated tests is released without anyone pressing one.
+- In the automated tests, which approve every change that passes
+  > Automated tests are gates that stop failing changes. They check that the code works, not that an independent person approved it.
+
+Continuous integration and continuous deployment keep the control objectives but move the controls into the pipeline. With no manual release step, independent authorization happens when the code is merged: the repository is set so that a change cannot be merged into the main branch until someone other than its author has reviewed and approved it. The auditor would inspect those repository settings, confirm that no one can bypass them, and check that the automated tests act as gates that cannot be skipped.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During a walkthrough at Bear Co., an IT auditor selects an emergency change made on a Sunday to fix an interface that failed during month-end close. The on-call manager approved the fix by phone, the developer deployed it using the temporary, logged emergency account, and the next morning the ticket was completed with the test results and the manager's formal approval. Bear's emergency change policy calls for exactly these steps. How should the auditor evaluate the developer's deployment of the fix?
+
+- [o] No deviation, because the policy grants emergency access this way
+  > The walkthrough compares what happened with the documented policy. Bear's policy gives the developer temporary, logged access in an emergency, and every step was followed.
+- A deviation, because developers may never deploy changes to production
+  > Developers should not have standing access to production, but a sound emergency policy grants temporary, logged access for genuine emergencies, which is what happened here.
+- A deviation, because the emergency account was used on a weekend
+  > Emergencies do not keep business hours. The account's use was approved and logged, whatever the day.
+- A design deficiency, because approval must be written before deployment
+  > A sound emergency policy allows approval by phone, followed by formal approval after the fact, because an emergency cannot wait for written sign-offs.
+
+A walkthrough follows one change through the process and compares what is observed with the documented policy. For normal changes, deployment by someone other than the developer is the rule. The emergency process is the designed exception: it grants temporary, logged access through an emergency account and requires documentation, testing, and formal approval after the fact. Bear's change followed each step, so the walkthrough shows no deviation. The auditor would still confirm that the failure was a genuine emergency and that the emergency account's activity log matches the ticket.
+
+</MultipleChoice>

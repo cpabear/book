@@ -27,6 +27,33 @@ Dr. Accumulated depreciation[ca]  30,000
 
 It also helps to see expenses as **expired costs**. A cost that still has future benefit, such as prepaid insurance, inventory, or equipment, is an asset on the balance sheet. When the benefit is used up, the cost expires and moves to the income statement as an expense: insurance expense, cost of goods sold, or depreciation.
 
+<MultipleChoice>
+
+Polar Co., a manufacturer, had the following items in Year 2:
+
+| Item | Amount |
+|---|---:|
+| Sales revenue | \$800,000 |
+| Interest revenue | 10,000 |
+| Proceeds from selling a delivery truck with a carrying amount of \$15,000 | 22,000 |
+| Cash received from customers in advance for goods to be shipped in Year 3 | 20,000 |
+| Proceeds from issuing common stock | 100,000 |
+
+What total amount of revenues and gains should Polar report in its Year 2 income statement?
+
+- [o] \$817,000
+  > Sales revenue and interest revenue, plus the \$7,000 gain on the truck, reported net.
+- \$832,000
+  > This reports the full \$22,000 proceeds from the truck. A sale of equipment is peripheral to Polar's operations, so only the \$7,000 gain is reported.
+- \$837,000
+  > This includes the customer advances. Polar has not yet delivered the goods, so the cash is unearned revenue, a liability, until it ships them.
+- \$917,000
+  > This includes the stock issuance. Issuing stock is an investment by owners, which increases equity but is neither a revenue nor a gain.
+
+Revenues and gains are \$800,000 + \$10,000 + (\$22,000 - \$15,000) = \$817,000. Revenues are reported gross, but gains and losses are reported net, so the truck sale shows only the excess of the proceeds over its carrying amount.
+
+</MultipleChoice>
+
 ---
 
 ## Single-Step and Multiple-Step Formats {/* #single-step-and-multiple-step-formats */}
@@ -122,6 +149,48 @@ What amount should Kodiak report as operating income in its Year 2 multiple-step
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc., a manufacturer, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Net sales | \$1,500,000 |
+| Cost of goods sold | 900,000 |
+| Selling, general, and administrative expenses | 350,000 |
+| Impairment loss on a machine held for use | 40,000 |
+| Gain on sale of a warehouse | 25,000 |
+| Interest expense | 30,000 |
+| Dividend revenue | 8,000 |
+
+What amount should Grizzly report as operating income in its Year 2 multiple-step income statement?
+
+- \$210,000
+  > This moves the gain on the warehouse below operating income. A gain or loss on the sale of property, plant, and equipment is included in operating income when the statement presents that subtotal.
+- \$213,000
+  > This is income before income taxes, which also includes the interest expense and the dividend revenue. Both are reported below operating income.
+- [o] \$235,000
+  > Net sales less cost of goods sold, selling, general, and administrative expenses, and the impairment loss, plus the gain on the warehouse.
+- \$250,000
+  > This reports both the impairment loss and the gain below operating income. Impairment losses on assets held for use and gains and losses on sales of property, plant, and equipment are operating items.
+
+| Grizzly Inc. | Year 2 |
+|---|---:|
+| Net sales | \$1,500,000 |
+| Cost of goods sold | (900,000) |
+| **Gross profit** | **600,000** |
+| Selling, general, and administrative expenses | (350,000) |
+| Impairment loss on machine | (40,000) |
+| Gain on sale of warehouse | 25,000 |
+| **Operating income** | **235,000** |
+| Interest expense | (30,000) |
+| Dividend revenue | 8,000 |
+| **Income before income taxes** | **\$213,000** |
+
+ASC 360 requires gains and losses on the sale of property, plant, and equipment, and impairment losses on assets held for use, to be included in operating income whenever that subtotal is presented. Interest and dividends are nonoperating.
+
+</MultipleChoice>
+
 ### Income from Continuing Operations {/* #income-from-continuing-operations */}
 
 **Income from continuing operations** is the result of the entity's ongoing activities after income tax but before any discontinued operations. It includes operating revenues and expenses, nonoperating items such as interest and gains or losses on investments, and the income tax expense on those items.
@@ -142,6 +211,94 @@ During Year 2, a tornado destroyed one of Grizzly Inc.'s warehouses, causing an 
   > Other comprehensive income is a short list of specific items, such as unrealized gains and losses on available-for-sale debt securities. A casualty loss is not on it, so it goes through net income.
 
 An unusual or infrequent item stays in income from continuing operations. Grizzly may show the \$300,000 loss as its own line or disclose it in the notes, but either way it is measured before tax. Discontinued operations are now the only part of the income statement reported net of tax.
+
+</MultipleChoice>
+
+### Net Sales and Cost of Goods Sold {/* #net-sales-and-cost-of-goods-sold */}
+
+The first lines of a multiple-step statement are small calculations of their own. **Net sales** is gross sales less sales returns and allowances and sales discounts, which reduce revenue rather than count as expenses. **Cost of goods sold** for a company using a periodic inventory system is beginning inventory plus net purchases, less ending inventory. Net purchases add the cost of bringing goods in, **freight-in**, and subtract purchase returns and allowances and purchase discounts. The cost of shipping goods out to customers, **freight-out**, is different: it is a selling expense, reported below gross profit.
+
+Panda Industries reports gross sales of \$900,000, sales returns and allowances of \$20,000, and sales discounts of \$10,000. Its inventory was \$80,000 at the start of the year and \$95,000 at the end, and it had purchases of \$500,000, freight-in of \$15,000, purchase returns of \$8,000, purchase discounts of \$7,000, and freight-out of \$12,000:
+
+| Panda Industries | Amount |
+|---|---:|
+| Gross sales | \$900,000 |
+| Less: Sales returns and allowances | (20,000) |
+| Less: Sales discounts | (10,000) |
+| **Net sales** | **870,000** |
+| Cost of goods sold: | |
+| &emsp;Beginning inventory | 80,000 |
+| &emsp;Net purchases (\$500,000 + \$15,000 - \$8,000 - \$7,000) | 500,000 |
+| &emsp;Cost of goods available for sale | 580,000 |
+| &emsp;Less: Ending inventory | (95,000) |
+| **Cost of goods sold** | **(485,000)** |
+| **Gross profit** | **\$385,000** |
+
+The \$12,000 of freight-out appears with selling expenses, below gross profit, and does not affect cost of goods sold.
+
+<MultipleChoice>
+
+Kodiak Corp., a retailer that uses a periodic inventory system, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Inventory, January 1, Year 2 | \$120,000 |
+| Purchases | 700,000 |
+| Freight-in | 30,000 |
+| Freight-out | 25,000 |
+| Purchase returns and allowances | 18,000 |
+| Purchase discounts | 12,000 |
+| Sales discounts | 9,000 |
+| Inventory, December 31, Year 2 | 140,000 |
+
+What amount should Kodiak report as cost of goods sold for Year 2?
+
+- [o] \$680,000
+  > Beginning inventory of \$120,000 plus net purchases of \$700,000, less ending inventory of \$140,000.
+- \$692,000
+  > This leaves the purchase discounts in purchases. Discounts taken reduce the cost of the goods bought, just as purchase returns do.
+- \$705,000
+  > This adds freight-out. Shipping goods to customers is a selling expense, not part of the cost of inventory.
+- \$720,000
+  > This reverses the two inventories, adding the ending balance and subtracting the beginning one. Inventory that is still on hand at year-end has not been sold, so it is subtracted.
+
+| Kodiak Corp., Year 2 | Amount |
+|---|---:|
+| Inventory, January 1 | \$120,000 |
+| Net purchases (\$700,000 + \$30,000 - \$18,000 - \$12,000) | 700,000 |
+| Cost of goods available for sale | 820,000 |
+| Less: Inventory, December 31 | (140,000) |
+| **Cost of goods sold** | **\$680,000** |
+
+The sales discounts reduce net sales, and the freight-out is a selling expense; neither is part of cost of goods sold.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Sales | \$1,200,000 |
+| Sales returns and allowances | 40,000 |
+| Sales discounts | 20,000 |
+| Cost of goods sold | 700,000 |
+| Freight-out | 30,000 |
+| Interest revenue | 5,000 |
+
+What amount should Polar report as gross profit in its Year 2 multiple-step income statement?
+
+- \$410,000
+  > This also deducts freight-out. Freight-out is a selling expense, reported below gross profit.
+- [o] \$440,000
+  > Net sales of \$1,140,000, after sales returns and sales discounts, less cost of goods sold of \$700,000.
+- \$460,000
+  > This treats sales discounts as an expense below gross profit. Sales discounts reduce revenue, like sales returns, so they are deducted to arrive at net sales.
+- \$500,000
+  > This starts from gross sales. Gross profit is net sales less cost of goods sold, so sales returns and sales discounts are deducted first.
+
+Net sales are \$1,200,000 - \$40,000 - \$20,000 = \$1,140,000, and gross profit is \$1,140,000 - \$700,000 = \$440,000. The freight-out is a selling expense and the interest revenue is a nonoperating item, so both come below gross profit.
 
 </MultipleChoice>
 
@@ -169,6 +326,29 @@ Polar Co. sells household products through 300 stores in North America and throu
   > Polar keeps making and selling the product, so nothing is disposed of; the move changes how a continuing operation is run.
 
 A disposal is reported as a discontinued operation when it involves a component of the entity, its operations and cash flows can be clearly distinguished from the rest of the entity, and it represents a strategic shift with a major effect on operations and financial results. Selling a business that provides a third of revenue in a major geographical area meets that test; the other actions are ordinary changes within continuing operations.
+
+</MultipleChoice>
+
+#### Criteria Met After Year-End {/* #criteria-met-after-year-end */}
+
+Timing matters. A component is reported in discontinued operations only in the statements for a period at whose end it has been disposed of or is classified as held for sale. If the held-for-sale criteria are first met after the balance sheet date but before the financial statements are issued (or are available to be issued), the component is still classified as **held and used** in those statements. Its results stay in income from continuing operations, its assets continue to be depreciated and are not remeasured to fair value less costs to sell, and the notes describe the planned disposal: the facts and circumstances that led to it and its expected manner and timing.
+
+Panda Industries' year ends on December 31, and its Year 2 statements are issued on March 1, Year 3. On February 10, Year 3, its board commits to a plan to sell the apparel division, a component whose sale will be a strategic shift, and the division meets all the held-for-sale criteria that day. In the Year 2 statements, the apparel division is held and used: its Year 2 results are in continuing operations, and the planned sale is disclosed in the notes. In the Year 3 statements, the division is reported in discontinued operations, and its Year 2 results are reclassified there too, so that both years are presented on the same basis.
+
+<MultipleChoice>
+
+Polar Co.'s fiscal year ends on December 31, and its Year 2 financial statements were issued on March 15, Year 3. On January 20, Year 3, Polar's board committed to a plan to sell its frozen foods division, a component whose sale will be a strategic shift with a major effect on Polar's operations, and the division met all of the held-for-sale criteria that day. The division had a pretax operating loss of \$200,000 for Year 2. How should Polar report the division's results in its Year 2 financial statements?
+
+- In continuing operations, with no disclosure of the planned sale
+  > The planned sale must be disclosed. When the criteria are met after the balance sheet date but before the statements are issued, the notes describe the planned disposal.
+- In discontinued operations, net of tax, since the plan preceded issuance
+  > Classification depends on the facts at the balance sheet date. The criteria were not met until Year 3, so the division was held and used at December 31, Year 2.
+- In continuing operations as a separate line item, net of tax
+  > Only discontinued operations are reported net of tax. Results that stay in continuing operations are reported before tax, with their tax effect in income tax expense.
+- [o] In continuing operations, with the planned sale disclosed in the notes
+  > The held-for-sale criteria were met after year-end, so the division is still held and used in the Year 2 statements, and the notes describe the planned sale.
+
+At December 31, Year 2, the division had not been disposed of and did not meet the held-for-sale criteria, so it does not qualify for discontinued operations in the Year 2 statements, even though they were issued after the board's decision. Its \$200,000 loss stays in income from continuing operations, and the notes describe the planned sale. In the Year 3 statements, the division will be reported in discontinued operations, and its Year 2 results will be reclassified there as well.
 
 </MultipleChoice>
 
@@ -227,6 +407,105 @@ On October 1, Year 2, Bear Co.'s board approved a plan to sell its restaurant di
   > This is the pretax total. Discontinued operations are reported net of their income tax effect.
 
 The division's net assets are written down from \$1,500,000 to fair value less costs to sell of \$1,300,000 (\$1,350,000 - \$50,000), an impairment loss of \$200,000. Adding the \$160,000 operating loss gives a pretax loss of \$360,000, and the 25% tax benefit of \$90,000 leaves \$270,000, reported below income from continuing operations. The \$900,000 of income from continuing operations is not part of the calculation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. issues quarterly financial statements. On September 30, Year 2, its outdoor gear division met the held-for-sale criteria and qualified as a discontinued operation. The division's net assets had a carrying amount of \$900,000 and a fair value less costs to sell of \$780,000, so Grizzly recognized a \$120,000 impairment loss in the third quarter. The division was still unsold at December 31, Year 2, when its fair value less costs to sell was \$940,000. Apart from the remeasurement, the carrying amount of the division's net assets did not change during the fourth quarter. What amount of gain should Grizzly recognize in discontinued operations in the fourth quarter of Year 2?
+
+- \$0
+  > This applies the rule for assets held for use, whose impairment losses may not be reversed. For assets held for sale, increases in fair value less costs to sell are recognized as gains, up to the losses previously recognized.
+- \$40,000
+  > This recognizes only the part of the increase above the \$900,000 carrying amount before the impairment. That is the part the limit excludes; the gain is the recovery of the earlier \$120,000 loss.
+- [o] \$120,000
+  > The \$160,000 increase in fair value less costs to sell is limited to the \$120,000 of impairment losses previously recognized.
+- \$160,000
+  > This recognizes the whole increase. The gain cannot exceed the cumulative losses previously recognized, so the division cannot be written up above its \$900,000 carrying amount before the impairment.
+
+Fair value less costs to sell rose from \$780,000 to \$940,000, an increase of \$160,000, but the gain is limited to the \$120,000 impairment loss recognized in the third quarter:
+
+```journal
+Dec 31, Year 2
+Dr. Net assets of discontinued component[a]          120,000
+    Cr. Gain on recovery (discontinued operations)[g]    120,000
+```
+
+The division's net assets return to \$900,000, the lower of their carrying amount before the impairment and their fair value less costs to sell.
+
+</MultipleChoice>
+
+#### Depreciation, Interest, and Overhead {/* #depreciation-interest-and-overhead */}
+
+Three rules decide which costs belong in the income or loss from operations of a discontinued component.
+
+**Depreciation stops** when the component is classified as held for sale. Its assets are carried at the lower of carrying amount or fair value less costs to sell, and no depreciation or amortization is recorded while they are held for sale. Interest and other expenses on the liabilities of the disposal group continue to be accrued.
+
+**Interest** on debt that the buyer will assume, or that must be repaid because of the sale, is allocated to discontinued operations. Allocating other interest is permitted but not required.
+
+**General corporate overhead** is not allocated to discontinued operations, even if it used to be charged to the division. Those costs stay in continuing operations, because selling the division will not make them go away.
+
+Bear Co.'s catering division met the held-for-sale criteria on October 1, Year 2, and qualifies as a discontinued operation. For Year 2, it had revenues of \$2,000,000 and operating expenses other than depreciation of \$1,950,000. Its annual depreciation is \$80,000, but only \$60,000 is recorded, for January through September. It also had \$40,000 of interest on a loan that must be repaid when the division is sold, and \$60,000 of head office costs had been charged to it:
+
+| Bear Co.'s catering division, Year 2 | Amount |
+|---|---:|
+| Revenues | \$2,000,000 |
+| Operating expenses other than depreciation | (1,950,000) |
+| Depreciation, January through September | (60,000) |
+| Interest on the loan to be repaid | (40,000) |
+| **Pretax loss from operations** | **(\$50,000)** |
+
+The \$60,000 of head office costs stays in continuing operations. When Bear presents comparative statements, the division's results for earlier years are also reclassified to discontinued operations, so that every period presented shows continuing operations on the same basis.
+
+<MultipleChoice>
+
+On July 1, Year 2, Kodiak Corp.'s software division met the held-for-sale criteria and qualified as a discontinued operation. It was still unsold at December 31, Year 2. For Year 2, the division had revenues of \$1,800,000 and operating expenses, other than depreciation, of \$1,500,000. Depreciation on the division's assets is \$240,000 a year, recognized evenly over the year. The division's fair value less costs to sell exceeded its carrying amount throughout the time it was held for sale. Kodiak's income tax rate is 25%. What amount should Kodiak report as income from operations of the discontinued division, net of tax, for Year 2?
+
+- \$45,000
+  > This deducts a full year's depreciation. Depreciation stops when the division is classified as held for sale, so only the \$120,000 for January through June is recorded.
+- [o] \$135,000
+  > Revenues less operating expenses and six months of depreciation give \$180,000 before tax, or \$135,000 after the 25% tax.
+- \$180,000
+  > This is the pretax amount. The results of discontinued operations are reported net of tax.
+- \$225,000
+  > This leaves out depreciation entirely. The division was held and used, and depreciated, until it was classified as held for sale on July 1.
+
+| Kodiak's software division, Year 2 | Amount |
+|---|---:|
+| Revenues | \$1,800,000 |
+| Operating expenses other than depreciation | (1,500,000) |
+| Depreciation, January through June (\$240,000 × 6/12) | (120,000) |
+| Pretax income from operations | 180,000 |
+| Income tax expense (25%) | (45,000) |
+| **Income from operations, net of tax** | **\$135,000** |
+
+Because fair value less costs to sell stayed above the carrying amount, there is no impairment loss to report.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On June 30, Year 2, Grizzly Inc. sold its furniture division, a component whose sale was a strategic shift with a major effect on Grizzly's operations. From January 1 to June 30, Year 2, the division had the following results:
+
+| Item | Amount |
+|---|---:|
+| Revenues | \$800,000 |
+| Operating expenses of the division | 700,000 |
+| Interest on a note payable that the buyer assumed | 30,000 |
+| Head office costs previously charged to the division | 50,000 |
+
+Grizzly recognized a \$90,000 gain on the sale. Ignore income taxes. What total amount should Grizzly report as income from discontinued operations for Year 2?
+
+- \$70,000
+  > This is the income from operations alone. The \$90,000 gain on the sale is also part of discontinued operations.
+- \$110,000
+  > This deducts the head office costs. General corporate overhead is not allocated to discontinued operations; it stays in continuing operations.
+- [o] \$160,000
+  > The division's \$70,000 of income from operations, after the interest on the note the buyer assumed, plus the \$90,000 gain on the sale.
+- \$190,000
+  > This leaves out the interest. Interest on debt that the buyer assumes is allocated to discontinued operations.
+
+Income from operations is \$800,000 - \$700,000 - \$30,000 = \$70,000, and adding the \$90,000 gain gives \$160,000 of income from discontinued operations. The \$50,000 of head office costs is general corporate overhead, which stays in income from continuing operations.
 
 </MultipleChoice>
 
@@ -340,6 +619,81 @@ When the customer pays on February 1, Year 2, Panda receives \$146,000 for a rec
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On December 1, Year 2, Grizzly Inc., whose functional currency is the U.S. dollar, bought inventory from a British supplier for 40,000 pounds, payable on February 1, Year 3. The exchange rates were:
+
+| Date | U.S. dollars per pound |
+|---|---:|
+| December 1, Year 2 | \$1.25 |
+| December 31, Year 2 | 1.30 |
+| February 1, Year 3 | 1.28 |
+
+The inventory was still on hand at December 31, Year 2, and its net realizable value exceeded its cost. What amounts should Grizzly report for this inventory and the related accounts payable in its December 31, Year 2, balance sheet, respectively?
+
+- \$50,000; \$50,000
+  > This leaves the payable at the rate on the purchase date. A payable denominated in a foreign currency is a monetary item, remeasured at the spot rate at each balance sheet date.
+- [o] \$50,000; \$52,000
+  > The inventory stays at its historical cost (40,000 pounds × \$1.25), and the payable is remeasured at the year-end rate (40,000 pounds × \$1.30).
+- \$52,000; \$50,000
+  > This treats the inventory as the monetary item and the payable as the nonmonetary one. It is the other way around: the inventory stays at the historical rate and the payable is remeasured.
+- \$52,000; \$52,000
+  > This remeasures the inventory too. Inventory is a nonmonetary item, so it stays at the rate on the purchase date; the exchange rate change is a transaction loss on the payable.
+
+Grizzly records the purchase at \$50,000. At December 31, Year 2, the pound has strengthened, so the payable costs more dollars:
+
+```journal
+Dec 31, Year 2
+Dr. Foreign currency transaction loss[lo]   2,000
+    Cr. Accounts payable[l]                 2,000
+```
+
+The \$2,000 loss is in Year 2 net income, and the inventory stays at \$50,000. When Grizzly pays \$51,200 (40,000 pounds × \$1.28) on February 1, Year 3, it reports an \$800 gain.
+
+</MultipleChoice>
+
+### Which Transactions Produce Gains and Losses {/* #which-transactions-produce-gains-and-losses */}
+
+A foreign customer or supplier does not by itself create exchange risk. What matters is the currency in which the receivable or payable is **denominated**: the currency in which its amount is fixed and will be settled. A transaction gain or loss arises only on a receivable or payable denominated in a currency other than the entity's functional currency. If Grizzly's French supplier had invoiced \$110,000, payable in U.S. dollars, Grizzly would owe a fixed number of dollars whatever happened to the euro. It would record the payable at \$110,000, pay \$110,000, and recognize no gain or loss. The supplier would bear the exchange risk instead.
+
+The rule works the same way from any functional currency. A Canadian subsidiary whose functional currency is the Canadian dollar has transaction gains and losses on a payable denominated in U.S. dollars, even though the dollar is its parent's currency.
+
+Transaction gains and losses are reported in net income, within income from continuing operations, and the aggregate amount for the period is disclosed. They are not part of revenue or cost of goods sold: the sale or purchase itself is measured once, at the spot rate on the transaction date.
+
+For example, Panda Industries, whose functional currency is the U.S. dollar, sells goods to a Mexican customer for \$50,000, payable in U.S. dollars, and buys supplies from a Mexican supplier for 300,000 pesos. At year-end, only the peso payable is remeasured. Panda will collect \$50,000 from its customer whatever happens to the peso.
+
+<MultipleChoice>
+
+Bear Co., whose functional currency is the U.S. dollar, entered into the following transactions on December 1, Year 2, when the exchange rate was \$1.10 per euro. All three were still unsettled at December 31, Year 2, when the rate was \$1.16 per euro.
+
+| Transaction | Amount and currency of settlement |
+|---|---|
+| Sale of goods to a German customer | 100,000 euros |
+| Purchase of equipment from an Italian supplier | \$55,000, payable in U.S. dollars |
+| Purchase of inventory from a French supplier | 50,000 euros |
+
+What net foreign currency transaction gain should Bear report in its Year 2 income statement?
+
+- \$0
+  > This treats the Italian purchase as denominated in euros, adding a \$3,000 loss on it. Bear owes a fixed \$55,000, so changes in the euro do not affect that payable.
+- [o] \$3,000
+  > The \$6,000 gain on the euro receivable less the \$3,000 loss on the euro payable to the French supplier. The dollar payable produces no gain or loss.
+- \$6,000
+  > This counts only the receivable. The payable to the French supplier is also denominated in euros, and the stronger euro makes it cost \$3,000 more.
+- \$9,000
+  > This treats the change on the French payable as a gain. When the euro strengthens, a payable in euros costs more dollars, which is a loss.
+
+| Item | Calculation | Gain (loss) |
+|---|---|---:|
+| Receivable from the German customer | 100,000 euros × (\$1.16 - \$1.10) | \$6,000 |
+| Payable to the French supplier | 50,000 euros × (\$1.16 - \$1.10) | (3,000) |
+| Payable to the Italian supplier | Denominated in U.S. dollars | 0 |
+| **Net transaction gain** | | **\$3,000** |
+
+Only the receivable and payable denominated in euros are remeasured. Where the counterparty is located does not matter.
+
+</MultipleChoice>
+
 ---
 
 ## Practice Problem {/* #practice-problem */}
@@ -407,5 +761,146 @@ Kodiak's income tax rate is 25% on all items. What amount should Kodiak report a
   > This reports the earthquake loss net of tax below income from continuing operations, like an extraordinary item. Unusual and infrequent items stay in continuing operations, before tax.
 
 Pretax income from continuing operations is \$2,000,000 - \$1,200,000 - \$400,000 - \$50,000 - \$100,000 = \$250,000, and income tax expense on it is \$62,500, leaving \$187,500. The discontinued component's loss is reported below that, net of tax, at \$60,000, so net income is \$127,500. The \$30,000 AFS gain, net of tax, is other comprehensive income.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co. reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Sales revenue | \$900,000 |
+| Interest revenue | 15,000 |
+| Cost of goods sold | 520,000 |
+| Selling expenses | 90,000 |
+| Administrative expenses | 70,000 |
+| Interest expense | 25,000 |
+| Proceeds from selling equipment with a carrying amount of \$50,000 | 40,000 |
+| Income tax expense | 50,000 |
+| Loss from discontinued operations, net of tax | 30,000 |
+| Unrealized loss on available-for-sale debt securities | 8,000 |
+
+Bear's single-step income statement shows total revenues and gains, then total expenses and losses, then income before income taxes, followed by income tax expense. What amount should Bear report as total expenses and losses for Year 2?
+
+- [o] \$715,000
+  > Cost of goods sold, selling and administrative expenses, interest expense, and the \$10,000 loss on the equipment.
+- \$723,000
+  > This adds the unrealized loss on available-for-sale debt securities. That loss is other comprehensive income, not part of net income.
+- \$745,000
+  > This adds the loss from discontinued operations. It is reported separately, net of tax, below income from continuing operations.
+- \$755,000
+  > This reports the equipment sale gross, with the \$50,000 carrying amount as an expense. A sale of equipment is peripheral, so only the \$10,000 loss is reported.
+
+Total expenses and losses are \$520,000 + \$90,000 + \$70,000 + \$25,000 + \$10,000 = \$715,000, where the loss on the equipment is \$50,000 - \$40,000. Income before income taxes is \$915,000 - \$715,000 = \$200,000. Income tax expense follows that subtotal, the discontinued operations loss comes after income from continuing operations, and the AFS loss is in other comprehensive income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' pretax income for Year 2 was \$800,000. That amount includes its toy division's pretax operating loss of \$90,000 for Year 2 and a pretax gain of \$150,000 on the division's sale in December, Year 2. The toy division was a component of Panda, and its sale was a strategic shift with a major effect on Panda's operations. Panda declared dividends of \$100,000 in Year 2, and its income tax rate is 25%. What amount should Panda report as income from continuing operations for Year 2?
+
+- [o] \$555,000
+  > Pretax income without the division's loss and gain is \$740,000, and 75% of it remains after tax.
+- \$600,000
+  > This is net income, which leaves the division in continuing operations. The division's results and the gain on its sale are reported in discontinued operations.
+- \$667,500
+  > This removes the operating loss but leaves the gain on the sale in continuing operations. The gain on disposing of a discontinued component is part of discontinued operations too.
+- \$740,000
+  > This is income from continuing operations before income taxes. Income from continuing operations is reported after its income tax expense.
+
+Pretax income from continuing operations is \$800,000 + \$90,000 - \$150,000 = \$740,000, and after 25% tax it is \$555,000. Discontinued operations are a \$60,000 pretax gain (\$150,000 - \$90,000), or \$45,000 net of tax, so net income is \$600,000. The dividends do not affect income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. presents comparative income statements for Year 3 and Year 2. In Year 3, Kodiak sold its marine division, a component whose sale was a strategic shift with a major effect on its operations. In Kodiak's Year 2 income statement as originally issued, the division's results were in income from continuing operations. How should Kodiak present the division's Year 2 results in the comparative income statements it issues for Year 3?
+
+- As originally issued, within income from continuing operations
+  > Comparative statements are not left as issued. When a component is reported in discontinued operations, its results for every period presented are reclassified so the periods can be compared.
+- Within continuing operations, with the sale described in a note
+  > A note does not replace the reclassification. Both years must show continuing operations on the same basis, so Year 2's results move to discontinued operations.
+- As an adjustment to the beginning balance of retained earnings
+  > Reclassifying the division's results changes where they appear within Year 2's income statement, not Year 2's net income, so nothing is adjusted in retained earnings.
+- [o] In discontinued operations, net of tax, as for Year 3
+  > The results of a discontinued operation are reported in discontinued operations for all periods presented, so Year 2 is reclassified to match Year 3.
+
+In the period in which a component is disposed of or classified as held for sale, its results are reported in discontinued operations for the current period and for every prior period presented. Kodiak's Year 2 column is reclassified, and income from continuing operations for both years then excludes the marine division. Year 2 net income does not change.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a public business entity, discloses its total selling expenses under the expense disaggregation requirements. It defines selling expenses as the costs of obtaining customer orders and delivering goods to customers. Grizzly's Year 3 expenses include the following:
+
+| Item | Amount |
+|---|---:|
+| Sales salaries and commissions | \$120,000 |
+| Advertising | 40,000 |
+| Freight-out | 25,000 |
+| Depreciation on delivery trucks | 15,000 |
+| Freight-in | 30,000 |
+| Officers' salaries | 90,000 |
+| Interest expense | 20,000 |
+
+What amount should Grizzly disclose as total selling expenses for Year 3?
+
+- \$175,000
+  > This leaves out freight-out. The cost of delivering goods to customers is a selling expense; only freight-in is part of the cost of inventory.
+- \$185,000
+  > This leaves out depreciation on the delivery trucks. Depreciation belongs to the function that uses the asset, and the expense disaggregation note then shows it as a category within that caption.
+- [o] \$200,000
+  > Sales salaries and commissions, advertising, freight-out, and depreciation on the delivery trucks.
+- \$230,000
+  > This adds freight-in. Freight-in is part of the cost of inventory, and it reaches the income statement through cost of goods sold.
+
+Selling expenses are \$120,000 + \$40,000 + \$25,000 + \$15,000 = \$200,000. Freight-in is part of cost of goods sold, officers' salaries are administrative expenses, and interest expense is a nonoperating item.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Which of the following entities is required to provide the expense disaggregation disclosures, once they are effective?
+
+- A privately held manufacturer that borrows from several banks
+  > The disclosures apply only to public business entities. A private company is excluded, whoever its lenders are.
+- A nongovernmental, not-for-profit hospital
+  > Not-for-profit entities are excluded from the expense disaggregation requirements.
+- A city that operates an electric utility
+  > A city follows GASB standards, not FASB standards, so FASB's disclosure requirements do not apply to it.
+- [o] A manufacturer whose common stock trades on an exchange
+  > A company whose shares trade on an exchange is a public business entity, and public business entities must provide the disclosures.
+
+The expense disaggregation disclosures apply to public business entities. They do not apply to private companies or not-for-profit entities, and state and local governments follow GASB standards rather than FASB's.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 1, Year 2, Polar Co., whose functional currency is the U.S. dollar, sold goods to a Swiss customer for 100,000 Swiss francs, payable on February 1, Year 3. The exchange rates were:
+
+| Date | U.S. dollars per Swiss franc |
+|---|---:|
+| December 1, Year 2 | \$1.10 |
+| December 31, Year 2 | 1.14 |
+| February 1, Year 3 | 1.12 |
+
+Polar's Year 2 financial statements were issued on March 1, Year 3. What amounts should Polar report as sales revenue from this sale and as a foreign currency transaction gain in its Year 2 income statement, respectively?
+
+- \$110,000; \$0
+  > This defers the gain until the receivable is collected. A receivable in a foreign currency is a monetary item, remeasured at the year-end rate, with the change in Year 2 net income.
+- \$110,000; \$2,000
+  > This measures the gain to the settlement date. Year 2 reports the change through December 31, and the decline in January, Year 3, is a Year 3 loss.
+- [o] \$110,000; \$4,000
+  > Revenue is measured at the spot rate on the sale date, and the receivable's increase in value through December 31 is a transaction gain.
+- \$114,000; \$0
+  > This remeasures the sale at the year-end rate, putting the exchange gain in revenue. Revenue is measured once, at the rate on the transaction date.
+
+Polar records sales revenue of 100,000 francs × \$1.10 = \$110,000. At December 31, Year 2, it remeasures the receivable at \$1.14, or \$114,000, and reports a \$4,000 transaction gain. When it collects \$112,000 on February 1, Year 3, it reports a \$2,000 loss in Year 3. The revenue never changes.
 
 </MultipleChoice>

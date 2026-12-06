@@ -91,6 +91,31 @@ Riley's amount at risk was \$40,000 of cash less the \$40,000 of loss that clear
 
 </MultipleChoice>
 
+### When the Amount at Risk Falls Below Zero {/* #when-the-amount-at-risk-falls-below-zero */}
+
+Losses allowed under §465 reduce the amount at risk, and so do distributions. A distribution can push the amount at risk below zero even when the owner still has basis, because basis includes the owner's share of nonrecourse debt and the amount at risk does not. Without a further rule, an investor could deduct losses funded by nonrecourse borrowing and then withdraw the borrowed cash tax-free.
+
+Section 465(e) closes that gap with **recapture**. If the amount at risk in an activity is below zero at the end of a year, the taxpayer includes the negative amount in gross income. The inclusion cannot exceed the losses allowed from the activity in earlier years, less any amounts already recaptured. The recaptured amount is not lost: it is treated as a deduction from the activity in the next year, subject to the at-risk limit like any other carryforward, so it becomes deductible again as the amount at risk rises. Recapture is separate from the basis rules, so it can apply to a distribution that is tax-free because it does not exceed basis.
+
+> **Example:** Ari contributed \$25,000 to Kodiak Partners as a limited partner, and \$25,000 of losses has cleared the at-risk limit, leaving Ari \$0 at risk. Ari's basis is still \$40,000, all from a share of nonrecourse debt that is not qualified nonrecourse financing. In 2026 the partnership breaks even and distributes \$6,000 to Ari. The distribution is tax-free under the basis rules and reduces basis to \$34,000, but it leaves Ari's amount at risk at negative \$6,000. Ari includes \$6,000 in 2026 income, and \$6,000 becomes a suspended at-risk deduction carried to 2027.
+
+<MultipleChoice>
+
+Toni became a limited partner in Kodiak Partners in 2024 by contributing \$20,000 of cash. Losses of \$20,000 cleared the at-risk limit and were deducted in 2024 and 2025, leaving Toni with nothing at risk at the end of 2025. Toni's share of the partnership's nonrecourse debt, which is not qualified nonrecourse financing, is \$30,000 and does not change. For 2026, the partnership allocates Toni \$5,000 of income and distributes \$15,000 of cash to Toni. What amount must Toni include in gross income for 2026 under the at-risk recapture rule?
+
+- \$0
+  > This tests the distribution only against basis. Toni's \$35,000 of basis covers it, but recapture depends on the amount at risk, which the distribution pushes below zero.
+- [o] \$10,000
+  > The amount at risk is \$0 + \$5,000 - \$15,000 = negative \$10,000 at year end, within the \$20,000 of losses allowed earlier, so \$10,000 is recaptured.
+- \$15,000
+  > This recaptures the whole distribution. The \$5,000 of income allocated in 2026 raises the amount at risk, so it falls only to negative \$10,000.
+- \$20,000
+  > This recaptures all of the losses deducted earlier. Recapture equals the amount by which the amount at risk is below zero, here \$10,000, and those losses only cap it.
+
+Toni's amount at risk was zero at the end of 2025. In 2026 it rises by the \$5,000 of income and falls by the \$15,000 distribution, to negative \$10,000 at year end, so Toni includes \$10,000 in gross income, well within the \$20,000 of losses allowed in earlier years. The distribution itself is tax-free under the basis rules, because Toni's basis of \$30,000 + \$5,000 = \$35,000 exceeds it. The \$10,000 recaptured is treated as a deduction from the partnership in 2027, allowed as Toni's amount at risk increases.
+
+</MultipleChoice>
+
 ---
 
 ## Passive Activity Loss Rules (IRC §469) {/* #passive-activity-loss-rules-irc-469 */}
@@ -106,6 +131,40 @@ Money truly at risk may still not be deductible if the taxpayer is only an inves
 A **passive activity** is a trade or business in which the taxpayer does not materially participate, or a rental activity regardless of participation. **Portfolio income is never passive.** A passive loss cannot offset dividends or interest, even though the taxpayer does nothing to earn them.
 
 A few arrangements that look like rentals are not "rental activities" under the regulations, most often property whose average customer use is 7 days or less, such as a vacation home rented by the night. For those, the ordinary material participation tests decide whether the activity is passive.
+
+<MultipleChoice>
+
+In 2026, Avery is a limited partner in Kodiak Partners and in Panda Industries LP and does not materially participate in either. Kodiak allocates Avery a \$30,000 ordinary loss, which clears the basis and at-risk limits, and Panda allocates Avery \$6,000 of ordinary income. Avery also has \$10,000 of dividends, \$12,000 of interest on a savings account, and \$95,000 of wages, and no other passive activities. What amount of the Kodiak loss can Avery deduct for 2026?
+
+- \$0
+  > This suspends the whole loss. A passive loss can offset passive income, and the Panda income is passive because Avery does not materially participate in that business.
+- [o] \$6,000
+  > The loss can offset only passive income, and the \$6,000 from Panda is Avery's only passive income. Dividends, interest, and wages are not passive.
+- \$28,000
+  > This lets the loss offset the dividends and interest as well. Portfolio income is never passive, even though Avery does nothing to earn it.
+- \$30,000
+  > This deducts the whole loss against wages and portfolio income. A loss from a business in which Avery does not materially participate is passive, and it offsets only passive income.
+
+Both partnership interests are passive activities, because Avery does not materially participate in either business. Netting them leaves a \$24,000 net passive loss (\$30,000 - \$6,000), which is suspended, assigned to Kodiak, and carried forward. Avery deducts \$6,000 of the Kodiak loss, against the Panda income. The \$22,000 of dividends and interest is portfolio income and the \$95,000 of wages is active income, so neither can absorb a passive loss.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Robin owns two properties and uses neither personally. She rents a house to a tenant under a one-year lease; she approves tenants, sets the rent, and approves repairs, and a property manager handles daily operations. She also rents a beach cottage to vacationers by the night, with an average guest stay of four days. A management company runs the cottage, and its staff spend far more hours on it than Robin, who spends 80 hours. For 2026, the house produces a \$10,000 loss and the cottage a \$30,000 loss. Robin's MAGI is \$95,000, and she has no passive income. What amount of the two losses can Robin deduct against nonpassive income for 2026?
+
+- \$0
+  > This denies the allowance on the house as well. Approving tenants, setting the rent, and approving repairs are active participation, even when a property manager runs the property day to day.
+- [o] \$10,000
+  > The house loss is covered by the \$25,000 allowance for active participation. The cottage is not a rental activity, so the allowance does not reach it, and Robin does not materially participate in it.
+- \$25,000
+  > This treats the cottage as rental real estate, so the allowance covers \$25,000 of the two losses. A property whose average customer use is 7 days or less is not a rental activity, and the allowance applies only to rental real estate activities.
+- \$40,000
+  > This treats the cottage loss as nonpassive because the cottage is not a rental activity. That only sends it to the material participation tests, and Robin meets none of them.
+
+The house is a rental real estate activity in which Robin actively participates, so its \$10,000 loss is deductible under the \$25,000 allowance, which her \$95,000 of MAGI does not reduce. The cottage's average guest stay is 7 days or less, so it is not a rental activity at all. That takes it outside the allowance and sends it to the material participation tests, and Robin meets none: her 80 hours are not more than 100, and the management company's staff participate more than she does. The cottage loss is passive, and with no passive income, all \$30,000 is suspended.
+
+</MultipleChoice>
 
 ### Material Participation Tests {/* #material-participation-tests */}
 
@@ -140,6 +199,48 @@ A taxpayer materially participates by meeting any one of the seven tests. The re
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Lane is a general partner in Honeycomb & Hollow, a partnership that provides accounting services. Lane worked in the firm full time in 2018, 2019, and 2020, the only years Lane worked there, and retired at the end of 2020. Lane has done no work for the firm since but remains a partner and shares in its profits. Which of the following describes Lane's share of the firm's income for 2026?
+
+- Passive, because Lane worked no hours in the firm in 2026
+  > Two of the tests look back to earlier years. A taxpayer can materially participate in a year without working in it.
+- Passive, because Lane participated in fewer than 5 of the past 10 years
+  > This applies only test 5, which Lane fails with 3 years. Because the firm performs personal services, test 6 also applies, and it needs only 3 prior years.
+- Nonpassive, because Lane is a general partner, not a limited partner
+  > Being a general partner does not establish material participation by itself. It only frees Lane from the rule that holds a limited partner to tests 1, 5, and 6.
+- [o] Nonpassive, because Lane materially participated in 3 prior years
+  > Accounting is a personal service activity, and under test 6 a taxpayer who materially participated in any 3 prior years materially participates in every later year.
+
+A taxpayer materially participates by meeting any one of the seven tests, and two of them look back. Test 5 requires material participation in any 5 of the 10 preceding years, and Lane has only 3. Test 6 applies to a personal service activity, such as an accounting practice, and requires material participation in any 3 prior years, whether or not consecutive. Lane meets it, so Lane's share of the firm's 2026 income is nonpassive even though Lane did no work that year, and passive losses from Lane's other activities cannot offset it.
+
+</MultipleChoice>
+
+#### Grouping Activities {/* #grouping-activities */}
+
+The material participation tests are applied activity by activity, so what counts as one activity matters. Under Reg. §1.469-4, a taxpayer may treat two or more trade or business activities, or two or more rental activities, as a single activity if together they form an **appropriate economic unit** for measuring gain or loss. The factors are similarities and differences in the types of business, common control, common ownership, geographic location, and interdependencies such as shared customers, employees, suppliers, or accounting. Once activities are grouped, the taxpayer's hours in all of them count together, so an owner who splits 600 hours between two related businesses meets the 500-hour test for the combined activity.
+
+Grouping has limits. A rental activity generally cannot be grouped with a trade or business unless one is insubstantial in relation to the other, or each owner of the business owns the same share of the rental, and rentals of real property generally cannot be grouped with rentals of personal property. A new grouping must be disclosed on the return, and once made it must be kept in later years unless it was clearly inappropriate or a material change in the facts makes it so.
+
+> **Example:** Blair owns a bakery and a coffee shop across the street that share a manager, suppliers, and payroll. Blair works 440 hours in the bakery and 90 in the coffee shop, and employees work more hours than Blair in each. Tested separately, Blair materially participates in neither: the bakery falls short of 500 hours, and the coffee shop's 90 hours are too few to make it a significant participation activity under test 4. Grouped as one appropriate economic unit, they give Blair 530 hours, and the combined activity is nonpassive.
+
+<MultipleChoice>
+
+Shea owns two bakeries in the same town that share a manager, suppliers, and a payroll system. In 2026, Shea works 420 hours in one bakery and 95 hours in the other, and in each the employees work more hours than Shea. Shea has never materially participated in either before and has properly grouped them as one activity, with the required disclosure. How are the bakeries treated for 2026?
+
+- Two passive activities, because Shea works 500 hours or less in each
+  > This tests each bakery separately. Shea has grouped them as one activity, so the hours in both count together.
+- Two nonpassive activities, under the significant participation test
+  > Once grouped, the bakeries are one activity, not two. Tested separately, they would fail test 4: the 95-hour bakery is not a significant participation activity, and 420 hours is not more than 500.
+- One passive activity, because the employees work more hours than Shea
+  > Other people's hours matter only under the tests that compare the owner's participation with theirs. Under test 1, more than 500 hours is enough on its own.
+- [o] One nonpassive activity, because Shea's 515 hours exceed 500
+  > The grouped bakeries are one activity, and Shea's 420 + 95 = 515 hours meet the 500-hour test.
+
+Two businesses that form an appropriate economic unit, here bakeries with common ownership, a shared manager, shared suppliers, and one payroll system in the same town, may be grouped as one activity under Reg. §1.469-4 if the grouping is disclosed. The material participation tests then apply to the combined activity. Shea's 515 hours exceed 500, so the activity is nonpassive under test 1. Tested separately, neither bakery would qualify, and their income or loss would be passive.
+
+</MultipleChoice>
+
 ### Netting Passive Gains and Losses {/* #netting-passive-gains-and-losses */}
 
 Passive income and losses from all of a taxpayer's passive activities are netted each year. A net passive gain is taxed normally. A net passive loss is **suspended** and carried forward indefinitely. The suspended loss is allocated among the activities that produced losses, so it can be released later when a specific activity is sold.
@@ -162,6 +263,31 @@ In 2026, Kerry has three passive activities and no other passive income or loss.
   > This is Activity B's entire loss. Activity A's income absorbed part of the losses, so only the \$40,000 net loss is suspended.
 
 The net passive loss is \$20,000 - \$45,000 - \$15,000 = (\$40,000), and Kerry cannot deduct it against nonpassive income. It is allocated among the loss activities in proportion to their losses: \$30,000 to Activity B (45/60) and \$10,000 to Activity C (15/60). If Kerry later sells her entire interest in Activity B to an unrelated buyer in a fully taxable sale, B's \$30,000 is released, while C's \$10,000 stays suspended until Kerry has passive income or disposes of C.
+
+</MultipleChoice>
+
+#### Property Rented to the Owner's Business {/* #property-rented-to-the-owners-business */}
+
+A taxpayer with suspended passive losses might try to create passive income to absorb them by renting a building to a business the taxpayer runs: the business deducts the rent against nonpassive income, and the rent, as rental income, would be passive. The **self-rental rule** of Reg. §1.469-2(f)(6) blocks this. Net rental income from property rented for use in a trade or business in which the taxpayer materially participates is treated as **nonpassive** income. A net loss from the same rental stays passive, so the rule cuts only one way.
+
+The rule applies whatever the form of the business: a sole proprietorship, a partnership, or a corporation. It reaches only the net income from that property; the taxpayer's other rentals and passive activities are netted as usual. A client who owns both an operating business and its building should not expect the rent to free suspended losses from other passive investments.
+
+> **Example:** Quinn owns a warehouse and leases it to Polar Inc., an S corporation in which Quinn works full time. The lease produces \$40,000 of net rental income. Quinn also has a \$25,000 loss from a limited partnership interest in Kodiak Partners and no other passive activities. The rent is nonpassive, so it cannot absorb the partnership loss: Quinn reports the \$40,000 as nonpassive income, and the whole \$25,000 loss is suspended.
+
+<MultipleChoice>
+
+Hayden owns a warehouse and leases it to Panda Industries, an S corporation in which Hayden owns 60% and works full time. The lease produces \$36,000 of net rental income for 2026. Hayden is also a limited partner in Kodiak Partners, which allocates Hayden a \$45,000 loss that clears the basis and at-risk limits, and in another partnership, which allocates Hayden \$5,000 of net income. Hayden does not materially participate in either partnership. What amount of the Kodiak loss is suspended for 2026?
+
+- \$0
+  > This deducts the whole loss, as if it were nonpassive. A limited partner who does not materially participate has a passive loss, which offsets only passive income.
+- \$4,000
+  > This treats the warehouse rent as passive income. Net rental income from property rented to a business in which Hayden materially participates is nonpassive.
+- [o] \$40,000
+  > Only the \$5,000 from the other partnership is passive income. The rent is nonpassive under the self-rental rule, so \$40,000 of the loss is suspended.
+- \$45,000
+  > This suspends the whole loss. The \$5,000 of income from the other partnership is passive, so it absorbs part of the Kodiak loss.
+
+The Kodiak loss is passive, so it can offset only passive income. The warehouse rent would ordinarily be passive rental income, but Hayden materially participates in Panda Industries, the business that uses the warehouse, so the self-rental rule makes the \$36,000 nonpassive. That leaves \$5,000 of passive income from the other partnership. Hayden deducts \$5,000 of the Kodiak loss, and \$40,000 is suspended and carried forward.
 
 </MultipleChoice>
 
@@ -247,6 +373,73 @@ A real estate professional must spend more than 750 hours during the year in rea
 
 </MultipleChoice>
 
+#### Limits on the \$25,000 Allowance {/* #limits-on-the-25000-allowance */}
+
+Two limits on the allowance are easy to miss. First, the allowance applies to the net passive loss, after passive income has absorbed what it can, not to the rental loss before netting. The year's passive income and losses are netted first, and the allowance covers what is left of the losses from rentals in which the taxpayer actively participates, up to the phased-out amount. Passive income therefore uses up rental losses before the allowance does, but it does not reduce the allowance itself.
+
+Second, some owners can never actively participate. A limited partner is treated by statute as not actively participating in the partnership's rental real estate (§469(i)(6)(C)), however involved the partner is, and an owner of less than 10% of the property by value cannot actively participate either.
+
+> **Example:** Rory has MAGI of \$120,000, so the allowance is \$25,000 - \$10,000 = \$15,000. Rory's rental house, which Rory actively manages, produces a \$30,000 loss, and a limited partnership interest produces \$10,000 of passive income. The passive income absorbs \$10,000 of the rental loss, leaving a \$20,000 net passive loss. The allowance covers \$15,000 of it, and \$5,000 is suspended. In all, Rory uses \$25,000 of the rental loss: \$10,000 against passive income and \$15,000 against nonpassive income.
+
+<MultipleChoice>
+
+Reese's MAGI for 2026 is \$130,000. Reese owns a rental house, actively participates in managing it, and has a \$26,000 rental loss. Reese is also a limited partner in Kodiak Partners, which allocates Reese \$8,000 of income, and Reese has no other passive activities. What amount of the rental loss can Reese deduct against nonpassive income for 2026?
+
+- \$0
+  > This assumes the allowance is lost when there is passive income. Passive income is netted first, and the allowance applies to the net loss that remains.
+- \$2,000
+  > This reduces the \$10,000 allowance by the \$8,000 of passive income. Passive income absorbs part of the loss, but it does not reduce the allowance.
+- \$8,000
+  > This is the part of the loss that offsets the Kodiak income, which is passive income. The allowance then lets more of the loss offset nonpassive income.
+- [o] \$10,000
+  > The \$8,000 of passive income absorbs part of the loss, and the \$10,000 allowance covers \$10,000 of the \$18,000 that remains.
+
+Passive income and losses are netted first: \$26,000 - \$8,000 = \$18,000 of net passive loss, all from the rental. At \$130,000 of MAGI, the allowance is \$25,000 - 50% × \$30,000 = \$10,000, so Reese deducts \$10,000 against nonpassive income and \$8,000 stays suspended. In all, \$18,000 of the rental loss is used in 2026: \$8,000 against the partnership income and \$10,000 against wages and other nonpassive income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Each of the following people owns an interest in rental real estate, has MAGI of \$80,000, has a rental loss, and has no passive income. Which of them can deduct part of the loss under the \$25,000 allowance?
+
+- [o] A 50% co-owner who approves tenants while a manager collects the rent
+  > Owning at least 10% and making management decisions, such as approving tenants, is active participation, even when a manager handles daily operations.
+- A 20% limited partner who approves tenants for the partnership's apartments
+  > A limited partner is treated by statute as not actively participating in the partnership's rental real estate, whatever the partner does.
+- A 5% co-owner of a rental house who helps set the rent
+  > Active participation requires owning at least 10% of the property by value, so a 5% owner cannot actively participate.
+- A married owner filing separately who lived with the spouse in March
+  > A married taxpayer filing separately who lived with the spouse at any time during the year gets no allowance.
+
+The allowance requires active participation, which in turn requires at least a 10% interest in the property and bona fide involvement in management decisions. A limited partner is treated as not actively participating, even with a large stake and real involvement, and a married taxpayer filing separately who lived with the spouse during the year gets no allowance. The 50% co-owner meets both requirements, and at \$80,000 of MAGI the full \$25,000 allowance is available.
+
+</MultipleChoice>
+
+### When an Activity Stops Being Passive {/* #when-an-activity-stops-being-passive */}
+
+An owner who starts materially participating in a business, or a rental owner who becomes a real estate professional and materially participates, turns a passive activity into a nonpassive one. The losses suspended while it was passive do not become nonpassive. Under §469(f), a suspended loss from a **former passive activity** can offset the activity's own income for the current year, even though that income is now nonpassive. Any suspended loss left after that keeps its passive character: it offsets passive income from other activities, and the rest stays suspended until the activity produces more income or is sold in a fully taxable disposition. It cannot offset wages, portfolio income, or income from other nonpassive activities.
+
+So a client who begins working full time in a business with years of suspended losses uses them only as fast as the business earns income, plus any other passive income, not all at once.
+
+> **Example:** Sky owns 40% of Grizzly Outfitters LLC and had \$50,000 of suspended passive losses from it at the end of 2025. In 2026 Sky works 1,200 hours in the business, so it is nonpassive, and Sky's share of its income is \$18,000. The suspended loss offsets that \$18,000, and the other \$32,000 remains a passive loss: it can offset passive income from Sky's other activities, but not Sky's wages.
+
+<MultipleChoice>
+
+At the end of 2025, Ellis had \$36,000 of suspended passive losses from Sun Bear Sporting LLC. In 2026, Ellis works 700 hours in the business, materially participating for the first time, and Ellis's share of its income is \$20,000. Ellis also has \$8,000 of net income from a limited partnership in which Ellis does not materially participate, and \$90,000 of wages. What amount of the suspended loss can Ellis deduct for 2026?
+
+- \$8,000
+  > This lets the suspended loss offset only the other passive income. A loss from a former passive activity first offsets that activity's own income, even though the income is now nonpassive.
+- \$20,000
+  > This stops after the activity's own income. The \$16,000 left keeps its passive character, so it can offset the \$8,000 of passive income from the partnership.
+- [o] \$28,000
+  > The suspended loss offsets the \$20,000 of income from the former passive activity and then the \$8,000 of other passive income.
+- \$36,000
+  > This treats the suspended loss as nonpassive now that Ellis materially participates. What is left after the activity's income and other passive income cannot offset wages.
+
+Sun Bear Sporting LLC is a former passive activity in 2026. Its suspended losses can offset its own income for the year, \$20,000, even though Ellis now materially participates. The \$16,000 left is still a passive loss, so it offsets the \$8,000 of net income from the partnership, and the last \$8,000 stays suspended. It cannot offset Ellis's wages until Sun Bear Sporting produces more income or Ellis sells the interest.
+
+</MultipleChoice>
+
 ---
 
 ## Excess Business Loss Limitation (IRC §461(l)) {/* #excess-business-loss-limitation-irc-461l */}
@@ -273,6 +466,48 @@ Kai and Lee file jointly for 2026. Kai's sole proprietorship, in which Kai mater
   > This adds Lee's \$60,000 passive loss. The excess business loss limit applies after the passive activity rules, and that loss is still suspended.
 
 The excess business loss limit is the last hurdle, so it counts only business losses that cleared the basis, at-risk, and passive activity limits. Kai's \$750,000 loss qualifies, Lee's suspended \$60,000 does not, and the couple has no business income: wages and interest do not count. The excess over the \$512,000 threshold, \$238,000, becomes part of their NOL carryforward to 2027, and \$512,000 of the loss offsets their wages and interest in 2026.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Drew and Jesse file jointly for 2026. Drew's sole proprietorship, in which Drew materially participates, has an \$800,000 loss that clears the basis, at-risk, and passive activity limits. Jesse materially participates in Polar Inc., an S corporation, which allocates Jesse \$120,000 of ordinary business income. Jesse also earns \$600,000 of wages from an unrelated employer, and the couple has \$40,000 of qualified dividends. The excess business loss threshold for 2026 is \$512,000 for joint filers and \$256,000 for other filers. What is the couple's excess business loss for 2026?
+
+- \$128,000
+  > This treats the \$40,000 of dividends as business income. Dividends are portfolio income, not income from a trade or business.
+- [o] \$168,000
+  > Drew's \$800,000 loss exceeds Jesse's \$120,000 of S corporation income plus the \$512,000 joint threshold by \$168,000.
+- \$288,000
+  > This leaves out Jesse's S corporation income. On a joint return, both spouses' business income and losses are combined.
+- \$424,000
+  > This uses the \$256,000 threshold for other filers. A married couple filing jointly uses the \$512,000 threshold.
+
+The limit compares the couple's combined business deductions with their combined business income plus the threshold. Drew's \$800,000 loss exceeds Jesse's \$120,000 of S corporation income by \$680,000, and \$680,000 - \$512,000 = \$168,000 is the excess business loss, carried to 2027 as part of the couple's NOL. The other \$632,000 of the loss is allowed in 2026: \$120,000 offsets the S corporation income and \$512,000 offsets the wages and dividends, which are not business income and so do not reduce the excess.
+
+</MultipleChoice>
+
+### The Carryforward as a Net Operating Loss {/* #the-carryforward-as-a-net-operating-loss */}
+
+An excess business loss does not carry forward as a business loss. It becomes part of the taxpayer's net operating loss, and the NOL rules of §172 take over. An NOL arising after 2020 generally cannot be carried back (farming losses are the main exception), but it carries forward indefinitely. In each later year, the NOL deduction is limited to 80% of taxable income computed without the NOL deduction and without the QBI deduction. Whatever the limit blocks carries forward again.
+
+Two consequences follow. The NOL deduction is not counted when the next year's excess business loss is figured (§461(l)(3)(A)), so the carryforward can offset wages and investment income, subject only to the 80% limit. And because of that limit, a taxpayer with a large carryforward still reports some taxable income each year until the NOL is used up.
+
+> **Example:** Sam and Robin's \$188,000 excess business loss from 2026 becomes an NOL carryforward to 2027. If their 2027 taxable income before the NOL deduction is \$200,000, all from Robin's wages, the deduction is limited to 80% × \$200,000 = \$160,000. They report \$40,000 of taxable income, and the other \$28,000 of NOL carries forward to 2028.
+
+<MultipleChoice>
+
+Kai and Lee's \$238,000 excess business loss for 2026 became part of their NOL carryforward to 2027, and they have no other NOL. In 2027, Kai's sole proprietorship breaks even, and the couple's taxable income before any NOL deduction is \$250,000, from Lee's wages and their interest income. They have no QBI deduction. What amount of the NOL carries forward to 2028?
+
+- [o] \$38,000
+  > The 2027 NOL deduction is limited to 80% of \$250,000, or \$200,000, so \$238,000 - \$200,000 carries forward.
+- \$47,600
+  > This limits the deduction to 80% of the NOL, \$190,400. The 80% limit applies to taxable income computed without the NOL deduction.
+- \$50,000
+  > This is the couple's 2027 taxable income after the NOL deduction, not the NOL left over.
+- \$238,000
+  > This treats the carryforward as still limited to business income, which the couple does not have in 2027. Once it is an NOL, it can offset wages and interest, up to the 80% limit.
+
+An excess business loss becomes part of the NOL, which carries forward indefinitely but generally cannot be carried back. The NOL deduction is limited to 80% of taxable income computed without it: 80% × \$250,000 = \$200,000. The couple deducts \$200,000, reports \$50,000 of taxable income, and carries \$38,000 to 2028. The NOL deduction is not a business deduction for §461(l), so the excess business loss limit does not apply to it again.
 
 </MultipleChoice>
 
@@ -326,6 +561,31 @@ When a passive activity passes at death, the heir's basis steps up to the \$180,
 
 </MultipleChoice>
 
+### The Donee's Basis After a Gift {/* #the-donees-basis-after-a-gift */}
+
+When an owner gives away an interest in a passive activity, no one deducts the suspended losses. Instead, §469(j)(6) adds them to the basis of the interest immediately before the gift, so the donee starts from the donor's adjusted basis plus the suspended losses. The losses come back as extra basis, which reduces the donee's gain on a later sale.
+
+The general gift rules of §1015 still apply, and they cap that benefit. If the interest is worth less than the increased basis at the time of the gift, the donee's basis for figuring a **loss** is the fair market value at that date, while the basis for figuring a gain stays at the increased amount. A donee who later sells at a price between the two has neither gain nor loss. So when an activity has lost value, a gift can waste suspended losses that a fully taxable sale to an unrelated buyer would have released.
+
+> **Example:** Jody gives a limited partnership interest with an adjusted basis of \$30,000 and \$20,000 of suspended losses to a child when the interest is worth \$60,000 and the partnership has no liabilities. The child's basis is \$30,000 + \$20,000 = \$50,000, so a later sale for \$60,000 produces a \$10,000 gain rather than \$30,000.
+
+<MultipleChoice>
+
+Parker gives a limited partnership interest in Kodiak Partners to a niece. Just before the gift, Parker's adjusted basis in the interest is \$30,000, Parker has \$20,000 of suspended passive losses from it, and the interest is worth \$42,000. The partnership has no liabilities, and no gift tax is paid. What are the niece's basis in the interest for figuring a gain and her basis for figuring a loss, respectively?
+
+- \$30,000; \$30,000
+  > This ignores the suspended losses. A gift adds them to the basis of the interest, so Parker's basis is \$50,000 just before the gift.
+- \$42,000; \$42,000
+  > This uses fair market value for both, the rule for inherited property. A donee takes the donor's basis, limited to fair market value only for figuring a loss.
+- [o] \$50,000; \$42,000
+  > The suspended losses raise the basis to \$50,000, which carries over for figuring a gain. For a loss, basis is limited to the \$42,000 value at the time of the gift.
+- \$50,000; \$50,000
+  > This ignores the loss rule for gifts. When the value at the time of the gift is less than the donor's basis, the donee's basis for figuring a loss is that value.
+
+Suspended passive losses on a gifted interest are not deducted by anyone. They are added to the basis of the interest immediately before the transfer: \$30,000 + \$20,000 = \$50,000, and the niece takes that basis for figuring a gain. Because the interest's \$42,000 value is less than \$50,000, her basis for figuring a loss is \$42,000. If she later sells for \$36,000, she has a \$6,000 loss, and \$8,000 of Parker's suspended losses never produces a deduction for anyone.
+
+</MultipleChoice>
+
 ---
 
 ## Reviewing Basis Schedules and Supporting Documentation {/* #reviewing-basis-schedules-and-supporting-documentation */}
@@ -365,3 +625,143 @@ Work the hurdles in order. The basis limit allows \$50,000 of the \$65,000 loss 
 | Real estate professional | More than 750 hours and more than half of personal services in real property businesses, plus material participation in the rental |
 | Excess business loss | Business losses above an indexed threshold become an NOL carryforward; permanent after OBBBA |
 | Disposition | A fully taxable sale of the entire interest to an unrelated party releases all suspended losses |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+In 2026, Lennon buys a rental house for \$300,000, paying \$15,000 in cash and giving the seller a \$285,000 nonrecourse note secured by the house. Lennon actively participates in managing the house, has MAGI of \$110,000, and has no passive income. The house produces a \$22,000 loss for 2026. What amount of the loss can Lennon deduct against nonpassive income, and what amount is suspended under the at-risk rules, respectively?
+
+- \$0; \$7,000
+  > This applies the at-risk limit correctly but gives no allowance. Lennon actively participates, so up to \$20,000 of rental loss can offset nonpassive income at Lennon's MAGI.
+- \$15,000; \$0
+  > This treats the \$7,000 as suspended under the passive rules. It never reaches them: the at-risk limit suspends it first, because Lennon has only \$15,000 at risk.
+- [o] \$15,000; \$7,000
+  > Only the \$15,000 of cash is at risk, so \$7,000 is suspended under §465. The \$15,000 that clears is within Lennon's \$20,000 allowance.
+- \$20,000; \$0
+  > This treats the seller's note as qualified nonrecourse financing. A loan from the seller never is, so it adds nothing to the amount at risk.
+
+Qualified nonrecourse financing cannot come from the seller, so the \$285,000 note is not at risk, and Lennon's amount at risk is the \$15,000 of cash. The at-risk limit allows \$15,000 of the \$22,000 loss and suspends \$7,000 under §465. The \$15,000 then meets the passive rules: Lennon actively participates, and at \$110,000 of MAGI the allowance is \$25,000 - 50% × \$10,000 = \$20,000, so all \$15,000 offsets nonpassive income. The \$7,000 waits until Lennon's amount at risk increases.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+None of the following owners is a real estate professional. Which of the following is passive income to its owner?
+
+- Dividends on Panda Industries stock held in a brokerage account
+  > Dividends are portfolio income, which is never passive, even though the owner does nothing to earn them.
+- Income from a cottage rented by the night, where the owner works 600 hours
+  > A property whose average customer use is 7 days or less is not a rental activity, so the material participation tests apply, and 600 hours meets the 500-hour test.
+- Net rent from a building leased to an S corporation where the owner works full time
+  > Net rental income from property rented to a business in which the owner materially participates is nonpassive under the self-rental rule.
+- [o] Net rent from a house leased for a year to a tenant the owner chose
+  > A rental activity is passive regardless of participation, so the rent is passive even though the owner chose the tenant.
+
+A rental activity is passive whatever the owner's participation, unless the owner is a real estate professional who materially participates, so the year-long lease of the house produces passive income. Dividends are portfolio income. A property rented by the night is not a rental activity, so the owner's 600 hours make it nonpassive under the 500-hour test. And the self-rental rule makes net rent from property used in the owner's own business nonpassive, so it cannot absorb passive losses.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Corey owns three businesses, none of them a rental or a personal service activity, and has not grouped them. Corey works 300 hours in a restaurant, 220 hours in a bakery, and 90 hours in a car wash. In each business the employees work more hours than Corey, and Corey has never materially participated in any of them before. In which businesses does Corey materially participate for 2026?
+
+- None of them, because Corey works 500 hours or less in each
+  > This applies only the 500-hour test to each business. Under the significant participation test, hours in businesses where Corey works more than 100 hours are added together.
+- Only the restaurant, where Corey works the most hours
+  > Working 300 hours, fewer than the employees, meets no test by itself. The restaurant qualifies only by adding the bakery's hours under the significant participation test.
+- All three, because Corey's hours total more than 500
+  > Only businesses with more than 100 hours count toward the significant participation test. The car wash, at 90 hours, is not one, so it stays passive.
+- [o] The restaurant and the bakery, but not the car wash
+  > The restaurant and the bakery are significant participation activities, with more than 100 hours each, and together they exceed 500 hours.
+
+A significant participation activity is a trade or business in which the taxpayer participates more than 100 hours but does not otherwise materially participate. If the hours in all of them exceed 500, the taxpayer materially participates in each (test 4). The restaurant (300 hours) and the bakery (220 hours) qualify and total 520, so both are nonpassive. The car wash, at 90 hours, is not a significant participation activity and meets no other test, so it is passive.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Finley has three passive activities: Activity A produces \$10,000 of net income, Activity B a \$30,000 net loss, and Activity C a \$10,000 net loss. Finley has no other passive income. In 2027, Finley sells the entire interest in Activity B to an unrelated buyer in a fully taxable sale at a \$5,000 gain. Activities A and C break even in 2027. What amount of Activity B's suspended loss is treated as a nonpassive loss in 2027?
+
+- \$15,000
+  > This nets all of Activity A's income against Activity B's loss, leaving B \$20,000 of suspended loss. The 2026 net loss is shared by both loss activities in proportion to their losses.
+- [o] \$17,500
+  > Activity B carries \$22,500 of the 2026 suspended loss (\$30,000 × 30/40). The sale releases it, \$5,000 offsets the gain, and \$17,500 is nonpassive.
+- \$22,500
+  > This skips the gain on the sale. Released losses first offset the gain from the activity sold and other passive income, and only the rest is nonpassive.
+- \$25,000
+  > This assigns the whole \$30,000 suspended loss to Activity B. Activity C's loss carries its proportionate share, \$7,500, which the sale of B does not release.
+
+The 2026 net passive loss is \$10,000 - \$30,000 - \$10,000 = (\$30,000), suspended and allocated to the loss activities in proportion to their losses: \$22,500 to B (30/40) and \$7,500 to C (10/40). The fully taxable sale of all of B to an unrelated buyer in 2027 releases B's \$22,500. It first offsets the \$5,000 gain on the sale, and Finley has no other passive income, so the remaining \$17,500 is nonpassive. C's \$7,500 stays suspended.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sasha is a real estate agent who works 1,800 hours a year in a brokerage Sasha owns and has no other job. Sasha also owns three rental houses and spends 80 hours on each, actively participating in each; a property manager works more hours than Sasha on every house. Sasha has not elected to treat the rentals as one activity. Sasha's MAGI is \$130,000, Sasha has no passive income, and the houses produce a \$45,000 net loss for 2026. What amount of the loss can Sasha deduct against nonpassive income?
+
+- \$0
+  > This treats the rentals as passive with no exception. Sasha actively participates, so the \$25,000 allowance, reduced for MAGI, still applies.
+- [o] \$10,000
+  > Sasha qualifies as a real estate professional but does not materially participate in the rentals, so they stay passive; the allowance, \$25,000 - \$15,000, covers \$10,000.
+- \$25,000
+  > This ignores the phase-out. At \$130,000 of MAGI, the allowance falls by 50% × \$30,000 = \$15,000.
+- \$45,000
+  > This treats the rentals as nonpassive because Sasha is a real estate professional. Each rental is nonpassive only if Sasha also materially participates in it, and 80 hours, less than the manager's, meets no test.
+
+Sasha meets both real estate professional tests through the brokerage: more than 750 hours, and all of Sasha's personal services in real property businesses. That only removes the rule that rentals are passive per se. Sasha must still materially participate in each rental, and 80 hours a house, or 240 for all three even if they were combined, meets no test. The rentals stay passive, and the \$25,000 allowance for active participation, reduced by 50% of MAGI over \$100,000, lets Sasha deduct \$10,000. The other \$35,000 is suspended.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kendall and Ari file jointly for 2026. Kendall's sole proprietorship, in which Kendall materially participates, has a \$600,000 loss for 2026, and Kendall's amount at risk in it at year end is \$540,000. Ari earns \$700,000 of wages, and the couple has no other business income or loss. The 2026 excess business loss threshold is \$512,000 for joint filers and \$256,000 for other filers. What is the couple's excess business loss for 2026?
+
+- [o] \$28,000
+  > The at-risk limit allows \$540,000 of the loss, which exceeds the \$512,000 threshold by \$28,000.
+- \$60,000
+  > This is the part of the loss suspended under the at-risk rules. That amount never reaches the excess business loss limit, which applies only to losses the earlier hurdles allowed.
+- \$88,000
+  > This applies the excess business loss limit to the whole \$600,000 loss. The at-risk limit comes first and suspends \$60,000 before §461(l) applies.
+- \$284,000
+  > This uses the \$256,000 threshold for other filers. A married couple filing jointly uses the \$512,000 threshold.
+
+The limits apply in order. Kendall has \$540,000 at risk, so \$540,000 of the \$600,000 loss clears §465 and \$60,000 is suspended in the activity until the amount at risk increases. The excess business loss is the amount by which the allowed \$540,000 exceeds business income (none) plus the \$512,000 joint threshold: \$28,000. It becomes part of the NOL carried to 2027, and \$512,000 of the loss offsets Ari's wages in 2026.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Ellery sells Ellery's entire limited partnership interest in Polar Ventures LP, which holds only land, to an unrelated buyer for payments over four years and reports the sale on the installment method. The gross profit on the sale is \$100,000, of which \$25,000 is recognized in 2026. Ellery has \$60,000 of suspended passive losses from the partnership. How much of the suspended losses is released in 2026?
+
+- [o] \$15,000
+  > On an installment sale, losses are released in the ratio of the gain recognized to the gross profit: \$60,000 × \$25,000 ÷ \$100,000.
+- \$25,000
+  > This releases an amount equal to the gain recognized in 2026. The release follows the ratio of the gain recognized to the gross profit, not the dollar amount of gain.
+- \$45,000
+  > This is the share that stays suspended. The 25% of the gross profit recognized in 2026 releases 25% of the losses, and the other 75% waits for later payments.
+- \$60,000
+  > This releases all the losses, as in a sale for cash. On an installment sale, they are released year by year as the gain is recognized.
+
+An installment sale of the entire interest to an unrelated party is a qualifying disposition, but the suspended losses are released over the years the gain is recognized. The release follows the ratio of each year's recognized gain to the total gross profit. In 2026, Ellery recognizes 25% of the \$100,000 gross profit, so 25% of the \$60,000, or \$15,000, is released. The other \$45,000 is released in later years as the payments bring in the rest of the gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Skyler sells Skyler's entire limited partnership interest in Kodiak Partners to Skyler's brother for its \$60,000 fair market value, a \$10,000 gain. Skyler has \$40,000 of suspended passive losses from the partnership and no other passive income. What amount of the suspended losses can Skyler deduct against nonpassive income for 2026?
+
+- [o] \$0
+  > A sale to a related party, such as a brother, does not release suspended losses, so they can offset only passive income, here the \$10,000 gain on the sale.
+- \$10,000
+  > This is the part of the suspended losses that offsets the \$10,000 gain, which is passive income. None of the losses offsets nonpassive income.
+- \$30,000
+  > This treats the sale as a disposition that releases the losses. A sale to a related party does not; the losses stay suspended until the brother disposes of the interest to an unrelated party.
+- \$40,000
+  > This releases all the losses and ignores the gain. The sale to a brother releases nothing, and even a release would first offset the \$10,000 gain.
+
+A disposition releases suspended losses only if it is a fully taxable disposition of the entire interest to an unrelated party. A brother is a related party, so the losses are not released. The \$10,000 gain on the sale is passive income, which the suspended losses offset in the ordinary netting, and the other \$30,000 stays suspended. Skyler can use it against passive income until the brother sells the interest to an unrelated party, which releases the rest.
+
+</MultipleChoice>

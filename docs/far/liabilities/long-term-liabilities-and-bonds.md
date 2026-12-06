@@ -92,6 +92,72 @@ Dr. Discount on notes payable[cl] 32,000
 
 </MultipleChoice>
 
+### Installment Notes {/* #installment-notes */}
+
+Many notes are repaid in equal installments, like a car loan or a mortgage, rather than in one payment at maturity. Each installment is part interest and part principal. The interest part is the note's carrying amount at the start of the period times the market rate at issuance, and the rest of the payment reduces the principal. Because the balance falls with every payment, the interest part of each installment shrinks and the principal part grows.
+
+The same split decides classification. At each balance sheet date, the principal to be repaid within the next year is a current liability, and the rest of the note is noncurrent. The current portion is the principal part of the next installment, not the whole installment: the interest in it has not been incurred yet, so it is not yet a liability.
+
+On January 1, Year 1, Panda Industries borrows \$331,000 at 10% and agrees to repay it in three equal installments of \$133,100, due each December 31:
+
+| Year | Beginning Balance | Payment | Interest (10%) | Principal | Ending Balance |
+|---|--:|--:|--:|--:|--:|
+| 1 | \$331,000 | \$133,100 | \$33,100 | \$100,000 | \$231,000 |
+| 2 | 231,000 | 133,100 | 23,100 | 110,000 | 121,000 |
+| 3 | 121,000 | 133,100 | 12,100 | 121,000 | 0 |
+
+```journal
+Dec 31, Year 1
+Dr. Interest expense[x] 33,100
+Dr. Notes payable[l] 100,000
+    Cr. Cash[a] 133,100
+```
+
+At December 31, Year 1, Panda reports the \$231,000 balance in two parts: \$110,000, the principal in the Year 2 installment, as a current liability, and \$121,000 as a noncurrent liability.
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. borrowed \$405,800 from its bank at 8% to buy equipment with a 10-year useful life. Kodiak repays the loan in three equal installments of \$157,464, due each December 31 from Year 1 through Year 3. What amount should Kodiak report as interest expense on the loan for Year 2?
+
+- \$19,867
+  > This reduces the balance by the whole first installment, as if none of it were interest. Of the \$157,464 paid in Year 1, \$32,464 was interest, so the principal fell by only \$125,000.
+- \$22,197
+  > This spreads the \$66,592 of total interest (\$472,392 of payments less the \$405,800 borrowed) evenly over the three years. Interest is the rate times the balance outstanding, which falls every year.
+- [o] \$22,464
+  > The first installment repaid \$125,000 of principal, leaving a balance of \$280,800 for Year 2, and \$280,800 × 8% = \$22,464.
+- \$32,464
+  > This is Year 1 interest, on the full \$405,800. By Year 2, the first installment has repaid \$125,000 of principal, so interest is charged on a smaller balance.
+
+Each installment pays the interest on the balance outstanding during the year, and the rest repays principal. Year 1 interest is \$405,800 × 8% = \$32,464, so the first installment repays \$157,464 - \$32,464 = \$125,000 of principal and leaves \$280,800. Year 2 interest is \$280,800 × 8% = \$22,464:
+
+```journal
+Dec 31, Year 2
+Dr. Interest expense[x] 22,464
+Dr. Notes payable[l] 135,000
+    Cr. Cash[a] 157,464
+```
+
+The equipment's useful life affects its depreciation, not the interest on the loan.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. signed a \$464,100 note payable to its bank at 10% interest. The note is repaid in four equal installments of \$146,410, due each December 31 from Year 1 through Year 4, and Grizzly made the Year 1 payment on time. By December 31, Year 1, the market rate for similar loans had fallen to 8%. What amount of the note should Grizzly report as a current liability in its December 31, Year 1, balance sheet?
+
+- [o] \$110,000
+  > Year 2 interest will be \$36,410 (10% of the \$364,100 balance), so the Year 2 installment repays \$110,000 of principal, the amount due within the next year.
+- \$121,367
+  > This divides the \$364,100 balance evenly over the three remaining installments. The installments are equal, but the principal in each one grows as the balance falls.
+- \$146,410
+  > This is the whole Year 2 installment. Its \$36,410 of interest has not been incurred at December 31, Year 1, so only the principal part is a liability now.
+- \$254,100
+  > This is the balance that will remain after the Year 2 installment, which is the noncurrent portion. The current portion is the principal due within the next year.
+
+Year 1 interest was \$464,100 × 10% = \$46,410, so the first installment repaid \$100,000 of principal and left \$364,100. In Year 2, interest will be \$364,100 × 10% = \$36,410, so the installment will repay \$146,410 - \$36,410 = \$110,000 of principal. Grizzly reports \$110,000 as a current liability and the other \$254,100 as noncurrent. The fall in market rates changes nothing: the note is carried at amortized cost, using the rate at issuance.
+
+</MultipleChoice>
+
 ---
 
 ## Bonds Payable {/* #bonds-payable */}
@@ -113,6 +179,23 @@ The stated rate fixes the cash interest. The **effective (market or yield) rate*
 | Coupon = Market | **Par** | Face value |
 | Coupon > Market | **Premium** | Above face value |
 | Coupon < Market | **Discount** | Below face value |
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. issued \$500,000 of 10-year bonds with a stated interest rate of 9%, payable each December 31. On that date, the market rate for bonds of similar risk and maturity was 8%. Did Polar issue the bonds at a premium or at a discount, and what amount of interest will it pay in cash each December 31, respectively?
+
+- Discount; \$40,000
+  > This swaps the roles of the two rates, as if the coupon were 8% and investors demanded 9%. The stated rate fixes the cash interest, and the market rate sets the price.
+- Discount; \$45,000
+  > The cash interest is right, but the direction is backward. A bond that pays more than the market rate is worth more than its face value, so it sells at a premium.
+- Premium; \$40,000
+  > The bonds do sell at a premium, but the cash interest comes from the stated rate, not the market rate: \$500,000 × 9% = \$45,000.
+- [o] Premium; \$45,000
+  > The 9% coupon is above the 8% market rate, so investors pay more than face value, and Polar pays the stated 9% on the face amount each year.
+
+The stated rate and the face amount fix the cash Polar pays: \$500,000 × 9% = \$45,000 each December 31, whatever the bonds sold for. The market rate sets the price. Investors who can earn only 8% on similar bonds will pay more than \$500,000 for bonds that pay 9%, so the bonds sell at a premium, and their carrying value starts above face value.
+
+</MultipleChoice>
 
 ### Bond Pricing {/* #bond-pricing */}
 
@@ -143,6 +226,38 @@ Dr. Cash[a]                   461,391
 Dr. Discount on bonds payable[cl]  38,609
     Cr. Bonds payable[l]              500,000
 ```
+
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries issued \$200,000 of five-year, 10% bonds that pay interest each June 30 and December 31. The market rate for similar bonds was 8%. Present value factors are:
+
+| Factor | 4%, 10 periods | 8%, 5 periods |
+|---|---:|---:|
+| Present value of \$1 | 0.675564 | 0.680583 |
+| Present value of an ordinary annuity of \$1 | 8.110896 | 3.992710 |
+| Present value of an annuity due of \$1 | 8.435332 | 4.312127 |
+
+What amount did Panda receive for the bonds?
+
+- \$200,000
+  > This treats the bonds as issued at par, which happens only when the coupon rate equals the market rate. Both the face amount and the coupons are discounted at the 8% market rate, and a 10% coupon makes the bonds worth more than face.
+- \$215,971
+  > This uses annual factors (8% for five periods) and a \$20,000 annual coupon. Interest is paid semiannually, so the bonds have 10 periods at 4%, with a \$10,000 coupon each period.
+- [o] \$216,222
+  > The face amount is worth \$135,113 (\$200,000 × 0.675564) and the ten \$10,000 coupons \$81,109 (\$10,000 × 8.110896), both discounted at 4% per half-year.
+- \$219,466
+  > This values the coupons with the annuity due factor, as if each were paid at the start of a period. Bond interest is paid at the end of each period, so the ordinary annuity factor applies.
+
+With semiannual payments, the 8% market rate becomes 4% per period over 10 periods, and each coupon is \$200,000 × 10% ÷ 2 = \$10,000. The issue price is the present value of the face amount plus the present value of the coupons: \$135,113 + \$81,109 = \$216,222. The 10% coupon is above the 8% market rate, so the bonds sell at a premium of \$16,222:
+
+```journal
+Jan 1, Year 1
+Dr. Cash[a] 216,222
+    Cr. Bonds payable[l] 200,000
+    Cr. Premium on bonds payable[l] 16,222
+```
+
+</MultipleChoice>
 
 ### Carrying Value and Issue Costs {/* #carrying-value-and-issue-costs */}
 
@@ -256,6 +371,65 @@ Because the carrying amount of a discount bond rises each year, so does its inte
 
 </MultipleChoice>
 
+### Bonds Issued with Detachable Warrants {/* #bonds-issued-with-detachable-warrants */}
+
+Some bonds are sold with **stock warrants**, which give the holder the right to buy the issuer's common stock at a fixed price for a set period. The warrants make the bonds more attractive, so the issuer can pay a lower coupon. When the warrants are **detachable**, they can be traded apart from the bonds, so the issuer has really sold two securities: bonds, which are a liability, and warrants, which are usually equity. The proceeds are split between them in proportion to their **relative fair values** at the issue date, the fair value of the bonds without the warrants and the fair value of the warrants. The amount allocated to the warrants is credited to additional paid-in capital. The difference between the amount allocated to the bonds and their face value is a discount or premium, amortized like any other.
+
+When the warrants are **nondetachable**, the holder must surrender the bonds to exercise them, so the two cannot be held apart. Such bonds are treated like convertible bonds: all of the proceeds are recorded as debt, and nothing is allocated to equity.
+
+Bear Co. issues 1,000 of its \$1,000 bonds at 104, for \$1,040,000, with one detachable warrant attached to each bond. Just after issuance, the bonds alone trade at 98 (\$980,000 for the issue) and the warrants at \$20 each (\$20,000). Of the \$1,000,000 total fair value, the bonds make up 98% and the warrants 2%, so the bonds receive \$1,040,000 × 98% = \$1,019,200 and the warrants \$1,040,000 × 2% = \$20,800:
+
+```journal
+Dr. Cash[a] 1,040,000
+    Cr. Bonds payable[l] 1,000,000
+    Cr. Premium on bonds payable[l] 19,200
+    Cr. Additional paid-in capital, warrants[e] 20,800
+```
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. issued 500 of its \$1,000, 10-year, 7% bonds at 102, for \$510,000. Each bond carried 10 detachable warrants, each allowing the holder to buy one share of Polar's \$1 par common stock for \$30. Just after issuance, the bonds alone traded at 96 and the warrants at \$4 each. What amount should Polar report as the carrying amount of the bonds immediately after issuance?
+
+- \$480,000
+  > This records the bonds at their own fair value and gives the warrants the rest of the proceeds. When the fair values of both securities are known, the proceeds are split in proportion to them.
+- [o] \$489,600
+  > The bonds' \$480,000 fair value is 96% of the \$500,000 total fair value of the two securities, so they receive 96% of the \$510,000 proceeds.
+- \$490,000
+  > This gives the warrants their own \$20,000 fair value and the bonds the rest. The proceeds are allocated by relative fair values, so the warrants receive \$20,400.
+- \$510,000
+  > This records all of the proceeds as debt, which is the treatment for nondetachable warrants. Detachable warrants are a separate equity security, so part of the proceeds goes to them.
+
+The bonds alone are worth 500 × \$1,000 × 96% = \$480,000, and the 5,000 warrants are worth \$20,000, a total of \$500,000. The bonds receive \$510,000 × (\$480,000 ÷ \$500,000) = \$489,600, and the warrants receive \$510,000 × (\$20,000 ÷ \$500,000) = \$20,400:
+
+```journal
+Jan 1, Year 1
+Dr. Cash[a] 510,000
+Dr. Discount on bonds payable[cl] 10,400
+    Cr. Bonds payable[l] 500,000
+    Cr. Additional paid-in capital, warrants[e] 20,400
+```
+
+The bonds start at a \$10,400 discount, which Polar amortizes to interest expense over their 10-year life. The \$30 exercise price matters only when the warrants are exercised.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. issued \$800,000 face amount of 10-year bonds at 101, for \$808,000. Each bond carries warrants to buy Kodiak's common stock, which a holder can exercise only by surrendering the bond. An investment banker estimates that the bonds would have sold at 97 without the warrants and that the warrants are worth \$40,000. What amount should Kodiak report as the carrying amount of the bonds immediately after issuance?
+
+- \$768,392
+  > This splits the proceeds by relative fair values, as for detachable warrants. Warrants that can be exercised only by surrendering the bonds cannot be separated from them, so nothing is allocated to equity.
+- \$776,000
+  > This records the bonds at their estimated value without the warrants. With nondetachable warrants, the bonds and warrants form one security, recorded at the full proceeds.
+- \$800,000
+  > This records the bonds at face value and leaves out the \$8,000 premium. The bonds sold at 101, so they start above face.
+- [o] \$808,000
+  > Nondetachable warrants make the bonds, in substance, convertible debt, so all of the proceeds are debt: the face value plus an \$8,000 premium.
+
+Warrants that can be exercised only by surrendering the bonds cannot be held or sold apart from them, so the bonds and warrants are a single security, accounted for like convertible bonds. Kodiak records all \$808,000 as debt, with an \$8,000 premium, and allocates nothing to additional paid-in capital. The banker's estimates would matter only if the warrants were detachable.
+
+</MultipleChoice>
+
 ---
 
 ## Bonds Issued Between Interest Dates {/* #bonds-issued-between-interest-dates */}
@@ -318,6 +492,31 @@ Dr. Interest expense[x]         6,000
 
 If the bonds were issued at a premium or discount, the issuer also records amortization for the three months.
 
+<MultipleChoice>
+
+On March 1, Year 1, Bear Co. issued \$400,000 of 6% bonds at par. The bonds are dated March 1, Year 1, mature in 10 years, and pay interest each March 1 and September 1. Bear's fiscal year ends December 31. What amount should Bear report as interest expense on the bonds for Year 1?
+
+- \$8,000
+  > This is only the interest accrued from September 1 to December 31. Year 1 expense also includes the six months of interest Bear paid on September 1.
+- \$12,000
+  > This is the cash Bear paid on September 1. The four months of interest from September 1 to December 31 have been incurred but not paid, so Bear accrues them at year-end.
+- [o] \$20,000
+  > The bonds were outstanding for ten months of Year 1: \$12,000 paid on September 1 plus \$8,000 accrued for September through December.
+- \$24,000
+  > This is a full year of interest. The bonds were issued on March 1, so Year 1 bears only ten months of it.
+
+Bear pays \$400,000 × 6% × 6/12 = \$12,000 on September 1 for March through August. At December 31, four more months of interest have accrued, \$400,000 × 6% × 4/12 = \$8,000, and Bear records it:
+
+```journal
+Dec 31, Year 1
+Dr. Interest expense[x] 8,000
+    Cr. Interest payable[l] 8,000
+```
+
+Year 1 interest expense is \$12,000 + \$8,000 = \$20,000, and the \$8,000 is reported as interest payable. The bonds were issued at par, so there is no premium or discount to amortize.
+
+</MultipleChoice>
+
 ---
 
 ## Debt Covenants {/* #debt-covenants */}
@@ -356,6 +555,23 @@ Debt that is callable at the balance sheet date because of a covenant violation 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp.'s loan agreement requires times interest earned of at least 3.0, defined as earnings before interest and taxes divided by interest expense. For Year 1, Kodiak reported net income of \$180,000 after deducting income tax expense of \$60,000 and interest expense of \$80,000. Kodiak also paid dividends of \$50,000 during Year 1, and its current ratio at December 31, Year 1, was 1.6. What is Kodiak's times interest earned for Year 1 under the agreement?
+
+- 2.25
+  > This divides net income by interest expense. The agreement uses earnings before interest and taxes, so both the interest and the income tax expense are added back first.
+- 3.00
+  > This divides pretax income (\$180,000 + \$60,000) by interest expense. Pretax income is already after interest, so the \$80,000 of interest must be added back as well.
+- 3.25
+  > This adds back the interest but not the income tax expense. Earnings before interest and taxes is before both.
+- [o] 4.00
+  > Earnings before interest and taxes are \$320,000 (\$180,000 + \$60,000 + \$80,000), and \$320,000 ÷ \$80,000 = 4.00.
+
+Compliance is measured with the definitions in the agreement. Earnings before interest and taxes are net income plus income tax expense plus interest expense: \$180,000 + \$60,000 + \$80,000 = \$320,000. Times interest earned is \$320,000 ÷ \$80,000 = 4.00, above the required 3.0, so Kodiak meets the covenant. A candidate who divided net income by interest (2.25) would wrongly conclude that the covenant was violated and the debt might be callable. The dividends and the current ratio do not enter this calculation.
+
+</MultipleChoice>
+
 ---
 
 ## Changing the Terms of Debt {/* #changing-the-terms-of-debt */}
@@ -365,6 +581,23 @@ Borrowers and lenders often renegotiate debt: a lower rate, a longer maturity, a
 ### Troubled Debt Restructuring {/* #troubled-debt-restructuring */}
 
 A **troubled debt restructuring (TDR)** occurs when the creditor, because of the debtor's **financial difficulty**, grants a **concession** it would not otherwise consider. Both elements are required. Signs of financial difficulty include a current or probable default, bankruptcy proceedings, substantial doubt about the debtor's ability to continue as a going concern, and an inability to obtain funds elsewhere at market rates. A concession exists when the debtor's effective borrowing rate on the restructured debt is **lower** than the effective rate on the old debt. The debtor accounts for a TDR under ASC 470-60, and the method depends on how the debt is settled or changed.
+
+<MultipleChoice>
+
+Which of the following is a troubled debt restructuring for the borrower?
+
+- A borrower with a strong credit rating has its rate lowered to the market rate
+  > A lower rate alone is not enough. The borrower must also be in financial difficulty, and a borrower with strong credit is not; the change is tested as a modification or an extinguishment instead.
+- [o] A borrower in default has its rate lowered below the old note's effective rate
+  > Both elements are present: a default is a sign of financial difficulty, and an effective rate lower than on the old debt is a concession.
+- A borrower in default has its maturity extended at a higher effective rate
+  > The borrower is in financial difficulty, but the lender grants no concession: the effective rate on the restructured debt is higher than on the old debt, not lower.
+- A borrower in default repays the note with a market-rate loan from another bank
+  > The original lender is repaid in full and grants nothing, and a borrower that can borrow elsewhere at market rates has received no concession. The old note is simply extinguished.
+
+A troubled debt restructuring requires both financial difficulty on the debtor's part and a concession by the creditor that it would not otherwise grant. The concession test compares the debtor's effective borrowing rate on the restructured debt with the effective rate on the old debt: a lower rate is a concession. Only the borrower in default whose rate is cut below the old effective rate has both elements, so only that change is accounted for as a troubled debt restructuring. Changes that are not troubled debt restructurings go to the test for modification or extinguishment.
+
+</MultipleChoice>
 
 #### Transfer of Assets {/* #transfer-of-assets */}
 
@@ -454,6 +687,50 @@ Dr. Interest payable[l] 80,000
 
 </MultipleChoice>
 
+#### Combination of Types {/* #combination-of-types */}
+
+A restructuring often mixes the methods: the creditor accepts an asset or shares for part of the debt and modifies the terms of the rest. The debtor takes two steps, in order. First, it reduces the carrying amount of the debt by the **fair value** of the assets transferred or equity granted, after adjusting any transferred asset to fair value and recognizing the gain or loss on disposition. This step produces no gain on restructuring. Second, it applies the modification-of-terms test to the carrying amount that remains: a gain on restructuring is recognized only if that remaining amount exceeds the total undiscounted future payments under the new terms.
+
+Bear Co. owes a \$600,000 note plus \$40,000 of accrued interest. Because Bear is in financial difficulty, the lender accepts land with a carrying amount of \$170,000 and a fair value of \$200,000, forgives the accrued interest, and reduces the remaining principal to \$380,000, due in two years with 5% interest paid annually. The land reduces the \$640,000 carrying amount of the debt to \$440,000. Future payments are \$380,000 + 2 × \$19,000 = \$418,000, less than \$440,000, so Bear recognizes a \$22,000 gain on restructuring, in addition to the \$30,000 gain on the land:
+
+```journal
+Dr. Notes payable[l] 600,000
+Dr. Interest payable[l] 40,000
+    Cr. Land[a] 170,000
+    Cr. Gain on disposition of land[g] 30,000
+    Cr. Restructured note payable[l] 418,000
+    Cr. Gain on restructuring[g] 22,000
+```
+
+Had the future payments exceeded \$440,000, Bear would have recognized no gain on restructuring, carried the note at \$440,000, and applied a new effective rate prospectively.
+
+<MultipleChoice>
+
+At December 31, Year 2, Kodiak Corp. owes its bank a \$900,000 note plus \$90,000 of accrued interest. Because Kodiak is in financial difficulty, the bank agrees on that date to accept 20,000 shares of Kodiak's \$1 par common stock, with a fair value of \$15 per share, to forgive the accrued interest, and to reduce the remaining principal to \$500,000, due in three years with interest at 4% payable each December 31. The current market rate for similar loans is 9%. What amount should Kodiak report as a gain on restructuring for Year 2?
+
+- [o] \$130,000
+  > The shares' \$300,000 fair value leaves \$690,000 of the \$990,000 carrying amount, which exceeds the \$560,000 of future payments (\$500,000 plus three \$20,000 interest payments) by \$130,000.
+- \$190,000
+  > This compares the remaining carrying amount with the new \$500,000 principal alone. The test uses all future cash payments, including the \$60,000 of interest still to be paid.
+- \$410,000
+  > This reduces the debt by the shares' \$20,000 par value. Shares granted in a restructuring are measured at their fair value, \$300,000.
+- \$690,000
+  > This treats the shares as settling the whole debt. They settle only \$300,000 of it; the rest stays outstanding under the new terms and produces a gain only to the extent it exceeds the future payments.
+
+Kodiak first reduces the \$990,000 carrying amount of the debt, including accrued interest, by the \$300,000 fair value of the shares (20,000 × \$15), leaving \$690,000. The new terms call for future payments of \$500,000 + 3 × \$20,000 = \$560,000, less than \$690,000, so Kodiak recognizes a \$130,000 gain on restructuring and carries the restructured note at \$560,000. The 9% market rate is not used, because the test uses undiscounted payments.
+
+```journal
+Dec 31, Year 2
+Dr. Notes payable[l] 900,000
+Dr. Interest payable[l] 90,000
+    Cr. Common stock[e] 20,000
+    Cr. Additional paid-in capital[e] 280,000
+    Cr. Restructured note payable[l] 560,000
+    Cr. Gain on restructuring[g] 130,000
+```
+
+</MultipleChoice>
+
 ### Modification or Extinguishment {/* #modification-or-extinguishment */}
 
 If the change is not a TDR, ASC 470-50 asks whether the new terms are **substantially different** from the old ones. They are if the present value of the cash flows under the new terms differs by **at least 10%** from the present value of the remaining cash flows under the original terms, with both discounted at the **original effective interest rate**.
@@ -536,6 +813,100 @@ Dr. Loss on extinguishment[lo] 20,000
 
 </MultipleChoice>
 
+### Retirements Between Interest Dates and Partial Retirements {/* #retirements-between-interest-dates-and-partial-retirements */}
+
+Bonds are often called or bought back between interest dates. Before measuring the gain or loss, the issuer brings the bonds up to date: it records interest expense and amortizes the discount, premium, and issue costs from the last interest date to the retirement date, so the carrying amount is current. Holders who give up their bonds between interest dates are also paid the interest accrued since the last interest date. That payment settles interest payable. It is not part of the reacquisition price, so it does not enter the gain or loss.
+
+When only part of an issue is retired, the issuer removes only that part's share of the face value and of the unamortized discount, premium, and issue costs. The rest stays on the books and continues to be amortized.
+
+Grizzly Inc. has \$200,000 of 8% bonds that pay interest each June 30 and December 31 and were issued to yield 10% (5% per half-year). After the interest payment on December 31, Year 4, their carrying amount is \$192,000. On April 1, Year 5, Grizzly buys back all of the bonds at 98 plus accrued interest. First it records three months of interest, \$192,000 × 5% × 3/6 = \$4,800, of which \$4,000 is accrued interest payable (\$200,000 × 8% × 3/12) and \$800 amortizes the discount, raising the carrying amount to \$192,800:
+
+```journal
+Apr 1, Year 5
+Dr. Interest expense[x] 4,800
+    Cr. Discount on bonds payable[cl] 800
+    Cr. Interest payable[l] 4,000
+```
+
+Grizzly then pays \$196,000 for the bonds and \$4,000 for the accrued interest. The \$196,000 price exceeds the \$192,800 carrying amount by \$3,200, a loss:
+
+```journal
+Apr 1, Year 5
+Dr. Bonds payable[l] 200,000
+Dr. Interest payable[l] 4,000
+Dr. Loss on extinguishment[lo] 3,200
+    Cr. Discount on bonds payable[cl] 7,200
+    Cr. Cash[a] 200,000
+```
+
+<MultipleChoice>
+
+Bear Co. has \$400,000 of 6% bonds outstanding that pay interest each June 30 and December 31. Bear amortizes the discount on the bonds by the effective interest method at the 8% yield at issuance (4% per half-year), and the carrying amount of the bonds at December 31, Year 2, after the interest payment, was \$380,000. On April 1, Year 3, Bear called all of the bonds at 102 plus accrued interest. What amount should Bear report as a loss on extinguishment of debt for Year 3?
+
+- \$8,000
+  > This compares the call price with face value. The loss is measured against the carrying amount, which is still below face by the unamortized discount.
+- [o] \$26,400
+  > Three months of amortization (\$7,600 of interest expense less \$6,000 of accrued interest) raises the carrying amount to \$381,600, and the \$408,000 call price exceeds it by \$26,400.
+- \$28,000
+  > This uses the carrying amount at December 31, Year 2. Before measuring the loss, Bear amortizes the discount for January through March, which raises the carrying amount by \$1,600.
+- \$32,400
+  > This adds the \$6,000 of accrued interest to the call price. That payment settles interest payable and is not part of the reacquisition price.
+
+Bear first brings the bonds up to date. Interest expense for January through March is \$380,000 × 4% × 3/6 = \$7,600, of which \$6,000 (\$400,000 × 6% × 3/12) is accrued interest and \$1,600 amortizes the discount, so the carrying amount on April 1 is \$381,600. The reacquisition price is \$400,000 × 102% = \$408,000, and the loss is \$408,000 - \$381,600 = \$26,400. Bear pays \$414,000 in all, but the \$6,000 for accrued interest settles interest payable.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries has \$1,000,000 face amount of bonds outstanding. On June 30, Year 5, immediately after paying interest and recording amortization, Panda had an unamortized premium of \$30,000 and unamortized debt issue costs of \$10,000 on the bonds. On that date, Panda bought \$300,000 face amount of the bonds on the open market at 99 and retired them. What amount should Panda report as a gain on the repurchase?
+
+- [o] \$9,000
+  > The bonds retired carry 30% of the issue's \$1,020,000 net carrying amount, or \$306,000, and Panda paid \$297,000 for them.
+- \$12,000
+  > This leaves out the retired bonds' \$3,000 share of the unamortized issue costs, which are a direct deduction from the carrying amount, like a discount.
+- \$15,000
+  > This adds the retired bonds' \$3,000 share of the issue costs to their carrying amount. Issue costs reduce the carrying amount; they do not increase it.
+- \$23,000
+  > This removes all of the unamortized premium and issue costs. Only the 30% share that belongs to the bonds retired is removed; the rest stays with the bonds still outstanding.
+
+The net carrying amount of the issue is \$1,000,000 + \$30,000 - \$10,000 = \$1,020,000. The bonds retired are 30% of the issue, so their carrying amount is \$306,000: \$300,000 of face value, plus \$9,000 of premium, less \$3,000 of issue costs. Panda paid \$300,000 × 99% = \$297,000, so it recognizes a \$9,000 gain in income from continuing operations:
+
+```journal
+Jun 30, Year 5
+Dr. Bonds payable[l] 300,000
+Dr. Premium on bonds payable[l] 9,000
+    Cr. Debt issue costs[cl] 3,000
+    Cr. Cash[a] 297,000
+    Cr. Gain on extinguishment[g] 9,000
+```
+
+</MultipleChoice>
+
+### In-Substance Defeasance {/* #in-substance-defeasance */}
+
+A liability comes off the balance sheet only when it is **extinguished**, and ASC 405-20 recognizes two ways that can happen: the debtor pays the creditor and is relieved of the obligation, or the debtor is legally released from being the primary obligor, by the creditor or by a court. Buying back its own bonds counts as paying the creditor, even if the debtor holds them as treasury bonds rather than canceling them.
+
+An **in-substance defeasance** does neither. The debtor places cash or risk-free securities, such as U.S. Treasury securities, in an irrevocable trust whose earnings and principal will pay the interest and principal on the debt as they come due. In economic terms the debt is covered, but the creditor has not been paid and has not released the debtor. So the debt stays on the balance sheet, the trust's assets stay among the debtor's assets, and no gain or loss is recognized. The same is true when a buyer of the debtor's business agrees to make the payments but the creditor does not release the debtor.
+
+Polar Co. deposits \$530,000 of Treasury securities in an irrevocable trust dedicated to paying its \$500,000 of bonds, whose carrying amount is \$490,000. Polar continues to report bonds payable of \$490,000, reports the securities in the trust as a noncurrent asset, and records no gain or loss.
+
+<MultipleChoice>
+
+During Year 3, Bear Co. took each of the following actions involving its \$1,000,000 of outstanding bonds. Which of them extinguished the bonds for financial reporting purposes?
+
+- Depositing Treasury securities in an irrevocable trust that will pay the bonds
+  > This is an in-substance defeasance. The bondholders have not been paid and have not released Bear, so the bonds stay on its balance sheet.
+- Selling a division to a buyer that assumed the bonds, with Bear still liable on them
+  > The bondholders did not release Bear, which still owes them if the buyer fails to pay, so the debt is not extinguished.
+- Obtaining a committed bank line of credit large enough to repay all of the bonds
+  > A line of credit gives Bear the means to pay the bonds, but until it pays them, the bonds remain outstanding.
+- [o] Buying back the bonds on the open market and holding them as treasury bonds
+  > Reacquiring its own bonds pays the bondholders, which extinguishes the debt even though Bear has not canceled the bonds.
+
+A liability is extinguished only when the debtor pays the creditor and is relieved of the obligation, or is legally released as the primary obligor by the creditor or a court. Reacquiring the bonds is payment, whether Bear cancels them or holds them as treasury bonds, so Bear removes their carrying amount and recognizes any gain or loss. A trust that will pay the bonds, a buyer's promise to pay them, and a source of cash to pay them all leave the bondholders' claim against Bear in place.
+
+</MultipleChoice>
+
 ---
 
 ## Convertible Bonds and Induced Conversions {/* #convertible-bonds-and-induced-conversions */}
@@ -581,6 +952,188 @@ Dr. Bonds payable[l] 500,000
     Cr. Discount on bonds payable[cl] 12,000
     Cr. Common stock[e] 75,000
     Cr. Additional paid-in capital[e] 413,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. had \$2,000,000 face amount of convertible bonds outstanding with a carrying amount of \$1,950,000. Each \$1,000 bond converts into 40 shares of Kodiak's \$1 par common stock. On March 1, Year 2, when the stock traded at \$25 per share, Kodiak offered holders 45 shares per bond for a limited time. On April 1, Year 2, when the stock traded at \$30 per share, all holders accepted the offer. What amount should Kodiak recognize as induced conversion expense?
+
+- \$250,000
+  > This values the 10,000 extra shares at the \$25 price on the date of the offer. The expense is measured at fair value on the date the holders accept, when the stock was \$30.
+- [o] \$300,000
+  > The holders received 10,000 shares more than the original terms required (2,000 bonds × 5 shares), and those shares were worth \$30 each when the holders accepted.
+- \$700,000
+  > This compares the \$2,700,000 fair value of all 90,000 shares issued with the bonds' face amount. The expense is only the fair value of what was transferred beyond the shares issuable under the original terms.
+- \$750,000
+  > This compares the fair value of all 90,000 shares issued with the bonds' \$1,950,000 carrying amount, as if the conversion were a settlement at a loss. Only the sweetener is expensed.
+
+Under the original terms, the 2,000 bonds would convert into 2,000 × 40 = 80,000 shares. Kodiak issues 2,000 × 45 = 90,000 shares, so the inducement is 10,000 shares. Induced conversion expense is the fair value of that excess on the date the holders accept: 10,000 × \$30 = \$300,000. The bonds' carrying amount and the expense go to equity:
+
+```journal
+Apr 1, Year 2
+Dr. Bonds payable[l] 2,000,000
+Dr. Induced conversion expense[x] 300,000
+    Cr. Discount on bonds payable[cl] 50,000
+    Cr. Common stock[e] 90,000
+    Cr. Additional paid-in capital[e] 2,160,000
+```
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. bought a specialized machine from Grizzly Inc. by giving Grizzly a \$200,000 note due December 31, Year 3, with interest at 2% payable each December 31. The machine has no established cash price, and the note has no market value. Bear's incremental borrowing rate, the rate an independent lender would charge it, is 10%. Present value factors at 10% for three periods are 0.751315 for \$1 and 2.486852 for an ordinary annuity of \$1. What amount should Bear report as interest expense on the note for Year 1?
+
+- \$4,000
+  > This is only the 2% interest paid in cash, as if the note were recorded at face value. A note with an unreasonably low rate is recorded at its present value, and interest expense is the market rate times that amount.
+- \$15,026
+  > This applies 10% to the present value of the face amount alone (\$150,263). The note's present value also includes the three \$4,000 interest payments, worth \$9,947.
+- [o] \$16,021
+  > The note's present value at 10% is \$160,210 (\$150,263 for the face amount plus \$9,947 for the interest payments), and \$160,210 × 10% = \$16,021.
+- \$20,000
+  > This applies 10% to the \$200,000 face amount. The effective interest method applies the rate to the note's carrying amount, which starts at its present value.
+
+Neither the machine's fair value nor the note's market value can be determined, so Bear imputes its 10% borrowing rate and records the machine and the note at the note's present value: \$200,000 × 0.751315 + \$4,000 × 2.486852 = \$150,263 + \$9,947 = \$160,210. The \$39,790 discount is amortized by the effective interest method. Year 1 interest expense is \$160,210 × 10% = \$16,021, of which \$4,000 is paid in cash and \$12,021 amortizes the discount:
+
+```journal
+Dec 31, Year 1
+Dr. Interest expense[x] 16,021
+    Cr. Discount on notes payable[cl] 12,021
+    Cr. Cash[a] 4,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. issued \$400,000 of four-year, 9% bonds that pay interest each June 30 and December 31. The bonds sold for \$413,465, a price that yields 8%, and Grizzly amortizes the premium by the effective interest method. What amount should Grizzly report as interest expense on the bonds for Year 1?
+
+- \$16,539
+  > This is interest for the first half-year only. The bonds pay interest twice a year, so Year 1 bears the expense for both periods.
+- \$32,000
+  > This applies the 8% market rate to the \$400,000 face amount. The effective interest method applies the rate to the carrying amount, which is above face while a premium remains.
+- \$32,634
+  > This is straight-line amortization: \$36,000 of cash interest less one-fourth of the \$13,465 premium. Straight-line is allowed only when it is not materially different, and Grizzly uses the effective interest method.
+- [o] \$33,019
+  > Interest is \$16,539 for the first half-year (\$413,465 × 4%) and \$16,480 for the second (\$412,004 × 4%), after the first period's amortization lowered the carrying amount.
+
+With semiannual payments, the market rate is 4% per period and each coupon is \$400,000 × 9% ÷ 2 = \$18,000. The first period's interest expense is \$413,465 × 4% = \$16,539, so \$18,000 - \$16,539 = \$1,461 of premium is amortized and the carrying amount falls to \$412,004. The second period's expense is \$412,004 × 4% = \$16,480. Year 1 interest expense is \$16,539 + \$16,480 = \$33,019. Because the carrying amount of a premium bond falls each period, so does its interest expense.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On October 1, Year 1, Panda Industries issued \$600,000 of 10-year, 7% bonds dated October 1, Year 1, for \$559,229, a price that yields 8%. Interest is payable each April 1 and October 1, and Panda's fiscal year ends December 31. Panda amortizes the discount by the effective interest method. What amount should Panda report as interest expense on the bonds for Year 1?
+
+- \$10,500
+  > This is only the interest accrued at the 7% stated rate. Panda also amortizes the discount for the three months, which adds \$685 of expense.
+- [o] \$11,185
+  > Three months of interest at the 8% yield on the \$559,229 carrying amount: \$559,229 × 4% × 3/6.
+- \$12,000
+  > This applies the 8% yield to the \$600,000 face amount. The effective interest method applies it to the carrying amount.
+- \$22,369
+  > This is a full six months of interest. Only October through December falls in Year 1.
+
+The bonds were outstanding for three months of Year 1, half of the first semiannual period. Interest expense is \$559,229 × 4% × 3/6 = \$11,185. Of that, \$10,500 (\$600,000 × 7% × 3/12) is interest payable at year-end, and \$685 amortizes the discount:
+
+```journal
+Dec 31, Year 1
+Dr. Interest expense[x] 11,185
+    Cr. Discount on bonds payable[cl] 685
+    Cr. Interest payable[l] 10,500
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co.'s loan agreement requires a debt-to-equity ratio of no more than 1.5, with debt defined as total liabilities as reported in Polar's balance sheet. At December 31, Year 2, Polar had current liabilities of \$300,000, a deferred tax liability of \$80,000, and \$1,000,000 face amount of bonds payable with an unamortized discount of \$40,000 and unamortized debt issue costs of \$20,000. Its total equity was \$900,000, and its net income for Year 2 was \$150,000. What is Polar's debt-to-equity ratio under the agreement, rounded to two decimal places?
+
+- [o] 1.47
+  > Total liabilities are \$1,320,000, with the bonds at their \$940,000 net carrying amount, and \$1,320,000 ÷ \$900,000 = 1.47.
+- 1.49
+  > This deducts the discount but not the debt issue costs. Issue costs are a direct deduction from the carrying amount of the bonds, so the balance sheet reports the bonds at \$940,000.
+- 1.51
+  > This adds the debt issue costs to the bonds instead of deducting them. Issue costs reduce the carrying amount, like a discount.
+- 1.53
+  > This uses the bonds' \$1,000,000 face amount. The balance sheet reports the bonds net of the unamortized discount and issue costs, and the agreement uses balance sheet amounts.
+
+The agreement defines debt as total liabilities in the balance sheet, where the bonds appear at face value less the unamortized discount and the unamortized debt issue costs: \$1,000,000 - \$40,000 - \$20,000 = \$940,000. Total liabilities are \$300,000 + \$80,000 + \$940,000 = \$1,320,000, and \$1,320,000 ÷ \$900,000 = 1.47, within the 1.5 limit. Measured at face value, the ratio would be 1.53, and Polar would wrongly appear to be in violation. Net income does not enter this ratio.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries is in financial difficulty and owes its bank a \$750,000 note plus \$50,000 of accrued interest. The bank agrees to accept 40,000 shares of Panda's \$5 par common stock in full settlement of the debt. On the settlement date, the shares have a fair value of \$16 per share; a year earlier, they traded at \$25. What amount should Panda report as a gain on restructuring?
+
+- \$0
+  > This records the shares at the debt's carrying amount, as in a conversion of convertible bonds. In a troubled debt restructuring settled with equity, the shares are recorded at fair value, and the excess of the debt over that amount is a gain.
+- \$110,000
+  > This compares the shares' fair value with the \$750,000 principal alone. The carrying amount of the debt settled also includes the \$50,000 of accrued interest.
+- [o] \$160,000
+  > The \$800,000 carrying amount of the debt, including accrued interest, exceeds the \$640,000 fair value of the shares (40,000 × \$16) by \$160,000.
+- \$600,000
+  > This records the shares at their \$200,000 par value. Shares issued in a restructuring are recorded at fair value; par value only splits that amount between common stock and additional paid-in capital.
+
+When a debtor settles debt by issuing equity, it records the shares at their fair value on the settlement date, 40,000 × \$16 = \$640,000, and the excess of the debt's carrying amount, including accrued interest, over that fair value is a gain on restructuring: \$800,000 - \$640,000 = \$160,000. The price a year earlier does not matter.
+
+```journal
+Dr. Notes payable[l] 750,000
+Dr. Interest payable[l] 50,000
+    Cr. Common stock[e] 200,000
+    Cr. Additional paid-in capital[e] 440,000
+    Cr. Gain on restructuring[g] 160,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. has a \$2,000,000, 8% note payable that it issued at par and that has five years remaining. Bear is not in financial difficulty. On January 1, Year 4, Bear and the lender agree to new terms, and Bear pays the lender a \$30,000 fee. Bear also pays its attorneys \$10,000 for their work on the new terms. Discounted at the original 8% effective rate, the cash flows under the new terms, including the fee, have a present value of \$1,750,000. The new note's fair value is \$1,820,000. What amount should Bear recognize as a gain on the change in terms?
+
+- \$0
+  > This treats the change as a modification. The present value of the new cash flows is 12.5% below that of the old ones, so the terms are substantially different and the old note is extinguished.
+- \$140,000
+  > This also deducts the \$10,000 paid to Bear's attorneys. In an extinguishment, costs paid to third parties are issue costs of the new note, not part of the gain or loss.
+- [o] \$150,000
+  > The old note's \$2,000,000 carrying amount exceeds the new note's \$1,820,000 fair value plus the \$30,000 fee paid to the lender by \$150,000.
+- \$180,000
+  > This leaves out the \$30,000 fee. In an extinguishment, fees paid to the lender are included in the gain or loss.
+
+Because Bear is not in financial difficulty, the 10% test decides between modification and extinguishment. The note was issued at par, so its remaining cash flows are worth \$2,000,000 at 8%. The new cash flows, including the fee, are worth \$1,750,000, a difference of \$250,000, or 12.5%. That is at least 10%, so the old note is extinguished and the new note is recorded at its \$1,820,000 fair value. The gain is the old carrying amount less the new note's fair value and the fee paid to the lender: \$2,000,000 - \$1,820,000 - \$30,000 = \$150,000. The \$10,000 of attorneys' fees is an issue cost of the new note, deducted from its carrying amount and amortized over its term.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. had \$1,000,000 face amount of convertible bonds outstanding with a carrying amount of \$1,020,000. Each \$1,000 bond converts into 25 shares of Kodiak's \$2 par common stock. To induce early conversion, Kodiak offered to pay \$50 in cash for each bond converted within 30 days. Holders of 800 bonds accepted the offer on a day when Kodiak's stock traded at \$45 per share, and the other holders kept their bonds. What amount should Kodiak recognize as induced conversion expense?
+
+- \$0
+  > This treats the cash as part of an ordinary conversion. Consideration beyond what the original conversion terms provide is an inducement, expensed when the holders accept.
+- [o] \$40,000
+  > The holders of 800 bonds received the 20,000 shares the original terms provide plus \$50 per bond in cash, and only the cash is extra.
+- \$50,000
+  > This applies the \$50 to all 1,000 bonds. Only the 800 bonds converted under the offer received it.
+- \$124,000
+  > This measures the 20,000 shares at their \$900,000 market value and expenses their excess over the converted bonds' \$816,000 carrying amount, along with the cash. Shares issued under the original terms are recorded at the bonds' carrying amount, with no gain or loss.
+
+The offer gives the holders at least the shares issuable under the original terms, so the settlement is an induced conversion. The expense is the fair value of the consideration transferred beyond those shares: 800 × \$50 = \$40,000. The converted bonds' carrying amount, 80% × \$1,020,000 = \$816,000, goes to equity: \$40,000 to common stock for the par value of 20,000 shares (800 × 25) and \$776,000 to additional paid-in capital.
+
+```journal
+Dr. Bonds payable[l] 800,000
+Dr. Premium on bonds payable[l] 16,000
+Dr. Induced conversion expense[x] 40,000
+    Cr. Common stock[e] 40,000
+    Cr. Additional paid-in capital[e] 776,000
+    Cr. Cash[a] 40,000
 ```
 
 </MultipleChoice>

@@ -84,6 +84,23 @@ Smaller reporting companies get scaled disclosures. Of the items FAR focuses on,
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. is a large accelerated filer that does not qualify as a smaller reporting company. Its fiscal year ends December 31, Year 3. What is the deadline for its Year 3 Form 10-K, and for how many years must the 10-K present audited income statements, respectively?
+
+- 60 days after year-end; two years
+  > The deadline is right, but two years is the rule for balance sheets, and for the income statements of a smaller reporting company. Grizzly presents income statements for three years.
+- [o] 60 days after year-end; three years
+  > A large accelerated filer has 60 days to file its 10-K, and every statement except the balance sheet generally covers three years.
+- 75 days after year-end; three years
+  > 75 days is the 10-K deadline for an accelerated filer. A large accelerated filer, with public float of \$700 million or more, has the shortest deadline, 60 days.
+- 90 days after year-end; three years
+  > 90 days is the 10-K deadline for a non-accelerated filer. A large accelerated filer has 60 days.
+
+A 10-K is due 60 days after year-end for a large accelerated filer, 75 days for an accelerated filer, and 90 days for a non-accelerated filer. Item 8 presents balance sheets for two years and the other statements, including income statements, generally for three; a smaller reporting company presents two years of each. Grizzly's 10-K is due 60 days after December 31, Year 3, and includes income statements for Years 1 through 3.
+
+</MultipleChoice>
+
 ---
 
 ## Form 10-Q (Quarterly Report) {/* #form-10-q-quarterly-report */}
@@ -127,6 +144,98 @@ Large accelerated and accelerated filers file each 10-Q within 40 days after the
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Co. reported pretax income of \$400,000 for the first quarter of Year 2 and \$600,000 for the second quarter. At the end of the first quarter, it estimated its effective income tax rate for Year 2 at 30%. At the end of the second quarter, it revised the estimate to 25%. What amount should Polar report as income tax expense in its Form 10-Q for the second quarter of Year 2?
+
+- [o] \$130,000
+  > Year-to-date tax is \$1,000,000 × 25% = \$250,000. The first quarter already reported \$120,000 (\$400,000 × 30%), so the second quarter reports the other \$130,000.
+- \$150,000
+  > This applies the new 25% rate to the second quarter's income alone. The rate is applied to year-to-date income, so the second quarter also absorbs the effect of the lower rate on the first quarter's income.
+- \$180,000
+  > This applies the first quarter's 30% estimate. Each quarter uses the latest estimate of the annual effective rate, which was 25% at the end of the second quarter.
+- \$250,000
+  > This is the tax on year-to-date income. The first quarter's \$120,000 was already reported, so the second quarter reports only the difference.
+
+Under ASC 270, each quarter applies the estimated annual effective tax rate to year-to-date pretax income and then subtracts the tax already reported in earlier quarters. Year-to-date tax at the end of the second quarter is (\$400,000 + \$600,000) × 25% = \$250,000. Subtracting the \$120,000 reported for the first quarter leaves \$130,000 for the second. The first quarter is not restated; the change in estimate is absorbed in the quarter in which it is made.
+
+</MultipleChoice>
+
+### Periods Presented in a 10-Q {/* #periods-presented-in-a-10-q */}
+
+The condensed statements in Item 1 compare each period with the same period a year earlier, except the balance sheet, which is compared with the end of the preceding fiscal year, the date of the most recent audited balance sheet:
+
+| Statement | Periods presented |
+|---|---|
+| Balance sheet | The end of the current quarter and the end of the preceding fiscal year |
+| Income statement and statement of comprehensive income | The current quarter and the year to date, and the same periods of the preceding year |
+| Statement of cash flows | The year to date and the same period of the preceding year |
+
+A balance sheet at the end of the same quarter of the preceding year is added only when it is needed to understand the effect of seasonal swings on the company's financial condition.
+
+Polar Co.'s 10-Q for the quarter ended September 30, Year 2, therefore includes balance sheets at September 30, Year 2, and December 31, Year 1; income statements for the three and nine months ended September 30, Year 2 and Year 1; and statements of cash flows for the nine months ended September 30, Year 2 and Year 1. In the first-quarter 10-Q, the quarter and the year to date are the same period.
+
+<MultipleChoice>
+
+Grizzly Inc. is an accelerated filer with a December 31 fiscal year-end, and its business is not seasonal. Which balance sheets must Item 1 of its Form 10-Q for the quarter ended June 30, Year 3, present?
+
+- At June 30, Year 3, and March 31, Year 3
+  > The comparative balance sheet is at the end of the preceding fiscal year, not the preceding quarter.
+- At June 30, Year 3, and June 30, Year 2
+  > The same quarter of the preceding year is the comparison for the income statement. The balance sheet is compared with the preceding fiscal year-end.
+- At June 30, Year 3, and both June 30 and December 31, Year 2
+  > A balance sheet at the end of the same quarter a year earlier is needed only to show the effect of seasonal swings. Grizzly's business is not seasonal.
+- [o] At June 30, Year 3, and December 31, Year 2
+  > A 10-Q presents the balance sheet at the end of the current quarter and at the end of the preceding fiscal year.
+
+Item 1 of Form 10-Q presents an interim balance sheet at the end of the most recent quarter and a balance sheet at the end of the preceding fiscal year, the latest audited one. Grizzly's income statements cover the three and six months ended June 30, Year 3, and the same periods of Year 2, and its statements of cash flows cover the six months ended June 30 of each year.
+
+</MultipleChoice>
+
+### Inventory in Interim Periods {/* #inventory-in-interim-periods */}
+
+ASC 270 has two inventory rules that keep a quarter from showing a loss or a profit that the year as a whole will not have.
+
+**Declines in value.** A drop in inventory's value below cost (net realizable value, or market for inventory measured by LIFO or the retail method) is recognized as a loss in the quarter it occurs, not spread over the rest of the year. If the value of the same inventory recovers in a later quarter of the same fiscal year, the recovery is a gain in that quarter, but only up to the losses recognized earlier in the year, so the inventory never goes back above cost. A decline that is temporary, one reasonably expected to reverse before year-end, need not be recognized at all.
+
+**Temporary LIFO liquidations.** A LIFO company that sells part of a base layer during a quarter and expects to replace it by year-end does not charge cost of goods sold with the old, low layer cost. It charges the expected replacement cost and records the difference as a liability until the inventory is replaced, because the liquidation will not exist at year-end.
+
+Kodiak Corp. writes inventory down \$40,000 at March 31 for a decline it does not expect to reverse. By June 30, the inventory's value has risen \$55,000. The first quarter reports a \$40,000 loss and the second quarter a \$40,000 gain, which restores the inventory to cost; the other \$15,000 of increase is not recognized.
+
+<MultipleChoice>
+
+Bear Co. reports quarterly on Form 10-Q and has a December 31 fiscal year-end. At March 31, Year 2, the net realizable value of one line of its inventory had fallen \$60,000 below cost, and Bear did not expect the decline to reverse by year-end. By June 30, Year 2, prices had improved, and the net realizable value of the same inventory, all still on hand, had risen \$75,000, to \$15,000 above its original cost. What loss should Bear report on this inventory in its first-quarter income statement, and what gain in its second-quarter income statement, respectively?
+
+- \$0; \$0
+  > This defers the decline to year-end. Only a decline expected to reverse within the fiscal year may go unrecognized, and Bear did not expect this one to reverse.
+- \$60,000; \$0
+  > This applies the annual rule that a write-down is not reversed. Within a fiscal year, a recovery of an interim write-down on the same inventory is recognized as a gain.
+- [o] \$60,000; \$60,000
+  > The first quarter recognizes the decline, which Bear does not expect to reverse. The second quarter recognizes the recovery, but only up to the \$60,000 loss recognized earlier in the year.
+- \$60,000; \$75,000
+  > This recognizes the whole recovery. A recovery gain cannot exceed the losses recognized earlier in the year, so the inventory is not written up above cost.
+
+Under ASC 270, an inventory loss from a decline in value is recognized in the interim period in which it occurs unless the decline is temporary. A recovery in a later interim period of the same year is a gain, limited to the losses recognized earlier: \$60,000. The inventory returns to its original cost, and the \$15,000 by which its value now exceeds cost is not recognized.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries uses the LIFO method and reports quarterly on Form 10-Q. During the first quarter of Year 2, it sold 10,000 units from a LIFO base layer that cost \$20 per unit. The units' current cost at March 31 was \$30 per unit, and Panda expects to replace them before December 31, Year 2, at \$32 per unit. What amount should Panda include in its first-quarter cost of goods sold for these 10,000 units?
+
+- \$120,000
+  > This is the difference between the expected replacement cost and the base layer cost, which Panda records as a liability. Cost of goods sold carries the full expected replacement cost.
+- \$200,000
+  > This charges the old base layer cost, as the annual statements would for a permanent liquidation. A liquidation Panda expects to reverse by year-end does not reach cost of goods sold at the low layer cost.
+- \$300,000
+  > This uses the current cost at March 31. The interim rule uses the expected cost of replacing the units, \$32 per unit.
+- [o] \$320,000
+  > Cost of goods sold includes the expected replacement cost, 10,000 × \$32, because the base layer is expected to be restored by year-end.
+
+When a LIFO base layer is liquidated at an interim date and is expected to be replaced by year-end, interim cost of goods sold includes the expected replacement cost, not the layer's old cost: 10,000 × \$32 = \$320,000. Panda credits inventory for \$200,000 and a liability for the \$120,000 difference, which it clears when it replaces the units.
+
+</MultipleChoice>
+
 ---
 
 ## Form 8-K (Current Report) {/* #form-8-k-current-report */}
@@ -162,6 +271,23 @@ Item 1.05 of Form 8-K requires a company to disclose a material cybersecurity in
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp. is an SEC registrant. Which of the following events requires Kodiak to file a Form 8-K?
+
+- Its auditor's review of its third-quarter financial statements
+  > The review is part of the routine quarterly reporting cycle, and its results go in the 10-Q. A Form 8-K reports events between periodic filings.
+- A 5% decline in the market price of its common stock
+  > A change in the market price of the company's stock is not a corporate event reported on Form 8-K. The 8-K covers events such as acquisitions, material agreements, and changes in management or auditors.
+- The hiring of a new regional sales manager
+  > Departures and appointments of directors and principal officers require an 8-K, but a regional sales manager is not a principal officer.
+- [o] The dismissal of its independent auditor
+  > A change in the company's certifying accountant is a triggering event, so Kodiak must file an 8-K, generally within four business days.
+
+Form 8-K reports material events between periodic filings, generally within four business days, and a change in the certifying accountant is one of the listed triggering events. Routine quarterly work belongs in the 10-Q, market price movements are not company events, and only changes in directors and principal officers, not other employees, trigger an 8-K.
+
+</MultipleChoice>
+
 ---
 
 ## Earnings Per Share (EPS) {/* #earnings-per-share-eps */}
@@ -174,6 +300,23 @@ EPS is governed by **ASC 260**, *Earnings Per Share*. Public entities report EPS
 | **Complex** | Has potentially dilutive securities (options, warrants, convertibles, contingent shares) | **Basic EPS** and **Diluted EPS** |
 
 With a complex capital structure, basic and diluted EPS are presented with **equal prominence**. Basic EPS measures performance using the shares actually outstanding. Diluted EPS shows what EPS would have been if every dilutive security had become common stock.
+
+<MultipleChoice>
+
+Panda Industries is a public company. Its capital structure consists of common stock, nonconvertible preferred stock, and stock options whose exercise price is below the average market price of its common stock. In Year 2, Panda reported a gain from discontinued operations. Which per-share amounts must Panda present on the face of its Year 2 income statement?
+
+- [o] Basic and diluted EPS, for continuing operations and net income
+  > The options make Panda's capital structure complex, so it presents basic and diluted EPS with equal prominence, for both income from continuing operations and net income.
+- Basic EPS only, for income from continuing operations and net income
+  > Basic EPS alone is for a simple capital structure. Panda's options are potentially dilutive securities, which make its structure complex.
+- Basic and diluted EPS, for net income only
+  > Public entities report EPS on the face of the income statement for income from continuing operations as well as net income. The per-share amount for discontinued operations may go on the face or in the notes.
+- Diluted EPS only, for income from continuing operations and net income
+  > Diluted EPS does not replace basic EPS. With a complex capital structure, the two are presented with equal prominence.
+
+A public entity reports EPS on the face of the income statement for income from continuing operations and for net income. Nonconvertible preferred stock does not make a capital structure complex, but stock options do, because they are potentially dilutive. So Panda presents both basic and diluted EPS, with equal prominence, on both lines. The per-share amount for the discontinued operation may be shown on the face of the income statement or in the notes.
+
+</MultipleChoice>
 
 ## Basic EPS {/* #basic-eps */}
 
@@ -213,6 +356,37 @@ The board declared no preferred dividends in Year 1 or Year 2, so the cumulative
   > This subtracts no preferred dividends because none was declared. The current year's cumulative dividend is subtracted whether or not it is declared.
 
 Basic EPS subtracts the dividends that belong to preferred shareholders for the period. For cumulative preferred stock, that is the current year's dividend whether or not it was declared (\$60,000); for noncumulative preferred stock, only dividends declared (none). (\$500,000 - \$60,000) ÷ 100,000 = \$4.40. The Year 1 dividend in arrears was already subtracted in computing Year 1 EPS and is not subtracted again.
+
+</MultipleChoice>
+
+#### Net Losses and Discontinued Operations {/* #net-losses-and-discontinued-operations */}
+
+The preferred dividend adjustment applies whatever the bottom line. When a company has a loss, the preferred dividend for the period is added to it, so the loss per share grows: the preferred shareholders' claim comes ahead of the common shareholders, who bear both the loss and the dividend. When the income statement reports discontinued operations, the dividend is subtracted from income from continuing operations as well as from net income. The per-share amount for discontinued operations is simply that line divided by the shares, with no dividend adjustment.
+
+Grizzly Inc. reports a loss from continuing operations of \$300,000 and a gain from discontinued operations of \$500,000, so net income is \$200,000. It has 100,000 weighted average common shares and a \$40,000 cumulative preferred dividend for the year, declared or not:
+
+| Line | Numerator | Basic per share |
+|---|---:|---:|
+| Loss from continuing operations | (\$340,000) | (\$3.40) |
+| Discontinued operations | 500,000 | 5.00 |
+| Net income | \$160,000 | \$1.60 |
+
+The per-share amounts add across, (\$3.40) + \$5.00 = \$1.60, because the dividend reduces both the continuing operations line and net income.
+
+<MultipleChoice>
+
+Panda Industries reported a loss from continuing operations of \$150,000 for Year 2 and a gain from discontinued operations, net of tax, of \$250,000, for net income of \$100,000. It had 50,000 weighted average common shares outstanding and 6%, \$100 par cumulative preferred stock with an annual dividend of \$30,000. The board declared no dividends in Year 2. What amount should Panda report as basic loss per share from continuing operations for Year 2?
+
+- [o] (\$3.60)
+  > The current year's cumulative preferred dividend is added to the loss: (\$150,000 + \$30,000) ÷ 50,000 = (\$3.60).
+- (\$3.00)
+  > This leaves out the preferred dividend because it was not declared. The current year's dividend on cumulative preferred stock is deducted whether or not it is declared.
+- (\$2.40)
+  > This subtracts the dividend from the loss, making the loss smaller. The dividend belongs to the preferred shareholders, so it makes the common shareholders' loss larger.
+- \$1.40
+  > This is basic EPS for net income, (\$100,000 - \$30,000) ÷ 50,000. The question asks for the continuing operations line, which is a loss.
+
+Preferred dividends are deducted from income from continuing operations and from net income, and a loss is increased by them. The loss from continuing operations attributable to common shareholders is \$150,000 + \$30,000 = \$180,000, or (\$3.60) per share. Panda also reports \$5.00 per share for discontinued operations and \$1.40 for net income.
 
 </MultipleChoice>
 
@@ -311,6 +485,46 @@ Under the if-converted method, conversion is assumed at the beginning of the per
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Corp. reported net income of \$800,000 for Year 1 and had 200,000 weighted average common shares outstanding. Throughout Year 1, it also had 20,000 shares of 6%, \$100 par convertible preferred stock outstanding, each convertible into 3 shares of common stock, and it declared and paid the \$120,000 preferred dividend. Kodiak's income tax rate is 25%. What amount should Kodiak report as diluted EPS for Year 1?
+
+- \$2.62
+  > This adds the 60,000 conversion shares but leaves the \$120,000 of preferred dividends subtracted. If the preferred stock had been converted, there would have been no preferred dividends, so they are added back.
+- \$2.96
+  > This adds back the preferred dividends net of tax, as for bond interest. Preferred dividends are not tax-deductible, so the full \$120,000 is added back.
+- [o] \$3.08
+  > With conversion assumed, there are no preferred dividends: \$800,000 ÷ (200,000 + 60,000) = \$3.08.
+- \$3.40
+  > This is basic EPS. The convertible preferred adds \$2.00 per incremental share (\$120,000 ÷ 60,000), less than \$3.40, so it is dilutive and must be included.
+
+Basic EPS is (\$800,000 - \$120,000) ÷ 200,000 = \$3.40. Under the if-converted method, the preferred stock is assumed converted at the beginning of the year, so the \$120,000 dividend is added back with no tax adjustment, and 20,000 × 3 = 60,000 shares are added to the denominator. The incremental effect, \$120,000 ÷ 60,000 = \$2.00 per share, is below \$3.40, so the preferred is dilutive: \$800,000 ÷ 260,000 = \$3.08.
+
+</MultipleChoice>
+
+#### Bonds Issued at a Discount or Premium {/* #bonds-issued-at-a-discount-or-premium */}
+
+The numerator adds back the cost the company would have avoided if the bonds had been converted, and that cost is the **interest expense** for the period, not the cash coupon. For bonds issued at a discount, interest expense is the coupon plus the discount amortized, so the add-back is larger than the coupon; for bonds issued at a premium, it is the coupon minus the premium amortized, so the add-back is smaller. Either way, the add-back is net of tax, and the shares added are the same.
+
+Bear Co. has \$1,000,000 of 5% convertible bonds, issued at a discount and convertible into 25,000 shares. In Year 2, Bear paid \$50,000 of interest and amortized \$6,000 of the discount, so its interest expense was \$56,000. At a 25% tax rate, diluted EPS adds back \$56,000 × (1 - 0.25) = \$42,000, not the \$37,500 that the after-tax coupon would give, and adds 25,000 shares.
+
+<MultipleChoice>
+
+Polar Co. reported net income of \$900,000 for Year 2 and had 250,000 weighted average common shares outstanding. All year it also had \$2,000,000 of 4% convertible bonds outstanding, convertible into a total of 50,000 shares of common stock. The bonds were issued at a premium in an earlier year; in Year 2, Polar paid \$80,000 of interest and amortized \$8,000 of the premium. The bonds' market value at December 31, Year 2, was \$2,100,000. Polar's income tax rate is 25%. What amount should Polar report as diluted EPS for Year 2?
+
+- [o] \$3.18
+  > Interest expense was \$72,000 (\$80,000 less \$8,000 of premium amortization), or \$54,000 after tax: (\$900,000 + \$54,000) ÷ (250,000 + 50,000) = \$3.18.
+- \$3.20
+  > This adds back the after-tax coupon, \$60,000. Conversion would have avoided the interest expense recognized, which the premium amortization reduces to \$72,000.
+- \$3.22
+  > This adds the premium amortization to the coupon, as for a discount. Amortizing a premium reduces interest expense.
+- \$3.24
+  > This adds back the \$72,000 of interest expense before tax. Without that deduction Polar would have paid more tax, so only \$54,000 is added back.
+
+The if-converted method adds back the after-tax interest expense on the bonds, \$72,000 × (1 - 0.25) = \$54,000, and adds the 50,000 conversion shares. The incremental effect is \$1.08 per share, below basic EPS of \$3.60, so the bonds are dilutive: \$954,000 ÷ 300,000 = \$3.18. The bonds' market value plays no part.
+
+</MultipleChoice>
+
 ### Treasury Stock Method (Options and Warrants) {/* #treasury-stock-method-options-and-warrants */}
 
 The **treasury stock method** is used for **stock options** and **warrants**. It assumes the options are exercised and the exercise proceeds are used to **buy back shares** at the average market price for the period:
@@ -397,6 +611,51 @@ Rank by incremental EPS: options (\$0.00), bonds (\$3.00), preferred (\$5.33).
 
 **Diluted EPS = \$3.74**. The convertible preferred is excluded.
 
+### Securities Converted or Exercised During the Year {/* #securities-converted-or-exercised-during-the-year */}
+
+When a convertible security is actually converted, or an option actually exercised, during the year, the new shares are part of basic EPS from the date they are issued. Diluted EPS still treats the security as if conversion or exercise had happened at the start of the year (or at issuance, if later), so it covers the part of the year before the actual event:
+
+- **Conversions.** Diluted EPS adds the conversion shares, weighted for the period before conversion, and adds back the after-tax interest (or the preferred dividends) recognized in that period. Together with the shares already in basic EPS, the conversion shares count for the whole year.
+- **Exercises.** Diluted EPS adds the treasury stock method's incremental shares, weighted for the period before exercise and computed with the average market price for that period.
+
+As always, a security is included only if it is dilutive.
+
+On October 1, Year 2, holders converted all of Grizzly Inc.'s \$1,000,000 of 6% bonds, issued at face, into 40,000 shares. Grizzly's tax rate is 25%. Basic EPS weights the new shares for three months, 10,000 weighted shares, and Grizzly's net income already reflects nine months of interest expense, \$45,000. Diluted EPS adds 40,000 × 9/12 = 30,000 shares and \$45,000 × (1 - 0.25) = \$33,750 to the numerator, so the conversion shares count as 40,000 for the full year.
+
+<MultipleChoice>
+
+Kodiak Corp. had 300,000 shares of common stock outstanding on January 1, Year 2. On July 1, Year 2, the holders of its \$2,000,000 of 5% convertible bonds, issued at face in an earlier year, converted all of them into 60,000 shares of common stock. There were no other changes in common stock. Kodiak reported net income of \$1,060,000 for Year 2, and its income tax rate is 25%. What amount should Kodiak report as diluted EPS for Year 2?
+
+- \$2.81
+  > This adds all 60,000 conversion shares on top of the 30,000 weighted shares already in basic EPS, counting the last six months twice. Diluted EPS adds the shares only for the period before conversion.
+- [o] \$3.05
+  > (\$1,060,000 + \$37,500) ÷ (330,000 + 30,000) = \$3.05, with the bonds treated as converted at the start of the year.
+- \$3.15
+  > This adds back a full year of after-tax interest, \$75,000. Net income includes interest only for the six months before conversion, so only \$37,500 is added back.
+- \$3.21
+  > This is basic EPS, which counts the new shares only from July 1. Diluted EPS also assumes conversion for the six months before July 1.
+
+Basic EPS uses 300,000 + 60,000 × 6/12 = 330,000 weighted shares: \$1,060,000 ÷ 330,000 = \$3.21. For diluted EPS, the bonds are treated as converted on January 1. The numerator adds back the after-tax interest recognized from January through June, \$2,000,000 × 5% × 6/12 × (1 - 0.25) = \$37,500, and the denominator adds 60,000 × 6/12 = 30,000 shares. The incremental \$1.25 per share is below \$3.21, so the bonds are dilutive: \$1,097,500 ÷ 360,000 = \$3.05.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. had 200,000 shares of common stock outstanding on January 1, Year 2, and 20,000 stock options with an exercise price of \$30. On April 1, Year 2, all the options were exercised. The average market price of Bear's common stock was \$40 from January 1 through March 31, and the price was \$50 at December 31. There were no other changes in common stock, and Bear reported net income of \$860,000 for Year 2. What number of shares should Bear use as the denominator of diluted EPS for Year 2?
+
+- 215,000
+  > This is the basic EPS denominator, which counts the exercised shares only from April 1. Diluted EPS also includes the options for the three months before exercise.
+- [o] 216,250
+  > Basic shares of 215,000 plus the options' 5,000 incremental shares (20,000 - 20,000 × \$30 ÷ \$40), weighted for three months, or 1,250.
+- 217,000
+  > This uses the \$50 price at December 31, giving 8,000 incremental shares. The treasury stock method uses the average market price for the period the options were outstanding.
+- 220,000
+  > This counts the 5,000 incremental shares for the full year. The options were outstanding only until April 1; after that, the shares actually issued are in the denominator.
+
+Basic EPS weights the 20,000 new shares from April 1: 200,000 + 20,000 × 9/12 = 215,000. For January through March, the options are included under the treasury stock method at that period's \$40 average price: the \$600,000 of proceeds would buy back 15,000 shares, leaving 5,000 incremental shares, weighted for three months, or 1,250. The diluted denominator is 215,000 + 1,250 = 216,250.
+
+</MultipleChoice>
+
 ## Comprehensive Example {/* #comprehensive-example */}
 
 Panda Industries reports the following for the year ended December 31:
@@ -452,3 +711,126 @@ Basic EPS is (\$750,000 - \$30,000) ÷ 300,000 = \$2.40. The options add 5,000 n
 ## EPS Disclosure Requirements {/* #eps-disclosure-requirements */}
 
 ASC 260 requires basic and diluted EPS on the face of the income statement for income from continuing operations and net income; EPS for discontinued operations, on the face of the income statement or in the notes; a **reconciliation** of the numerators and denominators of basic and diluted EPS; and a description of potentially dilutive securities that were excluded because they were antidilutive.
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Polar Co., a large accelerated filer, has a December 31 fiscal year-end. In which report, and by when, does Polar report its results for the fourth quarter of Year 2 (October through December) to the SEC?
+
+- [o] In its Form 10-K, due 60 days after year-end
+  > No 10-Q is filed for the fourth quarter. The annual report covers it, and a large accelerated filer files its 10-K within 60 days.
+- In its Form 10-K, due 75 days after year-end
+  > 75 days is the 10-K deadline for an accelerated filer, whose public float is below \$700 million. A large accelerated filer has 60 days.
+- In its Form 10-K, due 90 days after year-end
+  > 90 days is the 10-K deadline for a non-accelerated filer. A large accelerated filer has the shortest deadline, 60 days.
+- In a Form 10-Q, due 40 days after the quarter ends
+  > A 10-Q is filed only for the first three fiscal quarters. The fourth quarter is covered by the annual report on Form 10-K.
+
+Form 10-Q is filed for each of the first three fiscal quarters, and Form 10-K covers the full year, including the fourth quarter. A large accelerated filer's 10-K is due 60 days after year-end (75 days for an accelerated filer and 90 for a non-accelerated filer), so Polar's Year 2 10-K is due 60 days after December 31, Year 2.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. reports quarterly on Form 10-Q and has a December 31 fiscal year-end. Its income for the first quarter of Year 2, before property tax and income tax, was \$530,000. In January, Year 2, it paid its \$120,000 property tax bill for calendar Year 2. Polar's statutory federal income tax rate is 21%, and it estimates its effective income tax rate for Year 2, including state taxes and permanent differences, at 25%. What amount should Polar report as income tax expense in its income statement for the first quarter of Year 2?
+
+- \$102,500
+  > This charges the whole \$120,000 property tax bill to the first quarter, when it was paid. The tax benefits the whole year, so the quarter bears \$30,000, and its pretax income is \$500,000.
+- \$105,000
+  > This applies the 21% statutory rate. Interim income tax expense applies the estimated annual effective tax rate, 25%, to year-to-date pretax income.
+- [o] \$125,000
+  > Pretax income is \$530,000 less a quarter of the property tax, or \$500,000, and the estimated annual effective rate gives \$500,000 × 25%.
+- \$132,500
+  > This leaves the property tax out of the first quarter. The bill covers the whole year, so a quarter of it, \$30,000, is an expense of the first quarter.
+
+Under ASC 270, each quarter is an integral part of the year. A cost that benefits the whole year, such as an annual property tax bill, is spread across the quarters, so the first quarter bears \$120,000 ÷ 4 = \$30,000, and its pretax income is \$530,000 - \$30,000 = \$500,000. Income tax expense applies the estimated annual effective tax rate to year-to-date pretax income: \$500,000 × 25% = \$125,000. The 21% statutory rate is not used.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp., an SEC registrant, filed a Form 8-K for each of the following events in Year 2. For which event must Kodiak also provide another entity's financial statements and pro forma financial information, in the 8-K or in a later amendment to it?
+
+- The dismissal of its independent auditor
+  > A change in the certifying accountant is reported on Form 8-K, but the report describes the change; it includes no financial statements.
+- A material cybersecurity incident
+  > Item 1.05 calls for a description of the incident and its material impact, not financial statements.
+- The departure of its chief financial officer
+  > The 8-K reports the departure of a principal officer, with no financial statements.
+- [o] Its purchase of a significant business
+  > The 8-K for a significant acquisition must include the acquired business's financial statements and pro forma financial information, which may be filed later by amendment.
+
+Because the 8-K is event-driven, it usually contains no financial statements. The main exception is the completion of a significant business acquisition: Kodiak must provide the acquired business's financial statements and pro forma financial information showing the acquisition's effect, either in the initial 8-K or by a later amendment.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. had 80,000 shares of common stock outstanding on January 1, Year 2, and issued 20,000 shares for cash on July 1, Year 2. Its Year 2 net income was \$520,000. It also had nonconvertible cumulative preferred stock with an annual dividend of \$40,000, which the board did not declare in Year 2. On February 10, Year 3, before issuing its Year 2 financial statements, Grizzly carried out a 2-for-1 stock split. What amount should Grizzly report as basic EPS for Year 2?
+
+- \$2.40
+  > This divides by the 200,000 shares outstanding at year-end after the split. Basic EPS uses a weighted average, so the July shares count for six months.
+- [o] \$2.67
+  > (\$520,000 - \$40,000) ÷ 180,000 = \$2.67, with the weighted average of 90,000 shares doubled for the split.
+- \$2.89
+  > This leaves out the preferred dividend because the board did not declare it. A cumulative dividend for the current year reduces income available to common shareholders either way.
+- \$5.33
+  > This ignores the stock split because it came after year-end. A split before the statements are issued is applied retroactively to all periods presented.
+
+The weighted average before the split is 80,000 + 20,000 × 6/12 = 90,000 shares. The split took place before the statements were issued, so it is treated as if it had occurred at the beginning of the year: 90,000 × 2 = 180,000. Income available to common shareholders is \$520,000 - \$40,000 = \$480,000, and basic EPS is \$480,000 ÷ 180,000 = \$2.67.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries reported net income of \$600,000 for Year 1 and had 150,000 weighted average common shares outstanding. Throughout Year 1, it had 12,000 shares of convertible preferred stock outstanding, each convertible into 2 shares of common stock, and it declared and paid the \$90,000 preferred dividend. It also had 30,000 stock options outstanding all year with an exercise price of \$20, and the average market price of its common stock was \$25. Panda's income tax rate is 25%. What amount should Panda report as diluted EPS for Year 1?
+
+- \$3.21
+  > This adds back the preferred dividends net of tax, which makes the preferred look dilutive. Preferred dividends are not tax-deductible, so the full \$90,000 is the add-back, and at \$3.75 per share the preferred is antidilutive.
+- [o] \$3.27
+  > The options add 6,000 shares: \$510,000 ÷ 156,000 = \$3.27. The preferred, at \$3.75 per incremental share, would raise EPS and is left out.
+- \$3.33
+  > This includes the convertible preferred. Its incremental EPS (\$90,000 ÷ 24,000 = \$3.75) is above \$3.27, so including it would raise EPS; it is antidilutive.
+- \$3.40
+  > This is basic EPS. The options are in the money at the \$25 average price, so they are dilutive and included.
+
+Basic EPS is (\$600,000 - \$90,000) ÷ 150,000 = \$3.40. The options add 30,000 - (30,000 × \$20 ÷ \$25) = 6,000 shares and nothing to income, lowering EPS to \$510,000 ÷ 156,000 = \$3.27. The convertible preferred would add \$90,000 and 24,000 shares, \$3.75 per share, which is above \$3.27, so it is antidilutive and excluded. Diluted EPS is \$3.27.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. reported a loss from continuing operations of \$200,000 and income from discontinued operations of \$500,000 for Year 2, for net income of \$300,000. It had 100,000 weighted average common shares outstanding and nonconvertible cumulative preferred stock with an annual dividend of \$20,000, which the board did not declare. Stock options outstanding all year would add 20,000 incremental shares under the treasury stock method. What amount should Kodiak report as diluted EPS for net income for Year 2?
+
+- \$2.33
+  > This adds the option shares because net income is positive. The test uses income from continuing operations, which is a loss, so the options are antidilutive on every line.
+- \$2.60
+  > This deducts the preferred dividend twice, once for continuing operations and again for net income. It is deducted once; it reduces both lines because net income includes continuing operations.
+- [o] \$2.80
+  > With a loss from continuing operations, the options are antidilutive, so diluted EPS equals basic: (\$300,000 - \$20,000) ÷ 100,000.
+- \$3.00
+  > This leaves out the undeclared preferred dividend. Income available to common shareholders is net of the current year's cumulative dividend, declared or not.
+
+Income from continuing operations after preferred dividends, here a loss of \$220,000, is the control number for antidilution. Adding the option shares would reduce the loss per share, so they are antidilutive and left out of every line, including net income. Diluted EPS for net income equals basic EPS: \$280,000 ÷ 100,000 = \$2.80.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries has a complex capital structure. For Year 2, some of its stock options were left out of diluted EPS because including them would have been antidilutive. Which of the following must Panda disclose about EPS for Year 2?
+
+- Diluted EPS recomputed to include the antidilutive options
+  > Antidilutive securities are excluded from diluted EPS, and no figure that includes them is required. Panda describes the excluded securities instead.
+- The average market price of its stock for each quarter
+  > The average market price is an input to the treasury stock method, but ASC 260 does not require it to be disclosed.
+- Basic and diluted EPS for each of its operating segments
+  > EPS is reported for the entity as a whole, on the face of the income statement. Segment disclosures do not include EPS.
+- [o] The options left out of diluted EPS as antidilutive
+  > ASC 260 requires a description of securities that could dilute EPS in the future but were excluded because they were antidilutive for the period.
+
+Along with basic and diluted EPS on the face of the income statement, ASC 260 requires a reconciliation of the numerators and denominators of the basic and diluted computations and a description of potentially dilutive securities excluded from diluted EPS because they were antidilutive for the periods presented. Panda describes the excluded options so that readers can judge future dilution.
+
+</MultipleChoice>

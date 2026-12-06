@@ -23,9 +23,51 @@ Under ASC 250, most changes in principle are applied **retrospectively**: the pr
 
 A change in **accounting estimate**, such as revising an asset's useful life, is not a consistency matter. The one exception is a change in estimate effected by a change in principle, such as a change in depreciation method. ASC 250 accounts for it prospectively, like an estimate, but for the auditor's consistency evaluation it is treated as a **change in accounting principle**.
 
+<MultipleChoice>
+
+In Year 2, Bear Co., a nonissuer, voluntarily changes its method of accounting for inventory from first-in, first-out to weighted-average cost. Its effect is material, and it lowers Year 2 net income. For the auditor to conclude that the change is appropriate, which of the following must be true?
+
+- A new FASB standard requires Bear to make the change
+  > Only changes required by a new standard rely on the standard setter for preferability. A voluntary change needs no standard behind it; it needs management's justification.
+- The auditor itself prefers the weighted-average method
+  > The auditor does not substitute its own preference. Management must justify the new method as preferable, and the auditor evaluates that justification.
+- [o] Management has justified the new method as preferable
+  > For a voluntary change, management must justify that the new principle is preferable. The auditor evaluates that justification, along with whether the principle is generally accepted and whether the change is properly accounted for and disclosed.
+- Bear applies the new method prospectively from Year 2 on
+  > ASC 250 applies most changes in principle retrospectively, adjusting the prior periods presented as if the new method had always been used. Prospective application here would be improper accounting for the change.
+
+A change in accounting principle is either voluntary or required by a new standard. For a voluntary change such as Bear's, management must justify that the new principle is preferable; for a required change, the standard setter has established preferability. The auditor evaluates management's justification, along with whether the new principle is generally accepted, whether the change is properly accounted for (under ASC 250, generally by retrospective application), and whether it is adequately disclosed. Whether the change raises or lowers net income is not one of the criteria.
+
+</MultipleChoice>
+
 ### Correction of a Material Misstatement {/* #correction-of-a-material-misstatement */}
 
 When management restates previously issued statements to correct a material misstatement, comparability is affected in the same way, and the auditor's report must address it.
+
+#### From an Unacceptable Principle to an Acceptable One {/* #from-an-unacceptable-principle-to-an-acceptable-one */}
+
+Not every switch in accounting method is a change in accounting principle. ASC 250 treats a change from an accounting principle that is **not** generally accepted to one that is as the **correction of an error**. The old method was never acceptable, so the earlier statements were misstated, and the change fixes them rather than choosing between two acceptable alternatives.
+
+That classification drives the audit consequences. No preferability justification is involved, because preferability is a question only when the entity chooses between acceptable principles. If the effect on previously issued statements is material, management restates the prior periods presented, and the auditor's report includes an emphasis-of-matter paragraph (an explanatory paragraph for issuers) about the correction of a material misstatement, as described under Reporting a Consistency Matter below. The auditor evaluates the restatement and its disclosure as it would any other correction.
+
+**Example.** Panda Industries, a nonissuer, has always written off uncollectible receivables only when they go bad, the direct write-off method, although its credit losses are material. In Year 2 it adopts an allowance for expected credit losses, as GAAP requires, and restates its Year 1 statements, which are presented with Year 2. The auditor treats the change as the correction of a material misstatement, not as a voluntary change in principle, and adds an emphasis-of-matter paragraph about the restatement.
+
+<MultipleChoice>
+
+Until Year 2, Grizzly Industries, a nonissuer, expensed every equipment purchase under \$40,000 per item when it was made. These purchases were material in total, so the practice was not in accordance with GAAP. In Year 2, Grizzly begins capitalizing and depreciating this equipment and restates its Year 1 statements, which are presented with Year 2. The effect is material, and the change increases Grizzly's Year 2 net income. How should the auditor treat the change?
+
+- As a voluntary change in principle that management must justify as preferable
+  > Preferability is the test when an entity chooses between two acceptable principles. Expensing material equipment purchases was never acceptable, so there is no choice to justify.
+- As a change in accounting estimate, applied prospectively from Year 2 on
+  > A change in estimate revises a judgment, such as a useful life, based on new information. Moving from an unacceptable method to GAAP corrects an error, and the prior period is restated.
+- As a reclassification, which needs no paragraph in the auditor's report
+  > A reclassification changes where amounts are presented. This change alters the amounts themselves, capitalizing costs that were expensed, and corrects a misstatement.
+- [o] As the correction of a misstatement, with an emphasis-of-matter paragraph
+  > ASC 250 treats a change from a principle that is not generally accepted to one that is as the correction of an error, and the restatement of material previously issued amounts calls for an emphasis-of-matter paragraph.
+
+ASC 250 treats a change from an accounting principle that is not generally accepted to one that is generally accepted as the correction of an error. Grizzly's old practice misstated its statements, so the change corrects a misstatement rather than choosing between acceptable principles, and no preferability justification is involved. Because the restatement of Year 1 is material, AU-C 708 requires an emphasis-of-matter paragraph about the correction of a material misstatement in previously issued financial statements. That the change raises Year 2 income has nothing to do with how it is classified.
+
+</MultipleChoice>
 
 ### Material Change in Classification {/* #material-change-in-classification */}
 
@@ -59,6 +101,23 @@ Kodiak Partners, a nonissuer, presents comparative financial statements for Year
   > Correcting a current-year misstatement before the statements are issued is an ordinary audit adjustment. Only the correction of a material misstatement in previously issued statements is a consistency matter.
 
 Under AU-C 708, two kinds of matters affect consistency and require an emphasis-of-matter paragraph when material: a change in accounting principle and the correction of a material misstatement in previously issued financial statements. A change in depreciation method counts as a change in principle for this purpose even though it is accounted for prospectively, and because it is not applied retrospectively, the paragraph appears in later reports too until every period presented uses straight-line depreciation. Changes in estimates, reclassifications applied to all periods, and corrections of current-year errors before issuance do not affect consistency.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 2, Panda Industries, a nonissuer, changed its method of accounting for inventory from first-in, first-out to weighted-average cost. The change had a material effect, was properly justified and disclosed, and was applied retrospectively to all periods presented, and the auditor's Year 2 report included an emphasis-of-matter paragraph about it. Panda's Year 3 financial statements present Year 2 and Year 3, both using weighted-average cost. Should the auditor's Year 3 report include an emphasis-of-matter paragraph about the change?
+
+- Yes, because Year 2, the year of the change, is still presented
+  > The paragraph carries into later reports only for a change that is not applied retrospectively, until every period presented uses the new principle. Presenting the year of a retrospective change again does not bring it back.
+- [o] No, because the change was applied retrospectively to all periods
+  > A change applied retrospectively to all periods presented leaves every period on the same basis, so the paragraph is needed only in the report for the year of the change.
+- Yes, but as an other-matter paragraph rather than an emphasis-of-matter one
+  > A change in accounting principle is disclosed in the financial statements, so any paragraph about it would be an emphasis-of-matter paragraph. Here none is needed.
+- No, because consistency paragraphs apply only to audits of issuers
+  > Consistency matters are reported for both kinds of entity: nonissuers through an emphasis-of-matter paragraph under AU-C 708, and issuers through an explanatory paragraph under AS 2820.
+
+Under AU-C 708, a material change in accounting principle calls for an emphasis-of-matter paragraph in the report for the period of the change. How long it stays depends on how the change was applied. A change that is not applied retrospectively, such as a change in depreciation method, keeps the paragraph in later reports until every period presented uses the new principle. A change applied retrospectively to all periods presented, like Panda's, puts every period on the same basis at once, so the paragraph is needed only in the year of the change, and the Year 3 report omits it.
 
 </MultipleChoice>
 
@@ -128,6 +187,63 @@ A predecessor whose report is reissued is still responsible for it, so it checks
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc., a nonissuer, changed auditors for Year 2. Another firm audited Polar's Year 1 financial statements and expressed an unmodified opinion in a report dated March 3, Year 2. Honeycomb & Hollow LLP audits Polar's Year 2 statements, which are presented with Year 1 comparatively, and the predecessor's report will not be reissued. Neither firm acquired or merged with the other. Which of the following should the successor's report include about Year 1?
+
+- The predecessor firm's name, so that readers can identify it
+  > The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's, which did not happen here.
+- The successor's own opinion on the Year 1 financial statements
+  > Honeycomb & Hollow did not audit Year 1, so it has no basis for an opinion on it. Its opinion covers only Year 2.
+- A statement that the successor reviewed the predecessor's working papers
+  > The successor may not base its opinion in part on the predecessor's work, so its report does not describe the predecessor's working papers or its review of them.
+- [o] The date of the predecessor's report and the type of opinion expressed
+  > When the predecessor's report is not reissued, the successor's other-matter paragraph states that other auditors audited the prior period, the date of their report, and the type of opinion, with the reasons if it was modified.
+
+When a predecessor audited the prior period and its report is not reissued, the successor's report on the comparative statements includes an other-matter paragraph stating that the prior-period statements were audited by other auditors, the date of their report, the type of opinion expressed, the reasons if the opinion was modified, and the nature of any emphasis-of-matter or other-matter paragraph in that report. The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's, and its own opinion covers only the year it audited.
+
+</MultipleChoice>
+
+#### When the Prior Period Needs Revision {/* #when-the-prior-period-needs-revision */}
+
+Sometimes the successor's work turns up evidence that the statements the predecessor reported on are wrong. Under AU-C 510, if the successor becomes aware of information that leads it to believe the prior-period statements may require revision, it asks management to inform the predecessor and to arrange for the three parties to discuss the information and try to resolve the matter. The successor also gives the predecessor any information the predecessor may need to decide whether its report can still be relied on. If management refuses to inform the predecessor, or the successor is not satisfied with how the matter is resolved, the successor evaluates the implications for the current audit and whether to withdraw from the engagement, and it may consult legal counsel.
+
+If the prior period is restated and the predecessor does not reissue its report, the successor's other-matter paragraph says that the predecessor reported on the statements before the restatement. The successor may also be engaged to audit the restatement adjustments. If it does and is satisfied with them, its report adds a paragraph stating that it audited the adjustments described in the relevant note, that in its opinion they are appropriate and have been properly applied, and that it was not engaged to audit, review, or apply any procedures to the prior-period statements other than with respect to the adjustments, so it does not express an opinion or any other form of assurance on those statements as a whole.
+
+<MultipleChoice>
+
+During its first audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP finds evidence that Bear's Year 1 financial statements, which another firm audited, may have overstated inventory by a material amount. Bear's Year 1 statements will be presented with Year 2, and Bear's sales grew 12% in Year 2. What should Honeycomb & Hollow do first about the possible misstatement?
+
+- [o] Ask management to tell the predecessor and arrange a three-way meeting
+  > When the successor believes that statements the predecessor reported on may require revision, it asks management to inform the predecessor and to arrange for the three parties to discuss the matter and try to resolve it.
+- Express a qualified opinion on Year 1 in the Year 2 auditor's report
+  > Honeycomb & Hollow did not audit Year 1 and expresses no opinion on it. Whether Year 1 needs revision is first a matter for management and the predecessor.
+- Contact the predecessor directly, without telling Bear's management first
+  > The successor works through management, which is responsible for its statements and must consent to communications with the predecessor. It asks management to inform the predecessor.
+- Withdraw from the engagement before doing any further work
+  > Withdrawal is something the successor considers only if management refuses to inform the predecessor or the matter is not resolved to the successor's satisfaction.
+
+Under AU-C 510, a successor that comes across information suggesting the predecessor's statements may require revision asks management to inform the predecessor and to arrange a meeting of the three parties to discuss and attempt to resolve the matter, and gives the predecessor any information it may need. Only if management refuses or the successor is not satisfied with the resolution does the successor evaluate the implications for its own audit and whether to withdraw, possibly with legal advice. Bear's sales growth does not bear on the procedure.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc., a nonissuer, restated its Year 1 financial statements to correct a material error that Honeycomb & Hollow LLP found during its first audit of Polar, for Year 2. Another firm audited the Year 1 statements before the restatement and will not reissue its report. Polar engages Honeycomb & Hollow to audit the restatement adjustments as well, and the firm concludes that they are appropriate and have been properly applied. What does Honeycomb & Hollow's report say about Year 1?
+
+- It expresses an opinion on the restated Year 1 statements as a whole
+  > The firm audited only the adjustments, not the rest of the Year 1 statements, so it has no basis for an opinion on Year 1 as a whole.
+- [o] It reports on the adjustments but gives no assurance on Year 1 as a whole
+  > The successor states that it audited the adjustments and that they are appropriate and properly applied, and that it expresses no opinion or other assurance on the Year 1 statements as a whole.
+- It omits any mention of the predecessor's earlier report on Year 1
+  > The predecessor's report is not reissued, so the other-matter paragraph about it remains, noting that the predecessor reported on the statements before the restatement.
+- It names the predecessor and describes the error that firm failed to detect
+  > The successor does not name the predecessor, absent an acquisition or merger of the practices, and its report does not comment on the predecessor's audit.
+
+When a restated prior period was audited by a predecessor whose report is not reissued, the successor's other-matter paragraph states that the predecessor reported on the statements before the restatement. If the successor is engaged to audit the restatement adjustments and is satisfied with them, it adds a paragraph stating that it audited the adjustments described in the note, that in its opinion they are appropriate and have been properly applied, and that it was not engaged to audit, review, or apply procedures to the Year 1 statements other than with respect to the adjustments, so it expresses no opinion or other assurance on them as a whole.
+
+</MultipleChoice>
+
 ### The Prior Period Was Not Audited {/* #the-prior-period-was-not-audited */}
 
 If the prior-period statements were reviewed or compiled rather than audited, the current audit report includes an **other-matter paragraph** that states the level of service performed in the prior period, the date of that report, any material modifications noted in it, and (for a review) that a review is substantially less in scope than an audit and does not result in an opinion, or (for a compilation) that the accountant did not provide any assurance. The auditor's opinion covers only the current period.
@@ -178,8 +294,141 @@ In an initial audit, the auditor needs evidence that opening balances are free o
 
 </MultipleChoice>
 
+### When the Predecessor's Opinion Was Modified {/* #when-the-predecessors-opinion-was-modified */}
+
+An initial audit inherits the predecessor's conclusions as well as its balances. If the predecessor modified its opinion on the prior period, AU-C 510 has the auditor evaluate the effect of the matter that caused the modification when it assesses the risks of material misstatement in the current period. If the matter remains relevant and material to the current period's financial statements, the auditor modifies its own opinion on the current period as well.
+
+Whether a matter carries forward depends on what has happened since. A departure from GAAP that management has not corrected usually still misstates the current statements, so the modification continues under the new auditor. A matter that no longer affects the current statements does not call for a modification of the current opinion. For example, a misstatement that management has corrected by restating the prior period no longer misstates anything, although the restatement itself calls for an emphasis-of-matter paragraph.
+
+**Example.** The predecessor qualified its opinion on Bear Co.'s Year 1 statements because Bear carried its land at appraised value, \$400,000 above cost. In Year 2, Bear still reports the land at appraised value. The departure remains relevant and material to the Year 2 balance sheet, so the successor's opinion on Year 2 is qualified too. Had Bear restated the land to cost, the matter would no longer affect Year 2, and the successor would instead include an emphasis-of-matter paragraph about the correction.
+
+<MultipleChoice>
+
+Another firm audited the Year 1 financial statements of Grizzly Industries, a nonissuer, and expressed a qualified opinion because Grizzly did not record a material liability for environmental cleanup costs that were probable and reasonably estimable. Honeycomb & Hollow LLP is auditing Grizzly's Year 2 statements. Grizzly still has not recorded the liability, whose effect remains material but not pervasive at December 31, Year 2, and its revenue rose 8% during Year 2. What opinion should Honeycomb & Hollow express on the Year 2 statements?
+
+- Unmodified, because the qualification was the predecessor's responsibility
+  > The matter that caused the predecessor's qualification is still present and material in Year 2, so it affects the opinion on Year 2, whoever reported on Year 1.
+- Unmodified, with an other-matter paragraph describing the earlier qualification
+  > If the predecessor's report is not reissued, an other-matter paragraph describes it, including the reasons for the qualification. That paragraph does not replace the auditor's own modification for a departure that still misstates Year 2.
+- [o] Qualified, because the departure still materially misstates Year 2
+  > A modification that remains relevant and material to the current period calls for a modified opinion on the current period. The unrecorded liability misstates Year 2, materially but not pervasively.
+- Adverse, because the departure has now continued for two years
+  > An adverse opinion requires effects that are material and pervasive. How long a departure has lasted does not make it pervasive.
+
+Under AU-C 510, when the predecessor's opinion on the prior period was modified, the auditor evaluates the effect of the matter in assessing the risks of material misstatement in the current period, and if the matter remains relevant and material to the current period's statements, the auditor modifies its opinion on the current period. Grizzly's unrecorded environmental liability is a departure from GAAP that still affects the December 31, Year 2, balance sheet, and its effect is material but not pervasive, so the Year 2 opinion is qualified. The increase in revenue is not relevant.
+
+</MultipleChoice>
+
 ---
 
 ## Comparative Statements and Comparative Information {/* #comparative-statements-and-comparative-information */}
 
 U.S. practice usually presents **comparative financial statements**, in which the prior-period statements are complete and the auditor's opinion covers each period presented. Issuers generally present three years of income statements and cash flows and two balance sheets, although smaller reporting companies may present two years. Sometimes, however, prior-period amounts are presented only as **comparative information** within the current statements. In that case the auditor's opinion addresses only the current period, and the auditor evaluates whether the prior-period amounts are appropriately presented and agree with the statements they came from.
+
+<MultipleChoice>
+
+Panda Industries, a nonissuer, presents its Year 2 financial statements with Year 1 amounts included only as comparative information within the Year 2 statements, rather than as a complete set of Year 1 financial statements. Honeycomb & Hollow LLP audited Panda's statements for both years. What does the auditor's opinion in the Year 2 report address?
+
+- Each period, just as for complete comparative financial statements
+  > With comparative financial statements, the prior-period statements are complete and the opinion covers each period. Comparative information is part of the current-period statements, so the opinion addresses only that period.
+- Only the current period, with no work on the prior-period amounts
+  > The opinion does not cover the prior period, but the auditor still evaluates whether the prior-period amounts are appropriately presented and agree with the statements they came from.
+- [o] Only the current period, after evaluating the prior-period amounts
+  > When prior-period amounts appear only as comparative information, the opinion addresses the current period, and the auditor evaluates whether the comparative amounts are appropriately presented and agree with the statements they came from.
+- The current period, plus a separate opinion on the prior-period amounts
+  > Comparative information receives no separate opinion. The auditor's work on it supports the opinion on the current-period statements, of which it is a part.
+
+U.S. practice usually presents comparative financial statements, complete statements for each period, and the auditor's opinion covers each period presented. When prior-period amounts appear only as comparative information within the current statements, the opinion addresses only the current period. The auditor does not ignore the prior-period amounts, though: it evaluates whether they are appropriately presented and agree with the statements they came from. That Honeycomb & Hollow also audited Year 1 does not change what the Year 2 opinion covers.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+In Year 2, Kodiak Partners, a nonissuer, changes its inventory method from weighted-average cost to first-in, first-out. The change is applied retrospectively and fully disclosed, and its effect is material but not pervasive. When the auditor asks why first-in, first-out is preferable, management says only that the change will increase reported income and help Kodiak meet a loan covenant. What opinion should the auditor express on Kodiak's Year 2 financial statements?
+
+- Unmodified, with an emphasis-of-matter paragraph on the change
+  > That is the report for a change that meets every criterion. A voluntary change also requires management to justify the new principle as preferable, which Kodiak has not done.
+- Adverse, because the change was made to increase reported income
+  > An adverse opinion requires effects that are material and pervasive. Management's motive does not make a material but not pervasive effect pervasive.
+- Disclaimer, because preferability cannot be verified
+  > A disclaimer answers an inability to obtain sufficient appropriate evidence. The auditor has the evidence it needs; the problem is that the change is not justified.
+- [o] Qualified, because management has not justified the change
+  > A voluntary change in principle that management cannot justify as preferable is a reason to modify the opinion. With a material but not pervasive effect, the opinion is qualified.
+
+The auditor's opinion is modified when something is wrong with a change in accounting principle: the new principle is not generally accepted, the method of accounting for the change is inappropriate, management cannot justify a voluntary change as preferable, or the disclosure is inadequate. Raising reported income and meeting a covenant are not reasons that make one inventory method preferable to another, so Kodiak has not justified the change. Its effect is material but not pervasive, so the opinion is qualified. Had management justified the change, the opinion would have been unmodified, with an emphasis-of-matter paragraph.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries, an issuer, presents balance sheets for two years and statements of income and cash flows for three years. Effective January 1, Year 2, Grizzly changes from the double-declining-balance method to straight-line depreciation. The change is properly justified, accounted for prospectively, disclosed, and material. Grizzly's auditor reports on its financial statements every year. In which years' reports must the auditor include an explanatory paragraph about the change?
+
+- Year 2 only
+  > Limiting the paragraph to the year of change is the rule for a change applied retrospectively to all periods presented. A change in depreciation method is applied prospectively, so the paragraph continues until every period presented uses the new method.
+- [o] Years 2 and 3
+  > The Year 3 statements of income and cash flows still include Year 1, depreciated under the old method. In the Year 4 statements, every period presented, Years 2 through 4, uses straight-line depreciation.
+- Years 2, 3, and 4
+  > By Year 4 the statements present Years 2 through 4, all depreciated on the straight-line method, so the change no longer affects comparability within the periods presented.
+- Every year in which Grizzly uses straight-line depreciation
+  > The paragraph is not permanent. It is needed only until the new principle is applied in all periods presented.
+
+A change in depreciation method is a change in estimate effected by a change in principle: it is accounted for prospectively but treated as a change in principle for the consistency evaluation, and for an issuer AS 2820 requires an explanatory paragraph. Because the change is not applied retrospectively, the paragraph stays in each later report until every period presented uses the new principle. Grizzly presents three years of income and cash flows, so the Year 3 report, which covers Years 1 through 3, still needs the paragraph, and the Year 4 report, which covers Years 2 through 4, does not.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audited the Year 1 financial statements of Panda Industries, a nonissuer, and expressed an unmodified opinion. During the Year 2 audit, Panda discovers that its Year 1 revenue was materially overstated and restates the Year 1 statements, which are presented with Year 2. The restatement is properly accounted for and disclosed, and Honeycomb & Hollow concludes that both years are now fairly presented. What should the Year 2 report include about Year 1?
+
+- [o] An opinion on restated Year 1, with an emphasis-of-matter paragraph
+  > The continuing auditor updates its opinion on the prior period, here on the restated statements, and AU-C 708 requires an emphasis-of-matter paragraph about the correction of a material misstatement in previously issued statements.
+- The Year 1 opinion as originally issued, with no reference to the restatement
+  > A continuing auditor updates its opinion on the prior period rather than repeating it. The Year 1 statements now presented are the restated ones, and the report must address the restatement.
+- An opinion on Year 2 only, since Year 1 was reported on last year
+  > When the same auditor audited both years presented, the current report expresses an opinion on each of them.
+- An other-matter paragraph saying the updated Year 1 opinion differs
+  > That paragraph is needed when the updated opinion differs from the one originally issued. Both the original and the updated opinions on Year 1 are unmodified.
+
+When the same auditor audited both periods presented, its report expresses an opinion on each and updates the opinion on the prior period in light of the current audit. Panda corrected a material misstatement by restating Year 1, so the Year 2 report expresses an opinion on the restated Year 1 statements and includes an emphasis-of-matter paragraph about the restatement. Because the opinion on Year 1 was unmodified before and is unmodified now, no other-matter paragraph about a changed opinion is needed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is auditing the Year 2 financial statements of Cub Entertainment, a nonissuer, for the first time. Another CPA firm compiled Cub's Year 1 statements, which are presented with Year 2; no one audited or reviewed them. Which procedure would provide the auditor with evidence about Cub's accounts receivable at January 1, Year 2?
+
+- [o] Testing Year 2 collections of the opening receivables
+  > Cash collected in Year 2 on receivables outstanding at January 1 is evidence that those receivables existed and were collectible at that date.
+- Reading the compilation report on Cub's Year 1 statements
+  > A compilation provides no assurance, so its report says nothing about whether the balances are right. The auditor describes it in an other-matter paragraph; it does not rely on it.
+- Confirming customer balances as of December 31, Year 2
+  > Year-end confirmations give evidence about receivables at December 31, Year 2, not about the opening balance.
+- Obtaining management's written representation about them
+  > Written representations support other evidence, but they cannot by themselves provide sufficient appropriate evidence about opening balances.
+
+In an initial audit, the auditor needs sufficient appropriate evidence that opening balances do not contain misstatements that materially affect the current period. With no prior audit, there is no predecessor documentation to review, so the auditor relies on procedures in the current period, such as testing the collection of opening receivables. The Year 2 report also includes an other-matter paragraph stating that the Year 1 statements were compiled, the date of the compilation report, and that the accountant did not provide any assurance on them.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In its first audit of Polar Inc., a nonissuer that presents single-year financial statements, Honeycomb & Hollow LLP finds that Polar's inventory at January 1, Year 2, was overstated by \$300,000, a material amount, because of a pricing error in Year 1. Management writes the \$300,000 off to Year 2 cost of goods sold rather than adjusting opening retained earnings. The effect is material but not pervasive. Ignore income taxes. What opinion should the auditor express on Polar's Year 2 financial statements?
+
+- Unmodified, because the year-end balances are now correct
+  > The December 31, Year 2, balance sheet is right, but Year 2 cost of goods sold now includes \$300,000 that belongs to Year 1, so Year 2 net income is understated.
+- Unmodified, with an emphasis-of-matter paragraph on the correction
+  > An emphasis-of-matter paragraph points to a matter that is properly accounted for and disclosed. An error from a prior period is corrected through opening retained earnings, not current-year expense.
+- Disclaimer, because the opening balances cannot be relied on
+  > The auditor has found the misstatement and knows its amount, so this is not an inability to obtain evidence. The problem is how the error was corrected.
+- [o] Qualified, because the correction misstates Year 2 net income
+  > Opening balances contain a misstatement that materially affects the current period and was not properly accounted for. With a material but not pervasive effect, the opinion is qualified.
+
+In an initial audit, if opening balances contain a misstatement that materially affects the current period and it is not properly accounted for or disclosed, the auditor expresses a qualified or adverse opinion. Under ASC 250, an error in previously issued statements is corrected by restating the prior periods presented or, when only one period is presented, by adjusting the opening balance of retained earnings. Writing the \$300,000 off to Year 2 cost of goods sold understates Year 2 net income by \$300,000. The effect is material but not pervasive, so the opinion is qualified.
+
+</MultipleChoice>

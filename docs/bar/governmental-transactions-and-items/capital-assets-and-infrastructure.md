@@ -27,6 +27,55 @@ Capital assets are tangible and intangible assets used in operations with initia
 
 **Works of art and historical treasures** are capital assets too, and they are generally capitalized. The exception is a collection that is held for public exhibition or research rather than financial gain, is protected and preserved, and is subject to a policy that proceeds from any sale be used to buy other collection items. A government is encouraged, but not required, to capitalize a collection that meets all three conditions. Capitalized items that are inexhaustible, such as a famous painting, are not depreciated.
 
+<MultipleChoice>
+
+Bear City's history museum buys a collection of historical photographs for \$80,000. The city holds the collection for public exhibition rather than financial gain, protects and preserves it, and has a policy that requires the proceeds from any sale of collection items to be used to buy other collection items. With proper care, the photographs will last indefinitely. How should Bear City account for the collection in its government-wide statements?
+
+- It must capitalize the collection and depreciate it
+  > This treats the collection like an ordinary exhaustible asset. A collection that meets all three conditions need not be capitalized, and an inexhaustible item is not depreciated even when it is capitalized.
+- It must capitalize the collection but not depreciate it
+  > This applies the general rule for works of art, which are usually capitalized. Because this collection meets all three conditions, capitalizing it is optional.
+- It must expense the collection's cost when bought
+  > This turns the exception into a prohibition. Capitalizing a collection that meets the three conditions is encouraged, not forbidden.
+- [o] It is encouraged, but not required, to capitalize it
+  > The collection is held for public exhibition, protected and preserved, and subject to a policy that sale proceeds buy other collection items. A collection that meets all three conditions may be left uncapitalized, though capitalizing it is encouraged.
+
+Works of art and historical treasures are generally capitalized. The exception is a collection that is held for public exhibition or research rather than financial gain, is protected and preserved, and is subject to a policy that proceeds from any sale be used to buy other collection items. Bear City's photographs meet all three conditions, so the city is encouraged, but not required, to capitalize them. If it does capitalize them, it does not depreciate them, because they are inexhaustible.
+
+</MultipleChoice>
+
+### Donated Items for Noncapitalized Collections {/* #donated-items-for-noncapitalized-collections */}
+
+A government that chooses not to capitalize a collection still has to account for what it adds to it. Leaving the collection off the statement of net position does not leave its additions out of the statement of activities.
+
+When the government buys an item for a noncapitalized collection, the cost is an expense in the government-wide statements, charged to the function that holds the collection, usually culture and recreation. (In the governmental fund that pays for it, the purchase is an expenditure, as usual.) When a donor gives an item, the government recognizes contribution revenue at the item's acquisition value, as for any donated asset. Because the item joins a collection that is not capitalized, the government also recognizes a program expense equal to that revenue. The two amounts offset, so the gift leaves net position unchanged, but both appear in the statement of activities. If the collection is capitalized, a donated item is instead recorded as a capital asset at acquisition value, with contribution revenue and no expense.
+
+Bear City's history museum, which does not capitalize its collection, receives a donated quilt with an acquisition value of \$30,000. What the donor paid for it years ago does not matter.
+
+```journal
+Dr. Culture and Recreation Expense[x] 30,000
+Cr. Contribution Revenue[r] 30,000
+```
+
+A \$12,000 map that the museum buys for the collection is simply a \$12,000 culture and recreation expense in the government-wide statements.
+
+<MultipleChoice>
+
+Polar County's art museum holds a collection of paintings that meets all three conditions for not being capitalized, and the county has chosen not to capitalize it. During Year 2, a donor gave the museum a painting for the collection. The donor had paid \$90,000 for it, and its acquisition value on the date of the gift was \$250,000. The museum also bought a sculpture for the collection for \$40,000. What amounts should Polar County report as revenue and as expense for these two additions in its Year 2 government-wide statement of activities, respectively?
+
+- \$0; \$40,000
+  > This ignores the gift because the collection is not capitalized. A donated item is still recognized as contribution revenue, with an equal program expense when it joins a noncapitalized collection.
+- \$90,000; \$130,000
+  > This measures the painting at the donor's cost. A donated item is measured at its acquisition value on the date of the gift.
+- \$250,000; \$40,000
+  > This records the gift as revenue but not the matching expense, as if the painting were capitalized. When a donated item joins a noncapitalized collection, an equal program expense is recognized.
+- [o] \$250,000; \$290,000
+  > Contribution revenue for the painting at its \$250,000 acquisition value, and expense of \$250,000 for the painting plus \$40,000 for the sculpture.
+
+A donated collection item is recognized as contribution revenue at its acquisition value, \$250,000; the donor's cost does not matter. Because the painting joins a collection that is not capitalized, Polar also recognizes an equal \$250,000 program expense. The purchased sculpture is expensed when bought. Revenue is \$250,000, and expense is \$250,000 + \$40,000 = \$290,000.
+
+</MultipleChoice>
+
 ---
 
 ## Where Capital Assets Are Reported {/* #where-capital-assets-are-reported */}
@@ -40,6 +89,23 @@ Capital assets are tangible and intangible assets used in operations with initia
 
 When a governmental fund (the General Fund or a capital projects fund) buys a capital asset, it records an **expenditure**, not an asset. The asset enters the government-wide statements through the conversion adjustments described in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md).
 
+<MultipleChoice>
+
+During Year 2, Bear City's General Fund bought police cars for \$300,000, and its water utility, which the city reports in an enterprise fund, bought a pump for \$200,000. Both purchases were paid in cash, and both exceed the city's \$5,000 capitalization threshold. The police cars have a useful life of five years. What amounts should Bear report as capital outlay expenditures in its governmental funds and as additions to capital assets in its government-wide statements, respectively?
+
+- \$0; \$500,000
+  > This capitalizes the police cars in the General Fund. A governmental fund reports the purchase of a capital asset as an expenditure, not an asset.
+- \$300,000; \$300,000
+  > This leaves the pump out of the government-wide statements. They report business-type activities, including the enterprise fund's capital assets, beside governmental activities.
+- [o] \$300,000; \$500,000
+  > The General Fund reports the police cars as an expenditure, and the government-wide statements capitalize both purchases: the cars in governmental activities and the pump in business-type activities.
+- \$500,000; \$500,000
+  > This treats the pump as a governmental fund expenditure. An enterprise fund is a proprietary fund, which reports and depreciates its capital assets.
+
+Governmental funds focus on current financial resources, so the General Fund reports the \$300,000 of police cars as a capital outlay expenditure. Proprietary funds, such as the water utility's enterprise fund, report capital assets, so the \$200,000 pump is an asset there and not a governmental fund expenditure. The government-wide statement of net position reports the capital assets of both governmental activities (\$300,000) and business-type activities (\$200,000), for additions of \$500,000. The cars' useful life matters only for depreciation.
+
+</MultipleChoice>
+
 ---
 
 ## Initial Measurement {/* #initial-measurement */}
@@ -51,6 +117,23 @@ Capital assets are recorded at **historical cost**, including the charges needed
 Under **GASB 89**, interest incurred during construction is **not** capitalized. It is reported as an expense in the government-wide and proprietary fund statements (and as an expenditure in governmental funds when due). This differs from FASB, where interest during construction is capitalized.
 
 :::
+
+<MultipleChoice>
+
+In Year 2, a developer donated a parcel of land to Grizzly County for a public park. The developer had bought the land for \$400,000 several years earlier. On the date of the donation, the county would have had to pay \$950,000 to acquire land with equivalent service potential, while the parcel could have been sold for \$900,000 in an orderly transaction between market participants. What amount should Grizzly report as land for the donated parcel in its government-wide statements?
+
+- \$0
+  > This applies the governmental fund treatment. The governmental funds make no entry because no financial resources were received, but the government-wide statements record the land.
+- \$400,000
+  > This carries over the developer's historical cost. A donated capital asset is measured at its value on the date the county receives it.
+- \$900,000
+  > This is fair value, the price that would be received to sell the land (an exit price). Donated capital assets are measured at acquisition value, an entry price.
+- [o] \$950,000
+  > Acquisition value is the price that would be paid to acquire an asset with equivalent service potential on the acquisition date.
+
+A government records a donated capital asset at acquisition value: the price it would pay on the acquisition date to acquire an asset with equivalent service potential, here \$950,000. The developer's old cost does not matter, and fair value (\$900,000) is an exit price, which GASB does not use for donated capital assets. In the government-wide statements, Grizzly debits Land for \$950,000 and credits capital grants and contributions, a program revenue.
+
+</MultipleChoice>
 
 ### Example: Purchase of Equipment {/* #example-purchase-of-equipment */}
 
@@ -129,6 +212,100 @@ Cr. Accumulated Depreciation (Machinery and Equipment)[ca] 60,000
 
 In the statement of activities, depreciation is charged to the **function** that uses the asset, here public safety. Depreciation of an asset that serves essentially all functions, such as city hall, may be reported as a separate "unallocated depreciation" line. Depreciation of general infrastructure is usually charged to the function that builds and maintains it (often public works) or shown as a separate line.
 
+<MultipleChoice>
+
+Bear City owned the following capital assets throughout Year 2 and uses the straight-line method:
+
+| Asset | Cost | Salvage value | Useful life |
+|---|--:|--:|--:|
+| Fire station building | \$3,000,000 | \$0 | 40 years |
+| Land under the fire station | 500,000 | 0 | N/A |
+| Police vehicles | 480,000 | 60,000 | 6 years |
+| City hall | 8,000,000 | 0 | 40 years |
+
+City hall serves essentially all functions, and Bear reports its depreciation as a separate unallocated depreciation line. What amount should Bear report as depreciation expense in the public safety function of its Year 2 government-wide statement of activities?
+
+- [o] \$145,000
+  > The fire station's \$75,000 plus the police vehicles' \$70,000. Land is not depreciated, and city hall's depreciation is on the unallocated line.
+- \$155,000
+  > This ignores the vehicles' salvage value. Straight-line depreciation spreads cost less salvage value over the useful life: \$420,000 ÷ 6, not \$480,000 ÷ 6.
+- \$157,500
+  > This depreciates the land over the fire station's 40-year life. Land is not depreciated.
+- \$345,000
+  > This adds city hall's \$200,000 of depreciation. Bear reports depreciation of an asset that serves essentially all functions as a separate unallocated line, not in public safety.
+
+Depreciation is charged to the function that uses the asset. The fire station's depreciation is \$3,000,000 ÷ 40 = \$75,000, and the police vehicles' is (\$480,000 - \$60,000) ÷ 6 = \$70,000, so public safety reports \$145,000. The land is not depreciated, and city hall's \$200,000 (\$8,000,000 ÷ 40) appears on the unallocated depreciation line.
+
+</MultipleChoice>
+
+### Changes in Useful Life {/* #changes-in-useful-life */}
+
+Useful lives and salvage values are estimates, and estimates change. After years of use, a government may find that a building will wear out sooner than planned, or that a renovation will make equipment last longer. Under GASB 100, a change in an asset's useful life or salvage value is a change in accounting estimate, applied **prospectively**: the carrying amount at the date of the change, less the revised salvage value, is spread over the revised remaining life. Depreciation already recorded is not restated, and no catch-up adjustment is made.
+
+Bear City's \$3,000,000 fire station had a 40-year life and no salvage value, so it was depreciated \$75,000 a year. After 12 years, its carrying amount is \$3,000,000 - \$900,000 = \$2,100,000. An engineering review now shows that the building will last only 20 more years, not the remaining 28. From that year on, depreciation is:
+
+$$
+\text{Depreciation} = \frac{\$2{,}100{,}000 - \$0}{20} = \$105{,}000 \text{ per year}
+$$
+
+The first 12 years keep their \$75,000 of depreciation each. The same prospective treatment applies when a government using the modified approach stops meeting its requirements and starts depreciating its infrastructure, as described later in this chapter.
+
+<MultipleChoice>
+
+Grizzly County placed a public works garage in service on January 1, Year 1, at a cost of \$4,800,000. It used straight-line depreciation over a 30-year life with a \$300,000 salvage value. At the beginning of Year 9, after a review, the county concluded that the garage will last 12 more years and that its salvage value will be \$180,000. The garage's current replacement cost is \$6,500,000. What amount should Grizzly report as depreciation expense for the garage in its Year 9 government-wide statements?
+
+- \$150,000
+  > This keeps the original estimates. A change in useful life or salvage value is applied from the year of the change onward.
+- \$231,000
+  > This spreads the original cost less the new salvage value over a revised total life of 20 years, as if the new estimates had applied from the start. A change in estimate is applied to the carrying amount at the date of the change.
+- \$275,000
+  > This keeps the original \$300,000 salvage value. The revised salvage value of \$180,000 is subtracted from the carrying amount.
+- [o] \$285,000
+  > The \$3,600,000 carrying amount less the revised \$180,000 salvage value, spread over the 12 remaining years.
+
+Depreciation for Years 1 through 8 was (\$4,800,000 - \$300,000) ÷ 30 = \$150,000 a year, or \$1,200,000 in all, leaving a carrying amount of \$3,600,000. The change in estimates is applied prospectively: (\$3,600,000 - \$180,000) ÷ 12 = \$285,000 a year from Year 9. Earlier years are not restated, and the replacement cost plays no part in depreciation.
+
+</MultipleChoice>
+
+### Intangible Assets With Indefinite Useful Lives {/* #intangible-assets-with-indefinite-useful-lives */}
+
+Most intangible assets are used up on a schedule set by a contract or by technology, but a few are not. Under GASB 51, an intangible asset has an **indefinite useful life** when no legal, contractual, regulatory, technological, or other factor limits its useful life. A permanent right-of-way easement is the usual example. An intangible asset with an indefinite useful life is not amortized.
+
+An intangible asset that comes from a legal or contractual right, such as a water right granted for a fixed term, has a useful life no longer than the term of the right. Renewal periods may be counted in its useful life only if there is evidence that the government will seek renewal and be able to achieve it, and any outlays needed to renew are nominal compared with the service capacity the renewal provides. A right that can be renewed only by paying something close to its market price does not qualify.
+
+Polar County buys a water right for \$900,000. The right runs for 25 years and can be renewed once, for another 25 years, for a nominal filing fee. The county has renewed similar rights before, and the state routinely grants renewals. Counting the renewal, the useful life is 50 years:
+
+$$
+\text{Amortization} = \frac{\$900{,}000}{50} = \$18{,}000 \text{ per year}
+$$
+
+Without that evidence of renewal, the county would amortize the right over its 25-year term, \$36,000 a year.
+
+<MultipleChoice>
+
+On January 1, Year 2, Grizzly County acquired the following intangible assets. The county counts renewal periods in useful life whenever GASB 51 permits.
+
+| Intangible asset | Cost | Terms |
+|---|--:|---|
+| Permanent right-of-way easement for a sewer line | \$400,000 | No expiration |
+| Water rights | 1,200,000 | 20-year term, renewable once for 20 years for a nominal fee; the county plans to renew, and the state routinely grants renewals |
+| Timber cutting rights on state land | 300,000 | 10-year term, renewable for 10 years only by paying the market price at the time of renewal |
+
+What amount should Grizzly report as amortization expense for these assets in its Year 2 government-wide statements?
+
+- \$30,000
+  > This treats the water rights as having an indefinite life because they can be renewed. They can be renewed only once, so their life ends after 40 years and they are amortized.
+- \$45,000
+  > This counts the renewal period for the timber rights. Renewing them requires paying the market price, which is not a nominal outlay, so their useful life is the 10-year term.
+- [o] \$60,000
+  > The water rights are amortized over 40 years, including the renewal (\$30,000), and the timber rights over their 10-year term (\$30,000). The permanent easement is not amortized.
+- \$90,000
+  > This ignores the renewal period for the water rights. The county expects to renew them for a nominal fee, so the renewal counts in their useful life.
+
+The permanent easement has no factor that limits its life, so it is not amortized. The water rights' useful life includes the renewal, because the county will seek it, the state routinely grants it, and the fee is nominal: \$1,200,000 ÷ 40 = \$30,000. Renewing the timber rights would cost their market price, which is not nominal, so they are amortized over their 10-year term: \$300,000 ÷ 10 = \$30,000. Total amortization is \$30,000 + \$30,000 = \$60,000.
+
+</MultipleChoice>
+
 ---
 
 ## Construction in Progress {/* #construction-in-progress */}
@@ -154,6 +331,23 @@ Year 2
 Dr. Buildings[a] 6,000,000
 Cr. Construction in Progress[a] 6,000,000
 ```
+
+<MultipleChoice>
+
+Polar County began building a library in Year 1. It spent \$1,500,000 on the library in Year 1 and \$900,000 in Year 2, and placed the library in service on October 1, Year 2. In Year 2, Polar also began building a fire station. It spent \$2,200,000 on the station and incurred \$100,000 of interest on bonds issued to finance it, and the station was unfinished at December 31, Year 2. What amount should Polar report as construction in progress in its December 31, Year 2, government-wide statement of net position?
+
+- \$0
+  > This applies the governmental fund treatment, where construction costs are expenditures. The government-wide statements capitalize them as construction in progress until the project is placed in service.
+- [o] \$2,200,000
+  > Only the unfinished fire station remains in construction in progress. The library's costs were reclassified to buildings when it was placed in service.
+- \$2,300,000
+  > This adds the interest incurred during construction. Under GASB 89, that interest is an expense, not part of the asset's cost.
+- \$4,600,000
+  > This leaves the library in construction in progress. Once a project is placed in service, its costs move to the proper asset class and depreciation begins.
+
+Construction in progress holds the costs of projects not yet placed in service. When the library opened on October 1, Year 2, its accumulated costs of \$2,400,000 (\$1,500,000 + \$900,000) were reclassified to buildings. Only the fire station's \$2,200,000 remains. The \$100,000 of interest is an expense under GASB 89.
+
+</MultipleChoice>
 
 ---
 
@@ -197,6 +391,39 @@ On January 1, Year 2, Bear City began a four-year lease of road maintenance equi
   > This adds the \$10,000 lease incentive to the lease asset. Incentives received from the lessor at or before commencement reduce the lease asset.
 
 Under GASB 87, the lease asset equals the initial lease liability (\$300,000), plus payments made at or before commencement (\$80,000) and initial direct costs needed to place the asset into service (\$6,000), less lease incentives received (\$10,000), or \$376,000. With no purchase option, it is amortized over the shorter of the lease term (four years) or the useful life (eight years): \$376,000 ÷ 4 = \$94,000.
+
+</MultipleChoice>
+
+### Subscription-Based IT Arrangements {/* #subscription-based-it-arrangements */}
+
+A subscription-based IT arrangement (SBITA) is a contract that gives a government control of the right to use another party's software, such as a cloud-based permitting system, for a period of time. As with a lease, the government recognizes a **subscription liability**, the present value of the subscription payments expected during the term, and an intangible **subscription asset**. A SBITA whose maximum possible term is 12 months or less is exempt, and its payments are simply expensed.
+
+What sets SBITAs apart is implementation cost, which GASB 96 sorts by stage:
+
+| Stage | Examples | Treatment |
+|---|---|---|
+| Preliminary project | Evaluating alternatives, choosing a vendor | Expensed |
+| Initial implementation | Configuration, coding, testing, installation | Capitalized in the subscription asset |
+| Operation and additional implementation | Maintenance, troubleshooting | Generally expensed |
+
+Training costs are expensed whatever the stage. The subscription asset equals the subscription liability, plus payments made to the vendor at or before commencement, plus capitalizable implementation costs, less incentives received from the vendor at or before commencement. It is amortized over the shorter of the subscription term or the useful life of the underlying IT assets.
+
+Bear City subscribes to a permitting system for five years. The present value of the payments is \$400,000, and the city pays \$90,000 at commencement. It also spends \$60,000 configuring and testing the system, \$15,000 choosing the vendor, and \$20,000 training staff. The subscription asset is \$400,000 + \$90,000 + \$60,000 = \$550,000, amortized at \$110,000 a year, and the \$35,000 spent choosing the vendor and training staff is expensed.
+
+<MultipleChoice>
+
+On January 1, Year 2, Grizzly County began a four-year subscription to a cloud-based financial system. The present value of the subscription payments expected during the term is \$300,000. At commencement, the county paid the vendor \$75,000 and received a \$15,000 incentive from the vendor. Before commencement, the county spent \$25,000 evaluating alternatives and choosing the vendor and \$80,000 on configuration, coding, and testing. It also spent \$12,000 training employees to use the system. What amount should Grizzly report as the subscription asset at commencement in its government-wide statements?
+
+- [o] \$440,000
+  > The \$300,000 subscription liability, plus the \$75,000 paid at commencement and the \$80,000 of initial implementation costs, less the \$15,000 incentive.
+- \$452,000
+  > This capitalizes the training costs. Training is expensed whatever the stage in which it occurs.
+- \$465,000
+  > This capitalizes the costs of evaluating alternatives and choosing the vendor. Preliminary project stage costs are expensed.
+- \$470,000
+  > This adds the vendor incentive to the asset. Incentives received from the vendor at or before commencement reduce the subscription asset.
+
+Under GASB 96, the subscription asset is the initial subscription liability (\$300,000), plus payments made to the vendor at or before commencement (\$75,000) and capitalizable initial implementation costs (\$80,000), less vendor incentives received (\$15,000): \$440,000. The \$25,000 of preliminary project costs and the \$12,000 of training are expensed.
 
 </MultipleChoice>
 
@@ -343,11 +570,72 @@ Physical damage is measured with the restoration cost approach. Restoration cost
 
 </MultipleChoice>
 
+### Other Measurement Approaches {/* #other-measurement-approaches */}
+
+The restoration cost approach fits physical damage, where a repaired asset goes back to doing the same job. When a new law, regulation, or technology instead reduces how much an asset can do, the **service units approach** measures the loss. The government compares the service units the asset can provide (its capacity in seats, beds, or gallons treated, say) before and after the change, and the impairment loss is the carrying amount times the share of service units lost.
+
+Kodiak County's jail was built for 500 inmates and has a carrying amount of \$15,000,000. A new state law on cell space cuts its capacity to 400. The jail loses 100 ÷ 500 = 20% of its service units, so the impairment loss is 20% × \$15,000,000 = \$3,000,000.
+
+Construction stoppage works differently. When a government halts a project, for example for lack of funding, the asset is reported at the **lower of its carrying amount or fair value**, the same measure used for an impaired capital asset that the government will no longer use. If Bear City stops work on a recreation center with \$6,000,000 of construction in progress, and the unfinished structure has a fair value of \$2,500,000, the impairment loss is \$6,000,000 - \$2,500,000 = \$3,500,000.
+
+An impairment that the government can show will be temporary, such as a school closed for a few years until enrollment recovers, is not written down at all.
+
+<MultipleChoice>
+
+In Year 2, a new state fire code reduced the seating capacity of Polar County's arena from 8,000 seats to 6,000 seats. The decline in service utility is significant and unexpected, and the county will continue to use the arena. The arena cost \$30,000,000, and its accumulated depreciation is \$12,000,000. Building a new 8,000-seat arena would cost \$28,000,000. What amount should Polar report as the impairment loss in its Year 2 government-wide statements?
+
+- [o] \$4,500,000
+  > The fire code removes 2,000 of the 8,000 seats, or 25% of the arena's service units, and 25% of the \$18,000,000 carrying amount is \$4,500,000.
+- \$6,000,000
+  > This divides the seats lost by the 6,000 seats that remain. The share of service units lost is measured against the 8,000 seats before the change.
+- \$7,000,000
+  > This applies the 25% to the replacement cost. The loss is measured in historical-cost terms, by applying the share lost to the carrying amount.
+- \$7,500,000
+  > This applies the 25% to the arena's historical cost and ignores accumulated depreciation. The share of service units lost is applied to the carrying amount.
+
+A change in laws or regulations is measured with the service units approach. The fire code cuts capacity by 2,000 of 8,000 seats, or 25%. The carrying amount is \$30,000,000 - \$12,000,000 = \$18,000,000, so the impairment loss is 25% × \$18,000,000 = \$4,500,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 2, Grizzly County stopped construction of a courthouse annex for lack of funding, and it has no plans to resume. Construction in progress for the annex is \$9,000,000, including \$400,000 of architect fees. The unfinished structure has a fair value of \$5,200,000, and finishing it would cost another \$7,000,000. What amount should Grizzly report as the impairment loss in its Year 2 government-wide statements?
+
+- \$3,400,000
+  > This removes the architect fees from the carrying amount. They are part of the annex's historical cost, so they are included in the \$9,000,000 compared with fair value.
+- [o] \$3,800,000
+  > An asset impaired by construction stoppage is reported at the lower of carrying amount or fair value, so the annex is written down from \$9,000,000 to \$5,200,000.
+- \$5,200,000
+  > This is the fair value, the amount the annex is written down to, not the amount of the loss.
+- \$9,000,000
+  > This writes off all of the construction in progress. The annex is reported at the lower of carrying amount or fair value, so it keeps its \$5,200,000 fair value.
+
+Construction stoppage is measured at the lower of carrying amount or fair value. The carrying amount, \$9,000,000, includes the architect fees, which are part of historical cost. Fair value is \$5,200,000, so the loss is \$9,000,000 - \$5,200,000 = \$3,800,000. The cost to finish the annex does not enter the calculation.
+
+</MultipleChoice>
+
 ---
 
 ## Note Disclosures {/* #note-disclosures */}
 
 The capital asset note presents a rollforward (beginning balance, increases, decreases, ending balance) by major class, for governmental and business-type activities separately, with depreciation expense charged to each function. Under **GASB 104** (testable since July 1, 2025), the note must show lease assets (GASB 87), the intangible right-to-use assets an operator recognizes in a partnership (GASB 94), subscription assets (GASB 96), and other intangible assets separately from owned assets. It must also disclose **capital assets held for sale**: those the government has decided to pursue the sale of, when the sale is probable within one year of the statement date. For them, the note gives historical cost and accumulated depreciation by major class and the carrying amount of any debt they secure. The details are in [Notes to Financial Statements](../governmental-financial-statements/notes-to-financial-statements.md).
+
+<MultipleChoice>
+
+Polar County is preparing the capital asset note for its financial statements for the year ended December 31, Year 2. The county owns four garages with similar carrying amounts, none of which secures any debt. Under GASB 104, which of the following garages should Polar disclose as a capital asset held for sale?
+
+- [o] A garage it has decided to sell, with a sale probable in Year 3
+  > The county has decided to pursue the sale, and the sale is probable within one year of the December 31, Year 2, statement date, so both conditions are met.
+- A garage it has not yet decided whether to keep or to sell
+  > A capital asset is held for sale only once the government has decided to pursue its sale. Weighing the choice is not enough.
+- A garage it has decided to sell, with a sale probable only in Year 5
+  > The county has decided to sell, but the sale is not probable within one year of the statement date, so the garage is not held for sale.
+- A garage it has closed and plans to tear down during Year 3
+  > A garage the county plans to demolish will not be sold. Held for sale requires a decision to pursue a sale.
+
+Under GASB 104, a capital asset is held for sale when the government has decided to pursue its sale and the sale is probable within one year of the statement date. Only the garage whose sale is probable in Year 3 meets both conditions. For it, Polar discloses historical cost and accumulated depreciation by major class, and the carrying amount of any debt it secures (here, none).
+
+</MultipleChoice>
 
 ---
 
@@ -363,3 +651,138 @@ The capital asset note presents a rollforward (beginning balance, increases, dec
 | Begin a lease | Lease asset | Lease liability |
 | Amortize a lease asset | Amortization expense | Accumulated amortization |
 | Record an impairment | Impairment loss | Accumulated depreciation (or the asset) |
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear City capitalizes equipment that costs \$5,000 or more per item. During Year 2, its General Fund paid for the following:
+
+| Item | Amount |
+|---|--:|
+| 40 laptops at \$1,500 each | \$60,000 |
+| A copier | 12,000 |
+| Delivery and installation of the copier | 800 |
+| A vehicle | 45,000 |
+| One year of insurance on the vehicle | 1,200 |
+
+What amount should Bear City add to machinery and equipment in its Year 2 government-wide statements?
+
+- \$57,000
+  > This leaves out the copier's delivery and installation. Historical cost includes the charges needed to place an asset in its intended location and condition.
+- [o] \$57,800
+  > The copier at \$12,800, including delivery and installation, and the vehicle at \$45,000. Each laptop is below the \$5,000 threshold.
+- \$59,000
+  > This adds the vehicle insurance. Insurance for a period of use is an operating cost, not part of the vehicle's cost.
+- \$117,800
+  > This capitalizes the laptops because their total exceeds \$5,000. The threshold applies to each item, and each laptop costs only \$1,500.
+
+The capitalization threshold applies per item, so the \$1,500 laptops are expensed. The copier's cost includes the charges to deliver and install it, \$12,000 + \$800 = \$12,800, and the vehicle's cost is \$45,000; its insurance is an expense of the period it covers. Machinery and equipment increases by \$12,800 + \$45,000 = \$57,800. In the General Fund itself, all of these purchases are expenditures.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City owns three buildings: city hall, which the General Fund pays for and uses; a treatment plant building used by its water utility, which it reports in an enterprise fund; and an office building used to administer the employee pension plan that it reports in a pension trust fund. In which fund financial statements should Bear City report these buildings as capital assets?
+
+- In none of the three funds
+  > This limits capital assets to the government-wide statements. Proprietary and fiduciary funds use the economic resources measurement focus, so their own statements report capital assets.
+- In the enterprise fund only
+  > This leaves out the pension trust fund. Fiduciary fund statements report the capital assets the fund holds, such as a building used to run the plan, and depreciate them.
+- In the General Fund, the enterprise fund, and the pension trust fund
+  > This includes the General Fund. A governmental fund reports the purchase of a capital asset as an expenditure, and its balance sheet reports no capital assets.
+- [o] In the enterprise fund and the pension trust fund
+  > Proprietary and fiduciary fund statements report the capital assets each fund holds, with depreciation. City hall appears only in the government-wide statements.
+
+Capital assets are reported in the government-wide statements and in the proprietary and fiduciary fund statements, which use the economic resources measurement focus. Governmental funds focus on current financial resources, so they report capital outlay as expenditures and report no capital assets. City hall is therefore reported only among governmental activities' capital assets in the government-wide statements, while the treatment plant and the pension office building also appear in their funds' statements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 2, Bear City's General Fund began a five-year lease of copiers with a useful life of seven years. The present value of the lease payments is \$90,000, and no payment was due at commencement. The General Fund paid \$2,000 of initial direct costs needed to place the copiers into service. What amounts should Bear City report at commencement as an other financing source in the General Fund and as the lease asset in its government-wide statements, respectively?
+
+- \$0; \$92,000
+  > This treats the lease as having no effect on the General Fund. A governmental fund records a lease at commencement as a capital outlay expenditure and an other financing source equal to the initial lease liability.
+- \$90,000; \$90,000
+  > This leaves the initial direct costs out of the lease asset. Costs needed to place the asset into service are added to the lease liability to measure the lease asset.
+- [o] \$90,000; \$92,000
+  > The other financing source equals the \$90,000 initial lease liability, and the lease asset adds the \$2,000 of initial direct costs to it.
+- \$92,000; \$92,000
+  > This includes the initial direct costs in the other financing source. The General Fund paid those costs in cash, so they are an expenditure, not a source of financing.
+
+In the General Fund, the lease is recorded at commencement as a capital outlay expenditure and an other financing source of \$90,000, the initial lease liability, just as for a bond-financed purchase. The \$2,000 of initial direct costs is paid in cash and is an additional expenditure. In the government-wide statements, the lease asset is the \$90,000 lease liability plus the \$2,000 of initial direct costs, or \$92,000, amortized over the five-year lease term.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County reports the following for its governmental activities at December 31, Year 2:
+
+| Item | Amount |
+|---|--:|
+| Land | \$5,000,000 |
+| Buildings, at cost | 20,000,000 |
+| Accumulated depreciation on buildings, after Year 2 depreciation | 8,000,000 |
+
+The county also uses the modified approach for its road network and has documented that the roads are preserved at the condition level it established. The roads' carrying amount was \$50,000,000 at January 1, Year 2. During Year 2, the county spent \$2,000,000 to resurface roads and \$3,000,000 to add a lane that increases a highway's capacity. Straight-line depreciation on the roads would have been \$1,500,000. What amount should Grizzly report as capital assets, net, in its December 31, Year 2, government-wide statement of net position?
+
+- \$67,000,000
+  > This expenses the new lane. Additions that increase capacity or efficiency are capitalized, even under the modified approach.
+- \$68,500,000
+  > This also depreciates the roads. A government using the modified approach records no depreciation on the network.
+- [o] \$70,000,000
+  > Land of \$5,000,000, buildings of \$12,000,000 net, and roads of \$53,000,000 (\$50,000,000 plus the \$3,000,000 lane).
+- \$72,000,000
+  > This capitalizes the resurfacing. Under the modified approach, preservation costs are expensed as incurred.
+
+Net capital assets are cost less accumulated depreciation across every class. Land is \$5,000,000, and buildings are \$20,000,000 - \$8,000,000 = \$12,000,000. Under the modified approach the roads are not depreciated, the \$2,000,000 of resurfacing is expensed, and the \$3,000,000 lane is capitalized, so the roads are carried at \$50,000,000 + \$3,000,000 = \$53,000,000. The total is \$5,000,000 + \$12,000,000 + \$53,000,000 = \$70,000,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 2, a storm damaged Polar County's public works garage. The decline in its service utility is significant and unexpected. The garage cost \$6,000,000 and had accumulated depreciation of \$2,000,000 before the storm. Restoring it would cost \$1,000,000 today, and replacing it would cost \$8,000,000. The county's insurer disputed the claim throughout Year 2, then agreed to it and paid \$300,000 in Year 3. What amounts should Polar report as the impairment loss in its Year 2 government-wide statements and as the insurance recovery in its Year 3 government-wide statements, respectively?
+
+- \$200,000; \$0
+  > This nets the recovery against the Year 2 loss. A recovery is netted only when it is recognized in the same year as the loss, and this one was not realized or realizable until Year 3.
+- [o] \$500,000; \$300,000
+  > The loss is 12.5% of the \$4,000,000 carrying amount, reported in full in Year 2. The recovery is recognized in Year 3, when it is realized.
+- \$750,000; \$300,000
+  > This applies the 12.5% to historical cost. The ratio of restoration cost to replacement cost is applied to the carrying amount, \$4,000,000.
+- \$1,000,000; \$300,000
+  > This treats the current restoration cost as the loss. The restoration cost approach converts it to historical-cost terms with the ratio of restoration cost to replacement cost.
+
+Physical damage is measured with the restoration cost approach. Restoration cost is \$1,000,000 ÷ \$8,000,000 = 12.5% of replacement cost, and the carrying amount is \$6,000,000 - \$2,000,000 = \$4,000,000, so the impairment loss is 12.5% × \$4,000,000 = \$500,000. Because the insurer did not agree to pay until Year 3, the recovery cannot be netted against the Year 2 loss; it is reported in Year 3, when it is realized.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's capital asset note reported governmental activities buildings at a cost of \$20,000,000 at January 1, Year 2. During Year 2:
+
+| Event | Amount |
+|---|--:|
+| Library placed in service, reclassified from construction in progress | \$6,000,000 |
+| Costs of a fire station still under construction at December 31, Year 2 | 4,200,000 |
+| Cost of a building sold for \$700,000, which had accumulated depreciation of \$1,000,000 | 1,500,000 |
+| Depreciation expense on buildings | 800,000 |
+
+What amount should Bear City report as the cost of buildings at December 31, Year 2, in the capital asset rollforward in its notes?
+
+- [o] \$24,500,000
+  > The beginning \$20,000,000, plus the \$6,000,000 library moved from construction in progress, less the \$1,500,000 cost of the building sold.
+- \$25,500,000
+  > This removes only the sold building's \$500,000 carrying amount from cost. A disposal removes the full \$1,500,000 cost from the cost line and its accumulated depreciation from the accumulated depreciation line.
+- \$26,000,000
+  > This leaves the sold building in cost. A disposal is a decrease in the rollforward.
+- \$28,700,000
+  > This adds the fire station to buildings. A project stays in construction in progress until it is placed in service.
+
+The capital asset note rolls each major class forward from its beginning balance through increases and decreases to its ending balance. Buildings increase by the \$6,000,000 library, reclassified from construction in progress when it opened, and decrease by the \$1,500,000 cost of the building sold: \$20,000,000 + \$6,000,000 - \$1,500,000 = \$24,500,000. The fire station's \$4,200,000 stays in construction in progress, and depreciation and the sold building's accumulated depreciation are shown on the accumulated depreciation line, not in cost.
+
+</MultipleChoice>

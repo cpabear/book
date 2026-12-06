@@ -94,6 +94,31 @@ An S corporation's income passes through to Kim and is taxed at her rates. The Q
 
 </MultipleChoice>
 
+#### Payroll Taxes in the Comparison {/* #payroll-taxes-in-the-comparison */}
+
+The comparisons above ignore payroll and self-employment taxes, but for owners who work in the business, those taxes often decide between an S corporation and a partnership or sole proprietorship. An owner who works in a partnership, or who runs the business alone through an LLC with no election, pays self-employment tax on net earnings from self-employment, which are 92.35% of the owner's share of the profit. The rate is 15.3% (12.4% for Social Security and 2.9% for Medicare) up to the Social Security wage base and 2.9% above it. An owner who works for an S corporation pays payroll tax only on salary: 7.65% withheld from the salary and another 7.65% paid by the corporation, also 15.3% up to the wage base. The profit left after the salary passes through to the owner free of both taxes.
+
+The catch is that the salary must be reasonable for the work the owner does. If an S corporation pays its working owner little or nothing and distributes the profit instead, the IRS can treat the distributions as wages. In either form, part of these taxes is deductible for income tax purposes, and high earners also owe the 0.9% additional Medicare tax.
+
+> **Example:** Taylor's business earns \$150,000 a year before any pay to her, and \$60,000 is a reasonable salary for her work, both below the wage base. Run through an LLC with no election, the profit bears self-employment tax of 15.3% × 92.35% × \$150,000 = \$21,194. As an S corporation, the business bears payroll tax of 15.3% × \$60,000 = \$9,180, and the rest of the profit passes through free of it.
+
+<MultipleChoice>
+
+Jordan expects his landscaping business to earn \$100,000 a year before any pay to himself, and \$40,000 is a reasonable salary for the work he does. Both amounts are below the Social Security wage base, and his income is below the threshold for the additional Medicare tax. Ignoring income taxes, including the deductions allowed for part of these taxes, how much less payroll and self-employment tax will the business bear each year as an S corporation than as a single-member LLC with no election, rounded to the nearest dollar?
+
+- [o] \$8,010
+  > Self-employment tax on the whole profit is 15.3% × 92.35% × \$100,000 = \$14,130, and payroll tax on the salary is 15.3% × \$40,000 = \$6,120.
+- \$9,180
+  > This figures self-employment tax on the full \$100,000. Net earnings from self-employment are only 92.35% of the profit, so the tax is \$14,130, not \$15,300.
+- \$11,070
+  > This counts only the 7.65% withheld from Jordan's salary. The S corporation pays another 7.65% itself, so the payroll tax is \$6,120.
+- \$14,130
+  > This assumes the S corporation pays Jordan no salary. It must pay him a reasonable salary for his work, and the salary bears payroll tax.
+
+As a single-member LLC with no election, the business is disregarded, and Jordan pays self-employment tax on 92.35% × \$100,000 = \$92,350 of net earnings: 15.3% × \$92,350 = \$14,130. As an S corporation, the business pays Jordan a \$40,000 salary, which bears 7.65% of payroll tax withheld from him and 7.65% paid by the corporation, a total of \$6,120, and the rest of the profit passes through to him free of payroll tax. The S corporation saves \$14,130 - \$6,120 = \$8,010 a year.
+
+</MultipleChoice>
+
 ### How OBBBA Changed the Comparison {/* #how-obbba-changed-the-comparison */}
 
 Beyond making the QBI deduction permanent, OBBBA changed three rules that favor one entity over another. Each has been eligible for TCP testing since July 1, 2026.
@@ -150,6 +175,53 @@ Work through the decision factors in order. The nonresident alien and the corpor
 
 </MultipleChoice>
 
+### Default Classification and the Check-the-Box Election {/* #default-classification-and-the-check-the-box-election */}
+
+State law decides what an entity is; the check-the-box regulations decide how it is taxed. A business organized as a corporation under state law, and a few others such as insurance companies and certain banks, is a **per se corporation** and is always taxed as a corporation. Any other business entity, including every domestic LLC, is an **eligible entity**: it has a default classification and can elect a different one on Form 8832.
+
+| Eligible entity | Default classification | Can elect to be |
+|---|---|---|
+| Two or more owners | Partnership | Taxed as a corporation |
+| One owner | Disregarded: a sole proprietorship, or a branch or division of an owner that is an entity | Taxed as a corporation |
+
+An election on Form 8832 can take effect up to 75 days before or 12 months after it is filed. An eligible entity that wants to be an S corporation does not need Form 8832: a timely Form 2553 is also treated as an election to be taxed as a corporation. Once an entity changes its classification, it generally cannot change again for 60 months, but a new entity's election effective on the day it is formed does not count as a change.
+
+A change in classification is treated as a transaction, not just a new label. When a disregarded entity elects to be taxed as a corporation, its owner is treated as contributing all of the entity's assets and liabilities to a new corporation for its stock, a §351 exchange in which §357(c) applies if the liabilities exceed the basis of the assets. A partnership that elects corporate status is treated as contributing its assets to a new corporation and distributing the stock to its partners. And a corporation that elects to be taxed as a partnership is treated as liquidating, with both levels of tax.
+
+<MultipleChoice>
+
+Each of the following entities is formed in 2026 to run a business and makes the filing, if any, described. Which one is taxed as a partnership for 2026?
+
+- [o] An LLC with two members that files no election
+  > A domestic LLC with two or more members is an eligible entity, and its default classification is a partnership.
+- An LLC whose only member, Kodiak Corp., files no election
+  > An LLC with one owner that files no election is disregarded, so its business is reported as a division of Kodiak Corp. A partnership needs at least two owners.
+- An LLC with two members that files a timely Form 2553
+  > A timely S election is also treated as an election to be taxed as a corporation, so this LLC is an S corporation.
+- A state-law corporation with two shareholders that files Form 8832
+  > A corporation organized under state law is a per se corporation. It cannot elect to be taxed as a partnership.
+
+Only an eligible entity can choose its classification, and every domestic LLC is one, but a business organized as a corporation under state law is not. An eligible entity with two or more owners is a partnership unless it elects otherwise, and one with a single owner is disregarded. The two-member LLC that files nothing is therefore a partnership. Kodiak's LLC is disregarded, the LLC that files Form 2553 is taxed as an S corporation, and the state-law corporation is taxed as a corporation whatever it files.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sam's single-member LLC owns equipment (FMV \$200,000, adjusted basis \$80,000) subject to a \$120,000 bank loan that the LLC took out three years ago to expand the business. The LLC has never filed an election. Effective January 1, 2027, it elects to be taxed as a corporation. What amount of gain does Sam recognize, and what is the corporation's basis in the equipment, respectively?
+
+- \$0; \$80,000
+  > This treats the election as a change of label with no tax effect. Sam is treated as transferring the equipment and the loan to a new corporation, and §357(c) applies to that transfer.
+- \$40,000; \$80,000
+  > The gain is right, but the corporation's basis in the equipment is Sam's basis plus the gain he recognizes, \$120,000.
+- [o] \$40,000; \$120,000
+  > The \$120,000 loan exceeds Sam's \$80,000 basis by \$40,000, which is gain under §357(c), and the corporation's basis is \$80,000 + \$40,000.
+- \$120,000; \$200,000
+  > This treats the change as a taxable sale at FMV. Sam is treated as receiving all of the stock, so the deemed transfer qualifies under §351, and only the excess of the loan over basis is taxed.
+
+When a disregarded entity elects to be taxed as a corporation, its owner is treated as contributing all of the entity's assets and liabilities to a new corporation for its stock. Sam owns all of the stock, so §351 applies, and the loan, which had a business purpose, is not boot under §357(b). But the \$120,000 loan exceeds the \$80,000 basis of the equipment, so Sam recognizes \$40,000 of gain under §357(c). The corporation's basis in the equipment is \$80,000 + \$40,000 = \$120,000, and Sam's stock basis is \$80,000 - \$120,000 + \$40,000 = \$0.
+
+</MultipleChoice>
+
 ---
 
 ## Formation {/* #formation */}
@@ -189,9 +261,68 @@ Dana receives her shares only for services, so she is not a transferor, but Alex
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Riley transfers land (FMV \$500,000, adjusted basis \$300,000) to newly formed Polar Inc. in exchange for all of its stock, and Polar assumes a \$100,000 mortgage on the land. Riley borrowed the \$100,000 against the land a week before the transfer and spent it on a family vacation; the loan had no business purpose. Riley has owned the land for 12 years. What amount of gain does Riley recognize, and what is his basis in his Polar stock, respectively?
+
+- \$0; \$200,000
+  > This applies the general rule that an assumed liability is not boot unless it exceeds basis. A liability assumed with no business purpose is treated as boot in full under §357(b).
+- \$100,000; \$200,000
+  > This recognizes the gain but leaves it out of basis. Stock basis is reduced by the \$100,000 liability and increased by the \$100,000 of gain recognized.
+- [o] \$100,000; \$300,000
+  > Under §357(b), the whole \$100,000 liability is boot, so Riley recognizes \$100,000 of his \$200,000 realized gain, and his stock basis is \$300,000 - \$100,000 + \$100,000.
+- \$200,000; \$500,000
+  > This treats the tainted liability as disqualifying the whole exchange. The liability becomes boot, but §351 still covers the rest of the exchange.
+
+Riley owns all of Polar's stock after the transfer, so §351 applies. Normally a corporation's assumption of a liability is not boot, and gain arises only if liabilities exceed basis under §357(c), which they do not here. But Riley borrowed against the land just before the transfer for a personal purpose, so the assumption has no business purpose, and §357(b) treats the entire \$100,000 as boot. His realized gain is \$500,000 - \$300,000 = \$200,000, of which he recognizes the \$100,000 of boot. His stock basis is \$300,000 - \$100,000 liability + \$100,000 gain = \$300,000, and Polar's basis in the land is \$300,000 + \$100,000 = \$400,000.
+
+</MultipleChoice>
+
+#### Transfers to an Existing Corporation {/* #transfers-to-an-existing-corporation */}
+
+Section 351 is not limited to new corporations. It applies whenever property is transferred to a corporation for its stock and the transferors as a group control the corporation immediately afterward. The trap is a new investor joining an existing corporation: the shares the old shareholders already own count toward control only if those shareholders are transferors in the same exchange. A newcomer who ends up with less than 80% of the stock, with no one else transferring property, is taxed as if the property had been sold.
+
+An existing shareholder can join the control group by transferring property too, but a token transfer does not count. Stock issued for property of relatively small value, compared with the stock the shareholder already owns, is not treated as issued for property when the main purpose of the transfer is to qualify someone else's exchange. Under the IRS's ruling guidelines, property worth at least 10% of the value of the stock the shareholder already owns is not of relatively small value.
+
+> **Example:** Kim owns all 100 shares of Cub Inc., worth \$400,000. Alex transfers land (FMV \$300,000, adjusted basis \$100,000) to Cub for 75 new shares, about 43% of the stock outstanding afterward. Alone, Alex lacks control, so he would recognize \$200,000 of gain and take a \$300,000 basis in his shares. If Kim transfers \$40,000 of cash for 10 more shares in the same exchange, her transfer equals 10% of the value of her existing stock, she counts as a transferor, and the two of them own all of Cub's stock. Alex's exchange then qualifies under §351, and his gain is deferred.
+
+<MultipleChoice>
+
+Panda Industries has 100 shares of stock outstanding, all owned by Dana and worth \$500,000 in total. In a single exchange, Riley transfers equipment (FMV \$250,000, adjusted basis \$90,000) to Panda for 50 newly issued shares, and Dana transfers \$30,000 of cash for 6 newly issued shares, mainly so that Riley's exchange can qualify under §351. What amount of gain does Riley recognize, and what is his basis in his Panda stock, respectively?
+
+- \$0; \$90,000
+  > This counts Dana as a transferor. Her \$30,000 is only 6% of the value of the stock she already owned, short of the 10% guideline, so her shares do not count toward control.
+- \$160,000; \$90,000
+  > The gain is right, but stock received in a taxable exchange takes a basis equal to its FMV, \$250,000, not the basis of the equipment.
+- [o] \$160,000; \$250,000
+  > Riley alone owns 50 of the 156 shares, far short of 80%, so the exchange is taxable: \$250,000 - \$90,000 of gain and an FMV basis in the stock.
+- \$250,000; \$250,000
+  > This taxes the full value of the stock Riley receives. His gain is that value less his \$90,000 basis in the equipment.
+
+Section 351 requires the transferors to own at least 80% of the stock immediately after the exchange. Riley receives 50 of the 156 shares then outstanding, about 32%. Dana's 106 shares would count only if she were a transferor, and a transfer of property of relatively small value made mainly to qualify another person's exchange does not make her one. Under the IRS's guideline, her property would have to be worth at least 10% of her existing \$500,000 of stock, or \$50,000. The exchange is therefore taxable to Riley, who recognizes \$250,000 - \$90,000 = \$160,000 of gain and takes a \$250,000 basis in his shares.
+
+</MultipleChoice>
+
 ### S Corporation {/* #s-corporation */}
 
 Forming an S corporation is a §351 transaction exactly like forming a C corporation. The S election is a separate step, made on Form 2553 with the consent of every shareholder. To take effect for the current year, it must be filed no later than 2 months and 15 days after the start of that tax year (or at any time during the preceding year); a later election takes effect the following year. The two corporate forms differ only after formation, in how income, distributions, and liquidation are taxed.
+
+<MultipleChoice>
+
+Panda Industries, a calendar-year C corporation formed in 2019, wants to be taxed as an S corporation beginning January 1, 2027. All of its shareholders are U.S. citizens and will consent to the election. Panda's 2026 corporate return is due April 15, 2027, and it plans to extend that return. Without relief for a late election, what is the latest date Panda can file Form 2553 for the election to take effect for 2027?
+
+- December 31, 2026
+  > This assumes the election must be filed before the year it covers. Filing during the preceding year is allowed, but an election filed early in 2027 can still take effect for 2027.
+- [o] March 15, 2027
+  > An election takes effect for the current year if it is filed no later than 2 months and 15 days after the year begins, which for a calendar year is March 15.
+- April 15, 2027
+  > This ties the deadline to the due date of Panda's 2026 return. The election deadline runs from the start of the year the election is to cover, not from a return's due date.
+- October 15, 2027
+  > This uses the extended due date of Panda's 2026 return. Extending a return does not extend the time to make an S election.
+
+Form 2553, signed with every shareholder's consent, takes effect for the current tax year if it is filed at any time during the preceding year or no later than 2 months and 15 days after the current year begins. For a calendar-year corporation, that is March 15, so Panda must file by March 15, 2027, for S status to begin January 1, 2027. Without relief, an election filed after that date takes effect January 1, 2028. The due dates of Panda's returns, extended or not, play no part in the deadline.
+
+</MultipleChoice>
 
 ### Partnership (§721) {/* #partnership-721 */}
 
@@ -297,6 +428,48 @@ A partnership interest received for services is not a §721 contribution of prop
 
 </MultipleChoice>
 
+### Organizational, Start-Up, and Syndication Costs {/* #organizational-start-up-and-syndication-costs */}
+
+Every new business spends money getting started, and the rules for deducting it are nearly the same whichever entity the owners choose. **Organizational costs** are the costs of creating the entity itself, such as legal fees for drafting the charter or partnership agreement, state filing fees, and the costs of organizational meetings (§248 for a corporation, §709 for a partnership). **Start-up costs** are the costs of investigating and preparing to run the business before it opens, such as market studies, training employees, and advertising before opening (§195). For each category separately, the entity deducts up to \$5,000 in the year the business begins, reduced dollar for dollar by the category's costs above \$50,000, and amortizes the rest ratably over 180 months, starting with the month the business begins.
+
+The entities differ on the costs of raising capital. A partnership's **syndication costs**, the costs of selling interests in it, such as brokerage commissions and offering documents, can be neither deducted nor amortized. A corporation's costs of issuing its stock are not deductible either; they reduce the capital it raises.
+
+> **Example:** Bruin Partners begins business on October 1, 2026. It paid \$23,000 of legal and filing fees to organize and \$12,000 of commissions to sell interests in the partnership. It deducts \$5,000 of the organizational costs for 2026 and amortizes the other \$18,000 at \$100 a month, \$300 for October through December, for a total of \$5,300. The \$12,000 of commissions is never deducted.
+
+<MultipleChoice>
+
+Honey Bear Partners, a calendar-year partnership, begins business on July 1, 2026. Before then, it paid \$32,000 of legal and state filing fees to organize the partnership and \$18,000 of brokerage commissions to sell partnership interests to investors. It has no start-up costs, and it claims the largest deduction the law allows. What is Honey Bear's deduction for these costs for 2026?
+
+- [o] \$5,900
+  > The \$32,000 of organizational costs gives a \$5,000 deduction plus 6 months of amortization on the other \$27,000, \$150 a month; the commissions are never deducted.
+- \$6,500
+  > This treats the commissions as organizational costs. They are syndication costs, which can be neither deducted nor amortized.
+- \$6,800
+  > This amortizes for a full 12 months. Amortization starts with the month the business begins, so 2026 has only July through December, 6 months.
+- \$7,700
+  > This amortizes over 60 months, the period under the rules before 2004. Organizational costs are now amortized over 180 months.
+
+The \$32,000 of legal and filing fees are organizational costs. They are under \$50,000, so Honey Bear deducts the full \$5,000 for 2026 and amortizes the other \$27,000 over 180 months, \$150 a month, starting in July: \$150 × 6 = \$900. Its deduction is \$5,000 + \$900 = \$5,900. The \$18,000 of commissions to sell interests are syndication costs, which are neither deductible nor amortizable.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc., a calendar-year C corporation, was incorporated and began business on April 1, 2026. Before opening, it paid \$14,000 of legal and state fees to incorporate, \$54,500 of start-up costs for market studies and employee training, and \$9,000 of commissions to sell its stock. It claims the largest deduction the law allows. What is Polar's total deduction for these costs for 2026?
+
+- \$3,200
+  > This deducts only the start-up costs. The legal and state fees to incorporate are organizational costs, which a corporation deducts and amortizes like start-up costs; only the stock commissions are not deductible.
+- \$3,425
+  > This combines the two categories under one \$5,000 limit and \$50,000 threshold. Organizational costs and start-up costs each have their own.
+- \$8,175
+  > This denies the whole \$5,000 start-up deduction because the costs exceed \$50,000. The \$5,000 is reduced only by the \$4,500 excess, leaving \$500.
+- [o] \$8,650
+  > The start-up costs give \$500 plus \$2,700 of amortization, and the organizational costs give \$5,000 plus \$450, for \$3,200 + \$5,450.
+
+Each category is figured separately, with amortization for April through December, 9 months. The \$54,500 of start-up costs exceeds \$50,000 by \$4,500, so the immediate deduction is \$5,000 - \$4,500 = \$500, and the other \$54,000 is amortized at \$300 a month: \$500 + \$2,700 = \$3,200. The \$14,000 of organizational costs gives the full \$5,000 plus \$9,000 / 180 = \$50 a month: \$5,000 + \$450 = \$5,450. The total is \$3,200 + \$5,450 = \$8,650. The \$9,000 of commissions to sell stock reduces the capital Polar raised and is never deducted.
+
+</MultipleChoice>
+
 ---
 
 ## Liquidation {/* #liquidation */}
@@ -370,6 +543,31 @@ Bruin recognizes \$200,000 - \$80,000 = \$120,000 of gain on distributing the eq
 
 </MultipleChoice>
 
+#### Built-In Gains Tax in a Liquidation {/* #built-in-gains-tax-in-a-liquidation */}
+
+A corporation that converts from C to S status brings its C corporation appreciation with it. If it sells or distributes an asset during the 5-year recognition period that begins on its first day as an S corporation, it pays the **built-in gains tax**, at the 21% corporate rate, on the part of the gain that existed at conversion. A liquidation is no exception: the gain the corporation recognizes on distributing its assets is recognized built-in gain to the extent of each asset's built-in gain at conversion. Appreciation after the conversion is not subject to the tax. The taxed amount for a year cannot exceed the corporation's taxable income figured as if it were a C corporation, and the total taxed over the period cannot exceed its net unrealized built-in gain at conversion.
+
+The corporation pays the tax, and the tax passes through to the shareholders as a loss with the same character as the gain that caused it. The shareholders are therefore taxed on the gain less the tax, which raises their stock basis before they figure their own gain or loss on the stock.
+
+> **Example:** Sloth Inc. elected S status effective January 1, 2025, when its land had a basis of \$100,000 and a value of \$250,000. In 2027 it liquidates and distributes the land, now worth \$300,000, to its sole shareholder. Sloth recognizes \$200,000 of gain, of which \$150,000 is built-in gain, and pays 21% × \$150,000 = \$31,500 of built-in gains tax from its cash. The shareholder reports the \$200,000 gain and a \$31,500 loss, a net \$168,500.
+
+<MultipleChoice>
+
+Sun Bear Inc., a calendar-year C corporation, elected S status effective January 1, 2024. On that date, its only noncash asset was land with an adjusted basis of \$200,000 and an FMV of \$320,000, and it had no other built-in gain or loss. In 2026, Sun Bear adopts a plan of complete liquidation, pays its built-in gains tax out of its cash, and distributes the land, now worth \$400,000, and its remaining cash to its sole shareholder, Dana. Sun Bear's taxable income, figured as if it were a C corporation, exceeds its built-in gain. What is Sun Bear's built-in gains tax, and what net gain from the land passes through to Dana after the tax, respectively?
+
+- \$0; \$200,000
+  > This treats a liquidating distribution as outside the tax. Gain an S corporation recognizes on distributing property in liquidation during the recognition period, which runs through 2028, is recognized built-in gain.
+- \$16,800; \$183,200
+  > This taxes the \$80,000 of appreciation since the conversion. The tax applies to the \$120,000 of gain that existed at conversion, and later appreciation is free of it.
+- [o] \$25,200; \$174,800
+  > The \$120,000 of built-in gain is taxed at 21%, and the \$25,200 of tax passes through as a loss, leaving \$200,000 - \$25,200 of net gain.
+- \$25,200; \$200,000
+  > The tax is right, but it passes through to Dana as a loss, which reduces the net gain she reports to \$174,800.
+
+Sun Bear's recognition period began on January 1, 2024, its first day as an S corporation, and runs for 5 years, through December 31, 2028, so the 2026 liquidation falls within it. Distributing the land produces \$400,000 - \$200,000 = \$200,000 of gain, of which \$320,000 - \$200,000 = \$120,000 existed at conversion. Taxable income does not limit the tax, which is 21% × \$120,000 = \$25,200. The tax is treated as a loss of the same character as the gain, so a net \$200,000 - \$25,200 = \$174,800 passes through to Dana and raises her stock basis before she figures her gain or loss on the stock.
+
+</MultipleChoice>
+
 ### Partnership {/* #partnership */}
 
 A partnership recognizes **no gain or loss** when it distributes property in liquidation. The partner recognizes gain only if cash received exceeds outside basis, and loss only if the partner receives nothing but cash, unrealized receivables, and inventory with a total basis below outside basis. Otherwise, the partner's remaining outside basis becomes the basis of the property received, so any gain is deferred until the partner sells it.
@@ -395,6 +593,23 @@ Taylor receives only cash and inventory, so the loss rule applies. The cash redu
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Riley joined Bruin Partners years ago by contributing only cash. Bruin, which has no liabilities, distributes \$70,000 of cash and land (inside basis \$45,000, FMV \$60,000) to Riley in complete liquidation of his interest. The land is not inventory, and the distribution is Riley's proportionate share of each of Bruin's assets. Riley's outside basis is \$100,000. What is Riley's basis in the land?
+
+- [o] \$30,000
+  > The \$70,000 of cash reduces Riley's \$100,000 outside basis to \$30,000, and in a liquidating distribution the land takes all of the basis that is left.
+- \$45,000
+  > This carries over Bruin's inside basis, the rule for a nonliquidating distribution when enough outside basis remains. In a liquidation, the land takes whatever outside basis is left after the cash.
+- \$60,000
+  > This gives the land an FMV basis, the rule for a corporate liquidation. A partnership liquidation gives the land the partner's remaining outside basis instead.
+- \$100,000
+  > This ignores the cash. Cash is applied against outside basis first, so only \$30,000 is left for the land.
+
+Bruin recognizes no gain or loss on the distribution. Riley recognizes no gain, because the \$70,000 of cash does not exceed his \$100,000 outside basis, and no loss, because he received land, not only cash, receivables, and inventory. The cash reduces his outside basis to \$30,000, which becomes his basis in the land, \$15,000 less than Bruin's inside basis. The \$30,000 by which the land's value exceeds that basis is deferred until Riley sells the land.
+
+</MultipleChoice>
+
 ### Comparing Liquidations {/* #comparing-liquidations */}
 
 | Factor | C corporation | S corporation | Partnership |
@@ -417,6 +632,67 @@ Taylor receives only cash and inventory, so the loss rule applies. The cash redu
 >
 > The S corporation taxes the same \$413,000 of total appreciation once instead of twice. The partnership taxes none of it now; the \$413,000 is deferred in the land's \$87,000 basis until the owner sells it.
 
+<MultipleChoice>
+
+Kodiak Inc., an S corporation that has never been a C corporation, has no liabilities and holds land (FMV \$400,000, adjusted basis \$150,000) and \$60,000 of cash. Its sole shareholder, Sam, has a stock basis of \$120,000, and every gain Sam reports is taxed at 23.8%. Kodiak has owned the land for eight years. It liquidates and distributes the land and the cash to Sam. What is the total federal income tax on the liquidation?
+
+- \$0
+  > This applies the partnership rule, under which a partner who receives property and less cash than outside basis recognizes nothing. An S corporation recognizes gain on distributed property, and the gain passes through to Sam.
+- \$21,420
+  > This taxes only Sam's \$90,000 gain on his stock. The \$250,000 gain that passes through from Kodiak raises his basis, but Sam is also taxed on it.
+- \$59,500
+  > This taxes only the \$250,000 pass-through gain, as if the higher basis absorbed everything Sam receives. He receives \$460,000 for stock with a \$370,000 basis, so \$90,000 more is taxed.
+- [o] \$80,920
+  > Sam is taxed once on all \$340,000 of appreciation, the \$250,000 pass-through gain plus the \$90,000 gain on his stock, at 23.8%.
+
+Kodiak recognizes a \$250,000 gain on distributing the land (\$400,000 - \$150,000), which passes through to Sam and raises his stock basis from \$120,000 to \$370,000. He receives \$460,000 of land and cash and recognizes a \$90,000 capital gain on his stock. His total gain is \$340,000, the same as the \$460,000 he receives less his original \$120,000 basis, and the tax is 23.8% × \$340,000 = \$80,920. Kodiak itself owes nothing, because it has never been a C corporation, so no built-in gains tax applies. Sam's basis in the land is its \$400,000 FMV.
+
+</MultipleChoice>
+
+### Liabilities in a Liquidation {/* #liabilities-in-a-liquidation */}
+
+The liquidations above involve entities with no debts. Liabilities change the arithmetic in both kinds of entity, in different ways.
+
+**Corporations.** When a corporation distributes property subject to a liability, or the shareholder assumes a liability in connection with the distribution, the property's FMV is treated as no less than the liability (§336(b)). A corporation therefore cannot avoid gain by distributing property encumbered beyond its value. On the shareholder's side, the liability reduces what the shareholder receives: the amount realized under §331 is the FMV of the property less the liabilities the shareholder assumes or takes it subject to.
+
+**Partnerships.** A partner's outside basis includes a share of the partnership's liabilities. When the partner's interest is liquidated, the partner is relieved of that share, and the relief is treated as a distribution of cash (§752(b)). It reduces outside basis along with any actual cash, before any property takes a basis, and if the two together exceed outside basis, the partner recognizes gain.
+
+> **Example:** Sloth Partners liquidates Riley's interest by distributing \$20,000 of cash and land (inside basis \$30,000, FMV \$50,000), and the remaining partners take over his \$40,000 share of its debts. Riley's outside basis is \$70,000, including that share. The \$40,000 of liability relief and the \$20,000 of cash reduce his basis to \$10,000, which becomes his basis in the land. Had his share of the debts been \$60,000 with the same \$70,000 basis, the \$80,000 of cash and relief would have exceeded his basis, he would have recognized \$10,000 of gain, and the land would have taken a zero basis.
+
+<MultipleChoice>
+
+Panda Industries, a C corporation, adopts a plan of complete liquidation. It distributes to its sole shareholder, Kim, \$200,000 of cash and land (FMV \$100,000, adjusted basis \$40,000) that Kim takes subject to a \$130,000 nonrecourse mortgage. Kim's stock basis is \$150,000. What amount of gain does Panda recognize on distributing the land?
+
+- \$0
+  > This reasons that land worth less than its mortgage gives Kim no net value. Panda is taxed as if it sold the land, and §336(b) treats the price as at least the \$130,000 mortgage.
+- \$30,000
+  > This counts only the \$30,000 by which the mortgage exceeds the land's value. The whole \$130,000 is treated as the land's value, and the gain is that amount less the \$40,000 basis.
+- \$60,000
+  > This uses the land's actual \$100,000 value. Because Kim takes the land subject to a larger liability, its value is treated as no less than \$130,000.
+- [o] \$90,000
+  > The land's value is treated as no less than the \$130,000 mortgage it is subject to, so Panda's gain is \$130,000 - \$40,000.
+
+A liquidating corporation recognizes gain as if it sold each distributed asset at its FMV (§336(a)). When the property is subject to a liability, its FMV is treated as no less than the liability (§336(b)), so the land is treated as worth \$130,000, not \$100,000. Panda's gain is \$130,000 - \$40,000 = \$90,000, as it would be if a lender foreclosed on the land.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Moon Bear Partners, which has no unrealized receivables or inventory, distributes to Dana \$40,000 of cash and land (inside basis \$20,000, FMV \$50,000) in complete liquidation of her interest, her proportionate share of each asset. The remaining partners take over her \$50,000 share of the partnership's liabilities. Dana's outside basis is \$80,000, including that share, and she contributed only cash when she joined. What amount of gain does Dana recognize, and what is her basis in the land, respectively?
+
+- \$0; \$40,000
+  > This ignores the relief from Dana's share of the liabilities. It is treated as a distribution of \$50,000 of cash, which, with the \$40,000 of actual cash, exceeds her basis.
+- [o] \$10,000; \$0
+  > Cash of \$40,000 and liability relief of \$50,000 exceed Dana's \$80,000 basis by \$10,000, which is gain, and no basis is left for the land.
+- \$10,000; \$20,000
+  > The gain is right, but the land does not take Moon Bear's inside basis. It takes whatever outside basis is left after the cash and liability relief, which is nothing.
+- \$60,000; \$50,000
+  > This applies the corporate rule, taxing Dana on the value of everything she receives and giving the land an FMV basis. A partner recognizes gain only when cash, including liability relief, exceeds outside basis.
+
+Dana's relief from her \$50,000 share of the partnership's liabilities is treated as a distribution of cash, so she is treated as receiving \$40,000 + \$50,000 = \$90,000 of cash. That exceeds her \$80,000 outside basis by \$10,000, which she recognizes as gain. Her outside basis is then zero, so the land takes a zero basis, and the \$50,000 by which its value exceeds that basis is deferred until she sells it.
+
+</MultipleChoice>
+
 ---
 
 ## Planning Strategies {/* #planning-strategies */}
@@ -433,6 +709,23 @@ Taylor receives only cash and inventory, so the loss rule applies. The cash redu
 | Business needing more than one class of equity | Partnership or C corporation | An S corporation is limited to one class of stock |
 | Business planning an initial public offering | C corporation | The standard structure for public companies |
 | Founders expecting to sell their stock at a large gain after 3 to 5 years | C corporation | Only C corporation stock can qualify for the §1202 exclusion |
+
+<MultipleChoice>
+
+Alex and Dana, both U.S. citizens, plan to form a home renovation business that both of them will work in full time. They expect it to be profitable from its first year, to borrow little, and to pay out most of its profit to them each year. They want limited liability, and they want to keep payroll and self-employment taxes as low as the law allows. Which form of business best fits these facts?
+
+- [o] An S corporation
+  > Owners who work in an S corporation pay payroll tax only on a reasonable salary, the rest of the profit comes out as distributions free of payroll tax, and the profit is taxed only once.
+- A C corporation
+  > A C corporation also limits payroll tax to salaries, but profit paid out each year is taxed twice: at 21% in the corporation and again as dividends.
+- A general partnership
+  > General partners pay self-employment tax on their whole distributive share, and each is personally liable for the partnership's debts.
+- An LLC taxed as a partnership
+  > Members who work full time in the business pay self-employment tax on their whole distributive share. Limited liability does not change that.
+
+The owners are active, the business is profitable, and the profit will be paid out, which is the table's case for an S corporation: Alex and Dana pay payroll tax only on reasonable salaries, and the rest of the profit passes through once, free of payroll tax. As U.S. citizens they are eligible shareholders, and the corporation gives them limited liability. A C corporation would tax the distributed profit twice. A partnership's chief advantage, basis from entity debt, matters little to a business that borrows little, and active partners and LLC members pay self-employment tax on their entire share of the profit.
+
+</MultipleChoice>
 
 ### Converting Between Entities {/* #converting-between-entities */}
 
@@ -485,6 +778,31 @@ Grizzly's last day as an S corporation was December 31, 2025, so its post-termin
 
 </MultipleChoice>
 
+### Selling the Business: Stock or Assets {/* #selling-the-business-stock-or-assets */}
+
+Owners who want out often sell the business rather than simply liquidate it, and the entity decides how expensive a sale of assets is. A buyer usually prefers to buy assets, because it takes a cost basis in them and can depreciate or amortize the price. For a C corporation, that preference is costly to the sellers. An asset sale is taxed to the corporation at 21%, and distributing the proceeds in liquidation is taxed again to the shareholders, the two levels of tax described under Liquidation. A sale of the stock is taxed only once, to the shareholders, but the buyer inherits the corporation's old basis in its assets, so buyers often pay less for stock.
+
+For an S corporation or a partnership, the choice matters much less. An S corporation's gain on an asset sale passes through and raises the shareholders' stock basis, so the assets can be sold with one level of tax, apart from any built-in gains tax. The character can differ, though: an asset sale passes through ordinary income from depreciation recapture, while a sale of the stock is generally all capital gain. A partnership's asset sale is likewise taxed once, to the partners.
+
+> **Example:** Black Bear Inc., a C corporation, has assets worth \$1,000,000 with a basis of \$400,000, and its sole shareholder's stock basis is \$300,000. Every gain the shareholder reports is taxed at 23.8%. A sale of the stock for \$1,000,000 costs the shareholder 23.8% × \$700,000 = \$166,600. An asset sale costs Black Bear 21% × \$600,000 = \$126,000, and when Black Bear distributes the remaining \$874,000, the shareholder pays 23.8% × \$574,000 = \$136,612, a total of \$262,612.
+
+<MultipleChoice>
+
+Bear Co., which has always been a C corporation, has no liabilities and has assets with an FMV of \$2,000,000 and an adjusted basis of \$800,000. Its sole shareholder, Jordan, has a stock basis of \$500,000, and every gain he reports is taxed at 23.8%. A buyer offers \$2,000,000 for either Jordan's stock or Bear Co.'s assets. If Bear Co. sells its assets and then distributes the after-tax proceeds to Jordan in complete liquidation, what is the total federal income tax on the sale and liquidation?
+
+- \$252,000
+  > This is only Bear Co.'s tax on its \$1,200,000 gain. Jordan is taxed again when the proceeds are distributed to him in liquidation.
+- \$297,024
+  > This is only Jordan's tax on the liquidation. Bear Co. first pays 21% on the gain from selling its assets.
+- \$357,000
+  > This is the cost of selling the stock, 23.8% of Jordan's \$1,500,000 gain, which would also be the one level of tax for an S corporation. A C corporation's asset sale is taxed twice.
+- [o] \$549,024
+  > Bear Co. pays \$252,000 on its \$1,200,000 gain, and Jordan pays 23.8% on the \$1,248,000 by which the \$1,748,000 he receives exceeds his basis, \$297,024.
+
+Bear Co. recognizes \$2,000,000 - \$800,000 = \$1,200,000 of gain on the asset sale and pays 21%, or \$252,000, leaving \$1,748,000 to distribute. Jordan recognizes \$1,748,000 - \$500,000 = \$1,248,000 of capital gain and pays 23.8%, or \$297,024. The total is \$549,024, which is \$192,024 more than the \$357,000 that a sale of the stock would cost.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -500,3 +818,177 @@ Grizzly's last day as an S corporation was December 31, 2025, so its post-termin
 | S liquidation | Entity gain passes through and raises basis first: one level of tax |
 | Partnership liquidation | No entity gain; partner gain only if cash exceeds outside basis; basis carries over to property |
 | Conversions | C to partnership is taxed as a liquidation; C to S brings a 5-year built-in gains period; S to C bars re-election for 5 years |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Panda Industries, a domestic C corporation whose shareholders include individuals who are U.S. citizens, wants to elect S status. Which of the following facts would prevent the election?
+
+- Voting and nonvoting common stock
+  > Differences in voting rights alone do not create a second class of stock, so voting and nonvoting common shares are allowed.
+- An estate as one of its shareholders
+  > An estate is an eligible S corporation shareholder, along with individuals who are U.S. citizens or residents and certain trusts.
+- Ninety shareholders, all U.S. citizens
+  > An S corporation may have up to 100 shareholders, so ninety eligible shareholders are within the limit.
+- [o] A class of nonvoting preferred stock
+  > Preferred stock has different rights to distributions or liquidation proceeds, so it is a second class of stock, and an S corporation may have only one.
+
+An S corporation may have no more than 100 shareholders, all of them eligible (individuals who are U.S. citizens or residents, estates, certain trusts, and certain exempt organizations), and only one class of stock. Shares that differ only in voting rights count as one class, so voting and nonvoting common stock is allowed. Preferred stock carries different rights to distributions and liquidation proceeds, which makes it a second class of stock and rules out the election.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Grizzly Inc., a calendar-year C corporation, buys \$900,000 of equipment and deducts its full cost under 100% bonus depreciation, which leaves Grizzly with a \$500,000 net operating loss for 2026. Its taxable income for 2027 before any NOL deduction is \$400,000. What is Grizzly's federal income tax for 2027 at the 21% rate?
+
+- \$0
+  > This lets the NOL offset all of 2027's income. An NOL carried to a later year can offset only 80% of that year's taxable income.
+- [o] \$16,800
+  > The NOL deduction is limited to 80% of \$400,000, or \$320,000, so \$80,000 is taxed at 21%.
+- \$67,200
+  > This taxes the 80% instead of deducting it. The NOL offsets 80% of the income, so the remaining 20%, \$80,000, is taxed.
+- \$84,000
+  > This ignores the NOL, as if the 2026 loss had passed through to the owners as it would from an S corporation. A C corporation's loss stays in the corporation and carries forward.
+
+A C corporation cannot pass a loss through to its owners, so the 2026 bonus depreciation that exceeds Grizzly's income becomes a \$500,000 NOL carryforward. In 2027 the NOL deduction is limited to 80% of taxable income before the deduction: 80% × \$400,000 = \$320,000. Grizzly is taxed on \$400,000 - \$320,000 = \$80,000, so its tax is 21% × \$80,000 = \$16,800, and \$180,000 of the NOL carries forward to 2028.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kim has run her business as a single-member LLC since 2019. On January 2, 2027, she transfers all of the LLC's assets (FMV \$2,000,000, adjusted basis \$500,000) to newly formed Brown Bear Inc., a C corporation, for all of its stock in a §351 exchange. On July 1, 2031, she sells the stock for \$9,000,000. The stock is qualified small business stock, and the gain is well under the per-company limit. What amount of Kim's gain can she exclude under §1202?
+
+- [o] \$5,250,000
+  > Kim excludes 75% of the \$7,000,000 of gain that arose after the incorporation, because she held the stock at least 4 years but less than 5.
+- \$6,375,000
+  > This applies the 75% exclusion to Kim's whole \$8,500,000 gain. The \$1,500,000 of gain that existed in the assets before the incorporation cannot be excluded.
+- \$6,750,000
+  > This applies the 75% exclusion to the \$9,000,000 sale price. The exclusion applies to gain, and only to the gain that arose after the incorporation.
+- \$7,000,000
+  > This counts the years Kim ran the business as an LLC, which would give the 100% exclusion. Her holding period for §1202 starts when she receives the stock.
+
+Stock received for property is treated for §1202 as acquired on the date of the exchange, with a basis no lower than the FMV of the property, \$2,000,000. Only the gain above that amount, \$9,000,000 - \$2,000,000 = \$7,000,000, can be excluded; the other \$1,500,000 that built up while the business was an LLC is taxable. Kim held the stock from January 2, 2027, to July 1, 2031, at least 4 years but less than 5, so for stock acquired after July 4, 2025, she excludes 75%: 75% × \$7,000,000 = \$5,250,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2021, Taylor transferred land (FMV \$300,000, adjusted basis \$100,000) to newly formed Polar Inc., a C corporation, for all of its stock. Polar has used the land as a parking lot since then. In 2026, Polar adopts a plan of complete liquidation. It pays the 21% tax on its liquidation gain out of \$63,000 of cash it has accumulated, then distributes the land, now worth \$400,000, to Taylor. What amount of gain do Polar and Taylor recognize on the liquidation, respectively?
+
+- \$0; \$300,000
+  > This applies the partnership rule, under which the entity recognizes no gain on a liquidating distribution. A C corporation is taxed under §336 as if it sold the land.
+- \$100,000; \$100,000
+  > This gives both the land and Taylor's stock an FMV basis of \$300,000 at formation. Under §351 both take the land's \$100,000 basis, so the gain deferred then is taxed now.
+- \$300,000; \$100,000
+  > Polar's gain is right, but Taylor's stock basis is the \$100,000 basis of the land she transferred, not its \$300,000 value at the time.
+- [o] \$300,000; \$300,000
+  > Polar's \$100,000 carryover basis gives it \$300,000 of gain, and Taylor's \$100,000 substituted stock basis gives her \$400,000 - \$100,000 = \$300,000.
+
+The 2021 transfer was tax-free under §351, so Polar took a carryover basis of \$100,000 in the land, and Taylor took a substituted basis of \$100,000 in her stock. In the liquidation, Polar recognizes gain as if it sold the land: \$400,000 - \$100,000 = \$300,000, on which its \$63,000 tax uses up its cash. Taylor receives land worth \$400,000 for stock with a \$100,000 basis and recognizes a \$300,000 capital gain. The \$200,000 of appreciation deferred at formation is taxed twice, along with the \$100,000 that arose later.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Pat, Kim, and Jordan form Spirit Bear Partners as equal partners. Pat contributes a building (FMV \$330,000, adjusted basis \$180,000) subject to a \$90,000 mortgage, which the partnership assumes, and Kim and Jordan each contribute \$240,000 of cash. The partners share the mortgage equally. What is Pat's outside basis?
+
+- [o] \$120,000
+  > Pat's \$180,000 basis in the building, less the \$90,000 mortgage the partnership assumes, plus her \$30,000 share of it, is \$120,000.
+- \$180,000
+  > This ignores the mortgage. Pat's basis is reduced by the \$90,000 the partnership assumes and increased only by her one-third share of it.
+- \$210,000
+  > This adds Pat's \$30,000 share of the mortgage but does not subtract the \$90,000 the partnership assumes from her.
+- \$240,000
+  > This is Pat's equity in the building at its value, \$330,000 - \$90,000. Outside basis starts from the building's \$180,000 adjusted basis, not its value.
+
+Under §721, Pat recognizes no gain unless her net liability relief exceeds the basis of what she contributed. She is relieved of the \$90,000 mortgage and picks up a one-third share, \$30,000, so her net relief is \$60,000, well under her \$180,000 basis. Her outside basis is \$180,000 - \$90,000 + \$30,000 = \$120,000, and Spirit Bear takes a carryover \$180,000 basis in the building.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a C corporation, is owned 70% by Pat and 30% by Jordan, who are not related. In complete liquidation, it distributes to Pat a building (FMV \$400,000, adjusted basis \$250,000) and land (FMV \$160,000, adjusted basis \$210,000) that Pat contributed to Grizzly in a §351 exchange three years ago, when it was worth more than its basis. It distributes to Jordan equipment (FMV \$180,000, adjusted basis \$200,000) that Grizzly bought six years ago and \$60,000 of cash. What is Grizzly's net recognized gain on the liquidation?
+
+- \$0
+  > This treats the liquidation as tax-free to the corporation, as a partnership's would be. Grizzly recognizes gain and loss on each asset as if it sold it.
+- \$80,000
+  > This allows both losses. The \$50,000 loss on the land is disallowed, because Pat owns more than 50% and Grizzly acquired the land in a §351 exchange within 5 years.
+- [o] \$130,000
+  > The \$150,000 gain on the building less the \$20,000 loss on the equipment; the \$50,000 loss on the land distributed to Pat is disallowed.
+- \$150,000
+  > This disallows both losses, as in a §351 formation. In a liquidation, a loss is allowed unless a limit applies, and the equipment goes to Jordan, a 30% shareholder.
+
+Grizzly recognizes gain and loss as if it sold each asset at FMV: a \$150,000 gain on the building, a \$50,000 loss on the land, and a \$20,000 loss on the equipment. The land goes to Pat, who owns more than 50%, and Grizzly acquired it in a §351 transfer within the previous 5 years, so its loss is disallowed. Jordan owns only 30%, and the equipment was bought, so its loss is allowed. Grizzly's net gain is \$150,000 - \$20,000 = \$130,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Jordan and Riley each own half of a business with no liabilities. Its assets are \$300,000 of cash and two identical machines, each with an adjusted basis of \$60,000 and an FMV of \$150,000. In a complete liquidation, each owner receives \$150,000 of cash and one machine. Jordan's basis in his stock or partnership interest is \$120,000. What total gain does Jordan recognize if the business is an S corporation that has never been a C corporation, and if it is a partnership, respectively?
+
+- \$90,000; \$30,000
+  > This counts only Jordan's share of the corporation's gain on the machines. That gain raises his stock basis to \$210,000, and the \$300,000 he receives exceeds it by \$90,000 more.
+- \$180,000; \$0
+  > This assumes a partner never recognizes gain in a liquidation. A partner recognizes gain when the cash received exceeds outside basis, as Jordan's \$150,000 does.
+- [o] \$180,000; \$30,000
+  > The S corporation taxes all \$180,000 of Jordan's appreciation once, and the partnership taxes only the \$30,000 by which his cash exceeds his basis.
+- \$180,000; \$180,000
+  > This applies the S corporation result to the partnership. A partnership recognizes no gain on distributing property, and the partner's gain is limited to cash in excess of basis.
+
+As an S corporation, the business recognizes \$180,000 of gain on distributing the two machines, and Jordan's half, \$90,000, passes through as ordinary depreciation recapture and raises his stock basis to \$210,000. He receives \$300,000 of cash and property and recognizes a further \$90,000 of capital gain, \$180,000 in all. As a partnership, the business recognizes no gain. Jordan's \$150,000 of cash exceeds his \$120,000 outside basis by \$30,000, which he recognizes as gain, and his machine takes a zero basis, deferring the rest of the appreciation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners, which has no liabilities, distributes to Alex in complete liquidation of his interest \$30,000 of cash, inventory (inside basis \$20,000, FMV \$25,000), and land (inside basis \$40,000, FMV \$60,000), his proportionate share of each asset. Alex contributed only cash when he joined, and his outside basis is \$100,000. What is Alex's basis in the land?
+
+- [o] \$50,000
+  > The cash reduces Alex's basis to \$70,000, the inventory takes Kodiak's \$20,000 basis, and the land takes the \$50,000 that is left.
+- \$60,000
+  > This gives the land an FMV basis, the rule for a corporate liquidation. In a partnership liquidation, the land takes the partner's remaining outside basis.
+- \$70,000
+  > This gives the land all of the basis left after the cash, ignoring the inventory. The inventory takes Kodiak's \$20,000 basis first.
+- \$80,000
+  > This subtracts the inventory's basis but not the cash. Cash is applied against outside basis first.
+
+Kodiak recognizes no gain or loss, and Alex recognizes none either: his \$30,000 of cash is less than his \$100,000 basis, and he receives land, not only cash and inventory. The cash reduces his basis to \$70,000. Inventory takes the partnership's \$20,000 basis and no more, leaving \$50,000 for the land, \$10,000 more than Kodiak's inside basis. Had the distribution included no land, Alex would have recognized a \$50,000 capital loss.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Andean Partners decides to incorporate. It transfers all of its assets (FMV \$900,000, adjusted basis \$300,000) and its \$400,000 of liabilities, all incurred in its business, to newly formed Andean Inc. for all of the corporation's stock, then distributes the stock to its partners in liquidation. What amount of gain is recognized on the incorporation?
+
+- \$0
+  > This treats every partnership-to-corporation conversion as tax-free. Section 351 applies, but liabilities that exceed basis still produce gain under §357(c).
+- [o] \$100,000
+  > The \$400,000 of liabilities exceeds the \$300,000 basis of the assets by \$100,000, which is gain under §357(c).
+- \$400,000
+  > This treats the whole liability as boot, the §357(b) rule for a liability with no business purpose. These liabilities were incurred in the business.
+- \$600,000
+  > This treats the incorporation as a taxable sale, like the conversion of a C corporation into a partnership. A partnership's incorporation is a §351 exchange.
+
+The partnership is the transferor and owns all of Andean Inc.'s stock immediately afterward, so §351 applies. The corporation's assumption of business liabilities is not boot, but the \$400,000 of liabilities exceeds the \$300,000 basis of the assets, so \$100,000 of gain is recognized under §357(c). The gain passes through to the partners. Andean Inc. takes a \$400,000 basis in the assets, \$300,000 plus the gain, and the stock's basis is \$300,000 - \$400,000 + \$100,000 = \$0.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a calendar-year C corporation owned by two U.S. citizens, holds land worth far more than its basis. The owners want pass-through treatment for the business and plan to sell the land eventually. Which of the following plans avoids a corporate-level tax on the land's appreciation?
+
+- Convert the corporation into an LLC taxed as a partnership
+  > Converting a C corporation into a partnership is treated as a liquidation, which taxes the corporation on all of its appreciation.
+- Liquidate the corporation and form a new S corporation
+  > The liquidation taxes Grizzly on the land's appreciation as if it sold the land, and the shareholders are taxed again.
+- Elect S status and sell the land in its third S year
+  > A sale within the 5-year recognition period triggers the built-in gains tax on the appreciation that existed at conversion.
+- [o] Elect S status and sell the land after its fifth S year
+  > After the 5-year recognition period ends, a sale is free of the built-in gains tax, and the gain passes through to the owners once.
+
+An S election causes no immediate tax, and the built-in gains tax reaches appreciation that existed at conversion only if it is recognized within the 5-year recognition period that begins on the first day of the first S year. A sale after the fifth S year is taxed once, to the shareholders. Converting the corporation into an LLC, or liquidating it, is taxed as a liquidation, and a sale in the third S year falls inside the recognition period.
+
+</MultipleChoice>

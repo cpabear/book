@@ -31,6 +31,49 @@ ASC 505-10-50-2 requires disclosure of the changes in each separate component of
 
 </MultipleChoice>
 
+### Reconciling Shares Outstanding {/* #reconciling-shares-outstanding */}
+
+The disclosure covers shares as well as dollars, so the statement usually adds a column for the number of shares of each class beside its dollar column. The share columns follow their own rules. Shares **issued** rise with new issuances and stock dividends, change in proportion to a stock split, and fall when shares are retired. Shares **outstanding** are the shares issued less the shares held in treasury, so they also fall when treasury stock is bought and rise when it is reissued. Treasury shares receive no dividends, so a stock dividend is computed on the shares outstanding at the time, not on all shares issued.
+
+The share and dollar columns can move independently. A stock split changes the number of shares but no dollar amounts, while a purchase of treasury stock changes the treasury stock column and the shares outstanding but not the shares issued.
+
+Bear Co. begins the year with 50,000 shares issued and outstanding. It splits its stock two for one in March (100,000 shares), issues 10,000 shares for cash in June (110,000 shares), and buys 4,000 shares of treasury stock in October. At year-end, 110,000 shares are issued and 106,000 are outstanding, and the share column shows each change on the same row as its dollar amounts.
+
+<MultipleChoice>
+
+At January 1, Year 2, Kodiak Corp. had 80,000 shares of \$1 par common stock issued, of which 5,000 were held in treasury. During Year 2, Kodiak had the following transactions in its common stock:
+
+| Date | Transaction |
+|---|---|
+| March 1 | Issued 15,000 shares for cash at \$12 per share |
+| June 30 | Declared and distributed a 10% stock dividend, when the market price was \$15 per share |
+| September 1 | Bought 3,000 shares of treasury stock at \$14 per share |
+| November 1 | Reissued 2,000 treasury shares at \$16 per share |
+
+How many shares of common stock should Kodiak report as outstanding at December 31, Year 2?
+
+- 89,000 shares
+  > This leaves out the stock dividend. The 9,000 shares distributed on June 30 are outstanding, even though the dividend did not change total equity.
+- 96,000 shares
+  > This leaves out the reissuance. The 2,000 treasury shares reissued on November 1 are outstanding again.
+- [o] 98,000 shares
+  > The 75,000 shares outstanding at January 1, plus 15,000 issued, 9,000 from the stock dividend, and 2,000 reissued, less 3,000 bought back.
+- 98,500 shares
+  > This computes the stock dividend on the 95,000 shares issued, including the 5,000 held in treasury. Treasury shares receive no dividends, so the dividend is 10% of the 90,000 shares outstanding.
+
+| Common shares | Issued | In treasury | Outstanding |
+|---|---:|---:|---:|
+| January 1, Year 2 | 80,000 | 5,000 | 75,000 |
+| Issued for cash | 15,000 | | 15,000 |
+| 10% stock dividend (10% × 90,000) | 9,000 | | 9,000 |
+| Bought for treasury | | 3,000 | (3,000) |
+| Reissued from treasury | | (2,000) | 2,000 |
+| **December 31, Year 2** | **104,000** | **6,000** | **98,000** |
+
+Shares outstanding are the shares issued less the shares in treasury, 104,000 - 6,000 = 98,000. The stock dividend is computed on the 90,000 shares outstanding on June 30, after the March issuance, and the treasury shares held then receive none.
+
+</MultipleChoice>
+
 ## What Changes Each Column {/* #what-changes-each-column */}
 
 Most transactions affect one or two columns, and knowing which ones is most of the work:
@@ -67,6 +110,46 @@ A 5% stock dividend is a small stock dividend, recorded at fair value: 5,000 new
 
 </MultipleChoice>
 
+### Conversions and Retirements {/* #conversions-and-retirements */}
+
+Several transactions move amounts between columns without changing total equity, and one that looks similar does change it. Converting **preferred stock** into common stock moves the preferred stock's carrying amount, its par value plus any APIC from issuing it, into the common stock and APIC columns, so total equity is unchanged. **Retiring treasury stock** removes the shares' cost from the treasury stock column and takes the same amount out of common stock at par and out of APIC or retained earnings for the rest, so again the total does not move. Converting **bonds** into common stock is different, because a liability becomes equity. When bonds convert on their original terms, their carrying amount, including any unamortized discount or premium, is credited to common stock and APIC, no gain or loss is recognized, and total equity rises by that carrying amount. Neither conversion appears in the statement of cash flows; both are disclosed as noncash financing activities.
+
+Grizzly Inc. converts bonds with a face amount of \$200,000 and an unamortized discount of \$6,000 into 8,000 shares of \$1 par common stock. Its common stock column rises by \$8,000 and its APIC column by \$186,000, so total equity increases by \$194,000. If Grizzly instead converted preferred stock carried at \$194,000 into the same shares, the same \$194,000 would move into common stock and APIC, but the preferred stock column would fall by the same amount, leaving total equity unchanged.
+
+<MultipleChoice>
+
+During Year 2, Bear Co. converted bonds payable with a face amount of \$500,000 and an unamortized discount of \$20,000 into 20,000 shares of its \$1 par common stock, under the bonds' original conversion terms. The market price of the common stock was \$30 per share on the conversion date. Bear also converted 1,000 shares of its \$100 par preferred stock, originally issued at \$110 per share, into 5,000 shares of common stock. By what amount did the two conversions increase Bear's total stockholders' equity?
+
+- [o] \$480,000
+  > The bonds' \$480,000 carrying amount moves from liabilities into common stock and APIC. The preferred conversion only moves amounts between equity columns.
+- \$500,000
+  > This uses the bonds' face amount. The carrying amount, net of the \$20,000 unamortized discount, is what moves into equity.
+- \$590,000
+  > This also counts the preferred stock's \$110,000 carrying amount as an increase. The preferred stock column falls by as much as common stock and APIC rise, so that conversion leaves total equity unchanged.
+- \$600,000
+  > This measures the new shares at their \$30 market price. A conversion on the bonds' original terms is recorded at the bonds' carrying amount, with no gain or loss.
+
+The bond conversion credits common stock for \$20,000 (20,000 shares × \$1 par) and APIC for \$460,000, the rest of the bonds' \$480,000 carrying amount (\$500,000 - \$20,000), and removes the bonds from liabilities, so total equity rises by \$480,000. The preferred conversion debits preferred stock for \$100,000 and APIC from preferred stock for \$10,000, and credits common stock for \$5,000 and APIC for \$105,000, leaving the total unchanged.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At January 1, Year 2, Polar Co.'s treasury stock column showed a balance of (\$60,000) for 3,000 shares of its \$1 par common stock, which it had originally issued at \$12 per share and bought back at \$20 per share. Polar uses the cost method. During Year 2, Polar retired 2,000 of the treasury shares and later reissued 500 of the remaining treasury shares at \$25 per share. What balance should Polar report in the treasury stock column at December 31, Year 2?
+
+- (\$50,000)
+  > This leaves out the retirement. Retiring treasury shares removes their \$40,000 cost from the treasury stock column.
+- (\$48,000)
+  > This removes only the retired shares' \$2,000 par value from the treasury stock column. Under the cost method, treasury shares are carried at cost, so retiring them removes their full \$40,000 cost.
+- (\$20,000)
+  > This leaves out the reissuance. The 500 shares reissued are no longer in treasury, so their \$10,000 cost comes out of the column.
+- [o] (\$10,000)
+  > The 500 shares still in treasury, at their \$20 cost per share.
+
+Under the cost method, the treasury stock column carries shares at cost. Retiring 2,000 shares removes \$40,000 (2,000 × \$20), with offsetting reductions in common stock at par and in APIC or retained earnings, so total equity does not change. Reissuing 500 shares removes \$10,000 (500 × \$20), and the \$2,500 by which the \$12,500 of proceeds exceeds that cost goes to APIC. The 500 shares left in treasury cost \$10,000.
+
+</MultipleChoice>
+
 ---
 
 ## A Complete Statement {/* #a-complete-statement */}
@@ -88,6 +171,34 @@ Grizzly Inc. reports the following for the year:
 | **Dec. 31 balance** | **\$100,000** | **\$30,000** | **\$345,000** | **\$557,000** | **\$14,000** | **(\$40,000)** | **\$1,006,000** |
 
 Each column foots to the ending balance on the balance sheet, and the Total column must equal both the sum of the ending balances across the bottom row and the beginning total plus every row. Checking both directions is the fastest way to catch a posting error.
+
+<MultipleChoice>
+
+Kodiak Corp. reported total stockholders' equity of \$1,200,000 at January 1, Year 2. During Year 2, it reported the following:
+
+| Item | Amount |
+|---|---:|
+| Net income | \$250,000 |
+| Other comprehensive loss, net of tax | 15,000 |
+| Common stock issued for cash | 90,000 |
+| Cash dividends declared, of which \$20,000 was unpaid at December 31, Year 2 | 70,000 |
+| 10% stock dividend distributed, recorded at fair value | 60,000 |
+| Treasury stock purchased | 35,000 |
+
+What amount should Kodiak report as total stockholders' equity at December 31, Year 2?
+
+- \$1,360,000
+  > This subtracts the stock dividend. It moves \$60,000 from retained earnings to common stock and additional paid-in capital, so it changes two columns but not the total.
+- [o] \$1,420,000
+  > Beginning equity, plus net income and the stock issued, less the other comprehensive loss, the dividends declared, and the treasury stock purchased.
+- \$1,435,000
+  > This leaves out the other comprehensive loss. OCI flows into the AOCI column, which is part of total equity.
+- \$1,440,000
+  > This subtracts only the \$50,000 of dividends paid. Equity decreases when a dividend is declared; the unpaid \$20,000 is a liability, dividends payable.
+
+The Total column equals the beginning total plus every row: \$1,200,000 + \$250,000 - \$15,000 + \$90,000 - \$70,000 - \$35,000 = \$1,420,000. The stock dividend has its own row, but its entries in retained earnings and contributed capital offset, so it adds nothing to the total. Footing each column to the balance sheet and cross-footing the bottom row to this total is the check on the work.
+
+</MultipleChoice>
 
 ### The Retained Earnings Column {/* #the-retained-earnings-column */}
 
@@ -133,6 +244,46 @@ Panda Industries reported retained earnings of \$900,000 at December 31, Year 1.
 | **Ending retained earnings** | **\$1,030,000** |
 
 The stock split changes only the par value and the number of shares, so it has no effect on retained earnings.
+
+</MultipleChoice>
+
+#### Opening Balance Adjustments in Comparative Statements {/* #opening-balance-adjustments-in-comparative-statements */}
+
+Only two kinds of change adjust an opening balance of retained earnings: correcting an error in statements already issued (a prior period adjustment) and changing to a new accounting principle, which is generally applied retrospectively. A change in accounting estimate, such as a new useful life or a revised warranty rate, never adjusts an opening balance; it is accounted for prospectively, in the net income of the current and future periods. A change in depreciation method is treated the same way, as a change in estimate effected by a change in principle.
+
+When the statements are comparative, the adjustment is made to the opening balance of the **earliest period presented**, for the effect on all the periods before it. The effect on each period presented is corrected within that period, by restating its net income, so no second adjustment appears at the start of the later year. Suppose Kodiak Corp. presents Year 2 and Year 3 statements and discovers in Year 3 that it understated depreciation by \$40,000 in Year 1 and by \$20,000 in Year 2; its tax rate is 25%. Its retained earnings column shows a \$30,000 reduction (\$40,000 × 75%) of the January 1, Year 2, balance, and Year 2 net income is restated down by \$15,000. The January 1, Year 3, balance is simply the restated December 31, Year 2, balance. Had Kodiak presented Year 3 alone, its opening adjustment would have been \$45,000, the cumulative effect of both years.
+
+<MultipleChoice>
+
+Grizzly Inc. presents comparative financial statements for Year 2 and Year 3. In Year 3, it discovered that it had understated depreciation expense by \$80,000 in Year 1 and by \$40,000 in Year 2, both material errors. Also in Year 3, Grizzly shortened the estimated useful life of a machine, which increased Year 3 depreciation by \$16,000. Its income tax rate is 25%. By what amount should Grizzly reduce the January 1, Year 2, balance in the retained earnings column of its comparative statement of changes in stockholders' equity?
+
+- [o] \$60,000
+  > The Year 1 error, net of tax: \$80,000 × 75%. It is the only effect that falls before the earliest period presented.
+- \$72,000
+  > This also includes the change in useful life, net of tax. A change in estimate is accounted for prospectively, in Year 3 net income, and never adjusts an opening balance.
+- \$80,000
+  > This uses the Year 1 error before tax. The understated depreciation also overstated income tax expense, so the correction is net of the \$20,000 tax effect.
+- \$90,000
+  > This also includes the Year 2 error. Year 2 is presented, so its \$30,000 after-tax effect is corrected by restating Year 2 net income, not by adjusting the opening balance.
+
+In comparative statements, the cumulative effect of an error on the periods before those presented adjusts the opening balance of the earliest period presented, net of tax: \$80,000 × (1 - 25%) = \$60,000 at January 1, Year 2. Year 2 net income is restated down by \$30,000 (\$40,000 × 75%), so the January 1, Year 3, balance reflects both corrections, \$90,000 in all. The \$16,000 from the shorter useful life is simply more depreciation in Year 3.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 3, Bear Co. made each of the following changes, all of them material. Which of them should Bear report as an adjustment to the opening balance of retained earnings in its statement of changes in stockholders' equity?
+
+- A change in the estimated useful lives of its equipment
+  > A change in estimate is accounted for prospectively, in current and future net income, never as an adjustment to an opening balance.
+- [o] A change from weighted-average cost to FIFO for inventory
+  > A change in inventory cost flow method is a change in accounting principle, applied retrospectively, so its cumulative effect on earlier periods adjusts the opening balance of the earliest period presented.
+- A change from straight-line to declining-balance depreciation
+  > A change in depreciation method is a change in estimate effected by a change in principle, so it is applied prospectively.
+- A lawsuit settled for more than the amount accrued last year
+  > A settlement that differs from an earlier good-faith accrual reflects new information, a change in estimate, so the difference goes in current-year net income.
+
+Only error corrections and changes in accounting principle reach back to opening retained earnings. Changing from weighted-average cost to FIFO is a change in principle, applied retrospectively: the prior years presented are restated, and the cumulative effect on the years before them adjusts the opening balance of the earliest period presented. The other three changes are changes in estimate, or a change in method treated as one, so they affect current and future net income only.
 
 </MultipleChoice>
 
@@ -257,3 +408,123 @@ Cub Entertainment provides the following information for the year ended December
 The 5,000 new shares bring in \$110,000 (5,000 × \$22): \$5,000 to common stock at \$1 par and \$105,000 to APIC. The treasury stock purchase costs \$19,000 (1,000 × \$19).
 
 </details>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+At January 1, Year 2, Panda Industries had 105,000 shares of \$1 par common stock issued, of which 5,000 were held in treasury at a cost of \$12 per share, and additional paid-in capital (APIC) of \$300,000. Panda uses the cost method for treasury stock. During Year 2, it had the following transactions:
+
+| Date | Transaction |
+|---|---|
+| March 1 | Issued 10,000 shares for cash at \$15 per share |
+| July 1 | Declared and distributed a 30% stock dividend, when the market price was \$20 per share |
+| October 1 | Reissued 2,000 treasury shares at \$18 per share |
+
+What amount should Panda report as APIC in its December 31, Year 2, balance sheet?
+
+- [o] \$452,000
+  > Beginning APIC of \$300,000, plus \$140,000 from the issuance and \$12,000 from the treasury reissuance. The large stock dividend adds nothing to APIC.
+- \$462,000
+  > This credits all \$150,000 of the issuance proceeds to APIC. The \$10,000 par value of the new shares goes to the common stock column; only the excess goes to APIC.
+- \$476,000
+  > This credits all \$36,000 of the reissuance proceeds to APIC. The \$24,000 cost of the shares comes out of the treasury stock column; only the \$12,000 excess over cost goes to APIC.
+- \$1,079,000
+  > This records the 30% stock dividend at the market price, as if it were a small stock dividend. A large stock dividend is recorded at par, so the 33,000 new shares add \$33,000 to common stock and nothing to APIC.
+
+The issuance adds 10,000 × (\$15 - \$1) = \$140,000 to APIC. The stock dividend is 30% of the 110,000 shares outstanding on July 1, or 33,000 shares; as a large stock dividend it moves \$33,000 (33,000 × \$1 par) from retained earnings to common stock. The reissuance adds 2,000 × (\$18 - \$12) = \$12,000 to APIC. APIC is \$300,000 + \$140,000 + \$12,000 = \$452,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s assistant controller prepared the following draft of the retained earnings column of its Year 2 statement of changes in stockholders' equity. During Year 2, Kodiak split its common stock two for one, which doubled its 25,000 shares to 50,000 and reduced the par value from \$2 to \$1 per share. Of the dividends declared, \$12,000 remained unpaid at December 31, Year 2.
+
+| Retained earnings | Amount |
+|---|---:|
+| January 1, Year 2 | \$400,000 |
+| Net income | 150,000 |
+| Excess of proceeds over cost of treasury stock reissued | 20,000 |
+| Cash dividends declared | (30,000) |
+| Two-for-one stock split | (50,000) |
+| December 31, Year 2 | \$490,000 |
+
+The net income and dividend amounts are correct. What amount should Kodiak report as retained earnings in its December 31, Year 2, balance sheet?
+
+- \$470,000
+  > This removes the treasury stock excess but keeps the \$50,000 charge for the split. A stock split changes only the par value and the number of shares, so nothing moves out of retained earnings.
+- \$490,000
+  > This accepts the draft, which has two errors: the excess on the treasury reissuance belongs in APIC, and the stock split needs no entry in retained earnings.
+- [o] \$520,000
+  > The \$400,000 beginning balance, plus \$150,000 of net income, less \$30,000 of dividends declared.
+- \$540,000
+  > This removes the split's charge but keeps the treasury stock excess. Proceeds above the cost of reissued treasury shares are credited to APIC, never to retained earnings.
+
+Two rows of the draft do not belong in retained earnings. The \$20,000 by which the reissue proceeds exceeded the treasury shares' cost is paid-in capital, so it goes in the APIC column. The split doubled the shares while halving par, so common stock stays at \$50,000 (50,000 × \$1) and no amount is transferred. Corrected, retained earnings is \$400,000 + \$150,000 - \$30,000 = \$520,000. The \$12,000 of unpaid dividends changes nothing, because retained earnings is reduced when a dividend is declared.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a U.S. company, owns a subsidiary in Germany whose functional currency is the euro, buys inventory from suppliers that bill it in euros, and holds investments in securities. Which of the following Year 2 items should Bear report in the AOCI column of its consolidated statement of changes in stockholders' equity?
+
+- A gain on a supplier payable denominated in euros
+  > A foreign currency transaction gain on a payable is recognized in net income, so it reaches equity through the retained earnings column.
+- An unrealized gain on equity securities
+  > Unrealized gains on equity securities are recognized in net income, not in OCI.
+- An unrealized gain on trading debt securities
+  > Trading securities are measured at fair value through net income, so their unrealized gains never pass through OCI.
+- [o] A gain on translating the German subsidiary
+  > Translating a foreign subsidiary's statements from its functional currency into the reporting currency produces a translation adjustment, which is OCI and accumulates in AOCI.
+
+The AOCI column collects only items of other comprehensive income, such as unrealized gains and losses on available-for-sale debt securities, translation adjustments, and pension adjustments. A translation gain arises from consolidating a subsidiary whose functional currency is the euro, so it is OCI. A transaction gain on a euro payable, and unrealized gains on equity securities and trading debt securities, are all recognized in net income and reach equity through retained earnings.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. owns 75% of Cub Entertainment. There are no fair value adjustments to amortize and no intercompany transactions other than dividends. Grizzly's consolidated net income for Year 2 was \$600,000, which includes all of Cub's \$160,000 net income. During Year 2, Grizzly declared dividends of \$100,000 on its own common stock, and Cub paid dividends of \$40,000. At January 1, Year 2, consolidated retained earnings were \$1,000,000 and the noncontrolling interest was \$180,000. What amount should Grizzly report as retained earnings in its December 31, Year 2, consolidated balance sheet?
+
+- \$1,340,000
+  > This adds only Grizzly's own \$440,000 of net income and leaves out its 75% share of Cub's. Consolidated retained earnings include the parent's share of the subsidiary's earnings.
+- \$1,430,000
+  > This also subtracts Grizzly's \$30,000 share of Cub's dividends. Those dividends are paid to Grizzly itself and are eliminated in consolidation; only the parent's own dividends reduce consolidated retained earnings.
+- [o] \$1,460,000
+  > Beginning retained earnings, plus the \$560,000 of net income attributable to Grizzly, less Grizzly's \$100,000 of dividends.
+- \$1,500,000
+  > This adds all \$600,000 of consolidated net income. The \$40,000 attributable to the noncontrolling interest (25% × \$160,000) goes to the NCI column, not to retained earnings.
+
+In consolidated statements, the retained earnings column receives only the net income attributable to the parent: \$600,000 - (25% × \$160,000) = \$560,000. The parent's own dividends reduce it, but the subsidiary's do not: the 75% paid to Grizzly is eliminated, and the 25% paid to the noncontrolling shareholders reduces NCI. Retained earnings is \$1,000,000 + \$560,000 - \$100,000 = \$1,460,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sloth Security's Year 2 statement of changes in stockholders' equity includes the following rows:
+
+| Item | Amount |
+|---|---:|
+| Net income | \$180,000 |
+| Common stock issued for cash | 80,000 |
+| Common stock issued in exchange for land | 60,000 |
+| Cash dividends declared | (50,000) |
+| Treasury stock purchased for cash | (25,000) |
+
+Dividends payable increased from \$10,000 at January 1, Year 2, to \$22,000 at December 31, Year 2. Sloth had no debt transactions during Year 2. What amount should Sloth report as net cash provided by financing activities in its Year 2 statement of cash flows?
+
+- \$5,000
+  > This subtracts the \$50,000 of dividends declared. Only the \$38,000 paid is a cash outflow; the \$12,000 increase in dividends payable was declared but not yet paid.
+- [o] \$17,000
+  > Stock issued for cash of \$80,000, less \$38,000 of dividends paid and the \$25,000 treasury stock purchase.
+- \$42,000
+  > This leaves out the treasury stock purchase. Buying back shares is a cash payment to owners, a financing outflow.
+- \$77,000
+  > This adds the \$60,000 of stock issued for land. No cash changed hands, so the exchange is disclosed as a noncash investing and financing activity rather than reported as a cash flow.
+
+Dividends paid are the \$50,000 declared less the \$12,000 increase in dividends payable, or \$38,000. Net cash provided by financing activities is \$80,000 - \$38,000 - \$25,000 = \$17,000. Net income belongs in operating activities, and the land acquired for stock appears in the equity statement but not among the cash flows.
+
+</MultipleChoice>

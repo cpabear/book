@@ -22,6 +22,35 @@ PP&E is recorded at the **total cost to acquire the asset and prepare it for its
 | Asset retirement obligations (AROs) | Present value (PV) of legally required future removal or restoration costs (debit the asset, credit a liability) |
 | Interest during construction | Capitalized for qualifying assets (see below) |
 
+<MultipleChoice>
+
+On March 1, Year 2, Polar Co. bought a machine for its factory. The following costs relate to the machine:
+
+| Item | Amount |
+|---|---:|
+| Invoice price | \$200,000 |
+| Cash discount taken for paying within the discount period | 4,000 |
+| Freight to the factory | 6,000 |
+| Installation | 9,000 |
+| Test runs before the machine went into production | 3,000 |
+| Repair of damage when Polar's workers dropped the machine during installation | 5,000 |
+| One-year maintenance contract starting March 1, Year 2 | 2,400 |
+
+What amount should Polar record as the cost of the machine?
+
+- [o] \$214,000
+  > The invoice price net of the cash discount, plus freight, installation, and testing: \$196,000 + \$6,000 + \$9,000 + \$3,000.
+- \$216,400
+  > This adds the maintenance contract. It pays for service over the next year, so it is a prepaid expense recognized over that year, not a cost of getting the machine ready for use.
+- \$218,000
+  > This uses the invoice price without the cash discount. The purchase price is the invoice amount less trade and cash discounts.
+- \$219,000
+  > This adds the repair. Damage caused by careless installation was not necessary to get the machine ready, so the repair is expensed.
+
+The machine is recorded at every cost necessary to acquire it and prepare it for its intended use: (\$200,000 - \$4,000) + \$6,000 + \$9,000 + \$3,000 = \$214,000. The \$5,000 repair of installation damage is expensed, and the \$2,400 maintenance contract is a prepaid expense.
+
+</MultipleChoice>
+
 ### Land and Land Improvements {/* #land-and-land-improvements */}
 
 Land is recorded at all costs to acquire it and prepare it for use: the purchase price, closing costs (title search, legal fees, recording fees), any liens or back taxes the buyer assumes, permanent improvements such as grading and draining, and the cost of demolishing old structures, net of any salvage proceeds.
@@ -119,6 +148,31 @@ Dr. Building[a]                   500,000
 
 The rule comes from Accounting Standards Codification (ASC) 958-605, which covers contributions received by business entities as well as by not-for-profit entities. Grants from governments to business entities will get their own model under ASU 2025-10 (Topic 832), which is not eligible for testing until January 1, 2029.
 
+<MultipleChoice>
+
+On March 1, Year 2, a private foundation gave Grizzly Inc. an office building, with no conditions attached, and Grizzly began using it in its operations. On that date, the building had a carrying amount of \$300,000 on the foundation's books, an assessed value for property taxes of \$420,000, and a fair value of \$500,000. How should Grizzly measure the building when it receives it, and how should it report the donation, respectively?
+
+- Foundation's carrying amount; contribution revenue
+  > This carries over the donor's book value. A donated asset is recorded at its fair value on the date of donation; what the foundation paid for it does not measure what Grizzly received.
+- Fair value; additional paid-in capital
+  > This treats the donation as an investment by owners. The foundation is not an owner of Grizzly, and a business reports a contribution it receives in income, as contribution revenue or a gain.
+- [o] Fair value; contribution revenue
+  > A business that receives a donated asset records it at its fair value on the date of donation and recognizes the same amount as contribution revenue (or a gain).
+- No amount; disclosure in the notes only
+  > This applies historical cost literally because Grizzly paid nothing. The building is a resource Grizzly controls and uses, so it is recognized at fair value.
+
+Under ASC 958-605, which covers contributions received by business entities as well as by not-for-profit entities, Grizzly records the building at its \$500,000 fair value and recognizes \$500,000 of contribution revenue:
+
+```journal
+Mar 1, Year 2
+Dr. Building[a] 500,000
+    Cr. Contribution revenue[r] 500,000
+```
+
+The foundation's \$300,000 carrying amount and the \$420,000 assessed value are not used.
+
+</MultipleChoice>
+
 ### Constructed Assets and Capitalized Interest {/* #constructed-assets-and-capitalized-interest */}
 
 When a company builds an asset for its own use, or builds a discrete project for sale or lease (such as a ship or a real estate development), the interest it incurs during construction is part of the asset's cost. Such an asset is a **qualifying asset**. Interest is not capitalized on inventory that is routinely produced in large quantities, or on assets that are already in use or ready for use.
@@ -166,6 +220,100 @@ On January 1, Year 2, Grizzly Inc. began building a plant for its own use and co
   > This uses total expenditures of \$1,980,000 instead of weighted-average accumulated expenditures. Each expenditure accrues avoidable interest only for the part of the year it was outstanding.
 
 Weighted-average accumulated expenditures are \$600,000 + (\$900,000 × 8/12) + (\$480,000 × 4/12) = \$600,000 + \$600,000 + \$160,000 = \$1,360,000. The weighted-average rate on other debt is (\$140,000 + \$100,000) ÷ \$3,000,000 = 8%. Avoidable interest is (\$500,000 × 9%) + (\$860,000 × 8%) = \$45,000 + \$68,800 = \$113,800, well below actual interest of \$285,000, so all of it is capitalized.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. had general borrowings outstanding throughout Year 2, and it incurred costs during Year 2 on each of the following assets. Which of them is a qualifying asset on which Bear should capitalize interest?
+
+- Tractors that Bear manufactures routinely, in large quantities, for sale
+  > Inventory that is routinely produced in large quantities, or on a repetitive basis, is not a qualifying asset. Interest during its production is expensed.
+- A machine that Bear bought ready for use and placed in service in March
+  > An asset that is ready for its intended use when it is acquired needs no construction period, so there is no avoidable interest to capitalize.
+- A warehouse that Bear finished building in Year 1 and used all of Year 2
+  > Interest is capitalized only while an asset is being built. Once it is in use, interest on borrowings is expensed.
+- [o] A cargo ship that Bear is building as a discrete project, to sell
+  > A discrete project built for sale or lease, such as a ship or a real estate development, is a qualifying asset, just as an asset built for Bear's own use is.
+
+Interest is capitalized on qualifying assets: assets a company builds for its own use and discrete projects it builds for sale or lease, such as ships and real estate developments. It is not capitalized on inventory routinely produced in large quantities or on assets that are already in use or ready for use. Only the cargo ship is under construction as a discrete project during Year 2, so Bear capitalizes avoidable interest on its weighted-average accumulated expenditures.
+
+</MultipleChoice>
+
+#### When Capitalization Begins and Ends {/* #when-capitalization-begins-and-ends */}
+
+Interest is capitalized only during the **capitalization period**. It begins when three conditions are all present: expenditures for the asset have been made, activities to get the asset ready for its intended use are in progress, and interest cost is being incurred. It ends when the asset is **substantially complete and ready for its intended use**, even if the company starts using it later. If the company deliberately suspends substantially all work, capitalization stops until work resumes. Brief interruptions, interruptions imposed by outside parties, and delays that are part of the construction process do not stop it.
+
+Two more limits catch candidates. First, a company often invests the unspent proceeds of a construction loan until it needs the cash. Under U.S. GAAP, the interest it earns is generally **not** subtracted from the interest capitalized; it is reported as investment income. If Grizzly's avoidable interest is \$110,000 and it earns \$30,000 on unspent loan proceeds, it capitalizes \$110,000, not \$80,000. Second, land qualifies only while it is being developed. When land is being prepared for a building, the interest on the land expenditures becomes part of the cost of the building, the asset the development produces, not of the land.
+
+<MultipleChoice>
+
+On January 1, Year 2, Polar Co. borrowed \$3,000,000 at 8% specifically to build an office building for its own use, and construction began that day. Until it needed the cash, Polar invested the unspent loan proceeds and earned \$45,000 of interest on them during Year 2. The building was completed on December 31, Year 2, and weighted-average accumulated expenditures for Year 2 were \$1,500,000. Polar had no other debt. What amount of interest should Polar capitalize for Year 2?
+
+- \$75,000
+  > This subtracts the \$45,000 earned on the unspent proceeds. Under U.S. GAAP, interest earned is generally not offset against the interest capitalized; it is investment income.
+- [o] \$120,000
+  > Avoidable interest is the 8% rate on the \$1,500,000 of weighted-average accumulated expenditures, and it is below the \$240,000 of interest actually incurred.
+- \$195,000
+  > This capitalizes all the interest on the construction loan, net of what the unspent proceeds earned. Interest is capitalized only on weighted-average accumulated expenditures, and investment income is not offset.
+- \$240,000
+  > This capitalizes all the interest on the construction loan. Only avoidable interest, the rate times weighted-average accumulated expenditures, is capitalized; the rest is expensed.
+
+Avoidable interest is \$1,500,000 × 8% = \$120,000. It is less than the \$240,000 of interest incurred (\$3,000,000 × 8%), so all of it is capitalized, and the other \$120,000 is interest expense. The \$45,000 earned by investing the unspent proceeds is reported as investment income and does not reduce the amount capitalized.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 2, Bear Co. borrowed \$1,200,000 at 10% to build a warehouse for its own use and paid the full \$1,200,000 to its builder that day, when construction began. Work stopped for two weeks in July while a supplier's drivers were on strike. The warehouse was substantially complete and ready for use on September 30, Year 2, but Bear did not move in until December 1, Year 2. The loan was Bear's only debt. What amount should Bear report as interest expense for Year 2?
+
+- \$0
+  > This capitalizes all the interest because the loan financed the warehouse. Capitalization ends when the asset is substantially complete and ready for use, so interest after September 30 is expensed.
+- \$10,000
+  > This capitalizes interest until Bear moved in on December 1. The capitalization period ends when the warehouse is ready for its intended use, whenever the company starts using it.
+- [o] \$30,000
+  > Interest for October through December, after the warehouse was ready for use: \$1,200,000 × 10% × 3/12. Interest for the first nine months is capitalized.
+- \$35,000
+  > This also expenses two weeks of interest for the strike. An interruption imposed by outside parties does not stop capitalization.
+
+Interest is capitalized from January 1, when expenditures, construction, and borrowing had all begun, until September 30, when the warehouse was ready for use. Avoidable interest for that period is \$1,200,000 × 10% × 9/12 = \$90,000, which is capitalized. Total interest for the year is \$120,000, so \$30,000 is interest expense. The strike, an externally imposed interruption, does not stop capitalization, and the later move-in date does not extend it.
+
+</MultipleChoice>
+
+### Assets Bought on Deferred Payment Terms {/* #assets-bought-on-deferred-payment-terms */}
+
+A seller who lets the buyer pay over several years without interest is not giving the money away: the stated price includes interest. When a company buys PP&E with a note that carries no interest, or a rate well below the market rate, the asset is recorded at the **present value** of the payments, not their total, using the market rate for a similar loan. The difference is a discount on the note, recognized as interest expense over the note's term by the effective interest method. If the asset's cash price, or the note's market value, is more clearly determinable, that amount is used instead.
+
+Bear Co. buys equipment on January 1, paying \$20,000 down and signing a noninterest-bearing note for \$100,000 due in two years. The market rate for a similar loan to Bear is 8%, and the present value of \$1 for two periods at 8% is 0.857339:
+
+$$
+\text{Cost} = \$20{,}000 + (\$100{,}000 \times 0.857339) = \$20{,}000 + \$85{,}734 = \$105{,}734
+$$
+
+```journal
+Jan 1
+Dr. Equipment[a]                     105,734
+Dr. Discount on notes payable[cl]     14,266
+    Cr. Cash[a]                           20,000
+    Cr. Notes payable[l]                 100,000
+```
+
+Bear depreciates the \$105,734 cost, and the \$14,266 discount becomes interest expense over the two years, \$6,859 of it in the first year (8% × \$85,734).
+
+<MultipleChoice>
+
+On January 1, Year 2, Grizzly Inc. bought a machine from Kodiak Corp., which had built it at a cost of \$120,000. Grizzly paid \$50,000 in cash and signed a noninterest-bearing note requiring three payments of \$50,000 each, due every December 31, starting December 31, Year 2. The machine has no established cash price, and the market rate for a similar loan to Grizzly is 10%. Present value factors at 10% for three periods are 2.486852 for an ordinary annuity and 2.735537 for an annuity due. What amount should Grizzly record as the cost of the machine?
+
+- \$124,343
+  > This is the present value of the note alone. The \$50,000 paid in cash on January 1 is also part of the cost.
+- [o] \$174,343
+  > The \$50,000 down payment plus the present value of three year-end payments of \$50,000 at 10%: \$50,000 × 2.486852 = \$124,343.
+- \$186,777
+  > This uses the annuity due factor, as if the first note payment were due on January 1. The payments fall at each year-end, so they form an ordinary annuity.
+- \$200,000
+  > This adds up the payments without discounting them. Part of the \$150,000 due on the note is interest, which is expensed over the note's term.
+
+A machine bought with a noninterest-bearing note is recorded at the present value of the payments when no cash price is available: \$50,000 + (\$50,000 × 2.486852) = \$50,000 + \$124,343 = \$174,343. The \$25,657 discount on the note (\$150,000 - \$124,343) becomes interest expense over the three years. Kodiak's \$120,000 cost to build the machine does not measure what Grizzly paid.
 
 </MultipleChoice>
 
@@ -249,6 +397,23 @@ $$
 \text{Depreciation} = \frac{\text{Cost} - \text{Salvage value}}{\text{Total estimated units}} \times \text{Units produced}
 $$
 
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. bought equipment for \$130,000. The equipment has an estimated useful life of six years and a salvage value of \$4,000, and Bear uses the sum-of-the-years'-digits method. At December 31, Year 3, the equipment's fair value was \$70,000. What amount should Bear report as depreciation expense for Year 3?
+
+- \$18,000
+  > This uses the year's number, 3, as the numerator, counting the digits up instead of down. The numerator is the remaining life at the start of the year, so Year 3 uses 4/21.
+- [o] \$24,000
+  > The depreciable base of \$126,000 times 4/21, because four years of the six-year life remain at the start of Year 3.
+- \$24,762
+  > This applies the 4/21 fraction to the \$130,000 cost. Sum-of-the-years'-digits depreciation is based on cost less salvage value.
+- \$36,000
+  > This is Year 1 depreciation, 6/21 of the depreciable base. The fraction falls each year as the remaining life shrinks.
+
+The sum of the digits for a six-year life is 21 (6 × 7 ÷ 2), and the depreciable base is \$130,000 - \$4,000 = \$126,000. Depreciation is \$36,000 in Year 1 (6/21), \$30,000 in Year 2 (5/21), and \$24,000 in Year 3 (4/21), so book value at December 31, Year 3, is \$130,000 - \$90,000 = \$40,000. The \$70,000 fair value is not used, because depreciation allocates cost rather than tracking market value.
+
+</MultipleChoice>
+
 ### Comparing the Methods {/* #comparing-the-methods */}
 
 Panda Industries purchases equipment for \$100,000 with a \$10,000 salvage value and a five-year useful life:
@@ -294,6 +459,30 @@ $$
 $$
 
 Under composite depreciation, **no gain or loss** is recognized when an individual asset is retired. The asset's cost is removed, the proceeds are recorded, and the difference goes to accumulated depreciation.
+
+<MultipleChoice>
+
+Kodiak Corp. depreciates its fleet of delivery trucks by the composite method at 18% of cost a year. On January 1, Year 3, it retired a truck that it had bought on January 1, Year 1, for \$40,000, and sold the truck for \$12,000. On its own, the truck had an estimated useful life of four years and a salvage value of \$4,000. What amount, if any, should Kodiak report as a loss on the retirement?
+
+- [o] \$0
+  > Under composite depreciation, no gain or loss is recognized when an individual asset is retired. The difference between the truck's cost and the proceeds goes to accumulated depreciation.
+- \$10,000
+  > This computes the truck's own book value from its four-year life and salvage value (\$40,000 - \$18,000 = \$22,000). The group is depreciated as a whole, so no book value is tracked for one truck.
+- \$13,600
+  > This applies the composite rate to the truck alone for two years, giving a book value of \$25,600. Composite depreciation does not track individual book values, so no loss is measured.
+- \$28,000
+  > This is cost less proceeds, with no allowance for depreciation. Under the composite method, that \$28,000 is debited to accumulated depreciation, not to a loss.
+
+Under composite (group) depreciation, the group shares one accumulated depreciation account, so no gain or loss is recognized when an individual asset is retired. Kodiak removes the truck's cost, records the cash, and debits the difference to accumulated depreciation:
+
+```journal
+Jan 1, Year 3
+Dr. Cash[a] 12,000
+Dr. Accumulated depreciation[ca] 28,000
+    Cr. Trucks[a] 40,000
+```
+
+</MultipleChoice>
 
 ## Depletion of Natural Resources {/* #depletion-of-natural-resources */}
 
@@ -383,6 +572,50 @@ The machine's carrying amount is \$500,000 (\$800,000 - \$300,000). It fails the
 
 </MultipleChoice>
 
+### Allocating an Impairment Loss to an Asset Group {/* #allocating-an-impairment-loss-to-an-asset-group */}
+
+When the test is applied to an asset group, the loss is measured for the group as a whole: the group's carrying amount minus the group's fair value. The loss then has to be spread over the assets in the group, and ASC 360 sets three rules:
+
+1. Only the group's **long-lived assets** absorb the loss. Current assets in the group, such as receivables and inventory, are measured under their own standards before the test and are not written down by it.
+2. The loss is allocated to the long-lived assets **pro rata**, using their **relative carrying amounts**.
+3. No asset is written down **below its own fair value** when that fair value can be determined without undue cost and effort. The part of the loss that asset cannot absorb is reallocated to the group's other long-lived assets.
+
+Panda Industries tests a production line as an asset group. Its carrying amount is \$1,000,000: inventory of \$100,000, Machine A of \$600,000, and Machine B of \$300,000. The group fails the recoverability test, and its fair value is \$820,000, so the loss is \$180,000. The inventory takes none of it. The machines share it in proportion to their \$900,000 of carrying amounts: \$120,000 to Machine A (600/900) and \$60,000 to Machine B (300/900). If Machine B's fair value were known to be \$270,000, it could absorb only \$30,000, and the other \$30,000 would go to Machine A, for a total of \$150,000.
+
+<MultipleChoice>
+
+Kodiak Corp. tests one of its plants for impairment as an asset group at December 31, Year 2. The carrying amounts of the group's assets are accounts receivable, \$50,000; inventory, \$150,000; equipment, \$600,000; and building, \$1,200,000. The receivables and inventory are already measured under their own standards. The group's expected undiscounted future cash flows are \$1,700,000, and its fair value is \$1,550,000. The fair values of the equipment and the building cannot be determined without undue cost and effort. What amount of the impairment loss should Kodiak allocate to the equipment?
+
+- \$100,000
+  > This allocates the \$300,000 shortfall of undiscounted cash flows below the carrying amount. That shortfall only shows that the group is impaired; the loss is measured with fair value.
+- \$135,000
+  > This spreads the loss over all \$2,000,000 of the group's assets, including the receivables and inventory. Only the long-lived assets absorb an impairment loss.
+- [o] \$150,000
+  > The \$450,000 loss is allocated to the long-lived assets by their carrying amounts, and the equipment's \$600,000 is one-third of their \$1,800,000.
+- \$225,000
+  > This splits the loss equally between the equipment and the building. The loss is allocated in proportion to the long-lived assets' carrying amounts.
+
+The group's \$2,000,000 carrying amount is not recoverable from \$1,700,000 of undiscounted cash flows, so the loss is the carrying amount minus fair value: \$2,000,000 - \$1,550,000 = \$450,000. It is allocated only to the equipment and the building, whose carrying amounts total \$1,800,000: \$450,000 × 600/1,800 = \$150,000 to the equipment and \$300,000 to the building.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear Co. tests an asset group made up of a building with a carrying amount of \$800,000 and equipment with a carrying amount of \$400,000. The group's expected undiscounted future cash flows are \$1,000,000, and its fair value is \$900,000. An appraisal readily shows that the equipment's fair value is \$350,000; the building's fair value cannot be determined without undue cost and effort. What amount of the impairment loss should Bear allocate to the building?
+
+- \$150,000
+  > This splits the loss equally between the two assets. The loss is allocated in proportion to the assets' carrying amounts, subject to the fair value limit.
+- \$200,000
+  > This is the building's pro rata share, two-thirds of the loss. It ignores the limit that keeps the equipment from going below its \$350,000 fair value, so \$50,000 more is reallocated to the building.
+- [o] \$250,000
+  > The equipment can absorb only \$50,000 before reaching its \$350,000 fair value, so the rest of the \$300,000 loss goes to the building.
+- \$300,000
+  > This gives the building the whole loss, as if equipment with a known fair value took no share. The equipment's carrying amount exceeds its fair value by \$50,000, so it absorbs that much.
+
+The group fails the recoverability test (\$1,000,000 is less than \$1,200,000), and the loss is \$1,200,000 - \$900,000 = \$300,000. Allocated by carrying amounts, the building would take \$200,000 and the equipment \$100,000. But the equipment cannot go below its \$350,000 fair value, so it absorbs only \$50,000, and the other \$50,000 is reallocated to the building, for \$250,000. The building is carried at \$550,000 and the equipment at \$350,000.
+
+</MultipleChoice>
+
 ## Assets Held for Sale {/* #assets-held-for-sale */}
 
 An asset (or group of assets) that a company plans to sell is classified as **held for sale** when **all** of the following criteria are met:
@@ -438,6 +671,51 @@ On September 30, after nine months of depreciation (\$30,000), the carrying amou
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On November 15, Year 2, Polar Co.'s board, which has the authority to approve the action, committed to a plan to sell Polar's headquarters building, and a broker began looking for a buyer. Which of the following facts, if true at December 31, Year 2, would prevent Polar from classifying the building as held for sale?
+
+- Polar has listed the building at a price close to its fair value
+  > Marketing the asset at a price that is reasonable compared with its current fair value is one of the criteria, so this supports classification as held for sale.
+- Polar expects to complete the sale within about nine months
+  > The sale must be probable and expected to be completed within one year. Nine months meets that criterion.
+- Polar will need a few weeks after a sale to move its staff out
+  > The time needed to vacate a building after a sale is usual and customary, so the building is still available for immediate sale in its present condition.
+- [o] Polar will not vacate until its new headquarters is built
+  > Polar is imposing a delay of its own, so the building is not available for immediate sale in its present condition. It stays held for use, and Polar keeps depreciating it.
+
+All six criteria must be met for an asset to be classified as held for sale. One is that the asset is available for immediate sale in its present condition, subject only to terms that are usual and customary for such sales. A few weeks to move out after a sale is customary, but keeping the building until a replacement is built is a delay Polar imposes, so the building remains held for use: Polar continues to depreciate it and tests it for impairment under the held-for-use model.
+
+</MultipleChoice>
+
+### Changes to a Plan of Sale {/* #changes-to-a-plan-of-sale */}
+
+Sometimes a company classifies an asset as held for sale and later decides to keep it, or the criteria stop being met. The asset goes back to held for use and is measured at the **lower** of two amounts:
+
+1. Its carrying amount before it was classified as held for sale, **less the depreciation** that would have been recognized had it been held for use the whole time.
+2. Its **fair value** at the date of the decision not to sell.
+
+Any adjustment to the carrying amount is included in income from continuing operations in the period of the decision. The first amount keeps a company from skipping depreciation through a temporary reclassification; the second keeps the asset from returning at more than it is worth.
+
+Return to Sloth's office building, which had a carrying amount of \$410,000 when it was classified as held for sale on June 30 and was written down to \$375,000. Suppose Sloth decides at December 31 to keep the building. Six more months of depreciation would have been \$20,000, and the building's fair value is \$430,000. The building returns to held for use at \$390,000 (\$410,000 - \$20,000), the lower amount, and Sloth increases its carrying amount by \$15,000, reported in income from continuing operations. Depreciation resumes from the \$390,000.
+
+<MultipleChoice>
+
+On March 31, Year 2, Grizzly Inc. classified a warehouse as held for sale. The warehouse had cost \$1,000,000, had accumulated depreciation of \$400,000 on that date, and had been depreciated at \$48,000 a year. Its fair value less costs to sell was \$560,000, so Grizzly wrote it down by \$40,000. On December 31, Year 2, after the expected buyer withdrew, Grizzly decided to keep the warehouse and use it. On that date, the warehouse's fair value was \$550,000. What amount should Grizzly report for the warehouse in its December 31, Year 2, balance sheet?
+
+- [o] \$550,000
+  > The warehouse returns to held for use at the lower of \$564,000 (its \$600,000 carrying amount less nine months of depreciation) and its \$550,000 fair value.
+- \$560,000
+  > This keeps the held-for-sale carrying amount. Once Grizzly decides not to sell, the warehouse is remeasured as an asset held for use.
+- \$564,000
+  > This is the carrying amount the warehouse would have had if it had stayed held for use. It cannot return at more than its \$550,000 fair value on the date of the decision.
+- \$600,000
+  > This restores the carrying amount from March 31 without the depreciation Grizzly would have recorded in the meantime. The reclassification cannot be used to skip nine months of depreciation.
+
+An asset that is no longer held for sale is measured at the lower of (1) its carrying amount before it was classified as held for sale, adjusted for the depreciation that would have been recognized, and (2) its fair value at the date of the decision not to sell. The first amount is \$600,000 - (\$48,000 × 9/12) = \$564,000, and the second is \$550,000, so the warehouse is reported at \$550,000. The \$10,000 reduction from its \$560,000 held-for-sale carrying amount is included in income from continuing operations for Year 2.
+
+</MultipleChoice>
+
 ## Disposals {/* #disposals */}
 
 To record a disposal, first record depreciation up to the disposal date. Then remove the asset's cost and accumulated depreciation, and recognize a gain or loss for the difference between any proceeds and book value.
@@ -485,6 +763,31 @@ Dr. Accumulated depreciation[ca] 52,500
 ```
 
 The replacement machine is a separate purchase, recorded at its \$135,000 cost.
+
+</MultipleChoice>
+
+### Assets to Be Abandoned {/* #assets-to-be-abandoned */}
+
+Not every asset leaves by sale. A machine that will simply be scrapped or abandoned cannot be classified as held for sale, because nothing will be sold. It stays **held for use** until it is abandoned, so it keeps being depreciated and tested for impairment, and it is treated as disposed of when it stops being used. When a company commits to abandon an asset before the end of its original useful life, it revises its depreciation estimates for the shorter life, so the asset is depreciated down to its salvage value, often zero, by the date it stops being used. That is a change in estimate, applied prospectively.
+
+An asset that is only **temporarily idle**, such as a machine shut down during a slowdown, is not treated as abandoned. It remains held for use, and its depreciation continues.
+
+Bear Co. has a machine with a carrying amount of \$90,000 and five years of its useful life left, depreciated by the straight-line method with no salvage value. At the start of the year, Bear commits to stop using the machine and abandon it at the end of the following year, two years from now. Depreciation rises from \$18,000 to \$45,000 a year (\$90,000 ÷ 2), and the machine's carrying amount reaches zero on the day Bear stops using it.
+
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries bought a machine for \$240,000 and began depreciating it by the straight-line method over 10 years, with no salvage value. On January 1, Year 4, Panda committed to a plan to stop using the machine on December 31, Year 5, when a new production line will replace it, and then to abandon it; the machine will have no salvage value and cannot be sold. Panda's expected undiscounted cash flows from using the machine through Year 5 exceed its carrying amount. What amount, if any, should Panda report as depreciation expense on the machine for Year 4?
+
+- \$0
+  > This stops depreciation as if the machine were held for sale. A machine to be abandoned is held for use until it stops being used, so it is depreciated until then.
+- \$24,000
+  > This keeps the original 10-year life. When a company commits to abandon an asset early, it revises depreciation to reflect the shorter remaining life.
+- \$48,000
+  > This divides the original cost by the new total life of five years. A change in estimate is applied prospectively, spreading the carrying amount at the date of the change over the remaining two years.
+- [o] \$84,000
+  > The \$168,000 carrying amount at January 1, Year 4, is spread over the two years left until Panda stops using the machine.
+
+Through Year 3, depreciation was \$24,000 a year (\$240,000 ÷ 10), so the carrying amount at January 1, Year 4, is \$240,000 - \$72,000 = \$168,000. The machine stays held for use until it is abandoned, and its depreciation is revised prospectively for the shorter life: \$168,000 ÷ 2 = \$84,000 a year for Years 4 and 5. No impairment loss is recognized, because the undiscounted cash flows from using the machine exceed its carrying amount.
 
 </MultipleChoice>
 
@@ -547,3 +850,137 @@ Roll each column forward. Cost: \$900,000 + \$150,000 - disposals = \$980,000, s
 | Impairment (held for use)      | Undiscounted cash flow test, then write down to fair value; no reversal |
 | Held for sale                  | Six criteria; lower of carrying amount or fair value less costs to sell; no depreciation; recovery allowed up to prior losses |
 | Disposal                       | Gain or loss = proceeds minus book value        |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear Co. owned each of the following assets. Which of them should Bear report as property, plant, and equipment in its December 31, Year 2, balance sheet?
+
+- Land held as an investment until prices rise
+  > Land held for investment is not used in operations, so it is reported with investments, not PP&E.
+- A warehouse classified as held for sale
+  > An asset held for sale is presented separately on the balance sheet, measured at the lower of its carrying amount or fair value less costs to sell, and is no longer depreciated.
+- Machines that Bear manufactures to sell to customers
+  > Goods held for resale are inventory. PP&E is used in operations, not sold to customers.
+- [o] A machine idle for a few months during a slowdown
+  > A temporarily idle asset is still held for use. It remains PP&E, and Bear keeps depreciating it.
+
+PP&E consists of tangible assets used in operations with a useful life longer than one year. A machine that is only temporarily idle is still held for use, so it stays in PP&E and keeps being depreciated. Land held for speculation is an investment, a warehouse held for sale is presented separately, and machines built for customers are inventory.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On July 1, Year 2, Polar Co. paid \$1,500,000 for land and a building it will use as its headquarters. On that date, independent appraisals valued the land at \$400,000 and the building at \$1,200,000, and the seller's carrying amount for the building was \$700,000. Polar depreciates the building by the straight-line method over 30 years with no salvage value and computes depreciation for partial years to the nearest month. What amount should Polar report as depreciation expense on the building for Year 2?
+
+- [o] \$18,750
+  > The building's share of the price is \$1,125,000 (1,200/1,600 of \$1,500,000), and six months of depreciation over 30 years is \$1,125,000 ÷ 30 × 6/12.
+- \$20,000
+  > This depreciates the building's \$1,200,000 appraised value. In a lump-sum purchase, the appraisals only set the proportions; each asset is recorded at its share of the \$1,500,000 actually paid.
+- \$25,000
+  > This depreciates the whole \$1,500,000 price. Part of the price is for the land, which is not depreciated, so the cost is first allocated by relative fair values.
+- \$37,500
+  > This is a full year of depreciation on the building's \$1,125,000 cost. Polar bought the building on July 1, so Year 2 includes only six months.
+
+The \$1,500,000 price is allocated by relative fair values: the building receives \$1,500,000 × \$1,200,000 ÷ \$1,600,000 = \$1,125,000, and the land \$375,000. Annual depreciation on the building is \$1,125,000 ÷ 30 = \$37,500, and Year 2 includes six months: \$18,750. The seller's carrying amount is not used.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. bought a delivery truck for \$90,000. Kodiak estimated a salvage value of \$10,000, a useful life of five years, and total lifetime use of 200,000 miles, and it depreciates the truck by the units-of-production method based on miles driven. The truck was driven 30,000 miles in Year 1 and 45,000 miles in Year 2. What amount should Kodiak report as depreciation expense on the truck for Year 2?
+
+- \$16,000
+  > This is straight-line depreciation over five years (\$80,000 ÷ 5). Kodiak ties depreciation to use, so each year's charge depends on the miles driven.
+- [o] \$18,000
+  > The depreciable base of \$80,000 over 200,000 miles is \$0.40 a mile, and the truck was driven 45,000 miles in Year 2.
+- \$20,250
+  > This divides the \$90,000 cost by the total miles, giving \$0.45 a mile. Units-of-production depreciation is based on cost less salvage value.
+- \$30,000
+  > This is accumulated depreciation for both years (75,000 miles × \$0.40). Year 2 depreciation covers only the 45,000 miles driven in Year 2.
+
+Under the units-of-production method, the rate is (\$90,000 - \$10,000) ÷ 200,000 miles = \$0.40 a mile. Year 2 depreciation is 45,000 × \$0.40 = \$18,000, after \$12,000 in Year 1. The five-year useful life is not used.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 2, Grizzly Inc. bought an aircraft for \$10,000,000 and depreciates it by components, using the straight-line method. Of the cost, \$7,000,000 is for the airframe, which has a 20-year useful life and a \$1,000,000 salvage value, and \$3,000,000 is for the engines, which have a five-year useful life and no salvage value. What amount should Grizzly report as depreciation expense on the aircraft for Year 2?
+
+- \$450,000
+  > This depreciates the whole aircraft over the airframe's 20-year life. Under component depreciation, the engines are depreciated separately over their shorter five-year life.
+- [o] \$900,000
+  > The airframe's \$6,000,000 depreciable base over 20 years (\$300,000) plus the engines' \$3,000,000 over five years (\$600,000).
+- \$950,000
+  > This ignores the airframe's \$1,000,000 salvage value. Depreciation is based on cost less salvage value, so the airframe's base is \$6,000,000.
+- \$1,800,000
+  > This depreciates the whole aircraft over the engines' five-year life. Under component depreciation, each significant part is depreciated over its own life.
+
+Component depreciation depreciates each significant part of an asset separately. The airframe's depreciation is (\$7,000,000 - \$1,000,000) ÷ 20 = \$300,000, and the engines' is \$3,000,000 ÷ 5 = \$600,000, for a total of \$900,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. bought equipment for \$900,000 and began depreciating it by the straight-line method over six years, with no salvage value. At December 31, Year 2, after losing a major customer, Polar tested the equipment for impairment. Its expected undiscounted future cash flows were \$520,000, its fair value was \$480,000, and the costs to sell it would have been \$40,000. Polar plans to keep using the equipment over the four remaining years of its useful life. During Year 3, its fair value recovered to \$500,000. What amount should Polar report as depreciation expense on the equipment for Year 3?
+
+- \$80,000
+  > This spreads the new \$480,000 cost basis over the original six-year life. After an impairment, the new basis is depreciated over the remaining useful life, four years.
+- \$110,000
+  > This writes the equipment down to fair value less costs to sell (\$440,000). Costs to sell are deducted only for assets held for sale; equipment held for use is written down to fair value.
+- [o] \$120,000
+  > The equipment is written down to its \$480,000 fair value at December 31, Year 2, and that new cost basis is depreciated over the four remaining years.
+- \$150,000
+  > This keeps depreciating the \$600,000 carrying amount, as if there were no impairment or the Year 3 recovery reversed it. An impairment loss on an asset held for use is never reversed.
+
+At December 31, Year 2, the carrying amount was \$900,000 - \$300,000 = \$600,000. It is not recoverable from \$520,000 of undiscounted cash flows, so Polar writes the equipment down to its \$480,000 fair value and recognizes a \$120,000 loss. The \$480,000 is the new cost basis, depreciated over the remaining four years at \$120,000 a year. The Year 3 recovery in fair value is ignored, because an impairment loss on an asset held for use is not reversed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On September 30, Year 2, Grizzly Inc. classified a machine as held for sale, meeting all the criteria that day. After depreciation through September 30, the machine's carrying amount was \$250,000; it had been depreciated at \$40,000 a year. On September 30, its fair value was \$270,000 and the costs to sell it were estimated at \$10,000. The machine was still unsold at December 31, Year 2, when its fair value was \$245,000 and the costs to sell it were estimated at \$25,000. What amount should Grizzly report as a loss on the machine held for sale for Year 2?
+
+- \$5,000
+  > This compares the carrying amount with fair value alone. An asset held for sale is measured at fair value less costs to sell, \$220,000 at year-end.
+- \$20,000
+  > This keeps depreciating the machine for October through December (\$10,000), lowering its carrying amount to \$240,000. Depreciation stops when an asset is classified as held for sale.
+- \$25,000
+  > This is the drop in fair value since September 30. The machine was never written up to \$260,000; it stayed at its \$250,000 carrying amount, the lower amount, until year-end.
+- [o] \$30,000
+  > The machine stayed at its \$250,000 carrying amount on September 30 and stopped being depreciated. At year-end, fair value less costs to sell is \$220,000, so it is written down by \$30,000.
+
+On September 30, fair value less costs to sell (\$260,000) exceeded the \$250,000 carrying amount, so no loss was recognized and depreciation stopped. At December 31, fair value less costs to sell is \$245,000 - \$25,000 = \$220,000, below the \$250,000 carrying amount, so Grizzly recognizes a \$30,000 loss and reports the machine at \$220,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s equipment account showed a gross cost of \$900,000 at January 1, Year 2. Kodiak had the following equipment costs and transactions during Year 2:
+
+| Item | Amount |
+|---|---:|
+| Invoice price of a new machine | \$100,000 |
+| Freight to deliver the new machine | 5,000 |
+| One-year service contract for the new machine | 3,000 |
+| Overhaul of an older machine that extends its useful life by three years, debited to the asset account | 40,000 |
+| Routine maintenance | 12,000 |
+| Cost of equipment sold for \$25,000, with accumulated depreciation of \$50,000 | 70,000 |
+
+What gross cost should Kodiak report for equipment at December 31, Year 2?
+
+- [o] \$975,000
+  > Beginning cost plus the new machine's \$105,000 cost (with freight) and the \$40,000 overhaul, less the \$70,000 cost of the equipment sold.
+- \$987,000
+  > This adds the routine maintenance. Ordinary maintenance keeps equipment in normal operating condition and is expensed as incurred.
+- \$1,025,000
+  > This removes only the \$20,000 book value of the equipment sold. A disposal removes the asset's full cost from the gross cost column and its accumulated depreciation from the other column.
+- \$1,045,000
+  > This leaves the equipment sold in the account. A disposal removes the asset's cost from the gross cost column of the rollforward.
+
+The rollforward of gross cost is beginning balance plus additions less disposals. Additions are the new machine at \$105,000 (the \$100,000 price plus \$5,000 of freight; the service contract is a prepaid expense) and the \$40,000 overhaul, which extends useful life. The disposal removes the \$70,000 cost of the equipment sold. Gross cost is \$900,000 + \$105,000 + \$40,000 - \$70,000 = \$975,000. The routine maintenance is expensed, and the \$5,000 gain on the sale goes to the income statement.
+
+</MultipleChoice>

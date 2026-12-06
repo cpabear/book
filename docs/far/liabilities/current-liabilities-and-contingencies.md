@@ -20,6 +20,65 @@ A **liability** is a present obligation of an entity to transfer an economic ben
 
 Older materials use the Concepts Statement No. 6 definition, "probable future sacrifices of economic benefits." The current definition drops the word "probable": uncertainty about the outflow affects whether a liability is recognized and how it is measured, not whether one exists. In practice the test is the same under either definition. If there is no present obligation created by a past event, there is no liability. That one idea explains several rules later in this chapter, such as why self-insurance and an approved exit plan do not create liabilities by themselves.
 
+<MultipleChoice>
+
+Which of the following should Polar Co. report as a liability in its December 31, Year 1, balance sheet?
+
+- A plan, approved by the board in December, to close a plant in Year 2
+  > A plan is only an intention. Until Polar incurs the costs, for example by communicating benefits to employees or terminating contracts, no past event has created an obligation.
+- Overhaul costs Polar expects to incur on its delivery trucks in Year 2
+  > Polar could avoid the overhauls by selling or idling the trucks, so nothing obligates it at year-end. The costs are recognized when the work is done.
+- A manager's Year 2 salary under a two-year employment contract signed in Year 1
+  > The salary is owed only as the manager works. At year-end Polar has received no services for Year 2, so the contract creates no liability yet.
+- [o] Cash received in December for scooters to be delivered in January
+  > Polar has been paid and must now deliver the scooters or refund the cash. That present obligation, created by the December sale, is a liability: unearned revenue.
+
+A liability is a present obligation to transfer an economic benefit, created by a past event, that the entity has little or no discretion to avoid. Collecting cash in advance creates such an obligation, because Polar owes the customer scooters. A plan, expected future costs, and a contract under which neither party has yet performed involve no past event that obligates Polar at year-end.
+
+</MultipleChoice>
+
+#### Customer Advances and Refundable Deposits {/* #customer-advances-and-refundable-deposits */}
+
+Cash received before a company performs is a liability, not revenue. A publisher that sells a three-year subscription, a theme park that sells annual passes, and a contractor that takes an advance all owe their customers goods or services, or the money back. The advance is reported as **unearned revenue** (a contract liability under ASC 606) and moves to revenue as the company performs. Like any liability, it is current to the extent the company expects to settle it, here by performing, within one year or the operating cycle, whichever is longer, and noncurrent for the rest.
+
+A **refundable deposit** is different, because the company expects to give the money back rather than earn it. A beverage distributor that charges a deposit on kegs, or a utility that collects a security deposit from new customers, holds cash it must return. The deposit is a liability from the day it is received until it is refunded or forfeited. A forfeited deposit, such as one on a keg the customer never returns, is no longer owed: it comes out of the liability, and the distributor accounts for it as the price of the keg the customer kept.
+
+On September 1, Year 1, Cub Entertainment sells 1,000 two-year passes for \$480 each, covering September 1, Year 1, through August 31, Year 3. The \$480,000 is earned at \$20,000 a month. At December 31, Year 1, Cub has earned \$80,000 for four months. Of the \$400,000 still unearned, \$240,000 covers the next 12 months and is current, and \$160,000 covers the last eight months and is noncurrent.
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. sold 2,000 three-year subscriptions to its trade journal for \$360 each, covering Year 1 through Year 3. Polar delivers an issue every month, and its operating cycle is shorter than one year. What amounts should Polar report as current and noncurrent unearned subscription revenue, respectively, in its December 31, Year 1, balance sheet?
+
+- \$0; \$0
+  > This recognizes all \$720,000 as revenue when the cash is collected. Polar earns it only as it delivers the issues, over three years.
+- \$0; \$480,000
+  > This classifies all of the unearned revenue as noncurrent because the subscriptions run three years. The part Polar will earn in Year 2 is settled within one year, so it is current.
+- [o] \$240,000; \$240,000
+  > Polar earned \$240,000 in Year 1. Of the \$480,000 still unearned, the Year 2 issues are current and the Year 3 issues are noncurrent.
+- \$480,000; \$0
+  > This treats all unearned revenue as current. The \$240,000 for Year 3 issues will not be earned within one year, so it is noncurrent.
+
+The subscriptions bring in 2,000 × \$360 = \$720,000, earned at \$240,000 a year. At December 31, Year 1, Polar has earned \$240,000, and \$480,000 is unearned. A liability is current to the extent it will be settled within one year (the operating cycle is shorter), so the \$240,000 for Year 2 issues is current and the \$240,000 for Year 3 issues is noncurrent.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. distributes beverages in kegs and charges customers a refundable deposit of \$30 a keg, which it returns when the keg comes back. A customer who keeps a keg for more than a year forfeits the deposit, and Kodiak accounts for a forfeited deposit as the price of the keg. Customer deposits payable were \$120,000 at January 1, Year 1. During Year 1, Kodiak received deposits of \$450,000, refunded \$400,000, and recorded \$25,000 of deposits as forfeited. What amount should Kodiak report as customer deposits payable in its December 31, Year 1, balance sheet?
+
+- \$25,000
+  > This uses only the Year 1 activity and leaves out the \$120,000 of deposits held at the start of the year, which are still owed unless refunded or forfeited.
+- [o] \$145,000
+  > The beginning balance plus deposits received, less deposits refunded and deposits forfeited: \$120,000 + \$450,000 - \$400,000 - \$25,000.
+- \$170,000
+  > This leaves the forfeited deposits in the liability. Once a customer forfeits a deposit, Kodiak no longer owes it.
+- \$545,000
+  > This treats the refunds as an expense instead of a reduction of the liability. Returning a deposit settles what Kodiak owed the customer.
+
+Deposits are a liability from the day they are received until they are refunded or forfeited, so the account rolls forward like any liability: \$120,000 + \$450,000 - \$400,000 - \$25,000 = \$145,000. The \$25,000 of forfeited deposits leaves the liability and is accounted for as the price of the kegs that customers kept.
+
+</MultipleChoice>
+
 ---
 
 ### Current vs. Non-Current Classification {/* #current-vs-non-current-classification */}
@@ -55,6 +114,52 @@ On January 20, Year 3, Bear issued \$250,000 of 10-year bonds to refinance the b
   > This makes no exclusion for the refinancing. Issuing long-term bonds after year-end but before the statements are issued demonstrates the ability to refinance, so the \$250,000 refinanced is noncurrent.
 
 Current liabilities are \$120,000 + \$50,000 + \$100,000 + \$50,000 = \$320,000. The bank note is split: \$250,000 noncurrent (refinanced by the bonds) and \$50,000 current. The commercial paper is current because current assets paid it before any long-term borrowing, and only the next year's \$50,000 installment of the term loan is current.
+
+</MultipleChoice>
+
+#### Refinancing Under a Financing Agreement {/* #refinancing-under-a-financing-agreement */}
+
+A company that has not refinanced by the time it issues its statements can still show the ability to refinance with a financing agreement, but only with one the lender cannot easily walk away from. Under ASC 470-10, the agreement must clearly permit refinancing on a long-term basis on terms that are readily determinable, and three conditions must hold:
+
+1. The agreement does not expire within one year of the balance sheet date (or the operating cycle, if longer), and during that period the lender cannot cancel it or call the borrowings under it, except for a violation of a provision whose compliance is objectively determinable or measurable, such as a minimum current ratio. A clause that lets the lender cancel on its own judgment, such as a material adverse change it alone decides has occurred, disqualifies the agreement.
+2. No provision of the agreement was violated at the balance sheet date or afterward, before the statements are issued, unless the lender has waived the violation.
+3. The lender is expected to be financially capable of honoring the agreement.
+
+When the amount the company can borrow fluctuates, such as a percentage of its inventory or receivables, the amount excluded from current liabilities is limited to a reasonable estimate of the minimum amount expected to be available at any date from the obligation's maturity to the end of the fiscal year. If no reasonable estimate can be made, the whole obligation stays current.
+
+Panda Industries owes a \$400,000 note due March 1, Year 3. Before issuing its Year 2 statements, it signs a qualifying three-year agreement to borrow up to 80% of its receivables, which it expects to range from \$300,000 to \$450,000 between March 1 and December 31, Year 3. The minimum available is 80% × \$300,000 = \$240,000, so Panda reports \$240,000 of the note as noncurrent and \$160,000 as current.
+
+<MultipleChoice>
+
+Grizzly Inc. owes a \$600,000 note payable due April 1, Year 3, and intends to refinance it on a long-term basis. On February 10, Year 3, before issuing its Year 2 financial statements, Grizzly signed a three-year financing agreement with a bank that meets all of the conditions for demonstrating the ability to refinance. The agreement lets Grizzly borrow up to 75% of its inventory. Grizzly's inventory was \$720,000 at December 31, Year 2, and Grizzly reasonably expects it to range from \$600,000 to \$900,000 between April 1 and December 31, Year 3. What amount of the note should Grizzly exclude from current liabilities in its December 31, Year 2, balance sheet?
+
+- \$0
+  > This excludes nothing because Grizzly has not yet borrowed. A qualifying financing agreement signed before the statements are issued also demonstrates the ability to refinance.
+- [o] \$450,000
+  > The exclusion is limited to the minimum amount expected to be available from the note's maturity to the end of the fiscal year: 75% × \$600,000.
+- \$540,000
+  > This uses the year-end inventory of \$720,000. The note is refinanced after it matures on April 1, so the limit is the least Grizzly expects to be able to borrow from then to year-end.
+- \$600,000
+  > This uses the highest expected inventory: 75% × \$900,000 = \$675,000, enough to cover the whole note. When the amount available fluctuates, the exclusion is limited to the minimum expected.
+
+Grizzly's agreement qualifies, so the note can be excluded from current liabilities up to the amount Grizzly can count on borrowing. The amount available moves with inventory, so the limit is a reasonable estimate of the minimum available from April 1 to December 31, Year 3: 75% × \$600,000 = \$450,000. Grizzly reports \$450,000 of the note as noncurrent and the other \$150,000 as current.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. owes a \$400,000 note due April 1, Year 3, and intends to refinance it on a long-term basis. Bear has met every provision of its loan agreements, and it will issue its Year 2 financial statements on March 1, Year 3. On February 1, Year 3, Bear signs one of the following financing agreements. Which agreement allows Bear to classify the note as noncurrent in its December 31, Year 2, balance sheet?
+
+- A two-year agreement the lender may cancel whenever it judges that Bear's outlook has worsened
+  > The lender can cancel on its own judgment, which is not objectively determinable or measurable. An agreement the lender can walk away from at will does not demonstrate the ability to refinance.
+- A 10-month agreement the lender may cancel only if Bear misses an interest payment
+  > The agreement expires on December 1, Year 3, within one year of the balance sheet date. A qualifying agreement must not expire within one year (or the operating cycle, if longer).
+- A five-year agreement with a lender that is not expected to be able to fund the loan
+  > The lender must be expected to be financially capable of honoring the agreement. Otherwise the agreement does not show that Bear can actually refinance.
+- [o] A three-year agreement the lender may cancel only if Bear's current ratio is below 1.5
+  > The agreement runs beyond one year from the balance sheet date, and the lender can cancel only for a breach that is objectively measurable, which Bear has not committed.
+
+A financing agreement demonstrates the ability to refinance only if it does not expire within one year of the balance sheet date and cannot be canceled during that time except for a violation that is objectively determinable or measurable, no provision has been violated (or the violation has been waived), and the lender is expected to be financially capable of honoring it. Only the three-year agreement with a current ratio covenant meets all three conditions.
 
 </MultipleChoice>
 
@@ -146,6 +251,23 @@ Under the net method, purchases and payables are recorded net of the discount, \
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. pays many of its suppliers through a supplier finance program. A bank pays each invoice Bear confirms early, at a discount the supplier bears, and Bear pays the bank the full invoice amount on the original due date, 60 days after purchase. Confirmed invoices of \$400,000 are unpaid at December 31, Year 1. Which of the following does ASC 405-50 require of Bear for this program?
+
+- [o] Disclosing the program's key terms and the \$400,000 outstanding at year-end
+  > ASC 405-50 is a disclosure standard. The buyer discloses the program's key terms, the amount outstanding and where it is presented, and an annual rollforward of that amount.
+- Reclassifying the \$400,000 from accounts payable to short-term bank borrowings
+  > ASC 405-50 does not change how the buyer presents the obligation. It adds disclosures, including the balance sheet line where the amount appears.
+- Recording the \$400,000 at the discounted amount the bank paid the suppliers
+  > The discount is a cost the suppliers bear in exchange for early payment. Bear's obligation is the full invoice amount it will pay the bank.
+- Removing the \$400,000 from accounts payable, since the bank has already paid the suppliers
+  > Bear still owes the full \$400,000, now to the bank, on the original due dates. The bank's payment does not settle Bear's obligation.
+
+A supplier finance program, sometimes called reverse factoring, changes whom Bear pays but not how much or when. ASC 405-50 leaves the recognition and presentation of the obligation alone. It requires disclosure of the program's key terms, the \$400,000 outstanding at year-end and the balance sheet line where it appears, and a rollforward of the amount during the year.
+
+</MultipleChoice>
+
 ---
 
 ### Reconciling Payables to the General Ledger {/* #reconciling-payables-to-the-general-ledger */}
@@ -190,6 +312,33 @@ What amount should Grizzly report as accounts payable in its December 31, Year 1
   > The control account of \$530,000, plus the \$15,000 invoice it missed, the \$22,000 of unbilled goods received, and the \$9,000 of held checks.
 
 Starting from either record gives the same answer once each is corrected: \$530,000 + \$15,000 + \$22,000 + \$9,000 = \$576,000, or \$545,000 + \$22,000 + \$9,000 = \$576,000. The purchase order is a commitment for goods not yet received, so it is not a liability.
+
+</MultipleChoice>
+
+#### Goods in Transit and Vendor Debit Balances {/* #goods-in-transit-and-vendor-debit-balances */}
+
+Two more year-end items change the accounts payable reported on the balance sheet, even when the subledger and the ledger agree.
+
+The first is **goods in transit**. The buyer owes for goods once title passes to it, and the shipping terms say when that happens. Under **FOB shipping point**, title passes when the seller hands the goods to the carrier, so goods shipped before year-end and still on the way belong to the buyer, and so does the payable for them, even though no receiving report exists yet and the invoice may not have arrived. Under **FOB destination**, title passes when the goods arrive, so goods still in transit at year-end belong to the seller, and the buyer has no payable for them.
+
+The second is a **debit balance** in a vendor's account, which arises when the company pays a vendor twice, overpays, or returns goods it has already paid for. A vendor that owes the company money is not a creditor, and one vendor's debit balance cannot be offset against what the company owes other vendors. Accounts payable are reported at the total of the credit balances, and the debit balances are reported separately as a current asset, such as other receivables.
+
+Polar Co.'s subledger shows credit balances of \$180,000 and a \$4,000 debit balance from a duplicate payment, a net \$176,000 that agrees with the ledger. Goods costing \$9,000 were shipped to Polar FOB shipping point on December 30 and arrive on January 2; another \$6,000 of goods shipped FOB destination are also in transit. Polar records the \$9,000 shipment in inventory and accounts payable, and it reports accounts payable of \$189,000 (\$180,000 + \$9,000) and a \$4,000 receivable from the vendor it paid twice.
+
+<MultipleChoice>
+
+At December 31, Year 1, Kodiak Corp.'s accounts payable control account shows \$290,000, which agrees with its subledger. The subledger is made up of credit balances totaling \$300,000 and debit balances totaling \$10,000 for vendors that Kodiak overpaid and that have agreed to refund the overpayments. Kodiak has not recorded two purchases of inventory: \$20,000 of goods shipped FOB shipping point on December 28, Year 1, and received on January 3, Year 2, and \$15,000 of goods shipped FOB destination on December 30, Year 1, and received on January 4, Year 2. What amount should Kodiak report as accounts payable in its December 31, Year 1, balance sheet?
+
+- \$300,000
+  > This leaves out the goods shipped FOB shipping point. Title passed to Kodiak when the seller shipped them on December 28, so Kodiak owes for them at year-end.
+- \$310,000
+  > This nets the \$10,000 of debit balances against the payables. Vendors that owe Kodiak refunds are not creditors, so their balances are reported as a receivable, not deducted from accounts payable.
+- [o] \$320,000
+  > The \$300,000 of credit balances plus the \$20,000 of goods shipped FOB shipping point, which Kodiak owned and owed for at year-end.
+- \$335,000
+  > This also adds the goods shipped FOB destination. Title to them passes when they arrive on January 4, so at year-end they still belong to the seller.
+
+Accounts payable are the credit balances owed to vendors, \$300,000, plus the unrecorded \$20,000 shipment, for which title passed at shipment: \$320,000. The \$15,000 shipped FOB destination is not Kodiak's until it arrives in Year 2. The \$10,000 of debit balances is reported separately as a current receivable from the vendors, not netted against accounts payable.
 
 </MultipleChoice>
 
@@ -269,6 +418,31 @@ The note is recorded at \$100,000 with a \$6,000 discount, so its carrying amoun
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On September 1, Year 1, Kodiak Corp. signed a \$120,000, nine-month note payable to its bank at 10% interest. Principal and all interest are due at maturity on June 1, Year 2. Kodiak's fiscal year ends December 31. What amounts should Kodiak report as interest payable at December 31, Year 1, and as interest expense for Year 2, respectively?
+
+- \$0; \$9,000
+  > This waits to record interest until it is paid. Interest accrues with time, so the four months that passed in Year 1 are an expense and a liability of Year 1.
+- \$3,000; \$6,000
+  > This counts three months of interest in Year 1, as if the note had been signed October 1. September through December is four months.
+- [o] \$4,000; \$5,000
+  > Four months of interest (September through December) accrue in Year 1, and the other five months (January through May) are Year 2 expense.
+- \$4,000; \$9,000
+  > This accrues the Year 1 interest but then expenses all nine months when the note is paid. The \$4,000 accrued in Year 1 is debited to interest payable at maturity, not to expense again.
+
+Total interest on the note is \$120,000 × 10% × 9/12 = \$9,000. At December 31, Year 1, Kodiak accrues four months, \$120,000 × 10% × 4/12 = \$4,000, as interest expense and interest payable. At maturity, Kodiak pays \$129,000, and only the five months of Year 2 are new expense:
+
+```journal
+Jun 1, Year 2
+Dr. Notes payable[l] 120,000
+Dr. Interest payable[l] 4,000
+Dr. Interest expense[x] 5,000
+    Cr. Cash[a] 129,000
+```
+
+</MultipleChoice>
+
 ---
 
 ### Current Portion of Long-Term Debt {/* #current-portion-of-long-term-debt */}
@@ -279,6 +453,30 @@ The part of a long-term obligation that is due within the next 12 months is clas
 |---|--:|
 | Current portion of long-term debt | \$60,000 |
 | Long-term debt (net of current portion) | \$240,000 |
+
+<MultipleChoice>
+
+At December 31, Year 1, Bear Co.'s long-term debt consisted of the following:
+
+| Debt | Amount |
+|---|---:|
+| Term loan, repayable in five annual installments of \$100,000 each June 30, beginning June 30, Year 2 | \$500,000 |
+| Note payable, due in full on April 1, Year 3 | 250,000 |
+
+Interest on the term loan, at 8%, is paid with each installment, and \$20,000 of interest has accrued since the loan was made on July 1, Year 1. What amount should Bear report as the current portion of long-term debt in its December 31, Year 1, balance sheet?
+
+- [o] \$100,000
+  > Only the installment due June 30, Year 2, falls within 12 months of the balance sheet date. The other \$400,000 of the term loan and the note are noncurrent.
+- \$120,000
+  > This adds the \$20,000 of accrued interest. Accrued interest is a current liability too, but it is reported as interest payable, not as part of the debt's principal.
+- \$350,000
+  > This adds the \$250,000 note. The note is due April 1, Year 3, 15 months after the balance sheet date, so it stays noncurrent until the Year 2 balance sheet.
+- \$500,000
+  > This reports the whole term loan as current because its first installment is due within the year. Only the installment due within 12 months is current.
+
+The current portion of long-term debt is the principal due within one year (or the operating cycle, if longer) of the balance sheet date: the \$100,000 installment due June 30, Year 2. Bear reports \$650,000 as long-term debt, net of current portion: the remaining \$400,000 of the term loan and the \$250,000 note. The \$20,000 of accrued interest is a separate current liability, interest payable.
+
+</MultipleChoice>
 
 ---
 
@@ -351,6 +549,23 @@ With T = 25% × (\$473,000 - B), net income after the bonus and taxes is 75% × 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Co.'s fiscal year ends on Wednesday, September 30, Year 2. Polar pays its employees every other Friday for the ten working days ending that day. The payroll paid on Friday, September 25, Year 2, was \$146,000. The next payroll, \$150,000, covers Monday, September 28, through Friday, October 9, and is paid on October 9. What amount should Polar report as accrued wages in its September 30, Year 2, balance sheet?
+
+- \$0
+  > This waits for payday. Employees worked three days of the pay period before year-end, and those wages are an expense and a liability of the fiscal year just ended.
+- [o] \$45,000
+  > Three of the ten working days in the pay period, September 28 through 30, fall in the fiscal year just ended: \$150,000 × 3/10.
+- \$105,000
+  > This accrues the seven working days in October. Those days fall in the new fiscal year; the accrual covers the days worked before year-end.
+- \$150,000
+  > This accrues the whole payroll. Only the part of the pay period that falls before year-end is a liability at September 30.
+
+Accrued wages are the wages employees have earned but not yet been paid. The September 25 payroll paid everyone through that date, so at September 30 Polar owes for Monday through Wednesday of the new pay period: \$150,000 × 3/10 = \$45,000. The other \$105,000 is wages expense of the new fiscal year, recorded when the payroll is paid on October 9.
+
+</MultipleChoice>
+
 ---
 
 ### Taxes Payable {/* #taxes-payable */}
@@ -395,6 +610,23 @@ Dr. Cash[a] 5,300
     Cr. Sales revenue[r] 5,000
     Cr. Sales taxes payable[l] 300
 ```
+
+<MultipleChoice>
+
+Cub Entertainment collects a 6% state sales tax on its ticket sales and remits it to the state on the 15th of the following month. On December 15, Year 1, it remitted the \$9,000 of tax collected in November. Cub's cash receipts from ticket sales in December, Year 1, totaled \$212,000, including the sales tax. What amount should Cub report as sales taxes payable in its December 31, Year 1, balance sheet?
+
+- \$0
+  > This treats the tax as part of Cub's revenue. Cub collects the tax for the state, so it is a liability from the moment it is collected until Cub remits it.
+- [o] \$12,000
+  > The \$212,000 of receipts is 106% of sales, so sales are \$200,000 and the tax collected in December is \$12,000, all still owed to the state.
+- \$12,720
+  > This takes 6% of the total receipts. The receipts already include the tax, so the tax is 6/106 of them, not 6%.
+- \$21,000
+  > This adds November's \$9,000. Cub remitted that tax on December 15, so it is no longer owed.
+
+When receipts include sales tax, divide by one plus the rate to find sales: \$212,000 ÷ 1.06 = \$200,000. The tax collected is \$212,000 - \$200,000 = \$12,000, which Cub owes until it remits it on January 15, Year 2. If Cub had credited all \$212,000 to sales revenue, it would correct the records by debiting sales revenue and crediting sales taxes payable for \$12,000.
+
+</MultipleChoice>
 
 #### Income Taxes {/* #income-taxes */}
 
@@ -467,6 +699,23 @@ Withholdings are liabilities even though they are not Kodiak's expense: Kodiak h
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Sloth Security's gross payroll for January, Year 2, was \$300,000. Sloth withheld \$45,000 of federal income tax and the employees' share of FICA: Social Security tax at 6.2% and Medicare tax at 1.45%. Sloth matches both FICA taxes, and it owes federal unemployment tax (FUTA) at 0.6% and state unemployment tax (SUTA) at 2.0%. No employee has reached any wage base. What amount should Sloth report as payroll tax expense for January, Year 2?
+
+- \$7,800
+  > This counts only the unemployment taxes, as if FICA were only withheld from employees. Sloth's matching FICA, \$22,950, is its own tax and part of payroll tax expense.
+- \$22,950
+  > This counts only the employer's FICA. FUTA and SUTA are paid by the employer alone, so they are payroll tax expense as well.
+- \$26,400
+  > This leaves out the employer's Medicare tax. The employer matches the employees' Medicare tax as well as their Social Security tax, so its FICA is 7.65% of wages.
+- [o] \$30,750
+  > The employer's FICA (\$300,000 × 7.65% = \$22,950), FUTA (\$1,800), and SUTA (\$6,000).
+
+Payroll tax expense is the employer's own taxes: matching FICA of \$22,950, FUTA of \$1,800, and SUTA of \$6,000, a total of \$30,750. The \$45,000 of income tax and \$22,950 of employee FICA withheld are part of the \$300,000 of wages expense. Sloth owes them to the government until it remits them, but they add no expense.
+
+</MultipleChoice>
+
 ---
 
 ### Compensated Absences (Vacation and Sick Pay) {/* #compensated-absences-vacation-and-sick-pay */}
@@ -506,6 +755,48 @@ Grizzly Inc. began operations on January 1, Year 2. Each of its 40 employees ear
   > This accrues all 480 vacation days earned in Year 2 without subtracting the 300 days already taken and paid.
 
 Vacation pay meets all four conditions for accrual: it relates to services already rendered, the rights vest, payment is probable, and the amount can be estimated. The liability covers the 180 unused vacation days, 180 × \$250 = \$45,000. The 90 unused sick days accumulate but do not vest, so accruing them is permitted but not required, and Grizzly has chosen not to.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Which of the following must Kodiak Corp. accrue as a liability for compensated absences at December 31, Year 1? Payment of any amount owed is probable and can be reasonably estimated.
+
+- [o] Sick days earned this year that are paid in cash when an employee leaves
+  > These sick days vest: Kodiak must pay for them even if the employee leaves. Vested rights for services already rendered meet all four conditions, so they must be accrued.
+- Sick days earned this year that carry forward but are lost when an employee leaves
+  > These sick days accumulate but do not vest. ASC 710 permits accruing such sick pay but does not require it.
+- Vacation days employees will earn for their services in Year 2
+  > The first condition is that the obligation relates to services already rendered. Days earned by work in Year 2 relate to future services, so nothing is owed at December 31, Year 1.
+- Unused vacation days that lapse on December 31 if employees have not taken them
+  > Days that lapse at year-end neither vest nor accumulate. Once they lapse, Kodiak owes nothing for them.
+
+ASC 710 requires accrual of compensated absences when the obligation relates to services already rendered, the rights vest or accumulate, payment is probable, and the amount is reasonably estimable. Sick pay has one exception: sick pay that accumulates but does not vest need not be accrued. Sick pay that vests, like the days Kodiak pays in cash when employees leave, falls outside the exception and must be accrued.
+
+</MultipleChoice>
+
+#### Sabbatical Leave {/* #sabbatical-leave */}
+
+Some employers grant a paid sabbatical, months of leave at full pay, after a set number of years of service. Whether the employer accrues it depends on what the leave pays for. If the employee is free to spend the time as they wish, with no duties to the employer, the sabbatical pay is compensation for the years already worked. ASC 710-10 then treats the right as accumulating, so when the other conditions for compensated absences are met, the employer accrues the cost over the required service period, even though the employee cannot take the leave until that service is complete. This applies when the benefit does not grow with additional years of service.
+
+If instead the sabbatical is granted only so that the employee can do research or public service that benefits the employer, the pay is for that future work, not for past service. Nothing is accrued in advance; the cost is recognized as the employee performs the work during the leave.
+
+Sloth Security grants each manager a three-month sabbatical at full pay after seven years of service, with no duties during the leave, and the benefit does not grow with longer service. A manager earning \$84,000 a year will receive \$21,000 of sabbatical pay (\$84,000 × 3/12), so Sloth accrues \$3,000 a year, debiting compensation expense and crediting a sabbatical liability. The liability reaches \$21,000 when the manager becomes eligible for the leave.
+
+<MultipleChoice>
+
+Bear Co. grants its managers a four-month sabbatical at full pay after five years of service. Managers have no duties during the leave, and the benefit does not increase with longer service. Bear also grants its research engineers a four-month paid leave after five years of service, granted only to conduct research at a university laboratory for Bear's product development. On January 1, Year 1, Bear hired a manager at a salary of \$90,000 a year and a research engineer at \$112,500 a year, and it expects both to complete five years of service. Payment is probable and can be reasonably estimated. What amount should Bear report as a sabbatical liability in its December 31, Year 3, balance sheet?
+
+- \$0
+  > This waits until the manager completes five years of service. A sabbatical for past service accumulates, so its cost is accrued over the required service period.
+- [o] \$18,000
+  > The manager's sabbatical pay is \$30,000 (\$90,000 × 4/12), accrued over five years at \$6,000 a year: three years have passed.
+- \$30,000
+  > This accrues all of the manager's sabbatical pay at once. The cost is spread over the five years of service that earn the leave, and only three have been worked.
+- \$40,500
+  > This also accrues \$22,500 for the research engineer (\$37,500 × 3/5). A leave granted only to do research for Bear pays for that future work, so nothing is accrued in advance.
+
+The manager's leave is unrestricted time off earned by past service, so Bear accrues its cost over the five-year service period: \$90,000 × 4/12 = \$30,000, or \$6,000 a year, and \$18,000 after three years. The research engineer's leave is granted only to perform research that benefits Bear, so it relates to services the engineer will render during the leave, and Bear recognizes that cost when the leave is taken.
 
 </MultipleChoice>
 
@@ -599,6 +890,55 @@ Because employees must stay six months, longer than the minimum retention period
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+For many years, Grizzly Inc. has paid employees who lose their jobs in a plant closing two weeks' pay for each year of service, an established practice its employees know of. On November 1, Year 1, management decided to close a plant on March 31, Year 2. Under the practice, severance for the plant's employees will total \$180,000; payment is probable and the amount can be reasonably estimated, but the employees have not yet been told. Grizzly also plans a one-time bonus of \$90,000 for employees who stay until the plant closes, which it will communicate to them in January, Year 2. What amount should Grizzly report as a liability for termination benefits at December 31, Year 1?
+
+- \$0
+  > This waits until employees are notified. That rule applies to one-time benefits under ASC 420; severance under an established practice is accrued when it is probable and reasonably estimable.
+- \$72,000
+  > This spreads the severance over the five months to the closing date, as ASC 420 does for one-time benefits that require service beyond the minimum retention period. Severance under an established practice is accrued in full once it is probable and estimable.
+- \$90,000
+  > This accrues the one-time bonus instead of the severance, applying each rule to the wrong benefit. The bonus is not a liability until it is communicated, while the severance is accrued now.
+- [o] \$180,000
+  > Severance paid under an established practice falls under ASC 712, so it is accrued when payment is probable and the amount is reasonably estimable, as both are at year-end.
+
+Termination benefits follow one of two standards. Benefits under an ongoing plan or an established practice fall under ASC 712 and are accrued when payment is probable and the amount is reasonably estimable, even before specific employees are notified: \$180,000 here. One-time benefits fall under ASC 420 and are recognized only once they are communicated to employees, so Grizzly begins recognizing the \$90,000 bonus in Year 2, once it communicates it.
+
+</MultipleChoice>
+
+#### Changes in Exit Cost Liabilities {/* #changes-in-exit-cost-liabilities */}
+
+An exit cost liability measured at present value changes after it is recognized for two reasons, and ASC 420 treats each in its own way. The first is the passage of time. As the payment dates draw closer, the discount unwinds, so the company increases the liability and recognizes **accretion expense**. As with an asset retirement obligation, accretion is not interest cost, so it is never capitalized as interest.
+
+The second is a revision of the estimated cash flows, such as a change in the amount or timing of the payments. The company remeasures the liability using the **credit-adjusted risk-free rate it used when it first measured the liability**, whether the estimate goes up or down. It recognizes the cumulative effect as an adjustment to the liability in the period of the change, reported in the same income statement line item as the original cost. This differs from an asset retirement obligation, where an increase in the estimate is discounted at the current rate.
+
+Panda Industries ceased using a warehouse on December 31, Year 1, and recognized a liability for a non-cancelable service contract with three payments of \$50,000 left, due each December 31. At its 6% credit-adjusted risk-free rate, the liability was \$50,000 × 2.673012 = \$133,651. In Year 2, Panda records accretion expense of \$8,019 (6% of \$133,651) and pays \$50,000, leaving \$91,670, the present value of the last two payments at 6%. If the payments are later revised, Panda will still discount the change at 6%.
+
+<MultipleChoice>
+
+On December 31, Year 1, Grizzly Inc. ceased using a plant and recognized a liability for a non-cancelable maintenance contract that provides no further benefit. Three payments remained, due each December 31 from Year 2 through Year 4, and Grizzly discounted them at its credit-adjusted risk-free rate of 5%. On January 1, Year 3, after making the Year 2 payment, Grizzly learned that the contract's cost escalation clause will raise each of the two remaining payments by \$10,000. Grizzly's credit-adjusted risk-free rate is now 8%.
+
+| Present value of an ordinary annuity of \$1 | 5% | 8% |
+|---|---:|---:|
+| 2 periods | 1.859410 | 1.783265 |
+| 3 periods | 2.723248 | 2.577097 |
+
+By what amount should Grizzly increase the liability on January 1, Year 3?
+
+- \$17,833
+  > This discounts the increase at the current 8% rate, the rule for an increase in an asset retirement obligation. ASC 420 remeasures exit cost liabilities at the rate used when the liability was first measured.
+- [o] \$18,594
+  > The two \$10,000 increases are discounted at the original 5% rate: \$10,000 × 1.859410.
+- \$20,000
+  > This adds the undiscounted increase. The liability is carried at present value, so the change in it is a present value too.
+- \$27,232
+  > This discounts the increase over three periods, the contract's remaining term when the liability was first measured. Only two payments remain on January 1, Year 3.
+
+A revision of the estimated cash flows is measured at the credit-adjusted risk-free rate used when the liability was first measured, whatever the current rate: \$10,000 × 1.859410 = \$18,594. Grizzly increases the liability by that amount and recognizes the cost in the same income statement line item it used for the original contract cost. From then on, accretion at 5% grows the liability to the remaining payments.
+
+</MultipleChoice>
+
 ---
 
 ### Asset Retirement Obligations (ASC 410-20) {/* #asset-retirement-obligations-asc-410-20 */}
@@ -678,8 +1018,281 @@ In Year 1, accretion is \$370,554 × 8% = \$29,644 and depreciation of the asset
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries recognized an asset retirement obligation for a storage facility with a 10-year life, discounting the estimated removal cost at its credit-adjusted risk-free rate of 6%. At the beginning of Year 5, new technology leads Panda to lower its estimate of the removal cost, due at the end of Year 10, by \$200,000. Panda's credit-adjusted risk-free rate is now 8%.
+
+| Present value of \$1 for 6 periods | Factor |
+|---|---:|
+| At 6% | 0.704961 |
+| At 8% | 0.630170 |
+
+By what amount should Panda reduce its asset retirement obligation at the beginning of Year 5?
+
+- \$0
+  > This leaves the obligation unchanged until the facility is removed. A revised estimate of the cash flows adjusts the liability, and the asset retirement cost, when the estimate changes.
+- \$126,034
+  > This discounts the decrease at the current 8% rate. The current rate is used for increases, which add a new layer to the obligation; a decrease is discounted at the original rate.
+- [o] \$140,992
+  > A decrease in the estimated cash flows is discounted at the rate used when the obligation was first recognized: \$200,000 × 0.704961.
+- \$200,000
+  > This reduces the obligation by the undiscounted change. The obligation is carried at present value, so the change in it is a present value too.
+
+Six years remain, Years 5 through 10, so the decrease is discounted for 6 periods at the original 6% rate: \$200,000 × 0.704961 = \$140,992. The liability and the asset retirement cost decrease together:
+
+```journal
+Jan 1, Year 5
+Dr. Asset retirement obligation[l] 140,992
+    Cr. Storage facility (asset retirement cost)[a] 140,992
+```
+
+From Year 5 on, accretion is computed on the reduced liability, and depreciation on the reduced asset retirement cost.
+
+</MultipleChoice>
+
+#### Conditional Asset Retirement Obligations {/* #conditional-asset-retirement-obligations */}
+
+Some retirement obligations are certain to exist but uncertain in timing or method. A building with asbestos is the classic case: the law requires special handling of the asbestos whenever the building is renovated or demolished, but the owner may not know when that will be. ASC 410-20 calls this a **conditional asset retirement obligation**. The condition is about when and how the company will settle, not whether it must, because the legal duty already exists. So the company recognizes the liability at fair value when it is incurred if the fair value can be reasonably estimated. Uncertainty about timing is built into the measurement, usually by weighting each possible settlement date by its probability in an expected present value, rather than being a reason to wait.
+
+When the company lacks the information to estimate fair value, for example because it cannot estimate the range of possible settlement dates, it recognizes no liability yet. It discloses the obligation and the reasons its fair value cannot be reasonably estimated, and it recognizes the liability in the first period in which a reasonable estimate can be made.
+
+Grizzly Inc. owns a warehouse whose asbestos will cost \$100,000 to remove. It estimates a 60% chance that it will demolish the warehouse in 10 years and a 40% chance that it will do so in 20 years. At its 6% credit-adjusted risk-free rate, the present value factors are 0.558395 for 10 periods and 0.311805 for 20 periods, so the obligation is \$100,000 × (0.6 × 0.558395 + 0.4 × 0.311805) = \$45,976.
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. bought a factory building for \$3,000,000. The building contains asbestos, and the law requires Kodiak to remove it using special procedures if the building is ever demolished. Removal will cost an estimated \$200,000. Kodiak estimates a 40% probability that it will demolish the building in 10 years and a 60% probability that it will do so in 20 years. Kodiak's credit-adjusted risk-free rate is 7%, and the present value of \$1 at 7% is 0.508349 for 10 periods and 0.258419 for 20 periods. What amount should Kodiak recognize as an asset retirement obligation on January 1, Year 1?
+
+- \$0
+  > This waits until the demolition date is known. The legal duty to remove the asbestos already exists; uncertainty about when Kodiak will settle it is built into the measurement.
+- \$51,684
+  > This discounts the cost from the most likely date only, 20 years. The expected present value weights each possible settlement date by its probability.
+- [o] \$71,678
+  > The probability-weighted present value of the removal cost: \$200,000 × (0.4 × 0.508349 + 0.6 × 0.258419).
+- \$200,000
+  > This records the undiscounted removal cost. An asset retirement obligation is measured at fair value, the present value of the expected cost.
+
+The obligation is a conditional asset retirement obligation: Kodiak must remove the asbestos, and only the timing is uncertain. Because Kodiak can estimate the possible dates and their probabilities, it measures fair value as an expected present value: \$200,000 × 0.508349 × 40% = \$40,668, plus \$200,000 × 0.258419 × 60% = \$31,010, for \$71,678. Kodiak adds the same amount to the building's carrying amount as an asset retirement cost.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. owns a historic museum building that contains asbestos. The law requires Polar to remove the asbestos using special procedures if the building is ever demolished or renovated. Polar intends to preserve the building indefinitely through maintenance, and it has no basis for estimating when, if ever, it will demolish or renovate it, so the fair value of the obligation cannot be reasonably estimated. How should Polar account for the removal obligation in its Year 1 financial statements?
+
+- [o] Disclose it and why its fair value cannot be estimated
+  > A conditional obligation whose fair value cannot be reasonably estimated is not recognized yet, but the entity discloses the obligation and the reasons. It is recognized once an estimate can be made.
+- Accrue the low end of the range of possible removal costs
+  > This applies the loss contingency rule for a range of estimates. An asset retirement obligation is measured at fair value, and without an estimate of timing no fair value can be estimated.
+- Recognize the present value assuming the earliest possible date
+  > Without a basis for estimating the possible settlement dates, no fair value can be measured, so no liability is recognized. Picking a date does not produce a reasonable estimate.
+- Neither recognize nor disclose it until the timing is known
+  > The obligation exists even though it is not recognized. Polar must disclose it and the reasons its fair value cannot be reasonably estimated.
+
+A conditional asset retirement obligation is recognized when its fair value can be reasonably estimated. Polar cannot estimate the range of possible settlement dates, so it recognizes no liability in Year 1. It discloses the obligation and the reasons its fair value cannot be estimated, and it recognizes the liability in the first period in which it has enough information to make a reasonable estimate.
+
+</MultipleChoice>
+
 ---
 
 ## Contingencies and Commitments {/* #contingencies-and-commitments */}
 
 Some obligations are uncertain. A lawsuit may or may not be lost, a guaranteed loan may or may not go unpaid, and products already sold will need some repairs under warranty. These **contingencies** are accrued only when a loss is probable and can be reasonably estimated, and otherwise are disclosed or ignored depending on how likely the loss is, while **commitments** such as noncancelable purchase contracts are generally disclosed but not recorded. The rules, warranties and premium offers, and a review exercise based on year-end supporting documents are in [Contingencies and Commitments](./contingencies-and-commitments.md).
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Panda Industries' liabilities at December 31, Year 2, included the following:
+
+| Liability | Amount |
+|---|---:|
+| Accounts payable | \$90,000 |
+| Note payable to a bank, due February 15, Year 3 | 500,000 |
+| Term loan, payable in four annual installments of \$60,000 beginning September 30, Year 3 | 240,000 |
+| Interest accrued on the note and the term loan | 10,000 |
+
+On January 20, Year 3, Panda issued common stock for \$300,000 to refinance the note, and it repaid the note at maturity with the stock proceeds and \$200,000 of cash from operations. Panda issued its Year 2 financial statements on March 5, Year 3. What amount should Panda report as total current liabilities in its December 31, Year 2, balance sheet?
+
+- \$160,000
+  > This excludes the whole \$500,000 note. Only the \$300,000 refinanced with the stock proceeds is excluded; the \$200,000 paid with cash from operations stays current.
+- \$300,000
+  > This treats the whole term loan as noncurrent. The \$60,000 installment due September 30, Year 3, is the current portion of long-term debt.
+- \$350,000
+  > This leaves out the \$10,000 of accrued interest. Interest owed at year-end is a current liability, even though it is not part of the debt's principal.
+- [o] \$360,000
+  > Accounts payable (\$90,000), the \$200,000 of the note not refinanced, the \$60,000 term loan installment due in Year 3, and \$10,000 of accrued interest.
+
+Issuing equity securities after year-end, but before the statements are issued, to replace a short-term obligation demonstrates the ability to refinance it, so \$300,000 of the note is excluded from current liabilities. It is still a liability at December 31, Year 2, and is reported as noncurrent, not in equity. The \$200,000 paid with current assets stays current. Current liabilities are \$90,000 + \$200,000 + \$60,000 + \$10,000 = \$360,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. began operations on December 1, Year 1, and records purchases using the gross method. During December, Polar bought merchandise with an invoice price of \$200,000 on terms 2/10, n/30. It returned \$10,000 of the merchandise for credit before paying for it, and it paid invoices totaling \$120,000 within the discount period, sending its suppliers \$117,600. Polar expects to pay the remaining invoices within the discount period. On December 31, Polar also received a \$5,000 invoice for merchandise shipped FOB destination on December 30, which arrived on January 3, Year 2, and which Polar has not recorded. What amount should Polar report as accounts payable in its December 31, Year 1, balance sheet?
+
+- [o] \$70,000
+  > The \$200,000 of invoices less the \$10,000 return and the \$120,000 of invoices paid. Under the gross method, the payable stays at invoice price until it is paid.
+- \$72,400
+  > This reduces the payable only by the \$117,600 of cash paid. Paying within the discount period settles the full \$120,000 of invoices; the \$2,400 difference is purchase discounts.
+- \$75,000
+  > This adds the merchandise shipped FOB destination. Title passes when the goods arrive on January 3, so Polar owes nothing for them at year-end.
+- \$80,000
+  > This ignores the \$10,000 return. Returning goods for credit before paying reduces the amount Polar owes the supplier.
+
+Under the gross method, Polar recorded the purchases at \$200,000, and the payable stays at invoice price until it is settled, whatever Polar expects to pay. The return removes \$10,000, and the payments settle \$120,000 of invoices (\$117,600 in cash and \$2,400 of purchase discounts), leaving \$70,000. The FOB destination shipment belongs to the seller until it arrives, so it is a Year 2 purchase.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On October 1, Year 1, Kodiak Corp. signed a \$50,000, nine-month note payable to its bank at 8%, with principal and interest due at maturity. On December 15, Year 1, Kodiak's board declared a cash dividend of \$30,000, payable on January 15, Year 2, and a 5% stock dividend with a fair value of \$25,000, distributable on January 20, Year 2. Undeclared dividends in arrears on Kodiak's cumulative preferred stock totaled \$40,000 at December 31, Year 1. What total amount should Kodiak report as current liabilities for these items in its December 31, Year 1, balance sheet?
+
+- [o] \$81,000
+  > The \$50,000 note, three months of accrued interest (\$50,000 × 8% × 3/12 = \$1,000), and the \$30,000 cash dividend.
+- \$83,000
+  > This accrues all nine months of interest, \$3,000. Interest accrues with time, and only three months had passed by December 31.
+- \$106,000
+  > This adds the \$25,000 stock dividend. A stock dividend is settled in Kodiak's own shares, not with assets, so it stays in equity.
+- \$121,000
+  > This adds the \$40,000 of dividends in arrears. They are not a liability until the board declares them, so they are only disclosed.
+
+The note is due July 1, Year 2, within one year, so it is current, along with three months of interest, \$1,000. The cash dividend became a liability when it was declared. The stock dividend distributable is equity, and dividends in arrears are disclosed, not recorded. The total is \$50,000 + \$1,000 + \$30,000 = \$81,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In preparing its December 31, Year 1, balance sheet, Polar Co. identified the following items, none of which it has recorded:
+
+| Item | Amount |
+|---|---:|
+| Legal services performed in December, Year 1, to be billed in January, Year 2 | \$8,000 |
+| Electricity bill for December, Year 1, and January, Year 2, with equal use each month, to be received in February, Year 2 | 6,000 |
+| Purchase order issued December 28, Year 1, for office supplies to be delivered in January, Year 2 | 4,000 |
+| Equipment maintenance approved by the board, to be done in January, Year 2 | 9,000 |
+
+What amount should Polar report as accrued liabilities for these items in its December 31, Year 1, balance sheet?
+
+- [o] \$11,000
+  > The \$8,000 of legal services received in December plus the December half of the electricity bill, \$3,000.
+- \$14,000
+  > This accrues the whole two-month electricity bill. Only December's electricity was used in Year 1; January's is an expense and a liability of Year 2.
+- \$15,000
+  > This adds the purchase order. An order for supplies not yet delivered is a commitment, not a liability, because Polar has received nothing.
+- \$20,000
+  > This adds the planned maintenance. A plan to spend money in the future is not a present obligation; nothing has been received, and no past event obligates Polar.
+
+Accrued liabilities are costs incurred but not yet paid. Polar received \$8,000 of legal services and \$3,000 of electricity (\$6,000 × 1/2) in December, so it accrues \$11,000, even though neither bill has arrived. The purchase order and the planned maintenance relate to goods and services Polar has not yet received.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sloth Security's December, Year 1, cash receipts from sales were \$318,000, including 6% state sales tax, which Sloth remits on the 15th of the following month. Gross wages for December were \$100,000. Sloth withheld \$15,000 of federal income tax and employee FICA at 7.65%, and it owes matching employer FICA at 7.65%. Sloth owes no unemployment taxes on December wages. It paid the net wages on December 31 and will remit all taxes and withholdings in January, Year 2. What total amount should Sloth report as liabilities for sales taxes and payroll in its December 31, Year 1, balance sheet?
+
+- \$30,300
+  > This leaves out the sales tax. Sloth collects the tax for the state, so it is a liability until remitted, never revenue.
+- \$40,650
+  > This leaves out the employer's matching FICA. Sloth owes its own \$7,650 of FICA as well as the \$7,650 it withheld from employees.
+- [o] \$48,300
+  > Sales tax of \$18,000 (\$318,000 - \$318,000 ÷ 1.06), income tax withheld of \$15,000, and employee and employer FICA of \$7,650 each.
+- \$49,380
+  > This takes 6% of the total receipts, \$19,080. The receipts include the tax, so sales are \$318,000 ÷ 1.06 = \$300,000 and the tax is \$18,000.
+
+Sales were \$318,000 ÷ 1.06 = \$300,000, so Sloth owes \$18,000 of sales tax. Payroll adds the \$15,000 of income tax withheld, the \$7,650 of employee FICA withheld, and Sloth's own \$7,650 of matching FICA, for \$30,300. The total is \$18,000 + \$30,300 = \$48,300. Only the employer's FICA is an expense; the rest is held for the government.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. paid nine employees \$6,000 each for December, Year 1. Eight had worked all year and earned \$66,000 each before December. The ninth was hired on November 1, Year 1, and earned \$5,000 in November. Kodiak pays employer FICA at 7.65%, and no employee has reached the Social Security wage base. It also pays FUTA at 0.6% of the first \$7,000 of each employee's annual wages and SUTA at 2.0% of the first \$10,000. What amount should Kodiak report as payroll tax expense for December, Year 1?
+
+- \$112
+  > This counts only the unemployment taxes, as if FICA were only withheld from employees. Kodiak's matching FICA is its own tax and part of payroll tax expense.
+- \$4,131
+  > This assumes every employee has passed the unemployment wage bases. The new employee had earned only \$5,000 before December, below both bases.
+- \$4,183
+  > This applies the \$7,000 FUTA wage base to SUTA as well. The state's base is \$10,000, so \$5,000 of the new employee's December wages is subject to SUTA.
+- [o] \$4,243
+  > Employer FICA of \$4,131 (\$54,000 × 7.65%), FUTA of \$12 on the new employee's last \$2,000 below the \$7,000 base, and SUTA of \$100 on \$5,000 below the \$10,000 base.
+
+FICA applies to all \$54,000 of December wages: \$4,131. The eight longtime employees passed both unemployment wage bases long ago, so only the new employee's wages are subject to unemployment taxes, up to the rest of each base. FUTA is 0.6% × (\$7,000 - \$5,000) = \$12, and SUTA is 2.0% × (\$10,000 - \$5,000) = \$100. Payroll tax expense is \$4,131 + \$12 + \$100 = \$4,243.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. self-insures its employees' medical costs. At December 31, Year 1, it has gathered the following information:
+
+| Item | Amount |
+|---|---:|
+| Vested vacation days earned but not taken | \$24,000 |
+| Unused sick days, which Grizzly pays in cash when an employee leaves | 8,000 |
+| Medical claims submitted by employees but not yet paid | 15,000 |
+| Estimated claims for medical care received in Year 1 but not yet submitted | 10,000 |
+| Expected medical claims for care in Year 2 | 30,000 |
+
+Payment of each item is probable and reasonably estimable. What total amount should Grizzly report as liabilities for these items in its December 31, Year 1, balance sheet?
+
+- \$32,000
+  > This records no self-insurance liability, as if self-insurance never created one. Claims for care already received are accrued, whether submitted or not.
+- \$47,000
+  > This leaves out the \$10,000 of claims incurred but not reported. The care was received in Year 1, so the claims are accrued even though they have not been submitted.
+- \$49,000
+  > This leaves out the sick pay. The exception for sick pay covers only days that accumulate without vesting; days paid in cash when an employee leaves vest and must be accrued.
+- [o] \$57,000
+  > Vested vacation (\$24,000), vested sick pay (\$8,000), submitted claims (\$15,000), and claims incurred but not reported (\$10,000).
+
+Vested vacation and vested sick pay meet all four conditions for accrual, so both are compensated absence liabilities: \$32,000. A self-insurer accrues claims for loss events that have occurred, reported or not: \$25,000. Claims for care in Year 2 relate to events that have not happened, so they are not a liability. The total is \$32,000 + \$25,000 = \$57,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 31, Year 1, Panda Industries closed a regional office and stopped using a non-cancelable data service contract for it, which now provides no economic benefit. Three annual payments of \$40,000 remain, due each December 31 from Year 2 through Year 4. Panda also expects to pay \$30,000 in March, Year 2, to move the office's equipment to another site. Panda's credit-adjusted risk-free rate is 7%.
+
+| Present value of \$1 for 3 periods at 7% | Factor |
+|---|---:|
+| Ordinary annuity | 2.624316 |
+| Annuity due | 2.808018 |
+
+What amount should Panda report as a liability for these exit costs in its December 31, Year 1, balance sheet?
+
+- [o] \$104,973
+  > The fair value of the remaining contract payments at the cease-use date: \$40,000 × 2.624316. The payments are due at the end of each year, so the ordinary annuity factor applies.
+- \$112,321
+  > This uses the annuity due factor, as if the first payment were due on December 31, Year 1. The first payment is due a year after the cease-use date.
+- \$120,000
+  > This records the undiscounted payments. ASC 420 measures the liability at fair value, generally the present value of the remaining payments.
+- \$134,973
+  > This adds the \$30,000 relocation. Other exit costs, such as moving equipment, are recognized when incurred, in March, Year 2.
+
+Contract costs that continue after the cease-use date with no economic benefit are recognized at that date at fair value: \$40,000 × 2.624316 = \$104,973. The relocation cost is recognized when it is incurred in Year 2. In Year 2, the liability grows by accretion expense of 7%, \$7,348, before the first payment.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. recognized an asset retirement obligation for a mine with a 10-year life, discounting the estimated reclamation cost at its credit-adjusted risk-free rate of 8%. At the beginning of Year 4, new regulations lead Bear to increase its estimate of the reclamation cost, due at the end of Year 10, by \$120,000. Bear's credit-adjusted risk-free rate is now 6%.
+
+| Present value of \$1 | At 6% | At 8% |
+|---|---:|---:|
+| 7 periods | 0.665057 | 0.583490 |
+| 10 periods | 0.558395 | 0.463193 |
+
+By what amount should Bear increase its asset retirement obligation at the beginning of Year 4?
+
+- \$0
+  > This waits until the reclamation is performed. A revised estimate of the cash flows adjusts the obligation, and the asset retirement cost, in the period the estimate changes.
+- \$67,007
+  > This discounts the increase over the mine's full 10-year life. Seven years remain, Years 4 through 10, so the increase is discounted for 7 periods.
+- \$70,019
+  > This discounts the increase at the original 8% rate, the rule for a decrease. An increase adds a new layer to the obligation, measured at the current rate.
+- [o] \$79,807
+  > An increase in the estimated cash flows is discounted at the current credit-adjusted risk-free rate for the 7 remaining periods: \$120,000 × 0.665057.
+
+An upward revision is a new layer of the obligation, so it is measured at the current credit-adjusted risk-free rate of 6%, over the 7 years left until reclamation: \$120,000 × 0.665057 = \$79,807. Bear adds the same amount to the mine's asset retirement cost and depreciates it over the remaining 7 years. A downward revision would be discounted at the original 8% rate.
+
+</MultipleChoice>

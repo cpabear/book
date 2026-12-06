@@ -54,6 +54,96 @@ An enterprise fund may be used for any activity that charges fees to external us
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear City's parking fund is an enterprise fund. For Year 2, the parking fund and Bear City's fund totals are:
+
+| Element | Parking fund | All enterprise funds | All governmental and enterprise funds |
+|---|---:|---:|---:|
+| Revenues | \$1,300,000 | \$10,000,000 | \$60,000,000 |
+| Expenses or expenditures | 1,100,000 | 9,000,000 | 57,000,000 |
+| Assets and deferred outflows | 6,000,000 | 50,000,000 | 110,000,000 |
+| Liabilities and deferred inflows | 900,000 | 20,000,000 | 45,000,000 |
+
+Management has not chosen to report the parking fund as major for other reasons. How should Bear City report the parking fund in its proprietary fund statements?
+
+- As major, because its revenues exceed 10% of enterprise fund revenues
+  > Revenues of 13% pass the 10% test, but the same element must also be at least 5% of the combined governmental and enterprise total, and parking revenues are only about 2.2% of it.
+- [o] As major, because its assets pass both the 10% and the 5% tests
+  > Assets and deferred outflows are 12% of the enterprise fund total and about 5.5% of the combined total, so the same element passes both tests.
+- As nonmajor, because its revenues are under 5% of the combined total
+  > Failing the tests on one element does not settle the question. The fund is major if any one element passes both tests, and its assets do.
+- As nonmajor, because enterprise funds share one combined column
+  > Each major enterprise fund gets its own column, and only nonmajor enterprise funds are combined. It is internal service funds that are always combined in one column.
+
+An enterprise fund is major if one element (assets and deferred outflows, liabilities and deferred inflows, revenues, or expenses) is at least 10% of the total for all enterprise funds and at least 5% of the total for all governmental and enterprise funds combined. The parking fund's revenues (13% and 2.2%) and expenses (12.2% and 1.9%) pass only the first test, and its liabilities (4.5% and 2.0%) pass neither. Its assets and deferred outflows are 12% and 5.5%, so it is a major fund and gets its own column.
+
+</MultipleChoice>
+
+### Segment Information {/* #segment-information */}
+
+One enterprise fund often holds more than one activity. A city might account for its water and sewer systems in a single utility fund while each system has its own revenue bonds, backed only by its own fees. Each system's bondholders care about the results of the system that pays them, which the fund's column blends with the other system's. GASB answers with **segment information** in the notes.
+
+A **segment** is an identifiable activity, or group of activities, reported as or within an enterprise fund that meets two conditions:
+
+1. It has one or more revenue bonds or other debt instruments outstanding, with a revenue stream pledged in support of that debt.
+2. An external party, such as the bond indenture, requires its revenues, expenses, gains and losses, assets, and liabilities to be accounted for separately.
+
+For each segment, the notes describe the goods or services it provides and present condensed versions of its three statements: a condensed statement of net position, a condensed statement of revenues, expenses, and changes in net position, and a condensed statement of cash flows. No segment disclosure is needed when a fund is itself the segment and is reported as a major fund, because its own column in the fund statements already shows the same information.
+
+Suppose Bear City's utility fund, a major fund, accounts for both water and sewer service. Water revenue bonds are payable from water fees, and their indenture requires separate accounts for the water system. The water system is a segment, and because it shares a fund with sewer service, the notes present its condensed statements. Management's own decision to track an activity separately does not create a segment; the requirement must come from outside the government.
+
+<MultipleChoice>
+
+Bear City reports the following activities in its enterprise funds:
+
+| Activity | How it is reported | Debt outstanding | Separate accounts required by |
+|---|---|---|---|
+| Airport | Its own enterprise fund, reported as a major fund | Revenue bonds payable from airport fees | The bond indenture |
+| Sewer system | Within the utility fund, with the water system | Revenue bonds payable from sewer fees | The bond indenture |
+| Golf course | Within the recreation fund, with the city pools | Revenue bonds payable from golf fees | No one; management's choice |
+| Parking garages | Within the transit fund, with the bus system | General obligation bonds | State law |
+
+Which activity requires segment information in the notes to Bear City's financial statements?
+
+- The airport
+  > The airport meets both conditions, but it is a fund of its own and is reported as a major fund, so its column in the fund statements already gives the information and no segment disclosure is required.
+- [o] The sewer system
+  > The sewer system has revenue bonds payable from its own fees, and the indenture, an external party, requires separate accounts. Because it shares a fund with the water system, its results appear only in the segment note.
+- The golf course
+  > The golf course has revenue-backed debt, but the requirement to account for it separately must be imposed by an external party. Management's own choice does not make an activity a segment.
+- The parking garages
+  > General obligation bonds are backed by the city's full faith and credit, not by a revenue stream pledged from the garages, so the debt condition is not met.
+
+A segment is an identifiable activity reported as or within an enterprise fund that has revenue-backed debt outstanding and whose revenues, expenses, gains and losses, assets, and liabilities an external party requires to be accounted for separately. The airport and the sewer system both meet those conditions, but the airport is a major fund that is itself the segment, so it needs no separate disclosure. The notes present a condensed statement of net position, a condensed statement of revenues, expenses, and changes in net position, and a condensed statement of cash flows for the sewer system.
+
+</MultipleChoice>
+
+### Internal Service Funds for Self-Insurance {/* #internal-service-funds-for-self-insurance */}
+
+Many governments insure themselves against workers' compensation, liability, and property losses, and some account for the program in an internal service fund that charges each department a premium. GASB 10 limits what those charges may be. The total charged to other funds must be based on an actuarial method or on historical cost information, adjusted over a reasonable period so that the fund's revenues and expenses are about equal. It may also include a reasonable provision for expected future catastrophe losses.
+
+Charges within that limit are interfund services: operating revenue of the internal service fund and expenditures or expenses of the funds that pay them. Anything charged **above** the limit is not a price for insurance. The internal service fund and the paying funds both report the excess as a **transfer**, and under GASB 103 a transfer into the internal service fund is a noncapital subsidy, reported below operating income. A shortfall works the other way. A deficit in the fund need not be recovered in a single year, but if the charges do not recover the full cost of claims over a reasonable period, the deficit is charged back to the other funds as expenditures or expenses.
+
+Suppose Bear City's risk management fund bills departments \$3,000,000 for Year 2, while the actuarially determined amount plus a reasonable provision for catastrophe losses is \$2,800,000. The fund reports \$2,800,000 of operating revenue and a \$200,000 transfer in among its noncapital subsidies, and the departments' funds report \$200,000 of transfers out.
+
+<MultipleChoice>
+
+Grizzly County accounts for its workers' compensation self-insurance in an internal service fund. For Year 2, the fund charged other county funds \$1,500,000. An actuarial calculation sets the cost of the program at \$1,250,000, and the county adds a reasonable provision for expected future catastrophe losses of \$100,000. Claims expense for Year 2 was \$1,180,000. Under GASB 10 and GASB 103, what amount should the internal service fund report as operating revenues from its charges to other funds?
+
+- \$1,180,000
+  > This limits revenue to the year's claims expense. The charge may be based on an actuarial method and may include a reasonable provision for catastrophe losses, so it is not capped at the claims actually incurred.
+- \$1,250,000
+  > This leaves out the \$100,000 provision for future catastrophe losses, which GASB 10 allows the charge to include.
+- [o] \$1,350,000
+  > The actuarially determined amount (\$1,250,000) plus the reasonable provision for catastrophe losses (\$100,000). The rest of the billing is a transfer.
+- \$1,500,000
+  > This reports the whole billing as revenue. The \$150,000 charged above the actuarial amount and catastrophe provision is reported as a transfer by the internal service fund and by the funds that paid it.
+
+An internal service fund used for risk financing may charge other funds an amount based on an actuarial method or historical cost information, plus a reasonable provision for expected future catastrophe losses: \$1,250,000 + \$100,000 = \$1,350,000, reported as operating revenue. The \$150,000 charged above that amount is a transfer, which the internal service fund reports as a noncapital subsidy under GASB 103 and the paying funds report as transfers out. The \$1,180,000 of claims is an operating expense and does not limit the charge.
+
+</MultipleChoice>
+
 ---
 
 ## Measurement Focus and the Three Statements {/* #measurement-focus-and-the-three-statements */}
@@ -67,6 +157,45 @@ Proprietary funds present three statements:
 3. **Statement of cash flows**: cash flows in four categories, using the direct method.
 
 The rest of this chapter prepares all three for the **Bear City Water Utility Fund**.
+
+### Landfill Closure and Postclosure Care Costs {/* #landfill-closure-and-postclosure-care-costs */}
+
+A municipal landfill run as an enterprise fund shows accrual accounting at work. Federal and state rules require the owner to cap the landfill when it is full and then monitor and maintain the site for years afterward, often 30. Those closure and postclosure care costs are paid long after the tipping fees that should cover them are collected, so GASB 18 has the fund recognize them while the landfill is being used, not when they are paid.
+
+Each year the fund estimates the **total current cost** of closure and postclosure care: what it would cost to buy all of the equipment, facilities, and services involved at today's prices. The estimate is not discounted, and it is updated each year for inflation and for changes in plans, technology, or regulations. The fund then recognizes an expense and a liability based on the share of the landfill's total capacity used so far:
+
+$$
+\text{Expense for the Year} = \frac{\text{Estimated Total Current Cost} \times \text{Cumulative Capacity Used}}{\text{Total Estimated Capacity}} - \text{Amount Previously Recognized}
+$$
+
+Because the formula recomputes the cumulative amount each year, a change in the estimate is absorbed in the year it is made.
+
+Bear City's landfill opened in Year 1 with capacity for 2,000,000 tons. At the end of Year 1, 300,000 tons had been used and the estimated total current cost was \$10,000,000, so the fund recognized \$1,500,000 (15%). In Year 2, another 500,000 tons are used and the estimate rises to \$11,000,000. Cumulative use is 800,000 tons, or 40%, so the liability becomes \$4,400,000 and Year 2 expense is \$4,400,000 - \$1,500,000 = \$2,900,000.
+
+```journal
+Dec 31
+Dr. Landfill Closure and Postclosure Care Expense[x] 2,900,000
+Cr. Landfill Closure and Postclosure Care Liability[l] 2,900,000
+```
+
+A landfill reported in a governmental fund works differently: the fund reports only the part of the cost it will pay with current financial resources, and the full liability appears only in the government-wide statements.
+
+<MultipleChoice>
+
+Grizzly County's landfill, an enterprise fund, has a total estimated capacity of 5,000,000 cubic yards. By the end of Year 1, 1,000,000 cubic yards had been used, the estimated total current cost of closure and postclosure care was \$20,000,000, and the fund had recognized a liability of \$4,000,000. During Year 2, another 750,000 cubic yards were used, and the county revised the estimated total current cost to \$22,000,000. The present value of that estimate, discounted at the county's borrowing rate, is \$14,000,000. What amount should the landfill fund report as closure and postclosure care expense for Year 2?
+
+- \$900,000
+  > This applies the capacity used to the present value of the costs. GASB 18 measures the liability at estimated total current cost, which is not discounted.
+- \$3,300,000
+  > This applies only Year 2's 15% of capacity to the revised estimate. The formula recomputes the cumulative amount, so the increase in the estimate is also applied to the capacity used in Year 1.
+- [o] \$3,700,000
+  > Cumulative capacity used is 35%, so the liability should be \$7,700,000 (35% of \$22,000,000). The fund has already recognized \$4,000,000, leaving \$3,700,000 for Year 2.
+- \$7,700,000
+  > This is the total liability at the end of Year 2. The expense for the year is that amount less the \$4,000,000 recognized in Year 1.
+
+Under GASB 18, an enterprise fund recognizes closure and postclosure care costs as the landfill is used. Cumulative use at the end of Year 2 is 1,000,000 + 750,000 = 1,750,000 cubic yards, or 35% of capacity. The liability is 35% of the revised \$22,000,000 estimated total current cost, or \$7,700,000. Year 2 expense is \$7,700,000 - \$4,000,000 = \$3,700,000. Measuring at current cost, the fund does not use the \$14,000,000 present value.
+
+</MultipleChoice>
 
 ---
 
@@ -136,6 +265,83 @@ What amount should the airport fund report as total current liabilities in its s
   > This adds the net pension liability. It is a long-term liability with no portion due within one year, so it is noncurrent.
 
 A proprietary fund's statement of net position must be classified, separating current from noncurrent assets and liabilities. Current liabilities are those due within one year: accounts payable, accrued salaries, accrued interest, and the \$600,000 of revenue bonds due June 30, Year 3. \$520,000 + \$80,000 + \$150,000 + \$600,000 = \$1,350,000. The other \$8,400,000 of revenue bonds and the \$1,400,000 net pension liability are noncurrent.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Grizzly County's airport fund, an enterprise fund, reports total net position of \$20,000,000. Other information:
+
+| Item | Amount |
+|---|--:|
+| Capital assets, net of accumulated depreciation | \$30,000,000 |
+| Revenue bonds issued to build the terminal, with all proceeds spent; \$1,000,000 is due within one year | 14,000,000 |
+| Cash that the bond indenture requires the fund to hold as a debt service reserve | 1,200,000 |
+| Cash the county board has designated for a future terminal expansion | 800,000 |
+
+No liabilities are payable from the debt service reserve. What amount should the airport fund report as unrestricted net position?
+
+- \$1,800,000
+  > This subtracts only the \$13,000,000 of noncurrent revenue bonds in computing net investment in capital assets. The current portion also financed the terminal, so all \$14,000,000 is subtracted.
+- \$2,000,000
+  > This treats the board's designation as restricted. Designations by the governing board are not restrictions, so that cash stays in unrestricted net position.
+- [o] \$2,800,000
+  > Total net position of \$20,000,000 less net investment in capital assets of \$16,000,000 and restricted net position of \$1,200,000.
+- \$4,000,000
+  > This leaves the debt service reserve in unrestricted. A reserve required by the bond indenture is a constraint imposed by creditors, so it is restricted.
+
+Net investment in capital assets is the \$30,000,000 of net capital assets less all \$14,000,000 of the revenue bonds that financed them, current and noncurrent: \$16,000,000. The debt service reserve is restricted by the bond indenture: \$1,200,000. The board's designation does not restrict anything, so unrestricted net position is the residual: \$20,000,000 - \$16,000,000 - \$1,200,000 = \$2,800,000.
+
+</MultipleChoice>
+
+### Deferred Amounts From Debt Refundings {/* #deferred-amounts-from-debt-refundings */}
+
+When interest rates fall, a utility often **refunds** its revenue bonds: it issues new bonds at the lower rate and uses the proceeds to retire the old ones, either by calling them or by placing the money with an escrow agent that will pay them off, which defeases them. Either way, the old bonds come off the statement of net position. The price paid to retire them (the **reacquisition price**) rarely equals their **net carrying amount**, the face amount adjusted for any unamortized premium or discount.
+
+A business would report that difference at once as a gain or loss on extinguishment. A proprietary fund does not. Because a refunding only replaces one borrowing with another, GASB reports the difference as a **deferred outflow of resources** when the reacquisition price is higher, or a **deferred inflow of resources** when it is lower, and recognizes it as a component of **interest expense** over the **shorter** of the remaining life of the old debt or the life of the new debt. Refundings reported in the government-wide statements follow the same rule.
+
+On January 1, Year 2, Bear City's water utility uses \$6,300,000 from new revenue bonds to defease old revenue bonds with a net carrying amount of \$6,000,000. The old bonds had 12 years left to maturity, and the new bonds mature in 15 years.
+
+```journal
+Jan 1
+Dr. Revenue Bonds Payable[l] 6,000,000
+Dr. Deferred Outflow (Loss on Refunding)[do] 300,000
+Cr. Cash[a] 6,300,000
+```
+
+The \$300,000 is amortized over 12 years, \$25,000 a year. At December 31, Year 2, the fund reports a deferred outflow of \$275,000, and its Year 2 interest expense includes the \$25,000. Because the refunded bonds financed capital assets, the deferred outflow is also part of net investment in capital assets.
+
+<MultipleChoice>
+
+On January 1, Year 2, Grizzly County's airport fund, an enterprise fund, issued new revenue bonds and placed the proceeds with an escrow agent to defease old revenue bonds. The old bonds had a net carrying amount of \$4,000,000 and 8 years left to maturity, and the amount placed in escrow, the reacquisition price, was \$3,880,000. The new bonds mature in 10 years. How should the airport fund report the \$120,000 difference?
+
+- A gain in the operating statement for the year of the refunding
+  > This is how a business reports a gain on extinguishment. GASB treats a refunding as replacing one borrowing with another, so the difference is deferred and recognized as part of interest expense.
+- A deferred outflow, added to interest expense over the years
+  > A deferred outflow arises when the reacquisition price exceeds the net carrying amount. Here the county paid \$120,000 less than the carrying amount of the old bonds.
+- An adjustment to the carrying amount of the new revenue bonds
+  > Before GASB 65, the deferred amount was reported as an addition to or a deduction from the new debt. It is now reported separately, as a deferred inflow or outflow of resources.
+- [o] A deferred inflow, reducing interest expense over the years
+  > The reacquisition price is \$120,000 below the old bonds' net carrying amount, so the difference is a deferred inflow of resources, recognized as a reduction of interest expense.
+
+When a refunding defeases debt, a proprietary fund reports the difference between the reacquisition price and the net carrying amount of the old debt as a deferred outflow of resources (price higher) or a deferred inflow of resources (price lower). It recognizes the amount in interest expense over the shorter of the remaining life of the old debt or the life of the new debt. Grizzly paid \$3,880,000 to retire debt carried at \$4,000,000, so it reports a \$120,000 deferred inflow and reduces interest expense by \$15,000 a year over the old bonds' remaining 8 years.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 2, Bear City's sewer fund, an enterprise fund, refunded revenue bonds with a face amount of \$9,000,000 and an unamortized premium of \$200,000, which had 10 years left to maturity. The fund paid \$9,800,000 from the proceeds of new revenue bonds to an escrow agent to defease the old bonds. The new bonds mature in 20 years, and the fund amortizes deferred amounts on the straight-line method. What amount should the sewer fund report as a deferred outflow of resources from the refunding in its December 31, Year 2, statement of net position?
+
+- \$0
+  > This recognizes the difference at once as a loss on extinguishment, as a business would. A proprietary fund defers it and recognizes it in interest expense over time.
+- [o] \$540,000
+  > The difference is \$9,800,000 - \$9,200,000 = \$600,000, amortized over the old bonds' 10 remaining years at \$60,000 a year, leaving \$540,000.
+- \$570,000
+  > This amortizes the difference over the 20-year life of the new bonds. The period is the shorter of the old bonds' remaining life and the new bonds' life, here 10 years.
+- \$720,000
+  > This compares the reacquisition price with the face amount and ignores the \$200,000 unamortized premium. The difference is measured from the net carrying amount, \$9,200,000.
+
+The net carrying amount of the old bonds is the face amount plus the unamortized premium: \$9,000,000 + \$200,000 = \$9,200,000. The reacquisition price exceeds it by \$9,800,000 - \$9,200,000 = \$600,000, which is a deferred outflow of resources. It is recognized in interest expense over the shorter of the old bonds' remaining life (10 years) or the new bonds' life (20 years): \$600,000 ÷ 10 = \$60,000 a year. At December 31, Year 2, the deferred outflow is \$600,000 - \$60,000 = \$540,000.
 
 </MultipleChoice>
 
@@ -214,6 +420,34 @@ Older materials show "income before contributions, transfers, and special and ex
 
 :::
 
+<MultipleChoice>
+
+Bear City's transit fund, an enterprise fund, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Operating revenues | \$5,000,000 |
+| Operating expenses, including depreciation | 5,600,000 |
+| State operating grant that keeps fares lower than they would otherwise be | 900,000 |
+| Interest expense on revenue bonds | 200,000 |
+| Federal capital grant for new buses | 700,000 |
+| Uninsured flood damage to the bus garage, the first flood in the city's history | 400,000 |
+
+Under GASB 103, what amount should the transit fund report as income (loss) before unusual or infrequent items?
+
+- \$100,000
+  > This leaves out the capital grant, as the superseded GASB 34 format did by reporting capital contributions after this point. Under GASB 103, capital contributions are other nonoperating revenues.
+- \$300,000
+  > This stops at operating income (loss) and noncapital subsidies. The other nonoperating items, the interest expense and the capital grant, come before income before unusual or infrequent items.
+- \$400,000
+  > This also subtracts the flood damage, which gives the increase in fund net position. The flood is an unusual or infrequent item, reported after this subtotal.
+- [o] \$800,000
+  > An operating loss of \$600,000, plus the \$900,000 noncapital subsidy, less \$200,000 of interest, plus the \$700,000 capital grant.
+
+The GASB 103 format starts with an operating loss of \$5,000,000 - \$5,600,000 = (\$600,000). Adding the \$900,000 state grant, a noncapital subsidy, gives operating income and noncapital subsidies of \$300,000. Other nonoperating items follow: interest expense (\$200,000) and the capital grant (\$700,000), for income before unusual or infrequent items of \$800,000. The flood, the first in the city's history, is infrequent in occurrence, so it is reported separately as the last flow, leaving an increase in fund net position of \$400,000.
+
+</MultipleChoice>
+
 ### Example {/* #example */}
 
 During 20X5 the water utility transferred \$150,000 to the General Fund (a payment in lieu of taxes) and received \$600,000 of capital grants for a new main.
@@ -279,6 +513,32 @@ Operating income is charges for services less operating expenses, including depr
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly County's sewer utility, an enterprise fund, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Charges for sewer service | \$7,000,000 |
+| Connection fees that recover only the cost of connecting new customers | 250,000 |
+| System development fees charged to developers to help pay for treatment plant capacity | 900,000 |
+| Investment income | 120,000 |
+
+Under GASB 103, what amount should the utility report as total operating revenues?
+
+- \$7,000,000
+  > This treats the connection fees as capital contributions. Fees that only recover the cost of hooking up a new customer are charges for the utility's services, so they are operating revenue.
+- [o] \$7,250,000
+  > Charges for service (\$7,000,000) plus the connection fees that only recover hookup costs (\$250,000).
+- \$7,370,000
+  > This includes the investment income. Investment income and expenses are one of GASB 103's nonoperating categories.
+- \$8,150,000
+  > This includes the system development fees. Fees that help pay for system capacity are capital contributions, reported with the other nonoperating revenues.
+
+Operating revenues are everything outside GASB 103's nonoperating categories. The service charges and the connection fees that only recover the cost of connecting customers are operating: \$7,000,000 + \$250,000 = \$7,250,000. System development fees help pay for capacity, so they are capital contributions, reported with the other nonoperating revenues, and investment income is nonoperating too.
+
+</MultipleChoice>
+
 ---
 
 ## Statement of Cash Flows {/* #statement-of-cash-flows */}
@@ -301,6 +561,34 @@ The four categories move several items to different places than FASB uses. Most 
 | Interest paid on other debt | Noncapital financing | Operating |
 | Purchase of capital assets | Capital and related financing | Investing |
 | Operating grants received | Noncapital financing | Generally operating |
+
+<MultipleChoice>
+
+Bear City's airport fund, an enterprise fund, had the following cash flows in Year 2:
+
+| Cash flow | Amount |
+|---|---:|
+| State operating grant received | \$500,000 |
+| Transfer out to the General Fund | (200,000) |
+| Interest paid on a short-term bank loan used to meet operating cash needs | (15,000) |
+| Interest paid on revenue bonds issued to build a terminal | (400,000) |
+| Interest received on investments | 60,000 |
+| Federal capital grant received for a runway | 1,000,000 |
+
+What amount should the airport fund report as net cash provided by noncapital financing activities?
+
+- [o] \$285,000
+  > The operating grant (\$500,000), less the transfer out (\$200,000) and the interest on the bank loan (\$15,000).
+- \$300,000
+  > This leaves out the interest on the bank loan, as FASB's operating classification would. Interest on debt not related to capital assets is a noncapital financing outflow.
+- \$345,000
+  > This includes the interest received. In a proprietary fund, interest and dividends received are investing inflows.
+- \$1,285,000
+  > This includes the capital grant. Grants for capital purposes are capital and related financing inflows; only operating grants are noncapital financing.
+
+Noncapital financing activities include operating grants received, transfers to and from other funds other than for capital, and borrowing not related to capital assets, along with the interest on it. \$500,000 - \$200,000 - \$15,000 = \$285,000. The interest on the revenue bonds and the capital grant are capital and related financing cash flows, and the interest received is an investing cash flow.
+
+</MultipleChoice>
 
 ### Example {/* #example-1 */}
 
@@ -363,6 +651,23 @@ GASB's four-category statement puts the cash flows tied to capital assets in cap
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+During Year 2, a developer contributed water mains with an acquisition value of \$2,000,000 to Bear City's water utility fund, an enterprise fund. No cash changed hands. How should the fund report the contribution in its Year 2 statement of cash flows?
+
+- As a capital and related financing inflow
+  > No cash was received, so nothing is reported in the body of the statement of cash flows.
+- As both an inflow and an outflow of capital financing
+  > Grossing up a noncash transaction as if cash came in and went out would overstate the fund's cash flows. Noncash transactions are kept out of the body of the statement.
+- As a reconciling item for operating cash flows
+  > The reconciliation adjusts operating income for noncash operating items, such as depreciation. A capital contribution is not part of operating income.
+- [o] Only in a separate schedule of noncash activities
+  > Significant noncash investing, capital, and financing activities, such as capital assets contributed by developers, are disclosed in a separate schedule.
+
+The statement of cash flows reports only cash receipts and payments. A significant transaction that involves no cash, such as water mains contributed by a developer or a capital asset acquired through a lease, is disclosed in a separate schedule of noncash investing, capital, and financing activities. The contribution is reported as a capital contribution in the operating statement, but it never appears in the body of the statement of cash flows.
+
+</MultipleChoice>
+
 ### Reconciliation of Operating Income to Operating Cash Flows {/* #reconciliation-of-operating-income-to-operating-cash-flows */}
 
 Even though the body uses the direct method, GASB also requires a reconciliation of **operating income** to net cash from operating activities. In effect you prepare both methods: direct in the statement, indirect in the schedule. Note that the reconciliation starts from operating income, not from the change in net position.
@@ -407,6 +712,105 @@ What amount should the parking fund report as net cash provided by operating act
   > This adds the decrease in accounts payable. Paying down payables uses cash, so a decrease is subtracted.
 
 A proprietary fund reconciles operating income, not the change in net position, to net cash from operating activities. Add back depreciation, a noncash expense, then adjust for changes in operating assets and liabilities: the increase in receivables and the decrease in payables used cash, and the increase in accrued salaries saved cash. \$500,000 + \$300,000 - \$40,000 - \$25,000 + \$10,000 = \$745,000. The interest paid is a capital and related financing outflow, and the investment income is an investing inflow.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County's golf course fund, an enterprise fund, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Charges for services | \$2,400,000 |
+| Increase in accounts receivable | 60,000 |
+| Supplies and maintenance expense | 700,000 |
+| Decrease in supplies inventory | 20,000 |
+| Increase in accounts payable to suppliers | 30,000 |
+| Depreciation expense | 250,000 |
+
+What amount should the golf course fund report as cash paid to suppliers in its statement of cash flows?
+
+- [o] \$650,000
+  > Supplies and maintenance expense of \$700,000, less the \$20,000 drawn from inventory and the \$30,000 increase in unpaid bills.
+- \$670,000
+  > This ignores the decrease in inventory. Part of the year's expense was supplies bought in an earlier year, so the cash paid this year is lower.
+- \$750,000
+  > This adds the inventory decrease and the payables increase instead of subtracting them. Using up inventory and leaving bills unpaid both make the cash paid lower than the expense.
+- \$900,000
+  > This includes depreciation. Depreciation uses no cash, so it is never part of cash paid to suppliers.
+
+The direct method converts each expense to cash. Of the \$700,000 of supplies and maintenance expense, \$20,000 came out of inventory bought earlier and \$30,000 was still owed to suppliers at year-end. Cash paid to suppliers is \$700,000 - \$20,000 - \$30,000 = \$650,000. Depreciation is noncash, and the revenue and receivable figures affect cash received from customers, not cash paid to suppliers.
+
+</MultipleChoice>
+
+### Cash and Cash Equivalents {/* #cash-and-cash-equivalents */}
+
+The statement of cash flows explains the change in **cash and cash equivalents**, so its totals depend on what counts as each. GASB 9 defines **cash equivalents** as short-term, highly liquid investments that are readily convertible to known amounts of cash and so near their maturity that they present an insignificant risk of changes in value because of changes in interest rates. Generally, only investments with an **original maturity of three months or less** qualify. The three months are measured from the date the fund acquired the investment: a three-year Treasury note bought three months before it matures is a cash equivalent, but a one-year certificate of deposit bought eleven months ago is not, even though it now matures within a month.
+
+The statement includes cash and cash equivalents **whether or not their use is restricted**. A debt service reserve, cash held by a bond trustee, and customer deposits kept in a separate account all belong in the totals, so the beginning and ending amounts can be traced to the statement of net position, where restricted cash may sit on its own line. Buying and selling investments that are not cash equivalents are investing activities, and moving cash between restricted and unrestricted accounts is not a cash flow at all.
+
+Suppose Bear City's water utility holds \$1,800,000 of unrestricted cash, \$400,000 of cash restricted for debt service, a \$300,000 Treasury bill bought with 60 days to maturity, and a \$500,000 certificate of deposit bought with a six-month maturity. Its cash and cash equivalents are \$2,500,000. The certificate of deposit is an investment.
+
+<MultipleChoice>
+
+Grizzly County's airport fund, an enterprise fund, holds the following at December 31, Year 2:
+
+| Item | Amount |
+|---|---:|
+| Cash in bank, unrestricted | \$2,200,000 |
+| Cash held by the bond trustee as a debt service reserve | 600,000 |
+| U.S. Treasury bill bought November 15, Year 2, maturing January 31, Year 3 | 400,000 |
+| Certificate of deposit bought March 1, Year 2, maturing February 28, Year 3 | 250,000 |
+| Customer security deposits held in a separate bank account | 150,000 |
+
+What amount should the airport fund report as cash and cash equivalents at the end of the year in its Year 2 statement of cash flows?
+
+- \$2,600,000
+  > This leaves out the cash held by the trustee and the customer deposits. The statement of cash flows includes cash and cash equivalents whether or not their use is restricted.
+- \$2,950,000
+  > This treats the Treasury bill as an investment. It had an original maturity of less than three months when the fund bought it, so it is a cash equivalent.
+- [o] \$3,350,000
+  > Unrestricted cash (\$2,200,000), the trustee's reserve (\$600,000), the Treasury bill (\$400,000), and the customer deposits (\$150,000).
+- \$3,600,000
+  > This includes the certificate of deposit because it matures within two months of year-end. Its original maturity when bought was a year, so it is an investment, not a cash equivalent.
+
+Cash equivalents are generally investments with an original maturity of three months or less when acquired. The Treasury bill, bought about two and a half months before it matures, qualifies; the certificate of deposit, bought with a one-year maturity, does not. Restricted cash is included in the statement of cash flows. \$2,200,000 + \$600,000 + \$400,000 + \$150,000 = \$3,350,000.
+
+</MultipleChoice>
+
+### Program Loans {/* #program-loans */}
+
+In most proprietary funds, making and collecting loans is an investing activity, like buying a bond. GASB 9 makes an exception for **program loans**: loans that carry out the fund's purpose, such as low-interest home loans made by a housing loan fund or student loans made by a student loan fund. For a fund like that, lending is the business, so the cash it lends, the principal it collects, and the interest it receives on those loans are **operating** cash flows. Interest the same fund earns by investing idle cash in Treasury securities is still an investing inflow.
+
+This matches the operating statement. Under GASB 103, interest on the housing loan fund's home loans is operating revenue because lending is the fund's principal ongoing operation, and GASB 9 puts the related cash flows in operating activities as well.
+
+Suppose Bear City's housing loan fund lends \$2,000,000 to first-time buyers during Year 2, collects \$700,000 of principal and \$300,000 of interest on its loans, and receives \$50,000 of interest on Treasury bills. Its loan activity is a net operating outflow of \$1,000,000 (\$700,000 + \$300,000 - \$2,000,000), reported along with its payments to employees and suppliers, and the \$50,000 is an investing inflow.
+
+<MultipleChoice>
+
+Grizzly County's student loan fund, an enterprise fund, makes low-interest loans to county residents attending college. During Year 2 it had the following cash flows:
+
+| Cash flow | Amount |
+|---|---:|
+| Loans made to students | (\$3,000,000) |
+| Principal collected on student loans | 1,800,000 |
+| Interest collected on student loans | 400,000 |
+| Cash paid to employees and suppliers | (500,000) |
+| Interest received on investments of idle cash | 90,000 |
+| Transfer in from the General Fund | 600,000 |
+
+What amount should the student loan fund report as net cash provided (used) by operating activities?
+
+- [o] (\$1,300,000)
+  > Loans made (\$3,000,000), principal collected (\$1,800,000), and interest collected (\$400,000) on program loans are operating cash flows, along with the \$500,000 paid to employees and suppliers.
+- (\$1,210,000)
+  > This includes the interest on idle cash. Only the fund's program loans are operating; interest on its other investments remains an investing inflow.
+- (\$700,000)
+  > This includes the transfer in. A transfer from another fund that is not for capital purposes is a noncapital financing inflow.
+- (\$500,000)
+  > This treats the student loans and the interest on them as investing activities, as for ordinary loans. Loans a fund makes to carry out its program are operating activities.
+
+GASB 9 classifies making and collecting loans as investing activities, except program loans. The student loan fund exists to make these loans, so the loans made, the principal collected, and the interest collected on them are operating cash flows: -\$3,000,000 + \$1,800,000 + \$400,000 - \$500,000 = -\$1,300,000, so net cash used by operating activities is \$1,300,000. The \$90,000 of interest on idle cash is an investing inflow, and the \$600,000 transfer in is a noncapital financing inflow.
 
 </MultipleChoice>
 
@@ -495,3 +899,182 @@ Proprietary funds use the economic resources measurement focus and the accrual b
 5. In the governmental activities column.
 
 :::
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear City's information technology fund, an internal service fund, bills the city's water and electric enterprise funds for most of its services and bills general government departments for the rest. How should Bear City report the information technology fund in its proprietary fund statements and in its government-wide statements, respectively?
+
+- In its own major fund column; in business-type activities
+  > Internal service funds are never major funds. All of them are combined in a single column of the proprietary fund statements.
+- In the nonmajor enterprise funds column; in business-type activities
+  > An internal service fund is not an enterprise fund. Internal service funds have their own combined column, separate from the enterprise funds.
+- In the internal service funds column; in governmental activities
+  > Internal service funds are usually reported in governmental activities, because most serve governmental departments. This one mainly serves enterprise funds, so it belongs with business-type activities.
+- [o] In the internal service funds column; in business-type activities
+  > The fund is combined with any other internal service funds in their own column, and because it mainly serves enterprise funds, its assets and liabilities go to business-type activities.
+
+In the proprietary fund statements, all internal service funds are combined in one column, separate from the enterprise funds, and none is ever a major fund. In the government-wide statements, an internal service fund is usually folded into governmental activities, but one that mainly serves enterprise funds, as Bear City's information technology fund does, is reported in business-type activities.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's electric utility fund, an enterprise fund, reports the following:
+
+| Item | Amount |
+|---|---:|
+| Current assets | \$3,000,000 |
+| Capital assets, net of accumulated depreciation | 25,000,000 |
+| Deferred outflows of resources related to pensions | 400,000 |
+| Current liabilities | 1,200,000 |
+| Revenue bonds payable, noncurrent | 12,000,000 |
+| Net pension liability | 2,000,000 |
+| Deferred inflows of resources related to pensions | 300,000 |
+
+What amount should the electric utility fund report as total net position?
+
+- \$1,800,000
+  > This is current assets less current liabilities, the current financial resources view of a governmental fund. A proprietary fund uses the economic resources focus, so it reports capital assets and long-term liabilities.
+- \$12,100,000
+  > This subtracts the deferred outflows of resources. Deferred outflows are added to assets, and deferred inflows are subtracted along with liabilities.
+- \$12,800,000
+  > This leaves out both deferred items. Net position adds deferred outflows of resources and subtracts deferred inflows of resources.
+- [o] \$12,900,000
+  > Assets of \$28,000,000 plus deferred outflows of \$400,000, less liabilities of \$15,200,000 and deferred inflows of \$300,000.
+
+Net position equals assets plus deferred outflows of resources, less liabilities and deferred inflows of resources. Assets are \$3,000,000 + \$25,000,000 = \$28,000,000, and liabilities are \$1,200,000 + \$12,000,000 + \$2,000,000 = \$15,200,000, so net position is \$28,000,000 + \$400,000 - \$15,200,000 - \$300,000 = \$12,900,000. Because a proprietary fund uses the economic resources measurement focus, its capital assets, revenue bonds, and net pension liability are all reported in the fund.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's water utility fund, an enterprise fund, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Salaries and benefits | \$2,100,000 |
+| Purchased water | 1,600,000 |
+| Depreciation | 900,000 |
+| Interest expense on revenue bonds | 400,000 |
+| Principal paid on revenue bonds | 500,000 |
+| Transfer out to the General Fund as a payment in lieu of taxes | 250,000 |
+
+Under GASB 103, what amount should the fund report as total operating expenses?
+
+- [o] \$4,600,000
+  > Salaries and benefits (\$2,100,000), purchased water (\$1,600,000), and depreciation (\$900,000).
+- \$4,850,000
+  > This includes the transfer out. Under GASB 103, transfers are subsidies, reported as noncapital subsidies below operating income.
+- \$5,000,000
+  > This includes the interest expense. Financing expenses are one of GASB 103's nonoperating categories.
+- \$5,500,000
+  > This includes the interest and the principal, as a governmental fund would in reporting debt service expenditures. In a proprietary fund, interest is a nonoperating expense and paying principal reduces the liability.
+
+Operating expenses are everything outside GASB 103's nonoperating categories. Salaries, purchased water, and depreciation are operating: \$2,100,000 + \$1,600,000 + \$900,000 = \$4,600,000. Interest expense is a nonoperating financing expense, the transfer out is a noncapital subsidy, and the principal payment is not an expense at all, because it reduces revenue bonds payable.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 2, Bear City's transit fund, an enterprise fund, received a \$900,000 state grant in cash. The grant is not restricted to capital purposes, and the state receives no goods or services in return; the grant lets the transit fund keep its fares lower than they would otherwise be. How should the fund report the grant in its statement of revenues, expenses, and changes in fund net position and in its statement of cash flows, respectively?
+
+- Operating revenue; operating activities
+  > This treats the grant like fares. Under GASB 103 a subsidy is nonoperating, and in the statement of cash flows an operating grant is a noncapital financing inflow.
+- Noncapital subsidy; operating activities
+  > The operating statement classification is right, but the statement of cash flows puts operating grants and subsidies received in noncapital financing activities.
+- [o] Noncapital subsidy; noncapital financing activities
+  > The grant keeps fares lower and the state receives nothing in return, so it is a noncapital subsidy under GASB 103, and operating grants received are noncapital financing cash flows.
+- Other nonoperating revenue; capital and related financing activities
+  > Capital grants are reported with the other nonoperating revenues and as capital and related financing inflows. This grant is not for capital purposes.
+
+Under GASB 103, resources received from a party that gets nothing in return, and that keep the fund's fees lower than they would otherwise be, are subsidies. A subsidy for operations is a noncapital subsidy, reported right after operating income. In the statement of cash flows, operating grants and subsidies received are noncapital financing activities. Only a grant restricted to capital purposes would go to other nonoperating revenues and to capital and related financing activities.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County's water utility fund, an enterprise fund, had the following cash flows in Year 2:
+
+| Cash flow | Amount |
+|---|---:|
+| Purchase of investments | (\$2,500,000) |
+| Proceeds from sales of investments | 1,800,000 |
+| Interest received on investments | 150,000 |
+| Interest paid on revenue bonds issued to build a treatment plant | (420,000) |
+| Purchase of a new pump station | (1,000,000) |
+
+What amount should the fund report as net cash used by investing activities?
+
+- [o] \$550,000
+  > Purchases of investments (\$2,500,000), less sales proceeds (\$1,800,000) and interest received (\$150,000).
+- \$700,000
+  > This leaves out the interest received, which FASB would classify as operating. In a proprietary fund, interest and dividends received are investing inflows.
+- \$970,000
+  > This also subtracts the interest paid on the revenue bonds. Interest on capital-related debt is a capital and related financing outflow.
+- \$1,550,000
+  > This includes the pump station, as FASB would in investing activities. Buying capital assets is a capital and related financing activity in a proprietary fund.
+
+Investing activities in a proprietary fund are buying and selling investments and receiving interest and dividends on them: -\$2,500,000 + \$1,800,000 + \$150,000 = -\$550,000, so net cash used by investing activities is \$550,000. The interest paid on the revenue bonds and the purchase of the pump station are capital and related financing activities.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's motor pool, an internal service fund, had the following cash flows in Year 2:
+
+| Cash flow | Amount |
+|---|---:|
+| Received from other funds for vehicle services | \$1,600,000 |
+| Paid to employees and suppliers | (1,150,000) |
+| Transfer in from the General Fund to cover a shortfall, not for capital | 200,000 |
+| Repayment of a short-term loan from the General Fund used for operations | (100,000) |
+| Purchase of vehicles | (700,000) |
+
+What amount should the motor pool report as net cash provided (used) by operating activities?
+
+- (\$1,150,000)
+  > This treats the receipts from other funds as transfers. Cash received from other funds for services is an operating inflow; only transfers are noncapital financing.
+- (\$250,000)
+  > This includes the vehicle purchases. Buying capital assets is a capital and related financing activity.
+- \$350,000
+  > This subtracts the loan repayment. Repaying borrowing that is not for capital assets is a noncapital financing outflow.
+- [o] \$450,000
+  > Cash received from other funds for services (\$1,600,000) less cash paid to employees and suppliers (\$1,150,000).
+
+Operating activities include cash received from customers and from other funds for services, and cash paid to employees and suppliers: \$1,600,000 - \$1,150,000 = \$450,000. The transfer in and the loan repayment are noncapital financing activities (a net inflow of \$100,000), and the vehicle purchases are a capital and related financing outflow.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's convention center fund, an enterprise fund, reports the following for Year 2:
+
+| Item | Amount |
+|---|---:|
+| Charges for services | \$4,000,000 |
+| Operating expenses, including \$500,000 of depreciation | 3,400,000 |
+| Gain on sale of equipment | 60,000 |
+| Investment income, all received in cash | 40,000 |
+| Increase in accounts receivable | 100,000 |
+| Increase in accounts payable to suppliers | 30,000 |
+
+What amount should the fund report as net cash provided by operating activities?
+
+- \$530,000
+  > This leaves out the depreciation add-back. Depreciation is included in operating expenses but uses no cash.
+- [o] \$1,030,000
+  > Operating income of \$600,000, plus depreciation of \$500,000, less the \$100,000 increase in receivables, plus the \$30,000 increase in payables.
+- \$1,070,000
+  > This starts from the change in fund net position and removes the gain but keeps the investment income, as FASB's operating classification would. The reconciliation starts from operating income, which leaves out both.
+- \$1,230,000
+  > This adds the increase in accounts receivable. Revenue billed but not yet collected brought in no cash, so an increase is subtracted.
+
+Under GASB 103, the gain on the sale of equipment and the investment income are nonoperating, so operating income is \$4,000,000 - \$3,400,000 = \$600,000. The reconciliation starts there: \$600,000 + \$500,000 - \$100,000 + \$30,000 = \$1,030,000. The sale proceeds are a capital and related financing inflow, and the investment income is an investing inflow.
+
+</MultipleChoice>

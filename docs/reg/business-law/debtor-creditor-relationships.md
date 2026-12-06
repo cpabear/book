@@ -23,6 +23,23 @@ A **guarantor** promises to pay if the debtor does not, and the terms of the gua
 
 A promise to answer for another person's debt must be **in writing** under the Statute of Frauds, unless the promisor's main purpose is to benefit itself (the **main purpose rule**).
 
+<MultipleChoice>
+
+Kodiak Corp. borrows \$90,000 from Polar Bank. Grizzly Inc. signs a written guaranty of payment for the loan, and Panda Industries signs a written guaranty of collection. Kodiak, which has enough assets to pay, misses a payment and is in default. Without suing Kodiak or notifying either guarantor, Polar Bank demands that both guarantors pay the loan. From which guarantor may Polar Bank collect at this point?
+
+- [o] Grizzly only
+  > A guarantor of payment, like a surety, is liable as soon as the debtor defaults, with no need for the creditor to notify it or sue the debtor first. A guarantor of collection is not.
+- Panda only
+  > This reverses the two kinds of guaranty. The guarantor of collection is the one the creditor reaches only after it has tried and failed to collect from the debtor.
+- Both Grizzly and Panda
+  > This treats every guarantor as primarily liable. Panda guaranteed collection, so Polar Bank must first try to collect from Kodiak before it can turn to Panda.
+- Neither, until the bank sues Kodiak
+  > Suing the debtor first is a condition only for a guarantor of collection. A guarantor of payment may be pursued as soon as the debtor defaults.
+
+The terms of a guaranty decide how quickly the creditor can come after the guarantor. A guarantor of payment, like a surety, is liable as soon as the debtor defaults, and the creditor need not notify it or sue the debtor first, so Polar Bank may collect from Grizzly now. A guarantor of collection is liable only after the creditor has tried and failed to collect from the debtor, for example by obtaining a judgment it cannot collect. Kodiak can pay, and the bank has not tried to collect from it, so Panda is not yet liable.
+
+</MultipleChoice>
+
 ### The Surety's Rights {/* #the-suretys-rights */}
 
 | Right | Description |
@@ -31,6 +48,23 @@ A promise to answer for another person's debt must be **in writing** under the S
 | **Reimbursement** | After paying, recover the amount paid from the debtor |
 | **Subrogation** | After paying, step into the creditor's shoes, including its rights in any collateral |
 | **Contribution** | After paying more than its share, recover the excess from co-sureties |
+
+<MultipleChoice>
+
+Kodiak Corp. borrows \$40,000 from Polar Bank, which takes a perfected security interest in Kodiak's delivery truck. Grizzly Inc. is the only surety on the loan. When Kodiak defaults, Grizzly pays Polar Bank the full \$40,000. The truck is worth \$25,000, and Kodiak has few other assets. Which of Grizzly's rights lets it enforce Polar Bank's security interest in the truck?
+
+- Reimbursement
+  > Reimbursement lets Grizzly recover the \$40,000 from Kodiak, but by itself it is only an unsecured claim. It does not give Grizzly the bank's rights in the truck.
+- [o] Subrogation
+  > A surety that pays the debt steps into the creditor's shoes, taking over the creditor's rights against the debtor, including its security interest in the collateral.
+- Exoneration
+  > Exoneration is a right a surety uses before it pays, asking a court to make the debtor pay a debt that is due. Grizzly has already paid.
+- Contribution
+  > Contribution lets a surety that paid more than its share recover the excess from co-sureties. Grizzly is the only surety, and contribution gives no rights in collateral.
+
+A surety that pays the creditor has two rights against the debtor. Reimbursement lets it recover what it paid, as an unsecured claim. Subrogation lets it step into the creditor's shoes, so Grizzly takes over Polar Bank's perfected security interest in the truck and can enforce it against Kodiak, which matters because Kodiak has few other assets. Exoneration is used before paying, and contribution runs against co-sureties.
+
+</MultipleChoice>
 
 ### The Surety's Defenses {/* #the-suretys-defenses */}
 
@@ -84,6 +118,31 @@ Each co-surety bears a share in proportion to the maximum it guaranteed. The max
 
 </MultipleChoice>
 
+### Release of a Co-Surety {/* #release-of-a-co-surety */}
+
+Co-sureties share the burden among themselves, but each one is liable to the creditor for the full amount it agreed to guarantee. The creditor may collect the whole unpaid debt from any one of them, up to that surety's limit, and leave it to recover the excess from the others through contribution.
+
+Because the right of contribution protects each co-surety, the creditor may not take it away. If the creditor **releases one co-surety** without the consent of the others, the remaining co-sureties are released **to the extent of the released co-surety's share** of the debt, which is the amount they could have recovered from it in contribution. They remain liable for the rest.
+
+> **Example:** Kodiak Corp. owes Polar Bank \$60,000. Grizzly Inc. guarantees the loan for up to \$60,000 and Panda Industries for up to \$30,000, so Grizzly bears two-thirds of any loss and Panda one-third. Without Grizzly's consent, Polar Bank releases Panda, and Kodiak then defaults on the full \$60,000. Panda's share would have been \$20,000, so Grizzly is released to that extent and owes Polar Bank \$40,000.
+
+<MultipleChoice>
+
+Bear Co. borrows \$100,000 from Polar Bank. Grizzly Inc. and Panda Industries sign as co-sureties, Grizzly for up to \$100,000 and Panda for up to \$25,000. Bear repays \$40,000 of the loan. Polar Bank then releases Panda from its guaranty without Grizzly's consent, and Bear, now insolvent, defaults on the remaining \$60,000. What is the most Polar Bank can collect from Grizzly?
+
+- \$30,000
+  > This splits the debt equally between the co-sureties. Each co-surety's share is in proportion to the maximum it guaranteed, so Panda's share was 20%, not half.
+- \$40,000
+  > This measures Panda's share against the original \$100,000 loan. The release reduces Grizzly's liability by Panda's share of the debt actually in default, \$60,000.
+- [o] \$48,000
+  > Panda's share was 20% of the \$60,000 in default, or \$12,000. Grizzly is released to that extent and remains liable for the other \$48,000.
+- \$60,000
+  > This ignores the release. By releasing Panda, Polar Bank cut off Grizzly's right to recover Panda's share in contribution, so Grizzly is released to the extent of that share.
+
+The co-sureties' shares are in proportion to the maximums they guaranteed: \$100,000 for Grizzly and \$25,000 for Panda, out of \$125,000, or 80% and 20%. When Bear defaults on \$60,000, Panda's share is 20% × \$60,000 = \$12,000. Because Polar Bank released Panda without Grizzly's consent, Grizzly is released to the extent of that share and remains liable for \$60,000 - \$12,000 = \$48,000, well within its \$100,000 limit. Bear's insolvency is no defense for a surety.
+
+</MultipleChoice>
+
 ---
 
 ## Secured Transactions Under UCC Article 9 {/* #secured-transactions-under-ucc-article-9 */}
@@ -99,6 +158,36 @@ Each co-surety bears a share in proportion to the maximum it guaranteed. The max
 | **Financing statement (UCC-1)** | The document filed with the state to give public notice of the security interest |
 | **Purchase money security interest (PMSI)** | A security interest held by a seller or lender whose credit enabled the debtor to buy the collateral |
 
+#### Classifying Collateral {/* #classifying-collateral */}
+
+Article 9 sorts goods used as collateral into four classes, and the class decides several rules later in this chapter, such as whether a purchase money security interest is perfected automatically and which priority exception applies. The class depends on **how the debtor uses or holds the goods**, not on what kind of item they are:
+
+| Class | The Debtor Uses or Holds the Goods |
+|---|---|
+| **Consumer goods** | Mainly for personal, family, or household purposes |
+| **Inventory** | For sale or lease, or as raw materials, work in process, or materials used up in its business |
+| **Farm products** | As crops, livestock, or their unmanufactured products, in a farming operation |
+| **Equipment** | In any other way, typically for use in a business |
+
+The same item can fall into different classes in different hands. A sofa in a furniture store's showroom is the store's inventory. Once a family buys it for its living room, it is consumer goods, and if a law firm buys the same sofa for its lobby, it is equipment. When the store sells the sofa on credit and keeps a security interest, the collateral is classified by the buyer's use, not the store's.
+
+<MultipleChoice>
+
+Polar Co., an electronics store, sells a large television on credit to Ava, a dentist, who mounts it in her office's waiting room for her patients to watch. Ava signs a security agreement giving Polar a security interest in the television to secure its price, and Polar does not file a financing statement. How should the television be classified as collateral?
+
+- [o] Equipment, because Ava uses it in her dental practice
+  > Goods that are not inventory, farm products, or consumer goods are equipment, and goods used in the debtor's business are the typical example.
+- Consumer goods, because televisions are household items
+  > This classifies the goods by what kind of item they are. Article 9 classifies them by how the debtor uses them, and Ava uses this one in her practice.
+- Inventory, because Polar held it for sale
+  > The television was inventory while Polar held it for sale, but this security interest was given by Ava, so the collateral is classified by her use.
+- Consumer goods, because Ava bought it as an individual
+  > An individual can hold equipment. The test is how the goods are used, not whether the debtor is a person or a company.
+
+Collateral is classified by how the debtor uses or holds it. Ava, the debtor, uses the television in her business, so it is equipment in her hands, even though the same set would be consumer goods in a family's living room and was inventory on Polar's shelf. The classification matters here: Polar's purchase money security interest would have been perfected automatically in consumer goods, but in equipment it is unperfected until Polar files.
+
+</MultipleChoice>
+
 ### Attachment {/* #attachment */}
 
 A security interest **attaches**, meaning it becomes enforceable against the debtor, when three things are true:
@@ -106,6 +195,65 @@ A security interest **attaches**, meaning it becomes enforceable against the deb
 1. The secured party has given **value** (for example, made the loan).
 2. The debtor has **rights in the collateral**.
 3. The debtor has **signed** a **security agreement** that describes the collateral, or the secured party has **possession** or **control** of the collateral. An electronic signature on an electronic record counts.
+
+<MultipleChoice>
+
+Bear Co. borrows \$10,000 from Kodiak Inc. to cover a cash shortfall. The parties orally agree that a painting Bear owns, worth \$15,000, will secure the loan, and Bear hands the painting to Kodiak to hold until the loan is repaid. Bear never signs a security agreement, and Kodiak never files a financing statement. Which of the following is correct about Kodiak's security interest in the painting?
+
+- It has not attached, because Bear never signed a security agreement.
+  > A signed security agreement is one way to meet the third requirement for attachment. The secured party's possession of the collateral is the other, and Kodiak has the painting.
+- It has attached but is unperfected, because Kodiak has not filed.
+  > Filing is the most common method of perfection, but not the only one. A security interest in goods can also be perfected by the secured party's possession.
+- It is perfected by possession but has not attached, because the agreement was oral.
+  > Perfection can never come before attachment. In any case, possession makes an oral security agreement enough for attachment.
+- [o] It has attached and is perfected, because Kodiak has possession of the painting.
+  > Kodiak gave value, Bear owns the painting, and Kodiak's possession takes the place of a signed agreement. The same possession perfects the interest.
+
+A security interest attaches when the secured party has given value, the debtor has rights in the collateral, and either the debtor has signed a security agreement or the secured party has possession or control of the collateral. Kodiak gave value by making the loan, Bear owns the painting, and Kodiak holds it, so the interest attached even though the agreement was oral. Possession is also a method of perfection for tangible collateral such as goods, so the interest is perfected without a filing for as long as Kodiak keeps the painting.
+
+</MultipleChoice>
+
+#### After-Acquired Property and Proceeds {/* #after-acquired-property-and-proceeds */}
+
+A security agreement can reach property the debtor does not own yet. Under an **after-acquired property clause**, such as "all equipment the debtor now owns or later acquires," the security interest attaches to each new item as soon as the debtor gets rights in it, with no new agreement. Lenders that finance inventory or accounts receivable depend on these clauses, because the collateral turns over constantly. The one limit protects consumers: an after-acquired property clause reaches **consumer goods** only if the debtor acquires them within **10 days after the secured party gives value**.
+
+A security interest also follows the collateral into its **proceeds**: whatever the debtor receives when it sells, leases, or otherwise disposes of the collateral, such as cash, a check, or an account receivable. The interest attaches to identifiable proceeds automatically, even if the security agreement does not mention them. If the interest in the original collateral was perfected, the interest in the proceeds is perfected too, and it stays perfected in identifiable cash proceeds such as checks and bank deposits.
+
+Proceeds matter most when the debtor sells inventory. As the priority rules below explain, a buyer in the ordinary course of business takes the goods free of the security interest the dealer gave its lender, but the lender's interest continues in the money the buyer paid.
+
+<MultipleChoice>
+
+On May 28, Ava, a retired teacher, signs a security agreement with Polar Bank covering "all paintings Ava now owns or later acquires" to secure a personal loan, and Polar Bank files a financing statement. Polar Bank advances the \$8,000 loan on June 1, when Ava owns paintings worth \$4,000 that hang in her home. Paying cash each time, she later buys a print on June 6, a painting on June 9, and another painting on June 20, all for her home. Which of these later purchases are subject to Polar Bank's security interest?
+
+- None of them, because consumer goods cannot be after-acquired collateral
+  > An after-acquired property clause can reach consumer goods. The limit is that it reaches only those the debtor acquires within 10 days after the secured party gives value.
+- Only the June 6 print, bought within 10 days after Ava signed the agreement
+  > The 10 days run from the date the secured party gives value, June 1, not from the date the debtor signs. The June 9 painting also falls within them.
+- All three, because the agreement covers paintings Ava later acquires
+  > That would be the result for equipment or inventory. For consumer goods, the clause reaches only items acquired within 10 days after the secured party gives value, and the June 20 painting came 19 days later.
+- [o] The June 6 print and the June 9 painting, but not the June 20 painting
+  > Polar Bank gave value on June 1, and Ava bought the print and the first painting within the next 10 days. The June 20 painting came too late.
+
+Ava holds the paintings for personal use, so they are consumer goods. An after-acquired property clause reaches consumer goods only if the debtor acquires rights in them within 10 days after the secured party gives value. Polar Bank gave value on June 1, when it advanced the loan, so the security interest reaches the paintings Ava already owned and the items she bought on June 6 (5 days later) and June 9 (8 days later), but not the painting bought on June 20 (19 days later). The date Ava signed the agreement does not start the 10 days, and Polar Bank's filing does not extend them.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc., a tractor dealer, gives Polar Bank a security interest in its inventory under a signed security agreement that does not mention proceeds, and Polar Bank files a financing statement covering the inventory. Ben, a farmer, buys a tractor from Grizzly's lot for \$30,000 in the ordinary course of business, without knowing of Polar Bank's interest, and pays by check. Grizzly deposits the check in a separate bank account that holds nothing else. Two weeks later, Grizzly defaults on its loan. Which of the following is correct?
+
+- Polar Bank may repossess the tractor from Ben, because its interest was perfected
+  > A buyer in the ordinary course of business takes goods free of a security interest created by its seller, even a perfected one.
+- [o] Polar Bank has a perfected security interest in the \$30,000 deposit
+  > The security interest continued in the identifiable proceeds of the sale, and because the interest in the inventory was perfected, so is the interest in these cash proceeds.
+- Polar Bank has no claim to the \$30,000, because the agreement does not mention proceeds
+  > A security interest attaches to identifiable proceeds automatically. The security agreement need not mention them.
+- Polar Bank's security interest ended when Grizzly sold the tractor
+  > The sale ended Polar Bank's interest in the tractor itself, because Ben bought in the ordinary course, but the interest continues in what Grizzly received for it.
+
+Ben bought from a dealer in the ordinary course of business, so he takes the tractor free of the security interest Grizzly gave Polar Bank, even though that interest was perfected. But a security interest attaches automatically to identifiable proceeds of the collateral, whether or not the security agreement mentions them, and because Polar Bank's interest in the inventory was perfected, its interest in the proceeds is perfected too. The \$30,000 check, kept in a separate account, is identifiable cash proceeds, so Polar Bank's perfected interest continues in that deposit.
+
+</MultipleChoice>
 
 ### Perfection {/* #perfection */}
 
@@ -239,6 +387,23 @@ When the debtor has 12 or more creditors, an involuntary petition needs at least
 
 Filing a petition creates an **automatic stay** that immediately halts most collection efforts against the debtor and its property, including lawsuits, foreclosures, repossessions, wage garnishments, and collection calls and letters. The stay does **not** stop criminal proceedings or the collection of domestic support obligations (alimony and child support).
 
+<MultipleChoice>
+
+Ava, an individual, files a voluntary Chapter 7 petition on March 1. Several matters against her are under way on that date. Which of the following may continue after the filing without the bankruptcy court's permission?
+
+- A supplier's lawsuit to collect an unpaid invoice from Ava
+  > A lawsuit to collect a debt is the most basic action the automatic stay halts.
+- [o] A criminal prosecution of Ava for writing bad checks
+  > The automatic stay does not stop criminal proceedings, even when the conduct charged also gave rise to a debt.
+- A bank's repossession of Ava's car for missed loan payments
+  > The stay halts repossessions, including those by secured creditors. A secured creditor must ask the court for relief from the stay.
+- A wage garnishment by a creditor that won a judgment before the filing
+  > A judgment won before the filing does not let a creditor keep collecting. The stay halts wage garnishments along with other collection efforts.
+
+Filing a petition creates an automatic stay that immediately halts most collection efforts against the debtor and its property, including lawsuits, foreclosures, repossessions, wage garnishments, and collection calls and letters. It applies to secured and unsecured creditors alike, and to creditors that already hold judgments. The stay does not stop criminal proceedings or the collection of domestic support obligations, so only the prosecution for writing bad checks may go on.
+
+</MultipleChoice>
+
 ### The Three Main Chapters {/* #the-three-main-chapters */}
 
 **Chapter 7 (liquidation).** A **trustee** collects the debtor's nonexempt property, sells it, and distributes the proceeds to creditors in the order of priority below. An individual debtor keeps **exempt property** (such as a homestead exemption, household goods, and tools of the trade) and usually receives a **discharge** of most remaining debts. Under the **Bankruptcy Abuse Prevention and Consumer Protection Act of 2005 (BAPCPA)**, an individual with primarily consumer debts whose income is above the state median must pass a **means test**. A debtor who can afford to repay a meaningful part of the debts is presumed to be abusing Chapter 7 and is generally steered to Chapter 13.
@@ -246,6 +411,67 @@ Filing a petition creates an **automatic stay** that immediately halts most coll
 **Chapter 11 (reorganization).** Used mainly by businesses to restructure their debts while continuing to operate. The debtor usually stays in control as **debtor in possession**. A **plan of reorganization** must be proposed and confirmed by the court. Small businesses can use a simpler version under **Subchapter V**.
 
 **Chapter 13 (adjustment of debts of an individual).** Available only to **individuals with regular income** whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a **3- to 5-year plan**.
+
+<MultipleChoice>
+
+Each of the following debtors is behind on its debts and wants to keep its property while repaying creditors over time from future income. Which of them may file a petition under Chapter 13?
+
+- [o] Ava, a salaried individual whose debts are within the limits
+  > Chapter 13 is available to individuals with regular income whose debts fall under the limits, and a salary is regular income.
+- Ben, an individual who has no job or other source of regular income
+  > Ben is an individual, but Chapter 13 requires regular income, because the plan pays creditors from future income. Ben could file under Chapter 7.
+- Grizzly Partners, a partnership that earns steady consulting fees
+  > Steady income is not enough: Chapter 13 is only for individuals. A partnership that wants to reorganize would use Chapter 11.
+- Polar Co., a corporation that earns steady revenue from its stores
+  > Chapter 13 is only for individuals. A corporation that wants to keep operating while it restructures its debts files under Chapter 11, often under Subchapter V if it is small.
+
+Chapter 13, the adjustment of debts of an individual, is available only to individuals with regular income whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a 3- to 5-year plan. Ava meets every requirement. Ben is an individual but has no regular income, and a partnership and a corporation are not individuals, whatever their income; businesses restructure under Chapter 11 instead.
+
+</MultipleChoice>
+
+#### The Bankruptcy Estate {/* #the-bankruptcy-estate */}
+
+Filing a petition creates a **bankruptcy estate**, the pool of property that the trustee collects and the creditors share. It includes all of the debtor's legal and equitable interests in property as of the filing date, wherever the property is, along with property the trustee later recovers from preferences and fraudulent transfers. An individual debtor then claims exemptions to take exempt property back out of the estate.
+
+Property the debtor acquires after filing generally stays outside a Chapter 7 estate. That includes the debtor's **earnings from services performed after filing**, which is what lets an individual make a fresh start. Three kinds of later property come in anyway if the debtor acquires them or becomes entitled to them **within 180 days after filing**: an **inheritance** or bequest, property from a **divorce** settlement or decree, and **life insurance** proceeds payable to the debtor as beneficiary.
+
+Chapter 13 works differently, because the plan is paid from future income. A Chapter 13 estate also includes the **earnings and other property the debtor acquires after filing**, until the case is closed, dismissed, or converted to another chapter.
+
+> **Example:** Ben files a Chapter 7 petition on March 1. On April 10, his aunt dies and leaves him \$30,000, and in the months after filing he earns \$20,000 of wages. Because he became entitled to the inheritance within 180 days after filing, it goes to the trustee for his creditors. The wages are his to keep.
+
+<MultipleChoice>
+
+Ava, an individual, files a Chapter 7 petition on February 1. Which of the following becomes property of her bankruptcy estate?
+
+- [o] A \$25,000 inheritance from her uncle, who dies on June 30
+  > An inheritance the debtor becomes entitled to within 180 days after filing is part of the estate, and June 30 is within 180 days after February 1.
+- A \$25,000 inheritance from her aunt, who dies on September 15
+  > An inheritance comes into the estate only if the debtor becomes entitled to it within 180 days after filing. September 15 is more than 180 days after February 1.
+- A \$10,000 cash gift from her parents on March 15
+  > Only inheritances, divorce property settlements, and life insurance proceeds acquired within 180 days come into a Chapter 7 estate. A gift received after filing does not.
+- Wages she earns at her job during March
+  > Earnings from services an individual performs after filing are not part of a Chapter 7 estate. They are what lets the debtor make a fresh start.
+
+A Chapter 7 estate consists of the debtor's property as of the filing date. Property acquired afterward generally stays out, including gifts and earnings from services performed after filing. The exceptions are an inheritance, a divorce property settlement, and life insurance proceeds that the debtor acquires or becomes entitled to within 180 days after filing. The uncle's death on June 30, about five months after the filing, brings that inheritance into the estate. The aunt's death on September 15 came too late.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ben, an individual with a steady salary, is behind on his debts and is choosing between Chapter 7 and Chapter 13. In the year after he files, he expects to earn \$60,000 of wages. In which case would those wages be property of his bankruptcy estate?
+
+- In neither case, because property acquired after filing is never in the estate
+  > Some later property comes into every estate, such as an inheritance within 180 days after filing, and a Chapter 13 estate also includes the debtor's later earnings.
+- In either case, because Ben will earn the wages before he receives a discharge
+  > Timing relative to the discharge does not decide the question. The two chapters treat earnings after filing differently.
+- In a Chapter 7 case, because the trustee collects all of Ben's property
+  > A Chapter 7 trustee collects the property Ben has when he files. Earnings from services he performs after filing belong to him, not to the estate.
+- [o] In a Chapter 13 case, because the plan is paid from future income
+  > A Chapter 13 estate includes the debtor's earnings after filing, which fund the 3- to 5-year plan.
+
+The two chapters draw the estate differently. A Chapter 7 estate is the debtor's property as of filing, plus a few kinds of property acquired within 180 days, and an individual's earnings from services performed after filing stay with the debtor, giving a fresh start. A Chapter 13 estate also includes the debtor's earnings and other property acquired after filing, because the debtor keeps their property and pays creditors from future income under the plan. Ben's wages would be in the estate only in a Chapter 13 case.
+
+</MultipleChoice>
 
 ### Distribution of the Debtor's Property {/* #distribution-of-the-debtors-property */}
 
@@ -322,6 +548,33 @@ A Chapter 7 discharge releases an individual from most debts that arose before t
 
 </MultipleChoice>
 
+#### Reaffirmation Agreements {/* #reaffirmation-agreements */}
+
+A debtor sometimes wants to keep paying a debt that the discharge would otherwise wipe out, usually to keep collateral such as a car. A **reaffirmation agreement** makes the debtor personally liable on the debt again, as if there had been no bankruptcy, so the Bankruptcy Code surrounds it with protections. It is enforceable only if all of these are true:
+
+1. It was made **before the discharge** was granted.
+2. It was **filed with the court**, with the required disclosures. If a lawyer represented the debtor, the lawyer must declare that the agreement is fully informed and voluntary, that it does not impose an undue hardship, and that the lawyer advised the debtor of its consequences. If no lawyer represented the debtor, the court must approve the agreement for most consumer debts.
+3. The debtor has **not rescinded** it. The debtor may rescind, by notifying the creditor, at any time **before the discharge or within 60 days after the agreement is filed with the court, whichever is later**.
+
+> **Example:** Ava signs an agreement to reaffirm her car loan, and it is filed with the court on May 1. Her discharge is granted on May 20. She may rescind until June 30, 60 days after the filing, because that is later than the discharge.
+
+<MultipleChoice>
+
+Ava files a Chapter 7 petition. To keep her car, she signs an agreement with Polar Bank on April 1 to reaffirm her \$12,000 car loan, and the agreement is filed with the bankruptcy court, with her lawyer's declaration, on April 5. Ava receives her discharge on May 20. What is the last day on which Ava may rescind the reaffirmation agreement?
+
+- May 20
+  > This ends the right to rescind at the discharge. The debtor may rescind until the discharge or until 60 days after the agreement is filed with the court, whichever is later.
+- May 31
+  > This counts 60 days from April 1, when Ava signed the agreement. The 60 days run from the date it was filed with the court, April 5.
+- [o] June 4
+  > The 60 days after the April 5 filing end on June 4, which is later than the May 20 discharge.
+- July 19
+  > This counts 60 days from the discharge. The period runs from the date the agreement was filed with the court.
+
+A debtor may rescind a reaffirmation agreement by notifying the creditor at any time before the discharge or within 60 days after the agreement is filed with the court, whichever is later. The agreement was filed on April 5, and 60 days later is June 4, which falls after the May 20 discharge. Ava may therefore rescind until June 4. If she does not, she remains personally liable on the car loan despite her discharge.
+
+</MultipleChoice>
+
 ### Preferences and Fraudulent Transfers {/* #preferences-and-fraudulent-transfers */}
 
 The trustee can recover certain transfers the debtor made before filing:
@@ -370,3 +623,126 @@ A preference is a transfer to a creditor on an existing debt, made while the deb
 | Nondischargeable debts | Support obligations, most student loans, recent taxes, fraud, willful injury |
 | Preferences | 90 days before filing (1 year for insiders) |
 | Fraudulent transfers | 2 years before filing |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Ben, a friend of the owner of Kodiak Corp., signs without pay as surety on Kodiak's \$50,000 loan from Polar Bank, due December 31. In June, without Ben's consent, Polar Bank and Kodiak agree to extend the due date by one year in exchange for raising the interest rate from 6% to 9%. Kodiak later defaults, and Polar Bank demands payment from Ben. Which of the following is correct?
+
+- Ben remains liable, but only for interest at the original 6% rate
+  > This holds the surety to the original terms. A material modification made without an unpaid surety's consent releases the surety entirely.
+- [o] Ben is released, because he did not consent to the changes
+  > Ben is an unpaid surety, and the new rate and due date materially modified the obligation he guaranteed. An unpaid surety is fully released by such a change made without its consent.
+- Ben remains liable as modified, because the extension benefited Kodiak
+  > Whether the change helped the debtor does not matter. A material change made without the surety's consent alters the risk the surety agreed to bear.
+- Ben remains liable, because Polar Bank need not notify a surety of changes
+  > A creditor need not notify a surety of a default, but a material change to the debtor's obligation requires the surety's consent.
+
+A surety may raise a material modification of the debtor's obligation made without its consent. An unpaid surety is fully released by such a change; a paid surety is released if the change materially increases its risk. Extending the due date and raising the interest rate from 6% to 9% changed the obligation Ben agreed to guarantee, and he did not consent, so Ben, who signed without pay, is released. Polar Bank's claim is against Kodiak alone.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ben, a sole proprietor, borrows \$40,000 from Polar Bank, and Grizzly Inc. and Panda Industries sign as co-sureties, each for up to \$40,000. Ben later files a Chapter 7 petition. The trustee pays Polar Bank \$12,000 on its claim, and Ben receives a discharge of the rest of the loan. Polar Bank then demands the unpaid balance from Grizzly alone. What is the most Polar Bank can collect from Grizzly?
+
+- \$0
+  > This treats Ben's discharge as releasing his sureties. A discharge releases only the debtor, and the debtor's bankruptcy is not a defense available to a surety.
+- \$14,000
+  > This is Grizzly's share of the balance as between the two co-sureties. Each co-surety is liable to the creditor up to its own limit and recovers any excess from the other through contribution.
+- [o] \$28,000
+  > Ben's discharge does not protect his sureties, so Polar Bank may collect the whole unpaid balance, \$40,000 - \$12,000, from either co-surety within its limit.
+- \$40,000
+  > This ignores the \$12,000 Polar Bank received from the bankruptcy estate. A surety is liable only for what remains unpaid on the debt.
+
+A discharge releases the debtor from personal liability, but it does not affect anyone else who is liable on the same debt, and the debtor's bankruptcy is not a defense a surety can raise. The unpaid balance is \$40,000 - \$12,000 = \$28,000. Co-sureties share the loss among themselves in proportion to their limits, but each is liable to the creditor up to its own limit, so Polar Bank may collect all \$28,000 from Grizzly. Grizzly may then recover \$14,000, Panda's share, through contribution.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On March 1, Panda Industries signs a security agreement giving Polar Bank a security interest in a valuable painting that hangs in Panda's lobby, and Polar Bank files a financing statement covering the painting that day. Polar Bank does not advance its \$50,000 loan until April 10. Meanwhile, on March 15, Panda borrows \$30,000 from Kodiak Lending, signs a security agreement covering the same painting, and delivers the painting to Kodiak to hold. Panda later defaults on both loans. Which creditor has priority in the painting?
+
+- Kodiak, because it perfected its interest first, on March 15
+  > Kodiak's interest was perfected before Polar Bank's, but priority between perfected interests goes to the first to file or perfect, and Polar Bank's filing came first, on March 1.
+- Kodiak, because its interest attached before Polar Bank's did
+  > The first to attach wins only between two unperfected interests. Both of these interests are perfected.
+- Polar Bank, because filing always has priority over possession
+  > Neither method of perfection outranks the other. Had Kodiak taken possession before March 1, Kodiak would have priority.
+- [o] Polar Bank, because it filed before Kodiak took possession
+  > Between two perfected interests, the first to file or perfect wins, and a filing counts from its date even if it comes before the loan.
+
+Polar Bank's interest attached on April 10, when it gave value, and was perfected at that moment because it had already filed. Kodiak's interest attached and was perfected by possession on March 15. Between two perfected interests, priority goes to the creditor that first filed or perfected, whichever it did earlier. Polar Bank filed on March 1, before Kodiak perfected on March 15, so Polar Bank has priority, even though its interest attached and became perfected later.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ava buys a \$10,000 piano for her home from Polar Co., a music store, on credit, and Polar keeps a purchase money security interest in it. After paying \$7,000 of the price, Ava loses her job and defaults. Polar peacefully repossesses the piano, which is now worth \$6,000, and would like to keep it in full satisfaction of the \$3,000 balance. Which of the following is correct?
+
+- [o] Polar must sell the piano within 90 days after taking possession
+  > The piano is consumer goods, and Ava has paid 70% of its price, so Polar may not keep it in satisfaction of the debt. It must dispose of it within 90 days.
+- Polar may keep the piano unless Ava objects within 20 days
+  > This is the general rule for keeping collateral in full satisfaction. It does not apply to consumer goods once the debtor has paid 60% of the price.
+- Polar may keep the piano and also sue Ava for the \$3,000 balance
+  > Keeping collateral in full satisfaction ends the debt, so Polar could never do both, and here it may not keep the piano at all.
+- Polar must return the piano, because Ava has paid most of the price
+  > Paying most of the price does not take away the secured party's right to repossess after a default. It means only that the collateral must be sold.
+
+After a default, a secured party may usually propose to keep the collateral in full satisfaction of the debt, and the proposal goes ahead unless the debtor objects within 20 days. For consumer goods, though, a secured party that has been paid 60% of the price or loan must sell the collateral within 90 days after taking possession. Ava has paid \$7,000 of \$10,000, or 70%, so Polar must sell the piano. A sale protects Ava: the piano is worth \$6,000 against a \$3,000 balance, so after Polar's expenses she should receive a surplus.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ben, an individual with a steady salary and debts within the Chapter 13 limits, owes money to 8 creditors and is generally not paying his debts as they come due. Polar Bank, one of the 8, holds an undisputed, unsecured claim of \$25,000 and wants to start a bankruptcy case against him. The minimum total for petitioning creditors' claims is \$21,050. Which of the following is correct?
+
+- Polar Bank may file an involuntary Chapter 13 petition.
+  > Creditors may file involuntary petitions only under Chapters 7 and 11. Only the debtor can choose Chapter 13, whose plan depends on the debtor's own commitment to pay from future income.
+- [o] Polar Bank may file an involuntary Chapter 7 petition alone.
+  > Ben has fewer than 12 creditors, so a single creditor whose unsecured claim meets the \$21,050 minimum may file alone, and Chapter 7 is available in an involuntary case.
+- Polar Bank may file only if at least two other creditors join it.
+  > Three petitioning creditors are needed only when the debtor has 12 or more creditors. Ben has 8.
+- Polar Bank may not file, because Ben has regular income.
+  > Regular income lets Ben choose Chapter 13 himself, but it does not protect him from an involuntary Chapter 7 petition.
+
+An involuntary petition is available only under Chapters 7 and 11. When the debtor has fewer than 12 creditors, one or more creditors whose unsecured, undisputed claims total at least the minimum may file. Ben has 8 creditors, and Polar Bank's \$25,000 unsecured claim exceeds the \$21,050 minimum, so Polar Bank may file an involuntary Chapter 7 petition alone. Chapter 13 is open only to an individual with regular income who chooses it; creditors cannot force a debtor into a repayment plan.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co., a corporation, is liquidated under Chapter 7. Polar Bank had lent Polar \$100,000 under a signed security agreement covering Polar's equipment, but it never filed a financing statement, and the equipment stayed in Polar's possession. The trustee sells the equipment for \$50,000 and Polar's other property for \$100,000. The other claims are administrative expenses of \$25,000, taxes entitled to priority of \$15,000, and general unsecured trade claims of \$100,000. What total amount will Polar Bank receive?
+
+- \$0
+  > This treats Polar Bank's claim as wiped out. The trustee can defeat an unperfected security interest, but the \$100,000 debt survives as a general unsecured claim.
+- [o] \$55,000
+  > With no perfected interest, Polar Bank's \$100,000 claim shares the \$110,000 left after the priority claims with \$100,000 of trade claims, so it receives 55%.
+- \$70,000
+  > This treats Polar Bank as a secured creditor, paid \$50,000 from the equipment plus 40% of its \$50,000 deficiency. An unperfected security interest is not effective against the trustee.
+- \$75,000
+  > This shares all \$150,000 among the unsecured claims and skips the priority claims, which are paid in full before general unsecured creditors receive anything.
+
+Perfection makes a security interest effective against third parties, including a bankruptcy trustee. Polar Bank never filed or took possession, so its interest was unperfected and gives it no claim to the equipment ahead of other creditors; it shares as a general unsecured creditor. The estate has \$50,000 + \$100,000 = \$150,000. Priority claims of \$25,000 + \$15,000 = \$40,000 are paid first, leaving \$110,000 for general unsecured claims of \$100,000 + \$100,000 = \$200,000, or 55 cents on the dollar. Polar Bank receives 55% × \$100,000 = \$55,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. files a Chapter 7 petition. It has been insolvent for several years. Which of the following transfers can the trustee most likely recover as a fraudulent transfer?
+
+- A sale of a warehouse to an unrelated buyer for its full market value, made 18 months before filing
+  > The buyer paid reasonably equivalent value, so the transfer took nothing from the creditors. It is not a fraudulent transfer.
+- A payment to an unrelated supplier for supplies bought on credit, made 5 months before filing
+  > Paying an existing debt gives the debtor value in return. As a possible preference, it also falls outside the 90-day window for a creditor that is not an insider.
+- A gift of a company truck to the owner's nephew, made 5 years before filing
+  > A gift while insolvent is the kind of transfer the rule targets, but this one falls outside the 2-year look-back period.
+- [o] A gift of a company truck to the owner's nephew, made 18 months before filing
+  > Grizzly received nothing for the truck while it was insolvent, and the gift came within 2 years before filing.
+
+A fraudulent transfer is one made within 2 years before filing either with intent to hinder, delay, or defraud creditors, or for less than reasonably equivalent value while the debtor was insolvent. The gift of the truck 18 months before filing meets the second test, so the trustee can recover the truck or its value from the nephew. The warehouse sale was for full value, the supplier payment paid a real debt and was made outside the 90-day preference window, and the earlier gift falls outside the 2-year period.
+
+</MultipleChoice>

@@ -70,6 +70,31 @@ Virtualization runs several virtual servers on one physical host under a hypervi
 
 </MultipleChoice>
 
+#### Containers {/* #containers */}
+
+A **container** is a lighter way to run several workloads on one machine. Instead of giving each workload a whole virtual computer with its own operating system, a container packages an application with only the libraries and settings it needs and runs it as an isolated process on a shared operating system. Containers start in seconds and use far less memory than virtual machines, so one host can run many of them, and the same container image runs the same way on a developer's laptop, in testing, and in production. Large deployments are managed by orchestration software, such as Kubernetes, that starts, stops, and moves containers across many hosts.
+
+The control trade-off follows from the design. All the containers on a host share that host's operating system kernel, the core of the operating system, so the wall between them is thinner than the wall between virtual machines, each of which runs its own operating system under a hypervisor. A flaw in the shared kernel, or a container given more privileges than it needs, can expose the host and every other container on it. Containers also change how patching works. A running container is normally not patched in place but replaced with a new one built from an updated image, so the controls focus on the images: they should come from a trusted source, be scanned for known vulnerabilities, and be rebuilt when their components are patched.
+
+**Example:** Polar Inc. runs its ordering portal in 40 containers spread across 4 hosts. When a vulnerability is announced in a software library the portal uses, Polar rebuilds the portal's image with the fixed library, scans it, and replaces the running containers with new ones built from that image.
+
+<MultipleChoice>
+
+Grizzly Inc. is deciding whether to run 30 small internal applications as virtual machines or as containers on one physical host. Its IT director favors containers because they start faster and use less memory. Which control consideration applies to the container approach rather than to virtual machines?
+
+- Each application would run its own operating system, patched separately
+  > That describes virtual machines. Containers share the host's operating system instead of each running a copy of their own.
+- Each application would have to stay on the host where it was installed
+  > A container image runs the same way on any compatible host, and orchestration software moves containers among hosts routinely.
+- [o] All 30 applications would share the host's operating system kernel
+  > Containers run as isolated processes on one shared kernel, so a flaw in that kernel, or a container with excess privileges, can expose the host and every other container on it.
+- The applications would need no patching once they were deployed
+  > Containers still need patching. The fix goes into a new image, and the running containers are replaced with ones built from it.
+
+A virtual machine runs its own operating system under a hypervisor, while a container packages an application with what it needs and runs it as an isolated process on the host's shared operating system. Sharing the kernel is what makes containers light and fast, and it is also what makes the wall between them thinner. With containers, Grizzly would need to keep the host's kernel patched, give each container only the privileges it needs, and build its images from trusted, scanned sources.
+
+</MultipleChoice>
+
 ### Network Infrastructure {/* #network-infrastructure */}
 
 **Network infrastructure** is the hardware and software that lets devices communicate. The main pieces are:
@@ -117,6 +142,42 @@ A Kodiak Corp. sales manager's laptop, which holds spreadsheets of customer name
   > EDR software detects and responds to malicious activity on a running device. It does not stop someone who has the device from reading the data stored on it.
 
 End-user devices are a frequent exit point for data, and a lost or stolen laptop is the classic case. Several controls help: mobile device management can wipe the device remotely, screen locking protects an unattended session, and EDR tools catch malware. Only encryption protects the data itself when the thief has full physical control of the device and never lets it reach the network, which is why full-disk encryption is the first control for laptops that hold sensitive data.
+
+</MultipleChoice>
+
+### Middleware and the Technology Stack {/* #middleware-and-the-technology-stack */}
+
+Between the operating system and the business application sits a layer called **middleware**: software that provides common services applications rely on, so that each application does not have to build them itself. The most important kind for an accountant is the **database management system (DBMS)**, which stores the application's data, enforces rules on it, and controls access to it. Others are web and application server software, which runs applications and passes requests between users and programs, and integration software, which carries data from one application to another.
+
+It helps to picture the whole environment as a stack of layers, each depending on the ones below it:
+
+| Layer | Examples |
+|---|---|
+| Data | General ledger balances, customer records |
+| Application | ERP, payroll, and CRM software |
+| Middleware | Database management systems, application server software, integration tools |
+| Operating system | Windows, Linux |
+| Virtualization | Hypervisors |
+| Physical hardware and facilities | Servers, storage, network equipment, data centers |
+
+Each layer has its own controls. A database administrator who can change data directly in the DBMS, outside the application, can bypass the application's input controls just as an operating system administrator can, so access to the DBMS is restricted and its activity logged. The stack is also the key to the cloud service models below: each model is defined by how far up the stack the provider's responsibility reaches.
+
+**Example:** Kodiak Corp.'s general ledger application stores its data in a DBMS on a Linux server. In reviewing access, the auditor lists who holds administrator rights at each layer (the application, the DBMS, and the operating system), because a person with those rights at any of the three can change the ledger.
+
+<MultipleChoice>
+
+Panda Industries' accounting application runs on a Linux server and stores its journal entries and balances in a database management system. Panda also uses integration software that passes approved invoices from its procurement system into the accounting application. Which of these components are middleware?
+
+- The Linux operating system and the database management system
+  > The database management system is middleware, but the operating system is the layer beneath it, which manages the hardware.
+- [o] The database management system and the integration software
+  > Both provide common services that applications rely on, storing data and carrying it between applications, and both sit between the operating system and the applications.
+- The accounting application and the integration software
+  > The integration software is middleware, but the accounting application is the layer above it, the business software that uses those services.
+- The stored journal entries and the database management system
+  > The database management system is middleware, but the journal entries are data, the top layer of the stack.
+
+The technology stack runs from physical hardware and facilities through virtualization, the operating system, middleware, and applications to the data. Middleware is the layer between the operating system and the applications: database management systems, application server software, and integration tools. Panda's DBMS and its integration software belong there; the Linux server's operating system sits below them, and the accounting application and its journal entries sit above.
 
 </MultipleChoice>
 
@@ -169,6 +230,50 @@ Scenario questions often ask which model is being used. Ask **who manages what**
 
 :::
 
+<MultipleChoice>
+
+Kodiak Corp. is building a custom inventory application on a cloud provider's development platform. The provider supplies the servers, storage, operating systems, database software, and development tools. Kodiak's developers write and deploy the application's code and load Kodiak's inventory data into it, and Kodiak's customers will check stock levels through the application from their phones. Under this service model, which of the following is Kodiak's responsibility?
+
+- [o] Managing the application's code and the data it holds
+  > Kodiak is using platform as a service (PaaS), where the customer manages the applications it builds and its data.
+- Patching the operating systems the application runs on
+  > The customer patches the operating system under infrastructure as a service. Under PaaS the provider supplies and maintains it.
+- Maintaining the database software and development tools
+  > Middleware and development tools are part of the platform the provider supplies under PaaS. Kodiak only uses them.
+- Securing the data centers that house the servers
+  > Physical security of the data centers belongs to the provider under every cloud service model.
+
+Ask who manages what. Kodiak builds its own application on a ready-made platform that includes the operating systems, database software, and development tools, so the model is PaaS. The provider runs everything up to and including the platform; Kodiak manages the application it builds and its data. Under IaaS, Kodiak would also manage the operating systems and middleware, and under SaaS, the provider would run the application as well. The customers' phone access is a feature of the service, not a factor in who manages what.
+
+</MultipleChoice>
+
+#### Choosing a Service Model {/* #choosing-a-service-model */}
+
+The models trade control for convenience. Each step from IaaS toward SaaS hands more of the stack to the provider: the customer has less to build, patch, and staff, but also less say over how the layers it no longer runs are set up. An organization chooses by asking which layers it must control itself.
+
+**IaaS** suits a company that needs to control the operating system and middleware, for example to install database software it already licenses, to apply a hardened configuration that a regulator or a customer's contract requires, or to move an existing application to the cloud without rewriting it. It also brings the most work, because the company patches, configures, and monitors everything above the virtualization layer. **PaaS** suits a company that writes its own applications and wants to stop managing servers, operating systems, and databases, accepting the provider's choices for those layers. **SaaS** suits a standard business need, such as payroll, email, or a general ledger, that a packaged application meets. The company configures the application and manages its users and data, but it cannot change the code or anything beneath it.
+
+Choosing a model shifts operating work, not accountability. Every model leaves the customer responsible for its data, its users' access, and its configuration.
+
+**Example:** Bear Co. moves three systems to the cloud. Email goes to a SaaS product, because Bear needs nothing unusual. A custom pricing tool that Bear's developers maintain goes to PaaS. A legacy cost accounting system that runs only on an older version of a database product goes to IaaS, where Bear can install that version itself.
+
+<MultipleChoice>
+
+Grizzly Inc. must move its inventory system out of its own data center and does not want to buy or maintain hardware. The system runs on a commercial database product that Grizzly already licenses. A major customer's contract requires Grizzly to apply a specific hardened configuration to the operating system of every server that processes the customer's orders. Which service model best fits Grizzly's needs?
+
+- SaaS, because the provider would then run every layer of the system
+  > Under SaaS the provider runs its own application and everything beneath it, so Grizzly could neither install its database nor configure the operating system.
+- PaaS, because the provider would supply the database and the tools
+  > Under PaaS the provider runs the operating system and middleware, so Grizzly could not apply the required hardening or install its licensed database.
+- On-premises servers, because hardening cannot be done in the cloud
+  > Grizzly can harden the operating systems it runs in the cloud under IaaS, and it does not want to keep its own hardware.
+- [o] IaaS, because Grizzly would control the operating system
+  > Under IaaS the provider runs the hardware and virtualization, and Grizzly installs and manages the operating system and middleware, so it can apply the hardening and install its database.
+
+Each service model hands a different share of the stack to the provider. Grizzly needs to control two layers, the operating system (for the contract's hardening) and the middleware (for its licensed database), and it wants to stop running hardware. IaaS fits exactly: the provider runs the facilities, hardware, and virtualization, and Grizzly manages everything above. PaaS and SaaS would take those layers out of Grizzly's hands, and staying on premises would keep the hardware it wants to give up.
+
+</MultipleChoice>
+
 ### Cloud Deployment Models {/* #cloud-deployment-models */}
 
 The **deployment model** describes who shares the cloud environment:
@@ -196,6 +301,50 @@ Grizzly County and three neighboring counties must all protect their criminal ju
   > A hybrid cloud combines public and private clouds, with data and applications moving between them. The counties use one cloud and have moved nothing else.
 
 The deployment model describes who shares the cloud. A public cloud is open to many unrelated customers, a private cloud serves one organization, a community cloud serves a group of organizations with common concerns such as security requirements or compliance, and a hybrid cloud combines public and private clouds. The four counties share a cloud limited to governments bound by the same state policy, which is a community cloud.
+
+</MultipleChoice>
+
+#### Multi-Cloud {/* #multi-cloud */}
+
+A term often confused with hybrid cloud is **multi-cloud**: using cloud services from two or more providers. A company that runs its ERP system on one provider's infrastructure, its data warehouse on a second provider's platform, and its email on a third provider's SaaS product is multi-cloud, even if it has no private cloud at all. Hybrid describes a mix of deployment models (public and private), while multi-cloud describes a mix of providers, so an organization can be one, the other, or both.
+
+Organizations go multi-cloud to use each provider's strongest services, to meet data location rules in different countries, or to limit their dependence on any one provider. That last benefit is real only if workloads are spread out or can actually move. An application built on one provider's proprietary services is still locked in to that provider, however many other providers the company also uses.
+
+Multi-cloud also multiplies the work of oversight. Each provider has its own shared responsibility split, its own security settings and identity system, its own contract and service level agreement, and its own SOC reports to obtain and review. Misconfigurations are easier to make when staff must master several providers' consoles, and the governance questions in the COSO section below must be asked of every provider.
+
+**Example:** Panda Industries runs its ERP system on one public cloud provider and its customer analytics on another. Panda is multi-cloud but not hybrid, because it uses no private cloud. Its IT team keeps a separate configuration baseline for each provider and reviews each provider's SOC 2® report every year.
+
+<MultipleChoice>
+
+Kodiak Corp. runs its general ledger on one public cloud provider's virtual servers, keeps its document archive with a second public cloud provider, and uses a third provider's SaaS payroll application. Kodiak has no private cloud and no data center of its own. Which term best describes Kodiak's cloud environment?
+
+- [o] Multi-cloud
+  > Multi-cloud means using cloud services from two or more providers, and Kodiak uses three.
+- Hybrid cloud
+  > A hybrid cloud combines public and private clouds. Kodiak has no private cloud, so its mix is of providers, not of deployment models.
+- Community cloud
+  > A community cloud is shared by organizations with common requirements. Kodiak uses public clouds open to many unrelated customers.
+- Private cloud
+  > A private cloud is dedicated to one organization. All three of Kodiak's providers run public services.
+
+Hybrid and multi-cloud answer different questions. Hybrid describes a mix of deployment models, public and private. Multi-cloud describes a mix of providers. Kodiak uses three public cloud providers and no private cloud, so it is multi-cloud but not hybrid. A company that added a private cloud to the same arrangement would be both.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. moves from one public cloud provider to two, putting its ERP system on the first and its data warehouse on the second, to use each provider's strongest services. Which effect on Polar's oversight of its cloud environment should management expect?
+
+- Polar can rely on the first provider's SOC report to cover both providers
+  > A SOC report covers only the provider whose system it describes. The second provider needs its own report.
+- Responsibility for Polar's data and access will shift to the providers
+  > Data protection and identity and access management stay with the customer under every service model, with every provider.
+- [o] Polar must oversee each provider's settings and reports separately
+  > Each provider has its own shared responsibility split, security settings, identity system, contract, and SOC reports, so the work of oversight multiplies.
+- Polar's environment becomes a hybrid cloud with private and public parts
+  > Hybrid requires a private cloud. Two public cloud providers make Polar multi-cloud.
+
+Multi-cloud lets an organization use each provider's strongest services, but it does not divide the customer's responsibilities between the providers or let one provider's assurance cover another. Polar now has two shared responsibility splits to understand, two sets of security settings and identities to configure and monitor, two contracts and service level agreements, and two providers' SOC reports to obtain and review. Its environment is multi-cloud, not hybrid, because both providers are public.
 
 </MultipleChoice>
 
@@ -228,6 +377,67 @@ Grizzly Inc. rents virtual servers, storage, and networking from a cloud service
   > The provider would patch the operating system under PaaS, but Grizzly installs its own operating system and database software, which marks the model as IaaS.
 
 Ask who manages what. Grizzly rents only infrastructure (virtual servers, storage, and networking) and installs everything above it, so the model is infrastructure as a service. Under the shared responsibility model the provider secures the facilities, hardware, and virtualization layer, and under IaaS the customer is responsible for everything above that: the operating system, middleware, applications, data, and access. Grizzly therefore patches the operating system. Under PaaS the provider would patch it, and under SaaS the provider would also run the application, but even then Grizzly would still decide who has access.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries stores customer files in cloud storage that it rents from a provider as part of an infrastructure as a service arrangement. A Panda administrator changed the storage's sharing setting from private to public while testing a new report, and outsiders downloaded the files before anyone noticed. The provider's data centers, hardware, and virtualization layer were never breached, and its latest SOC 2® report has no exceptions. Under the shared responsibility model, who was responsible for preventing this exposure?
+
+- The provider, because it runs the storage hardware
+  > The provider is responsible for security of the cloud: facilities, hardware, and the virtualization layer. None of those failed. The setting that exposed the files was Panda's.
+- The provider, because data protection passes to it under IaaS
+  > Data classification and protection stay with the customer under every service model, including SaaS. IaaS leaves even more with the customer.
+- Panda and the provider equally, because responsibility is shared
+  > Shared responsibility divides duties between the two parties; it does not make each one half responsible for every duty. This duty sits wholly on Panda's side of the line.
+- [o] Panda, because it configures the services it uses
+  > Security in the cloud, which includes the customer's data, its users' access, and how it configures the services it uses, is the customer's responsibility.
+
+The shared responsibility model splits the work: the provider secures the cloud itself (facilities, hardware, and the virtualization layer), and the customer secures what it puts in the cloud and how it sets it up. A storage setting changed to public is a configuration of a service Panda uses, and protecting the data in it is a duty that always stays with the customer. The provider's clean SOC 2® report speaks to the provider's controls, not to Panda's configuration.
+
+</MultipleChoice>
+
+#### Reading a Provider's SOC Report {/* #reading-a-providers-soc-report */}
+
+A provider's SOC report gives assurance only if it covers what the customer relies on, for the period the customer needs. Two gaps come up often in the cloud.
+
+The first is a **subservice organization**. Many SaaS and PaaS providers run their services on an IaaS provider's data centers and hardware, which makes the IaaS provider a subservice organization of the SaaS or PaaS provider. A SOC report can treat a subservice organization in one of two ways. Under the **inclusive method**, the subservice organization's controls are described and tested in the report. Under the **carve-out method**, they are left out, and the report lists the **complementary subservice organization controls (CSOCs)** that the provider assumes the subservice organization performs. The carve-out method is common in cloud reports, so a customer relying on a carve-out report from its SaaS provider also needs assurance over the IaaS provider, usually from the IaaS provider's own SOC report.
+
+The second is **timing**. A Type 2 report covers a stated period, often 12 months, that seldom ends on the customer's year-end. When it does not, the customer can ask the provider's management for a **bridge letter** (also called a gap letter) stating whether the system or its controls changed materially between the end of the report period and a later date. A bridge letter is management's own statement and is not examined by the service auditor, so it is weaker evidence than the report, and the customer may add procedures of its own for the gap, such as reviewing the provider's incident notices.
+
+**Example:** Bear Co.'s year ends December 31. Its SaaS payroll provider's SOC 1® Type 2 report covers October 1, Year 1, through September 30, Year 2, and carves out the IaaS provider that hosts the application. For Year 2, Bear obtains the IaaS provider's SOC report and a bridge letter from the payroll provider covering October 1 through December 31, Year 2, and confirms that it performs the complementary user entity controls both reports list.
+
+<MultipleChoice>
+
+Kingfisher Industries uses a SaaS general ledger application. The SaaS provider's SOC 1® Type 2 report, which carries an unmodified opinion, covers the application and the provider's own controls. It uses the carve-out method for the IaaS provider that hosts the application and lists the complementary subservice organization controls it assumes that IaaS provider performs. What else does Kingfisher need for assurance over the controls at the data center and hardware layers?
+
+- Nothing further, because the SaaS report's opinion is unmodified
+  > Under the carve-out method, the opinion does not extend to the IaaS provider's controls, so an unmodified opinion says nothing about them.
+- A bridge letter from the SaaS provider's management
+  > A bridge letter covers the time after the report period ends. The gap here is in scope: the carved-out controls were never in the report.
+- The SaaS report's list of complementary user entity controls
+  > Complementary user entity controls are controls Kingfisher itself must perform. They give no assurance over the IaaS provider.
+- [o] The IaaS provider's own SOC report covering those controls
+  > The carve-out method leaves the IaaS provider's controls out of the SaaS report, so Kingfisher gets assurance over them from the IaaS provider's own report.
+
+A SOC report that uses the carve-out method describes and tests only the service organization's own controls; the subservice organization's controls, here the IaaS provider's data center and hardware controls, are outside its scope and appear only as complementary subservice organization controls the provider assumes. To rely on them, Kingfisher obtains and reviews the IaaS provider's own SOC report, while still performing the complementary user entity controls the SaaS report lists.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' fiscal year ends December 31, Year 2. Its cloud provider's SOC 2® Type 2 report covers July 1, Year 1, through June 30, Year 2, and reports no exceptions. Panda's controller wants evidence about the provider's controls for the rest of Year 2. Which item should Panda request from the provider?
+
+- A Type 1 report on the provider's controls as of June 30, Year 2
+  > A Type 1 report addresses design at a single date, and that date is already covered by the Type 2 report. It says nothing about July through December.
+- [o] A bridge letter from the provider covering July to December
+  > A bridge letter from the provider's management states whether the system or controls changed materially after the report period, covering the gap to Panda's year-end.
+- The service auditor's working papers supporting the June 30 report
+  > The service auditor's working papers are not distributed to customers, and they cover the same period as the report.
+- The list of complementary user entity controls in the current report
+  > Complementary user entity controls are controls Panda must perform. They tell Panda nothing about the provider's controls after June 30.
+
+A Type 2 report covers a stated period, and Panda's report leaves the last six months of its year uncovered. A bridge letter from the provider's management fills the gap by stating whether the system or controls changed materially after June 30. Because it is management's own statement and is not examined by the service auditor, Panda may add procedures of its own, such as reviewing the provider's incident notices for the period, and it will use the next Type 2 report when it is issued.
 
 </MultipleChoice>
 
@@ -292,6 +502,23 @@ COSO's *Enterprise Risk Management for Cloud Computing* applies the ERM framewor
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. built its order system on its cloud provider's proprietary database and messaging services. The provider has announced a 40% price increase at the next renewal. Bear's IT director estimates that moving to another provider would take 18 months, because the system would have to be rewritten for another provider's services. Bear's data is stored in the provider's U.S. data centers, and the provider's latest SOC 2® report has no exceptions. Which cloud governance question does this situation most directly raise?
+
+- Data location and compliance with laws such as the GDPR
+  > Data location matters when a law restricts where data may be stored or processed. Nothing in the facts suggests the U.S. data centers break any such rule.
+- [o] Provider and concentration risk, including the cost of leaving
+  > Dependence on one provider's proprietary services, a price increase Bear cannot easily escape, and an 18-month exit are the vendor lock-in that provider and concentration risk covers.
+- Unauthorized use of cloud services by business units
+  > Shadow IT arises when business units sign up for cloud services without IT, legal, or finance knowing. Bear's order system is a known, approved use of the cloud.
+- Ongoing monitoring of the provider's SOC reports and service levels
+  > Monitoring asks whether management reviews the provider's controls and performance. The clean SOC 2® report shows the provider's controls are not the problem here.
+
+Cloud governance asks whether the organization can live with its dependence on a provider: what happens if the provider has an outage, raises prices, or fails, and how hard it would be to move elsewhere. Building on proprietary services makes leaving slow and costly, so Bear has little choice but to accept the price increase. Under COSO's guidance, the board and management should weigh that lock-in when they set the cloud strategy and respond to it with exit plans and contract terms, rather than discover it at renewal.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -324,3 +551,126 @@ COSO's *Enterprise Risk Management for Cloud Computing* applies the ERM framewor
 3. A **SOC 2® Type 2 report.** It gives an opinion on the design and operating effectiveness of controls relevant to the selected Trust Services categories (here security, availability, and processing integrity) over a period of time.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co.'s accountants save workpapers, spreadsheets, and drafts of financial reports as documents in shared folders on a central computer, which controls who may open each folder. Bear's general ledger application keeps its balances on a different computer. What type of server holds the shared folders?
+
+- An application server
+  > An application server runs business applications such as ERP software. The shared folders hold documents, not a running application.
+- A database server
+  > A database server stores and manages the data applications use, such as the general ledger balances on Bear's other computer.
+- A web server
+  > A web server delivers web pages and web applications to users, such as a customer ordering portal.
+- [o] A file server
+  > A file server provides central storage for documents, such as workpapers and financial reports, with access controlled folder by folder.
+
+Each type of server has one main job: application servers run business applications, database servers store and manage the data those applications use, web servers deliver web pages and web applications, file servers store documents centrally, and mail servers handle email. Shared folders of workpapers and report drafts are central document storage, so they sit on a file server. The general ledger's balances, held in a database for the application, are on a database server.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. uses a SaaS accounting application. Its accountants reach the application through a browser on company laptops and, when traveling, on their own phones. Under the shared responsibility model, who is responsible for securing the laptops and phones used to reach the application?
+
+- [o] Polar, because the devices are outside the provider's layers
+  > Under SaaS the provider runs everything from its data centers up to the application. The devices Polar's people use to reach it are Polar's to secure, with controls such as encryption, screen locks, and mobile device management.
+- The provider, because under SaaS it is responsible for the whole stack
+  > The provider runs the application and everything beneath it in its own environment, not the customer's devices. Security in the cloud, including users' access, stays with Polar.
+- The provider for the laptops and Polar for the employees' own phones
+  > Who owns a device does not move it into the provider's layers. Polar decides whether personal phones may be used and how they must be secured.
+- Each accountant personally, because each device is used by one person
+  > Employees follow Polar's policies, but the duty to secure the devices that reach Polar's data rests with Polar, not with individual employees or the provider.
+
+End-user devices are a frequent entry point for attacks and exit point for data, and moving an application to SaaS does not change that. The provider secures the cloud: its facilities, hardware, virtualization, operating systems, and application. Polar secures what it does in the cloud, including its users' access and the laptops and phones they use to reach the application. Polar's controls would include device encryption, screen locking, and mobile device management, including for personal phones it allows.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s cloud provider runs the virtual servers of thousands of customers on the same physical machines in its data centers and moves capacity among customers as their demand changes. Kodiak does not know, and cannot choose, which physical machine runs its servers on a given day. Kodiak's staff set up new servers through the provider's portal whenever they need them. Which NIST essential characteristic does the sharing of physical machines among customers illustrate?
+
+- On-demand self-service
+  > On-demand self-service describes Kodiak's staff setting up servers through the portal without the provider's help, a fact the question does not ask about.
+- Measured service
+  > Measured service means use is metered so it can be monitored, reported, and billed. Sharing machines among customers is a different characteristic.
+- [o] Resource pooling
+  > Resource pooling means the provider serves many customers from a shared pool of resources, assigning and reassigning them as demand changes.
+- Rapid elasticity
+  > Rapid elasticity is capacity scaling out and back in quickly to match a customer's demand. The facts describe one pool shared among many customers.
+
+NIST's five essential characteristics are on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service. A provider that serves thousands of customers from the same machines, reassigning capacity as demand shifts and without customers knowing which machine they are on, is pooling its resources. Setting up servers through the portal is on-demand self-service, which the question does not ask about.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. has run its payroll application on virtual servers rented from a cloud provider under infrastructure as a service, installing and maintaining the operating system and the application itself. It now plans to switch to a SaaS payroll product from another provider. Which responsibility will move from Grizzly to the provider?
+
+- Physical security of the data centers that house the servers
+  > The provider already secures its data centers under IaaS. That duty does not move, because it was never Grizzly's in the cloud.
+- [o] Patching and securing the operating system and the application
+  > Under IaaS the customer runs everything above the virtualization layer. Under SaaS the provider runs the operating system and the application as well, so their patching and security move to it.
+- Deciding which employees may sign in to the payroll application
+  > Identity and access management stays with the customer under every service model, including SaaS.
+- Classifying and protecting the payroll data the application holds
+  > Data classification and protection always remain the customer's job, whatever the model.
+
+The service models differ in how far up the stack the provider's responsibility reaches. Under IaaS the provider secures the facilities, hardware, and virtualization layer, and the customer runs the operating system, middleware, application, data, and access. Under SaaS the provider also runs the operating system, middleware, and application. Moving from IaaS to SaaS therefore hands Grizzly's operating system patching and application security to the provider, while the data and the decisions about who gets access stay with Grizzly.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. contracts with a hosting company to run a cloud environment in the hosting company's data center. The environment's servers and storage are dedicated to Bear and used by no other customer, and Bear's staff create and remove virtual servers in it through a self-service portal. All of Bear's systems run in this environment. Which deployment model is Bear using?
+
+- [o] Private cloud
+  > A private cloud is dedicated to one organization, whether it sits on the organization's premises or is hosted by a third party.
+- Public cloud
+  > A public cloud is shared by many unrelated customers. This environment serves Bear alone, even though a third party runs it.
+- Community cloud
+  > A community cloud is shared by several organizations with common requirements. Only Bear uses this one.
+- Hybrid cloud
+  > A hybrid cloud combines public and private clouds. All of Bear's systems run in one dedicated environment.
+
+The deployment model turns on who shares the environment, not on who owns the building or runs the hardware. A private cloud is dedicated to one organization, on its own premises or hosted by a third party. Bear's environment is used by no one else, so it is a private cloud even though the hosting company runs it, and with no public cloud in the mix, Bear's arrangement is not hybrid.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. is ending its contract with a SaaS accounting provider and moving to another application. Polar's contract with the provider follows common practice. What should the provider do with Polar's data when the contract ends?
+
+- Keep it in its backups indefinitely, in case Polar needs it later
+  > Keeping customer data after the contract ends is not handling it as the contract and the law allow, and it leaves Polar's data exposed with a provider it no longer uses.
+- Delete it at once, before Polar has received a copy of it
+  > Deleting first would leave Polar without its own records. The data is returned before it is deleted.
+- Transfer it on its own initiative to Polar's new provider
+  > The provider acts on Polar's instructions and the contract. Sending Polar's data to another party on its own initiative is not handling it as the contract allows.
+- [o] Return it to Polar, then delete it as the contract specifies
+  > Handling data lawfully includes returning customer data and then deleting it when the contract ends, on the terms the contract sets.
+
+A cloud provider's responsibilities include handling customer data only where and how the contract and the law allow, and returning or deleting it when the contract ends. Polar's cloud governance should have made sure of this before it signed: COSO's guidance on cloud computing lists contract terms, including an exit plan, among the questions management asks. With those terms in place, Polar receives its data in a usable form and the provider then deletes its copies.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' risk team estimates how likely an outage at its cloud provider is and what it would cost, concludes that the risk exceeds Panda's risk appetite, and responds by running its order system in a second region of the provider's network. COSO's *Enterprise Risk Management for Cloud Computing* organizes cloud governance by the five components of the ERM framework. Under which component does this work fall?
+
+- Governance and culture
+  > This component covers board oversight of cloud use and the culture behind it, not the assessment of and response to a particular risk.
+- Strategy and objective-setting
+  > This component aligns cloud adoption with the strategy and sets the risk appetite. Panda used its appetite, but assessing the risk and responding to it belong to performance.
+- [o] Performance
+  > Performance covers identifying, assessing, and responding to cloud risks, which is what Panda's risk team did.
+- Review and revision
+  > This component covers monitoring how risks and performance change over time and revising the approach, not the initial assessment and response.
+
+COSO's cloud guidance applies the five ERM components: governance and culture (board oversight of cloud use), strategy and objective-setting (aligning cloud adoption with strategy and appetite), performance (identifying, assessing, and responding to cloud risks), review and revision (monitoring changes), and information, communication, and reporting. Estimating an outage's likelihood and cost, comparing the result with the appetite, and adding a second region as a response are all performance.
+
+</MultipleChoice>

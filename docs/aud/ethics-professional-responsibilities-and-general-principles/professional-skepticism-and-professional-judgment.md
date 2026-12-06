@@ -43,6 +43,48 @@ Professional skepticism includes a critical assessment of audit evidence, whethe
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has audited Panda Industries for eight years and has never found evidence of dishonesty by Panda's management. Panda's revenue and profit margins have been stable, and the team is planning the current-year audit. Which of the following attitudes toward management's representations reflects professional skepticism?
+
+- Rely on them, given management's honesty in prior audits
+  > This understates skepticism. A record of honesty does not let the auditor accept representations without the evidence the audit needs.
+- Assume management may be dishonest and doubt every statement
+  > This overstates skepticism. A skeptical auditor does not assume that management is dishonest.
+- [o] Assume neither honesty nor dishonesty; let evidence decide
+  > Skepticism is a questioning mind and a critical assessment of evidence. The auditor assumes neither that management is dishonest nor that it is unquestionably honest.
+- Apply skepticism only once a fraud risk factor is identified
+  > Skepticism applies throughout the audit, from planning, when the team asks how the statements could be misstated, through the final review. It does not wait for a red flag.
+
+Professional skepticism is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence. A long, clean history with a client does not justify accepting management's representations at face value, and it does not call for treating management as dishonest either. The auditor stays neutral and lets the evidence decide, from planning through the final review.
+
+</MultipleChoice>
+
+### Risk Assessment Procedures Designed Without Bias {/* #risk-assessment-procedures-designed-without-bias */}
+
+Skepticism is an attitude, but the standards also build it into the way the auditor gathers information. A team that has already decided where the risks are tends to look for information that confirms that picture. To counter this, AU-C 315 requires the auditor to design and perform risk assessment procedures in a manner that is **not biased** toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory.
+
+In practice, that means drawing on more than one source, inside and outside the entity, rather than building the risk assessment around management's account of the business. Inquiries of people outside the accounting function, such as sales staff, in-house legal counsel, or internal auditors, can surface information that management's explanations leave out. Sources outside the entity, such as industry data, regulators' reports, analysts' reports, and news coverage, give the auditor a picture that management did not prepare. Information that contradicts management's view is not a nuisance to be explained away; it is often the first sign of a risk.
+
+**Example:** Grizzly Industries' CFO tells the audit team that a new competitor has had no effect on the business. The team's risk assessment procedures also include reading trade publications and asking Grizzly's sales managers about pricing. Both point to deep price cuts in Grizzly's main market, so the team identifies a risk that some inventory is carried above its net realizable value, a risk the CFO's account alone would have hidden.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is planning the audit of Polar Inc., a nonissuer. The senior proposes to base the risk assessment on interviews with Polar's CFO and controller, who explain that the business is unchanged from last year. Polar's revenue grew 4%, in line with its industry. Which change to the plan best meets the AU-C 315 requirement that risk assessment procedures not be biased?
+
+- [o] Add sources such as sales staff, industry data, and trade reports
+  > Drawing on several sources inside and outside the entity, including people outside the accounting function, keeps the procedures from leaning toward evidence that corroborates management's account.
+- Ask the CFO and controller to confirm their explanations in writing
+  > A written confirmation repeats the same source. It adds nothing that could contradict management's view of the business.
+- Rely on last year's risk assessment, since management reports no changes
+  > Starting from last year's assessment and accepting management's report of no change favors corroborating evidence. The procedures should be able to surface contradicting evidence.
+- Postpone skepticism until substantive testing, after risks are assessed
+  > Skepticism applies throughout the audit, starting with planning. The requirement applies to the design of the risk assessment procedures themselves.
+
+AU-C 315 requires the auditor to design and perform risk assessment procedures in a manner that is not biased toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory. A plan built only on interviews with the CFO and controller leans toward corroboration. Adding sources inside and outside the entity, such as sales staff, industry data, and trade reports, gives the team a chance to find information that management's account leaves out. Revenue growth in line with the industry does not remove the need.
+
+</MultipleChoice>
+
 ---
 
 ## Professional Judgment {/* #professional-judgment */}
@@ -63,6 +105,48 @@ The areas that call for the most judgment are the ones that shape the whole audi
 | **Forming the opinion** | Concluding whether the financial statements are free of material misstatement |
 
 **Example:** Polar Inc. records a large warranty reserve using an internal model. The engagement partner must decide whether to test management's model, engage an auditor's specialist, or develop an independent estimate. The decision depends on the model's complexity, how accurate management's past estimates have been, and how close the reserve is to materiality. Whatever the choice, the reasons go in the workpapers.
+
+<MultipleChoice>
+
+Grizzly Industries, a nonissuer, estimates its environmental remediation liability with an internal model. After considering the model's complexity, the accuracy of Grizzly's past estimates, and how close the liability is to materiality, the engagement partner decides to develop an independent estimate rather than test management's model. The workpapers show the independent estimate and the team's conclusion but not why the partner chose that approach. Which of the following is accurate?
+
+- [o] The file should also record the reasons for choosing that approach
+  > A professional judgment must be documented well enough that an experienced auditor with no connection to the engagement could understand its basis. Without the reasons, the decision is not supported.
+- The file is adequate, because choosing procedures is a matter of judgment
+  > Judgment is not a license. A judgment must be grounded in the facts, consistent with the standards, and documented so that its basis can be understood.
+- The approach is improper, because GAAS requires testing management's model
+  > Testing management's model, engaging a specialist, and developing an independent estimate are all acceptable responses to an estimate. Choosing among them is the judgment the partner made.
+- The approach must first be approved by Grizzly's audit committee
+  > Deciding the nature, timing, and extent of procedures is the auditor's judgment. Those charged with governance do not approve the auditor's procedures.
+
+Professional judgment is the application of training, knowledge, and experience within the standards to make informed decisions in the circumstances of the engagement. Deciding how to audit an accounting estimate is one of the areas that call for the most judgment, and the partner's choice is acceptable. But a judgment must be grounded in the facts, consistent with the standards, and documented well enough that an experienced auditor with no connection to the engagement could understand its basis. A decision without that support is a deficiency.
+
+</MultipleChoice>
+
+### How Judgments Are Evaluated {/* #how-judgments-are-evaluated */}
+
+Judgments get second-guessed: by the engagement quality reviewer, by the firm's inspectors, by regulators, and, after something goes wrong, by plaintiffs. GAAS supply the yardstick. A professional judgment is evaluated on whether it reflects a **competent application of auditing and accounting principles** and is appropriate in light of, and consistent with, the **facts and circumstances that were known to the auditor up to the date of the auditor's report**.
+
+That test rules out hindsight. An estimate can turn out wrong because of events that no one could have known about at the report date, and that alone does not make the judgment unsound. Nor does the test ask whether the evaluator would have decided differently: two competent auditors can weigh the same facts and reach different, equally supportable conclusions. In practice, the evaluator looks to the audit documentation to see which facts the auditor had and how it weighed them, one more reason significant judgments must be documented.
+
+**Example:** Honeycomb & Hollow LLP dated its report on Bear Co.'s Year 1 financial statements February 15, Year 2. The team concluded that Bear's warranty reserve was reasonable, based on Bear's claims history and its engineers' reports. In July, Year 2, a design flaw that no one had detected causes a surge of claims. The firm's inspectors evaluate the team's judgment against the accounting and auditing principles and the facts known up to February 15, not against the July claims.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP's report on the Year 1 financial statements of Panda Industries, a nonissuer, is dated March 3, Year 2. The team concluded that Panda's allowance for credit losses was reasonable, based on customers' payment histories and current credit reports. In September, Year 2, Panda's largest customer unexpectedly files for bankruptcy after a fire destroys its main plant. The firm's inspectors review the engagement in October. On what basis should they evaluate the team's judgment about the allowance?
+
+- Whether the allowance proved adequate once the customer's bankruptcy was known
+  > That is hindsight. A judgment is evaluated against the facts and circumstances known to the auditor up to the date of the report, not against later events.
+- Whether the inspectors would have reached the same conclusion
+  > Competent auditors can reach different, supportable conclusions on the same facts. The test is whether the judgment was a competent application of the principles, not whether the evaluator agrees.
+- Whether Panda's management agreed with the team's conclusion
+  > Management's agreement says nothing about the quality of the auditor's judgment. The allowance is management's estimate; the auditor's job is to evaluate it.
+- [o] Whether it competently applied the principles to the facts known by March 3
+  > A professional judgment is evaluated on whether it reflects a competent application of auditing and accounting principles and is consistent with the facts and circumstances known to the auditor up to the date of the report.
+
+GAAS evaluate a professional judgment on whether it reflects a competent application of auditing and accounting principles and is appropriate in light of, and consistent with, the facts and circumstances known to the auditor up to the date of the auditor's report. The fire and the bankruptcy happened months after the March 3 report date, so they cannot be used to fault the team's judgment. The inspectors look at the documentation to see what the team knew and how it applied the guidance on estimates.
+
+</MultipleChoice>
 
 ---
 
@@ -131,6 +215,23 @@ Confirmation bias is the tendency to seek or favor evidence that supports what o
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP's internal inspection finds that on several audits, teams evaluating the allowance for credit losses started from the prior year's allowance and adjusted it too little for sharp changes in customers' credit. Which of the following responses would most likely be effective in countering this bias?
+
+- Send staff a memo reminding them to avoid bias in estimates
+  > Because biases are unconscious, telling auditors to be less biased does not work. A reminder leaves the team's process unchanged.
+- Keep the same senior on each client so knowledge carries over
+  > Long association invites overconfidence and familiarity, and a senior who knows last year's allowance well is even more likely to start from it.
+- Require larger samples of customer accounts in each test
+  > More testing does not change how the team weighs what it finds. The bias lies in the starting point, not in the amount of evidence.
+- [o] Assign someone to argue the opposite view on each allowance
+  > Structure counters unconscious bias. Someone assigned to argue the opposite view pushes the team to build the estimate from current conditions rather than adjust last year's figure.
+
+Starting from last year's allowance and adjusting too little for new conditions is anchoring bias. Because biases are unconscious, reminders do not work; structure does. Effective safeguards include brainstorming sessions that invite alternative explanations, assigning someone to argue the opposite view, explicit criteria for decisions, consultation on difficult matters, and review by someone outside the team, such as an engagement quality reviewer.
+
+</MultipleChoice>
+
 ### Threats {/* #threats */}
 
 The threats described in the [Code of Professional Conduct](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct) erode skepticism as well as independence. A **self-interest threat**, such as heavy fee dependence on Grizzly Industries, makes the team reluctant to raise contentious issues. A **familiarity threat**, such as a long friendship with the CFO, makes management's explanations easier to accept. An **undue influence threat** (other frameworks call it intimidation), such as Ursa Security's CEO hinting that the firm will be replaced, pressures the auditor to back down. A **self-review threat** arises when the firm audits its own earlier work, because people rarely look hard for their own mistakes.
@@ -156,9 +257,70 @@ A self-review threat arises when the auditor evaluates its own earlier work, suc
 
 Some impediments come from the way audits are run. **Fee pressure** and tight budgets can encourage cutting procedures. **Deadline pressure** can lead to hurried conclusions. The desire to **keep a profitable client** can discourage taking a hard position. None of these is an excuse; the standards require sufficient appropriate evidence regardless of budget.
 
+#### How the Firm Addresses Incentives {/* #how-the-firm-addresses-incentives */}
+
+An individual auditor cannot fix incentives that the firm creates, so the standards put much of the responsibility on the firm. Under SQMS No. 1, a firm's system of quality management includes quality objectives for governance and leadership and for resources, and two of them speak directly to these pressures.
+
+The first concerns the firm's priorities. The firm's culture must recognize the importance of quality in its strategic decisions and actions, including its **financial and operational priorities**, and the firm's resource needs, **including financial resources**, must be planned for, and resources obtained, allocated, or assigned, in a way that is consistent with its commitment to quality. A firm that sets every budget at last year's hours less a discount, whatever has changed at the client, lets its financial priorities drive the work.
+
+The second concerns people. Personnel must demonstrate a commitment to quality through their actions and behaviors, and they are held **accountable or recognized** through timely **evaluations, compensation, promotion, and other incentives**. A firm that pays partners only for billings and client retention rewards exactly the behavior that erodes skepticism.
+
+**Example:** Honeycomb & Hollow LLP changes its budgeting so that each engagement's hours reflect the client's assessed risks, not only last year's fee, and adds quality measures, such as inspection results and the handling of difficult matters, to its partner evaluations and pay.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP sets each audit budget at the prior year's hours less 5%, without regard to changes in a client's risks. The firm's inspections find that several teams cut procedures to stay within budget. The firm's realization rate rose last year. Under SQMS No. 1, which change best addresses the problem?
+
+- Remind teams that budgets are targets and quality comes first
+  > A reminder leaves the budgeting method, and the pressure it creates, in place. The firm's resources, including its financial resources, must be planned consistently with its commitment to quality.
+- [o] Plan each engagement's hours and staffing from the risks it presents
+  > SQMS No. 1 calls for resource needs, including financial resources, to be planned for and resources assigned in a way that is consistent with the firm's commitment to quality, which means budgets that reflect each engagement's risks.
+- Raise each budget by 5% while keeping the same method
+  > A larger budget set the same way still ignores changes in the client's risks, so teams facing new risks would face the same pressure.
+- Let teams exceed budget only with the client's approval of a higher fee
+  > Making the client's fee approval a condition for doing the necessary work puts the firm's financial priorities ahead of quality.
+
+Fee pressure and tight budgets can encourage cutting procedures, and SQMS No. 1 addresses the problem at the firm level. The firm's culture must recognize the importance of quality in its financial and operational priorities, and its resource needs, including financial resources, must be planned for and resources assigned consistently with its commitment to quality. Budgets built from each engagement's risks meet that objective; a formula tied to last year's hours does not. The firm's higher realization rate is part of the problem, not a defense.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP pays its partners under a formula based only on each partner's billings and client retention. The firm's leadership wants the formula to support its commitment to quality. Under SQMS No. 1, which change is most appropriate?
+
+- Leave pay unchanged, since SQMS No. 1 does not address compensation
+  > SQMS No. 1 does address it: personnel are held accountable or recognized through timely evaluations, compensation, promotion, and other incentives.
+- Pay staff bonuses for finishing engagements under budget
+  > A bonus for finishing under budget adds another incentive to cut procedures. It works against quality, not for it.
+- [o] Include quality, such as inspection results, in evaluations and pay
+  > Under SQMS No. 1, personnel are held accountable or recognized for their commitment to quality through timely evaluations, compensation, promotion, and other incentives.
+- Keep the formula but require partners to sign an annual quality pledge
+  > A pledge leaves the incentive unchanged. Partners would still be paid only for billings and client retention.
+
+SQMS No. 1 includes a quality objective that personnel demonstrate a commitment to quality through their actions and behaviors and are held accountable or recognized through timely evaluations, compensation, promotion, and other incentives. A formula based only on billings and client retention rewards the behavior that erodes skepticism. Adding quality measures, such as inspection results, to evaluations and pay aligns the incentive with quality.
+
+</MultipleChoice>
+
 ### Judgment-Making Shortcuts {/* #judgment-making-shortcuts */}
 
 Under time or cognitive pressure, auditors fall back on mental shortcuts: accepting management's first explanation without corroboration, rolling forward last year's workpapers without asking whether conditions have changed, or assuming this engagement is "just like" another one. The standards push back in a specific way: if the auditor identifies information that is inconsistent with the auditor's final conclusion on a significant matter, the auditor must document how the inconsistency was addressed. That requirement forces the auditor to confront contrary evidence instead of setting it aside.
+
+<MultipleChoice>
+
+Near the end of the audit of Ursa Security, a nonissuer, the team concludes that inventory, a significant account, is not materially misstated. A staff accountant then finds an email from Ursa's warehouse manager describing a large quantity of obsolete product, which is inconsistent with that conclusion. The team investigates and finds that Ursa wrote the product off before year-end, so the conclusion stands. What must the auditor do about the email?
+
+- Nothing further, because the final conclusion did not change
+  > Even when the conclusion stands, the auditor must document how information inconsistent with the final conclusion on a significant matter was addressed.
+- [o] Document how the team addressed the inconsistency
+  > If the auditor identifies information inconsistent with the auditor's final conclusion on a significant matter, the auditor must document how the inconsistency was addressed.
+- Remove the email from the file, because it was resolved
+  > Setting contrary evidence aside is exactly what the requirement is meant to prevent. The file shows the inconsistency and how the team resolved it.
+- Report the email to Ursa's audit committee as a deficiency
+  > Nothing in the facts points to a control deficiency: the product was written off before year-end. The requirement concerns the audit file, not a communication to governance.
+
+Under time or cognitive pressure, auditors may set aside evidence that does not fit a conclusion they have already reached. The standards push back: when the auditor identifies information that is inconsistent with the final conclusion on a significant matter, the auditor must document how the inconsistency was addressed. The team's investigation resolved the email, so the conclusion stands, but the file must show how the team dealt with it.
+
+</MultipleChoice>
 
 ---
 
@@ -173,3 +335,92 @@ Under time or cognitive pressure, auditors fall back on mental shortcuts: accept
 | **Biases** | Confirmation, anchoring, availability, overconfidence, and automation bias |
 | **Other impediments** | Threats (self-interest, familiarity, undue influence, self-review), incentives (fees, deadlines, client retention), and shortcuts |
 | **Safeguards** | Team discussion, challenge, consultation, engagement quality review, and documenting how contrary evidence was addressed |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+A new staff accountant at Honeycomb & Hollow LLP asks how professional skepticism differs from professional judgment. Which of the following is part of the definition of professional skepticism rather than of professional judgment?
+
+- [o] Alertness to conditions that may indicate misstatement due to error or fraud
+  > Professional skepticism is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence.
+- Applying training, knowledge, and experience to make informed decisions
+  > Applying relevant training, knowledge, and experience to make informed decisions is the definition of professional judgment.
+- An assumption that management may be dishonest until shown otherwise
+  > Skepticism does not assume that management is dishonest, any more than it assumes that management is unquestionably honest.
+- Choosing the nature, timing, and extent of procedures in light of the assessed risks
+  > Deciding which procedures to perform, when, and how much is one of the main areas of professional judgment.
+
+Professional skepticism is the attitude: a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence. Professional judgment is the decision-making: applying training, knowledge, and experience, within the standards, to decide on the appropriate course of action, such as the nature, timing, and extent of procedures. Neither involves assuming that management is dishonest.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The senior on the audit of Bear Co., a nonissuer, is known for designing efficient, well-documented procedures. When Bear's gross margin rises from 30% to 38% while its industry's margins are flat, the senior accepts the controller's explanation of better purchasing and moves on to planning tests of other accounts. Which of the following best describes the weakness in the senior's approach?
+
+- Too much skepticism, which slows the audit with needless questions
+  > The senior asked no questions about the margin increase. The problem is too little skepticism, not too much.
+- A lack of judgment, since the senior cannot design good procedures
+  > The facts say the senior designs efficient, well-documented procedures. Judgment is not what is missing.
+- No weakness, since the controller's explanation is plausible
+  > A plausible explanation still needs evidence. An eight-point margin increase in a flat industry is the kind of unusual result a skeptical auditor investigates.
+- [o] A lack of skepticism, so judgment goes to the wrong questions
+  > An auditor with good judgment but no skepticism resolves the wrong questions efficiently. Skepticism should have flagged the margin increase as an issue for judgment to design a response to.
+
+Skepticism and judgment work in a cycle: skepticism identifies the issue, judgment designs the response, skepticism evaluates the results, and judgment forms the conclusion. One without the other fails. The senior's judgment is sound, but without skepticism the unusual margin increase never became an issue, so the senior's well-designed procedures were aimed elsewhere.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Shortly after a widely reported ransomware attack shut down a large retailer, the senior planning the audit of Kodiak Partners, a small nonissuer consulting firm, assigns most of the risk assessment hours to IT security and few to revenue. Nothing at Kodiak points to unusual IT risks, and its revenue comes from complex long-term contracts. Which bias does the senior's planning most likely reflect?
+
+- Anchoring bias
+  > Anchoring is relying too heavily on a starting number, such as last year's balance, and adjusting too little from it. No starting number drives the senior's plan.
+- [o] Availability bias
+  > Availability bias is overweighting information that is recent or vivid. A widely reported attack at an unrelated company is driving the plan, not Kodiak's own risks.
+- Automation bias
+  > Automation bias is over-relying on output from systems, analytics, or AI tools. The senior's plan is not based on such output.
+- Confirmation bias
+  > Confirmation bias is favoring evidence that supports an existing belief. The senior has not yet gathered or weighed any evidence about Kodiak.
+
+Availability bias leads auditors to overweight information that is recent or vivid, such as a fraud or a cyberattack in the news, even when it has nothing to do with the client. Kodiak's complex long-term contracts point to revenue as a likely risk, so the plan shifts effort away from where misstatement is most likely. Structure counters the bias: a risk assessment built on Kodiak's own facts and reviewed by someone who can challenge it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The senior on the audit of Ursa Security, a nonissuer, has worked on the engagement for six years and vacations each summer with Ursa's controller. This year the senior skips the planned walkthrough of the purchasing process, sure that nothing important has changed. Which bias does skipping the walkthrough most likely reflect, and which threat does the friendship with the controller create, respectively?
+
+- Anchoring bias; self-interest threat
+  > Anchoring involves adjusting too little from a starting number, and self-interest involves the firm's or the auditor's own financial interest, such as fee dependence. Neither fits these facts.
+- Automation bias; familiarity threat
+  > The friendship is a familiarity threat, but automation bias concerns over-reliance on output from systems or AI tools. The senior is relying on personal experience.
+- [o] Overconfidence bias; familiarity threat
+  > Assuming nothing important has changed and skipping a planned procedure reflects overconfidence in one's own knowledge, and a close friendship with the client's controller is a familiarity threat.
+- Overconfidence bias; self-review threat
+  > Skipping the walkthrough reflects overconfidence, but a self-review threat arises when the firm audits its own earlier work. The friendship is a familiarity threat.
+
+Overconfidence bias is overestimating one's own knowledge or accuracy, and long experience with a client often feeds it, as when an auditor skips a walkthrough because nothing seems to have changed. A familiarity threat, such as a close friendship with client management, makes management's explanations easier to accept. Both erode skepticism, which is why structural safeguards such as review and challenge matter.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The audit of Polar Inc., a nonissuer, is behind schedule, and Polar has asked for the report two weeks early. To save time, the manager proposes rolling forward last year's inventory procedures unchanged, although Polar began selling a perishable product line this year. Which response is appropriate?
+
+- Roll the procedures forward, since they produced no exceptions last year
+  > Rolling forward last year's work without asking whether conditions have changed is a judgment-making shortcut. A new perishable product line raises valuation questions last year's procedures did not address.
+- Roll them forward and document that the deadline prevented an update
+  > Deadline pressure is not an excuse. Documenting the pressure does not supply the evidence the audit needs.
+- Roll them forward unless Polar's management reports problems with the new line
+  > Waiting for management to report problems accepts management's view without corroboration, another shortcut. The auditor obtains its own evidence.
+- [o] Update the procedures for the new line and obtain sufficient evidence
+  > The standards require sufficient appropriate evidence regardless of budget or deadline, and the procedures must reflect what has changed at the client.
+
+Deadline pressure is one of the incentives that impede skepticism and judgment, and rolling forward last year's workpapers without asking whether conditions have changed is one of the shortcuts it encourages. Neither changes what the standards require: sufficient appropriate evidence for the current year's statements. A new perishable product line raises valuation and obsolescence risks, so the procedures must be updated, even if that means the report is not issued early.
+
+</MultipleChoice>

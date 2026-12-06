@@ -11,8 +11,11 @@
 //    answer not the longest text choice, no calendar years outside REG and
 //    TCP, no unescaped dollar signs, untagged journal lines, or references to
 //    "choice A". Also flags the characters the AI Agent Policy bans, and a
-//    question that does not close its section or makes a run of three.
-// 4. Prints each chapter's question count and where the answers sit (A-D).
+//    question that does not close its section or makes a run of three. The
+//    chapter's review set (a closing "## Review Questions" section with the
+//    ID review-questions) is the one place a longer run is allowed.
+// 4. Prints each chapter's question count, how many are in its review set,
+//    and where the answers sit (A-D).
 //
 // It needs a Node.js that runs TypeScript directly (22.18 or later), because
 // it imports the remark plugin's source.
@@ -106,7 +109,21 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
         report(file, k + 1, `banned character: ${JSON.stringify(line.match(BANNED)[0])}`);
     });
 
+  // The review set: a ## section with the ID review-questions that closes
+  // the chapter. Only there may more than two questions run in a row.
+  let review = -1;
+  fence = false;
+  lines.forEach((line, k) => {
+    if (/^\s*(```|~~~)/.test(line)) fence = !fence;
+    if (fence || !/^#{2,6} /.test(line)) return;
+    if (/\{\/\*\s*#review-questions\s*\*\/\}\s*$/.test(line)) {
+      if (!/^## /.test(line)) report(file, k + 1, "Review Questions must be a ## heading");
+      review = k;
+    } else if (review >= 0) report(file, k + 1, "heading after Review Questions: the review set closes the chapter");
+  });
+
   let count = 0;
+  let reviewCount = 0;
   let run = 0;
   for (let i = 0; i < lines.length; i++) {
     if (lines[i].trim() !== "<MultipleChoice>") continue;
@@ -165,14 +182,16 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
       report(file, at, "question directly under a heading: put it after the text it tests");
     const inRun = prev >= 0 && lines[prev].trim() === "</MultipleChoice>";
     run = inRun ? run + 1 : 1;
-    if (run > 2) report(file, at, "three questions in a row: at most two may close a section");
+    const inReview = review >= 0 && start > review;
+    if (inReview) reviewCount++;
+    else if (run > 2) report(file, at, "three questions in a row: at most two may close a section");
     let next = end + 1;
     while (next < lines.length && lines[next].trim() === "") next++;
     if (next < lines.length && !/^#{2,6} /.test(lines[next]) && lines[next].trim() !== "---" && lines[next].trim() !== "<MultipleChoice>")
       report(file, at, "question in the middle of a section: put it at the end, before the next heading");
     i = end;
   }
-  console.log(`${short}: ${count} question${count === 1 ? "" : "s"}`);
+  console.log(`${short}: ${count} question${count === 1 ? "" : "s"}${reviewCount ? ` (${reviewCount} in the review set)` : ""}`);
 }
 
 console.log(

@@ -41,6 +41,63 @@ The fixed overhead rate is \$200,000 ÷ 10,000 = \$20 a unit, so \$160,000 is al
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On June 1, Year 2, Kodiak Partners bought merchandise at an invoice price of \$80,000, terms 2/10, n/30, shipped FOB shipping point, and paid within the discount period. Kodiak also paid \$3,000 of freight and \$1,200 of insurance on the goods while they were in transit to its warehouse. When it later sold the goods, Kodiak paid \$4,500 of freight to deliver them to customers and \$2,000 of sales commissions. What amount should Kodiak record as the cost of the merchandise in inventory?
+
+- [o] \$82,600
+  > The invoice price net of the 2% discount (\$78,400), plus the \$3,000 of freight and \$1,200 of insurance that brought the goods to Kodiak's warehouse.
+- \$84,200
+  > This ignores the purchase discount. A discount taken reduces the cost of the goods by \$1,600 (\$80,000 × 2%).
+- \$84,600
+  > This adds the \$2,000 of sales commissions. Commissions are a selling cost, expensed as incurred.
+- \$87,100
+  > This adds the \$4,500 of freight to customers. Freight-out is a selling cost, not a cost of bringing the goods to a saleable location.
+
+Inventory cost is the purchase price, net of purchase discounts, plus the costs of bringing the goods to a saleable condition and location: \$80,000 × 98% + \$3,000 + \$1,200 = \$82,600. Under FOB shipping point terms, Kodiak owned the goods in transit, so the freight and insurance to its warehouse are part of their cost. Freight-out and sales commissions are selling costs, expensed as incurred.
+
+</MultipleChoice>
+
+### Purchase Discounts: Gross and Net Methods {/* #purchase-discounts-gross-and-net-methods */}
+
+A supplier's cash discount, such as 2/10, n/30 (2% off if paid within 10 days, otherwise the full price within 30), can be recorded in two ways. Under the **gross method**, the purchase is recorded at the full invoice price, and a discount taken is credited to purchase discounts, which reduces the cost of the goods. Under the **net method**, the purchase is recorded at the invoice price less the discount, on the view that the net price is what the goods really cost. If the company then misses the discount, the extra amount it pays is not added to inventory. It is debited to **purchase discounts lost**, an expense of the period, because it is the cost of paying late, not a cost of the goods. Both methods are acceptable; the net method has the advantage of showing management what its late payments cost.
+
+Panda Industries uses the net method. It buys materials at an invoice price of \$50,000, terms 2/10, n/30, and records the materials and the payable at \$49,000. It pays on day 25, after the discount period has ended:
+
+```journal
+Dr. Accounts payable[l] 49,000
+Dr. Purchase discounts lost[x] 1,000
+    Cr. Cash[a] 50,000
+```
+
+The materials stay at \$49,000. Under the gross method, they would have been recorded at \$50,000, the amount Panda paid, and the lost discount would never have appeared in the accounts.
+
+<MultipleChoice>
+
+On November 10, Year 2, Grizzly Inc. bought merchandise at an invoice price of \$60,000, terms 2/10, n/30, shipped FOB shipping point, and paid \$900 of freight to bring the goods to its store. Grizzly records purchases using the net method, and it paid the invoice on December 5, Year 2. It also spent \$700 advertising the goods, none of which had been sold by December 31, Year 2. What amount should Grizzly report as the cost of the merchandise in its December 31, Year 2, inventory?
+
+- \$58,800
+  > This leaves out the \$900 of freight. Under FOB shipping point terms, Grizzly owned the goods in transit, and the freight to bring them to its store is part of their cost.
+- [o] \$59,700
+  > The net price of \$58,800 (\$60,000 × 98%) plus \$900 of freight. Under the net method, the discount Grizzly lost by paying late is an expense, not a cost of the goods.
+- \$60,400
+  > This adds the \$700 of advertising. Advertising is a selling cost, expensed as incurred.
+- \$60,900
+  > This records the goods at the full invoice price, as the gross method does, plus the freight. Under the net method, the goods stay at the net price, and the \$1,200 Grizzly paid for missing the discount is an expense, purchase discounts lost.
+
+Under the net method, Grizzly records the purchase at \$60,000 × 98% = \$58,800, and the freight-in adds \$900, for a cost of \$59,700. Grizzly paid 25 days after the invoice date, after the 10-day discount period, so it paid the full \$60,000 and charged the \$1,200 difference to expense:
+
+```journal
+Dec 5, Year 2
+Dr. Accounts payable[l] 58,800
+Dr. Purchase discounts lost[x] 1,200
+    Cr. Cash[a] 60,000
+```
+
+The advertising is a selling cost, expensed as incurred, so it never enters inventory.
+
+</MultipleChoice>
+
 ## Ownership of Goods {/* #ownership-of-goods */}
 
 The first step in many inventory problems is deciding who owns the goods at year-end, because goods belong in the inventory of whoever holds title, wherever the goods happen to be.
@@ -80,6 +137,48 @@ Goods belong to whoever holds title: \$500,000 - \$30,000 + \$40,000 + \$18,000 
 
 </MultipleChoice>
 
+### Repurchase Agreements and Bill-and-Hold Sales {/* #repurchase-agreements-and-bill-and-hold-sales */}
+
+The rule that goods belong to whoever holds title has two exceptions worth knowing. Both come from ASC 606, which asks whether the buyer has obtained **control** of the goods.
+
+In a **repurchase agreement**, a company sells inventory and either must buy it back (a forward) or has the right to buy it back (a call option). A buyer that must or may have to return the goods cannot direct their use, so control has not passed and no sale is recorded. When the repurchase price is **at least the original selling price**, the arrangement is a **financing**: the seller keeps the goods in its inventory, records the cash received as a liability, and recognizes the excess of the repurchase price over the cash received as interest over the term. (A repurchase price below the original selling price makes the arrangement a lease.) Grizzly Inc. transfers goods that cost \$60,000 to a finance company on December 1 for \$80,000 and must buy them back on March 1 for \$83,000. Grizzly keeps the goods in inventory at \$60,000, records an \$80,000 liability, and accrues interest of \$1,000 a month, so the liability is \$81,000 at December 31.
+
+In a **bill-and-hold** arrangement, the seller bills the customer but keeps the goods at the customer's request. The customer obtains control, and the goods leave the seller's inventory, only when all four of these criteria are met: the reason for the arrangement is substantive (the customer has no space for the goods yet, say); the goods are identified separately as the customer's; they are ready for physical transfer; and the seller cannot use them or direct them to another customer. If any one fails, the goods stay in the seller's inventory, and no revenue is recognized.
+
+<MultipleChoice>
+
+On November 1, Year 2, Bear Co. transferred inventory that cost it \$120,000 to Polar Co., a finance company, for \$150,000 in cash, and agreed to buy the goods back on April 30, Year 3, for \$159,000. The goods were moved to Polar's warehouse. Bear's count of the goods in its own warehouse at December 31, Year 2, was \$500,000. Bear accrues interest on a straight-line basis. What amounts should Bear report as inventory and as its liability to Polar, respectively, in its December 31, Year 2, balance sheet?
+
+- \$500,000; \$0
+  > This treats the transfer as a sale. Because Bear must buy the goods back, Polar never obtains control, and because the repurchase price exceeds the cash received, the arrangement is a financing. The goods stay in Bear's inventory.
+- \$620,000; \$150,000
+  > This records the liability at the cash received but accrues no interest. The \$9,000 excess of the repurchase price is interest, accrued over the six months at \$1,500 a month.
+- [o] \$620,000; \$153,000
+  > The goods at Polar stay in Bear's inventory at their \$120,000 cost, and the \$150,000 liability has grown by two months of interest, \$3,000.
+- \$620,000; \$159,000
+  > This records the full repurchase price as the liability at once. The \$9,000 difference is interest, which accrues over the term; by December 31, only two months of it have accrued.
+
+Bear must buy the goods back, so Polar does not obtain control, and because the \$159,000 repurchase price is at least the \$150,000 Bear received, the transfer is a financing, not a sale. Bear keeps the goods in inventory: \$500,000 + \$120,000 = \$620,000. It records the \$150,000 it received as a liability and accrues the \$9,000 difference as interest over the six months to April 30, \$1,500 a month. Two months have passed by December 31, so the liability is \$150,000 + \$3,000 = \$153,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Panda Industries' warehouse held each of the following groups of goods. Which group should Panda include in its inventory?
+
+- Goods billed to a customer at its request, set aside in its name, and ready to ship
+  > This bill-and-hold arrangement meets all four criteria: a substantive reason, goods identified as the customer's, ready for transfer, and set aside so that Panda cannot use them. The customer controls the goods, so they are not Panda's inventory.
+- Goods another manufacturer consigned to Panda for sale to Panda's customers
+  > Consigned goods belong to the consignor until they are sold. Panda, the consignee, never includes them in its inventory.
+- Goods a customer sent back for warranty repairs, to be returned to it in January
+  > The customer owns these goods; Panda holds them only to repair them. They were sold earlier and are not Panda's inventory.
+- [o] Goods billed to a customer at its request but still available for other orders
+  > A bill-and-hold arrangement transfers control only if the seller cannot use the goods or direct them to another customer. Panda can, so the goods stay in its inventory.
+
+Goods in a company's warehouse are not always its inventory. In a bill-and-hold arrangement, the customer obtains control, and the goods leave the seller's inventory, only when the reason for the arrangement is substantive, the goods are identified separately as the customer's, they are ready for physical transfer, and the seller cannot use them or direct them to another customer. Goods that Panda can still use to fill other orders fail the last criterion, so Panda keeps them in inventory and recognizes no revenue for them. Consigned goods belong to the consignor, and goods held for repair belong to the customer.
+
+</MultipleChoice>
+
 ## Cost Flow Assumptions {/* #cost-flow-assumptions */}
 
 When identical units are bought at different prices, the company needs a rule for which costs go to cost of goods sold and which stay in ending inventory. U.S. generally accepted accounting principles (GAAP) permit several:
@@ -93,6 +192,32 @@ When identical units are bought at different prices, the company needs a rule fo
 | Moving average | A new average after each purchase (perpetual system) |
 
 A **periodic** system determines ending inventory by physical count and computes cost of goods sold at period-end. A **perpetual** system updates inventory with each purchase and sale and keeps a running balance. FIFO gives the same answer under either system. LIFO and the average methods can give different answers, because the perpetual versions apply the method at each sale date using only the units on hand at that point.
+
+<MultipleChoice>
+
+Kodiak Partners uses a perpetual inventory system and LIFO. Its records for March, Year 2, show:
+
+| Date | Transaction | Units | Unit cost |
+|---|---|---:|---:|
+| Mar. 1 | Beginning inventory | 100 | \$20 |
+| Mar. 9 | Sale | 60 | |
+| Mar. 18 | Purchase | 160 | 25 |
+| Mar. 26 | Sale | 150 | |
+
+Kodiak sold the units for \$40 each. What amount should Kodiak report as cost of goods sold for March, Year 2?
+
+- \$4,750
+  > This is FIFO, which sends the oldest costs to cost of goods sold first: 100 units at \$20 and 110 at \$25.
+- \$4,800
+  > This is the moving-average method, which costs the March 26 sale at the \$24 average on hand after the March 18 purchase.
+- [o] \$4,950
+  > Each sale takes the newest units on hand that day: the March 9 sale takes 60 units at \$20 (\$1,200), and the March 26 sale takes 150 of the units bought March 18 at \$25 (\$3,750).
+- \$5,000
+  > This is periodic LIFO, which applies the method once, at month-end, so the March 9 sale draws on units bought on March 18. A perpetual system applies LIFO at each sale date, using only the units on hand then.
+
+Perpetual LIFO costs each sale from the most recent purchases on hand at the date of the sale. On March 9 only the beginning units are on hand, so the sale costs 60 × \$20 = \$1,200, leaving 40 units at \$20. On March 26 the sale takes 150 of the 160 units bought at \$25, \$3,750, leaving 10 units at \$25 and 40 at \$20. Cost of goods sold is \$4,950. Periodic LIFO would charge the 210 units sold with the 160 newest units at \$25 and 50 at \$20, \$5,000.
+
+</MultipleChoice>
 
 ### Comparing the Methods {/* #comparing-the-methods */}
 
@@ -176,6 +301,23 @@ Convert each year-end inventory to base-year prices: \$231,000 ÷ 1.05 = \$220,0
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Partners uses a periodic inventory system and LIFO. Its inventory at January 1, Year 2, consisted of two layers: a base layer of 600 units at \$10 and a Year 1 layer of 400 units at \$14. During Year 2, Kodiak bought 5,000 units at \$20 each and sold 5,300 units at \$35 each. What amount should Kodiak report as cost of goods sold for Year 2?
+
+- \$97,600
+  > This is FIFO, which sends the beginning layers to cost of goods sold first: 600 units at \$10, 400 at \$14, and 4,300 at \$20. Kodiak uses LIFO.
+- \$100,000
+  > This charges only the 5,000 units bought in Year 2. Kodiak sold 300 more units than it bought, and their cost comes out of the beginning layers.
+- \$103,000
+  > This takes the 300 extra units from the base layer at \$10. A liquidation comes out of the most recent layer first, here the Year 1 layer at \$14.
+- [o] \$104,200
+  > The 5,000 units bought at \$20 are sold first (\$100,000), and the other 300 come out of the most recent layer, the Year 1 layer at \$14 (\$4,200).
+
+Under LIFO, the newest costs go to cost of goods sold first. Kodiak sold 300 units more than it bought, so it dipped into its old layers, a LIFO liquidation, starting with the most recent: 5,000 × \$20 + 300 × \$14 = \$104,200. Ending inventory is the base layer and 100 units of the Year 1 layer, \$7,400. Had Kodiak bought 300 more units at \$20, cost of goods sold would have been \$106,000, so the liquidation raised Year 2 gross profit by \$1,800.
+
+</MultipleChoice>
+
 ## Subsequent Measurement {/* #subsequent-measurement */}
 
 Inventory is recorded at cost, but it may not stay there. ASC 330 requires a departure from cost when the goods' utility falls below their cost, through damage, obsolescence, or falling prices, because inventory should not be carried above what the company can recover by selling it. Which test applies depends on the cost flow method:
@@ -184,6 +326,23 @@ Inventory is recorded at cost, but it may not stay there. ASC 330 requires a dep
 | --- | --- |
 | FIFO, average cost, and every other method except LIFO and the retail method | Lower of cost and net realizable value |
 | LIFO or the retail inventory method | Lower of cost or market |
+
+<MultipleChoice>
+
+Panda Industries uses LIFO for its camping stoves and the weighted-average method for its tents. Which measurement rule should Panda apply to the stoves and to the tents, respectively?
+
+- Lower of cost and NRV; lower of cost and NRV
+  > This applies the newer test to all inventory. ASC 330 kept lower of cost or market for inventory measured using LIFO or the retail inventory method.
+- Lower of cost and NRV; lower of cost or market
+  > This reverses the rule. Lower of cost or market survives only for LIFO and the retail inventory method, and weighted average uses lower of cost and NRV.
+- [o] Lower of cost or market; lower of cost and NRV
+  > LIFO inventory is carried at the lower of cost or market. Every other method except the retail inventory method, including weighted average, uses lower of cost and NRV.
+- Lower of cost or market; lower of cost or market
+  > This applies the older test to all inventory. Only LIFO and the retail inventory method use lower of cost or market; the tents' cost is compared with NRV.
+
+Which test applies depends on the cost flow method. Inventory measured using LIFO or the retail inventory method is carried at the lower of cost or market, where market is replacement cost limited by a ceiling (NRV) and a floor (NRV less a normal profit margin). Inventory measured using any other method, including FIFO and average cost, is carried at the lower of cost and NRV.
+
+</MultipleChoice>
 
 ### Lower of Cost and Net Realizable Value {/* #lower-of-cost-and-net-realizable-value */}
 
@@ -230,6 +389,23 @@ What amount should Panda report as inventory in its December 31, Year 2, balance
   > This is total cost, with no write-down. Sleeping bags and Stoves both have an NRV below cost.
 
 NRV is the estimated selling price less the costs to complete and sell: \$42,000 for Tents, \$27,000 for Sleeping bags, and \$22,000 for Stoves. Comparing each product's NRV with its cost gives \$40,000 + \$27,000 + \$22,000 = \$89,000. The normal profit margin is a distractor: it matters only under lower of cost or market.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries uses FIFO. At December 31, Year 1, it wrote a batch of solar lanterns down from their \$60,000 cost to their \$52,000 net realizable value. The lanterns were still on hand at December 31, Year 2, when their net realizable value had recovered to \$58,000 and their replacement cost was \$50,000. At what amount should Panda report the lanterns in its December 31, Year 2, balance sheet?
+
+- \$50,000
+  > This uses replacement cost, which matters only under the lower of cost or market rule for LIFO and the retail method. Panda uses FIFO, so it compares cost with NRV.
+- [o] \$52,000
+  > The write-down made \$52,000 the lanterns' new cost basis. Their \$58,000 NRV is above that cost, so they stay at \$52,000.
+- \$58,000
+  > This writes the lanterns back up to their recovered NRV. GAAP does not allow a write-down to be reversed in annual financial statements.
+- \$60,000
+  > This restores the original cost. The write-down replaced \$60,000 as the lanterns' cost basis, and it is not reversed when prices recover.
+
+A write-down to NRV creates a new cost basis. Each later year compares that basis with the current NRV: \$52,000 against \$58,000, so no further write-down is needed, and the \$6,000 recovery is not recognized. Only a recovery within the same fiscal year, in interim reports, may be reversed.
 
 </MultipleChoice>
 
@@ -287,6 +463,61 @@ Dr. Inventory[a]    74,000
 Dr. Estimated liability on purchase commitment[l]   16,000
     Cr. Cash[a]   90,000
 ```
+
+<MultipleChoice>
+
+On October 1, Year 2, Polar Co. signed a noncancelable contract to buy 20,000 pounds of resin at \$6.00 a pound, for delivery on March 1, Year 3. At December 31, Year 2, the market price of resin had fallen to \$5.10 a pound. By February 15, Year 3, when Polar issued its Year 2 financial statements, the price had fallen further, to \$4.80 a pound. What amount should Polar report as a liability for the purchase commitment in its December 31, Year 2, balance sheet?
+
+- \$0
+  > This waits until the resin is delivered. Polar cannot escape the contract, so it recognizes the loss, and a liability for it, in the period the price declines.
+- [o] \$18,000
+  > The contract price exceeds the year-end market price by \$0.90 a pound: 20,000 × \$0.90.
+- \$24,000
+  > This uses the February 15 price. The loss is measured with the market price at the balance sheet date; the further decline after year-end is a Year 3 loss.
+- \$120,000
+  > This records the whole contract price as a liability, as if Polar had already bought the resin. Until delivery, Polar records only the loss on the commitment.
+
+A loss on a noncancelable purchase commitment is recognized in the period the market price falls below the contract price: 20,000 × (\$6.00 - \$5.10) = \$18,000.
+
+```journal
+Dec 31, Year 2
+Dr. Estimated loss on purchase commitment[lo] 18,000
+    Cr. Estimated liability on purchase commitment[l] 18,000
+```
+
+The further decline to \$4.80 happened after the balance sheet date, so it belongs to Year 3. If the price is still \$4.80 when the resin arrives, Polar records the resin at \$96,000, debits the \$18,000 liability, and recognizes the remaining \$6,000 as a Year 3 loss.
+
+</MultipleChoice>
+
+### Commitments Protected by Sales Contracts {/* #commitments-protected-by-sales-contracts */}
+
+A fall in the market price of goods under a purchase commitment hurts the company only if it will not get its money back when it uses or sells the goods. ASC 330 says there is no loss when the amounts the company will realize from the goods are **adequately protected by firm sales contracts**: for example, when it has already agreed to sell the goods, or the products it will make from them, at a price that covers the contract price and the remaining costs. The commitment's price is still above market, but the goods are worth what they cost to the company, so it records no loss and no liability, and the goods go into inventory at the contract price when they arrive. The protection reaches only the goods the sales contract covers. A commitment for other materials is still tested on its own.
+
+Return to Polar Co.'s \$90,000 commitment, whose market value fell to \$74,000. Suppose that before the decline, Polar had signed a noncancelable contract to sell the finished products made from the materials for \$140,000, and it expects \$30,000 of further costs to make and deliver them. Polar will realize \$110,000 from materials that cost it \$90,000, so the commitment is protected. Polar records no loss, and it records the materials at \$90,000 when they are delivered.
+
+<MultipleChoice>
+
+At December 31, Year 2, Kodiak Partners had two noncancelable contracts to buy materials for delivery in Year 3:
+
+| Material | Contract price | Market value, December 31, Year 2 | Market value, February 10, Year 3 |
+|---|---:|---:|---:|
+| Copper | \$200,000 | \$170,000 | \$165,000 |
+| Aluminum | 120,000 | 105,000 | 100,000 |
+
+Before prices fell, Kodiak signed a firm, noncancelable contract to sell the products it will make from the copper at a price that covers the copper's contract price and all other costs. The aluminum is not covered by any sales contract. Kodiak issued its Year 2 financial statements on February 10, Year 3. What amount should Kodiak report as a loss on purchase commitments in its Year 2 income statement?
+
+- \$0
+  > This treats the aluminum commitment as protected too. Only the copper is covered by a firm sales contract, so the aluminum's \$15,000 decline is a Year 2 loss.
+- [o] \$15,000
+  > The aluminum's contract price exceeds its market value at the balance sheet date by \$15,000. The copper is protected by a firm sales contract, so its decline is not a loss.
+- \$20,000
+  > This measures the aluminum loss with the February 10 market value. The loss is measured at the balance sheet date; the further \$5,000 decline belongs to Year 3.
+- \$45,000
+  > This also recognizes the \$30,000 decline on the copper. A commitment protected by a firm sales contract causes no loss, because Kodiak will recover the copper's full contract price.
+
+A decline in market price below the price of a noncancelable purchase commitment is a loss in the period of the decline, unless the amounts to be realized from the goods are adequately protected by firm sales contracts. The copper is protected, so its \$30,000 decline is not a loss. The aluminum is not: its loss is \$120,000 - \$105,000 = \$15,000, measured at December 31, Year 2. The further \$5,000 decline by February 10 is a Year 3 loss.
+
+</MultipleChoice>
 
 ## Estimating Ending Inventory {/* #estimating-ending-inventory */}
 
@@ -393,6 +624,83 @@ Goods available at cost are \$192,000, including freight-in. At retail, before m
 
 </MultipleChoice>
 
+#### Returns, Discounts, and Shrinkage {/* #returns-discounts-and-shrinkage */}
+
+Real retail records hold more than purchases, markups, markdowns, and sales, and each extra item needs a place. The guiding idea is that the cost-to-retail ratio should show the normal relationship between what the goods available cost and what they are priced to sell for. Items that change the goods available therefore go in before the ratio is computed, in whichever columns they affect. Items that reduce the goods on hand once they are available come out of the retail column afterward, like sales.
+
+| Item | Cost column | Retail column | In the ratio? |
+|---|---|---|---|
+| Freight-in | Add | Nothing | Yes |
+| Purchase returns | Subtract | Subtract | Yes |
+| Purchase discounts and allowances | Subtract | Nothing | Yes |
+| Abnormal shortages (theft, casualty) | Subtract | Subtract | Yes |
+| Sales returns | Nothing | Reduce sales | No |
+| Employee discounts | Nothing | Subtract, like sales | No |
+| Normal shrinkage | Nothing | Subtract, like sales | No |
+| Sales discounts | Nothing | Nothing | No |
+
+Sales discounts are left out because they reduce the cash collected for goods already sold at their full retail price, not the goods on hand.
+
+Bear Co. uses the conventional method. Its goods available before markdowns are \$120,000 at cost and \$200,000 at retail, a ratio of 60%. During the year it has net markdowns of \$10,000, net sales of \$150,000, employee discounts of \$2,000, and normal shrinkage of \$3,000. Ending inventory at retail is \$200,000 - \$10,000 - \$150,000 - \$2,000 - \$3,000 = \$35,000, and at cost it is \$35,000 × 60% = \$21,000.
+
+<MultipleChoice>
+
+Grizzly Inc. uses the conventional retail inventory method. Its records for Year 2 show:
+
+| | Cost | Retail |
+|---|---:|---:|
+| Beginning inventory | \$30,000 | \$50,000 |
+| Purchases | 165,000 | 270,000 |
+| Purchase returns | 5,000 | 8,000 |
+| Freight-in | 4,000 | |
+| Net markups | | 8,000 |
+| Net markdowns | | 6,000 |
+| Goods stolen in a break-in, an abnormal shortage | 14,000 | 20,000 |
+| Net sales | | 244,000 |
+
+What amount should Grizzly report as inventory at cost in its December 31, Year 2, balance sheet?
+
+- [o] \$30,000
+  > Goods available, net of the returns and the theft, are \$180,000 at cost and \$300,000 at retail before markdowns, a 60% ratio. Ending inventory at retail is \$50,000 (\$300,000 - \$6,000 - \$244,000).
+- \$30,313
+  > This treats the theft like normal shrinkage, subtracting it from retail after the ratio is computed (\$194,000 ÷ \$320,000 = 60.625%, times \$50,000). An abnormal shortage comes out of both columns before the ratio.
+- \$33,896
+  > This subtracts the purchase returns from cost but not from retail (\$180,000 ÷ \$308,000, times \$58,000). Goods returned to suppliers leave both columns.
+- \$42,438
+  > This ignores the theft (\$194,000 ÷ \$320,000, times \$70,000). The stolen goods are no longer on hand, and an abnormal shortage comes out of both columns before the ratio.
+
+Freight-in is added to cost only, and the purchase returns and the abnormal shortage are subtracted from both columns before the ratio is computed. Goods available before markdowns are \$30,000 + \$165,000 - \$5,000 + \$4,000 - \$14,000 = \$180,000 at cost and \$50,000 + \$270,000 - \$8,000 + \$8,000 - \$20,000 = \$300,000 at retail, so the conventional ratio is 60%. Ending inventory at retail is \$300,000 - \$6,000 - \$244,000 = \$50,000, and at cost it is \$50,000 × 60% = \$30,000. The \$14,000 cost of the stolen goods is reported separately as a loss.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries uses the conventional retail inventory method for its outlet stores. For Year 2, its goods available for sale before markdowns were \$195,000 at cost and \$300,000 at retail. Its other Year 2 records show:
+
+| Item | Retail |
+|---|---:|
+| Net markdowns | \$12,000 |
+| Gross sales | 240,000 |
+| Sales returns | 8,000 |
+| Sales discounts | 3,000 |
+| Discounts given to employees on their purchases | 4,000 |
+| Normal shrinkage | 2,000 |
+
+What amount should Panda report as inventory at cost in its December 31, Year 2, balance sheet?
+
+- \$27,300
+  > This subtracts gross sales without taking off the sales returns (\$42,000 × 65%). Returned goods are back on hand, so sales returns reduce the sales subtracted from retail.
+- \$30,550
+  > This also subtracts the \$3,000 of sales discounts (\$47,000 × 65%). Sales discounts reduce the cash collected, not the goods on hand, so the retail method ignores them.
+- [o] \$32,500
+  > Ending inventory at retail is \$50,000 (\$300,000 - \$12,000 - \$232,000 - \$4,000 - \$2,000), and the ratio is 65% (\$195,000 ÷ \$300,000).
+- \$33,163
+  > This subtracts the employee discounts and normal shrinkage before computing the ratio (\$195,000 ÷ \$294,000, times \$50,000). They come out of retail after the ratio is computed, like sales.
+
+The conventional ratio is \$195,000 ÷ \$300,000 = 65%. Net sales are \$240,000 - \$8,000 = \$232,000. Employee discounts and normal shrinkage reduce the goods on hand at retail, like sales, after the ratio is computed, and sales discounts are ignored. Ending inventory at retail is \$300,000 - \$12,000 - \$232,000 - \$4,000 - \$2,000 = \$50,000, and at cost it is \$50,000 × 65% = \$32,500.
+
+</MultipleChoice>
+
 ---
 
 ## Rollforwards and Count Reconciliations {/* #rollforwards-and-count-reconciliations */}
@@ -415,3 +723,169 @@ Dr. Cost of goods sold[x]    1,500
 For reference, the basic perpetual entries are a purchase (debit Inventory, credit Accounts Payable) and, for each sale, two entries: one recording the revenue and receivable at the selling price, and one moving the cost of the goods from Inventory to Cost of Goods Sold.
 
 [Exercise 3 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-3-kodiak-partners-inventory) works a full year-end reconciliation of the general ledger, the perpetual records, and the physical count, with goods in transit, consigned goods, a cutoff error, and shrinkage, and ends with the corrected rollforward and adjusting entries.
+
+<MultipleChoice>
+
+Bear Co. uses a periodic inventory system. Its December 31, Year 1, physical count left out goods costing \$15,000 that were stored in a separate room, and the error was never discovered. The December 31, Year 2, count was correct. Ignore income taxes. What was the effect of the error on Bear's net income for Year 1 and for Year 2, respectively?
+
+- Overstated; understated
+  > This runs both effects the wrong way, as if goods had been counted twice. Leaving goods out of the count understates ending inventory, which overstates cost of goods sold.
+- Understated; no effect
+  > This misses that Year 1's ending inventory is Year 2's beginning inventory. The understated beginning inventory understates Year 2 cost of goods sold.
+- Understated; understated
+  > This carries the Year 1 effect forward in the same direction. In Year 2 the error sits in beginning inventory, where it lowers cost of goods sold and raises net income.
+- [o] Understated; overstated
+  > Year 1 cost of goods sold is \$15,000 too high, so Year 1 net income is too low. The same \$15,000 makes Year 2 beginning inventory, and so Year 2 cost of goods sold, too low, so Year 2 net income is too high.
+
+Cost of goods sold is beginning inventory plus purchases less ending inventory. Leaving \$15,000 out of the Year 1 count understates ending inventory, overstates Year 1 cost of goods sold, and understates Year 1 net income by \$15,000. In Year 2 the same \$15,000 understates beginning inventory and cost of goods sold, so Year 2 net income is overstated by \$15,000. The error counterbalances: retained earnings are correct at December 31, Year 2.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+In December, Year 2, Panda Industries shipped 100 tents that cost it \$180 each to Grizzly Inc., which sells them on consignment for Panda at \$300 each and keeps a 15% commission. Panda paid \$900 to ship the tents to Grizzly. By December 31, Year 2, Grizzly had sold 40 of the tents. What amount should Panda report as inventory on consignment in its December 31, Year 2, balance sheet?
+
+- \$0
+  > This leaves the tents out because they are in Grizzly's store. A consignor keeps title until the consignee sells the goods, so the 60 unsold tents are still Panda's inventory.
+- \$7,560
+  > This keeps the 40 tents Grizzly sold (40 × \$189). Those tents now belong to Grizzly's customers, and their cost goes to Panda's cost of goods sold; the 60 unsold tents remain in inventory.
+- \$10,800
+  > This leaves out the freight. Shipping the tents to Grizzly brings them to the place where they will be sold, so the \$540 of freight on the 60 tents on hand is part of their cost.
+- [o] \$11,340
+  > The 60 unsold tents at their \$180 cost plus their share of the freight, \$9 a tent: 60 × \$189.
+
+A consignor keeps title to consigned goods until the consignee sells them, so the 60 tents still at Grizzly are Panda's inventory. The freight to deliver them to Grizzly, where they will be sold, is a cost of bringing them to a saleable location: \$900 ÷ 100 = \$9 a tent. Inventory on consignment is 60 × (\$180 + \$9) = \$11,340. The cost of the 40 tents sold, \$7,560, goes to cost of goods sold, and the selling price and commission affect Panda's revenue and selling expense, not its inventory.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. uses a periodic inventory system and the weighted-average method. Its records for Year 2 show:
+
+| Date | Transaction | Units | Unit cost |
+|---|---|---:|---:|
+| Jan. 1 | Beginning inventory | 400 | \$5 |
+| Mar. 12 | Purchase | 600 | 6 |
+| Sep. 20 | Purchase | 1,000 | 7 |
+
+Grizzly sold 1,500 units during Year 2 at \$12 each. What amount should Grizzly report as cost of goods sold for Year 2?
+
+- \$9,000
+  > This uses a simple average of the three unit costs (\$6). A weighted average weights each cost by its units, which gives \$6.30 here.
+- \$9,100
+  > This is FIFO, which sends the oldest costs to cost of goods sold first: 400 units at \$5, 600 at \$6, and 500 at \$7.
+- [o] \$9,450
+  > Goods available cost \$12,600 for 2,000 units, a weighted-average cost of \$6.30, and 1,500 units were sold.
+- \$10,000
+  > This is LIFO, which sends the newest costs to cost of goods sold first: 1,000 units at \$7 and 500 at \$6.
+
+Goods available for sale are 400 × \$5 + 600 × \$6 + 1,000 × \$7 = \$2,000 + \$3,600 + \$7,000 = \$12,600 for 2,000 units. The periodic weighted-average cost is \$12,600 ÷ 2,000 = \$6.30 a unit, so cost of goods sold is 1,500 × \$6.30 = \$9,450, and the 500 units on hand are \$3,150.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. uses LIFO and discloses its LIFO reserve, the difference between its inventory at FIFO and at LIFO. Its records show:
+
+| | January 1, Year 2 | December 31, Year 2 |
+|---|---:|---:|
+| Inventory at LIFO | \$200,000 | \$230,000 |
+| LIFO reserve | 40,000 | 55,000 |
+
+Bear's sales for Year 2 were \$1,400,000, and its cost of goods sold under LIFO was \$900,000. What would Bear's cost of goods sold for Year 2 have been under FIFO?
+
+- \$845,000
+  > This subtracts the whole \$55,000 ending reserve. The reserve is the cumulative difference since Bear adopted LIFO; only the \$15,000 increase in it arose in Year 2.
+- [o] \$885,000
+  > LIFO cost of goods sold less the \$15,000 increase in the LIFO reserve. FIFO ending inventory grew by \$15,000 more than FIFO beginning inventory, so \$15,000 less cost flows to cost of goods sold.
+- \$900,000
+  > This assumes the cost flow method changes only the balance sheet. Purchases are the same under either method, so a difference in inventory also changes cost of goods sold.
+- \$915,000
+  > This adds the \$15,000 increase in the reserve instead of subtracting it. A growing reserve means more cost stays in FIFO inventory, so FIFO cost of goods sold is lower.
+
+Purchases are the same under either method: \$900,000 + \$230,000 - \$200,000 = \$930,000. FIFO inventory is LIFO inventory plus the reserve: \$240,000 at January 1 and \$285,000 at December 31. FIFO cost of goods sold is \$240,000 + \$930,000 - \$285,000 = \$885,000, which is LIFO cost of goods sold less the \$15,000 increase in the reserve.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. uses a periodic inventory system and FIFO for its only product. Its records for Year 2 show:
+
+| Date | Transaction | Units | Unit cost |
+|---|---|---:|---:|
+| Jan. 1 | Beginning inventory | 200 | \$20 |
+| Apr. 8 | Purchase | 300 | 22 |
+| Sep. 15 | Purchase | 500 | 25 |
+
+Polar sold 700 units in Year 2. At December 31, Year 2, the product's estimated selling price was \$26 a unit, its costs to sell were \$3 a unit, its replacement cost was \$21 a unit, and Polar's normal profit margin on it was \$4 a unit. What amount should Polar report as inventory in its December 31, Year 2, balance sheet?
+
+- \$5,700
+  > This subtracts the normal profit margin from NRV (\$19 a unit). That is the floor in the lower of cost or market rule; lower of cost and NRV has no floor.
+- \$6,200
+  > This costs the 300 units at LIFO (200 at \$20 and 100 at \$22). Polar uses FIFO, so the units on hand are the last ones bought, at \$25.
+- \$6,300
+  > This uses replacement cost (\$21 a unit), which is market under the lower of cost or market rule. That rule applies only to LIFO and the retail method; Polar uses FIFO, so it compares cost with NRV.
+- [o] \$6,900
+  > FIFO cost of the 300 units on hand is \$7,500 (300 × \$25), and NRV is \$6,900 (300 × \$23), the lower of the two.
+
+Under periodic FIFO, the 300 units on hand are the last ones bought, at \$25 each: \$7,500. NRV is the selling price less the costs to sell, \$26 - \$3 = \$23 a unit, or \$6,900. Because NRV is below cost, Polar writes the inventory down by \$600 to \$6,900. Replacement cost and the normal profit margin matter only under lower of cost or market.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On May 31, Year 2, a fire destroyed all of the inventory in Bear Co.'s warehouse. Bear's records for January 1 through May 31, Year 2, show:
+
+| Item | Amount |
+|---|---:|
+| Inventory, January 1, Year 2 | \$50,000 |
+| Purchases | 210,000 |
+| Net sales | 260,000 |
+
+Purchases include \$12,000 of goods shipped to Bear FOB shipping point on May 28, which were in transit on May 31 and arrived on June 3. Bear's gross profit has averaged 25% of net sales. Using the gross profit method, what is the estimated cost of the inventory destroyed by the fire?
+
+- [o] \$53,000
+  > Estimated inventory at May 31 is \$65,000 (\$260,000 of goods available less cost of goods sold of \$195,000), and \$12,000 of it was in transit, not in the warehouse.
+- \$65,000
+  > This is the estimate of all the inventory Bear owned on May 31, including the \$12,000 in transit. Those goods were not in the warehouse, so they were not destroyed.
+- \$77,000
+  > This adds the \$12,000 of goods in transit to the estimate, as goods Bear owns. They are already in purchases, and because they were not in the warehouse, they are subtracted from the loss, not added.
+- \$183,000
+  > This treats the 25% gross profit rate as the cost of goods sold rate (\$260,000 × 25% = \$65,000). Cost of goods sold is 75% of net sales.
+
+Goods available for sale are \$50,000 + \$210,000 = \$260,000. With a 25% gross profit on sales, cost of goods sold is 75% of net sales: \$260,000 × 75% = \$195,000. Estimated inventory owned at May 31 is \$260,000 - \$195,000 = \$65,000. That includes the \$12,000 of goods in transit, which Bear owned under FOB shipping point terms but which were not in the warehouse, so the inventory destroyed is \$65,000 - \$12,000 = \$53,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners uses a perpetual inventory system. At December 31, Year 2, its perpetual records showed inventory of \$84,000, but its physical count that day found goods costing \$80,500. The count included goods costing \$1,500 that Kodiak received on December 30 and had not yet recorded in its perpetual records or its accounts payable. Kodiak concluded that the rest of the difference was shrinkage. What amounts should Kodiak report as inventory in its December 31, Year 2, balance sheet and record as inventory shrinkage, respectively?
+
+- [o] \$80,500; \$5,000
+  > The count, which already includes the \$1,500 receipt, is the correct inventory. Once the receipt is recorded, the records show \$85,500, so goods costing \$5,000 are missing.
+- \$82,000; \$2,000
+  > This treats the receipt as recorded in the perpetual records but missing from the count. It is the other way around: the goods were counted, but their receipt was never recorded.
+- \$82,000; \$3,500
+  > This adds the \$1,500 receipt to the count, although the count already includes it, so the goods are counted twice.
+- \$84,000; \$0
+  > This accepts the perpetual records. The count shows what is actually on hand, and the records are corrected to agree with it.
+
+First record the unrecorded receipt, which brings the perpetual records to \$85,500. The count of \$80,500 already includes those goods, so it is the correct inventory, and the remaining \$5,000 difference is shrinkage, written off to cost of goods sold:
+
+```journal
+Dec 31, Year 2
+Dr. Inventory[a] 1,500
+    Cr. Accounts payable[l] 1,500
+```
+
+```journal
+Dec 31, Year 2
+Dr. Cost of goods sold[x] 5,000
+    Cr. Inventory[a] 5,000
+```
+
+</MultipleChoice>

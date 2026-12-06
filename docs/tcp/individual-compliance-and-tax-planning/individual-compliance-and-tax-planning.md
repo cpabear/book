@@ -52,6 +52,67 @@ An ISO sale is a qualifying disposition only if the shares are held more than 2 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On March 1, 2026, Grizzly Inc. grants its employee Kim incentive stock options to buy 1,000 shares at \$20 per share, the stock's value that day. Kim exercises the options on June 1, 2026, when the stock trades at \$50, and sells all 1,000 shares on November 15, 2026, for \$40 per share. Kim has no other stock transactions in 2026. What is Kim's 2026 AMT adjustment from the options, and what amount of ordinary income does Kim report, respectively?
+
+- [o] \$0; \$20,000
+  > The sale is a disqualifying disposition in the year of exercise, so there is no AMT adjustment, and the ordinary income is the bargain element limited to the actual gain of \$20,000.
+- \$0; \$30,000
+  > This reports the full bargain element as ordinary income. In a disqualifying disposition, the ordinary income cannot exceed the actual gain on the sale, (\$40 - \$20) × 1,000.
+- \$30,000; \$0
+  > This applies the rule for an exercise when the shares are still held at year end. Kim sold the shares in 2026, a disqualifying disposition that produces ordinary income.
+- \$30,000; \$20,000
+  > This keeps the AMT adjustment for the exercise. When the disqualifying sale is in the same year as the exercise, there is no AMT adjustment.
+
+Kim sells within 2 years of the grant and within 1 year of the exercise, so the sale is a disqualifying disposition. The bargain element at exercise is (\$50 - \$20) × 1,000 = \$30,000, but the ordinary income is limited to the actual gain, (\$40 - \$20) × 1,000 = \$20,000. That uses up the whole gain, so Kim has no capital gain or loss: the \$20,000 of ordinary income raises her basis to \$40,000, the amount realized. Because the exercise and the sale fall in the same year, the regular tax already reflects the income, and there is no AMT adjustment.
+
+</MultipleChoice>
+
+#### ISO Qualification Requirements {/* #iso-qualification-requirements */}
+
+An option gets the treatment above only if it meets every requirement of §422; an option that fails one is taxed as a nonqualified option, described next. Most of the requirements concern the plan and are settled at grant: shareholders must approve the plan, the exercise price must be at least the stock's value on the grant date, the option must expire within 10 years, and it can pass to someone else only at death. Two requirements depend on the employee's own facts, so they are the ones to check when you prepare a return.
+
+**Employment.** The holder must be an employee of the company (or its parent or a subsidiary) at all times from the grant until 3 months before the exercise, or 1 year before if the employee left because of disability. An option exercised later than that is taxed as a nonqualified option, so the bargain element is compensation income at exercise.
+
+**The \$100,000 limit.** Options count as ISOs only to the extent that the stock first becoming exercisable for the employee in any calendar year is worth \$100,000 or less, measured at the grant date. Options over the limit, taken in the order granted, are nonqualified options.
+
+> **Example:** Polar Inc. grants Riley options on 6,000 shares at \$25 per share, the stock's value that day, and all of them first become exercisable in 2027. The stock they cover is worth \$150,000 at grant, so the options on 4,000 shares (\$100,000) are ISOs and the options on the other 2,000 shares are nonqualified. If Riley exercises all of them when the stock trades at \$40, Riley reports \$30,000 of wages (2,000 × \$15) and has a \$60,000 AMT adjustment (4,000 × \$15).
+
+<MultipleChoice>
+
+On January 15, 2025, Kodiak Corp. grants its employee Emery options to buy 8,000 shares at \$20 per share, the stock's value that day. Kodiak designates all of them as incentive stock options, its plan meets the other requirements of §422, and all of the options first become exercisable on January 15, 2026. Emery exercises all of them on March 1, 2026, when the stock trades at \$32, and still holds the shares at year end. Emery has no other options from Kodiak. What amount of compensation income does Emery report for 2026, and what is Emery's AMT adjustment from the exercise, respectively?
+
+- \$0; \$96,000
+  > This treats every option as an ISO. ISO treatment covers only \$100,000 of stock, valued at grant, that first becomes exercisable in a year; the options over that amount are nonqualified.
+- [o] \$36,000; \$60,000
+  > The options on 5,000 shares (\$100,000 at the \$20 grant-date value) are ISOs, which give a \$60,000 AMT adjustment, and the other 3,000 are nonqualified, which give \$36,000 of wages.
+- \$58,500; \$37,500
+  > This measures the limit at the \$32 exercise-date value, which leaves only 3,125 shares as ISOs. The limit uses the stock's value on the grant date.
+- \$96,000; \$0
+  > This treats every option as nonqualified because the grant exceeds the limit. Only the options over the \$100,000 limit lose ISO treatment.
+
+The stock covered by the options that first become exercisable in 2026 is worth 8,000 × \$20 = \$160,000 at grant. ISO treatment is limited to \$100,000 of that value, or 5,000 shares, so the options on the other 3,000 shares are nonqualified. The bargain element is \$32 - \$20 = \$12 per share. Emery reports 3,000 × \$12 = \$36,000 of wages for the nonqualified options, and Kodiak deducts the same amount. The ISOs produce no regular income, but because Emery still holds those shares at year end, their 5,000 × \$12 = \$60,000 bargain element is a positive AMT adjustment.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2025, Grizzly Inc. grants its employee Reese incentive stock options to buy 1,000 shares at \$20 per share, the stock's value that day. Reese resigns on March 31, 2027, to join another company, and exercises the options on September 1, 2027, when the stock trades at \$50. Reese is not disabled and still holds the shares at the end of 2027. How should Reese treat the \$30,000 bargain element for 2027?
+
+- As a positive AMT adjustment, with no regular income
+  > This is the treatment of an ISO exercise. An option exercised more than 3 months after employment ends is not taxed as an ISO, and Reese exercised about 5 months after resigning.
+- As long-term capital gain when the shares are sold
+  > This is the result of a qualifying ISO disposition, which requires an option that is still an ISO when exercised. Reese's option is taxed as a nonqualified option.
+- As compensation income when the shares are sold
+  > This is the timing of a disqualifying ISO disposition. A nonqualified option produces compensation income at exercise, not at the later sale.
+- [o] As compensation income in the year of exercise
+  > Because Reese exercised more than 3 months after leaving, the option is taxed as a nonqualified option, and the bargain element is compensation income in 2027.
+
+An ISO holder must be an employee from the grant until 3 months before the exercise (1 year for an employee who leaves because of disability). Reese resigned on March 31 and exercised on September 1, about 5 months later, so the option is taxed as a nonqualified option. Reese reports (\$50 - \$20) × 1,000 = \$30,000 of compensation income for 2027, takes a \$50,000 basis in the shares, and starts the holding period at exercise. There is no AMT adjustment, because the income is already in regular taxable income. Exercising within 3 months after leaving would have kept ISO treatment.
+
+</MultipleChoice>
+
 ### Nonqualified Stock Options (NQSOs) {/* #nonqualified-stock-options-nqsos */}
 
 Any option that does not meet the ISO rules is a **nonqualified stock option**. NQSOs are simpler and less generous. When the option has no readily ascertainable value at grant (the usual case), nothing happens at grant. At exercise, the bargain element is ordinary compensation income, reported as wages and subject to withholding and FICA, and the employer deducts the same amount. The employee's basis in the shares is their FMV at exercise, and the holding period starts then, so any later gain or loss is capital.
@@ -72,6 +133,23 @@ Kodiak Corp. grants its employee Casey nonqualified stock options, which have no
   > Casey reports the \$30,000 bargain element, (\$45 - \$15) × 1,000, as wages at exercise, and Kodiak deducts the same amount.
 
 With no readily ascertainable value at grant, a nonqualified option produces nothing until exercise. At exercise, Casey has \$30,000 of wages, subject to withholding and FICA, and Kodiak deducts \$30,000 in the same year. Casey's basis in the shares is their \$45,000 value at exercise, and the holding period starts then, so the sale 14 months later for \$40,000 produces a \$5,000 long-term capital loss. The decline after exercise does not reduce the compensation already reported.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In March 2024, Panda Industries grants its employee Emery nonqualified stock options, which have no readily ascertainable value, to buy 1,000 shares at \$10 per share. Emery exercises the options on May 1, 2026, when the stock trades at \$25 per share, and sells all 1,000 shares on January 4, 2027, for \$32 per share. What gain does Emery report on the sale in 2027?
+
+- \$7,000 long-term capital gain
+  > This starts the holding period at the grant in 2024. For shares acquired with a nonqualified option, the holding period starts at exercise, and Emery held them about 8 months.
+- [o] \$7,000 short-term capital gain
+  > Emery's basis is the \$25,000 value at exercise, so the gain is \$32,000 - \$25,000, and the shares were held for only about 8 months after exercise.
+- \$22,000 short-term capital gain
+  > This uses the \$10 exercise price as basis. The \$15,000 bargain element was taxed as wages at exercise, so it is part of Emery's basis.
+- \$22,000 ordinary income
+  > This treats the whole gain over the exercise price as compensation at the sale. A nonqualified option produces compensation at exercise; later gain is capital gain.
+
+At exercise in 2026, Emery reports the \$15,000 bargain element, (\$25 - \$10) × 1,000, as wages, and the shares take a \$25,000 basis, their value at exercise. The holding period starts on May 1, 2026, not at the grant, so the January 4, 2027, sale is short-term. The gain is \$32,000 - \$25,000 = \$7,000 of short-term capital gain, taxed at ordinary rates. Holding the shares until after May 1, 2027, would have made the gain long-term.
 
 </MultipleChoice>
 
@@ -129,6 +207,52 @@ The election made Casey report (\$12 - \$2) × 1,000 = \$10,000 of ordinary inco
 
 </MultipleChoice>
 
+### Employee Stock Purchase Plans (ESPPs) {/* #employee-stock-purchase-plans-espps */}
+
+An **employee stock purchase plan** under §423 lets nearly all employees buy company stock through payroll deductions at up to a 15% discount. Many plans set the price at 85% of the lower of the stock's value on the first day of the offering period (the grant date) and its value on the purchase date. Like an ISO, a qualified ESPP produces no income at grant or purchase, but unlike an ISO, it creates no AMT adjustment. The tax comes at the sale, and it turns on the ISO holding periods: more than 2 years after the grant date and more than 1 year after the purchase.
+
+- **Qualifying disposition:** ordinary income is the lesser of the actual gain over the price paid or the discount measured at the grant date (the grant-date value minus the price figured as if the purchase had been made that day). The rest of the gain is long-term capital gain, and the employer gets no deduction.
+- **Disqualifying disposition:** ordinary income is the full discount at purchase (the value at purchase minus the price paid), even if the shares are later sold for less; unlike an ISO, there is no limit to the actual gain. Basis becomes the value at purchase, so any later change is capital gain or loss, and the employer deducts the ordinary income.
+
+> **Example:** On January 1, 2026, the first day of an offering period under Bear Co.'s plan, the stock trades at \$20. On June 30, 2026, when the stock trades at \$30, Casey buys 1,000 shares at \$17 (85% of \$20).
+>
+> - **Qualifying sale:** Casey sells on March 1, 2028, for \$40 per share. Ordinary income is the lesser of the \$23,000 gain or the \$3,000 grant-date discount, so \$3,000. Basis becomes \$20,000, and the other \$20,000 is long-term capital gain.
+> - **Disqualifying sale:** Casey sells on December 1, 2026, for \$40 per share. Ordinary income is the \$13,000 discount at purchase ((\$30 - \$17) × 1,000), and the other \$10,000 is short-term capital gain.
+
+<MultipleChoice>
+
+Grizzly Inc.'s employee stock purchase plan meets the requirements of §423 and sets the price at 85% of the lower of the stock's value on the first day of the offering period and its value on the purchase date. The offering period begins on July 1, 2025, when the stock trades at \$50, and on December 31, 2025, when it trades at \$40, Jamie buys 1,000 shares for \$34 per share. Jamie sells all 1,000 shares on August 1, 2027, for \$45 per share. What amount of ordinary income does Jamie report for 2027?
+
+- \$0
+  > This treats a qualifying ESPP sale like a qualifying ISO sale, with all of the gain capital. A qualifying ESPP disposition still produces ordinary income for the discount.
+- \$6,000
+  > This is the discount at purchase, (\$40 - \$34) × 1,000, which measures ordinary income in a disqualifying disposition. Jamie's sale is qualifying, so the discount is measured at the grant date.
+- [o] \$7,500
+  > The grant-date discount, \$50 - (85% × \$50) = \$7.50 per share, is less than the \$11 gain per share, so \$7,500 is ordinary income.
+- \$11,000
+  > This treats the entire gain over the price paid as ordinary income. Only the lesser of the gain or the grant-date discount is ordinary; the rest is long-term capital gain.
+
+Jamie held the shares more than 2 years after the July 1, 2025, grant date and more than 1 year after the December 31, 2025, purchase, so the sale is a qualifying disposition. Ordinary income is the lesser of the actual gain, \$45,000 - \$34,000 = \$11,000, or the discount at the grant date figured as if Jamie had bought that day, (\$50 - \$42.50) × 1,000 = \$7,500. Jamie reports \$7,500 of ordinary income, takes a \$41,500 basis, and reports \$3,500 of long-term capital gain. Grizzly gets no deduction.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Under Panda Industries' §423 employee stock purchase plan, Harper buys 1,000 shares on June 30, 2026, for \$34 per share, 85% of the stock's \$40 value on January 1, 2026, the first day of the offering period. The stock trades at \$50 on the purchase date. Harper sells all 1,000 shares on October 1, 2026, for \$44 per share. What amounts of ordinary income and capital gain (loss) does Harper report for 2026, respectively?
+
+- \$0; \$10,000
+  > This treats the whole gain as capital gain. An ESPP sale produces ordinary income for the discount, and a sale this soon after purchase uses the full discount at purchase.
+- \$6,000; \$4,000
+  > This applies the rule for a qualifying disposition. Harper sold within 1 year after the purchase and 2 years after the grant, so the sale is disqualifying.
+- \$10,000; \$0
+  > This limits the ordinary income to the actual gain, the rule for a disqualifying ISO disposition. An ESPP has no such limit.
+- [o] \$16,000; (\$6,000)
+  > The \$16,000 discount at purchase, (\$50 - \$34) × 1,000, is ordinary income. It raises basis to \$50,000, so the sale for \$44,000 produces a \$6,000 capital loss.
+
+Harper sold 3 months after the purchase, so the sale is a disqualifying disposition. Ordinary income is the value at purchase minus the price paid, (\$50 - \$34) × 1,000 = \$16,000, reported as wages for 2026 and deductible by Panda. Harper's basis is \$34,000 + \$16,000 = \$50,000, so the sale for \$44,000 produces a \$6,000 short-term capital loss. Unlike a disqualifying ISO disposition, the ordinary income is not limited to the \$10,000 actual gain, so the decline after purchase becomes a capital loss rather than a reduction in compensation.
+
+</MultipleChoice>
+
 ---
 
 ## Alternative Minimum Tax (AMT) {/* #alternative-minimum-tax-amt */}
@@ -168,6 +292,23 @@ AMTI starts with regular taxable income of \$180,000 and adds back the \$16,100 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Robin, who files as single and takes the \$16,100 standard deduction, has regular taxable income of \$283,900 and regular income tax of \$68,100. During the year, Robin exercises incentive stock options with a \$100,000 bargain element and still holds the shares at year end. Robin has no other AMT adjustments or preferences and no capital gains or qualified dividends. For 2026, the AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000, and the tentative minimum tax is 26% of the first \$244,500 of the AMT base (AMTI less the exemption) plus 28% of the rest. What is Robin's AMT for 2026?
+
+- \$0
+  > This treats \$500,000 as the point where the AMT begins. That is only where the exemption starts to phase out; AMT is owed whenever the tentative minimum tax exceeds the regular tax.
+- \$9,274
+  > This leaves out the \$16,100 standard deduction, which is not allowed for AMT and must be added back to regular taxable income.
+- \$12,474
+  > This taxes the whole \$309,900 AMT base at 26%. The part of the base above \$244,500 is taxed at 28%.
+- [o] \$13,782
+  > The tentative minimum tax is 26% × \$244,500 + 28% × \$65,400 = \$81,882, which exceeds the \$68,100 regular tax by \$13,782.
+
+AMTI is \$283,900 + \$16,100 standard deduction + \$100,000 bargain element = \$400,000. That is below \$500,000, so the full \$90,100 exemption applies, and the AMT base is \$309,900. The first \$244,500 is taxed at 26% (\$63,570) and the remaining \$65,400 at 28% (\$18,312), for a tentative minimum tax of \$81,882. The AMT is \$81,882 - \$68,100 = \$13,782, and the part caused by the ISO exercise becomes a minimum tax credit for later years.
+
+</MultipleChoice>
+
 ### Common Adjustments and Preferences {/* #common-adjustments-and-preferences */}
 
 | Item | AMT Treatment |
@@ -201,6 +342,65 @@ Morgan, who files as single, exercises incentive stock options in 2026 and still
   > This leaves out the ISO bargain element. It is an AMT adjustment in the year of exercise even though it is not regular income, and it pushes AMTI over the threshold.
 
 AMTI starts with regular taxable income of \$420,000, adds back the \$40,000 of state and local taxes deducted for regular tax, and adds the \$100,000 ISO bargain element, for \$560,000. The charitable contributions are deductible for AMT too, so they stay out. The exemption is \$90,100 - 50% × (\$560,000 - \$500,000) = \$60,100. A large ISO exercise both creates AMTI and shrinks the exemption, which is why the faster phase-out makes AMT more likely after a big exercise.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A taxpayer who files as single computes alternative minimum taxable income for 2026. Which of the following items is a negative adjustment in that computation?
+
+- Taking the standard deduction instead of itemizing
+  > This is a positive adjustment. The standard deduction is not allowed for AMT, so it is added back to regular taxable income.
+- Receiving interest on private activity bonds issued in 2020
+  > This is a tax preference item, and preferences are always added. The interest is exempt from regular tax but not from the AMT.
+- Exercising ISOs and holding the shares at year end
+  > This is a positive adjustment. The bargain element is added to AMTI in the year of exercise when the shares are still held at year end.
+- [o] Selling ISO stock acquired by an exercise in 2024
+  > The AMT basis of the stock includes the bargain element added in 2024, so the AMT gain is smaller than the regular gain, and the difference is subtracted.
+
+Most adjustments add to regular taxable income, and preference items always do. An adjustment turns negative when an earlier timing difference reverses. Shares acquired by exercising an ISO have a higher basis for AMT, because the bargain element was added to AMTI in the year of exercise, so when they are sold in a later year the AMT gain is smaller and the difference is subtracted. Depreciation adjustments reverse the same way in an asset's later years.
+
+</MultipleChoice>
+
+### The Minimum Tax Credit {/* #the-minimum-tax-credit */}
+
+AMT is not always a permanent cost. The items that create it come in two kinds. **Deferral items**, such as the ISO bargain element and the depreciation adjustment, change only when income is taxed, so they reverse in later years. **Exclusion items**, such as the add-backs for the standard deduction and for state and local taxes, and the preference for private activity bond interest, never reverse. AMT caused by deferral items becomes a **minimum tax credit**; AMT caused by exclusion items is never recovered. To measure the credit, recompute the AMT counting only the exclusion items. The credit is the actual AMT minus that amount.
+
+The credit carries forward indefinitely, with no carryback. In a later year it reduces regular tax, but only by the amount that regular tax exceeds that year's tentative minimum tax, so using it can never create AMT. Whatever is not used keeps carrying forward. The sale of ISO shares often frees up credit, because the negative adjustment in the year of sale lowers the tentative minimum tax.
+
+> **Example:** Riley pays \$12,000 of AMT for 2026, all of it caused by an ISO exercise, so the whole \$12,000 becomes a credit. In 2027, Riley's regular tax is \$46,000 and tentative minimum tax is \$41,000. Riley uses \$5,000 of the credit, pays \$41,000, and carries the other \$7,000 to 2028.
+
+<MultipleChoice>
+
+Kim paid \$9,000 of AMT for 2026, all of it caused by exercising incentive stock options, and had no earlier minimum tax credit. For 2027, Kim's regular income tax is \$52,000, her tentative minimum tax is \$48,500, and she has no other credits. Kim still holds the ISO shares at the end of 2027. What amount of minimum tax credit does Kim carry forward to 2028?
+
+- \$0
+  > This uses the entire \$9,000 credit in 2027. The credit can reduce regular tax only down to the tentative minimum tax, which allows \$3,500 this year.
+- \$3,500
+  > This is the credit Kim uses in 2027, the excess of her regular tax over her tentative minimum tax. The question asks what remains for 2028.
+- [o] \$5,500
+  > Kim uses \$3,500, the excess of her \$52,000 regular tax over her \$48,500 tentative minimum tax, and carries the remaining \$5,500 forward.
+- \$9,000
+  > This assumes the credit cannot be used until the ISO shares are sold. It can be used in any later year in which regular tax exceeds the tentative minimum tax.
+
+All of Kim's 2026 AMT came from the ISO exercise, a deferral item, so all \$9,000 becomes a minimum tax credit. In 2027, the credit can reduce regular tax only to the tentative minimum tax: \$52,000 - \$48,500 = \$3,500. Kim pays \$48,500 for 2027, and \$9,000 - \$3,500 = \$5,500 carries forward with no time limit. A later sale of the shares, which lowers the tentative minimum tax, would let her use more of it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Alex owes AMT for 2026. Which of the following items, to the extent it causes the AMT, creates a minimum tax credit that Alex can use in later years?
+
+- The add-back of state and local income taxes
+  > State and local taxes are never deductible for AMT, so the add-back is an exclusion item. It never reverses, and AMT it causes is not recovered.
+- The add-back of the standard deduction
+  > The standard deduction is permanently disallowed for AMT. It is an exclusion item, so AMT it causes creates no credit.
+- Interest on private activity bonds issued in 2020
+  > This preference never reverses, because the interest is never taxed for regular tax. It is an exclusion item, so AMT it causes creates no credit.
+- [o] The AMT depreciation adjustment on equipment
+  > AMT depreciation on some property is slower, and the adjustment reverses in the asset's later years. As a deferral item, AMT it causes becomes a minimum tax credit.
+
+The minimum tax credit gives back AMT that only changes when income is taxed. Deferral items, such as depreciation and the ISO bargain element, reverse in later years, so AMT they cause becomes a credit against later regular tax. Exclusion items, including the disallowed standard deduction, state and local taxes, and private activity bond interest, never reverse, so AMT they cause is a permanent cost.
 
 </MultipleChoice>
 
@@ -259,6 +459,39 @@ The kiddie tax applies to a child who is under 18 at the end of the year, or who
 
 </MultipleChoice>
 
+### The Parent's Election {/* #the-parents-election */}
+
+A child who owes the kiddie tax normally files a return with Form 8615. For a child with modest investment income, a parent can skip that return by electing to report the child's income on the parent's own return (Form 8814). The election is available only if:
+
+- the child is under 19 at the end of the year, or under 24 if a full-time student;
+- the child's only income is interest and dividends, including capital gain distributions;
+- the child's gross income is more than \$1,350 but less than \$13,500 for 2026 (10 times the base amount);
+- no estimated tax was paid and no tax was withheld for the child; and
+- the child does not file a joint return.
+
+The arithmetic follows the same layers. The parent adds the child's income above \$2,700 to the parent's own gross income, where it is taxed at the parent's rates, and adds a separate tax of 10% of the child's income between \$1,350 and \$2,700 (at most \$135 for 2026). The first \$1,350 stays tax free.
+
+For interest income, the tax usually comes out the same as on the child's return, so the cost of the election lies elsewhere. The amount added raises the parent's AGI, which can shrink AGI-based deductions and credits and add to the net investment income tax. And qualified dividends that might be taxed at 0% on the child's return bear the 10% tax instead.
+
+> **Example:** If Dana makes the election for the child in the example above, Dana adds \$5,000 - \$2,700 = \$2,300 to Dana's own income, taxed at 32% (\$736), plus \$135 of tax on the middle layer. The total, \$871, is the same as on the child's return, but Dana's AGI rises by \$2,300.
+
+<MultipleChoice>
+
+In 2026, Dana's 12-year-old child has \$9,000 of taxable interest from corporate bonds and no other income, and no tax was withheld or paid for the child. Dana, whose marginal rate is 32%, elects to report the child's interest on Dana's own return. For 2026, the kiddie tax base amount is \$1,350. By how much does the election increase Dana's federal income tax?
+
+- \$2,016
+  > This taxes only the \$6,300 above \$2,700 at Dana's rate. The election also adds a tax of 10% on the child's income between \$1,350 and \$2,700, or \$135.
+- [o] \$2,151
+  > Dana adds \$6,300 to income, taxed at 32% (\$2,016), plus 10% of the \$1,350 middle layer (\$135).
+- \$2,448
+  > This taxes everything above the first \$1,350 at Dana's rate, 32% × \$7,650. The layer between \$1,350 and \$2,700 bears only the 10% tax.
+- \$2,880
+  > This taxes all \$9,000 at Dana's rate. The first \$1,350 is tax free, and the next \$1,350 bears only 10%.
+
+The child qualifies for the election: under 19, interest as the only income, gross income between \$1,350 and \$13,500, and no withholding or estimated payments. Dana adds \$9,000 - \$2,700 = \$6,300 to Dana's own income, taxed at 32% (\$2,016), and adds 10% × \$1,350 = \$135, for \$2,151. That equals the tax the child would have owed on the child's own return, but Dana's AGI is \$6,300 higher, which can cost Dana AGI-based benefits.
+
+</MultipleChoice>
+
 ---
 
 ## Imputed Interest on Below-Market Loans {/* #imputed-interest-on-below-market-loans */}
@@ -289,6 +522,23 @@ On January 1, 2026, Bear Co. lends \$200,000 to Alex, its sole shareholder, inte
   > Bear Co. has \$8,000 of interest income and no deduction for the deemed dividend, and Alex has an \$8,000 dividend and no deduction for the deemed interest.
 
 Section 7872 treats Bear Co. as paying Alex the \$8,000 of forgone interest (4% × \$200,000) and Alex as paying it back as interest. Because Alex is a shareholder, the first payment is a dividend: Bear Co. cannot deduct it, but it reports the \$8,000 of deemed interest it receives, so its taxable income rises by \$8,000. Alex reports an \$8,000 dividend, and the deemed interest he pays is personal interest, which is not deductible, so his AGI also rises by \$8,000. Had Alex been an employee rather than a shareholder, Bear Co. would have deducted the deemed compensation and its taxable income would not have changed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, 2026, Dana lends her son \$250,000, payable on demand, at 1% interest, and the son pays her \$2,500 of interest for 2026. The loan is outstanding all year, the applicable federal rate is 4%, and the son's net investment income for 2026 is \$800. Dana makes no other loans or gifts to her son. What amount of interest income should Dana report for 2026?
+
+- \$2,500
+  > This reports only the interest actually paid, as if the exception for small gift loans applied because the son's investment income is low. That relief covers only gift loans of \$100,000 or less.
+- \$7,500
+  > This reports only the imputed interest. Dana also has the \$2,500 of interest her son actually paid.
+- [o] \$10,000
+  > Dana reports the \$2,500 her son paid plus \$7,500 of forgone interest, the 4% AFR interest less the 1% charged, for a total equal to interest at the AFR.
+- \$12,500
+  > This imputes the full 4% without subtracting the 1% Dana charged, then adds the interest actually paid. Only the shortfall below the AFR is imputed.
+
+This is a gift loan of more than \$100,000, so none of the exceptions applies. Interest at the AFR would be 4% × \$250,000 = \$10,000, and the son pays only \$2,500, so the forgone interest is \$7,500. Section 7872 treats Dana as giving her son \$7,500 (a gift within the annual exclusion) and the son as paying it back to her as interest. Dana's interest income is the \$2,500 actually paid plus the \$7,500 deemed paid, or \$10,000.
 
 </MultipleChoice>
 
@@ -323,6 +573,51 @@ Avery, a U.S. citizen, lives in Country X for all of 2027 and works there as a s
   > No foreign tax credit is allowed for foreign tax on income that has been excluded. Only tax on income Avery does not exclude can be credited.
 
 The foreign earned income exclusion removes up to \$137,300 of Avery's consulting income from income tax, and does nothing else. The \$22,700 that remains is taxed at the rates for income above \$137,300 (the stacking rule), the bank interest is fully taxable because it is not earned income, foreign tax on the excluded income cannot also be credited, and self-employment tax still applies to all of Avery's net earnings.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Parker, a U.S. citizen, moves to Country Y in 2026 to work for Kodiak Partners and establishes a tax home there. Parker meets the physical presence test for a 12-month period that includes 146 days of 2026. During those 146 days, Parker earns \$80,000 of salary for work in Country Y; earlier in 2026, Parker earned \$90,000 for work in the United States. Parker elects the foreign earned income exclusion, which is \$132,900 for 2026. What amount of 2026 income can Parker exclude?
+
+- \$0
+  > This requires a full tax year abroad, a condition of the bona fide residence test. The physical presence test can be met with a 12-month period that spans two tax years.
+- \$32,000
+  > This applies the 146/365 fraction to Parker's foreign salary. The fraction prorates the maximum exclusion, and Parker's foreign salary is more than the prorated amount.
+- [o] \$53,160
+  > The maximum exclusion is prorated for the 146 qualifying days, \$132,900 × 146 ÷ 365, and Parker's \$80,000 of foreign salary exceeds it.
+- \$80,000
+  > This excludes all of the foreign salary because it is below \$132,900. For a partial qualifying year, the maximum exclusion is prorated by days.
+
+Parker qualifies under the physical presence test, but only 146 days of 2026 fall in the qualifying period, so the maximum exclusion is \$132,900 × 146 ÷ 365 = \$53,160. The exclusion is the lesser of that amount or Parker's foreign earned income for the period, \$80,000, so Parker excludes \$53,160. The \$90,000 earned in the United States is not foreign earned income. The other \$26,840 of foreign salary and the U.S. wages are taxable, at the rates that would apply if the excluded amount were still included.
+
+</MultipleChoice>
+
+### The Foreign Housing Exclusion {/* #the-foreign-housing-exclusion */}
+
+Housing abroad often costs more than at home, so §911 adds a second benefit to the earned income exclusion. A taxpayer who qualifies for the FEIE can also exclude a **housing amount**: reasonable housing expenses for the taxpayer and family above a base amount. Housing expenses include rent, utilities other than telephone, insurance, and furniture rental, but not the cost of buying a home, mortgage principal, or domestic help. Two percentages of the maximum exclusion set the amount, and both are prorated by days for a partial qualifying year:
+
+- **Base amount:** 16% of the maximum exclusion (\$21,264 for 2026).
+- **Limit:** expenses count only up to 30% of the maximum exclusion (\$39,870 for 2026). The IRS raises this limit for listed high-cost cities.
+
+Because the limit applies to the expenses before the base amount comes off, the housing amount in a city without a higher limit is at most \$39,870 - \$21,264 = \$18,606 for 2026. Employees exclude the housing amount; self-employed taxpayers deduct it instead. The housing exclusion is figured first, and the FEIE is then limited to foreign earned income minus the housing exclusion. The stacking rule covers both exclusions.
+
+> **Example:** Continuing the example above, Avery pays \$30,000 of rent and utilities in Germany for 2026. The housing exclusion is \$30,000 - \$21,264 = \$8,736. Avery excludes \$132,900 + \$8,736 = \$141,636 of the \$150,000 salary, leaving \$8,364 taxable at the rates for income above \$141,636.
+
+<MultipleChoice>
+
+Drew, a U.S. citizen employed by Kodiak Partners, lives and works in Country Y for all of 2026, meets the bona fide residence test, and earns a salary of \$200,000. Drew pays \$45,000 of reasonable rent and utilities for an apartment in a city for which the IRS has not raised the housing limit. For 2026, the maximum foreign earned income exclusion is \$132,900. Drew elects both the foreign earned income exclusion and the housing exclusion. What total amount can Drew exclude from 2026 gross income?
+
+- [o] \$151,506
+  > Housing expenses count only up to \$39,870, so the housing exclusion is \$39,870 - \$21,264 = \$18,606, which is added to the full \$132,900 exclusion.
+- \$156,636
+  > This subtracts the \$21,264 base amount from all \$45,000 of expenses. The 30% limit caps the expenses taken into account before the base amount is subtracted.
+- \$172,770
+  > This excludes expenses up to the full \$39,870 limit without subtracting the base amount. Only housing expenses above 16% of the maximum exclusion can be excluded.
+- \$177,900
+  > This excludes all \$45,000 of housing costs. Only expenses above the base amount, and only up to the limit, qualify.
+
+For 2026, the base amount is 16% × \$132,900 = \$21,264, and housing expenses count only up to 30% × \$132,900 = \$39,870. Drew's \$45,000 of expenses is capped at \$39,870, so the housing exclusion is \$18,606. The FEIE is then the lesser of \$132,900 or Drew's \$200,000 salary minus the housing exclusion, so the full \$132,900 applies. Drew excludes \$151,506, and the other \$48,494 of salary is taxed at the rates that would apply if the excluded amounts were still included.
 
 </MultipleChoice>
 
@@ -361,6 +656,23 @@ Sam and Pat, who file jointly and have AGI of \$300,000, pay \$9,000 for day car
   > This ignores the FSA. Amounts excluded through a dependent care FSA cannot also count toward the credit.
 
 The credit is figured on the lesser of the qualifying expenses not paid through the FSA (\$9,000 - \$4,000 = \$5,000) or the \$6,000 cap reduced by the FSA exclusion (\$6,000 - \$4,000 = \$2,000). The credit is 20% × \$2,000 = \$400. Together the two benefits cover \$6,000 of expenses: \$4,000 excluded at the couple's marginal rate and \$2,000 credited at 20%. Excluding the full \$7,500 instead would cost the \$400 credit but exclude \$3,500 more of wages, which saves more at any marginal rate above about 11%.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Logan elects to contribute \$3,000 to the employer's calendar-year health FSA for 2026, withheld at \$250 from the last paycheck of each month. On February 10, 2026, Logan has knee surgery and pays \$3,600 of costs that insurance does not cover. The plan has no carryover or grace period, and the 2026 limit on health FSA salary reductions is \$3,400. What amount can the FSA reimburse Logan for the surgery in February?
+
+- \$250
+  > This limits the reimbursement to the January contribution withheld before the surgery. A health FSA must make the full annual election available from the first day of the plan year.
+- [o] \$3,000
+  > Logan's full \$3,000 election is available from January 1, even though only \$250 has been withheld by February 10.
+- \$3,400
+  > This uses the annual limit on salary reductions. The FSA can pay no more than the amount Logan elected, \$3,000.
+- \$3,600
+  > This reimburses the full cost of the surgery. Reimbursements cannot exceed Logan's \$3,000 election; the other \$600 is paid with after-tax dollars.
+
+A health FSA must make the employee's full annual election available for reimbursement from the first day of the plan year, whatever has been contributed so far. Logan elected \$3,000, so the FSA reimburses \$3,000 of the \$3,600 cost in February, and the remaining \$2,750 is withheld over the rest of the year. If Logan left the job in March, the employer would bear the shortfall. The \$3,400 limit only caps what Logan could have elected.
 
 </MultipleChoice>
 
@@ -415,6 +727,50 @@ A distribution not used for qualified medical expenses is included in gross inco
 
 </MultipleChoice>
 
+#### Partial-Year Eligibility and the Last-Month Rule {/* #partial-year-eligibility-and-the-last-month-rule */}
+
+The limits in the table assume the account holder is eligible all year. Eligibility is tested on the first day of each month, and a person who is eligible for only part of the year can contribute 1/12 of the annual limit, including any catch-up amount, for each eligible month. This comes up when a client starts HDHP coverage partway through the year, switches to a plan that is not an HDHP, or enrolls in Medicare.
+
+The **last-month rule** is an exception for people who become eligible late in the year. Anyone eligible on December 1 is treated as eligible for the whole year and can contribute the full annual amount. The price is a **testing period**: the person must stay eligible through December 31 of the following year. If eligibility ends during the testing period for any reason other than death or disability, the contributions that only the last-month rule allowed are included in gross income for the year eligibility ends, and they bear a 10% additional tax. The money itself stays in the HSA.
+
+Contributions for a year can be made until the return's original due date, April 15 of the next year, so a client can decide after year end how much to put in.
+
+> **Example:** Avery, age 40, starts self-only HDHP coverage on October 1, 2026. Counting only the months of coverage, Avery could contribute 3/12 × \$4,400 = \$1,100 for 2026. Under the last-month rule, Avery can contribute the full \$4,400 instead, as long as Avery keeps HDHP coverage, and no disqualifying coverage, through December 31, 2027. If Avery switches to a plan that is not an HDHP during 2027, Avery includes \$3,300 in 2027 income and owes a \$330 additional tax.
+
+<MultipleChoice>
+
+Robin has self-only coverage under a high-deductible health plan, and no other coverage, until Robin's Medicare coverage begins on July 1, 2026. Robin turns 65 in June 2026 and keeps the HDHP after enrolling in Medicare. For 2026, the HSA contribution limit for self-only coverage is \$4,400, and the catch-up contribution for an account holder age 55 or older is \$1,000. What is the most Robin can contribute to an HSA for 2026?
+
+- [o] \$2,700
+  > Robin is eligible on the first day of January through June, 6 months, so the limit is 6/12 of \$5,400 (the \$4,400 limit plus the \$1,000 catch-up).
+- \$3,150
+  > This counts July as an eligible month. Eligibility is tested on the first day of each month, and Robin's Medicare coverage began on July 1.
+- \$3,200
+  > This prorates the \$4,400 limit but adds the full \$1,000 catch-up. The catch-up amount is prorated by month as well.
+- \$5,400
+  > This allows the full annual amount, as if the last-month rule applied. That rule requires eligibility on December 1, and Robin's eligibility ended in July.
+
+Enrolling in Medicare ends HSA eligibility, even though Robin keeps the HDHP. Robin is eligible on the first day of 6 months, January through June. The annual limit with the catch-up is \$4,400 + \$1,000 = \$5,400, so Robin's 2026 limit is 6/12 × \$5,400 = \$2,700. Robin can keep using the account for qualified medical expenses after enrolling in Medicare; only new contributions stop.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Morgan, age 40, starts self-only coverage under a high-deductible health plan on July 1, 2026, has no other coverage, and contributes \$4,400 to an HSA for 2026, the full annual limit, under the last-month rule. In April 2027, Morgan changes jobs and enrolls in the new employer's health plan, which is not an HDHP. Morgan is not disabled. Because of the change, what amount must Morgan include in gross income for 2027, and what additional tax applies, respectively?
+
+- \$0; \$0
+  > This treats the 2026 contribution as settled once made. Losing eligibility during the testing period, which runs through December 31, 2027, brings income and an additional tax.
+- [o] \$2,200; \$220
+  > Without the last-month rule, Morgan could have contributed 6/12 × \$4,400 = \$2,200. The other \$2,200 is included in 2027 income and bears a 10% additional tax.
+- \$2,200; \$440
+  > This applies the 20% additional tax on HSA distributions not used for medical expenses. The additional tax for failing the testing period is 10%.
+- \$4,400; \$440
+  > This includes the whole contribution. Only the amount the last-month rule allowed beyond the monthly limit is included.
+
+Morgan was eligible on the first day of July through December, so the monthly rule would have allowed 6/12 × \$4,400 = \$2,200. The last-month rule allowed the full \$4,400 because Morgan was eligible on December 1, 2026, but Morgan lost eligibility in April 2027, during the testing period. The extra \$2,200 is included in gross income for 2027, the year eligibility ended, and bears a 10% additional tax of \$220. The money stays in the HSA, and Morgan can still use it tax-free for qualified medical expenses.
+
+</MultipleChoice>
+
 ---
 
 ## Deductions After OBBBA {/* #deductions-after-obbba */}
@@ -448,6 +804,23 @@ In 2026, Jamie, who files as single, earns \$18,000 of overtime pay at one and a
   > This treats all of the overtime pay as qualified, limited to \$12,500 and reduced by the phase-out. Only the premium portion qualifies.
 
 Overtime pay at time and a half is 1.5 times the regular rate, and only the extra 0.5 is qualified overtime compensation: \$18,000 × 0.5 ÷ 1.5 = \$6,000. That is under the \$12,500 single limit. MAGI exceeds \$150,000 by \$10,000, so the deduction is reduced by 10 × \$100 = \$1,000, to \$5,000. The deduction reduces taxable income but not AGI, and all \$18,000 remains subject to FICA.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Skyler, who files as single, works as a restaurant server, an occupation on Treasury's list of tipped occupations, and receives \$30,000 of voluntary cash tips, all reported to the employer and shown on Skyler's Form W-2. Skyler's MAGI is \$175,000, and Skyler has a valid Social Security number. The restaurant is not a specified service trade or business. What is Skyler's 2026 deduction for qualified tips?
+
+- \$20,000
+  > This uses the car loan interest phase-out of \$200 for each \$1,000. The tips deduction falls by \$100 for each \$1,000 of MAGI over \$150,000.
+- [o] \$22,500
+  > The deduction is capped at \$25,000 and then reduced by \$100 for each \$1,000 of MAGI over \$150,000: 25 × \$100 = \$2,500.
+- \$25,000
+  > This applies the cap but leaves out the phase-out. Skyler's MAGI is \$25,000 over the \$150,000 threshold for a single filer.
+- \$27,500
+  > This applies the phase-out to all \$30,000 of tips and ignores the \$25,000 cap. The reduction comes off the deduction after the cap.
+
+Skyler's tips qualify: they are voluntary, received in a listed occupation outside a specified service business, and reported on Form W-2. The deduction is limited to \$25,000, and that amount is reduced by \$100 for each \$1,000 by which MAGI exceeds \$150,000. Skyler's MAGI is \$25,000 over, so the reduction is \$2,500 and the deduction is \$22,500. It reduces taxable income but not AGI, and all \$30,000 of tips remain subject to FICA.
 
 </MultipleChoice>
 
@@ -582,6 +955,48 @@ Morgan's prior-year AGI exceeded \$150,000, so the prior-year safe harbor is 110
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Blake's 2026 tax was \$24,000 on AGI of \$120,000. For 2027, Blake projects tax of \$36,000, and Blake's employer will withhold \$26,000 evenly through the year. Blake has no other payments and expects 2027 AGI of \$165,000. What is the smallest total of 2027 estimated tax payments that avoids an underpayment penalty?
+
+- [o] \$0
+  > The required annual payment is the lesser of \$32,400 (90% of the 2027 tax) or \$24,000 (100% of the 2026 tax), and withholding of \$26,000 already covers it.
+- \$400
+  > This uses 110% of the 2026 tax. The 110% rule depends on the prior year's AGI, and Blake's 2026 AGI of \$120,000 did not exceed \$150,000.
+- \$6,400
+  > This aims for 90% of the 2027 tax, \$32,400. The required payment is the lesser of that amount and 100% of the 2026 tax.
+- \$10,000
+  > This pays the whole projected balance. Blake will owe it with the return, but the safe harbor does not require paying it during the year.
+
+The required annual payment is the lesser of 90% × \$36,000 = \$32,400 or 100% of the 2026 tax, \$24,000. The prior-year test is 100% because Blake's 2026 AGI was \$120,000; the higher 2027 AGI does not matter. Withholding of \$26,000, treated as paid evenly through the year, exceeds \$24,000, so Blake needs no estimated payments. Blake will still owe \$10,000 with the 2027 return, without a penalty.
+
+</MultipleChoice>
+
+### The Annualized Income Installment Method {/* #the-annualized-income-installment-method */}
+
+The four equal installments assume that income arrives evenly. A client whose income comes late in the year, such as a large gain in November or a seasonal business, would otherwise pay early installments on income not yet earned. The **annualized income installment method** (Form 2210, Schedule AI) bases each installment on the income actually earned before its due date.
+
+For each installment, the taxpayer annualizes the income and deductions for the months that end before the due date: 3, 5, 8, and 12 months, using factors of 4, 2.4, 1.5, and 1. (A taxpayer who takes the standard deduction subtracts it in full rather than annualizing it.) The taxpayer figures the tax on the annualized income, including any AMT and self-employment tax, multiplies it by 22.5%, 45%, 67.5%, and 90% for the four installments, and subtracts the installments already required. Each required installment is the lesser of this annualized amount or the regular installment, 25% of the required annual payment. When the annualized amount is lower, the difference is added to the next regular installment, so the method helps only while income lags behind.
+
+> **Example:** Blake's required annual payment for 2027 is \$40,000, so the regular installments are \$10,000 each. Blake itemizes, has \$12,000 of taxable income for January through March, and is taxed at an assumed flat 20%. Annualized taxable income is \$12,000 × 4 = \$48,000, the tax on it is \$9,600, and the first installment is 22.5% × \$9,600 = \$2,160 instead of \$10,000.
+
+<MultipleChoice>
+
+Blake, who itemizes, expects most of 2027's income to come from the sale of a business interest in November. Blake's 2026 tax was \$60,000 on AGI of \$180,000, Blake's 2027 tax will be \$100,000, and Blake has no withholding. Blake's taxable income for January through March 2027 is \$30,000. Assume Blake's tax is 20% of taxable income at every level. Under the annualized income installment method, what is Blake's required installment due April 15, 2027?
+
+- [o] \$5,400
+  > Annualized taxable income is \$120,000, the tax on it is \$24,000, and 22.5% of that tax is less than the \$16,500 regular installment.
+- \$6,000
+  > This takes 25% of the annualized tax, which is also the tax on the quarter's actual income. The first annualized installment is 22.5%, a quarter of the 90% target.
+- \$16,500
+  > This is the regular installment, 25% of the \$66,000 required annual payment. The annualized method lets Blake pay the lesser amount.
+- \$21,600
+  > This applies 90% to the annualized tax, the percentage for the last installment. The first installment uses 22.5%.
+
+The required annual payment is the lesser of 90% × \$100,000 = \$90,000 or 110% × \$60,000 = \$66,000 (Blake's 2026 AGI exceeded \$150,000), so the regular installment is \$16,500. Under the annualized method, the first 3 months' taxable income is annualized to \$30,000 × 4 = \$120,000, the tax on it is 20% × \$120,000 = \$24,000, and the first installment is 22.5% × \$24,000 = \$5,400. The required installment is the lesser, \$5,400. The \$11,100 difference is added to the regular June 15 installment, which Blake can again reduce if the annualized amount for the first 5 months is lower.
+
+</MultipleChoice>
+
 ---
 
 ## Charitable Contributions of Noncash Property {/* #charitable-contributions-of-noncash-property */}
@@ -658,6 +1073,65 @@ Long-term capital gain stock is deductible at FMV (\$15,000). Tangible personal 
 
 </MultipleChoice>
 
+### Bargain Sales to Charity {/* #bargain-sales-to-charity */}
+
+Sometimes a client wants to give appreciated property to a charity but needs some cash back, and the charity pays part of the value. A sale to a charity for less than fair market value is a **bargain sale**: part sale and part gift. The gift part is the FMV minus the amount the charity pays, and it is deductible under the rules in the table above. The sale part produces gain, but the donor cannot set the whole basis against the price. Under §1011(b), basis is split in proportion to the two parts: the basis allocated to the sale is the adjusted basis times the amount realized divided by the FMV.
+
+The surprise is that a client who sells to a charity at cost, expecting no gain, still has a taxable gain. Debt the charity takes over counts as an amount realized, so a gift of mortgaged property is a bargain sale too.
+
+> **Example:** Taylor sells land held for 6 years, with a \$40,000 basis and a \$100,000 FMV, to a public charity for \$40,000. The gift part is \$60,000, deductible as long-term capital gain property. The basis allocated to the sale is \$40,000 × \$40,000 ÷ \$100,000 = \$16,000, so Taylor recognizes \$24,000 of long-term capital gain, even though the price equals the land's full basis.
+
+<MultipleChoice>
+
+In 2026, Jordan sells Polar Inc. stock that Jordan has held for 5 years to a public charity for \$40,000. Jordan's basis in the stock is \$30,000, and its fair market value is \$120,000. Jordan itemizes deductions and has AGI of \$500,000. What amount of gain does Jordan recognize on the sale?
+
+- \$10,000
+  > This subtracts the entire \$30,000 basis from the \$40,000 price. In a bargain sale, only the part of the basis allocated to the sale offsets the price.
+- \$20,000
+  > This allocates basis to the sale using the gift part (\$80,000 of \$120,000) instead of the sale part (\$40,000 of \$120,000).
+- [o] \$30,000
+  > The basis allocated to the sale is \$30,000 × \$40,000 ÷ \$120,000 = \$10,000, and \$40,000 - \$10,000 = \$30,000 is long-term capital gain.
+- \$90,000
+  > This is the stock's entire appreciation. Jordan is taxed only on the part sold; the appreciation in the part given away is never taxed.
+
+The sale is a bargain sale: Jordan gives \$120,000 - \$40,000 = \$80,000 of value and sells the rest. Basis is split in proportion to the price, so the sale part takes \$30,000 × \$40,000 ÷ \$120,000 = \$10,000 of basis and produces \$30,000 of long-term capital gain. The \$80,000 gift part is long-term capital gain property, deductible at FMV, within the 30% of AGI limit and subject to the 0.5% floor.
+
+</MultipleChoice>
+
+### Gifts to Private Foundations {/* #gifts-to-private-foundations */}
+
+Many wealthy clients give through a family foundation, which is usually a **private nonoperating foundation**. Gifts to such a foundation are deductible on less favorable terms than gifts to a public charity, in two ways. First, the AGI limits are lower: 30% of AGI for cash and 20% for capital gain property. Second, appreciated long-term capital gain property is generally deductible only at its basis, so the appreciation is never deducted.
+
+The exception is **qualified appreciated stock**: long-term capital gain stock with market quotations readily available on an established securities market. It is deductible at full FMV, as long as the donor and family have not given private foundations more than 10% of the company's stock. Land, closely held stock, and art get no such exception.
+
+The planning rule follows. A donor who wants to fund a family foundation with appreciated property should use publicly traded stock and give other appreciated property to public charities, where it is deductible at FMV.
+
+> **Example:** Taylor, from the example above, could give Stock A (basis \$10,000, FMV \$50,000) to the Taylor Family Foundation. If Stock A is publicly traded, Taylor deducts its \$50,000 FMV, within the 20% limit. If it were stock of a closely held company, the deduction would be only the \$10,000 basis.
+
+<MultipleChoice>
+
+In 2026, Taylor, who is single and itemizes, has AGI of \$500,000 and taxable income well below the 37% bracket. Taylor gives two assets to the Kodiak Family Foundation, a private nonoperating foundation, and makes no other gifts:
+
+| Asset | Held | Basis | Fair market value |
+|---|---|---:|---:|
+| Polar Inc. stock, traded on a national exchange | 6 years | \$15,000 | \$45,000 |
+| Land | 10 years | 25,000 | 50,000 |
+
+What is Taylor's 2026 charitable contribution deduction?
+
+- \$37,500
+  > This deducts both assets at basis. Publicly traded stock is qualified appreciated stock, deductible at FMV even when given to a private foundation.
+- \$62,500
+  > This reverses the rules, deducting the stock at basis and the land at FMV. The exception for qualified appreciated stock does not reach land.
+- [o] \$67,500
+  > The stock is deductible at its \$45,000 FMV and the land at its \$25,000 basis, a total of \$70,000, less the 0.5% floor of \$2,500.
+- \$92,500
+  > This deducts both assets at FMV, the rule for gifts to public charities. Other appreciated property given to a private nonoperating foundation is deductible only at basis.
+
+Long-term capital gain property given to a private nonoperating foundation is deductible at basis, except qualified appreciated stock, which is deductible at FMV. The Polar Inc. stock qualifies (\$45,000), and the land does not (\$25,000). The \$70,000 total is within the 20% of AGI limit for capital gain property given to a private foundation (\$100,000), so the only other step is the 0.5% floor: \$70,000 - \$2,500 = \$67,500. Giving the land to a public charity instead would have allowed a deduction based on its \$50,000 value.
+
+</MultipleChoice>
+
 ---
 
 ## Year-End Tax Planning {/* #year-end-tax-planning */}
@@ -682,3 +1156,211 @@ Year-end planning is where the pieces of this chapter come together: before Dece
 | Estimated taxes | Lesser of 90% of current-year tax or 100% (110%) of prior-year tax |
 | Noncash charitable gifts | Give appreciated long-term property; sell loss property and give the cash |
 | Year-end planning | Income in the lower-rate year, deductions in the higher-rate year; covered in [Year-End Tax Planning](./year-end-tax-planning.md) |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co. grants its employee Kim 1,000 restricted stock units in 2024. The units vest, and Bear Co. delivers 1,000 shares to Kim, on March 1, 2026, when the stock trades at \$40 per share. On December 1, 2026, when the shares trade at \$55, Kim gives all of them to a public charity. Kim itemizes, has AGI of \$300,000, and makes no other gifts. What is Kim's 2026 charitable contribution deduction?
+
+- \$0
+  > This gives the shares a zero basis because Kim paid nothing for them. The \$40,000 of ordinary income Kim reported when the shares were delivered is her basis.
+- [o] \$38,500
+  > Kim held the shares only 9 months, so they are deductible at their \$40,000 basis, less the 0.5% floor of \$1,500.
+- \$40,000
+  > This leaves out the 0.5% floor. Starting in 2026, itemized gifts are deductible only to the extent they exceed 0.5% of the contribution base, here \$1,500.
+- \$53,500
+  > This deducts the shares at FMV, as if the holding period began at the grant in 2024. For RSUs, the holding period starts when the shares are delivered, so these are short-term.
+
+An RSU produces ordinary income when the shares are delivered: Kim reported \$40,000 on March 1, 2026, which became her basis and started her holding period. When she gave the shares away 9 months later, they were property held 1 year or less, which is deductible only at basis (or FMV if lower): \$40,000. The total is well within the 50% of AGI limit for such property, and the 0.5% floor (0.5% × \$300,000 = \$1,500) leaves \$38,500. Waiting until after March 1, 2027, would have made the shares long-term capital gain property deductible at full FMV.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Morgan's 2026 tax was \$60,000 on AGI of \$220,000. In 2027, Morgan exercises incentive stock options and still holds the shares at year end. Morgan projects 2027 regular income tax of \$58,000 and a tentative minimum tax of \$70,000. What is Morgan's required annual payment for 2027, the total of withholding and estimated payments needed to avoid an underpayment penalty?
+
+- \$52,200
+  > This takes 90% of the regular tax alone. The AMT is part of the tax that the estimated tax rules cover.
+- \$54,000
+  > This applies 90% to the 2026 tax. The 90% test uses the current year's tax; the prior-year test uses 100% or 110% of last year's tax.
+- \$60,000
+  > This uses 100% of the 2026 tax. Morgan's 2026 AGI exceeded \$150,000, so the prior-year test is 110%, or \$66,000, which is more than 90% of the 2027 tax.
+- [o] \$63,000
+  > Morgan's 2027 tax, including \$12,000 of AMT, is \$70,000, and 90% of it is less than 110% of the 2026 tax.
+
+Morgan's 2027 tax is the larger tentative minimum tax, \$70,000: \$58,000 of regular tax plus \$12,000 of AMT caused by the ISO exercise. The estimated tax rules count the AMT, so 90% of the current year's tax is \$63,000. Because 2026 AGI exceeded \$150,000, the prior-year safe harbor is 110% × \$60,000 = \$66,000. The required annual payment is the lesser, \$63,000, or \$15,750 a quarter. A client who exercises ISOs early in the year should size the estimates with the AMT in mind.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Alex, who files as single and itemizes, has MAGI of \$525,000 and pays \$50,000 of state income and property taxes. For 2026, the SALT cap is \$40,400, reduced by 30% of MAGI above \$505,000 but not below \$10,000. In computing alternative minimum taxable income, what amount of state and local taxes does Alex add back to regular taxable income?
+
+- \$0
+  > This treats state and local taxes as deductible for AMT. They are not, so the amount deducted for regular tax is added back.
+- \$10,000
+  > This uses the \$10,000 cap that applied before 2025, which now serves only as the floor of the phase-down. Alex's reduced cap is \$34,400.
+- \$15,600
+  > This adds back the taxes the cap disallowed. Those were never deducted for regular tax, so there is nothing to add back; the add-back is the amount deducted.
+- [o] \$34,400
+  > The cap falls by 30% × \$20,000 = \$6,000, to \$34,400, which is the amount Alex deducts for regular tax and therefore adds back for AMT.
+
+The 2026 SALT cap of \$40,400 shrinks by 30% of MAGI above \$505,000: 30% × (\$525,000 - \$505,000) = \$6,000, leaving \$34,400. Alex paid \$50,000, so the regular tax deduction is \$34,400. State and local taxes are not deductible in computing AMTI, so Alex adds back the \$34,400 deducted. The \$15,600 the cap disallowed never reduced regular taxable income, so it needs no adjustment.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Dana's 17-year-old child, whom Dana claims as a dependent, has \$2,500 of interest income and no other income. Dana's marginal rate is 32%, and the child's own rate is 10%. For 2026, the kiddie tax base amount is \$1,350. What is the child's 2026 income tax?
+
+- \$0
+  > This gives the child the \$16,100 standard deduction for a single filer. A dependent with only unearned income gets a standard deduction of \$1,350.
+- [o] \$115
+  > The child's taxable income is \$2,500 - \$1,350 = \$1,150, taxed at the child's 10% rate. Unearned income does not exceed \$2,700, so none of it is taxed at Dana's rate.
+- \$250
+  > This taxes all \$2,500 at the child's rate and leaves out the child's \$1,350 standard deduction.
+- \$368
+  > This taxes the \$1,150 of taxable income at Dana's 32% rate. The kiddie tax reaches only unearned income above \$2,700.
+
+The first \$1,350 of the child's unearned income is offset by the dependent's standard deduction. The kiddie tax applies only to net unearned income, the amount above \$2,700, and the child has none. The remaining \$1,150 is taxed at the child's own 10% rate, for a tax of \$115. Keeping a child's investment income at or below \$2,700 keeps all of it at the child's rates.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, 2026, Grizzly Inc. lends its employee Quinn \$150,000, interest-free and payable on demand, and Quinn uses the money to buy corporate bonds. The loan is outstanding all year, and the applicable federal rate is 4%. The bonds pay Quinn \$7,000 of interest for 2026, Quinn has no other investment income or investment expenses, and Quinn itemizes deductions. By how much do the amounts imputed under §7872 increase Quinn's AGI and taxable income, respectively?
+
+- \$0; \$0
+  > This nets the deemed interest against the deemed compensation in AGI. The compensation is in AGI, but investment interest is an itemized deduction, so it reduces only taxable income.
+- [o] \$6,000; \$0
+  > Quinn has \$6,000 of compensation income, and the \$6,000 of deemed interest is investment interest, fully deductible because Quinn's \$7,000 of net investment income exceeds it.
+- \$6,000; \$6,000
+  > This treats the deemed interest as nondeductible personal interest. Quinn used the loan to buy bonds, so the deemed interest is investment interest.
+- \$12,000; \$6,000
+  > This also counts the deemed interest as Quinn's income. Quinn is treated as paying that interest to Grizzly, which reports it as interest income.
+
+Section 7872 treats Grizzly as paying Quinn 4% × \$150,000 = \$6,000 of compensation and Quinn as paying it back as interest. The compensation raises Quinn's AGI by \$6,000. Because Quinn used the loan to buy bonds, the deemed interest is investment interest, an itemized deduction allowed up to net investment income, here \$7,000, so the full \$6,000 is deductible and taxable income does not change. Grizzly reports \$6,000 of interest income and deducts \$6,000 of compensation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Lee, a U.S. citizen who files as single and is 67 years old, works in Country Z as an employee and excludes \$30,000 of foreign wages under the foreign earned income exclusion. Lee's AGI, after the exclusion, is \$90,000, and Lee has a valid Social Security number. What is Lee's 2026 senior deduction?
+
+- \$0
+  > This uses the car loan interest phase-out of \$200 for each \$1,000 over the threshold. The senior deduction falls by 6% of MAGI over \$75,000.
+- \$1,500
+  > This uses the phase-out for tips and overtime, \$100 for each \$1,000 over the threshold. The senior deduction falls by 6% of MAGI over \$75,000.
+- [o] \$3,300
+  > MAGI adds the \$30,000 of excluded wages back to AGI, for \$120,000, and the \$6,000 deduction falls by 6% × \$45,000 = \$2,700.
+- \$5,100
+  > This measures the phase-out with AGI alone (6% × \$15,000 = \$900). MAGI for the temporary deductions adds back foreign earned income excluded under §911.
+
+The senior deduction is \$6,000 for a taxpayer age 65 or older, reduced by 6% of MAGI above \$75,000 for a single filer. For this deduction, MAGI is AGI plus income excluded under the foreign earned income exclusion: \$90,000 + \$30,000 = \$120,000. The reduction is 6% × \$45,000 = \$2,700, leaving \$3,300. The deduction is taken after AGI, so it reduces Lee's taxable income but not AGI.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Logan, who is single, earns a salary of \$80,000 in 2026, has a 24% marginal income tax rate, and pays FICA tax of 7.65% on all wages. Logan elects to put \$2,000 into the employer's health FSA through its cafeteria plan and uses all of it for qualified medical expenses during the year. Logan takes the standard deduction. Compared with paying the same expenses out of after-tax pay, how much federal tax does the FSA save Logan for 2026?
+
+- \$153
+  > This counts only the FICA savings. The salary reduction also removes the \$2,000 from income subject to income tax.
+- \$480
+  > This counts only the income tax savings. Salary reductions through a cafeteria plan also escape FICA.
+- [o] \$633
+  > The \$2,000 escapes both the 24% income tax and the 7.65% FICA tax: 31.65% × \$2,000.
+- \$786
+  > This also counts the employer's 7.65% share of FICA. That saving goes to the employer, not to Logan.
+
+Salary reductions for a health FSA through a cafeteria plan are excluded from both income and FICA wages. Logan saves 24% × \$2,000 = \$480 of income tax and 7.65% × \$2,000 = \$153 of FICA, \$633 in all. Because Logan takes the standard deduction, paying the expenses directly would have produced no deduction, so the FSA is the only way to pay them with pretax dollars. The savings depend on spending the full election, since unspent amounts are generally forfeited.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Avery has self-only coverage under a high-deductible health plan for all of 2026 and wants to contribute to an HSA. Which of the following, if it also covers Avery for all of 2026, would make Avery ineligible to contribute?
+
+- A limited-purpose dental and vision FSA
+  > A limited-purpose FSA that pays only dental and vision costs is allowed alongside an HSA.
+- Telehealth coverage before the deductible
+  > Coverage of telehealth before the deductible is permanently allowed and does not affect HSA eligibility.
+- A direct primary care plan at \$100 a month
+  > Starting in 2026, a direct primary care arrangement does not disqualify the account.
+- [o] An employer's general-purpose health FSA
+  > A general-purpose health FSA pays medical costs before the HDHP deductible is met, so it is other health coverage that ends HSA eligibility.
+
+An HSA requires HDHP coverage and no other health coverage that pays benefits before the deductible, with a few exceptions. A limited-purpose FSA for dental and vision costs, telehealth coverage, and, starting in 2026, a direct primary care arrangement are all allowed. A general-purpose health FSA is not, so Avery would have to choose between it and the HSA, or ask whether the employer offers a limited-purpose FSA instead.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Skyler, who files as single, pays \$4,000 of interest on a loan taken out in March 2026 to buy a new car for personal use. The car's final assembly was in the United States, the loan is secured by the car, and Skyler reports the vehicle identification number on the return. Skyler's MAGI is \$104,500. What is Skyler's 2026 deduction for car loan interest?
+
+- [o] \$3,000
+  > MAGI exceeds \$100,000 by \$4,500, which counts as 5 portions of \$1,000, so the deduction falls by 5 × \$200 = \$1,000.
+- \$3,200
+  > This ignores the partial \$1,000. The reduction is \$200 for each \$1,000 or part of \$1,000, so \$4,500 counts as 5.
+- \$3,500
+  > This uses the phase-out for tips and overtime, \$100 for each \$1,000. Car loan interest falls by \$200 for each \$1,000 or part.
+- \$4,000
+  > This leaves out the phase-out. Skyler's MAGI exceeds the \$100,000 threshold for a single filer.
+
+The interest qualifies: the loan was taken out after 2024 to buy a new, U.S.-assembled car for personal use, it is secured by the car, and the VIN is on the return. The \$4,000 is under the \$10,000 limit. MAGI exceeds \$100,000 by \$4,500, and each \$1,000 or part of \$1,000 cuts the deduction by \$200, so the reduction is 5 × \$200 = \$1,000 and the deduction is \$3,000. It reduces taxable income but not AGI.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Jordan, who itemizes, wins \$20,000 at a casino and has \$21,000 of wagering losses during the year. Jordan is not a professional gambler. What amount of wagering losses can Jordan deduct for 2026?
+
+- \$0
+  > This treats wagering losses as a miscellaneous itemized deduction subject to the eliminated 2% floor. Wagering losses are a separate itemized deduction that remains allowed.
+- \$18,000
+  > This applies 90% to the \$20,000 of winnings. The 90% applies to the losses, and the result is then limited to the winnings.
+- [o] \$18,900
+  > Starting in 2026, 90% of wagering losses are deductible, 90% × \$21,000, and that amount is less than the \$20,000 of winnings.
+- \$20,000
+  > This applies the rule through 2025, which allowed losses in full up to the winnings. Starting in 2026, only 90% of losses count.
+
+Jordan includes the \$20,000 of winnings in gross income. Starting in 2026, only 90% of wagering losses are deductible, and only up to wagering gains: 90% × \$21,000 = \$18,900, which is less than \$20,000. Although Jordan lost \$1,000 overall, \$1,100 of net gambling income is taxed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Parker, who is married and files separate returns for 2026 and 2027, had 2026 AGI of \$80,000 and total 2026 tax of \$12,000. Parker is self-employed, has no withholding, and projects total 2027 tax of \$20,000, including self-employment tax. What quarterly estimated tax payment for 2027 avoids an underpayment penalty?
+
+- \$2,700
+  > This applies 90% to the 2026 tax. The prior-year safe harbor is 100% of last year's tax, or 110% at Parker's AGI.
+- \$3,000
+  > This uses 100% of the 2026 tax. For a married person filing separately, the 110% rule applies when prior-year AGI exceeds \$75,000, not \$150,000.
+- [o] \$3,300
+  > The required annual payment is 110% of the 2026 tax, \$13,200, which is less than 90% of the 2027 tax, and a quarter of it is \$3,300.
+- \$4,500
+  > This uses 90% of the 2027 tax, \$18,000. The required annual payment is the lesser of that amount and the prior-year amount.
+
+Because Parker files separately and 2026 AGI of \$80,000 exceeded \$75,000, the prior-year safe harbor is 110% × \$12,000 = \$13,200. That is less than 90% × \$20,000 = \$18,000, so the required annual payment is \$13,200, paid in four installments of \$3,300. Estimated tax covers self-employment tax as well as income tax. Parker will owe the remaining \$6,800 with the return, without a penalty.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Taylor, who is single and itemizes, has AGI of \$200,000 and wants to give \$30,000 to a public charity. Taylor gives the charity Kodiak Corp. stock held for 4 years, with a basis of \$45,000 and a fair market value of \$30,000, and makes no other gifts. What is Taylor's 2026 charitable contribution deduction?
+
+- [o] \$29,000
+  > Stock worth less than its basis is deductible at its \$30,000 FMV, and the 0.5% floor (0.5% × \$200,000) reduces the deduction by \$1,000.
+- \$29,850
+  > This figures the floor as 0.5% of the gift. The floor is 0.5% of the contribution base, which is generally AGI.
+- \$30,000
+  > This leaves out the 0.5% floor. Starting in 2026, itemized gifts are deductible only to the extent they exceed 0.5% of the contribution base.
+- \$44,000
+  > This deducts the stock at its \$45,000 basis. Property worth less than its basis is deductible only at FMV, and the built-in loss is lost.
+
+A gift of property worth less than its basis is deductible at FMV, here \$30,000, and the \$15,000 built-in loss is never deducted. The 0.5% floor reduces the deduction by 0.5% × \$200,000 = \$1,000, to \$29,000. Had Taylor sold the stock and given the \$30,000 of cash, Taylor would have the same \$29,000 deduction plus a \$15,000 capital loss to use against other gains.
+
+</MultipleChoice>

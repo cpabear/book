@@ -51,6 +51,54 @@ Net earnings from self-employment are \$50,000 × 92.35% = \$46,175. Ivy's \$160
 
 </MultipleChoice>
 
+### Several Businesses and Self-Employed Spouses {/* #several-businesses-and-self-employed-spouses */}
+
+SE tax is figured per person, not per business. A taxpayer who runs more than one business adds up the net profit or loss of each one, including a general partner's share of partnership income or loss, and applies the 92.35% factor and the rates to the combined total. A loss from one business therefore reduces the SE tax on another.
+
+Spouses are different. SE tax pays for each worker's own Social Security and Medicare coverage, so each spouse with self-employment income files his or her own Schedule SE, even on a joint return. One spouse's business loss does not reduce the other spouse's self-employment income, and the \$400 minimum applies to each spouse separately. A joint return combines the couple's income tax, not their SE tax.
+
+> **Example:** Theo and Ruth file jointly. Theo has two sole proprietorships: a catering business with \$70,000 of net profit and a food truck with a \$10,000 net loss. Ruth's photography business has an \$8,000 net loss.
+>
+> 1. Theo's SE earnings: (\$70,000 - \$10,000) × 92.35% = \$55,410
+> 2. Theo's SE tax: \$55,410 × 15.3% = **\$8,478**
+> 3. Ruth owes no SE tax, and her loss does not reduce Theo's.
+>
+> For income tax, though, all three results go on the joint return, so Ruth's loss still reduces the couple's AGI.
+
+<MultipleChoice>
+
+In 2026, Lars, who files single, owns two sole proprietorships: a landscaping business with \$50,000 of net profit and a snow removal business with a \$6,000 net loss. He also receives \$5,000 of dividends and has no wages. What is Lars's self-employment tax for 2026?
+
+- [o] \$6,217
+  > Lars combines his businesses: \$44,000 × 92.35% = \$40,634 of net earnings, and \$40,634 × 15.3% = \$6,217.
+- \$6,732
+  > This skips the 92.35% factor and applies 15.3% to the full \$44,000. SE tax is computed on 92.35% of net earnings from self-employment.
+- \$6,923
+  > This adds the dividends to net earnings from self-employment. Dividends are investment income, not self-employment income.
+- \$7,065
+  > This ignores the snow removal loss. A taxpayer with more than one business combines their profits and losses before computing SE tax.
+
+Net earnings from self-employment combine all of a taxpayer's businesses: \$50,000 - \$6,000 = \$44,000, and \$44,000 × 92.35% = \$40,634. His wages are zero, so all of it is under the Social Security wage base, and the full 15.3% applies: \$40,634 × 15.3% = \$6,217. The dividends are not self-employment income. Half of the SE tax, \$3,109, is an adjustment to income on Schedule 1.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Nate and Lia file a joint return for 2026. Nate's Schedule C shows \$60,000 of net profit from his plumbing business. Lia's Schedule C shows a \$12,000 net loss from her pottery studio, and she also earns \$30,000 of wages from Polar Co. What is the total self-employment tax on their 2026 return?
+
+- \$4,239
+  > This is half of Nate's SE tax, the amount the couple deducts as an adjustment to income. The tax itself is twice as much.
+- \$6,782
+  > This nets Lia's loss against Nate's profit. Each spouse figures SE tax on his or her own Schedule SE, so her loss does not reduce his self-employment income.
+- [o] \$8,478
+  > Only Nate has self-employment income: \$60,000 × 92.35% = \$55,410, and \$55,410 × 15.3% = \$8,478. Lia's loss gives her no SE tax and does not reduce his.
+- \$9,180
+  > This skips the 92.35% factor and applies 15.3% to the full \$60,000 of net profit.
+
+SE tax is figured separately for each spouse, even on a joint return. Nate's net earnings are \$60,000 × 92.35% = \$55,410, all under the Social Security wage base, so his SE tax is \$55,410 × 15.3% = \$8,478. Lia has a loss, so she owes no SE tax, and her loss cannot offset Nate's earnings; her wages do not use up any of his wage base either. For income tax, her \$12,000 loss still reduces the couple's AGI.
+
+</MultipleChoice>
+
 ---
 
 ## Additional Medicare Tax {/* #additional-medicare-tax */}
@@ -81,6 +129,48 @@ Owen and Mae file a joint return for 2026. Owen earns \$220,000 of wages from Gr
   > Combined wages of \$310,000 exceed the \$250,000 joint threshold by \$60,000, and 0.9% × \$60,000 = \$540.
 
 The 0.9% additional Medicare tax applies to wages and SE income above \$250,000 for a joint return, measured on the couple's combined earnings: (\$220,000 + \$90,000 - \$250,000) × 0.9% = \$540. Grizzly had to withhold only on Owen's wages above \$200,000, or \$180, so the couple reports the full \$540 on Form 8959, claims the \$180 as a payment, and owes the other \$360. There is no employer match for this tax.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Kira, who files single, earns \$150,000 of wages from Bear Co. She also runs a consulting business on the side, with \$80,000 of net earnings from self-employment after the 92.35% factor, and she receives \$10,000 of dividends. What is Kira's additional Medicare tax for 2026?
+
+- \$0
+  > This compares the wages and the self-employment income with the \$200,000 threshold separately. A taxpayer combines them in applying the threshold.
+- [o] \$270
+  > Wages and self-employment income total \$230,000, which is \$30,000 over the \$200,000 threshold for a single filer, and 0.9% × \$30,000 = \$270.
+- \$720
+  > This applies the 0.9% rate to all \$80,000 of self-employment income. Only the combined earnings above \$200,000 bear the tax.
+- \$1,140
+  > This applies the 3.8% rate of the net investment income tax. The additional Medicare tax on wages and self-employment income is 0.9%.
+
+A self-employed person combines wages and self-employment income in applying the threshold. Kira's \$150,000 of wages use up that much of the \$200,000 single threshold, so only \$50,000 of her self-employment income is below it, and the other \$30,000 bears the 0.9% tax: \$270. Bear Co. withheld none, because her wages are under \$200,000, so she pays the tax with her return on Form 8959. The dividends are investment income, which matters for the net investment income tax but not this one.
+
+</MultipleChoice>
+
+### Self-Employment Losses and the Threshold {/* #self-employment-losses-and-the-threshold */}
+
+Combining wages and self-employment income works in one direction only. Self-employment income above zero is added, as in Kira's case: the threshold is first reduced by wages, though not below zero, and self-employment income above what is left bears the tax. A self-employment loss, however, is ignored. It does not reduce the wages that are measured against the threshold, so an employee with a losing side business owes the 0.9% tax on wages above the threshold as if the business did not exist.
+
+The 0.9% tax on self-employment income is also left out of the deduction for half of SE tax. That deduction is half of the 15.3% tax figured on Schedule SE; the additional Medicare tax figured on Form 8959 is not deductible, just as an employee's own share of payroll taxes is not.
+
+> **Example:** Alma, who files single, earns \$240,000 of wages and has a \$25,000 loss from a craft business she runs on the side. Her additional Medicare tax is (\$240,000 - \$200,000) × 0.9% = **\$360**, which her employer withholds. The loss reduces her AGI, but not the wages that bear the tax.
+
+<MultipleChoice>
+
+In 2026, Gwen, who files single, earns \$260,000 of wages from Grizzly Inc. She also has a \$30,000 net loss from a bakery she runs on the side and \$8,000 of interest income. What is Gwen's additional Medicare tax for 2026?
+
+- \$0
+  > This is what Gwen still owes with her return. Grizzly withholds 0.9% on wages above \$200,000, so the tax was paid during the year, but it is still \$540.
+- \$90
+  > This uses the \$250,000 threshold for a joint return. A single filer's threshold is \$200,000.
+- \$270
+  > This subtracts the bakery loss from Gwen's wages. A self-employment loss does not reduce the wages measured against the threshold.
+- [o] \$540
+  > Gwen's wages exceed the \$200,000 single threshold by \$60,000, and 0.9% × \$60,000 = \$540. Her self-employment loss is ignored.
+
+The additional Medicare tax applies to wages and self-employment income above the threshold, but a self-employment loss does not offset wages. Gwen's wages exceed \$200,000 by \$60,000, so her tax is \$60,000 × 0.9% = \$540, all of it withheld by Grizzly. The bakery loss reduces her AGI for income tax, and the interest income matters only for the net investment income tax.
 
 </MultipleChoice>
 
@@ -128,6 +218,29 @@ The NIIT is 3.8% of the lesser of net investment income or MAGI above \$200,000 
 
 </MultipleChoice>
 
+### Gain on the Sale of a Home {/* #gain-on-the-sale-of-a-home */}
+
+Gain on property held for personal use or investment is net investment income, and a home is no exception, but only gain that is included in gross income counts. When a taxpayer sells a principal residence, the gain excluded under §121 (up to \$250,000, or \$500,000 on a joint return, for an owner who meets the ownership and use tests) is neither net investment income nor part of MAGI. Only the taxable gain above the exclusion enters both. A vacation home gets no exclusion, so all of the gain on its sale is net investment income.
+
+> **Example:** Hugo, who files single, sells the house he has owned and lived in for 12 years at a gain of \$310,000. He excludes \$250,000, so \$60,000 is taxable long-term capital gain. With \$190,000 of wages and \$5,000 of interest, his MAGI is \$255,000, which exceeds the threshold by \$55,000. His net investment income is the interest and the taxable gain, \$65,000. The tax applies to the lesser amount: 3.8% × \$55,000 = **\$2,090**.
+
+<MultipleChoice>
+
+In 2026, Abby and Cole file jointly. They sell the home they have owned and lived in for nine years at a gain of \$580,000 and qualify for the full exclusion of gain on the sale of a principal residence. They also earn \$260,000 of wages and receive \$10,000 of dividends. They have no other income or adjustments. What is their net investment income tax for 2026?
+
+- \$380
+  > This leaves the home sale out entirely. Gain above the \$500,000 exclusion is taxable, so the \$80,000 is net investment income and part of MAGI.
+- [o] \$3,420
+  > Net investment income is the dividends plus the \$80,000 of taxable gain, \$90,000, which is less than the \$100,000 by which MAGI exceeds \$250,000.
+- \$3,800
+  > This applies the 3.8% rate to the \$100,000 by which MAGI exceeds the threshold. The tax applies to the lesser of that excess or net investment income.
+- \$22,420
+  > This counts the whole \$580,000 gain. The \$500,000 excluded under §121 is not net investment income and is not in MAGI.
+
+The couple excludes \$500,000 of the gain, so \$80,000 is taxable. MAGI is \$260,000 + \$10,000 + \$80,000 = \$350,000, which exceeds the \$250,000 joint threshold by \$100,000. Net investment income is \$10,000 + \$80,000 = \$90,000, the smaller amount, so the tax is 3.8% × \$90,000 = \$3,420. Their wages above \$250,000 also bring a separate additional Medicare tax of 0.9% × \$10,000 = \$90.
+
+</MultipleChoice>
+
 ---
 
 ## Kiddie Tax {/* #kiddie-tax */}
@@ -169,6 +282,23 @@ Nell is under 18 and has unearned income above \$2,700, so the kiddie tax applie
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+For 2026, each of the following children has \$6,000 of interest and dividends, has at least one living parent, and does not file a joint return. Ages are at the end of the year. Which child is subject to the kiddie tax?
+
+- Ava, age 18, whose earned income is more than half of her own support
+  > An 18-year-old is subject only if her earned income is not more than half of her own support. Ava's is more than half.
+- Ben, age 21, a part-time student with no earned income
+  > A child age 19 through 23 is subject only as a full-time student, and Ben attends part time.
+- Cal, age 24, a full-time student with no earned income
+  > The rule for full-time students covers ages 19 through 23. At 24, Cal is past it.
+- [o] Dee, age 20, a full-time student with no earned income
+  > A full-time student age 19 through 23 whose earned income is not more than half of her own support is subject to the kiddie tax.
+
+The kiddie tax applies to a child with unearned income above the threshold who does not file jointly, has a living parent, and at year-end is under 18; is 18 with earned income not more than half of his or her own support; or is a full-time student age 19 through 23 with earned income not more than half of his or her own support. Only Dee fits, so \$6,000 - \$2,700 = \$3,300 of her unearned income is taxed at her parent's rate.
+
+</MultipleChoice>
+
 ---
 
 ## Estimated Tax and the Underpayment Penalty {/* #estimated-tax-and-the-underpayment-penalty */}
@@ -181,6 +311,23 @@ A taxpayer whose withholding does not cover his or her tax, typically a self-emp
 | 2nd | April 1 to May 31 | June 15 |
 | 3rd | June 1 to August 31 | September 15 |
 | 4th | September 1 to December 31 | January 15 of the next year |
+
+<MultipleChoice>
+
+Pam is a self-employed, calendar-year taxpayer who must make estimated tax payments for 2026. By what date must she pay the installment that covers income earned from September 1 through December 31, 2026?
+
+- December 15, 2026
+  > This is when a calendar-year corporation pays its fourth installment. An individual's fourth installment is due a month later.
+- December 31, 2026
+  > This is the last day of the period the installment covers. Each installment is due after its period ends.
+- [o] January 15, 2027
+  > An individual's fourth installment, for income earned from September 1 through December 31, is due on January 15 of the next year.
+- April 15, 2027
+  > This is the due date of the 2026 return. Paying the last installment with the return is three months late, and the penalty runs from January 15.
+
+An individual's estimated tax installments are due April 15, June 15, and September 15 of the tax year and January 15 of the next year. The periods they cover are not equal quarters: the fourth covers September 1 through December 31, so Pam's payment for that period is due January 15, 2027.
+
+</MultipleChoice>
 
 ### When the Penalty Applies {/* #when-the-penalty-applies */}
 
@@ -218,5 +365,117 @@ Victor is self-employed and files single. His 2025 return, for a full 12-month y
   > This is 90% of the current year's tax. The prior-year safe harbor, 110% of \$40,000, is lower, and Victor needs to meet only the lower one.
 
 To avoid the penalty, a taxpayer pays the lesser of 90% of the current year's tax or 100% of the prior year's tax, which becomes 110% when the prior year's AGI exceeded \$150,000. Victor's choices are 90% × \$50,000 = \$45,000 and 110% × \$40,000 = \$44,000. Paying \$11,000 by each due date, \$44,000 in all, avoids the penalty even though he will owe \$6,000 more with his return.
+
+</MultipleChoice>
+
+### Farmers and Fishermen {/* #farmers-and-fishermen */}
+
+Farmers and commercial fishermen get simpler rules, because their income often arrives all at once, at harvest or at the end of a season. A taxpayer qualifies if at least two-thirds of his or her gross income for the current year or the prior year comes from farming or fishing. A qualifying taxpayer has only one required installment, due January 15 of the next year, instead of four. The current-year safe harbor drops from 90% to two-thirds of the year's tax, the prior-year safe harbor stays at 100% of last year's tax, and the 110% rule for high-income taxpayers does not apply. And no penalty applies at all if the taxpayer files the return and pays all of the tax by March 1 of the next year.
+
+> **Example:** Wade raises cattle, and all of his gross income comes from the ranch. His 2026 tax is \$36,000, his 2025 tax was \$30,000, and his 2025 AGI was \$190,000. He avoids the penalty by paying the lesser of two-thirds × \$36,000 = \$24,000 or 100% × \$30,000 = \$30,000, so **\$24,000**, by January 15, 2027. Or he can skip the estimate and instead file his 2026 return and pay the full \$36,000 by March 1, 2027.
+
+<MultipleChoice>
+
+Ada runs a commercial fishing boat, and 90% of her gross income for both 2025 and 2026 comes from fishing. Her 2025 return, for a full 12-month year, showed tax of \$20,000 and AGI of \$160,000. She expects her 2026 tax to be \$27,000, has no withholding, and will not file her 2026 return until April 2027. What is the smallest estimated tax payment, made by January 15, 2027, that avoids the underpayment penalty for 2026?
+
+- [o] \$18,000
+  > Ada qualifies as a fisherman, so the current-year safe harbor is two-thirds of her 2026 tax: \$27,000 × 2/3 = \$18,000, less than 100% of her 2025 tax.
+- \$20,000
+  > This is 100% of the prior year's tax. That is a safe harbor, but two-thirds of the current year's tax is lower, and Ada needs to meet only the lower one.
+- \$22,000
+  > This applies the 110% rule because Ada's 2025 AGI exceeded \$150,000. That rule does not apply to farmers and fishermen.
+- \$24,300
+  > This applies the general 90% current-year safe harbor. For a farmer or fisherman, the current-year safe harbor is two-thirds of the year's tax.
+
+At least two-thirds of Ada's gross income comes from fishing, so she makes one installment, due January 15, 2027. Her required payment is the lesser of two-thirds of her 2026 tax (\$18,000) or 100% of her 2025 tax (\$20,000); the 110% rule for high-income taxpayers does not apply to fishermen. Paying \$18,000 by January 15 avoids the penalty, even though she will owe \$9,000 more with her return. Had she filed and paid in full by March 1, 2027, she would need no estimate at all.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+In 2026, Hank, who files single, has no wages. His sole proprietorship reports \$250,000 of net profit on Schedule C, and he receives \$6,000 of dividends. What is Hank's additional Medicare tax for 2026?
+
+- [o] \$278
+  > Hank's net earnings from self-employment are \$250,000 × 92.35% = \$230,875, which exceeds the \$200,000 single threshold by \$30,875, and 0.9% × \$30,875 = \$278.
+- \$450
+  > This skips the 92.35% factor and measures the full \$250,000 of net profit against the threshold. The tax uses net earnings from self-employment, the same figure as Schedule SE.
+- \$1,173
+  > This applies the 3.8% rate of the net investment income tax. The additional Medicare tax on self-employment income is 0.9%.
+- \$2,078
+  > This applies the 0.9% rate to all \$230,875 of net earnings. Only the amount above the \$200,000 threshold bears the tax.
+
+The additional Medicare tax on self-employment income starts from the same net earnings as SE tax: \$250,000 × 92.35% = \$230,875. Hank has no wages to use up the \$200,000 single threshold, so \$30,875 is above it, and the tax is \$30,875 × 0.9% = \$278, paid with his return on Form 8959. No employer withholds it, and none of it is part of the deduction for half of SE tax. The dividends are investment income and do not affect this tax.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Tess is a qualifying surviving spouse for 2026. She earns \$240,000 of wages from Panda Industries and receives \$30,000 of interest and dividends, and her modified AGI is \$270,000. What are Tess's additional Medicare tax and her net investment income tax for 2026, respectively?
+
+- \$0; \$760
+  > This uses the \$250,000 threshold for both taxes. A qualifying surviving spouse uses \$250,000 for the net investment income tax but \$200,000 for the additional Medicare tax.
+- \$0; \$1,140
+  > This swaps the two thresholds. The additional Medicare tax uses \$200,000 for a qualifying surviving spouse, and the net investment income tax uses \$250,000.
+- [o] \$360; \$760
+  > Wages exceed the \$200,000 Medicare threshold by \$40,000 (0.9% is \$360), and MAGI exceeds the \$250,000 NIIT threshold by \$20,000, less than the \$30,000 of investment income (3.8% is \$760).
+- \$360; \$1,140
+  > This uses the \$200,000 threshold for the net investment income tax. A qualifying surviving spouse uses the \$250,000 joint threshold for that tax.
+
+The two thresholds match except for a qualifying surviving spouse. For the additional Medicare tax she uses \$200,000, so (\$240,000 - \$200,000) × 0.9% = \$360, which Panda withholds. For the net investment income tax she uses \$250,000, so the tax is 3.8% of the lesser of \$30,000 of net investment income or \$270,000 - \$250,000 = \$20,000: 3.8% × \$20,000 = \$760.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Finn, age 16, is claimed as a dependent by his parents. In 2026 he earns \$1,000 of wages at a part-time job and receives \$4,000 of interest and dividends. For 2026, the kiddie tax base amount is \$1,350, and a dependent's standard deduction is the greater of \$1,350 or earned income plus \$450. How much of Finn's taxable income is taxed at his own rate?
+
+- \$1,350
+  > This leaves out Finn's wages, as if only the second \$1,350 of unearned income were taxed at his rate. Wages are always taxed at the child's own rate.
+- [o] \$2,250
+  > Taxable income is \$5,000 - \$1,450 = \$3,550. Of that, \$4,000 - \$2,700 = \$1,300 is taxed at the parents' rate, and the other \$2,250 at Finn's own rate.
+- \$2,350
+  > This uses a \$1,350 standard deduction. With wages, Finn's standard deduction is the greater of \$1,350 or \$1,000 + \$450, which is \$1,450.
+- \$3,550
+  > This is all of Finn's taxable income. Unearned income above \$2,700 is taxed at his parents' rate under the kiddie tax.
+
+Finn's gross income is \$5,000, and his standard deduction is the greater of \$1,350 or \$1,000 + \$450 = \$1,450, so his taxable income is \$3,550. Unearned income above two times the base amount, \$4,000 - \$2,700 = \$1,300, is taxed at his parents' rate. The rest of his taxable income, \$3,550 - \$1,300 = \$2,250, is taxed at his own rate. The larger standard deduction lowers the income taxed at his rate, not the amount taxed at his parents'.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Iris is self-employed and files single. For 2026 she expects \$14,000 of regular income tax and \$9,000 of self-employment tax, and she has no withholding. Her 2025 return, for a full 12-month year, showed total tax of \$19,000, including self-employment tax, and AGI of \$95,000. What is the smallest total of 2026 estimated tax payments, made in four equal installments by the due dates, that avoids the underpayment penalty?
+
+- \$12,600
+  > This applies the 90% safe harbor to the income tax alone. The tax that estimated payments must cover includes self-employment tax.
+- [o] \$19,000
+  > The required annual payment is the lesser of 90% of the 2026 tax (\$20,700) or 100% of the 2025 tax (\$19,000), with self-employment tax counted in both years.
+- \$20,700
+  > This is 90% of the current year's tax, including SE tax. The prior-year safe harbor, \$19,000, is lower, and Iris needs to meet only the lower one.
+- \$20,900
+  > This applies the 110% rule for high-income taxpayers. Iris's 2025 AGI was \$95,000, not more than \$150,000, so 100% of last year's tax is enough.
+
+For the estimated tax rules, a self-employed person's tax includes SE tax (and the additional Medicare and net investment income taxes, if any), because none of it is withheld. Iris's 2026 tax is \$14,000 + \$9,000 = \$23,000, and 90% of it is \$20,700. Her 2025 AGI was not over \$150,000, so the prior-year safe harbor is 100% of \$19,000. The lesser is \$19,000, or \$4,750 by each due date.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Gus works for Kodiak Corp. and also runs a side business. In October 2026, he realizes that his withholding will cover only part of his 2026 tax and that he made none of the estimated tax payments due in April, June, and September. Which of the following steps, taken before the end of 2026, can avoid the underpayment penalty for the earlier installments as well as the last?
+
+- Making a large estimated tax payment in December
+  > An estimated payment counts when it is made. A December payment fills the April shortfall only from December on, so the penalty still runs for the months each earlier installment was short.
+- Paying the whole balance due with his return by April 15, 2027
+  > Paying with the return is after every installment due date. The penalty is figured separately for each installment that was paid late.
+- Making a single estimated payment on January 15, 2027
+  > A payment on January 15 is on time only for the fourth installment. The first three were already underpaid when they came due, and the penalty runs on each until it is paid.
+- [o] Having Kodiak withhold more tax from his last paychecks
+  > Withholding is treated as paid evenly through the year unless the taxpayer elects otherwise, so extra withholding late in the year also covers the earlier installments.
+
+The underpayment penalty is figured installment by installment, so a late estimated payment cannot undo the months that the earlier installments were short. Withholding is different: it is treated as paid in equal parts on each due date, however late in the year it is actually withheld. If Gus raises his withholding enough to meet a safe harbor, the extra amount is spread over all four installments, and no penalty applies.
 
 </MultipleChoice>

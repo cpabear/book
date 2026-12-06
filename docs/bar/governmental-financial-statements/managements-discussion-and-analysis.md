@@ -44,6 +44,88 @@ GASB requires MD&A, but it is required supplementary information, not part of th
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly County's finance director is planning the county's MD&A for the current year. Which of the following approaches is consistent with GASB's requirements for MD&A?
+
+- Placing it after the notes, with the other RSI
+  > MD&A is the only RSI placed before the basic financial statements. The budgetary, pension, and OPEB schedules follow the notes.
+- [o] Comparing this year with last year, emphasizing this year
+  > MD&A compares the current year with the prior year, with the emphasis on the current year, based on currently known facts, decisions, or conditions.
+- Giving equal weight to the primary government and component units
+  > MD&A focuses on the primary government and distinguishes it from its discretely presented component units.
+- Having the county's external auditors write the analysis
+  > MD&A is the responsibility of the government's management, who know the transactions and conditions behind the numbers. The auditor only applies limited procedures to it.
+
+MD&A is management's objective, easily readable analysis of the government's financial activities. It comes immediately before the basic financial statements, focuses on the primary government, and compares the current year with the prior year, with emphasis on the current year. Management prepares it, and the auditor applies limited procedures without expressing an opinion.
+
+</MultipleChoice>
+
+### When MD&A Is Omitted {/* #when-mda-is-omitted */}
+
+Because MD&A is RSI rather than part of the basic financial statements, a problem with it does not change the auditor's opinion on those statements. If a government issues its statements without MD&A, the statements can still be presented fairly in accordance with GAAP, and the opinion on them is not modified for the omission. Instead, the auditor's report says, in its section on required supplementary information, that management has omitted MD&A, that GASB requires it and considers it an essential part of financial reporting, and that the opinion on the basic financial statements is not affected by the missing information. The same section is used when MD&A is presented but departs materially from GASB's requirements, or when the auditor cannot complete the limited procedures: the auditor describes the problem there, and the opinion on the basic statements stands.
+
+For example, Grizzly County's finance office runs short of time and issues its Year 2 statements without MD&A. If the statements are otherwise presented fairly, Honeycomb & Hollow LLP still issues an unmodified opinion, and the required supplementary information section of its report notes that MD&A was omitted.
+
+<MultipleChoice>
+
+Grizzly County issued its Year 2 basic financial statements without MD&A. Honeycomb & Hollow LLP, the county's auditor, concluded that the basic financial statements are otherwise presented fairly in accordance with GAAP. How does the omission affect the auditor's report?
+
+- A qualified opinion, because required information is missing
+  > MD&A is RSI, not part of the basic financial statements, so leaving it out is not a misstatement of the statements that would qualify the opinion on them.
+- [o] An unmodified opinion, with the omission noted in the report
+  > The opinion on the basic financial statements is not affected. The report's section on required supplementary information states that management omitted MD&A, which GASB requires.
+- An adverse opinion, because the financial report is incomplete
+  > An adverse opinion says the statements are materially misstated. The basic financial statements are presented fairly; only RSI is missing.
+- A disclaimer of opinion, because procedures could not be applied
+  > A disclaimer arises when the auditor cannot obtain enough evidence about the basic statements. Missing RSI is described in the report's RSI section instead.
+
+Because MD&A is required supplementary information rather than part of the basic financial statements, omitting it does not change the opinion. The auditor issues the opinion the basic statements deserve, here unmodified, and states in the report's required supplementary information section that management has omitted MD&A, that GASB requires it and considers it an essential part of financial reporting, and that the opinion is not affected by the missing information.
+
+</MultipleChoice>
+
+### Component Units and Special-Purpose Governments {/* #component-units-and-special-purpose-governments */}
+
+MD&A focuses on the **primary government**, and whenever it discusses component units, it must keep their information distinct from the primary government's. Whether to discuss a particular discretely presented component unit at all is a matter of professional judgment, based on two things: how significant it is compared with all of the government's discretely presented component units together, and how closely it is related to the primary government. When a component unit issues its own financial statements, MD&A can refer readers to them rather than analyze the component unit in detail.
+
+That separately issued report has an MD&A of its own, because MD&A is required of special-purpose governments as well as of general-purpose governments such as cities and counties. A **special-purpose government engaged only in business-type activities**, such as a water authority or a transit district, presents only the statements required for enterprise funds (a statement of net position; a statement of revenues, expenses, and changes in fund net position; and a statement of cash flows) with their notes, preceded by MD&A and followed by any other RSI.
+
+For example, Panda City's MD&A discusses its parking authority, a discretely presented component unit that is large compared with the city's other component units and depends on the city for operating subsidies, and refers readers to the authority's separately issued report for detail. That report opens with the parking authority's own MD&A.
+
+<MultipleChoice>
+
+Grizzly County has three discretely presented component units. Its airport authority holds 80% of the component units' total assets, depends on the county for operating subsidies, and issues separately audited financial statements. The other two, a library foundation and a housing corporation, are small. Which of the following approaches to the airport authority is most appropriate for Grizzly County's MD&A?
+
+- [o] Discuss it apart from the county and refer to its own report
+  > The airport authority is significant among the component units and closely tied to the county, so MD&A should discuss it, keeping it distinct from the primary government and referring readers to its separately issued statements.
+- Combine its results with the county's governmental activities
+  > MD&A must distinguish information about the primary government from information about its discretely presented component units.
+- Leave it out, because MD&A covers only the primary government
+  > MD&A focuses on the primary government, but it does not exclude component units. Whether to discuss one depends on its significance and its relationship with the county, and both point toward discussing the airport authority.
+- Present its complete financial statements within the MD&A
+  > MD&A is an analysis, not a place for another entity's statements. It can refer readers to the authority's separately issued financial statements.
+
+MD&A focuses on the primary government and distinguishes it from the discretely presented component units. Whether to discuss a particular component unit is a matter of professional judgment, based on its significance compared with all the discretely presented component units and its relationship with the primary government. The airport authority is by far the largest and depends on county subsidies, so MD&A should discuss it separately and refer readers to its own financial statements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The Panda Regional Water Authority is a special-purpose government engaged only in business-type activities, and it issues its own financial statements. Which of the following describes the MD&A requirement for the authority?
+
+- No MD&A, because only general-purpose governments present it
+  > GASB requires MD&A of special-purpose governments too. A government engaged only in business-type activities presents MD&A, its enterprise fund statements and notes, and any other RSI.
+- MD&A as RSI, presented after the notes with the other RSI
+  > MD&A is the only RSI presented before the basic financial statements, for a special-purpose government just as for a city.
+- [o] MD&A as RSI, presented before its enterprise fund statements
+  > A special-purpose government engaged only in business-type activities presents the statements required for enterprise funds, preceded by MD&A, which is RSI.
+- MD&A within its basic financial statements, covered by the opinion
+  > MD&A is RSI for every government. The auditor applies limited procedures to it and expresses no opinion on it.
+
+A special-purpose government engaged only in business-type activities presents only the statements required for enterprise funds: a statement of net position; a statement of revenues, expenses, and changes in fund net position; and a statement of cash flows, with notes. Like a general-purpose government, it precedes those statements with MD&A, which is required supplementary information, and follows them with any other RSI.
+
+</MultipleChoice>
+
 ---
 
 ## Where MD&A Fits in the ACFR {/* #where-mda-fits-in-the-acfr */}
@@ -76,6 +158,71 @@ flowchart TD
 Do not confuse MD&A with the **letter of transmittal**. The letter is in the introductory section, is not RSI, and is not audited: the auditor only reads it, as other information, for material inconsistencies with the financial statements. MD&A is in the financial section, is RSI, and receives limited procedures. GASB encourages governments not to repeat MD&A information in the transmittal letter.
 
 :::
+
+<MultipleChoice>
+
+Panda City's annual comprehensive financial report includes the following items. Which of them is supplementary information rather than required supplementary information (RSI)?
+
+- Management's discussion and analysis
+  > MD&A is RSI. It is the only RSI that comes before the basic financial statements.
+- The general fund budgetary comparison schedule
+  > Under GASB 103, budgetary comparison schedules are always RSI, presented after the notes.
+- [o] Combining statements for nonmajor funds
+  > Combining statements for nonmajor funds are supplementary information, presented after the RSI at the end of the financial section.
+- The schedule of employer pension contributions
+  > The 10-year pension schedules are RSI, presented after the notes with the other required schedules.
+
+The financial section of the ACFR holds the auditor's report, MD&A (RSI), the basic financial statements, the other RSI (budgetary comparisons and the pension and OPEB schedules), and then supplementary information such as combining statements for nonmajor funds. The auditor may report on supplementary information in relation to the basic statements as a whole, but it is not RSI.
+
+</MultipleChoice>
+
+### The Statistical Section {/* #the-statistical-section */}
+
+The third section of the ACFR, the **statistical section**, is easy to confuse with MD&A, because both put the year's results in context. The difference is time span and purpose. MD&A analyzes the current year against the prior year. The statistical section, governed by GASB 44, presents detailed information, mostly in ten-year trends, to help readers assess the government's economic condition. It is neither RSI nor part of the basic financial statements, and the auditor does not audit it. Its schedules fall into five categories:
+
+| Category | Examples |
+|---|---|
+| **Financial trends** | Net position and changes in net position; governmental fund balances and changes in fund balances |
+| **Revenue capacity** | The property tax base and rates, property tax levies and collections, and the principal property taxpayers (for the current year and nine years earlier) |
+| **Debt capacity** | Ratios of outstanding debt, direct and overlapping debt, the legal debt limit and legal debt margin, and pledged-revenue coverage |
+| **Demographic and economic information** | Population, personal income, unemployment, and the principal employers (for the current year and nine years earlier) |
+| **Operating information** | Government employees by function, operating indicators, and capital asset statistics |
+
+So a ten-year history of property tax levies and collections belongs in the statistical section, while an explanation of why this year's property tax revenue rose belongs in MD&A's detailed analyses.
+
+<MultipleChoice>
+
+Panda City is assembling its annual comprehensive financial report. Which of the following belongs in the statistical section rather than in MD&A?
+
+- Condensed net position for the current and prior years
+  > Condensed government-wide information for the current and prior years is MD&A's financial summary.
+- Reasons the general fund's balance fell this year
+  > Explaining why a major fund's balance changed is part of MD&A's detailed analyses.
+- A bond rating downgrade that occurred this year
+  > Changes in credit ratings belong in MD&A's section on significant capital asset and long-term financing activity.
+- [o] Property tax levies and collections for ten years
+  > Ten-year trend information, such as property tax levies and collections, belongs in the statistical section, which helps readers assess the government's economic condition.
+
+MD&A analyzes the current year against the prior year in five sections. The statistical section, which is neither RSI nor part of the basic financial statements, presents detailed information, mostly in ten-year trends, in five categories. A ten-year schedule of property tax levies and collections is revenue capacity information for the statistical section; the other three items belong in MD&A.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda City's statistical section lists the city's ten largest property taxpayers for the current year and for nine years earlier, with each one's share of the total taxable assessed value. In which category of the statistical section does this schedule belong?
+
+- Financial trends
+  > Financial trends schedules show how the government's financial position changed over time: net position, changes in net position, and fund balances.
+- [o] Revenue capacity
+  > Revenue capacity information describes the government's most significant own-source revenue, such as property taxes, including its principal payers for the current year and nine years earlier.
+- Debt capacity
+  > Debt capacity schedules show the government's debt burden and its ability to issue more, such as ratios of outstanding debt and the legal debt margin.
+- Demographic and economic information
+  > This category lists the principal employers, not the principal taxpayers, along with population, income, and unemployment.
+
+GASB 44 organizes the statistical section into five categories: financial trends, revenue capacity, debt capacity, demographic and economic information, and operating information. A schedule of principal property taxpayers helps readers judge the government's ability to raise its most significant own-source revenue, so it is revenue capacity information. Showing the current year beside the year nine years earlier lets readers see how concentrated the tax base is and how it has changed.
+
+</MultipleChoice>
 
 ---
 
@@ -197,6 +344,23 @@ GASB 103's detailed analyses must explain why the government's financial positio
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda City's funds are the general fund, a major capital projects fund, six nonmajor special revenue funds, a major water utility enterprise fund, two internal service funds, and a pension trust fund. During the current year, the balance of one nonmajor special revenue fund fell by half. Under GASB 103, which of the following must Panda City explain in the major fund analysis of its MD&A?
+
+- The change in the nonmajor special revenue fund's balance
+  > Nonmajor funds need no analysis in MD&A, even when their balances change sharply. GASB proposed an analysis of nonmajor funds in the aggregate but dropped it from the final standard.
+- The change in the internal service funds' net position
+  > Internal service funds are never major funds, so the major fund analysis does not cover them.
+- The change in the pension trust fund's net position
+  > A fiduciary fund is not a major fund. The major fund analysis covers the major governmental and enterprise funds.
+- [o] The change in the water utility's net position
+  > The water utility is a major enterprise fund, and the major fund analysis explains the significant changes in the balance or net position and the results of each major fund.
+
+The detailed analyses in MD&A include an analysis of each major fund: here the general fund (always major), the major capital projects fund, and the major water utility. For each one, management explains the significant changes in fund balance or net position and results, including restrictions, commitments, and assignments that affect the availability of resources. Nonmajor funds, internal service funds, and fiduciary funds are not analyzed individually.
+
+</MultipleChoice>
+
 ### Section 4: Significant Capital Asset and Long-Term Financing Activity {/* #section-4-significant-capital-asset-and-long-term-financing-activity */}
 
 This section describes the year's significant **capital asset activity** (additions, disposals, and changes in commitments to acquire capital assets, including intangible right-to-use assets) and significant **long-term financing activity** (new debt, leases, PPPs, and SBITAs, changes in credit ratings, and changes in debt limits that could affect planned facilities or services). It may summarize the capital asset and long-term liability notes and refer readers to them for detail.
@@ -264,6 +428,23 @@ Each item in MD&A belongs in one of GASB 103's five sections. The section on cur
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In February, Year 3, before Panda City issued its Year 2 financial statements, the city's largest private employer announced that it will close its local plant later in Year 3. The plant pays a large share of the city's property taxes. How should Panda City address the closing in its Year 2 MD&A?
+
+- Omit it, because it occurred after the fiscal year ended
+  > MD&A is based on facts, decisions, or conditions known when the statements are issued, not only those that existed at year-end. The closing was known before issuance.
+- [o] Describe it among currently known facts or conditions
+  > The closing is a currently known fact that is expected to make future results differ significantly from Year 2's, which is what the final section of MD&A covers.
+- Explain it in the detailed analyses of Year 2 results
+  > The detailed analyses explain why this year's financial position and results changed. The closing did not affect Year 2's results.
+- Show the projected revenue loss in the financial summary
+  > The financial summary presents condensed government-wide amounts for the current and prior years. A projection of future revenues is a forecast, which does not belong in MD&A.
+
+The final section of MD&A describes facts, decisions, or conditions that management knows when the statements are issued and that are expected to significantly affect financial position or results. A major taxpayer's announced closing is such a fact, even though it was announced after year-end. Management describes it objectively, without forecasting amounts. The same event may also be a subsequent event for the notes, but that does not change where it belongs in MD&A.
+
+</MultipleChoice>
+
 ---
 
 ## Limits on MD&A Content {/* #limits-on-mda-content */}
@@ -298,5 +479,147 @@ Panda City is preparing its MD&A for the current year under GASB 103. Which of t
   > These do not relate to any of the five sections of MD&A. They belong in the introductory section of the annual comprehensive financial report.
 
 MD&A is limited to topics in five sections: an overview of the financial statements, a financial summary, detailed analyses, significant capital asset and long-term financing activity, and currently known facts, decisions, or conditions. The detailed analyses cover both the government-wide results and each major fund, so an explanation of the change in the general fund's balance belongs there. Budget variance analysis now goes in the notes to RSI, forecasts are not allowed, and information unrelated to the five sections, such as the list of principal officials, goes elsewhere in the report.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda City's government-wide analysis in MD&A explains that new labor contracts raised public safety costs by \$700,000. The same contracts caused most of the decrease in the general fund's balance. How should Panda City handle that explanation in its major fund analysis of the general fund?
+
+- [o] Refer to the explanation already given in the government-wide analysis
+  > When an explanation given at the government-wide level also applies to a major fund, the major fund analysis may refer to it instead of repeating it.
+- Repeat the full explanation word for word in the general fund analysis
+  > Unnecessary duplication of the same explanation is not appropriate in MD&A. A reference to the earlier explanation gives the reader the same information.
+- Leave the general fund out, because the government-wide analysis covers it
+  > The general fund is always a major fund, so the major fund analysis must explain the significant changes in its balance and results.
+- Move the explanation to the letter of transmittal to avoid repeating it
+  > The explanation relates to the detailed analyses section, so it belongs in MD&A. GASB encourages governments not to repeat MD&A information in the transmittal letter.
+
+MD&A explains why balances and results changed, both government-wide and for each major fund. Its information must stay within the five required sections and should not be duplicated unnecessarily. When the cause of a major fund's change has already been explained at the government-wide level, as the labor contracts were here, the general fund analysis can refer back to that explanation rather than repeat it.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Which of the following questions is MD&A primarily intended to help readers of a government's financial statements answer?
+
+- Whether the government's spending stayed within its legal budget
+  > Budget compliance is shown by the budgetary comparison schedules, which are RSI presented after the notes, with variance explanations in the notes to RSI.
+- [o] Whether its financial position improved or worsened, and why
+  > MD&A should help a reader judge whether the government's financial position improved or worsened during the year, and why, based on currently known facts.
+- Whether its auditor found significant weaknesses in internal control
+  > Findings on internal control appear in the auditor's reports, such as those required by Government Auditing Standards, not in management's analysis.
+- Whether the government will balance next year's budget
+  > MD&A is based on currently known facts, decisions, or conditions. Predicting next year's results would be a forecast, which does not belong in MD&A.
+
+MD&A is management's objective, easily readable analysis of the government's financial activities. Its central purpose is to help readers, who may know little about governmental accounting, judge whether the government's financial position improved or worsened during the year, and why. Budget compliance is shown in the budgetary comparison schedules, control findings are in auditor's reports, and forecasts are not allowed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County's annual comprehensive financial report includes MD&A and a budgetary comparison schedule for the general fund. Which of the following is true of both?
+
+- [o] Both are RSI, to which the auditor applies limited procedures
+  > MD&A and the budgetary comparison schedules are both required supplementary information. The auditor applies limited procedures to them and expresses no opinion on them.
+- Both are presented immediately before the basic financial statements
+  > MD&A is the only RSI presented before the basic financial statements. The budgetary comparison schedule follows the notes.
+- Both are part of the basic financial statements covered by the opinion
+  > Neither is part of the basic financial statements. Under GASB 103, budgetary comparisons are always RSI.
+- Both explain significant variances between budget and actual results
+  > GASB 103 moved the explanation of significant budget variances out of MD&A and into the notes to RSI, next to the budgetary comparison schedule.
+
+Both items are required supplementary information: GASB requires them, but they sit outside the basic financial statements, and the auditor applies limited procedures without expressing an opinion. They differ in placement, because MD&A comes before the basic financial statements and the budgetary comparison schedule after the notes, and in content, because variance explanations now accompany the budgetary schedule in the notes to RSI rather than appearing in MD&A.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County uses the modified approach for its road network. Under GASB 103, where should the county discuss significant changes in the roads' assessed condition and the difference between the estimated and actual costs of preserving them?
+
+- In MD&A's capital asset and long-term financing section
+  > GASB 34 placed this discussion in MD&A, but GASB 103 moved it out. That MD&A section still covers significant capital asset additions and disposals.
+- [o] In the notes to RSI, beside the condition schedules
+  > GASB 103 moved the discussion of infrastructure reported under the modified approach from MD&A to the notes to RSI, next to the schedules of condition assessments and preservation costs.
+- In the summary of significant accounting policies note
+  > The accounting policies note says that the county uses the modified approach. The analysis of condition and preservation costs goes with the RSI schedules.
+- In the operating information of the statistical section
+  > The statistical section's operating information includes capital asset statistics, but GASB requires the modified approach discussion as part of the RSI.
+
+Under the modified approach, the government presents RSI schedules of its recent condition assessments and of estimated and actual preservation costs. GASB 34 required MD&A to discuss significant changes in condition and differences between estimated and actual costs; GASB 103 moved that discussion to the notes to RSI, beside those schedules, and limited MD&A to its five sections.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda City's MD&A explains that the governmental fund statements report only current financial resources on the modified accrual basis, while the government-wide statements also report capital assets and long-term debt on the full accrual basis. In which section of MD&A does this explanation belong?
+
+- Financial summary
+  > The financial summary presents condensed government-wide amounts for the current and prior years. It does not describe how the statements are measured.
+- Detailed analyses
+  > The detailed analyses explain why balances and results changed this year, government-wide and for each major fund.
+- [o] Overview of the financial statements
+  > The overview describes the basic financial statements and how they relate to each other, focusing on the significant differences in the information each provides.
+- Currently known facts, decisions, or conditions
+  > This section covers facts, decisions, or conditions expected to affect future financial position. How the statements are measured is not such a fact.
+
+The first section of MD&A, the overview of the financial statements, orients readers who may know little about governmental accounting. It describes the government-wide statements, the fund statements, and the notes, and explains how they differ, such as the governmental funds' current financial resources focus compared with the government-wide statements' economic resources focus.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda City's financial summary in MD&A presents condensed information from its government-wide statement of net position. Under GASB 103, how should the summary present total liabilities?
+
+- Separating governmental fund liabilities from proprietary fund liabilities
+  > The financial summary is drawn from the government-wide statements, by governmental and business-type activities, not from the fund statements.
+- Separating bonds from lease and subscription liabilities
+  > The kinds of long-term financing are described in the section on significant capital asset and long-term financing activity and in the long-term liabilities note, not in the condensed summary.
+- [o] Separating long-term liabilities from other liabilities
+  > GASB 103 lists total liabilities, separating long-term liabilities from other liabilities, among the statement of net position elements the financial summary presents.
+- Listing each major fund's liabilities in its own column
+  > Major funds are covered in the detailed analyses. The financial summary has columns for governmental and business-type activities for the current and prior years.
+
+The financial summary presents condensed government-wide information comparing the current year with the prior year, for governmental and business-type activities. From the statement of net position, it includes total assets (separating capital assets from other assets), deferred outflows of resources, total liabilities (separating long-term liabilities from other liabilities), deferred inflows of resources, and net position by component, as Panda City's condensed statement shows.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda City's general fund balance increased \$2,000,000 during the current year. However, an ordinance the city council adopted this year commits \$1,800,000 of the balance to a three-year youth employment program. How should Panda City's MD&A address the commitment?
+
+- [o] Explain it in the general fund analysis as a limit on its resources
+  > The major fund analysis explains significant changes in each major fund's balance, including restrictions, commitments, and assignments that significantly affect the availability of fund resources for future use.
+- Leave it to the fund balance note, since commitments are not MD&A topics
+  > The notes disclose fund balance policies, but MD&A must also discuss commitments that significantly affect the availability of a major fund's resources.
+- Describe it only in the statistical section's fund balance trends
+  > The statistical section shows ten-year trends in fund balances. It does not replace MD&A's analysis of this year's changes.
+- Omit it, because a commitment is not a restriction by an outside party
+  > The requirement covers commitments and assignments as well as restrictions. A commitment by the city's own council can limit available resources just as much.
+
+GASB 103's detailed analyses include an analysis of each major fund, explaining the significant changes in its fund balance and results, including restrictions, commitments, and assignments that significantly affect the availability of fund resources for future use. The general fund is always a major fund, so Panda City explains that most of the \$2,000,000 increase is committed and not available for other purposes.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda City's capital asset note presents a full rollforward of each major class of capital assets. How should the MD&A section on significant capital asset and long-term financing activity handle this information?
+
+- Repeat the note's full rollforward, so MD&A stands on its own
+  > Unnecessary duplication is not appropriate in MD&A. A summary of the significant activity, with a reference to the note, gives readers the same information.
+- Leave capital assets out, because the notes already cover them
+  > Significant capital asset additions and disposals are one of the required topics of this section, even though the notes give the detail.
+- [o] Summarize the significant activity and refer readers to the note
+  > The section describes the year's significant capital asset activity and may summarize the capital asset note and refer readers to it for detail.
+- Move the rollforward from the notes into MD&A to avoid duplication
+  > The rollforward is a required note disclosure, part of the basic financial statements. MD&A is RSI and cannot take the place of a note.
+
+The section on significant capital asset and long-term financing activity describes the year's significant capital asset additions and disposals and its long-term financing activity. It may summarize the capital asset and long-term liability notes and refer readers to them for detail, which avoids the unnecessary duplication GASB 103 discourages while keeping the required note in the basic financial statements.
 
 </MultipleChoice>

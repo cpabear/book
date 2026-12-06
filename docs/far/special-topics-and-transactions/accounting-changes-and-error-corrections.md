@@ -60,6 +60,80 @@ Through Year 3, depreciation was (\$250,000 - \$10,000) ÷ 10 = \$24,000 a year,
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. bought equipment for \$250,000, with a 10-year useful life and a \$10,000 salvage value, and depreciated it by the double-declining-balance method. On January 1, Year 3, Bear switched to the straight-line method because the equipment's benefits are now consumed evenly. Its estimates of useful life and salvage value did not change, and the equipment's fair value on that date was \$170,000. What amount should Bear report as depreciation expense for Year 3?
+
+- [o] \$18,750
+  > Book value at January 1, Year 3, is \$160,000 after two years of double-declining-balance depreciation. Less the \$10,000 salvage value, \$150,000 is spread over the 8 remaining years.
+- \$20,000
+  > This spreads the \$160,000 book value over the 8 remaining years but ignores the salvage value. Straight-line depreciation stops at salvage value.
+- \$24,000
+  > This is straight-line depreciation from the date of purchase, as if the change were applied retrospectively. A change in depreciation method is applied prospectively to the remaining book value.
+- \$32,000
+  > This keeps applying the 20% double-declining-balance rate to the \$160,000 book value. From Year 3 on, Bear uses straight-line.
+
+A change in depreciation method is a change in estimate effected by a change in principle, so it is applied prospectively. The double-declining-balance rate is 2 ÷ 10 = 20%. Year 1 depreciation is \$250,000 × 20% = \$50,000 and Year 2 is \$200,000 × 20% = \$40,000, leaving a book value of \$160,000. Year 3 depreciation is (\$160,000 - \$10,000) ÷ 8 = \$18,750. Years 1 and 2 are not restated, and the fair value plays no part in depreciation.
+
+</MultipleChoice>
+
+### Change in Estimate or Error? {/* #change-in-estimate-or-error */}
+
+Estimates often settle at amounts different from what was recorded. A lawsuit accrued at \$300,000 settles for \$380,000; a warranty liability turns out too high once the claims come in. If the original amount was a good-faith estimate based on the information available when the statements were prepared, the difference is a change in estimate. It goes into income in the period the new information arrives, and the earlier statements are not restated.
+
+An error is different. It comes from a mathematical mistake, a misapplication of GAAP, or the oversight or misuse of facts that existed when the statements were prepared. So the test is not whether the outcome differs from the estimate, but whether the earlier statements used the facts available at the time. A revision prompted by later events, new information, or more experience is a change in estimate. A correction prompted by a fact that existed and should have been used, such as goods overlooked in the year-end count, is an error, corrected by restatement.
+
+Grizzly Inc. accrued a \$300,000 loss in Year 1 for a lawsuit, its attorneys' best estimate at the time, and in Year 2 the suit settles for \$380,000. Grizzly reports the extra \$80,000 as a Year 2 loss:
+
+```journal
+Dr. Litigation liability[l] 300,000
+Dr. Loss from litigation[lo] 80,000
+    Cr. Cash[a] 380,000
+```
+
+Had Grizzly accrued only \$30,000 because a clerk dropped a zero from the attorneys' \$300,000 estimate, the \$270,000 shortfall would be an error, and Grizzly would restate Year 1.
+
+<MultipleChoice>
+
+In its Year 1 financial statements, issued March 1, Year 2, Polar Co. accrued a \$500,000 loss for a lawsuit, its attorneys' best estimate of the probable loss at the time. In June, Year 2, Polar settled the suit for \$420,000. Polar's income tax rate is 20%. What amounts should Polar report as an adjustment to retained earnings at January 1, Year 2, and as an increase in its Year 2 pretax income from the settlement, respectively?
+
+- \$0; \$64,000
+  > This reports the effect net of tax. The \$80,000 is included in pretax income, and its tax effect is part of Year 2 income tax expense.
+- [o] \$0; \$80,000
+  > The accrual was a good-faith estimate, so the \$80,000 by which the settlement fell short of it is a change in estimate, reported in Year 2 income.
+- \$64,000; \$0
+  > This treats the difference as an error, corrected net of tax through retained earnings. The Year 1 accrual used the best information then available, so Year 1 was not wrong.
+- \$80,000; \$0
+  > This treats the difference as an error and corrects it before tax. Settling for less than a good-faith estimate is a change in estimate, recognized in Year 2.
+
+A settlement that differs from a good-faith accrual is a change in estimate: the Year 1 statements reflected the best information available when they were issued, and the settlement is new information. Polar removes the \$500,000 liability, pays \$420,000, and includes the \$80,000 difference in Year 2 pretax income. Retained earnings at January 1, Year 2, is not adjusted, and the tax effect is part of Year 2 income tax expense.
+
+```journal
+Jun 30, Year 2
+Dr. Litigation liability[l] 500,000
+    Cr. Cash[a] 420,000
+    Cr. Gain on litigation settlement[g] 80,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. made each of the following revisions in Year 2. Which should Kodiak correct by restating its Year 1 financial statements?
+
+- Increasing the warranty liability because claims ran above past experience
+  > Claims experience is new information, so revising the warranty estimate is a change in estimate, applied in Year 2 and later.
+- Reducing the allowance after a customer paid a balance thought uncollectible
+  > The collection is a later event that shows the old estimate was too high. Revising an estimate for new information is a change in estimate.
+- Shortening a machine's useful life after a new engineering study
+  > The engineering study is new information, so the shorter life is a change in estimate, applied prospectively.
+- [o] Adding inventory in a warehouse that last year's physical count overlooked
+  > The goods were on hand at the end of Year 1 and should have been counted. Overlooking facts that existed when the statements were prepared is an error.
+
+A change in estimate comes from new information, more experience, or later events, and it is applied in the current and future periods. An error comes from mistakes or from the oversight or misuse of facts that existed when the statements were prepared, and it is corrected by restating the prior period. The overlooked warehouse held goods at the end of Year 1, so the Year 1 statements were wrong when they were prepared. The other three revisions respond to information that arrived later.
+
+</MultipleChoice>
+
 ---
 
 ## Changes in Accounting Principle {/* #changes-in-accounting-principle */}
@@ -105,6 +179,54 @@ During Year 2, Panda Industries made each of the following changes. Which should
   > A change from LIFO to another method is an ordinary change in accounting principle, applied retrospectively: the periods presented are restated, and the cumulative effect on earlier years adjusts beginning retained earnings.
 
 Changes in accounting principle are applied retrospectively, as if the new principle had always been used, so that all periods presented are comparable. Changes in estimate, including a change in depreciation method, are applied prospectively. A change to LIFO is the one exception among these inventory changes: it starts from the beginning inventory of the year of change. A change away from LIFO has no such problem, because FIFO costs for earlier years can be determined, so it follows the general rule.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 3, Polar Co. changed its inventory method from FIFO to weighted-average. Its Year 3 financial statements present Year 2 and Year 3 for comparison. Inventory under weighted-average would have been \$18,000 lower than under FIFO at December 31, Year 1, and \$25,000 lower at December 31, Year 2. Retained earnings at January 1, Year 2, as previously reported was \$600,000, and the tax rate is 20%. What amount should Polar report as the cumulative effect of the change on retained earnings at the beginning of the earliest period presented?
+
+- \$5,600
+  > This is the after-tax effect on Year 2 income alone (\$7,000 × 80%). That effect is shown by restating the Year 2 statements; the adjustment to opening retained earnings covers the years before Year 2.
+- [o] \$14,400
+  > The earliest period presented is Year 2, and by January 1, Year 2, the change had reduced cumulative income by \$18,000 before tax, or \$14,400 after tax.
+- \$18,000
+  > This is the cumulative effect before tax. The adjustment to opening retained earnings is reported net of tax.
+- \$20,000
+  > This uses the difference at December 31, Year 2, which is the cumulative effect at the beginning of Year 3. Because Year 2 is presented, the adjustment is made at the beginning of Year 2.
+
+A change in principle is applied retrospectively: the Year 2 statements are restated as if weighted-average had always been used, and the beginning retained earnings of the earliest period presented, January 1, Year 2, absorbs the effect on all earlier years. That effect is the \$18,000 inventory difference at December 31, Year 1, net of tax: \$18,000 × (1 - 0.20) = \$14,400. Restated retained earnings at January 1, Year 2, is \$600,000 - \$14,400 = \$585,600. The further \$7,000 difference that arose in Year 2 appears in restated Year 2 cost of goods sold.
+
+</MultipleChoice>
+
+### When Retrospective Application Is Impracticable {/* #when-retrospective-application-is-impracticable */}
+
+Retrospective application is required unless it is **impracticable**, and ASC 250 allows that conclusion in only three situations: the entity cannot apply the new principle after making every reasonable effort to do so; applying it would require assumptions about management's intent in a prior period that cannot be independently substantiated; or it would require significant estimates of prior-period amounts, and information about conditions that existed then cannot be objectively separated from information that became available later. Cost or inconvenience alone is not enough.
+
+When retrospective application is impracticable, the change goes back as far as it can. If the cumulative effect on all prior periods can be determined, but not the effects on each prior period presented, the new principle is applied to the carrying amounts of assets and liabilities at the beginning of the earliest period for which that is practicable, which may be the current year, with the offset to retained earnings at that date. The periods before it are not restated. If even the cumulative effect cannot be determined, the new principle is applied prospectively from the earliest date practicable. The change to LIFO in the warning above is the standard example of this second case. Either way, the entity discloses why retrospective application is impracticable and how it applied the change instead.
+
+Suppose Panda Industries changes from FIFO to weighted-average on January 1, Year 3, but its purchase records for earlier years are too incomplete to compute weighted-average costs for any past date. Panda applies weighted-average prospectively: the FIFO cost of the inventory on hand at January 1, Year 3, becomes its starting weighted-average cost, and no prior period or opening balance is adjusted.
+
+<MultipleChoice>
+
+Polar Co. changed its inventory method from FIFO to weighted-average on January 1, Year 3, and presents comparative financial statements for Year 2 and Year 3. A flood destroyed Polar's purchase records for Year 1 and earlier, so it cannot determine weighted-average inventory at any date before December 31, Year 2. At that date, weighted-average inventory would have been \$30,000 lower than FIFO inventory. Ignore income taxes. How should Polar report the change?
+
+- Restate Year 2, reducing retained earnings at January 1, Year 2, by \$30,000
+  > Restating Year 2 requires weighted-average inventory at December 31, Year 1, to compute Year 2 cost of goods sold, and Polar cannot determine it. The \$30,000 is also the effect at the end of Year 2, not at its start.
+- Apply weighted-average prospectively, starting from January 1, Year 3, FIFO costs
+  > Prospective application from FIFO costs is the fallback when even the cumulative effect cannot be determined. Polar can determine it at January 1, Year 3.
+- [o] Reduce inventory and retained earnings at January 1, Year 3, by \$30,000
+  > Polar can determine the cumulative effect at January 1, Year 3, but not Year 2's own effect, so it adjusts the carrying amount at the start of the earliest practicable period, with the offset to retained earnings.
+- Report a \$30,000 cumulative-effect loss in Year 3 net income
+  > A change in principle never runs its cumulative effect through current income. The effect on earlier years goes to retained earnings.
+
+Retrospective application would restate Year 2, but that needs weighted-average inventory at December 31, Year 1, which Polar cannot compute after making every reasonable effort. It can compute the cumulative effect at January 1, Year 3, so it applies weighted-average to the carrying amount of inventory at that date and reduces retained earnings at January 1, Year 3, by \$30,000. The Year 2 statements stay on FIFO, and Polar discloses why retrospective application was impracticable and how it applied the change.
+
+```journal
+Jan 1, Year 3
+Dr. Retained earnings[e] 30,000
+    Cr. Inventory[a] 30,000
+```
 
 </MultipleChoice>
 
@@ -162,6 +284,32 @@ The statement of retained earnings shows the correction as an adjustment to the 
 | Dividends | (\$30,000) |
 | **Ending retained earnings** | **\$558,400** |
 
+<MultipleChoice>
+
+In Year 3, Kodiak Corp. discovers that \$80,000 it paid for land in Year 2 was charged to repairs expense in its Year 2 books and deducted on its Year 2 tax return, which it will amend. Kodiak's retained earnings at January 1, Year 3, as previously reported was \$700,000. For Year 3, Kodiak reports net income of \$150,000 and declares dividends of \$40,000. The tax rate is 25%, and Kodiak presents single-year financial statements. What amount should Kodiak report as restated retained earnings at January 1, Year 3?
+
+- \$640,000
+  > This subtracts the after-tax correction. Charging the land to expense understated Year 2 income, so the correction increases retained earnings.
+- \$700,000
+  > This leaves opening retained earnings as previously reported, as if the correction ran through Year 3 income. An error in prior-period statements is corrected by a prior period adjustment, never through current income.
+- [o] \$760,000
+  > The \$80,000 expense understated Year 2 income by \$60,000 after the \$20,000 of tax Kodiak now owes, so restated opening retained earnings is \$700,000 + \$60,000.
+- \$780,000
+  > This adds the correction before tax. Kodiak deducted the expense on its tax return and now owes \$20,000 more, so the prior period adjustment is net of tax.
+
+Recording the land as repairs expense understated Year 2 pretax income by \$80,000. Because the deduction was also taken on the Year 2 return, Kodiak owes \$80,000 × 25% = \$20,000 when it amends, and the after-tax effect is \$60,000. The prior period adjustment increases January 1, Year 3, retained earnings to \$700,000 + \$60,000 = \$760,000:
+
+```journal
+Jan 1, Year 3
+Dr. Land[a] 80,000
+    Cr. Income taxes payable[l] 20,000
+    Cr. Retained earnings[e] 60,000
+```
+
+Year 3 net income and dividends then carry the restated balance forward, to \$760,000 + \$150,000 - \$40,000 = \$870,000 at December 31, Year 3.
+
+</MultipleChoice>
+
 ### Counterbalancing Errors {/* #counterbalancing-errors */}
 
 Some errors correct themselves over two periods. Suppose Polar Co. understates its Year 1 ending inventory by \$10,000 (ignore income taxes). Year 1 cost of goods sold is overstated, so Year 1 net income is understated. But Year 1's ending inventory is Year 2's beginning inventory, so Year 2 cost of goods sold is understated and Year 2 net income is overstated by the same \$10,000. These are **counterbalancing errors**:
@@ -209,6 +357,23 @@ The \$12,500 corrects the deferred tax liability that the missing book depreciat
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. did not accrue \$8,000 of interest owed on a note at December 31, Year 1. It paid the interest in January, Year 2, and charged the payment to Year 2 interest expense. In March, Year 3, after its Year 2 books were closed, Bear discovered the error. Bear presents comparative financial statements for Year 2 and Year 3, and its Year 3 interest expense to date is \$6,000. Ignore income taxes. What entry, if any, should Bear record in its books in Year 3 to correct the error?
+
+- Debit interest expense and credit interest payable for \$8,000
+  > This records the missed accrual now, as if the interest were still owed. Bear paid it in January, Year 2, and Year 3 interest expense has nothing to do with the error.
+- Debit retained earnings and credit interest expense for \$8,000
+  > This is the entry Bear would have made had it found the error during Year 2, before closing. The Year 2 expense accounts are closed, and the error has already reversed.
+- Debit retained earnings and credit interest payable for \$8,000
+  > This sets up a liability that no longer exists. The interest was paid in January, Year 2, so nothing is owed.
+- [o] Record no entry in the books
+  > The error counterbalanced when the Year 2 books were closed: Year 1 income was overstated and Year 2 income understated by the same \$8,000, so retained earnings is correct.
+
+The missed accrual understated Year 1 interest expense, overstating Year 1 income and retained earnings by \$8,000. Charging the January payment to Year 2 expense overstated Year 2 interest expense by the same amount, so once the Year 2 books were closed, retained earnings at December 31, Year 2, was correct, and no account in the books is wrong. Bear records no entry. Because Year 2 is presented for comparison, its statements are still restated: Year 2 interest expense is \$8,000 lower, and retained earnings at January 1, Year 2, is reduced by \$8,000.
+
+</MultipleChoice>
+
 ### Correcting Entries {/* #correcting-entries */}
 
 A **correcting entry** fixes a mistake whenever it is found. If the mistake is discovered in the same period, before the books are closed, the entry simply moves amounts to the right accounts. Polar Co. debited Equipment for a \$5,000 repair that should have been expensed and finds the error before year-end:
@@ -246,6 +411,65 @@ Work out each error's effect on Year 2 income. The overstated December 31, Year 
 
 </MultipleChoice>
 
+### Correcting an Asset Charged to Expense {/* #correcting-an-asset-charged-to-expense */}
+
+Charging the cost of a long-lived asset to expense is a common non-counterbalancing error. It overstates expense in the year of purchase and then works in the other direction: every later year misses the depreciation it should have recorded, so the error does not fully reverse until the asset's useful life is over. The correction restores the asset at its cost, records the accumulated depreciation that should exist at the start of the current year, and puts the difference, net of tax, into opening retained earnings. The current year then records its normal depreciation.
+
+When comparative statements are presented, each prior year presented is restated too. The year of purchase gets back the cost it expensed, less its own depreciation, and each later year is charged with the depreciation it missed.
+
+Bear Co. bought a \$60,000 machine on January 1, Year 1, with a five-year life and no salvage value, and charged it to repairs expense. It finds the error in Year 3, before closing its books. Ignoring income taxes, depreciation through Year 2 should have been \$24,000, so retained earnings at January 1, Year 3, is understated by \$60,000 - \$24,000 = \$36,000:
+
+```journal
+Jan 1, Year 3
+Dr. Machine[a] 60,000
+    Cr. Accumulated depreciation[ca] 24,000
+    Cr. Retained earnings[e] 36,000
+```
+
+Bear then records \$12,000 of depreciation for Year 3. If Bear also presented Year 2, it would restate Year 2 depreciation upward by \$12,000 and increase retained earnings at January 1, Year 2, by \$48,000 (\$60,000 - \$12,000).
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. bought equipment for \$90,000, with a six-year useful life and no salvage value. Kodiak charged the cost to repairs expense in its books, but its tax returns deducted depreciation of \$15,000 a year, the amount its books should have recorded. Kodiak discovered the error in Year 3, before closing its books. The tax rate is 25%, and Kodiak presents single-year financial statements. By what amount should Kodiak increase its retained earnings at January 1, Year 3, to correct the error?
+
+- [o] \$45,000
+  > The books are short the equipment's \$60,000 carrying amount (\$90,000 less two years of depreciation), and the after-tax effect is \$60,000 × 75%.
+- \$56,250
+  > This deducts only one year of depreciation (\$75,000 × 75%). By January 1, Year 3, the equipment has been in use for two years.
+- \$60,000
+  > This is the correction before tax. The books carry a deferred tax asset for the cost the tax return has not yet deducted, and the correction removes it, so retained earnings rises by the after-tax amount.
+- \$67,500
+  > This restores the full \$90,000 cost, net of tax, and ignores the \$30,000 of depreciation that should have been recorded in Years 1 and 2.
+
+At January 1, Year 3, the equipment should have a carrying amount of \$90,000 - \$30,000 = \$60,000, the same as its tax basis, so the books are short \$60,000 before tax. Having expensed the whole cost, the books treated the \$60,000 the tax return had yet to deduct as a future deduction and carry a \$15,000 deferred tax asset (\$60,000 × 25%), which the correction removes. Retained earnings increases by \$60,000 - \$15,000 = \$45,000:
+
+```journal
+Jan 1, Year 3
+Dr. Equipment[a] 90,000
+    Cr. Accumulated depreciation[ca] 30,000
+    Cr. Deferred tax asset[a] 15,000
+    Cr. Retained earnings[e] 45,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. bought a delivery truck for \$40,000, with a five-year useful life and no salvage value, and charged the cost to Year 1 expense. Polar discovered the error during Year 3 and presents comparative financial statements for Year 2 and Year 3. Polar's Year 2 net income as previously reported was \$300,000, and its Year 3 depreciation on its other assets is \$50,000. Ignore income taxes. What amount should Polar report as net income for Year 2 in its comparative statements?
+
+- \$284,000
+  > This charges Year 2 with two years of missed depreciation. Year 1's depreciation belongs to Year 1, whose effect reaches the comparative statements only through retained earnings at January 1, Year 2.
+- [o] \$292,000
+  > Year 2 is restated for the \$8,000 of depreciation (\$40,000 ÷ 5) it should have recorded on the truck.
+- \$300,000
+  > This leaves Year 2 as previously reported and puts the whole correction into opening retained earnings. When Year 2 is presented for comparison, its statements are restated.
+- \$332,000
+  > This adds the \$40,000 cost back to Year 2 income. Polar charged the truck to Year 1 expense, so that correction belongs to Year 1 and reaches the comparative statements through opening retained earnings.
+
+Restatement presents each period as if the truck had been capitalized from the start. Year 2 should have recorded \$40,000 ÷ 5 = \$8,000 of depreciation, so restated Year 2 net income is \$300,000 - \$8,000 = \$292,000. Year 1 is not presented, so its effect (\$40,000 of expense removed, less \$8,000 of depreciation) increases retained earnings at January 1, Year 2, by \$32,000. The depreciation on other assets does not change.
+
+</MultipleChoice>
+
 ---
 
 ## Disclosures {/* #disclosures */}
@@ -274,5 +498,121 @@ Panda Industries made each of the following changes in Year 2. For which of them
   > An error correction restates the prior periods and discloses the nature of the error. There is no new method to justify.
 
 Preferability is the test for a voluntary change in accounting principle, so the disclosure of why the new principle is preferable goes with every change in principle, including one effected through a change in estimate. A change in depreciation method is that hybrid: Panda applies it prospectively and discloses its effect on income, as for a change in estimate, and also discloses the nature of and reason for the change, including why the new method is preferable. Pure changes in estimate and error corrections have no new method to justify.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp. bought a machine for \$300,000, with an eight-year useful life and a \$12,000 salvage value, and depreciated it by the sum-of-the-years'-digits method. On January 1, Year 3, Kodiak switched to the straight-line method, which it judged preferable, and revised the machine's total useful life to six years. The salvage value estimate did not change. What amount should Kodiak report as depreciation expense for Year 3?
+
+- \$28,000
+  > This spreads the remaining depreciable amount over six years, which is the remaining life under the old eight-year estimate and also the revised total life. Two of the six revised years have passed, so four remain.
+- [o] \$42,000
+  > After two years of sum-of-the-years'-digits depreciation, book value is \$180,000. Less the \$12,000 salvage value, \$168,000 is spread over the four remaining years.
+- \$45,000
+  > This spreads the \$180,000 book value over the four remaining years but ignores the \$12,000 salvage value, which is never depreciated.
+- \$48,000
+  > This is straight-line depreciation over six years from the date of purchase, as if the change were applied retrospectively. Both changes are applied prospectively, to the remaining book value.
+
+The change in method is a change in estimate effected by a change in principle, and the new useful life is a change in estimate, so both are applied prospectively. The sum of the years' digits for eight years is 36, so depreciation was \$288,000 × 8/36 = \$64,000 in Year 1 and \$288,000 × 7/36 = \$56,000 in Year 2, leaving a book value of \$180,000. Year 3 depreciation is (\$180,000 - \$12,000) ÷ (6 - 2) = \$42,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 3, Grizzly Inc. changed from the weighted-average method to FIFO, which better reflects how its inventory flows, and it presents comparative financial statements for Year 2 and Year 3. FIFO inventory would have been \$40,000 higher than weighted-average inventory at December 31, Year 1, and \$55,000 higher at December 31, Year 2. Grizzly's Year 2 net income as previously reported was \$500,000, and its tax rate is 25%. Its profit-sharing plan pays employees 5% of reported pretax income, and the plan was not changed. What amount should Grizzly report as net income for Year 2 in its comparative statements?
+
+- [o] \$511,250
+  > Year 2 income rises by the after-tax growth in the inventory difference during Year 2: (\$55,000 - \$40,000) × 75% = \$11,250.
+- \$515,000
+  > This restates Year 2 for the \$15,000 before tax. A retrospective restatement includes the related tax effect.
+- \$530,000
+  > This adds the \$30,000 after-tax effect on the years before Year 2. That effect adjusts retained earnings at January 1, Year 2, not Year 2 income.
+- \$541,250
+  > This adds the after-tax difference at December 31, Year 2, which is the cumulative effect of every year through Year 2. Year 2's own effect is only the \$15,000 by which the difference grew during the year.
+
+A change in principle is applied retrospectively, so Year 2 is restated as if FIFO had always been used. Higher FIFO ending inventory lowers Year 2 cost of goods sold by \$55,000, and higher FIFO beginning inventory raises it by \$40,000, so Year 2 pretax income rises by \$15,000 and net income by \$11,250, to \$511,250. The profit-sharing payments are an indirect effect of the change: they are not restated, and any effect on them is recognized in Year 3, the period of change.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. made each of the following accounting changes in Year 2. Which of them should Bear apply prospectively, without adjusting any prior period?
+
+- Switching from FIFO to the weighted-average method for all of its inventory
+  > A change between inventory methods, other than a change to LIFO, is a change in accounting principle, applied retrospectively.
+- Presenting consolidated statements in place of individual statements
+  > This is a change in reporting entity. All periods presented are restated as if the new group had always been reported.
+- Correcting depreciation that it omitted from its Year 1 statements
+  > An error in previously issued statements is corrected by restatement, with a prior period adjustment to retained earnings.
+- [o] Adopting the equity method after its stake in an investee rose to 25%
+  > Gaining significant influence through more ownership is not a change in reporting entity. The equity method applies from the date the investment qualifies, with no restatement.
+
+Changes in principle, changes in reporting entity, and error corrections all reach back into prior periods. Adopting the equity method because ownership increased is none of these: the entity being reported on is the same, and nothing earlier was wrong. Bear applies the equity method prospectively, from the date its investment qualifies.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries kept its books on the cash basis through Year 2. In Year 3, needing financial statements prepared under GAAP for its bank, it adopted the accrual basis. At December 31, Year 2, Panda had \$60,000 of accounts receivable, \$25,000 of accrued wages, and \$5,000 of prepaid insurance, none of which its cash-basis books recorded, and \$45,000 of cash. Panda presents single-year financial statements. Ignore income taxes. By what amount should Panda increase its retained earnings at January 1, Year 3?
+
+- \$0
+  > This applies the accrual basis prospectively, as if it were a change in estimate. A change from a basis that is not GAAP to GAAP is an error correction, which adjusts opening retained earnings.
+- \$30,000
+  > This treats the prepaid insurance as a liability. Insurance paid for future coverage is an asset under the accrual basis, so it increases retained earnings.
+- \$35,000
+  > This leaves out the \$5,000 of prepaid insurance. Under the cash basis, the premium was expensed when paid, and the unexpired part is an asset under the accrual basis.
+- [o] \$40,000
+  > The receivables and prepaid insurance add \$65,000 of assets, and the accrued wages add \$25,000 of liabilities, so opening retained earnings rises by \$40,000.
+
+Moving from the cash basis to GAAP is an error correction, not a change in accounting principle, because the cash basis is not GAAP. Panda records the accruals and deferrals its books left out and adjusts retained earnings at January 1, Year 3: \$60,000 + \$5,000 - \$25,000 = \$40,000. Cash is the same under both bases, so it needs no adjustment.
+
+```journal
+Jan 1, Year 3
+Dr. Accounts receivable[a] 60,000
+Dr. Prepaid insurance[a] 5,000
+    Cr. Wages payable[l] 25,000
+    Cr. Retained earnings[e] 40,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 1, Year 1, Bear Co. paid \$24,000 for one year of warehouse rent, from December 1, Year 1, through November 30, Year 2, and charged the whole payment to Year 1 rent expense. Bear made no adjustment at year-end, and the error was never corrected. Ignore income taxes. What is the effect of the error on Bear's Year 2 net income and on its retained earnings at December 31, Year 2, respectively?
+
+- Understated; understated
+  > This describes Year 1, when expense was \$22,000 too high and retained earnings too low. The question asks about Year 2, when the error reverses.
+- Understated; no effect
+  > The direction for Year 2 is backward. Year 2 received the warehouse's use through November without bearing its rent, so its expense is too low and its income too high.
+- [o] Overstated; no effect
+  > Year 2 bears none of the \$22,000 of rent that belongs to it, so its income is overstated, and that exactly offsets the Year 1 understatement in retained earnings.
+- Overstated; overstated
+  > Year 2 income is overstated, but retained earnings is not. The \$22,000 understatement of Year 1 income and the \$22,000 overstatement of Year 2 income cancel by the end of Year 2.
+
+Only \$2,000 of the rent, for December, belongs to Year 1, so Year 1 expense was overstated by \$22,000, understating Year 1 net income and retained earnings. The other \$22,000 belongs to Year 2, which recorded none of it, so Year 2 net income is overstated by \$22,000. The two effects counterbalance, and retained earnings at December 31, Year 2, is correct.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Year 2, Grizzly Inc. revised the estimated useful lives of its production machinery, a change that will affect depreciation for several years. Which of the following must Grizzly disclose about the change in its Year 2 financial statements?
+
+- [o] Its effect on Year 2 income from continuing operations, net income, and EPS
+  > A change in estimate that affects several future periods requires disclosure of its effect on income from continuing operations, net income, and per-share amounts for the current period.
+- Why the revised useful lives are preferable to the estimates they replace
+  > Preferability is the test for a change in accounting principle. A change in estimate reflects new information and needs no such justification.
+- Depreciation and net income restated for each prior year presented
+  > A change in estimate is applied prospectively, so no prior period is restated.
+- The cumulative effect of the revision on retained earnings at January 1, Year 2
+  > A prospective change leaves opening retained earnings alone. Only retrospective changes report a cumulative effect at the beginning of the earliest period presented.
+
+A change in estimate is applied in the current and future periods, with no restatement and no cumulative-effect adjustment. When it affects several future periods, as a change in useful lives does, the entity discloses its effect on income from continuing operations, net income, and per-share amounts for the current period. Preferability disclosures belong to changes in principle, including a change in depreciation method.
 
 </MultipleChoice>

@@ -152,6 +152,30 @@ The lease liability is the present value of the lease payments: the fixed paymen
 
 The lessee uses the rate **implicit in the lease** if it is readily determinable. Otherwise, it uses its **incremental borrowing rate**. A lessee that is not a public business entity may elect, by class of underlying asset, to use a risk-free rate instead.
 
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Partners, which is not a public business entity, leases equipment for five years, paying \$40,000 at the end of each year. The lessor's implicit rate of 6% is not known to Kodiak. Kodiak's incremental borrowing rate is 8%, the risk-free rate is 4%, and Kodiak has not elected to use a risk-free rate. Present value factors for five periods are:
+
+| Factor | 4% | 6% | 8% |
+|---|---:|---:|---:|
+| Present value of an ordinary annuity of \$1 | 4.451822 | 4.212364 | 3.992710 |
+| Present value of an annuity due of \$1 | 4.629895 | 4.465106 | 4.312127 |
+
+What amount should Kodiak record as its lease liability at January 1, Year 1?
+
+- [o] \$159,708
+  > The implicit rate is not readily determinable to Kodiak, and it has not elected the risk-free rate, so it discounts at its 8% incremental borrowing rate: \$40,000 × 3.992710.
+- \$168,495
+  > This uses the lessor's 6% implicit rate. A lessee uses the implicit rate only when it is readily determinable, and Kodiak does not know it.
+- \$172,485
+  > This uses the annuity due factor, as if each payment were made at the start of a year. The payments come at the end of each year, so the ordinary annuity factor applies.
+- \$178,073
+  > This uses the 4% risk-free rate. A lessee that is not a public business entity may use it only if it elects to, by class of asset, and Kodiak has not.
+
+The lessee discounts the lease payments at the rate implicit in the lease when that rate is readily determinable, and otherwise at its incremental borrowing rate. A lessee that is not a public business entity may elect a risk-free rate instead, but Kodiak has not. The liability is \$40,000 × 3.992710 = \$159,708 (\$159,708.40 before rounding).
+
+</MultipleChoice>
+
 ### The ROU Asset {/* #the-rou-asset */}
 
 The **ROU asset** starts at the amount of the lease liability, adjusted for three items: add lease payments made at or before commencement and **initial direct costs** (incremental costs of obtaining the lease, such as commissions), and subtract **lease incentives** received.
@@ -179,6 +203,29 @@ What amount should Grizzly record as its right-of-use asset at commencement?
   > This adds the commission but does not subtract the lease incentive received, which reduces the ROU asset.
 
 The lease liability is the present value of the payments not yet made: \$255,010 - \$50,000 = \$205,010. The ROU asset starts at that liability, adds the \$50,000 paid at commencement and the \$4,000 of initial direct costs, and subtracts the \$10,000 incentive: \$205,010 + \$50,000 + \$4,000 - \$10,000 = \$249,010. Classification does not matter here, because operating and finance leases are measured the same way at commencement.
+
+</MultipleChoice>
+
+#### What Counts as an Initial Direct Cost {/* #what-counts-as-an-initial-direct-cost */}
+
+Initial direct costs are only the **incremental** costs of a lease: costs that would not have been incurred if the lease had not been obtained. A commission paid to a broker for arranging the lease qualifies, and so does a payment to an existing tenant to give up its lease so the new lease can be signed. Costs the lessee would have incurred whether or not the lease was signed do not qualify, even when they relate to it: legal and tax advice, the cost of negotiating the terms, and the salaries and overhead of the lessee's own employees who worked on the deal. Those costs are expensed as incurred, and they never enter the ROU asset.
+
+Panda Industries pays a \$12,000 broker commission that is due only if the lease is signed, \$5,000 to its attorneys for negotiating and drafting the lease, and \$3,000 of salary for the hours its facilities manager spent on the deal. Only the \$12,000 commission is an initial direct cost, added to the ROU asset and spread over the lease term with it. The other \$8,000 is expensed as incurred.
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Partners leases office space for six years, with payments due at the end of each year, and records a lease liability of \$300,000. To obtain the lease, Kodiak paid a \$15,000 commission to a broker, due only if the lease was signed, and \$6,000 to its attorneys for negotiating the lease terms. Kodiak also allocates \$4,000 of the salaries of its real estate staff to the time they spent on the lease. Kodiak's incremental borrowing rate is 6%. What amount should Kodiak record as its right-of-use asset at commencement?
+
+- [o] \$315,000
+  > The \$300,000 lease liability plus the \$15,000 commission, the only cost Kodiak would not have incurred had the lease not been signed.
+- \$319,000
+  > This adds the allocated salaries. Kodiak would have paid its staff whether or not the lease was signed, so their time is not an incremental cost.
+- \$321,000
+  > This adds the legal fees for negotiating the terms. Costs of negotiating a lease are incurred whether or not it is signed, so they are expensed.
+- \$325,000
+  > This adds every cost related to the lease. Only incremental costs, such as the broker's commission, are initial direct costs.
+
+Initial direct costs are the incremental costs of obtaining a lease, costs that would not have been incurred had the lease not been obtained. The broker's commission, payable only if the lease was signed, qualifies; the legal fees for negotiating and the allocated staff salaries would have been incurred anyway. The right-of-use asset is \$300,000 + \$15,000 = \$315,000, and the other \$10,000 is expensed as incurred.
 
 </MultipleChoice>
 
@@ -246,6 +293,64 @@ An operating lease's single lease cost spreads the total fixed cost of the lease
 
 </MultipleChoice>
 
+### Uneven Payments and the ROU Asset {/* #uneven-payments-and-the-rou-asset */}
+
+In the Polar example the payments are level, so the ROU asset and the lease liability stay equal. When payments rise or fall over the term, the two drift apart, because the straight-line lease cost no longer matches the cash paid. The liability is still accounted for like a loan: interest increases it and payments reduce it. The ROU asset is amortized by whatever amount keeps total cost straight-line, the straight-line lease cost minus the interest on the liability for the period. As a result, the ROU asset equals the lease liability minus any **accrued rent** (straight-line cost recognized so far in excess of payments) or plus any **prepaid rent** (payments in excess of cost), adjusted for any unamortized initial direct costs and lease incentives.
+
+Grizzly Inc. leases equipment for three years under an operating lease, paying \$20,000, \$30,000, and \$40,000 at the end of Years 1, 2, and 3. At 5%, the lease liability and ROU asset start at \$80,812. Straight-line lease cost is \$90,000 ÷ 3 = \$30,000 a year.
+
+| Year 1 | Lease Liability | ROU Asset |
+|---|--:|--:|
+| Commencement | \$80,812 | \$80,812 |
+| Interest (5%) | 4,041 | |
+| Payment | (20,000) | |
+| Amortization (\$30,000 - \$4,041) | | (25,959) |
+| End of Year 1 | \$64,853 | \$54,853 |
+
+Grizzly has recognized \$30,000 of cost but paid only \$20,000, so it has \$10,000 of accrued rent, and the ROU asset is \$10,000 below the liability.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. leased a warehouse for four years and classified the lease as an operating lease. Payments, due each December 31, are \$40,000 for Year 1, \$30,000 for Year 2, \$20,000 for Year 3, and \$10,000 for Year 4. Bear's incremental borrowing rate is 6%, and the lease liability and right-of-use asset at commencement were \$89,149. Bear paid no initial direct costs and received no lease incentives. The warehouse has a remaining economic life of 30 years. What amount should Bear report as the right-of-use asset in its December 31, Year 1, balance sheet?
+
+- \$39,498
+  > This subtracts the \$15,000 difference from the liability, as if it were accrued rent. Bear has paid more than the straight-line cost, so the difference is prepaid rent, which is added.
+- \$54,498
+  > This is the lease liability. With uneven payments, the right-of-use asset and the liability differ by the prepaid or accrued rent.
+- \$64,149
+  > This amortizes the right-of-use asset by the full \$25,000 straight-line cost. In an operating lease, amortization is the straight-line cost less the interest on the liability.
+- [o] \$69,498
+  > Amortization is the \$25,000 straight-line cost less \$5,349 of interest, or \$19,651, so the asset is \$89,149 - \$19,651.
+
+Straight-line lease cost is \$100,000 ÷ 4 = \$25,000 a year. Interest on the liability is \$89,149 × 6% = \$5,349, so the liability ends Year 1 at \$89,149 + \$5,349 - \$40,000 = \$54,498. The right-of-use asset is amortized by \$25,000 - \$5,349 = \$19,651, to \$69,498. Bear has paid \$15,000 more than the cost it has recognized, and the asset equals the liability plus that \$15,000 of prepaid rent.
+
+</MultipleChoice>
+
+### Impairment of the ROU Asset {/* #impairment-of-the-rou-asset */}
+
+An ROU asset is a long-lived asset, so it is tested for impairment under the same rules as property and equipment. When events suggest its carrying amount may not be recoverable, such as a decision to close a leased store, the lessee compares the undiscounted cash flows of the asset group with its carrying amount and, if they fall short, writes the assets down to fair value. Impairment reduces the ROU asset only. The lease liability still equals the present value of the remaining payments and does not change.
+
+For an operating lease, impairment also ends the straight-line pattern. From then on, the single lease cost each period is the sum of two pieces: amortization of the remaining ROU asset, usually straight-line over the remaining term, and interest on the lease liability. Because the interest declines as the liability is paid down, the cost is front-loaded, like a finance lease's.
+
+At the end of Year 2 of a five-year operating lease, Polar Co. closes a store whose lease is tested as its own asset group. The ROU asset and the lease liability are each \$62,000, and the discount rate is 6%. The undiscounted cash flows fall short of the asset's carrying amount, and its fair value is \$24,000, so Polar recognizes a \$38,000 impairment loss. In Year 3, lease cost is \$8,000 of amortization (\$24,000 ÷ 3) plus \$3,720 of interest (\$62,000 × 6%), or \$11,720.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. leased a store for six years, paying \$50,000 at the end of each year, and classified the lease as an operating lease. Its incremental borrowing rate was 7%. At December 31, Year 3, after that year's payment, the lease liability and the right-of-use asset were each \$131,216. On that date Bear closed the store, the right-of-use asset failed the recoverability test, and Bear wrote it down to its fair value of \$75,000. Bear amortizes the remaining asset straight-line. What amount should Bear report as lease cost for Year 4?
+
+- \$25,000
+  > This is the amortization of the impaired asset alone (\$75,000 ÷ 3). After an impairment, lease cost also includes interest on the lease liability.
+- \$30,250
+  > This computes interest on the \$75,000 asset. Interest accrues on the lease liability, which the impairment does not reduce: \$131,216 × 7% = \$9,185.
+- [o] \$34,185
+  > Amortization of \$25,000 (\$75,000 over the 3 remaining years) plus \$9,185 of interest on the \$131,216 lease liability.
+- \$50,000
+  > This keeps the straight-line cost equal to the annual payment. After an impairment, an operating lease's cost is amortization of the remaining asset plus interest on the liability.
+
+The impairment reduces the right-of-use asset to \$75,000 but leaves the lease liability at \$131,216, the present value of the three remaining payments. From Year 4 on, lease cost has two parts: straight-line amortization of the remaining asset, \$75,000 ÷ 3 = \$25,000, and interest on the liability, \$131,216 × 7% = \$9,185. Year 4 lease cost is \$34,185.
+
+</MultipleChoice>
+
 ---
 
 ## Lessee Finance Lease Accounting {/* #lessee-finance-lease-accounting */}
@@ -291,6 +396,23 @@ Dr. Amortization expense[x]    19,503
 
 Total Year 1 expense is \$23,404 (\$3,901 + \$19,503), more than the \$22,000 cash payment. That is the front-loading effect.
 
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. leases a specialized machine that has no alternative use to the lessor, so the lease is a finance lease. Grizzly pays \$40,000 at the end of each of the five years of the lease. Title does not transfer, there is no purchase option, and the machine's useful life is 8 years. The rate implicit in the lease, 7%, is known to Grizzly, and the present value of an ordinary annuity of \$1 at 7% for five periods is 4.100197. What amount should Grizzly report as total expense on the lease for Year 1?
+
+- \$31,982
+  > This amortizes the right-of-use asset over the machine's 8-year useful life. Without a transfer of title or a reasonably certain purchase option, Grizzly will not keep the machine, so it amortizes over the 5-year lease term.
+- \$32,802
+  > This is the amortization of the right-of-use asset alone. A finance lease also produces interest expense on the lease liability.
+- \$40,000
+  > This is the straight-line expense of an operating lease, equal to the annual payment. A finance lease reports interest and amortization separately, and their total is higher in the early years.
+- [o] \$44,283
+  > Interest of \$11,481 (\$164,008 × 7%) plus amortization of \$32,802 (\$164,008 ÷ 5) on the right-of-use asset.
+
+The lease liability and the right-of-use asset start at \$40,000 × 4.100197 = \$164,008. Year 1 interest is \$164,008 × 7% = \$11,481. The right-of-use asset is amortized straight-line over the shorter of the lease term and the useful life, here the 5-year term: \$164,008 ÷ 5 = \$32,802. Total Year 1 expense is \$11,481 + \$32,802 = \$44,283, more than the \$40,000 payment, because a finance lease front-loads expense.
+
+</MultipleChoice>
+
 ### Amortization Schedule {/* #amortization-schedule */}
 
 | Year | Beg. Liability | Interest (5%) | Payment  | Principal | End Liability |
@@ -326,6 +448,31 @@ The reasonably certain purchase option makes this a finance lease and puts the \
 
 </MultipleChoice>
 
+### Current and Noncurrent Portions {/* #current-and-noncurrent-portions */}
+
+In a classified balance sheet, a lease liability is split like any other debt. The current portion is the amount by which the liability will be reduced in the next 12 months: the principal part of the next year's payments, not the whole payments, because the interest in them has not accrued yet. The rest is noncurrent. Operating lease liabilities are split the same way.
+
+Finance and operating leases are also kept apart. The lessee either presents, or discloses in the notes, finance lease ROU assets and operating lease ROU assets separately from each other and from other assets, and finance lease liabilities and operating lease liabilities separately from each other and from other liabilities. If they are included in other line items, the notes say which ones, but a finance lease balance and an operating lease balance are never presented in the same line item.
+
+In Grizzly's schedule above, the liability at the end of Year 1 is \$59,912. Year 2's payment reduces it by \$19,004, so Grizzly reports \$19,004 as a current liability and \$40,908 as noncurrent. The \$2,996 of Year 2 interest is not yet a liability at the end of Year 1.
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. leased equipment for five years under a finance lease, paying \$30,000 at the end of each year. The rate implicit in the lease, 6%, is known to Polar, and the lease liability at commencement was \$126,371. The equipment's useful life is seven years. What amount should Polar report as the current portion of the lease liability in its December 31, Year 1, balance sheet?
+
+- \$22,418
+  > This is the principal repaid in Year 1 (\$30,000 less \$7,582 of interest). The current portion is the principal that will be repaid in the next 12 months, during Year 2.
+- [o] \$23,763
+  > Year 2's \$30,000 payment includes \$6,237 of interest on the \$103,953 liability, so it reduces the liability by \$23,763.
+- \$30,000
+  > This is the whole Year 2 payment. Its \$6,237 of interest accrues during Year 2 and is not part of the liability at December 31, Year 1.
+- \$80,190
+  > This is the noncurrent portion, the part of the liability that will remain after Year 2's payment.
+
+Year 1 interest is \$126,371 × 6% = \$7,582, so the liability at December 31, Year 1, is \$126,371 + \$7,582 - \$30,000 = \$103,953. Year 2 interest will be \$103,953 × 6% = \$6,237, so Year 2's payment reduces the liability by \$30,000 - \$6,237 = \$23,763, the current portion. The remaining \$80,190 is noncurrent.
+
+</MultipleChoice>
+
 ---
 
 ## Comparison: Operating vs. Finance Lease {/* #comparison-operating-vs-finance-lease */}
@@ -336,6 +483,23 @@ The reasonably certain purchase option makes this a finance lease and puts the \
 | Income statement        | Single straight-line lease expense | Amortization + Interest (front-loaded)        |
 | Cash flow statement     | Operating section                  | Principal in financing; interest in operating |
 | Total expense over life | Equals total lease payments        | Equals total lease payments                   |
+
+<MultipleChoice>
+
+Polar Co. signs a five-year lease of equipment that calls for equal payments at the end of each year. Compared with classifying the lease as a finance lease, what effect would classifying it as an operating lease have on Polar's total lease expense for Year 1 and on its Year 1 cash outflows from operating activities, respectively?
+
+- Higher; higher
+  > This gets the expense backward. A finance lease front-loads expense, because interest is highest when the liability is largest, so the operating lease's straight-line expense is lower in Year 1.
+- Lower; no effect
+  > The expense is right, but the classification also changes the cash flow statement. An operating lease puts the whole payment in operating activities; a finance lease puts only the interest there.
+- [o] Lower; higher
+  > The operating lease's straight-line expense is below the finance lease's interest plus amortization in Year 1, and the whole payment, not just the interest, is an operating outflow.
+- No effect; higher
+  > Total expense over the life of the lease is the same either way, but not each year's. In Year 1, the finance lease's interest and amortization exceed the operating lease's straight-line expense.
+
+Both classifications put the same right-of-use asset and lease liability on the balance sheet. An operating lease reports a single straight-line expense, here equal to the annual payment, and classifies the whole payment as an operating cash outflow. A finance lease reports interest plus amortization, which is higher than the payment in the early years, and classifies only the interest as operating, with the principal in financing activities. Compared with a finance lease, the operating lease gives lower Year 1 expense and higher Year 1 operating cash outflows.
+
+</MultipleChoice>
 
 ---
 
@@ -373,8 +537,211 @@ A short-term lease has a lease term of 12 months or less at commencement, counti
 
 Improvements a lessee makes to leased property, such as interior build-outs, are normally amortized over the **shorter** of their useful life and the remaining lease term. ASU 2023-01 created an exception for leases between entities under **common control** (for example, two companies owned by the same parent). In those leases, the lessee amortizes the improvements over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. If the lessee later stops controlling the asset, the remaining improvements are accounted for as a transfer between entities under common control, through equity. The same ASU lets private companies (and not-for-profit entities that are not conduit bond obligors) use the written terms of a common control arrangement to decide whether a lease exists and how to classify it.
 
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. leased a store from an unrelated landlord for eight years, with an option to renew for five more years that Bear is not reasonably certain to exercise. On January 1, Year 3, Bear spent \$180,000 on improvements to the store, which have a useful life of 15 years and no residual value. Bear uses the straight-line method. What amount should Bear report as the carrying amount of the leasehold improvements at December 31, Year 3?
+
+- [o] \$150,000
+  > The improvements are amortized over the 6 years left in the lease term, shorter than their 15-year life: \$180,000 - \$30,000.
+- \$157,500
+  > This amortizes over the lease's full 8-year term. On January 1, Year 3, only 6 years of the term remain.
+- \$163,636
+  > This adds the 5-year renewal period to the remaining term (11 years). The renewal is not reasonably certain, so it is not part of the lease term.
+- \$168,000
+  > This amortizes over the 15-year useful life. That applies to a lease between entities under common control; this landlord is unrelated, so the shorter of the useful life and the remaining lease term applies.
+
+Leasehold improvements are amortized over the shorter of their useful life and the remaining lease term. The lease term is the 8-year noncancelable period, because the renewal is not reasonably certain, and 6 years of it remain when Bear makes the improvements. Annual amortization is \$180,000 ÷ 6 = \$30,000, so the carrying amount at December 31, Year 3, is \$150,000.
+
+</MultipleChoice>
+
+### Tenant Improvement Allowances {/* #tenant-improvement-allowances */}
+
+Landlords often pay part of the cost of a tenant's build-out through a **tenant improvement allowance**. How the lessee accounts for it depends on who owns the improvements. When the improvements belong to the lessee, it records them as leasehold improvements at their full cost and amortizes them as described above. The allowance does not reduce their cost. It is a **lease incentive**, a payment from the lessor that reduces the cost of the lease. An allowance received at or before commencement is subtracted from the ROU asset; one the lessor will pay later reduces the lease payments used to measure the lease liability and, through it, the ROU asset. Either way, the allowance lowers lease cost over the lease term rather than the cost of the improvements. When the improvements belong to the lessor instead, the analysis is different.
+
+Bear Co. signs a 10-year operating lease of office space, with a lease liability of \$400,000. At commencement the landlord pays Bear \$50,000 toward improvements Bear will make and own, and Bear spends \$150,000 on improvements with a 15-year useful life. Bear records leasehold improvements of \$150,000, amortized over the 10-year lease term at \$15,000 a year, and an ROU asset of \$400,000 - \$50,000 = \$350,000.
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. signed an eight-year operating lease of a store and recorded a lease liability of \$600,000; it made no payments at or before commencement. At commencement, the landlord paid Grizzly an \$80,000 allowance toward improvements that Grizzly then made and owns, at a cost of \$240,000. The improvements have a 12-year useful life. What amounts should Grizzly record initially as the right-of-use asset and the leasehold improvements, respectively?
+
+- [o] \$520,000; \$240,000
+  > The allowance is a lease incentive received at commencement, so it reduces the right-of-use asset, and the improvements Grizzly owns are recorded at their full cost.
+- \$600,000; \$160,000
+  > This nets the allowance against the improvements. The allowance is a lease incentive that reduces the right-of-use asset; the improvements are recorded at what they cost.
+- \$600,000; \$240,000
+  > This records the allowance as a separate deferred credit, as under the old lease standard. A lease incentive received at commencement now reduces the right-of-use asset.
+- \$680,000; \$240,000
+  > This adds the allowance to the right-of-use asset, as if it were a payment by Grizzly. A lease incentive received from the lessor is subtracted.
+
+Grizzly owns the improvements, so it records them at their \$240,000 cost and amortizes them over the shorter of their 12-year life and the 8-year lease term, \$30,000 a year. The landlord's allowance is a lease incentive received at commencement, so the right-of-use asset is \$600,000 - \$80,000 = \$520,000. The incentive lowers lease cost over the lease term.
+
+</MultipleChoice>
+
 ---
 
 ## Disclosures {/* #disclosures */}
 
 Lessees disclose information about the nature of their leasing activities; finance and operating lease costs; a maturity analysis of lease liabilities (each of the next five years, then a total for the remaining years); the weighted-average remaining lease term and discount rate; and ROU assets obtained in exchange for new lease liabilities.
+
+### The Maturity Analysis {/* #the-maturity-analysis */}
+
+The maturity analysis shows when the lessee's lease payments come due. It lists the **undiscounted** payments for each of the next five years and a total for the years after that, with finance leases and operating leases shown separately. Because the liability on the balance sheet is a present value, the lessee then reconciles the undiscounted total to the lease liability it reports, by subtracting the interest included in the remaining payments, often labeled imputed interest.
+
+For Grizzly's finance lease above, the analysis at the end of Year 1 would read:
+
+| Finance lease payments due | Amount |
+|---|--:|
+| Year 2 | \$22,000 |
+| Year 3 | 22,000 |
+| Year 4 | 22,000 |
+| Total undiscounted payments | 66,000 |
+| Less imputed interest | (6,088) |
+| Lease liability | \$59,912 |
+
+The \$6,088 is the interest the schedule will recognize in Years 2 through 4 (\$2,996 + \$2,045 + \$1,047).
+
+<MultipleChoice>
+
+Grizzly Inc. has both finance leases and operating leases. Which of the following must the maturity analysis of its lease liabilities in the notes to its financial statements show?
+
+- Present values of the payments due in each of the next five years
+  > The maturity analysis shows undiscounted payments. The present value appears only as the lease liability the payments are reconciled to.
+- Undiscounted payments by year, with finance and operating leases combined
+  > The payments are undiscounted, but finance lease and operating lease liabilities are analyzed separately.
+- Expected interest expense on the lease liabilities in each of the next five years
+  > The analysis shows the payments due, not future interest expense. The interest included in the payments appears only as one reconciling amount.
+- [o] Undiscounted payments by year, reconciled to the liabilities recognized
+  > The payments are shown undiscounted, for each of the next five years and in total after that, and reconciled to the lease liabilities on the balance sheet.
+
+A lessee's maturity analysis shows its undiscounted lease payments for each of the next five years and a total for the remaining years, separately for finance leases and operating leases. Because the lease liabilities are present values, it reconciles the undiscounted totals to the liabilities recognized, with the difference being the interest included in the payments.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. leased a machine with a fair value of \$110,000 and a remaining economic life of eight years. The lease runs five years, with payments of \$20,000 at the end of each year, and title stays with the lessor. Bear guarantees the lessor that the machine will be worth at least \$30,000 at the end of the lease, and it expects the machine to be worth \$28,000. There is no purchase option, and the machine is not specialized. Bear's incremental borrowing rate is 6%, and the rate implicit in the lease is not readily determinable. Present value factors at 6% for five periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of \$1 | 0.747258 |
+| Present value of an ordinary annuity of \$1 | 4.212364 |
+
+How should Bear classify the lease, and what amount should it record as the lease liability at January 1, Year 1, respectively?
+
+- Operating lease; \$84,247
+  > This leaves the guarantee out of both steps. The full \$30,000 guarantee counts in the 90% test, and the \$2,000 Bear expects to owe under it is a lease payment.
+- Finance lease; \$84,247
+  > The classification is right, but the \$2,000 shortfall Bear expects to pay under the guarantee is a lease payment, so its present value belongs in the liability.
+- Operating lease; \$85,742
+  > The liability is right, but this runs the 90% test with only the expected \$2,000 shortfall (\$85,742 is 78% of fair value). The test uses the full residual value guaranteed by the lessee.
+- [o] Finance lease; \$85,742
+  > The payments plus the full guarantee are worth \$106,665, 97% of fair value, so the lease is a finance lease; the liability includes only the \$2,000 Bear expects to owe.
+
+The guarantee is used two different ways. For the 90% test, Bear adds the present value of the full guaranteed amount: \$84,247 (\$20,000 × 4.212364) + \$22,418 (\$30,000 × 0.747258) = \$106,665, which is 97% of the \$110,000 fair value, so the lease is a finance lease (the five-year term is only 62.5% of the economic life). For measurement, Bear includes only the \$2,000 it expects to owe: \$84,247 + \$1,495 (\$2,000 × 0.747258) = \$85,742.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. leased a warehouse for six years, paying \$60,000 at the end of each year. Polar may terminate the lease at the end of Year 4 by paying a \$20,000 penalty, and it is reasonably certain not to do so. Polar's incremental borrowing rate is 7%, and the rate implicit in the lease is not readily determinable. Present value factors at 7% are:
+
+| Factor | 4 periods | 6 periods |
+|---|---:|---:|
+| Present value of \$1 | 0.762895 | 0.666342 |
+| Present value of an ordinary annuity of \$1 | 3.387211 | 4.766540 |
+
+What amount should Polar record as its lease liability at January 1, Year 1?
+
+- \$203,233
+  > This uses only the four years before Polar may terminate. Periods covered by a termination option the lessee is reasonably certain not to exercise are part of the lease term.
+- \$218,491
+  > This treats the lease as ending after Year 4 with the penalty paid (\$203,233 + \$20,000 × 0.762895). The penalty is a lease payment only if the lease term reflects Polar terminating, and Polar is reasonably certain not to.
+- [o] \$285,992
+  > Polar is reasonably certain not to terminate, so the lease term is six years: \$60,000 × 4.766540.
+- \$301,250
+  > This adds the discounted penalty to the six years of payments. Polar does not expect to terminate, so it does not expect to pay the penalty.
+
+The lease term includes periods covered by an option to terminate that the lessee is reasonably certain not to exercise, so Polar's lease term is the full six years. A termination penalty is a lease payment only when the lease term assumes the lessee terminates. The liability is the present value of six payments: \$60,000 × 4.766540 = \$285,992.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Partners leased office space for four years and classified the lease as an operating lease. Kodiak pays \$36,000 at the end of each year. At commencement, the lessor paid Kodiak an \$8,000 cash incentive to sign the lease. The present value of the lease payments at Kodiak's 5% incremental borrowing rate is \$127,654. What amount should Kodiak report as lease cost for Year 1?
+
+- \$28,000
+  > This subtracts the whole incentive from Year 1's payment. The incentive reduces the total cost of the lease, which is spread evenly over the four years.
+- [o] \$34,000
+  > The \$144,000 of payments less the \$8,000 incentive, spread evenly over four years: \$136,000 ÷ 4.
+- \$36,000
+  > This is the annual payment, which ignores the incentive. A lease incentive reduces the total cost that the straight-line lease cost spreads over the term.
+- \$38,000
+  > This adds the incentive to the cost of the lease, as for an initial direct cost. An incentive is received from the lessor, so it reduces the cost.
+
+The right-of-use asset starts at the \$127,654 liability less the \$8,000 incentive received, \$119,654. An operating lease's single lease cost spreads the total net cost of the lease evenly over its term: four payments of \$36,000, less the \$8,000 incentive, is \$136,000, or \$34,000 a year.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. leased a machine for five years under a finance lease. Grizzly pays \$40,000 each January 1, beginning at commencement. The rate implicit in the lease, 8%, is known to Grizzly, and the machine's useful life is six years. Present value factors at 8% for five periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of an ordinary annuity of \$1 | 3.992710 |
+| Present value of an annuity due of \$1 | 4.312127 |
+
+What is the carrying amount of Grizzly's lease liability, including interest accrued on it, at December 31, Year 1?
+
+- \$103,084
+  > This also deducts the \$40,000 payment due January 1, Year 2. That payment has not been made at December 31, Year 1.
+- \$132,485
+  > This is the liability right after the first payment, before Year 1's interest. Interest accrues on the liability during the year and increases it.
+- [o] \$143,084
+  > The present value of all five payments, \$172,485, less the \$40,000 paid at commencement leaves \$132,485, and Year 1 interest at 8% adds \$10,599.
+- \$186,284
+  > This accrues interest on \$172,485, the present value of all five payments. The \$40,000 paid at commencement reduces the liability at once, so interest accrues on \$132,485.
+
+Payments at the start of each year make an annuity due: \$40,000 × 4.312127 = \$172,485. The first payment is made at commencement, so the lease liability is \$172,485 - \$40,000 = \$132,485 (the right-of-use asset is the full \$172,485). Interest for Year 1 is \$132,485 × 8% = \$10,599, which increases the liability to \$143,084 until the January 1, Year 2, payment.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. leased equipment for four years under a finance lease, paying \$25,000 at the end of each year. The rate implicit in the lease, 5%, is known to Bear, and the lease liability and right-of-use asset at commencement were \$88,649. Bear amortizes the right-of-use asset straight-line over the lease term. What amount should Bear report as cash outflows for investing activities related to the lease in its Year 1 statement of cash flows?
+
+- [o] \$0
+  > Obtaining the asset in exchange for a lease liability involves no cash, and the payment is split between operating activities (interest) and financing activities (principal).
+- \$20,568
+  > This is the principal part of the payment. Repaying the lease liability is a financing outflow, not an investing outflow.
+- \$25,000
+  > This treats the whole payment as a purchase of equipment. A finance lease payment is split: \$4,432 of interest in operating activities and \$20,568 of principal in financing activities.
+- \$88,649
+  > This treats obtaining the right-of-use asset as a cash purchase. The asset was obtained in exchange for a lease liability, a noncash transaction that is disclosed, not reported as a cash flow.
+
+Bear's Year 1 payment of \$25,000 includes interest of \$88,649 × 5% = \$4,432, an operating outflow, and principal of \$20,568, a financing outflow. Recognizing the right-of-use asset and the lease liability involved no cash, so it appears only in the disclosure of right-of-use assets obtained in exchange for new lease liabilities. Nothing is reported in investing activities.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners has elected the short-term lease exception for office equipment. On October 1, Year 1, it leased a copier for 12 months, with no renewal or purchase option. Rent is \$3,000 a month, but the first three months are free: Kodiak pays nothing for October through December and \$3,000 on the first of each month from January 1 through September 1, Year 2. What amount should Kodiak report as lease expense for Year 1?
+
+- \$0
+  > This expenses rent only as it is paid. Short-term lease payments are recognized on a straight-line basis over the lease term, so Year 1 bears its share even though nothing was paid.
+- [o] \$6,750
+  > The \$27,000 of payments spread evenly over the 12-month term is \$2,250 a month, and three months fall in Year 1.
+- \$9,000
+  > This uses the stated \$3,000 monthly rent for three months. The free months mean the \$27,000 total is spread over all 12 months, \$2,250 a month.
+- \$20,250
+  > This is the expense for the nine months of Year 2. Only October through December fall in Year 1.
+
+Under the short-term lease exception, Kodiak records no right-of-use asset or lease liability, but it still recognizes the payments on a straight-line basis over the lease term. Nine payments of \$3,000 total \$27,000 over 12 months, \$2,250 a month. Year 1 includes three months: \$6,750, with a matching accrued liability because nothing has been paid yet.
+
+</MultipleChoice>

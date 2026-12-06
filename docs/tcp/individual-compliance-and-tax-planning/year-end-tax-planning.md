@@ -50,6 +50,23 @@ A move between years is worth the difference between the tax it adds in one year
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On December 5, 2026, Hayden, who files as single, meets with a CPA to project 2026 income. Hayden's salary is \$8,000 a month, paid on the last day of each month, and pay stubs through November show \$88,000 of wages; a \$12,000 bonus will be paid on December 20. Hayden's consulting business shows \$44,000 of profit through November 30, and Hayden expects to collect \$30,000 for December projects and to pay \$6,000 of December expenses. Hayden's mutual fund has announced an estimated capital gain distribution of \$4,000 for December. Hayden's 2025 total income was \$165,000. What total income should the 2026 projection show before adjustments and deductions?
+
+- \$160,000
+  > This annualizes the business profit, \$44,000 × 12 ÷ 11 = \$48,000. Business income that arrives unevenly needs its actual December pattern: \$44,000 + \$30,000 - \$6,000.
+- \$172,000
+  > This uses wages to date and leaves out the December paycheck. The projection adds the remaining paychecks to the year-to-date figure.
+- \$176,000
+  > This leaves out the fund's estimated distribution. A judgment item still belongs in the projection, flagged as an estimate.
+- [o] \$180,000
+  > Wages of \$96,000, the \$12,000 bonus, \$68,000 of business profit, and the \$4,000 fund distribution estimate total \$180,000.
+
+The projection builds each line from year-to-date data, known events, and judgment items. Wages are \$88,000 to date plus the December paycheck, \$96,000, and the scheduled bonus adds \$12,000. The business bills unevenly, so instead of annualizing, the projection adds the expected December receipts and expenses to the books: \$44,000 + \$30,000 - \$6,000 = \$68,000. The fund's \$4,000 estimate is a judgment item, included and flagged. The total is \$180,000. The 2025 figure is useful for the safe harbor but not for this projection.
+
+</MultipleChoice>
+
 ---
 
 ## The Marginal Rate That Matters {/* #the-marginal-rate-that-matters */}
@@ -116,6 +133,31 @@ In 2026, Dana, who files as single and takes the \$16,100 standard deduction, ow
   > This cuts the allowance by a full dollar for each dollar of bonus. The allowance falls by 50 cents per dollar, and only for MAGI above \$100,000.
 
 Before the bonus, Dana's MAGI is under \$100,000, so the full \$25,000 allowance applies: taxable income is \$95,000 - \$25,000 - \$16,100 = \$53,900, and \$5,000 of the loss is suspended. With the bonus, MAGI is \$105,000, the allowance is \$25,000 - \$2,500 = \$22,500, and taxable income is \$105,000 - \$22,500 - \$16,100 = \$66,400. Taxable income rises by \$12,500, all in the 22% bracket, so tax rises by \$2,750: an effective rate of 27.5% on the bonus. The extra \$2,500 of suspended loss is not lost, but it waits for passive income or a sale of the house.
+
+</MultipleChoice>
+
+### Social Security Benefits and the Marginal Rate {/* #social-security-benefits-and-the-marginal-rate */}
+
+For a retiree who collects Social Security, the bracket rate can understate the cost of other income by almost half. Benefits become taxable as **provisional income** (AGI before the benefits, plus tax-exempt interest, plus half of the benefits) rises past two base amounts that are fixed by statute and not indexed: \$32,000 and \$44,000 on a joint return, and \$25,000 and \$34,000 for a single filer. Between the two base amounts, each extra dollar of other income makes 50 cents of benefits taxable. Above the second, it makes 85 cents taxable, until 85% of the benefits is taxable; the full computation is in REG's [Retirement Income and Social Security](../../reg/taxation-of-individuals/gross-income.md#retirement-income-and-social-security). In that 85% zone, a dollar of IRA income adds \$1.85 of taxable income, so the 12% bracket costs 22.2% and the 22% bracket costs 40.7%.
+
+> **Example:** Jules, who is 63 and single, receives \$30,000 of Social Security benefits and \$30,000 of pension income. Provisional income is \$30,000 + \$15,000 = \$45,000, so \$13,850 of the benefits is taxable: 85% × (\$45,000 - \$34,000) = \$9,350, plus the smaller of half the benefits or \$4,500. A \$1,000 IRA distribution raises provisional income to \$46,000 and the taxable benefits to \$14,700, so taxable income rises by \$1,850. In the 12% bracket, the distribution costs \$222.
+
+Tax-exempt interest counts in provisional income, so moving savings into municipal bonds does not take a retiree out of the zone. Income that provisional income leaves out does, such as withdrawals from a Roth IRA, and a Roth conversion made in the years before benefits begin avoids the extra layer altogether. Once 85% of the benefits is taxable, the layer disappears and the next dollar costs only the bracket rate.
+
+<MultipleChoice>
+
+In 2026, Terry, who is 63 and files as single, receives \$24,000 of Social Security benefits, \$28,000 of taxable pension income, and \$2,000 of interest on municipal bonds. Terry takes the standard deduction and is in the 12% bracket, which Terry would not leave. For a single filer, the base amounts for taxing benefits are \$25,000 and \$34,000. Terry is considering a \$5,000 traditional IRA distribution in December. How much federal income tax would the distribution add for 2026?
+
+- \$510
+  > This counts only the \$4,250 of benefits the distribution makes taxable. The \$5,000 distribution is itself taxable income too.
+- \$600
+  > This prices the distribution at the 12% bracket rate alone. It also raises provisional income, which makes 85 cents of benefits taxable for each dollar distributed.
+- \$900
+  > This makes 50 cents of benefits taxable per dollar, the rate between the base amounts. Terry's provisional income is already above \$34,000, so each dollar makes 85 cents taxable.
+- [o] \$1,110
+  > Taxable income rises by the \$5,000 distribution plus \$4,250 of newly taxable benefits, \$9,250, all at 12%.
+
+Before the distribution, provisional income is \$28,000 + \$2,000 + \$12,000 = \$42,000, and the taxable benefits are 85% × (\$42,000 - \$34,000) + \$4,500 = \$11,300. With it, provisional income is \$47,000 and the taxable benefits are 85% × \$13,000 + \$4,500 = \$15,550, still less than 85% of the benefits (\$20,400). Taxable income rises by \$5,000 + \$4,250 = \$9,250, and tax by 12% × \$9,250 = \$1,110, an effective rate of 22.2%. The municipal bond interest is not taxable, but it counts in provisional income.
 
 </MultipleChoice>
 
@@ -218,6 +260,90 @@ Kim's rate rises sharply in 2027, so the gift is worth more then, but less than 
 
 </MultipleChoice>
 
+### Prepaid Interest and Points {/* #prepaid-interest-and-points */}
+
+Mortgage interest looks like an easy deduction to accelerate, but only a little of it can be moved. A cash-method taxpayer who pays interest in advance deducts it over the periods it covers (§461(g)), so paying next year's interest in December earns no deduction this year. Mortgage interest is paid in arrears, though: the payment due January 1 covers the interest for December. Paying the January installment by December 31 therefore moves one month of interest into this year, once. Any payment that covers January or later interest is prepaid and stays in next year.
+
+Points are prepaid interest too, deducted over the life of the loan, with one exception. Points on a loan to buy, build, or improve the taxpayer's principal residence, secured by that home, are deductible in full in the year paid, if paying points is an established practice in the area and the amount is no more than is generally charged there. Points on a refinance or on a loan for a second home are spread over the loan's term (except the part of a refinance used to improve the main home). Points on a home equity loan used for anything other than buying, building, or improving the home are not deductible at all, because its interest is not qualified residence interest. All of this matters only to a client who itemizes.
+
+> **Example:** Corey's monthly mortgage payment of \$2,500 is due on the first of the month. On December 20, 2026, Corey pays the January 1, 2027, installment, which includes \$1,800 of interest for December 2026 and \$700 of principal. Corey deducts the \$1,800 in 2026. If Corey also paid the February 1 installment early, its \$1,795 of interest for January 2027 would still be deductible only in 2027.
+
+<MultipleChoice>
+
+Bailey, who itemizes, made each monthly mortgage payment on its due date, the first of the month, from January 1 through December 1, 2026. Those 12 payments included \$21,600 of interest, of which \$1,850 was interest for December 2025. On December 28, 2026, Bailey also paid the installments due January 1 and February 1, 2027. The January installment includes \$1,820 of interest for December 2026, and the February installment includes \$1,815 of interest for January 2027; each also includes \$900 of principal. The loan was used to buy Bailey's home and is well under the debt limit. What amount of mortgage interest may Bailey deduct for 2026?
+
+- \$21,570
+  > This counts interest for the periods in 2026, as an accrual-method taxpayer would. Under the cash method, the December 2025 interest paid in January 2026 is deductible in 2026, the year it was paid.
+- \$21,600
+  > This counts only the payments made on their due dates. The January installment, paid on December 28, includes \$1,820 of interest for December 2026, which is not prepaid.
+- [o] \$23,420
+  > Bailey deducts the \$21,600 paid during the year plus the \$1,820 of December 2026 interest paid on December 28. The January 2027 interest is prepaid.
+- \$25,235
+  > This also deducts the \$1,815 of interest for January 2027. Interest paid in advance for a period after the year ends is deductible in the year it covers.
+
+A cash-method taxpayer deducts interest when it is paid, except that prepaid interest is deducted in the period it covers. All 12 payments made in 2026 count, including the \$1,850 of interest for December 2025, because it was paid in 2026 and covered a past period. The January 1, 2027, installment covers interest for December 2026, a period within the year, so its \$1,820 is deductible in 2026. The February 1 installment's \$1,815 covers January 2027 and is deductible in 2027. The 2026 deduction is \$21,600 + \$1,820 = \$23,420; the principal is never deductible.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Wren, who itemizes, pays points on four loans, each secured by the home it relates to. In each case the points are computed as a percentage of the loan, paying points is an established business practice in the area, and the amount is no more than is generally charged there. Which of the following points may Wren deduct in full for 2026?
+
+- Points on a home equity loan used to buy a car
+  > Interest on home equity debt is deductible only when the loan is used to buy, build, or substantially improve the home. Points on a loan used to buy a car are not deductible at all.
+- Points on a loan to buy a vacation cabin
+  > The deduction in full in the year paid applies only to a loan for the principal residence. Points on a loan for a second home are deducted over the life of the loan.
+- Points on a loan to refinance the home Wren lives in
+  > Points on a refinance are prepaid interest deducted over the life of the loan, except the part of the proceeds used to improve the home.
+- [o] Points on a loan to buy the home Wren lives in
+  > Points on a loan to buy the principal residence, secured by it, are deductible in full in the year paid when paying them is customary and the amount is normal for the area.
+
+Points are prepaid interest, so the general rule spreads them over the life of the loan. Section 461(g)(2) makes an exception for points on a loan to buy or improve the taxpayer's principal residence, secured by that home, when paying points is an established practice and the amount is no more than is generally charged in the area: those are deductible in full when paid. Points on a refinance or on a second-home loan are deducted over the loan's term, and points on a home equity loan used to buy a car are not deductible, because the interest on that loan is not qualified residence interest.
+
+</MultipleChoice>
+
+### Deferring a Gain with an Installment Sale {/* #deferring-a-gain-with-an-installment-sale */}
+
+A client who sells property in December does not always report the whole gain this year. When at least one payment arrives after the year of sale, the installment method under §453 applies automatically, unless the seller elects out, and spreads the gain over the years the cash comes in. Each payment of principal is part gain, at the **gross profit percentage**: the gross profit (selling price less adjusted basis) divided by the contract price. A December closing with most of the price due in January moves most of the gain into next year, which helps when next year's rate is lower or when this year's MAGI is near a phase-out or the NIIT threshold. The mechanics are in [Installment Sales (IRC §453)](../property-transactions/gains-and-losses-on-asset-disposition.md#installment-sales-irc-453).
+
+The method has limits. It does not apply to a sale at a loss, to inventory, or to stock or securities traded on an established market, even when a private buyer pays over time; for those, the whole gain is reported in the year of sale. Depreciation recapture is also taxed in the year of sale, whenever the cash arrives (see [Depreciation Recapture Is Never Deferred](../property-transactions/gains-and-losses-on-asset-disposition.md#depreciation-recapture-is-never-deferred)). And the seller takes on the buyer's credit risk, so the tax saved should be weighed against the chance of not being paid.
+
+> **Example:** Frankie owns land held as an investment with a basis of \$100,000 and sells it on December 15, 2026, for \$500,000: \$50,000 at closing and \$450,000 on January 15, 2027. The gross profit percentage is \$400,000 ÷ \$500,000 = 80%, so Frankie reports \$40,000 of gain in 2026 and \$360,000 in 2027.
+
+<MultipleChoice>
+
+On December 10, 2026, Charlie, who is not a dealer, sells land that Charlie has held as an investment for six years. Charlie's basis in the land is \$240,000, and the price is \$600,000. The buyer pays \$120,000 at closing and the remaining \$480,000 on January 20, 2027. Charlie expects to be in a lower bracket in 2027 and does not elect out of the installment method. How much gain should Charlie report for 2026?
+
+- \$48,000
+  > This applies the ratio of basis to price, 40%, to the payment. The part of each payment that is gain is the gross profit percentage, 60%.
+- [o] \$72,000
+  > The gross profit percentage is \$360,000 ÷ \$600,000 = 60%, and 60% of the \$120,000 received in 2026 is \$72,000.
+- \$120,000
+  > This treats the whole payment received in 2026 as gain. Each payment is part recovery of basis and part gain, at the gross profit percentage.
+- \$360,000
+  > This reports the whole gain in the year of sale, as if Charlie had elected out of the installment method or the method did not apply.
+
+The installment method applies automatically when at least one payment is received after the year of sale. The gross profit is \$600,000 - \$240,000 = \$360,000, and with no liabilities assumed the contract price is the \$600,000 selling price, so the gross profit percentage is 60%. Charlie reports 60% × \$120,000 = \$72,000 of gain in 2026 and 60% × \$480,000 = \$288,000 in 2027, when Charlie expects a lower rate.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 18, 2026, Sloane sells 1,000 shares of Polar Inc., which trade on the New York Stock Exchange, to an unrelated friend in a private sale for \$100,000. Sloane bought the shares six years ago for \$40,000. The friend pays \$20,000 at closing and the remaining \$80,000 in March 2027, with adequate interest. How much gain must Sloane report for 2026?
+
+- \$12,000
+  > This applies the installment method, 60% of the \$20,000 received. The method is not available for stock traded on an established market, even in a private sale.
+- \$20,000
+  > This reports only the cash received in 2026. For publicly traded stock, all the payments are treated as received in the year of sale.
+- [o] \$60,000
+  > Because Polar Inc. shares trade on an established market, the whole \$60,000 gain is reported in 2026, the year of sale.
+- \$100,000
+  > This reports the whole price as gain. Sloane recovers the \$40,000 basis, so the gain is \$60,000.
+
+The installment method does not apply to sales of stock or securities traded on an established securities market. All payments are treated as received in the year of sale, even though the buyer is a private party and most of the cash arrives in 2027. Sloane reports the whole gain, \$100,000 - \$40,000 = \$60,000, as long-term capital gain in 2026. The interest on the deferred payment is income when received.
+
+</MultipleChoice>
+
 ---
 
 ## Deductions: Itemize or Take the Standard Deduction {/* #deductions-itemize-or-take-the-standard-deduction */}
@@ -273,6 +399,108 @@ Giving Lot A, long-term property, earns a deduction at its \$20,000 value (\$4,8
 
 </MultipleChoice>
 
+### Bunching Medical Expenses {/* #bunching-medical-expenses */}
+
+Medical expenses are deductible only by a client who itemizes, and only to the extent they exceed 7.5% of AGI. The floor works like the standard deduction: a client whose costs sit near it every year deducts little or nothing, while a client who gathers elective care into one year deducts everything above the floor in that year. So year-end planning starts with what has already been paid. A client who has passed the floor should schedule elective care, such as dental work, eyeglasses, or hearing aids, and pay outstanding bills before December 31, because every further dollar is deductible. A client far below the floor may do better to push those costs into January and a bigger year.
+
+Timing follows the cash method. A medical expense charged to a credit card is paid when charged, even if the card bill is paid in January, and a check counts when mailed. Paying in advance for care to be received next year generally does not count this year: the deduction is for care already received. Costs reimbursed by insurance or paid from an HSA or FSA are never deductible.
+
+> **Example:** Darcy and Ridley, who itemize every year, expect AGI of \$100,000 in both 2026 and 2027, so their floor is \$7,500 each year. They have paid \$5,000 of medical costs in 2026, expect \$4,000 in 2027, and need \$6,000 of dental work that can be done in December or January. Done in December, it brings 2026 costs to \$11,000, and \$3,500 is deductible; 2027's \$4,000 stays under the floor. Done in January, 2026 gives nothing and 2027 gives \$10,000 - \$7,500 = \$2,500. December wins by \$1,000 of deduction.
+
+<MultipleChoice>
+
+In 2026, Emerson, who files as single and itemizes, expects AGI of \$80,000. Through November, Emerson has paid \$4,000 of unreimbursed medical expenses. On December 12, Emerson buys \$5,000 of hearing aids with a credit card and pays the card bill in January 2027. On December 20, Emerson also pays a surgeon \$2,000 in advance for a procedure scheduled for February 2027. None of these costs is reimbursed. What amount may Emerson deduct for medical expenses for 2026?
+
+- \$0
+  > This treats the hearing aids as paid when the card bill is paid in January. A charge to a credit card is a payment when the charge is made.
+- [o] \$3,000
+  > Emerson paid \$4,000 + \$5,000 = \$9,000 for care received in 2026, and \$3,000 of it exceeds the \$6,000 floor.
+- \$5,000
+  > This counts the \$2,000 paid in advance for the February 2027 procedure. A payment for care to be received in a later year generally is not deductible when paid.
+- \$9,000
+  > This deducts all the qualifying expenses. Medical expenses are deductible only to the extent they exceed 7.5% of AGI.
+
+The floor is 7.5% × \$80,000 = \$6,000. The \$4,000 paid through November counts, and so do the hearing aids, because a credit card charge is a payment in the year charged. The \$2,000 paid for a procedure to be performed in 2027 is a payment for future care and does not count for 2026. Qualifying expenses of \$9,000 less the \$6,000 floor leave a \$3,000 deduction.
+
+</MultipleChoice>
+
+### When a Year-End Gift Is Made {/* #when-a-year-end-gift-is-made */}
+
+A charitable gift is deductible in the year it is made, and the regulations fix that moment by how the gift is given. A check counts when it is mailed or delivered, as long as it clears in due course, even if the charity deposits it in January. A gift charged to a credit card counts when charged, though the card bill is paid next year. A pledge, or a note the donor gives the charity, is not a gift until it is paid. Shares held by a broker are given when they reach the charity's account, not when the donor sends the instruction. The same rules apply to a gift to a donor-advised fund.
+
+Stock is the gift most likely to miss the year. Brokers and DAF sponsors post December deadlines, and a transfer started in the last days of the month may not arrive until January. A client planning a large gift of shares should start the transfer early in December and confirm that it has arrived.
+
+> **Example:** On December 29, 2026, Hollis tells a broker to transfer Bear Co. shares worth \$20,000 to a donor-advised fund, and the shares reach the fund's account on January 4, 2027. The gift and its deduction belong to 2027. A \$20,000 check mailed to the fund on December 31 would have counted in 2026.
+
+<MultipleChoice>
+
+In 2026, Ellery, who itemizes, makes these gifts to public charities:
+
+| Gift | Timing |
+|---|---|
+| \$3,000 check | Mailed December 31, 2026; deposited by the charity January 6, 2027 |
+| \$2,000 credit card charge | Charged December 30, 2026; card bill paid January 2027 |
+| Polar Inc. shares worth \$10,000, held five years | Reached the charity's brokerage account December 22, 2026 |
+| \$5,000 pledge | Made November 2026; paid February 2027 |
+| Grizzly Inc. shares worth \$6,000, held three years | Transfer requested December 30, 2026; reached the charity's account January 5, 2027 |
+
+Ignore the 0.5% floor and the percentage-of-AGI limits. What is Ellery's charitable deduction for 2026?
+
+- \$12,000
+  > This leaves out the check, treating it as given when the charity deposits it. A check that clears in due course counts when it is mailed.
+- \$13,000
+  > This leaves out the credit card gift, treating it as given when the card bill is paid. A gift charged to a credit card counts when the charge is made.
+- [o] \$15,000
+  > The check, the card charge, and the Polar Inc. shares were all given in 2026: \$3,000 + \$2,000 + \$10,000.
+- \$21,000
+  > This counts the Grizzly Inc. shares when Ellery asked for the transfer. Shares held by a broker are given when they reach the charity's account, in January 2027.
+
+A check counts when mailed and a card gift when charged, so the \$3,000 and the \$2,000 belong to 2026. The Polar Inc. shares reached the charity in December and are deductible at their \$10,000 value, since they were held more than a year. The Grizzly Inc. shares did not reach the charity until January, and the pledge is not a gift until it is paid in February, so both belong to 2027. The 2026 deduction is \$15,000.
+
+</MultipleChoice>
+
+### Qualified Charitable Distributions {/* #qualified-charitable-distributions */}
+
+For a client who is 70½ or older, the best way to give is often straight from a traditional IRA. A **qualified charitable distribution (QCD)** is a distribution that the IRA trustee pays directly to a public charity (§408(d)(8)). It is excluded from gross income rather than deducted, up to a limit per IRA owner that started at \$100,000 a year and has been indexed for inflation since 2024, and it counts toward the owner's required minimum distribution. No charitable deduction is allowed for the same dollars. An exclusion beats a deduction in several ways: it helps a client who takes the standard deduction, it escapes the 0.5% floor and the percentage-of-AGI limits, and it lowers AGI, which can protect the senior deduction, keep Social Security benefits from becoming taxable, and keep MAGI under the NIIT threshold.
+
+The rules are strict. The owner must be at least 70½ on the date of the distribution, and the money must go from the trustee to the charity; cash withdrawn and then given is a taxable distribution followed by an ordinary gift. Donor-advised funds, supporting organizations, and most private foundations cannot receive a QCD. And because the first dollars distributed in a year satisfy the RMD, a QCD meant to cover the RMD must be made before the RMD is taken in cash.
+
+> **Example:** Jody, who is 75 and single, takes the standard deduction and gives \$5,000 a year to a church. Jody's RMD for 2026 is \$20,000. Taken in cash, the whole RMD is taxable, and the \$5,000 gift earns only the \$1,000 non-itemizer deduction. If the trustee instead sends \$5,000 to the church and Jody takes the other \$15,000, AGI falls by \$5,000 and taxable income by \$4,000, and the RMD is still met.
+
+<MultipleChoice>
+
+Each of the following people owns a traditional IRA, and each amount is within the annual limit. Which of the following is a qualified charitable distribution?
+
+- A 69-year-old's transfer from the IRA trustee to a church
+  > A QCD can be made only on or after the date the owner reaches age 70½.
+- [o] A 71-year-old's transfer from the IRA trustee to a university
+  > The owner is over 70½, and the trustee pays the money directly to a public charity.
+- A 72-year-old's transfer from the IRA trustee to a donor-advised fund
+  > A donor-advised fund cannot receive a QCD, even though its sponsor is a public charity.
+- A 75-year-old's IRA withdrawal given to a food bank the next day
+  > The trustee must pay the charity directly. A withdrawal that the owner then gives away is a taxable distribution followed by an ordinary gift.
+
+A QCD is a distribution from a traditional IRA, made on or after the date the owner reaches 70½, that the trustee pays directly to a public charity other than a donor-advised fund or a supporting organization. A university is a public charity, and the 71-year-old's distribution meets every test. The 69-year-old is too young, the donor-advised fund is an excluded recipient, and the 75-year-old's withdrawal passed through the owner's hands.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Glenn, age 74, and Indy, age 72, file jointly and take the standard deduction, because their itemized deductions would be far smaller. Neither is eligible for Social Security; their other income is a state pension. They give \$12,000 a year in cash to their church, a public charity, and make no other gifts. Glenn's 2026 RMD of \$30,000 has not yet been taken, and with the whole RMD taken in cash their MAGI would be \$120,000. If Glenn instead has the IRA trustee pay \$12,000 to the church in December and takes the other \$18,000 in cash, by how much would their 2026 taxable income fall?
+
+- [o] \$10,000
+  > The QCD removes \$12,000 from AGI, but the couple loses the \$2,000 non-itemizer deduction they would have taken for the cash gift.
+- \$11,000
+  > This uses the \$1,000 non-itemizer limit for a single filer. On a joint return, the cash gift would have earned a \$2,000 deduction.
+- \$12,000
+  > This counts only the \$12,000 excluded from income. Giving cash would have earned a \$2,000 non-itemizer deduction, which the QCD gives up.
+- \$14,000
+  > This also takes the \$2,000 non-itemizer deduction for the QCD. No charitable deduction is allowed for an amount excluded as a QCD.
+
+With the whole RMD in cash, AGI includes the \$30,000, and the \$12,000 cash gift earns the \$2,000 non-itemizer deduction for a joint return. With the QCD, only \$18,000 is included, but there is no cash gift left to deduct. Taxable income falls by \$12,000 - \$2,000 = \$10,000. Their MAGI is below \$150,000 either way, so the senior deductions are not affected, and the QCD still satisfies Glenn's RMD.
+
+</MultipleChoice>
+
 ---
 
 ## Investments: Losses, Gains, and the NIIT {/* #investments-losses-gains-and-the-niit */}
@@ -300,6 +528,23 @@ Ordinary income fills the brackets first, and long-term gains and qualified divi
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In 2026, Emery and Sage, both age 50, file jointly and take the standard deduction. Their taxable income is \$70,000, including a \$20,000 long-term capital gain from a sale in May, and they have no other capital gains or losses. For 2026, the 12% bracket for joint filers ends at taxable income of \$100,800, and the 0% rate on long-term capital gains applies to taxable income up to \$98,900. They own a stock fund, held for three years, with a \$10,000 unrealized loss. How much 2026 federal income tax would they save by selling the fund in December?
+
+- [o] \$0
+  > The loss would offset part of the \$20,000 long-term gain, which already falls entirely in the 0% band, so it saves no tax.
+- \$360
+  > This lets \$3,000 of the loss offset ordinary income at 12%. A capital loss offsets capital gains first, and here the gains absorb all of it.
+- \$1,200
+  > This prices the loss at the 12% bracket rate. The loss offsets long-term gain, which is taxed at 0% at their income.
+- \$1,500
+  > This prices the loss at 15%, the usual long-term rate. Their gain falls within the 0% band, so the loss saves nothing.
+
+Their ordinary taxable income is \$50,000, and the \$20,000 long-term gain sits on top of it, between \$50,000 and \$70,000, well below the \$98,900 end of the 0% band. A \$10,000 long-term loss would net against that gain and reduce gain taxed at 0%, so it saves nothing. It would also reset the fund's basis lower if they bought it back. They would do better to keep the loss for a year when it offsets gain taxed at 15% or more, or to harvest gains instead: about \$28,900 more of long-term gain could be realized this year tax-free.
+
+</MultipleChoice>
+
 ### Which Loss to Harvest {/* #which-loss-to-harvest */}
 
 When a client holds more than one losing position, the holding period of each loss decides what it offsets, and so what it saves. Short-term losses net first against short-term gains, and long-term losses against long-term gains; only a net loss left in one group crosses over to the other (see [Netting Gains and Losses](../../reg/property-transactions/gains-and-losses.md#netting-gains-and-losses)). A short-term loss is therefore worth the ordinary rate as long as short-term gains remain to absorb it, while a long-term loss is worth only the capital gain rate as long as long-term gains remain.
@@ -320,6 +565,75 @@ In December 2026, Alex, who files as single, has realized a \$10,000 short-term 
   > The short-term loss first offsets the \$10,000 short-term gain (35.8%, \$3,580), then \$2,000 of the long-term gain (18.8%, \$376).
 
 Fund X's \$12,000 loss is short-term, so it nets first against the \$10,000 short-term gain, which would have been taxed at 32% plus 3.8% NIIT: a saving of \$3,580. The \$2,000 net short-term loss left over then offsets \$2,000 of the long-term gain, taxed at 15% plus 3.8%: another \$376. The total is \$3,956. Selling Fund Y instead would save only \$12,000 × 18.8% = \$2,256, because its long-term loss nets against the long-term gain first.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In December 2026, Peyton, who files as single, has realized a \$15,000 short-term capital gain and no long-term gains or losses. Peyton's ordinary income is taxed at 32% and long-term gains at 15%, and Peyton is not subject to the NIIT. Peyton's only losing position is Fund Y, bought three years ago, with a \$15,000 unrealized loss. How much federal income tax would Peyton save for 2026 by selling Fund Y and not buying it back?
+
+- \$0
+  > This assumes a long-term loss can offset only long-term gains. A net loss in one group crosses over to offset net gain in the other.
+- \$960
+  > This lets only \$3,000 of the loss cross over, at 32%. The \$3,000 limit applies to a net capital loss against ordinary income, not to netting between short-term and long-term.
+- \$2,250
+  > This prices the loss at the 15% long-term rate. With no long-term gains to absorb it, the loss offsets the short-term gain, which is taxed at 32%.
+- [o] \$4,800
+  > With no long-term gains, the \$15,000 net long-term loss offsets the \$15,000 short-term gain, which would have been taxed at 32%.
+
+Losses net within their own group first, and only a net loss crosses over. Peyton has no long-term gains, so Fund Y's \$15,000 long-term loss is a net long-term loss, and it offsets the \$15,000 net short-term gain in full. That gain would have been taxed at Peyton's 32% ordinary rate, so the saving is 32% × \$15,000 = \$4,800. A long-term loss is worth only the capital gain rate when long-term gains remain to absorb it; with none, it is worth the ordinary rate.
+
+</MultipleChoice>
+
+### Gifts of Appreciated Shares to Family {/* #gifts-of-appreciated-shares-to-family */}
+
+A client who pays 15% or 20% on long-term gains, plus the NIIT, can sometimes have a gain taxed at 0% instead by giving appreciated shares to an adult child or a parent in a lower bracket, who then sells them. A gift is not a sale, so the donor recognizes nothing. The recipient takes the donor's basis (carryover basis) and adds the donor's holding period, so shares the donor held more than a year produce a long-term gain even if the recipient sells them the next week. If the recipient's taxable income, including the gain, stays within the 0% band (\$49,450 for a single filer in 2026), the gain is tax-free.
+
+Three limits apply. A gift above the annual exclusion (\$19,000 per recipient in 2026, or \$38,000 for a married couple who split gifts) requires a gift tax return and uses part of the donor's lifetime exemption. The kiddie tax taxes a child's unearned income above \$2,700 at the parent's rate, and it reaches children under 18, and children who are 18 or full-time students under 24 if their earned income does not exceed half their support (see [Tax on a Child's Unearned Income (Kiddie Tax)](./individual-compliance-and-tax-planning.md#tax-on-a-childs-unearned-income-kiddie-tax)). And the gift must be real: the shares and the proceeds belong to the recipient.
+
+> **Example:** Quincy and Reagan pay 15% on long-term gains plus the 3.8% NIIT. They give Grizzly Inc. shares worth \$19,000, with a \$7,000 basis and held for years, to their 30-year-old daughter, who is single and has \$25,000 of taxable income. She sells the shares, and her \$12,000 long-term gain brings her taxable income to \$37,000, inside the 0% band. Had Quincy and Reagan sold the shares themselves, the gain would have cost them 18.8% × \$12,000 = \$2,256.
+
+<MultipleChoice>
+
+In November 2026, Perry and Tatum give their son, age 27, Polar Inc. shares worth \$18,000 that they bought four years earlier for \$6,000. Their son files as single, is not a student, and has \$30,000 of taxable income before any sale, all from wages. He sells the shares in December for \$18,000. Perry and Tatum pay 15% on long-term gains plus the 3.8% NIIT. For 2026, the 0% rate on long-term gains for a single filer applies to taxable income up to \$49,450. How much federal income tax does their son owe on the sale?
+
+- [o] \$0
+  > The son's \$12,000 gain is long-term because he adds his parents' holding period, and his taxable income of \$42,000 stays within the 0% band.
+- \$1,440
+  > This treats the gain as short-term, taxed at the son's 12% rate. A donee adds the donor's holding period, so the gain is long-term.
+- \$1,800
+  > This applies the usual 15% long-term rate. The son's taxable income, gain included, stays below \$49,450, so the gain is taxed at 0%.
+- \$2,256
+  > This is what the parents would have paid at 15% plus the NIIT. After the gift, the gain is taxed at the son's rates.
+
+The son takes his parents' \$6,000 basis and their four-year holding period, so his \$12,000 gain is long-term. His ordinary taxable income of \$30,000 fills the brackets first, and the gain stacks on top of it, ending at \$42,000, below the \$49,450 end of the 0% band. The gain is taxed at 0%, and his MAGI is far below the \$200,000 NIIT threshold. At 27 and not a student, he is not subject to the kiddie tax.
+
+</MultipleChoice>
+
+### Material Participation and the NIIT {/* #material-participation-and-the-niit */}
+
+Income from a trade or business in which the client does not materially participate is passive, and passive business income is net investment income for the NIIT. The same income from a business in which the client materially participates is not, unless the business trades financial instruments or commodities. For a client above the NIIT threshold who owns part of an S corporation or partnership, material participation can be worth 3.8% of the business income.
+
+Material participation is tested for the whole year, so hours worked in December count. The test most clients meet is more than 500 hours in the activity during the year; the others are in [Material Participation Tests](../passive-activity-and-at-risk-loss-limitations/passive-activity-and-at-risk-loss-limitations.md#material-participation-tests). A client who has worked 450 hours by late November can cross the line with a few weeks of real work in the business's operations, recorded in a log, calendar, or other records made at the time. Work done as an investor, such as reviewing financial statements without taking part in day-to-day management, does not count. The planning can run the other way, too: a client with passive losses from other activities may want a profitable activity to stay passive, so that its income absorbs those losses.
+
+An S corporation shareholder's share of the corporation's income is not self-employment income, so for a shareholder, material participation removes the NIIT without adding self-employment tax.
+
+> **Example:** Oakley owns 30% of Panda Industries, an S corporation, and expects a \$100,000 share of its income. Oakley files jointly, with MAGI of \$400,000 and \$20,000 of other investment income. If Oakley does not materially participate, net investment income is \$120,000 and the NIIT is 3.8% × \$120,000 = \$4,560. If Oakley does, the NIIT falls to 3.8% × \$20,000 = \$760.
+
+<MultipleChoice>
+
+Nico and Marley file jointly. Their 2026 MAGI is projected at \$320,000, including Nico's \$110,000 share of the income of Cub Entertainment, an S corporation in which Nico owns 25%, and \$30,000 of dividends. Through November, Nico has worked 460 hours in Cub Entertainment's operations; its employees work more hours than Nico, and Nico has never materially participated in it before or met any other material participation test. Nico can work 60 more hours in the business's operations in December. How much NIIT would the extra hours save for 2026?
+
+- \$0
+  > This assumes the NIIT depends only on MAGI over the threshold, which the hours do not change. The NIIT is based on the lesser of that excess or net investment income, and here net investment income is the smaller.
+- \$1,140
+  > This is the NIIT that remains on the \$30,000 of dividends after Nico materially participates, not the saving.
+- [o] \$1,520
+  > With 520 hours, Nico's share is nonpassive, so net investment income falls from \$140,000 to \$30,000 and the NIIT from \$2,660 to \$1,140.
+- \$4,180
+  > This takes 3.8% of the whole \$110,000. Before the extra hours, the NIIT is limited to 3.8% of the \$70,000 of MAGI over \$250,000.
+
+Without the extra hours, Nico does not materially participate, so the \$110,000 is passive and net investment income is \$140,000. The NIIT is 3.8% of the lesser of \$140,000 or the \$70,000 of MAGI over \$250,000, which is \$2,660. With 520 hours, Nico materially participates for the whole year, net investment income falls to \$30,000, and the NIIT is 3.8% × \$30,000 = \$1,140. The extra hours save \$1,520; MAGI is unchanged, and the S corporation income does not become self-employment income.
 
 </MultipleChoice>
 
@@ -377,6 +691,90 @@ For 2026, Parker, who files as single, earns a salary of \$195,000 and puts \$2,
   > This adds the 6.2% Social Security tax. Even after the reduction, Parker's wages of \$193,000 exceed the \$184,500 wage base, so Social Security tax is the same either way.
 
 The FSA salary reduction is excluded from Parker's income and FICA wages. Income tax falls by 24% × \$2,000 = \$480 and Medicare tax by 1.45% × \$2,000 = \$29, a total of \$509, or 25.45%. Social Security tax does not change, because it stops at the \$184,500 wage base, which Parker exceeds with or without the reduction. Below the wage base, the same election would save 31.65%, or \$633.
+
+</MultipleChoice>
+
+### Required Minimum Distributions {/* #required-minimum-distributions */}
+
+A traditional IRA owner must take required minimum distributions (RMDs) starting at the applicable age: 73 for people born from 1951 through 1959, and 75 for people born in 1960 or later (see [Traditional IRA](../personal-financial-planning/personal-financial-planning.md#traditional-ira)). Each year's RMD is the account balance at the end of the prior year divided by a life expectancy factor from the IRS tables, and it must be taken by December 31. The first RMD alone may wait until April 1 of the next year. Waiting has a cost, though: the second RMD is still due by December 31 of that year, so two distributions land in one year, where they can push the client into a higher bracket, trim the senior deduction, or make more Social Security benefits taxable. As with any income, the choice is made by projecting both years.
+
+Missing an RMD is expensive. The excise tax is 25% of the amount that should have been distributed but was not, reduced to 10% if the client takes the missed amount and files Form 5329 within the correction window, which generally ends with the second year after the year of the shortfall (earlier if the IRS assesses the tax or mails a deficiency notice first). The IRS may also waive the tax for a reasonable error that is being corrected, if the client asks. An RMD cannot be rolled over or converted to a Roth IRA, and the first dollars distributed in a year count toward it, so a client planning a December Roth conversion must take the RMD first.
+
+> **Example:** Lou was born in 1953, reached 73 in 2026, and has a \$20,000 RMD for 2026 and a \$21,000 RMD for 2027. Taking the first RMD by December 31, 2026, puts \$20,000 in 2026 and \$21,000 in 2027. Waiting until March 2027 puts all \$41,000 in 2027.
+
+<MultipleChoice>
+
+Rory, who files as single, was born in 1953 and has taken no IRA distributions. Rory's first RMD, for 2026, is \$20,000, and the 2027 RMD will be \$21,000. Rory's MAGI exceeds \$175,000 in both years without any IRA distribution, so the senior deduction is fully phased out, and Rory has no investment income. In each year, the first \$25,000 of additional ordinary income would be taxed at 24% and any more at 32%. Rory will take exactly the RMDs. How much federal income tax would Rory save over the two years by taking the 2026 RMD in December 2026 rather than in March 2027?
+
+- [o] \$1,280
+  > Waiting would put \$41,000 in 2027, so \$16,000 would be taxed at 32% instead of 24%: 8% × \$16,000.
+- \$1,600
+  > This prices the whole \$20,000 at the 8-point difference. Only the \$16,000 that would spill over the \$25,000 band in 2027 is taxed at 32%.
+- \$5,120
+  > This is the 32% tax on the \$16,000 that would spill over in 2027. Taking it in 2026 still costs 24%, so the saving is only the difference in rates.
+- \$6,400
+  > This prices the whole first RMD at 32%. Taken in 2026, it would still be taxed at 24%, and in 2027 only part of it would reach 32%.
+
+Taken in December, the RMDs add 24% × \$20,000 = \$4,800 in 2026 and 24% × \$21,000 = \$5,040 in 2027, a total of \$9,840. Delayed, both land in 2027: 24% × \$25,000 = \$6,000 plus 32% × \$16,000 = \$5,120, or \$11,120. Taking the first RMD in December saves \$11,120 - \$9,840 = \$1,280. The April 1 deadline for the first RMD is a choice, not a requirement, and here it costs money.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Leslie, age 76, had a 2026 RMD of \$30,000 from a traditional IRA but withdrew only \$18,000 by December 31, 2026. Leslie notices the error in March 2027, withdraws the missing \$12,000 at once, and files Form 5329 with the 2026 return. The IRS has sent no notice about the shortfall, and Leslie does not ask for a waiver. What excise tax does Leslie owe for the shortfall?
+
+- \$0
+  > The excise tax is reduced, not removed, when the shortfall is corrected in time. Only a waiver for reasonable error, which Leslie did not request, removes it.
+- [o] \$1,200
+  > The \$12,000 shortfall was corrected within the correction window, so the excise tax is 10% rather than 25%.
+- \$3,000
+  > This applies the full 25% rate. Because Leslie took the missed amount and reported the tax within the correction window, the rate falls to 10%.
+- \$7,500
+  > This applies 25% to the whole RMD. The tax applies only to the \$12,000 that was not distributed, and at 10% once corrected.
+
+The excise tax for a missed RMD is 25% of the shortfall, here \$30,000 - \$18,000 = \$12,000. Leslie took the missing amount and filed Form 5329 long before the correction window closes (at the end of 2028, or earlier if the IRS assessed the tax or mailed a deficiency notice), so the rate is 10%: \$1,200. The \$12,000 withdrawn in March 2027 is taxable income for 2027, the year it is received.
+
+</MultipleChoice>
+
+### Converting Nondeductible IRA Contributions {/* #converting-nondeductible-ira-contributions */}
+
+A client whose income is too high for a Roth IRA contribution, or for a deductible traditional IRA contribution, can still make a nondeductible traditional IRA contribution and convert it to a Roth IRA, a move often called a backdoor Roth. The contribution creates basis, which is not taxed again when converted. The conversion is taxed under the pro rata rule of §408(d)(2), though: all of the client's traditional, SEP, and SIMPLE IRAs are treated as one account, so every dollar converted carries the same share of basis. That share is the basis divided by the total of all those IRAs' balances at December 31 of the conversion year, plus the year's distributions and conversions. A client with a large pretax IRA balance pays tax on most of the conversion, and the unused basis carries forward on Form 8606.
+
+Because the test is measured at year end and counts only the client's own IRAs, it leaves out balances in a 401(k) or other employer plan, Roth IRAs, and a spouse's IRAs. A client whose employer's plan accepts roll-ins can therefore move pretax IRA money into the 401(k) by December 31. Only pretax dollars can go into the plan, so the basis stays behind, and the conversion becomes nontaxable.
+
+> **Example:** In March 2026, Brett contributes \$7,000 to a traditional IRA, deducts none of it, and converts it to a Roth IRA a week later. On December 31, 2026, Brett's rollover IRA, which holds only pretax money from a former employer's plan, is worth \$63,000. The basis share is \$7,000 ÷ (\$63,000 + \$7,000) = 10%, so \$700 of the conversion is nontaxable, \$6,300 is taxable, and \$6,300 of basis carries forward. Had Brett rolled the \$63,000 into a current employer's 401(k) by December 31, the whole conversion would have been nontaxable.
+
+<MultipleChoice>
+
+In February 2026, Cameron makes a \$7,000 nondeductible contribution to a traditional IRA and converts it to a Roth IRA the next week, before it earns anything. Cameron has no other basis in any IRA. On December 31, 2026, Cameron has a SEP-IRA worth \$63,000 and a 401(k) worth \$70,000, and Cameron's spouse has a traditional IRA worth \$50,000. How much of the conversion is taxable for 2026?
+
+- \$0
+  > This treats the converted IRA as a separate account. The SEP-IRA is aggregated with Cameron's traditional IRAs under the pro rata rule.
+- [o] \$6,300
+  > The basis share is \$7,000 ÷ (\$63,000 + \$7,000) = 10%, so 90% of the \$7,000 conversion is taxable.
+- \$6,650
+  > This adds the 401(k) to the pro rata calculation. Balances in employer plans are not part of it.
+- \$7,000
+  > This ignores the \$7,000 of basis. A nondeductible contribution is not taxed again when converted; only the pro rata rule limits how much of it each conversion recovers.
+
+The pro rata rule treats all of Cameron's traditional, SEP, and SIMPLE IRAs as one account. The \$7,000 of basis is divided by the December 31 balance of those IRAs (\$63,000, the SEP-IRA) plus the \$7,000 converted during the year, so 10% of the conversion, \$700, is nontaxable and \$6,300 is taxable. The 401(k) and the spouse's IRA are not counted, and the \$6,300 of unused basis carries forward.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Sterling, age 45, plans a \$7,000 nondeductible traditional IRA contribution for 2026 and a Roth conversion of it in December 2026, before it earns anything. Sterling's only other IRA is a rollover IRA worth \$93,000, all pretax money from a former employer's plan. Sterling's current employer's 401(k) plan accepts rollovers. Which of the following steps, completed by December 31, 2026, would make the conversion of the \$7,000 nontaxable?
+
+- Moving the rollover IRA to a different IRA trustee
+  > All of Sterling's traditional IRAs are treated as one account wherever they are held, so the \$93,000 still counts in the pro rata calculation.
+- Converting the rollover IRA to a Roth IRA as well
+  > Every converted dollar would carry the same 7% share of basis, so \$6,510 of the \$7,000 would still be taxable, along with most of the \$93,000.
+- Rolling the rollover IRA into a SEP-IRA
+  > A SEP-IRA is aggregated with traditional IRAs under the pro rata rule, so the \$93,000 would still count.
+- [o] Rolling the rollover IRA into the 401(k) plan
+  > Employer plan balances are left out of the pro rata calculation, and only pretax money can be rolled into the plan, so the \$7,000 of basis covers the whole conversion.
+
+The pro rata rule divides basis by the year-end balance of all of Sterling's traditional, SEP, and SIMPLE IRAs plus the year's distributions and conversions. With the rollover IRA in place, only \$7,000 ÷ \$100,000 = 7% of the conversion would be nontaxable. Rolling the \$93,000 of pretax money into the 401(k) by December 31 leaves no IRA balance at year end, and the rollover itself is treated as coming from pretax money, so the whole \$7,000 conversion is nontaxable.
 
 </MultipleChoice>
 
@@ -448,6 +846,40 @@ Drew's \$160,000 salary is reduced by \$24,500 of pretax 401(k) deferrals and \$
 
 The Bruins also own Grizzly Inc. shares worth \$24,000 (basis \$6,000, held nine years) and a bond fund worth \$60,000 (basis \$80,000, held three years). Their 2025 tax was \$38,000 on AGI of \$231,000. Drew's 2026 federal withholding will total \$20,000, and Kelly paid estimates of \$5,000 each in April, June, and September.
 
+<MultipleChoice>
+
+In 2026, Sasha earns a \$120,000 salary. Through payroll, Sasha defers \$20,000 into a traditional 401(k) and, through the employer's cafeteria plan, contributes \$4,000 to an HSA and \$2,000 to a health FSA. Sasha has no other compensation. What are Sasha's 2026 Medicare wages?
+
+- \$94,000
+  > This subtracts the 401(k) deferral too, which gives the wages subject to income tax. Pretax 401(k) deferrals are still subject to FICA.
+- \$100,000
+  > This subtracts only the 401(k) deferral, reversing the rule. The HSA and FSA contributions through the cafeteria plan escape FICA, and the 401(k) deferral does not.
+- [o] \$114,000
+  > The cafeteria plan contributions to the HSA and health FSA are excluded from FICA wages, but the 401(k) deferral is not, so Medicare wages are \$120,000 - \$4,000 - \$2,000.
+- \$120,000
+  > This excludes nothing. Salary reductions for an HSA or a health FSA through a cafeteria plan are not subject to FICA.
+
+A pretax 401(k) deferral reduces wages for income tax but not for Social Security and Medicare tax. HSA and health FSA contributions made by salary reduction through a cafeteria plan escape both. Sasha's Medicare wages are \$120,000 - \$4,000 - \$2,000 = \$114,000, and wages for income tax are \$114,000 - \$20,000 = \$94,000. This is how the Bruins' case reaches Drew's \$154,000 of Medicare wages from a \$160,000 salary.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Lane and Sutton file jointly. Lane's Medicare wages are \$210,000, and Sutton, a sole proprietor, has \$60,000 of net earnings from self-employment (after the 92.35% adjustment). They have no other wages or self-employment income. The Additional Medicare Tax is 0.9% of combined wages and self-employment income over \$250,000 on a joint return. What is their Additional Medicare Tax for 2026?
+
+- \$0
+  > This tests each spouse separately against the threshold. On a joint return, the spouses' wages and self-employment income are combined.
+- \$90
+  > This is the amount Lane's employer must withhold, 0.9% of wages over \$200,000. Withholding is not the liability, which depends on the couple's combined income.
+- [o] \$180
+  > Their combined \$270,000 exceeds the \$250,000 joint threshold by \$20,000, and 0.9% × \$20,000 is \$180.
+- \$630
+  > This uses the \$200,000 threshold for a single filer. On a joint return, the threshold is \$250,000.
+
+The joint threshold applies to the couple's combined Medicare wages and self-employment income. Lane's \$210,000 of wages is under \$250,000, so the threshold for Sutton's self-employment income falls to \$250,000 - \$210,000 = \$40,000, and the \$20,000 above it is taxed at 0.9%, or \$180. Lane's employer withholds \$90 on the wages over \$200,000, and the rest is paid with the return or through estimates.
+
+</MultipleChoice>
+
 ### The Baseline Projection {/* #the-baseline-projection */}
 
 | Line | 2026 | 2027 |
@@ -483,6 +915,23 @@ In 2027, Pat, age 66, and Chris, age 63, file jointly with AGI and MAGI of \$140
   > The standard deduction of \$34,900, the \$2,000 non-itemizer charitable deduction, and Pat's \$6,000 senior deduction total \$42,900.
 
 Itemized deductions would be \$15,000 + \$9,000 + (\$12,000 - 0.5% × \$140,000) = \$35,300. The standard deduction is \$33,200 + \$1,700 for Pat = \$34,900, and a couple who does not itemize also deducts up to \$2,000 of cash given to public charities, for \$36,900. Pat's \$6,000 senior deduction applies either way, so the comparison is \$35,300 against \$36,900, and the couple should not itemize. Total deductions are \$36,900 + \$6,000 = \$42,900. Chris, at 63, gets neither the additional standard deduction nor a senior deduction.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Remy, a sole proprietor whose bakery is not a specified service business, has net profit of \$70,000 and self-employment tax of \$9,890. Remy files jointly with Quinn, whose wages are \$50,000. Their taxable income is below the threshold at which the QBI wage and property limits begin, and 20% of their taxable income is more than 20% of their QBI. Remy makes no retirement contributions and pays no health insurance premiums. What is their 2026 QBI deduction?
+
+- \$12,022
+  > This subtracts all of the self-employment tax from the profit. Only the deductible half, \$4,945, reduces qualified business income.
+- [o] \$13,011
+  > QBI is the \$70,000 profit less the \$4,945 deductible part of self-employment tax, \$65,055, and the deduction is 20% of that.
+- \$14,000
+  > This takes 20% of the profit without subtracting the deductible part of self-employment tax, which reduces QBI.
+- \$23,011
+  > This counts Quinn's wages as qualified business income. Wages earned as an employee are never QBI.
+
+Below the threshold, the QBI deduction is 20% of qualified business income, limited by 20% of taxable income, which does not bind here. A sole proprietor's QBI is the business profit less deductions attributable to the business, including the deductible half of self-employment tax: \$70,000 - \$4,945 = \$65,055. The deduction is 20% × \$65,055 = \$13,011, the same method the Bruins' projection uses for Den Cabinetry.
 
 </MultipleChoice>
 
@@ -688,6 +1137,23 @@ Most year-end moves must be completed by December 31: 401(k) deferrals, sales to
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Marlowe, a calendar-year sole proprietor who files as single and has no employees, requests an automatic extension of the 2026 Form 1040 to October 15, 2027. Marlowe has not yet made a SEP-IRA contribution for 2026 and has room under the limit. What is the latest date Marlowe can make a SEP-IRA contribution that is deductible on the 2026 return?
+
+- December 31, 2026
+  > This treats the contribution like a 401(k) deferral, which must come out of pay by year end. An employer contribution to a SEP can be made after the year ends.
+- March 15, 2027
+  > This uses the due date of a partnership or S corporation return. Marlowe's business is reported on Form 1040, so that return's due date controls.
+- April 15, 2027
+  > This is the deadline for traditional IRA and HSA contributions, which an extension does not change. A SEP contribution can be made until the due date including extensions.
+- [o] October 15, 2027
+  > A SEP-IRA contribution for 2026 can be made until the due date of the 2026 return, including extensions, and Marlowe has extended to October 15, 2027.
+
+Deadlines differ by account. 401(k) deferrals must come out of pay by December 31, and traditional IRA and HSA contributions are due by April 15 whether or not the return is extended. A SEP-IRA contribution, made as the employer, can wait until the due date of the return including extensions. Because Marlowe filed for an extension, a contribution made by October 15, 2027, is still deductible for AGI on the 2026 return, which gives Marlowe time to size it once the year's profit is known.
+
+</MultipleChoice>
+
 ---
 
 ## Exam Tips and Common Traps {/* #exam-tips-and-common-traps */}
@@ -705,6 +1171,40 @@ Most year-end moves must be completed by December 31: 401(k) deferrals, sales to
 - **Estimated tax.** Use 110% of last year's tax if last year's AGI exceeded \$150,000; extra withholding cures earlier installments, a large fourth-quarter estimate does not.
 
 :::
+
+<MultipleChoice>
+
+In December 2026, Finley sells shares of Fund A at an \$8,000 long-term gain and buys the same shares back the next day to raise their basis. Finley also sells shares of Fund B at a \$5,000 long-term loss and, the same day, buys shares of Fund C, which tracks a different index and is not substantially identical to Fund B. Finley's spouse and IRA make no purchases, and Finley has no other capital transactions in 2026. What is Finley's net capital gain or loss for 2026 from these trades?
+
+- [o] A \$3,000 net gain
+  > The \$8,000 gain is recognized despite the repurchase, and the \$5,000 loss is allowed because Fund C is not substantially identical to Fund B.
+- A \$5,000 net loss
+  > This treats the repurchase of Fund A as erasing the gain. The wash sale rule applies only to losses, so the gain is taxed.
+- An \$8,000 net gain
+  > This disallows the loss on Fund B. A wash sale requires buying substantially identical securities, and Fund C tracks a different index.
+- No net gain or loss
+  > This treats both sales as wash sales because Finley reinvested right away. The rule never reaches gains, and the Fund B loss was not followed by a substantially identical purchase.
+
+The wash sale rule disallows a loss when the taxpayer, the taxpayer's spouse, or the taxpayer's IRA buys substantially identical securities within 30 days before or after the sale. It does not apply to gains, so selling Fund A and buying it back right away recognizes the \$8,000 gain and gives the new shares a higher basis. The Fund B loss is allowed because Fund C is not substantially identical. The net result is \$8,000 - \$5,000 = a \$3,000 net long-term capital gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Dakota, who files as single and itemizes, wants to give \$10,000 to a public charity. Dakota owns Polar Inc. shares worth \$10,000, with a basis of \$16,000, held for four years, and has already realized \$20,000 of long-term capital gains this year. Dakota is in the 24% bracket, pays 15% on long-term capital gains, and is not subject to the NIIT. Ignore the 0.5% floor and the percentage-of-AGI limits. How much less 2026 federal income tax will Dakota owe by selling the shares and giving the \$10,000 of cash proceeds than by giving the shares?
+
+- \$0
+  > This assumes the choice does not matter because the deduction is \$10,000 either way. Selling also produces a \$6,000 capital loss, which is lost if the shares are given away.
+- \$720
+  > This treats the loss as usable only up to \$3,000 against ordinary income. A capital loss first offsets capital gains, and Dakota has \$20,000 of them.
+- [o] \$900
+  > Selling produces a \$6,000 long-term loss that offsets gain taxed at 15%, saving \$900, and the \$10,000 cash gift is deductible just as the shares would have been.
+- \$1,440
+  > This prices the \$6,000 loss at 24%. The loss offsets long-term gain, which Dakota would have paid only 15% on.
+
+A gift of property worth less than its basis is deductible only at its \$10,000 value, and the \$6,000 decline is never deducted by anyone. If Dakota sells the shares instead, the \$6,000 long-term capital loss offsets part of the \$20,000 of long-term gain, saving 15% × \$6,000 = \$900, and the \$10,000 cash gift earns the same \$2,400 deduction saving (24% × \$10,000) as the shares would have. Selling loss property and giving the cash is \$900 better.
+
+</MultipleChoice>
 
 ---
 
@@ -752,3 +1252,271 @@ Most year-end moves must be completed by December 31: 401(k) deferrals, sales to
 6. **The \$8,000 loss is disallowed** as a wash sale, because the purchase came within 30 days after the sale. It is added to the new shares' basis, \$12,500 + \$8,000 = \$20,500, and the old holding period carries over. The client could have kept the loss by waiting until January 15, 2027 or later to buy back, or by buying a similar but not substantially identical investment right away.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+In December 2026, Marlo's projection shows 2026 total tax of \$80,000. It includes an estimate for a Schedule K-1 that will not arrive until March 2027; if the K-1 is much larger than last year's, Marlo's 2026 tax could reach \$100,000. Marlo's 2025 tax was \$70,000 on AGI of \$180,000. What is the least total of 2026 withholding and estimated tax, paid in four equal and timely installments, that avoids an underpayment penalty whatever the K-1 shows?
+
+- \$63,000
+  > This takes 90% of the 2025 tax, mixing the two tests. The 90% test applies to the current year's tax; the prior-year test is 100% of last year's tax, or 110% when last year's AGI exceeded \$150,000.
+- \$70,000
+  > This uses 100% of the 2025 tax. Because Marlo's 2025 AGI exceeded \$150,000, the prior-year safe harbor is 110%.
+- \$72,000
+  > This is 90% of the projected tax, which is enough only if the K-1 estimate holds. If the tax reaches \$100,000, 90% of it is \$90,000, and \$72,000 falls short.
+- [o] \$77,000
+  > 110% of the 2025 tax is known now, and it caps the required annual payment however large the 2026 tax turns out to be.
+
+The required annual payment is the lesser of 90% of the 2026 tax or 110% of the 2025 tax, which is 110% × \$70,000 = \$77,000 because 2025 AGI exceeded \$150,000. The 90% figure depends on a K-1 Marlo has not seen: it is \$72,000 if the projection holds but \$90,000 if the tax reaches \$100,000. Because the required payment can never exceed \$77,000, paying that amount in equal installments avoids the penalty in every case. A projection with a large judgment item is a reason to lean on the prior-year safe harbor.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Lennox and Micah, both age 66, file jointly and take the standard deduction. Their MAGI is \$170,000, all from pensions and IRA distributions, and they have no investment income. Micah is considering converting \$10,000 of a traditional IRA to a Roth IRA in December, and their taxable income would stay in the 22% bracket. Each spouse's \$6,000 senior deduction is reduced by 6% of the couple's MAGI over \$150,000. How much federal income tax would the conversion add?
+
+- \$264
+  > This counts only the tax on the \$1,200 of senior deductions the conversion takes away. The \$10,000 converted is itself taxable at 22%.
+- \$2,200
+  > This prices the conversion at the 22% bracket rate alone. Each extra dollar of MAGI also cuts each spouse's senior deduction by 6 cents.
+- \$2,332
+  > This reduces only one senior deduction. Both spouses are 65 or older, so the conversion cuts each spouse's \$6,000 by \$600.
+- [o] \$2,464
+  > Taxable income rises by the \$10,000 converted plus \$1,200 of lost senior deductions, \$11,200, all taxed at 22%.
+
+Before the conversion, each senior deduction is \$6,000 - 6% × \$20,000 = \$4,800. With it, MAGI is \$180,000, and each is \$6,000 - 6% × \$30,000 = \$4,200, so the couple loses \$1,200 of deductions. Taxable income rises by \$11,200, and tax by 22% × \$11,200 = \$2,464, an effective rate of 24.6% on the conversion. IRA income is not investment income, and the couple has none, so the NIIT does not apply.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ainsley's spouse died in May 2026. Ainsley has no children or other dependents, has not remarried, and expects about the same income and deductions in 2027 as in 2026. Which year-end move does the change in Ainsley's filing status favor?
+
+- [o] Accelerating income into 2026, the last year Ainsley can file jointly
+  > For the year of death, Ainsley can file a joint return, with brackets about twice as wide as a single filer's, so the same income is taxed at a lower rate in 2026 than in 2027.
+- Accelerating deductions into 2026, the last year Ainsley can file jointly
+  > Deductions are worth the most in the year with the higher rate. With the same income, Ainsley's rate is higher in 2027, when Ainsley files as single.
+- Deferring income into 2027, when Ainsley can file as head of household
+  > Head of household status requires a qualifying person, such as a dependent child, living with the taxpayer. Ainsley has none and will file as single.
+- Deferring income into 2027, when Ainsley can file as a qualifying surviving spouse
+  > A qualifying surviving spouse must have a dependent child. Without one, Ainsley files as single in 2027, with brackets about half as wide.
+
+A surviving spouse who has not remarried may file jointly for the year of death. Afterward, a survivor without a dependent child files as single, so the same income meets brackets about half as wide. Ainsley's marginal rate is therefore lower in 2026 than in 2027, which favors pulling income into 2026, such as a bonus, a capital gain, or a Roth conversion, and pushing deductions into 2027: the reverse of the usual moves.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Iris, who files as single and itemizes, had \$12,000 of state income tax withheld from wages in 2026. Iris also made these payments:
+
+| Payment | Date |
+|---|---|
+| \$2,000 balance due with the 2025 state income tax return | April 15, 2026 |
+| \$3,000 fourth-quarter 2026 state estimate, which Iris reasonably expects to owe | December 20, 2026 |
+| \$6,000 of 2026 property tax, charged to a credit card whose bill Iris paid in January 2027 | December 31, 2026 |
+| \$6,500 toward 2027 property tax, which the county has not yet assessed | December 31, 2026 |
+
+Iris's MAGI is well below the SALT phase-down threshold. What is Iris's 2026 deduction for state and local taxes?
+
+- \$17,000
+  > This leaves out the property tax charged to a credit card. A charge made by December 31 is a 2026 payment, even though the card bill is paid in January.
+- \$20,000
+  > This leaves out the December state estimate. A fourth-quarter estimate paid in December is deductible in 2026 when Iris reasonably expects to owe the tax.
+- \$21,000
+  > This leaves out the \$2,000 paid with the 2025 return. A cash-method taxpayer deducts state income tax in the year it is paid, whatever year it is for.
+- [o] \$23,000
+  > The withholding, the 2025 balance, the December estimate, and the charged property tax were all paid in 2026: \$12,000 + \$2,000 + \$3,000 + \$6,000.
+
+State and local taxes are deductible when paid, within the \$40,400 cap for 2026. The withholding, the April payment of the 2025 balance, the December estimate, and the property tax charged on December 31 were all paid in 2026, for a total of \$23,000, well under the cap. The \$6,500 paid toward 2027 property tax is not deductible in 2026, because the tax had not been assessed when Iris paid it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bellamy, who itemizes, is subject to the AMT in 2026, and each added dollar of 2026 income would be taxed at 28% without taking Bellamy out of the AMT. In 2027, Bellamy expects to owe no AMT and to be in the 32% regular tax bracket. Bellamy's state and local taxes are under the SALT cap in both years. Ignore the 0.5% floor on charitable deductions. Which of the following moves lowers Bellamy's total federal income tax for the two years?
+
+- [o] Receiving a year-end bonus in December 2026 rather than January 2027
+  > The bonus is taxed at 28% in 2026 and would be taxed at 32% in 2027, so receiving it in December saves 4% of the bonus.
+- Paying the fourth-quarter state tax estimate in December 2026
+  > State and local taxes are not deductible for the AMT, so a December payment saves nothing in 2026. Paid in January, it would save 32% in 2027.
+- Billing consulting clients in January 2027 rather than December 2026
+  > This moves income from the 28% year into the 32% year, which raises the two-year tax.
+- Making two years of charitable gifts in December 2026
+  > Charitable gifts are deductible for the AMT, but at 28% in 2026 instead of 32% in 2027, so moving the 2027 gifts into 2026 lowers their value.
+
+The AMT reverses the usual year-end logic. Bellamy's marginal rate is 28% in 2026 and 32% in 2027, so income belongs in 2026 and deductions in 2027. State taxes are the clearest case: the AMT allows no deduction for them, so a December payment is wasted in 2026, while a January payment saves 32% in 2027.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Arden and Skyler file jointly and expect AGI of \$300,000 in both 2026 and 2027. Their other itemized deductions exceed the standard deduction in both years, and they are in the 24% bracket in both years. They plan to give \$12,000 a year in cash to public charities, and the percentage-of-AGI limits do not bind. How much federal income tax would they save over the two years by giving \$24,000 to a donor-advised fund in December 2026 and nothing in 2027, instead of giving \$12,000 directly in each year?
+
+- \$0
+  > This assumes bunching helps only a couple who would otherwise take the standard deduction. Since 2026, the 0.5% floor applies in each year with itemized gifts, so bunching avoids one year's floor.
+- [o] \$360
+  > Bunching applies the \$1,500 floor once instead of twice, which adds \$1,500 of deductions and saves 24% of it.
+- \$720
+  > This assumes the bunched gift escapes the floor entirely. The \$24,000 gift is still reduced by 0.5% of AGI, so only one year's \$1,500 floor is saved.
+- \$2,880
+  > This treats the second \$12,000 as a new deduction. Given directly in 2027, it would have been deductible too, so bunching saves only the floor it avoids.
+
+Starting in 2026, itemized charitable gifts are deductible only above 0.5% of AGI, here \$1,500. Giving \$12,000 each year yields \$10,500 of deductions each year, \$21,000 in all. Bunching yields \$24,000 - \$1,500 = \$22,500 in 2026 and nothing in 2027. The extra \$1,500 of deductions saves 24% × \$1,500 = \$360. The fund's grants to their charities in 2027 are not deductible.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In December 2026, Shiloh, who files as single and itemizes, gives Bear Co. shares worth \$36,000, bought six years ago for \$12,000, to a donor-advised fund. Shiloh's AGI is \$90,000, and Shiloh makes no other gifts. Ignore the 0.5% floor on charitable deductions. What is Shiloh's charitable deduction for 2026?
+
+- \$12,000
+  > This limits the deduction to basis, the rule for property held one year or less. Shiloh held the shares six years, so the deduction starts from their \$36,000 value.
+- \$18,000
+  > This applies the 20%-of-AGI limit for gifts of capital gain property to most private foundations. A donor-advised fund's sponsor is a public charity, so the limit is 30%.
+- [o] \$27,000
+  > The gift is deductible at its \$36,000 value but limited to 30% of AGI, \$27,000, and the other \$9,000 carries forward.
+- \$36,000
+  > This ignores the percentage-of-AGI limit. A gift of appreciated long-term stock to a public charity is deductible only up to 30% of AGI each year.
+
+A gift of appreciated long-term stock to a public charity, including a donor-advised fund, is deductible at fair market value, up to 30% of AGI. Shiloh's limit is 30% × \$90,000 = \$27,000, so \$27,000 is deductible for 2026 and the remaining \$9,000 carries forward for up to five years. Shiloh never pays tax on the \$24,000 of appreciation.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Wynn, age 74, files as single and takes the standard deduction. Wynn receives \$24,000 of Social Security benefits and \$14,000 of taxable pension income and must take a \$20,000 RMD from a traditional IRA. Wynn gives \$5,000 in cash to a church each year and makes no other gifts. For a single filer, the base amounts for taxing benefits are \$25,000 and \$34,000. By how much will Wynn's 2026 taxable income fall if the IRA trustee pays \$5,000 of the RMD directly to the church and Wynn takes the other \$15,000, instead of taking the whole RMD and giving \$5,000 of it?
+
+- \$4,000
+  > This counts the \$5,000 excluded, less the \$1,000 non-itemizer deduction Wynn gives up, but not Social Security. Lower AGI also lowers provisional income, which makes \$4,250 less of the benefits taxable.
+- \$4,250
+  > This counts only the drop in taxable Social Security benefits. The \$5,000 QCD is also excluded from income, less the \$1,000 non-itemizer deduction it replaces.
+- \$6,500
+  > This makes 50 cents of benefits taxable per dollar of other income. Wynn's provisional income is above \$34,000 either way, so each dollar removed takes 85 cents of benefits out of income.
+- [o] \$8,250
+  > The QCD removes \$5,000 of IRA income and \$4,250 of taxable benefits, and Wynn gives up the \$1,000 non-itemizer deduction.
+
+With the whole RMD in cash, Wynn's provisional income is \$14,000 + \$20,000 + \$12,000 = \$46,000, so 85% × \$12,000 + \$4,500 = \$14,700 of benefits is taxable, and the \$5,000 cash gift earns the \$1,000 non-itemizer deduction. With the QCD, provisional income is \$41,000, so 85% × \$7,000 + \$4,500 = \$10,450 of benefits is taxable, and there is no cash gift to deduct. Taxable income falls by \$5,000 + \$4,250 - \$1,000 = \$8,250. Wynn's MAGI stays below \$75,000 either way, so the senior deduction is unchanged, and the QCD counts toward the RMD.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In December 2026, Rene, who files as single, has realized a \$4,000 long-term capital gain and has no other capital gains or losses. Rene's ordinary income is taxed at 24% and long-term gains at 15%, and Rene is not subject to the NIIT. Rene sells a fund held for two years at a \$12,000 loss and buys a different fund that is not substantially identical. How much federal income tax does the sale save for 2026, and how much capital loss carries forward to 2027, respectively?
+
+- [o] \$1,320; \$5,000
+  > The loss offsets the \$4,000 gain (\$600 at 15%) and \$3,000 of ordinary income (\$720 at 24%), and the remaining \$5,000 carries forward.
+- \$1,680; \$5,000
+  > This prices the \$4,000 of gain at the 24% ordinary rate. The gain is long-term, so offsetting it saves only 15%.
+- \$1,800; \$0
+  > This applies the whole \$12,000 loss at 15%. After it offsets gains, a net capital loss can offset only \$3,000 of ordinary income a year, and the rest carries forward.
+- \$2,880; \$0
+  > This deducts the whole \$12,000 loss against ordinary income at 24%. The loss offsets capital gains first, and then only \$3,000 a year of ordinary income.
+
+The \$12,000 long-term loss first offsets the \$4,000 long-term gain, which would have been taxed at 15%, saving \$600. The \$8,000 net capital loss left over offsets \$3,000 of ordinary income, saving 24% × \$3,000 = \$720, and the other \$5,000 carries forward to 2027 as a long-term loss. The sale saves \$1,320 for 2026, and because the new fund is not substantially identical, the wash sale rule does not apply.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Harlow owns 100 shares of Panda Industries bought in 2023 for \$8,000. On November 20, 2026, Harlow buys another 100 shares for \$4,000. On December 10, 2026, Harlow sells the 100 shares bought in 2023 for \$5,000. Harlow makes no other purchases, and neither Harlow's spouse nor Harlow's IRA trades the stock. What is Harlow's basis in the shares bought on November 20?
+
+- \$1,000
+  > This subtracts the disallowed loss from the cost. A loss disallowed under the wash sale rule is added to the basis of the replacement shares.
+- \$4,000
+  > This ignores the wash sale because the purchase came before the sale. The window runs from 30 days before to 30 days after the sale, and November 20 is 20 days before.
+- [o] \$7,000
+  > The \$3,000 loss is disallowed and added to the \$4,000 cost of the replacement shares.
+- \$8,000
+  > This gives the new shares the old shares' basis. The new shares keep their own \$4,000 cost, increased by the \$3,000 disallowed loss.
+
+Harlow's sale produces a \$3,000 loss (\$5,000 - \$8,000), but Harlow bought substantially identical shares 20 days before the sale, inside the window that runs from 30 days before to 30 days after it. The loss is disallowed and added to the basis of the November shares: \$4,000 + \$3,000 = \$7,000. Their holding period also includes the time Harlow held the old shares. The loss is deferred, not lost: it reduces the gain or increases the loss when Harlow sells the November shares.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 5, 2026, Tristan, who files as single, invests \$50,000 in Sun Bear Value Fund, a mutual fund. On December 15, the fund pays a \$4,000 capital gain distribution, which Tristan reinvests, and its share price falls by the amount of the distribution. Tristan still holds the shares at year end. Tristan's ordinary income is taxed at 32% and long-term gains at 15%, and Tristan's MAGI exceeds \$200,000 by more than Tristan's net investment income. How much federal income tax and NIIT does the distribution add for 2026?
+
+- \$0
+  > This assumes a reinvested distribution that leaves the investment's value unchanged is not income. The distribution is taxable when paid, even though it hands back part of what Tristan just invested.
+- \$600
+  > This leaves out the NIIT. A capital gain distribution is net investment income, and Tristan's MAGI is high enough for the NIIT to reach all of it.
+- [o] \$752
+  > A capital gain distribution is long-term capital gain whatever the holding period, so the \$4,000 is taxed at 15% plus 3.8%.
+- \$1,432
+  > This treats the distribution as short-term because Tristan held the shares for only ten days. Capital gain distributions are long-term gain however long the shares were held.
+
+A mutual fund passes its realized gains to whoever owns its shares when it makes the distribution, so Tristan is taxed on gains the fund earned before Tristan invested. A capital gain distribution is long-term gain regardless of the shareholder's holding period: 15% × \$4,000 = \$600 of income tax plus 3.8% × \$4,000 = \$152 of NIIT, or \$752. The reinvested \$4,000 adds to Tristan's basis, so the tax is partly recovered on a later sale, but buying after the distribution would have avoided it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Kit, who is 52 and files as single, receives \$20,000 of qualified tips from a job at Bear Co., and Kit's 2025 FICA wages from Bear Co. were \$160,000. Bear Co.'s 401(k) plan offers Roth contributions. Kit's 2026 MAGI before any more 401(k) deferrals is projected at \$170,000. In December, Kit will defer the \$15,000 left under the \$24,500 limit plus the \$8,000 age-50 catch-up contribution. The tips deduction is reduced by \$100 for each \$1,000 of MAGI over \$150,000. By how much will the December deferrals reduce Kit's 2026 taxable income?
+
+- \$1,500
+  > This counts only the tips deduction the deferral restores. The \$15,000 pretax deferral is itself excluded from income.
+- \$15,000
+  > This counts the pretax deferral but not its effect on the tips deduction. Lowering MAGI from \$170,000 to \$155,000 restores \$1,500 of deduction.
+- [o] \$16,500
+  > The \$15,000 pretax deferral is excluded and restores \$1,500 of tips deduction. The catch-up must be a Roth contribution, so it changes nothing.
+- \$25,000
+  > This treats the \$8,000 catch-up as pretax. Because Kit's 2025 FICA wages from Bear Co. exceeded \$150,000, catch-up contributions must be Roth contributions, which do not reduce income.
+
+Kit's 2025 FICA wages from the same employer exceeded \$150,000, so the \$8,000 catch-up must go in as a Roth contribution and remains taxable. Only the \$15,000 of regular deferrals is pretax. It lowers MAGI from \$170,000 to \$155,000, so the reduction of the tips deduction falls from 20 × \$100 = \$2,000 to 5 × \$100 = \$500, and the deduction rises from \$18,000 to \$19,500. Taxable income falls by \$15,000 + \$1,500 = \$16,500.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+For 2026, Noel elected to contribute \$3,000 to the employer's health FSA by salary reduction. The plan has no grace period and allows the largest carryover the law permits for 2026, \$680. By December 31, 2026, Noel has been reimbursed for \$2,100 of eligible expenses and has no other eligible expenses for 2026. How much of Noel's 2026 election is forfeited?
+
+- \$0
+  > This assumes every unused dollar carries over. The carryover is capped at \$680, and anything above it is forfeited.
+- [o] \$220
+  > Of the \$900 unused, \$680 carries over to 2027 and the remaining \$220 is forfeited.
+- \$680
+  > This is the amount that carries over to 2027, not the amount forfeited.
+- \$900
+  > This forfeits the whole unused balance, the result for a plan with no carryover or grace period. Noel's plan carries over up to \$680.
+
+Noel's unused balance is \$3,000 - \$2,100 = \$900. The plan's carryover lets up to \$680 of unused 2026 amounts pay for expenses incurred in 2027, so \$900 - \$680 = \$220 is forfeited. That is why the balance should be checked in December, while there is still time to spend it on eligible costs.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In December 2026, Devon projects 2026 total tax of \$60,000. By deferring income to 2027, Devon can cut the 2026 tax to \$50,000. Devon's 2025 tax was \$50,000 on AGI of \$140,000, and Devon's 2026 withholding will be \$30,000. By how much would the deferral reduce Devon's required annual payment of estimated tax for 2026?
+
+- \$0
+  > This assumes the prior-year safe harbor fixes the required payment. The required payment is the lesser of the two tests, and after the deferral 90% of the 2026 tax is below \$50,000.
+- [o] \$5,000
+  > Before the deferral, the required payment is \$50,000, the 2025 tax; after it, 90% of \$50,000, or \$45,000, is lower.
+- \$9,000
+  > This takes 90% of the \$10,000 tax reduction. Before the deferral, the prior-year test of \$50,000 was already lower than 90% of \$60,000, so the requirement falls only from \$50,000.
+- \$10,000
+  > This assumes the required payment falls dollar for dollar with the tax. It is the lesser of 90% of this year's tax or 100% of last year's tax.
+
+Devon's 2025 AGI did not exceed \$150,000, so the prior-year test is 100% of \$50,000. Before the deferral, the required annual payment is the lesser of \$54,000 or \$50,000, which is \$50,000. After it, the lesser of \$45,000 or \$50,000 is \$45,000. The requirement falls \$5,000, so Devon needs \$15,000 beyond withholding instead of \$20,000. The 90% figure rests on the projection, so Devon should rely on it only if the deferral is certain to happen.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kendall, a cash-method sole proprietor whose business is not a specified service business, files jointly and can move \$20,000 of net profit from 2026 to 2027 by billing in January. Kendall's net earnings from self-employment are below the Social Security wage base in both years, Kendall has no investment income, and the QBI deduction is 20% of qualified business income, with no limit binding. Self-employment tax is 15.3% of 92.35% of net profit. By how much would the deferral reduce Kendall's 2026 taxable income?
+
+- [o] \$14,870
+  > The \$20,000 of profit, less the \$1,413 deductible half of self-employment tax and the \$3,717 QBI deduction, leaves \$14,870.
+- \$16,000
+  > This takes the QBI deduction on the full \$20,000 and leaves out the deductible half of self-employment tax, which lowers both AGI and qualified business income.
+- \$18,587
+  > This leaves out the QBI deduction. The profit left after the self-employment tax deduction also earns a 20% QBI deduction.
+- \$20,000
+  > This treats the whole profit as taxable income. The deductible half of self-employment tax and the QBI deduction both shrink it.
+
+Self-employment tax on the \$20,000 is 15.3% × 92.35% × \$20,000 = \$2,826, and half of it, \$1,413, is deductible for AGI. Qualified business income is the profit less that deduction, \$18,587, and the QBI deduction is 20% of it, \$3,717. Deferring the \$20,000 lowers 2026 taxable income by \$20,000 - \$1,413 - \$3,717 = \$14,870, which is why each \$1,000 of the Bruins' profit adds less than \$1,000 of taxable income. The deferral also moves the \$2,826 of self-employment tax into 2027.
+
+</MultipleChoice>

@@ -51,6 +51,23 @@ Consolidation happens in a worksheet, not in either company's books. Start with 
 
 Intercompany items are eliminated **at 100%**, regardless of the parent's ownership percentage. A company cannot owe money to itself or earn a profit selling to itself, so the full amount comes out.
 
+<MultipleChoice>
+
+At December 31, Year 1, Bear Co. owns 70% of the voting stock of Polar Co. Bear's accounts payable of \$250,000 include \$30,000 it owes Polar for services. Polar's accounts payable of \$120,000 are all owed to outside suppliers, and its accounts receivable of \$90,000 include the \$30,000 due from Bear. What amount should be reported as accounts payable in the consolidated balance sheet at December 31, Year 1?
+
+- \$304,000
+  > This includes only 70% of Polar's payables. Consolidation includes all of a subsidiary's liabilities; the noncontrolling interest's share of the subsidiary appears in equity instead.
+- [o] \$340,000
+  > All of both companies' payables, \$370,000, less the full \$30,000 Bear owes Polar, which the group owes to itself.
+- \$349,000
+  > This eliminates only 70% of the intercompany payable (\$21,000), matching Bear's ownership. Intercompany balances are eliminated in full, whatever the ownership percentage.
+- \$370,000
+  > This adds the two companies' payables without eliminating the \$30,000 Bear owes Polar. A group cannot owe money to itself.
+
+The worksheet adds the two companies' balances line by line, 100% of each, and then eliminates intercompany items in full. Combined payables are \$250,000 + \$120,000 = \$370,000. The \$30,000 Bear owes Polar is eliminated against Polar's receivable, so consolidated accounts payable is \$340,000 and consolidated accounts receivable includes only Polar's \$60,000 due from outsiders, plus any of Bear's.
+
+</MultipleChoice>
+
 ---
 
 ## Intercompany Balances and Transactions {/* #intercompany-balances-and-transactions */}
@@ -75,6 +92,48 @@ Dr. Accounts payable (Polar)[l]    50,000
 None of these eliminations changes consolidated net income. Each removes equal amounts from both sides.
 
 Dividends the subsidiary pays to the parent are intercompany too: the group is only moving cash from one pocket to another. If Polar declares \$20,000 of dividends and Bear owns 80%, the \$16,000 Bear received is eliminated against Polar's dividends. (Under the cost method, Bear recorded the \$16,000 as dividend income, so the elimination debits dividend income. Under the equity method, Bear recorded it as a reduction of its investment account, so it is eliminated along with that account.) The other \$4,000, paid to the noncontrolling shareholders, reduces the NCI balance.
+
+<MultipleChoice>
+
+Bear Co. owns 75% of the voting stock of Polar Co. and accounts for its investment by the cost method in its own books. For Year 2, Polar reported net income of \$100,000 and paid dividends of \$60,000. Bear's separate net income for Year 2 was \$400,000, including \$45,000 of dividend income from Polar. There were no other intercompany transactions and no acquisition-date fair value adjustments to amortize. What amount should be reported as consolidated net income for Year 2?
+
+- \$355,000
+  > This eliminates the dividend income but leaves out Polar's net income. Consolidation adds all of the subsidiary's revenues and expenses, so Polar's \$100,000 is part of consolidated net income.
+- \$430,000
+  > This is the net income attributable to Bear, after the noncontrolling interest's \$25,000 share. Consolidated net income includes the share that belongs to the noncontrolling interest.
+- \$440,000
+  > This subtracts all \$60,000 of Polar's dividends. Only the \$45,000 Bear received is in Bear's income; the \$15,000 paid to the noncontrolling shareholders reduces their balance in equity.
+- [o] \$455,000
+  > Bear's income without the intercompany dividend (\$400,000 - \$45,000) plus all of Polar's \$100,000 of net income.
+
+Under the cost method, Bear recorded the dividends it received as income, but within the group they only move cash from one pocket to another, so the \$45,000 is eliminated. Consolidated net income is Bear's \$355,000 of other income plus Polar's \$100,000, or \$455,000. It is then divided: \$25,000 (25% × \$100,000) to the noncontrolling interest and \$430,000 to Bear.
+
+</MultipleChoice>
+
+### When the Parent Uses the Equity Method {/* #when-the-parent-uses-the-equity-method */}
+
+The question above assumed that Bear carried its investment at cost in its own books. A parent may instead use the **equity method** for a subsidiary in its own books. Its income then includes a single line, **equity in the subsidiary's earnings**: its share of the subsidiary's net income after the year's depreciation and amortization of the acquisition-date fair value adjustments. Dividends from the subsidiary reduce the investment account instead of counting as income.
+
+The method the parent uses in its own books does not change the consolidated statements. The worksheet eliminates the equity in earnings, along with the investment account, and puts all of the subsidiary's revenues and expenses in its place, so the subsidiary's income is not counted twice. When there are no intercompany profits to adjust for, the parent's own net income under the equity method equals the net income attributable to the parent in the consolidated statements, a useful check.
+
+Bear Co. owns 80% of Polar Co. Polar reports net income of \$100,000, and depreciation of the acquisition-date fair value adjustments is \$10,000, so Bear records equity in earnings of \$72,000 (80% × \$90,000). Bear's own operations earn \$400,000, so its separate net income is \$472,000. Consolidated net income is \$400,000 + \$100,000 - \$10,000 = \$490,000, of which \$18,000 (20% × \$90,000) is attributable to the noncontrolling interest and \$472,000 to Bear.
+
+<MultipleChoice>
+
+Bear Co. owns 90% of the voting stock of Polar Co. and accounts for its investment by the equity method in its own books. For Year 2, Polar reported net income of \$200,000 and paid dividends of \$80,000, and depreciation of the acquisition-date fair value adjustments was \$20,000. Bear's separate net income for Year 2 was \$612,000, including \$162,000 of equity in Polar's earnings. There were no intercompany sales. What amount should be reported as consolidated net income for Year 2?
+
+- \$612,000
+  > This is Bear's separate net income, which under the equity method equals the net income attributable to Bear. Consolidated net income also includes the noncontrolling interest's \$18,000 share of Polar's adjusted income.
+- [o] \$630,000
+  > Bear's \$450,000 of income from its own operations, plus Polar's \$200,000 of net income, less the \$20,000 of depreciation on the fair value adjustments.
+- \$650,000
+  > This leaves out the \$20,000 of depreciation on the acquisition-date fair value adjustments, which is an expense of the consolidated group.
+- \$792,000
+  > This adds Polar's income without eliminating Bear's \$162,000 of equity in Polar's earnings, so 90% of Polar's adjusted income is counted twice.
+
+Bear's equity in Polar's earnings is 90% × (\$200,000 - \$20,000) = \$162,000, so its own operations earned \$612,000 - \$162,000 = \$450,000. The worksheet eliminates the equity in earnings and adds Polar's revenues and expenses and the depreciation on the fair value adjustments: \$450,000 + \$200,000 - \$20,000 = \$630,000. Of that, \$18,000 (10% × \$180,000) is attributable to the noncontrolling interest and \$612,000 to Bear, equal to Bear's separate net income. Polar's dividends reduced Bear's investment account, not its income, so they need no adjustment.
+
+</MultipleChoice>
 
 ---
 
@@ -160,6 +219,33 @@ Consolidated cost of goods sold is \$1,500,000 - \$200,000 - \$10,000 + \$16,000
 
 </MultipleChoice>
 
+### Markups on Cost and Gross Margins on Sales {/* #markups-on-cost-and-gross-margins-on-sales */}
+
+Exam questions often give the intercompany profit as a percentage instead of giving the seller's cost, and the percentage can rest on either of two bases. A **markup on cost** is a percentage of the seller's cost: goods that cost \$100 and are marked up 25% on cost sell for \$125, so the \$25 profit is only 20% of the selling price. A **gross margin on sales** (a gross profit rate) is a percentage of the selling price itself. The buyer carries the goods at the intercompany selling price, so before applying a markup to the buyer's ending inventory, restate it as a share of the selling price:
+
+$$
+\text{Profit as a share of selling price} = \frac{\text{Markup on cost}}{1 + \text{Markup on cost}}
+$$
+
+Polar Co. sells goods to Bear Co. at a markup of 25% on cost, and Bear's ending inventory includes \$50,000 of these goods at Polar's selling price. The unrealized profit is \$50,000 × 25/125 = \$10,000, not \$12,500 (25% × \$50,000), and the goods cost the group \$40,000, the amount at which they appear in the consolidated balance sheet. Had Polar instead priced its goods to earn a gross margin of 25% on sales, the unrealized profit would be \$12,500. The direction of the sale still decides who bears the elimination: this sale is upstream, so it is shared with the noncontrolling interest.
+
+<MultipleChoice>
+
+Bear Co. owns 80% of Polar Co. and sells goods to Polar at a markup of 30% on Bear's cost. At December 31, Year 2, Polar's inventory of \$260,000 includes \$91,000 of goods bought from Bear, stated at the price Polar paid. Bear's own inventory is \$400,000, and none of it came from Polar. Bear earns a gross margin of 40% on its sales to outside customers. What amount should be reported as inventory in the consolidated balance sheet at December 31, Year 2?
+
+- \$623,600
+  > This applies Bear's 40% gross margin on outside sales. The intercompany goods were priced at a 30% markup on cost, so their profit is 30/130 of the price Polar paid.
+- \$632,700
+  > This takes 30% of the \$91,000 selling price. The markup is a percentage of cost, so the profit is \$91,000 × 30/130 = \$21,000.
+- [o] \$639,000
+  > The combined \$660,000, less the \$21,000 of profit in the goods Polar still holds (\$91,000 × 30/130).
+- \$643,200
+  > This eliminates only 80% of the unrealized profit. Intercompany profit is eliminated in full, and on a downstream sale all of it comes out of Bear's share of income.
+
+The goods Polar holds cost Bear \$91,000 ÷ 1.30 = \$70,000, so they contain \$21,000 of profit the group has not earned. Consolidated inventory is \$400,000 + \$260,000 - \$21,000 = \$639,000, which carries those goods at the group's \$70,000 cost. Neither the 40% margin on outside sales nor the 80% ownership enters the calculation.
+
+</MultipleChoice>
+
 ---
 
 ## Intercompany Land and Depreciable Assets {/* #intercompany-land-and-depreciable-assets */}
@@ -210,6 +296,46 @@ In Year 1, Bear Co. sold land that had cost it \$100,000 to Polar Co., its 80%-o
   > The group bought the land for \$100,000 and sold it to an outsider for \$150,000: Polar's \$20,000 gain plus the \$30,000 deferred since Year 1.
 
 The Year 1 gain was eliminated in consolidation, and the land stayed at its \$100,000 original cost to the group. In Year 3 the land leaves the group, so the deferred gain is realized, and the consolidated gain is \$150,000 - \$100,000 = \$50,000. The worksheet keeps Polar's \$20,000 gain and adds the \$30,000 deferred since Year 1.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. sold equipment to Polar Co., its 80%-owned subsidiary, for \$120,000. The equipment had cost Bear \$150,000, and its accumulated depreciation was \$60,000. Polar depreciates it by the straight-line method over its remaining life of 5 years, with no salvage value. For Year 2, Bear reported depreciation expense of \$200,000 and Polar reported \$90,000, including \$24,000 on this equipment. Polar's net income for Year 2 was \$150,000. What amount should be reported as depreciation expense in the consolidated income statement for Year 2?
+
+- \$266,000
+  > This removes all \$24,000 of Polar's depreciation on the equipment. The group still uses the asset and depreciates its \$90,000 original book value, \$18,000 a year; only the \$6,000 of excess depreciation is eliminated.
+- \$278,000
+  > This eliminates two years of excess depreciation. Each year's worksheet eliminates that year's \$6,000; Year 1's excess affects opening retained earnings, not Year 2 expense.
+- [o] \$284,000
+  > The two companies' \$290,000 of depreciation, less the \$6,000 by which Polar's depreciation on its \$120,000 cost exceeds depreciation on the group's \$90,000 book value.
+- \$290,000
+  > This adds the two companies' depreciation without eliminating the excess. Polar depreciates a price that includes Bear's \$30,000 unrealized gain.
+
+Bear's gain on the sale was \$120,000 - (\$150,000 - \$60,000) = \$30,000, which the group has not realized. Polar depreciates its \$120,000 cost at \$24,000 a year, but the group's book value of \$90,000 supports only \$18,000 a year. The \$6,000 difference (\$30,000 ÷ 5) is eliminated each year, so consolidated Year 2 depreciation is \$200,000 + \$90,000 - \$6,000 = \$284,000.
+
+</MultipleChoice>
+
+### Upstream Sales of Depreciable Assets {/* #upstream-sales-of-depreciable-assets */}
+
+In the examples above, the parent sold the asset, so the whole unrealized gain came out of the parent's share of income. When the subsidiary is the seller, the gain is part of the subsidiary's net income, and, as with upstream inventory sales, the noncontrolling interest shares in eliminating it. The worksheet entries are the same; what changes is the income on which the NCI's share is based. In the year of the sale, the subsidiary's net income is reduced by the unrealized gain and increased by that year's excess depreciation. In each later year of the asset's life, it is increased by that year's excess depreciation, because that much more of the gain is realized as the group uses the asset.
+
+Polar Co., 80% owned by Bear Co., sells equipment to Bear on January 1, Year 1, at a gain of \$20,000. The equipment has a remaining life of 5 years, so \$4,000 of excess depreciation is eliminated each year. Polar reports net income of \$100,000 for Year 1, including the gain. Its adjusted net income is \$100,000 - \$20,000 + \$4,000 = \$84,000, and the NCI's share is \$16,800 (20%). If Polar again reports \$100,000 in Year 2, its adjusted net income is \$104,000, and the NCI's share is \$20,800.
+
+<MultipleChoice>
+
+Bear Co. owns 75% of Polar Co. On January 1, Year 2, Polar sold equipment to Bear for \$90,000. The equipment had cost Polar \$100,000, and its accumulated depreciation was \$40,000. Bear depreciates it by the straight-line method over its remaining life of 6 years, with no salvage value. For Year 2, Polar reported net income of \$300,000, including the gain on the sale, and paid dividends of \$100,000. There were no other intercompany transactions and no acquisition-date fair value adjustments. What amount should be reported as net income attributable to the noncontrolling interest for Year 2?
+
+- \$66,250
+  > This subtracts the \$5,000 of excess depreciation instead of adding it. Eliminating Bear's extra depreciation raises the group's income, and the \$5,000 is the part of Polar's gain realized in Year 2.
+- \$67,500
+  > This removes the whole \$30,000 gain but does not add back the \$5,000 realized in Year 2 through the lower depreciation on the equipment.
+- [o] \$68,750
+  > 25% of Polar's \$275,000 of adjusted net income: \$300,000, less the \$30,000 unrealized gain, plus the \$5,000 realized through depreciation.
+- \$75,000
+  > This is 25% of Polar's reported net income, as if the sale were downstream. Polar recorded the gain, so the noncontrolling interest shares in eliminating it.
+
+Polar's gain was \$90,000 - (\$100,000 - \$40,000) = \$30,000. Bear depreciates its \$90,000 cost at \$15,000 a year, but the group's \$60,000 book value supports only \$10,000, so \$5,000 of the gain is realized each year through the lower consolidated depreciation. Polar's adjusted net income is \$300,000 - \$30,000 + \$5,000 = \$275,000, and the noncontrolling interest's 25% share is \$68,750. Dividends reduce the noncontrolling interest's balance, not its share of net income.
 
 </MultipleChoice>
 
@@ -298,6 +424,46 @@ The downstream profit was recorded by Bear and does not affect the noncontrollin
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co. owns 80% of the voting stock of Polar Co. The noncontrolling interest in Polar was \$300,000 at January 1, Year 2. For Year 2, Polar reported net income of \$150,000 and paid dividends of \$40,000, and depreciation of the acquisition-date fair value adjustments was \$20,000. There were no intercompany sales, and Bear's own net income was \$500,000. What amount should Bear report as the noncontrolling interest in its December 31, Year 2, consolidated balance sheet?
+
+- \$286,000
+  > This subtracts all \$40,000 of Polar's dividends. Only the 20% paid to the noncontrolling shareholders, \$8,000, reduces their balance; the rest went to Bear and is eliminated.
+- [o] \$318,000
+  > The opening \$300,000, plus 20% of Polar's \$130,000 of adjusted net income, less the \$8,000 of dividends paid to the noncontrolling shareholders.
+- \$322,000
+  > This gives the noncontrolling interest 20% of Polar's reported net income. Its share is based on income after the \$20,000 of depreciation on the fair value adjustments.
+- \$326,000
+  > This adds the noncontrolling interest's share of income but does not subtract the \$8,000 of dividends paid to the noncontrolling shareholders.
+
+The noncontrolling interest's balance grows by its share of the subsidiary's adjusted income and shrinks by the dividends paid to the noncontrolling shareholders. Polar's adjusted net income is \$150,000 - \$20,000 = \$130,000, so the noncontrolling interest's share is \$26,000, and its dividends are 20% × \$40,000 = \$8,000. The balance at December 31, Year 2, is \$300,000 + \$26,000 - \$8,000 = \$318,000. Bear's own income does not affect it.
+
+</MultipleChoice>
+
+### Earnings per Share {/* #earnings-per-share */}
+
+A parent that reports earnings per share (EPS) computes it for its own common stockholders. The numerator starts from **net income attributable to the parent**, not consolidated net income, because the NCI's share of income belongs to the subsidiary's other owners. The parent's preferred dividends are then subtracted as usual. The denominator is the parent's own weighted-average common shares outstanding; the subsidiary's shares are not the parent's stock, so they are left out. If the income statement reports discontinued operations, each EPS amount is likewise based on the amount attributable to the parent.
+
+Continuing the example above, Bear Co. reports consolidated net income of \$500,000, of which \$483,200 is attributable to Bear. If Bear has 100,000 common shares outstanding all year and no preferred stock, its basic EPS is \$483,200 ÷ 100,000 = \$4.83, not \$5.00. Diluted EPS starts from the same amount.
+
+<MultipleChoice>
+
+Bear Co. owns 80% of Polar Co. Bear's Year 2 consolidated income statement reports consolidated net income of \$900,000, of which \$60,000 is attributable to the noncontrolling interest. During Year 2, Bear declared and paid \$40,000 of dividends on its nonconvertible, cumulative preferred stock and \$150,000 of dividends on its common stock. Bear had 200,000 common shares outstanding throughout the year, and Polar had 50,000. What amount should Bear report as basic earnings per share for Year 2?
+
+- \$3.25
+  > This also subtracts the \$150,000 of common dividends. Common dividends distribute income to the common stockholders; they do not reduce the income available to them.
+- [o] \$4.00
+  > Net income attributable to Bear of \$840,000, less \$40,000 of preferred dividends, divided by Bear's 200,000 common shares.
+- \$4.20
+  > This leaves the \$40,000 of preferred dividends in the numerator. Basic EPS measures the income available to common stockholders, so preferred dividends are subtracted.
+- \$4.30
+  > This starts from consolidated net income. The noncontrolling interest's \$60,000 share belongs to Polar's other owners, so EPS starts from the \$840,000 attributable to Bear.
+
+Basic EPS is computed for the parent's common stockholders. Net income attributable to Bear is \$900,000 - \$60,000 = \$840,000, and income available to its common stockholders is \$840,000 - \$40,000 = \$800,000. Dividing by Bear's 200,000 weighted-average common shares gives \$4.00. Polar's shares are not Bear's stock, so they are not in the denominator.
+
+</MultipleChoice>
+
 ---
 
 ## Presenting the Consolidated Statements {/* #presenting-the-consolidated-statements */}
@@ -329,6 +495,65 @@ The consolidated income statement includes the parent's revenues for the full ye
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+On July 1, Year 1, Bear Co. paid \$900,000 in cash for 70% of the voting stock of Polar Co., whose balance sheet on that date included \$60,000 of cash. Bear also paid \$20,000 of legal fees for the acquisition, which it expensed. The fair value of the noncontrolling interest was \$360,000. What amount should Bear report as an investing cash outflow for the acquisition in its Year 1 consolidated statement of cash flows?
+
+- [o] \$840,000
+  > The \$900,000 paid, less the \$60,000 of Polar's cash that came into the group with the acquisition.
+- \$858,000
+  > This deducts only 70% of Polar's cash. The consolidated balance sheet includes all of Polar's cash, so all \$60,000 is netted against the price.
+- \$900,000
+  > This reports the gross price. Cash paid for an acquisition is reported net of the subsidiary's cash acquired, because that cash becomes part of the group's.
+- \$920,000
+  > This adds the legal fees. Acquisition-related costs are expensed, so the cash paid for them is an operating outflow, not part of the investing outflow.
+
+The group spent \$900,000 of cash but gained Polar's \$60,000, so the net investing outflow for the acquisition is \$840,000. The \$20,000 of legal fees is an expense, and its payment is an operating cash outflow. The noncontrolling interest's fair value affects goodwill and equity but involves no cash.
+
+</MultipleChoice>
+
+### Cash Flows and the Noncontrolling Interest {/* #cash-flows-and-the-noncontrolling-interest */}
+
+Two more rules for the consolidated statement of cash flows involve the NCI. First, under the indirect method, the reconciliation of operating cash flows starts from **consolidated net income**, including the NCI's share. All of the subsidiary's operating cash flows are the group's, and the split of income between the parent and the NCI is an allocation, not a cash flow, so the NCI's share is neither deducted nor added back.
+
+Second, cash flows between the group and the noncontrolling shareholders are **financing** activities, like those with the parent's own stockholders, because the NCI is part of consolidated equity. They include dividends paid to the noncontrolling shareholders, cash received when the parent sells some of its subsidiary shares and keeps control, and cash the parent pays to buy shares from the noncontrolling shareholders. Buying more shares of a subsidiary the parent already controls is a transaction between owners, so it is not an investing activity; paying cash to obtain control is.
+
+Bear Co. reports consolidated net income of \$500,000, of which \$16,800 is attributable to the NCI, depreciation of \$70,000, and an increase in receivables of \$20,000. Its operating cash flows are \$500,000 + \$70,000 - \$20,000 = \$550,000. If Bear also pays \$90,000 to buy another 10% of Polar from the noncontrolling shareholders, and Polar pays them \$5,000 of dividends, Bear reports \$95,000 of financing outflows for the two.
+
+<MultipleChoice>
+
+Bear Co. owns 70% of Polar Co. Bear's Year 2 consolidated income statement reports consolidated net income of \$800,000, of which \$45,000 is attributable to the noncontrolling interest. Consolidated depreciation expense was \$120,000, and consolidated accounts receivable increased by \$35,000 during Year 2. Polar paid \$30,000 of dividends to its noncontrolling shareholders. There were no other noncash items or changes in operating assets and liabilities. What amount should Bear report as net cash provided by operating activities in its Year 2 consolidated statement of cash flows, prepared by the indirect method?
+
+- \$840,000
+  > This starts from the \$755,000 of net income attributable to Bear. The reconciliation starts from consolidated net income, because all of Polar's operating cash flows are part of the group's.
+- [o] \$885,000
+  > Consolidated net income of \$800,000, plus \$120,000 of depreciation, less the \$35,000 increase in receivables.
+- \$930,000
+  > This adds back the noncontrolling interest's \$45,000 share of income as if it were a noncash expense. It is an allocation of consolidated net income, which already includes it.
+- \$955,000
+  > This adds the \$35,000 increase in receivables. Sales made on credit and not yet collected raised income without raising cash, so the increase is subtracted.
+
+The indirect method reconciles consolidated net income, including the noncontrolling interest's share, to operating cash flows: \$800,000 + \$120,000 - \$35,000 = \$885,000. The \$30,000 of dividends paid to Polar's noncontrolling shareholders is a financing outflow, not an operating one.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During Year 2, Bear Co., which owned 70% of Polar Co., paid \$150,000 in cash to buy another 10% of Polar's voting stock from Polar's noncontrolling shareholders. Polar paid \$50,000 of dividends during Year 2, of which \$15,000 went to its noncontrolling shareholders, and Bear paid \$200,000 of dividends to its own stockholders. Bear also received \$24,000 of dividends from Kodiak Corp., a 30%-owned investee it accounts for by the equity method. What amount should Bear report as net cash used in financing activities in its Year 2 consolidated statement of cash flows?
+
+- \$215,000
+  > This leaves out the \$150,000 paid for Polar's shares, as if it were an investing outflow. Bear already controlled Polar, so buying shares from the noncontrolling shareholders is a transaction between owners, a financing activity.
+- \$341,000
+  > This nets the \$24,000 of dividends received from Kodiak against the financing outflows. Dividends received are a return on an investment, an operating cash inflow.
+- \$350,000
+  > This leaves out the \$15,000 of dividends paid to Polar's noncontrolling shareholders. Only the dividends Polar paid to Bear are eliminated; those paid outside the group are financing outflows.
+- [o] \$365,000
+  > The \$150,000 paid to the noncontrolling shareholders for Polar's shares, the \$15,000 of Polar's dividends paid to them, and Bear's \$200,000 of dividends.
+
+Cash flows with the noncontrolling shareholders are financing activities, like those with Bear's own stockholders: \$150,000 + \$15,000 + \$200,000 = \$365,000. The \$35,000 of dividends Polar paid to Bear stays within the group and is eliminated, and the dividends received from Kodiak are an operating inflow.
+
+</MultipleChoice>
+
 ---
 
 ## Pushdown Accounting {/* #pushdown-accounting */}
@@ -336,3 +561,111 @@ The consolidated income statement includes the parent's revenues for the full ye
 Normally the acquirer's new basis in the subsidiary's assets exists only in the consolidation worksheet. **Pushdown accounting** is an optional election that lets the acquired company reflect that new basis in its **own standalone financial statements**. The subsidiary may elect it each time an acquirer obtains control, in the period of the change in control or later (a later election is a change in accounting principle). Once made, the election is irrevocable.
 
 Under pushdown accounting, the subsidiary restates its assets and liabilities to the amounts the acquirer recognized (generally fair value) and records the goodwill on its own books, with the offset to **additional paid-in capital**. A bargain purchase gain is also recorded in APIC, not in earnings. Pushdown accounting does not change the consolidated statements at all; it affects only the subsidiary's separate statements.
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear Co. owns 60% of the voting stock of Polar Co. and 35% of the voting stock of Kodiak Corp., over which it has significant influence but not control. The three companies' separate balance sheets report inventory of \$500,000 for Bear, \$200,000 for Polar, and \$150,000 for Kodiak. None of the companies holds goods bought from the others. What amount should be reported as inventory in Bear's consolidated balance sheet at December 31, Year 2?
+
+- \$620,000
+  > This includes only 60% of Polar's inventory. A consolidated balance sheet includes all of a controlled subsidiary's assets; the noncontrolling interest's 40% appears in equity.
+- \$672,500
+  > This adds each investee's inventory in proportion to Bear's ownership. Polar is consolidated in full, and Kodiak's inventory is not consolidated at all.
+- [o] \$700,000
+  > All of Bear's and Polar's inventory. Kodiak is an equity method investee, reported as a single investment balance rather than line by line.
+- \$850,000
+  > This also consolidates Kodiak. Owning 35% gives Bear significant influence, not control, so Kodiak is accounted for by the equity method.
+
+Bear controls Polar through more than 50% of its voting stock, so it consolidates 100% of Polar's assets and liabilities and reports the 40% noncontrolling interest in equity. A 35% interest with significant influence is accounted for by the equity method: Bear reports one investment balance for Kodiak and none of its individual assets. Consolidated inventory is \$500,000 + \$200,000 = \$700,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. owns 80% of Polar Co. and carries its investment at cost in its own books. Polar paid no dividends in Year 2, and there are no acquisition-date fair value adjustments. Which of the following eliminations in the Year 2 consolidation worksheet makes consolidated net income lower than the sum of the two companies' separate net incomes?
+
+- Interest that Bear charged Polar on an intercompany loan
+  > Bear's interest revenue and Polar's interest expense are eliminated in equal amounts, so consolidated net income does not change.
+- The balance Polar owes Bear for goods bought on credit
+  > Eliminating an intercompany receivable and payable affects only the balance sheet.
+- Sales by Bear to Polar of goods Polar resold during Year 2
+  > Eliminating the intercompany sale reduces sales and cost of goods sold by the same amount. Polar resold the goods to outsiders, so the group earned the whole profit in Year 2.
+- [o] Bear's profit on goods Polar still holds at year-end
+  > The group has not earned this profit, because the goods have not left the group, so eliminating it raises consolidated cost of goods sold and lowers net income.
+
+Eliminations of intercompany balances, interest, and sales remove equal amounts from both sides of the income statement or affect only the balance sheet, so they leave consolidated net income unchanged. Only the profit on goods still inside the group at year-end is unrealized: eliminating it increases cost of goods sold and reduces ending inventory, so consolidated net income is lower than the sum of the separate net incomes until the goods are sold to outsiders.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. sold equipment to Polar Co., its 90%-owned subsidiary, for \$84,000. The equipment had cost Bear \$100,000, and its accumulated depreciation was \$40,000 on that date. Polar depreciates the equipment by the straight-line method over its remaining life of 6 years, with no salvage value. What amount should be reported as the carrying amount of this equipment, net of accumulated depreciation, in the consolidated balance sheet at December 31, Year 2?
+
+- [o] \$40,000
+  > The group's \$60,000 book value at the date of the sale, less two years of depreciation at \$10,000 a year.
+- \$50,000
+  > This takes only one year of depreciation. By December 31, Year 2, the group has used the equipment for two years since the sale.
+- \$56,000
+  > This is Polar's carrying amount, based on the \$84,000 it paid. To the group, the equipment still carries its original cost and accumulated depreciation, and the \$24,000 gain is unrealized.
+- \$60,000
+  > This is the equipment's book value when Bear sold it. The group has depreciated the equipment by \$10,000 a year since then.
+
+Consolidation restores the equipment to Bear's original cost of \$100,000 and accumulated depreciation of \$40,000, a book value of \$60,000, and eliminates Bear's \$24,000 gain (\$84,000 - \$60,000). The group depreciates \$60,000 over the 6 remaining years, \$10,000 a year, so the consolidated carrying amount at December 31, Year 2, is \$100,000 - \$60,000 = \$40,000. Polar's own carrying amount is \$84,000 - \$28,000 = \$56,000; the \$16,000 difference is the part of the gain not yet realized (\$24,000 - 2 × \$4,000).
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On December 31, Year 2, Bear Co., which owned 90% of Polar Co., sold 15% of Polar's outstanding voting stock to outside investors for \$270,000 in cash, keeping a 75% interest and control. Immediately before the sale, Polar's net assets, including goodwill, were carried at \$1,600,000 in Bear's consolidated balance sheet, and the noncontrolling interest was \$160,000. In its own books, Bear carried its 90% investment at its \$900,000 cost. What amounts should Bear report in its Year 2 consolidated financial statements as a gain on the sale and as the increase in additional paid-in capital, respectively?
+
+- [o] \$0; \$30,000
+  > Bear keeps control, so the sale is a transaction between owners: the noncontrolling interest increases by 15% of \$1,600,000, or \$240,000, and the other \$30,000 of the price goes to additional paid-in capital.
+- \$0; \$270,000
+  > This credits all of the cash to additional paid-in capital. The new owners bought a share of Polar's net assets, so the noncontrolling interest increases by \$240,000.
+- \$30,000; \$0
+  > This reports the excess of the price over the \$240,000 increase in the noncontrolling interest as a gain. A gain or loss is recognized only when the parent loses control.
+- \$120,000; \$0
+  > This is the gain in Bear's own books, the price less the \$150,000 cost of the shares sold (15/90 of \$900,000). In consolidation, a sale that keeps control produces no gain.
+
+A change in ownership that does not cost the parent control is an equity transaction. The noncontrolling interest is adjusted for its larger share: 15% × \$1,600,000 = \$240,000, which takes it to \$400,000 (25% of \$1,600,000). The difference between the \$270,000 received and that \$240,000 adjustment, \$30,000, goes to Bear's additional paid-in capital, and no gain or loss appears in consolidated net income.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. owns 80% of Polar Co. For Year 2, Polar reported net income of \$250,000 and other comprehensive income of \$40,000 from unrealized gains on available-for-sale debt securities. Depreciation of the acquisition-date fair value adjustments was \$30,000. At December 31, Year 2, Bear's inventory includes \$20,000 of unrealized profit on goods bought from Polar, and Polar's inventory includes \$10,000 of unrealized profit on goods bought from Bear; neither company held intercompany goods at the start of the year. Bear's own other comprehensive income was \$60,000. What amount should be reported as comprehensive income attributable to the noncontrolling interest for Year 2?
+
+- \$40,000
+  > This is the noncontrolling interest's share of net income only. Comprehensive income also includes its 20% share of Polar's \$40,000 of other comprehensive income.
+- \$46,000
+  > This also deducts the \$10,000 of profit on Bear's downstream sales. Bear recorded that profit, so its elimination falls entirely on Bear's share.
+- [o] \$48,000
+  > 20% of Polar's \$200,000 of adjusted net income plus 20% of its \$40,000 of other comprehensive income.
+- \$52,000
+  > This does not deduct the \$20,000 of unrealized profit on Polar's upstream sales, which Polar recorded and which is shared with the noncontrolling interest.
+
+Comprehensive income is divided between the parent and the noncontrolling interest in the same way as net income. Polar's adjusted net income is \$250,000 - \$30,000 - \$20,000 = \$200,000, and the noncontrolling interest's 20% share is \$40,000. Its share of Polar's other comprehensive income is 20% × \$40,000 = \$8,000, for a total of \$48,000. Bear's own other comprehensive income belongs entirely to Bear.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On June 30, Year 2, Bear Co. obtained control of Polar Co. by buying all of its voting stock for more than the fair value of Polar's identifiable net assets. Polar elected to apply pushdown accounting in its own separate financial statements. How should Polar account for the goodwill from Bear's acquisition in those statements?
+
+- [o] Records it, with the offset in additional paid-in capital
+  > Pushdown accounting carries the new basis Bear established, including goodwill, into Polar's own books, with the offset in additional paid-in capital, as if Bear had contributed it.
+- Records it, with the offset in retained earnings
+  > The new basis comes from the acquirer, so it is recorded like a contribution of capital, in additional paid-in capital. Retained earnings hold the income Polar has earned.
+- Records it, with the offset as a gain in net income
+  > Polar earned nothing when its owner changed. Even a bargain purchase gain is recorded in additional paid-in capital under pushdown accounting, not in earnings.
+- Does not record it, since only the consolidated statements change
+  > This describes Polar's statements without the election. Pushdown accounting changes only Polar's separate statements; the consolidated statements are the same either way.
+
+Normally the acquirer's new basis in the subsidiary's assets exists only in the consolidation worksheet. When Polar elects pushdown accounting, it restates its assets and liabilities to the amounts Bear recognized and records the goodwill on its own books, with the offset in additional paid-in capital. The election, available each time an acquirer obtains control, is irrevocable once made, and it has no effect on Bear's consolidated statements.
+
+</MultipleChoice>
