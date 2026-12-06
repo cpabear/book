@@ -22,6 +22,23 @@ A **primary government** is a state government, a general-purpose local governme
 
 A special-purpose government that fails one of these tests, for example a school district whose budget must be approved by the city, is not a primary government. It is likely a component unit of the government it depends on.
 
+<MultipleChoice>
+
+Each of the following special-purpose districts is legally separate, with the right to sue and be sued in its own name. Unless stated otherwise, each can adopt its budget, levy taxes, and issue debt without another government's approval. Which of them is a primary government?
+
+- A park district whose elected board needs the city's approval of its budget
+  > The district is not fiscally independent, because another government must approve its budget. It is likely a component unit of the city.
+- A water district whose board is appointed by the county commission
+  > A primary government's governing body must be elected by the citizens in a general, popular election. An appointed board fails that test.
+- [o] A fire district whose board is elected by the district's voters
+  > The district has a separately elected governing body, is legally separate, and is fiscally independent, so it meets all three criteria.
+- A school district whose elected board needs county approval to issue debt
+  > Fiscal independence requires the power to adopt a budget, levy taxes or set rates, and issue debt, all without another government's approval. Needing approval for debt fails the test.
+
+A special-purpose government is a primary government only if it meets all three criteria: a separately elected governing body, legal separation, and fiscal independence. Every district here is legally separate. The water district fails the election test, and the park and school districts fail the fiscal independence test, so each of those three may be a component unit of the government it depends on. Only the fire district meets all three criteria.
+
+</MultipleChoice>
+
 ---
 
 ## Component Unit Criteria {/* #component-unit-criteria */}
@@ -62,6 +79,23 @@ The Bear City School District is a legally separate entity whose board is electe
   > An elected board is not enough to be a primary government. A primary government must also be fiscally independent, and the district needs the council's approval for its budget and tax levy.
 
 Work through the criteria in order. The district is legally separate, but it is not a primary government, because it is fiscally dependent on Bear City. Fiscal dependency plus a financial benefit or burden relationship (the city must fund its deficits) makes it a component unit of Bear City. None of the blending criteria applies: its governing body is separately elected, it serves the public rather than the city, and its debt is repaid from its own tax levy. So it is a discretely presented component unit, reported apart from the primary government in the government-wide statements and left out of the fund statements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City has relationships with four legally separate organizations. Which of them is a component unit of Bear City?
+
+- [o] An authority whose board majority the city appoints and whose budget the city may modify
+  > Appointing a voting majority plus the power to impose its will, such as by modifying the budget, makes the city financially accountable, even without a financial benefit or burden.
+- An authority whose board majority the city appoints, with no other ties to the city
+  > Appointing a majority is not enough on its own. Without the power to impose its will or a financial benefit or burden, the authority is a related organization, disclosed in the notes.
+- A district that needs the city's approval to issue debt but has no financial ties to it
+  > Fiscal dependency makes an organization a component unit only together with a financial benefit or burden relationship, which this district lacks.
+- An agency with two of its seven board members appointed by the city, which guarantees its bonds
+  > The guarantee is a financial burden, but a burden counts only together with the appointment of a voting majority or fiscal dependency. Two of seven seats is not a majority.
+
+A legally separate organization is a component unit if the primary government appoints a voting majority of its board and either can impose its will or has a financial benefit or burden relationship; if it is fiscally dependent on the primary government and there is a financial benefit or burden relationship; or if leaving it out would be misleading. The power to approve or modify an organization's budget is one way to impose will, so only the first authority qualifies.
 
 </MultipleChoice>
 
@@ -109,6 +143,23 @@ Each of the following legally separate organizations is a component unit of Bear
   > A governing body that is substantively the same as the city council leads to blending only when there is also a financial benefit or burden relationship or city management has operational responsibility. Neither is present, so the hospital is discretely presented.
 
 A component unit is blended only when it is, in substance, part of the primary government: its governing body is substantively the same as the primary government's and there is a financial benefit or burden relationship or operational responsibility; it serves or benefits the primary government almost exclusively; its debt is expected to be repaid almost entirely with the primary government's resources; or it is a not-for-profit corporation in which the primary government is the sole corporate member. Only the nonprofit corporation meets one of these criteria. The other three are discretely presented: shown in the government-wide statements apart from the primary government, and left out of the fund statements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County's Building Authority is a legally separate organization that the county reports as a blended component unit. The Authority's own financial statements include a general fund, a debt service fund, and a capital projects fund. How should Grizzly County report the Authority's general fund in its governmental fund statements?
+
+- Combined with the county's own general fund
+  > Blending reports the Authority's funds as funds of the county, but each keeps its own identity. The Authority's general fund is not merged into the county's.
+- As a second general fund, beside the county's
+  > The primary government's general fund is the only general fund in its statements, so a blended component unit's general fund takes another fund type.
+- [o] As a special revenue fund of the county
+  > Because the county's general fund remains its only general fund, a blended component unit's general fund is reported as a special revenue fund.
+- In a separate column for component units
+  > Separate columns are how discretely presented component units appear in the government-wide statements. Blended component units are reported as funds of the primary government.
+
+A blended component unit is reported as though it were part of the primary government: its funds become funds of the primary government, usually special revenue, debt service, capital projects, or enterprise funds. The primary government's general fund remains the only general fund, so a blended component unit's general fund is reported as a special revenue fund. The Authority's debt service and capital projects funds keep their fund types.
 
 </MultipleChoice>
 
@@ -160,6 +211,23 @@ Grizzly County has three discretely presented component units: a hospital author
   > Combining statements are used only when separate columns would reduce the readability of the government-wide statements, and Grizzly has determined that they would not.
 
 Under GASB 103, each major component unit is presented separately in the government-wide statement of net position and statement of activities. If separate columns would make those statements hard to read, combining statements of the major component units follow the fund financial statements instead. Condensed information in the notes is no longer an option. Nonmajor component units are aggregated in one column, and discretely presented component units never appear in the fund financial statements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County has several discretely presented component units. One is a small water authority whose assets, liabilities, revenues, and expenses are each less than 3% of the totals for all of the county's component units. The county guarantees all of the authority's bonds, which the authority repays from water charges, and the county has concluded that this financial burden is significant. Separate columns for major component units would not reduce the readability of the county's government-wide statements. Under GASB Statement No. 103, how should the county present the water authority in its government-wide statement of net position?
+
+- In the nonmajor column, because it falls below the 10% and 5% thresholds
+  > The 10% and 5% tests decide which funds are major. Whether a component unit is major is a judgment about its relationship to the primary government, not a size test.
+- In the primary government's column, because the county guarantees its debt
+  > The guarantee makes the authority a component unit, but it is not a blending criterion. The authority repays its own bonds from water charges, so it is presented apart from the primary government.
+- In condensed statements in the notes, because it is small
+  > GASB 103 removed the option to present major component unit information in the notes, and size does not decide whether a unit is major.
+- [o] In its own column, as a major component unit
+  > A significant financial benefit or burden relationship generally makes a component unit major, whatever its size, and each major component unit gets its own column when that does not reduce readability.
+
+Whether a component unit is major depends on the nature and significance of its relationship to the primary government. A component unit is generally major if its services to citizens are essential for readers to see separately, if it has significant transactions with the primary government, or if there is a significant financial benefit or burden relationship. The county's guarantee is a significant burden, so the small authority is major and, under GASB 103, gets its own column. The county's nonmajor component units share one column.
 
 </MultipleChoice>
 
