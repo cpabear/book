@@ -630,7 +630,7 @@ On January 1, Year 1, Panda Industries sells a warehouse with a carrying amount 
 - \$0
   > No gain is recognized only in a failed sale, which arises when the leaseback is a finance lease or the seller-lessee has a disqualifying repurchase option. Neither applies here, so the transfer is a sale.
 - \$80,000
-  > This defers the \$400,000 gain and recognizes one-fifth of it in each year of the leaseback, as the superseded lease standard did. Under ASC 842, the gain on a qualifying sale is recognized in full at the sale, measured from fair value.
+  > This defers the \$400,000 gain and recognizes one-fifth of it in each year of the leaseback. Under ASC 842, the gain on a qualifying sale is recognized in full at the sale, measured from fair value.
 - [o] \$300,000
   > The gain is measured from the warehouse's \$1,000,000 fair value: \$1,000,000 - \$700,000. The \$100,000 Panda received above fair value is additional financing from Kodiak.
 - \$400,000
