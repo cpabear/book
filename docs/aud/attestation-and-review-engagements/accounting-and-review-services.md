@@ -87,6 +87,31 @@ SSARS 27 clarifies that AR-C 70 does not apply to financial statements prepared 
 
 </MultipleChoice>
 
+### Preparing Prospective Financial Information {/* #preparing-prospective-financial-information */}
+
+AR-C 70 is not limited to historical statements. Since **SSARS 23**, it also governs an engagement to prepare **prospective financial information**, such as a budget, a forecast, or a projection. A forecast presents the results management expects. A projection presents the results that would follow from one or more **hypothetical assumptions**, the "what if" case, such as a plant that has not been approved. Most of the rules carry over unchanged: the accountant issues no report, provides no assurance, need not be independent, and includes the no-assurance statement on each page.
+
+The exception is disclosure. Historical statements may omit substantially all disclosures, but no reader can make sense of a forecast without knowing what it assumes. So the accountant may not prepare prospective financial information that leaves out the **summary of significant assumptions**. A projection carries two more requirements: it must **identify the hypothetical assumptions** and **describe the limitations** on the usefulness of the presentation.
+
+**Example:** Panda Industries asks its CPA to prepare a two-year projection for its bank, assuming Panda builds a second plant that its board has not yet approved. The CPA can prepare it without a report and without being independent. But the projection must summarize the significant assumptions (sales volume, selling prices, construction cost, and financing), identify the second plant as the hypothetical assumption, and warn that, because it rests on a plan that may never happen, it is not a presentation of expected results and may not be useful for other purposes. If Panda's owner insists on a one-page projection with none of this, the CPA does not prepare it.
+
+<MultipleChoice>
+
+Grizzly Inc., a nonissuer, engages a CPA under AR-C 70 to prepare a financial projection of its results for the next two years, assuming Grizzly opens three new stores that its board has not yet approved. Grizzly will give the projection to a bank that is considering a \$2,000,000 loan to build the stores. Grizzly's owner wants the projection kept to a single page with no notes, and the CPA's brother is Grizzly's controller. Which of the following must the projection include?
+
+- A compilation report disclaiming assurance
+  > A preparation engagement ends in no report, whether the information is historical or prospective; a statement on each page that no assurance is provided takes its place. A compilation report comes only from a compilation under AR-C 80.
+- The CPA's opinion on the assumptions
+  > An opinion on whether the assumptions provide a reasonable basis comes from an examination under the attestation standards. A preparation engagement gives no assurance of any kind.
+- A statement that the CPA is independent
+  > Independence is not required in a preparation engagement, so the brother's position does not stop the CPA, and nothing about independence is stated.
+- [o] A summary of the significant assumptions
+  > AR-C 70 does not allow the accountant to prepare prospective financial information that leaves out the summary of significant assumptions, even though historical statements may omit substantially all disclosures.
+
+AR-C 70 governs the preparation of prospective financial information as well as historical statements, and most of its rules carry over: no report, no assurance, no independence requirement, and a no-assurance statement on each page. The exception is disclosure. Users cannot understand a forecast or projection without its assumptions, so the accountant may not prepare one that leaves out the summary of significant assumptions. Because this is a projection, it must also identify the hypothetical assumption (the three unapproved stores) and describe the limitations on the presentation's usefulness. If Grizzly's owner insists on a single page with none of this, the CPA does not prepare the projection.
+
+</MultipleChoice>
+
 ---
 
 ## Compilation Engagements (AR-C 80) {/* #compilation-engagements-ar-c-80 */}
@@ -199,6 +224,33 @@ AR-C 90 builds limited assurance mainly from inquiry and analytical procedures, 
 
 </MultipleChoice>
 
+#### Written Representations {/* #written-representations */}
+
+A review ends with management putting its key answers in writing. The accountant's inquiries during the review were mostly oral, so the **representation letter** confirms them and makes management's responsibilities explicit. Without it, the review cannot be completed.
+
+The accountant requests written representations for **all financial statements and all periods** covered by the review report, from members of management with appropriate responsibility for the statements and knowledge of the matters concerned, usually the chief executive officer and chief financial officer. Among other things, management represents that it has fulfilled its responsibility for preparing and fairly presenting the statements, that all transactions have been recorded, that it has provided all relevant information and answered every inquiry fully and truthfully, that it has disclosed its related parties, any known fraud, and any noncompliance with laws, that it has disclosed all information relevant to the use of the going concern assumption, and that it has accounted for subsequent events.
+
+The letter is **dated as of the date of the accountant's review report**, so management's representations run through the same date as the accountant's conclusion. A compilation or a preparation engagement requires no representation letter.
+
+**Example:** Birch & Burrow CPAs reviews Bear Co.'s comparative Year 2 and Year 1 statements. It obtains sufficient review evidence and dates its review report March 9, Year 3. The representation letter covers both years, is signed by Bear's CEO and CFO, and is dated March 9, Year 3.
+
+<MultipleChoice>
+
+Birch & Burrow CPAs is reviewing the financial statements of Kodiak Corp., a nonissuer, for the year ended December 31, Year 2. Kodiak's controller delivered the trial balance on February 2, Year 3. The accountant completed its inquiries and analytical procedures, obtained sufficient review evidence on March 9, Year 3, and dated its review report that day. Kodiak will deliver the report to its bank on March 16, Year 3. As of what date should Kodiak's management date its representation letter?
+
+- December 31, Year 2
+  > This is the balance sheet date. The representations must run through the date of the accountant's conclusion, more than two months later, so they cover subsequent events.
+- February 2, Year 3
+  > This is when the accountant received the trial balance. Representations dated then would leave out everything management learned between that date and the end of the review.
+- [o] March 9, Year 3
+  > The written representations are dated as of the date of the accountant's review report, which is the date the accountant obtained sufficient review evidence.
+- March 16, Year 3
+  > This is the date the report is delivered, not the date of the report. The representation letter matches the report date.
+
+AR-C 90 requires the accountant to request written representations for all statements and periods covered by the review report, dated as of the date of the review report. Birch & Burrow obtained sufficient review evidence and dated its report March 9, Year 3, so the letter is dated March 9, Year 3. That way management's representations, including those about subsequent events, run through the same date as the accountant's conclusion. The balance sheet date, the date the trial balance arrived, and the date the report reaches the bank all miss that match.
+
+</MultipleChoice>
+
 ### The Review Report {/* #the-review-report */}
 
 The review report is titled with the word "independent" (for example, "Independent Accountant's Review Report"). It describes management's responsibility and the accountant's responsibility, states that a review is substantially less in scope than an audit and that no opinion is expressed, states that the accountant is required to be independent and to meet other ethical requirements, and gives the conclusion in negative-assurance form:
@@ -230,6 +282,56 @@ A review report is titled with the word "independent", describes management's an
 
 </MultipleChoice>
 
+#### Going Concern in a Review {/* #going-concern-in-a-review */}
+
+A review is not designed to find conditions that threaten an entity's survival, but an accountant who sees them cannot ignore them. When the framework requires management to evaluate whether the entity can continue as a going concern, as GAAP does for one year after the statements are issued (or available to be issued), the accountant performs review procedures on four matters: whether the going concern basis of accounting is appropriate, management's evaluation of whether conditions or events raise substantial doubt, management's plans to mitigate any such conditions, and the adequacy of the related disclosures.
+
+The report then depends on what the accountant concludes:
+
+| Situation | Review report |
+|---|---|
+| Substantial doubt remains, and the notes disclose it adequately | Unmodified conclusion, plus a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" that refers to the note and states that the conclusion is not modified |
+| Management's plans alleviate the doubt, and the notes disclose the matter adequately | Unmodified conclusion; an emphasis-of-matter paragraph is optional |
+| Disclosure is inadequate, whether or not the doubt remains | Qualified or adverse conclusion, with the reason given in the basis for conclusion section |
+
+The going concern section may not use conditional language: it says that substantial doubt exists, not that it may exist.
+
+**Example:** Polar Inc. has lost money for three years and has a loan due in six months that it cannot repay without new financing. Management's note describes the conditions, its plan to raise equity, and its conclusion that substantial doubt exists. The accountant agrees that the doubt remains and that the note is adequate, so the review report keeps its unmodified conclusion and adds the going concern section.
+
+<MultipleChoice>
+
+During a review of the Year 2 financial statements of Panda Industries, a nonissuer, the accountant learns that Panda has lost money for two years and must repay a \$3,000,000 note in eight months. Management's plan to sell a warehouse does not alleviate the substantial doubt about Panda's ability to continue as a going concern, and a note to the statements describes the conditions, management's plan, and the substantial doubt. The accountant finds no other problems. How should the accountant report?
+
+- With no mention, since the notes already disclose the matter
+  > Adequate disclosure keeps the conclusion unmodified, but when substantial doubt remains, AR-C 90 also requires a separate section in the report that draws attention to the note.
+- [o] With a separate going concern section and an unmodified conclusion
+  > When substantial doubt remains and the note discloses it adequately, the report adds a section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" that refers to the note and states that the conclusion is not modified.
+- With a qualified conclusion and a basis for qualified conclusion paragraph
+  > A qualified conclusion answers a material departure, such as inadequate disclosure. Panda's note discloses the conditions, the plan, and the doubt, so there is no departure.
+- With a disclaimer of conclusion because of the uncertainty
+  > A review has no disclaimer, and an uncertainty that is adequately disclosed does not keep the accountant from reaching a conclusion.
+
+After considering the conditions and management's plan, the accountant concludes that substantial doubt remains, and Panda's note discloses it adequately. AR-C 90 then calls for an unmodified conclusion plus a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern." The section draws attention to the note that describes the conditions, management's plan, and the substantial doubt, and states that the conclusion is not modified with respect to the matter. Only inadequate disclosure would modify the conclusion, and a review never ends in a disclaimer.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During a review of the Year 2 financial statements of Grizzly Inc., a nonissuer, the accountant identifies conditions that raised substantial doubt about Grizzly's ability to continue as a going concern: the bankruptcy of its largest customer and a loan covenant violation. Grizzly's owner has since signed a binding commitment to contribute \$1,500,000 of new equity, and the accountant agrees that this plan alleviates the substantial doubt. Management refuses to describe the conditions or its plan in the notes, as GAAP requires, and the accountant concludes that the omission is material but not pervasive. How should the accountant report?
+
+- [o] A qualified conclusion, because the disclosure is inadequate
+  > Inadequate going concern disclosure is a departure from GAAP even when the doubt has been alleviated, and a material departure that is not pervasive leads to a qualified conclusion.
+- An unmodified conclusion, because the doubt has been alleviated
+  > Alleviating the doubt removes the need for a going concern section, but GAAP still requires the notes to describe the conditions and management's plan. Leaving them out is a departure.
+- An unmodified conclusion, with a going concern section
+  > The going concern section is for substantial doubt that remains and is adequately disclosed. Here the doubt is alleviated and the disclosure is missing.
+- An adverse conclusion, because the disclosure is inadequate
+  > An adverse conclusion is for a departure that is both material and pervasive. The accountant judged this omission material but not pervasive.
+
+Under GAAP, when management's plans alleviate substantial doubt, the notes must still describe the principal conditions or events, management's evaluation of them, and the plans that alleviated the doubt. Grizzly's refusal to include them is a departure from GAAP. AR-C 90 calls for a qualified or adverse conclusion when going concern disclosure is inadequate, with the basis for conclusion section stating that substantial doubt has been alleviated by management's plans but the statements do not adequately disclose the matter. Because the omission is material but not pervasive, the conclusion is qualified. The optional emphasis-of-matter paragraph is available only when the alleviated doubt is adequately disclosed.
+
+</MultipleChoice>
+
 ### Compilation and Review Compared {/* #compilation-and-review-compared */}
 
 | Feature | Compilation (AR-C 80) | Review (AR-C 90) |
@@ -239,6 +341,37 @@ A review report is titled with the word "independent", describes management's an
 | **Independence** | Not required (disclose if lacking) | Required |
 | **Representation letter** | Not required | Required |
 | **Report title** | Not required | Must include "independent" |
+
+### Supplementary Information {/* #supplementary-information */}
+
+Compiled or reviewed statements often come with **supplementary information**: a schedule of operating expenses, consolidating schedules, or a five-year summary of key figures. It is presented outside the basic financial statements and is not needed for them to be fairly presented. Because users may assume the accountant stands behind everything in the document, the accountant states what responsibility, if any, it takes for the information, either in an other-matter paragraph of its report or in a separate report. Either way, it says that the information is presented for additional analysis, is not a required part of the basic statements, and is the responsibility of management. The rest depends on the work done:
+
+| Engagement and work done | What the accountant says about the information |
+|---|---|
+| Review, information subjected to the review procedures | It was subjected to the review procedures applied to the basic statements; the accountant is not aware of any material modifications that should be made to it; the accountant has not audited it and does not express an opinion on it |
+| Review, information not subjected to the review procedures | The accountant has not audited or reviewed it and does not express an opinion, a conclusion, or any assurance on it |
+| Compilation | It was subject to the compilation engagement and was not audited or reviewed, or it was not subject to the compilation engagement; either way, the accountant does not express an opinion, a conclusion, or any assurance on it |
+
+The pattern follows the ladder: the accountant never gives more assurance on the supplementary information than on the statements it accompanies, and gives limited assurance on it only when the review procedures were actually applied to it.
+
+**Example:** Birch & Burrow CPAs reviews Polar Inc.'s statements, and Polar adds a schedule of selling expenses. If the accountant applies its inquiries and analytical procedures to the schedule, the other-matter paragraph says it is not aware of any material modifications that should be made to it. If not, the paragraph says the schedule was not audited or reviewed and that no assurance is provided on it.
+
+<MultipleChoice>
+
+Birch & Burrow CPAs reviewed the Year 2 financial statements of Kodiak Corp., a nonissuer. Kodiak included a schedule of general and administrative expenses after the notes, and the accountant applied the same inquiries and analytical procedures to the schedule that it applied to the basic statements. The procedures found no problems, and Kodiak's bank asked for the schedule. Which of the following statements belongs in the other-matter paragraph on the schedule?
+
+- In our opinion, it is fairly stated in all material respects in relation to the statements
+  > An opinion on supplementary information "in relation to the financial statements as a whole" comes from an audit. A review report gives no opinion on anything.
+- It was subject to our compilation engagement, and we provide no assurance on it
+  > This is compilation wording. In a review, information subjected to the review procedures receives the same limited assurance as the statements.
+- We have not audited or reviewed it and provide no assurance on it
+  > This wording is for supplementary information the accountant did not subject to the review procedures. Kodiak's schedule went through the same procedures as the statements.
+- [o] We are not aware of any material modifications that should be made to it
+  > When supplementary information has been subjected to the review procedures, the paragraph says so, gives limited assurance in negative form, and states that the accountant has not audited it and does not express an opinion on it.
+
+When the accountant has subjected supplementary information to the review procedures applied to the basic statements, the other-matter paragraph (or a separate report) states that the information is presented for additional analysis, is not a required part of the basic statements, and is management's responsibility; that it has been subjected to the review procedures; that the accountant is not aware of any material modifications that should be made to it; and that the accountant has not audited it and does not express an opinion on it. The assurance on the schedule matches the assurance on the statements: limited, never an opinion. Information that skipped the review procedures gets a statement that it was not audited or reviewed and that no assurance is provided.
+
+</MultipleChoice>
 
 ---
 
@@ -306,3 +439,92 @@ The flood destroyed the inventory before the balance sheet date, so this is a fa
 | **Preparation** | AR-C 70 | None | Not required | None (legend on each page) | Prepare statements from management's records |
 | **Compilation** | AR-C 80 | None | Not required (disclose) | Compilation report | Read statements for obvious misstatement |
 | **Review** | AR-C 90 | Limited | Required | Review report (negative assurance) | Inquiry and analytical procedures |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+A CPA prepares the Year 2 financial statements of Bear Co., a nonissuer, under AR-C 70, including all the notes GAAP requires. Bear's management insists on carrying land at its \$900,000 appraised value rather than its \$600,000 cost, and it refuses to change the statements after the CPA explains the departure from GAAP. The CPA is not independent of Bear. If the CPA does not withdraw, what should the CPA do about the departure?
+
+- Describe the departure in a separate paragraph of the accountant's report
+  > A separate paragraph in the report is how a compilation discloses a departure. A preparation engagement has no report, so there is no paragraph to add.
+- [o] Disclose the departure on the face of the statements or in a note
+  > AR-C 70 requires a known departure that management will not correct to be disclosed in the statements themselves, either on their face or in a note.
+- Express a qualified conclusion on the statements because of the departure
+  > A qualified conclusion is how a review handles a material departure. A preparation engagement gives no conclusion or assurance of any kind.
+- Release the statements unchanged, since no assurance is provided on them
+  > The no-assurance statement on each page does not excuse a known departure. AR-C 70 requires the departure to be disclosed so that users are not misled.
+
+Each rung of the ladder handles a known departure that management will not correct in its own way. A preparation engagement has no report, so AR-C 70 requires the departure to be disclosed in the statements themselves, on their face or in a note, unless the accountant withdraws. A compilation discloses the departure in a separate paragraph of the compilation report, and a review modifies the conclusion (qualified, or adverse if the effects are pervasive). Carrying land \$300,000 above its cost is a departure from GAAP that must be disclosed here. The CPA's lack of independence does not matter in a preparation engagement.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc., a nonissuer, engages a CPA to compile its Year 2 financial statements under AR-C 80. Polar's management elects to omit substantially all the disclosures GAAP requires, and the omission is not intended to mislead Polar's bank, which will receive the statements. The CPA's spouse owns 6% of Polar's common stock. Which of the following must the compilation report include?
+
+- A legend on each page of the statements stating that no assurance is provided
+  > A no-assurance statement on each page takes the place of a report in a preparation engagement. A compilation has a report, and the report itself says that no assurance is provided.
+- A qualified conclusion because the disclosures have been omitted
+  > A compilation report expresses no conclusion to qualify. Omitting substantially all disclosures is permitted when it is not intended to mislead, so it is not a departure.
+- A statement describing every reason the CPA is not independent
+  > The report must state that the CPA is not independent, but describing the reason is optional. Only a CPA who chooses to give reasons must give all of them.
+- [o] A paragraph noting management's election to omit disclosures
+  > When management elects to omit substantially all disclosures, the compilation report includes a paragraph saying so.
+
+A compilation report is short, but two facts add to it here. Because management elected to omit substantially all disclosures, the report includes a paragraph stating that election. Because the CPA is not independent (the spouse owns 6% of Polar), the report states "We are not independent with respect to Polar Inc.", and explaining why is optional. The CPA may still perform the compilation but could not perform a review. In a preparation engagement, by contrast, there is no report: the omission is noted on the face of the statements, and a lack of independence is never disclosed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A CPA is compiling the Year 2 financial statements of Panda Industries, a nonissuer, which are meant to include all the disclosures GAAP requires. During the engagement, management tells the CPA that Panda's only lender has called a \$5,000,000 loan that Panda cannot repay, and management agrees that substantial doubt exists about Panda's ability to continue as a going concern. Management refuses to add a going concern note. The CPA concludes that modifying the report would adequately communicate the problem. How should the CPA report?
+
+- Issue the standard compilation report, since a compilation tests nothing
+  > A compilation does not call for procedures to find going concern problems, but the accountant cannot ignore a known departure that comes to its attention.
+- Add a going concern section that states the conclusion is not modified
+  > That section belongs in a review report when the doubt is adequately disclosed. Here the disclosure is missing, and a compilation report has no conclusion.
+- [o] Disclose the departure in a separate paragraph of the report
+  > Leaving out the disclosure of substantial doubt is a departure from GAAP, and a compilation report discloses a departure that management will not correct in a separate paragraph.
+- Express a qualified conclusion because the disclosure is inadequate
+  > A qualified conclusion is the review response to inadequate going concern disclosure. A compilation report expresses no conclusion, so there is nothing to qualify.
+
+Panda's statements are meant to include all GAAP disclosures, so leaving out the substantial doubt about its ability to continue as a going concern is a known departure from GAAP. A compilation handles a departure that management will not correct by disclosing it in a separate paragraph of the compilation report, or by withdrawing if that would not adequately communicate the problem. A review would handle the same omission with a qualified or adverse conclusion, and a review with adequate disclosure would add a going concern section. A compilation report has no conclusion to qualify or to leave unmodified.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Birch & Burrow CPAs is reviewing the Year 2 financial statements of Grizzly Inc., a nonissuer. Its inquiries and analytical procedures found no material departures from GAAP. When the accountant asks for the representation letter, Grizzly's CEO refuses to sign it, saying that management has already answered every question orally. Grizzly's bank expects a review report by March 31, Year 3. How should the accountant respond?
+
+- [o] Issue no review report, because the review is incomplete
+  > The representation letter is required review evidence. Without it the review is incomplete, and AR-C 90 does not permit a report on an incomplete review.
+- Issue a review report with a qualified conclusion
+  > A review does not modify its conclusion for missing evidence. A qualified conclusion answers a known material departure, and none was found.
+- Issue a review report that disclaims a conclusion
+  > In an audit, a refusal to provide written representations can lead to a disclaimer of opinion, but a review has no disclaimer.
+- Issue an unmodified report, since the procedures found no departures
+  > Clean results from inquiry and analytical procedures do not replace the written representations, which AR-C 90 requires in every review.
+
+AR-C 90 requires written representations from management for all statements and periods covered by the review report. Together with inquiry and analytical procedures, they are a keystone of a review, so a refusal leaves the review incomplete. No review report may be issued on an incomplete review, and a review has no disclaimer or qualification for missing evidence to fall back on. The accountant should also consider withdrawing and whether the refusal raises doubts about management's integrity. The bank's deadline does not change the answer.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Birch & Burrow CPAs dated its review report on the Year 2 financial statements of Kodiak Corp., a nonissuer, March 10, Year 3, and Kodiak gave the reviewed statements to its bank. On June 5, Year 3, a fire destroys Kodiak's main warehouse and \$800,000 of inventory. The bank still uses the Year 2 statements in monitoring Kodiak's loan. What is the accountant's responsibility for the fire?
+
+- [o] None, because the fire occurred after the report date
+  > The subsequent discovery steps apply to facts that existed at the report date. A fire in June, Year 3, is a new event that the December 31, Year 2, statements could not have reflected.
+- Ask management to revise the Year 2 statements for the fire
+  > Revision is considered only for facts that existed at the report date. The Year 2 statements were not misstated when issued; the fire belongs in Kodiak's Year 3 statements.
+- Seek to prevent further use of the review report
+  > Steps to prevent use of the report come only after a subsequently discovered fact calls for revision and management fails to act. Neither condition applies.
+- Reissue the report with an emphasis-of-matter paragraph
+  > Nothing calls for a reissued report. An event that happened three months after the report date does not affect the report or the Year 2 statements.
+
+The steps for subsequent discovery of facts apply when the accountant learns, after the report date, of facts that existed at that date and might have changed the report. The June fire did not exist on March 10, Year 3, let alone at December 31, Year 2, so the Year 2 statements and the review report are not affected. The accountant has no duty to keep watching for events after the report date. Kodiak will report the loss in its Year 3 statements.
+
+</MultipleChoice>
