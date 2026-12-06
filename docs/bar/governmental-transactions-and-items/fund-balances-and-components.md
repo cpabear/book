@@ -233,6 +233,48 @@ The city's policy puts restricted resources first, so the \$40,000 grant is spen
 | **Debt service fund** | Restricted, committed, or assigned |
 | **Permanent fund** | Nonspendable (the principal) and restricted (the spendable earnings) |
 
+### Special Revenue Funds {/* #special-revenue-funds */}
+
+The table's entry for special revenue funds carries a condition that decides whether the fund can exist at all. GASB 54 defines a special revenue fund by its revenue, not its purpose. One or more specific revenue sources that are **restricted or committed** to a purpose other than debt service or capital projects must be the fund's foundation, and they must be expected to continue to provide a **substantial portion** of its inflows. A state motor fuel tax that state law dedicates to road maintenance qualifies, and so does a hotel tax that the council commits to tourism by ordinance.
+
+Other resources may also flow into the fund, such as investment earnings or transfers from the general fund, if they are restricted, committed, or assigned to the fund's purpose. They cannot be the foundation, though. An activity financed mainly by general fund transfers that the finance director assigns to it is not a special revenue fund; it belongs in the general fund.
+
+The test is not passed once and forgotten. If a government no longer expects a substantial portion of the fund's inflows to come from restricted or committed revenue sources, for example because the dedicated grant program that financed it has ended, it stops reporting the fund as a special revenue fund and reports the fund's remaining resources in the general fund. The resources keep their constraints when they move: unspent grant money that the grant agreement still restricts becomes restricted fund balance of the general fund.
+
+<MultipleChoice>
+
+Bear City's council, its highest level of decision-making authority, wants to report the city's parks department in a special revenue fund. Under which of the following circumstances may the city do so?
+
+- Transfers from the general fund that the finance director assigns to parks provide most of its inflows
+  > Assigned resources may flow into a special revenue fund, but they cannot be its foundation. The foundation must be a restricted or committed revenue source.
+- Investment earnings that the council intends to use for parks provide most of its inflows
+  > The council's intent, without formal action, makes the earnings assigned at most, and assigned resources cannot be the foundation of a special revenue fund.
+- A state grant restricted to park programs, which ends this year, provides most of its inflows
+  > The grant is restricted, but the foundation must be expected to continue to provide a substantial portion of the fund's inflows. A source that ends this year does not.
+- [o] Park fees that a council ordinance commits to parks provide most of its inflows
+  > A revenue source committed by formal action of the council is a valid foundation, and it provides a substantial portion of the fund's inflows.
+
+A special revenue fund accounts for the proceeds of specific revenue sources that are restricted or committed to a purpose other than debt service or capital projects, and those sources must be expected to continue to provide a substantial portion of the fund's inflows. Park fees committed by ordinance meet the test. Assigned transfers or earnings may be reported in the fund once it exists, but they cannot be its foundation, and a restricted grant that is ending cannot sustain it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County's emergency services fund, a special revenue fund, has been financed mainly by an annual federal grant restricted to emergency services. The grant program ended in Year 2, and the county expects the fund's future inflows to come only from general fund transfers that the finance director assigns to emergency services. At December 31, Year 2, the fund holds \$400,000 of unspent grant money that the grant agreement still restricts to emergency services. How should Grizzly report the \$400,000 in its December 31, Year 2, balance sheet?
+
+- [o] As restricted fund balance of the general fund
+  > The fund no longer qualifies as a special revenue fund, so its remaining resources move to the general fund, and the grantor's restriction moves with them.
+- As unassigned fund balance of the general fund
+  > Moving to the general fund does not remove the grantor's restriction. Only resources with no constraint are unassigned.
+- As assigned fund balance of the emergency services fund
+  > This keeps the fund and classifies the money by its future financing. The fund no longer qualifies, and the grant agreement still restricts this money wherever it is reported.
+- As restricted fund balance of the emergency services fund
+  > The fund no longer qualifies. Once a government no longer expects restricted or committed revenue sources to provide a substantial portion of a fund's inflows, it stops reporting the fund as a special revenue fund.
+
+GASB 54 requires a government to stop reporting a special revenue fund, and to report its remaining resources in the general fund, when it no longer expects a substantial portion of the fund's inflows to come from restricted or committed revenue sources. Assigned general fund transfers cannot sustain the fund. The \$400,000 is still restricted by the grant agreement, so it is reported as restricted fund balance of the general fund.
+
+</MultipleChoice>
+
 ---
 
 ## Stabilization Arrangements {/* #stabilization-arrangements */}
@@ -261,6 +303,63 @@ Bear City's council, its highest level of decision-making authority, adopted an 
   > A stabilization amount that meets neither the restricted nor the committed criteria is reported as unassigned in the general fund. Money usable whenever the budget does not balance is not set aside for a non-routine circumstance.
 
 GASB 54 classifies stabilization amounts by the source of the constraint, but it sets a high bar for committed: formal action of the highest level of decision-making authority, and specific circumstances for using the money that are not expected to occur routinely. A gap between budgeted revenues and budgeted expenditures can arise in any year, so the ordinance does not create a commitment, despite being formal action. With no outside or legal restriction, the \$1,000,000 remains part of unassigned fund balance in the general fund.
+
+</MultipleChoice>
+
+### Minimum Fund Balance Policies and Disclosures {/* #minimum-fund-balance-policies-and-disclosures */}
+
+Instead of setting aside a stabilization amount, many governments adopt a **minimum fund balance policy**, such as a rule that the general fund keep fund balance equal to at least two months of operating expenditures. The policy sets a floor for the fund as a whole rather than setting money aside for a specific purpose, so it creates no classification of its own. It moves nothing out of unassigned fund balance; the government describes the policy in the notes instead.
+
+For example, Polar County's general fund has total fund balance of \$5,000,000, of which \$100,000 is prepaid items and \$600,000 is an unspent grant restricted by the grantor; the rest has no constraint. The board's policy requires a minimum fund balance of 15% of next year's budgeted expenditures of \$20,000,000, or \$3,000,000. The fund reports \$100,000 nonspendable, \$600,000 restricted, and \$4,300,000 unassigned. The \$3,000,000 floor is part of unassigned fund balance and appears only in the note.
+
+The notes also explain how the government classifies fund balance. GASB 54 requires these disclosures:
+
+- For committed fund balance, the government's highest level of decision-making authority and the formal action required to establish, modify, or rescind a commitment.
+- For assigned fund balance, the body or official authorized to assign amounts, and the policy under which the governing body gave that authority.
+- Whether restricted or unrestricted amounts are spent first, and the order in which committed, assigned, and unassigned amounts are spent.
+- For stabilization arrangements, even those reported as unassigned, the authority that established them, the requirements for additions, the conditions for spending, and the balance if the statements do not show it.
+- Significant encumbrances, along with the government's other significant commitments, and the purpose of each major special revenue fund.
+
+<MultipleChoice>
+
+At June 30, Year 2, Grizzly County's general fund reports total fund balance of \$6,000,000. The county board is its highest level of decision-making authority. The fund balance relates to the following items, among others:
+
+| Item | Amount |
+|---|--:|
+| Supplies inventory | \$200,000 |
+| Unspent state grant restricted to public health | 1,000,000 |
+| Amount set aside by board ordinance for a new fire station | 800,000 |
+| Amount the finance director, under authority delegated by the board, earmarked for vehicle replacement | 500,000 |
+
+The board's minimum fund balance policy requires the general fund to keep fund balance of at least 10% of the next year's budgeted expenditures, which are \$30,000,000. What amount should Grizzly report as unassigned fund balance in its June 30, Year 2, general fund balance sheet?
+
+- \$500,000
+  > This removes the \$3,000,000 minimum from unassigned, as if the policy committed it. A minimum fund balance policy sets a floor for the fund rather than setting money aside for a specific purpose, so it creates no classification.
+- [o] \$3,500,000
+  > Total fund balance less the inventory (nonspendable), the grant (restricted), the fire station (committed), and the earmark (assigned). The minimum balance stays in unassigned.
+- \$3,700,000
+  > This leaves the supplies inventory in unassigned. Inventory is not in spendable form, so \$200,000 of fund balance is nonspendable.
+- \$4,000,000
+  > This leaves the finance director's earmark in unassigned. An official the board has authorized can assign fund balance without an ordinance.
+
+Unassigned fund balance is the residual: \$6,000,000 - \$200,000 nonspendable - \$1,000,000 restricted - \$800,000 committed - \$500,000 assigned = \$3,500,000. The policy's \$3,000,000 minimum (10% × \$30,000,000) is not a separate classification. It is part of the \$3,500,000 of unassigned fund balance, and the county describes the policy in the notes.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's council, its highest level of decision-making authority, commits fund balance by ordinance, and the finance director assigns amounts under authority the council delegated. Which of the following must Bear City disclose about its fund balance in the notes to its financial statements?
+
+- Projected unassigned fund balance at the end of next year
+  > The notes describe the classifications at the statement date and the policies behind them. GASB 54 does not call for a forecast of future balances.
+- Total general fund balance for each of the last ten years
+  > Ten-year trend information belongs in the statistical section of an annual comprehensive financial report, not in the notes to the financial statements.
+- [o] The formal action required to commit fund balance
+  > GASB 54 requires the notes to name the highest level of decision-making authority and the formal action, here an ordinance, that establishes, modifies, or rescinds a commitment.
+- Investment earnings on resources in committed fund balance
+  > GASB 54 does not require earnings to be traced to fund balance classifications. Its disclosures describe how amounts are committed and assigned, not what they earn.
+
+GASB 54 requires notes on how fund balance is classified: for committed amounts, the highest level of decision-making authority and the formal action required to establish, modify, or rescind a commitment; for assigned amounts, the body or official authorized to assign them and the policy behind that authority; the spending-order policies; details of stabilization arrangements and any minimum fund balance policy; and significant encumbrances. Forecasts, ten-year trends, and earnings by classification are not among them.
 
 </MultipleChoice>
 
@@ -322,6 +421,37 @@ What amount should Bear report as unassigned fund balance in its December 31, Ye
   > This leaves the finance director's earmark in unassigned. An official the council has authorized can assign fund balance; no ordinance is needed.
 
 Total fund balance is \$1,500,000 + \$400,000 = \$1,900,000; the reclassifications move amounts between classifications without changing that total. At year-end, \$75,000 is nonspendable (the inventory), \$200,000 is assigned (the earmark), and nothing is committed, because the park commitment was rescinded. Unassigned is the residual: \$1,900,000 - \$75,000 - \$200,000 = \$1,625,000.
+
+</MultipleChoice>
+
+### Adjusting Classifications at Year-End {/* #adjusting-classifications-at-year-end */}
+
+Each classification is a balance, not a flow. At year-end it must equal the amount that meets its definition on that date, so a reclassification entry moves only the difference between what the account already holds and what it should hold. This matters when the year's revenues, expenditures, and other financing sources and uses are closed to unassigned fund balance, as in this book's examples. Spending committed or assigned resources then reduces unassigned fund balance first, and the year-end entry moves the amount spent out of the committed or assigned account and back to unassigned.
+
+Suppose Panda Township's General Fund begins Year 2 with \$75,000 of nonspendable fund balance for supplies and \$300,000 committed by ordinance to a new playground. During Year 2 the township spends \$120,000 of the playground money, and supplies on hand fall to \$60,000. After the actual accounts are closed, nonspendable must come down to \$60,000 and committed to \$180,000:
+
+```journal
+Dr. Fund Balance (Nonspendable)[e] 15,000
+Dr. Fund Balance (Committed)[e] 120,000
+Cr. Fund Balance (Unassigned)[e] 135,000
+```
+
+If supplies had risen instead, the entry would debit unassigned and credit nonspendable for the increase. Like every reclassification, these entries leave total fund balance unchanged.
+
+<MultipleChoice>
+
+Polar County's general fund began Year 2 with nonspendable fund balance of \$80,000 for supplies inventory (consumption method) and committed fund balance of \$600,000, set aside by board ordinance for a new fire station. During Year 2, the county spent \$250,000 of the committed resources on the fire station's design, and supplies on hand at December 31, Year 2, were \$50,000. The county closes revenues, expenditures, and other financing sources and uses to unassigned fund balance and then adjusts the other classifications. The board took no other action during the year. In the year-end entry that adjusts the classifications, what net amount should Polar credit to Fund Balance (Unassigned)?
+
+- \$30,000
+  > This adjusts only the inventory and leaves committed fund balance at \$600,000. The \$250,000 spent on the design is no longer committed, so committed must come down to the \$350,000 that remains.
+- \$220,000
+  > This treats the drop in supplies as an increase in nonspendable fund balance, debiting unassigned \$30,000. Less inventory on hand means less nonspendable fund balance, so the \$30,000 moves back to unassigned.
+- \$250,000
+  > This adjusts only the committed balance. Nonspendable fund balance must also come down, from \$80,000 to the \$50,000 of supplies on hand.
+- [o] \$280,000
+  > Committed falls by the \$250,000 spent (to \$350,000) and nonspendable by \$30,000 (to \$50,000), and both amounts move to unassigned.
+
+The year's expenditures, including the \$250,000 of design costs, were closed to unassigned fund balance. Each other classification must now equal its year-end amount: committed \$600,000 - \$250,000 = \$350,000, and nonspendable \$50,000. The entry debits Fund Balance (Committed) \$250,000 and Fund Balance (Nonspendable) \$30,000 and credits Fund Balance (Unassigned) \$280,000, leaving total fund balance unchanged.
 
 </MultipleChoice>
 
@@ -398,5 +528,154 @@ Ignore capital assets, long-term liabilities, and other reconciling items. What 
   > The inventory (\$50,000), committed (\$300,000), assigned (\$100,000), and unassigned (\$600,000) amounts carry no external restriction.
 
 Of the \$1,780,000 of total fund balance, restricted net position is the grant (\$200,000), the permanent fund principal (\$500,000, nonexpendable), and the permanent fund's earnings (\$30,000), or \$730,000. Everything else is unrestricted: \$1,780,000 - \$730,000 = \$1,050,000. Committed and assigned fund balance have no counterpart in net position, and nonspendable fund balance is restricted only when an outside party or a law requires the resources to be kept intact.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Kodiak County's board is its highest level of decision-making authority, and it has authorized the finance director to assign fund balance. At December 31, Year 2, the general fund's balance includes the following amounts:
+
+| Item | Amount |
+|---|--:|
+| Set aside by board ordinance in Year 1 for road resurfacing; in December, Year 2, the finance director issued a memo redirecting the money to a new records system, and the board took no action | \$400,000 |
+| Earmarked by the finance director for police vehicles | 150,000 |
+
+The \$400,000 includes \$40,000 of open purchase orders for resurfacing materials. What amounts should Kodiak report as committed and assigned fund balance, respectively, in its December 31, Year 2, general fund balance sheet?
+
+- \$0; \$550,000
+  > This treats the memo as moving the road money to assigned. Only the board, through the same type of formal action, can modify or remove a commitment; authority to assign does not include it.
+- \$360,000; \$150,000
+  > This treats the open purchase orders as reducing fund balance. An encumbrance is neither an expenditure nor a liability, so the \$40,000 is still part of fund balance.
+- \$360,000; \$190,000
+  > This moves the open purchase orders to assigned. Encumbered amounts are reported within the classification that already applies to the resources that will pay them, here committed.
+- [o] \$400,000; \$150,000
+  > The ordinance still governs the road money, including the encumbered part, and the finance director's earmark is assigned.
+
+A commitment can be modified or rescinded only by the highest level of decision-making authority, through the same type of formal action that created it. The finance director's memo has no effect, so the full \$400,000 remains committed. GASB 54 has no separate encumbrance classification: the \$40,000 of open orders is reported within committed fund balance because committed resources will pay them. The \$150,000 earmark is assigned.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly County's board, its highest level of decision-making authority, adopted the general fund's Year 3 budget in December, Year 2. The budget appropriates \$500,000 of existing fund balance, although budgeted expenditures exceed budgeted revenues by only \$350,000. At December 31, Year 2, the general fund's balance also includes the following amounts:
+
+| Item | Amount |
+|---|--:|
+| Earmarked by the finance director, under authority delegated by the board, for park equipment | \$100,000 |
+| Set aside by board ordinance for a jail renovation | 400,000 |
+
+What amount should Grizzly report as assigned fund balance in its December 31, Year 2, general fund balance sheet?
+
+- \$100,000
+  > This leaves out the budget's use of existing fund balance. An appropriation of existing fund balance to eliminate a projected deficit in next year's budget is an assignment.
+- [o] \$450,000
+  > The finance director's earmark (\$100,000) plus the budget appropriation, limited to the projected deficit of \$350,000.
+- \$600,000
+  > This assigns the full \$500,000 appropriated in the budget. The assignment is limited to the projected excess of expenditures over revenues, \$350,000.
+- \$850,000
+  > This adds the jail renovation amount. A set-aside by board ordinance is committed, not assigned.
+
+Using existing fund balance to cover a projected deficit in next year's budget is an assignment, but only up to the projected excess of expenditures over revenues: \$350,000, not the \$500,000 appropriated. Adding the finance director's \$100,000 earmark gives assigned fund balance of \$450,000. The jail renovation amount is committed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's general fund reports total fund balance of \$900,000. The council is its highest level of decision-making authority. The fund balance relates to the following items:
+
+| Item | Amount |
+|---|--:|
+| Supplies inventory | \$100,000 |
+| Unspent federal grant restricted to housing | 300,000 |
+| Amount set aside by council ordinance for storm drain repairs | 350,000 |
+| Amounts the finance director, under authority delegated by the council, earmarked for technology and vehicles | 250,000 |
+
+What amounts should Bear City report as assigned and unassigned fund balance, respectively, in its December 31, Year 2, general fund balance sheet?
+
+- \$0; \$150,000
+  > This drops the earmarks entirely because they exceed what is available. Assigned fund balance is limited to the amount left after the nonspendable, restricted, and committed amounts, so \$150,000 is assigned.
+- [o] \$150,000; \$0
+  > Only \$150,000 remains after the nonspendable, restricted, and committed amounts, so assigned fund balance is limited to \$150,000 and nothing is unassigned.
+- \$250,000; (\$100,000)
+  > This reports the full earmarks and a negative unassigned balance. An assignment can never push unassigned fund balance below zero.
+- \$250,000; \$0
+  > This reports the full earmarks with no unassigned balance, so the classifications add up to \$1,000,000, more than the \$900,000 of fund balance.
+
+Start with the total and take out the more constrained amounts: \$900,000 - \$100,000 nonspendable - \$300,000 restricted - \$350,000 committed = \$150,000. The finance director's earmarks total \$250,000, but an assignment cannot create a deficit in unassigned fund balance, so assigned fund balance is limited to \$150,000 and unassigned fund balance is \$0.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At July 1, Year 2, Panda Township's general fund holds the following amounts for park maintenance, along with \$700,000 of unassigned fund balance:
+
+| Source | Amount |
+|---|--:|
+| Unspent county grant, restricted to park maintenance | \$20,000 |
+| Committed to park maintenance by board ordinance | 100,000 |
+| Assigned to park maintenance by the finance director | 80,000 |
+
+The township's policy, disclosed in its notes, is to spend restricted amounts first and, among unrestricted amounts, to spend assigned amounts before committed amounts and committed amounts before unassigned amounts. During the year ended June 30, Year 3, the general fund spends \$150,000 on park maintenance and has no other activity for that purpose. What amounts should Panda report as committed and assigned fund balance for park maintenance, respectively, at June 30, Year 3?
+
+- \$0; \$50,000
+  > This follows the GASB 54 default, which spends committed amounts before assigned ones. A government may set its own order, and Panda's policy spends assigned amounts first.
+- \$30,000; \$0
+  > This spends the assigned and committed amounts before the grant. The township's policy uses restricted amounts first, so the \$20,000 grant is spent before any unrestricted amount.
+- [o] \$50,000; \$0
+  > The grant (\$20,000) goes first, then all \$80,000 of assigned fund balance, then \$50,000 of the committed amount, leaving \$50,000 committed.
+- \$100,000; \$80,000
+  > This charges the spending to unassigned fund balance. The township's policy spends unassigned amounts last, after the restricted, assigned, and committed amounts for the purpose.
+
+When a government states its own spending order, that order governs; the GASB 54 default (committed, then assigned, then unassigned) applies only when it has none. Panda spends the \$20,000 grant first, then the \$80,000 assigned amount, which leaves \$50,000 of the \$150,000 to come from committed fund balance. At June 30, Year 3, \$50,000 remains committed, nothing remains assigned, and unassigned fund balance is still \$700,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar County's board, its highest level of decision-making authority, adopts an ordinance that sets aside \$2,000,000 of general fund balance, which may be spent only after the governor declares a disaster in the county. No outside party, constitutional provision, or enabling legislation requires the set-aside, and the money had been part of unassigned fund balance. Which of the following entries should Polar record when the board adopts the ordinance?
+
+- [o] Debit Fund Balance (Unassigned); credit Fund Balance (Committed)
+  > The ordinance is formal action of the highest level of decision-making authority, and a declared disaster is a specific circumstance not expected to occur routinely, so the amount moves from unassigned to committed.
+- Debit Fund Balance (Unassigned); credit Fund Balance (Restricted)
+  > Restricted fund balance requires a constraint from outside parties, a constitution, or enabling legislation. The board can rescind its own ordinance.
+- Debit Fund Balance (Unassigned); credit Fund Balance (Assigned)
+  > GASB 54 does not report stabilization amounts as assigned. This one meets the committed criteria; one that did not would stay in unassigned.
+- Debit Expenditures; credit Fund Balance (Committed)
+  > Setting aside fund balance uses no resources. A reclassification moves amounts between classifications and never involves expenditures.
+
+A stabilization amount is committed when the highest level of decision-making authority sets it aside by formal action and limits its use to specific circumstances not expected to occur routinely. A governor's disaster declaration is such a circumstance, unlike an ordinary revenue shortfall. The entry is a reclassification, so it debits Fund Balance (Unassigned) and credits Fund Balance (Committed) for \$2,000,000 and leaves total fund balance unchanged.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 2, Bear City's general fund reports total fund balance of \$8,000,000. The council is its highest level of decision-making authority. The fund balance relates to the following items, among others:
+
+| Item | Amount |
+|---|--:|
+| Prepaid insurance | \$50,000 |
+| Unspent federal grant restricted to transit; \$200,000 of it is encumbered by open purchase orders | 700,000 |
+| Set aside by council ordinance, to be spent only after the governor declares a disaster in the city | 1,500,000 |
+| Existing fund balance used in the Year 3 budget, adopted in December, Year 2, to cover the projected excess of expenditures over revenues | 400,000 |
+| Rainy day amount kept under an informal council policy, with no specific conditions for its use | 1,000,000 |
+
+What amount should Bear City report as unassigned fund balance in its December 31, Year 2, general fund balance sheet?
+
+- [o] \$5,350,000
+  > Total fund balance less the prepaid insurance (nonspendable), the whole grant (restricted, including the encumbered part), the disaster reserve (committed), and the budget appropriation (assigned). The informal rainy day amount stays unassigned.
+- \$5,400,000
+  > This leaves the prepaid insurance in unassigned. Prepaid items are not in spendable form, so \$50,000 of fund balance is nonspendable.
+- \$5,750,000
+  > This leaves out the budget appropriation. Existing fund balance used to cover a projected deficit in next year's budget is assigned.
+- \$6,850,000
+  > This treats the disaster reserve like a reserve for revenue shortfalls. A governor's disaster declaration is not expected to occur routinely, so the council's ordinance commits the \$1,500,000.
+
+Unassigned fund balance is the residual: \$8,000,000 - \$50,000 nonspendable - \$700,000 restricted - \$1,500,000 committed - \$400,000 assigned = \$5,350,000. The encumbered \$200,000 is reported within restricted fund balance, the classification of the grant resources that will pay it. The rainy day amount meets neither the restricted nor the committed criteria, so it remains part of unassigned fund balance.
 
 </MultipleChoice>

@@ -126,6 +126,46 @@ Under the purchase method, supplies are expenditures when bought, so Year 2 expe
 
 </MultipleChoice>
 
+#### Prepaid Insurance and Similar Items {/* #prepaid-insurance-and-similar-items */}
+
+Prepaid items, such as an insurance policy or a maintenance contract paid in advance, follow the same two methods with one difference. Under the purchase method, significant amounts of **inventory** must still be reported in the balance sheet, offset by nonspendable fund balance. **Prepaid items** need not be: payments for insurance and similar services that extend over more than one period may be reported as expenditures of the period in which they are made, with no asset carried forward. Under the consumption method, the unexpired portion is a prepaid asset, with an equal amount of nonspendable fund balance, and only the expired portion is an expenditure. Government-wide, the accrual basis always allocates the cost to the periods it covers.
+
+For example, on October 1 Bear City's general fund pays \$24,000 for a one-year liability insurance policy. At December 31, three months have expired and nine remain.
+
+| | Purchase method | Consumption method | Government-wide |
+|---|--:|--:|--:|
+| Expenditure or expense for the year | \$24,000 | \$6,000 | \$6,000 |
+| Prepaid insurance at December 31 | None required | \$18,000 | \$18,000 |
+
+Under the consumption method, the payment is recorded as an asset, and the expired part is charged at year-end:
+
+```journal
+Dr. Prepaid Insurance[a] 24,000
+Cr. Cash[a] 24,000
+```
+
+```journal
+Dr. Expenditures[xp] 6,000
+Cr. Prepaid Insurance[a] 6,000
+```
+
+<MultipleChoice>
+
+On October 1, Year 2, Polar County's general fund paid \$36,000 for a one-year insurance policy on county buildings. The fund uses the purchase method for supplies and prepaid items and does not report prepaid items in its balance sheet. The county's fiscal year ends December 31. What amounts should Polar report as insurance expenditures in the general fund and as insurance expense of governmental activities for Year 2, respectively?
+
+- \$9,000; \$9,000
+  > The expenditure amount follows the consumption method. Under the purchase method, the whole payment is an expenditure of the period in which it is made.
+- [o] \$36,000; \$9,000
+  > The purchase method charges the whole payment when it is made, while the accrual basis expenses only the three months of coverage that expired in Year 2.
+- \$36,000; \$27,000
+  > The expense amount is the unexpired portion. Only the three months of coverage used in Year 2 (\$36,000 × 3/12) are an expense; the other nine months are a prepaid asset.
+- \$36,000; \$36,000
+  > The expense amount carries the fund's purchase method into the government-wide statements. The accrual basis always allocates the cost to the periods the policy covers.
+
+Under the purchase method, a governmental fund may report payments for insurance and similar services that extend over more than one period as expenditures of the period in which they are paid, with no prepaid asset, so Year 2 expenditures are \$36,000. The government-wide statements use the accrual basis: three months of the policy expired in Year 2, so insurance expense is \$36,000 × 3/12 = \$9,000, and the other \$27,000 is a prepaid asset. In the reconciliation, the \$27,000 difference is added back.
+
+</MultipleChoice>
+
 ### Debt Service {/* #debt-service */}
 
 Principal and interest on general long-term debt are expenditures, usually of the **debt service fund**, when they are **due**. Interest is not accrued between payment dates.
@@ -225,6 +265,83 @@ During Year 2, Bear City's General Fund paid \$700,000 of pension contributions,
   > This charges the whole \$300,000 settlement. The \$200,000 due in March, Year 3, was not due and payable at year-end, so it is reported only in the government-wide statements.
 
 A governmental fund's pension expenditure is the amount paid plus the change in matured, unpaid amounts: \$700,000 + (\$80,000 - \$50,000) = \$730,000. A settlement is an expenditure to the extent it is due and payable at year-end, here the \$100,000 installment due December 31. Total expenditures are \$730,000 + \$100,000 = \$830,000. The \$950,000 of pension expense under GASB 68 is the government-wide measure.
+
+</MultipleChoice>
+
+### Construction Contracts and Retained Percentages {/* #construction-contracts-and-retained-percentages */}
+
+Capital projects are usually built under contracts that run for months or years, and the expenditure follows the work. Signing the contract creates no expenditure; the government records an encumbrance, a budgetary commitment, for the contract amount. The capital outlay expenditure is recognized as the contractor performs the work and bills for it, because that is when the fund liability is incurred.
+
+Most construction contracts let the government withhold a **retained percentage**, or retainage, of each progress billing, often 5% or 10%, until the project is finished and accepted. The retainage is part of the cost of work already done. The fund therefore records the full billing as an expenditure and reports the amount withheld as a liability, contracts payable (retained percentage), which it will pay from current resources once the work is accepted.
+
+For example, Grizzly County signs a \$2,000,000 contract for a community center, and the contractor bills \$800,000 for work completed during the year. The contract withholds 10%. The capital projects fund records the billing and reverses \$800,000 of the encumbrance:
+
+```journal
+Dr. Expenditures (Capital Outlay)[xp] 800,000
+Cr. Contracts Payable[l] 720,000
+Cr. Contracts Payable (Retained Percentage)[l] 80,000
+```
+
+The \$1,200,000 of work not yet performed is neither an expenditure nor a liability; it remains an encumbrance. Government-wide, the \$800,000 is construction in progress, not an expense.
+
+<MultipleChoice>
+
+On March 1, Year 2, Polar County's capital projects fund signed a \$3,000,000 contract to build a library and recorded an encumbrance for that amount. During Year 2, the contractor billed \$1,500,000 for work completed. Under the contract, the county withholds 10% of each billing until the library is finished and accepted. By December 31, Year 2, the county had paid \$1,200,000 of the billings, and it paid the rest of the amount then due in January, Year 3. What amount should the capital projects fund report as capital outlay expenditures for Year 2?
+
+- \$1,200,000
+  > This counts only the cash paid. A governmental fund recognizes an expenditure when the fund liability is incurred, as the work is performed and billed, whether or not it has been paid.
+- \$1,350,000
+  > This leaves out the 10% retainage. The amount withheld is part of the cost of work already performed; it is reported as a liability, not as a reduction of the expenditure.
+- [o] \$1,500,000
+  > The full amount billed for work performed in Year 2, including the \$150,000 the county retained.
+- \$3,000,000
+  > This treats the encumbrance as an expenditure. An encumbrance is a budgetary commitment for work not yet performed; the expenditure follows the work.
+
+The capital outlay expenditure is recognized as the contractor performs and bills the work, because that is when the fund liability is incurred. Year 2 billings were \$1,500,000. Of that amount, \$1,200,000 was paid, \$150,000 (\$1,350,000 due less \$1,200,000 paid) is contracts payable, and \$150,000 is contracts payable (retained percentage). The other \$1,500,000 of the contract is still an encumbrance at year-end.
+
+</MultipleChoice>
+
+### Pass-Through Grants {/* #pass-through-grants */}
+
+Governments often receive grant money that they must hand on to others. A state education grant may flow through a county to its school districts, or a federal housing grant through a city to local nonprofit organizations. The government in the middle is the recipient, and the entities it pays are subrecipients.
+
+GASB 24 sets the rule. As a general rule, a cash pass-through grant is reported as **revenue and expenditures** of the recipient government, in a governmental fund (or as revenue and expenses in a proprietary fund), because the government takes part in running the program. **Administrative involvement** counts: monitoring subrecipients for compliance, choosing which subrecipients or projects qualify, even under the grantor's criteria, or having discretion over how the money is allocated. So does **direct financial involvement**, such as paying part of the program's costs to meet a matching requirement or being liable for disallowed costs. Payments to subrecipients that are other governments are intergovernmental expenditures.
+
+The exception is a government that serves only as a **cash conduit**: it merely transmits the grantor's money, with no administrative or direct financial involvement. It reports the grant in a **custodial fund**, as additions and deductions, and the money never appears as revenue or expenditures of its governmental funds.
+
+For example, Kodiak County receives \$500,000 of state road aid that it must distribute to its cities. If the county chooses which city projects qualify and monitors the cities' compliance, it reports \$500,000 of revenue and \$500,000 of intergovernmental expenditures. If state law fixes each city's share and the county only writes the checks, it reports the money in a custodial fund.
+
+<MultipleChoice>
+
+In Year 2, Polar County received a \$600,000 federal grant for housing rehabilitation that it must pass through to local nonprofit organizations. The county selects the organizations that receive awards and monitors their compliance with the grant's requirements. The grant also requires a local match, so the county paid the organizations \$150,000 of its own general fund money for the program. By December 31, Year 2, the county had paid out all of the grant. What amounts should Polar report as revenue and expenditures for this program in its governmental funds for Year 2, respectively?
+
+- \$0; \$150,000
+  > This treats the county as a cash conduit and reports only its own matching money. Because the county selects and monitors the subrecipients, the grant is its own revenue and expenditure.
+- \$600,000; \$150,000
+  > This recognizes the grant as revenue but treats the money passed to the organizations as their spending rather than the county's. Payments to subrecipients are the county's expenditures for the program.
+- \$600,000; \$600,000
+  > This leaves out the matching payments. The \$150,000 the county paid from its own resources is an expenditure for the program too.
+- [o] \$600,000; \$750,000
+  > Revenue is the \$600,000 grant. Expenditures are the \$600,000 passed through plus the county's \$150,000 match.
+
+Under GASB 24, a cash pass-through grant is the recipient government's revenue and expenditure unless the government serves only as a cash conduit. Polar selects and monitors the subrecipients, which is administrative involvement, and its matching requirement is direct financial involvement as well. It reports the \$600,000 grant as revenue, and its expenditures are the \$600,000 passed through plus the \$150,000 match paid from its own resources, \$750,000. The match is not grant revenue; it comes from the county's own general fund.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+State law requires Bear City to remit a state school transportation grant to the three school districts in the city, which are legally separate governments outside the city's reporting entity. State law fixes each district's share, the city has no say in how the money is used, and it is not liable for how the districts spend it. During Year 2, the city received and remitted \$2,000,000 of the grant. How should Bear City report the \$2,000,000?
+
+- [o] As additions and deductions of a custodial fund
+  > A government that only transmits grantor-supplied money, with no administrative or direct financial involvement, is a cash conduit and reports the money in a custodial fund.
+- As revenue and intergovernmental expenditures of its general fund
+  > This is the general rule, which applies when the city takes part in running the program. Bear City only transmits the money, so it is a cash conduit.
+- As revenue of its general fund and a transfer out to the districts
+  > Transfers are flows between funds of the same government. The districts are separate governments, and a cash conduit reports the money outside its governmental funds.
+- As a liability of its general fund until the money is remitted
+  > A cash conduit does not run the money through its governmental funds at all. It reports the receipts and payments in a custodial fund.
+
+GASB 24 treats a cash pass-through grant as the recipient's revenue and expenditure unless the recipient serves only as a cash conduit, transmitting the grantor's money without administrative or direct financial involvement. Bear City does not choose the recipients, set their shares, monitor them, or bear any liability for disallowed costs, so it is a cash conduit and reports the \$2,000,000 as additions and deductions of a custodial fund.
 
 </MultipleChoice>
 
@@ -357,6 +474,31 @@ Start from the fund's expenditures of \$3,092,000. Remove the \$240,000 capital 
 
 </MultipleChoice>
 
+### Short-Term Leases {/* #short-term-leases */}
+
+Not every rental creates a lease liability. GASB 87 exempts **short-term leases**: leases whose maximum possible term under the contract, at commencement, is 12 months or less, **including any options to extend**, however likely or unlikely their exercise. A short-term lease creates no lease asset and no lease liability. The lessee reports its payments as outflows of resources based on the contract's payment provisions, as expenditures in a governmental fund and as expenses government-wide, so no conversion adjustment is needed.
+
+The test looks at the maximum possible term, not the expected one. A 12-month equipment rental with an option to renew for another 12 months has a maximum possible term of 24 months, so it is not short-term even if the government never expects to renew. It is accounted for like any other lease: at commencement the fund reports a capital outlay expenditure and an other financing source equal to the initial lease liability. That liability is measured over the **lease term**, which includes an option period only if the government is reasonably certain to exercise the option.
+
+For example, Bear City rents a backhoe for 10 months at \$5,000 a month, with no option to extend. The general fund reports \$5,000 of expenditures each month, and the government-wide statements report the same amounts as expenses. Had the contract allowed a three-month extension, the maximum possible term would be 13 months, and the city would report a lease liability and a lease asset instead.
+
+<MultipleChoice>
+
+On July 1, Year 2, Bear City's general fund leased a street sweeper for 12 months at \$3,000 a month, paid at the end of each month. The contract gives the city an option to extend the lease for another 12 months, which the city does not expect to exercise. At the city's incremental borrowing rate, the present value of the 12 payments is \$35,000, and the present value of 24 payments would be \$68,000. What amount should the general fund report as a capital outlay expenditure at the commencement of the lease?
+
+- \$0
+  > This treats the lease as short-term. The option to extend makes the maximum possible term 24 months, and the short-term test counts every option, however unlikely its exercise.
+- [o] \$35,000
+  > The lease is not short-term, so the fund reports a capital outlay expenditure equal to the initial lease liability, measured over the 12-month lease term.
+- \$36,000
+  > This uses the undiscounted payments (12 × \$3,000). The lease liability, and so the capital outlay expenditure, is measured at the present value of the payments.
+- \$68,000
+  > This measures the liability over 24 months. The lease term includes the option period only if the city is reasonably certain to exercise the option, and it does not expect to.
+
+A short-term lease has a maximum possible term of 12 months or less, counting every option to extend regardless of its probability. With the option, this lease could run 24 months, so it is not short-term. At commencement the general fund reports a capital outlay expenditure and an other financing source equal to the initial lease liability. The liability is measured over the lease term, which excludes the option period because the city is not reasonably certain to exercise it: the present value of the 12 payments, \$35,000. The six payments made in Year 2 are debt service expenditures.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -369,3 +511,114 @@ Start from the fund's expenditures of \$3,092,000. Remove the \$240,000 capital 
 | Employees earn leave | Expenditure only for the matured portion | Expense for the full liability increase |
 | Buy supplies and use some | Expenditure at purchase or at use, depending on method | Expense when used |
 | Pension and OPEB cost | Amounts paid plus matured unpaid amounts | Pension or OPEB expense under GASB 68 or 75 |
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Which of the following is reported as an expense of governmental activities in the government-wide statements but never as an expenditure of a governmental fund?
+
+- Interest paid on general obligation bonds
+  > Interest is both. The fund reports it as a debt service expenditure when due, and the government-wide statements report interest expense as it accrues.
+- Principal repaid on general obligation bonds
+  > This works the other way. Principal is a debt service expenditure in the fund, but government-wide it only reduces the liability and is never an expense.
+- [o] Depreciation of police vehicles
+  > A governmental fund charges the full cost of a capital asset as capital outlay when it is acquired and never records depreciation. Government-wide, the cost is spread over the asset's life as depreciation expense.
+- Vacation pay owed to employees who have retired
+  > Matured leave is both. The fund reports it as an expenditure because it is due and payable, and the government-wide statements expense leave as employees earn it.
+
+Expenditures measure the use of current financial resources, and expenses measure the cost of economic resources used up. A capital asset is a capital outlay expenditure when it is acquired, and the funds never record it again, while the government-wide statements expense its cost through depreciation. Principal repayments are the reverse: an expenditure but never an expense. Interest and matured leave appear on both bases, though not always in the same amounts or periods.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar County's general fund uses the consumption method for supplies. Supplies on hand were \$30,000 at January 1, Year 2. During Year 2 the fund bought \$150,000 of supplies, and \$18,000 was on hand at December 31, Year 2. What amounts should Polar report as supplies expenditures for Year 2 and as nonspendable fund balance for supplies at December 31, Year 2, respectively?
+
+- \$138,000; \$18,000
+  > The expenditure amount subtracts the \$12,000 decrease in inventory from purchases. When inventory falls, the fund used more than it bought: \$30,000 + \$150,000 - \$18,000 = \$162,000.
+- \$150,000; \$18,000
+  > The expenditure amount is the supplies purchased, as the purchase method would report. Under the consumption method, the expenditure is the supplies used.
+- \$162,000; \$0
+  > The expenditure amount is right, but the inventory on hand is not in spendable form, so an equal amount of fund balance is nonspendable under either method.
+- [o] \$162,000; \$18,000
+  > Supplies used are \$30,000 + \$150,000 - \$18,000 = \$162,000, and the \$18,000 on hand is offset by nonspendable fund balance.
+
+Under the consumption method, purchases are recorded as inventory, and the expenditure is the amount used: beginning inventory of \$30,000 + purchases of \$150,000 - ending inventory of \$18,000 = \$162,000. The \$18,000 still on hand is an asset, and an equal amount of fund balance is nonspendable because it is not in spendable form. The government-wide statements report the same \$162,000 as expense.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's debt service fund pays interest on \$5,000,000 of 6% general obligation bonds each January 15 and July 15, and the first \$500,000 principal installment is due January 15, Year 3. The January 15, Year 2, interest payment was not accrued in Year 1. In December, Year 2, the general fund transferred \$650,000 to the debt service fund for the January 15, Year 3, payment, and the city's policy is to accrue debt service when it has provided resources in this way. The city's fiscal year ends December 31. What amounts should Bear report as expenditures of the debt service fund and as interest expense of governmental activities for Year 2, respectively?
+
+- \$300,000; \$300,000
+  > The expenditure amount ignores the optional exception. The city provided resources in Year 2 for debt service due within one month after year-end, and its policy is to accrue, so the \$650,000 is a Year 2 expenditure.
+- \$450,000; \$300,000
+  > The expenditure amount accrues only the January 15 interest. The exception covers principal and interest due early in the next year, so the \$500,000 installment is accrued as well.
+- [o] \$950,000; \$300,000
+  > The fund's expenditures are the two Year 2 interest payments (\$300,000) plus the \$650,000 accrued under the exception. Government-wide interest expense is a year of interest on \$5,000,000 at 6%.
+- \$950,000; \$450,000
+  > The expense amount uses the fund's interest expenditures, including the January 15, Year 3, payment. Government-wide, interest expense is the interest that accrued during Year 2.
+
+Debt service expenditures are normally recognized when due, but a government that has provided resources to the debt service fund for principal and interest due early in the next year (no more than one month after year-end) may accrue them. Bear City did both, so its Year 2 expenditures are \$150,000 (January 15) + \$150,000 (July 15) + \$650,000 (January 15, Year 3) = \$950,000. Government-wide, interest expense is \$5,000,000 × 6% = \$300,000 for the year, and the \$500,000 of principal reduces the bonds rather than being an expense.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's water utility, an enterprise fund, made the following cash payments in Year 2:
+
+| Payment | Amount |
+|---|--:|
+| Wages, including \$40,000 owed to employees at December 31, Year 1 | \$900,000 |
+| Principal on revenue bonds | 300,000 |
+| Interest on revenue bonds, due and paid each December 31 | 120,000 |
+| New pump | 200,000 |
+
+At December 31, Year 2, the utility owed its employees \$55,000 of wages. Depreciation for Year 2, including the new pump, was \$150,000. What total amount should the utility report as expenses for these items in its Year 2 statement of revenues, expenses, and changes in fund net position?
+
+- [o] \$1,185,000
+  > Wages earned of \$915,000 + interest of \$120,000 + depreciation of \$150,000.
+- \$1,225,000
+  > This adds the wages owed at year-end but does not remove the \$40,000 paid in Year 2 for work done in Year 1, which was an expense of Year 1.
+- \$1,235,000
+  > This expenses the pump instead of depreciating it. An enterprise fund capitalizes the pump, and only depreciation is an expense.
+- \$1,485,000
+  > This includes the \$300,000 of principal. Repaying principal reduces the bond liability; it is not an expense.
+
+An enterprise fund uses the economic resources measurement focus and the accrual basis, as a business does. Wages are expensed as earned: \$900,000 paid - \$40,000 earned in Year 1 + \$55,000 earned but unpaid = \$915,000. The pump is capitalized and depreciated, and the principal payment reduces the liability. Expenses are \$915,000 + \$120,000 + \$150,000 = \$1,185,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear City's general fund uses the consumption method for supplies. It reports these Year 2 expenditures:
+
+| Item | Expenditure |
+|---|--:|
+| Salaries | \$3,000,000 |
+| Supplies used | 200,000 |
+| Capital outlay | 500,000 |
+| Debt service: principal | 300,000 |
+| Debt service: interest | 90,000 |
+| Leave paid to employees who retired | 20,000 |
+
+Supplies on hand rose from \$40,000 to \$55,000 during the year. Depreciation on the general fund departments' capital assets was \$220,000, accrued interest payable fell by \$5,000, and the part of the compensated absences liability reported only in the government-wide statements rose by \$35,000. What amount should Bear City report as expenses for these items in its Year 2 government-wide statement of activities?
+
+- \$3,545,000
+  > This subtracts the \$15,000 increase in supplies, as for the purchase method. Under the consumption method, the fund's expenditure is already the amount used, which is also the government-wide expense.
+- [o] \$3,560,000
+  > \$4,110,000 - \$500,000 capital outlay - \$300,000 principal + \$220,000 depreciation - \$5,000 decrease in accrued interest + \$35,000 increase in compensated absences.
+- \$3,570,000
+  > This adds the decrease in accrued interest. A decrease means the fund paid interest that accrued in the prior year, so interest expense is \$5,000 less than the interest expenditure.
+- \$3,860,000
+  > This leaves the \$300,000 of principal in expenses. Government-wide, principal payments reduce the liability.
+
+Start with the fund's expenditures of \$4,110,000. Remove the capital outlay and the principal, which government-wide are an asset and a reduction of debt, and add depreciation. Interest expense is \$90,000 - \$5,000 = \$85,000, because accrued interest fell. Compensated absences expense includes the \$35,000 increase in the unmatured liability. No supplies adjustment is needed, because the consumption method already reports supplies used. \$4,110,000 - \$500,000 - \$300,000 + \$220,000 - \$5,000 + \$35,000 = \$3,560,000.
+
+</MultipleChoice>
