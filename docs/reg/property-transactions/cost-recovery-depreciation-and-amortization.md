@@ -535,7 +535,7 @@ Most intangibles acquired in the purchase of a business are **Section 197 intang
 - Customer lists, supplier relationships, and workforce in place
 - Covenants not to compete entered into in connection with buying a business
 - Franchises, trademarks, and trade names
-- Patents, copyrights, and software acquired as part of a business
+- Patents, copyrights, and custom software acquired as part of a business (off-the-shelf software is not a Section 197 intangible)
 - Licenses and permits granted by a government
 
 **Self-created** intangibles, such as a patent the taxpayer develops, generally are not Section 197 intangibles. If the taxpayer sells or abandons one Section 197 intangible at a loss while keeping others acquired in the same transaction, the loss is not deductible; it is added to the basis of the intangibles kept.
