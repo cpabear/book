@@ -106,6 +106,50 @@ A publicly held corporation may deduct no more than \$1 million a year of pay to
 
 </MultipleChoice>
 
+### Stock Options {/* #stock-options */}
+
+Stock-based pay produces one difference of each kind. On the books, a corporation expenses the grant-date fair value of employee stock options over the period the options vest, whatever kind of option it grants. For tax, the kind matters.
+
+An **incentive stock option** (ISO) gives the corporation no deduction, as long as the employee holds the shares for the required periods. Its book expense is a **permanent** difference, added back on Schedule M-1 and never reversed. (If the employee sells the shares early, in a disqualifying disposition, the corporation deducts the ordinary income the employee recognizes.)
+
+A **nonqualified stock option** (NQSO) gives the corporation a deduction in the year the employee exercises it, equal to the spread (the value of the shares at exercise minus the exercise price) that the employee reports as wages. While the option vests, its book expense is added back, a **temporary** difference that reverses when the deduction is taken. The deduction rarely equals the total book expense, because the spread depends on the stock price at exercise rather than the option's value at grant, and the part that differs never reverses.
+
+> **Example:** In 2026, Polar Co. records \$60,000 of stock option expense: \$40,000 for nonqualified options and \$20,000 for incentive stock options, none yet exercised. Polar adds back all \$60,000 on Schedule M-1. The \$20,000 is permanent. The \$40,000 is temporary: Polar will deduct the spread when the nonqualified options are exercised.
+
+<MultipleChoice>
+
+In 2026, Bear Co., a calendar-year C corporation, records \$90,000 of stock option expense on its books: \$50,000 for nonqualified stock options and \$40,000 for incentive stock options. No options were exercised during the year, and Bear expects its employees to meet the holding periods for the incentive stock options. What amount of the stock option expense is a permanent difference?
+
+- \$0
+  > This treats all of the expense as temporary, as if every option eventually produced a deduction. Incentive stock options give the corporation no deduction when the holding periods are met.
+- [o] \$40,000
+  > The incentive stock options will never be deductible, so their book expense is permanent. The \$50,000 for nonqualified options is temporary, because Bear deducts the spread when they are exercised.
+- \$50,000
+  > This reverses the two kinds of options. Nonqualified options produce a deduction at exercise, so their expense is temporary; incentive stock options produce none.
+- \$90,000
+  > This treats all stock option expense as permanent. The nonqualified options will produce a deduction when exercised, so their \$50,000 is a temporary difference.
+
+Bear adds back the whole \$90,000 on its 2026 Schedule M-1, because none of the book expense is deductible as such. The \$40,000 for incentive stock options is permanent: a corporation gets no deduction for an incentive stock option unless the employee makes a disqualifying disposition. The \$50,000 for nonqualified options is temporary, because Bear will deduct the spread in the year the employees exercise them.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Inc., a calendar-year C corporation, granted nonqualified stock options to its officers in January 2024. The options vested over three years, and Kodiak's books recorded \$40,000 of stock option expense in each of 2024, 2025, and 2026. In December 2026, the officers exercised all of the options when the shares were worth \$200,000 more than the exercise price, and Kodiak reported the \$200,000 as wages on their Forms W-2. What net Schedule M-1 adjustment should Kodiak make for the options in 2026?
+
+- Add \$40,000
+  > This adds back the 2026 book expense but takes no deduction for the exercise. A nonqualified option gives the corporation a deduction in the year of exercise equal to the spread the employees report as wages.
+- Subtract \$80,000
+  > This deducts the \$120,000 of total book expense at exercise (\$40,000 - \$120,000). The deduction is the \$200,000 spread, not the book expense.
+- [o] Subtract \$160,000
+  > Kodiak adds back the \$40,000 of 2026 book expense and subtracts the \$200,000 deduction for the spread, a net subtraction of \$160,000.
+- Subtract \$200,000
+  > This subtracts the deduction but leaves the \$40,000 of 2026 book expense in place. Book expense for the options is never deductible as such, so it is still added back.
+
+The book expense for a nonqualified option is not deductible; instead, the corporation deducts the spread at exercise, in the year the employees include it in income. In 2026, Kodiak adds back the \$40,000 of book expense and subtracts the \$200,000 spread, a net subtraction of \$160,000. Over the three years, Kodiak added back \$120,000 and deducted \$200,000: the \$80,000 added back in 2024 and 2025 reverses now, and the \$80,000 by which the deduction exceeds the total book expense never reverses.
+
+</MultipleChoice>
+
 ---
 
 ## Temporary Differences {/* #temporary-differences */}
@@ -168,6 +212,94 @@ Polar Co., an accrual-method, calendar-year C corporation with audited financial
   > This applies the full inclusion method to the support contract. Polar uses the deferral method, which lets it include \$11,000 of the support payment in 2027.
 
 Advance rent is taxable when received, whatever the books do, so all \$36,000 is included in 2026, although the books recognize only \$6,000 for November and December. The support contract is an advance payment for services, and under the deferral method Polar includes the amount its financial statements recognize in 2026, \$12,000 × 1/12 = \$1,000, and the remaining \$11,000 in 2027. The 2026 inclusion is \$36,000 + \$1,000 = \$37,000. Both differences are temporary and reverse in 2027.
+
+</MultipleChoice>
+
+### Investments Carried at Fair Value {/* #investments-carried-at-fair-value */}
+
+Under GAAP, stock that a corporation holds as an investment, without significant influence over the issuer, is generally remeasured to fair value at each balance sheet date when its fair value is readily determinable, and the unrealized gain or loss goes into net income. The tax law recognizes a gain or loss only when the stock is sold, measured from its cost. So an unrealized gain is **subtracted** on Schedule M-1 and an unrealized loss is **added back**, a temporary difference that reverses when the stock is sold. In the year of sale, book income shows only the change since the last remeasurement, while the return reports the whole gain or loss from cost, and the M-1 adjustment makes up the difference.
+
+> **Example:** In 2026, Bear Co. buys stock for \$100,000, and at year end the stock is worth \$130,000. Bear's book income includes a \$30,000 unrealized gain, which it subtracts on its 2026 Schedule M-1. In 2027, Bear sells the stock for \$125,000. The books record a \$5,000 loss from the \$130,000 carrying amount, but the return reports a \$25,000 capital gain from the \$100,000 cost, so Bear adds \$30,000 on its 2027 Schedule M-1, reversing the 2026 subtraction.
+
+<MultipleChoice>
+
+In 2025, Polar Co., a calendar-year C corporation, bought shares of a public company for \$80,000 as an investment. Its books carry the shares at fair value, and Polar recorded a \$15,000 unrealized gain in 2025 book income when the shares were worth \$95,000 at year end. In June 2026, Polar sells the shares for \$110,000. What Schedule M-1 adjustment should Polar make for the shares in 2026?
+
+- [o] Add \$15,000
+  > The return reports a \$30,000 gain from cost, and 2026 book income includes only the \$15,000 gain since the last remeasurement, so Polar adds the other \$15,000, which the books recognized in 2025.
+- Add \$30,000
+  > This adds the entire tax gain, but \$15,000 of it is already in 2026 book income. Only the part the books recognized in 2025 is added.
+- Subtract \$15,000
+  > This gets the direction backward. In the year of sale, the return reports more gain than the books, so taxable income is higher than book income.
+- No adjustment
+  > The book and tax gains differ. The books measure the 2026 gain from the \$95,000 carrying amount, and the return measures it from the \$80,000 cost.
+
+For tax, Polar's gain is \$110,000 - \$80,000 = \$30,000, all in 2026, the year of sale. Its books recognized \$15,000 of that gain in 2025, when the shares were remeasured to fair value, and only \$110,000 - \$95,000 = \$15,000 in 2026. Polar subtracted the \$15,000 unrealized gain on its 2025 Schedule M-1, and adding \$15,000 in 2026 reverses that temporary difference.
+
+</MultipleChoice>
+
+### Equity Method Investments {/* #equity-method-investments */}
+
+A corporation that owns enough stock to exert significant influence over another corporation, generally 20% to 50%, uses the equity method on its books. It records its share of the investee's net income as income and treats dividends from the investee as a return of its investment, not as income. The tax return does the reverse: the investee's earnings are not the investor's income, and the dividends are. On Schedule M-1, the investor **subtracts** its equity in the investee's earnings and **adds** the dividends received. The difference is temporary, since it is the growth of the investment's book carrying amount over its tax basis, and it reverses as the investee pays out those earnings or the investor sells the stock.
+
+The dividends then qualify for the dividends-received deduction, a permanent difference taken as a special deduction after Schedule M-1 ends: 65% of the dividends when the corporation owns at least 20% but less than 80% of a domestic payer.
+
+> **Example:** Bear Co. owns 30% of Polar Inc., a domestic corporation. Polar earns \$200,000 in 2026 and pays \$50,000 of dividends. Bear's books include \$60,000 of equity income (30% × \$200,000), and the \$15,000 of dividends Bear receives reduces its investment account. On Schedule M-1, Bear subtracts \$60,000 and adds \$15,000. It then deducts 65% × \$15,000 = \$9,750 as a dividends-received deduction.
+
+<MultipleChoice>
+
+Grizzly Inc., a calendar-year C corporation, owns 25% of Salmon Entertainment, a domestic corporation, and accounts for the investment by the equity method. Grizzly's 2026 income before federal income tax is \$500,000, which includes \$80,000 of equity in Salmon's earnings. During 2026, Salmon paid Grizzly \$20,000 of dividends, which Grizzly recorded as a reduction of its investment. Grizzly has no other book-tax differences and no NOL carryforward. What is Grizzly's 2026 taxable income?
+
+- [o] \$427,000
+  > Grizzly subtracts the \$80,000 of equity income and adds the \$20,000 of dividends, for \$440,000, then deducts 65% of the dividends, \$13,000.
+- \$430,000
+  > This takes a 50% dividends-received deduction. A corporation that owns at least 20% of the payer deducts 65%.
+- \$440,000
+  > This stops before the dividends-received deduction. The \$20,000 of dividends qualifies for the 65% deduction.
+- \$487,000
+  > This leaves the equity income in taxable income and adds nothing for the dividends, taking only the deduction. Salmon's earnings are not taxable to Grizzly; the dividends are.
+
+For tax, Grizzly's income from Salmon is the \$20,000 of dividends, not its \$80,000 share of Salmon's earnings. Taxable income before special deductions is \$500,000 - \$80,000 + \$20,000 = \$440,000. Grizzly owns 25% of Salmon, so its dividends-received deduction is 65% × \$20,000 = \$13,000, well within the taxable income limit, and taxable income is \$427,000. The \$60,000 net subtraction on Schedule M-1 is a temporary difference; the \$13,000 deduction is permanent.
+
+</MultipleChoice>
+
+### Goodwill {/* #goodwill */}
+
+Goodwill bought with a business is recovered on very different schedules for book and tax. For tax, goodwill acquired in a purchase of a business's assets is a Section 197 intangible, amortized straight-line over 15 years (180 months) from the month it is acquired. On the books, a public company does not amortize goodwill at all; it tests the goodwill for impairment and writes it down only when it is impaired. (A private company may elect to amortize goodwill on its books over ten years or less.) Each year, then, the corporation **subtracts** the tax amortization on Schedule M-1, and in a year its books record an impairment loss, it **adds** that loss back, because the return does not deduct it. Both are temporary differences: the books and the return recover the same cost, just on different schedules.
+
+> **Example:** On January 2, 2026, Bear Co. buys the assets of a competitor, including \$900,000 of goodwill. For tax, Bear amortizes \$900,000 ÷ 15 = \$60,000 a year, and because its books record no amortization, it subtracts \$60,000 on its 2026 Schedule M-1. If Bear's books later record a \$200,000 impairment loss, Bear adds the \$200,000 back that year while continuing to subtract the \$60,000 of tax amortization.
+
+<MultipleChoice>
+
+Grizzly Inc., a publicly traded, calendar-year C corporation, bought the assets of a regional distributor on July 1, 2025, and recorded \$1,800,000 of goodwill. Grizzly's books recorded no amortization or impairment of the goodwill in 2025 or 2026. What amount should Grizzly subtract on its 2026 Schedule M-1 for the goodwill?
+
+- \$0
+  > This treats goodwill as not amortizable for tax, as it is not amortized on Grizzly's books. Goodwill acquired in an asset purchase is a Section 197 intangible, amortized over 15 years.
+- \$60,000
+  > This takes half a year, as for 2025, the year of acquisition. 2026 is a full year of amortization.
+- [o] \$120,000
+  > Section 197 amortization is \$1,800,000 ÷ 180 = \$10,000 a month, for all 12 months of 2026, with no book amortization to offset it.
+- \$180,000
+  > This amortizes over 10 years, the period a private company may elect for its books. Tax amortization is always 15 years.
+
+Goodwill acquired in an asset purchase is amortized for tax over 180 months from the month acquired, whatever the books do. For 2026, a full year, Grizzly deducts \$1,800,000 ÷ 15 = \$120,000. Its books record no amortization, so the deduction is on the return but not on the books, and Grizzly subtracts \$120,000 on Schedule M-1. The difference is temporary. (For 2025, Grizzly subtracted \$60,000, for July through December.)
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries, a publicly traded, calendar-year C corporation, acquired \$1,500,000 of goodwill in an asset purchase in January 2024 and amortizes it for tax at \$100,000 a year. In 2026, its books record a \$400,000 impairment loss on the goodwill. What net Schedule M-1 adjustment should Panda make for the goodwill in 2026?
+
+- Subtract \$100,000
+  > This takes the tax amortization but treats the impairment loss as deductible. An impairment loss on goodwill is a book expense with no tax deduction, so it is added back.
+- Subtract \$300,000
+  > This gets the direction backward. The impairment loss reduces book income but not taxable income, so taxable income is higher than book income.
+- Add \$400,000
+  > This adds back the impairment loss but leaves out the \$100,000 of tax amortization, which is a deduction on the return and not on the books.
+- [o] Add \$300,000
+  > Panda adds back the \$400,000 impairment loss, which is not deductible, and subtracts the \$100,000 of tax amortization, a net addition of \$300,000.
+
+An impairment loss on goodwill reduces book income, but the return recovers goodwill only through 15-year amortization (and on a sale). So in 2026 Panda adds back the \$400,000 impairment loss and subtracts the \$100,000 of tax amortization, a net addition of \$300,000. Both differences are temporary: the books and the return recover the same \$1,500,000 cost, just on different schedules.
 
 </MultipleChoice>
 
@@ -422,3 +554,118 @@ Check the starting point first. Grizzly's \$500,000 is before federal income tax
 | **Bad debts** | Temporary; allowance method versus write-offs |
 | **Charitable contributions** | Excess over 10% is temporary; amounts below the 1% floor can be permanent |
 | **Capital losses (corporations)** | Offset capital gains only; carried back 3 years and forward 5 |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Which of the following items on Polar Co.'s 2026 books gives rise to a deferred tax liability?
+
+- Warranty costs accrued but not yet paid
+  > Accrued warranty costs are deducted on the books now and on the return when paid, so taxable income is higher now and lower later. That creates a deferred tax asset.
+- Rent received before it is earned
+  > Advance rent is taxed when received and recognized on the books later, so taxable income is higher now. That creates a deferred tax asset.
+- Interest earned on municipal bonds
+  > Tax-exempt interest is a permanent difference. It never reverses, so it creates no deferred tax at all.
+- [o] Installment sale gain not yet taxed
+  > The books recognize the whole gain at the sale, and the return recognizes it as payments arrive, so taxable income is lower now and higher later.
+
+A deferred tax liability comes from a temporary difference that makes taxable income lower than book income now and higher later. An installment sale does exactly that: the books take the whole gain in the year of sale, and the return takes it as the buyer pays. Warranty accruals and advance rent work the other way, making taxable income higher now, so they create deferred tax assets. Municipal bond interest is permanent and creates no deferred tax.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Corp., a calendar-year C corporation, began business on July 1, 2026. Its books expensed the \$41,000 of start-up costs it incurred in 2026 before opening. Cub does not elect to forgo the first-year deduction for start-up costs. What amount should Cub add back on its 2026 Schedule M-1 for the start-up costs?
+
+- \$33,600
+  > This amortizes the remaining \$36,000 for a full year (\$2,400). Amortization begins in July, the month the business began, so 2026 gets 6 months.
+- [o] \$34,800
+  > The return deducts \$5,000 plus \$36,000 ÷ 180 × 6 = \$1,200, or \$6,200, so \$41,000 - \$6,200 is added back.
+- \$36,000
+  > This allows the \$5,000 first-year deduction but no amortization. The remaining \$36,000 is amortized from July, so \$1,200 is deductible in 2026.
+- \$41,000
+  > This adds back all of the book expense, as if none of the start-up costs were deductible in 2026. The first-year deduction and six months of amortization are.
+
+The books expensed all \$41,000 in 2026. For tax, Cub deducts \$5,000 in the year the business begins (the costs are under \$50,000, so the deduction is not reduced) and amortizes the remaining \$36,000 over 180 months from July: \$36,000 ÷ 180 × 6 = \$1,200. The return deducts \$6,200, so Cub adds back \$34,800, a temporary difference that reverses as the rest is amortized in later years.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Inc., a calendar-year C corporation, reports 2026 net income per books of \$395,000. Its books show income tax expense of \$120,000: \$84,000 of current federal income tax, \$21,000 of deferred federal income tax, and \$15,000 of current state income tax. Its only other book-tax difference is \$100,000 of tax depreciation in excess of book depreciation. What is Kodiak's 2026 taxable income?
+
+- \$379,000
+  > This adds back only the current federal tax. Deferred federal income tax expense is also federal income tax on the books, and none of it is deductible.
+- \$394,000
+  > This adds back the state income tax instead of the deferred federal tax. State income tax is deductible; federal income tax expense, current and deferred, is not.
+- [o] \$400,000
+  > Net income per books of \$395,000, plus \$105,000 of federal income tax expense, current and deferred, minus the \$100,000 of excess tax depreciation.
+- \$415,000
+  > This adds back the state income tax too. State income tax is deductible for federal purposes, so it is not a book-tax difference.
+
+Schedule M-1 starts with net income per books, which is after all income tax expense. Federal income tax expense, current and deferred, is never deductible, so Kodiak adds back \$84,000 + \$21,000 = \$105,000. Current state income tax is deductible on the return just as the books expense it, so it needs no adjustment. The excess tax depreciation is a deduction on the return not on the books, so it is subtracted: \$395,000 + \$105,000 - \$100,000 = \$400,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co., a calendar-year C corporation, reports 2026 income before federal income tax of \$750,000. Its books include the following:
+
+| Item | Amount |
+|---|---:|
+| Equity in the earnings of Polar Inc., a 30%-owned domestic corporation, under the equity method | \$50,000 |
+| Dividends received from Polar, recorded as a reduction of the investment | 10,000 |
+| Interest on municipal bonds | 12,000 |
+| Fine paid to a state agency | 5,000 |
+
+Bear also deducts \$60,000 of tax amortization on goodwill from a 2025 purchase of a business's assets; its books record no amortization or impairment of the goodwill. What is Bear's 2026 taxable income before the NOL deduction and special deductions?
+
+- \$633,000
+  > This subtracts the equity income but does not add the dividends. For tax, the dividends from Polar are income, even though the books treat them as a return of the investment.
+- [o] \$643,000
+  > Pretax income of \$750,000, minus equity income of \$50,000, plus dividends of \$10,000, minus goodwill amortization of \$60,000 and municipal bond interest of \$12,000, plus the \$5,000 fine.
+- \$683,000
+  > This leaves the equity method amounts as the books have them. Polar's earnings are not Bear's taxable income, so the \$50,000 is subtracted and the \$10,000 of dividends added.
+- \$703,000
+  > This leaves out the goodwill amortization. It is a deduction on the return that the books do not take, so it is subtracted.
+
+The starting point is already before federal income tax, so there is no tax expense to add back. Subtract the equity income (\$50,000) and add the dividends received (\$10,000), subtract the tax amortization of goodwill (\$60,000) and the tax-exempt interest (\$12,000), and add back the nondeductible fine (\$5,000): \$750,000 - \$50,000 + \$10,000 - \$60,000 - \$12,000 + \$5,000 = \$643,000. The dividends-received deduction comes after this, as a special deduction.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. files Schedule M-3 with its 2026 Form 1120. Its income statement reports \$40,000 of warranty expense for 2026, and during the year Polar paid \$55,000 of warranty claims, reducing its warranty liability. On the warranty expense line of Schedule M-3, Part III, what amounts should Polar report in column (b) and column (d), respectively?
+
+- (\$15,000); \$25,000
+  > This gets the direction backward. The tax deduction is larger than the book expense, so the difference increases the amount in column (d).
+- \$0; \$40,000
+  > This deducts the book accrual. For tax, warranty costs are deductible when paid, so column (d) is the \$55,000 paid.
+- \$0; \$55,000
+  > Column (d) is right, but this treats the \$15,000 difference as permanent. The extra payments settle accruals expensed on the books in earlier years, so the difference is a reversing temporary difference.
+- [o] \$15,000; \$55,000
+  > Column (d) is the \$55,000 paid, and the \$15,000 by which it exceeds the book expense reverses earlier years' temporary differences, a positive amount in column (b).
+
+Column (a) holds the \$40,000 book expense, and column (d) holds the \$55,000 deduction for claims paid. The \$15,000 difference reverses accruals that the books expensed in earlier years, when they were added back for tax, so it is temporary and goes in column (b). It is positive because it makes the tax deduction larger than the book expense: \$40,000 + \$15,000 + \$0 = \$55,000. A corporation filing Schedule M-1 would subtract the same \$15,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+While reviewing Grizzly Inc.'s 2026 adjusted trial balance, a preparer notes three accounts. The allowance for doubtful accounts rose from \$20,000 to \$35,000, and \$10,000 of specific accounts were written off during the year. Unearned rent rose from \$0 to \$12,000 for rent collected in December for January 2027. An investment in the stock of a public company, carried at fair value, produced an \$8,000 unrealized gain in 2026 book income. What net amount should the preparer add to net income per books on Schedule M-1 for these items?
+
+- [o] \$19,000
+  > Add \$15,000 of bad debt expense above write-offs and \$12,000 of advance rent, and subtract the \$8,000 unrealized gain.
+- \$27,000
+  > This leaves the unrealized gain in taxable income. Gains on stock are taxed only when the stock is sold, so the \$8,000 is subtracted.
+- \$29,000
+  > This adds back all \$25,000 of bad debt expense. The \$10,000 written off is deductible for tax, so only the \$15,000 increase in the allowance is added back.
+- \$35,000
+  > This adds the unrealized gain instead of subtracting it. The gain is in book income but not in taxable income, so it reduces the reconciliation.
+
+Book bad debt expense is \$35,000 - \$20,000 + \$10,000 = \$25,000, and the return deducts only the \$10,000 written off, so \$15,000 is added back. The \$12,000 of advance rent is taxable when received but not yet in book income, so it is added. The \$8,000 unrealized gain is in book income but is not taxed until the stock is sold, so it is subtracted. The net adjustment is \$15,000 + \$12,000 - \$8,000 = \$19,000, and all three differences are temporary.
+
+</MultipleChoice>
