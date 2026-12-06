@@ -73,6 +73,50 @@ Kim is 45, so the withdrawal is not qualified even though her first Roth IRA was
 
 </MultipleChoice>
 
+#### Roth Conversions {/* #roth-conversions */}
+
+A **Roth conversion** moves money from a traditional IRA into a Roth IRA. The client pays income tax on it now so that it and its later earnings can come out tax-free. Anyone can convert: the income limits that keep high earners from contributing to a Roth IRA directly do not apply to conversions.
+
+The amount converted is ordinary income, except the part that returns nondeductible basis, and that part is figured pro rata, not by tracing. Basis is spread over the combined value of **all** of the owner's traditional, SEP, and SIMPLE IRAs at the end of the year, plus what was converted or distributed during the year. That is the catch in a "backdoor Roth," a nondeductible contribution to a traditional IRA that is converted at once: if the owner has other pretax IRA money, most of the conversion is taxable. The conversion itself never bears the 10% additional tax, and since 2018 a conversion cannot be undone.
+
+> **Example:** Sam, age 40, earns too much to contribute to a Roth IRA. In 2026 Sam makes a \$7,000 nondeductible contribution to a traditional IRA and converts it the same month. Sam also has a rollover IRA from a former employer's 401(k), all pretax, worth \$63,000 at year-end. Sam's \$7,000 of basis is 10% of the \$70,000 total (\$63,000 plus the \$7,000 converted), so only \$700 of the conversion is tax-free, and \$6,300 is ordinary income.
+
+Converted money then comes out of the Roth IRA after regular contributions and before earnings. Because it was taxed when converted, it is not taxed again. But each conversion starts its own five-year period, beginning January 1 of the year of the conversion, and an owner under 59½ who withdraws converted money within that period owes the 10% additional tax on the part that was taxable at conversion. Without that rule, an owner could convert and withdraw at once to avoid the additional tax on a traditional IRA withdrawal.
+
+<MultipleChoice>
+
+Riley, age 50, has two traditional IRAs. One holds \$30,000, made up of \$20,000 of nondeductible contributions and \$10,000 of earnings. The other is a rollover IRA from a former employer's 401(k), all pretax, worth \$70,000 at the end of 2026. In 2026, Riley converts the entire \$30,000 IRA to a Roth IRA and takes no other distributions. What amount of the conversion is included in Riley's gross income for 2026, and what amount of 10% additional tax is due, respectively?
+
+- \$6,000; \$0
+  > This taxes the basis share of the conversion instead of the rest. Riley's basis is 20% of the total, so 20% of the conversion is tax-free and 80% is income.
+- \$10,000; \$0
+  > This traces the basis to the IRA that was converted, taxing only its \$10,000 of earnings. Basis is spread pro rata over all of Riley's traditional IRAs, including the pretax rollover IRA.
+- [o] \$24,000; \$0
+  > Riley's \$20,000 of basis is 20% of the \$100,000 total, so \$6,000 of the conversion is tax-free and \$24,000 is income, and a conversion bears no additional tax.
+- \$24,000; \$2,400
+  > This charges the 10% additional tax on the taxable part of the conversion. A conversion is not subject to the additional tax, even before 59½.
+
+The pro rata rule combines all of Riley's traditional IRAs. The total is the year-end value of the IRA Riley still holds, \$70,000, plus the \$30,000 converted, or \$100,000, and Riley's basis is \$20,000. So 20% of the conversion, \$6,000, is a tax-free return of basis, and \$24,000 is ordinary income. A conversion does not bear the 10% additional tax. The other \$14,000 of basis stays with the rollover IRA, tracked on Form 8606.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Blake, age 45, made his first Roth IRA contribution in 2015 and has contributed \$10,000 in all. In 2024 he converted \$40,000 from a traditional IRA that held no basis, and he included the \$40,000 in his 2024 income. In 2026, when the Roth IRA is worth \$62,000, Blake withdraws \$30,000 to pay off a car loan. What amount of the withdrawal is included in Blake's gross income, and what amount of 10% additional tax is due, respectively?
+
+- \$0; \$0
+  > This treats converted money as free of the additional tax once the Roth IRA itself is five years old. Each conversion has its own five-year period, and the 2024 conversion is still within it.
+- [o] \$0; \$2,000
+  > The first \$10,000 is contributions; the next \$20,000 comes from the 2024 conversion, which is not taxed again but bears the 10% additional tax because its five-year period runs through 2028.
+- \$0; \$3,000
+  > This charges the additional tax on the whole withdrawal. The \$10,000 of regular contributions comes out first and never bears the additional tax.
+- \$20,000; \$2,000
+  > This taxes the converted money a second time. Blake included the \$40,000 in income when he converted it, so withdrawing it is not taxable.
+
+Roth IRA withdrawals come out in order: regular contributions, then conversions (oldest first), then earnings. Blake's first \$10,000 is his contributions, tax-free and free of the additional tax. The other \$20,000 comes from the 2024 conversion. It was taxed when converted, so it is not income now, but its five-year period runs from January 1, 2024, through December 31, 2028, and Blake is under 59½, so the 10% additional tax applies: 10% × \$20,000 = \$2,000. The account's \$12,000 of earnings stays in the account.
+
+</MultipleChoice>
+
 ### 401(k) Plans {/* #401k-plans */}
 
 | Feature | Detail |
@@ -115,6 +159,31 @@ Morgan's account in Polar Co.'s 401(k) plan has a balance of \$90,000, of which 
   > This adds the IRA to the vested 401(k) balance before halving. IRAs cannot make loans, and the plan's limit looks only at the vested plan balance.
 
 A 401(k) plan may lend a participant up to the lesser of \$50,000 or half of the vested balance. Morgan's vested balance is \$90,000 - \$20,000 = \$70,000, and half of it, \$35,000, is less than \$50,000. The IRA does not count: an IRA cannot lend to its owner, and its balance does not raise the plan's limit.
+
+</MultipleChoice>
+
+#### Rollovers and Mandatory Withholding {/* #rollovers-and-mandatory-withholding */}
+
+When an employee leaves a job, the 401(k) balance can stay in the plan, move to a new employer's plan, or move to an IRA, and how it moves matters. In a **direct rollover**, the plan pays the money straight to the IRA or the new plan, and nothing is withheld or taxed. If the plan pays the money to the employee instead, it must withhold **20%** for federal income tax. The employee then has **60 days** to deposit the distribution in an IRA or another plan, and to roll over all of it, the employee must replace the 20% withheld from other money. Whatever is not deposited is a taxable distribution and, for an employee under 59½, also bears the 10% additional tax. The amount withheld is credited against the year's tax like any other withholding.
+
+One exception to the additional tax belongs to employer plans alone. An employee who leaves the job in or after the year he or she turns 55 owes no additional tax on distributions from that employer's plan. IRAs have no such exception, so a 56-year-old retiree who will need money soon may do better to leave it in the 401(k) than to roll it to an IRA first.
+
+> **Example:** Kodiak Corp.'s plan pays Robin, age 50, a \$50,000 distribution of her pretax balance and withholds \$10,000. Within 60 days Robin deposits the \$40,000 she received in an IRA but does not replace the \$10,000. The \$10,000 is ordinary income and bears a \$1,000 additional tax, and the \$10,000 withheld counts as a payment of her tax for the year.
+
+<MultipleChoice>
+
+Casey, age 52, leaves Polar Co. in 2026 and asks its 401(k) plan to pay out his \$100,000 balance, all pretax. The plan withholds \$20,000 and sends Casey \$80,000. Within 60 days, Casey deposits \$90,000 in a traditional IRA, using \$10,000 of his savings to replace part of the withholding. What amount of the distribution is included in Casey's gross income for 2026, and what amount of 10% additional tax is due, respectively?
+
+- \$10,000; \$0
+  > This applies the exception for employees who leave a job in or after the year they turn 55. Casey is 52, so the additional tax applies to the amount not rolled over.
+- [o] \$10,000; \$1,000
+  > Casey rolled over \$90,000 of the \$100,000 within 60 days, so \$10,000 is taxable and bears the 10% additional tax.
+- \$20,000; \$2,000
+  > This taxes all \$20,000 withheld. Casey replaced \$10,000 of it with savings, and whatever is deposited within 60 days is rolled over, whatever its source.
+- \$100,000; \$10,000
+  > This treats only a direct rollover as tax-free. A distribution paid to the employee is also tax-free to the extent it is deposited in an IRA within 60 days.
+
+The plan withholds 20% of a distribution paid to the employee, but the whole \$100,000 is distributed. Casey deposited \$90,000 in an IRA within 60 days, so only \$10,000 is taxable. Casey left Polar at 52, before the year he turns 55, so the 10% additional tax applies: \$1,000. The \$20,000 withheld is credited against his 2026 tax. A direct rollover would have avoided both the withholding and the tax.
 
 </MultipleChoice>
 
@@ -192,6 +261,50 @@ Panda Industries is deciding whether to offer its employees a 401(k) plan with a
   > Pension benefits are generally not portable. A 401(k) balance can generally be rolled over to an IRA when an employee leaves.
 
 In a defined contribution plan such as a 401(k), the employer promises a contribution, not a benefit. Its cost is the match or contribution percentage, so it is predictable, while employees bear the investment risk and can take their vested balances with them. In a defined benefit plan, the employer promises a benefit set by a formula of service and pay, so it bears the investment risk, its cost is variable and potentially large, and the benefits are generally not portable.
+
+</MultipleChoice>
+
+#### SEP and SIMPLE IRAs {/* #sep-and-simple-iras */}
+
+Many small employers skip the cost and paperwork of a 401(k) and offer a plan built on IRAs instead. Both kinds below are defined contribution plans, so employees bear the investment risk, and in both, every contribution is fully vested at once.
+
+A **simplified employee pension (SEP)** is funded by the employer alone. Each year the employer may contribute up to 25% of each eligible employee's compensation, within an indexed dollar limit, but it must contribute the same percentage for every eligible employee, the owner included. Contributions are discretionary, so the employer can skip a lean year. For a self-employed owner, the 25% works out to 20% of net self-employment earnings after the deduction for half of self-employment tax.
+
+A **SIMPLE IRA** is for employers with 100 or fewer employees. Employees defer salary into it, up to an indexed limit below the 401(k) limit, and each year the employer must make one of two contributions: a dollar-for-dollar match of each employee's deferrals up to 3% of that employee's compensation, or a 2% nonelective contribution for every eligible employee, whether or not the employee defers. Withdrawals follow the IRA rules, with one difference: during the first 2 years of an employee's participation, the additional tax on an early withdrawal is **25%** instead of 10%.
+
+> **Example:** Grizzly Inc.'s SIMPLE IRA plan uses the 3% match. Lee earns \$50,000 and defers \$4,000, so Grizzly matches \$1,500, 3% of Lee's pay. Had Lee deferred \$1,000, the match would be \$1,000. Under the 2% nonelective option, Grizzly would contribute \$1,000 for Lee however much Lee deferred.
+
+<MultipleChoice>
+
+Bear Co. has 20 employees and sponsors a SIMPLE IRA plan. For 2026 it has chosen the dollar-for-dollar match of deferrals up to 3% of compensation. Pat earns \$70,000 and defers \$6,000. Quinn earns \$40,000 and chooses not to defer. What total amount must Bear contribute for Pat and Quinn for 2026?
+
+- [o] \$2,100
+  > Pat's match is limited to 3% of her \$70,000 pay, and Quinn, who defers nothing, receives no match.
+- \$2,200
+  > This is the 2% nonelective contribution for both employees (\$1,400 + \$800). Bear chose the match, which goes only to employees who defer.
+- \$3,300
+  > This matches 3% of both employees' pay. A match goes only to employees who defer, and it never exceeds what each one defers.
+- \$6,000
+  > This matches all of Pat's deferrals. The match stops at 3% of the employee's compensation.
+
+Under the matching option, Bear matches each employee's deferrals dollar for dollar up to 3% of that employee's compensation. Pat deferred \$6,000, more than 3% of \$70,000 (\$2,100), so her match is \$2,100. Quinn deferred nothing, so he receives no match. Had Bear chosen the 2% nonelective contribution instead, it would have contributed \$1,400 for Pat and \$800 for Quinn, \$2,200 in all, because that contribution goes to every eligible employee.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Lee, age 56, began participating in Kodiak Corp.'s SIMPLE IRA plan in September 2025. Lee leaves Kodiak in May 2026 and, in June 2026, withdraws the entire \$12,000 balance of the SIMPLE IRA, which holds no basis, to buy a boat. What amount of additional tax is due on the withdrawal?
+
+- \$0
+  > This applies the exception for employees who leave a job in or after the year they turn 55. It covers employer plans such as a 401(k), not IRAs, and a SIMPLE IRA is an IRA.
+- \$1,200
+  > This uses the usual 10% rate. Within the first 2 years of participation, an early withdrawal from a SIMPLE IRA bears a 25% additional tax.
+- \$2,400
+  > This uses 20%, the rate a plan must withhold from a distribution paid to an employee, not the rate of the additional tax.
+- [o] \$3,000
+  > Lee withdrew within 2 years of first participating and is under 59½, so the additional tax is 25% of \$12,000.
+
+Lee first participated in September 2025 and withdrew in June 2026, within the 2-year period, and is under 59½ with no exception that applies. The additional tax is therefore 25% rather than 10%: 25% × \$12,000 = \$3,000. The exception for leaving a job at 55 or later does not help, because it applies only to employer plans, not to IRAs, SIMPLE IRAs included. The \$12,000 is also ordinary income.
 
 </MultipleChoice>
 
@@ -500,6 +613,35 @@ A qualified scholarship is excluded from a degree candidate's income only to the
 
 </MultipleChoice>
 
+### U.S. Savings Bonds for Education {/* #us-savings-bonds-for-education */}
+
+Families who saved in U.S. savings bonds have one more tax-free source for college. Interest on **Series EE and Series I bonds** is excluded from income when the bonds are redeemed in a year the owner pays qualified higher education expenses. The owner must have been at least 24 when the bonds were issued and must hold them in his or her own name, or jointly with a spouse, so bonds bought in a child's name do not qualify. The exclusion phases out at higher modified AGI (indexed) and is not available on a married filing separately return.
+
+The expenses that count are narrower than a 529 plan's: only **tuition and required fees** for the owner, a spouse, or a dependent, not room and board or books. They are reduced by tax-free scholarships and by the expenses used to figure an education credit. The owner can also put the proceeds into a 529 plan for the student, which counts as a qualified expense.
+
+If the redemption proceeds (principal plus interest) exceed the qualified expenses, only a proportional part of the interest is excluded:
+
+$$\text{Excluded Interest} = \text{Interest} \times \frac{\text{Qualified Expenses}}{\text{Redemption Proceeds}}$$
+
+> **Example:** Quinn redeems savings bonds for \$20,000, of which \$8,000 is interest, and pays \$15,000 of her son's tuition the same year. She excludes \$8,000 × \$15,000 ÷ \$20,000 = \$6,000 of the interest and includes the other \$2,000 in income.
+
+<MultipleChoice>
+
+In 2026, Alex redeems Series EE savings bonds for \$10,000, of which \$4,000 is interest. Alex bought the bonds at age 30, in Alex's own name. During 2026, Alex pays \$9,000 of tuition and required fees and \$5,000 of room and board for Alex's son, a dependent, at Polar University, and claims the American opportunity tax credit based on \$4,000 of the tuition. Alex's modified AGI is below the phase-out range for the exclusion. What amount of the bond interest is included in Alex's gross income for 2026?
+
+- \$0
+  > This counts room and board as a qualified expense. For savings bonds, only tuition and required fees count, unlike for a 529 plan.
+- \$400
+  > This does not set aside the \$4,000 of tuition used for the AOTC. The same expenses cannot support both the credit and the exclusion.
+- [o] \$2,000
+  > Qualified expenses are \$5,000 (\$9,000 of tuition and fees less the \$4,000 used for the credit), half of the \$10,000 of proceeds, so half of the interest is excluded.
+- \$4,000
+  > This treats the exclusion as all or nothing. When the proceeds exceed the qualified expenses, a proportional part of the interest is still excluded.
+
+Qualified expenses for the savings bond exclusion are tuition and required fees, \$9,000, reduced by the \$4,000 used to figure the AOTC, which leaves \$5,000. Room and board does not count. Because the \$10,000 of proceeds exceeds \$5,000, the excluded interest is \$4,000 × \$5,000 ÷ \$10,000 = \$2,000, and the other \$2,000 is taxable. Alex meets the other requirements: Alex was over 24 when the bonds were issued, holds them in Alex's own name, and has modified AGI below the phase-out range.
+
+</MultipleChoice>
+
 ---
 
 ## Insurance for Risk Mitigation {/* #insurance-for-risk-mitigation */}
@@ -564,6 +706,31 @@ Life insurance proceeds are included in the insured's gross estate if the insure
 
 </MultipleChoice>
 
+#### Selling a Policy: The Transfer-for-Value Rule {/* #selling-a-policy-the-transfer-for-value-rule */}
+
+The income tax exclusion for death benefits has an important exception. When a policy, or an interest in one, is transferred for value, the buyer later excludes only what it paid for the policy plus the premiums it paid afterward, and the rest of the death benefit is ordinary income. This **transfer-for-value rule** keeps investors from buying policies on other people's lives and collecting the profit tax-free.
+
+The rule does not apply to a transfer to the insured, to a partner of the insured, to a partnership in which the insured is a partner, or to a corporation in which the insured is a shareholder or officer. Nor does it apply when the buyer's basis carries over from the seller, as in a gift. The list matters most in buy-sell planning. A sale to a co-shareholder of the insured is **not** on it, so when two shareholders switch to a cross-purchase agreement by buying from their corporation the policies it owns on their lives, each buyer is taxed on most of the death benefit later. Buying new policies, or holding them through a partnership of the shareholders, avoids the problem.
+
+> **Example:** Polar Inc. sells a \$600,000 policy on the life of its shareholder Kai to Lee, Kai's co-shareholder, for its \$50,000 cash value. Lee pays \$30,000 of premiums before Kai dies. Lee excludes \$80,000 of the death benefit and includes \$520,000 in income. Had Polar sold the policy to Kai himself, the transfer would have been exempt, and the death benefit would be tax-free to whoever Kai named.
+
+<MultipleChoice>
+
+Bear Co. owns a \$400,000 policy on the life of Avery, one of its two equal shareholders. In 2026, to fund a new cross-purchase agreement, Bear sells the policy to its other shareholder, Dana, for its \$35,000 cash value. Avery and Dana are not partners in any partnership. Dana pays \$15,000 of premiums before Avery dies in 2027, and Dana then receives the \$400,000 death benefit. What amount must Dana include in gross income?
+
+- \$0
+  > This treats a co-shareholder like a partner of the insured. The exceptions cover transfers to the insured, the insured's partner, a partnership in which the insured is a partner, and a corporation in which the insured is a shareholder or officer, not to another shareholder.
+- [o] \$350,000
+  > Dana excludes the \$35,000 she paid for the policy and the \$15,000 of premiums she paid afterward, and the rest is income.
+- \$365,000
+  > This excludes only the price Dana paid. Premiums the buyer pays after the transfer are also excluded.
+- \$400,000
+  > This taxes the whole death benefit. Under the transfer-for-value rule, the buyer still excludes what it paid for the policy and the premiums it paid later.
+
+Bear sold the policy to Dana for value, and a sale to the insured's co-shareholder is not one of the exceptions, so the transfer-for-value rule applies. Dana excludes her \$35,000 purchase price plus the \$15,000 of premiums she paid afterward, \$50,000 in all, and includes \$400,000 - \$50,000 = \$350,000 in gross income. Had Bear sold the policy to Avery, or had Avery and Dana been partners in a partnership, the whole death benefit would have been tax-free.
+
+</MultipleChoice>
+
 ### Long-Term Care Insurance {/* #long-term-care-insurance */}
 
 | Feature | Detail |
@@ -596,6 +763,33 @@ Premiums on a qualified long-term care contract are medical expenses only up to 
 | **Purpose** | Adds liability coverage **above** the limits of homeowners, auto, and other underlying policies |
 | **Coverage** | Catastrophic liability claims, such as lawsuits after an accident |
 | **Tax treatment** | Premiums are personal expenses and **not deductible** |
+
+### Disability Insurance {/* #disability-insurance */}
+
+For most working clients, a bigger risk than dying early is being unable to work. **Disability income insurance** replaces part of the insured's earnings, often 50% to 70%, after a waiting period. Policies differ in how they define disability: an own-occupation policy pays if the insured cannot do his or her own job, while an any-occupation policy pays only if the insured cannot do any job suited to his or her education and experience, so own-occupation coverage costs more.
+
+The tax treatment of the benefits depends on who paid the premiums, and how. Benefits are tax-free to the extent they come from premiums the insured paid with after-tax dollars. They are taxable to the extent they come from premiums the employer paid and excluded from the employee's income. When both paid, the benefits are split in proportion to the premiums each paid. Premiums an employee pays through a cafeteria plan with pretax salary count as paid by the employer. Premiums on a personal disability policy are not deductible, because they pay for lost earnings, not medical care.
+
+That gives employees a planning choice. Paying the premiums with after-tax dollars, or having the employer report its premiums as taxable wages, gives up a small exclusion now in exchange for tax-free benefits if a disability comes.
+
+> **Example:** Panda Industries pays 60% of the premiums on its group disability plan, and employees pay 40% with after-tax dollars. Sam becomes disabled and receives \$40,000 of benefits in 2026. Sam includes 60%, or \$24,000, in income, and the other \$16,000 is tax-free.
+
+<MultipleChoice>
+
+Morgan is disabled for most of 2026 and receives \$30,000 of benefits under her employer's group disability income policy. Her employer, Panda Industries, pays 75% of the premiums. Morgan pays the other 25% through Panda's cafeteria plan, with pretax salary. What amount of the benefits must Morgan include in gross income for 2026?
+
+- \$0
+  > This treats disability benefits as always tax-free, like a life insurance death benefit. Benefits from coverage the employer paid for are taxable.
+- \$7,500
+  > This taxes the share Morgan paid for and excludes the employer's share, the reverse of the rule. Benefits from employer-paid premiums are the taxable ones.
+- \$22,500
+  > This excludes the 25% Morgan paid for. Premiums paid through a cafeteria plan with pretax salary count as paid by the employer, so that share is taxable too.
+- [o] \$30,000
+  > Panda paid 75% of the premiums, and Morgan's 25% came from pretax salary, which counts as employer-paid, so all of the benefits are taxable.
+
+Disability benefits are tax-free only to the extent they come from premiums the employee paid with after-tax dollars. Panda paid 75% of the premiums, and Morgan's 25% went through the cafeteria plan with pretax salary, so it is treated as paid by Panda too. All \$30,000 is included in Morgan's income. Had she paid her 25% with after-tax dollars, \$7,500 would have been tax-free and \$22,500 taxable.
+
+</MultipleChoice>
 
 ---
 
@@ -700,6 +894,50 @@ Property passes under the will only if nothing else directs it. The residence, i
 
 </MultipleChoice>
 
+#### Inherited IRAs {/* #inherited-iras */}
+
+The beneficiary named on an IRA also decides how long the money can keep growing tax-deferred. Most individual beneficiaries must empty an inherited IRA by the end of the **tenth year** after the year of the owner's death, and if the owner had already reached the required beginning date, they must also take annual distributions in the meantime.
+
+Five kinds of **eligible designated beneficiaries** can instead take distributions over their own life expectancies: the owner's surviving spouse; the owner's child under age 21, until the child turns 21 and the 10-year period starts; a beneficiary who is disabled; one who is chronically ill; and one who is not more than 10 years younger than the owner. A grandchild does not count as a minor child, however young.
+
+Distributions from an inherited IRA never bear the 10% additional tax, whatever the beneficiary's age, because they are made after the owner's death. That shapes a surviving spouse's choice. A spouse can roll the IRA into his or her own IRA, which postpones RMDs until the spouse reaches the applicable age, but it is then the spouse's own IRA, and withdrawals before 59½ bear the additional tax. A younger spouse who will need the money soon often keeps it as an inherited IRA instead.
+
+> **Example:** Lee dies at 70, before his required beginning date, and leaves his traditional IRA in equal shares to his sister, who is 64, and his son, who is 35. His sister, 6 years younger than Lee, is an eligible designated beneficiary and can take her share over her life expectancy. His son must empty his share by the end of the tenth year after Lee's death. Both pay ordinary income tax on what they withdraw, and neither owes the additional tax.
+
+<MultipleChoice>
+
+Kim dies in 2026 at age 68, before her required beginning date. Her traditional IRA names four beneficiaries in equal shares, and it is divided into a separate inherited IRA for each of them. None of them is disabled or chronically ill. Which beneficiary may take distributions from his inherited IRA over his own life expectancy?
+
+- [o] Kim's brother, 7 years younger than Kim
+  > A beneficiary who is not more than 10 years younger than the owner is an eligible designated beneficiary and can stretch distributions over his life expectancy.
+- Kim's friend, 15 years younger than Kim
+  > This beneficiary is more than 10 years younger than Kim, so he is subject to the 10-year rule.
+- Kim's grandson, age 12
+  > The minor child exception covers only the owner's own child under 21. A grandchild is subject to the 10-year rule however young he is.
+- Kim's son, age 40
+  > An adult child is not an eligible designated beneficiary, so he must empty his inherited IRA within 10 years.
+
+Most individual beneficiaries must empty an inherited IRA by the end of the tenth year after the owner's death. Eligible designated beneficiaries may instead use their own life expectancies: the surviving spouse, the owner's child under 21 (until 21), a disabled or chronically ill beneficiary, and one not more than 10 years younger than the owner. Only Kim's brother fits. Her friend, grandson, and son must each empty their inherited IRAs by December 31, 2036, and because Kim died before her required beginning date, they need not take annual distributions before then.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Taylor dies in 2026 and leaves his traditional IRA, which holds no basis, to his wife, Jamie, who is 45. In 2027 Jamie needs \$30,000 from the account to pay off a loan. What amount of 10% additional tax is due on the \$30,000 if Jamie first rolls the IRA into her own IRA, and if she instead keeps it as an inherited IRA, respectively?
+
+- \$0; \$0
+  > This lets the rollover keep the exception for distributions after the owner's death. Once Jamie rolls the money into her own IRA, it is her IRA, and withdrawals before 59½ bear the additional tax.
+- \$0; \$3,000
+  > This reverses the two results. Distributions to a beneficiary after the owner's death are exempt; withdrawals from Jamie's own IRA before 59½ are not.
+- [o] \$3,000; \$0
+  > Withdrawals from Jamie's own IRA before 59½ bear the 10% additional tax, but distributions from an inherited IRA are exempt whatever her age.
+- \$3,000; \$3,000
+  > This charges the additional tax on the inherited IRA because Jamie is under 59½. Distributions made after the owner's death are exempt whatever the beneficiary's age.
+
+A surviving spouse can roll an inherited IRA into his or her own IRA or keep it as a beneficiary. Once Jamie rolls it over, the money is hers, and a \$30,000 withdrawal at 45 bears a \$3,000 additional tax. Kept as an inherited IRA, the same withdrawal is a distribution after Taylor's death, which is exempt from the additional tax. Either way, the \$30,000 is ordinary income. Because Jamie needs money before 59½, keeping the inherited IRA is the better choice for now.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -720,3 +958,179 @@ Property passes under the will only if nothing else directs it. The residence, i
 | Long-term care and umbrella insurance | LTC premiums may be medical expenses; umbrella premiums are not deductible |
 | Asset ownership | Title decides who inherits, probate, estate inclusion, and basis step-up |
 | Beneficiary designations | Override the will; review after major life events |
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Sam was born in March 1961. He retired from Bear Co. in 2024 and rolled his 401(k) balance into a traditional IRA, and he also has a Roth IRA. By what date must Sam take his first required minimum distribution from the traditional IRA?
+
+- April 1, 2034
+  > This uses age 72, the applicable age before SECURE 2.0. For someone born in 1960 or later, the applicable age is 75.
+- April 1, 2035
+  > This uses age 73, the applicable age for people born from 1951 through 1959. Sam, born in 1961, has an applicable age of 75.
+- December 31, 2036
+  > This is the usual year-end deadline for an RMD. The first one, for the year the owner reaches the applicable age, may wait until April 1 of the next year.
+- [o] April 1, 2037
+  > Sam reaches his applicable age, 75, in 2036, and his first RMD may wait until April 1 of the following year.
+
+The applicable age is 73 for people born from 1951 through 1959 and 75 for people born in 1960 or later. Sam turns 75 in 2036, so his first RMD is for 2036, and he may delay it until April 1, 2037. If he does, he must take two RMDs in 2037: the delayed one for 2036 and the one for 2037, due by December 31. He has retired, so no still-working delay applies, and his Roth IRA has no lifetime RMDs.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Mia, age 61, made her first Roth IRA contribution in 2023 and has contributed \$18,000 in all, with no conversions or rollovers. In 2026, when the account is worth \$24,000, she withdraws \$20,000. What amount of the withdrawal is included in Mia's gross income, and what amount of 10% additional tax is due, respectively?
+
+- \$0; \$0
+  > This treats the withdrawal as qualified because Mia is over 59½. A qualified distribution also requires five years since her first Roth IRA contribution, a test she will not meet until 2028.
+- [o] \$2,000; \$0
+  > Contributions come out first, so \$18,000 is tax-free and \$2,000 is taxable earnings, and Mia is over 59½, so no additional tax applies.
+- \$2,000; \$200
+  > This charges the additional tax on the earnings. It applies only before 59½, and Mia is 61.
+- \$5,000; \$0
+  > This treats one-quarter of the withdrawal as earnings, the account's overall mix. Roth withdrawals come out contributions first, not pro rata.
+
+Mia's five-year period began January 1, 2023, so it ends December 31, 2027, and a 2026 withdrawal is not qualified even though she is over 59½. The ordering rules apply: her \$18,000 of contributions comes out first, tax-free, and the next \$2,000 is earnings, which is ordinary income. Because she is over 59½, the 10% additional tax does not apply. Waiting until 2028 would have made the whole withdrawal tax-free.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Jordan, a retiree, paid \$90,000 for a nonqualified annuity that pays \$750 a month for life. Jordan's expected return under the IRS tables was \$135,000. Before the current year, Jordan had received 174 monthly payments. What amount of the 12 payments Jordan receives this year is taxable?
+
+- \$3,000
+  > This applies the exclusion ratio to all 12 payments. Once Jordan has recovered the \$90,000 investment, every later payment is fully taxable.
+- \$4,500
+  > This taxes only the last 6 payments, in full. The first 6 payments this year are still partly taxable: \$250 of each is income.
+- [o] \$6,000
+  > The first 6 payments finish recovering the investment, with \$250 of each taxable, and the last 6 are fully taxable.
+- \$9,000
+  > This taxes every payment in full. Jordan still has \$3,000 of investment to recover at the start of the year.
+
+The exclusion ratio is \$90,000 ÷ \$135,000, or two-thirds, so \$500 of each \$750 payment is tax-free and \$250 is taxable. After 174 payments, Jordan has recovered 174 × \$500 = \$87,000, leaving \$3,000. The first 6 payments this year recover it, and \$250 of each, \$1,500 in all, is taxable. The last 6 payments are fully taxable, \$4,500. The taxable total is \$6,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Quinn, the CFO of Polar Inc., is comparing a stock yielding 4.0%, all in qualified dividends, with a corporate bond yielding 5.5%. Quinn's marginal rate on ordinary income is 32%, qualified dividends are taxed at 15% for Quinn, and Quinn owes the 3.8% net investment income tax. Ignore state taxes and any change in the stock's price. What is the stock's after-tax yield for Quinn?
+
+- 2.57%
+  > This taxes the dividends at Quinn's 32% ordinary rate plus the NIIT. Qualified dividends are taxed at the capital gain rates, here 15%.
+- [o] 3.25%
+  > 4.0% × (1 - 0.15 - 0.038) = 3.25%. Qualified dividends bear the 15% rate and the 3.8% NIIT.
+- 3.40%
+  > This leaves out the NIIT. Dividends are net investment income, so Quinn pays the 3.8% tax on them too.
+- 4.00%
+  > This treats the dividends as tax-exempt, like municipal bond interest. Qualified dividends are taxed, though at a lower rate than interest.
+
+Quinn's qualified dividends bear the 15% rate plus the 3.8% NIIT, a combined 18.8%, so the stock yields 4.0% × 0.812 = 3.25% after tax. The bond's interest is ordinary income, also subject to the NIIT: 5.5% × (1 - 0.358) = 3.53%. The bond still yields more after tax, but by much less than the 1.5-point gap in pretax yields suggests.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Avery, who is unmarried, contributes \$100,000 to a 529 plan for her grandson and elects to treat the contribution as made ratably over 5 years. She makes no other gifts to her grandson from 2026 through 2030. The annual exclusion is \$19,000 for 2026. What amount of taxable gift does Avery make to her grandson for 2026?
+
+- \$0
+  > This spreads the whole \$100,000 over 5 years. The election covers only up to 5 times the annual exclusion, \$95,000.
+- \$1,000
+  > This spreads all \$100,000 evenly, \$20,000 a year, and taxes the \$1,000 above the 2026 exclusion. Only \$95,000 can be spread; the excess is a 2026 gift.
+- [o] \$5,000
+  > Avery spreads \$95,000 at \$19,000 a year, and the other \$5,000 is a 2026 gift beyond that year's exclusion.
+- \$81,000
+  > This ignores the 5-year election. With it, only the \$5,000 above \$95,000 is a taxable gift for 2026.
+
+The 5-year election lets a donor treat a 529 contribution as made ratably over 5 years, but only up to 5 times the annual exclusion: 5 × \$19,000 = \$95,000. Avery is treated as giving \$19,000 in each of 2026 through 2030, all covered by the annual exclusion. The \$5,000 excess is a gift in 2026, and because the \$19,000 spread to 2026 already uses that year's exclusion, it is a taxable gift. Avery reports the contribution and the election on Form 709.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kai's daughter, a U.S. citizen born in 2025, has a Trump account. By the end of 2043, the account has received the \$1,000 pilot contribution from the Treasury, \$7,500 of contributions from her parents' employers under §128 programs, and \$6,000 of contributions from her parents. In 2044, the year after she turns 18, she withdraws the entire \$40,000 balance. She has no other IRA. What amount of the withdrawal is included in her gross income?
+
+- \$0
+  > This treats the account like a Roth IRA. A Trump account is a traditional IRA, so withdrawals are taxable except for basis.
+- \$25,500
+  > This treats every contribution as basis. The pilot contribution and the employer contributions excluded under §128 were never taxed, so they are not basis.
+- \$26,500
+  > This treats the employer contributions as basis because they count toward the annual limit. They were excluded from the parents' income, so they are not basis.
+- [o] \$34,000
+  > Only the parents' \$6,000 of after-tax contributions is basis, so the rest of the \$40,000 is taxable.
+
+A Trump account is a traditional IRA, so a withdrawal is ordinary income except for basis. Basis is only after-tax contributions, here the parents' \$6,000. The Treasury's pilot contribution and the employer contributions excluded under §128 are not basis, and neither are the earnings. Withdrawing the whole balance recovers all \$6,000 of basis, leaving \$34,000 taxable.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Ari's daughter, age 23, is a full-time graduate student at Polar University and Ari's dependent. Her tuition and required fees are \$14,000, and her room and board, within the university's cost-of-attendance allowance, is \$8,000. She receives no scholarships. Ari's modified AGI is below the phase-out range, and Ari plans to claim the largest lifetime learning credit available and pay the rest of the costs from a 529 plan for her daughter. What is the largest 529 distribution for 2026 that can be entirely tax-free?
+
+- [o] \$12,000
+  > Qualified expenses of \$22,000, less the \$10,000 of tuition used for the largest lifetime learning credit, leave \$12,000.
+- \$18,000
+  > This sets aside \$4,000 of tuition, the amount behind the full AOTC. A graduate student cannot claim the AOTC, and the full lifetime learning credit uses \$10,000 of expenses.
+- \$20,000
+  > This subtracts the \$2,000 credit itself. What must be set aside is the \$10,000 of expenses used to figure the credit.
+- \$22,000
+  > This counts all of the costs. Expenses used to figure an education credit cannot also support a tax-free 529 distribution.
+
+A graduate student enrolled at least half-time can use a 529 plan for tuition, fees, and room and board: \$22,000 here. The lifetime learning credit is 20% of up to \$10,000 of expenses, so the largest credit, \$2,000, uses \$10,000 of tuition. Those expenses cannot also support a tax-free 529 distribution, so the largest tax-free distribution is \$22,000 - \$10,000 = \$12,000: the other \$4,000 of tuition and the \$8,000 of room and board.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Taylor, age 50, owns a life insurance policy on her own life that is a modified endowment contract. She has paid \$60,000 of premiums, and the policy's cash value is \$100,000. In 2026 Taylor takes a \$25,000 policy loan. What amount of the loan is included in Taylor's gross income, and what amount of 10% additional tax is due, respectively?
+
+- \$0; \$0
+  > This applies the rule for a policy that is not a MEC, whose loans are not taxable. Loans from a MEC are treated as distributions, which come out of earnings first.
+- \$10,000; \$1,000
+  > This splits the loan pro rata, 40% earnings, as for a 529 distribution. A MEC distributes earnings first.
+- \$25,000; \$0
+  > This taxes the loan but leaves out the additional tax. Taylor is under 59½, so the taxable part of a MEC distribution bears the 10% tax.
+- [o] \$25,000; \$2,500
+  > The policy holds \$40,000 of earnings, which come out first, so the whole loan is income and bears the 10% additional tax.
+
+A modified endowment contract is taxed like an annuity: loans and withdrawals are treated as distributions that come out of earnings first, and the taxable part bears a 10% additional tax before 59½. Taylor's policy holds \$100,000 - \$60,000 = \$40,000 of earnings, more than the \$25,000 loan, so all of the loan is ordinary income, and the additional tax is \$2,500. Had the policy not been a MEC, the loan would not have been taxable.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Pat, age 58, is an employee who itemizes deductions. In 2026 she pays each of the following premiums herself, with after-tax dollars. Which of them can count toward an itemized deduction?
+
+- [o] Premiums on a qualified long-term care policy
+  > Qualified long-term care premiums count as medical expenses, up to an age-based limit, subject to the 7.5% of AGI floor.
+- Premiums on a disability income policy
+  > Disability income coverage pays for lost earnings, not medical care, so its premiums are personal. Paying them with after-tax dollars makes the benefits tax-free instead.
+- Premiums on a term life policy on her own life
+  > Life insurance premiums are personal expenses and are not deductible.
+- Premiums on an umbrella liability policy
+  > Umbrella liability premiums are personal expenses and are not deductible.
+
+Of the four, only qualified long-term care premiums are deductible, and only as medical expenses: up to the age-based limit for Pat's age, combined with her other medical expenses, and only to the extent the total exceeds 7.5% of AGI. Premiums for disability income, life, and umbrella liability coverage are personal expenses. The tax law favors those policies on the other side instead: life insurance death benefits, and disability benefits from premiums paid with after-tax dollars, are tax-free.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ben and his sister, Cara, bought land as tenants in common, each taking a one-half interest. Ben paid \$160,000 of the \$200,000 price. Ben dies in 2027, when the land is worth \$600,000, and his will leaves all of his property to his son. Ignore any discount for a fractional interest. What amount is included in Ben's gross estate, and how does his interest pass, respectively?
+
+- [o] \$300,000; under his will, through probate
+  > Ben's one-half interest is included at its value, and with no right of survivorship, it passes under his will through probate.
+- \$300,000; to Cara, without probate
+  > This gives Cara a right of survivorship. Tenants in common have none, so Ben's interest passes under his will.
+- \$480,000; under his will, through probate
+  > This applies the contribution rule for joint tenants who are not spouses. A tenant in common's estate includes his own share, whoever paid for the land.
+- \$480,000; to Cara, without probate
+  > This treats the land as held in joint tenancy with right of survivorship. Tenants in common have no survivorship rights, and the contribution rule does not apply to them.
+
+Tenancy in common has no right of survivorship. Each owner holds a separate share that passes by will or intestacy through probate, and the gross estate includes the decedent's share at its value, here half of \$600,000. The contribution rule applies only to joint tenants with right of survivorship who are not spouses; had Ben and Cara held the land that way, \$480,000 (80% of \$600,000) would have been included, and the land would have passed to Cara outside probate. Ben's son takes a basis of \$300,000 in the half he inherits.
+
+</MultipleChoice>
