@@ -333,6 +333,138 @@ A replacement property must be identified in writing within 45 days after the re
 
 </MultipleChoice>
 
+### Reverse Exchanges {/* #reverse-exchanges */}
+
+Sometimes the replacement property cannot wait: the building the taxpayer wants comes on the market before it has found a buyer for the property it plans to give up. If the taxpayer simply buys the new building and sells the old one later, it has made a purchase and a separate sale, not an exchange, and the gain on the sale is taxable. The deferred exchange rules do not help, because they assume the relinquished property goes first.
+
+A **reverse exchange** solves the problem by having someone else hold title to one of the properties for a while. Under an IRS safe harbor (Rev. Proc. 2000-37), an **exchange accommodation titleholder (EAT)** acquires the replacement property and "parks" it under a written agreement with the taxpayer, signed within 5 business days after the purchase. The taxpayer often lends the EAT the purchase price. The EAT must be independent: not the taxpayer, its agent, or a related party. The deadlines mirror those of a deferred exchange, but they run from the day the EAT acquires the property:
+
+| Rule | Requirement |
+|---|---|
+| **45 days** | Identify in writing the property the taxpayer will give up |
+| **180 days** | Sell the relinquished property and have the EAT transfer the parked property to the taxpayer |
+
+Typically, when the old property sells, a qualified intermediary takes the proceeds and uses them to acquire the parked property from the EAT for the taxpayer, so the taxpayer has exchanged one property for the other. Realized gain, boot, and basis are then computed as in any other exchange.
+
+<MultipleChoice>
+
+Polar Inc. plans to exchange a warehouse it uses in its business for an office building that is for sale now. Polar has not yet found a buyer for the warehouse, and the building's seller will not wait. In each arrangement below, every required agreement is signed on time, and Polar identifies the warehouse in writing within 45 days. Which arrangement lets Polar defer its gain on the warehouse under §1031?
+
+- Polar buys the building itself and sells the warehouse to a buyer 3 months later
+  > Polar would own both properties at once. A purchase followed by a separate sale is not an exchange, so the gain on the warehouse is taxable.
+- Polar's wholly owned subsidiary buys and holds the building until the warehouse sells 3 months later
+  > The titleholder must be independent of Polar. A subsidiary is a related party, so the arrangement falls outside the safe harbor.
+- An unrelated titleholder buys and holds the building until the warehouse sells 8 months later
+  > The safe harbor lets the titleholder hold the parked property for no more than 180 days, and 8 months is longer than that.
+- [o] An unrelated titleholder buys and holds the building until the warehouse sells 4 months later
+  > An independent exchange accommodation titleholder parks the building, and the exchange is completed within 180 days.
+
+Polar cannot hold title to both properties at once: if it buys the building itself, the later sale of the warehouse is a separate, taxable sale. In a reverse exchange, an exchange accommodation titleholder that is not Polar, its agent, or a related party holds the building instead. Polar identifies the warehouse within 45 days after the titleholder acquires the building, and within 180 days the warehouse is sold and the titleholder transfers the building to Polar, usually through a qualified intermediary. A sale 4 months later meets that deadline; a sale 8 months later does not.
+
+</MultipleChoice>
+
+### Related Parties and Qualified Intermediaries {/* #related-parties-and-qualified-intermediaries */}
+
+The 2-year rule for related party exchanges has a backstop. Section 1031(f)(4) denies nonrecognition to any exchange that is part of a transaction structured to avoid the related party rules, and the IRS applies it to a common pattern built around a qualified intermediary (Rev. Rul. 2002-83). The taxpayer transfers low-basis property through a QI to an unrelated buyer, and the QI uses the cash to buy the replacement property from a related party.
+
+On paper, the taxpayer exchanged with the QI, not with its relative. In substance, the related party has sold its property for cash and the taxpayer's low-basis property has gone to an outsider. That is the same result as a related party swap followed by a quick sale, which the 2-year rule would tax. So if the related party ends up with cash or other non-like-kind property, the exchange fails. The taxpayer recognizes its whole realized gain in the year of the transfer, and its basis in the replacement property is its cost.
+
+> **Example:** Harper sells a rental building (adjusted basis \$150,000) through a QI to an unrelated buyer for \$500,000. The QI uses the cash to buy an office building from her brother, Blake, who keeps the cash. Because the related party cashed out, the exchange fails: Harper recognizes her \$350,000 gain, and her basis in the office building is its \$500,000 cost.
+
+<MultipleChoice>
+
+Riley owns 70% of the stock of Polar Inc. In 2026, Polar transfers a warehouse it uses in its business (adjusted basis \$300,000) to a qualified intermediary, which sells it to an unrelated buyer for \$750,000. Within the 45-day and 180-day periods, the QI uses \$700,000 of the proceeds to buy an office building from Riley, which Polar will use in its business, and pays Polar the other \$50,000. Riley keeps the cash from her sale. What gain does Polar recognize for 2026, and what is its basis in the office building, respectively?
+
+- \$50,000; \$300,000
+  > This treats the exchange as valid and taxes only the \$50,000 of cash boot. Because Riley, a related party, cashed out of the property Polar received, the exchange fails.
+- \$450,000; \$300,000
+  > This recognizes the whole gain but keeps a carryover basis. Once the gain is taxed, the office building takes a basis equal to its \$700,000 cost.
+- [o] \$450,000; \$700,000
+  > Riley is related to Polar and received cash for the replacement property, so §1031 does not apply. Polar's whole gain is taxed, and the building's basis is its cost.
+- \$450,000; \$750,000
+  > This gives the building a basis equal to the whole sale price, including the \$50,000 of cash Polar kept. The building's basis is what was paid for it, \$700,000.
+
+Riley owns more than 50% of Polar, so they are related parties. Polar dealt with a qualified intermediary, but the property it received came from a related party who ended up with cash. In substance, Riley sold her building and Polar's low-basis warehouse went to an outsider, so under §1031(f)(4) the exchange fails. Polar's realized gain is \$700,000 + \$50,000 - \$300,000 = \$450,000, all recognized in 2026. Its basis in the office building is its \$700,000 cost: the warehouse's \$300,000 basis, less the \$50,000 of cash, plus the \$450,000 gain.
+
+</MultipleChoice>
+
+### Exchange Expenses {/* #exchange-expenses */}
+
+Exchanges cost money: brokers' commissions, title and escrow fees, legal fees, and a qualified intermediary's fee. These **exchange expenses** are not deducted. Like selling expenses on a sale, they reduce the amount realized, and so the realized gain. Form 8824 then puts them to work in a set order. First they reduce the cash and other boot received, though not below zero, so cash that goes to pay the costs of the exchange does not trigger gain. Any expenses left over are added to the basis of the new property, like boot given.
+
+> **Example:** Bear Co. exchanges investment land (adjusted basis \$200,000, FMV \$500,000) for Grizzly Inc.'s land (FMV \$470,000) plus \$30,000 of cash, and it pays \$10,000 of commissions and closing costs.
+
+| Step | Calculation | Amount |
+|---|---|--:|
+| Amount realized | \$470,000 + \$30,000 - \$10,000 | \$490,000 |
+| Adjusted basis of land given | | \$200,000 |
+| **Realized gain** | \$490,000 - \$200,000 | **\$290,000** |
+| Boot received, less expenses | \$30,000 - \$10,000 | \$20,000 |
+| **Recognized gain** | min(\$20,000, \$290,000) | **\$20,000** |
+| **Deferred gain** | \$290,000 - \$20,000 | **\$270,000** |
+| **Basis of new land** | \$200,000 - \$20,000 + \$0 + \$20,000 | **\$200,000** |
+
+Check: \$470,000 FMV - \$270,000 deferred gain = \$200,000. Had Bear instead received land worth the full \$500,000 and no cash, the \$10,000 of expenses would have had no boot to reduce. Its realized gain would still be \$290,000, all of it deferred, and the new land's basis would be \$200,000 + \$10,000 = \$210,000.
+
+<MultipleChoice>
+
+Polar Inc. exchanges a warehouse it has used in its business for six years (adjusted basis \$350,000, FMV \$600,000) for Kodiak Corp.'s office building (FMV \$570,000), which Polar will also use in its business, plus \$30,000 of cash. Polar pays \$18,000 of brokers' commissions and title fees on the exchange. What amount of gain does Polar recognize?
+
+- [o] \$12,000
+  > The \$18,000 of exchange expenses reduces the \$30,000 of cash received to \$12,000 of net boot, which is less than the \$232,000 realized gain.
+- \$30,000
+  > This taxes all of the cash. Exchange expenses reduce the cash boot received before it is compared with the realized gain.
+- \$48,000
+  > This adds the exchange expenses to the cash, as if paying them were more boot. Expenses Polar pays reduce the boot it receives.
+- \$232,000
+  > This is the whole realized gain, as if receiving cash made the exchange taxable. Gain is recognized only to the extent of net boot.
+
+Polar's amount realized is the \$570,000 office building plus \$30,000 of cash, less \$18,000 of exchange expenses, or \$582,000, so its realized gain is \$582,000 - \$350,000 = \$232,000. The expenses first reduce the cash boot: \$30,000 - \$18,000 = \$12,000. Polar recognizes the lesser of \$12,000 or \$232,000. Its basis in the office building is \$350,000 - \$12,000 + \$12,000 = \$350,000, which is the \$570,000 FMV less the \$220,000 deferred gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners exchanges land it holds for investment (adjusted basis \$260,000, FMV \$400,000) for Panda Industries' rental building (FMV \$400,000), which Kodiak will hold for rent. No cash or other property changes hands, and neither property is subject to debt. Kodiak pays \$14,000 of commissions and closing costs on the exchange. What is Kodiak's basis in the rental building?
+
+- \$246,000
+  > This subtracts the expenses from basis, as if they were boot received. Expenses Kodiak pays add to its investment in the new property.
+- \$260,000
+  > This carries over the land's basis and ignores the expenses, as if they were deductible. Exchange expenses that have no boot to reduce are added to basis.
+- [o] \$274,000
+  > With no boot received for the expenses to reduce, all \$14,000 is added to the land's \$260,000 basis.
+- \$400,000
+  > This is the building's FMV, its basis only if the exchange were taxable. The \$126,000 realized gain is deferred and reduces basis.
+
+Kodiak's amount realized is the \$400,000 building less \$14,000 of exchange expenses, or \$386,000, so its realized gain is \$386,000 - \$260,000 = \$126,000. It received no boot, so it recognizes nothing, and the expenses, having no boot to reduce, are added to basis: \$260,000 + \$14,000 = \$274,000. Check: the \$400,000 FMV less the \$126,000 deferred gain is \$274,000.
+
+</MultipleChoice>
+
+### Allocating Basis Among Properties Received {/* #allocating-basis-among-properties-received */}
+
+An exchange often brings in more than one like-kind property: a building and the land under it, or two rental houses for one apartment building. The basis formula above gives the total basis of the like-kind property received. When there is more than one such property, that total is divided among them in proportion to their fair market values. Non-like-kind property received stays out of the split, because it takes a basis equal to its FMV.
+
+The split matters because land is not depreciable. Basis assigned to a building is recovered through depreciation; basis assigned to the land under it waits until the land is sold.
+
+> **Example:** Ursa Security exchanges a warehouse (adjusted basis \$300,000, FMV \$600,000) for an office building worth \$480,000 and the land under it, worth \$120,000. No boot changes hands, so Ursa defers its \$300,000 gain, and the total basis of the property received is \$300,000. The building takes \$300,000 × (\$480,000 ÷ \$600,000) = \$240,000, and the land takes \$300,000 × (\$120,000 ÷ \$600,000) = \$60,000. Only the \$240,000 is depreciable.
+
+<MultipleChoice>
+
+Grizzly Inc. exchanges investment land (adjusted basis \$250,000, FMV \$490,000) for Panda Industries' warehouse and the land under it, which Grizzly will use in its business, plus \$40,000 of cash. The warehouse building is worth \$360,000 and its land \$90,000. What is Grizzly's basis in the warehouse building?
+
+- \$160,000
+  > This gives the land under the warehouse a basis equal to its FMV, as if it were boot. That land is like-kind property, so it shares the basis with the building in proportion to value.
+- [o] \$200,000
+  > The like-kind property received has a total basis of \$250,000, and the building, 80% of its value, takes 80% of that basis.
+- \$250,000
+  > This gives the building all of the basis. The land under it is like-kind property too, and it takes its share.
+- \$360,000
+  > This is the building's FMV, its basis only if the exchange were taxable. Grizzly deferred \$200,000 of its gain, which reduces basis.
+
+Grizzly's realized gain is \$360,000 + \$90,000 + \$40,000 - \$250,000 = \$240,000, and it recognizes the \$40,000 of cash boot. The total basis of the like-kind property received is \$250,000 - \$40,000 + \$0 + \$40,000 = \$250,000, which is the \$450,000 total FMV less the \$200,000 deferred gain. The building is \$360,000 ÷ \$450,000 = 80% of that value, so it takes \$200,000 of the basis, and the land takes \$50,000.
+
+</MultipleChoice>
+
 ---
 
 ## Involuntary Conversions (IRC §1033) {/* #involuntary-conversions-irc-1033 */}
@@ -470,6 +602,48 @@ Polar's realized gain is \$200,000 - \$80,000 = \$120,000. It recognizes gain on
 
 </MultipleChoice>
 
+#### Mortgages and Borrowed Money {/* #mortgages-and-borrowed-money */}
+
+Converted property is often subject to a mortgage, and the insurer or condemning authority usually pays the lender first. That payment is still part of the proceeds: it satisfies the owner's debt just as if the owner had received the cash and paid off the loan. The amount realized is everything paid for the property, including the part that went to the lender.
+
+On the other side, §1033 compares the proceeds with the **cost** of the replacement property, not with the cash the owner happens to put into it. The owner does not have to trace the insurance money into the new property, and the cost includes money borrowed to buy it, such as a new mortgage. So the owner can use the proceeds for anything (paying debts, buying inventory) and still defer all of the gain, as long as the replacement costs at least as much as the total proceeds. Unlike a like-kind exchange, there is no netting of liabilities: the only question is whether total cost reached total proceeds.
+
+> **Example:** A fire destroys Grizzly Inc.'s warehouse (adjusted basis \$250,000), which is subject to a \$150,000 mortgage. The insurer pays \$600,000: \$150,000 to the lender and \$450,000 to Grizzly, which uses the cash to expand its inventory. Within the replacement period, Grizzly buys a new warehouse for \$620,000, paying \$120,000 down and borrowing \$500,000. Its realized gain is \$600,000 - \$250,000 = \$350,000. The replacement cost more than the \$600,000 of proceeds, so Grizzly recognizes no gain, and its basis in the new warehouse is \$620,000 - \$350,000 = \$270,000.
+
+<MultipleChoice>
+
+A storm destroys a rental building owned by Panda Industries (adjusted basis \$180,000), which is subject to a \$100,000 mortgage. In 2026, the insurer pays \$420,000: \$100,000 to the lender and \$320,000 to Panda. In 2027, Panda pays \$350,000 of cash for a replacement rental building, and it elects §1033. What amount of gain does Panda recognize?
+
+- \$0
+  > This compares the replacement's cost with only the \$320,000 Panda received. The \$100,000 paid to the lender is part of the proceeds too.
+- [o] \$70,000
+  > The proceeds are the full \$420,000, including the mortgage payoff, and Panda reinvested only \$350,000 of that amount.
+- \$100,000
+  > This treats the mortgage payoff as boot, as liability relief is in a like-kind exchange. Under §1033, the payoff is simply part of the proceeds that must be reinvested.
+- \$240,000
+  > This is the whole realized gain. Panda elected §1033 and reinvested most of the proceeds, so only the part not reinvested is taxed.
+
+Panda's proceeds are \$420,000, including the \$100,000 the insurer paid to the lender, so its realized gain is \$420,000 - \$180,000 = \$240,000. The replacement cost \$350,000, leaving \$70,000 of proceeds not reinvested, and Panda recognizes the lesser of \$70,000 or \$240,000. It defers \$170,000, so the new building's basis is \$350,000 - \$170,000 = \$180,000. Had Panda borrowed another \$70,000 to buy a \$420,000 building, it would have recognized no gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, a fire destroys a warehouse that Kodiak Corp. used in its business (adjusted basis \$300,000). Kodiak receives \$700,000 of insurance proceeds and uses all of it to pay off a bank loan on its delivery trucks. In 2027, Kodiak buys a replacement warehouse for \$750,000, paying \$150,000 of cash and borrowing \$600,000 secured by the new warehouse. Kodiak elects §1033. What is Kodiak's basis in the replacement warehouse?
+
+- [o] \$350,000
+  > The \$750,000 cost, borrowed money included, exceeds the proceeds, so the whole \$400,000 gain is deferred and reduces that cost.
+- \$400,000
+  > This is the deferred gain itself. The deferred gain is subtracted from the replacement's cost to arrive at its basis.
+- \$700,000
+  > This gives the warehouse a basis equal to the insurance proceeds. Basis is the replacement's cost less the deferred gain.
+- \$750,000
+  > This counts only the \$150,000 of cash as reinvested, so the whole gain is taxed and basis is cost. The cost of the replacement includes the borrowed money, and the proceeds need not be traced.
+
+Kodiak's realized gain is \$700,000 - \$300,000 = \$400,000. Section 1033 compares the proceeds with the cost of the replacement, which includes the \$600,000 Kodiak borrowed, and it does not matter that the insurance money went to pay off another loan. The \$750,000 cost exceeds the \$700,000 of proceeds, so Kodiak recognizes nothing and defers all \$400,000. Its basis is \$750,000 - \$400,000 = \$350,000: the old basis plus the extra \$50,000 invested.
+
+</MultipleChoice>
+
 ### Example 5: Full Reinvestment {/* #example-5-full-reinvestment */}
 
 > **Example:** Bear Co.'s warehouse (adjusted basis \$300,000) is destroyed by fire. Bear Co. receives \$500,000 of insurance proceeds and spends all of it on a new warehouse within 2 years.
@@ -530,6 +704,77 @@ Panda's realized gain is \$400,000 - \$240,000 = \$160,000. It reinvested only \
 ### Example 8: Direct Conversion {/* #example-8-direct-conversion */}
 
 > **Example:** The city condemns Bear Co.'s commercial building (adjusted basis \$450,000) and gives Bear Co. a replacement building worth \$600,000 instead of cash. No gain is recognized, and the replacement building's basis is \$450,000, carried over from the old building. Because Bear Co. never received cash, there was nothing to cash out.
+
+### Timing of the Replacement and the Election {/* #timing-of-the-replacement-and-the-election */}
+
+The replacement period has a start as well as an end. It begins on the date the property is destroyed, stolen, or condemned, or on the earlier date when a condemnation was first threatened. Property bought before then does not qualify, even if it is just like the property lost. The period ends 2 years (3 for condemned business or investment real property) after the close of the **first tax year in which any part of the gain is realized**, which is the year the owner receives proceeds exceeding the property's adjusted basis. That can be a year later than the casualty. If a fire destroys Polar Inc.'s factory in December 2026 and the insurer pays in March 2027, Polar's gain is realized in 2027, and its replacement period ends December 31, 2029.
+
+The election to defer is made on the return for the year the gain is realized, often before the owner has bought anything. If the owner then fails to replace the property within the period, or replaces it at a cost below the proceeds, the gain that should have been recognized is taxed in the year it was realized, not in the year the plan fell through, so the owner files an amended return for that year.
+
+> **Example:** Kodiak Partners realizes a \$90,000 gain in 2026 when its building is condemned for \$400,000, and it elects §1033 on its 2026 return. In 2027, it buys replacement property for \$370,000. It amends its 2026 return to report \$30,000 of gain.
+
+<MultipleChoice>
+
+On November 20, 2026, a fire destroys a warehouse that Bear Co., a calendar-year corporation, uses in its business. On February 5, 2027, the insurer pays Bear's claim, and the payment exceeds the warehouse's adjusted basis. Bear elects §1033. What is the last day on which Bear can buy a replacement warehouse and defer all of its gain?
+
+- November 20, 2028
+  > This counts 2 years from the fire. The period runs from the close of the tax year in which the gain is realized, not from the date of the casualty.
+- December 31, 2028
+  > This counts from the close of 2026, the year of the fire. Bear realized no gain until 2027, when it received proceeds exceeding its basis.
+- February 5, 2029
+  > This counts 2 years from the day the proceeds arrived. The period ends 2 years after the close of the tax year in which the gain is realized.
+- [o] December 31, 2029
+  > Bear's gain is first realized in 2027, when the insurance payment exceeds its basis, and the 2-year period ends at the close of 2029.
+
+The replacement period for property destroyed by fire ends 2 years after the close of the first tax year in which any part of the gain is realized. Bear realized its gain in 2027, when it received proceeds exceeding the warehouse's adjusted basis, not in 2026, when the fire occurred. Two years after the close of 2027 is December 31, 2029. The period began on November 20, 2026, the date of the fire.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A flood destroys a warehouse that Grizzly Inc., a calendar-year corporation, used in its business (adjusted basis \$200,000). Grizzly receives \$500,000 of insurance proceeds in 2026 and, planning to build a replacement costing at least \$500,000, elects §1033 on its timely filed 2026 return. In 2028, Grizzly buys a replacement warehouse for \$440,000. How should Grizzly report the gain?
+
+- No gain, because its 2026 election stands
+  > An election does not protect proceeds that are never reinvested. Gain is recognized to the extent the proceeds exceed the replacement's cost.
+- [o] \$60,000 of gain on an amended 2026 return
+  > The \$60,000 of proceeds not reinvested is taxed in 2026, the year the gain was realized, so Grizzly amends that return.
+- \$60,000 of gain on its 2028 return
+  > This taxes the shortfall in the year of the purchase. The gain belongs to the year it was realized, 2026.
+- \$300,000 of gain on an amended 2026 return
+  > This treats the whole election as failed. Grizzly replaced the warehouse within the period, so only the part of the proceeds not reinvested is taxed.
+
+Grizzly's realized gain is \$500,000 - \$200,000 = \$300,000, all realized in 2026. Its replacement period ends December 31, 2028, so the 2028 purchase qualifies, but it cost \$60,000 less than the proceeds. Grizzly recognizes the lesser of \$60,000 or \$300,000. Because the gain was realized in 2026 and the election was made on that year's return, Grizzly reports the \$60,000 on an amended 2026 return. It defers \$240,000, so the new warehouse's basis is \$440,000 - \$240,000 = \$200,000.
+
+</MultipleChoice>
+
+### Replacement Property from a Related Party {/* #replacement-property-from-a-related-party */}
+
+An owner with a large deferred gain might be tempted to buy its replacement from a related company or relative. The family as a whole would then have converted the related party's property into cash while the owner kept its gain deferred. Section 1033(i) shuts this off for the taxpayers most able to arrange it. Deferral is denied when the replacement property is bought from a related person (as defined in §267(b) or §707(b)(1)) by:
+
+- a C corporation,
+- a partnership in which C corporations own more than 50% of the capital or profits interests, or
+- any other taxpayer, including an individual, whose realized gains from involuntary conversions for the year total more than \$100,000.
+
+There is one exception: the rule does not apply to the extent the related person itself bought the property from an unrelated person during the replacement period. In that case, new property really has entered the family.
+
+> **Example:** Grizzly Inc. realizes a \$400,000 gain when a fire destroys its plant, and it buys a replacement plant from Polar Inc., its 80%-owned subsidiary, which has owned it for years. Grizzly, a C corporation, cannot defer its gain. Riley, an individual with a \$60,000 gain from a fire at her rental duplex, can buy a replacement duplex from her brother and still defer, because her gains do not exceed \$100,000.
+
+<MultipleChoice>
+
+Each of the following taxpayers had property destroyed by fire in 2026 and had no other involuntary conversions that year. Each elects §1033 and, within the replacement period, buys qualifying replacement property from a related person who has owned it for many years. Which taxpayer can defer its gain?
+
+- [o] Drew, an individual with a realized gain of \$80,000
+  > An individual whose realized gains from involuntary conversions total \$100,000 or less may buy replacement property from a related person.
+- Bear Co., a C corporation with a realized gain of \$40,000
+  > A C corporation cannot buy its replacement from a related person, however small its gain.
+- Casey, an individual with a realized gain of \$150,000
+  > An individual may buy from a related person only if the year's realized gains from involuntary conversions are \$100,000 or less.
+- Kodiak Partners, owned 70% by C corporations, with a realized gain of \$50,000
+  > A partnership more than 50% owned by C corporations is treated like a C corporation and cannot buy from a related person.
+
+Section 1033(i) denies deferral when replacement property is bought from a related person by a C corporation, by a partnership more than 50% owned by C corporations, or by any other taxpayer whose realized gains from involuntary conversions for the year exceed \$100,000. The exception for property the related person bought from an unrelated person during the replacement period does not help here, because each seller has owned its property for years. Only Drew, an individual with an \$80,000 gain, falls outside the rule.
+
+</MultipleChoice>
 
 ---
 
@@ -736,3 +981,177 @@ This is a **taxable sale**. It is not a §1031 exchange, because Reese received 
 | **§1033: Replacement** | Similar use within 2 years; like-kind within 3 years for condemned business or investment real property |
 | **Opportunity funds** | Invest a capital gain in a QOF to defer it; pre-2027 deferrals ended December 31, 2026; new 5-year rules for gains invested after 2026 |
 | **Taxable versus nontaxable** | Voluntary cash sales are taxable; exchanges and reinvested conversions defer gain |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co. exchanges a warehouse it uses in its business (adjusted basis \$300,000, FMV \$500,000) for Grizzly Inc.'s 35-year lease on a retail building (FMV \$450,000), which Bear will use in its business, plus a delivery van (FMV \$50,000). What amount of gain does Bear recognize?
+
+- \$0
+  > This treats the van as part of the like-kind property received. Only real property qualifies under §1031, so the van is boot.
+- [o] \$50,000
+  > A real property leasehold with 30 or more years remaining is like kind to a warehouse, so only the van, which is boot, triggers gain.
+- \$150,000
+  > This is the gain Bear defers, not the gain it recognizes. Gain is recognized only to the extent of the \$50,000 of boot.
+- \$200,000
+  > This treats the lease as property that is not like kind to a building Bear owns. A real property leasehold with 30 or more years to run qualifies.
+
+Bear's realized gain is \$450,000 + \$50,000 - \$300,000 = \$200,000. A lease of real property with at least 30 years remaining is treated as real property, so the warehouse-for-lease exchange qualifies. The van is personal property and is boot, so Bear recognizes the lesser of \$50,000 or \$200,000. The van takes a basis equal to its \$50,000 FMV, and the lease takes \$300,000 - \$50,000 + \$0 + \$50,000 = \$300,000, its \$450,000 FMV less the \$150,000 deferred gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On February 1, 2026, Morgan exchanges investment land she bought in 2019 for an apartment building, which she will hold for rent, and a pickup truck. On October 1, 2026, Morgan sells both the building and the truck at a gain. At the time of the sales, has Morgan held the building and the truck for more than one year, respectively?
+
+- [o] Yes; no
+  > The building is like-kind property, so the land's holding period since 2019 tacks on. The truck is boot and starts a new holding period on February 1, 2026.
+- Yes; yes
+  > This tacks the land's holding period onto the truck too. Boot property received starts a new holding period.
+- No; no
+  > This starts a new holding period for both properties, as in a purchase. The like-kind building's holding period includes the time Morgan held the land.
+- No; yes
+  > This reverses the rules. The like-kind building takes the land's holding period, and the truck, which is boot, starts its own.
+
+The holding period of the relinquished property tacks onto the like-kind property received, so Morgan is treated as having held the building since 2019. Boot property received takes a basis equal to its FMV and starts a new holding period, so Morgan has held the truck only since February 1, 2026, or 8 months.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. exchanges an office building (adjusted basis \$200,000, FMV \$500,000), subject to a \$100,000 mortgage, for Panda Industries' warehouse (FMV \$700,000), subject to a \$250,000 mortgage. Each company assumes the other's mortgage, and Kodiak also pays Panda \$50,000 of cash. Both properties are held for use in a business. What is Kodiak's basis in the warehouse?
+
+- \$250,000
+  > This adds the cash paid to the old basis but ignores both mortgages. Liability relief is boot received, and the mortgage Kodiak assumes is boot given.
+- \$350,000
+  > This accounts for both mortgages but leaves out the \$50,000 of cash Kodiak paid, which is boot given and adds to basis.
+- [o] \$400,000
+  > Kodiak has no net boot received, so it recognizes no gain, and its basis is \$200,000 - \$100,000 + \$250,000 + \$50,000.
+- \$500,000
+  > This adds the mortgage assumed and the cash paid but does not subtract the \$100,000 of liability relief, which is boot received.
+
+Kodiak's amount realized is \$700,000 + \$100,000 - \$250,000 - \$50,000 = \$500,000, so its realized gain is \$500,000 - \$200,000 = \$300,000. It was relieved of \$100,000 of debt but assumed \$250,000 and paid \$50,000, so it has no net boot received and recognizes no gain. Its basis is \$200,000 - \$100,000 + \$250,000 + \$50,000 + \$0 = \$400,000, which is the warehouse's \$700,000 FMV less the \$300,000 deferred gain.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In March 2026, Casey exchanges a rental building (adjusted basis \$100,000, FMV \$300,000) with her father for his investment land (adjusted basis \$180,000, FMV \$300,000), and both report the exchange under §1031. Her father holds the building for rent. In 2027, a fire destroys the building, and her father receives \$320,000 of insurance proceeds. Later in 2027, he buys a replacement rental building for \$290,000 and elects §1033. What gain do Casey and her father recognize because of the fire, respectively?
+
+- \$0; \$0
+  > This defers all of the father's gain by comparing the \$290,000 he reinvested with his \$140,000 gain. Gain is recognized to the extent the \$320,000 of proceeds exceeds the cost of the replacement.
+- \$0; \$20,000
+  > This measures the father's gain from the building's \$300,000 value at the exchange. He took the \$180,000 carryover basis of his land, so his realized gain is \$140,000.
+- [o] \$0; \$30,000
+  > An involuntary conversion is an exception to the related party rule, so Casey's gain stays deferred, and her father recognizes the \$30,000 he did not reinvest.
+- \$200,000; \$30,000
+  > This applies the 2-year related party rule without its exception. A disposition through an involuntary conversion does not end Casey's deferral.
+
+Casey and her father are related, and he disposed of the building within 2 years of the exchange. But the related party rule has an exception for involuntary conversions, so Casey's \$200,000 gain stays deferred. Her father's basis in the building is the \$180,000 carryover basis of the land he gave up, so his realized gain is \$320,000 - \$180,000 = \$140,000. He recognizes the lesser of that gain or the \$30,000 of proceeds he did not reinvest and defers \$110,000, so his basis in the new building is \$290,000 - \$110,000 = \$180,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On May 1, 2026, Ursa Security transfers a commercial building (adjusted basis \$400,000) to a buyer for \$900,000, which a qualified intermediary holds. Ursa identifies a replacement building in writing on June 1, and on September 15 the QI buys it for Ursa for \$820,000. After the purchase, the QI pays the remaining \$80,000 to Ursa. What gain does Ursa recognize, and what is its basis in the replacement building, respectively?
+
+- \$0; \$320,000
+  > This treats the \$80,000 as a tax-free return of basis. Cash Ursa receives is boot, which triggers gain up to the realized gain.
+- \$0; \$400,000
+  > This leaves the cash out of the exchange because the QI paid it. Cash a QI passes on to the taxpayer is boot received.
+- \$80,000; \$320,000
+  > This subtracts the boot from basis but leaves out the gain it triggered. Gain recognized is added to basis.
+- [o] \$80,000; \$400,000
+  > The \$80,000 Ursa received is boot, so that much of the \$500,000 realized gain is recognized, and its basis is \$400,000 - \$80,000 + \$80,000.
+
+Ursa's realized gain is \$820,000 + \$80,000 - \$400,000 = \$500,000. The QI used only \$820,000 of the proceeds for the replacement, and the \$80,000 it paid Ursa is cash boot, so Ursa recognizes the lesser of \$80,000 or \$500,000. Its basis in the replacement is \$400,000 - \$80,000 + \$0 + \$80,000 = \$400,000, which is the building's \$820,000 FMV less the \$420,000 deferred gain. Both deadlines were met: June 1 is within 45 days after May 1, and September 15 is within 180 days.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, a fire destroys a warehouse that Polar Inc. uses in its business (adjusted basis \$220,000), and Polar receives \$500,000 of insurance proceeds. In 2027, Polar buys a replacement warehouse for \$550,000. Polar chooses not to make the §1033 election. What gain does Polar recognize for 2026, and what is its basis in the new warehouse, respectively?
+
+- \$0; \$220,000
+  > This treats the event as a direct conversion, with automatic deferral and a carryover basis. Polar received cash, so deferral requires an election.
+- \$0; \$270,000
+  > This defers the gain as if the election were automatic. For proceeds received, §1033 applies only if the owner elects.
+- \$280,000; \$270,000
+  > This taxes the gain but still subtracts it from the new warehouse's cost. Only deferred gain reduces basis.
+- [o] \$280,000; \$550,000
+  > Without the election, the whole gain is taxed in 2026, and the new warehouse is a purchase with a basis equal to its cost.
+
+Polar's realized gain is \$500,000 - \$220,000 = \$280,000. Unlike §1031, which applies whenever its requirements are met, §1033 deferral of gain on proceeds received is elective. Because Polar does not elect, it recognizes the whole \$280,000 in 2026, the year the gain is realized, even though it later reinvests more than the proceeds. The new warehouse is simply a purchase, with a \$550,000 cost basis and a new holding period.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, the state condemns a warehouse that Kodiak Corp. uses in its business (adjusted basis \$300,000) and pays Kodiak an \$800,000 award. In 2028, Kodiak buys vacant land to hold for investment for \$700,000 and elects §1033. What are Kodiak's recognized gain and its basis in the land, respectively?
+
+- [o] \$100,000; \$300,000
+  > Investment land is like kind to the condemned warehouse. The \$100,000 not reinvested is taxed, and the \$400,000 deferred gain reduces the land's \$700,000 cost.
+- \$100,000; \$400,000
+  > This subtracts the \$400,000 deferred gain from the \$800,000 award. Basis is the replacement's cost less the deferred gain.
+- \$100,000; \$700,000
+  > This recognizes the right gain but gives the land a cost basis. The deferred gain reduces the replacement's basis.
+- \$500,000; \$700,000
+  > This applies the similar-use test, under which land could not replace a warehouse. Condemned business or investment real property may be replaced with like-kind real property.
+
+Kodiak's realized gain is \$800,000 - \$300,000 = \$500,000. Because the warehouse was condemned business real property, the replacement only has to be like kind, and any real property held for business or investment is like kind to it. The replacement period ends 3 years after the close of 2026, so the 2028 purchase qualifies. Kodiak recognizes the lesser of the gain or the \$100,000 of the award it did not reinvest, defers \$400,000, and takes a basis of \$700,000 - \$400,000 = \$300,000 in the land.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In June 2021, Riley invested a \$100,000 capital gain in a qualified opportunity fund and elected to defer it. She still holds the investment on December 31, 2026, when it is worth \$130,000. What amount of the deferred gain must Riley include in income for 2026?
+
+- \$0
+  > This assumes the gain stays deferred until Riley sells the investment. For gains invested before 2027, deferral ended on December 31, 2026, even without a sale.
+- \$85,000
+  > This applies the 15% basis increase, which required holding the investment 7 years before December 31, 2026. Riley held it about 5 and a half years.
+- [o] \$90,000
+  > The deferred gain was taxed on December 31, 2026, reduced by the 10% basis increase Riley earned by holding the investment 5 years.
+- \$100,000
+  > This taxes the whole deferred gain. Riley held the investment for 5 years before December 31, 2026, so her basis increased by 10% of the gain.
+
+For gains invested before 2027, the deferred gain is taxed at the earlier of a sale of the QOF investment or December 31, 2026. Riley held the investment from June 2021, so by June 2026 she had held it 5 years, and her basis rose by 10% of the \$100,000 deferred gain, or \$10,000. She includes \$100,000 - \$10,000 = \$90,000. The investment's \$130,000 value exceeds the deferred gain, so it does not limit the amount included.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In 2026, Polar Inc. has two transactions. It exchanges investment land (adjusted basis \$100,000) for other investment land (FMV \$260,000) plus \$40,000 of cash. And a fire destroys its warehouse (adjusted basis \$150,000); Polar receives \$400,000 of insurance proceeds, buys a replacement warehouse for \$380,000 later in 2026, and elects §1033. What is Polar's total recognized gain for 2026?
+
+- \$20,000
+  > This taxes only the insurance proceeds not reinvested and overlooks the \$40,000 of cash Polar received in the exchange, which is boot.
+- [o] \$60,000
+  > Polar recognizes the \$40,000 of cash boot in the exchange and the \$20,000 of insurance proceeds it did not reinvest.
+- \$220,000
+  > This treats the exchange as fully taxable because Polar received cash. Boot triggers gain only to the extent of the boot.
+- \$450,000
+  > This is the total realized gain on both transactions, as if neither deferral applied.
+
+In the exchange, Polar realizes \$260,000 + \$40,000 - \$100,000 = \$200,000 and recognizes the lesser of the \$40,000 of cash boot or that gain. In the fire, it realizes \$400,000 - \$150,000 = \$250,000 and recognizes the lesser of that gain or the \$20,000 of proceeds not reinvested. Its total recognized gain is \$40,000 + \$20,000 = \$60,000, and it defers \$160,000 + \$230,000 = \$390,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A client asks how a like-kind exchange under §1031 compares with an involuntary conversion under §1033 in which the client receives insurance proceeds and reinvests them. Which of the following is true of both?
+
+- Both defer realized losses as well as gains
+  > Only §1031 defers losses. Section 1033 applies only to gains, and a loss on an involuntary conversion is handled under the ordinary loss rules.
+- Both apply automatically when their requirements are met
+  > Section 1031 is mandatory when its requirements are met, but deferral of gain on proceeds received under §1033 is elective.
+- Both require like-kind real property as the replacement
+  > Section 1033 uses the like-kind standard only for condemned business or investment real property. Other conversions need property similar or related in service or use.
+- [o] Both keep the deferred gain in the replacement's basis
+  > The replacement's basis is reduced by the deferred gain under either rule, so the gain is taxed if the replacement is later sold.
+
+Both provisions defer gain rather than forgive it. Under §1031, the new property's basis is its FMV less the deferred gain; under §1033, it is the replacement's cost less the deferred gain. In both, the old holding period tacks on when gain is deferred. They differ in the rest: §1031 is mandatory and also defers losses, while §1033 is elective for proceeds received, reaches only gains, and in most cases requires property similar or related in service or use.
+
+</MultipleChoice>
