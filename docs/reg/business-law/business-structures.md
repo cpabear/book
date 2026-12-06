@@ -60,6 +60,48 @@ Under RUPA, partners share profits equally unless they agree otherwise, and they
 
 </MultipleChoice>
 
+#### Partners' Authority to Bind the Partnership {/* #partners-authority-to-bind-the-partnership */}
+
+Because every partner is an agent of the partnership, one partner can often bind the partnership even when the others disagree. Under RUPA, a partner's act that is **apparently for carrying on in the ordinary course** the partnership's business, or business of the kind it carries on, binds the partnership. The only exception is when the partner in fact had no authority in that matter **and** the third party knew it or had received notice of it. A limit in the partnership agreement therefore protects the partnership only against outsiders who know about it. Against everyone else, the partnership is bound, and the partner who broke the limit is liable to the partnership for any resulting loss.
+
+An act that is **not** apparently in the ordinary course of the partnership's business binds the partnership only if the other partners actually authorized it. Selling the building the business operates from, guaranteeing someone else's debt, and starting a different line of business are examples, and under the default rules they need the consent of all the partners.
+
+> **Example:** Kodiak Partners, a sporting goods retailer, has an agreement that no partner may order more than \$10,000 of inventory without the others' approval. One partner orders \$15,000 of ski gear from a supplier that has never heard of the limit. Kodiak is bound, because buying inventory is in the ordinary course of a retailer's business and the supplier had no notice of the limit.
+
+<MultipleChoice>
+
+Ava, Ben, and Cal are partners in Grizzly Partners, which runs a restaurant. Their partnership agreement says nothing about the partners' authority. Acting alone, and over the objections of Ben and Cal, Ava signs each of the following in Grizzly's name with a third party who knows nothing about the objections. Which of them most likely binds Grizzly?
+
+- A contract to sell the building where Grizzly runs its restaurant
+  > Selling the building the business operates from is not in the ordinary course of running a restaurant, so it binds Grizzly only if the other partners authorized it.
+- [o] A contract to buy a month's supply of fresh produce
+  > Buying food is apparently in the ordinary course of a restaurant's business, and the seller had no notice that Ava lacked authority, so Grizzly is bound.
+- A guarantee of a bank loan to her brother's bakery
+  > Guaranteeing an outsider's debt is not apparently in the ordinary course of Grizzly's business, so it binds Grizzly only if the other partners authorized it.
+- A lease of space to open a car wash under Grizzly's name
+  > A car wash is not business of the kind Grizzly carries on. An act outside the ordinary course binds the partnership only if the other partners authorized it.
+
+Under RUPA, a partner's act that is apparently for carrying on the partnership's business in the ordinary course binds the partnership, unless the partner lacked authority and the third party knew or had notice of that. Ben and Cal, a majority, objected, so Ava had no actual authority, but the produce seller did not know that, so Grizzly is bound on the produce contract. Selling the restaurant's building, guaranteeing a relative's loan, and opening a car wash are not apparently in the ordinary course of running a restaurant, so they bind Grizzly only if the other partners authorized them, and they did not.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Partners' partnership agreement says that no partner may sign a contract for more than \$20,000 without the consent of the other partners. Without that consent, Ben signs a \$30,000 contract in Grizzly's name to buy kitchen equipment for its restaurant from Polar Co. A month earlier, while negotiating a smaller order, Ben had shown Polar's sales manager the clause limiting his authority. Which of the following is correct?
+
+- Grizzly is bound, because buying kitchen equipment is in the ordinary course of its business.
+  > An ordinary-course act binds the partnership unless the third party knew or had notice that the partner lacked authority. Polar had seen the limit.
+- Grizzly is bound for \$20,000, the most Ben could commit it to without consent.
+  > The limit does not create a partial contract. Either the partnership is bound to the whole contract or it is not, and Polar's knowledge of the limit means it is not.
+- [o] Grizzly is not bound, because Polar knew Ben lacked authority.
+  > The exception to a partner's power to bind applies: Ben had no authority for a \$30,000 contract, and Polar knew it from the clause it had seen.
+- Grizzly is bound, but Ben must repay Grizzly for any loss it suffers.
+  > This is the result when the third party has no notice of the limit. Polar knew of it, so Grizzly is not bound in the first place.
+
+Buying equipment for a restaurant is apparently in the ordinary course of Grizzly's business, so Ben's contract would normally bind the partnership. But RUPA makes an exception when the partner had no authority in the matter and the third party knew or had notice of that. The agreement denied Ben authority to sign a \$30,000 contract without consent, and Polar's sales manager had seen that clause, so Polar cannot hold Grizzly to the contract.
+
+</MultipleChoice>
+
 ### Liability {/* #liability */}
 
 All partners are **jointly and severally liable** for partnership obligations, with **unlimited personal liability**. Under RUPA, a creditor generally must first pursue the partnership's assets before going after a partner's personal assets. A person who joins an existing partnership is not personally liable for debts incurred before joining, although the new partner's capital contribution is at risk.
@@ -121,6 +163,31 @@ The assets sell for \$60,000 less than their \$260,000 book value, and the partn
 
 </MultipleChoice>
 
+#### Liability of a Dissociated Partner {/* #liability-of-a-dissociated-partner */}
+
+When a partner leaves and the partnership continues, the remaining partners usually buy out the departing partner's interest and agree that the partnership will pay its debts. That agreement binds the partners, but not the partnership's creditors. Under RUPA, dissociation does not by itself end a partner's liability for partnership obligations incurred **before** dissociation. A creditor may still hold the departed partner personally liable for those debts unless the creditor agrees, with the continuing partners, to release the partner. If the creditor collects from a partner who was bought out, the partnership must repay that partner.
+
+For obligations incurred **after** dissociation, the departed partner is generally not liable. The exception protects outsiders who do not know about the departure: for two years after dissociation, the departed partner is liable to a party who enters into a transaction with the partnership reasonably believing the departed partner is still a partner and without notice of the dissociation. Filing a **statement of dissociation** with the state cuts this short, because outsiders are treated as having notice 90 days after it is filed.
+
+> **Example:** Ben leaves Grizzly Partners, and Ava and Cal continue the business and buy out Ben's interest. Grizzly still owes a bank \$60,000 on a loan made while Ben was a partner, and the bank never agreed to release him. If Grizzly cannot pay, the bank may collect from Ben, who may then recover from the partnership.
+
+<MultipleChoice>
+
+Ava, Ben, and Cal are partners in Grizzly Partners. In March, Grizzly buys \$45,000 of equipment from Polar Co. on credit, payable in December. In June, Ben withdraws. Ava and Cal continue the business, buy out Ben's interest, and agree with him that the partnership will pay all of its existing debts. Polar is told of Ben's withdrawal but never agrees to release him. In December, Grizzly cannot pay Polar. Which of the following is correct?
+
+- [o] Polar may collect from Ben, because it never agreed to release him.
+  > Ben's liability for a debt incurred while he was a partner survives his withdrawal. Only Polar's agreement, with the continuing partners, could release him.
+- Polar may collect only \$15,000 from Ben, his one-third share of the debt.
+  > Partners share losses among themselves, but each is jointly and severally liable to the partnership's creditors. Ben's liability to Polar is not limited to his share.
+- Polar may not collect from Ben, because his partners agreed to pay the debt.
+  > The buyout agreement binds Ava, Cal, and the partnership, not Polar, which never agreed to it. It gives Ben a right to be repaid if he has to pay Polar.
+- Polar may not collect from Ben, because Polar was told he had withdrawn.
+  > Notice of withdrawal matters for obligations incurred after dissociation. This debt arose in March, while Ben was still a partner.
+
+Under RUPA, a partner's dissociation does not by itself discharge the partner's liability for partnership obligations incurred before dissociation. The equipment purchase in March created a partnership obligation while Ben was a partner, so Ben is jointly and severally liable for it. A creditor releases a departed partner only by agreeing to do so with the continuing partners, and Polar never did. Because Grizzly cannot pay, Polar may collect the \$45,000 from Ben, who may then recover from the partnership under the buyout.
+
+</MultipleChoice>
+
 ---
 
 ## Limited Partnership {/* #limited-partnership */}
@@ -149,6 +216,39 @@ Kodiak Partners LP is organized under a state law based on the Revised Uniform L
   > Managing the business and signing its contracts is participating in control, which can make Lee liable to suppliers who reasonably believed she was a general partner.
 
 A limited partner's liability is generally limited to the capital contributed. Under RULPA, a limited partner who participates in the control of the business can be personally liable to third parties who transact business with the partnership reasonably believing, from the limited partner's conduct, that she is a general partner. Running daily operations and signing supplier contracts is exactly that kind of conduct. Advising the general partner, voting to remove a general partner, and working as an employee are expressly listed as acts that are not participating in control.
+
+</MultipleChoice>
+
+### Profits, Losses, and Distributions {/* #profits-losses-and-distributions */}
+
+Candidates often carry the general partnership's equal-sharing default into a limited partnership by mistake. In a general partnership, partners share profits equally unless they agree otherwise, whatever each contributed. A limited partnership usually brings together investors who put in very different amounts, so its default follows the money. Under RULPA, if the partnership agreement does not say how profits and losses are shared, they are allocated in proportion to the value of each partner's contributions that the LP has **received and not returned**. Distributions follow the same ratio, and the 2001 uniform act keeps this contribution-based default for distributions. A promised contribution that has not yet been paid does not count. Whatever a limited partner's share of losses, its liability for the LP's debts stays limited to its capital contribution.
+
+The agreement controls when it sets a different ratio, and most LP agreements do.
+
+> **Example:** Kodiak Partners LP has a general partner who contributed \$20,000 and two limited partners who contributed \$50,000 and \$30,000. The agreement says nothing about profits. Kodiak earns \$40,000, so the general partner is allocated 20%, or \$8,000, and the limited partners 50% (\$20,000) and 30% (\$12,000).
+
+<MultipleChoice>
+
+Panda Ventures LP is organized under a state law based on RULPA. Its partnership agreement says nothing about how profits and losses are shared. The partners' contributions received to date are:
+
+| Partner | Role | Contribution received |
+|---|---|---:|
+| Dana | General partner | \$10,000 |
+| Eli | Limited partner | 60,000 |
+| Fay | Limited partner | 30,000 |
+
+Fay has also promised to contribute another \$20,000 next year. Dana manages the business full time. Panda Ventures earns \$120,000 this year. What amount of the profit should be allocated to Eli?
+
+- \$40,000
+  > This shares the profit equally, the default rule for a general partnership. In a limited partnership, the default follows the partners' contributions.
+- \$60,000
+  > This counts Fay's promised \$20,000 in the total, giving Eli 50%. Only contributions the LP has received and not returned count.
+- [o] \$72,000
+  > Eli contributed \$60,000 of the \$100,000 the LP has received, or 60%, and 60% × \$120,000 = \$72,000.
+- \$80,000
+  > This shares the profit only among the limited partners. The general partner's contribution counts too, and its management role does not change the default.
+
+Under RULPA, when the agreement is silent, profits and losses are allocated in proportion to the value of the contributions each partner has made that the LP has received and not returned. The LP has received \$10,000 + \$60,000 + \$30,000 = \$100,000, of which Eli contributed 60%. Eli's share is 60% × \$120,000 = \$72,000. Fay's unpaid promise does not count yet, and Dana's management work does not change the ratio.
 
 </MultipleChoice>
 
@@ -284,6 +384,48 @@ Under the RMBCA, a corporation may not make a distribution if, afterward, it cou
 
 </MultipleChoice>
 
+#### Derivative Suits {/* #derivative-suits */}
+
+A **derivative suit** lets a shareholder enforce a claim that belongs to the corporation, usually against directors or officers who have harmed it, when the board will not act. It differs from a **direct suit**, in which a shareholder sues for a wrong done to the shareholder personally, such as being denied the right to vote, to inspect records, or to receive a dividend the board has already declared. The test is who was injured. If the corporation was harmed, and the shareholders lost only because their shares fell in value, the claim is derivative.
+
+Under the RMBCA, the shareholder must have owned shares when the wrong occurred and must first make a **written demand** that the corporation take suitable action. The shareholder then must wait **90 days** before suing, unless the corporation rejects the demand sooner or waiting would cause irreparable injury to the corporation. Because the claim belongs to the corporation, any recovery goes to the **corporation**, not to the shareholder who sued. If the suit results in a substantial benefit to the corporation, the court may order the corporation to pay the shareholder's reasonable expenses, including attorney's fees.
+
+> **Example:** A director of Panda Industries sells Panda a parcel of land for twice its value. A shareholder demands that the board sue, the board refuses, and the shareholder wins a \$400,000 judgment against the director. The \$400,000 is paid to Panda.
+
+<MultipleChoice>
+
+Lee owns shares of Polar Co. Which of the following claims would Lee have to bring as a derivative suit rather than a direct suit?
+
+- Polar refused his written request to inspect its shareholder list.
+  > The right to inspect records belongs to the shareholder personally, so a refusal is a direct injury he may sue for in his own name.
+- Polar failed to pay him a dividend its board had already declared.
+  > Once declared, a dividend is a debt the corporation owes each shareholder. A shareholder who is not paid has a direct claim.
+- Polar refused to count his votes at the annual shareholders' meeting.
+  > The right to vote is the shareholder's own. Interference with it injures Lee directly, not the corporation.
+- [o] Polar's CEO took \$300,000 of company funds for his own business.
+  > The CEO's taking injured Polar itself. Lee lost only through the fall in his shares' value, so the claim belongs to Polar and must be brought derivatively.
+
+The test is who was injured. A derivative suit enforces a claim that belongs to the corporation, such as a claim against an officer who took its money, and any recovery goes to the corporation. A direct suit enforces the shareholder's own rights, such as the rights to inspect records, to vote, and to receive a declared dividend. Only the CEO's taking of company funds harmed Polar rather than Lee personally.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ivy owns 25% of the shares of Grizzly Inc. Grizzly's CEO steered a contract to a company the CEO secretly owned, costing Grizzly \$200,000. Ivy made a written demand that the board sue the CEO, the board rejected it, and Ivy brought a derivative suit. The court awards a \$200,000 judgment against the CEO. Ivy estimates that the CEO's conduct reduced the value of her own shares by \$40,000. What amount of the judgment should be paid to Ivy?
+
+- [o] \$0
+  > The claim belongs to Grizzly, so the whole judgment is paid to Grizzly. Ivy benefits indirectly, through the value of her shares, and the court may order Grizzly to pay her reasonable expenses.
+- \$40,000
+  > This treats the suit as a direct suit for Ivy's own loss. The fall in the value of her shares reflects the injury to Grizzly, which is repaired by paying Grizzly.
+- \$50,000
+  > This gives Ivy her 25% ownership share of the judgment. A derivative recovery is not divided among the shareholders; it goes to the corporation.
+- \$200,000
+  > This pays the recovery to the shareholder who sued. In a derivative suit, the recovery belongs to the corporation whose claim was enforced.
+
+In a derivative suit, a shareholder enforces a claim that belongs to the corporation, so any recovery goes to the corporation, not to the shareholder who sued or to the shareholders in proportion to their holdings. The CEO's self-dealing injured Grizzly, and the \$200,000 judgment is paid to Grizzly. Ivy benefits only indirectly, because the recovery adds to the value of Grizzly and so of her shares. If the suit substantially benefited Grizzly, the court may order Grizzly to pay Ivy's reasonable expenses, including attorney's fees, but those are not part of the judgment.
+
+</MultipleChoice>
+
 ### Limited Liability and Piercing the Veil {/* #limited-liability-and-piercing-the-veil */}
 
 Shareholders are generally liable only to the extent of their investment. A court may **pierce the corporate veil** and hold shareholders personally liable when the corporation is a mere **alter ego** of its owners, when corporate formalities are ignored and funds are commingled, when the corporation was **inadequately capitalized** from the start, or when the corporate form is used to commit **fraud**.
@@ -400,6 +542,35 @@ The business judgment rule protects directors from liability for decisions made 
 
 </MultipleChoice>
 
+### Conflict-of-Interest Transactions {/* #conflict-of-interest-transactions */}
+
+The business judgment rule does not protect a director who has a personal stake in a decision, but that does not make every such deal improper. A corporation may well benefit from buying from, or leasing from, a company one of its directors owns. The RMBCA gives these deals a safe harbor. A **director's conflicting interest transaction** cannot be set aside, and the director cannot be made to pay damages, because of the director's interest if any one of these is true:
+
+1. A majority of the **qualified directors** (those with no interest in the deal) who voted on it approved it after the interested director disclosed the conflict and all material facts.
+2. A majority of the votes cast by **qualified shares** (shares not held or controlled by the interested director or a related person) approved it after the same disclosure.
+3. The transaction was **fair** to the corporation when it was entered into.
+
+A deal that meets none of the three can be set aside, or the director can be held liable to the corporation for the harm. The interested director's own vote, and an approval given without full disclosure, do not count.
+
+> **Example:** A director of Polar Co. owns the building Polar wants to lease. She tells the board about her ownership and all the lease terms and does not vote, and the other four directors approve the lease. The lease cannot be challenged because of her interest.
+
+<MultipleChoice>
+
+Kai is one of five directors of Panda Industries. He owns 60% of Cub Supply and 30% of Panda's shares. Panda's board considers a three-year contract to buy packaging from Cub at prices about 5% above what other suppliers charge. In which of the following situations is the contract protected from being set aside because of Kai's interest?
+
+- Kai discloses his interest and all the terms, and the board approves 3 to 2, with Kai voting yes.
+  > Only qualified directors count. Without Kai, the vote was 2 to 2, so a majority of the qualified directors did not approve, and the above-market price is not fair.
+- [o] Kai discloses his interest and all the terms and does not vote, and the others approve 3 to 1.
+  > A majority of the qualified directors who voted approved the contract after full disclosure, which gives it the safe harbor even though the price is above market.
+- Kai says nothing about his ownership of Cub, and the other four directors approve 4 to 0.
+  > Director approval protects the deal only if the interested director first disclosed the conflict and the material facts. Kai disclosed nothing, and the price is not fair.
+- Kai discloses his interest, and the shareholders approve, with his shares deciding the vote.
+  > Shareholder approval counts only from qualified shares. If Kai's own shares decided the vote, a majority of the votes cast by qualified shares did not approve.
+
+Under the RMBCA, a director's conflicting interest transaction cannot be set aside because of the director's interest if, after full disclosure, a majority of the qualified directors who voted approved it, or a majority of the votes cast by qualified shares approved it, or the transaction was fair to the corporation. Paying 5% more than other suppliers charge is not fair to Panda, so the contract is protected only by a proper approval. That happened only where Kai disclosed everything, stayed out of the vote, and three of the four qualified directors voted yes.
+
+</MultipleChoice>
+
 ---
 
 ## Comparison of Business Structures {/* #comparison-of-business-structures */}
@@ -448,3 +619,135 @@ Compare each form with the three goals. A C corporation gives limited liability 
 | Piercing the veil | Alter ego, commingling, undercapitalization, fraud |
 | Corporate dissolution | Voluntary, administrative, or judicial; creditors paid before shareholders |
 | Fiduciary duties | Care, loyalty, good faith; business judgment rule |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Ann and Bea open a food truck together. They never sign an agreement or file anything with the state, but each contributes \$10,000, they make decisions together, and they split the profits equally. The business now owes a supplier \$18,000, and its assets are worth only \$4,000. Which of the following is correct?
+
+- They are not partners, because they never signed a partnership agreement.
+  > A general partnership needs no written agreement and no filing. Two people who carry on a business as co-owners and share its profits form one by their conduct.
+- They are partners, but each is liable only up to her \$10,000 contribution.
+  > Owners get limited liability only by forming an entity through a state filing, such as an LLC or an LLP. General partners have unlimited personal liability.
+- They are partners, but each is liable for only \$9,000, half of the debt.
+  > Equal sharing governs how the partners divide losses between themselves. To the supplier, each is jointly and severally liable for the whole unpaid debt.
+- [o] They are partners, and each may be personally liable for the unpaid debt.
+  > Ann and Bea formed a general partnership by conduct, and partners are jointly and severally liable for its debts once its assets are used up.
+
+A general partnership is an association of two or more persons carrying on a business as co-owners for profit, and it can be formed by conduct, with no filing or written agreement. Ann and Bea co-own the business, run it together, and share its profits, so they are general partners. Partners are jointly and severally liable for partnership obligations, with unlimited personal liability, and the supplier must generally look first to the partnership's assets. Those cover only \$4,000 of the \$18,000, so the supplier may collect the remaining \$14,000 from either partner. How the partners then share that loss between themselves is a separate matter.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Dee, Eve, and Finn are partners in Kodiak Partners, a general partnership, and share profits and losses equally. They dissolve the partnership and wind up its business. After all outside creditors have been paid, the partners' capital accounts are Dee \$60,000, Eve \$30,000, and Finn \$10,000, and the partnership's only remaining asset is equipment with a book value of \$100,000. The equipment sells for \$55,000. Finn has ample personal assets. What amount should Dee receive in the final distribution?
+
+- \$33,000
+  > This divides the \$55,000 of cash in proportion to the capital accounts before the sale, 60% to Dee. The \$45,000 loss must first be charged to the partners equally, their loss-sharing ratio.
+- \$42,500
+  > This spreads Finn's \$5,000 deficit between Dee and Eve. A partner whose account ends in a deficit must contribute that amount, and Finn is able to pay.
+- [o] \$45,000
+  > Dee's \$60,000 account is reduced by her one-third share of the \$45,000 loss, and Finn's \$5,000 contribution of his deficit leaves enough cash to pay her the full \$45,000.
+- \$60,000
+  > This pays Dee her capital account as it stood before the sale. Her \$15,000 share of the loss on the equipment must be charged to her account first.
+
+The equipment sells for \$45,000 less than its \$100,000 book value, and the partners share the loss equally, \$15,000 each. Their capital accounts become Dee \$45,000, Eve \$15,000, and Finn a \$5,000 deficit. A partner whose account ends in a deficit must contribute that amount, so Finn pays in \$5,000. The partnership then has \$55,000 + \$5,000 = \$60,000, exactly enough to pay Dee \$45,000 and Eve \$15,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Salmon Entertainment LLC is a manager-managed LLC. Its operating agreement names Gia and Hal as managers and says nothing about competition or fiduciary duties. Ivy, a member who is not a manager, opens a concert promotion business that competes with Salmon. Hal, without telling anyone, steers a profitable Salmon booking contract to a company he owns. Did Hal and Ivy, respectively, breach a fiduciary duty to Salmon?
+
+- Yes; yes
+  > This treats every member of an LLC as a fiduciary. In a manager-managed LLC, fiduciary duties are owed by the managers, not by members just because they are members.
+- [o] Yes; no
+  > Hal, a manager, breached the duty of loyalty by steering Salmon's business to his own company. Ivy is only a member, so she owes Salmon no fiduciary duty and may compete.
+- No; yes
+  > This reverses the roles. Hal is a manager, so he owes the duty of loyalty, and Ivy, a member of a manager-managed LLC, does not.
+- No; no
+  > The managers of a manager-managed LLC owe it fiduciary duties, including loyalty. Steering the LLC's business to a company Hal owns is self-dealing.
+
+In a manager-managed LLC, fiduciary duties are owed by the managers; in a member-managed LLC, by the members. Hal is a manager, and the duty of loyalty requires him to put Salmon's interests first and avoid self-dealing and taking its business opportunities, so steering a Salmon contract to his own company breaches it. Ivy is a member but not a manager, so she owes Salmon no fiduciary duty just because she is a member, and opening a competing business does not breach one.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners LLP, a CPA firm, is registered as a limited liability partnership in a state that follows RUPA. Ann, one of its partners, negotiates and signs a ten-year office lease for the firm. When business falls off, the firm defaults and owes the landlord \$240,000, more than the firm's assets can cover. No partner did anything wrongful. Who is personally liable to the landlord for the shortfall?
+
+- [o] None of the partners, because the LLP shield covers contract debts
+  > Under RUPA, an LLP partner is not personally liable for any partnership obligation, in contract or in tort, just because he or she is a partner. No partner committed a wrong here.
+- Only Ann, because she signed the lease on the firm's behalf
+  > Ann signed as an agent for a disclosed principal, the firm, so she is not personally liable on the lease. The LLP shield also protects her as a partner.
+- Every partner, because the LLP shield covers only malpractice claims
+  > Some older LLP statutes shielded partners only from malpractice claims. Under RUPA and in most states, the shield covers all partnership obligations, including contract debts.
+- Every partner, after the firm's assets are used up, as in a general partnership
+  > This is the rule for a general partnership that has not registered as an LLP. Registration shields the partners from the firm's obligations.
+
+In an LLP, the firm's assets are exposed to every claim against it, but a partner is not personally liable for partnership obligations just because he or she is a partner. Under RUPA, and in most states, this shield covers contract obligations such as a lease, not just malpractice claims. Ann signed the lease as the firm's agent, and no partner was negligent or acted wrongfully, so the landlord can collect only from the firm's assets.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. is incorporated in a state that follows the Revised Model Business Corporation Act. Without reviewing any financial information, three of its five directors vote to declare a \$300,000 dividend on its common stock; one votes against it, and one is absent. Polar pays the dividend. Just before the dividend, Polar's balance sheet showed:
+
+| Item | Amount |
+|---|---:|
+| Total assets | \$800,000 |
+| Total liabilities | 560,000 |
+| Common stock and additional paid-in capital | 40,000 |
+| Retained earnings | 200,000 |
+
+Polar has no preferred stock and can still pay its debts as they come due after the dividend. For what total amount are the directors who voted for the dividend liable to Polar?
+
+- \$0
+  > The business judgment rule protects only informed decisions. Directors who approve an unlawful distribution without reviewing any financial information are personally liable for the excess.
+- [o] \$60,000
+  > After the dividend, assets must at least equal liabilities, so the most Polar could pay was \$800,000 - \$560,000 = \$240,000. The directors are liable for the \$60,000 excess.
+- \$100,000
+  > This limits the dividend to retained earnings, a rule some older statutes used. The RMBCA allows any distribution that passes its two insolvency tests, here up to \$240,000.
+- \$300,000
+  > Directors are liable only for the amount by which the distribution exceeded what could lawfully be paid, not for the whole dividend.
+
+Under the RMBCA, a corporation may not make a distribution if afterward it could not pay its debts as they come due, or its total assets would be less than its total liabilities. Polar passes the first test. For the second, the dividend could be at most \$800,000 - \$560,000 = \$240,000, so \$60,000 of the \$300,000 was unlawful. Directors who carelessly vote for an unlawful distribution are personally liable to the corporation for the excess, and voting without reviewing any financial information is not an informed decision. The three directors who voted for the dividend are liable for \$60,000; the director who voted against it and the absent director are not.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s shareholders approve the board's recommendation to dissolve, and Grizzly files articles of dissolution and winds up. After selling all its assets, Grizzly has \$900,000 of cash. It owes \$300,000 to outside creditors and \$50,000 to Ada, a common shareholder who lent it money last year. Its preferred stock has a par value of \$100,000 and a liquidation preference of \$200,000. What total amount should Grizzly distribute to its common shareholders?
+
+- [o] \$350,000
+  > Creditors, including Ada for her loan, are paid first (\$350,000), then the preferred shareholders' \$200,000 liquidation preference, leaving \$350,000 for the common shareholders.
+- \$400,000
+  > This treats Ada's loan as part of her investment as a shareholder. A shareholder who lends money to the corporation is a creditor for that loan and is paid before any shareholder.
+- \$450,000
+  > This deducts the preferred stock's \$100,000 par value. In a dissolution, the preferred shareholders receive their \$200,000 liquidation preference.
+- \$550,000
+  > This pays the creditors but ignores the preferred stock's liquidation preference, which must be paid before anything goes to the common shareholders.
+
+In winding up, a corporation pays or provides for its creditors and then distributes what remains to its shareholders, with the preferred shareholders receiving their liquidation preference before the common shareholders receive anything. Ada's loan is a debt, so the creditors receive \$300,000 + \$50,000 = \$350,000. The preferred shareholders then receive \$200,000. The common shareholders receive the rest: \$900,000 - \$350,000 - \$200,000 = \$350,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' board approves the sale of its largest division for \$40 million after a 20-minute meeting; Panda keeps several other profitable divisions. The directors do not read the sale agreement, get a valuation, or ask any questions, and none of them has any interest in the buyer. The division was worth about \$60 million. A shareholder makes a written demand that the board sue the directors, the board refuses, and the shareholder files a derivative suit. Which of the following is correct?
+
+- The directors are protected, because none of them had an interest in the buyer.
+  > Freedom from conflicts is only one condition of the business judgment rule. The rule also requires an informed decision, and these directors made no effort to inform themselves.
+- The directors are protected, because the business judgment rule covers bad results.
+  > The rule covers bad results of informed, good-faith decisions. It does not cover a decision made without any information about what was being sold.
+- [o] The directors may be liable, and any recovery is paid to Panda Industries.
+  > An uninformed decision is not protected by the business judgment rule and can breach the duty of care. The claim belongs to Panda, so the recovery goes to Panda.
+- The directors may be liable, and any recovery is paid to the shareholder who sued.
+  > The directors may be liable, but a derivative suit enforces Panda's claim. The recovery goes to the corporation, not to the shareholder who brought the suit.
+
+The business judgment rule protects decisions made in good faith, on an informed basis, and in the honest belief that they serve the corporation. Panda's directors had no conflict, but they approved a major sale without reading the agreement, valuing the division, or asking questions, so the decision was not informed, and they may be liable for breaching the duty of care. The harm fell on Panda, which sold the division for about \$20 million less than it was worth, so the claim is Panda's, and any recovery in the derivative suit is paid to Panda.
+
+</MultipleChoice>

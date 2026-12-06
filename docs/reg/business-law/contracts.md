@@ -130,6 +130,33 @@ A contract to build a warehouse is a contract for services, so the common law go
 
 </MultipleChoice>
 
+#### Settling a Debt for Less {/* #settling-a-debt-for-less */}
+
+The preexisting duty rule also decides whether a creditor who agrees to take less than it is owed can later sue for the rest. The answer depends on the kind of debt.
+
+A **liquidated** debt is one that is due, certain in amount, and not disputed. Paying part of it is only part of what the debtor already owed, so it is not consideration for the creditor's promise to forgive the balance. The creditor may accept the partial payment and still recover the rest, even after agreeing to take less. The result changes if the debtor gives something new along with the smaller payment, such as paying before the due date or paying in a different form, like property instead of cash.
+
+An **unliquidated** debt is one whose existence or amount is disputed honestly and in good faith. A settlement of it is supported by consideration on both sides: the debtor gives up its claim that it owes less, and the creditor gives up its claim that it is owed more. Once the debtor pays the agreed amount, the whole claim is discharged.
+
+> **Example:** Panda Industries owes Grizzly Inc. \$8,000 for consulting work, and Panda agrees the work was done well. On the due date, Grizzly accepts \$6,000 "in full payment." Grizzly may still recover \$2,000. If Panda had honestly claimed that the work was defective and the parties had settled the dispute for \$6,000, Grizzly could recover nothing more.
+
+<MultipleChoice>
+
+Bear Co. owes Polar Co. \$12,000 for repair services, due June 1. In each situation below, Polar agrees in writing to accept something less than \$12,000 in full satisfaction of the debt, and Bear delivers it. In which situation may Polar still recover the remaining balance from Bear?
+
+- Bear honestly disputes the quality of the repairs, and the parties settle for \$9,000.
+  > A good-faith dispute makes the debt unliquidated. Settling it is supported by consideration on both sides, so paying \$9,000 discharges the whole claim.
+- At Polar's request, Bear pays \$11,000 on May 1, a month before the due date.
+  > Paying early is something Bear had no duty to do. That new detriment is consideration for Polar's promise to accept less.
+- Bear gives Polar a used pickup truck worth \$9,000 instead of cash.
+  > Giving property instead of cash is a different performance from the one Bear owed, so it is consideration for Polar's promise to accept it in full satisfaction.
+- [o] Bear, which agrees it owes \$12,000, pays \$9,000 in cash on June 1.
+  > The debt is liquidated, and Bear gave nothing new. Paying part of what it already owed is not consideration, so Polar's promise to forgive the rest is not binding.
+
+A creditor's promise to accept less than a liquidated debt is unenforceable unless the debtor gives something new, because paying part of what one already owes is a preexisting duty. Paying early and giving property instead of cash are new consideration. A good-faith dispute makes the debt unliquidated, and settling it is supported by consideration. Only when Bear, which does not dispute the debt, pays \$9,000 in cash on the due date may Polar recover the remaining \$3,000.
+
+</MultipleChoice>
+
 ### Capacity and Legality {/* #capacity-and-legality */}
 
 **Minors** may disaffirm (cancel) most contracts until shortly after they reach the age of majority; the contract is voidable at the minor's option. Minors remain liable for the reasonable value of **necessaries**, such as food and shelter, that they actually receive. That value may be less than the contract price, and a minor who disaffirms owes nothing for necessaries not yet furnished. People who are **mentally incompetent** or **intoxicated** when they contract may also be able to avoid the contract. A contract whose purpose is **illegal** is void.
@@ -148,6 +175,50 @@ Sam, age 17, lives on his own with no support from his parents. He signs a 12-mo
   > This enforces the full 12-month lease. A minor who disaffirms is not liable for necessaries not yet furnished, such as the 9 months after he moved out.
 
 Sam, as a minor, may disaffirm the lease, so Polar cannot enforce it. But a minor living on his own needs shelter, and a minor is liable in quasi-contract for the reasonable value of necessaries actually furnished. Sam lived in the apartment for 3 months, and the reasonable rental value was \$1,000 a month, so Polar recovers \$3,000. The \$1,200 contract rent and the remaining 9 months of the lease are not recoverable.
+
+</MultipleChoice>
+
+#### Licensing Statutes and Noncompete Agreements {/* #licensing-statutes-and-noncompete-agreements */}
+
+Some contracts are lawful in themselves but run into a statute or public policy. Two situations come up often.
+
+Many states require a **license** for certain work, such as practicing law or accounting, selling real estate, or building. Whether an unlicensed person can enforce a contract for that work depends on the purpose of the license. If the license is **regulatory**, protecting the public by requiring proof of skill or character (an exam, experience, or a bond), a contract made without it is unenforceable, and the unlicensed person cannot recover for the work, even work done well. If the license only **raises revenue**, so that anyone who pays the fee can get it, the contract is enforceable, although the person may owe the fee and a penalty.
+
+A **covenant not to compete** restrains trade, so courts enforce it only if it is **ancillary** to a legitimate transaction, such as the sale of a business or an employment contract, and **reasonable** in duration and geographic area to protect the buyer's goodwill or the employer's legitimate interests. A bare promise not to compete, made only to remove a competitor, is unenforceable. Courts treat these covenants more generously in the sale of a business than in employment, and state law varies, with some states refusing to enforce most noncompete agreements with employees.
+
+> **Example:** Kodiak Inc. hires a sales manager for its northern sales territory, and she promises not to sell competing products in that territory for one year after she leaves. The promise protects Kodiak's customer relationships and is limited in time and area, so most courts would enforce it.
+
+<MultipleChoice>
+
+State law requires building contractors to pass an exam on the building code and to post a bond before contracting, to protect the public from unsafe work. Cub Construction, which has never obtained the license, builds an addition to Polar Co.'s office for \$80,000. The work meets the building code, and its reasonable value is \$75,000. Polar refuses to pay anything. Which of the following is correct?
+
+- [o] Cub may recover nothing, because the license protects the public.
+  > The license is regulatory: it requires proof of competence and a bond. A contract made without a regulatory license is unenforceable, even when the work is good.
+- Cub may recover the \$75,000 reasonable value of its work, to prevent unjust enrichment.
+  > Courts generally refuse a quasi-contract recovery too when a regulatory license is missing, because allowing it would undercut the statute's protection of the public.
+- Cub may recover the \$80,000 contract price, because its work met the building code.
+  > The quality of the work does not cure the missing license. The statute protects the public by keeping unlicensed contractors from enforcing their contracts at all.
+- Cub may recover the \$80,000 contract price but must pay a fine for being unlicensed.
+  > This is the rule for a revenue-raising license, which anyone can get by paying a fee. This license requires an exam and a bond, so it is regulatory.
+
+Whether an unlicensed party can enforce a contract depends on the purpose of the license. A regulatory license protects the public by requiring proof of skill or character, and a contract made without one is unenforceable. A revenue-raising license only collects a fee, and a contract made without one is enforceable. This statute requires an exam on the building code and a bond, so it is regulatory, and Cub cannot recover from Polar, even though its work was good.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. buys Cub Bakery, a bakery in a small town, including its goodwill, for \$600,000. As part of the sale, Cub's owner promises not to open a bakery within 5 miles of the town for 3 years. Separately, Grizzly pays Dee, who owns a competing bakery across town and is selling nothing to Grizzly, \$20,000 for her promise never to open a bakery in the county again. Are the promise by Cub's owner and the promise by Dee, respectively, enforceable?
+
+- Enforceable; enforceable
+  > Dee's promise is not tied to any sale of a business or employment. A bare promise not to compete, made only to remove a competitor, is unenforceable.
+- [o] Enforceable; not enforceable
+  > The owner's promise protects the goodwill Grizzly bought and is limited in time and area. Dee's promise is ancillary to nothing and only removes a competitor.
+- Not enforceable; enforceable
+  > This reverses the two. A covenant ancillary to the sale of a business and reasonable in scope is enforceable; a bare promise not to compete is not.
+- Not enforceable; not enforceable
+  > Courts do not refuse all covenants not to compete. One that is ancillary to the sale of a business and reasonable in time and area is enforceable.
+
+A covenant not to compete is enforceable only if it is ancillary to a legitimate transaction, such as the sale of a business or an employment contract, and reasonable in duration and geographic area. Cub's owner made the promise as part of selling the bakery and its goodwill, and 5 miles for 3 years is reasonable for a small-town bakery, so it is enforceable. Dee sold nothing to Grizzly; her promise is a bare restraint of trade, made only to remove a competitor, and it also has no time limit, so it is not enforceable.
 
 </MultipleChoice>
 
@@ -220,6 +291,50 @@ The one-year category of the Statute of Frauds covers only contracts that cannot
 
 </MultipleChoice>
 
+### Exceptions to the Writing Requirement {/* #exceptions-to-the-writing-requirement */}
+
+Even when a contract falls within the Statute of Frauds, courts enforce it without a signed writing in some situations. Two of them come up often.
+
+**Part performance of a land contract.** An oral contract to buy land is enforceable when the buyer, relying on the agreement and with the seller's consent, has done things that can be explained only by the contract. Most courts require the buyer to have taken **possession** of the land and either paid part of the price or made **substantial improvements**. Paying part of the price alone is usually not enough, because the seller can simply refund it. A court that enforces the contract usually orders specific performance, so the buyer gets the land.
+
+**The main purpose rule.** A promise to pay another person's debt must be in writing when the promisor acts as a surety, mainly to help the debtor. If the promisor's **main purpose** is its own economic benefit, the promise is enforceable even if it is oral.
+
+> **Example:** Kodiak Inc. needs steel from Cub Steel to finish a large project, but Cub's own supplier has stopped shipping to Cub until Cub pays a \$50,000 overdue bill. To keep the steel coming, Kodiak's president orally promises the supplier that Kodiak will pay the bill if Cub does not. The promise mainly serves Kodiak's own interest, so it is enforceable without a writing.
+
+<MultipleChoice>
+
+Polar Co. orally agrees to sell a vacant lot to Bear Co. for \$200,000. Polar later refuses to go through with the sale and points out that nothing was put in writing. Which of the following facts would most likely let Bear enforce the oral agreement?
+
+- Bear paid Polar a \$20,000 deposit, which Polar has kept.
+  > Paying part of the price alone is usually not enough, because the court can protect Bear by ordering the deposit refunded.
+- Bear paid an architect \$15,000 to design a building for the lot.
+  > Spending money off the land does not show that a contract for the land exists. Part performance looks to the buyer's acts on the land itself, such as taking possession.
+- [o] Bear moved onto the lot with Polar's consent and paved it.
+  > Taking possession with the seller's consent and making substantial improvements is the classic part performance that lets a court enforce an oral land contract.
+- Bear has two witnesses who heard Polar agree to the price.
+  > Testimony that an oral agreement was made does not satisfy the Statute of Frauds, which requires a writing signed by the party against whom enforcement is sought.
+
+A contract to sell land falls within the Statute of Frauds, so an oral agreement is usually unenforceable. Under the part performance exception, most courts enforce an oral land contract when the buyer, relying on it and with the seller's consent, has taken possession and either paid part of the price or made substantial improvements. Moving onto the lot and paving it is possession plus an improvement. A deposit alone can be refunded, spending money off the land does not show the contract, and witnesses are not a signed writing.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. has prepaid Cub Mills \$80,000 for custom fabric that Cub is weaving for it. Cub's yarn supplier, Kodiak Inc., stops shipping to Cub until Cub pays a \$30,000 overdue bill. To protect its prepayment and get its fabric on time, Bear's president orally promises Kodiak that Bear will pay the bill if Cub does not. Kodiak resumes shipping, and Cub never pays the bill. Can Kodiak enforce Bear's promise?
+
+- [o] Yes, because Bear made the promise mainly for its own benefit.
+  > Under the main purpose rule, a promise to pay another's debt made mainly for the promisor's own economic advantage is not a surety promise and needs no writing.
+- Yes, because the promise could be performed within one year.
+  > The one-year rule is a separate category of the Statute of Frauds. A promise to pay another's debt needs a writing whatever its timing, unless the main purpose rule applies.
+- No, because a promise to pay another's debt must be in writing.
+  > This is the general rule, but the main purpose rule is an exception. Bear made the promise to protect its own prepayment and its own supply of fabric.
+- No, because Bear received nothing in exchange for its promise.
+  > Consideration need not go to the promisor. Kodiak's resuming shipments to Cub, which Bear asked for, was a bargained-for detriment to Kodiak.
+
+The surety category of the Statute of Frauds covers a promise to pay the debt of another, but only when the promisor acts mainly to help the debtor. When the promisor's main purpose is its own economic benefit, the promise is enforceable even if oral. Bear promised to pay Cub's bill so that Cub could finish the fabric Bear had paid \$80,000 for, so its main purpose was its own advantage. Kodiak's resuming shipments was consideration for the promise, and Kodiak may enforce it.
+
+</MultipleChoice>
+
 ---
 
 ## The Parol Evidence Rule {/* #the-parol-evidence-rule */}
@@ -281,6 +396,31 @@ Polar Co. hires Cub Painting to paint the interior of its office building for \$
   > A delegate's qualifications matter to whether a duty can be delegated, not to whether the delegating party is released. Cub stays liable for Grizzly's defective work.
 
 A delegation transfers contract duties to a third party. Painting offices requires no special personal skill, and the contract does not prohibit delegation, so Cub could delegate the job to Grizzly. Delegating, however, does not end Cub's own obligation. The delegating party stays liable if the delegate fails to perform, unless all parties agree to a novation that releases it. Polar only let Grizzly do the work, so Cub is liable to Polar for the \$5,000 cost of fixing it.
+
+</MultipleChoice>
+
+#### Notice of an Assignment {/* #notice-of-an-assignment */}
+
+An assignment takes effect between the assignor and the assignee as soon as it is made, and the **obligor** (the party who owes the performance) need not consent. But the obligor cannot be expected to pay someone it has never heard of. Until the obligor receives **notice** of the assignment, it may pay the assignor, and that payment discharges its obligation to the extent of the payment. The assignee must then collect from the assignor, who holds the payment for the assignee. Once the obligor has notice, paying the assignor no longer discharges it, and it must pay the assignee, even if that means paying twice.
+
+The assignee also takes the right subject to the obligor's defenses. The obligor can raise against the assignee any defense arising from the contract itself, such as the assignor's defective performance, as well as other defenses and claims against the assignor that arose before the obligor received notice. For both reasons, an assignee usually notifies the obligor at once.
+
+> **Example:** Cub Painting assigns to Polar Bank its right to the \$20,000 that Bear Co. owes for a paint job. Before hearing from the bank, Bear pays Cub. Bear owes the bank nothing, and the bank must collect from Cub. Had the bank notified Bear first, Bear's payment to Cub would not have counted, and Bear would still owe the bank \$20,000.
+
+<MultipleChoice>
+
+Grizzly Inc. owes Panda Industries \$40,000 for consulting services. On March 1, Panda assigns its right to payment to Kodiak Bank for \$36,000. Grizzly pays Panda \$15,000 on March 5. Kodiak notifies Grizzly of the assignment on March 10, and Grizzly, by oversight, pays Panda the remaining \$25,000 on March 20. What amounts may Kodiak recover from Grizzly and from Panda, respectively?
+
+- \$0; \$40,000
+  > This treats every payment to Panda as discharging Grizzly. A payment to the assignor discharges the obligor only if it is made before the obligor has notice of the assignment.
+- \$15,000; \$25,000
+  > This reverses the rule. The payment made before notice discharges Grizzly; the payment made after notice does not.
+- [o] \$25,000; \$15,000
+  > The March 5 payment came before notice and discharged \$15,000 of Grizzly's debt, so Kodiak collects that amount from Panda. The March 20 payment came after notice, so Grizzly still owes Kodiak \$25,000.
+- \$40,000; \$0
+  > This measures from the date of the assignment rather than the date of notice. Grizzly had not heard of the assignment when it paid on March 5, so that payment counts.
+
+An assignment needs no consent from the obligor, but until the obligor receives notice of it, the obligor may pay the assignor and be discharged. Grizzly's \$15,000 payment on March 5 came before Kodiak's March 10 notice, so it discharged that much of the debt, and Panda holds the \$15,000 for Kodiak. Grizzly's \$25,000 payment on March 20 came after notice, so it did not discharge Grizzly, which still owes Kodiak \$25,000. The \$36,000 Kodiak paid for the assignment does not limit what it may collect.
 
 </MultipleChoice>
 
@@ -402,3 +542,109 @@ Compensatory damages put Panda where it would have been if Cub had performed, wh
 | Delegation | Delegating party stays liable unless there is a novation |
 | Discharge | Performance, agreement, impossibility, impracticability, frustration, operation of law |
 | Remedies | Compensatory, consequential (if foreseeable), liquidated, specific performance (unique subject matter) |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Polar Co. writes to Cub Painting: "We will pay you \$6,000 if you repaint our warehouse by June 30. We want the finished job, not a promise." On June 10, Cub buys paint and starts work. On June 15, with half the warehouse painted, Cub receives a letter from Polar revoking the offer. Which of the following is correct?
+
+- Polar may revoke, because no contract is formed until the job is finished.
+  > A unilateral contract is formed only when the act is completed, but once the offeree starts the requested performance, the offeror must give it a reasonable time to finish.
+- [o] Polar may not revoke, because Cub has begun performing.
+  > Cub's start on the painting keeps the offer open for a reasonable time to finish, here until June 30, so Cub may complete the job and collect \$6,000.
+- Polar may revoke, because Cub never promised to paint the warehouse.
+  > Polar asked for an act, not a promise, so Cub did not need to promise anything. What protects Cub is that it began the act Polar requested.
+- A bilateral contract was formed on June 10, when Cub began the work.
+  > A bilateral contract is a promise exchanged for a promise. Polar wanted only the finished job, so its offer was for a unilateral contract, which Cub accepts by completing the painting.
+
+Polar's offer asks for an act, the finished painting, rather than a promise, so it is an offer for a unilateral contract, which is formed only when Cub finishes. An offeror may generally revoke an offer before acceptance, but once the offeree of a unilateral contract starts the requested performance, the offeror must give it a reasonable time to finish. Cub had painted half the warehouse when the revocation arrived, so Polar cannot revoke now, and if Cub finishes by June 30, Polar owes \$6,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On May 1, Kodiak Inc. offers by letter to provide snow removal for Bear Co.'s parking lots next winter for \$18,000. On May 4, Bear replies, "We accept, provided the price is \$16,000." Kodiak does not respond. On May 8, Bear mails a letter saying, "We accept your May 1 offer at \$18,000." Kodiak, which has since signed up another customer, refuses to perform. Which of the following is correct?
+
+- A contract at \$16,000 was formed, because Kodiak did not object to Bear's terms.
+  > Bear's reply was a counteroffer, and silence generally is not acceptance. Kodiak never accepted the \$16,000 price.
+- A contract at \$18,000 was formed on May 4, because Bear's reply began with "We accept."
+  > Under the mirror image rule, an acceptance must match the offer exactly. A reply that changes the price is a counteroffer, whatever words it uses.
+- A contract at \$18,000 was formed on May 8, because Kodiak's offer had not yet lapsed.
+  > Bear's May 4 counteroffer rejected Kodiak's offer and ended it, so there was nothing left to accept on May 8. Lapse is not the only way an offer ends.
+- [o] No contract was formed, because Bear's May 4 reply ended Kodiak's offer.
+  > A reply that changes the terms is a counteroffer, which rejects the original offer. Bear's later attempt to accept the original offer was only a new offer, which Kodiak did not accept.
+
+Snow removal is a service, so the common law applies. Under the mirror image rule, an acceptance must match the offer exactly, so Bear's "acceptance" at a lower price was a counteroffer, which ended Kodiak's offer. Kodiak never accepted the counteroffer. Bear's May 8 letter could not revive the terminated offer; at most it was a new offer, which Kodiak declined. No contract was formed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. buys an office building from Polar Co. for \$900,000. During negotiations, Polar's president tells Bear that the roof was replaced five years ago. He honestly believes it, based on a roofer's invoice in Polar's files that Polar had no reason to doubt, but the invoice was for a different building, and the roof is 20 years old. Replacing it will cost \$60,000. Bear relied on the statement. Which of the following remedies is available to Bear?
+
+- Damages of \$60,000 for fraud in the inducement
+  > Fraud requires a knowing misrepresentation. Polar's president honestly believed his statement, so this is an innocent misrepresentation, which does not support damages.
+- [o] Rescission of the contract, but not damages
+  > An innocent misrepresentation of a material fact makes the contract voidable. Bear may rescind and recover what it paid, but it may not recover damages.
+- Rescission of the contract plus punitive damages
+  > Punitive damages are not available for breach of contract and require a tort such as fraud. Polar did not know its statement was false.
+- No remedy, because Polar did not know the statement was false
+  > Knowledge of falsity separates fraud from innocent misrepresentation, but both make a contract voidable. Bear may still rescind.
+
+A misstatement of a material fact made without knowledge that it is false is an innocent misrepresentation. It makes the contract voidable by the party who relied on it, so Bear may rescind, returning the building and recovering its \$900,000. Damages are available for fraud in the inducement, which requires a knowing misrepresentation intended to induce reliance. Polar's president did not know the statement was false, so Bear cannot recover the \$60,000 cost of a new roof as damages.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. and Panda Industries orally agree that Grizzly will buy Panda's warehouse for \$750,000. Grizzly's president then signs and sends Panda a letter confirming the parties, the property, and the price. Panda signs nothing. Before closing, warehouse prices rise, and Panda refuses to sell. Which of the following is correct?
+
+- [o] Grizzly cannot enforce the contract, but Panda could enforce it against Grizzly.
+  > The Statute of Frauds requires a writing signed by the party against whom enforcement is sought. Only Grizzly signed, so only Grizzly can be held to the contract.
+- Both parties are bound, because the essential terms are in a signed writing.
+  > The writing must be signed by the party being sued. Panda never signed, so the contract cannot be enforced against Panda.
+- Neither party is bound, because a contract for land needs both parties' signatures.
+  > The Statute of Frauds does not require both signatures. It requires the signature of the party against whom enforcement is sought, so Grizzly is bound.
+- Neither party is bound, because the parol evidence rule excludes the oral agreement.
+  > The parol evidence rule bars evidence that contradicts or adds to a final written agreement. It does not decide whether a contract must be in writing.
+
+A contract to buy land falls within the Statute of Frauds, so it is unenforceable unless evidenced by a writing signed by the party against whom enforcement is sought. Grizzly's signed letter states the essential terms, so it satisfies the statute against Grizzly. Panda signed nothing, so Grizzly cannot enforce the contract against Panda, though Panda could have enforced it against Grizzly. The rise in prices only explains why Panda wants out.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Construction contracts to renovate Polar Co.'s warehouse for \$300,000, with work to begin in 30 days. Neither party causes any of the events below. Which of them would most likely discharge Cub's duty to perform?
+
+- Lumber prices rise 15% after the contract is signed.
+  > A rise in costs is a normal business risk. Commercial impracticability requires an unforeseen event that makes performance extremely and unreasonably costly.
+- Cub's job foreman quits, and Cub must hire a replacement.
+  > Impossibility must be objective, meaning no one could perform. Cub can still do the work with another foreman.
+- Cub finds that it underbid the job by \$20,000.
+  > A unilateral mistake generally binds the mistaken party unless the other party knew or should have known of it. Nothing suggests Polar did.
+- [o] A fire destroys the warehouse before work begins.
+  > Destruction of the subject matter makes performance objectively impossible and discharges the contract.
+
+Impossibility discharges a contract when performance becomes objectively impossible, as when the subject matter is destroyed. The warehouse Cub was hired to renovate no longer exists, so both parties are discharged. A 15% rise in lumber prices is a foreseeable cost increase, not commercial impracticability; losing a foreman makes performance harder for Cub but not impossible for anyone; and a unilateral mistake in Cub's own bid does not excuse it unless Polar knew or should have known of the error.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. hires Cub Construction to build a store by October 1 for \$500,000. The contract says Cub will pay Bear \$10,000 for each day of delay, although when the contract was signed both parties expected Bear's losses from any delay to be about \$1,000 a day. Cub finishes 10 days late. Bear proves that the delay cost it \$12,000 in lost profits and extra rent. What amount can Bear recover from Cub?
+
+- \$0
+  > A penalty clause is void, but that does not leave Bear without a remedy. Bear may still recover the actual damages it proves.
+- \$10,000
+  > This uses the parties' estimate of \$1,000 a day. Once the clause is set aside, Bear recovers its actual proven damages, not the estimate.
+- [o] \$12,000
+  > The \$10,000-a-day clause is ten times the expected loss, so it is a void penalty. Bear recovers ordinary compensatory damages, the \$12,000 it proved.
+- \$100,000
+  > This enforces the clause. A liquidated damages amount that is unreasonably large compared with the expected harm is a penalty and is not enforced.
+
+A liquidated damages clause is enforceable only if actual damages were hard to estimate and the amount is reasonable; an excessive amount is void as a penalty. Both parties expected delay to cost Bear about \$1,000 a day, so \$10,000 a day is a penalty. Bear is left with compensatory damages, which put it where it would have been had Cub performed on time: the \$12,000 of lost profits and extra rent it proved.
+
+</MultipleChoice>
