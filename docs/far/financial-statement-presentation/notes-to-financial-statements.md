@@ -83,6 +83,31 @@ The inventory note shows the composition of inventory (raw materials, work in pr
 >
 > During the year, the Company recognized a write-down of \$15,000 to reduce finished goods inventory to net realizable value, recorded in cost of goods sold.
 
+<MultipleChoice>
+
+Grizzly Inc. uses the first-in, first-out (FIFO) method. Its draft inventory note at December 31, Year 2, lists the following components, all at cost:
+
+| Component | Amount |
+|---|---:|
+| Raw materials | \$90,000 |
+| Work in process | 130,000 |
+| Finished goods | 210,000 |
+
+Finished goods that cost \$50,000 have become partly obsolete. Their net realizable value is \$35,000, and their replacement cost is \$32,000. Grizzly has not recorded a write-down. What amount should Grizzly report as total inventories in its corrected note?
+
+- \$380,000
+  > This writes off the whole cost of the obsolete goods. They can still be sold for a net realizable value of \$35,000, so they are written down to that amount, not to zero.
+- \$412,000
+  > This writes the goods down to replacement cost, as under the lower of cost or market rule. That rule applies only to inventory measured using LIFO or the retail inventory method.
+- [o] \$415,000
+  > The obsolete finished goods are written down by \$15,000, from their \$50,000 cost to their \$35,000 net realizable value.
+- \$430,000
+  > This reports every component at cost. Inventory measured using FIFO is carried at the lower of cost and net realizable value, so the obsolete goods must be written down.
+
+Grizzly writes the obsolete finished goods down by \$15,000 (\$50,000 - \$35,000), so the corrected note shows raw materials of \$90,000, work in process of \$130,000, and finished goods of \$195,000, a total of \$415,000. The note also discloses the \$15,000 write-down to net realizable value.
+
+</MultipleChoice>
+
 ### Property, Plant, and Equipment {/* #property-plant-and-equipment */}
 
 The PP&E note shows balances by major class, accumulated depreciation, depreciation methods and useful lives, and depreciation expense for the period.
@@ -98,6 +123,39 @@ The PP&E note shows balances by major class, accumulated depreciation, depreciat
 > | **Total**   |               | **\$2,330,000** | **(\$768,000)** | **\$1,562,000** |
 >
 > Depreciation expense was \$155,000 for the year ended December 31.
+
+<MultipleChoice>
+
+Bear Co.'s draft property, plant, and equipment note at December 31, Year 2, shows the following:
+
+| Asset class | Cost | Accumulated depreciation |
+|---|---:|---:|
+| Buildings | \$1,000,000 | \$300,000 |
+| Equipment | 500,000 | 200,000 |
+| Land | 250,000 | N/A |
+| **Total** | **\$1,750,000** | **\$500,000** |
+
+Accumulated depreciation was \$420,000 at January 1, Year 2. During Year 2, Bear sold equipment that cost \$80,000, with accumulated depreciation of \$50,000, for \$40,000 in cash. Bear had no other disposals and no impairments. What amount should Bear report in the note as depreciation expense for Year 2?
+
+- \$30,000
+  > This subtracts the \$50,000 removed on the sale. The sale reduced accumulated depreciation, so the year's depreciation had to replace that amount as well as raise the balance by \$80,000.
+- \$80,000
+  > This is the net change in accumulated depreciation. The balance also fell by \$50,000 when the equipment was sold, so depreciation expense is larger than the net change.
+- [o] \$130,000
+  > Accumulated depreciation rose by \$80,000 even after \$50,000 was removed for the equipment sold, so the year's depreciation was \$130,000.
+- \$160,000
+  > This adds back the equipment's \$80,000 cost. Only its accumulated depreciation, \$50,000, was removed from the accumulated depreciation account.
+
+| Accumulated depreciation | Amount |
+|---|---:|
+| Balance, January 1, Year 2 | \$420,000 |
+| Depreciation expense for Year 2 | 130,000 |
+| Removed on the sale of equipment | (50,000) |
+| **Balance, December 31, Year 2** | **\$500,000** |
+
+The \$130,000 in the note should also match depreciation expense in the income statement and the add-back in the statement of cash flows. The \$40,000 of proceeds and the \$10,000 gain on the sale do not affect accumulated depreciation.
+
+</MultipleChoice>
 
 ### Long-Term Debt and Leases {/* #long-term-debt-and-leases */}
 
@@ -154,6 +212,44 @@ Polar Co. measures each of the following at fair value on a recurring basis. Whi
   > Management's probability estimates are unobservable inputs, so the measurement is Level 3, which carries the most extensive disclosures.
 
 Level 1 inputs are unadjusted quoted prices in active markets for identical items. Level 2 inputs are other observable inputs, such as quoted prices for similar items or observable yield curves. Level 3 inputs are unobservable and reflect the entity's own assumptions. The corporate bonds are valued from prices of similar bonds, so they are Level 2.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co., a public business entity, holds investments that it measures at fair value on a recurring basis using significant unobservable inputs (Level 3). Its Level 3 balance and activity for Year 2 were:
+
+| Item | Amount |
+|---|---:|
+| Balance, January 1, Year 2 | \$200,000 |
+| Purchases | 60,000 |
+| Settlements | 30,000 |
+| Transfers into Level 3 from Level 2 | 25,000 |
+| Transfers out of Level 3 into Level 2 | 40,000 |
+| Unrealized gains included in earnings | 15,000 |
+
+What amount should Polar report as the Level 3 balance at December 31, Year 2, in its fair value rollforward?
+
+- \$215,000
+  > This leaves out the unrealized gains. Gains and losses for the period, realized or unrealized, are reconciling items in the rollforward.
+- [o] \$230,000
+  > The beginning balance plus purchases, transfers in, and gains, less settlements and transfers out.
+- \$245,000
+  > This leaves out both transfers. Transfers into and out of Level 3 change the Level 3 balance, so the rollforward shows each one.
+- \$260,000
+  > This leaves out the settlements. Investments settled during the year are no longer held, so they reduce the balance.
+
+| Level 3 rollforward | Amount |
+|---|---:|
+| Balance, January 1, Year 2 | \$200,000 |
+| Purchases | 60,000 |
+| Settlements | (30,000) |
+| Transfers into Level 3 | 25,000 |
+| Transfers out of Level 3 | (40,000) |
+| Unrealized gains included in earnings | 15,000 |
+| **Balance, December 31, Year 2** | **\$230,000** |
+
+A public entity presents this rollforward for its recurring Level 3 measurements, with transfers into and out of Level 3 shown separately, along with quantitative information about the significant unobservable inputs.
 
 </MultipleChoice>
 
@@ -240,6 +336,23 @@ Polar Co., a public business entity, reported pretax income from continuing oper
   > This applies 5% to pretax income itself. The base is pretax income multiplied by the statutory rate.
 
 Polar's reconciliation starts with tax at the statutory rate, \$630,000 (\$3,000,000 × 21%), and ends with income tax expense of \$780,000, an effective rate of 26%. The eight categories are always presented. A reconciling item outside them gets its own line, described by its nature, if it is at least \$31,500 (5% × \$630,000); smaller items outside the categories are grouped as other adjustments.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. is a private company, not a public business entity, and applies the current income tax disclosure requirements. Which of the following must Kodiak disclose in the income tax note to its Year 2 financial statements?
+
+- [o] Income taxes paid, broken down by federal, state, and foreign
+  > Every entity discloses income taxes paid, net of refunds, by federal, state, and foreign taxes, and by any individual jurisdiction that is 5% or more of the total.
+- A tabular rate reconciliation in both percentages and dollars
+  > Only a public business entity presents the tabular rate reconciliation. Other entities describe their significant reconciling items qualitatively.
+- The possible change in unrecognized tax benefits over 12 months
+  > This older disclosure, the range of reasonably possible changes in unrecognized tax benefits over the next 12 months, is no longer required.
+- Temporary differences on subsidiaries with no deferred tax liability
+  > This older disclosure, the cumulative temporary differences on investments in subsidiaries and joint ventures for which no deferred tax liability is recognized, is no longer required.
+
+The current requirements call for every entity to disclose income taxes paid (by federal, state, and foreign taxes and by large individual jurisdictions), pretax income from continuing operations split between domestic and foreign, and income tax expense split among federal, state, and foreign. The tabular rate reconciliation is required only of public business entities, and the two older disclosures were removed for all entities.
 
 </MultipleChoice>
 
@@ -413,3 +526,22 @@ Cub Entertainment has the following situations at its December 31 year-end (fina
    ```
 
 </details>
+
+<MultipleChoice>
+
+Kodiak Corp.'s financial statements for the year ended December 31, Year 2, will be issued on March 15, Year 3. An unfavorable outcome is probable in a lawsuit filed against Kodiak in Year 2, and counsel estimates the loss at \$100,000 to \$400,000, with \$300,000 the best estimate. On January 20, Year 3, a customer declared bankruptcy because of financial difficulties that began before year-end; its \$60,000 balance was outstanding at December 31, Year 2, and Kodiak had provided no allowance for it.
+
+On February 1, Year 3, Kodiak acquired a competitor for \$4,000,000. One customer accounts for 40% of Kodiak's revenue. What total amount of losses should Kodiak recognize in its Year 2 financial statements because of these situations?
+
+- \$160,000
+  > This accrues the minimum of the range. The minimum is used only when no amount in the range is a better estimate than any other; here counsel's best estimate is \$300,000.
+- \$300,000
+  > This leaves out the bankruptcy. The customer's difficulties began before year-end, so the bankruptcy is evidence about the receivable at December 31, Year 2, a recognized subsequent event.
+- \$310,000
+  > This accrues the \$250,000 midpoint of the range. When an amount within the range is the best estimate, that amount is accrued.
+- [o] \$360,000
+  > The probable loss is accrued at its \$300,000 best estimate, and the \$60,000 uncollectible receivable reflects a condition that existed at year-end.
+
+Kodiak accrues the lawsuit at \$300,000 and discloses its nature, and it recognizes a \$60,000 credit loss for the bankrupt customer, a total of \$360,000. The acquisition arose after year-end, so it is disclosed but not recognized, and the customer concentration is a disclosure under ASC 275 with no accrual.
+
+</MultipleChoice>

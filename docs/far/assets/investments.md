@@ -33,6 +33,23 @@ Interest income on all three categories is recognized using the effective intere
 
 Any of these securities may instead be measured at fair value with all changes in net income under the **fair value option** (ASC 825). The election is made instrument by instrument, generally when the investment is first recognized, and it cannot be reversed. It is also available for investments that would otherwise use the equity method. The [Fair Value Measurement](../special-topics-and-transactions/fair-value-measurement.md) chapter covers the election.
 
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. bought corporate bonds at their par amount. Bear has the positive intent and ability to hold the bonds until they mature, but when it bought them it elected the fair value option for them. In Year 2, after the bonds' fair value fell below their amortized cost, Bear's board voted to measure the bonds at amortized cost from then on. How should Bear measure the bonds in its December 31, Year 2, balance sheet?
+
+- Amortized cost, because Bear intends to hold the bonds to maturity
+  > This is the held-to-maturity treatment that would apply without the election. Once Bear elected the fair value option, its intent to hold the bonds no longer decides how they are measured.
+- Amortized cost, because Bear's board revoked the election in Year 2
+  > The election is irrevocable. A later change of mind, even one prompted by a fall in fair value, cannot undo it.
+- Fair value, with the change in fair value in other comprehensive income
+  > This is the available-for-sale treatment. Under the fair value option, every change in fair value goes to net income, not OCI.
+- [o] Fair value, with the change in fair value in net income
+  > The fair value option is elected instrument by instrument, generally when the investment is first recognized, and it cannot be reversed, so the bonds stay at fair value with all changes in net income.
+
+Under the fair value option in ASC 825, an entity may measure an eligible financial instrument at fair value, with all changes in fair value in net income. Bear made the election for these bonds when it bought them, so its intent to hold them to maturity no longer determines their measurement, and the board's Year 2 vote has no effect because the election cannot be reversed. Bear reports the bonds at fair value at December 31, Year 2, and the Year 2 decline in fair value is a loss in net income.
+
+</MultipleChoice>
+
 ### Trading Securities {/* #trading-securities */}
 
 Trading securities are bought to profit from short-term price changes, so the balance sheet shows them at **fair value** and every change in fair value goes to **net income**. Bear Co. buys bonds for its trading portfolio:
@@ -48,6 +65,23 @@ At year-end, fair value has risen to \$53,000:
 Dr. Investment in trading securities[a]    3,000
     Cr. Unrealized holding gain (net income)[g]    3,000
 ```
+
+<MultipleChoice>
+
+Grizzly Inc. holds a portfolio of corporate bonds that it classifies as trading, and it bought each bond at its par amount. At December 31, Year 1, the portfolio's cost was \$250,000 and its fair value was \$260,000. During Year 2, Grizzly bought another bond for the portfolio for \$40,000 and sold none, and it received \$15,000 of interest on the bonds. At December 31, Year 2, the fair value of the whole portfolio was \$310,000. What amount, if any, should Grizzly report as a net unrealized holding gain on the portfolio in its Year 2 net income?
+
+- \$0
+  > This treats the bonds like available-for-sale securities, whose fair value changes go to OCI. Every change in the fair value of a trading security goes to net income.
+- [o] \$10,000
+  > Before the year-end remeasurement, the portfolio was carried at \$300,000: its \$260,000 fair value at the start of the year plus the \$40,000 bond. Fair value rose to \$310,000.
+- \$20,000
+  > This measures the gain from the portfolio's total cost of \$290,000. The \$10,000 gain that arose in Year 1 was already reported in Year 1 net income, so Year 2 reports only the change since then.
+- \$50,000
+  > This compares year-end fair value with the \$260,000 fair value at the start of the year without adding the \$40,000 bond bought during the year. Buying a bond increases the carrying amount, but it is not a gain.
+
+Trading securities are remeasured to fair value at each reporting date, and the change since the last remeasurement goes to net income. Grizzly's carrying amount before the Year 2 remeasurement was \$260,000 + \$40,000 = \$300,000, so the Year 2 unrealized holding gain is \$310,000 - \$300,000 = \$10,000. The \$15,000 of interest is reported separately as interest income and does not affect the holding gain.
+
+</MultipleChoice>
 
 ### Available-for-Sale Securities {/* #available-for-sale-securities */}
 
@@ -97,6 +131,33 @@ Dr. Unrealized loss on AFS (OCI)[oci]       35,000
 ```
 
 The bonds are reported at their \$440,000 fair value.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Co. bought corporate bonds at their par amount of \$200,000 and classified them as available-for-sale. At December 31, Year 1, the bonds' fair value was \$190,000, and none of the decline was a credit loss. On June 30, Year 2, right after receiving the semiannual interest payment, Polar sold the bonds for \$204,000. What amount should Polar report as a gain on the sale in its Year 2 income statement?
+
+- [o] \$4,000
+  > The realized gain on an available-for-sale security is the proceeds less amortized cost: \$204,000 - \$200,000.
+- \$10,000
+  > This is the reclassification adjustment, the Year 1 unrealized loss that is removed from AOCI when the bonds are sold. It is part of the entry, not the gain.
+- \$14,000
+  > This measures the gain from the bonds' \$190,000 carrying amount at fair value, as for a trading security. For an available-for-sale security, the \$10,000 loss held in AOCI is reclassified into net income on the sale, which reduces the gain.
+- \$24,000
+  > This adds the \$10,000 loss held in AOCI to the \$14,000 excess of the proceeds over the carrying amount instead of subtracting it. Reclassifying a loss out of AOCI reduces the gain in net income.
+
+When an available-for-sale security is sold, the realized gain or loss is the proceeds minus amortized cost: \$204,000 - \$200,000 = \$4,000. The unrealized loss recorded in OCI in Year 1 is removed with a reclassification adjustment:
+
+```journal
+Jun 30, Year 2
+Dr. Cash[a] 204,000
+    Cr. Investment in AFS securities[a] 190,000
+    Cr. Unrealized loss on AFS (OCI)[oci] 10,000
+    Cr. Gain on sale of investments[g] 4,000
+```
+
+Net income includes the \$4,000 gain, and OCI includes the \$10,000 reversal of the Year 1 loss, so the bonds add \$14,000 to Year 2 comprehensive income, the rise in their value from \$190,000 to \$204,000.
 
 </MultipleChoice>
 
@@ -157,6 +218,23 @@ Interest income is the carrying amount at the start of each year times the 7% ef
 | 2 | 206,774 | 14,474 | 16,000 | 1,526 |
 
 The \$205,000 fair value is not used, because held-to-maturity securities are carried at amortized cost.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries bought \$400,000 face amount of 6% bonds that pay interest each December 31 and mature on December 31, Year 5. Panda paid \$417,318, a price that yields 5%, and classified the bonds as held-to-maturity. At December 31, Year 1, Panda estimated lifetime expected credit losses on the bonds of \$4,000, and the bonds' fair value was \$405,000. What amount should Panda report for the bonds in its December 31, Year 1, balance sheet?
+
+- [o] \$410,184
+  > Amortized cost after the first year's premium amortization is \$414,184, and the bonds are reported net of the \$4,000 allowance for credit losses.
+- \$413,318
+  > This subtracts the allowance from the \$417,318 price without amortizing the premium. Interest income of \$20,866 is less than the \$24,000 of cash interest, and the \$3,134 difference reduces the carrying amount.
+- \$414,184
+  > This is amortized cost before the allowance. Held-to-maturity securities are reported net of an allowance for lifetime expected credit losses, recorded through net income.
+- \$416,452
+  > This adds the \$3,134 of amortization to the price, as if the bonds had been bought at a discount. A premium is amortized down toward the \$400,000 face amount.
+
+Held-to-maturity securities are reported at amortized cost less an allowance for lifetime expected credit losses. Year 1 interest income is \$417,318 × 5% = \$20,866, and the cash interest is \$400,000 × 6% = \$24,000, so \$3,134 of premium is amortized and amortized cost is \$414,184. Less the \$4,000 allowance, the bonds are reported at \$410,184. The \$405,000 fair value is not used, because held-to-maturity securities are not remeasured to fair value.
 
 </MultipleChoice>
 
@@ -332,6 +410,23 @@ On January 1, Year 2, Grizzly Inc. paid \$900,000 for 25% of the outstanding com
   > This leaves out the amortization of the excess paid for the equipment. Kodiak depreciates the equipment on its carrying amount, so Grizzly records the extra depreciation on its share of the fair value excess.
 
 Grizzly's \$900,000 cost exceeds its \$750,000 share of Kodiak's book value (25% × \$3,000,000) by \$150,000: \$100,000 for the equipment (25% × \$400,000) and \$50,000 of goodwill, which is not amortized. Equity in earnings is \$125,000 - \$20,000 = \$105,000. The year-end carrying amount is \$900,000 + \$105,000 - \$50,000 = \$955,000; the \$980,000 fair value is not used under the equity method.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 2, Bear Co. paid \$1,000,000 for 40% of the outstanding common stock of Polar Co. and obtained significant influence. At that date, Polar's net assets had a carrying amount of \$2,000,000. Their fair values equaled their carrying amounts except for inventory, whose fair value exceeded its carrying amount by \$100,000, and land, whose fair value exceeded its carrying amount by \$250,000. Polar sold all of that inventory during Year 2. Any remaining excess of cost is goodwill. For Year 2, Polar reported net income of \$300,000 and paid dividends of \$80,000. What amount should Bear report as equity in earnings of Polar for Year 2?
+
+- \$20,000
+  > This expenses the whole \$100,000 inventory excess. Bear paid for only its 40% share of the excess, \$40,000, so that is the amount expensed when Polar sells the inventory.
+- \$48,000
+  > This also subtracts Bear's \$32,000 share of the dividends. Dividends reduce the carrying amount of the investment, not equity method income.
+- [o] \$80,000
+  > Bear's 40% share of Polar's net income (\$120,000), less its \$40,000 share of the inventory excess, which is expensed because Polar sold the inventory in Year 2.
+- \$120,000
+  > This leaves out the inventory excess. Polar's cost of goods sold reflects the inventory's carrying amount, so Bear expenses the extra \$40,000 it paid for its share when Polar sells the inventory.
+
+Bear's \$1,000,000 cost exceeds its \$800,000 share of Polar's book value (40% × \$2,000,000) by \$200,000: \$40,000 for inventory (40% × \$100,000), \$100,000 for land (40% × \$250,000), and \$60,000 of goodwill. The inventory excess is expensed as Polar sells the inventory, all of it in Year 2. The land excess and the goodwill are not amortized. Equity in earnings is \$120,000 - \$40,000 = \$80,000, and the year-end carrying amount is \$1,000,000 + \$80,000 - \$32,000 = \$1,048,000.
 
 </MultipleChoice>
 

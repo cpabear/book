@@ -56,6 +56,32 @@ OCI is a short, specific list: pension adjustments, unrealized gains and losses 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear Co.'s reporting currency is the U.S. dollar. In Year 2, Bear had the following items, all before income taxes:
+
+| Item | Amount |
+|---|---:|
+| Translation loss on a subsidiary whose functional currency is the euro | \$30,000 |
+| Remeasurement gain on a subsidiary whose functional currency is the U.S. dollar | 20,000 |
+| Transaction loss on a payable denominated in yen | 5,000 |
+| Prior service cost from a pension plan amendment, not yet recognized in pension expense | 12,000 |
+
+What amount should Bear report as other comprehensive loss, before income taxes, for Year 2?
+
+- \$22,000
+  > This nets the remeasurement gain against the OCI items. Remeasurement gains and losses go to net income, so the gain does not reduce the loss in OCI.
+- \$30,000
+  > This leaves out the prior service cost. Prior service cost from a plan amendment is recognized first in OCI and amortized into pension expense later.
+- [o] \$42,000
+  > The translation loss and the prior service cost are both OCI items, and the other two items go to net income.
+- \$47,000
+  > This adds the transaction loss. Gains and losses on payables denominated in a foreign currency are transaction gains and losses, which go to net income.
+
+Other comprehensive loss before tax is \$30,000 + \$12,000 = \$42,000. Translating a subsidiary whose functional currency is not the reporting currency produces a translation adjustment in OCI, and prior service cost goes to OCI until it is amortized. The remeasurement gain and the transaction loss are both in net income.
+
+</MultipleChoice>
+
 ### Recording an OCI Item {/* #recording-an-oci-item */}
 
 Bear Co. holds AFS debt securities with an amortized cost of \$200,000 and a year-end fair value of \$215,000. The \$15,000 increase is an unrealized gain recorded in OCI:
@@ -71,6 +97,32 @@ OCI items have tax effects, just like items in net income. At a 25% rate, Bear a
 Dr. OCI (tax effect)[oci]          3,750
     Cr. Deferred tax liability[l]      3,750
 ```
+
+<MultipleChoice>
+
+During Year 2, Grizzly Inc. bought available-for-sale debt securities at their par amount of \$300,000. Their fair value at December 31, Year 2, was \$340,000, and they have no credit losses. The unrealized gain is taxable only when the securities are sold, and Grizzly's income tax rate is 25%. Which entry should Grizzly make for the income tax effect of the unrealized gain at December 31, Year 2?
+
+- Debit income tax expense; credit deferred tax liability
+  > The tax effect follows the item it relates to. The gain is in OCI, not net income, so its tax effect is charged to OCI rather than to income tax expense.
+- Debit OCI; credit income taxes payable
+  > The gain is not taxable until the securities are sold, so no tax is payable for Year 2. The tax is deferred.
+- No entry until Grizzly sells the securities
+  > The securities' carrying amount now exceeds their tax basis by \$40,000, a temporary difference. Grizzly recognizes the deferred tax on it now, not when the securities are sold.
+- [o] Debit OCI; credit deferred tax liability
+  > The gain creates a taxable temporary difference, and its tax effect is recorded in OCI with the gain.
+
+Grizzly records the unrealized gain in OCI, then the deferred tax on it, \$40,000 × 25% = \$10,000, also against OCI:
+
+```journal
+Dr. Fair value adjustment (AFS)[a]                 40,000
+    Cr. OCI (unrealized gain on AFS securities)[oci]   40,000
+Dr. OCI (tax effect)[oci]                          10,000
+    Cr. Deferred tax liability[l]                      10,000
+```
+
+The gain increases accumulated other comprehensive income by \$30,000, net of tax.
+
+</MultipleChoice>
 
 ---
 
@@ -169,6 +221,40 @@ Cub Entertainment, a for-profit company, had unrealized gains on available-for-s
   > Two separate but consecutive statements are one of the two permitted formats. The income statement ends with net income, and the next statement starts there and adds the OCI items.
 
 GAAP allows OCI to be presented in a single continuous statement of comprehensive income, or in two separate but consecutive statements: an income statement followed immediately by a statement of comprehensive income. Either way, OCI must appear in a statement of comprehensive income, below net income, and the tax effect of each component is shown on the face of the statement or in the notes.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Co. presents each component of other comprehensive income before tax, with a single line for the aggregate income tax effect. For Year 2, Polar reported net income of \$250,000 and had the following OCI items, all before tax:
+
+| Item | Amount |
+|---|---:|
+| Unrealized gain on available-for-sale debt securities | \$30,000 |
+| Foreign currency translation loss | 10,000 |
+| Net actuarial loss on the defined benefit pension plan | 4,000 |
+
+Polar's income tax rate of 25% applies to all three items. What amount should Polar report on the aggregate income tax line in other comprehensive income for Year 2?
+
+- [o] \$4,000
+  > The three items net to \$16,000 of OCI before tax, and the tax effect is 25% of that net amount.
+- \$5,000
+  > This leaves out the net actuarial loss. Actuarial losses not yet recognized in pension expense are OCI items, and their tax benefit reduces the aggregate tax effect.
+- \$7,500
+  > This is the tax on the AFS gain alone. The losses have tax benefits that offset part of it, so the aggregate line shows the net effect.
+- \$11,000
+  > This takes 25% of \$44,000, adding the losses to the gain. The losses reduce OCI, so they are subtracted before the tax effect is computed.
+
+| Year 2 other comprehensive income | Amount |
+|---|---:|
+| Unrealized gain on AFS debt securities | \$30,000 |
+| Foreign currency translation loss | (10,000) |
+| Net actuarial loss | (4,000) |
+| Total OCI before tax | 16,000 |
+| Income tax effect (25%) | (4,000) |
+| **Total OCI, net of tax** | **\$12,000** |
+
+Comprehensive income is \$250,000 + \$12,000 = \$262,000. The tax effect of each component must still be shown on the face of the statement or disclosed in the notes.
 
 </MultipleChoice>
 

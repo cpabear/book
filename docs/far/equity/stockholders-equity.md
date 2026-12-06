@@ -22,6 +22,34 @@ $$\text{Stockholders' equity} = \text{Capital stock} + \text{APIC} + \text{Retai
 
 The first two components together are **contributed capital** (or paid-in capital): what owners have invested. Retained earnings is **earned capital**. Equity is also called shareholders' equity or, in general, net assets. Partnerships use partners' capital accounts instead, covered in [Partnership Accounting](./partnerships.md).
 
+<MultipleChoice>
+
+Kodiak Corp.'s adjusted trial balance at December 31, Year 2, includes the following balances:
+
+| Account | Amount |
+|---|---:|
+| Common stock, \$1 par | \$100,000 |
+| Additional paid-in capital | 900,000 |
+| Retained earnings | 600,000 |
+| Accumulated other comprehensive income (debit balance) | 40,000 |
+| Treasury stock, at cost | 150,000 |
+| Dividends payable | 50,000 |
+
+What amount should Kodiak report as total stockholders' equity in its December 31, Year 2, balance sheet?
+
+- [o] \$1,410,000
+  > Common stock, APIC, and retained earnings total \$1,600,000, less the \$40,000 debit balance in AOCI and the \$150,000 of treasury stock.
+- \$1,490,000
+  > This adds AOCI. Its debit balance is an accumulated other comprehensive loss, which reduces equity.
+- \$1,560,000
+  > This leaves out treasury stock, as if it were an asset. Treasury stock is the cost of reacquired shares and is deducted from equity.
+- \$1,710,000
+  > This adds treasury stock as if it were a component of capital. A company cannot own itself, so the cost of its reacquired shares is a deduction.
+
+Stockholders' equity is capital stock plus APIC, retained earnings, and AOCI, less treasury stock: \$100,000 + \$900,000 + \$600,000 - \$40,000 - \$150,000 = \$1,410,000. Dividends payable are a liability, created when the dividend was declared, and the declaration already reduced retained earnings.
+
+</MultipleChoice>
+
 ---
 
 ## Common Stock {/* #common-stock */}
@@ -76,6 +104,32 @@ Dr. Cash[a] 540,000
     Cr. Common Stock[e] 60,000
     Cr. APIC (Common)[e] 264,000
 ```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On March 1, Year 2, Grizzly Inc. issued 20,000 shares of its no-par common stock, which has a stated value of \$5 per share, for \$30 per share in cash. Grizzly paid \$18,000 of underwriting and legal fees directly related to the issuance. In the same month, it paid its auditors \$7,000 for the annual audit of its Year 1 financial statements. What amount should Grizzly credit to additional paid-in capital for the issuance?
+
+- \$0
+  > This credits the whole proceeds to common stock, the rule for no-par stock without a stated value. A stated value is treated like par value, so only \$100,000 goes to common stock.
+- \$475,000
+  > This also deducts the audit fee. The annual audit is an operating expense, not a direct cost of issuing the shares.
+- [o] \$482,000
+  > Proceeds of \$600,000 less the \$100,000 stated value and the \$18,000 of direct issuance costs.
+- \$500,000
+  > This expenses the underwriting and legal fees. Direct costs of issuing stock reduce the proceeds, so they are debited to APIC.
+
+The stated value is treated like par: common stock is credited for \$100,000 (20,000 × \$5), and the rest of the net proceeds goes to APIC:
+
+```journal
+Mar 1, Year 2
+Dr. Cash[a] 582,000
+    Cr. Common Stock[e] 100,000
+    Cr. Additional Paid-in Capital[e] 482,000
+```
+
+The cash debit is the \$600,000 of proceeds less the \$18,000 of issuance costs paid. The \$7,000 audit fee is an expense of the period.
 
 </MultipleChoice>
 
@@ -216,6 +270,30 @@ Dr. APIC (Preferred)[e]          5,000
     Cr. APIC (Common)[e]            35,000
 ```
 
+<MultipleChoice>
+
+Panda Industries has 2,000 shares of \$100 par convertible preferred stock outstanding, originally issued at \$110 per share. Each preferred share converts into five shares of Panda's \$10 par common stock. On a day when the common stock traded at \$30 per share, holders converted all 2,000 preferred shares. What amount should Panda credit to additional paid-in capital on common stock for the conversion?
+
+- \$20,000
+  > This carries the preferred stock's APIC over to common APIC and credits common stock for the \$200,000 par of the preferred. Common stock is credited only for the par of the 10,000 common shares issued, so the rest of the carrying amount goes to APIC.
+- \$100,000
+  > This moves only the \$200,000 par of the preferred stock and leaves its \$20,000 of APIC behind. The conversion transfers the preferred stock's whole carrying amount.
+- [o] \$120,000
+  > The preferred stock's \$220,000 carrying amount moves to the common stock: \$100,000 of par for the 10,000 common shares, and the remaining \$120,000 to APIC.
+- \$200,000
+  > This records the common shares at their \$300,000 market value. Conversions use the book value method, so market value is not used and no gain or loss is recognized.
+
+Under the book value method, the carrying amount of the preferred stock, \$220,000 (2,000 × \$110), becomes the amount recorded for the common stock issued:
+
+```journal
+Dr. Preferred Stock[e] 200,000
+Dr. APIC (Preferred)[e] 20,000
+    Cr. Common Stock[e] 100,000
+    Cr. APIC (Common)[e] 120,000
+```
+
+</MultipleChoice>
+
 ### Allocating Dividends Between Preferred and Common {/* #allocating-dividends-between-preferred-and-common */}
 
 When both classes are outstanding, dividends go to preferred stockholders first, including any arrears on cumulative preferred stock. Dividends in arrears are **not a liability** until the board declares them, but they must be **disclosed** in the notes.
@@ -354,6 +432,38 @@ Dr. Cash[a]                     10,800
 | Total equity after purchase | Reduced by the cost paid | Reduced by the cost paid       |
 | Presentation               | Single deduction at the end of equity | Deduction from capital stock, with APIC already adjusted |
 
+<MultipleChoice>
+
+Bear Co. originally issued its \$5 par common stock at \$18 per share. During Year 2, Bear reacquired 2,000 of its shares at \$25 per share and later reissued 1,000 of them at \$30 per share. Bear uses the par value method for treasury stock. What amount should Bear charge to retained earnings as a result of these transactions?
+
+- \$0
+  > This applies the cost method, under which retained earnings is charged only when treasury shares are reissued below cost and the APIC from treasury stock is used up. Under the par value method, the excess of cost over the original issue price is charged at reacquisition.
+- \$7,000
+  > This charges retained earnings only for the 1,000 shares still in treasury at year-end. The charge is made when the shares are reacquired, for all 2,000 of them, and the later reissuance does not reverse it.
+- \$9,000
+  > This treats the \$5,000 by which the reissue price exceeds the \$25 cost as a credit to retained earnings. Under the par value method, a reissuance is recorded like a new issuance, and the excess over par goes to APIC.
+- [o] \$14,000
+  > At reacquisition, the \$7 by which the \$25 cost exceeds the \$18 original issue price is charged to retained earnings for each of the 2,000 shares.
+
+Under the par value method, treasury stock is recorded at par, the original APIC on the shares is removed, and the excess of cost over the original issue price is charged to retained earnings:
+
+```journal
+Dr. Treasury Stock[ce] 10,000
+Dr. APIC (Common)[e] 26,000
+Dr. Retained Earnings[e] 14,000
+    Cr. Cash[a] 50,000
+```
+
+The reissuance is recorded like a new issuance and does not affect retained earnings:
+
+```journal
+Dr. Cash[a] 30,000
+    Cr. Treasury Stock[ce] 5,000
+    Cr. APIC (Common)[e] 25,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Distributions to Shareholders {/* #distributions-to-shareholders */}
@@ -381,6 +491,31 @@ Apr 15
 Dr. Dividends Payable[l]        100,000
     Cr. Cash[a]                     100,000
 ```
+
+<MultipleChoice>
+
+On December 15, Year 2, Bear Co.'s board declared a cash dividend of \$1.50 per share on its \$1 par common stock, payable on January 20, Year 3, to stockholders of record on January 5, Year 3. The same day, the board declared a 10% stock dividend, to be distributed on February 10, Year 3, to stockholders of record on January 25, Year 3. Bear has issued 90,000 shares of common stock, of which 10,000 are held in treasury. What amount should Bear report as dividends payable in its December 31, Year 2, balance sheet?
+
+- \$0
+  > This waits for the record date or the payment date. The liability arises on the declaration date, December 15, Year 2; the record date only identifies who will be paid.
+- [o] \$120,000
+  > The 80,000 shares outstanding (90,000 issued less 10,000 in treasury) times \$1.50, a liability from the declaration date.
+- \$128,000
+  > This adds the \$8,000 par value of the 8,000 shares in the stock dividend. Common stock dividend distributable is reported in equity, because the stock dividend will never be settled with assets.
+- \$135,000
+  > This pays the dividend on all 90,000 shares issued. Treasury shares are not outstanding and receive no dividends.
+
+A cash dividend becomes a liability when the board declares it. At December 31, Year 2, Bear owes \$1.50 on each of its 80,000 outstanding shares, \$120,000:
+
+```journal
+Dec 15, Year 2
+Dr. Retained Earnings[e] 120,000
+    Cr. Dividends Payable[l] 120,000
+```
+
+The stock dividend of 8,000 shares (10% of 80,000) is recorded within equity, so it adds nothing to liabilities.
+
+</MultipleChoice>
 
 ### Property Dividends {/* #property-dividends */}
 
@@ -468,6 +603,30 @@ Dr. Retained Earnings[e] 540,000
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Cub Entertainment has 300,000 shares of \$2 par common stock outstanding, originally issued at \$12 per share. When the market price is \$40 per share, Cub declares a 30% stock dividend. What amount, if any, should Cub credit to additional paid-in capital for the stock dividend?
+
+- [o] \$0
+  > A 30% dividend is a large stock dividend, recorded at the par value of the new shares. Retained earnings is debited and common stock dividend distributable is credited for \$180,000, and APIC is not affected.
+- \$180,000
+  > This is the par value of the 90,000 new shares. It is the right measure for a large stock dividend, but it is credited to common stock dividend distributable, not to APIC.
+- \$900,000
+  > This uses the \$12 original issue price, crediting APIC for \$10 a share above par. A stock dividend brings in no new capital, and the original issue price is not used.
+- \$3,420,000
+  > This records the dividend at fair value (90,000 × \$40) and credits APIC for the excess over par, the treatment for a small stock dividend. A 30% dividend is large, so it is recorded at par.
+
+A stock dividend of more than 20% to 25% of the shares outstanding is likely to reduce the market price per share, much like a split, so it is recorded at par value only. Cub distributes 300,000 × 30% = 90,000 shares:
+
+```journal
+Dr. Retained Earnings[e] 180,000
+    Cr. Common Stock Dividend Distributable[e] 180,000
+```
+
+When the shares are distributed, Cub debits common stock dividend distributable and credits common stock for \$180,000.
+
+</MultipleChoice>
+
 ### Stock Splits {/* #stock-splits */}
 
 A **stock split** increases the number of shares outstanding and reduces the par value per share in proportion, so total par value does not change. **No journal entry is required**; only a memo entry is made. Grizzly Inc. has 100,000 shares of \$10 par common stock outstanding and declares a 2-for-1 split:
@@ -534,6 +693,29 @@ Dr. Deferred Tax Liability[l]    7,500
 ```
 
 The retained earnings adjustment is the error net of tax: \$30,000 × (1 - 0.25) = \$22,500. If the depreciation had also been omitted from the tax return, the \$7,500 debit would go to Income Tax Refund Receivable instead. Error corrections are covered fully in [Accounting Changes and Error Corrections](../special-topics-and-transactions/accounting-changes-and-error-corrections.md).
+
+<MultipleChoice>
+
+Bear Co. presents comparative financial statements for Year 2 and Year 3. While preparing its Year 3 statements, Bear discovers that it failed to record \$40,000 of depreciation expense in Year 1, a material error. Its Year 1 income tax return correctly deducted the depreciation, and its income tax rate is 25%. How should Bear report the correction in its Year 3 comparative financial statements?
+
+- [o] \$30,000 decrease in retained earnings at January 1, Year 2
+  > The error is corrected, net of tax, in the opening retained earnings of the earliest period presented, which is Year 2.
+- \$30,000 decrease in retained earnings at January 1, Year 3
+  > This adjusts only the current year's opening balance. When comparative statements are presented, the adjustment is made to the opening balance of the earliest period presented, and Year 2 is restated.
+- \$40,000 decrease in retained earnings at January 1, Year 2
+  > This ignores the tax effect. Because the tax return correctly deducted the depreciation, Bear recorded \$10,000 too much deferred tax, so retained earnings falls by only \$30,000.
+- \$40,000 of additional depreciation expense in Year 3
+  > This runs the correction through the current year's income. An error in previously issued statements is corrected as a prior period adjustment to retained earnings, not in current net income.
+
+A prior period adjustment is reported, net of tax, as an adjustment to the beginning balance of retained earnings for the earliest period presented, and any prior periods presented are restated. The omitted depreciation overstated Year 1 income by \$40,000 before tax and by \$30,000 after the \$10,000 tax effect (\$40,000 × 25%), so Bear reduces retained earnings at January 1, Year 2, by \$30,000:
+
+```journal
+Dr. Retained Earnings[e] 30,000
+Dr. Deferred Tax Liability[l] 10,000
+    Cr. Accumulated Depreciation[ca] 40,000
+```
+
+</MultipleChoice>
 
 ### Appropriations {/* #appropriations */}
 

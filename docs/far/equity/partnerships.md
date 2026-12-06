@@ -21,6 +21,23 @@ Partnerships are **not separate taxable entities**. Income and losses pass throu
 | **Life** | Limited; a partner's withdrawal or death can end it, though under the Revised Uniform Partnership Act the business often buys out the departing partner and continues | Perpetual |
 | **Liability** | General partners have unlimited liability | Shareholders have limited liability |
 
+<MultipleChoice>
+
+Polar is a partner in Kodiak Partners. Polar's capital balance was \$150,000 at January 1, Year 2. During Year 2, Polar contributed equipment that had cost Polar \$22,000 and had a fair value of \$30,000, and withdrew \$25,000 in cash. Polar's share of Kodiak's Year 2 net income was \$45,000, which included a \$20,000 salary allowance. Polar paid \$12,000 of personal income tax on that share. What is Polar's capital balance at December 31, Year 2?
+
+- \$192,000
+  > This records the equipment at Polar's \$22,000 cost. A partner's contribution is credited to capital at the fair value of the assets contributed.
+- [o] \$200,000
+  > Beginning capital of \$150,000, plus the \$30,000 contribution at fair value and the \$45,000 share of net income, less \$25,000 of drawings.
+- \$220,000
+  > This adds the \$20,000 salary allowance on top of Polar's share of net income. The allowance is a step in dividing net income, so it is already part of the \$45,000.
+- \$225,000
+  > This leaves out the drawings. Withdrawals are closed to the partner's capital account at year-end and reduce it.
+
+Ending capital is beginning capital plus contributions and the share of income, less drawings: \$150,000 + \$30,000 + \$45,000 - \$25,000 = \$200,000. The \$12,000 of income tax is Polar's own. A partnership is not a separate taxable entity: its income passes through to the partners, who pay tax on their shares, so the tax does not appear on the partnership's books.
+
+</MultipleChoice>
+
 ---
 
 ## Formation {/* #formation */}
@@ -111,6 +128,23 @@ Bear and Polar are partners in Kodiak Partners. Their partnership agreement prov
   > This divides the loss by time worked, giving Polar two-thirds. Time devoted to the business affects the division only when the agreement provides for it, for example through salary allowances.
 
 When a partnership agreement states how profits are divided but is silent on losses, losses are shared in the profit ratio. Polar absorbs 40% × \$60,000 = \$24,000, and Bear absorbs \$36,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear and Polar are partners in Kodiak Partners. Their agreement provides salary allowances of \$50,000 to Bear and \$40,000 to Polar, interest of 10% on beginning capital balances of \$250,000 for Bear and \$200,000 for Polar, and any remainder shared equally. For Year 2, Kodiak earned revenues of \$600,000 and incurred operating expenses of \$400,000, which include no amounts for the partners' allowances. What amount should Kodiak report as net income for Year 2?
+
+- \$65,000
+  > This deducts both the \$90,000 of salary allowances and the \$45,000 of interest allowances as expenses. Both are only steps in dividing net income among the partners.
+- \$110,000
+  > This deducts the salary allowances as if they were wages paid to employees. Partners are owners, and their salary allowances divide net income rather than reduce it.
+- \$155,000
+  > This deducts the interest allowances as if they were interest expense. Interest on capital is a return to the owners, allocated as part of net income.
+- [o] \$200,000
+  > Revenues of \$600,000 less operating expenses of \$400,000. Salary and interest allowances are not expenses of the partnership.
+
+Net income is \$600,000 - \$400,000 = \$200,000. It is then divided: salary allowances of \$90,000 and interest of \$45,000 (10% of \$450,000) leave a remainder of \$65,000, shared equally. Bear's share is \$50,000 + \$25,000 + \$32,500 = \$107,500, and Polar's is \$40,000 + \$20,000 + \$32,500 = \$92,500.
 
 </MultipleChoice>
 
@@ -299,6 +333,31 @@ Capital is then Bear \$140,000, Polar \$180,000, and Grizzly \$160,000, a total 
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Bear and Polar are partners in Kodiak Partners, with capital balances of \$150,000 and \$90,000, and they share profits and losses 60:40. Sloth is admitted with a cash contribution of \$40,000 for a 20% interest in capital and profits. Because Sloth brings an established client base, the partners agree to use the goodwill method and to attribute the goodwill to Sloth. What is Sloth's capital balance immediately after admission?
+
+- \$40,000
+  > This credits Sloth with only the cash contributed. The partners agreed that Sloth also brings goodwill, which is recorded and credited to Sloth.
+- \$48,000
+  > This takes 20% of the existing partners' \$240,000 of capital, as if their capital were the whole partnership. It is the remaining 80%, so the whole is \$300,000.
+- \$56,000
+  > This applies the bonus method, giving Sloth 20% of the \$280,000 of capital after the contribution. Under the goodwill method, Sloth's capital is based on the value implied by the existing partners' capital.
+- [o] \$60,000
+  > The existing partners' \$240,000 is 80% of an implied total of \$300,000, so Sloth's 20% is \$60,000: \$40,000 of cash and \$20,000 of goodwill.
+
+Sloth pays less than its 20% share of recorded capital after the contribution (\$56,000), so the goodwill goes to Sloth. The existing partners' capital is the basis for valuing the business: \$240,000 ÷ 80% = \$300,000, and Sloth's 20% is \$60,000. The \$20,000 Sloth did not contribute in cash is recorded as goodwill:
+
+```journal
+Dr. Cash[a] 40,000
+Dr. Goodwill[a] 20,000
+    Cr. Sloth, Capital[e] 60,000
+```
+
+Capital is then Bear \$150,000, Polar \$90,000, and Sloth \$60,000, a total of \$300,000, of which Sloth holds 20%.
+
+</MultipleChoice>
+
 ---
 
 ## Withdrawal of a Partner {/* #withdrawal-of-a-partner */}
@@ -388,6 +447,30 @@ The partnership pays the \$60,000 of liabilities, leaving cash of \$150,000 (\$3
 | Polar | \$72,000 | (\$27,000) | \$45,000 |
 | Panda | \$48,000 | (\$18,000) | \$30,000 |
 | **Total** | **\$240,000** | **(\$90,000)** | **\$150,000** |
+
+<MultipleChoice>
+
+Bear, Polar, and Panda share the profits and losses of Kodiak Partners 50:30:20 and decide to liquidate it. Before liquidation, Kodiak has cash of \$40,000, noncash assets of \$160,000, and liabilities of \$50,000, and the capital balances are Bear \$90,000, Polar \$30,000, and Panda \$30,000. Kodiak sells the noncash assets for \$220,000 and pays its liabilities. How much cash should Polar receive in the final distribution?
+
+- \$42,000
+  > This allocates the \$60,000 gain in the ratio of the capital balances, giving Polar 20%. Gains and losses on realization are allocated in the profit-and-loss ratio, which gives Polar 30%.
+- [o] \$48,000
+  > Polar's \$30,000 capital plus its 30% share of the \$60,000 gain on the sale. After gains and losses are allocated, each partner receives its capital balance.
+- \$50,000
+  > This shares the gain equally, the rule when a partnership agreement is silent. Kodiak's agreement sets a 50:30:20 ratio, and that ratio governs gains on realization.
+- \$63,000
+  > This distributes the \$210,000 of cash in Polar's 30% profit-and-loss ratio. After gains and losses are allocated, cash is distributed according to the capital balances.
+
+The noncash assets sell for \$60,000 more than their \$160,000 carrying amount, and the gain is allocated 50:30:20. Cash after paying the liabilities is \$40,000 + \$220,000 - \$50,000 = \$210,000, which equals total capital and is paid out according to the final balances:
+
+| Partner | Capital before | Gain | Cash received |
+|---|---:|---:|---:|
+| Bear | \$90,000 | \$30,000 | \$120,000 |
+| Polar | 30,000 | 18,000 | 48,000 |
+| Panda | 30,000 | 12,000 | 42,000 |
+| Total | \$150,000 | \$60,000 | \$210,000 |
+
+</MultipleChoice>
 
 ### Capital Deficiencies {/* #capital-deficiencies */}
 
