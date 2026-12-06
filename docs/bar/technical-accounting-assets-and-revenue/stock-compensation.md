@@ -97,6 +97,84 @@ A revenue target is a performance condition. It is not built into the \$10 grant
 
 </MultipleChoice>
 
+### Awards to Nonemployees {/* #awards-to-nonemployees */}
+
+Companies also pay consultants, suppliers, and other nonemployees with shares and options. Since ASU 2018-07, ASC 718 measures these awards much as it measures employee awards: an equity-classified award to a nonemployee is measured at its grant-date fair value and is not remeasured afterward.
+
+What differs is when the cost is recognized. A nonemployee provides goods or services rather than employment, so there is no requisite service period. Instead, the grantor recognizes the cost in the same period and in the same manner as if it had paid cash for the goods or services. If it would have capitalized a cash purchase, the cost is an asset; if it would have expensed one, the cost is an expense; and the cost is recognized when the goods are received or as the services are performed. The grantor may also elect, award by award, to use an option's contractual term as its expected term when it values a nonemployee award.
+
+Suppose Bear Co. buys a packaging machine from a supplier and pays with 5,000 fully vested stock options that have a grant-date fair value of \$6 each. Had Bear Co. paid cash, it would have capitalized the machine on delivery, so it records the machine at the options' \$30,000 fair value:
+
+```journal
+Dr. Equipment[a] 30,000
+Cr. Additional Paid-In Capital (Stock Options)[e] 30,000
+```
+
+If Bear Co. had instead granted the options to a consultant for advice given evenly over two years, it would recognize \$15,000 of consulting expense in each year, still measured at the grant-date fair value.
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Inc. grants an outside engineering firm 4,000 stock options as its only payment for design work that the firm will perform evenly over Years 1 and 2. The options vest when the work is finished, at the end of Year 2, and Polar would have expensed cash payments for the work as the work was performed. The fair value of each option is \$9 on the grant date and \$12 on December 31, Year 1. What amount of cost for the options should Polar recognize in Year 1?
+
+- \$0
+  > This waits until the options vest at the end of the work. The cost of a nonemployee award is recognized as if Polar had paid cash, and cash paid for work performed evenly would be expensed as the work is done.
+- [o] \$18,000
+  > The \$36,000 grant-date fair value (4,000 × \$9), recognized as the work is performed: half in Year 1.
+- \$24,000
+  > This remeasures the options at their \$12 fair value at year-end (4,000 × \$12 × 1/2). An equity-classified award to a nonemployee is measured once, at its grant-date fair value.
+- \$36,000
+  > This recognizes the whole grant-date fair value when the options are granted. The cost follows the work, as a cash payment for it would, so half of it belongs to Year 2.
+
+An equity-classified award to a nonemployee is measured at its grant-date fair value: 4,000 × \$9 = \$36,000. There is no requisite service period; Polar recognizes the cost in the same periods and in the same manner as a cash payment for the work, which it would have expensed as the work was performed evenly over two years. Year 1 cost is \$36,000 × 1/2 = \$18,000. The \$12 fair value at year-end is not used.
+
+</MultipleChoice>
+
+### Employee Stock Purchase Plans {/* #employee-stock-purchase-plans */}
+
+Many companies let employees buy shares through payroll withholding, usually at a discount. An employee stock purchase plan (ESPP) falls within ASC 718, but a plan that gives employees nothing more than any shareholder could get is **noncompensatory**, and no cost is recognized for it. A plan is noncompensatory only if it meets all three of these conditions:
+
+1. Its terms are no more favorable than those available to all holders of the same class of shares, or any discount from the market price is no larger than the per-share issuance costs the company avoids by selling directly to employees. A discount of 5% or less meets this condition automatically.
+2. Substantially all employees who meet limited employment qualifications may participate on an equitable basis.
+3. The plan has no option features, except that employees may have up to 31 days after the price is fixed to enroll, the price is based solely on the market price on the purchase date, and employees may cancel before the purchase date and get a refund.
+
+A plan that fails any condition is **compensatory**. A discount above 5% that the avoided issuance costs cannot justify makes the **entire** discount compensation cost, not just the part above 5%. A **look-back** feature, which sets the price from the lower of the share price at the start and at the end of the offering period, is an option feature, so a plan with one is compensatory even if it offers no discount.
+
+For example, Bear Co.'s plan lets all employees with 90 days of service buy shares at 85% of the market price on the purchase date. When the share price is \$40, employees buy 10,000 shares for \$34 each. The 15% discount cannot be justified by avoided issuance costs, so Bear Co. recognizes the whole \$60,000 discount (10,000 × \$6) as compensation cost over the offering period, not just the \$40,000 for the 10% above the 5% safe harbor.
+
+<MultipleChoice>
+
+Grizzly Inc. has an employee stock purchase plan that all employees with six months of service may join. Employees buy shares through payroll withholding at 88% of the market price on the purchase date, with no look-back, and may withdraw for a full refund before the purchase. By selling shares directly to employees, Grizzly avoids issuance costs of about 2% of the share price. At the end of the plan's only offering period in Year 1, which runs from January 1 to June 30, employees buy 20,000 shares when the market price is \$50. What amount of compensation cost should Grizzly recognize for the plan in Year 1?
+
+- \$0
+  > This treats the plan as noncompensatory because it is broad-based and has no option features. All three conditions must be met, and a 12% discount is larger than both the 5% safe harbor and the 2% of issuance costs Grizzly avoids.
+- \$70,000
+  > This recognizes only the part of the discount above 5%. A discount that cannot be justified makes the entire discount compensation cost.
+- \$100,000
+  > This subtracts the 2% of avoided issuance costs from the discount. Avoided costs justify a discount only up to their amount; a larger discount makes the entire discount compensation cost.
+- [o] \$120,000
+  > The entire 12% discount, \$6 a share (12% × \$50), on the 20,000 shares the employees bought.
+
+An ESPP is noncompensatory only if any discount is no more than 5% or no more than the per-share issuance costs avoided, substantially all employees may participate, and it has no option features beyond those allowed. Grizzly's 12% discount exceeds both the 5% safe harbor and its 2% of avoided costs, so the plan is compensatory, and the entire discount is compensation cost: 20,000 × (\$50 - \$44) = \$120,000, recognized over the January 1 to June 30 offering period, all in Year 1.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries is designing an employee stock purchase plan that it wants to be noncompensatory, so that it recognizes no compensation cost for it. All employees with three months of service will be eligible. Which of the following features would make the plan compensatory?
+
+- A 5% discount from the market price on the purchase date
+  > A discount of 5% or less from the market price automatically meets the condition on terms, so it does not make the plan compensatory.
+- [o] A purchase price set from the lower of two share prices
+  > Setting the price from the lower of the share price at the start or the end of the offering period is a look-back, an option feature, so the plan is compensatory even with no discount.
+- A right to withdraw before the purchase for a full refund
+  > Letting employees cancel before the purchase date and get a refund is one of the features a noncompensatory plan may have.
+- Payment for the shares through payroll withholding
+  > Paying through payroll withholding is how most plans work. It gives employees neither an option nor a discount, so it does not make the plan compensatory.
+
+An ESPP is noncompensatory only if (1) any discount is no more than 5% or is justified by avoided issuance costs, (2) substantially all employees who meet limited employment qualifications may participate, and (3) it has no option features other than an enrollment period of up to 31 days after the price is fixed, a price based solely on the market price on the purchase date, and the right to cancel before the purchase date for a refund. A look-back makes the price depend on the lower of two share prices, which gives employees an option, so the plan is compensatory.
+
+</MultipleChoice>
+
 ---
 
 ## Equity-Classified Awards {/* #equity-classified-awards */}
@@ -226,6 +304,56 @@ Total cost is 8,000 × \$30 = \$240,000, or \$60,000 for each of the four tranch
 
 </MultipleChoice>
 
+### Income Tax Effects {/* #income-tax-effects */}
+
+Compensation cost is recognized over the service period, but the tax deduction usually comes later and in a different amount. For a nonqualified stock option, the employer deducts the option's intrinsic value when the employee exercises it; for an RSU, it deducts the value of the shares when they are delivered. Because these awards ordinarily produce a deduction, the cost recognized for them creates a deductible temporary difference. The employer recognizes a **deferred tax asset** equal to the cost recognized times the tax rate, and it does not adjust that asset for later changes in the share price. Incentive stock options (ISOs) ordinarily produce no deduction for the employer, so no deferred tax asset is recognized for them; a tax benefit arises only if an employee later makes a disqualifying disposition of the shares.
+
+At settlement, the actual deduction is compared with the cost recognized. If the deduction is larger, the extra tax benefit (an **excess tax benefit**) reduces income tax expense in that period. If it is smaller, or the award expires unexercised, the shortfall (a **tax deficiency**) increases income tax expense. Neither goes to additional paid-in capital.
+
+Return to Bear Co.'s 10,000 options, with \$20,000 of cost a year, and assume they are nonqualified options and the tax rate is 25%. Each year Bear Co. records a \$5,000 deferred tax asset:
+
+```journal
+Dec 31, Year 1
+Dr. Deferred Tax Asset[a] 5,000
+Cr. Income Tax Benefit[cx] 5,000
+```
+
+By the end of Year 4, the deferred tax asset is \$20,000. If employees exercise when the share price is \$45, Bear Co. deducts the \$200,000 intrinsic value, (\$45 - \$25) × 10,000, for a tax benefit of \$50,000. That benefit uses up the \$20,000 deferred tax asset, and the \$30,000 excess tax benefit reduces income tax expense in the year of exercise.
+
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries grants employees 6,000 nonqualified stock options with an exercise price of \$20 and a grant-date fair value of \$10 each. The options cliff-vest after 3 years, and Panda expects all of them to vest. Panda's tax rate is 25%. On December 31, Year 2, Panda's share price is \$38. What amount should Panda report as a deferred tax asset for the options in its December 31, Year 2, balance sheet?
+
+- [o] \$10,000
+  > The \$40,000 of cost recognized through Year 2 (6,000 × \$10 × 2/3), times the 25% tax rate.
+- \$15,000
+  > This applies the rate to the full \$60,000 grant-date fair value. The deferred tax asset builds up with the cost recognized, and only two of the three years of cost have been recognized.
+- \$18,000
+  > This measures the asset by the options' current intrinsic value for the service completed (\$108,000 × 2/3 × 25%). The deferred tax asset is based on the cost recognized and is not adjusted for changes in the share price.
+- \$27,000
+  > This applies the rate to the full \$108,000 deduction Panda would get if the options were exercised now. The deferred tax asset is based on the cost recognized, not on the current share price.
+
+Nonqualified options ordinarily produce a tax deduction, so the compensation cost recognized for them creates a deductible temporary difference. Cost recognized through Year 2 is 6,000 × \$10 × 2/3 = \$40,000, so the deferred tax asset is \$40,000 × 25% = \$10,000. The higher share price will raise the eventual deduction, but that effect is recognized only when the options are exercised, as an excess tax benefit in income tax expense.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. grants an executive 3,000 restricted stock units (RSUs) when its share price is \$40. The RSUs cliff-vest on December 31, Year 3, when Grizzly delivers the shares; the share price that day is \$50. Grizzly's tax deduction equals the value of the shares delivered, its tax rate is 25%, and it recognized a deferred tax asset as it recognized the compensation cost. What amount of excess tax benefit should Grizzly recognize when the RSUs vest, and where should it recognize it, respectively?
+
+- \$7,500; additional paid-in capital
+  > This applies the rule that was replaced when the FASB simplified the accounting for share-based payments. Excess tax benefits and tax deficiencies are now recognized in income tax expense.
+- [o] \$7,500; income tax expense
+  > The \$37,500 tax benefit of the \$150,000 deduction exceeds the \$30,000 deferred tax asset by \$7,500, which reduces income tax expense.
+- \$30,000; income tax expense
+  > This is the amount by which the deduction exceeds the cost recognized (\$150,000 - \$120,000), before applying the tax rate. The excess tax benefit is the tax effect of that difference.
+- \$37,500; income tax expense
+  > This treats the whole tax benefit of the deduction as excess. \$30,000 of it was already recognized as the deferred tax asset during the vesting period.
+
+Total cost was 3,000 × \$40 = \$120,000, and Grizzly recognized a deferred tax asset of \$120,000 × 25% = \$30,000 as the cost was recognized. At vesting, the deduction is 3,000 × \$50 = \$150,000, a tax benefit of \$37,500. The \$7,500 by which it exceeds the deferred tax asset is an excess tax benefit, recognized as a reduction of income tax expense in Year 3; nothing goes to additional paid-in capital.
+
+</MultipleChoice>
+
 ---
 
 ## Liability-Classified Awards {/* #liability-classified-awards */}
@@ -325,6 +453,48 @@ Dec 31, Year 2
 Dr. Compensation Expense[x] 18,000
 Cr. SAR Liability[l] 18,000
 ```
+
+</MultipleChoice>
+
+### Settlement Choices and Share Withholding {/* #settlement-choices-and-share-withholding */}
+
+Some awards can be settled either in shares or in cash, and their classification depends on who makes the choice. If the **employee** can demand cash, the employer cannot avoid paying it, so the award is a liability. If the **employer** chooses, the award is equity, unless the employer's practice makes cash the real substance: an employer that nominally may settle in shares but usually settles in cash, or that settles in cash whenever an employee asks, has a substantive liability and classifies the award as one.
+
+A related rule covers taxes. When an award vests or is exercised, the employer must withhold the employee's income tax, and many plans let it keep some of the shares (net share settlement) and pay the tax in cash. Withholding does not make an award a liability as long as the shares withheld are worth no more than the tax at the maximum statutory rate in the employee's applicable jurisdictions. If the plan allows withholding above that amount, the whole award is a liability. In the statement of cash flows, the cash the employer remits to the tax authority for withheld shares is a **financing** outflow, because it is in substance a repurchase of the employer's own shares.
+
+For example, suppose Polar Inc.'s SARs let Polar settle in either cash or shares, but Polar has settled every SAR ever exercised in cash. The SARs are liability-classified and remeasured at each reporting date, exactly like the cash-settled SARs above.
+
+<MultipleChoice>
+
+Bear Co. grants employees restricted stock units (RSUs) that will be settled in shares. When the RSUs vest, Bear may withhold shares worth up to the employee's taxes at the maximum statutory tax rate in the employee's applicable jurisdictions and pay that tax in cash. In Year 3, Bear withholds 2,000 shares worth \$80,000 and remits \$80,000 to the tax authorities. How should Bear classify the RSUs, and how should it classify the \$80,000 payment in its statement of cash flows, respectively?
+
+- Equity award; operating outflow
+  > This classifies the payment with the employee's pay. Because Bear keeps shares it would otherwise issue and pays cash instead, the payment is in substance a repurchase of its own shares, a financing outflow.
+- Equity award; investing outflow
+  > Investing activities involve acquiring and disposing of assets such as property and investments. Paying cash for the employer's own withheld shares is a financing outflow.
+- [o] Equity award; financing outflow
+  > Withholding up to the maximum statutory rate does not make the RSUs a liability, and the payment for the withheld shares is a financing outflow.
+- Liability award; financing outflow
+  > Net share settlement makes an award a liability only if the employer may withhold shares worth more than the tax at the maximum statutory rate. Bear's plan stays within that limit.
+
+An award that lets the employer withhold shares to cover the employee's taxes remains equity-classified as long as the shares withheld are worth no more than the tax at the maximum statutory rate in the employee's applicable jurisdictions. Bear's RSUs are settled in shares and stay within that limit, so they are equity awards. The \$80,000 Bear pays the tax authorities for the 2,000 withheld shares is in substance a repurchase of its own shares, so it is a financing outflow.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Kodiak Corp., a public company, grants employees 6,000 stock appreciation rights (SARs) with a base price of \$25. The SARs cliff-vest after 3 years. The plan lets Kodiak settle exercised SARs in either cash or shares, at its option, but Kodiak has settled every SAR exercised in the past in cash. Each SAR's fair value is \$5 on the grant date and \$8 on December 31, Year 1, when the share price is \$32. What amount of compensation cost should Kodiak recognize for the SARs for Year 1?
+
+- \$10,000
+  > This treats the SARs as equity because Kodiak nominally chooses how to settle them. Its practice of always settling in cash makes them a substantive liability, remeasured at fair value.
+- \$14,000
+  > This measures the SARs at their \$7 intrinsic value (\$32 - \$25). Only a nonpublic entity may elect intrinsic value for liability awards; Kodiak is public, so it uses fair value.
+- [o] \$16,000
+  > The SARs are a substantive liability, so they are measured at the \$8 fair value at year-end, times the one-third of the service period completed (6,000 × \$8 × 1/3).
+- \$48,000
+  > This recognizes the full year-end fair value of the SARs. The employees have completed only one of the three years of service, so only a third of it is recognized.
+
+An award the employer may settle in shares is normally equity, but its substance governs: an employer that usually settles in cash has a substantive liability. Kodiak has always settled in cash, so the SARs are liability-classified and remeasured at fair value at each reporting date. At December 31, Year 1, the liability, and the Year 1 cost, is 6,000 × \$8 × 1/3 = \$16,000.
 
 </MultipleChoice>
 
@@ -578,3 +748,150 @@ An award is in Topic 718 if the holder receives an equity interest, or if its pa
 | **Recognize** | Over the requisite service period | Cumulative cost trued up each period to current fair value |
 | **Record** | Dr. Compensation Expense, Cr. APIC | Dr. Compensation Expense, Cr. Liability |
 | **Settle** | Close APIC account to common stock and APIC | Debit the liability, credit cash |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. grants managers 9,000 restricted stock units (RSUs) when its share price is \$20. The RSUs vest on December 31, Year 3, if the managers are still employed and Bear's cumulative earnings for Years 1 through 3 reach a target. Bear judges the target probable at the end of Years 1 and 2 and recognizes \$60,000 of cost in each year. All of the managers stay, but on December 31, Year 3, the earnings target is missed, and the share price is \$14. What amount should Bear recognize as compensation cost (benefit) for the RSUs for Year 3?
+
+- [o] (\$120,000)
+  > The target is a performance condition, and the RSUs will never vest, so the \$120,000 recognized in Years 1 and 2 is reversed in Year 3.
+- (\$60,000)
+  > This reverses only the cost recognized in Year 2. When a performance condition is not met, all of the cost recognized for the award is reversed, so cumulative cost falls to zero.
+- \$0
+  > This stops recognizing cost but keeps what was recognized earlier. Cost for an award with a performance condition is recognized only if the award vests, so the earlier cost is reversed.
+- \$60,000
+  > This treats the earnings target like a market condition and recognizes the last third of the cost because the managers stayed. An earnings target is a performance condition, which is not built into fair value.
+
+An RSU's grant-date fair value is generally the share price on the grant date, so total cost if the RSUs vest is 9,000 × \$20 = \$180,000, or \$60,000 a year. An earnings target is a performance condition: it is not built into fair value, cost is recognized only while meeting it is probable, and if the award does not vest because the target is missed, the cumulative cost is reversed. At the end of Year 3, cumulative cost falls from \$120,000 to zero, so Bear recognizes a \$120,000 benefit. The \$14 share price at year-end plays no role.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. grants employees 8,000 restricted stock units (RSUs) when its share price is \$30. Half of the RSUs vest on December 31, Year 1, a quarter on December 31, Year 2, and the last quarter on December 31, Year 3, for employees still employed on those dates. The award has only a service condition, Grizzly expects no forfeitures, and it has elected straight-line attribution over the total service period. What amount should Grizzly recognize as compensation cost for the RSUs for Year 2?
+
+- \$40,000
+  > This applies the vested-amount floor in Year 1 but not in Year 2: straight-line cumulative cost of \$160,000 less the \$120,000 recognized in Year 1. By the end of Year 2, \$180,000 of the award has vested, and cumulative cost must at least equal it.
+- \$50,000
+  > This is Year 2 cost under graded attribution (\$30,000 for the second tranche and \$20,000 for the third). Grizzly elected straight-line attribution, subject to the vested-amount floor.
+- [o] \$60,000
+  > Cumulative cost must at least equal the \$180,000 vested by the end of Year 2, and \$120,000 was recognized in Year 1.
+- \$80,000
+  > This is plain straight-line cost, \$240,000 over 3 years. The floor raised Year 1 cost to \$120,000 and sets cumulative cost at \$180,000 by the end of Year 2.
+
+Total cost is 8,000 × \$30 = \$240,000. Under straight-line attribution, cost is spread over the 3-year total service period, but the cumulative cost recognized at any date must at least equal the value of the RSUs vested by then. At the end of Year 1, straight-line gives \$80,000, but half of the award (\$120,000) has vested, so Year 1 cost is \$120,000. At the end of Year 2, straight-line gives \$160,000, but three quarters of the award (\$180,000) has vested, so cumulative cost is \$180,000 and Year 2 cost is \$180,000 - \$120,000 = \$60,000. Year 3 cost is the remaining \$60,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Panda Industries, a public company, grants employees 3,000 cash-settled stock appreciation rights (SARs) with a base price of \$20. The SARs cliff-vest on December 31, Year 2, and may be exercised through Year 6. Each SAR's fair value is \$7 on January 1, Year 1, \$11 on December 31, Year 2, and \$8 on December 31, Year 3, when the share price is \$26. No SARs have been exercised by the end of Year 3. What amount should Panda report as the SAR liability in its December 31, Year 3, balance sheet?
+
+- \$18,000
+  > This measures the SARs at their \$6 intrinsic value (\$26 - \$20). Only a nonpublic entity may elect intrinsic value; Panda is public, so it uses fair value.
+- \$21,000
+  > This uses the \$7 grant-date fair value, as for an equity-classified award. Cash-settled SARs are liabilities, remeasured at each reporting date until they are settled.
+- [o] \$24,000
+  > The SARs are vested but not yet settled, so the full liability is remeasured to the \$8 fair value at December 31, Year 3 (3,000 × \$8).
+- \$33,000
+  > This stops remeasuring the SARs when they vest, at \$11. A liability award is remeasured at each reporting date until it is settled, even after vesting.
+
+A cash-settled SAR is a liability and is remeasured at fair value at each reporting date until it is settled. Once the SARs vest, all of the service has been provided, so the liability equals their full fair value, and every change in it goes to compensation cost. At December 31, Year 3, the liability is 3,000 × \$8 = \$24,000, down from \$33,000, so Panda recognizes a \$9,000 reduction of compensation cost in Year 3.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. estimates the grant-date fair value of its employee stock options with the Black-Scholes-Merton model. Which of the following changes in an input, by itself, would increase the estimated fair value of an option?
+
+- [o] A higher risk-free interest rate
+  > A higher risk-free rate lowers the present value of the exercise price the holder will pay later, which raises the option's value.
+- A higher exercise price
+  > The holder pays the exercise price to buy the share, so a higher exercise price leaves less gain and lowers the option's value.
+- A higher expected dividend yield
+  > Dividends go to shareholders, not option holders, and they lower the share price, so higher expected dividends lower the option's value.
+- A shorter expected term
+  > Less time until exercise narrows the range of possible share prices, which lowers the value of an option.
+
+In an option pricing model, a higher share price, a longer expected term, higher expected volatility, and a higher risk-free interest rate each increase an option's value, while a higher exercise price and higher expected dividends decrease it. Of the changes listed, only the higher risk-free rate increases the value.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Bear Co. grants employees 8,000 cash-settled stock appreciation rights (SARs) that cliff-vest on December 31, Year 4. Bear accounts for forfeitures as they occur. Each SAR's fair value is \$7 on January 1, Year 1, \$5 on December 31, Year 1, and \$6 on December 31, Year 2. No one leaves in Year 1, and employees holding 1,000 of the SARs leave during Year 2. What amount should Bear report as the SAR liability in its December 31, Year 2, balance sheet?
+
+- [o] \$21,000
+  > The 7,000 SARs still outstanding, at the \$6 fair value at December 31, Year 2, times the half of the service period completed.
+- \$24,000
+  > This ignores the forfeiture. Under the as-they-occur election, the SARs forfeited in Year 2 drop out of the liability in the period they are forfeited.
+- \$24,500
+  > This uses the \$7 grant-date fair value, as for an equity-classified award. Cash-settled SARs are remeasured at fair value at each reporting date.
+- \$42,000
+  > This is the full fair value of the 7,000 SARs outstanding. Only two of the four years of service are complete, so only half of it has been recognized.
+
+Cash-settled SARs are liabilities, remeasured at each reporting date: the liability equals the current fair value times the number of awards times the portion of the service period completed. Because Bear accounts for forfeitures as they occur, the 1,000 SARs forfeited in Year 2 are removed in Year 2. At December 31, Year 2, the liability is 7,000 × \$6 × 2/4 = \$21,000. Year 2 expense is the \$11,000 increase from the \$10,000 liability at the end of Year 1 (8,000 × \$5 × 1/4).
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Polar Inc. grants employees 5,000 options to buy its \$1 par common stock at \$30 per share. The grant-date fair value is \$6 per option, and the options cliff-vest after 3 years. On January 1, Year 2, after \$10,000 of cost has been recognized, Polar lowers the exercise price to \$20; each option is worth \$1 immediately before the repricing and \$4 immediately after. All of the options vest, and in Year 4, when the share price is \$35, employees exercise all of them. In the entry to record the exercise, what amount should Polar credit to additional paid-in capital?
+
+- \$125,000
+  > This leaves out the \$15,000 of incremental cost from the repricing, (\$4 - \$1) × 5,000. That cost was added to APIC (stock options), so the balance closed on exercise is \$45,000.
+- [o] \$140,000
+  > The \$100,000 of cash (5,000 × \$20) plus the \$45,000 in APIC (stock options), less the \$5,000 par value credited to common stock.
+- \$145,000
+  > This credits all of the cash and the option balance to APIC and leaves out common stock. The \$1 par value of the 5,000 shares issued is credited to common stock.
+- \$190,000
+  > This uses the original \$30 exercise price. After the repricing, employees pay \$20 a share, or \$100,000.
+
+The repricing is a modification with incremental cost of (\$4 - \$1) × 5,000 = \$15,000, so total cost recognized over the vesting period is the original \$30,000 (5,000 × \$6) plus \$15,000, or \$45,000, all credited to APIC (stock options). On exercise, employees pay the new \$20 price, so Polar receives \$100,000. The \$35 share price on the exercise date plays no role:
+
+```journal
+Dr. Cash[a] 100,000
+Dr. Additional Paid-In Capital (Stock Options)[e] 45,000
+Cr. Common Stock[e] 5,000
+Cr. Additional Paid-In Capital[e] 140,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+On January 1, Year 1, Grizzly Inc. grants employees 12,000 stock options with a grant-date fair value of \$5 each. The options cliff-vest after 4 years, Grizzly expects all of them to vest, and it recognizes \$15,000 of cost in each of Years 1 and 2. On January 1, Year 3, after its share price has fallen, Grizzly cancels the options without granting or paying anything in their place. All of the employees remain with Grizzly. What amount should Grizzly recognize as compensation cost (benefit) for the options for Year 3?
+
+- (\$30,000)
+  > This treats the cancellation as a forfeiture and reverses the cost already recognized. A forfeiture happens when an employee fails to provide the service; here the employer canceled the award, and the cost is not reversed.
+- \$0
+  > This stops recognizing cost when the options are canceled. The \$30,000 of grant-date cost not yet recognized is recognized at the cancellation date.
+- \$15,000
+  > This recognizes Year 3's quarter of the cost as if nothing had happened. Canceling an award without a replacement accelerates all of the remaining cost.
+- [o] \$30,000
+  > The \$60,000 grant-date cost less the \$30,000 recognized in Years 1 and 2, recognized at once when the options are canceled.
+
+Total grant-date cost is 12,000 × \$5 = \$60,000, of which \$30,000 was recognized in Years 1 and 2. Canceling an award without granting a replacement or paying anything for it does not undo the cost; the \$30,000 not yet recognized is recognized immediately at the cancellation date, so Year 3 cost is \$30,000. Had Grizzly granted replacement options, the cancellation would have been a modification, measured by comparing the fair value of the replacement with that of the canceled options.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners LLC grants a manager phantom units. If Kodiak is sold, each phantom unit pays the manager cash equal to the fair value of one of Kodiak's equity units at the sale date. The phantom units share in no annual profits and can never be settled in equity units. How should Kodiak account for the phantom units?
+
+- An ASC 710 profit-sharing plan, accrued as the payout is earned
+  > ASC 710 applies when the payout is based on an operating metric, such as net income, and can never be settled in equity. These units pay the fair value of Kodiak's equity, so they are share-based payments.
+- A Topic 718 equity award, measured once at grant-date fair value
+  > The units can never be settled in equity units; Kodiak must pay cash. An award settled in cash is a liability, not an equity award.
+- A Topic 718 liability award, measured once at grant-date fair value
+  > Measuring an award once, at the grant date, is the rule for equity-classified awards. A liability award is remeasured at each reporting date until it is settled.
+- [o] A Topic 718 liability award, remeasured at each reporting date
+  > The cash payout is based on the price of Kodiak's equity, which puts the units in Topic 718, and cash settlement makes them a liability, remeasured at each reporting date until settled.
+
+An award is in Topic 718 if the holder receives an equity interest or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. These phantom units pay cash equal to the fair value of Kodiak's equity units, so they are share-based payments, and because they are settled in cash, they are liability-classified. A liability award is remeasured at fair value at each reporting date until it is settled.
+
+</MultipleChoice>
