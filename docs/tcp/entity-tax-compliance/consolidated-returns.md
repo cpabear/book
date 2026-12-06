@@ -67,7 +67,7 @@ Filing a consolidated return is an election that the group makes by filing one. 
 
 | Requirement | Rule |
 |---|---|
-| **Consent** | Every corporation that was a member during any part of the first consolidated year must consent. Each subsidiary consents by signing **Form 1122**, Authorization and Consent of Subsidiary Corporation To Be Included in a Consolidated Income Tax Return. Form 1122 is attached only for the first year and for each subsidiary that joins later |
+| **Consent** | Every corporation that was a member during any part of the first consolidated year must consent. Each subsidiary consents by signing **Form 1122**, Authorization and Consent of Subsidiary Corporation To Be Included in a Consolidated Income Tax Return. Form 1122 is attached only for the first year. A subsidiary that joins the group in a later year is included without one, because the group filed a consolidated return for the year before |
 | **Return** | The common parent files one Form 1120 for the group, checks the consolidated return box, and attaches **Form 851**, Affiliations Schedule, every year. Form 851 lists each member, its ownership, and its share of the estimated tax payments |
 | **Deadline** | The first consolidated return must be filed by the parent's due date, including extensions. It cannot be withdrawn after that date |
 | **Tax year** | Every member uses the **common parent's tax year**. A subsidiary with a different year changes to the parent's year when it joins |
@@ -80,7 +80,7 @@ The Form 1120 shows group totals, net of eliminations, with supporting schedules
 
 :::tip[Exam Tip]
 
-Remember the two forms by when they are used. **Form 851** goes with every consolidated return. **Form 1122** is a subsidiary's one-time consent, attached in the group's first consolidated year or the year that subsidiary joins.
+Remember the two forms by when they are used. **Form 851** goes with every consolidated return. **Form 1122** is a subsidiary's one-time consent, attached only in the group's first consolidated year.
 
 :::
 
@@ -191,7 +191,7 @@ Leaving has three further consequences:
 
 - **Deferred intercompany items come due.** Any gain or loss deferred on transactions between the departing member and the rest of the group is taken into account immediately before the member leaves, on the group's return (the acceleration rule, below).
 - **The member takes its share of the losses.** Consolidated NOLs and capital losses that are attributable to the departing member and not used by the group in the year of departure go with it to its separate returns.
-- **It cannot come back quickly.** A corporation that leaves generally cannot rejoin the same group's consolidated return until the 61st month after its first tax year outside the group, unless the IRS waives the rule (§1504(a)(3)).
+- **It cannot come back quickly.** A corporation that leaves generally cannot rejoin the same group's consolidated return until the 61st month beginning after the end of its tax year in which it stopped being a member, unless the IRS waives the rule (§1504(a)(3)).
 
 A corporation that joins brings its own NOLs with it, but the group's use of those losses is limited (see [Losses Brought Into the Group](#losses-brought-into-the-group-srly-and-382) below).
 
@@ -1139,7 +1139,7 @@ Den Builders' dividend reduces Cub Supply's basis in the Den Builders stock: \$1
 |---|---|
 | Affiliated group | Common parent directly owns 80% of vote **and** value of at least one includible corporation; each other member is 80% owned by members |
 | Not includible | Exempt organizations, life insurance companies, foreign corporations, RICs, REITs, DISCs, S corporations |
-| Election | Form 1122 consent from each subsidiary in the first year (or the year it joins); Form 851 every year; binding until the IRS permits a change |
+| Election | Form 1122 consent from each subsidiary in the first year only; Form 851 every year; binding until the IRS permits a change |
 | Administration | Parent's tax year for all members; parent is sole agent; every member severally liable for the whole tax |
 | Joining and leaving | End-of-day rule splits the year; leaving accelerates deferred items and takes the member's share of losses; 5-year wait to rejoin |
 | Computation | Separate taxable incomes, intercompany adjustments, then §1231, capital, charitable, DRD, and NOL items on group totals, taxed at 21% |
@@ -1187,7 +1187,7 @@ Den Builders' dividend reduces Cub Supply's basis in the Den Builders stock: \$1
 
 1. **Den Builders and Salmon Logistics.** Grizzly directly owns 90% of Den Builders, which meets the parent test. Members together own 85% of Salmon Logistics (50% + 35%), which is enough. Grizzly GmbH is a foreign corporation and is not includible, and 75% of Honey Supply is below 80%.
 
-2. The common parent files Form 1120 for the group with **Form 851** attached and a **Form 1122** from each subsidiary, by Bear Co.'s due date, including extensions (April 15, 2027, or October 15, 2027, if extended). For 2027, the group must file a consolidated return again, with Form 851; Form 1122 is needed only for a subsidiary that joins.
+2. The common parent files Form 1120 for the group with **Form 851** attached and a **Form 1122** from each subsidiary, by Bear Co.'s due date, including extensions (April 15, 2027, or October 15, 2027, if extended). For 2027, the group must file a consolidated return again, with Form 851. No Form 1122 is needed, even for a subsidiary that joins, because the group filed a consolidated return for 2026.
 
 3. **CTI \$590,000; tax \$123,900.** The intercompany profit is \$40,000, and 25% of the goods are still in the subsidiary's inventory, so \$10,000 is deferred: \$500,000 + \$100,000 - \$10,000. In 2027, Salmon takes the \$10,000 into account when the subsidiary sells the rest.
 
