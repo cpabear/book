@@ -116,7 +116,7 @@
 }
 
 /* The range input. The filled part of the track runs up to the thumb
-   (--fill is set inline). Thumb: a plain 16px dot with no ring. */
+   (--fill is set inline). Rail: 3px. Thumb: a plain 13px dot with no ring. */
 .slider {
   display: block;
   width: 100%;
@@ -131,8 +131,8 @@
 }
 
 .slider::-webkit-slider-runnable-track {
-  height: 4px;
-  border-radius: 2px;
+  height: 3px;
+  border-radius: 1.5px;
   background: linear-gradient(
     to right,
     var(--track-fill) var(--fill),
@@ -141,8 +141,8 @@
 }
 
 .slider::-moz-range-track {
-  height: 4px;
-  border-radius: 2px;
+  height: 3px;
+  border-radius: 1.5px;
   background: linear-gradient(
     to right,
     var(--track-fill) var(--fill),
@@ -151,9 +151,9 @@
 }
 
 .slider::-webkit-slider-thumb {
-  width: 16px;
-  height: 16px;
-  margin-top: -6px;
+  width: 13px;
+  height: 13px;
+  margin-top: -5px;
   border: none;
   border-radius: 50%;
   background: var(--ifm-color-primary);
@@ -162,8 +162,8 @@
 }
 
 .slider::-moz-range-thumb {
-  width: 16px;
-  height: 16px;
+  width: 13px;
+  height: 13px;
   border: none;
   border-radius: 50%;
   background: var(--ifm-color-primary);
@@ -185,13 +185,13 @@
 }
 
 /* One tick per stop, centered under each thumb position (the thumb's center
-   travels from 8px to the width minus 8px), set a little below the thumb.
+   travels from 6.5px to the width minus 6.5px), set a little below the thumb.
    The default stop is taller. */
 .ticks {
   display: flex;
   justify-content: space-between;
   margin-top: 4px;
-  padding: 0 7px;
+  padding: 0 5.5px;
 }
 
 .tick {
