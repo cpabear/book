@@ -133,6 +133,98 @@ Money needs an exact decimal type. `DECIMAL(p, s)` stores up to p digits, s of t
 
 </MultipleChoice>
 
+#### Codes That Look Like Numbers {/* #codes-that-look-like-numbers */}
+
+Some fields are made of digits without being numbers: ZIP codes, telephone numbers, bank routing and account numbers, taxpayer identification numbers, and account codes such as 0450. The test is whether anyone will ever add, average, or compare the values as quantities. Nobody adds two ZIP codes, so a ZIP code is a code, and codes belong in a text type such as `CHAR(5)` or `VARCHAR(20)`.
+
+Stored in a numeric type, a code loses what makes it a code. Leading zeros disappear, because 02134 and 2134 are the same number, so the ZIP code comes back with four digits, and an account code of 0450 comes back as 450, which no longer matches the chart of accounts. Formatting characters cannot be stored at all, so a TIN of 36-1234567 has to lose its hyphen. And a numeric code invites arithmetic that means nothing, such as a total of the account codes on a report.
+
+System-assigned keys such as CustomerID are the exception: the database generates them as whole numbers with no leading zeros, so an `INTEGER` loses nothing. Every other identifier made of digits needs a text type, with a `CHECK` on its length or format where the dictionary defines one, such as exactly nine digits for a bank routing number.
+
+<MultipleChoice>
+
+Grizzly Inc.'s Vendors table stores each vendor's nine-digit bank routing number in a field declared `INTEGER`. A clerk sets up a new vendor whose routing number is 021507380, and the record saves without an error. Grizzly's payment program later builds each vendor's payment instructions from the field. What does the field hold for the new vendor?
+
+- [o] 21507380, a number with eight digits
+  > An integer stores the number's value, and a leading zero is not part of the value. The routing number has lost a digit, so payment instructions built from it no longer identify the vendor's bank.
+- 021507380, the nine digits as the clerk keyed them
+  > This treats the field as text. A numeric type keeps the value, not the characters typed, and 021507380 and 21507380 are the same number.
+- NULL, because a value with a leading zero is not an integer
+  > A leading zero does not make a value invalid as an integer; it is simply dropped. Had the value been refused, the record would not have saved.
+- 21507000, rounded because whole-number types are approximate
+  > Integer types store whole numbers exactly. Approximation is a property of floating-point types such as `FLOAT`, and a nine-digit number is well within an integer's range.
+
+A numeric type stores a number's value, and a leading zero adds nothing to the value, so 021507380 is saved as 21507380. Nothing warns the clerk, because 21507380 is a perfectly good integer. The damage shows up later, when every payment instruction built from the field carries an eight-digit routing number. A routing number is a code, not a quantity (nobody adds two of them), so it belongs in a text field such as `CHAR(9)`, with a `CHECK` that it holds exactly nine digits.
+
+</MultipleChoice>
+
+### Views {/* #views */}
+
+A **view** is a saved query that users and programs can read as though it were a table. It stores no data of its own. Each time someone reads it, the database runs the query against the tables underneath, the **base tables**, so a view always shows their current contents. Bear Co. could define a view of its open receivables:
+
+```sql
+CREATE VIEW OpenInvoices AS
+SELECT InvoiceID, CustomerID, InvoiceDate, Amount
+FROM Invoices
+WHERE Status = 'Open';
+```
+
+Views do two jobs that matter to an auditor. They **restrict access**: a user can be given the right to read a view without any right to read its base tables, so a clerk who needs employees' names and departments can read them through a view that leaves out pay rates and Social Security numbers. And they **package logic**: reports and data extractions often read views rather than base tables, so the view's definition decides which rows they see. OpenInvoices leaves out invoice 5004, because its status is Disputed, though Bear has not been paid for it. A receivables report or a confirmation sample drawn from the view would never include it.
+
+So when a report or an extraction reads a view, ask for the view's definition and read it as you would any query, starting with what its `WHERE` clause and joins leave out. A view is part of the database's structure, so changes to it belong in change management, like changes to a table.
+
+<MultipleChoice>
+
+Panda Industries' Employees table holds each employee's name, department, hire date, pay rate, and Social Security number (SSN). Its HR clerks need the names, departments, and hire dates, and must not be able to see pay rates or SSNs. Which access best applies this in the database?
+
+- Read access to Employees, with reports that leave out pay and SSNs
+  > Reports control what is printed, not what can be read. With read access to the table, a clerk can query every field directly.
+- Read access to Employees, with pay and SSNs marked confidential in the dictionary
+  > The data dictionary records a field's sensitivity, but it enforces nothing. The clerks could still read every field.
+- Read access to every field, with the right to change Employees removed
+  > Removing the right to change data protects the table's integrity, not its confidentiality. The clerks could still read pay rates and SSNs.
+- [o] Read access only to a view that selects the fields the clerks need
+  > The clerks can read the view without any right to the base table, and the view returns only names, departments, and hire dates, so the other fields are out of reach.
+
+A view is a saved query that stores no data of its own, and a user can be granted the right to read it without any right to the table underneath. A view of Employees that selects only the name, department, and hire date gives the clerks what they need and nothing more, and because it reads the base table each time, it is always current. A copy of those fields would do the same job but would go stale and add a second set of data to control. Report layouts, dictionary labels, and write restrictions all leave the sensitive fields readable.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s analysts total receivables from a view defined as follows. Kodiak created the view months ago, when invoice 701 was its only open invoice.
+
+```sql
+CREATE VIEW OpenInvoices AS
+SELECT InvoiceID, Amount
+FROM Invoices
+WHERE Status = 'Open';
+```
+
+The Invoices table now holds these rows:
+
+| InvoiceID | Amount | Status |
+|---:|---:|---|
+| 701 | 5000 | Open |
+| 702 | 3000 | Paid |
+| 703 | 4000 | Disputed |
+| 704 | 2500 | Open |
+
+What total does a report built on the view show today?
+
+- \$5,000
+  > This treats the view as a copy of the data saved when it was created. A view stores no rows; it runs its query each time it is read, so it picks up invoice 704.
+- [o] \$7,500
+  > The view returns the two invoices whose status is Open, 701 and 704: \$5,000 + \$2,500.
+- \$11,500
+  > This is every unpaid invoice. Invoice 703 is still owed, but its status is Disputed, and the view's `WHERE` clause selects only the exact value Open.
+- \$14,500
+  > This totals every row, as if the view had no `WHERE` clause. The paid and disputed invoices are filtered out.
+
+A view holds no data of its own: each time it is read, the database runs its query against the current base table. So the view's age does not matter, and its definition does. `WHERE Status = 'Open'` keeps invoices 701 and 704, for \$7,500. The \$4,000 disputed invoice is still owed, so a report that relies on this view understates what customers owe Kodiak. The auditor would read the view's definition and reconcile the report to the Invoices table itself.
+
+</MultipleChoice>
+
 ---
 
 ## Keys {/* #keys */}
@@ -312,6 +404,31 @@ Natural keys make poor primary keys because they can change, and changing a prim
 
 </MultipleChoice>
 
+### Gaps in System-Assigned Numbers {/* #gaps-in-system-assigned-numbers */}
+
+Auditors test a sequence of document numbers for completeness: list the gaps, then account for each missing number. When the numbers are surrogate keys that the database assigns, the test needs care. Databases usually hand out such keys from an identity column or a sequence, which gives each new row the next number, and in most of them a number once handed out is never used again, even if the insert then fails or is rolled back. An invoice refused by a `CHECK` constraint leaves a gap with nothing deleted behind it. Some databases also set aside a block of numbers in memory for speed and skip the unused ones after the server restarts.
+
+So a system-assigned key is unique, not gapless. A gap is a lead, not proof that a record was deleted, and each one is explained with evidence, such as the database's error log, rather than with the general remark that identity columns skip. If Bear Co.'s invoice numbers for the year run from 5001 to 5100, that is 100 numbers. With 96 invoices in the table and 3 inserts in the error log that failed a constraint, 1 number is unexplained, and the auditor follows it up.
+
+Where policy requires every number to be accounted for, the application assigns document numbers under its own control, and a voided invoice stays in the table marked Void rather than being deleted, so the record itself accounts for its number.
+
+<MultipleChoice>
+
+Panda Industries' Invoices table takes InvoiceID from an identity column. For the year under audit, the IDs run from 7001 to 7400, and the table holds 391 invoices in that range, 2 of them marked Void. The database's error log shows 6 inserts in that range that failed a `CHECK` constraint, each of which used up an ID. How many IDs remain unexplained?
+
+- 0
+  > This treats every gap in an identity column as an expected skip. Skips have causes, and a gap with no recorded cause could be a deleted invoice.
+- 1
+  > This subtracts the 2 voided invoices as well, but they are already among the 391 invoices in the table. The records themselves account for their numbers.
+- [o] 3
+  > The range holds 400 IDs. The table accounts for 391 and the error log for 6, leaving 3.
+- 9
+  > This is every missing ID, before the failed inserts are taken into account. The error log explains 6 of them.
+
+IDs 7001 to 7400 are 400 numbers. The table holds 391 of them, so 9 are missing. Most databases never reuse an identity value, so the 6 inserts that failed a constraint explain 6 gaps. The other 3 have no recorded cause, and the auditor follows them up, for example in the database's audit log, because a deleted invoice leaves exactly this kind of gap. The 2 voided invoices are still in the table, which is how a voided document should be handled.
+
+</MultipleChoice>
+
 ---
 
 ## Relationships and Cardinality {/* #relationships-and-cardinality */}
@@ -365,6 +482,55 @@ Panda Industries is adding a Departments table to its payroll database. Every em
   > Making the field optional allows a department with no employees, but a field still holds one value, so a department could have at most one.
 
 In a one-to-many relationship, the foreign key goes in the table on the many side: each employee row carries the ID of its one department. Whether the link is required is a separate business rule, drawn in crow's foot notation as a bar (required) or a circle (optional) at each end. Every employee needs a department, so Employees.DepartmentID is `NOT NULL`. The department side is optional, and that needs no constraint at all: a department with no employees simply has no employee rows pointing to it.
+
+</MultipleChoice>
+
+### Self-Referencing Relationships {/* #self-referencing-relationships */}
+
+A foreign key can refer to its own table. Bear Co.'s payroll database records each employee's manager in a ManagerID field of its Employees table, and a manager is an employee too, so ManagerID refers to Employees.EmployeeID. This is a **self-referencing** (or **recursive**) relationship. It is one-to-many inside a single table, one manager with many direct reports, and it is how databases store hierarchies: the reporting lines along which approvals are routed, or a chart of accounts in which each account rolls up to a parent account.
+
+```sql
+CREATE TABLE Employees (
+  EmployeeID   INTEGER PRIMARY KEY,
+  EmployeeName VARCHAR(60) NOT NULL,
+  ManagerID    INTEGER REFERENCES Employees (EmployeeID),
+  CHECK (ManagerID <> EmployeeID)
+);
+```
+
+The usual rules apply. Every ManagerID must match an existing employee, so an approval cannot be routed to someone who is not in the table. The field must allow NULL, because the person at the top of the hierarchy, the chief executive, has no manager to point to. And because the field and the key it refers to sit in the same row, a `CHECK` can compare them: `CHECK (ManagerID <> EmployeeID)` stops anyone from being recorded as his or her own manager, and so from approving his or her own expense reports wherever the system routes approvals to the manager. For the chief executive the condition is unknown, because ManagerID is NULL, and the row passes, as it should.
+
+<MultipleChoice>
+
+Grizzly Inc.'s ChartOfAccounts table has AccountCode as its primary key and a ParentAccount field that holds the code of the account each account rolls up to in the financial statements. Top-level accounts, such as Total Assets, roll up to no other account, and every other account must roll up to an account in the table. How should ParentAccount be declared?
+
+- [o] As a foreign key to ChartOfAccounts that allows NULL
+  > Each parent must be an account in the same table, so the field refers to ChartOfAccounts itself, and top-level accounts need NULL because they have no parent.
+- As a foreign key to ChartOfAccounts declared `NOT NULL`
+  > `NOT NULL` would demand a parent for Total Assets and the other top-level accounts, which have none.
+- As a field declared `UNIQUE`, so each parent is named once
+  > A parent account has many child accounts, so its code repeats in ParentAccount by design. `UNIQUE` would allow each parent only one child.
+- As part of a composite primary key with AccountCode
+  > AccountCode already identifies each account. Adding ParentAccount to the key enforces nothing new and does not check that the parent exists.
+
+ParentAccount is a self-referencing foreign key: it holds the primary key of another row in the same table, which makes the relationship one-to-many within ChartOfAccounts (one parent, many children). Referential integrity makes every parent a real account, so no account can roll up to a code that does not exist and fall out of the statements. The field must allow NULL for the top-level accounts, which have no parent, and it must not be unique, because a parent's code repeats on each of its children.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' Employees table declares ManagerID as a foreign key to Employees.EmployeeID, with `CHECK (ManagerID <> EmployeeID)`, and foreign key enforcement is on. The expense system routes each expense report to the employee's manager for approval. Which change to the table would the database refuse?
+
+- Setting the chief executive's ManagerID to NULL
+  > A foreign key may be NULL, and for a NULL the `CHECK` condition is unknown, so the row passes. The chief executive has no manager.
+- Setting two buyers' ManagerID to the same manager
+  > A foreign key need not be unique. One manager with many direct reports is the one-to-many relationship working as designed.
+- Setting a manager's ManagerID to one of her own direct reports
+  > The `CHECK` compares fields of one row at a time, so a loop of two people, each the other's manager, passes. Finding one takes a query.
+- [o] Setting a buyer's ManagerID to her own EmployeeID
+  > ManagerID would equal EmployeeID in the same row, so the `CHECK` condition is false and the change is refused.
+
+A `CHECK` tests each row on its own, and it can compare two fields of that row. `CHECK (ManagerID <> EmployeeID)` refuses only a row in which an employee is recorded as her own manager, which would let her approve her own expense reports. The other changes pass: NULL is allowed at the top of the hierarchy, many employees may share a manager, and a two-person loop passes because each row, taken alone, names someone else. A loop like that shows up only in a query that joins the table to itself, so an auditor reviewing how approvals are routed would run one.
 
 </MultipleChoice>
 
@@ -426,6 +592,31 @@ Referential integrity requires every foreign key value either to match a record 
 
 </MultipleChoice>
 
+#### Links Between Databases {/* #links-between-databases */}
+
+A foreign key works only inside one database: it can refer to a table that the same database holds, not to a table in another system. Many companies keep master data in one system and transactions in another. Panda Industries, say, keeps its customers in a customer relationship management (CRM) system and its invoices in a separate billing system. Invoices.CustomerID cannot be declared a foreign key to the CRM's customer table, so nothing in either database refuses an invoice for a customer the CRM has never heard of.
+
+Referential integrity still matters across the gap; it has to be applied another way. The usual design copies the master data into the transaction system through an interface, often nightly, and declares the foreign key to the copy. The copy then becomes the weak point, so the control has two parts: the foreign key keeps every invoice pointing to a customer in the copy, and a regular reconciliation of the copy to the CRM, comparing record counts and the customer numbers themselves, shows that the copy is complete and current. Where no copy is kept, the orphan check is run across the two systems instead, on extracts of both tables.
+
+When an examiner finds a relationship that crosses systems, the question is the usual one, how is it enforced, but the answer cannot be a foreign key between the two databases.
+
+<MultipleChoice>
+
+Kodiak Corp. records sales orders in its order system and maintains its customers in a separate CRM system, where the credit department approves each new customer. Each night an interface copies the CRM's customer list into a Customers table in the order system. Which control best ensures that every order refers to a customer the credit department approved?
+
+- A foreign key from Orders to the CRM's own customer table
+  > A foreign key can refer only to a table in the same database, and the CRM's table is in another system.
+- An annual review of the copied customer list by the CRM's owner
+  > A yearly review is detective and late, and it looks at the copy, not at whether each order points to a customer in it.
+- [o] A foreign key to the nightly copy, reconciled to the CRM
+  > The foreign key keeps every order pointing to a customer in the copy, and reconciling the copy to the CRM shows that it holds the approved customers and only those.
+- A step requiring sales staff to confirm each customer by phone
+  > A call confirms that the customer exists, not that the credit department approved it, and it covers only the orders sales staff enter.
+
+Referential integrity across two systems cannot come from a foreign key between them, because a foreign key refers only to a table in its own database. The copy of the customer list in the order system can carry a real foreign key, so the database refuses an order for any customer not in the copy, whatever program or person enters it. The copy is then the weak point, because an interface can fail or pick up the wrong records, so reconciling it to the CRM's approved customers, by record count and customer number, completes the control.
+
+</MultipleChoice>
+
 ### What Happens When a Parent Record Changes {/* #what-happens-when-a-parent-record-changes */}
 
 Referential integrity can also be broken from the parent's side. The foreign key's **referential action** decides what happens when someone deletes a parent record that children still point to. Suppose the record being deleted is Polar Inc., which has two invoices totaling \$30,000:
@@ -473,6 +664,65 @@ The referential action and the field's own constraint work together. `SET NULL` 
 
 </MultipleChoice>
 
+#### Deactivating Instead of Deleting {/* #deactivating-instead-of-deleting */}
+
+`RESTRICT` keeps a customer or vendor with history from being deleted, so the master file needs another way to retire a record. The usual design adds a field that marks the record inactive, such as an InactiveDate that is NULL while the record is in use. The record stays, its history still joins to it, and screens and reports simply select the active records.
+
+A foreign key does not look at that field. It tests only whether the parent row exists, and an inactive vendor's row still exists, so the database accepts a new purchase order or payment for it. Something else has to refuse new transactions: the application, or a **trigger**, a routine the database runs automatically when a row is inserted or changed, which can look up the vendor's InactiveDate and reject the row. Either can be bypassed or switched off, so the examiner also tests the data. This query lists payments made to vendors after they were deactivated:
+
+```sql
+SELECT p.PaymentID, p.VendorID, p.PaymentDate, p.Amount
+FROM Payments AS p
+JOIN Vendors AS v ON p.VendorID = v.VendorID
+WHERE p.PaymentDate > v.InactiveDate;
+```
+
+For a vendor still in use, InactiveDate is NULL, the comparison is unknown, and its payments drop out, as they should. Payments to inactive vendors matter because a dormant vendor record that nobody watches is a convenient place to send a fraudulent payment.
+
+<MultipleChoice>
+
+Polar Inc. retires vendors it no longer uses by filling in each vendor's InactiveDate. PurchaseOrders.VendorID is declared `NOT NULL REFERENCES Vendors (VendorID) ON DELETE RESTRICT`, and foreign key enforcement is on. No trigger or application check looks at InactiveDate. A buyer enters a purchase order to a vendor that was deactivated last month. What does the database do?
+
+- It accepts the order but sets the order's VendorID to NULL
+  > That resembles `SET NULL`, a referential action that applies when a parent row is deleted, and VendorID is `NOT NULL` in any case. Nothing here deletes the vendor.
+- [o] It accepts the order, since the vendor's row exists
+  > A foreign key checks only that the value matches a parent row. The inactive vendor's row is still in Vendors, so the order passes.
+- It refuses the order, because the vendor is marked inactive
+  > The foreign key never reads InactiveDate. Refusing orders to inactive vendors takes an application check or a trigger, and neither exists here.
+- It refuses the order under the foreign key's `RESTRICT` rule
+  > `RESTRICT` governs deleting a vendor that orders still point to. It has no effect on adding an order.
+
+Deactivating a master record keeps its history intact, but it does not stop new transactions. A foreign key asks only whether the vendor exists, and a deactivated vendor still exists, so the order is saved. Polar needs a rule that reads InactiveDate, in the purchasing application or in a trigger, and because either can be bypassed or switched off, the auditor would also query for orders and payments dated after each vendor's InactiveDate.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. deactivated vendor 410 on March 31, Year 2, and vendor 420 on June 30, Year 2. Vendor 430 is active, so its InactiveDate is NULL. Kodiak's Year 2 payments to the three vendors were:
+
+| PaymentID | VendorID | PaymentDate | Amount |
+|---:|---:|---|---:|
+| 1 | 410 | March 15 | \$3,000 |
+| 2 | 410 | April 20 | 8,000 |
+| 3 | 420 | June 30 | 2,000 |
+| 4 | 420 | August 5 | 5,000 |
+| 5 | 430 | September 1 | 7,000 |
+
+The auditor runs this section's query, which keeps the payments whose PaymentDate is later than their vendor's InactiveDate. What total do the payments it returns add up to?
+
+- [o] \$13,000
+  > Payments 2 and 4 are dated after their vendors were deactivated: \$8,000 + \$5,000.
+- \$15,000
+  > This also counts payment 3, made on the day vendor 420 was deactivated. The query keeps only payments dated later than InactiveDate.
+- \$18,000
+  > This counts every payment to the two deactivated vendors, including payment 1, made before vendor 410 was deactivated.
+- \$20,000
+  > This also counts the payment to vendor 430. Its InactiveDate is NULL, so the comparison is unknown and the row is left out.
+
+The query joins each payment to its vendor and keeps the rows in which PaymentDate is later than InactiveDate. Payment 1 came before vendor 410 was deactivated, and payment 3 on the day vendor 420 was, so neither is later. Payments 2 (\$8,000) and 4 (\$5,000) are, for \$13,000. Vendor 430's InactiveDate is NULL, so the comparison is unknown and its payment drops out, which is right for an active vendor. The \$13,000 calls for follow-up: who approved paying vendors that Kodiak had retired, and to which bank accounts did the money go?
+
+</MultipleChoice>
+
 ### Domain Integrity {/* #domain-integrity */}
 
 Every value must belong to its field's **domain**: the values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty. Beyond the data type, two constraints apply the rule. `NOT NULL` requires a value; an invoice with no date cannot be assigned to a period and escapes every cutoff test. `CHECK` tests each value against a condition, such as `CHECK (Amount > 0)` or `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`. Without the status check, a clerk can type "Pd," and the invoice drops out of every report that filters on the recognized statuses.
@@ -510,6 +760,70 @@ Grizzly Inc.'s Invoices table declares Status as `VARCHAR(10) NOT NULL` with no 
   > 'Pd' matches no recognized status, so both conditions are false and the invoice drops out of each report.
 
 Domain integrity requires every value to belong to its field's allowed values. With only a data type and `NOT NULL`, the database accepts any text of up to 10 characters, so 'Pd' is saved. Reports that filter on the recognized statuses then skip the invoice altogether: as far as either report is concerned, it is neither paid nor outstanding, and the two reports together no longer account for every invoice. `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`, or a lookup table of statuses, would have refused the entry.
+
+</MultipleChoice>
+
+#### Default Values {/* #default-values */}
+
+A **default** is the value the database stores when an insert leaves a field out. `Status VARCHAR(10) NOT NULL DEFAULT 'Open'` makes every new invoice open unless the insert says otherwise. The default fills only a field the insert omits: in most databases, an insert that supplies NULL on purpose gets NULL, or is refused if the field is `NOT NULL`. Used with `NOT NULL`, a default keeps a required field from ever being empty.
+
+That is also the risk. A default supplies a value nobody entered, and it looks exactly like one somebody did. Suppose Bear Co. declared `InvoiceDate DATE NOT NULL DEFAULT CURRENT_DATE`. The dictionary defines InvoiceDate as the date the goods shipped, but an invoice keyed without a date would get the date it was keyed. Goods shipped on December 30 and billed on January 3 would be dated January 3, moving the sale into the next year, and a query for missing dates would not find it, because nothing is missing. Without the default, `NOT NULL` would have refused the invoice and made the clerk supply the shipping date.
+
+So an examiner reads each default against the dictionary and asks whether it states a true business rule, such as "new invoices are open," or fills in a fact that someone should have supplied, such as the shipping date. The second kind turns missing data into wrong data.
+
+<MultipleChoice>
+
+Grizzly Inc.'s data dictionary defines Invoices.InvoiceDate as the date the goods shipped and marks it required. The schema declares `InvoiceDate DATE NOT NULL DEFAULT CURRENT_DATE`, and Grizzly reports sales by InvoiceDate. Its year ends December 31. On January 4, Year 2, a clerk keys an invoice for goods shipped on December 29, Year 1, and leaves the date out. What does the database do?
+
+- It refuses the invoice, because InvoiceDate is required
+  > `NOT NULL` refuses a missing value, but here nothing is missing: the default fills the omitted field before the constraint is checked.
+- It saves the invoice dated December 29, Year 1, the shipping date
+  > The database cannot know when the goods shipped. The default supplies the date the invoice was keyed, whatever the dictionary says the field means.
+- It saves the invoice dated January 4, Year 2, but flags the date as missing
+  > A default leaves no trace. The stored date looks like one the clerk entered, so no search for missing dates will find it.
+- [o] It saves the invoice dated January 4, Year 2, in Year 2 sales
+  > The default fills in the date the invoice was keyed, so a Year 1 shipment is reported as a Year 2 sale.
+
+A default supplies a value when an insert leaves a field out, and `NOT NULL` is then satisfied. Here the default is the current date, while the dictionary defines the field as the shipping date, so the two conflict whenever an invoice is keyed after the day the goods ship. Across a year-end, that moves a sale into the wrong period, and because the field holds a real-looking date, the error escapes any test for missing dates. Without the default, the database would have refused the invoice until the clerk supplied the shipping date, so the examiner reports the default as a design finding and tests cutoff against shipping records.
+
+</MultipleChoice>
+
+#### Blank Is Not NULL {/* #blank-is-not-null */}
+
+`NOT NULL` requires a value, and in most databases an empty piece of text, written `''`, is a value. So is a string of spaces. A vendor saved with a TaxID of `''` passes `NOT NULL` and looks complete to any test that searches only for NULLs, though no taxpayer identification number was entered. (Oracle is the main exception: it stores an empty string as NULL.)
+
+A required text field therefore needs a `CHECK` that refuses empty and all-space values, such as `CHECK (TRIM(TaxID) <> '')`, or better, a check of the field's format. The examiner's test for missing values covers blanks as well as NULLs:
+
+```sql
+SELECT VendorID, VendorName
+FROM Vendors
+WHERE TaxID IS NULL OR TRIM(TaxID) = '';
+```
+
+Placeholders are the same problem in another form. Clerks who must fill in a required field before the real value is known type something that fits, such as 00-0000000 for a TIN or N/A for an address. Every constraint that does not test the format accepts it, and a vendor file in which a dozen vendors share the TIN 00-0000000 looks perfectly complete to a test for NULLs. Counting how often each value occurs, with `GROUP BY` and `COUNT(*)`, brings placeholders to the top of the list.
+
+<MultipleChoice>
+
+Kodiak Corp.'s Vendors table declares `TaxID CHAR(10) NOT NULL`, and the data dictionary requires each vendor's actual TIN. A query for vendors whose TaxID is NULL returns no rows. The auditor then counts the vendors for each TaxID value, and the values held by more than one vendor are:
+
+| TaxID | Vendors |
+|---|---:|
+| (ten spaces) | 14 |
+| 00-0000000 | 6 |
+| 36-1234567 | 2 |
+
+Every other TaxID belongs to one vendor. How many vendors have no usable TIN on file?
+
+- 0
+  > This trusts the query for NULLs. A blank and a placeholder both pass `NOT NULL` without supplying a TIN.
+- 14
+  > This counts the blank TINs but not the placeholder. 00-0000000 has the right format, but it is not anyone's TIN.
+- [o] 20
+  > The 14 blank TINs and the 6 placeholders all pass `NOT NULL` without supplying a real number.
+- 22
+  > This also counts the two vendors that share 36-1234567. They have a TIN; sharing one is a different finding, a possible duplicate vendor.
+
+`NOT NULL` refuses only NULL. A `CHAR(10)` value of ten spaces and the placeholder 00-0000000 are both values, so both pass, and the query for NULLs finds nothing. Counting how often each value occurs exposes them: 14 blank and 6 placeholder TINs, 20 vendors with no usable number. The two vendors sharing 36-1234567 do have a TIN, and they belong to the duplicate-vendor test instead. The fix is to obtain the missing TINs, then add a `CHECK` that refuses blanks and tests the format. A format check alone would still accept 00-0000000, so vendor setup should also require evidence of the TIN, such as the vendor's Form W-9.
 
 </MultipleChoice>
 
@@ -633,6 +947,65 @@ Which error can the design still let through?
   > `CHECK (Amount > 0)` refuses zero and negative amounts, and `NOT NULL` refuses a missing one.
 
 Read a schema field by field and ask which rule each constraint applies. Here the primary key applies entity integrity, the foreign key referential integrity, and `NOT NULL` with the `CHECK` domain integrity for Amount. PaymentDate has only its data type, so it may be NULL. A payment with no date cannot be assigned to a period, so it escapes a cutoff test of disbursements and the search for unrecorded liabilities, which selects payments made after year-end. The fix is `PaymentDate DATE NOT NULL`, once any payments already missing a date are corrected.
+
+</MultipleChoice>
+
+#### Unique Keys, NULLs, and Indexes {/* #unique-keys-nulls-and-indexes */}
+
+A primary key and a `UNIQUE` constraint both refuse duplicates, but they differ in two ways. A table has one primary key and can have any number of `UNIQUE` constraints. And a primary key can never be NULL, while a `UNIQUE` field can. In most databases, including SQLite, a `UNIQUE` field can even hold many NULLs, because NULL means unknown and two unknowns are not treated as equal. (A few products, such as SQL Server, allow only one.) So `TaxID CHAR(10) UNIQUE` stops two vendors from sharing a TIN but accepts any number of vendors with no TIN at all, which is why the corrected design in the example later in this chapter declares `TaxID CHAR(10) NOT NULL UNIQUE`.
+
+Schema listings also show **indexes**, which can look like constraints. An index is a sorted lookup structure that lets the database find rows by a field's value without reading the whole table, the way a book's index finds a page. A plain index enforces nothing:
+
+```sql
+CREATE INDEX ix_vendor_tin ON Vendors (TaxID);         -- faster searches only
+CREATE UNIQUE INDEX ux_vendor_tin ON Vendors (TaxID);  -- also refuses duplicates
+```
+
+The first makes every search by TIN faster and still accepts two vendors with the same one. The second refuses the duplicate, as a `UNIQUE` constraint would; databases usually enforce primary keys and `UNIQUE` constraints by building just such an index. When the dictionary calls a field unique and the schema shows only an index on it, look for the word `UNIQUE`.
+
+<MultipleChoice>
+
+Polar Inc.'s Vendors table declares VendorID as its primary key and `TaxID CHAR(10) UNIQUE`, and its data dictionary says every vendor must have a TIN. A query finds 25 vendors whose TaxID is NULL, and no TIN shared by two vendors. Polar's database treats NULLs in a `UNIQUE` field as most databases do. What does the finding show?
+
+- The `UNIQUE` constraint was disabled when the 25 vendors were saved
+  > Nothing had to be disabled. In most databases a `UNIQUE` field accepts any number of NULLs, because NULLs are not treated as equal.
+- The 25 vendors break entity integrity, because a key field is NULL
+  > Entity integrity concerns the primary key, VendorID, which every vendor has. TaxID is an alternate key, and nothing in the schema requires it.
+- [o] The schema lacks the `NOT NULL` that the dictionary's rule requires
+  > `UNIQUE` refuses a second vendor with the same TIN but does not require a TIN. Only `NOT NULL` would have refused the 25 vendors.
+- The 25 vendors share one TaxID value, so `UNIQUE` should refuse them
+  > NULL is not a value that can be shared; it marks a missing one. Two NULLs are not equal, so they are not duplicates.
+
+A `UNIQUE` constraint keeps a field's values from repeating, but unlike a primary key it does not require a value, and in most databases it accepts many NULLs, since one unknown is not equal to another. The 25 vendors therefore passed every constraint in the schema. The finding is the gap between dictionary and schema: the dictionary says the TIN is required, and the schema never says so. Polar should obtain the 25 TINs, checking each against the existing vendors because any of them could be a duplicate in disguise, and then declare `TaxID CHAR(10) NOT NULL UNIQUE`.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s data dictionary says every vendor must have a TIN and no two vendors may share one. The schema for its Vendors table reads:
+
+```sql
+CREATE TABLE Vendors (
+  VendorID   INTEGER PRIMARY KEY,
+  VendorName VARCHAR(60) NOT NULL,
+  TaxID      CHAR(10) NOT NULL
+);
+
+CREATE INDEX ix_vendor_tin ON Vendors (TaxID);
+```
+
+Which conclusion about the dictionary's rule is correct?
+
+- The index applies it, so a second vendor with the same TIN is refused
+  > A plain index only speeds up searches by TIN. Only an index declared `UNIQUE`, or a `UNIQUE` constraint, refuses a duplicate.
+- [o] It is not applied, because the index is not declared `UNIQUE`
+  > Nothing in the schema keeps two vendors from sharing a TIN. The index makes searches faster but enforces no rule.
+- The primary key applies it, because VendorID identifies each vendor
+  > A system-assigned key identifies records, not the supplier behind them. The same supplier entered twice gets two valid VendorIDs.
+- `NOT NULL` applies it, because every vendor must have a TIN
+  > `NOT NULL` requires a TIN; it does not stop two vendors from having the same one.
+
+An index is a lookup structure that lets the database find rows quickly, and on its own it enforces nothing. `CREATE UNIQUE INDEX`, or a `UNIQUE` constraint on TaxID, would refuse a second vendor with the same TIN, and the database would build the same kind of index to do it. As declared, Kodiak's design applies the dictionary's requirement that every vendor have a TIN, through `NOT NULL`, but not its rule that no two share one, so the examiner reports the gap between dictionary and schema and runs the duplicate-TIN query to see whether the gap has already been used.
 
 </MultipleChoice>
 
@@ -833,6 +1206,55 @@ Bear Co.'s data dictionary entry for Invoices.CustomerID reads: integer; foreign
   > This implements the entry but adds `UNIQUE`, which would let each customer have only one invoice. A foreign key on the many side repeats by design.
 
 An examiner reads the dictionary against the schema, and each rule in the dictionary should appear as a constraint. "Required" becomes `NOT NULL`, and "foreign key to Customers" and "must exist in Customers" become `REFERENCES Customers`. Nothing in the entry calls for `UNIQUE` or a range check. A dictionary rule with no constraint behind it is a rule nobody enforces, so a declaration missing either clause would be a finding, and because a declared foreign key can be switched off, the examiner would still run the orphan check on the data.
+
+</MultipleChoice>
+
+#### Querying the System Catalog {/* #querying-the-system-catalog */}
+
+Comparing a dictionary with the schema by eye works for one table. For a whole database, the examiner queries the system catalog, which lists every field the database actually holds. In databases that offer the standard `INFORMATION_SCHEMA` views, this query lists each field of Bear Co.'s Invoices table with its type and whether it may be NULL:
+
+```sql
+SELECT COLUMN_NAME, DATA_TYPE, IS_NULLABLE
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME = 'Invoices';
+```
+
+IS_NULLABLE reads YES or NO. Matched field by field against the dictionary, the result becomes a list of exceptions, and each kind is a different finding:
+
+| Catalog shows | Dictionary says | Finding |
+|---|---|---|
+| IS_NULLABLE is YES | Required | A required field the database does not enforce |
+| A field | Nothing | A field whose meaning nobody has written down |
+| Nothing | A field | A documented field the database does not have |
+| One data type | Another | A field stored differently from its definition |
+
+Other catalog views list the declared keys and constraints (`INFORMATION_SCHEMA.TABLE_CONSTRAINTS`, for example), so the same approach finds primary and foreign keys that the dictionary names and the schema never declared. SQLite has no `INFORMATION_SCHEMA` and offers the same facts through commands such as `PRAGMA table_info`. Either way, the catalog shows what is declared, not what the existing rows obey, so the data tests still follow.
+
+<MultipleChoice>
+
+Grizzly Inc.'s data dictionary describes six fields in its Payments table: PaymentID, VendorID, PaymentDate, and Amount are required, and CheckNumber and Memo are optional. An auditor runs a catalog query on the table and gets:
+
+| COLUMN_NAME | DATA_TYPE | IS_NULLABLE |
+|---|---|---|
+| PaymentID | int | NO |
+| VendorID | int | NO |
+| PaymentDate | date | YES |
+| Amount | decimal | YES |
+| CheckNumber | varchar | YES |
+| ApprovedBy | int | YES |
+
+How many exceptions does a comparison of the dictionary with the catalog produce?
+
+- 2
+  > This counts only the two required fields that allow NULL. Comparing the two lists of fields finds two more exceptions, ApprovedBy and Memo.
+- 3
+  > This compares only the fields the catalog lists, so it misses Memo, which the dictionary describes and the table does not have.
+- [o] 4
+  > PaymentDate and Amount are required but allow NULL, ApprovedBy is undocumented, and Memo is documented but missing.
+- 5
+  > This also counts CheckNumber, but the dictionary makes it optional, so allowing NULL agrees with its definition.
+
+Compare in both directions. Of the fields in both lists, PaymentDate and Amount are required by the dictionary but nullable in the database, two exceptions, while CheckNumber is optional and nullable, which agrees. ApprovedBy is in the catalog only, so nobody has documented it, a serious gap for a field that sounds like evidence of approval. Memo is in the dictionary only, so the table does not have it. That is 4 exceptions, each a different finding, and the two nullable required fields also call for a data test for payments already saved with no date or amount.
 
 </MultipleChoice>
 
@@ -1055,6 +1477,50 @@ Normalization moves fields into tables of their own, but it must not lose anythi
 
 </MultipleChoice>
 
+#### Calculated Fields {/* #calculated-fields */}
+
+A **calculated** (or derived) field holds a value that can be worked out from other stored data. Two kinds turn up in accounting tables, and normalization treats both as a fact stored a second time.
+
+The first is calculated from other fields in the same row. If InvoiceLines stored a LineTotal beside Quantity and UnitPrice, LineTotal would depend on two non-key fields rather than on the key, the same kind of dependency third normal form removes. Change the quantity on a line without changing its total, and the row disagrees with itself.
+
+The second is calculated from the calendar, such as an employee's age or an invoice's days outstanding. Stored, such a value is right only on the day it is computed. A DaysOutstanding field updated whenever an invoice is edited would show 10 for an invoice dated November 1 and last edited November 11, and it would still show 10 on December 31, when the invoice is 60 days old.
+
+The cure for both is to calculate when reading: a query can work out `Quantity * UnitPrice`, or the days between InvoiceDate and the aging date, every time it runs. For values calculated from the row, many databases also offer a computed (generated) column, which the database maintains itself, so it cannot drift. A calculated value stored any other way is deliberate redundancy, acceptable only when it is documented and reconciled, like Bear Co.'s stored invoice totals in the next section.
+
+<MultipleChoice>
+
+Panda Industries' InvoiceLines table is keyed by (InvoiceID, LineNumber) and holds ProductID, Quantity, UnitPrice, and LineTotal. The billing program sets LineTotal to Quantity times UnitPrice when a line is saved, and clerks can later edit any field. Which field is stored redundantly?
+
+- [o] LineTotal, because Quantity and UnitPrice determine it
+  > LineTotal depends on two non-key fields, so it is a second copy of a fact the row already holds, and an edit to the quantity or price can leave it wrong.
+- InvoiceID, because it repeats on every line of an invoice
+  > InvoiceID is part of the key and a foreign key to Invoices. It repeats by design, linking each line to its invoice.
+- ProductID, because Products already lists every product
+  > ProductID is a foreign key: it points to the product rather than copying its details, which is how tables are linked.
+- UnitPrice, because Products already holds each list price
+  > UnitPrice is the price charged on this line, which can differ from the list price and must not change when the list price does.
+
+A calculated field repeats a fact the table already holds. LineTotal is determined by Quantity and UnitPrice, two non-key fields, the kind of dependency third normal form removes, and because clerks can edit the line, the stored total can drift from the values it came from. Panda can drop the field and calculate `Quantity * UnitPrice` in queries, make LineTotal a computed column, or keep it and reconcile it. The other fields only look redundant: a foreign key repeats by design, and the price charged is a fact about the line.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s Invoices table stores DaysOutstanding, which the billing program recalculates only when an invoice is edited. The receivables aging, prepared at December 31, Year 1, reads the field and lists invoices more than 45 days old as past due. Invoice 812, for \$9,000, is dated November 6, Year 1, and was last edited on November 21, Year 1, to correct the customer's address. What age does the aging show for invoice 812, and what is its actual age at December 31, Year 1, respectively?
+
+- 15 days; 40 days
+  > 15 days is what the aging shows, but 40 days measures the actual age from the last edit. The age runs from the invoice date, November 6.
+- [o] 15 days; 55 days
+  > The field was last calculated on November 21, 15 days after the invoice date, and on December 31 the invoice is 55 days old.
+- 40 days; 55 days
+  > 40 days is how far the stored value has fallen behind, the time since it was last calculated, not the value the aging reads.
+- 55 days; 55 days
+  > This assumes the stored field is current. It was last calculated on November 21 and has not changed since.
+
+Days outstanding is calculated from the calendar, so a stored value is right only on the day it was computed. On November 21 the invoice was 15 days old (November 6 to November 21), and the field still says 15. At December 31 it is 55 days old (24 days left in November plus 31 in December). The aging therefore lists a \$9,000 past-due invoice as current. The fix is for the aging to calculate each invoice's age from InvoiceDate every time it runs.
+
+</MultipleChoice>
+
 ### When Denormalization Is Deliberate {/* #when-denormalization-is-deliberate */}
 
 **Denormalization** stores some data redundantly on purpose, usually to make reading faster. A data warehouse's star schema keeps each dimension in one wide table so that reports need fewer joins (the [Database Schemas](./data-management.md#database-schemas) section of Data Management compares star and snowflake designs). Because those tables are loaded by a controlled ETL process and are not edited by users, the anomalies that come from changing one fact in several places do not arise.
@@ -1131,6 +1597,40 @@ Denormalization stores data redundantly on purpose, usually to make reading fast
 
 </MultipleChoice>
 
+### Finding Dependencies in Sample Rows {/* #finding-dependencies-in-sample-rows */}
+
+The normal forms are tests of **dependencies**. One field determines another when each value of the first goes with exactly one value of the second: CustomerID determines CustomerName, and InvoiceID determines CustomerID. On the exam, as in practice, dependencies often have to be judged from a table layout and a few sample rows, and sample rows can do only half the job.
+
+Rows can **disprove** a dependency. If two rows have the same value in one field and different values in another, the first does not determine the second. Bear Co.'s 1NF table shows the Trail Tent at \$400 on every line, but a single line billing it at \$380 would prove that ProductID does not determine UnitPrice.
+
+Rows cannot **prove** one. In the sample Products table, every product has a different list price, so ListPrice appears to determine ProductName, but nothing stops two products from sharing a price tomorrow. Whether a dependency holds is a business rule, and the place to confirm it is the data dictionary or the data's owner: does each item code have exactly one description, or can the description vary by warehouse? So the examiner uses the rows to rule dependencies out and the dictionary to rule them in, and only then decides which normal form a table breaks.
+
+<MultipleChoice>
+
+An auditor reviews these sample rows from Grizzly Inc.'s Shipments table, whose primary key is ShipmentID:
+
+| ShipmentID | CarrierID | CarrierName | DriverID | DriverName | Weight (pounds) |
+|---:|---|---|---|---|---:|
+| 901 | C1 | Glacier Freight | D7 | Lee | 1,200 |
+| 902 | C2 | Arctic Haul | D9 | Ruiz | 800 |
+| 903 | C1 | Glacier Freight | D8 | Patel | 1,200 |
+| 904 | C1 | Glacier Freight | D7 | Lee | 450 |
+
+Which dependency do the rows disprove?
+
+- CarrierID determines CarrierName
+  > C1 appears three times, always as Glacier Freight, so the rows are consistent with this dependency. They cannot prove it, but they do not disprove it.
+- DriverID determines DriverName
+  > D7 appears twice, both times as Lee, so the rows are consistent with this dependency.
+- [o] CarrierID determines DriverID
+  > C1 appears with driver D7 on shipments 901 and 904 and with D8 on shipment 903. One carrier, two drivers: CarrierID does not determine DriverID.
+- Weight determines CarrierID
+  > Both 1,200-pound shipments went by C1, so the rows happen to fit this pattern. They do not disprove it, though no business rule would make it true.
+
+Sample rows can disprove a dependency but never prove one: two rows with the same value in one field and different values in another show that the first does not determine the second. Only CarrierID and DriverID fail that test, since carrier C1 appears with drivers D7 and D8. The other three pairings fit the rows. Two of them, the carrier's name and the driver's name, are dependencies the business would confirm, and they put the table out of third normal form, because each name depends on a non-key ID. The weight pattern is a coincidence of four rows, which is why the rows rule dependencies out and the dictionary rules them in.
+
+</MultipleChoice>
+
 ---
 
 ## Examining a Database's Structure {/* #examining-a-databases-structure */}
@@ -1159,6 +1659,53 @@ Grizzly Inc.'s data dictionary says every invoice must have an InvoiceDate, the 
   > An application check protects only the data entered through that screen. Imports and direct inserts would still save invoices with no date.
 
 The last step of an examination is to conclude on each finding: the rule it breaks (domain integrity, as the dictionary defines it), the error it allows (an invoice that escapes period cutoff), whether the error has already happened (14 times), and the fix. The fix has two parts, in this order. First correct the data, here from the shipping records, since the dictionary defines the date as the shipping date. Then add the constraint, so that the database itself refuses a missing date from any source.
+
+</MultipleChoice>
+
+### Rules That Span Rows or Tables {/* #rules-that-span-rows-or-tables */}
+
+Each kind of constraint tests one thing. A `CHECK` tests a condition on the fields of the row being saved, so it can do arithmetic with them and compare them, as in `CHECK (Quantity * UnitCost <= 100000)`, but in most databases it cannot look at other rows or other tables. `UNIQUE` and the primary key compare one value across rows, and a foreign key looks up one row in another table, but neither adds anything up. Many business rules need more than that:
+
+| Rule | Why no constraint applies it |
+|---|---|
+| An invoice's Amount equals the total of its lines | It adds up rows in another table |
+| A customer's open invoices stay within its credit limit | It adds up rows and compares the total with another table |
+| A PO of \$15,000 or more is approved by the purchasing manager | The PO's total comes from its lines |
+| A payment is not dated before the invoice it pays | It compares the row with a row in another table |
+
+Rules like these are applied by the application or by a trigger, which can query other tables and refuse the change. An examiner treats both with the caution that disabled constraints call for: an application can be bypassed by imports and direct changes, and a trigger can be switched off, often for the same bulk loads and migrations. So for each such rule, the examiner finds out where it is applied and tests the data with a query, such as the reconciliation of stored totals under denormalization above, or the credit limit test in [SQL Queries](./sql-queries.md#example-customers-over-their-credit-limit).
+
+<MultipleChoice>
+
+Panda Industries' POLines table holds PONumber, LineNumber, ItemCode, Quantity, and UnitCost. Its other tables hold customers, invoices, invoice lines, and payments. Which of the following rules could Panda apply with a `CHECK` constraint?
+
+- Each customer's open invoices total no more than its credit limit
+  > This adds up a customer's invoices and compares the total with a field in Customers. A `CHECK` sees only the row being saved.
+- Each invoice's Amount equals the total of the invoice's lines
+  > The lines are rows in another table. Keeping the total equal to them takes a trigger or a reconciliation.
+- Each payment is dated on or after the invoice it pays
+  > The invoice's date sits in another table, out of reach of a `CHECK` on Payments.
+- [o] Each PO line's quantity times unit cost is under \$100,000
+  > Quantity and UnitCost are fields of the same row, and a `CHECK` can do arithmetic with them: `CHECK (Quantity * UnitCost < 100000)`.
+
+A `CHECK` tests a condition on the row being saved. It can compare that row's fields and do arithmetic with them, but in most databases it cannot read other rows or other tables. A limit on a line's extended cost uses only Quantity and UnitCost from the same row, so a `CHECK` on POLines can apply it. The other three rules each need data from other rows or tables, so they fall to a trigger or the application, and the examiner tests them with queries.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. applies its credit rule, that a customer's open invoices may not exceed its credit limit, with a trigger on the Invoices table. During a data migration, the database administrator disabled the trigger for two days and then enabled it again. Which response by the auditor best addresses the risk?
+
+- [o] Query the data for customers whose open invoices exceed their limits
+  > A disabled trigger refuses nothing, so invoices saved during the migration may break the rule. Only a test of the data shows whether any do.
+- Confirm that the trigger is enabled now, which shows the rule held all year
+  > The trigger's state today says nothing about the two days it was off. Invoices saved then were never checked.
+- Recommend replacing the trigger with a `CHECK` constraint on Invoices
+  > A `CHECK` sees only the row being saved, so it cannot add up a customer's invoices or read its credit limit.
+- Recommend replacing the trigger with a foreign key from Invoices to Customers
+  > A foreign key checks only that the customer exists. It cannot compare a total with the credit limit.
+
+Rules that span rows or tables are applied by triggers or by the application, and both can be switched off or bypassed, just as constraints can. Enabling the trigger again protects new invoices but does nothing about those saved while it was off, so the auditor tests the data: total each customer's open invoices, compare the total with its credit limit, and follow up every exception, looking first at invoices saved during the migration. Neither a `CHECK` nor a foreign key could apply this rule.
 
 </MultipleChoice>
 
@@ -1440,3 +1987,323 @@ Inner joins keep only rows with a match on both sides, and they repeat a row onc
 7. **Not necessarily.** Star schema dimensions are denormalized on purpose, so reports need fewer joins. The design is acceptable if the table is loaded by a controlled ETL process from normalized sources, users cannot edit it, each load is reconciled to the source, and the design is documented in the data dictionary. It would be a deficiency if users updated the table directly, because then the anomalies normalization prevents could occur.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Kodiak Corp. stores each shipment's ShipDate in a `VARCHAR(10)` field, as text in month/day/year form. An auditor plans a revenue cutoff test that selects shipments by comparing ShipDate with the year-end date. Which problem does the data type create?
+
+- [o] Dates compare character by character, so they sort by month first
+  > Compared as text, a date in January of the next year sorts before one in December, because "0" comes before "1", so January shipments land on the wrong side of year-end.
+- Dates are stored only approximately, so some shift by a day or two
+  > Approximation is a property of floating-point numbers. Text stores exactly the characters entered.
+- Dates cannot be compared at all, so the cutoff query returns an error
+  > The database compares text without complaint, one character at a time from the left. That is the problem: the query runs and returns the wrong rows.
+- Dates sort correctly but cannot be shown in any other format
+  > Text dates do not sort correctly. In month/day/year form they sort by month, then day, then year, so December of one year comes after January of the next.
+
+The data type is the first integrity rule. A `DATE` field compares dates in time order, but text is compared one character at a time from the left, so month/day/year text puts every January before every December, whatever the years. A cutoff test on such a field puts January shipments of the new year on the wrong side of year-end and raises no error. ShipDate should be declared `DATE`, which also refuses impossible values such as 02/30.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s Vendors table has four fields: VendorID, a number the system assigns, declared as the primary key; TaxID, which every vendor has and no two vendors share; DUNSNumber, a credit agency's identifier, which every vendor also has and no two vendors share; and VendorName, which two unrelated vendors could share. How many candidate keys and how many alternate keys does the table have, respectively?
+
+- 1; 2
+  > This treats "candidate key" as another name for the primary key. Every field that could identify each record is a candidate key, the primary key included.
+- [o] 3; 2
+  > VendorID, TaxID, and DUNSNumber could each identify a vendor. VendorID was chosen as the primary key, so the other two are alternate keys.
+- 3; 3
+  > This counts the primary key as an alternate key too. An alternate key is a candidate key that was not chosen.
+- 4; 3
+  > This counts VendorName, but two vendors could share a name, so it cannot identify each record.
+
+A candidate key is any field, or minimal set of fields, that could identify each record: it must be unique and never NULL. VendorID, TaxID, and DUNSNumber all qualify, the system-assigned key included. The designer chose VendorID as the primary key, which makes TaxID and DUNSNumber alternate keys, and each should be declared `NOT NULL UNIQUE` so that the database keeps it required and unique. VendorName fails the test because names can repeat.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. plans to make each vendor's taxpayer identification number (TIN) the primary key of its Vendors table. Purchasing often sets up a new vendor and issues its first purchase order before the vendor's Form W-9, which supplies the TIN, arrives. What will the database do with a new vendor whose TIN is not yet known?
+
+- [o] Refuse it, because a primary key can never be NULL
+  > Entity integrity requires a value in every primary key. Until the TIN arrives, the vendor cannot be saved, which pushes clerks toward placeholder TINs.
+- Assign it a temporary TIN until the Form W-9 arrives
+  > A database supplies values only for fields designed to receive them, such as a system-assigned key or a field with a default. A natural key has to be entered.
+- Accept it with a NULL TIN and flag it for follow-up
+  > A primary key can never be NULL, and the database flags nothing; it refuses the row.
+- Accept it, but treat its purchase orders as orphans
+  > An orphan is a child row whose foreign key matches no parent. Here the parent row itself cannot be saved, so its orders cannot be saved either.
+
+A natural key such as a TIN makes a poor primary key partly because it can be missing when the record is created. A primary key must be unique and never NULL, so a vendor with no TIN cannot be saved at all. In practice clerks then enter placeholders such as 00-0000000 to get past the rule, which turns missing data into wrong data. A surrogate VendorID as the primary key, with the TIN declared `UNIQUE` and required before the vendor is approved for payment, avoids both problems.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries keeps each employee's direct deposit bank details in an EmployeeBank table, apart from Employees, so that only payroll staff can read them. Each employee may have at most one EmployeeBank row, and every row must belong to an existing employee. Which declaration of EmployeeBank.EmployeeID applies both rules?
+
+- `EmployeeID INTEGER PRIMARY KEY`
+  > The key allows each employee only one row, but with no `REFERENCES` clause a row could name an employee who does not exist.
+- `EmployeeID INTEGER NOT NULL REFERENCES Employees (EmployeeID)`
+  > The foreign key ties each row to a real employee, but a foreign key may repeat, so an employee could have several rows: one-to-many.
+- [o] `EmployeeID INTEGER PRIMARY KEY REFERENCES Employees (EmployeeID)`
+  > As the primary key, EmployeeID can appear only once in EmployeeBank, and as a foreign key it must match an employee: a one-to-one relationship.
+- `EmployeeID INTEGER NOT NULL REFERENCES Employees (EmployeeID) ON DELETE CASCADE`
+  > The referential action decides what happens when an employee is deleted. It does not stop an employee from having several rows.
+
+A one-to-one relationship is built by making the foreign key also the primary key, as Bear Co.'s CustomerTax table does with CustomerID. The primary key keeps each employee to one row, and the `REFERENCES` clause keeps every row tied to a real employee. Tables like this usually exist, as here, to give sensitive data its own access rights: payroll staff can be granted EmployeeBank while other users read only Employees.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. wants a list of each customer's name beside the name of every product the customer has bought. Customers and Products hold the names. Using the sample database, which other tables must the query join?
+
+- Invoices only, because it holds each sale's CustomerID
+  > Invoices links a sale to its customer, but it holds no ProductID. Without InvoiceLines, the query cannot reach the products.
+- InvoiceLines only, because it holds each sale's ProductID
+  > InvoiceLines links a line to its product, but it holds no CustomerID. Without Invoices, the query cannot reach the customers.
+- None, since Customers and Products can be joined directly
+  > The two tables share no field, so there is nothing to join them on. Customers and products are linked only through the sales.
+- [o] Invoices and InvoiceLines, the chain between the two
+  > Customers links to Invoices by CustomerID, Invoices to InvoiceLines by InvoiceID, and InvoiceLines to Products by ProductID.
+
+Customers and products have a many-to-many relationship: a customer buys many products, and a product is sold to many customers. The database resolves it through the sales. Invoices sits on the many side of Customers, and InvoiceLines is the junction table between Invoices and Products. A query that pairs customers with products must follow the foreign keys along that whole chain, joining all four tables. Leaving out a link either breaks the query or, if the analyst joins on some other field, produces pairings that never happened.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. defines this view for its receivables report:
+
+```sql
+CREATE VIEW OpenByCustomer AS
+SELECT c.CustomerName, i.InvoiceID, i.Amount
+FROM Invoices AS i
+JOIN Customers AS c ON i.CustomerID = c.CustomerID
+WHERE i.Status = 'Open';
+```
+
+Using the sample database's Customers and Invoices tables, what total of Amount does the view return?
+
+- \$4,000
+  > This is the open invoice the view leaves out, invoice 5007, not the total it returns.
+- [o] \$106,000
+  > The inner join drops invoice 5007, whose customer 199 does not exist, leaving five open invoices: \$45,000 + \$18,000 + \$30,000 + \$7,000 + \$6,000.
+- \$110,000
+  > This counts every open invoice, including 5007. An inner join keeps only invoices with a matching customer, and customer 199 has none.
+- \$115,500
+  > This adds disputed invoice 5004 (\$9,500) to the five open invoices the view returns. The view selects only the status Open.
+
+A view runs its query each time it is read, so its definition decides what the report sees. Six invoices are Open, totaling \$110,000, but invoice 5007 points to customer 199, an orphan that the inner join drops, so the view returns \$106,000. The orphan's \$4,000 is invisible in every report built on the view, which is why a referential integrity failure is also a completeness problem, and why the report should be reconciled to the Invoices table itself. The view also leaves out disputed invoice 5004, for which Bear has not been paid either.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s Invoices table declares `CustomerID INTEGER NOT NULL REFERENCES Customers (CustomerID) ON DELETE RESTRICT ON UPDATE CASCADE`, and foreign key enforcement is on. Bear renumbers Kodiak Partners, customer 104, as customer 404. Kodiak has one invoice, 5006, with two lines in InvoiceLines, and no row in CustomerTax. What happens?
+
+- [o] Invoice 5006 now shows customer 404, and its lines are unchanged
+  > `ON UPDATE CASCADE` carries the new key into every invoice that points to it. The lines refer to the invoice by InvoiceID, which has not changed.
+- Invoice 5006 and both of its lines now show customer 404
+  > InvoiceLines holds InvoiceID and ProductID, not CustomerID, so the lines have nothing to update.
+- The renumbering is refused, because invoice 5006 still refers to customer 104
+  > That is what `RESTRICT` or `NO ACTION` would do on update. This key declares `ON UPDATE CASCADE` and applies `RESTRICT` only to deletes.
+- Invoice 5006 and both of its lines are deleted, with Kodiak's old record
+  > Renumbering is an update, not a delete, so no row is deleted, and the delete rule here is `RESTRICT` in any case.
+
+A foreign key's referential actions cover updates as well as deletes. With `ON UPDATE CASCADE`, changing a customer's key changes it in every child row that points to it, so invoice 5006 follows Kodiak from 104 to 404. Its two lines are children of the invoice, not of the customer: they refer to InvoiceID, which did not change. That is why `ON UPDATE CASCADE` is the usual choice even where deletes are restricted, though a surrogate key that never changes makes the question rare.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. is deciding how to apply domain integrity to four coded fields. For which field is a `CHECK` that lists the allowed values a better fit than a lookup table?
+
+- Invoices.SalesRegion, whose regions are reorganized every year
+  > A list that changes yearly would need a database administrator to change the table definition each time. A lookup table lets the data's owner add regions as data.
+- JournalLines.AccountCode, with new accounts added several times a year
+  > A chart of accounts is long and grows, the classic case for a lookup table that also stores each account's description and type.
+- Orders.ProductCategory, with categories added each selling season
+  > A list that grows each season belongs in a lookup table, so that adding a category is a change to data, not to the schema.
+- [o] Payments.Method, which has been Check, ACH, or Wire for years
+  > Three values that rarely change suit a `CHECK`, which applies the list in the table definition with nothing more to maintain.
+
+Both designs apply domain integrity. A `CHECK` listing the values suits a short list that rarely changes, such as Bear Co.'s three invoice statuses or Grizzly's three payment methods. When the list is long or changes often, a lookup table referred to by a foreign key fits better: the data's owner adds new values as rows, each value's description is stored once, and the schema stays unchanged. Whoever can add rows to a lookup table then decides what the database accepts, so that right must be limited.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s JournalLines.AccountCode is declared `NOT NULL REFERENCES ChartOfAccounts (AccountCode) ON DELETE RESTRICT`, and foreign key enforcement is on. The controller wants to retire account 6150, a travel expense account with 40 journal lines posted to it, and asks a database administrator to delete its row from ChartOfAccounts. What happens, and what should Kodiak do?
+
+- The account and its 40 lines are deleted, which clears the account
+  > That is what `CASCADE` would do, erasing posted entries and their audit trail. The key declares `RESTRICT`.
+- The account is deleted, and the 40 lines keep 6150 as orphans
+  > With enforcement on, the database does not leave orphans; it refuses the delete while lines still refer to 6150.
+- [o] The delete is refused, so the account should be marked inactive
+  > `RESTRICT` refuses to delete a parent that children still point to. Marking the account inactive keeps its history, and the system can then refuse new postings to it.
+- The delete is refused, so the 40 lines should be deleted first
+  > Deleting posted lines to make way for a delete destroys the general ledger's history. Accounts with postings are deactivated, never deleted.
+
+A lookup table is a parent table, and the foreign key's delete rule protects it like any other: with `RESTRICT`, an account that journal lines still use cannot be deleted. The way to retire it is to mark it inactive, which keeps every past posting tied to a real account. As with any deactivated master record, the foreign key will still accept new lines posted to 6150, so the general ledger system, or a trigger, must refuse postings to inactive accounts, and the auditor can query for lines dated after the account was retired.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s sample database is defined by the schema shown earlier in this chapter, with every rule written in, and foreign key enforcement is on. Which of the following new rows would the database accept?
+
+- A second product named Sleeping Bag, at a list price of \$120
+  > ProductName is declared `UNIQUE`, so a second Sleeping Bag is refused.
+- A line on invoice 5002 for 0 camp stoves at \$80 each
+  > `CHECK (Quantity > 0)` refuses a quantity of zero.
+- A new invoice for Grizzly Inc. with a status of Void
+  > `CHECK (Status IN ('Open', 'Paid', 'Disputed'))` refuses Void.
+- [o] A line on invoice 5006 for 5 tents at \$380 each, below list
+  > No constraint ties UnitPrice to ListPrice, and none should, because the price charged is a fact about the line. The quantity and price are positive, and the pair (5006, 201) is new.
+
+Read each proposed row against the constraints. ProductName is `UNIQUE`, Quantity must exceed zero, and Status is limited to three values, so the first three rows are refused. The tent line passes every constraint: invoice 5006 and product 201 both exist, the pair (5006, 201) is not yet in InvoiceLines, and the quantity and price are positive. Nothing ties UnitPrice to the product's ListPrice, because normalization keeps the price charged on the line as a fact separate from the price on the list. Whether the discount was approved is a business rule outside the schema, tested with a query that compares the two prices.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+An auditor comparing Bear Co.'s invoice totals with its sales tax returns needs to know whether Invoices.Amount includes sales tax. Which element of the field's data dictionary entry answers the question?
+
+- Type and size
+  > The type and size (decimal, 12 digits, 2 after the point) say how the amount is stored, not what it includes.
+- [o] Description
+  > The description gives the field's business meaning in plain words. Bear's entry reads "Invoice total before sales tax, in U.S. dollars."
+- Allowed values
+  > The allowed values (greater than 0; required) say which amounts are valid, not what an amount is made of.
+- Source
+  > The source (the sum of the invoice's lines) says where the amount comes from, which leaves open whether the lines include tax.
+
+A data dictionary records each field's meaning as well as its technical details. The description is where the meaning lives, and Bear's entry for Amount says it is the invoice total before sales tax. Without it, an auditor could compare amounts that exclude tax with amounts that include it and report a difference that is not there. The type, allowed values, and source each answer a different question, and the owner, the controller, is the person to ask when a description is missing or unclear.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s Orders table has the primary key OrderID and the fields OrderDate, CustomerID, CustomerName, and CustomerPhone. Every field holds a single value. When a customer changes its telephone number, a clerk updates its three most recent orders but not its 40 older ones, so the table now shows two numbers for the customer. Which problem has occurred, and which normal form does the table break, respectively?
+
+- [o] An update anomaly; third normal form
+  > The number is stored on many rows and was changed on only some, and it depends on CustomerID, a non-key field: a transitive dependency.
+- An update anomaly; second normal form
+  > Second normal form concerns fields that depend on part of a composite key. OrderID is a single field, so the table is in 2NF.
+- An update anomaly; first normal form
+  > Every field holds one value and there is no repeating group, so the table is in 1NF. Repetition across rows is a question for the higher forms.
+- An insert anomaly; third normal form
+  > An insert anomaly is a fact that cannot be recorded until an unrelated one exists. Here a fact was recorded and then changed in only some places.
+
+Storing a fact on many rows invites an update anomaly: change it in some places and the table gives two answers, as Polar Inc.'s two credit limits did in Bear Co.'s old spreadsheet. The cause is the design. CustomerName and CustomerPhone describe the customer, so they depend on CustomerID, a non-key field, rather than on OrderID: a transitive dependency, which third normal form forbids. Moving them to a Customers table keyed by CustomerID stores each number once, so one change updates it everywhere.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. tracks sales in one table with a row for each product on each order. Its primary key is (OrderID, ProductID), and its other fields are Quantity, ProductName, OrderDate, CustomerID, and CustomerName. Each order is for one customer. How many tables result when the table is normalized to third normal form?
+
+- 1
+  > This treats the table as already in third normal form because every field holds one value. That makes it 1NF only: several fields depend on part of the key.
+- 2
+  > This moves every field that depends on part of the key into one table, but the product fields depend on ProductID and the order fields on OrderID, so they need separate tables.
+- 3
+  > This stops at second normal form. Orders would still hold CustomerName, which depends on CustomerID, a non-key field.
+- [o] 4
+  > Order lines, products, orders, and customers each get a table keyed by what their fields depend on.
+
+Test each field against the key. Quantity depends on the whole key, so it stays in the lines table, keyed by (OrderID, ProductID). ProductName depends on ProductID alone, and OrderDate and CustomerID on OrderID alone, so second normal form moves them to Products and Orders. CustomerName depends on CustomerID, a non-key field in Orders, so third normal form moves it to Customers. The result is four tables, the same shape as Bear Co.'s sales database, and joining them on their keys rebuilds the original rows.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+The data dictionary entry for Panda Industries' PurchaseOrders.BuyerName reads: "Buyer's name. Source: copied from the Employees table when the purchase order is created." PurchaseOrders also holds BuyerID, the buyer's employee number. What does the entry suggest to an examiner?
+
+- BuyerName is a foreign key, so it should be declared `REFERENCES Employees`
+  > A foreign key holds the parent's primary key, here the employee number, which BuyerID already holds. A name is not a key.
+- [o] BuyerName repeats data held elsewhere and depends on BuyerID, not the PO
+  > The source shows that the name is copied from Employees, and BuyerID determines it, a transitive dependency that third normal form removes.
+- BuyerName is calculated, so the dictionary should record its formula
+  > Copying a value is not calculating one. The issue is that the same fact is stored in two tables.
+- BuyerName is an alternate key, so it should be declared `UNIQUE`
+  > A buyer issues many purchase orders, so the name repeats in the table by design, and `UNIQUE` would allow each buyer only one PO.
+
+The dictionary's source element shows where each field's values come from, and a source that says "copied from another table" is a signal to look for redundancy. BuyerName depends on BuyerID, a non-key field, rather than on the PO number: a transitive dependency. Unlike a price charged, which can differ from the list price, the name records nothing about the order that BuyerID does not already record, and copies of one fact can disagree, as buyer 31's two names in Polar Inc.'s purchasing database show. The fix is to drop BuyerName and read the name from Employees through BuyerID.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+While normalizing, a developer splits Bear Co.'s second normal form Invoices table, with the fields InvoiceID, CustomerID, CustomerName, and CreditLimit. CustomerName and CreditLimit move to a new Customers table keyed by CustomerID, and, to avoid storing anything twice, the developer also removes CustomerID from Invoices. What is the result?
+
+- Nothing is lost, because each fact is now stored exactly once
+  > A foreign key is not a repeated fact; it is the link between the tables. Without it, the fact of which customer each invoice belongs to is gone.
+- Nothing is lost, because a join on CustomerName rebuilds the link
+  > CustomerName is no longer in Invoices, so the two tables share no field to join on.
+- [o] The tables no longer show which customer each invoice is for
+  > Removing CustomerID from Invoices removed the only link between an invoice and its customer, so joining the tables cannot rebuild the original rows.
+- Invoices now breaks entity integrity, because it lost a key field
+  > InvoiceID is still the primary key, unique and never NULL. CustomerID was a foreign key, and losing it breaks the link, not entity integrity.
+
+Third normal form moves the customer's details to a Customers table but leaves CustomerID in Invoices as a foreign key, because which customer an invoice belongs to is a fact about the invoice. A foreign key repeats by design and is not redundancy. Without it, no join can rebuild the original rows, so the split is not lossless: Bear would still know its invoices and its customers, but not who owes what. The correct result keeps CustomerID in Invoices as a foreign key to Customers (CustomerID, CustomerName, CreditLimit).
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+An examiner finds that Grizzly Inc.'s InvoiceLines table declares Quantity as `INTEGER NOT NULL` with no `CHECK`, although the data dictionary requires a quantity greater than 0. A query for lines with a quantity of 0 or less returns no rows. What should the examiner conclude?
+
+- No finding, because the data hold no invalid quantities
+  > Clean data show that the error has not happened yet, not that anything prevents it. The rule is still not applied.
+- A finding that foreign key enforcement has been switched off
+  > Quantity is not a foreign key, and nothing in the evidence concerns enforcement. The problem is a missing `CHECK`.
+- A finding that the data must be corrected before a `CHECK` is added
+  > The query found no invalid rows, so there is nothing to correct. The `CHECK` can be added now.
+- [o] A design finding: the rule is unenforced but not yet broken
+  > The dictionary's rule has no constraint behind it, so any program or person could save a negative quantity. The clean data lower the immediate concern but leave the gap.
+
+An examination concludes on each problem by stating the rule it breaks, the error it allows, whether that error has already happened, and the fix. Here the rule is domain integrity as the dictionary defines it, the error is a zero or negative quantity, like the -300 boxes in Polar Inc.'s purchasing database, and the data show it has not happened yet. That changes the urgency, not the finding. The fix is still `CHECK (Quantity > 0)`, which can be added at once because no existing row breaks it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Return to Polar Inc.'s purchasing database. Suppose the database administrator had turned foreign key enforcement back on as soon as the migration ended and had changed nothing else in the schema. Which of the following would the database then have refused?
+
+- A second purchase order numbered 7003, for another vendor
+  > PurchaseOrders declares no primary key, so nothing refuses a duplicate PO number, with or without foreign key enforcement.
+- [o] A purchase order to vendor 260, which does not exist
+  > The schema already declares `REFERENCES Vendors` on PurchaseOrders.VendorID. With enforcement on, an order to a vendor that does not exist is refused.
+- A line ordering -300 boxes at \$4.00 each on PO 7005
+  > Quantity has no `CHECK`, so a negative quantity passes whether or not foreign keys are enforced.
+- A second vendor record that reuses TIN 36-5550001
+  > TaxID is declared neither `UNIQUE` nor `NOT NULL`, so the duplicate passes.
+
+A declared constraint protects the data only while it is enforced, and enforcement can protect only what is declared. Polar's schema declares one relevant rule, the foreign key from PurchaseOrders to Vendors, so turning enforcement on would have refused the order to vendor 260. The other problems come from rules the schema never declared (no primary key on PurchaseOrders, no `CHECK` on Quantity, no `UNIQUE` on TaxID), so enforcement alone changes nothing for them. That is why the fixes include both turning enforcement on and adding the missing constraints.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Polar Inc.'s purchasing database, POLines is keyed by (PONumber, LineNumber), and PO 7005 has two lines for the same item code, BOXES: line 1 for 4,000 boxes and line 2 for -300. Which primary key would have refused line 2 while still letting a PO list several different items?
+
+- [o] PONumber and ItemCode
+  > The pair (7005, BOXES) already exists from line 1, so line 2 is refused, while different items on one PO still form different pairs.
+- PONumber alone
+  > This refuses line 2, but it also refuses the second line of every PO, so no PO could list more than one item.
+- PONumber and LineNumber
+  > This is the key Polar has. Line 2 has a new line number, so the pair is new and the line is accepted.
+- LineNumber and ItemCode
+  > The pair (2, BOXES) does not exist yet, so line 2 is accepted. This key would instead refuse BOXES as line 1 on two different POs.
+
+A composite key builds a business rule into the table: (PONumber, ItemCode) allows each item only once per PO, as Bear Co.'s (InvoiceID, ProductID) allows each product once per invoice. It would have refused the negative line, but it would also block a legitimate order for one item at two prices. That is why the chapter keeps the line-numbered key and closes the gap differently, with `CHECK (Quantity > 0)` and returns recorded through debit memos. Choosing a key is choosing which rule the database enforces.
+
+</MultipleChoice>
