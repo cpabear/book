@@ -58,6 +58,33 @@ Meeting the two preconditions, an acceptable framework and management's acknowle
 
 </MultipleChoice>
 
+### Determining Whether the Framework Is Acceptable {/* #determining-whether-the-framework-is-acceptable */}
+
+The first precondition is settled before acceptance, not discovered during fieldwork. Without an acceptable financial reporting framework, management has no proper basis for preparing the statements, and the auditor has no suitable criteria for evaluating them.
+
+AU-C 210 points the auditor to several factors: the **nature of the entity** (a business, a not-for-profit, or a government); the **purpose of the financial statements**, meaning whether they are meant to meet the common financial information needs of a wide range of users or the needs of specific users; the **nature of the financial statements** (a complete set or a single statement); and whether **law or regulation prescribes** the framework.
+
+For general purpose financial statements, the frameworks established by recognized standard setters, the FASB, the GASB, the FASAB, and the IASB, are presumed acceptable for the kinds of entities they were written for. The GASB's standards fit a county, not a privately held manufacturer. A **special purpose framework**, such as the cash basis, the tax basis, a regulatory basis, or a contractual basis, can also be acceptable when it suits the purpose of the statements and the needs of their intended users. When the statements use one, AU-C 800 adds its own requirements, starting with an understanding of the purpose of the statements, their intended users, and the steps management took to decide that the framework is acceptable.
+
+**Example:** Kodiak Partners prepares its financial statements on the basis it uses to file its federal income tax return. The statements go only to its partners and its bank, which accepts tax-basis statements. The tax basis is a special purpose framework that suits that purpose and those users, so the framework precondition can be met, and the audit follows AU-C 800 as well as the rest of GAAS.
+
+<MultipleChoice>
+
+Grizzly Industries, a privately held manufacturer, asks Honeycomb & Hollow LLP to audit the financial statements it gives its owners and its bank. Grizzly's management will acknowledge all of its responsibilities. In deciding whether the financial reporting framework is acceptable, which of the following frameworks would the firm be **least likely** to accept for Grizzly's statements?
+
+- U.S. GAAP issued by the FASB
+  > The FASB's standards are designed for nongovernmental entities such as Grizzly and are presumed acceptable for its general purpose statements.
+- IFRS issued by the IASB
+  > The IASB is a recognized standard setter that writes IFRS for profit-oriented entities, so IFRS is presumed acceptable for the general purpose statements of a company such as Grizzly.
+- [o] U.S. GAAP issued by the GASB
+  > The GASB writes standards for state and local governments. A recognized framework is presumed acceptable for the kinds of entities it was designed for, and a privately held manufacturer is not one of them.
+- The income tax basis of accounting
+  > The tax basis is a special purpose framework. It can be acceptable when it suits the purpose of the statements and their intended users, such as owners and a lender, and the audit then also follows AU-C 800.
+
+In deciding whether a framework is acceptable, the auditor considers the nature of the entity, the purpose and nature of the financial statements, and whether law or regulation prescribes a framework. Frameworks established by the FASB, the GASB, the FASAB, and the IASB are presumed acceptable for the general purpose statements of the kinds of entities they were written for, and special purpose frameworks can be acceptable when they suit the statements' purpose and users. The GASB's standards are written for state and local governments, so they do not fit a privately held manufacturer.
+
+</MultipleChoice>
+
 ---
 
 ## Deciding Whether to Accept the Client {/* #deciding-whether-to-accept-the-client */}
@@ -122,6 +149,50 @@ Panda Industries, a nonissuer, has asked Honeycomb & Hollow LLP to replace its c
   > The permission that matters is the client's, authorizing the predecessor to respond. The predecessor has no say over whether Panda changes auditors.
 
 Before accepting, the successor initiates communication with the predecessor, after asking the client to authorize the predecessor to respond fully. The required inquiries cover information bearing on management's integrity; disagreements with management; communications to those charged with governance about fraud, noncompliance, and internal control deficiencies; the predecessor's understanding of related parties and significant unusual transactions; and the reasons for the change in auditors. The successor documents the inquiries and the responses. A review of the predecessor's workpapers is optional and comes after acceptance.
+
+</MultipleChoice>
+
+### Reviewing the Predecessor's Audit Documentation {/* #reviewing-the-predecessors-audit-documentation */}
+
+The required inquiry comes before acceptance. Once the engagement is accepted, the successor usually wants something more: a look at the predecessor's audit documentation for the prior year, which can help with the opening balances, the consistency of accounting policies, and the planning of the first audit. Under AU-C 510, the successor asks management to authorize the predecessor to allow the review.
+
+The predecessor decides, as a matter of judgment, which documentation to make available and which, if any, may be copied. It ordinarily lets the successor see documentation of matters of continuing significance, such as its analyses of balance sheet accounts and its work on contingencies. Before granting access, the predecessor may ask the client for a **consent and acknowledgment letter** and ask the successor for a letter acknowledging how the documentation will be used.
+
+What the successor learns may change the nature, timing, and extent of its own procedures on the opening balances, but those procedures and the conclusions drawn from them remain the **successor's alone**. The successor's report may not refer to the predecessor's report or work as a basis, in part, for the successor's own opinion.
+
+**Example:** After accepting the audit of Panda Industries, Honeycomb & Hollow LLP asks Panda to authorize the predecessor to allow a review of its prior-year workpapers. The predecessor asks Panda to sign a consent and acknowledgment letter and asks Honeycomb to sign a letter on the use of the workpapers, then lets Honeycomb review its analyses of inventory, fixed assets, and contingencies. Honeycomb uses what it learns to plan less testing of the opening fixed asset balances than it otherwise would, and its report says nothing about the predecessor's work.
+
+<MultipleChoice>
+
+After accepting the audit of Polar Inc., a nonissuer, Honeycomb & Hollow LLP asks to review the predecessor auditor's documentation of the prior-year audit, and Polar authorizes the predecessor to allow the review. The predecessor agrees, but before granting access it asks Polar to sign a consent and acknowledgment letter and asks Honeycomb for a letter on how it will use the documentation. It also says it will decide which workpapers may be copied. How should Honeycomb view these conditions?
+
+- As improper, because the predecessor must make all of its documentation available
+  > The predecessor decides, as a matter of judgment, which documentation to make available for review and which may be copied.
+- [o] As acceptable, because the predecessor controls access and may ask for the letters
+  > Before permitting access, the predecessor may request a consent and acknowledgment letter from the client and a letter from the successor on the use of the documentation, and it decides what may be copied.
+- As a reason to reconsider acceptance, since the conditions limit the required inquiry
+  > The required inquiry came before acceptance and is separate. A review of the predecessor's documentation is optional, and these are ordinary conditions for allowing one.
+- As unnecessary, because Honeycomb may rely on the predecessor's report instead
+  > The successor may not base its opinion in part on the predecessor's report or work. It must obtain its own evidence about the opening balances.
+
+After accepting an engagement, the successor may ask the client to authorize the predecessor to allow a review of the predecessor's audit documentation, which helps with opening balances and consistency. The predecessor decides which documentation to make available and which may be copied, and it may first obtain a consent and acknowledgment letter from the client and a letter from the successor about how the documentation will be used. Polar's predecessor is following that practice, so Honeycomb should provide the letter and proceed with the review.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In its first audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP reviewed the predecessor auditor's documentation of Bear's property and equipment and found the predecessor's work thorough. As a result, Honeycomb planned less testing of the opening property balances than it otherwise would have. Which of the following statements about Honeycomb's use of the predecessor's work is accurate?
+
+- Honeycomb's report may state that its opinion relies in part on the predecessor's work
+  > The successor may not refer to the predecessor's report or work as a basis, in part, for its own opinion.
+- Honeycomb shares responsibility for the opening balances with the predecessor
+  > The predecessor's work can inform the successor's procedures, but it does not divide responsibility for them. The successor's conclusions are its own.
+- [o] Honeycomb alone is responsible for its procedures and conclusions on those balances
+  > The review may affect the nature, timing, and extent of the successor's procedures, but the work performed and the conclusions reached are solely the successor's responsibility.
+- Honeycomb may not let the review change the extent of its own procedures
+  > Reviewing the predecessor's documentation may properly affect the nature, timing, and extent of the successor's procedures on opening balances and consistency.
+
+The predecessor's documentation is a source of information for the successor, not a substitute for the successor's own evidence. Honeycomb may use what it learned to plan its procedures on the opening balances, including doing less testing than it would otherwise, but the procedures and conclusions are Honeycomb's alone. Its report may not refer to the predecessor's report or work as a basis, in part, for its own opinion.
 
 </MultipleChoice>
 
@@ -261,6 +332,31 @@ An auditor may change an audit to a lower level of service when there is reasona
 
 </MultipleChoice>
 
+### Changing to an Agreed-Upon Procedures Engagement {/* #changing-to-an-agreed-upon-procedures-engagement */}
+
+The rule that the new report does not mention procedures performed under the original engagement has one exception. When an audit is changed to an **agreed-upon procedures** engagement, the report lists the procedures performed and the findings, because that is what an agreed-upon procedures report is. So if work the auditor did before the change, such as confirming receivables, is among the procedures the engaging party agrees to, the report describes that procedure and its findings like any other. The report still does not refer to the original audit engagement or describe the work as audit procedures, and it expresses no opinion.
+
+The change itself is judged the same way as any other: the auditor needs reasonable justification, such as a change in what the users of the report need. The new engagement then follows the attestation standard for agreed-upon procedures, AT-C 215, which calls for a written agreement on the terms and for the engaging party's acknowledgment that the procedures are appropriate for its purpose.
+
+**Example:** Midway through the audit of Grizzly Industries, Grizzly's only lender decides that it no longer needs audited statements and asks instead for a report on specified procedures applied to receivables and inventory. Grizzly asks to change the engagement, and the firm agrees that the change is justified. The firm had already confirmed receivables, and confirmation is one of the procedures the lender wants. The agreed-upon procedures report lists the confirmation procedure and its findings along with the other procedures, without mentioning that the work began as an audit.
+
+<MultipleChoice>
+
+Partway through its audit of Panda Industries, a nonissuer, Honeycomb & Hollow LLP agrees, with reasonable justification, to change the engagement to an agreed-upon procedures engagement on Panda's receivables, which is all that Panda's lender now requires. Before the change, the firm had confirmed receivables, and the procedures agreed for the new engagement include confirming receivables. How should the agreed-upon procedures report treat the confirmation work?
+
+- [o] List the confirmation procedure and its findings with the others
+  > When an audit is changed to an agreed-upon procedures engagement, reporting the procedures performed is a normal part of the new report, so a procedure the parties agreed to is listed with its findings.
+- Omit it, since procedures from the original engagement are never reported
+  > The general rule keeps procedures from the original engagement out of the new report, but an agreed-upon procedures report is the exception, because it consists of the procedures and findings.
+- Describe it as part of an audit that was not completed at Panda's request
+  > The report for the new engagement does not refer to the original audit engagement, even when it lists procedures first performed during the audit.
+- Express an opinion on receivables based on the confirmations
+  > An agreed-upon procedures report gives the findings without an opinion or conclusion. Users draw their own conclusions.
+
+When an auditor agrees to a justified change in the engagement, the report is the one appropriate for the new engagement, and it does not refer to the original engagement. Ordinarily it does not mention procedures performed under the original engagement either, but when the new engagement is agreed-upon procedures, reporting the procedures performed is a normal part of the report. The confirmation procedure is one of the agreed procedures, so the report lists it and its findings with the others, without calling it an audit procedure and without expressing an opinion.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -273,3 +369,92 @@ An auditor may change an audit to a lower level of service when there is reasona
 | **Engagement letter** | Objective and scope, responsibilities of both parties, inherent limitations, framework, expected report |
 | **Recurring engagements** | New letter not required annually for nonissuers, but terms are reassessed; issuers provide a letter to the audit committee every year |
 | **Changes in terms** | Only with reasonable justification; the new report does not mention the original engagement |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is drafting the engagement letter for its first audit of Kodiak Partners, a nonissuer. Kodiak prepares its financial statements under U.S. GAAP. In the section describing management's responsibilities, which of the following must the letter include, because management's acknowledgment of it is also a precondition for the audit?
+
+- Detecting all fraud and errors in the financial statements
+  > Management is responsible for internal control relevant to preparing statements free from material misstatement. No one, including management, takes responsibility for detecting all fraud and errors.
+- [o] Giving the auditor unrestricted access to people in the entity
+  > Management's responsibility to provide access to all relevant information, additional information the auditor requests, and unrestricted access to people within the entity is a precondition, and the letter states it.
+- Correcting every misstatement the auditor identifies
+  > Management is not required to agree in advance to correct every misstatement. It is responsible for fair presentation, and it represents in writing that any uncorrected misstatements are immaterial.
+- Maintaining an internal audit function that reports to the general partner
+  > Neither the preconditions nor the engagement letter require an internal audit function. Management is responsible for internal control relevant to the financial statements, however it organizes it.
+
+Before accepting an audit, the auditor establishes that the framework is acceptable and that management acknowledges and understands its responsibilities: for preparing and fairly presenting the statements under the framework, for internal control relevant to their preparation, and for giving the auditor access to all relevant information, any additional information requested, and unrestricted access to people within the entity. The engagement letter's description of management's responsibilities repeats those same responsibilities, alongside the objective and scope of the audit, the auditor's responsibilities, the inherent limitations, the framework, and the expected report.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc., a nonissuer, has just acquired a captive insurance subsidiary, and it asks Honeycomb & Hollow LLP to audit its consolidated financial statements, prepared under U.S. GAAP. Polar's management has a good reputation and will acknowledge all of its responsibilities, and the firm is independent of Polar. No one at Honeycomb has audited insurance reserves, and the firm cannot add people or specialists with that expertise before fieldwork must begin. Which consideration most directly bears on whether the firm should accept the engagement?
+
+- [o] The firm's competence and resources
+  > The firm considers whether it has the people, expertise, and time to do the work properly. Here it lacks expertise in a significant area and cannot obtain it in time.
+- The integrity of Polar's management
+  > Management's integrity is always considered, but nothing in the facts raises a concern about it. The problem is the firm's own capabilities.
+- The preconditions for an audit of Polar's statements
+  > The framework is acceptable and management will acknowledge its responsibilities, so both preconditions are present. They are necessary but not enough.
+- The firm's independence from Polar
+  > The firm is independent of Polar, so independence does not stand in the way of acceptance.
+
+Meeting the preconditions is necessary but not sufficient. The firm also considers management's integrity, its own competence and resources, and its ability to meet independence and other ethical requirements. Polar's integrity, the preconditions, and independence raise no concerns, but a captive insurance subsidiary requires expertise in insurance reserves that the firm does not have and cannot obtain before fieldwork. A firm that cannot staff the engagement properly should not accept it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is considering an engagement to audit Bear Co., a nonissuer, and Bear authorizes its predecessor auditor to respond fully to Honeycomb's inquiries. The predecessor, which is in a lawsuit with Bear over unpaid fees, answers some of the inquiries and states that its response is limited because of the litigation. What should Honeycomb do?
+
+- Accept, because a limited response satisfies the required inquiry
+  > Making the inquiry is required, but a limited response leaves gaps. The successor cannot treat it as if the predecessor had responded fully.
+- Decline, because a limited response shows that management lacks integrity
+  > A limited response does not prove anything about management's integrity, especially when the reason is a fee dispute. The successor weighs it rather than declining automatically.
+- [o] Consider the implications of the limited response in deciding whether to accept
+  > When the predecessor's response is limited because of unusual circumstances such as pending litigation, the successor considers the implications in deciding whether to accept the engagement.
+- Obtain the missing answers by reviewing the predecessor's workpapers before deciding
+  > A review of the predecessor's workpapers normally comes after acceptance, if the predecessor allows it. It is not a way to complete the required inquiry.
+
+The successor asks management to authorize the predecessor to respond fully, then inquires about matters bearing on the acceptance decision. The predecessor should respond promptly and fully unless unusual circumstances, such as pending litigation, prevent it, and if its response is limited, it should say so. A limited response is a warning sign but not an automatic bar: the successor considers its implications in deciding whether to accept, and documents the inquiries and the responses.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has audited Grizzly Industries, a nonissuer, for several years under its original engagement letter. During the current year, Grizzly's board replaces its CEO and CFO, and the firm sends a revised engagement letter for the current-year audit. The new CFO refuses to acknowledge management's responsibility for internal control relevant to the financial statements. No law or regulation requires Grizzly to be audited. What should the firm do?
+
+- Continue under the original letter, which the former officers signed
+  > A change in senior management is exactly what calls for a revised letter, so the new officers acknowledge their responsibilities. The old letter does not stand in for their acknowledgment.
+- Continue, and plan a fully substantive approach to make up for it
+  > A substantive approach changes how the auditor tests the accounts, but it does not supply a missing precondition.
+- Continue, and get the acknowledgment in the representation letter at the end
+  > The preconditions must be present when the auditor decides to accept or continue. Management that refuses the acknowledgment now gives no reason to expect it at the end.
+- [o] Decline to continue, because a precondition for the audit is missing
+  > The auditor accepts or continues an audit only when the preconditions are present. Management's acknowledgment of its responsibility for internal control is one of them.
+
+For a recurring audit, the auditor assesses each year whether the terms need revising, and a change in senior management usually calls for a revised letter. AU-C 210's objective applies to continuing an engagement as well as accepting one: the auditor proceeds only when the preconditions are present and the terms are agreed. The new CFO's refusal to acknowledge management's responsibility for internal control means a precondition is missing, and because no law or regulation requires the audit, the firm should not continue the engagement.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During its audit of Ursa Security, a nonissuer, Honeycomb & Hollow LLP finds evidence that Ursa recorded fictitious sales near year-end. Soon afterward, Ursa's CFO asks the firm to change the engagement to a compilation. The firm concludes that there is no reasonable justification for the change, and Ursa's management will not allow the audit to continue. What should the firm do?
+
+- [o] Withdraw where permitted and inform those charged with governance
+  > When the auditor does not agree to the change and management will not let the audit continue, the auditor withdraws where law or regulation permits, communicates the circumstances to those charged with governance, and considers any obligation to report them to others.
+- Perform the compilation, with no reference to the audit in the report
+  > Omitting any reference to the original engagement applies after a justified change. This request follows the discovery of a problem, so the firm should not agree to it.
+- Perform the compilation, and describe the fictitious sales in the report
+  > The firm should not perform the compilation at all, because the change is not justified. A compilation would let Ursa avoid the consequences of what the audit found.
+- Issue an audit report disclaiming an opinion because of the scope limitation
+  > Management has stopped the audit rather than limited a procedure within it. The standard's response to an unjustified change that management will not reverse is withdrawal where permitted.
+
+A request to change an audit to a lower level of service is not justified when it is an attempt to avoid an unfavorable result, such as the discovery of fictitious sales. If the auditor does not agree to the change and management will not allow the original engagement to continue, the auditor should withdraw from the engagement when possible under law or regulation, communicate the circumstances to those charged with governance, and determine whether there is any obligation, legal, contractual, or otherwise, to report the circumstances to others, such as owners or regulators.
+
+</MultipleChoice>

@@ -39,6 +39,31 @@ AU-C 230 requires documentation that would enable an experienced auditor, having
 
 </MultipleChoice>
 
+### Documentation in a Smaller Audit {/* #documentation-in-a-smaller-audit */}
+
+The experienced auditor standard does not change with the size of the entity, but the amount of documentation it takes does. Documentation for the audit of a smaller, less complex entity is generally less extensive than for a larger, more complex one. The auditor may also find it efficient to record several aspects of the audit in a single document, such as the understanding of the entity and its internal control, the overall strategy and plan, materiality, the assessed risks, and the significant findings, with cross-references to the supporting workpapers.
+
+When the engagement partner performs all of the audit work alone, some documentation has no purpose. There is no engagement team discussion to record, no instructions to staff, and no evidence of review by other team members, because there are no other team members. Everything else remains. The partner must still prepare documentation that an experienced auditor with no previous connection to the engagement could understand, because the file may be examined by outsiders, such as peer reviewers and regulators, who cannot ask the partner what she remembers.
+
+**Example:** Kodiak Partners is audited by a sole practitioner who plans, performs, and concludes on every area herself. Her file has no record of team discussions and no review sign-offs by others, and she combines her understanding of Kodiak, her risk assessment, and her planned responses in one planning memo. Each test still identifies the items examined and records the results and her conclusions, and her memo explains her significant judgments, so a peer reviewer could follow the audit without asking her what she did.
+
+<MultipleChoice>
+
+Grizzly Industries, a small nonissuer, is audited by a sole practitioner who performs every part of the audit herself. She reasons that, because no one else worked on the engagement, her file needs to record her final conclusions but not the significant judgments she made in reaching them. Which of the following is accurate?
+
+- Her reasoning is sound, because documentation exists mainly to support team review
+  > Supporting review is one purpose, but the file must also support the report and stand up to outside review, such as peer review, whether or not there was a team.
+- [o] Her file must still let an experienced outside auditor understand her judgments
+  > Even when the engagement partner does all the work, the documentation must enable an experienced auditor with no previous connection to the engagement to understand the significant judgments made.
+- Her file must include a record of an engagement team discussion
+  > With no other team members, there is no team discussion to document. Matters recorded only to inform or instruct a team, or to show review by others, do not arise.
+- Her file must be as extensive as one for a larger, more complex audit
+  > Documentation for a smaller, less complex audit is generally less extensive. The standard is the same, but less is needed to meet it.
+
+The experienced auditor standard applies to every audit, whatever its size. In a smaller audit the documentation is generally less extensive, and when the engagement partner performs all the work, matters that would be documented only to inform or instruct a team, or to evidence review by others, do not arise. But the partner must still prepare documentation that an experienced auditor with no previous connection to the engagement could understand, including the significant professional judgments made in reaching the conclusions, because the file may be reviewed by outsiders.
+
+</MultipleChoice>
+
 ---
 
 ## What Documentation Must Show {/* #what-documentation-must-show */}
@@ -91,6 +116,33 @@ Ursa Security, a nonissuer, measures its allowance for credit losses using a los
   > For each significant finding or issue, the auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others.
 
 Significant findings and issues include matters involving significant risks, results indicating that the financial statements could be materially misstated, circumstances that caused significant difficulty in applying procedures, and findings that could lead to a modified report. Ursa's allowance involves a significant risk and led to an audit adjustment. For such a matter, the file documents the basis for the conclusion, the alternatives considered (here, the alternative loss-rate scenarios), and any consultation with others (the credit risk specialists).
+
+</MultipleChoice>
+
+### What the File Need Not Contain {/* #what-the-file-need-not-contain */}
+
+The standard asks for enough documentation, not for everything. It is neither necessary nor practicable to document every matter the auditor considered or every judgment made. Nor does the auditor need a separate record, such as a checklist, showing compliance with a requirement when other documents in the file already demonstrate it. An adequately documented audit plan shows that the audit was planned, and a signed engagement letter shows that the terms of the engagement were agreed.
+
+Some material need not be kept at all. The final file need not include superseded drafts of workpapers or financial statements, notes that reflect incomplete or preliminary thinking, earlier copies of documents corrected for typographical or other errors, or duplicate documents.
+
+Documentation is also not a substitute for the entity's own accounting records. The file may include copies or abstracts of significant contracts, minutes, and other records when they support the auditor's work, but the auditor is not keeping the client's books, and the client remains responsible for its own records.
+
+**Example:** A reviewer of Polar Inc.'s audit file suggests adding a checklist confirming that the team planned the audit and agreed the terms with management. The engagement partner points out that the file already contains the documented audit plan and the engagement letter signed by Polar's CFO, which demonstrate both, so the checklist would add nothing. The partner also has the senior remove three earlier drafts of the inventory memo, keeping only the final, reviewed version.
+
+<MultipleChoice>
+
+While reviewing the audit file for Ursa Security, a nonissuer, a newly hired manager asks the senior to add a checklist confirming that the team planned the audit and agreed on the terms of the engagement with management. The file already contains a documented audit plan and an engagement letter signed by Ursa's CFO. Is the checklist required?
+
+- Yes, because each GAAS requirement needs its own record of compliance
+  > The auditor need not document compliance separately, as in a checklist, when documents already in the file demonstrate it.
+- Yes, because the experienced auditor standard calls for a checklist
+  > The standard asks whether an experienced auditor could understand the work. It does not prescribe checklists, and the plan and signed letter already show what was done.
+- [o] No, because the plan and the signed letter already show compliance
+  > It is unnecessary to document compliance separately when it is demonstrated by documents in the file: the audit plan shows planning, and the signed engagement letter shows the agreed terms.
+- No, because planning and the engagement terms need not be documented
+  > Both must be documented. The point is that the audit plan and the signed engagement letter are that documentation, so a separate checklist adds nothing.
+
+AU-C 230 does not require the auditor to document every matter considered, and it is unnecessary to document separately, as in a checklist, compliance with matters that documents in the file already demonstrate. Ursa's documented audit plan demonstrates that the audit was planned, and the engagement letter signed by its CFO demonstrates that the terms were agreed. The checklist would duplicate what the file already shows.
 
 </MultipleChoice>
 
@@ -150,6 +202,48 @@ Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Po
   > This counts from the date the firm finished assembling the file. The retention period runs from the report release date.
 
 For an issuer audit, AS 1215 requires the firm to retain audit documentation for at least seven years from the report release date, which is the date the auditor grants the client permission to use the report. Polar's report release date is March 10, Year 2, so the documentation must be kept until at least March 10, Year 9. The file itself had to be complete within 14 days of release, by March 24, Year 2, a deadline the firm met. A nonissuer's file would be kept for at least five years.
+
+</MultipleChoice>
+
+### The Report Date and the Assembly Period {/* #the-report-date-and-the-assembly-period */}
+
+Assembly happens after the report is released, but most of the documentation has to be finished before the report is even dated. Under AU-C 700, the auditor's report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence for the opinion, including evidence that the **audit documentation has been reviewed**, that all the statements that make up the financial statements, including the related notes, have been prepared, and that management has asserted that it takes responsibility for them. A file still waiting for the engagement partner's review cannot support a dated report.
+
+After the report date, the assembly period is for administrative work. Besides deleting superseded drafts, sorting and cross-referencing, and signing off on completion checklists, the team may document audit evidence that it obtained, discussed, and agreed with the relevant members of the engagement team **before the report date**. It may not perform new procedures or reach new conclusions and file them as if they had supported the report. If the auditor does perform new procedures after the report date, for example because of a subsequently discovered fact, the new documentation is identified as an addition that shows when it was made, by whom, and why.
+
+**Example:** Fieldwork on Bear Co.'s audit ends on February 20. The engagement partner finishes reviewing the documentation on February 25, and on February 27 management completes the notes and asserts its responsibility for the statements in its representation letter. The firm dates its report February 27. During assembly in March, the senior writes up a cutoff test that she performed and discussed with the manager on February 24. The write-up is a normal part of assembly, because the evidence was obtained and agreed before the report date.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP completes fieldwork on the audit of Polar Inc., a nonissuer, on February 18, Year 2. The engagement partner completes her review of the audit documentation on February 24, Year 2. Polar's management finishes the notes to the financial statements and asserts its responsibility for the statements on February 26, Year 2. The firm grants Polar permission to use the report on March 3, Year 2. What is the earliest date the firm may date its report?
+
+- February 18, Year 2
+  > Finishing fieldwork is not enough. The report cannot be dated before the documentation has been reviewed and management has taken responsibility for the completed statements.
+- February 24, Year 2
+  > The documentation had been reviewed by then, but the notes were not finished and management had not yet asserted its responsibility for the statements.
+- [o] February 26, Year 2
+  > This is the first date on which the documentation had been reviewed, all the statements and notes had been prepared, and management had asserted its responsibility for them.
+- March 3, Year 2
+  > This is the report release date, when the firm grants permission to use the report. The report may be dated earlier, and the release date starts the 60-day assembly period.
+
+AU-C 700 requires the report to be dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence, including evidence that the audit documentation has been reviewed, that all the statements, including the related notes, have been prepared, and that management has asserted its responsibility for them. The last of these conditions was met on February 26, Year 2, so that is the earliest report date. The report release date of March 3, Year 2, starts the documentation completion period, which for a nonissuer ends 60 days later, on May 2, Year 2.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP dated its report on the financial statements of Kodiak Partners, a nonissuer, March 1, Year 2, and released it March 6, Year 2. Which of the following may the senior do during the assembly period?
+
+- [o] Write up a cutoff test done and agreed with the manager on February 27
+  > During assembly, the team may document audit evidence that it obtained, discussed, and agreed with the relevant team members before the report date.
+- Perform an additional test of accrued liabilities to support the opinion
+  > Assembly is an administrative process. New procedures performed after the report date are not part of assembly, and their documentation is an addition showing when, by whom, and why.
+- Revise the conclusion in the inventory memo after a new analysis
+  > Assembly is not a time to reach new conclusions. The file records the conclusions that supported the report.
+- Add a memo on a new analysis, dated as of the March 1 report date
+  > A memo on new work must show the date it was actually prepared. Dating it as of the report date would misrepresent when the work was done.
+
+After the report date, the assembly of the final file is an administrative process: deleting superseded drafts, sorting, collating, and cross-referencing, signing off on completion checklists, and documenting evidence that was obtained, discussed, and agreed with the relevant team members before the report date. It does not involve performing new procedures or drawing new conclusions. The cutoff test was done and agreed with the manager before the March 1 report date, so writing it up is part of assembly, which for Kodiak must be complete by May 5, Year 2, 60 days after the March 6 release.
 
 </MultipleChoice>
 
@@ -239,3 +333,92 @@ AS 1215 presumes that work the documentation does not show was not performed. To
 | **Retention** | 5 years (AICPA); 7 years (PCAOB), from the report release date |
 | **After completion** | Nothing deleted; additions show when, who, and why |
 | **PCAOB extras** | Presumption that undocumented work was not done; engagement completion document; documentation of other auditors' work |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+New staff at Honeycomb & Hollow LLP ask why the firm insists on complete documentation even for audit areas where no problems were found. Besides providing the main support for the auditor's report, which of the following is a purpose of audit documentation?
+
+- Serving as the client's own accounting records for the year
+  > Documentation is not a substitute for the entity's accounting records. The client keeps its own books.
+- Giving management assurance about its internal control
+  > A financial statement audit provides no assurance on internal control, and the audit file is the auditor's record, not a report to management.
+- Showing users of the statements how the audit was performed
+  > Users rely on the auditor's report. The file is the auditor's confidential record, examined by reviewers, inspectors, and peer reviewers rather than by users of the statements.
+- [o] Giving the next year's team a record of the work
+  > Documentation provides a record of matters of continuing significance for future audits of the same entity.
+
+Documentation is the main support for the auditor's report. It also helps the team plan and perform the audit, lets supervisors and reviewers, including engagement quality reviewers, direct and evaluate the work, provides a record for the next year's audit, and supports external inspections and peer reviews. It is not the client's accounting records, it gives management no assurance on controls, and it is not distributed to the users of the financial statements.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A staff accountant's workpaper for the payroll test at Panda Industries, a nonissuer, lists the employee number and pay date of each of the 25 paychecks tested, shows the staff accountant's initials and the date she finished the test, and states her conclusion that payroll expense is not materially misstated. The senior reviewed the workpaper but left no record of the review. What must be added to meet AU-C 230?
+
+- The number of hours the staff accountant spent on the test
+  > Time spent may be tracked for billing or budgets, but AU-C 230 does not require it in the workpaper.
+- Management's written approval of the workpaper's conclusion
+  > The workpaper records the auditor's own work and conclusion. Management does not approve it.
+- The total dollar amount of the 25 paychecks tested
+  > The employee numbers and pay dates already identify the items tested, so another auditor could find them. A total adds nothing the requirement calls for.
+- [o] Who reviewed it, and the date and extent of the review
+  > AU-C 230 requires the file to show who reviewed the audit work performed, and the date and extent of that review.
+
+For the audit procedures performed, AU-C 230 requires the auditor to record the identifying characteristics of the specific items tested, who performed the work and the date it was completed, who reviewed the work and the date and extent of the review, and the conclusions reached. Panda's workpaper has everything except the record of the senior's review, so the senior adds a sign-off showing who reviewed the work, when, and how extensively.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During the audit of Bear Co., a nonissuer, the engagement partner and Bear's CFO disagree about whether a bill-and-hold arrangement supports recognizing revenue. After several meetings with the CFO, the partner raises the matter in a phone call with the chair of Bear's audit committee, and Bear ultimately accepts the firm's position and adjusts revenue. Besides the basis for the conclusion and the alternatives considered, what must the file record about the discussions?
+
+- Only the final resolution, since the disagreement was resolved
+  > A disagreement with management about revenue is a significant finding or issue, and the discussions of it must be documented, not only how it ended.
+- [o] What was discussed, when, and with whom
+  > The auditor documents discussions of significant findings or issues with management, those charged with governance, and others, including what was discussed and when and with whom the discussions took place.
+- The partner's notes of every call, including her first impressions
+  > Notes that reflect incomplete or preliminary thinking need not be kept. The requirement is a record of what was discussed, when, and with whom.
+- A written confirmation of the call signed by the committee chair
+  > Nothing requires the other party to confirm a discussion. The auditor's own documentation of it is what the standard calls for.
+
+A disagreement with management over revenue recognition is a significant finding or issue, so the file documents the basis for the conclusion, the alternatives considered, and any consultation. AU-C 230 also requires documentation of discussions of significant findings or issues with management, those charged with governance, and others, including the matters discussed and when and with whom the discussions took place. Here that means the meetings with the CFO and the call with the audit committee chair.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP released its report on the financial statements of Grizzly Industries, an issuer, on March 2, Year 2. On March 12, Year 2, the senior discards superseded drafts of the revenue memo. On April 10, Year 2, she finds a superseded draft of the inventory memo that she overlooked and wants to discard it as well. Which of the following is accurate?
+
+- Both are permitted, because the drafts were superseded
+  > A nonissuer's 60-day assembly period would still be open on April 10, but Grizzly is an issuer, so its documentation completion date was March 16, 14 days after release.
+- Neither is permitted, because the report has been released
+  > Discarding superseded drafts is part of assembling the final file, which takes place after the report is released.
+- Both are permitted if the April discard records when, who, and why
+  > Recording when, who, and why governs additions after the documentation completion date. Deletions after that date are not permitted at all.
+- [o] The March discard is permitted, but the April discard is not
+  > March 12 falls within the 14-day assembly period for an issuer. April 10 is after the documentation completion date, when nothing may be deleted or discarded.
+
+For an issuer, AS 1215 requires the complete and final audit file to be assembled within 14 days after the report release date, here by March 16, Year 2. During that period, discarding superseded drafts is ordinary administrative work. After the documentation completion date, audit documentation must not be deleted or discarded before the end of the retention period; information may only be added, with a record of when, by whom, and why. The overlooked draft therefore stays in the file.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Polar Inc., an issuer, on March 10, Year 2. In Year 5, the firm moves its archived audit files, including Polar's, to a new document management system. Which of the following must the firm do with Polar's audit file?
+
+- [o] Keep the whole file secure and retrievable until at least March 10, Year 9
+  > AS 1215 requires retention for seven years from the report release date, and throughout that period the file must stay complete, protected from unauthorized change, and retrievable.
+- Keep the whole file secure and retrievable until at least March 10, Year 7
+  > This applies the five-year minimum that AU-C 230 sets for nonissuers. Polar is an issuer, so seven years applies.
+- Keep only the engagement completion document and the report until March 10, Year 9
+  > Documentation may not be deleted or discarded during the retention period. The whole file is retained, not a summary of it.
+- Move only the workpapers that support the opinion, and delete the rest
+  > Nothing may be deleted from the file during the retention period, whatever the reason for the move.
+
+For an issuer, AS 1215 requires the firm to retain audit documentation for at least seven years from the report release date, so Polar's file must be kept until at least March 10, Year 9, and nothing in it may be deleted before then. Retention means more than storage: the firm's policies should keep the file confidential, protect it from unauthorized changes, for example with access controls and an audit trail, and make sure it can still be retrieved and read throughout the period, including after a move to a new system.
+
+</MultipleChoice>

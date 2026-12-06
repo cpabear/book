@@ -60,6 +60,50 @@ The standards depend on the kind of entity and the kind of engagement. A grant t
 
 </MultipleChoice>
 
+### Interpretive Publications and Other Auditing Publications {/* #interpretive-publications-and-other-auditing-publications */}
+
+The SASs are not the only auditing guidance an auditor of a nonissuer reads. AU-C 200 sorts the rest into two tiers below the standards themselves, and the tier decides how much weight a publication carries.
+
+**Interpretive publications** are recommendations on how to apply GAAS in specific circumstances, including audits of entities in specialized industries. They include auditing interpretations of the SASs, exhibits to the SASs, the auditing guidance in AICPA Audit and Accounting Guides, and AICPA auditing Statements of Position. They are not auditing standards, but they are issued under the authority of the ASB, so the auditor should consider the applicable ones in planning and performing the audit. An auditor who does not apply the auditing guidance in an applicable interpretive publication should document how it complied with the requirements of GAAS in the circumstances that guidance addresses.
+
+**Other auditing publications** have no authoritative status. They include other AICPA auditing publications, such as Audit Risk Alerts, articles in professional journals, continuing education materials, textbooks, audit programs, and checklists. They may help the auditor understand and apply GAAS, but before using their guidance the auditor judges whether it is relevant and appropriate to the audit. Other auditing publications that the AICPA publishes after review by its Audit and Attest Standards staff are presumed to be appropriate.
+
+**Example:** Honeycomb & Hollow LLP audits Polar Inc., a nonissuer construction contractor. The engagement team considers the auditing guidance in the AICPA Audit and Accounting Guide for construction contractors, an interpretive publication. A staff member also finds a magazine article describing a quicker way to test contract revenue. The article has no authority, so the team uses its approach only if it judges the approach relevant and appropriate to Polar's audit, and the audit must still meet every relevant GAAS requirement.
+
+<MultipleChoice>
+
+Panda Industries, a nonissuer, operates in an industry covered by an AICPA Audit and Accounting Guide. Panda's engagement partner at Honeycomb & Hollow LLP concludes that one procedure described in the guide's auditing guidance does not suit Panda's circumstances, and the firm does not apply it. Panda's revenue grew 8% during the year. What should the firm do about the guidance it did not apply?
+
+- Apply the guidance anyway, since a guide is an auditing standard that must be followed
+  > The auditing guidance in an Audit and Accounting Guide is an interpretive publication. Interpretive publications are not auditing standards, so the auditor may decide not to apply their guidance.
+- Omit the guidance with no documentation, since the guide has no authoritative status
+  > It is other auditing publications, such as journal articles, that have no authoritative status. Interpretive publications are issued under the authority of the ASB, and not applying one carries a documentation requirement.
+- [o] Document how the audit met GAAS in the circumstances the guidance addresses
+  > An auditor who does not apply the auditing guidance in an applicable interpretive publication should document how it complied with the requirements of GAAS in the circumstances that guidance addresses.
+- Disclose in the auditor's report that the guide's guidance was not applied
+  > The auditor's report does not list publications the auditor did not follow. The decision is supported in the audit documentation.
+
+Interpretive publications, which include the auditing guidance in AICPA Audit and Accounting Guides, are recommendations on how to apply GAAS in specific circumstances. They are not auditing standards, but the auditor should consider the applicable ones. When the auditor does not apply the auditing guidance in one, it documents how it complied with GAAS in the circumstances that guidance addresses. Panda's revenue growth does not affect the answer.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During the audit of Grizzly Industries, a nonissuer, a senior on the Honeycomb & Hollow LLP team finds an article in a professional journal that describes an analytical approach to testing payroll expense. The senior wants to use the approach in the Grizzly audit. How should the firm treat the article?
+
+- As an auditing standard that the firm must follow in the Grizzly audit
+  > Only the SASs are auditing standards. A journal article is an other auditing publication.
+- As an interpretive publication that the firm must consider in planning
+  > Interpretive publications are auditing interpretations, exhibits to the SASs, the auditing guidance in AICPA Audit and Accounting Guides, and AICPA auditing Statements of Position. A journal article is not among them.
+- As guidance the firm may not use, because it has no authoritative status
+  > Other auditing publications have no authoritative status, but they may help the auditor understand and apply GAAS. Nothing prevents the firm from using the approach.
+- [o] As nonauthoritative guidance, used if relevant and appropriate
+  > A journal article is an other auditing publication. It has no authoritative status, so the auditor uses its guidance only after judging that it is relevant and appropriate to the audit.
+
+AU-C 200 recognizes three tiers of auditing guidance: the SASs, which the auditor must comply with; interpretive publications, which the auditor should consider; and other auditing publications, which have no authoritative status. Journal articles, textbooks, continuing education materials, audit programs, and checklists are other auditing publications. They may help the auditor apply GAAS, but the auditor first judges whether their guidance is relevant and appropriate in the circumstances.
+
+</MultipleChoice>
+
 ---
 
 ## What an Audit Is {/* #what-an-audit-is */}
@@ -157,6 +201,50 @@ Panda Industries, a nonissuer, has no internal audit function, so the AU-C secti
   > A departure is a decision not to follow a relevant presumptively mandatory requirement, documented with its justification. A section that is not relevant involves no departure.
 
 AU-C 200 requires the auditor to comply with every AU-C section relevant to the audit and prohibits claiming compliance with GAAS without having complied with all the relevant requirements. A section is relevant when it is in effect and the circumstances it addresses exist. Panda has no internal audit function, so that section is not relevant, and an auditor who complied with every relevant section may state that the audit was conducted in accordance with GAAS.
+
+</MultipleChoice>
+
+### When an Objective Cannot Be Achieved {/* #when-an-objective-cannot-be-achieved */}
+
+Each AU-C section states an objective, a summary of what the auditor is trying to accomplish in that area, and AU-C 200 tells the auditor to use those objectives in planning and performing the audit. They work as a check. Having followed a section's requirements, the auditor asks whether its objective has been met, and whether more procedures are needed to meet it.
+
+Sometimes an objective cannot be achieved, for example because records the auditor needs no longer exist. The auditor then evaluates whether the shortfall prevents it from achieving its **overall objectives**: obtaining reasonable assurance about the financial statements as a whole and reporting on them as GAAS require. If it does, the auditor modifies the opinion or withdraws from the engagement, where withdrawal is possible under applicable law or regulation. Either way, a failure to achieve an objective is a **significant finding or issue** that the auditor documents.
+
+How far the modification goes depends on how much the shortfall matters. When the auditor cannot obtain reasonable assurance and a qualified opinion would not be enough to inform the users of the financial statements, GAAS require the auditor to **disclaim an opinion or withdraw** from the engagement, where withdrawal is possible under applicable law or regulation.
+
+**Example:** A flood destroys Bear Co.'s detailed customer records, and the auditor cannot obtain sufficient appropriate evidence about receivables, which are 15% of total assets, in any other way. The possible effects are material but confined to receivables, so a qualified opinion is enough, and the failure is documented as a significant finding. Had the flood destroyed the records behind most of the accounts, a qualified opinion would not be enough, and the auditor would disclaim an opinion or withdraw.
+
+<MultipleChoice>
+
+During the audit of Ursa Security, a nonissuer, the auditor performs every procedure that one relevant AU-C section requires but concludes that the section's objective has not been achieved. No other part of the audit is affected so far. What should the auditor do next?
+
+- Withdraw from the engagement, because a GAAS objective was not achieved
+  > Withdrawal is one possible outcome, not the automatic one. The auditor first evaluates whether the shortfall prevents it from achieving the overall objectives of the audit.
+- [o] Evaluate whether the shortfall keeps it from the audit's overall objectives
+  > When an objective in a relevant AU-C section cannot be achieved, the auditor evaluates whether this prevents it from achieving its overall objectives, which would require a modified opinion or withdrawal.
+- Continue the audit unchanged, because every required procedure was performed
+  > The objectives are a check on the requirements. Performing the required procedures does not settle the matter when the section's objective has not been met.
+- Disclose in the auditor's report which section's objective was not achieved
+  > The auditor's report does not list unmet objectives. The auditor evaluates the effect on the overall objectives, and the failure is documented as a significant finding or issue.
+
+AU-C 200 tells the auditor to use the objectives in the AU-C sections to judge whether more procedures are needed and whether enough evidence has been obtained. When an objective cannot be achieved, the auditor evaluates whether this prevents it from achieving its overall objectives: reasonable assurance about the financial statements as a whole and a report as GAAS require. If it does, the auditor modifies the opinion or withdraws where possible. The failure is also a significant finding or issue to be documented.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Most of the Year 2 accounting records of Honey Entertainment, a nonissuer, cannot be located, and the auditor cannot obtain sufficient appropriate evidence about most of the accounts in the financial statements. The auditor concludes that it cannot obtain reasonable assurance and that a qualified opinion would not be enough to inform the users of the statements. Withdrawal is possible under applicable law. Which response do GAAS require?
+
+- [o] Disclaim an opinion or withdraw from the engagement
+  > When reasonable assurance cannot be obtained and a qualified opinion would not be enough to inform the users of the statements, GAAS require the auditor to disclaim an opinion or withdraw, where withdrawal is possible.
+- Express a qualified opinion that describes the missing records
+  > A qualified opinion is the response when the possible effects are material but not pervasive. The auditor has concluded that a qualification would not be enough.
+- Express an adverse opinion, since the statements may be misstated
+  > An adverse opinion is for misstatements the auditor has found that are material and pervasive. Here the problem is a lack of evidence, not a known misstatement.
+- Express an unmodified opinion with an emphasis-of-matter paragraph
+  > An unmodified opinion requires reasonable assurance, which the auditor could not obtain. An emphasis-of-matter paragraph cannot take its place.
+
+GAAS distinguish between what the auditor found and what the auditor could not find out. When reasonable assurance cannot be obtained and a qualified opinion would not be enough to inform the users of the financial statements, GAAS require the auditor to disclaim an opinion or withdraw from the engagement, where withdrawal is possible under applicable law or regulation. An adverse opinion answers known misstatements that are material and pervasive, not a lack of evidence.
 
 </MultipleChoice>
 
@@ -272,5 +360,111 @@ Honeycomb & Hollow LLP, which is independent of Grizzly Industries, a nonissuer,
   > Observing inventory is an audit procedure. A review does not involve testing the accounting records.
 
 A review of financial statements under AR-C 90 provides limited assurance, mainly through inquiry and analytical procedures, along with written representations from management. The accountant is not required to obtain an understanding of internal control, assess fraud risk, or test the accounting records, so confirmation, tests of controls, and inventory observation are audit procedures. The review report concludes that the accountant is not aware of any material modifications that should be made.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Before accepting the audit of Cub Entertainment, a nonissuer, Honeycomb & Hollow LLP confirms that Cub's management acknowledges the responsibilities on which an audit is conducted. Cub has used the same bank for ten years. Which of the following is one of those responsibilities?
+
+- Expressing an opinion on whether the statements are fairly presented
+  > The opinion is the auditor's responsibility. Management is responsible for the financial statements the auditor reports on.
+- Obtaining reasonable assurance that the statements are free of material misstatement
+  > Obtaining reasonable assurance is the auditor's objective, not management's. Management prepares the statements and maintains the internal control needed to prepare them.
+- [o] Giving the auditor access to all information relevant to the statements
+  > An audit rests on the premise that management is responsible for preparing the statements, for the internal control needed to prepare them, and for giving the auditor access to everything relevant.
+- Designing audit procedures that respond to the assessed risks
+  > Designing and performing audit procedures is the auditor's work. Management's responsibilities concern the statements, internal control, and access.
+
+An audit is conducted on the premise that management, not the auditor, is responsible for preparing the financial statements, for the internal control needed to prepare them, and for giving the auditor access to all relevant information. The auditor confirms that management accepts these responsibilities before accepting the engagement. Expressing an opinion, obtaining reasonable assurance, and designing procedures are the auditor's responsibilities. The length of Cub's banking relationship does not matter.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In the audit of Polar Inc., a nonissuer, the auditor has assessed a significant risk of misstatement in revenue cutoff. The procedure that would address the risk would cost more than the remaining fee budget allows, and the engagement partner suggests omitting it because an audit must be completed in a reasonable time and at a reasonable cost. Which response is appropriate?
+
+- Omit it, since cost is one of the inherent limitations of an audit
+  > The need to finish at a reasonable cost explains why the auditor focuses on the areas where misstatement is most likely. It is not an excuse to skip a procedure the audit needs.
+- Omit it, and document a departure from a presumptively mandatory requirement
+  > A departure is permitted only in rare circumstances, with alternative procedures that achieve the requirement's intent. Omitting a needed procedure to save fees achieves nothing in its place.
+- Omit it, and qualify the opinion for a scope limitation
+  > A scope limitation arises when the auditor is unable to obtain evidence. Here the evidence can be obtained; the firm would simply be choosing not to obtain it.
+- [o] Perform it, or another procedure that gives the needed evidence
+  > GAAS require sufficient appropriate evidence to reduce audit risk to an acceptably low level. Cost pressure does not change what the audit needs.
+
+An audit must be completed in a reasonable time and at a reasonable cost, which is one reason it gives reasonable rather than absolute assurance. That limitation explains why the auditor focuses its work on the areas where misstatement is most likely; it does not justify skipping a procedure needed to respond to an assessed risk. GAAS require the auditor to obtain sufficient appropriate evidence, so the firm performs the procedure or another that gives the same evidence.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During the audit of Grizzly Industries, a nonissuer, the auditor cannot achieve the objective of one relevant AU-C section. After evaluating the effect, the auditor concludes that the overall objectives of the audit are still achieved and that an unmodified opinion is appropriate. How should the auditor treat the failure to achieve the objective?
+
+- Leave it out of the documentation, since the opinion is unmodified
+  > The documentation requirement does not depend on the opinion. A failure to achieve an objective is a significant finding or issue whatever its effect on the report.
+- [o] Document it as a significant finding or issue
+  > A failure to achieve an objective in a relevant AU-C section is a significant finding or issue that the auditor documents, even when the overall objectives are still achieved.
+- Document it as a departure from a presumptively mandatory requirement
+  > A departure is a decision not to follow a presumptively mandatory requirement, with alternative procedures that achieve its intent. Failing to achieve a section's objective is a different matter.
+- Describe it in an other-matter paragraph in the auditor's report
+  > The auditor's report does not describe unmet objectives. The matter is handled in the audit documentation.
+
+When an objective in a relevant AU-C section cannot be achieved, the auditor evaluates whether this prevents it from achieving the overall objectives of the audit, which would call for a modified opinion or withdrawal. Grizzly's auditor concluded that it does not, so the opinion is unmodified. The failure is still a significant finding or issue that must be documented. It is not a departure from a presumptively mandatory requirement, which involves performing alternative procedures that achieve the requirement's intent.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear County engages Honeycomb & Hollow LLP to evaluate how well the county's job-training program achieves its goals and to recommend improvements. A state law requires the engagement to follow Government Auditing Standards. The county's financial statements are audited each year by another firm. Which kind of GAGAS engagement is this?
+
+- [o] A performance audit
+  > A performance audit examines how well a government program works, such as whether it achieves its goals, and often includes recommendations.
+- A financial audit
+  > A financial audit reports on the financial statements. The county's statements are audited by another firm, and this engagement looks at a program's results.
+- A review of the county's financial statements
+  > A review gives limited assurance on financial statements. This engagement evaluates a program, not financial statements.
+- A single audit under the Uniform Guidance
+  > A single audit covers the financial statements and compliance with the requirements of major federal programs. It does not evaluate how well a program achieves its goals.
+
+GAAS cover audits of financial statements; Government Auditing Standards add requirements and cover three kinds of engagements: financial audits, attestation engagements and reviews of financial statements, and performance audits. An engagement to evaluate how well a government program achieves its goals is a performance audit. The fact that another firm audits the county's statements does not change the answer.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is engaged to compile the Year 2 financial statements of Kodiak Partners, a nonissuer, under the SSARSs and will issue a compilation report. The firm is independent of Kodiak. Which of the following does the firm do in the engagement?
+
+- Confirms cash balances directly with Kodiak's banks
+  > Confirmation is an audit procedure. In a compilation the accountant does not verify the information management provides.
+- Performs inquiries and analytical procedures to obtain limited assurance
+  > Inquiry and analytical procedures that support limited assurance describe a review. A compilation provides no assurance.
+- [o] Reads the statements for obvious material misstatements
+  > In a compilation, the accountant helps present the information as financial statements, then reads them to consider whether they are appropriate in form and free from obvious material misstatements.
+- Places a "no assurance is provided" legend on each page instead of a report
+  > The legend in place of a report is the mark of a preparation engagement. A compilation results in a compilation report.
+
+A compilation goes one step below a review. The accountant helps management present financial information as financial statements, then reads them to consider whether they are appropriate in form and free from obvious material misstatements. The accountant does not verify the information or provide assurance, and the compilation report says so. Kodiak's statements would get the same treatment whether or not the firm was independent, although a lack of independence would have to be disclosed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc., a nonissuer, pays royalties to Grizzly Industries under a license agreement. Grizzly asks Polar to engage a CPA to perform specified procedures on Polar's royalty calculation and report the results, and Polar and Grizzly agree that the procedures are appropriate for their purpose. Polar's financial statements are audited by another firm. Which standards govern the engagement, and what does the CPA's report provide, respectively?
+
+- SSARSs; a conclusion that no material modifications are needed
+  > The SSARSs cover preparation, compilation, and review of financial statements, and the conclusion described is a review's. A royalty calculation is subject matter other than historical financial statements.
+- SSAEs; an opinion on whether the royalties were calculated correctly
+  > An opinion comes from an examination, which gives reasonable assurance. The parties asked only for specified procedures, so the report gives no opinion.
+- GAAS; an opinion on the royalties as a specific element
+  > An audit of a specific element is a different engagement that leads to an opinion. The parties asked for procedures they specified, which is an attestation engagement.
+- [o] SSAEs; the procedures performed and their findings
+  > Agreed-upon procedures engagements follow the SSAEs (AT-C 215). The report lists the procedures and the findings, and the users draw their own conclusions.
+
+Engagements on subject matter other than historical financial statements, such as a royalty calculation, follow the SSAEs, issued by the Auditing Standards Board. In an agreed-upon procedures engagement, the practitioner performs the procedures that the engaging party agreed are appropriate and reports the procedures and findings without an opinion or conclusion. Grizzly, as a user, draws its own conclusion about whether Polar calculated the royalties correctly. Who audits Polar's financial statements does not matter.
 
 </MultipleChoice>

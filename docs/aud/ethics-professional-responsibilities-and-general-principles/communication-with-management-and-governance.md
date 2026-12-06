@@ -87,6 +87,31 @@ Significant findings from the audit, such as the auditor's views on the qualitat
 
 </MultipleChoice>
 
+### When the Plan Changes {/* #when-the-plan-changes */}
+
+The overview given at the start of the audit describes a plan, and plans change. Tests of controls may show that a control the team meant to rely on did not work, a new risk may surface during fieldwork, or the team may find that it needs a specialist it did not expect to use. AS 1301 addresses this directly for issuers: the auditor communicates to the audit committee any **significant changes** to the planned audit strategy or to the significant risks initially identified, together with the **reasons** for the changes. The committee oversees the audit on the basis of the strategy it was shown, so it needs to know when that strategy has changed.
+
+The requirement covers significant changes, not routine adjustments such as moving fieldwork by a week. It is also a communication, not a request for permission. The audit strategy is the auditor's responsibility, so the committee is told what changed and why; it is not asked to approve the change, and management's agreement with the new approach does not take the place of telling the committee. Like the other AS 1301 communications, it is made in a timely manner and before the auditor's report is issued, and like the original overview it leaves out details that would make the procedures predictable.
+
+**Example:** At the planning meeting for the audit of Bear Co., an issuer, the engagement partner told the audit committee that the firm would rely on Bear's controls over revenue. In October, tests of controls show that the automated matching of invoices to shipping records in Bear's new billing system failed for two months after the conversion. The firm decides not to rely on the revenue controls, expands its substantive testing of revenue at year-end, and adds an IT specialist to examine the conversion. The partner tells the audit committee about the change in strategy and the reasons for it.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Grizzly Industries, an issuer. At the planning meeting, the engagement partner told the audit committee that the firm planned to rely on Grizzly's controls over inventory and had identified no significant risk related to inventory. In November, tests of controls show that the inventory controls at Grizzly's largest warehouse did not operate for most of the year, and the firm decides to perform substantially more substantive testing of inventory at year-end. Grizzly's CFO agrees with the new approach. What does AS 1301 require the firm to do about the change?
+
+- Nothing further, because the CFO agreed to the new approach
+  > Management's agreement does not replace the communication. AS 1301 requires the auditor to tell the audit committee, which oversees the audit, about significant changes to the planned strategy.
+- Ask the audit committee to approve the change before the firm applies it
+  > The audit strategy is the auditor's responsibility. The committee is told about significant changes and the reasons for them; it does not approve the auditor's procedures.
+- [o] Tell the audit committee about the change and the reasons for it
+  > AS 1301 requires the auditor to communicate to the audit committee significant changes to the planned audit strategy or to the significant risks initially identified, and the reasons for the changes.
+- Describe the change in a paragraph in the auditor's report
+  > The auditor's report does not describe how the audit strategy changed. The change is communicated to the audit committee.
+
+At planning, AS 1301 requires the auditor of an issuer to give the audit committee an overview of the audit strategy and to discuss the significant risks. If the strategy or the significant risks change significantly, the auditor communicates those changes and the reasons for them to the committee, in a timely manner and before the report is issued. Abandoning reliance on inventory controls and shifting to extensive year-end substantive work is a significant change. The committee is informed, not asked for approval, and the CFO's agreement does not substitute for the communication. Separately, the failed controls are deficiencies whose severity the firm must evaluate, and any significant deficiency or material weakness must be communicated in writing before the report is issued.
+
+</MultipleChoice>
+
 ---
 
 ## Internal Control Deficiencies {/* #internal-control-deficiencies */}
@@ -136,6 +161,80 @@ During the audit of Ursa Security, a nonissuer, the auditor finds that the cash 
   > A material weakness is a deficiency that creates a reasonable possibility, meaning more than remote, that a material misstatement will not be prevented, or detected and corrected, on a timely basis. No compensating control reduces the risk here.
 
 Severity depends on the likelihood and the magnitude of the misstatement that could result. In the definition of a material weakness, "reasonable possibility" means more than remote; it does not require a material misstatement to be probable. The auditor judges the chance of a material misstatement of cash to be more than remote and finds no compensating control, so the deficiency is a material weakness, which the auditor communicates in writing to those charged with governance and to management.
+
+</MultipleChoice>
+
+### Factors That Affect Severity {/* #factors-that-affect-severity */}
+
+Classifying a deficiency comes down to the two questions above, how likely and how large, and the application guidance in AU-C 265 describes the factors that bear on each. AS 2201 lists similar factors for issuers.
+
+**Likelihood** is about whether a misstatement could occur and get through. The risk factors include the nature of the accounts, classes of transactions, disclosures, and assertions involved (related party transactions, for example, carry more risk); the susceptibility of the related asset or liability to loss or fraud; the subjectivity, complexity, or judgment needed to determine the amount, as with an accounting estimate; the cause and frequency of the exceptions found when testing the control; how the control interacts with other controls and with other deficiencies; and the possible future consequences of the deficiency.
+
+**Magnitude** is about how large that misstatement could be. It depends on the financial statement amounts or the total of the transactions **exposed** to the deficiency, and on the volume of activity in the account or class of transactions, in the current period or expected in future periods. The misstatements the auditor happened to find are not the measure: a sample that turned up a \$3,000 error says little about how much could be misstated in a \$4,000,000 class of transactions that the deficient control is supposed to protect.
+
+**Example:** At Polar Inc., materiality is \$200,000. The clerk who records payments to freight carriers also approves them, and no one reviews the payments. Freight payments for the year total \$2,400,000, and the auditor's sample of 40 payments found one \$1,500 overpayment. For magnitude, the auditor looks to the \$2,400,000 exposed to the deficiency, not to the \$1,500 it found. For likelihood, it considers that cash disbursements are susceptible to fraud, and whether any other control, such as a monthly comparison of freight expense with the budget, would catch an improper payment.
+
+<MultipleChoice>
+
+The auditor of Kodiak Partners, a nonissuer, finds that no one reviews the controller's calculation of Kodiak's warranty reserve. In evaluating the deficiency, the auditor considers both how likely it is that the deficiency could result in a misstatement and how large that misstatement could be. Which of the following facts bears on the likelihood of a misstatement rather than on its magnitude?
+
+- [o] The reserve rests on judgments about future claim rates
+  > The subjectivity, complexity, or judgment needed to determine an amount, as with an accounting estimate, increases the likelihood that a misstatement could occur and go undetected.
+- The reserve balance at year-end is \$3,000,000
+  > The amount exposed to the deficiency bears on how large a misstatement could be, which is magnitude.
+- Claims charged to the reserve during the year total \$1,200,000
+  > The total of the transactions exposed to the deficiency is a magnitude factor. It measures how much could be misstated, not how likely a misstatement is.
+- The number of warranty claims processed rose 40% this year
+  > The volume of activity in the class of transactions exposed to the deficiency is a magnitude factor.
+
+The auditor judges a deficiency's severity by the likelihood and the magnitude of the misstatement that could result. Likelihood factors include the nature of the accounts and assertions, susceptibility to loss or fraud, the subjectivity and complexity of the amounts, the cause and frequency of exceptions, interaction with other controls and deficiencies, and possible future consequences. Magnitude factors are the amounts or total transactions exposed to the deficiency and the volume of activity. A warranty reserve depends on judgments about future claims, so an unreviewed calculation is more likely to contain an error that goes unnoticed. The balance, the claims charged, and the number of claims describe how much is exposed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At Panda Industries, a nonissuer, materiality is \$300,000. The auditor finds that the clerk who processes freight invoices can also approve them for payment, and no one reviews the payments. During the year, Panda paid freight invoices totaling \$1,500,000. The auditor's sample of freight payments found overpayments of \$2,000. Panda's total cash disbursements for the year were \$22,000,000. In judging the magnitude of the misstatement that could result from the deficiency, which amount is the auditor's main reference point?
+
+- \$2,000
+  > This is the misstatement the sample found. Magnitude depends on the amounts exposed to the deficiency, not on the misstatements that happened to turn up in testing.
+- \$300,000
+  > Materiality is the threshold the potential misstatement is compared with to decide whether a material weakness exists. It does not measure how large the misstatement could be.
+- [o] \$1,500,000
+  > The magnitude of a potential misstatement depends on the total of the transactions exposed to the deficiency, here the freight payments the clerk processed and approved.
+- \$22,000,000
+  > Most of Panda's disbursements go through other processes that this deficiency does not affect. Only the freight payments are exposed to it.
+
+The magnitude of the misstatement that could result from a deficiency depends on the financial statement amounts or the total of the transactions exposed to it, and on the volume of activity. The clerk's combined duties affect the \$1,500,000 of freight payments, so that is what the auditor weighs against the \$300,000 materiality. The \$2,000 found in the sample does not cap the potential misstatement, and the \$22,000,000 of total disbursements includes payments the deficiency does not touch. Likelihood is a separate question: the auditor also considers how susceptible the payments are to fraud and whether another control would catch an improper one.
+
+</MultipleChoice>
+
+### Indicators of a Material Weakness {/* #indicators-of-a-material-weakness */}
+
+Some findings point so strongly toward a material weakness that the standards list them as **indicators**. Under AU-C 265, and under AS 2201 for issuers, they are:
+
+- fraud, whether or not material, on the part of senior management;
+- a restatement of previously issued financial statements to correct a material misstatement due to fraud or error;
+- a material misstatement of the financial statements under audit, identified by the auditor, in circumstances indicating that the entity's internal control would not have detected and corrected it; and
+- ineffective oversight of the entity's financial reporting and internal control by those charged with governance.
+
+An indicator does not end the analysis, because the auditor still evaluates the severity of the deficiency. But each one says something about the control environment or the controls' track record that is hard to explain away. Fraud by senior management matters even when the amount is small, because it shows that the people who set the tone at the top are willing and able to override controls.
+
+**Example:** In the audit of Bear Co., the auditor finds that receivables are overstated by \$900,000, well above materiality, because a customer's payments were posted twice. Bear's monthly reconciliation of the receivables ledger should have caught the error but did not. Bear corrects the misstatement, so the financial statements can be fairly presented, but a material misstatement that the auditor found and Bear's controls missed is an indicator of a material weakness.
+
+<MultipleChoice>
+
+During the audit of Grizzly Industries, a nonissuer, the auditor learns that Grizzly's CFO had \$8,000 of personal travel recorded as sales expense, supported by altered receipts. Materiality is \$300,000, and the amount is clearly trivial to the financial statements. How should the auditor view the matter in evaluating Grizzly's internal control?
+
+- A clearly trivial matter with no bearing on internal control
+  > The amount is trivial to the statements, but fraud by senior management matters for what it shows about the control environment, not for its size.
+- [o] An indicator of a material weakness in internal control
+  > Fraud on the part of senior management, whether or not material, is an indicator of a material weakness.
+- A deficiency at most, since the amount is far below materiality
+  > Severity does not depend on the size of the misstatement that occurred. Fraud by senior management of any amount is an indicator of a material weakness.
+- A significant deficiency only if the CFO repeats the conduct
+  > Nothing makes the evaluation wait for a second instance. Fraud by senior management, even once and in a small amount, is an indicator of a material weakness.
+
+AU-C 265 lists four indicators of a material weakness: fraud, whether or not material, on the part of senior management; a restatement of previously issued statements to correct a material misstatement; a material misstatement identified by the auditor that internal control would not have detected; and ineffective oversight by those charged with governance. The CFO's concealed personal expense is fraud by senior management. It is immaterial to the statements, but it shows that a senior officer was willing and able to override controls, which bears directly on the control environment. The auditor evaluates the deficiency with this indicator in mind and communicates the fraud to those charged with governance.
 
 </MultipleChoice>
 
@@ -190,6 +289,35 @@ Honeycomb & Hollow LLP is drafting its written communication to the audit commit
   > The letter carries an alert restricting its use to management, those charged with governance, others within the organization, and any governmental authority to which the auditor must report.
 
 AU-C 265's written communication includes the definition of a material weakness and, where relevant, of a significant deficiency; a description of the deficiencies and their potential effects; context explaining that the audit was performed to express an opinion on the financial statements, that the auditor considered internal control only to design audit procedures and expresses no opinion on its effectiveness, and that the consideration was not designed to identify all deficiencies; and an alert restricting the letter's use. A statement that no (other) significant deficiencies were identified is not allowed, because it could be read as assurance on internal control.
+
+</MultipleChoice>
+
+### Management's Response to the Written Communication {/* #managements-response-to-the-written-communication */}
+
+Management often wants to answer the auditor's letter, for example by describing what it has fixed or plans to fix, and those charged with governance usually want to read the two together. AU-C 265 does not require the auditor's communication to include management's response, and it does not require the auditor to evaluate one. The auditor may include suggestions for remedial action, and the communication may describe management's actual or proposed responses, but neither is a required element.
+
+When management prepares its own **written response** and it is included in a document that also contains the auditor's written communication, readers may assume the auditor has checked what management says, though the auditor has not audited it. The auditor may therefore add a paragraph to its communication **disclaiming an opinion** on management's response, such as:
+
+> *Panda Industries' written response to the significant deficiencies identified in our audit was not subjected to the auditing procedures applied in the audit of the financial statements and, accordingly, we express no opinion on it.*
+
+Including a response does not change the auditor's own communication. It still contains the required elements: the definitions, the descriptions and potential effects, the context about the limits of the audit, and the restricted-use alert. Nor does a promise to fix the deficiencies delay or replace the written communication.
+
+**Example:** Kodiak Partners' controller drafts a response stating that the gap in vendor master file access was closed in February and that a review of invoices before checks are signed will begin in April. Kodiak's board asks that the response be bound into the same document as the auditor's letter. Honeycomb & Hollow LLP agrees and adds a paragraph stating that the response was not subjected to the auditing procedures applied in the audit and that it expresses no opinion on it.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP is finalizing its written communication of two significant deficiencies to the board of Polar Inc., a nonissuer. Polar's management has written a response describing the corrective actions it is taking, and the board asks that the response be included in the same document as the firm's communication. The firm has not tested the corrective actions. What should the firm do?
+
+- Decline, since management's response may not accompany the letter
+  > Nothing prohibits including management's written response in the same document. The auditor deals with it by making clear that it has not audited the response.
+- Test the corrective actions so the letter can say they work
+  > The auditor is not required to evaluate management's response, and an audit of the financial statements provides no basis for assurance that controls now work.
+- Delay the communication until the corrective actions are complete
+  > The written communication is due by its deadline whether or not management has fixed the deficiencies. Even deficiencies remediated during the audit are communicated.
+- [o] Add a paragraph disclaiming an opinion on management's response
+  > When management's written response is included in a document containing the auditor's written communication, the auditor may add a paragraph disclaiming an opinion on the response.
+
+AU-C 265 does not require the auditor's communication to include management's response or require the auditor to evaluate one. If management's written response is included in a document that contains the auditor's written communication, the auditor may add a paragraph stating that the response was not subjected to the auditing procedures applied in the audit and that the auditor expresses no opinion on it. The firm's own communication keeps its required elements, and its timing does not depend on when Polar completes its corrective actions.
 
 </MultipleChoice>
 
@@ -288,3 +416,92 @@ In an integrated audit, the auditor reports publicly on internal control over fi
 | **Material weakness** | Reasonable possibility of a material misstatement not being prevented or detected on a timely basis |
 | **Written communication** | Significant deficiencies and material weaknesses in writing to governance; never a letter saying none were found |
 | **Timing** | AICPA: by 60 days after the report release date; PCAOB: before the report is issued |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, and will serve as lead auditor. Another accounting firm will perform audit procedures at Grizzly's subsidiary in Canada. In communicating the overall audit strategy to Grizzly's audit committee, which of the following should Honeycomb include?
+
+- The fee Grizzly has agreed to pay the other firm for its work
+  > The fees paid to another firm are not among the matters AS 1301 lists for the overview of the audit strategy.
+- [o] The other firm's name, location, and planned responsibilities
+  > AS 1301 calls for the names, locations, and planned responsibilities of other accounting firms that will perform audit procedures in the current audit.
+- The materiality amount the other firm will apply to the subsidiary
+  > The overview explains how the auditor applies the concept of materiality. Specific amounts are usually not shared, because they would make the procedures more predictable.
+- The sample sizes the other firm will use in its tests of controls
+  > Detailed procedures such as sample sizes are left out of the overview, because predictable procedures are easier to circumvent.
+
+AS 1301 has the auditor of an issuer communicate an overview of the overall audit strategy and timing and discuss the significant risks identified. Where they apply, the communication also covers the specialized skill or knowledge the audit needs, the planned use of the company's internal auditors, the names, locations, and planned responsibilities of other accounting firms that perform audit procedures, and the basis for the firm's conclusion that it can serve as lead auditor when other auditors perform significant parts of the audit. As in any overview, the auditor leaves out details, such as sample sizes and specific materiality amounts, that would make its procedures predictable.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During the audit of Panda Industries, a nonissuer, the auditor finds that Panda's payroll clerk can both add employees to the payroll master file and process payroll. The payroll manager compares a monthly report of new employees with signed hiring forms, and the auditor concludes that, given this review, a material misstatement is not reasonably possible. The auditor also concludes that the problem is important enough to merit the attention of Panda's board, which oversees its financial reporting. How should the auditor classify the deficiency and communicate it?
+
+- A control deficiency, orally to the controller and the CFO
+  > A deficiency important enough to merit the attention of those charged with governance is a significant deficiency, and it must be communicated to them in writing.
+- A significant deficiency, orally at the board meeting
+  > The classification is right, but significant deficiencies must be communicated in writing, even when they are also discussed orally.
+- A material weakness, in writing to the board
+  > A material weakness requires a reasonable possibility of a material misstatement. The manager's review is a compensating control that, in the auditor's judgment, removes that possibility.
+- [o] A significant deficiency, in writing to the board
+  > The deficiency is less severe than a material weakness yet important enough to merit the board's attention, which makes it a significant deficiency, communicated in writing to those charged with governance.
+
+Classification turns on likelihood and magnitude, after considering compensating controls. The manager's monthly comparison of new employees with hiring forms keeps a material misstatement from being reasonably possible, so the deficiency is not a material weakness, but the auditor judges it important enough to merit the board's attention, which is the definition of a significant deficiency. AU-C 265 requires significant deficiencies to be communicated in writing to those charged with governance, and generally to management, no later than 60 days after the report release date. Discussing the matter at a meeting does not replace the written communication.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In its audit of the Year 1 financial statements of Bear Co., a nonissuer, Honeycomb & Hollow LLP communicated in writing a significant deficiency in Bear's controls over inventory costing. During the Year 2 audit, the firm finds that the deficiency has not been corrected. Bear's CFO tells the engagement partner that the board already knows about it and that another letter is unnecessary. What should the firm do about the deficiency?
+
+- [o] Communicate it in writing again as part of the Year 2 audit
+  > Significant deficiencies identified in the audit are communicated in writing to those charged with governance even when they were reported in a prior year and remain uncorrected.
+- Discuss it orally with the board at the year-end meeting
+  > An oral discussion does not satisfy the requirement. Significant deficiencies must be communicated in writing, even when they are also discussed orally.
+- Omit it, since it was communicated in writing last year
+  > A prior-year letter does not cover the current audit. Uncorrected significant deficiencies from earlier years are communicated again in writing.
+- Communicate it in writing only if it is now a material weakness
+  > The written requirement applies to significant deficiencies as well as material weaknesses. The deficiency does not have to become more severe to be reported again.
+
+AU-C 265 requires the auditor to communicate in writing to those charged with governance the significant deficiencies and material weaknesses identified during the audit. That includes deficiencies communicated in a prior year that remain uncorrected, and those discussed orally or remediated during the audit. The board's awareness, and the CFO's view that a letter is unnecessary, do not change the requirement, so the Year 2 written communication includes the uncorrected inventory costing deficiency.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In September, during interim work on the audit of Polar Inc., a nonissuer, the auditor finds that Polar's treasury clerk can initiate and release wire transfers of any amount without a second approval. The auditor judges this to be a material weakness that exposes Polar to a significant risk of loss. Polar's audit committee oversees its financial reporting, its year ends December 31, and its report release date is expected in March. Which approach to communicating the material weakness is most appropriate?
+
+- Wait and include it in the written communication after the audit
+  > The 60-day deadline is a ceiling, not a target. A serious deficiency found at an interim date, especially one that exposes the entity to loss, should be communicated right away.
+- [o] Tell the audit committee now and include it in the written communication
+  > Prompt communication lets the committee act on the risk of loss, and the material weakness still goes in the written communication that AU-C 265 requires.
+- Tell the audit committee now, which makes a written communication unnecessary
+  > Material weaknesses must be communicated in writing even when they were discussed orally and even when management remediates them during the audit.
+- Tell management now so it can fix the control before the committee is told
+  > Material weaknesses identified in the audit go to those charged with governance even if management remediates them, and an urgent one is not held back while management acts.
+
+The written communication of significant deficiencies and material weaknesses under AU-C 265 is best made by the report release date and is due no later than 60 days after it, but that deadline is an outer limit. When the auditor finds a serious problem during interim work, especially one that exposes the entity to loss, it communicates the problem right away. An early oral communication does not replace the written one: the material weakness is still included in the written communication to those charged with governance and management, even if Polar fixes the control before year-end.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners, a nonissuer, has not engaged its auditor to report on internal control. The auditor identifies a material weakness in Kodiak's controls over revenue. Kodiak records all of the adjustments the auditor proposes, so its financial statements are presented fairly in all material respects. Kodiak's bank, which receives the audited statements, asks where it can read about any control weaknesses the auditor found. How is the material weakness reported?
+
+- In an adverse opinion on internal control in the auditor's report
+  > An opinion on internal control comes from an integrated audit, which a nonissuer has only if it engages its auditor for one under AU-C 940. Kodiak has not.
+- In an emphasis-of-matter paragraph in the auditor's report
+  > An emphasis-of-matter paragraph draws attention to a matter appropriately presented or disclosed in the financial statements. A control weakness is not such a matter.
+- In a qualified opinion on the financial statements
+  > The opinion on the financial statements depends on whether they are fairly presented, and after the adjustments they are. A control weakness does not by itself modify that opinion.
+- [o] Only in the written communication, whose use is restricted
+  > For a nonissuer not engaged for an integrated audit, a material weakness is communicated in writing to those charged with governance and management, under an alert that restricts its use.
+
+A nonissuer's material weakness is communicated privately. The written communication goes to those charged with governance and management and carries an alert restricting its use to management, those charged with governance, others within the organization, and any governmental authority to which the auditor must report, so the bank is not an intended user. The opinion on the financial statements is unmodified because the statements are fairly presented, and the report does not mention the weakness. A material weakness appears in a public report only in an integrated audit, which is required for accelerated and large accelerated filers and optional for nonissuers under AU-C 940.
+
+</MultipleChoice>
