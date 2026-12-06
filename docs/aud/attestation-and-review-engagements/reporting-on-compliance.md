@@ -75,11 +75,45 @@ When compliance is the principal objective, the engagement falls under **AT-C 31
 
 Before accepting a compliance engagement, the practitioner needs the responsible party to accept responsibility for the entity's compliance and for its internal control over compliance, and to evaluate whether the entity complied.
 
+<MultipleChoice>
+
+A state regulator requires Panda Industries, a nonissuer, to engage a CPA to examine the effectiveness of Panda's internal control over compliance with the regulator's reporting rules and to express an opinion on it. Panda receives no government awards, and its management accepts responsibility for compliance and for internal control over compliance. Under which AICPA standard should the CPA perform the engagement?
+
+- [o] AT-C 205, the general examination section
+  > An examination of the effectiveness of internal control over compliance follows the general examination standard, AT-C 205, rather than AT-C 315.
+- AT-C 210, the review section
+  > The SSAEs do not permit a review of internal control or compliance, and a review would give a conclusion, not the opinion the regulator requires.
+- AT-C 315, the compliance attestation section
+  > AT-C 315 covers examinations of compliance itself and agreed-upon procedures on compliance or on internal control over compliance. An examination of the controls' effectiveness falls under AT-C 205.
+- AU-C 935, the compliance audit section
+  > AU-C 935 applies to compliance audits under a governmental audit requirement, such as a single audit. Panda has no government awards, and this is an examination of controls.
+
+When compliance is the principal objective, AT-C 315 lets a practitioner examine compliance with specified requirements, or perform agreed-upon procedures on compliance or on internal control over compliance. An engagement to examine the effectiveness of internal control over compliance is the exception: it follows AT-C 205, the general examination standard. Reviews of compliance and of internal control are not permitted, and AU-C 935 is limited to compliance audits required by a governmental audit requirement.
+
+</MultipleChoice>
+
 ### Examination of Compliance {/* #examination-of-compliance */}
 
 In an examination, the practitioner obtains **reasonable assurance** about whether the entity complied, in all material respects, with the specified requirements and expresses an **opinion**. The practitioner requests a **written assertion** from the responsible party. The assertion acknowledges management's responsibility for compliance and states whether the entity complied, either as of a point in time or for a period. If the responsible party refuses to provide it, the practitioner ordinarily withdraws from the engagement.
 
 **Example:** Sloth Security holds a government contract that requires specific data handling and security protocols. Management asserts in writing: "Sloth Security complied, in all material respects, with the data security requirements of Contract No. 1234 during the year ended December 31, 20X4." The contracting agency requires an examination, so the CPA tests compliance and issues an opinion.
+
+<MultipleChoice>
+
+Kodiak Corp. engages a CPA to examine its compliance with the data security requirements of a government contract for Year 2, as the contracting agency requires. Kodiak's management accepted responsibility for compliance at the start of the engagement, but near the end it refuses to provide a written assertion about whether Kodiak complied. The CPA's tests found no exceptions. What should the CPA ordinarily do?
+
+- Issue an unmodified opinion, since testing found no exceptions
+  > Clean test results do not replace the written assertion. The practitioner requests it in every examination of compliance.
+- Issue a qualified opinion because of the scope limitation
+  > A missing assertion is too fundamental for a qualified opinion to cover. When the responsible party refuses to provide it, the practitioner ordinarily withdraws.
+- [o] Withdraw from the engagement
+  > In an examination of compliance, the practitioner requests a written assertion from the responsible party and ordinarily withdraws if it is refused.
+- Change the engagement to a review of compliance
+  > The SSAEs do not permit a review of compliance, so there is no review to change to.
+
+In an examination of compliance, the practitioner obtains reasonable assurance and requests a written assertion from the responsible party. The assertion acknowledges management's responsibility for compliance and states whether the entity complied, as of a point in time or for a period. If the responsible party refuses to provide it, the practitioner ordinarily withdraws from the engagement. The clean test results do not matter, because the assertion is a required part of the evidence, and a review of compliance is not an option under the SSAEs.
+
+</MultipleChoice>
 
 ### Agreed-Upon Procedures on Compliance {/* #agreed-upon-procedures-on-compliance */}
 
@@ -99,6 +133,23 @@ Compliance opinions follow the same logic as audit opinions:
 When material noncompliance exists, the practitioner reports directly on compliance (the subject matter), not on management's assertion.
 
 **Example:** Polar Inc. undergoes an examination of its compliance with a regulator's environmental reporting requirements. It failed to file two of the four quarterly reports required for the year, and the unreported emissions are a large part of the total. Because the noncompliance is material and pervasive, the CPA issues an **adverse opinion** on compliance.
+
+<MultipleChoice>
+
+Polar Inc. engages a CPA to examine its compliance with a state agency's recordkeeping requirements for Year 2. A fire at Polar's records center destroyed the documentation for ten of the twelve months, and no other evidence of compliance for those months exists. The two months the CPA could test showed no exceptions. The CPA concludes that the possible effects of undetected noncompliance could be both material and pervasive. Management has provided a written assertion that Polar complied. Which opinion should the CPA express?
+
+- An unmodified opinion, based on the two months tested
+  > Two months of clean results do not give reasonable assurance about a full year when ten months cannot be tested.
+- A qualified opinion, because of the scope limitation
+  > A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. Here they could be both.
+- An adverse opinion, since compliance cannot be shown
+  > An adverse opinion requires evidence of material and pervasive noncompliance. A lack of evidence is a scope limitation, not proof that Polar failed to comply.
+- [o] A disclaimer of opinion
+  > When the practitioner cannot obtain sufficient appropriate evidence and the possible effects could be material and pervasive, the practitioner disclaims an opinion.
+
+Compliance opinions follow the same logic as audit opinions. Material noncompliance leads to a qualified opinion, or an adverse opinion if it is also pervasive. An inability to obtain sufficient appropriate evidence leads to a qualified opinion if the possible effects are material but not pervasive, and to a disclaimer if they could be material and pervasive. Ten of twelve months cannot be tested, so the CPA disclaims an opinion. Management's written assertion does not supply the missing evidence.
+
+</MultipleChoice>
 
 ---
 

@@ -22,6 +22,23 @@ A simple way to keep the three apart: each step up the ladder adds something. A 
 
 All three also follow **AR-C 60**, the general principles section, which covers ethics, professional judgment, and quality management for every SSARS engagement. **SSARS 26** updated AR-C 60 and the engagement sections to match the AICPA's quality management standards, effective for engagements on financial statements for periods beginning on or after December 15, 2025. Under it, the engagement partner takes overall responsibility for managing and achieving quality on the engagement.
 
+<MultipleChoice>
+
+Bear Co., a nonissuer, has not yet decided whether it needs a preparation, a compilation, or a review of its Year 2 financial statements. Bear's CPA is independent of Bear, and Bear's bank has asked for a copy of whatever statements Bear produces. Which of the following is required in all three engagements?
+
+- A report issued by the accountant
+  > A preparation engagement has no report; a statement on each page that no assurance is provided takes its place. Only compilations and reviews end in a report.
+- A management representation letter
+  > Only a review requires a management representation letter. A preparation or a compilation does not.
+- The accountant's independence from Bear
+  > Only a review requires independence. A preparation needs none, and a compilation needs none as long as the report discloses a lack of independence. That Bear's CPA happens to be independent does not make it a requirement.
+- [o] A written, signed engagement letter
+  > Every SSARS engagement requires an engagement letter or other suitable written agreement, signed by the accountant and by management or those charged with governance.
+
+Each step up the ladder adds something, but one thing is common to all three rungs: the accountant and management (or those charged with governance) agree on the terms of the engagement in a written engagement letter or other suitable written agreement that both sign. A compilation adds a report. A review adds independence, procedures, limited assurance, and a management representation letter. A preparation engagement has none of these.
+
+</MultipleChoice>
+
 ---
 
 ## Preparation Engagements (AR-C 70) {/* #preparation-engagements-ar-c-70 */}
@@ -52,6 +69,23 @@ AR-C 70 governs preparation engagements. The accountant prepares the statements 
 ### Statements Prepared During a Consulting Engagement (SSARS 27) {/* #statements-prepared-during-a-consulting-engagement-ssars-27 */}
 
 Accountants who provide client advisory services often produce financial statements along the way. **SSARS 27**, issued in April 2025, clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. A CPA who is hired to build a cash flow model and produces monthly statements as a by-product is performing a consulting service, not a preparation engagement. If preparing the statements is the primary objective, AR-C 70 still applies, whatever the engagement is called. SSARS 27 is effective for periods ending on or after December 15, 2026, and is eligible for testing starting January 1, 2027.
+
+<MultipleChoice>
+
+Grizzly Inc., a nonissuer, hires a CPA under the AICPA's consulting standards (CS 100) to build a model that forecasts Grizzly's cash flows. To test the model, the CPA prepares monthly financial statements from Grizzly's records, and Grizzly's managers also use them to run the business. Preparing the statements is not the primary objective of the engagement, and SSARS 27 is in effect. Which standards govern the CPA's work, including the monthly statements?
+
+- [o] CS 100, the consulting standards
+  > SSARS 27 clarifies that AR-C 70 does not apply to statements prepared during a consulting engagement under CS 100 when preparing them is not the engagement's primary objective.
+- AR-C 70, the preparation section
+  > AR-C 70 would apply if preparing the statements were the primary objective, whatever the engagement is called. Here the statements are a by-product of building the model.
+- AR-C 80, the compilation section
+  > AR-C 80 applies when the accountant is engaged to compile statements and issue a compilation report. Producing statements along the way does not create a compilation.
+- The SSAEs, the attestation standards
+  > The attestation standards apply when a practitioner examines, reviews, or performs agreed-upon procedures on subject matter. Building a forecasting model for management is a consulting service.
+
+SSARS 27 clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under CS 100 when preparing the statements is not the primary objective of that engagement. Grizzly hired the CPA to build a cash flow model, and the monthly statements are a by-product, so the whole engagement is a consulting service under CS 100. That Grizzly's managers also use the statements does not change the engagement's primary objective. Had Grizzly hired the CPA mainly to prepare monthly statements, AR-C 70 would apply, whatever the engagement was called, and each page would need a statement that no assurance is provided.
+
+</MultipleChoice>
 
 ---
 
@@ -88,11 +122,45 @@ The compilation report is short. It must include:
 
 A title is **not required**. If management elects to omit substantially all disclosures, the report adds a paragraph saying so.
 
+<MultipleChoice>
+
+Grizzly Inc., a nonissuer, engages a CPA to compile its Year 2 financial statements under AR-C 80. The CPA is independent of Grizzly, the statements include all the disclosures GAAP requires, and in reading them the CPA finds no obvious material misstatements. Which of the following statements belongs in the compilation report?
+
+- Based on our compilation, we are not aware of any material modifications
+  > Not being aware of material modifications is a review conclusion, which gives limited assurance. A compilation report gives no conclusion or assurance of any kind.
+- Our procedures consisted mainly of reading the statements for obvious errors
+  > A compilation report does not describe procedures. The accountant reads the statements for obvious material misstatement, but the report says only that the accountant did not audit or review them.
+- [o] We were not required to verify the information provided by management
+  > The report states that the accountant did not audit or review the statements, was not required to verify the information management provided, and does not express an opinion, a conclusion, or any assurance.
+- We are independent of Grizzly Inc., as this engagement requires
+  > Independence is not required for a compilation, and the report does not state that the accountant is independent. It mentions independence only when the accountant lacks it.
+
+The compilation report is short. It states that management is responsible for the statements, identifies them, states that the compilation was performed under SSARSs, and states that the accountant did not audit or review the statements, was not required to verify the information management provided, and expresses no opinion, conclusion, or assurance. It ends with the signature, city and state, and the date the compilation procedures were completed. It needs no title, describes no procedures, and gives no conclusion.
+
+</MultipleChoice>
+
 ### Independence in a Compilation {/* #independence-in-a-compilation */}
 
 An accountant who is not independent may still perform a compilation but must add a statement to the report: "We are not independent with respect to Polar Inc." The accountant may, but need not, explain why. If the accountant chooses to give reasons, **all** of the reasons must be described.
 
 **Example:** Polar Inc. engages its CPA to compile its annual financial statements. The CPA's spouse owns 10% of Polar Inc., so the CPA is not independent. The CPA can still perform the compilation, with the independence statement in the report, but could not perform a review.
+
+<MultipleChoice>
+
+Kodiak Corp., a nonissuer, engages a CPA to compile its Year 2 financial statements, which Kodiak will give to its bank. The CPA is not independent of Kodiak for two reasons: the CPA's spouse owns 10% of Kodiak's stock, and the CPA has an outstanding loan from Kodiak. Which of the following should the CPA do?
+
+- Decline the engagement, because the CPA is not independent
+  > Independence is required for a review, not a compilation. A CPA who is not independent may compile statements if the report discloses the lack of independence.
+- [o] State that the CPA is not independent, without giving reasons
+  > The compilation report must state that the accountant is not independent. Describing the reasons is optional.
+- State that the CPA is not independent because of the spouse's stock
+  > The CPA need not give reasons, but a CPA who gives any must describe all of them. This statement leaves out the loan.
+- Omit any mention of independence, since a compilation does not require it
+  > A compilation does not require independence, but it does require the report to disclose a lack of independence.
+
+An accountant who is not independent may still perform a compilation, but the report must include a statement such as "We are not independent with respect to Kodiak Corp." The accountant may, but need not, explain why. If the accountant chooses to give reasons, all of them must be described, here both the spouse's stock and the loan. A review, which requires independence, would not be possible.
+
+</MultipleChoice>
 
 ---
 
@@ -144,6 +212,23 @@ The report is signed, shows the city and state, and is dated no earlier than the
 An accountant who is **not independent cannot perform a review** and must decline or withdraw. A compilation (with disclosure) or a preparation engagement is still possible. For example, if the CPA's brother is Grizzly Inc.'s CFO, the close relative in a key position impairs independence. The CPA must decline the review but could offer a compilation that discloses the lack of independence.
 
 :::
+
+<MultipleChoice>
+
+Birch & Burrow CPAs has completed a review of the Year 2 financial statements of Polar Inc., a nonissuer, under AR-C 90. The review found no material departures from GAAP, and Polar's management signed a representation letter. Which of the following statements should the review report include?
+
+- The statements present fairly, in all material respects, Polar's financial position
+  > This is positive assurance, the wording of an audit opinion. A review is substantially less in scope than an audit, and its report states that no opinion is expressed.
+- We do not express an opinion, a conclusion, or any form of assurance
+  > This is compilation report wording. A review report does express a conclusion, which gives limited assurance.
+- [o] We are not aware of any material modifications that should be made
+  > A review report gives its conclusion in negative-assurance form: the accountant is not aware of any material modifications needed for the statements to conform with the framework.
+- We were not required to be independent of Polar for this engagement
+  > A review requires independence, and the report states that the accountant is required to be independent and to meet other ethical requirements.
+
+A review report is titled with the word "independent", describes management's and the accountant's responsibilities, states that a review is substantially less in scope than an audit and that no opinion is expressed, and states that the accountant is required to be independent. Its conclusion is negative assurance: "Based on our review, we are not aware of any material modifications that should be made to the accompanying financial statements in order for them to be in accordance with accounting principles generally accepted in the United States of America." "Present fairly" belongs to an audit opinion, and disclaiming any opinion, conclusion, or assurance belongs to a compilation report.
+
+</MultipleChoice>
 
 ### Compilation and Review Compared {/* #compilation-and-review-compared */}
 

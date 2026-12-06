@@ -16,6 +16,23 @@ For financial audits, GAGAS **incorporates the AICPA's Statements on Auditing St
 
 The current edition is the **2024 revision** of the Yellow Book. It is effective for financial audits, attestation engagements, and reviews of financial statements for periods beginning on or after December 15, 2025, and for performance audits beginning on or after that date.
 
+<MultipleChoice>
+
+Polar Foundation, a nongovernmental, not-for-profit entity, receives a grant from its state. The grant agreement requires an audit of Polar Foundation's financial statements in accordance with Government Auditing Standards. Polar Foundation expends no federal awards. Which standards should the auditor follow?
+
+- [o] GAAS plus the additional GAGAS requirements
+  > For financial audits, GAGAS incorporates the AICPA's Statements on Auditing Standards by reference and adds its own requirements on top.
+- GAAS only, since the foundation is not a government
+  > GAGAS applies whenever a law, regulation, contract, grant agreement, or policy requires it, which includes nonprofits that receive government awards. Here the grant agreement requires it.
+- GAGAS only, which replaces GAAS for grant recipients
+  > GAGAS does not replace GAAS in a financial audit; it builds on it. Only performance audits follow GAGAS alone.
+- The SSAEs plus the additional GAGAS requirements
+  > The attestation standards plus GAGAS govern attestation engagements. An audit of financial statements follows GAAS plus GAGAS.
+
+The Yellow Book, issued by the Comptroller General of the United States, applies when a law, regulation, contract, grant agreement, or policy requires it. That reaches beyond governments to nonprofits and other entities that receive government awards, such as Polar Foundation. For a financial audit, GAGAS incorporates GAAS by reference and adds requirements for ethics, competence, quality management, and reporting, so the auditor follows both. Because Polar Foundation expends no federal awards, no single audit is involved, but the grant agreement alone is enough to require GAGAS.
+
+</MultipleChoice>
+
 ---
 
 ## Types of GAGAS Engagements {/* #types-of-gagas-engagements */}
@@ -27,6 +44,23 @@ The current edition is the **2024 revision** of the Yellow Book. It is effective
 | **Performance audits** | Whether a government program is effective, efficient, and economical, whether it complies with requirements, or how its internal control works | GAGAS only |
 
 Performance audits have no counterpart in the AICPA standards. Their reports describe the audit objectives, scope, and methodology, then present findings and recommendations. The exam concentrates on financial audits, but you should recognize what a performance audit is for.
+
+<MultipleChoice>
+
+The legislature of Grizzly County, a county, asks the county's audit office to evaluate whether the road maintenance program uses its resources efficiently and economically and to recommend improvements. The audit office follows Government Auditing Standards, and an outside firm audits the county's financial statements each year. Which type of GAGAS engagement is this, and which standards govern it, respectively?
+
+- Financial audit; GAAS plus GAGAS
+  > A financial audit gives an opinion on financial statements. The legislature wants an evaluation of how well a program uses its resources, which is not a financial statement audit.
+- Attestation engagement; SSAEs plus GAGAS
+  > Attestation engagements examine, review, or apply procedures to subject matter against criteria, such as reported performance measures. Evaluating a program's efficiency and economy and recommending improvements is a performance audit.
+- Performance audit; GAAS plus GAGAS
+  > The engagement type is right, but GAAS governs financial statement audits. Performance audits have no counterpart in the AICPA standards.
+- [o] Performance audit; GAGAS only
+  > A performance audit assesses whether a government program is effective, efficient, and economical. Because the AICPA has no standards for it, GAGAS alone governs it.
+
+GAGAS covers three kinds of engagements. Financial audits follow GAAS plus GAGAS. Attestation engagements and reviews of financial statements follow the AICPA's attestation or SSARS standards plus GAGAS. Performance audits, which ask whether a program is effective, efficient, and economical, whether it complies with requirements, or how its internal control works, follow GAGAS only. Their reports describe the objectives, scope, and methodology and present findings and recommendations. The separate financial statement audit does not change the nature of this engagement.
+
+</MultipleChoice>
 
 ---
 
@@ -114,6 +148,23 @@ Honeycomb & Hollow LLP audits the financial statements of Bear City, a city, in 
   > The single audit threshold decides whether a compliance audit of major federal programs is needed, not whether the GAGAS report is issued. That report comes with every GAGAS financial audit.
 
 A GAGAS financial audit adds a report on internal control over financial reporting and on compliance with provisions of laws, regulations, contracts, and grant agreements. It describes the scope of the testing, states that the testing was not designed to provide an opinion on internal control or compliance, and reports significant deficiencies, material weaknesses, and material fraud and noncompliance. It is issued even when there is nothing to report, and it never gives an opinion. Bear City's \$600,000 of federal expenditures is below the \$1,000,000 single audit threshold, so there is no compliance audit of major programs, but the GAGAS report is still required.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Bear City, a city, under Government Auditing Standards. A state grant agreement requires a department head to approve every disbursement charged to the grant. The auditor finds that 6 of the 40 disbursements tested were paid without that approval, because the department head was on leave for two months and no backup approver was named. As a result, up to \$45,000 of costs that do not meet the grant's terms could be charged to the grant. In developing this finding, which of the following is the condition?
+
+- The grant's requirement that a department head approve each disbursement
+  > This is the criteria element: what should be. The condition is what the auditor actually found.
+- [o] Six of the 40 disbursements tested were paid without approval
+  > The condition is what is: the situation the auditor found, here the disbursements paid without the required approval.
+- No backup approver was named while the department head was on leave
+  > This is the cause element: why the condition happened. It explains the gap but is not the gap itself.
+- Up to \$45,000 of improper costs could be charged to the grant
+  > This is the effect or potential effect: the consequence of the gap between the condition and the criteria.
+
+GAGAS findings are developed using four elements. The criteria are what should be (every disbursement approved by the department head). The condition is what is (6 of 40 disbursements paid without approval). The cause is why the condition happened (no backup approver during the leave). The effect or potential effect is the consequence (up to \$45,000 of costs that could be improperly charged). A recommendation usually follows, such as naming a backup approver.
 
 </MultipleChoice>
 

@@ -42,6 +42,23 @@ Suitable criteria are relevant, objective, measurable, and complete, and they mu
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries asks a CPA to examine its statement that its three plants met an energy-use target for Year 2. The criteria were written by an outside engineering firm with no stake in the results, are published on Panda's website, and spell out exactly how to measure each kilowatt-hour so that different measurers reach the same totals. But they count electricity only and leave out natural gas, which supplies 40% of the energy the plants use. Which characteristic of suitable criteria do the criteria lack?
+
+- Relevance
+  > The criteria do relate to the subject matter, the plants' energy use. The problem is not what they measure but what they leave out.
+- Objectivity
+  > Objective criteria are free from bias. An outside firm with no stake in the results wrote these, and nothing suggests they lean toward a particular outcome.
+- Measurability
+  > Measurable criteria allow reasonably consistent measurements. These spell out how to measure each kilowatt-hour, so different measurers reach the same totals.
+- [o] Completeness
+  > Complete criteria omit no relevant factors. Leaving out natural gas, 40% of the plants' energy, omits a factor that could change a user's view of whether the target was met.
+
+Suitable criteria are relevant, objective, measurable, and complete. These criteria relate to energy use, were written by an independent party, and produce consistent measurements, and they are publicly available. But a statement about meeting an energy-use target that ignores 40% of the energy used leaves out a relevant factor, so the criteria are not complete. The practitioner may accept an attestation engagement only if the criteria are suitable, so Panda would need to add natural gas (or narrow the statement to electricity use) before the engagement could proceed.
+
+</MultipleChoice>
+
 ---
 
 ## Three Types of Attestation Engagements {/* #three-types-of-attestation-engagements */}
@@ -53,6 +70,23 @@ Suitable criteria are relevant, objective, measurable, and complete, and they mu
 | **Agreed-upon procedures (AUP)** | None | Specific procedures the engaging party agrees to | Procedures and findings only, with no opinion or conclusion |
 
 The assurance ladder mirrors the one for financial statements: an examination is like an audit, a review is like a review of financial statements, and an AUP engagement gives only findings.
+
+<MultipleChoice>
+
+Polar Inc. engages a CPA who is independent of it to report on its statement of greenhouse gas emissions for Year 2, measured against suitable, publicly available criteria. Polar's management provides a written assertion about the statement, and Polar's lenders want the highest level of assurance available under the SSAEs. Which of the following should the CPA's report contain?
+
+- Procedures performed and findings, with no opinion or conclusion
+  > This is an agreed-upon procedures report, which gives no assurance at all. Users draw their own conclusions from the findings.
+- [o] An opinion on whether it is presented in accordance with the criteria
+  > An examination gives reasonable assurance, the highest level under the SSAEs, and expresses an opinion on whether the subject matter is presented, in all material respects, in accordance with the criteria.
+- A conclusion that the CPA is not aware of needed material modifications
+  > This negative-form conclusion belongs to a review, which gives only limited assurance.
+- A disclaimer, because the SSAEs cover only financial information
+  > The SSAEs apply to any subject matter that can be measured against suitable criteria, including nonfinancial information such as emissions.
+
+The SSAEs offer three levels of service. An examination gives reasonable (high) assurance through extensive procedures, and its report expresses an opinion. A review gives limited assurance, mainly through inquiry and analytical procedures, and its report expresses a negative-form conclusion. An agreed-upon procedures engagement gives no assurance; its report lists the procedures and findings. Polar's lenders want the highest level, so the CPA performs an examination and expresses an opinion. Emissions are a valid subject matter because suitable criteria exist.
+
+</MultipleChoice>
 
 ---
 
@@ -83,6 +117,23 @@ Grizzly Inc. engages a CPA to examine its schedule of water usage for Year 2, me
   > An emphasis paragraph cannot cure a misstatement. When the subject matter is materially misstated and not corrected, the opinion must be modified.
 
 In an assertion-based examination under AT-C 205, the practitioner may usually report either on the subject matter or on the responsible party's assertion about it. Once the practitioner finds a material misstatement that is not corrected, the opinion is modified and is stated directly on the subject matter. The kind of modification follows the same logic as an audit: a qualified opinion when the misstatement is material but not pervasive, and an adverse opinion when it is also pervasive. The report also describes the matter that gives rise to the modification, here the understatement at the one plant.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners engages a CPA to measure its Year 2 greenhouse gas emissions against a published emissions protocol and to express an opinion on the results. The protocol is suitable and publicly available. Kodiak's management accepts responsibility for its emissions but has not measured them itself and will not provide a written assertion about them. Which engagement may the CPA perform?
+
+- [o] A direct examination under AT-C 206
+  > In a direct examination, the practitioner does the measuring or evaluating against the criteria. No assertion from the responsible party is needed, and the opinion conveys the results of the practitioner's own measurement.
+- An assertion-based examination under AT-C 205
+  > An assertion-based examination requires the responsible party to measure the subject matter and provide a written assertion. Kodiak has done neither.
+- A review under AT-C 210
+  > A review gives limited assurance and a negative-form conclusion, not the opinion Kodiak asked for.
+- No examination, because one requires an assertion
+  > This was true before SSAE 21. Direct examinations under AT-C 206 now let the practitioner examine subject matter without an assertion.
+
+The SSAEs recognize two kinds of examination. In an assertion-based examination (AT-C 205), the responsible party measures the subject matter against the criteria and gives the practitioner a written assertion. In a direct examination (AT-C 206, added by SSAE 21), the practitioner measures or evaluates the subject matter and expresses an opinion on the results, with no assertion needed. Kodiak wants the CPA to do the measuring and wants an opinion, so a direct examination fits.
 
 </MultipleChoice>
 
@@ -156,6 +207,23 @@ AT-C 215, as revised by SSAE 19, makes the engaging party (the bank) responsible
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Kodiak Bank engages a CPA to perform agreed-upon procedures on the accounts receivable records of Panda Industries, which has applied to Kodiak Bank for a loan. Panda's management is responsible for the records. Which of the following would impair the CPA's independence for this engagement?
+
+- The CPA has a car loan from Kodiak Bank on normal lending terms
+  > Kodiak Bank is the engaging party, not the responsible party, and the modified independence rules for agreed-upon procedures look only to the responsible party.
+- The CPA's firm also audits Kodiak Bank's financial statements
+  > Serving the engaging party in another role does not matter here. Independence is required only of Panda, the responsible party.
+- [o] The CPA's spouse owns 5% of Panda's common stock
+  > A spouse's direct financial interest is treated as the CPA's own, and Panda is the responsible party, the one party the CPA must be independent of.
+- The CPA's spouse owns 5% of Kodiak Bank's common stock
+  > This would matter if the bank were the responsible party. Under the modified rules, the CPA need not be independent of the engaging party.
+
+Independence is required in every agreed-upon procedures engagement, but the AICPA Code applies a modified version of the rules: the practitioner must be independent of the responsible party only. Here the responsible party is Panda, the borrower whose records are tested, and the engaging party is Kodiak Bank. A direct financial interest held by the CPA's spouse is attributed to the CPA, so the spouse's stock in Panda impairs independence. The CPA's relationships with Kodiak Bank do not.
+
+</MultipleChoice>
+
 ---
 
 ## Prospective Financial Statements {/* #prospective-financial-statements */}
@@ -196,6 +264,23 @@ Building a second plant is a hypothetical assumption ("what if we build it?"), s
 
 **Example:** Cub Entertainment acquires a smaller media company and prepares pro forma statements showing combined operations as if the acquisition had occurred at the beginning of the year. Because Cub's historical statements were reviewed, not audited, the CPA can review the pro forma information but cannot examine it.
 
+<MultipleChoice>
+
+Bear Co. acquires Polar Inc., a significant business, and prepares pro forma financial information showing combined results for Year 2 as if the acquisition had occurred on January 1, Year 2. Bear's Year 2 financial statements were audited; Polar's were reviewed but not audited. Bear asks its CPA for the highest level of assurance available on the pro forma information. What may the CPA provide?
+
+- A compilation under AT-C 310
+  > Compiling pro forma information is an SSARS engagement under AR-C 120, not an attestation engagement, and it gives no assurance.
+- An examination, supported by Bear's audited statements
+  > For a business combination, the assurance test applies to each significant constituent part. Looking only at the acquirer's audited statements overlooks Polar's.
+- None until Polar's statements are audited
+  > Reviewed historical statements support a review of pro forma information. An audit of every part is needed only for an examination.
+- [o] A review, limited by Polar's reviewed statements
+  > The lowest level of assurance among the significant constituent parts sets the limit. Polar's statements were only reviewed, so the pro forma information can be reviewed but not examined.
+
+Under AT-C 310, a practitioner may examine or review pro forma financial information, but the assurance on it cannot exceed the assurance on the historical statements it is built on. For a business combination, each significant constituent part is tested, and the lowest level of assurance among them sets the limit. Bear's statements were audited, but Polar's were only reviewed, so the CPA may review the pro forma information but may not examine it. A compilation of pro forma information is possible too, but under AR-C 120, and it gives no assurance.
+
+</MultipleChoice>
+
 ---
 
 ## Compliance Attestation {/* #compliance-attestation */}
@@ -207,6 +292,23 @@ Under **AT-C 315**, a practitioner may **examine** an entity's compliance with s
 ## Using the Work of Other Practitioners {/* #using-the-work-of-other-practitioners */}
 
 Some attestation engagements involve more than one firm. **SSAE 23** aligned the attestation standards with the quality management standards and replaced the old term "other practitioner" with two terms. A **participating practitioner** performs work on the engagement as a member of the engagement team, under the engagement partner's direction and supervision. A **referred-to practitioner** reports on part of the subject matter and is not on the engagement team; the practitioner's report may refer to that work. SSAE 23 applies to engagements beginning on or after December 15, 2025.
+
+<MultipleChoice>
+
+Bear Co. engages Honeycomb & Hollow LLP to examine its statement of greenhouse gas emissions for Year 2. Two other firms help. Thicket & Den LLP lends staff who test emissions data at Bear's plants under the direction and supervision of Honeycomb & Hollow's engagement partner. Birch & Burrow CPAs examines the emissions of Bear's foreign subsidiary, issues its own report on that part, and is not on Honeycomb & Hollow's engagement team; Honeycomb & Hollow plans to refer to that report. Under SSAE 23, how should Honeycomb & Hollow describe Thicket & Den and Birch & Burrow, respectively?
+
+- Participating practitioner; participating practitioner
+  > Birch & Burrow is not on the engagement team and reports on its part separately. Doing work on part of the subject matter does not by itself make a firm a participating practitioner.
+- Referred-to practitioner; participating practitioner
+  > This reverses the terms. The firm working under the engagement partner's direction is the participating practitioner; the firm whose report is referred to is the referred-to practitioner.
+- [o] Participating practitioner; referred-to practitioner
+  > Thicket & Den works as part of the engagement team under the engagement partner's direction and supervision, and Birch & Burrow reports on part of the subject matter outside the team.
+- Referred-to practitioner; referred-to practitioner
+  > Thicket & Den issues no report of its own and works under Honeycomb & Hollow's supervision, so there is nothing to refer to. It is part of the engagement team.
+
+SSAE 23 replaced the old term "other practitioner" with two terms. A participating practitioner performs work on the engagement as a member of the engagement team, under the engagement partner's direction and supervision, as Thicket & Den does. A referred-to practitioner reports on part of the subject matter, is not on the engagement team, and may be referred to in the practitioner's report, as Birch & Burrow is.
+
+</MultipleChoice>
 
 ---
 
