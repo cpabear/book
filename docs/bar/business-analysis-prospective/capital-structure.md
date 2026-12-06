@@ -219,6 +219,77 @@ Total capital at market value is \$6,000,000 + \$14,000,000 = \$20,000,000, so d
 
 </MultipleChoice>
 
+### The Marginal Cost of Capital {/* #the-marginal-cost-of-capital */}
+
+WACC is the cost of the next dollar of capital only as long as the company's cheapest sources last. A company raises capital in its target proportions, so each new dollar is part debt and part equity. The equity part comes first from retained earnings, which cost the shareholders' required return but carry no flotation costs. Once this year's retained earnings are used up, the equity part must come from new shares, which cost more, so WACC steps up. The amount of total new capital at which that happens is the **break point**:
+
+$$
+\text{Break Point} = \frac{\text{Retained Earnings Available}}{\text{Equity Weight in the Target Structure}}
+$$
+
+The schedule of WACC at each level of new financing is the **marginal cost of capital**. A project should be judged against the cost of the capital that will actually fund it, which for the last projects in a large capital budget is the higher rate beyond the break point. Other break points arise the same way, for example when a cheaper layer of debt runs out.
+
+**Example (Polar Inc.):** Polar Inc. targets 40% debt and 60% common equity. Its after-tax cost of debt is 4.5%, and its cost of retained earnings is 9.0% and of new common stock 9.26%, as computed above. It expects \$1,800,000 of retained earnings this year. Up to the break point of \$1,800,000 ÷ 0.60 = \$3,000,000, WACC is 0.40 × 4.5% + 0.60 × 9.0% = 7.20%. Beyond it, WACC is 0.40 × 4.5% + 0.60 × 9.26% = 7.36%. If Polar plans to raise \$5,000,000, the last \$2,000,000 costs 7.36%.
+
+<MultipleChoice>
+
+Panda Industries' target capital structure is 30% debt, 10% preferred stock, and 60% common equity. It expects net income of \$2,500,000 this year and plans to pay 40% of it as dividends. Panda's after-tax cost of debt is 6%, and its cost of new common stock exceeds its cost of retained earnings because of flotation costs. At what amount of total new capital will Panda's weighted average cost of capital rise because it must issue new common stock?
+
+- \$900,000
+  > This multiplies the retained earnings by the equity weight, which gives the equity in \$1,500,000 of total capital. The break point is the total capital whose equity part uses up all \$1,500,000.
+- [o] \$2,500,000
+  > Retained earnings are \$2,500,000 × 60% = \$1,500,000, and \$1,500,000 ÷ 0.60 = \$2,500,000 of total capital.
+- \$3,750,000
+  > This divides by 40%, the combined weight of debt and preferred stock. Retained earnings fund the common equity part of each dollar, which is 60%.
+- \$4,166,667
+  > This divides net income by the equity weight. The 40% paid as dividends is not available, so only \$1,500,000 is retained.
+
+Retained earnings available are net income less dividends: \$2,500,000 × (1 - 40%) = \$1,500,000. Each dollar of new capital is 60% common equity, so retained earnings cover the equity for \$1,500,000 ÷ 0.60 = \$2,500,000 of total capital: \$750,000 of debt, \$250,000 of preferred stock, and \$1,500,000 of retained earnings. Beyond \$2,500,000, Panda must issue new shares, and its WACC rises. The cost of debt does not affect where the break point falls.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries targets a capital structure of 40% debt and 60% common equity and expects \$3,000,000 of retained earnings this year. It can borrow at 8% before tax, and its income tax rate is 25%. Its cost of retained earnings is 12%, and its cost of new common stock, after flotation costs, is 13%. Grizzly plans to raise \$8,000,000 for capital projects. What cost of capital applies to the projects financed with the last \$3,000,000 it raises?
+
+- 9.60%
+  > This uses the 12% cost of retained earnings. Retained earnings cover the equity only for the first \$3,000,000 ÷ 0.60 = \$5,000,000 of capital; the last \$3,000,000 needs new shares.
+- 9.83%
+  > This is the average cost of all \$8,000,000. The projects funded last must earn the marginal cost of the capital that funds them.
+- [o] 10.20%
+  > Beyond the \$5,000,000 break point, WACC is 40% × 6% + 60% × 13% = 2.40% + 7.80%.
+- 11.00%
+  > This uses the 8% pretax cost of debt. Interest is deductible, so debt costs 8% × (1 - 25%) = 6%.
+
+The break point is \$3,000,000 ÷ 0.60 = \$5,000,000. Up to it, WACC is 40% × 6% + 60% × 12% = 9.60%. Beyond it, the equity must come from new shares at 13%, so WACC is 40% × 6% + 60% × 13% = 10.20%. Grizzly's last \$3,000,000, from \$5,000,000 to \$8,000,000, lies entirely beyond the break point, so the projects it funds must earn at least 10.20%.
+
+</MultipleChoice>
+
+### Adjusting for Project Risk {/* #adjusting-for-project-risk */}
+
+A company's WACC reflects the risk of the business it already runs. It is the right hurdle rate for a new project only if the project carries about the same risk. A project in a riskier line of business needs a higher rate, and a safer one a lower rate. A company that uses one rate for everything will accept risky projects that do not earn enough for their risk, reject safe ones that do, and drift over time into riskier businesses.
+
+A common way to set a project's rate is the **pure-play method**. Find companies that operate only in the project's line of business, use their beta in CAPM to get a cost of equity for that line, and blend it with the cost of debt at the project's financing mix. If the comparable companies carry much more or much less debt than the company, their betas are first adjusted for the difference in leverage.
+
+**Example (Bear Co.):** Bear Co.'s beta of 1.2 gives it a cost of equity of 11.4%, as computed above. With an after-tax cost of debt of 4.5% and 30% debt, its WACC is 0.30 × 4.5% + 0.70 × 11.4% = 9.33%. Bear is considering a project in a new line of business whose pure-play companies have betas of 1.6 and capital structures like Bear's. With a 3% risk-free rate and a 7% market risk premium, the new line's cost of equity is 3% + 1.6 × 7% = 14.2%, and the project's rate is 0.30 × 4.5% + 0.70 × 14.2% = 11.29%. A project in the new line expected to return 10.5% clears Bear's 9.33% WACC but not its own 11.29% hurdle, so Bear should reject it.
+
+<MultipleChoice>
+
+Moon Bear Outdoors has a beta of 1.2, a capital structure of 25% debt and 75% equity, and an after-tax cost of debt of 6%. The risk-free rate is 4%, and the expected market return is 10%, which gives Moon Bear a weighted average cost of capital of 9.9%. It is considering a project in a new line of business that is expected to return 11.5%. Companies that operate only in that line have betas of 1.8 and capital structures like Moon Bear's. What discount rate should Moon Bear use for the project?
+
+- 9.9%
+  > This is Moon Bear's own WACC, which reflects the risk of its existing business. The new line is riskier, as its betas of 1.8 show, so it needs a higher rate.
+- [o] 12.6%
+  > The new line's cost of equity is 4% + 1.8 × (10% - 4%) = 14.8%, and 25% × 6% + 75% × 14.8% = 1.5% + 11.1% = 12.6%.
+- 14.8%
+  > This is the new line's cost of equity alone. The project is financed 25% with debt that costs only 6% after tax, so the rate blends the two.
+- 18.0%
+  > This multiplies the pure-play beta by the full 10% market return, giving a 22% cost of equity. CAPM multiplies beta by the market risk premium, 6%.
+
+A project in a different line of business should be discounted at a rate that reflects its own risk. With the pure-play beta of 1.8, the cost of equity is 4% + 1.8 × 6% = 14.8%. At the same mix of 25% debt and 75% equity, the project's rate is 1.5% + 11.1% = 12.6%. The expected 11.5% return clears Moon Bear's 9.9% WACC but falls short of 12.6%, so Moon Bear should reject the project.
+
+</MultipleChoice>
+
 ---
 
 ## Operating and Financial Leverage {/* #operating-and-financial-leverage */}
@@ -274,6 +345,35 @@ Total leverage combines operating and financial leverage: DTL = DOL × DFL = 3.0
 
 </MultipleChoice>
 
+### Financial Leverage with Preferred Stock {/* #financial-leverage-with-preferred-stock */}
+
+Preferred dividends are a fixed charge, just like interest: they must be paid before the common shareholders earn anything, so preferred stock adds financial leverage too. The difference lies in where they fall in the income statement. Interest is deducted before income tax, but preferred dividends are paid out of after-tax income. To put them on the same pretax footing as interest, divide them by (1 - T):
+
+$$
+\text{DFL} = \frac{\text{EBIT}}{\text{EBIT} - \text{Interest} - \text{Preferred Dividends} \div (1 - T)}
+$$
+
+A dollar of preferred dividends takes more than a dollar of EBIT to cover, because the company pays tax on that EBIT first. With a 25% tax rate, each \$1 of preferred dividends needs \$1.33 of pretax earnings.
+
+**Example (Polar Inc.):** Polar Inc. has EBIT of \$1,000,000, interest expense of \$200,000, preferred dividends of \$120,000, and a 25% tax rate. The pretax equivalent of the preferred dividends is \$120,000 ÷ 0.75 = \$160,000, so DFL = \$1,000,000 ÷ (\$1,000,000 - \$200,000 - \$160,000) = \$1,000,000 ÷ \$640,000 = 1.56. A check: earnings available to common shareholders are \$800,000 × 75% - \$120,000 = \$480,000. If EBIT rises 10%, to \$1,100,000, they become \$900,000 × 75% - \$120,000 = \$555,000, an increase of 15.6%, which is 1.56 times the change in EBIT.
+
+<MultipleChoice>
+
+Sloth Security expects earnings before interest and taxes of \$800,000 for Year 2. It pays \$100,000 of interest a year and \$90,000 of dividends on its preferred stock, and it has 200,000 shares of common stock outstanding. Its income tax rate is 25%. What is Sloth's degree of financial leverage?
+
+- 1.14
+  > This counts only the interest, \$800,000 ÷ \$700,000. Preferred dividends are also a fixed charge ahead of the common shareholders, so they add financial leverage.
+- 1.26
+  > This multiplies the preferred dividends by (1 - 25%), to \$67,500. They are paid from after-tax income, so their pretax equivalent is larger: \$90,000 ÷ 0.75.
+- 1.31
+  > This subtracts the \$90,000 of preferred dividends as if they were deductible like interest. They come out of after-tax income, so Sloth needs \$120,000 of EBIT to pay them.
+- [o] 1.38
+  > The pretax equivalent of the preferred dividends is \$90,000 ÷ 0.75 = \$120,000, so DFL = \$800,000 ÷ (\$800,000 - \$100,000 - \$120,000) = \$800,000 ÷ \$580,000.
+
+DFL with preferred stock is EBIT ÷ [EBIT - interest - preferred dividends ÷ (1 - T)] = \$800,000 ÷ \$580,000 = 1.38. A check through EPS: earnings available to common are \$700,000 × 75% - \$90,000 = \$435,000, or \$2.175 a share. A 10% rise in EBIT, to \$880,000, raises them to \$780,000 × 75% - \$90,000 = \$495,000, or \$2.475 a share, 13.8% higher, which is 1.38 times the change in EBIT. The number of shares does not affect DFL.
+
+</MultipleChoice>
+
 ---
 
 ## Solvency and Liquidity Measures {/* #solvency-and-liquidity-measures */}
@@ -312,6 +412,35 @@ Moon Bear Outdoors has current assets of \$900,000 and current liabilities of \$
   > This keeps the \$1,000,000 of borrowed cash in current assets. The cash was spent on equipment, a long-term asset, so current assets are back to \$900,000.
 
 Borrowing long-term raises cash, and with it the current ratio, only while the cash is held. Once Moon Bear spends the proceeds on equipment, current assets return to \$900,000. Meanwhile the first \$200,000 installment is due within a year, so it is a current liability, and current liabilities rise to \$650,000. The current ratio falls from 2.00 to \$900,000 ÷ \$650,000 = 1.38, even though the new debt is mostly long-term.
+
+</MultipleChoice>
+
+### Debt Service Coverage {/* #debt-service-coverage */}
+
+Times interest earned asks whether earnings cover interest. A term loan, though, also requires scheduled repayments of principal. Principal payments are not an expense, so they never appear in the income statement, but they take cash all the same. Lenders on amortizing loans therefore often use the **debt service coverage ratio (DSCR)**, which compares the cash a business generates with everything it owes the lender for the year:
+
+$$
+\text{DSCR} = \frac{\text{Cash Available for Debt Service}}{\text{Interest} + \text{Scheduled Principal Payments}}
+$$
+
+Cash available for debt service is commonly measured as EBITDA, because depreciation and amortization are noncash expenses, but the loan agreement defines the exact measure, and some lenders also subtract taxes or required capital spending. A ratio below 1.0 means the business does not generate enough cash to make the year's payments. Lenders typically require a cushion above that, such as a minimum of 1.25, and write the minimum into the loan as a financial covenant.
+
+**Example (Kodiak Partners):** Kodiak Partners, from the ratio example above, has EBIT of \$1,200,000 and interest expense of \$240,000. Its depreciation and amortization are \$300,000, and \$660,000 of principal falls due this year. EBITDA is \$1,500,000, so DSCR = \$1,500,000 ÷ (\$240,000 + \$660,000) = 1.67. Kodiak covers its interest 5.0 times but its total debt service only 1.67 times, a much thinner cushion against a bad year.
+
+<MultipleChoice>
+
+Panda Industries has earnings before interest and taxes of \$900,000, depreciation and amortization of \$300,000, and interest expense of \$200,000. Its term loan requires principal payments of \$600,000 this year. Panda's income tax rate is 25%. The loan agreement measures cash available for debt service as EBITDA. What is Panda's debt service coverage ratio?
+
+- [o] 1.50
+  > EBITDA of \$900,000 + \$300,000 = \$1,200,000 covers \$200,000 of interest plus \$600,000 of principal 1.5 times.
+- 2.00
+  > This compares EBITDA with the principal payments alone. Debt service includes the year's interest as well as its principal.
+- 4.50
+  > This is times interest earned, EBIT ÷ interest. It ignores the \$600,000 of principal the loan requires this year.
+- 6.00
+  > This divides EBITDA by interest alone. The denominator of the ratio is total debt service: interest plus scheduled principal.
+
+Debt service is interest plus scheduled principal: \$200,000 + \$600,000 = \$800,000. Cash available for debt service, measured as EBITDA, is \$900,000 + \$300,000 = \$1,200,000. DSCR = \$1,200,000 ÷ \$800,000 = 1.50. Panda covers its interest 4.5 times but its total debt service only 1.5 times. The tax rate is not used, because the loan agreement measures cash available for debt service before taxes.
 
 </MultipleChoice>
 
@@ -478,6 +607,31 @@ The new equipment earns \$240,000 before interest and taxes, and the debt costs 
 
 </MultipleChoice>
 
+### Converting Debt to Equity {/* #converting-debt-to-equity */}
+
+When the holders of convertible bonds convert, part of the capital structure changes from debt to equity at once, with no cash changing hands. Under U.S. GAAP, a conversion under the bonds' original terms is recorded at the bonds' carrying amount: the debt is removed, and the same amount is credited to common stock and additional paid-in capital, with no gain or loss. The market value of the shares issued does not enter the entry.
+
+The effects run through the measures in this chapter. Debt falls and equity rises by the same amount, so debt-to-equity drops sharply. Interest on the bonds stops, which raises times interest earned and net income. EPS can move either way: net income rises by the after-tax interest saved, but it is now spread over more shares. Conversion dilutes EPS when the after-tax interest saved per new share is less than EPS before conversion.
+
+**Example (Cub Entertainment):** Cub Entertainment has \$6,000,000 of debt, including \$2,000,000 of 5% convertible bonds carried at face value, and \$4,000,000 of stockholders' equity, a debt-to-equity ratio of 1.5. Each \$1,000 bond converts into 40 shares, so if all the bonds convert, Cub issues 80,000 shares. Debt falls to \$4,000,000 and equity rises to \$6,000,000, cutting debt-to-equity to 0.67. Interest expense falls by \$100,000 a year, or \$75,000 after tax at 25%, about \$0.94 for each new share. If Cub's EPS before conversion is above \$0.94, conversion lowers it.
+
+<MultipleChoice>
+
+Grizzly Industries has total debt of \$5,000,000, including \$1,500,000 of convertible bonds carried at their face value, and stockholders' equity of \$3,000,000. The bonds convert into 60,000 shares of common stock, which trades at \$30 a share. If all of the bonds are converted under their original terms, what will Grizzly's debt-to-equity ratio be immediately afterward?
+
+- 0.44
+  > This divides the remaining debt by total capital (\$3,500,000 ÷ \$8,000,000), which is the debt-to-total-capital ratio. Debt-to-equity divides by equity alone.
+- [o] 0.78
+  > Debt falls to \$3,500,000, and equity rises by the bonds' \$1,500,000 carrying amount to \$4,500,000: \$3,500,000 ÷ \$4,500,000.
+- 1.17
+  > This removes the bonds from debt but does not add them to equity. Conversion credits common stock and additional paid-in capital for the bonds' carrying amount.
+- 1.67
+  > This is the ratio before conversion. Converting the bonds moves \$1,500,000 from debt to equity.
+
+A conversion under the original terms moves the bonds' carrying amount from debt to equity, with no gain or loss and no cash. Debt becomes \$5,000,000 - \$1,500,000 = \$3,500,000, and equity becomes \$3,000,000 + \$1,500,000 = \$4,500,000, so debt-to-equity falls from 1.67 to 0.78. The shares' \$1,800,000 market value (60,000 × \$30) does not enter the entry, so it does not affect the ratio.
+
+</MultipleChoice>
+
 ---
 
 ## Modigliani-Miller and the Trade-Off Theory {/* #modigliani-miller-and-the-trade-off-theory */}
@@ -505,5 +659,153 @@ Sloth Security's board is debating how much debt the company should carry. Under
   > This is M&M without taxes, in perfect markets with no bankruptcy costs, where capital structure is irrelevant at every mix.
 
 Modigliani and Miller showed that without taxes, capital structure does not affect firm value, and that with corporate taxes, debt adds value through the interest tax shield, so in theory the best structure is all debt. The trade-off theory explains why companies do not borrow without limit: each added dollar of debt raises the expected costs of financial distress, such as bankruptcy costs, conflicts between lenders and owners, and lost flexibility. The optimal structure balances the two at the margin.
+
+</MultipleChoice>
+
+### The Pecking Order Theory {/* #the-pecking-order-theory */}
+
+The trade-off theory predicts that each company aims at a target mix of debt and equity. The **pecking order theory** offers a different account of how companies actually raise money, starting from the fact that managers know more about the company's prospects than outside investors do. Investors know this too, so they read a new stock issue as a sign that managers think the shares are overpriced, and the stock price tends to fall when an issue is announced. Borrowing sends a much weaker signal, and spending retained earnings sends none.
+
+To avoid that cost, companies finance new investment in an order of preference: retained earnings first, then debt, and new common stock only as a last resort. Under this view there is no target capital structure. A company's debt ratio is simply the result of how much outside money it has needed in the past. That explains a pattern the trade-off theory struggles with: the most profitable companies, which could most easily carry debt and use its tax shield, often borrow the least, because their own earnings pay for their investments.
+
+<MultipleChoice>
+
+Cub Entertainment needs \$7,000,000 to build a new park. It expects to retain \$5,000,000 of this year's earnings after dividends, and it could also borrow or issue new common stock. Cub's managers believe its shares are fairly priced, but investors cannot see the park's projections. According to the pecking order theory, how will Cub most likely finance the park?
+
+- [o] Use retained earnings first and borrow the rest
+  > Internal funds come first because using them sends no signal to investors. The \$2,000,000 still needed comes next from debt, which signals much less than a stock issue.
+- Borrow the full \$7,000,000 to maximize the tax shield
+  > Maximizing the interest tax shield is the logic of M&M with corporate taxes. Under the pecking order, Cub spends its own retained earnings before it borrows.
+- Issue \$7,000,000 of new common stock to avoid more debt
+  > New common stock is the last resort under the pecking order, because investors read an issue as a sign that the shares are overpriced and mark the price down.
+- Raise debt and new equity in its target proportions
+  > Financing toward a target mix is what the trade-off theory predicts. The pecking order theory holds that there is no target; the order of preference decides.
+
+The pecking order theory rests on information asymmetry: managers know more than investors, so investors read a stock issue as a sign of overpricing. Companies therefore use internal funds first, then debt, then new equity. Cub covers \$5,000,000 with retained earnings and borrows the remaining \$2,000,000. It would issue stock only if it could not borrow on acceptable terms.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Panda Industries' common stock has a beta of 1.5. The risk-free rate is 4%, and the market risk premium is 6%. Panda's bonds yield 6.5%. Using the capital asset pricing model, what is Panda's cost of common equity?
+
+- 7.00%
+  > This subtracts the risk-free rate from the market risk premium, as if 6% were the market return. A premium is already the excess over the risk-free rate.
+- 9.00%
+  > This is beta times the market risk premium alone. CAPM adds that premium for risk to the risk-free rate.
+- 10.00%
+  > This is the expected market return, 4% + 6%, which is the cost of equity for a stock with a beta of 1.0. Panda's beta of 1.5 calls for a higher return.
+- [o] 13.00%
+  > The cost of equity is 4% + 1.5 × 6% = 4% + 9% = 13%.
+
+CAPM gives the cost of equity as the risk-free rate plus beta times the market risk premium. Here the question gives the premium directly, so there is nothing to subtract: 4% + 1.5 × 6% = 13%. The trap runs the other way from the usual one. When a question gives the market return, subtract the risk-free rate first; when it gives the premium, use it as it is. The 6.5% bond yield belongs in the cost of debt.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries is financed 20% with debt and 80% with common equity, at market values. Its bonds yield 6% before tax, its cost of equity is 11%, and its income tax rate is 25%. Grizzly is considering a recapitalization to 50% debt and 50% equity. Its bankers estimate that the added risk would raise the pretax cost of debt to 8% and the cost of equity to 14%. What would Grizzly's weighted average cost of capital be after the recapitalization?
+
+- 8.25%
+  > This takes the cost of equity after tax as well, 14% × 75% = 10.5%. Dividends are not deductible, so only the cost of debt gets the tax adjustment.
+- 8.50%
+  > This keeps the cost of equity at 11%. More debt makes the shareholders' return riskier, so they require more, here 14%.
+- 9.70%
+  > This is Grizzly's WACC today, 20% × 4.5% + 80% × 11%. The question asks about the proposed structure, with its new weights and costs.
+- [o] 10.00%
+  > After the change, debt costs 8% × 75% = 6% after tax, and WACC is 50% × 6% + 50% × 14% = 3% + 7%.
+
+Today, WACC is 20% × (6% × 75%) + 80% × 11% = 0.9% + 8.8% = 9.7%. After the recapitalization, both costs rise because the added debt raises financial risk: WACC = 50% × 6% + 50% × 14% = 10.0%. Shifting toward the cheaper source does not lower WACC here, because the higher costs of debt and equity more than offset the change in weights. This is the trade-off theory at work: the proposal would carry Grizzly past the point where added debt lowers its cost of capital.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries expects contribution margin of \$1,000,000, earnings before interest and taxes of \$400,000, and interest expense of \$100,000 for Year 2. If sales turn out 10% lower than expected, with no change in prices or cost structure, what will Panda's times interest earned ratio be?
+
+- 2.67
+  > This applies the degree of total leverage, \$1,000,000 ÷ \$300,000 = 3.33, to EBIT. Total leverage measures the effect of sales on EPS; the effect on EBIT is measured by operating leverage alone.
+- [o] 3.00
+  > Operating leverage is \$1,000,000 ÷ \$400,000 = 2.5, so a 10% fall in sales cuts EBIT by 25%, to \$300,000, which covers \$100,000 of interest 3.0 times.
+- 3.60
+  > This lowers EBIT by only 10%, to \$360,000. Fixed operating costs do not fall with sales, so EBIT falls faster than sales.
+- 4.00
+  > This is the ratio at the expected level of sales. The 10% shortfall in sales reduces EBIT, while interest stays fixed.
+
+A 10% fall in sales lowers contribution margin by 10%, or \$100,000, while fixed costs stay put, so EBIT falls from \$400,000 to \$300,000, a 25% drop (a DOL of 2.5 × 10%). Interest is fixed at \$100,000, so times interest earned falls from 4.0 to 3.0. Operating leverage carries a drop in sales straight through to interest coverage; financial leverage then magnifies the effect on EPS.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners' only liabilities are its interest-bearing debt, and its debt-to-equity ratio is 0.60. Its return on assets (net income ÷ total assets) is 7.5%, and its times interest earned is 5.0. What is Kodiak's return on equity?
+
+- 4.50%
+  > This multiplies return on assets by the debt-to-equity ratio. The right multiplier is the equity multiplier, which is 1 + debt-to-equity = 1.60.
+- 7.50%
+  > This is return on assets. Because debt finances part of the assets, each dollar of equity supports \$1.60 of assets, so ROE is higher.
+- [o] 12.00%
+  > The equity multiplier is 1 + 0.60 = 1.60, and ROE = ROA × equity multiplier = 7.5% × 1.60.
+- 18.75%
+  > This treats 0.60 as the share of assets financed with debt, so that equity is 40% of assets. A debt-to-equity ratio of 0.60 means \$0.60 of debt for each \$1.00 of equity, so equity is 62.5% of assets.
+
+With \$0.60 of debt for each \$1.00 of equity, total assets are \$1.60 per dollar of equity, so the equity multiplier (total assets ÷ total equity) is 1.60, the same as in the Kodiak ratio example. ROE = net income ÷ equity = (net income ÷ assets) × (assets ÷ equity) = 7.5% × 1.60 = 12.0%. Debt lifts ROE above ROA when the assets it finances earn more than the debt costs. The times interest earned ratio is not needed.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s new loan agreement includes the four provisions below. Which of them is a financial covenant?
+
+- [o] Keep times interest earned at 3.0 or higher every quarter
+  > A financial covenant sets a ratio threshold the borrower must maintain, here a minimum interest coverage.
+- Deliver audited financial statements within 90 days of year-end
+  > This is an affirmative covenant, an action the borrower must take. It sets no ratio threshold.
+- Maintain insurance on all plant and equipment
+  > This is an affirmative covenant: something the borrower must do, not a ratio it must maintain.
+- Pay no dividends without the lender's written consent
+  > This is a negative covenant, an action the borrower must not take without the lender's consent.
+
+Covenants come in three kinds. Affirmative covenants require actions, such as maintaining insurance, providing audited statements, and complying with laws. Negative covenants forbid actions, such as paying dividends above a limit, selling major assets, or taking on more debt without consent. Financial covenants set ratio thresholds, such as a minimum interest coverage, a maximum debt-to-equity ratio, or a minimum current ratio. Breaking any of them is a technical default, even if every payment has been made on time.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+At December 31, Year 1, Moon Bear Outdoors had current assets of \$3,000,000, including inventory of \$600,000, and current liabilities of \$1,000,000. The current liabilities include the \$400,000 current portion of a \$2,400,000 term loan; the other \$2,000,000 is scheduled for repayment after Year 2. At year-end, Moon Bear was in violation of the loan's debt-to-equity covenant, which made the whole loan callable. Before Moon Bear issued its financial statements, the lender waived its right to demand repayment for nine months from December 31, Year 1. What current ratio should Moon Bear report at December 31, Year 1?
+
+- 0.80
+  > This leaves inventory out of current assets, which gives the quick ratio. The current ratio includes inventory.
+- 0.88
+  > This adds the full \$2,400,000 loan to current liabilities that already include its \$400,000 current portion, counting that part twice.
+- [o] 1.00
+  > The nine-month waiver does not reach beyond one year, so the whole loan is current: \$3,000,000 ÷ (\$1,000,000 + \$2,000,000).
+- 3.00
+  > This keeps the \$2,000,000 noncurrent because of the waiver. A waiver keeps callable debt noncurrent only if it lasts more than one year from the balance sheet date.
+
+When a covenant violation at the balance sheet date makes long-term debt callable, the debt is current unless, before the statements are issued, the lender waives its right to demand repayment for more than one year from the balance sheet date, or a grace period will probably cure the violation. Moon Bear's waiver lasts only nine months, so the remaining \$2,000,000 moves to current liabilities, which become \$3,000,000. The current ratio falls from 3.00 to 1.00, which shows how sharply a covenant breach can cut a borrower's reported liquidity.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. has 1,000,000 common shares outstanding and no debt. It needs \$4,000,000 for an expansion and can either borrow at 5% or issue 200,000 new shares at \$20. It expects earnings before interest and taxes of \$2,400,000 after the expansion, and its income tax rate is 25%. What would Polar's earnings per share be under the borrowing plan and the stock plan, respectively?
+
+- [o] \$1.65; \$1.50
+  > Borrowing adds \$200,000 of interest: (\$2,400,000 - \$200,000) × 75% ÷ 1,000,000 = \$1.65. Issuing stock adds 200,000 shares: \$1,800,000 ÷ 1,200,000 = \$1.50.
+- \$1.65; \$1.80
+  > The borrowing plan is right, but the stock plan divides by the original 1,000,000 shares. The 200,000 new shares share in the earnings.
+- \$1.69; \$1.50
+  > This deducts after-tax interest of \$150,000 from EBIT and then taxes the result, counting the tax saving on interest twice. Interest is deducted in full before tax.
+- \$2.20; \$2.00
+  > These are pretax earnings per share. EPS is based on net income, after the 25% income tax.
+
+Under borrowing, interest is 5% × \$4,000,000 = \$200,000, net income is (\$2,400,000 - \$200,000) × 75% = \$1,650,000, and EPS is \$1.65 on 1,000,000 shares. Under the stock plan, net income is \$2,400,000 × 75% = \$1,800,000, spread over 1,200,000 shares, or \$1.50. The plans give equal EPS where (EBIT - \$200,000) ÷ 1,000,000 = EBIT ÷ 1,200,000, at EBIT of \$1,200,000. Polar's expected EBIT is well above that indifference point, so debt gives the higher EPS, at the price of more financial risk.
 
 </MultipleChoice>

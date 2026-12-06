@@ -201,6 +201,48 @@ May's collections come from three months of sales: 50% × \$400,000 = \$200,000 
 
 </MultipleChoice>
 
+### Financing Section of the Cash Budget {/* #financing-section-of-the-cash-budget */}
+
+Bear Co.'s cash balance never fell below its \$20,000 minimum, so its cash budget needed no financing. When a month does fall short, the cash budget adds a **financing section** that shows how the gap will be filled and, later, repaid. The steps are mechanical. First compute the **cash balance before financing**: beginning cash plus collections less every cash payment, including capital spending. Compare it with the minimum balance the company wants to keep. If it falls short, borrow enough to restore the minimum, rounded up to the borrowing increment the bank requires (often a multiple such as \$5,000 or \$10,000). Borrowing is usually assumed to happen at the start of the month. When a later month shows cash above the minimum, the excess repays the loan.
+
+Interest follows the loan agreement. A common arrangement is that interest accrues on the amount borrowed for as long as it is outstanding and is paid together with the principal. The cash budget then shows the interest as a disbursement in the month of repayment, not in the months it accrues.
+
+**Example (Cub Co.):** Cub Co. starts October with \$22,000, expects to collect \$150,000, and plans to pay out \$181,000. Its cash balance before financing is \$22,000 + \$150,000 - \$181,000 = -\$9,000. Cub wants at least \$20,000 on hand and borrows in multiples of \$5,000, so it needs \$29,000 and borrows \$30,000, ending October with \$21,000. If the loan, taken on October 1 at 12% a year, is repaid with its interest on December 31, December's financing section shows a repayment of \$30,000 and interest of \$30,000 × 12% × 3/12 = \$900.
+
+<MultipleChoice>
+
+Panda Industries is preparing its cash budget for September. It expects to begin the month with \$35,000 of cash, to collect \$410,000 from customers, and to pay \$440,000 for purchases and operating costs. It will also pay \$40,000 in cash for new equipment. September's income statement will include \$18,000 of depreciation. Panda keeps a minimum cash balance of \$30,000 and borrows from its bank in multiples of \$10,000 at the start of a month. How much should Panda budget to borrow in September?
+
+- \$30,000
+  > This leaves out the \$40,000 equipment purchase. Capital spending paid in cash is a disbursement in the cash budget, just like purchases and operating costs.
+- \$40,000
+  > This borrows only enough to cover the \$35,000 shortfall below zero. Panda must also restore its \$30,000 minimum balance, which takes \$65,000.
+- \$65,000
+  > This is the exact amount needed to restore the minimum balance, but Panda borrows in multiples of \$10,000, so it must round up.
+- [o] \$70,000
+  > Cash before financing is \$35,000 + \$410,000 - \$440,000 - \$40,000 = -\$35,000. Restoring the \$30,000 minimum takes \$65,000, rounded up to \$70,000.
+
+Cash before financing is beginning cash plus collections less every cash payment: \$35,000 + \$410,000 - \$440,000 - \$40,000 = -\$35,000. To end the month with at least \$30,000, Panda needs \$65,000, and because it borrows in multiples of \$10,000, it borrows \$70,000 and ends September with \$35,000. Depreciation is not a cash payment, so the \$18,000 plays no part.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. borrowed \$60,000 from its bank on March 1 at an annual interest rate of 12%. The loan agreement requires Polar to pay all of the interest when it repays the principal. Polar's June cash budget shows a cash balance before financing of \$140,000, and Polar plans to repay the loan in full, with its interest, on June 30. Polar keeps a minimum cash balance of \$25,000. What ending cash balance should Polar budget for June?
+
+- \$72,800
+  > This deducts a full year of interest, \$7,200. The loan is outstanding only from March 1 to June 30, four months.
+- [o] \$77,600
+  > Polar repays the \$60,000 principal and four months of interest, \$60,000 × 12% × 4/12 = \$2,400, leaving \$140,000 - \$62,400.
+- \$79,400
+  > This deducts only one month of interest, \$600. Under the agreement, all of the interest since March 1 is paid with the principal in June.
+- \$80,000
+  > This repays the principal but leaves out the interest. The interest that accrued over the life of the loan is paid in cash in June.
+
+The financing section shows the repayment and the interest in the month they are paid. The loan was outstanding for four months (March, April, May, and June), so the interest is \$60,000 × 12% × 4/12 = \$2,400. Ending cash is \$140,000 - \$60,000 - \$2,400 = \$77,600, comfortably above the \$25,000 minimum, so Polar can repay in full.
+
+</MultipleChoice>
+
 ---
 
 ## Budget Approaches {/* #budget-approaches */}
@@ -339,6 +381,91 @@ The next forecast is $\alpha$ times the latest actual plus $(1 - \alpha)$ times 
 
 </MultipleChoice>
 
+### Seasonal Indexes {/* #seasonal-indexes */}
+
+Many businesses sell more in some months or quarters than in others: a jacket maker in winter, a garden center in spring. A trend line or a moving average forecasts the level of sales, but it says nothing about how the year's sales will fall across the seasons. A **seasonal index** does. It compares each period with an average period: an index of 1.20 means the quarter typically runs 20% above an average quarter, and 0.80 means 20% below. The four quarterly indexes average 1.00, so they add up to 4.00.
+
+The index works in two directions. To **seasonalize** an annual forecast, divide it by the number of periods and multiply by the period's index. To **deseasonalize** actual results, divide them by the index. Deseasonalized figures strip out the normal seasonal swing, so they show whether the business is really growing or shrinking from one quarter to the next.
+
+**Example (Polar Inc.):** Polar Inc. forecasts Year 2 sales of \$8,000,000, an average of \$2,000,000 a quarter. Its seasonal indexes are 1.30 for the first quarter, 0.70 for the second, 0.60 for the third, and 1.40 for the fourth. The fourth-quarter forecast is \$2,000,000 × 1.40 = \$2,800,000. If first-quarter sales come in at \$2,470,000, well above the average quarter, deseasonalized sales are \$2,470,000 ÷ 1.30 = \$1,900,000, an annual rate of \$7,600,000. Sales are running 5% behind the forecast even though the quarter looks strong.
+
+<MultipleChoice>
+
+Bear Co.'s sales were \$4,000,000 in Year 1, and its trend analysis supports growth of 20% in Year 2. Bear's sales are seasonal, with these quarterly indexes:
+
+| Quarter | Seasonal index |
+|---|---:|
+| First | 0.75 |
+| Second | 0.85 |
+| Third | 1.25 |
+| Fourth | 1.15 |
+
+What amount should Bear forecast for sales in the third quarter of Year 2?
+
+- \$960,000
+  > This divides the average quarter by the index, which deseasonalizes. To forecast a season's sales, multiply the average quarter by the index.
+- \$1,200,000
+  > This is the average quarter, \$4,800,000 ÷ 4, with no seasonal adjustment. The third quarter typically runs 25% above an average quarter.
+- \$1,250,000
+  > This applies the index to Year 1's average quarter of \$1,000,000. The forecast starts from Year 2's projected sales, which include the 20% growth.
+- [o] \$1,500,000
+  > Year 2 sales are \$4,000,000 × 1.20 = \$4,800,000, an average of \$1,200,000 a quarter, and \$1,200,000 × 1.25 = \$1,500,000.
+
+Start with the annual forecast: \$4,000,000 × 1.20 = \$4,800,000. An average quarter is \$4,800,000 ÷ 4 = \$1,200,000. The third-quarter index of 1.25 means that quarter typically runs 25% above average, so the forecast is \$1,200,000 × 1.25 = \$1,500,000. The four quarters' forecasts (\$900,000, \$1,020,000, \$1,500,000, and \$1,380,000) add back to \$4,800,000 because the indexes sum to 4.00.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners budgeted annual sales of \$7,000,000 for Year 2. Its seasonal index for the fourth quarter is 1.25, and its actual fourth-quarter sales were \$2,000,000. After removing the seasonal effect, at what annual rate were Kodiak's sales running in the fourth quarter?
+
+- \$1,600,000
+  > This is the deseasonalized sales for the quarter, \$2,000,000 ÷ 1.25. An annual rate is four times the deseasonalized quarter.
+- [o] \$6,400,000
+  > Deseasonalized fourth-quarter sales are \$2,000,000 ÷ 1.25 = \$1,600,000, which is \$6,400,000 a year.
+- \$8,000,000
+  > This annualizes the actual quarter without removing the seasonal effect. The fourth quarter normally runs 25% above average, so four times its sales overstates the annual rate.
+- \$10,000,000
+  > This multiplies by the index instead of dividing. Multiplying adds a seasonal effect; dividing removes it.
+
+To deseasonalize, divide actual results by the seasonal index: \$2,000,000 ÷ 1.25 = \$1,600,000, the sales of an average quarter at the current pace. Four such quarters make \$6,400,000 a year, about 8.6% below the \$7,000,000 budget. The fourth quarter's \$2,000,000 looks strong only because it is normally Kodiak's busiest quarter.
+
+</MultipleChoice>
+
+### Learning Curves {/* #learning-curves */}
+
+When workers start a new product or process, each unit takes less time than the one before, as they learn the work and the process is refined. Budgeting labor at the time the first units took would overstate cost. A **learning curve** models the improvement. Under the **cumulative average-time model**, the version exam questions usually describe, each time cumulative output doubles, the average time per unit for all units made so far falls to a fixed percentage of the previous average. That percentage is the learning rate: on an 80% curve, the average falls by 20% with each doubling.
+
+The learning effect applies to costs driven by labor time, such as direct labor and overhead applied on labor hours. It does not apply to direct materials, which each unit uses in the same quantity however skilled the workers become.
+
+**Example (Cub Co.):** Cub Co.'s first batch of a new product takes 1,000 labor hours, and Cub expects an 80% learning curve.
+
+| Cumulative batches | Average hours per batch | Total hours |
+|---:|---:|---:|
+| 1 | 1,000 | 1,000 |
+| 2 | 800 | 1,600 |
+| 4 | 640 | 2,560 |
+| 8 | 512 | 4,096 |
+
+The table gives cumulative totals, so the hours for any added batches are a difference. After 2 batches, the next 2 take 2,560 - 1,600 = 960 hours, not 2 × 640 = 1,280. At \$40 an hour, the labor budget for those 2 batches is \$38,400.
+
+<MultipleChoice>
+
+Panda Industries has made 2 batches of a new pump, and the first batch took 500 direct labor hours. Panda's production follows an 80% learning curve under the cumulative average-time model. A customer orders 2 more batches. Direct labor costs \$30 an hour, and direct materials cost \$6,000 a batch. What amount should Panda budget for direct labor on the 2 new batches?
+
+- [o] \$14,400
+  > Total hours for 4 batches are 4 × 320 = 1,280, and the first 2 batches took 2 × 400 = 800, so the new batches need 480 hours at \$30.
+- \$19,200
+  > This applies the 4-batch average of 320 hours to the 2 new batches only. That average includes the slower first 2 batches; the new batches' hours are the increase in the cumulative total.
+- \$30,000
+  > This budgets each new batch at the 500 hours the first batch took, ignoring the learning effect.
+- \$38,400
+  > This is the labor for all 4 batches, 1,280 hours at \$30. The first 2 batches are already made, so only the added 480 hours are budgeted.
+
+Under the cumulative average-time model, the average time per batch falls to 80% of its previous level each time cumulative output doubles: 500 hours for 1 batch, 400 for 2 (800 in total), and 320 for 4 (1,280 in total). The 2 new batches take 1,280 - 800 = 480 hours, which cost 480 × \$30 = \$14,400. Materials cost \$6,000 a batch whatever the learning rate, so they belong in the materials budget and are not affected by the curve.
+
+</MultipleChoice>
+
 ---
 
 ## Projection Techniques: Pro Forma Financial Statements {/* #projection-techniques-pro-forma-financial-statements */}
@@ -374,6 +501,37 @@ Polar Inc. had sales of \$5,000,000 in Year 1 and projects sales 20% higher in Y
   > This also grows fixed assets in proportion to sales (40% × \$1,000,000 = \$400,000). With spare capacity, Polar can support the higher sales with the fixed assets it already has.
 
 Sales rise by \$1,000,000, to \$6,000,000. Only the assets that must grow with sales count, here current assets, which rise by \$300,000. Spontaneous liabilities supply \$100,000, and retained earnings supply \$144,000 (net income of \$240,000 less dividends of \$96,000). External financing needed is \$300,000 - \$100,000 - \$144,000 = \$56,000. Had the plant been at full capacity, fixed assets would also have had to grow, and the need would have been \$456,000.
+
+</MultipleChoice>
+
+### Projecting Working Capital with Turnover Ratios {/* #projecting-working-capital-with-turnover-ratios */}
+
+The percentage-of-sales method treats every balance as a fixed share of sales. Turnover ratios are a more precise way to project the working capital accounts, because they tie each balance to the flow that actually drives it. A projected balance is the year's flow divided by the turnover, or the flow per day times the number of days the balance represents:
+
+| Account | Driven by | Projected balance |
+|---|---|---|
+| Accounts receivable | Credit sales | Credit sales ÷ receivables turnover, or days sales outstanding × credit sales per day |
+| Inventory | Cost of goods sold | COGS ÷ inventory turnover, or days in inventory × COGS per day |
+| Accounts payable | Purchases | Purchases ÷ payables turnover, or days payable outstanding × purchases per day |
+
+The point that catches candidates is the driver for inventory. Inventory is carried at cost, so it is projected from cost of goods sold, not from sales.
+
+**Example (Bear Co.):** Bear Co. projects sales of \$7,300,000 next year, all on credit, and a gross margin of 40%, so cost of goods sold is \$4,380,000. It expects to collect in 30 days and to turn its inventory 6 times a year. Using a 365-day year, projected receivables are \$7,300,000 ÷ 365 × 30 = \$600,000, and projected inventory is \$4,380,000 ÷ 6 = \$730,000. If collections slowed to 45 days, receivables would rise to \$900,000, and the extra \$300,000 would have to be financed. That is why these assumptions feed directly into the external financing needed.
+
+<MultipleChoice>
+
+Kodiak Partners projects Year 2 sales of \$5,475,000, all on credit, and a gross margin of 40%. It expects its days sales outstanding to be 40 days and plans to turn its inventory 5 times a year. Using a 365-day year, what amount should Kodiak project for inventory at December 31, Year 2?
+
+- \$438,000
+  > This uses the 40% gross margin as if it were the cost of goods sold percentage. Cost of goods sold is 60% of sales, \$3,285,000.
+- \$600,000
+  > This is projected accounts receivable, 40 days of sales at \$15,000 a day. Inventory is projected from cost of goods sold and the inventory turnover.
+- [o] \$657,000
+  > Cost of goods sold is \$5,475,000 × 60% = \$3,285,000, and \$3,285,000 ÷ 5 = \$657,000.
+- \$1,095,000
+  > This divides sales by the inventory turnover. Inventory is carried at cost, so its turnover is measured against cost of goods sold, not sales.
+
+Inventory is driven by cost of goods sold. With a 40% gross margin, cost of goods sold is 60% of sales: \$5,475,000 × 60% = \$3,285,000. A turnover of 5 means the year's cost of goods sold is five times the inventory balance, so projected inventory is \$3,285,000 ÷ 5 = \$657,000, or 73 days of cost of goods sold at \$9,000 a day. The 40-day collection period is used to project receivables instead: \$5,475,000 ÷ 365 × 40 = \$600,000.
 
 </MultipleChoice>
 
@@ -436,6 +594,42 @@ Projected equity is \$4,800,000 - \$2,700,000 = \$2,100,000, so the projected de
 
 </MultipleChoice>
 
+### Measuring Forecast Accuracy {/* #measuring-forecast-accuracy */}
+
+The tests above judge a forecast before the period begins. Once actual results arrive, the analyst can also measure how good past forecasts have been, which shows whether the method deserves trust and whether it needs fixing. The **forecast error** for a period is actual minus forecast. Simply averaging the errors does not measure accuracy, because misses above and below cancel out. Two measures do different jobs.
+
+**Mean absolute deviation (MAD)** averages the errors without their signs. It measures accuracy: the typical size of a miss, in dollars or units. When two methods are compared over the same periods, the one with the lower MAD has been more accurate. (The mean absolute percentage error, or MAPE, does the same with each miss stated as a percentage of the actual result.)
+
+**Bias** is the average of the errors with their signs. A forecast whose errors average close to zero is unbiased. One whose errors lean consistently one way is biased, which points to a systematic problem, such as sales managers who build optimism into every forecast. A biased forecast can have a small MAD and still need correcting.
+
+**Example (Kodiak Partners):** Kodiak Partners forecast monthly sales of \$100,000, \$120,000, and \$110,000 for January through March, and actual sales were \$92,000, \$126,000, and \$100,000. The errors are -\$8,000, +\$6,000, and -\$10,000. MAD is (\$8,000 + \$6,000 + \$10,000) ÷ 3 = \$8,000, and the average error is -\$12,000 ÷ 3 = -\$4,000: on average, the forecasts ran \$4,000 too high.
+
+<MultipleChoice>
+
+Panda Industries' quarterly sales forecasts and actual sales for Year 2 were:
+
+| Quarter | Forecast | Actual |
+|---|---:|---:|
+| First | \$520,000 | \$500,000 |
+| Second | 560,000 | 530,000 |
+| Third | 540,000 | 550,000 |
+| Fourth | 590,000 | 570,000 |
+
+What were the mean absolute deviation of Panda's forecasts and the direction of their bias, respectively?
+
+- \$15,000; too high
+  > This averages the errors with their signs, which measures bias, not accuracy. The \$10,000 underforecast in the third quarter offsets part of the other misses, so the result understates the typical miss.
+- [o] \$20,000; too high
+  > The misses are \$20,000, \$30,000, \$10,000, and \$20,000, which average \$20,000, and three of the four forecasts exceeded actual sales.
+- \$20,000; too low
+  > The size is right, but the direction is reversed. Actual sales fell short of the forecast in three quarters, so the errors (actual minus forecast) are mostly negative and the forecasts ran too high.
+- \$80,000; too high
+  > This is the total of the absolute errors for the four quarters. The mean absolute deviation divides that total by the number of periods.
+
+The errors, actual minus forecast, are -\$20,000, -\$30,000, +\$10,000, and -\$20,000. Without their signs they total \$80,000, so MAD is \$80,000 ÷ 4 = \$20,000. With their signs they total -\$60,000, an average of -\$15,000: the forecasts exceeded actual sales by \$15,000 a quarter on average. Panda's forecasts are biased upward, and the analyst should look for the optimistic assumption behind them.
+
+</MultipleChoice>
+
 ---
 
 ## Common Pitfalls {/* #common-pitfalls */}
@@ -448,3 +642,128 @@ Projected equity is \$4,800,000 - \$2,700,000 = \$2,100,000, so the projected de
 - **Accepting unsupported assumptions.** Every growth rate and cost estimate should trace to evidence.
 
 :::
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co.'s analyst is gathering data for the Year 2 sales budget. Which of the following sources is unstructured data that must be transformed before it can be used in a budget model?
+
+- General ledger balances exported from the accounting system
+  > The general ledger stores data in defined fields (account, period, amount), so it is structured data, ready to analyze once it is cleaned and validated.
+- Monthly unit sales by product from the sales database
+  > A sales database organizes data in tables with defined fields, which makes it structured data.
+- Purchase order lines from the ERP system's order table
+  > An ERP table holds records in fixed fields such as item, quantity, and date, so it is structured data.
+- [o] Customer emails describing planned changes in orders
+  > Emails are free text with no fixed fields. Before the information can feed a sales forecast, it has to be read, coded, and organized into a consistent format.
+
+Structured data sits in defined fields and tables: general ledger balances, ERP tables, and sales databases. Unstructured data, such as emails, contracts, and customer feedback, has no fixed format. It can hold valuable planning information, here customers' expected order volumes, but it must be collected, cleaned, and structured into an analyzable form before a budget model can use it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. budgets sales of 8,000 units in April and 10,000 units in May, at \$40 a unit. Its policy is to end each month with finished goods inventory equal to 25% of the next month's budgeted sales, and its inventory at March 31 met the policy. How many units should Polar budget to produce in April?
+
+- 7,500
+  > This reverses the inventory adjustment, subtracting the desired ending inventory and adding the beginning inventory.
+- 8,000
+  > This budgets production equal to April sales, leaving out the 500-unit increase in inventory that the policy calls for.
+- [o] 8,500
+  > Production is 8,000 + 2,500 - 2,000 = 8,500 units: April sales plus 25% of May sales, less the 25% of April sales already on hand.
+- 10,500
+  > This adds the desired ending inventory of 2,500 units but does not subtract the 2,000 units on hand at the start of April.
+
+The policy sets both inventory levels. Ending inventory for April is 25% of May's sales, 2,500 units. Beginning inventory is March's ending inventory, which under the same policy was 25% of April's sales, 2,000 units. Required production is 8,000 + 2,500 - 2,000 = 8,500 units. The \$40 price belongs in the sales budget, not the production budget.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' budgeted sales are \$300,000 for July, \$350,000 for August, and \$400,000 for September. It collects 70% of each month's sales in the month of sale and 28% in the following month; the other 2% is never collected. Each month it buys merchandise equal to 60% of the next month's budgeted sales and pays for it in the month of purchase. Monthly operating expenses are \$70,000, including \$10,000 of depreciation. Panda expects to have \$40,000 of cash on August 1. What ending cash balance should Panda budget for August?
+
+- \$59,000
+  > This deducts the full \$70,000 of operating expenses. Depreciation is an expense but not a cash payment, so only \$60,000 leaves the bank.
+- [o] \$69,000
+  > Collections are \$245,000 + \$84,000 = \$329,000, and payments are \$240,000 for merchandise and \$60,000 of cash expenses: \$40,000 + \$329,000 - \$300,000.
+- \$75,000
+  > This collects 30% of July's sales in August, including the 2% that is never collected. Uncollectible sales never appear as receipts.
+- \$99,000
+  > This bases August's purchases on August's sales, \$210,000. Panda buys in August for September's sales, 60% × \$400,000 = \$240,000.
+
+August collections are 70% of August sales (\$245,000) plus 28% of July sales (\$84,000), or \$329,000. August purchases are 60% of September's sales, \$240,000, paid in August. Cash operating expenses are \$70,000 less \$10,000 of depreciation, or \$60,000. Ending cash is \$40,000 + \$329,000 - \$240,000 - \$60,000 = \$69,000.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Co. uses a 12-month rolling budget, updated monthly. The budget it prepared at the start of Year 2 covered January through December, Year 2. Once the results for March, Year 2, are in and the budget has been updated, what period should it cover?
+
+- [o] April, Year 2, through March, Year 3
+  > Each month that ends is replaced by a new month at the end of the horizon, so after March the budget runs twelve months from April.
+- January through December, Year 2
+  > This keeps the original annual budget unchanged. A rolling budget drops each month as it ends and adds a new one.
+- April through December, Year 2
+  > This drops the months that have ended without adding new ones, so the horizon shrinks to nine months. A rolling budget always covers a full twelve months.
+- April, Year 2, through December, Year 3
+  > This adds a whole new year at once, giving a 21-month horizon. A rolling budget adds one period for each period that ends.
+
+A rolling (continuous) budget adds a new period as each period ends, so it always looks a full planning horizon ahead. Cub's budget drops January, February, and March as each ends and adds January, February, and March of Year 3, so after the March update it covers April, Year 2, through March, Year 3. The cost is more administrative effort than an annual budget.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Cub Co. regressed its monthly utilities cost on machine hours, using 30 months in which machine hours ranged from 4,000 to 9,000. The output shows an intercept of \$15,000, a coefficient of \$2.40 on machine hours, and an $R^2$ of 0.88. Cub's static budget for June was based on 6,000 machine hours. In June, Cub actually used 8,000 machine hours, and its utilities cost was \$36,500. Using the regression as its cost formula, what is Cub's flexible budget variance for utilities in June?
+
+- [o] \$2,300 unfavorable
+  > The flexible budget for 8,000 hours is \$15,000 + \$2.40 × 8,000 = \$34,200, and the actual cost of \$36,500 is \$2,300 higher.
+- \$2,700 favorable
+  > This treats the whole static budget as variable, flexing \$29,400 ÷ 6,000 = \$4.90 an hour to \$39,200. The \$15,000 intercept is the fixed part and does not change with hours.
+- \$7,100 unfavorable
+  > This compares actual cost with the static budget for 6,000 hours, \$29,400. That mixes the effect of running more hours with the effect of spending; the flexible budget removes the volume effect.
+- \$17,300 unfavorable
+  > This leaves out the \$15,000 intercept, the fixed part of the cost formula, so the flexible budget is only the \$19,200 variable part.
+
+The regression gives the cost formula Utilities = \$15,000 + \$2.40 × machine hours, and 8,000 hours lie within the 4,000 to 9,000 hours the formula was fitted on. A flexible budget applies the formula to the actual activity: \$15,000 + \$19,200 = \$34,200. Actual cost of \$36,500 exceeds it by \$2,300, an unfavorable flexible budget variance. The static budget of \$29,400 for 6,000 hours is not the right benchmark, because Cub ran more hours than planned.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. had sales of \$5,000,000 in Year 1 and projects sales of \$6,000,000 for Year 2. Its current assets have run at 30% of sales and its accounts payable and accrued liabilities at 12% of sales. It also owes a \$480,000 note payable to its bank, due within a year and renewed each year, which it plans to keep at that amount, and \$2,000,000 of long-term debt. Using the percentage-of-sales method, what is Bear's projected current ratio at the end of Year 2?
+
+- 0.67
+  > This divides current liabilities by current assets, inverting the ratio. The current ratio puts current assets on top.
+- 1.39
+  > This grows the note payable with sales, to \$576,000. A note payable is not a spontaneous liability; it stays at \$480,000 unless the plan changes it.
+- [o] 1.50
+  > Current assets are 30% × \$6,000,000 = \$1,800,000, and current liabilities are \$720,000 of payables and accruals plus the \$480,000 note: \$1,800,000 ÷ \$1,200,000.
+- 2.50
+  > This leaves out the note payable. A note due within a year is a current liability even though it does not grow with sales.
+
+The percentage-of-sales method projects the items that move with sales at their historical percentages: current assets of 30% × \$6,000,000 = \$1,800,000 and spontaneous liabilities of 12% × \$6,000,000 = \$720,000. The note payable stays at \$480,000 because it is a financing decision, not a spontaneous liability. Projected current liabilities are \$1,200,000, so the current ratio is 1.50. The long-term debt is not a current liability and does not enter the ratio. The analyst would then compare 1.50 with Bear's history, its industry, and any covenant minimum.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Partners' pro forma income statement for Year 2 shows interest expense of \$420,000 on its \$8,000,000 variable-rate term loan, which carries interest at SOFR plus 2%. SOFR is 5.0% today, and economists expect it to average 4.5% during Year 2. They also expect consumer price inflation of 3%. Assuming the loan balance stays at \$8,000,000 all year, what interest expense should the projection show to be consistent with the expected rate?
+
+- \$360,000
+  > This applies the expected SOFR of 4.5% but leaves out the 2% spread the loan carries above SOFR.
+- \$400,000
+  > This tests interest against inflation, adding the 2% spread to the 3% expected rise in consumer prices. Interest on a SOFR loan is tested against the expected SOFR.
+- [o] \$520,000
+  > The loan's expected rate is 4.5% + 2% = 6.5%, and 6.5% × \$8,000,000 = \$520,000.
+- \$560,000
+  > This uses today's SOFR of 5.0%. The projection should reflect the rate expected over Year 2, 4.5%.
+
+Interest on a variable-rate loan should be tested against the expected path of its benchmark rate. With SOFR expected to average 4.5%, the loan's rate is 4.5% + 2% = 6.5%, and interest is 6.5% × \$8,000,000 = \$520,000. The projection's \$420,000 understates interest expense by \$100,000, so the analyst should find the assumption that produced it, such as an outdated rate, and correct it. Inflation forecasts test projected cost increases, not interest on a loan tied to SOFR.
+
+</MultipleChoice>
