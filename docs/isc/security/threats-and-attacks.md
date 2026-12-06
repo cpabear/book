@@ -70,6 +70,31 @@ Hackers are sorted by intent and by permission. A black hat breaks in for gain o
 
 </MultipleChoice>
 
+### Stolen Credentials and Recruited Insiders {/* #stolen-credentials-and-recruited-insiders */}
+
+The internal or external label follows the person behind the activity, not the account the activity runs under. Many attacks look like insider activity because the attacker signs in with a real employee's username and password, stolen by phishing or bought after a breach elsewhere. That attacker never had an authorized relationship with the organization, so the threat agent is **external**. The employee whose password was taken did not attack anyone. If carelessness let the password go, as when an employee types it into a phishing page, the employee is also an unintentional internal threat, but the person using the password is still an outsider. The classification points to the controls: multi-factor authentication and alerts on sign-ins from unfamiliar devices or places answer stolen credentials, while background checks, least privilege, and segregation of duties answer people who hold access legitimately.
+
+The reverse case is the **recruited insider**. Criminal groups, competitors, and foreign intelligence services sometimes pay or pressure an employee to plant malware, copy data, or approve a payment. Two threat agents are then at work: the employee is an internal threat, because he acts through access the organization gave him, and the group that recruited him is an external one.
+
+**Example:** An attacker phishes the password of a **Grizzly Inc.** accounts payable clerk, signs in to the vendor master file as the clerk, and changes a vendor's bank account number. The change log shows the clerk's user ID, but the threat agent is external. Multi-factor authentication would have kept the stolen password from opening the account on its own.
+
+<MultipleChoice>
+
+An attacker buys a list of passwords leaked in a breach at an online retailer. One belongs to Kodiak Corp.'s payroll manager, who used the same password for Kodiak's payroll system, which requires only a password to sign in. The attacker signs in to the payroll system as the payroll manager and changes the direct deposit accounts of 12 employees. Kodiak's activity log shows every change under the payroll manager's user ID. How should the person who changed the accounts be classified?
+
+- Internal, because the changes ran under an employee's user ID
+  > The label follows the person behind the activity, not the account it ran under. The attacker used a stolen password and never had authorized access to Kodiak.
+- Internal, because the payroll manager reused her password
+  > The reuse made the attack possible, and a careless employee can be an internal threat, but the question asks about the person who changed the accounts, who is an outsider.
+- [o] External, because the attacker never had authorized access
+  > The attacker had no authorized relationship with Kodiak and got in with a stolen password, so the threat agent is external, whatever the activity log shows.
+- External and nation-state sponsored, because it was planned
+  > Nothing suggests government backing. Buying leaked passwords and using them is well within the reach of ordinary criminals.
+
+Internal threats come from people who have or had authorized access; external threats come from people with none. An attacker who signs in with a stolen password is external even though every action is logged under the employee's user ID. The payroll manager's password reuse let the attack happen, but she did not change the accounts. Multi-factor authentication would have kept the leaked password from opening the payroll system on its own.
+
+</MultipleChoice>
+
 ---
 
 ## Types of Attacks {/* #types-of-attacks */}
@@ -159,6 +184,46 @@ Malware types differ in how they spread. A virus needs a user to run the infecte
 
 </MultipleChoice>
 
+#### Logic Bombs and Fileless Malware {/* #logic-bombs-and-fileless-malware */}
+
+Two more kinds of malware are built to avoid notice. A **logic bomb** is malicious code hidden inside a legitimate program that does nothing until a condition is met. The condition may be a date (a variant called a time bomb) or an event, such as the programmer's own name disappearing from the payroll file. When it fires, it deletes files, corrupts data, or stops systems. Logic bombs are usually planted by insiders who can change production code, such as programmers and administrators. The code has never been seen before, so antivirus software has no signature for it. The controls are therefore the ones over program changes: every change to production code is reviewed and approved by someone other than its author, developers cannot move their own changes into production, and access is removed promptly when someone leaves.
+
+**Fileless malware** writes no program file to disk. It runs in memory and works through tools already built into the operating system, such as PowerShell and other scripting tools that administrators use every day, so antivirus software that scans files for known signatures finds nothing to flag. Restarting the computer clears it from memory, which is why attackers often add a scheduled task or a registry setting that starts it again. The defenses watch behavior rather than files: endpoint detection and response (EDR) tools that flag unusual use of scripting tools, limits on who may run those tools, and logging of the commands they run.
+
+<MultipleChoice>
+
+A programmer at Bear Co. who expects to be laid off adds code to the payroll program that will erase the employee master file if his own employee number is ever marked as terminated. He moves the changed program into production himself, and the code sits unnoticed for eight months. When Bear terminates him, the code runs and the file is erased. Which type of malware is this, and which control would most likely have prevented it, respectively?
+
+- [o] Logic bomb; review and approval of each change by someone other than its author
+  > Code hidden in a legitimate program that waits for a condition, here the programmer's own termination, is a logic bomb. An independent reviewer would have seen the code before it reached production.
+- Logic bomb; signature-based antivirus scanning of the payroll server
+  > The malware type is right, but the programmer wrote the code himself, so no antivirus product had a signature for it.
+- Trojan horse; review and approval of each change by someone other than its author
+  > A Trojan horse is malware disguised as useful software that a user installs. This code was hidden in Bear's own program by its programmer and waited for a condition.
+- Worm; segmentation of the network that hosts the payroll server
+  > A worm spreads itself across a network. This code never spread; it waited inside one program for its trigger.
+
+A logic bomb is malicious code hidden in a legitimate program that stays dormant until a condition is met, such as a date or, here, the programmer's own termination. Insiders who can change production code plant them, and the code is new, so antivirus software cannot recognize it. The control is over program changes: an independent review and approval of every change before it reaches production, with developers unable to move their own changes. Bear's programmer moved his own change, so no one else ever looked at it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+An attacker who stole a Polar Inc. administrator's password uses PowerShell, a scripting tool built into the server's operating system, to load code directly into the memory of a file server and send copies of files to an outside address. Nothing is written to the server's disk, and the nightly antivirus scan of the server's files reports no threats. Which control would most likely detect this activity?
+
+- A full backup of the file server each night
+  > A backup lets Polar restore files later. It does not watch what runs on the server, and the files themselves were never changed.
+- More frequent antivirus scans of the server's files
+  > The malware writes no file to disk, so scanning files for known signatures finds nothing, however often the scan runs.
+- A mantrap at the entrance to the data center
+  > The attacker worked remotely with a stolen password. A physical control at the door does nothing against that.
+- [o] Endpoint detection and response on the server
+  > EDR watches behavior, so it can flag PowerShell loading code into memory and sending data out, which file scanning cannot see.
+
+Fileless malware runs in memory and uses tools already on the system, such as PowerShell, so there is no file for antivirus software to scan. The defenses look at behavior: endpoint detection and response tools that flag unusual use of scripting tools, limits on who may run them, and logging of the commands they run. Multi-factor authentication for administrator accounts would also have made the stolen password less useful.
+
+</MultipleChoice>
+
 ### Social Engineering {/* #social-engineering */}
 
 **Social engineering** manipulates people instead of exploiting technology:
@@ -211,6 +276,48 @@ Social engineering attacks are told apart by their medium. Baiting is the physic
 
 </MultipleChoice>
 
+#### Pharming and Watering Hole Attacks {/* #pharming-and-watering-hole-attacks */}
+
+Two attacks reach their victims without sending them anything to fall for. In **pharming**, the attacker corrupts the lookup that turns a web address into the numeric address of a server. The attacker may change the records on a domain name system (DNS) server, plant false answers in a DNS server's cache, or alter the hosts file on the victim's own computer, which the computer checks before it asks DNS. The victim types the correct address of the bank and lands on a fake site that collects the password. The victim did nothing wrong, so training people to spot suspicious links does not help. The defenses protect the lookup itself: DNS Security Extensions (DNSSEC), which let a DNS server check that the answers it receives are genuine; tight control over who can change DNS records and hosts files; and teaching users to stop when the browser warns that a site's security certificate is not valid.
+
+A **watering hole attack** is named for a predator that waits where its prey comes to drink. The attacker compromises a legitimate website that the target group visits often, such as an industry association's site or a supplier's portal, and plants code that exploits flaws in visitors' browsers. The victims are infected simply by visiting a site they trust. The defenses are the ones against any malware delivered through the browser: prompt installation of browser security updates, web filtering that blocks known malicious content, and endpoint protection.
+
+**Example:** Attackers who want into **Bear Co.**'s accounting department compromise the support forum of the accounting software Bear uses. Bear's accountants visit the forum every week. Those whose browsers had the latest security updates are unharmed; one whose browser was months out of date is infected. That is a watering hole attack.
+
+<MultipleChoice>
+
+Several Kodiak Corp. employees type the correct address of Kodiak's bank into their web browsers and land on a page that looks exactly like the bank's sign-in page, which collects their passwords. None of them received an email or text message about the bank. Kodiak's IT staff find that the records on the DNS server Kodiak's computers use had been changed to send the bank's address to a server the attacker controls. The employees' computers run up-to-date antivirus software. Which attack is this?
+
+- Spear phishing
+  > Spear phishing uses a targeted message to lure the victim to a fake site. No email or text message was involved; the employees typed the right address.
+- [o] Pharming
+  > Pharming corrupts the lookup that turns an address into a server, here the DNS records, so a correctly typed address leads to the attacker's site.
+- Watering hole attack
+  > A watering hole attack compromises a real website the targets visit and uses it to infect their computers. Here the employees never reached the real bank site.
+- Cross-site scripting
+  > Cross-site scripting injects script into a legitimate web page that other users' browsers run. The employees were sent to a different server entirely.
+
+Pharming redirects users who type a correct address to a fake site by corrupting DNS records, a DNS server's cache, or a computer's hosts file. Because the victims did nothing wrong, awareness training does little; the defenses are DNSSEC, tight control over changes to DNS records and hosts files, and heeding certificate warnings. The antivirus software is beside the point: no malware ran on the employees' computers.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Several engineers at Panda Industries find malware on their laptops. Investigators trace the infections to the website of a trade association for packaging engineers, which the engineers visit weekly for industry news. Attackers had altered the site to exploit a flaw in the engineers' web browser for which the browser's maker had released a fix three months earlier. Panda's laptops encrypt their hard drives, and none of the engineers clicked a link in an email. Which control would most likely have prevented the infections?
+
+- Scanning of all email attachments for known malware
+  > The malware came from a website the engineers visited, not from an email, so scanning attachments would not have stopped it.
+- DNS Security Extensions on Panda's DNS servers
+  > DNSSEC protects against pharming, in which DNS answers are falsified. Here the engineers reached the real association site, which had itself been compromised.
+- [o] Prompt installation of browser security updates
+  > The attack exploited a browser flaw that had been fixed three months earlier. Patched browsers would not have been infected.
+- Encryption of the hard drives on all laptops
+  > Drive encryption protects data on a lost or stolen laptop. It does nothing to stop malware running on a laptop in use.
+
+This is a watering hole attack: the attackers compromised a legitimate site that their targets trust and visit often, and used it to exploit a known browser flaw. The defenses are those against malware delivered through the browser, chiefly prompt installation of security updates, along with web filtering and endpoint protection. Because the engineers did not respond to any message, phishing defenses would not have helped.
+
+</MultipleChoice>
+
 ### Web Application and Mobile Device Attacks {/* #web-application-and-mobile-device-attacks */}
 
 **Web application attacks** exploit weaknesses in web-based software. The main examples, SQL injection and cross-site scripting, are techniques covered in the next section. Two others are **cross-site request forgery**, which tricks a logged-in user's browser into performing an action the user did not intend, and **session hijacking**, which steals or predicts a session token to impersonate a logged-in user.
@@ -233,6 +340,50 @@ Bear Co.'s controller receives the login codes for Bear's online banking by text
   > Smishing is phishing by text message, which tricks the victim into giving something up. The controller did not reply to or act on any text.
 
 In a SIM swapping attack, the attacker persuades the mobile carrier to move the victim's phone number to a new SIM card, often using personal details gathered beforehand. The victim's phone loses service, and the attacker receives the victim's calls and text messages, including login codes. A stolen password combined with text-message codes is therefore weaker protection than it looks; codes from an authenticator app or a hardware security key do not travel with the phone number.
+
+</MultipleChoice>
+
+### Password Attacks {/* #password-attacks */}
+
+Many attacks aim at the password itself. In a **brute force attack**, the attacker tries every possible combination of characters; a **dictionary attack** narrows the guesses to common words and passwords and their usual variations. Against a live sign-in page, both make many guesses at one account, so **account lockout** after a few failed attempts stops them. Lockout does not help against an offline attack, in which the attacker has already stolen a file of hashed passwords and makes the guesses on the attacker's own computers.
+
+**Password spraying** is built to get around lockout. Instead of trying many passwords against one account, the attacker tries one common password, such as "Welcome1!", against hundreds or thousands of accounts, then waits before trying the next one. Each account sees only one or two failures, below the lockout threshold, and in a large organization a few users will have chosen the password being tried. **Credential stuffing**, covered later in this chapter, is different again: the attacker tries username and password pairs stolen from another site, betting that people reuse their passwords.
+
+Because spraying stays under the limit for any one account, its defenses work across accounts: multi-factor authentication, so a guessed password is not enough on its own; screening new passwords against lists of common and breached passwords, so the passwords attackers try are never accepted in the first place; and monitoring for failed sign-ins spread across many accounts from the same source.
+
+**Example:** **Grizzly Inc.** locks an account after five failed attempts within 30 minutes. An attacker who tries 1,000 common passwords against the controller's account is stopped after five guesses, when the account locks. An attacker who instead tries the same 10 common passwords against each of Grizzly's 2,000 accounts, one password per round with an hour between rounds, makes 20,000 guesses without locking a single account.
+
+<MultipleChoice>
+
+Bear Co.'s security team reviews the overnight sign-in logs for its email system, which locks an account after five failed attempts. The logs show one failed attempt on each of 1,800 accounts, all with the same password and all within 20 minutes from a small group of internet addresses, followed two hours later by a second round using a different password. No account was locked, and two of the sign-ins succeeded. Which attack does this pattern show?
+
+- Brute force attack
+  > A brute force attack tries every possible combination against an account and would trip the lockout after five failures. Here each account saw only one or two attempts.
+- Credential stuffing
+  > Credential stuffing tries username and password pairs stolen from another site, so each account gets its own leaked password. Here every account received the same password.
+- Dictionary attack
+  > A dictionary attack runs through a list of common passwords against one account, which would trip the lockout. Here one password was tried across all accounts at once.
+- [o] Password spraying
+  > Trying one common password across many accounts, then waiting before the next, keeps each account under the lockout threshold. That is password spraying.
+
+Password spraying turns the usual guessing attack sideways: one password against many accounts rather than many passwords against one. Each account sees one failure per round, so the lockout threshold of five never trips, and in a large user population a few people will have chosen the common password. The signs are failures spread evenly across accounts, the same password each round, and a common source.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+After a password spraying attack, Kodiak Corp. finds that 6 of its 2,400 employees had passwords such as "Password1!" and "Welcome123!". Kodiak locks an account after five failed attempts and requires passwords of at least 10 characters that include a number and a symbol. Its older inventory system cannot support multi-factor authentication. Which additional control would best reduce the risk that the next spraying attack against the inventory system succeeds?
+
+- [o] Rejecting passwords found on lists of common or breached passwords
+  > The attack works only if some users chose the passwords being sprayed. Screening against common and breached passwords keeps those passwords out of use.
+- Lowering the lockout threshold from five failed attempts to three
+  > Spraying makes only one or two attempts per account between pauses, so it stays under a threshold of three just as it stayed under five.
+- Requiring all employees to change their passwords every 30 days
+  > Frequent forced changes push users toward predictable variations of common passwords, which are exactly what a spraying attack tries.
+- Encrypting all sign-in traffic between users and the inventory system
+  > Encryption protects passwords in transit from interception. It does nothing to stop an attacker from guessing a weak password at the sign-in page.
+
+Both of the weak passwords meet Kodiak's length and complexity rules, which shows why complexity rules alone do not stop spraying. The attacker succeeds only when a user picked one of the common passwords being tried, so the best control short of multi-factor authentication is to refuse those passwords when they are set, as NIST's digital identity guidelines recommend. Monitoring for failures spread across many accounts would also help detect the next attempt.
 
 </MultipleChoice>
 
@@ -291,6 +442,31 @@ Cross-site scripting (XSS) and SQL injection both exploit software that trusts i
 
 </MultipleChoice>
 
+### Race Conditions in Practice {/* #race-conditions-in-practice */}
+
+A race condition is easiest to see in a worked case. Many programs check something and then act on what they found: check the balance, then approve the purchase. If two requests arrive at almost the same moment, both can pass the check before either one updates the record. This is called a time-of-check to time-of-use flaw, and the attacker's trick is to send many requests at once so that they race through the gap between the two steps.
+
+**Example:** **Panda Industries**' online store accepts gift cards. For each order, the program reads the card's balance, confirms that it covers the order, and then saves the new balance. An attacker holding a card with a \$100 balance sends five \$100 orders within the same fraction of a second. Each order reads the balance before any of the others has saved its deduction, so each sees \$100 and is approved. Each then saves a balance of \$0. Panda ships \$500 of goods for a \$100 card and loses \$400.
+
+The weakness is in the program's logic, not in its input. Every order was well formed, so input validation finds nothing wrong. The fix is to make the check and the update one indivisible step, for example by locking the card's record so that a second order must wait until the first has finished, or by having the database deduct the amount in a single operation only if the balance still covers it. A reconciliation of gift card sales against card balances can detect the loss afterward, but only the locking prevents it. The same flaw can give away access rather than money, as when a program checks a user's rights to a file and the attacker swaps the file before the program opens it.
+
+<MultipleChoice>
+
+Kodiak Corp.'s expense system gives each employee a \$2,000 monthly travel allowance and limits any single claim to \$1,000. For each claim, the system reads the employee's remaining allowance, confirms that the claim fits, and then records the claim and the new balance. An employee with \$500 of allowance left opens four browser windows and submits a \$500 claim from each at the same instant. All four claims are approved, and the remaining allowance shows \$0. Which technique did the employee exploit, and which control would best prevent it, respectively?
+
+- Race condition; validation of each claim's amount and format before approval
+  > The technique is right, but every claim was well formed and within the \$1,000 limit, so validating the input finds nothing wrong.
+- [o] Race condition; locking the record during each check and update
+  > All four claims passed the allowance check before any of them saved its deduction. Locking the employee's record makes the check and the update one step, so the second claim waits and then sees \$0 left.
+- Replay attack; a one-time token in each submitted claim
+  > A replay attack resends a captured message. Each window loaded its own form, so each claim would carry its own valid token, and all four would still pass.
+- Buffer overflow; limits on the length of each input field
+  > A buffer overflow sends more data than a memory buffer can hold. Nothing here was too long; the claims were ordinary.
+
+The system checks the remaining allowance and then acts on it, and four claims submitted at once all passed the check before any of them saved its deduction: a race condition. The employee received \$2,000 of approved claims against \$500 of allowance. Input validation cannot catch it because each claim is valid on its own. The fix is in the logic: lock the record, or deduct and check in one operation, so the check and the update cannot be separated.
+
+</MultipleChoice>
+
 ---
 
 ## Stages of a Cyber-Attack {/* #stages-of-a-cyber-attack */}
@@ -341,6 +517,31 @@ An attacker targeting Panda Industries spends two weeks studying Panda's website
   > Weaponization is building the malicious payload. The attacker has turned what reconnaissance revealed into a booby-trapped spreadsheet but has not sent it.
 
 The Cyber Kill Chain's seven steps are reconnaissance, weaponization, delivery, exploitation, installation, command and control, and actions on objectives. The attacker finished reconnaissance (learning about Panda and its software) and then weaponization (building a spreadsheet that exploits the flaw). Delivery, the next step, would be emailing the file to Panda's purchasing staff. Weaponization happens on the attacker's own systems, so Panda cannot see it; its best chances to break the chain come at delivery (email filtering and trained staff) and exploitation (patching the spreadsheet program).
+
+</MultipleChoice>
+
+### Covering Tracks and Protecting Logs {/* #covering-tracks-and-protecting-logs */}
+
+The last stage, covering tracks, is aimed at the defender's memory. An attacker with administrator rights can delete or alter the logs on the systems the attacker controls, turn logging off, or change file timestamps, so that investigators cannot tell what was taken or how the attacker got in. Logs kept only on the system they describe are therefore weak evidence: whoever controls the system controls its logs.
+
+The controls take the logs out of the attacker's reach. Each system sends its log entries, as they are written, to a central log server or a security information and event management (SIEM) system administered by different people, such as the security team rather than the server administrators. Storage that cannot be changed once written, or hashes of each day's logs, show whether anything was altered. Alerts fire when a system stops sending logs or when someone clears a log, since both are signs of covering tracks. Clocks synchronized across systems let investigators line up events from different logs into one timeline.
+
+**Example:** An attacker gains administrator rights on **Bear Co.**'s file server, copies the payroll folder, and then clears the server's security log. Because the server had sent each entry to Bear's SIEM within seconds of writing it, the security team still has the record of the sign-in, the copy, and the clearing of the log itself, and the clearing sets off an alert.
+
+<MultipleChoice>
+
+An attacker who obtained administrator rights on Grizzly Inc.'s ERP server copied customer records and then deleted the server's activity logs for the past month. The logs were kept only on the server, which Grizzly's ERP administrators manage, for 12 months, and the IT manager reviewed them monthly. Investigators now cannot tell which records were taken. Which control would best have preserved the evidence?
+
+- Keeping the logs on the ERP server for 24 months instead of 12 months
+  > A longer retention period does not help when an attacker with administrator rights can delete the logs from the server.
+- Encrypting the activity log files stored on the ERP server
+  > Encryption keeps the logs from being read, but an attacker with administrator rights can still delete encrypted files.
+- [o] Forwarding entries as written to a log server others administer
+  > Entries sent to a central server as they are written, under people the ERP administrators do not control, are out of the attacker's reach even after the local logs are deleted.
+- Reviewing the ERP server's logs weekly instead of monthly
+  > More frequent review might catch some activity sooner, but logs deleted before the review leave nothing to review.
+
+Covering tracks is the stage in which an attacker deletes or alters logs. Logs kept only on the compromised system are under the attacker's control once the attacker has administrator rights, so the control is to send entries, as they are written, to a central log server or SIEM run by people outside the system's own administrators, ideally on storage that cannot be changed. An alert when a log is cleared or a system stops sending would also have flagged the deletion.
 
 </MultipleChoice>
 
@@ -446,6 +647,31 @@ Kodiak Corp. issues company-owned smartphones to its sales staff and installs up
   > Kodiak installs updates automatically, so the phone is not missing patches.
 
 Removing the manufacturer's restrictions on a phone, called jailbreaking or rooting, disables protections such as app review and the separation that keeps one app from reading another's data. A game from outside the official store could then steal the customer list or the email credentials. Because Kodiak owns the phone, the risk is not BYOD, and because updates install automatically, the phone is not out of date. Mobile device management can detect jailbroken or rooted phones and block them from company email and data.
+
+</MultipleChoice>
+
+#### Evil Twin Access Points {/* #evil-twin-access-points */}
+
+The unsecured Wi-Fi risk has a sharper form. In an **evil twin** attack, the attacker sets up a wireless access point that broadcasts the same network name as a legitimate one, such as an airport's or a hotel's network, or even the company's own. Phones and laptops often join a familiar name automatically, and a stronger signal can draw them away from the real access point. Once a device connects, all its traffic passes through the attacker's equipment, a man-in-the-middle position from which the attacker can capture passwords, show fake sign-in pages, or alter downloads.
+
+A Wi-Fi password does not stop an evil twin when the attacker knows it, as with a hotel's posted password or an office password shared by every employee: the attacker sets up the twin with the same password. The controls instead protect the traffic and the choice of network. An always-on virtual private network (VPN), which mobile device management (MDM) can require on company devices, encrypts traffic from the device to the company whatever network carries it, and settings can stop devices from joining open networks automatically. For the company's own Wi-Fi, enterprise authentication with certificates (802.1X) has each device verify the network's certificate before it connects, so a twin without that certificate cannot pass itself off as the real network. Wireless intrusion detection can also spot an access point broadcasting the company's network name from where no company equipment should be.
+
+**Example:** At an airport, a **Grizzly Inc.** accountant's laptop joins an evil twin named like the airport's free Wi-Fi. Grizzly's MDM requires an always-on VPN, so everything the laptop sends is encrypted before it leaves the laptop, and the attacker captures only scrambled traffic.
+
+<MultipleChoice>
+
+An attacker parked outside Polar Inc.'s headquarters sets up a wireless access point that broadcasts the same name as Polar's office Wi-Fi network and uses that network's password, which the attacker got from a former employee. The office network uses a single password shared by all 300 employees. Several laptops inside connect to the attacker's stronger signal, and the attacker captures their traffic. Polar's laptops have encrypted hard drives. Which change would best keep company laptops from connecting to such an access point?
+
+- [o] Certificate-based sign-in so laptops can verify the real network
+  > With enterprise authentication, each laptop checks the network's certificate before connecting. The attacker knows the password but does not have the certificate, so the twin fails the check.
+- Hiding the network's name so that it is no longer broadcast
+  > Laptops configured for a hidden network keep calling out its name, so the attacker can still learn it, and anyone with the name and password can set up a twin.
+- Changing the shared Wi-Fi password every 90 days instead of yearly
+  > A new shared password is still known to hundreds of people and can leak again. Whoever knows it can set up a twin, because the password proves nothing about which access point is real.
+- Placing the office Wi-Fi on its own network segment
+  > Segmentation limits what devices on the real network can reach. The twin is not on Polar's network at all, so segmentation does nothing to stop laptops from joining it.
+
+An evil twin imitates a legitimate network's name, and with a shared password it can imitate the password too, because a shared password proves only that both sides know it. Enterprise authentication with certificates (802.1X) reverses the question: the laptop verifies the network's certificate before it connects, which the attacker cannot copy. Disk encryption protects a lost laptop, not traffic over the air, and an always-on VPN would protect traffic sent through a twin but would not keep laptops from joining it.
 
 </MultipleChoice>
 
@@ -599,3 +825,177 @@ Trying passwords leaked elsewhere in bulk against a login page is credential stu
 3. **Default credentials** let attackers take over the devices, which have likely been **recruited into a botnet**. Devices calling out to unknown addresses for instructions fit the **command and control** step of the Cyber Kill Chain, which corresponds to the attacker **maintaining access** in the blueprint's stages.
 
 :::
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+A ransomware gang that is not backed by any government pays a help desk technician at Bear Co. \$20,000 to run the gang's malware on Bear's servers with his administrator account. The technician has worked at Bear for six years and passed a background check when he was hired. Should the gang and the technician be classified as internal or external threat agents, respectively?
+
+- External; external
+  > The gang is external, but the technician acts through access Bear gave him. Working for outsiders does not change where his access came from.
+- [o] External; internal
+  > The gang has no authorized access to Bear, so it is external. The technician uses access Bear authorized, so he is an internal threat, recruited by the gang.
+- Internal; internal
+  > The gang works through an insider, but it has no authorized relationship with Bear itself. Reaching Bear through the technician does not make the gang internal.
+- Internal; external
+  > This reverses the two. The person with authorized access is the technician, not the gang.
+
+A recruited insider puts two threat agents to work. The classification follows each person's relationship to the organization: the technician holds access Bear authorized, so he is internal; the gang has none, so it is external, and it is not state-sponsored. The background check at hiring could not catch a recruitment six years later, which is why least privilege, segregation of duties, and monitoring of administrator activity matter for trusted staff.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A group that opposes Polar Inc.'s plan to open a mine near a national park announces online that it will shut down Polar's website until Polar cancels the project. That evening, Polar's website is overwhelmed by traffic from thousands of compromised computers, which the group rented from a criminal service. The group demands no money and takes no data. Which type of threat actor is the group, and which type of attack did it use, respectively?
+
+- Hacktivists; ransomware
+  > The group is hacktivist, but ransomware encrypts data and demands payment. Nothing was encrypted, and no payment was demanded.
+- Nation-state actors; distributed denial of service
+  > The attack is DDoS, but nothing suggests a government is behind it. The group acts for a cause and rented its botnet.
+- Organized crime; distributed denial of service
+  > The botnet came from criminals, but the attacker is the group that rented it, and the group acts for a cause, not for money.
+- [o] Hacktivists; distributed denial of service
+  > A group that attacks to promote a political or social cause is hacktivist, and a flood of traffic from many compromised computers that keeps users from the site is DDoS.
+
+Threat actors are told apart mainly by motivation. Hacktivists attack for ideology, organized crime for money, and nation-state actors for a government's ends. Renting a botnet from criminals does not change who the attacker is or why it acts. The attack itself, a flood of traffic from many compromised machines aimed at availability, is a distributed denial of service attack.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Ransomware encrypts the file servers of Panda Industries. Panda restores all of its files within a day from offline backups that the malware could not reach, and refuses to pay. A week later, the gang posts 200 of Panda's customer records online and threatens to publish all 40,000 unless Panda pays \$500,000. Which statement best describes what Panda's offline backups accomplished?
+
+- [o] They answered the loss of access but not the threat to publish
+  > The backups let Panda recover its encrypted files without paying, but the gang had already copied the records, and no backup can take those copies back.
+- They answered both the loss of access and the threat to publish
+  > Backups restore data that was encrypted or destroyed. They do nothing about copies of the data that the gang took before encrypting it.
+- They answered the threat to publish but not the loss of access
+  > This reverses the two. Panda recovered its files from the backups; it is the stolen copies that remain a threat.
+- They answered neither, because only the gang holds the key
+  > Panda did not need the gang's key, since it restored the files from backups the malware never reached.
+
+Many ransomware groups now steal data before encrypting it and threaten to publish it if the victim restores from backups instead of paying. Offline backups remain the key defense for availability, but the threat to confidentiality needs other controls, such as limiting and monitoring large outbound transfers, encrypting sensitive data, and detecting the intrusion before the data leaves.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+An attacker takes over the email account of one of Kingfisher Industries' suppliers. From that real account, the attacker emails Kingfisher's accounts payable clerk, quotes an actual open invoice for \$48,000, and asks that this and future payments go to a new bank account. Which attack is this, and which step would best keep Kingfisher from paying the attacker, respectively?
+
+- Whaling; calling the supplier at a number on file
+  > The call-back is the right step, but whaling is phishing aimed at senior executives. The target here is an accounts payable clerk, and the message redirects a vendor's payments.
+- Business email compromise; replying to the email to confirm the change
+  > The attack is business email compromise, but the email came from the supplier's real account, which the attacker now controls, so the attacker would answer the reply.
+- [o] Business email compromise; calling the supplier at a number on file
+  > Using a vendor's account to redirect payments is business email compromise. A call to a number already on file reaches the real supplier, not the attacker.
+- Pharming; checking the browser for certificate warnings
+  > Pharming redirects web traffic by corrupting address lookups. No website was involved; the request came by email.
+
+Business email compromise impersonates an executive or vendor, often from a real account the attacker has taken over, to get staff to send money or change payment details. Because the message comes from the genuine address and quotes a genuine invoice, nothing in it looks wrong. The control is procedural: confirm any change in bank details by calling the vendor at a number already on file, never at one given in the request, and never by replying to it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A Kodiak Corp. customer is signed in to Kodiak's customer portal in one browser tab and opens a page on an unrelated website in another. Hidden code on that page makes the customer's browser send a request to Kodiak's portal that changes the customer's shipping address. The portal accepts the request because it arrives with the customer's valid session cookie. The attacker never learns the customer's password or session token. Which attack is this?
+
+- Session hijacking
+  > Session hijacking steals or predicts a session token so the attacker can act as the user. The attacker never obtained the token; the customer's own browser sent the request.
+- [o] Cross-site request forgery
+  > Tricking a signed-in user's browser into sending a request the user did not intend, which the site accepts because the session is valid, is cross-site request forgery.
+- Cross-site scripting (XSS)
+  > XSS injects a script into the target site's own pages so that other users' browsers run it. Here the hidden code sat on an unrelated site and sent a forged request to Kodiak's portal.
+- Replay attack
+  > A replay attack captures a valid message and sends it again later. This request was new, created by the hidden code and sent by the customer's browser.
+
+Cross-site request forgery rides on a session the user already has. The hidden code makes the browser send a request to a site where the user is signed in, and the site, seeing a valid session, carries it out. The attacker never needs the password or the session token, which is what separates it from session hijacking.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A Grizzly Inc. engineer who plans to leave and start a rival company writes a small program that hides design files in the timing between the ordinary network messages his workstation sends all day. Grizzly's data loss prevention tool, which inspects email attachments and file uploads, finds nothing, and the files reach a server the engineer controls. Which technique did the engineer use to move the files out?
+
+- Mobile code
+  > Mobile code is code downloaded from a remote source and run on a user's device. The engineer wrote and ran his own program to send data out.
+- Race condition
+  > A race condition exploits the gap between when a system checks a condition and when it acts on it. Timing matters here only as a way to carry the data.
+- Return-oriented programming
+  > Return-oriented programming chains pieces of code already in memory to get around defenses against injected code. Nothing here involves running code in another program's memory.
+- [o] Covert channel
+  > Moving information through a path not meant for communication, here the timing of ordinary network traffic, in violation of security policy is a covert channel.
+
+A covert channel hides information in something that is not meant to carry it, such as timing patterns, so the transfer does not look like a transfer at all. That is why the data loss prevention tool, which inspects attachments and uploads, saw nothing. Covert channels are used for undetected data exfiltration, often by insiders like this engineer.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+An attacker who got into one workstation at Bear Co. through a phishing email uses it to scan Bear's network and then uses a password captured on the workstation to sign in to the payroll database server. The server sits on the same network as every workstation in the company. Which stage of a cyber-attack is the attacker in, and which control would best limit the damage at that stage, respectively?
+
+- [o] Network exploitation; segmentation that limits which systems can reach each other
+  > Moving through the network from the first foothold to other systems and the data the attacker wants is network exploitation. Segmentation would have kept the workstation from reaching the payroll server at all.
+- Escalation of privileges; segmentation that limits which systems can reach each other
+  > Escalation is moving from ordinary to administrator rights. The attacker here is moving across the network to another system.
+- Gaining access; filtering of incoming email
+  > Gaining access happened earlier, with the phishing email. Filtering might have stopped that, but the question asks about the stage now under way.
+- Covering tracks; forwarding logs to a central server
+  > Covering tracks is deleting or altering evidence. Nothing suggests the attacker has touched the logs yet.
+
+The phishing email was gaining access; scanning and moving to the payroll server is network exploitation, often called lateral movement. On a flat network every workstation can reach every server, so one compromised workstation reaches everything. Segmentation, with firewall rules that let only the systems that need the payroll server reach it, limits how far an attacker can move from a single foothold.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+An attacker sends a phishing email to Polar Inc.'s cloud administrator and captures her password for the cloud provider's management console. Signing in as the administrator, the attacker deletes Polar's virtual servers and their stored copies. Polar's servers run in one of the provider's data centers in another country. Which cloud risk does this illustrate, and is the attacker an internal or external threat agent, respectively?
+
+- Account hijacking; internal
+  > The risk is right, but the attacker only used the administrator's stolen password and never had authorized access to Polar.
+- Insecure APIs; external
+  > The attacker is external, but insecure APIs are management interfaces with flaws an attacker can exploit. This attacker signed in normally with a stolen password.
+- [o] Account hijacking; external
+  > Stolen cloud administrator credentials that give an attacker control of the environment are account hijacking, and a person using a stolen password is an external threat.
+- Provider insiders; internal
+  > Provider insiders are the cloud provider's own staff. This attacker is an outsider who phished Polar's administrator.
+
+Account hijacking is the cloud risk of stolen administrator credentials, which can give an attacker control of the whole environment. The internal or external label follows the person, not the account, so an outsider using the administrator's password is external. The data center's location is a separate risk that played no part here. Multi-factor authentication on administrator accounts is the main control.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+A Kodiak Corp. sales representative leaves her company smartphone in a taxi. The phone holds customer price lists she downloaded and is signed in to Kodiak's email. Kodiak's office network is divided into segments, and all of its laptops use an always-on VPN. Which control would best protect the data on the phone?
+
+- Network segmentation that isolates the sales team's systems
+  > Segmentation limits what devices on the network can reach. It does nothing for data stored on a phone that is no longer in Kodiak's hands.
+- An always-on VPN required on the phone
+  > A VPN encrypts traffic between the phone and Kodiak. It does not protect data stored on the phone or close the email session already open on it.
+- Detection of jailbroken or rooted phones
+  > Jailbreak detection finds phones whose built-in protections have been removed. The risk here is loss, not a tampered phone.
+- [o] Mobile device management with encryption and remote wipe
+  > Encryption keeps the stored data unreadable without the passcode, and remote wipe lets Kodiak erase the phone and its email access once the loss is reported.
+
+Loss or theft is one of the main mobile risks: a lost phone can expose stored data and apps that are still signed in. The controls for mobile devices are mobile device management, encryption, and remote wipe. Segmentation and a VPN protect the network and traffic, not the data sitting on a phone in a taxi.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. is designing a new expense system. In a threat modeling session, its team finds that an employee who types the address of the system's administration page into a browser can open the page and create new user accounts, although the employee was never granted administrator rights. Every action is logged under the employee's own user ID. Using STRIDE, in which category does this threat belong?
+
+- Spoofing
+  > Spoofing is pretending to be another user or system. The employee acts under his own user ID.
+- [o] Elevation of privilege
+  > Gaining rights that were never granted, here the administrator's power to create accounts, is elevation of privilege. It defeats authorization.
+- Information disclosure
+  > Information disclosure exposes data to people who should not see it. The threat here is that an ordinary user can take administrator actions.
+- Repudiation
+  > Repudiation is denying an action when the system cannot prove otherwise. Every action here is logged under the employee's own ID.
+
+Each STRIDE category defeats a security property. Elevation of privilege, gaining rights that were never granted, defeats authorization. Here the system checks that the user is signed in but not whether the user may open the administration page, so the fix is to check the user's rights on every administrative request.
+
+</MultipleChoice>
