@@ -51,6 +51,23 @@ A review is substantially narrower than an audit.
 
 The point of the review is to give the auditor a basis for reporting whether the auditor is aware of any material modifications that should be made for the interim information to conform with the applicable framework. It is not designed to find all material misstatements, and the report does not say the information is fairly presented.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the annual financial statements of Bear Co., a nonissuer, and is engaged to review Bear's interim financial information for the quarter ended March 31, Year 2, under AU-C 930. Bear will send the interim information and the review report to its lender. What level of assurance does the review provide, and what does the review report express, respectively?
+
+- [o] Limited assurance; a conclusion that no material modifications are known
+  > A review provides limited assurance, and the report expresses a conclusion: the auditor is not aware of any material modifications that should be made.
+- Limited assurance; an opinion that the information is fairly presented
+  > A review does not support an opinion. The report gives a conclusion and states that no opinion is expressed.
+- Reasonable assurance; a conclusion that no material modifications are known
+  > Reasonable assurance comes only from an audit, with tests of details and evidence from outside the entity that a review generally does not obtain.
+- Reasonable assurance; an opinion that the information is fairly presented
+  > That describes an audit. A review consists mainly of analytical procedures and inquiries and is substantially narrower in scope.
+
+A review of interim financial information is substantially narrower than an audit. It consists mainly of analytical procedures and inquiries, generally without evidence from outside the entity, and provides limited assurance. The report therefore expresses a conclusion, that the auditor is not aware of any material modifications that should be made for the information to conform with the applicable framework, rather than an opinion that the information is fairly presented. That a lender will receive the report does not change either point.
+
+</MultipleChoice>
+
 ---
 
 ## Procedures {/* #procedures */}
@@ -85,6 +102,23 @@ A review of interim financial information rests on the auditor's understanding o
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP reviews the interim financial information of Kodiak Partners, a nonissuer whose annual statements it audits, under AU-C 930. Another CPA firm, which does not audit its client, reviews that client's annual financial statements under the SSARSs. Which of the following does the AU-C 930 review require that the SSARSs review does not?
+
+- Performing analytical procedures on the financial information
+  > Analytical procedures are core procedures in both kinds of review.
+- Inquiring of management about accounting principles and practices
+  > Inquiries of management are required under both AU-C 930 and the SSARSs.
+- [o] Updating its understanding of the entity's internal control
+  > An AU-C 930 review rests on an understanding of the entity and its internal control, largely carried over from the annual audit and updated for changes. A review under the SSARSs does not require an understanding of internal control.
+- Obtaining written representations from management
+  > Both standards require written representations from management.
+
+A review under AU-C 930 is performed by the entity's auditor and rests on an understanding of the entity and its environment, including its internal control over annual and interim financial reporting, carried over from the audit and updated for changes. The auditor uses that understanding to identify the kinds of misstatements that could occur and to choose its procedures. A review of financial statements under the SSARSs also relies on analytical procedures, inquiries, and written representations, but the accountant is not required to obtain an understanding of internal control.
+
+</MultipleChoice>
+
 ---
 
 ## Communications {/* #communications */}
@@ -92,6 +126,23 @@ A review of interim financial information rests on the auditor's understanding o
 If the auditor believes that a material modification should be made to the interim information, the auditor tells the appropriate level of management. If management does not respond appropriately within a reasonable time, the auditor informs those charged with governance. If they also do not respond appropriately, the auditor considers whether to modify the report or withdraw from the review engagement, and whether to resign as auditor of the annual statements.
 
 The auditor also communicates to those charged with governance any fraud or noncompliance with laws and regulations that comes to the auditor's attention, and any significant deficiencies or material weaknesses in internal control identified during the review.
+
+<MultipleChoice>
+
+During its review of the interim financial information of Grizzly Industries, a nonissuer, for the quarter ended June 30, Year 2, under AU-C 930, the auditor concludes that Grizzly should record a material write-down of obsolete inventory. The auditor tells Grizzly's controller and chief financial officer, but three weeks later they have neither recorded the write-down nor responded. What should the auditor do next?
+
+- [o] Inform those charged with governance of the matter
+  > When management does not respond appropriately within a reasonable time, the auditor takes the matter to those charged with governance.
+- Withdraw from the review engagement immediately
+  > The auditor considers withdrawal only if those charged with governance also fail to respond appropriately. The next step is to inform them.
+- Notify Grizzly's lender, which receives the interim information
+  > The auditor may not disclose confidential client information to the lender without Grizzly's consent. The communications run to management and then to those charged with governance.
+- Resign as auditor of the annual financial statements
+  > The auditor considers resigning as the annual auditor only after those charged with governance have also failed to respond appropriately.
+
+Under AU-C 930, when the auditor believes a material modification should be made to the interim information, it tells the appropriate level of management. If management does not respond appropriately within a reasonable time, the auditor informs those charged with governance. Only if they also fail to respond appropriately does the auditor consider whether to modify the review report, withdraw from the review engagement, and resign as auditor of the annual statements.
+
+</MultipleChoice>
 
 ---
 
@@ -107,6 +158,23 @@ The review report includes:
 - the firm's signature and the **date**, which is the date the review procedures were completed.
 
 The auditor must be **independent** to issue a review report, under the AICPA Code for nonissuers and under SEC and PCAOB rules for issuers.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP reviews the interim financial information of Panda Industries, a nonissuer whose annual statements it audits, for the quarter ended June 30, Year 2, under AU-C 930. It completes its review procedures, including obtaining management's written representations, on August 6, Year 2. It delivers the review report to Panda on August 9, Year 2, and Panda sends the interim information and the report to its lender on August 15, Year 2. What date should the review report bear?
+
+- June 30, Year 2
+  > This is the end of the interim period reviewed, not the date the auditor finished its work.
+- [o] August 6, Year 2
+  > The review report is dated as of the date the review procedures were completed, including obtaining management's written representations.
+- August 9, Year 2
+  > This is the date the report was delivered to Panda. Delivery does not determine the report date.
+- August 15, Year 2
+  > This is the date Panda sent the information to its lender, which has no bearing on the date of the report.
+
+A review report under AU-C 930 includes a title with the word independent, an addressee, an identification of the information reviewed, a statement of management's responsibility, a description of the review, the conclusion, the firm's signature, and the date. The report is dated as of the date the review procedures, including obtaining management's written representations, were completed: August 6, Year 2. The quarter-end, the delivery date, and the date Panda sends the report to its lender do not set it.
+
+</MultipleChoice>
 
 ---
 
@@ -169,6 +237,23 @@ If there is substantial doubt about the entity's ability to continue as a going 
 The review and the annual audit feed each other. The auditor's knowledge from the audit shapes the review procedures, and what the auditor learns in each quarterly review, such as misstatements found, control deficiencies, unusual transactions, or worsening going concern conditions, goes into the risk assessment for the year-end audit. The review is not a partial audit, though. Quarterly reviews do not reduce the evidence the auditor needs at year-end except to the extent the auditor uses what was learned to plan the audit.
 
 **Example:** During the second-quarter review of Honey Entertainment, the auditor learns that the company changed how it recognizes revenue on season-ticket packages and did not disclose the change. After discussing it with management, the auditor plans additional year-end procedures for revenue, including testing the new policy and evaluating whether it is an acceptable change in accounting principle.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Polar Inc., a nonissuer, and reviewed Polar's interim financial information for each of the first three quarters of Year 2 under AU-C 930. None of the reviews identified a material modification that should be made. How do the quarterly reviews affect the audit of Polar's Year 2 annual financial statements?
+
+- They reduce the audit evidence needed for the first nine months
+  > A review is not a partial audit. It provides only limited assurance, so it does not reduce the evidence the auditor needs at year-end for those months.
+- They allow the auditor to limit its audit procedures to the fourth quarter
+  > The audit opinion covers the whole year, and the reviews did not provide audit evidence for the first three quarters.
+- They have no effect, because a review and an audit are separate engagements
+  > The engagements are separate, but what the auditor learns in the reviews goes into the risk assessment for the annual audit.
+- [o] They inform the risk assessment but do not replace year-end evidence
+  > Misstatements, control deficiencies, unusual transactions, and other findings from the reviews feed the year-end risk assessment. They do not reduce the evidence needed except through better planning.
+
+The review and the annual audit feed each other. The auditor's knowledge from the audit shapes the review procedures, and what it learns in each quarterly review, such as misstatements, control deficiencies, unusual transactions, or changes in accounting, goes into the risk assessment for the year-end audit. A review provides only limited assurance, though, so the quarterly reviews do not reduce the evidence needed at year-end, except to the extent that what the auditor learned helps it plan the audit.
+
+</MultipleChoice>
 
 ---
 

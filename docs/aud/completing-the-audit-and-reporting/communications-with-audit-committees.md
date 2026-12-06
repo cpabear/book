@@ -59,6 +59,23 @@ Under AU-C 260, the significant findings the auditor communicates to those charg
 
 AS 1301 requires a longer list for issuers. Among other items, the auditor communicates the company's **critical accounting policies and practices** and **critical accounting estimates**, its evaluation of the company's related party transactions and significant unusual transactions, difficult or contentious matters on which the auditor consulted outside the engagement team, and any consultations management had with other accountants. The auditor also provides the audit committee with a **draft of the auditor's report**, including the critical audit matters, and discusses it.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Kodiak Partners, a nonissuer. Which of the following must the auditor communicate to Polar's audit committee under AS 1301 but is not required to communicate to Kodiak's audit committee under AU-C 260?
+
+- Disagreements with management, whether or not they were resolved
+  > AU-C 260 requires this too. Disagreements about accounting, the scope of the audit, or the wording of the report are significant findings for nonissuers and issuers alike.
+- [o] A draft of the auditor's report, with its critical audit matters
+  > AS 1301 requires the auditor of an issuer to provide a draft of its report, including the critical audit matters, to the audit committee and to discuss it. AU-C 260 has no such requirement, and critical audit matters are a PCAOB requirement.
+- Significant difficulties encountered in performing the audit
+  > Significant difficulties, such as long delays in getting information or an unreasonably short deadline, are significant findings under AU-C 260 as well.
+- Uncorrected misstatements other than those that are clearly trivial
+  > Both sets of standards require the auditor to communicate uncorrected misstatements, and in both the cutoff is clearly trivial, not materiality.
+
+AU-C 260 and AS 1301 share a core of significant findings: disagreements with management, whether or not resolved; significant difficulties encountered during the audit; and uncorrected misstatements other than clearly trivial ones. AS 1301 adds communications that only issuer audits call for, among them the company's critical accounting policies and practices and critical accounting estimates, difficult or contentious matters on which the auditor consulted outside the engagement team, and a draft of the auditor's report, including the critical audit matters, which the auditor provides to the audit committee and discusses with it.
+
+</MultipleChoice>
+
 ---
 
 ## Uncorrected Misstatements {/* #uncorrected-misstatements */}
@@ -112,6 +129,23 @@ The audit committee also pre-approves the audit and any permitted non-audit serv
 
 For **nonissuers**, AU-C 260 contains no comparable requirement for a written independence communication. Auditors of nonissuers may still discuss independence matters with those charged with governance, for example when nonattest services raise threats that the auditor has addressed with safeguards.
 
+<MultipleChoice>
+
+Honeycomb & Hollow LLP has been offered its first engagement to audit Polar Inc., an issuer. The firm provides no nonaudit services to Polar, and one of its managers has a brother who works in Polar's treasury department. Before the firm accepts the engagement, what does PCAOB Rule 3526 require it to do?
+
+- Discuss independence orally, since a written description is needed only annually
+  > Rule 3526 requires the written description before an initial engagement is accepted, not only in the annual communications that follow.
+- Wait until the first annual communication, after the audit has begun
+  > The rule applies before the firm accepts an initial engagement, so that the audit committee can weigh the relationships before the firm is engaged.
+- Obtain a written statement from Polar's audit committee that the firm is independent
+  > The communication runs from the firm to the audit committee. The firm describes its relationships; the committee does not certify the firm's independence.
+- [o] Describe in writing, and discuss, relationships that may bear on independence
+  > Before accepting an initial engagement, the firm describes in writing all relationships with Polar and persons in financial reporting oversight roles that may reasonably be thought to bear on independence, discusses their potential effects with the audit committee, and documents the discussion.
+
+For issuers, PCAOB Rule 3526 applies before the firm accepts an initial engagement and at least annually after that. Each time, the firm describes in writing all relationships between the firm or its affiliates and the company or persons in financial reporting oversight roles that may reasonably be thought to bear on independence, discusses the potential effects of those relationships with the audit committee, and documents the discussion. In the annual communication, the firm also affirms in writing that it is independent. AU-C 260 has no comparable written requirement for nonissuers.
+
+</MultipleChoice>
+
 ---
 
 ## Two-Way Communication {/* #two-way-communication */}
@@ -119,6 +153,23 @@ For **nonissuers**, AU-C 260 contains no comparable requirement for a written in
 Communication runs both ways. Those charged with governance tell the auditor about matters relevant to the audit, such as their view of the entity's risks, any suspected fraud, and areas they want the auditor to focus on. The auditor evaluates whether this two-way communication has been **adequate**. If it has not, the auditor considers the effect on the risk assessment and on its ability to obtain sufficient evidence, and may need to take action, which can include modifying the opinion for a scope limitation or withdrawing from the engagement.
 
 **Example.** In a private session, Cub Entertainment's audit committee chair tells the auditor that several employees have complained about the CFO overriding expense approval controls. The auditor adds this to the fraud risk assessment and expands testing of journal entries and expense reports approved by the CFO.
+
+<MultipleChoice>
+
+During the audit of Kodiak Partners, a nonissuer, the chair of Kodiak's audit committee cancels every meeting the auditor requests and does not answer the auditor's written questions about the committee's knowledge of actual or suspected fraud. Kodiak's management has answered all of the auditor's inquiries promptly. What should the auditor do?
+
+- Rely on management's answers, since inquiries of management are sufficient
+  > Management's answers do not replace the committee's. Those charged with governance oversee management, and two-way communication exists partly to learn what they know that management may not say.
+- [o] Consider the effect on its risk assessment and on the evidence available
+  > When two-way communication is not adequate, the auditor considers the effect on its assessment of the risks of material misstatement and on its ability to obtain sufficient appropriate evidence, and takes appropriate action.
+- Express an adverse opinion, because governance over reporting is ineffective
+  > An adverse opinion responds to statements that are materially and pervasively misstated. Inadequate communication can lead to a modified opinion for a scope limitation, or to withdrawal, not to an adverse opinion.
+- Take no action, since the auditor's duty is only to report its own findings
+  > Communication runs both ways. The auditor must evaluate whether the communication from those charged with governance has been adequate for the purpose of the audit.
+
+Under AU-C 260, communication between the auditor and those charged with governance runs both ways, and the auditor evaluates whether it has been adequate. A committee that will not meet or answer questions about fraud withholds information the auditor needs, and management's answers cannot stand in for those of the body that oversees management. The auditor considers the effect on its assessment of the risks of material misstatement and on its ability to obtain sufficient appropriate evidence. If the situation cannot be resolved, the auditor may need to modify the opinion for a scope limitation or withdraw from the engagement.
+
+</MultipleChoice>
 
 ---
 

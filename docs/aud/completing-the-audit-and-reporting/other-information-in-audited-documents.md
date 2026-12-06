@@ -60,6 +60,23 @@ Under the revised AU-C 720, the umbrella term is a **misstatement of the other i
 
 **Example.** Honey Entertainment's annual report says the company operates "500 retail locations across 48 states." From the audit, the auditor knows it operates 320 locations in 35 states. The auditor raises the apparent misstatement with management.
 
+<MultipleChoice>
+
+Cub Entertainment, a nonissuer, includes its audited financial statements in an annual report. The CEO's letter in the annual report says that Cub employs about 2,000 people. The auditor's tests of payroll showed that Cub has about 900 employees. Headcount does not appear anywhere in the financial statements. What is the auditor's responsibility for the statement in the CEO's letter?
+
+- [o] Raise it with management as an apparent material misstatement
+  > The auditor considers whether the other information is materially inconsistent with the knowledge it obtained in the audit. A headcount more than double what payroll shows is an apparent misstatement to discuss with management.
+- None, because headcount is not an amount in the financial statements
+  > The auditor compares the other information not only with the statements but also with its own knowledge from the audit, and the payroll testing gives it that knowledge.
+- Perform enough procedures to express an opinion on the headcount
+  > The auditor does not audit or review the other information and provides no assurance on it. It reads and considers the information in light of what it already knows.
+- Modify the opinion on the financial statements because of the error
+  > The statements are not misstated; the letter is. A misstatement of the other information does not modify the opinion on the financial statements.
+
+Under AU-C 720, the auditor reads the other information and considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge obtained in the audit, and stays alert for other information that otherwise appears to be materially misstated. The auditor provides no assurance on it. Cub's letter conflicts with what the payroll testing showed, so the auditor discusses the apparent misstatement with management, even though headcount appears nowhere in the statements.
+
+</MultipleChoice>
+
 ---
 
 ## Responding to a Problem {/* #responding-to-a-problem */}
@@ -90,6 +107,23 @@ The auditor reads the other information and considers whether it is materially i
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Polar Inc., a nonissuer, includes its audited financial statements in an annual report. The MD&A reports revenue of \$48 million, but the income statement shows \$52 million because Polar recognized \$4 million of revenue for services it will not perform until the following year. After discussing the difference with management, the auditor concludes that the MD&A amount is correct and that the \$4 million overstatement of revenue is material but not pervasive. Management refuses to adjust the income statement. What should the auditor do?
+
+- [o] Express a qualified opinion because the statements are misstated
+  > Here the financial statements are wrong, not the other information. An uncorrected misstatement that is material but not pervasive leads to a qualified opinion.
+- Describe the inconsistency in the report's Other Information section
+  > That is the response when the other information is wrong and stays uncorrected. Here the MD&A is right, so the problem is a misstatement of the financial statements.
+- Ask management to change the MD&A to agree with the income statement
+  > Changing the MD&A would make the other information wrong as well. The correction belongs in the income statement.
+- Add an emphasis-of-matter paragraph that points to the difference
+  > An emphasis-of-matter paragraph points to a matter appropriately presented or disclosed in the statements. It cannot stand in for a modified opinion when the statements are misstated.
+
+When the auditor finds an apparent material inconsistency, it discusses the matter with management and performs procedures to decide which document is wrong. If the other information is wrong, the auditor seeks its correction and, if it stays uncorrected, describes it in the Other Information section. If the financial statements are wrong, as here, the matter is a misstatement of the statements: the auditor evaluates it like any other, and because management will not correct a misstatement that is material but not pervasive, the auditor expresses a qualified opinion.
+
+</MultipleChoice>
+
 ---
 
 ## Reporting on Other Information {/* #reporting-on-other-information */}
@@ -109,6 +143,23 @@ When the auditor has obtained some or all of the other information by the report
 > *Management is responsible for the other information included in the annual report. The other information comprises the letter to shareholders and the selected financial data but does not include the financial statements and our auditor's report thereon. Our opinion on the financial statements does not cover the other information, and we do not express an opinion or any form of assurance thereon. In connection with our audit of the financial statements, our responsibility is to read the other information and consider whether a material inconsistency exists between the other information and the financial statements, or the other information otherwise appears to be materially misstated. If, based on the work performed, we conclude that an uncorrected material misstatement of the other information exists, we are required to describe it in our report.*
 
 If the auditor has obtained none of the other information by the report date, the section is not included.
+
+<MultipleChoice>
+
+Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer, and obtains Bear's annual report, including a letter to shareholders and selected financial data, before the report date. It finds no material misstatement of the other information. Which of the following statements belongs in the Other Information section of its report?
+
+- That the auditor provides limited assurance on the other information
+  > The auditor provides no assurance of any kind on the other information. The section says the opinion does not cover it and that no opinion or any form of assurance is expressed.
+- That the other information is fairly stated in relation to the statements
+  > That is the wording for supplementary information the auditor reports on under AU-C 725, not for other information under AU-C 720.
+- That the auditor audited the other information along with the statements
+  > The auditor reads and considers the other information but does not audit or review it.
+- [o] That management is responsible for the other information
+  > The section states that management is responsible for the other information, identifies the other information obtained, and describes the auditor's limited responsibility to read and consider it.
+
+When the auditor obtains some or all of the other information by the report date, a nonissuer's report includes an Other Information section. It states that management is responsible for the other information; identifies the other information obtained before the report date; states that the opinion does not cover it and that the auditor does not express an opinion or any form of assurance on it; describes the auditor's responsibility to read it and consider whether it is materially inconsistent with the statements or otherwise appears to be materially misstated; and says the auditor must describe any uncorrected material misstatement of it.
+
+</MultipleChoice>
 
 ### Issuers {/* #issuers */}
 
@@ -134,5 +185,22 @@ Bear Co., a nonissuer, will publish an annual report containing its audited fina
   > The report date depends on when the auditor obtains sufficient appropriate evidence for the opinion on the financial statements. The other information is not evidence for that opinion, so its timing does not move the report date.
 
 Under AU-C 720, the auditor's report includes an Other Information section when the auditor has obtained some or all of the other information by the report date. If none has been obtained by then, the section is left out, and the auditor relies on management's written representation that the documents will be provided. When they arrive, the auditor reads them and, if it finds a material misstatement that management will not correct, takes appropriate steps, such as communicating with those charged with governance. For an issuer, AS 2710 never calls for a separate section in the report.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Industries, an issuer, includes its audited financial statements in its annual report on Form 10-K. The MD&A says that operating income rose 30% over the prior year, while the audited income statement, which is correct, shows an increase of 12%. Grizzly's management refuses to revise the MD&A. Under PCAOB AS 2710, which action should the auditor consider?
+
+- Expressing a qualified opinion on the financial statements
+  > The financial statements are correct, so there is no basis for modifying the opinion on them.
+- Describing the inconsistency in a required Other Information section
+  > A required Other Information section belongs to AU-C 720 for nonissuers. AS 2710 does not require a separate section in the report.
+- [o] Adding an explanatory paragraph that describes the inconsistency
+  > When a material inconsistency is not resolved, AS 2710 has the auditor consider revising the report to include an explanatory paragraph describing it, withholding the report, or withdrawing from the engagement.
+- Taking no action, since the opinion does not cover the MD&A
+  > The opinion does not cover the MD&A, but the auditor's duty to read and consider the other information calls for a response to an unresolved material inconsistency.
+
+PCAOB AS 2710 gives the auditor of an issuer the same duty to read the other information and consider whether it is materially inconsistent with the financial statements, but it does not require an Other Information section in the report. When the statements are correct and management will not revise the other information, the auditor considers other actions: revising the report to include an explanatory paragraph describing the material inconsistency, withholding the report, or withdrawing from the engagement. The opinion on the statements is not modified.
 
 </MultipleChoice>
