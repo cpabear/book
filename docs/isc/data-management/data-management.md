@@ -61,6 +61,38 @@ Before relying on extracted data, the auditor compares record counts and control
 
 </MultipleChoice>
 
+### ETL and ELT {/* #etl-and-elt */}
+
+ETL is not the only order the three steps can come in. In **ELT (extract, load, transform)**, raw data is extracted from the sources and loaded unchanged into the target, usually a cloud data warehouse or a data lake, and then transformed there, using the target's own processing power. The raw data stays in the target beside the cleaned version.
+
+| | ETL | ELT |
+|---|---|---|
+| Where data is transformed | In a separate staging area, before loading | Inside the target, after loading |
+| What the target holds | Transformed data only | Raw data and transformed data |
+| Changing a transformation later | Usually means extracting again from the sources | Rerun it on the raw data already loaded |
+| Typical target | A traditional data warehouse | A cloud data warehouse or a data lake |
+
+ELT suits large, varied data and analysts who want to try new transformations without going back to the sources, and it is how a data lake works: store first, structure when the data is used. Its control risk is the mirror image of its flexibility. Raw data, with its duplicates and errors, sits in the target before anyone validates it, so the target needs a clear separation between raw tables and validated ones, restricted access to the raw data, and a rule that reports draw only on the validated tables. Record counts and control totals still apply, now to each transformation run inside the target.
+
+**Example:** Polar Inc. loads raw ERP and CRM data into its cloud warehouse each night and transforms it there. When the controller asks for a new grouping of revenue, the analysts rerun the transformation on the raw data already loaded instead of extracting a year of data again.
+
+<MultipleChoice>
+
+Bear Co.'s data team extracts raw sales, inventory, and web traffic data each night and loads it unchanged into the company's cloud data warehouse. The team then uses the warehouse's own processing to clean, standardize, and combine the data into reporting tables, and keeps the raw tables so that it can apply new transformations later without extracting again. Which approach is the team using, and which control does it most need, respectively?
+
+- ETL; validation of the data in a staging area before loading
+  > The data is loaded unchanged and transformed afterward, inside the warehouse, which is ELT. Validating in a staging area before loading is how ETL works.
+- ETL; reports restricted to the validated tables
+  > The control fits, but the approach is not ETL. ETL transforms data before loading it, and Bear's team loads first.
+- [o] ELT; reports restricted to the validated tables
+  > Loading raw data and transforming it inside the target is ELT. Because unvalidated data now sits in the warehouse, reports must use only the validated tables.
+- ELT; validation of the data in a staging area before loading
+  > The approach is right, but ELT has no staging step before loading: the raw data goes straight into the warehouse, which is why the separation of raw and validated tables matters.
+
+In ELT, data is extracted, loaded raw into the target, and transformed there, using the target's own processing, and the raw data stays available for new transformations. In ETL, data is transformed in a staging area before loading, and only the transformed data reaches the target. Bear's team loads first and transforms later, so it uses ELT. Because unvalidated raw data now sits in the warehouse, the key control is to keep the raw tables apart from the validated reporting tables, restrict access to the raw data, and require reports to use only the validated tables. Record counts and control totals still belong in each transformation.
+
+</MultipleChoice>
+
 ---
 
 ## Data Storage Types {/* #data-storage-types */}
@@ -117,6 +149,39 @@ Polar Inc.'s finance team runs its monthly reports against the company's data wa
   > A manual export is slow and uncontrolled, and it creates a copy outside the warehouse's controls. It is not a governed store for reporting.
 
 Organizations choose storage by what they need to do with the data. A warehouse holds structured, integrated data from many sources for enterprise-wide reporting; a lake holds raw data for exploration and machine learning; and a data mart is a subset of the warehouse focused on one function or department, such as finance, sales, or HR. A finance mart gives the team only the data it uses, so its reports run faster, and because it is loaded from the warehouse, its figures agree with the rest of the company's reporting.
+
+</MultipleChoice>
+
+### Operational Databases and Data Warehouses {/* #operational-databases-and-data-warehouses */}
+
+The storage types above hold data for analysis. The data starts in **operational databases**, the databases behind the ERP, CRM, and other systems that run the business. They are built for **online transaction processing (OLTP)**: many users entering and updating small transactions at the same time, such as one sales order or one payment, quickly and reliably. Their tables are normalized so that each fact is updated in one place. A data warehouse is built for **online analytical processing (OLAP)**: fewer users running large queries that read and summarize millions of rows, often across years.
+
+| | Operational database (OLTP) | Data warehouse (OLAP) |
+|---|---|---|
+| Purpose | Record and update transactions | Analyze and report |
+| Typical work | Many small inserts and updates | Large read-only queries |
+| Design | Normalized | Often denormalized, as in a star schema |
+| Data | Mostly current, from one system | Historical, integrated from many systems |
+| Changes | Constantly, as transactions occur | Loaded in batches; not edited by users |
+
+That is why analysis is moved off the operational database. A query that scans five years of sales competes with the people entering orders for the same database and slows their work, the operational system may keep only recent detail, and its data is not combined with data from the company's other systems.
+
+**Example:** Kodiak Corp.'s analysts ran a monthly margin analysis directly against the ERP database, and order entry slowed sharply each time it ran. Loading the data into the warehouse each night lets them run the analysis there without touching the ERP database.
+
+<MultipleChoice>
+
+Grizzly Inc.'s analysts want to study five years of sales by product and region each month, a query that reads about 40 million rows. The ERP system's operational database holds all five years of detail, and the analysts propose to run the query against it during business hours, when 200 clerks are entering orders. What is the main reason to run the query against a data warehouse instead?
+
+- The operational database cannot hold more than a year of data
+  > Operational databases can hold years of data, and this one holds all five. Retention is not the problem.
+- Operational databases cannot be queried with SQL at all
+  > Operational relational databases are queried with SQL every day. The issue is the size of the query, not the language.
+- The warehouse's data is more current than the operational data
+  > A warehouse loaded in nightly batches is usually less current than the operational database, not more.
+- [o] A large query slows the clerks' order entry
+  > The operational database is built for many small transactions. A query reading 40 million rows competes with the clerks' order entry and slows it down.
+
+Operational databases are built for online transaction processing: many users making small, quick inserts and updates. Data warehouses are built for online analytical processing: large read-only queries over historical, integrated data, often in a denormalized star schema. A query that reads 40 million rows competes with the clerks' transactions for the same database and slows order entry, so analysis belongs in the warehouse, loaded from the ERP in batches. Operational databases can be queried with SQL and may hold years of data, and a warehouse loaded nightly is usually less current than the operational database.
 
 </MultipleChoice>
 
@@ -179,6 +244,31 @@ A star schema puts measurements in a fact table and descriptions in dimension ta
 
 </MultipleChoice>
 
+### The Grain of a Fact Table {/* #the-grain-of-a-fact-table */}
+
+Every fact table has a **grain**: the level of detail that one row represents. Polar Inc.'s sales fact table above has one row per sales line, the finest detail the sales system records. A fact table could instead hold one row per store per day, with each store's daily totals. The grain decides which questions the table can answer. A table can always be summed up to a coarser level (sales lines add up to daily store totals, and daily totals to monthly ones), but it can never be broken down below its grain. A row of daily store totals cannot say which customers bought or which products, because those details were summed away before loading, and the row has no customer or product key to join to a dimension.
+
+So when a data set comes from a warehouse, check its grain against the question. An analysis of sales by customer needs a fact table whose grain includes the customer. A fact table at too coarse a grain cannot answer the question at all, while one at a finer grain than needed is simply summed with `GROUP BY`.
+
+**Example:** Kodiak Corp.'s sales data mart keeps one row per product per month, with the quantity and the sales amount. It can report sales by product or by product category, for any month, quarter, or year, but it cannot report sales by customer or by day. Those need the warehouse's sales line table, or a mart built at a finer grain.
+
+<MultipleChoice>
+
+Panda Industries' finance data mart has a sales fact table with one row for each product for each month, holding the quantity sold and the sales amount. The fact table is joined to a product dimension, which includes each product's category and brand, and to a date dimension. Which analysis can the mart support?
+
+- Monthly sales by customer and product
+  > The rows hold no customer, because sales were summed by product and month before loading. Customer detail would need a finer grain.
+- [o] Quarterly sales by product category
+  > Products roll up to categories through the product dimension, and months roll up to quarters through the date dimension, so this analysis only sums rows to a coarser level.
+- Daily sales by product and brand
+  > The rows hold monthly totals, so they cannot be broken down by day. A table can be summed above its grain but never split below it.
+- Monthly sales by sales representative
+  > No sales representative appears on the rows or in their dimensions. Sales were summed by product and month before loading.
+
+The grain of a fact table, the level of detail each row represents, sets what it can answer. Panda's rows are one product for one month, so the mart can sum up to any coarser level its dimensions describe: products roll up to categories and brands, and months roll up to quarters and years. It cannot go finer: no row carries a customer, a sales representative, or a day, because those details were summed away before loading. Those analyses need a fact table at the grain of the individual sales line.
+
+</MultipleChoice>
+
 ---
 
 ## The Data Life Cycle {/* #the-data-life-cycle */}
@@ -228,6 +318,48 @@ Bear Co. must keep its sales invoices for seven years to meet tax and legal requ
   > Destruction belongs to disposition, which comes only after the seven-year retention period ends. Destroying the invoices now would break the legal requirement.
 
 The data life cycle runs from creation through storage and active use to archival and disposition, and each stage has its own controls. Archival covers data no longer in active use but still required, so its key controls are retention policies that keep the data for the required period, access controls, and retrieval procedures tested so that the data can actually be produced when needed. Secure deletion comes later, at disposition, once the retention period ends.
+
+</MultipleChoice>
+
+### Archives, Backups, and Legal Holds {/* #archives-backups-and-legal-holds */}
+
+Two life-cycle ideas are easy to confuse with their neighbors. The first is the difference between an archive and a backup. A **backup** is a copy of current data, kept so that systems can be restored after data is lost or corrupted. Backups are kept for a short time and then overwritten or expired on a rotation, so they are not a way to keep records for years, and restoring one to find a single old record is slow and uncertain. An **archive** holds the records themselves, moved out of active use into long-term storage for their retention period, indexed so that they can be found and retrieved, and protected from change. A company whose only copies of old records are rotating backups has no archive, however many backups it keeps.
+
+The second is the **legal hold**. A retention schedule says when each class of data is destroyed, but when litigation, a government investigation, or an audit is pending or reasonably anticipated, the company must preserve the relevant data whatever the schedule says. The legal function issues a hold notice that names the data and the people who hold it, and scheduled deletion of that data is suspended until the hold is released. Destroying data under a hold can bring court sanctions for destroying evidence, even if the destruction followed the normal schedule.
+
+**Example:** Bear Co.'s schedule destroys purchasing records seven years after a contract ends. A vendor sues Bear over a contract that ended six years ago, so the general counsel places that vendor's records on hold, and they are kept until the case ends, even though the schedule would have destroyed them next year.
+
+<MultipleChoice>
+
+Grizzly Inc. must keep its general ledger detail for seven years. To keep its ledger database fast, Grizzly purges each year's journal entry detail from the database two years after the year ends, and it relies on its nightly backups of the database, which are kept for 90 days and then overwritten, to preserve the older detail. In Year 6, Grizzly's auditor asks for the journal entry detail for Year 2. Which statement best describes Grizzly's position?
+
+- The Year 2 detail can still be restored from the latest backup
+  > The latest backup copies the database as it is now, after the Year 2 detail was purged. Every backup that held it was overwritten long ago.
+- Grizzly complies, because a backup is one form of archive
+  > A backup is a short-term copy for restoring systems, kept on a rotation. An archive keeps the records themselves for their retention period.
+- Grizzly complies, provided its backups are all encrypted
+  > Encryption protects the confidentiality of the backups. It does not keep data that the rotation has overwritten.
+- [o] The detail is lost, because backups are not an archive
+  > The Year 2 detail left the database when it was purged, and the last backup holding it was overwritten 90 days later, years before the seven-year requirement ends.
+
+A backup is a copy of current data for restoring systems after a loss, kept on a short rotation; an archive keeps the records themselves in long-term storage for their retention period, indexed for retrieval and protected from change. Grizzly purged the Year 2 detail from its database at the end of Year 4, and the last backup that held it was overwritten 90 days later, so the detail no longer exists, though the seven-year requirement runs to the end of Year 9. Grizzly needed an archive: before purging, move the detail to long-term storage, keep it for seven years, and test that it can be retrieved.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s retention schedule calls for customer contracts to be destroyed seven years after they expire, and a monthly job deletes each contract that has reached that point. In March, a former customer sues Polar over a contract that expired six years and eleven months earlier, and the general counsel issues a legal hold covering that customer's records. In April, the contract reaches its destruction date. What should happen to the contract?
+
+- [o] It is kept until the legal hold is released
+  > A legal hold suspends scheduled destruction of the data it covers. The monthly job must skip the contract until the general counsel releases the hold.
+- It is deleted in April, as the retention schedule requires
+  > The schedule governs routine destruction, but a legal hold overrides it for the data it covers while the lawsuit is pending.
+- It is deleted in April unless a court orders it kept
+  > The duty to preserve arises once litigation is pending or reasonably anticipated, and the hold puts it into effect. No court order is needed.
+- It is kept for seven more years under a new retention period
+  > A hold suspends destruction only while it lasts. It does not start a new retention period.
+
+A retention schedule sets when each class of data is destroyed, but a legal hold overrides it for the data it covers. Once litigation is pending or reasonably anticipated, the company must preserve the relevant records, so the general counsel's hold suspends the scheduled deletion of the customer's contract, and the monthly deletion job must skip it, until the hold is released. Deleting the contract on schedule could bring sanctions for destroying evidence. The hold does not start a new retention period: once it is released, the normal schedule applies again, and the contract, by then past its destruction date, can be destroyed.
 
 </MultipleChoice>
 
@@ -348,6 +480,57 @@ Integrating data means resolving differences in format, duplicates, quality, tim
 
 </MultipleChoice>
 
+### Data Quality Dimensions {/* #data-quality-dimensions */}
+
+"Data quality" covers several distinct properties, and naming the right one points to the right fix. Six dimensions are widely used:
+
+| Dimension | Question it asks | Example of a failure |
+|---|---|---|
+| **Accuracy** | Does the value match the real world? | A credit limit recorded as \$50,000 when \$5,000 was approved |
+| **Completeness** | Are all required records and values present? | 300 of 2,000 vendor records have no tax ID |
+| **Consistency** | Does the same data agree across systems and records? | A customer is active in the CRM system but closed in the ERP system |
+| **Timeliness** | Is the data current enough for its use? | Inventory counts updated weekly but used for daily reordering |
+| **Validity** | Does the value fit its required format, type, and range? | A ZIP code of "ABCDE," or a ship date of February 30 |
+| **Uniqueness** | Is each real-world item recorded only once? | One vendor set up twice under two vendor numbers |
+
+Two pairs are easy to confuse. Validity is not accuracy: a value can pass every format and range rule and still be wrong, like a credit limit keyed as \$50,000 instead of \$5,000, so input validation alone cannot ensure accuracy, which needs a comparison with a source document or another independent check. Consistency is not accuracy either: two systems can agree with each other and both be wrong.
+
+Integration tends to expose these problems, because combining sources puts their differences side by side. Profiling each source before combining it, by counting blank fields, duplicate records, and values that break format rules, shows which dimensions need work before the combined data is used.
+
+<MultipleChoice>
+
+Bear Co.'s ERP system checks every customer credit limit as it is entered: the limit must be a whole-dollar amount from \$1,000 to \$100,000. The credit manager approves a limit of \$8,000 for a new customer, and a clerk keys it as \$80,000, which the system accepts. Which data quality dimension has failed?
+
+- [o] Accuracy
+  > \$80,000 does not match the \$8,000 the credit manager approved, so the value does not match the real world, even though it passed the system's check.
+- Completeness
+  > The credit limit is present, so nothing is missing. The problem is that the value recorded is wrong.
+- Uniqueness
+  > Uniqueness concerns an item recorded more than once. The customer and its limit are recorded once.
+- Validity
+  > \$80,000 is a whole-dollar amount within the allowed range, so it is valid. That is why the system's check accepted it.
+
+Validity asks whether a value fits its required format, type, and range; accuracy asks whether it matches the real world. \$80,000 is a whole-dollar amount from \$1,000 to \$100,000, so it is valid and the input check accepts it, but it does not match the \$8,000 the credit manager approved, so it is inaccurate. Input validation cannot catch an error like this. Accuracy needs a comparison with the source, such as a review of new and changed credit limits against the approved credit applications by someone other than the clerk.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+While combining Panda Industries' CRM and ERP data for a customer profitability analysis, the analyst profiles both sources. She finds that 85 customers marked "active" in the CRM system are marked "closed" in the ERP system. Each of the 85 has a valid customer number and a status in both systems, and none appears more than once in either. Which data quality dimension does this finding concern, and what should the analyst do, respectively?
+
+- Completeness; fill in the missing statuses from the ERP
+  > Every one of the 85 customers has a status in both systems, so nothing is missing. The statuses disagree.
+- [o] Consistency; resolve which system's status is right
+  > The same customers carry different statuses in the two systems, which is a consistency failure. The analyst must find out which status is right before using either.
+- Uniqueness; merge the customer records held twice
+  > None of the 85 customers appears more than once in either system, so there are no duplicates to merge.
+- Validity; reject the status codes that break format rules
+  > "Active" and "closed" are both allowed values, so neither breaks a format rule. The values are valid but disagree.
+
+Consistency asks whether the same data agrees across systems and records. A customer that is active in one system and closed in the other fails consistency, whatever its format and however many times it appears. Every status is present (completeness), each customer appears once (uniqueness), and the values are allowed ones (validity). The fix is to find out which status is right, usually from the system that owns customer status, correct the other, and fix the interface or process that let them drift apart. Agreement alone would not prove accuracy, since both systems could be wrong.
+
+</MultipleChoice>
+
 ---
 
 ## Business Process Models {/* #business-process-models */}
@@ -405,3 +588,145 @@ Investigating a model means asking of each step whether it adds value, whether i
 3. A **data warehouse** holds structured data that has been cleaned and integrated before loading, which suits consistent, reliable financial reporting. A **data lake** holds raw data of any type in its native format and imposes structure only when the data is read, which suits storing large, varied data for exploratory analysis or machine learning.
 
 :::
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Polar Inc. uses a cloud expense management application run by its vendor. The vendor does not let customers reach the application's database directly, but it publishes an interface through which a customer's programs can request records. Polar wants each day's expense transactions loaded into its data warehouse automatically every night, with no one logging in. Which extraction method fits?
+
+- Query-based extraction, with SQL run against the database
+  > A query needs direct access to the database, which the vendor does not allow.
+- Change data capture, reading the database's change log
+  > Change data capture reads the database's own log of changes, which also needs direct access to the database.
+- Manual export through the application's reports
+  > An export through the application's own features works, but someone must log in and run it each time, which Polar wants to avoid.
+- [o] API-based extraction through the vendor's interface
+  > An application programming interface lets Polar's programs request the records the vendor makes available, so a scheduled job can pull each day's transactions with no one logging in.
+
+Extraction methods differ in how they reach the data. Query-based extraction and change data capture both need access to the database itself, which the vendor does not allow. A manual export works through the application but needs a person every time. An API lets Polar's programs request the records through the interface the vendor publishes, so a scheduled job can pull each day's transactions into the warehouse unattended, often as the extract step of an ETL process. Polar should still agree each extract's record count and totals to figures produced by the application.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' finance team proposes to prepare its monthly revenue report directly from the company's data lake, where raw sales files from three systems are stored in their original formats as they arrive. What is the main concern with this proposal?
+
+- [o] The data has not been cleaned or reconciled before use
+  > A lake stores raw data and applies structure only when it is read, so nothing has standardized, deduplicated, or reconciled the three systems' files to the ledger.
+- The lake cannot store structured data such as sales files
+  > A lake holds structured, semi-structured, and unstructured data. The sales files can be stored there.
+- The lake's data is too summarized to show individual sales
+  > A lake keeps data in its raw form, at full detail. Too much summarization is not the problem.
+- Reports cannot be run against data held in a data lake
+  > Data in a lake can be queried and reported on. The concern is whether the results are reliable.
+
+A data lake stores raw data in its native format and applies structure only when someone reads it. That suits exploration, but it means nothing has cleaned, standardized, deduplicated, or reconciled the three systems' sales files before use, so a revenue report built straight from them may double-count sales, mix formats, or disagree with the general ledger. Reliable financial reporting belongs on a warehouse, or a finance mart loaded from it, where structure and validation are applied before loading.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s data warehouse uses a snowflake schema. The sales fact table holds a product_id, a date_id, a customer_id, and a store_id for each sales line, along with its amount. The product dimension holds each product's category_id, which links to a separate category table that holds the category name. An analyst writes a SQL query to total the sales amount by category name. How many joins does the query need?
+
+- 1 join
+  > One join, from the fact table to the product table, is what a star schema would need, with the category name repeated on each product row. In this snowflake schema the name is one table further away.
+- [o] 2 joins
+  > The query joins the fact table to the product table on product_id, then the product table to the category table on category_id, and groups by category name.
+- 3 joins
+  > This counts the tables, three, rather than the joins between them. Linking three tables in a chain takes two joins.
+- 5 joins
+  > This joins every dimension and the category table. The date, customer, and store dimensions play no part in totaling sales by category.
+
+A snowflake schema normalizes dimensions into sub-tables, so the category name is not on the product row; it sits in a category table reached through category_id. To total sales by category name, the query joins the fact table to the product table on product_id and the product table to the category table on category_id, two joins, then groups by category name and sums the amount. A star schema would need only one join, which is why star schemas query faster and snowflake schemas store less redundant data. The other dimensions are not needed for this question.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s retention schedule calls for customer files to be destroyed after seven years. When files reach that age, an administrator selects them on the file server and deletes them, and a log records each deletion and its date. Six months later, a consultant recovers several of the deleted files from the server's disk with a free utility. Which disposition control was missing?
+
+- A documented retention schedule for each class of file
+  > Bear has a schedule, and the files were deleted when it said. The failure is in how they were deleted.
+- [o] Secure deletion that overwrites the files' data
+  > An ordinary delete usually removes only the pointer to a file, leaving the data on the disk until it is overwritten. Secure deletion overwrites the data, so it cannot be recovered.
+- Regular backups of the file server to another location
+  > Backups add copies of the data, which would also need to be destroyed. They do nothing to make deleted files unrecoverable.
+- Access controls that limit who may delete files
+  > The deletion was authorized and performed by an administrator. Who may delete files is not the problem; how they were deleted is.
+
+Disposition, the last stage of the data life cycle, needs secure deletion or destruction, documentation of the destruction, and adherence to the retention schedule. Bear had the schedule and the documentation, but deleting a file usually removes only the pointer to it, and the data stays on the disk until it is overwritten, so a recovery tool can bring it back. Secure deletion overwrites the data, or the storage media is destroyed, so that nothing can be recovered. Backups and access controls do not address the problem, and backups would add more copies to dispose of.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s ERP database links each row of its Invoices table to a customer through CustomerID, a foreign key to the Customers table. An auditor finds that a user deleted a customer record while 14 open invoices for that customer remained, leaving those invoices pointing to a customer that no longer exists. Which integrity rule did the database fail to enforce?
+
+- Domain integrity
+  > Domain integrity keeps each value within its field's type, format, and allowed range. The orphaned CustomerID values are well formed; the customer they point to is gone.
+- Entity integrity
+  > Entity integrity requires each table's primary key to be unique and never NULL. Nothing suggests duplicate or missing invoice or customer keys.
+- [o] Referential integrity
+  > Referential integrity requires every foreign key value to match a record in the parent table. A foreign key constraint would normally have refused to delete a customer with open invoices.
+- Normalization to third normal form
+  > Normalization puts each fact in the right table so that it is stored once. It does not stop a parent record from being deleted while child records still point to it.
+
+Referential integrity requires every foreign key value to match an existing record in the parent table. A foreign key constraint enforces it, typically by refusing to delete a customer that still has invoices. Without it, Kodiak now has 14 orphaned invoices, and a query that joins Invoices to Customers with an inner join would silently drop them, understating the receivables it reports. Entity integrity concerns each table's own primary key, domain integrity the values allowed in a field, and normalization where each fact is stored.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s analyst is matching vendor names from a newly acquired subsidiary's system to Bear's vendor master. The subsidiary stores names in capital letters, some with a leading space, such as `' POLAR INC.'`, while Bear stores `'Polar Inc.'`. An exact comparison finds no match for most vendors. Which of the following would make the names comparable?
+
+- [o] `UPPER` and `TRIM`
+  > `TRIM` removes leading and trailing spaces and `UPPER` converts letters to capitals, so `UPPER(TRIM(name))` gives `'POLAR INC.'` for both names.
+- `SUM` and `COUNT`
+  > These aggregate functions total and count rows. They do not change how a text value is written.
+- `GROUP BY` and `HAVING`
+  > These clauses form groups of rows and filter the groups. They do not clean text for comparison.
+- `WHERE` and `ORDER BY`
+  > `WHERE` filters rows and `ORDER BY` sorts them. Neither changes the names being compared.
+
+String functions clean text so that values can be compared. `TRIM` removes leading and trailing spaces, and `UPPER` converts letters to capitals, so comparing `UPPER(TRIM(SubName))` with `UPPER(TRIM(BearName))` matches `' POLAR INC.'` with `'Polar Inc.'`. This is one step in resolving duplicate records when integrating data from different sources, here the same vendor held in two systems under different spellings. Names that differ in other ways, such as "Inc." and "Incorporated," still need a mapping table or a review, and the combined vendor list should then be reconciled to both sources.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. combines each day's orders from its CRM system with shipments from its ERP system to report orders not yet shipped. The CRM extract runs at 6 p.m. and the ERP extract at midnight. Each day, orders entered between 6 p.m. and midnight that ship the same evening appear as shipments with no matching order. Which integration challenge is this, and how should Grizzly fix it, respectively?
+
+- Duplicate records; merge the customers recorded in both systems
+  > Duplicate customer records make customers appear twice, not shipments appear without orders, and they would not be limited to evening orders.
+- Format differences; convert both systems' dates to one format
+  > Date formats must be converted before data is combined, but a format difference would affect every order, not only those entered after 6 p.m.
+- Meaning; define "order" the same way in both systems
+  > Different definitions would affect orders at every hour of the day. The mismatch here is limited to orders entered between the two extract times.
+- [o] Timing; extract both sources as of the same cutoff
+  > The CRM extract stops at 6 p.m. but the ERP extract runs to midnight, so evening orders that ship that night reach the data set only as shipments. A common cutoff removes the gap.
+
+Sources updated or extracted at different times do not agree at a given moment. Grizzly's CRM extract stops at 6 p.m., but the ERP extract runs to midnight, so orders entered and shipped in the evening reach the data set as shipments without orders. The fix is a common cutoff: extract both sources as of the same time, or filter both to the same cutoff timestamp, and confirm the parameters each extract used. Dates in different formats, duplicate customer records, and different definitions of a term are other integration challenges, but none explains a gap that appears only between 6 p.m. and midnight.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Panda Industries' flowchart of order entry shows a sales clerk keying each customer order into the CRM system and then keying the same order into the ERP system, which handles shipping and billing. About 3% of orders differ between the two systems. Which improvement best addresses the problem the model shows?
+
+- Have a supervisor compare a sample of orders in both systems weekly
+  > A sample review catches some differences after they happen but leaves both entries, and the errors they cause, in place.
+- Hire a second clerk to key the ERP entry from the CRM screen
+  > A second clerk would still key data that already exists electronically and would make the same kind of errors.
+- [o] Integrate the systems so each order is entered once and passed on
+  > The flowchart shows duplicate data entry. Passing each order from the CRM system to the ERP system through an API integration captures it once and removes the second entry and its errors.
+- Combine the two systems' order data in a monthly spreadsheet
+  > Manual consolidation in spreadsheets carries the highest risk of error of any integration method, and it leaves both entries in place.
+
+Investigating a business process model means looking for redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. Keying the same order into two systems is duplicate data entry, and the 3% of orders that differ are its cost. The fix is to capture the data once: an API integration, through which the CRM system passes each order to the ERP system as it is entered, removes the second entry and the errors it causes. A sample review treats the symptom, a second clerk repeats the keying, and a monthly spreadsheet is the riskiest integration method of all.
+
+</MultipleChoice>

@@ -196,6 +196,48 @@ In a DFD, every data flow starts or ends at a process, so data never moves direc
 
 </MultipleChoice>
 
+#### Logical and Physical DFDs {/* #logical-and-physical-dfds */}
+
+A DFD can describe a process at two levels. A **logical DFD** shows what the process does: each process is named for the business activity it performs ("Record invoice," "Match invoice"), and each data store for the data it holds ("Open payables"), with nothing about who does the work or with what technology. The level 0 diagram above is logical. A **physical DFD** shows how the process is carried out today: its processes are named for the people, departments, or programs that perform them ("AP clerk," "ERP match program"), and its flows and stores name the actual documents, media, and files ("Invoice PDF by email," "Invoice spreadsheet").
+
+Each has its use. A physical DFD records the current implementation, workarounds included, so it is the one to compare with what a walkthrough observes. A logical DFD states what must happen without assuming today's people, forms, or systems, so it is the one to start from when redesigning a process. Analysts often draw the current physical DFD, strip it down to the logical one, improve the logical design, and only then decide how each logical process will be performed, which gives the new physical DFD.
+
+**Example:** a physical DFD of Polar Inc.'s invoice recording would show the AP clerk receiving each invoice as an emailed PDF and keying it into the ERP system, and, if the clerk also logged each invoice in a spreadsheet, as the case below finds, that spreadsheet too. The logical DFD shows only "1 Record invoice" writing invoice data to "D2 Open payables." The spreadsheet has no place in the logical design, because it performs no business function of its own, which is a clue that it can go.
+
+<MultipleChoice>
+
+Polar Inc.'s analyst is turning the current physical DFD of accounts payable into a logical DFD. On the physical DFD, one process is labeled "AP clerk keys invoice into ERP." How should that process be labeled on the logical DFD?
+
+- [o] Record invoice
+  > A logical process is named for the business activity it performs, with nothing about the person, department, or system that performs it.
+- AP clerk
+  > This names who performs the step, which belongs on a physical DFD. A logical DFD names the activity, not the performer.
+- ERP invoice entry screen
+  > This names the technology used, which is also physical. A logical DFD leaves out how the work is done.
+- Keyed invoice data
+  > This names data, which labels a data flow or a data store, not a process. A process is named for the work it does.
+
+A logical DFD shows what a process does; a physical DFD shows how, and by whom, it is done today. Turning a physical DFD into a logical one strips out the people, departments, programs, documents, and media, and keeps the business activity: here, recording the invoice. The logical process "Record invoice" might later be performed by a clerk, by the ERP's invoice-capture module, or by an outside provider, which is why a redesign starts from the logical DFD.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. plans to replace its billing system. The project team wants a model of what billing must accomplish, free of the current clerks, paper forms, and software, so that the new design is not limited by today's way of working. Which model should the team start from?
+
+- A physical DFD of the current billing process
+  > A physical DFD records today's people, forms, and programs, which is what the team wants to look past. It is the model to compare with a walkthrough.
+- [o] A logical DFD of the billing process
+  > A logical DFD shows the activities billing performs and the data they use without assuming who or what performs them, so the redesign can choose a new way to perform each one.
+- A system flowchart of the current billing system
+  > A system flowchart shows the current system's inputs, processing, files, and outputs, so it carries today's technology into the design.
+- A document flowchart of billing in department columns
+  > A document flowchart follows today's documents among today's departments, which ties the model to the current way of working.
+
+A logical DFD states what a process must do, its activities and the data they use and produce, independent of the people, documents, and technology that carry it out today. That makes it the starting point for a redesign: the team improves the logical design, then decides how each process will be performed in the new system, which gives the new physical DFD. Physical DFDs and flowcharts of the current process describe today's implementation, which is what a walkthrough needs but what a redesign should look past.
+
+</MultipleChoice>
+
 ### BPMN Diagrams {/* #bpmn-diagrams */}
 
 **Business Process Model and Notation (BPMN)** is a standard maintained by the Object Management Group and also published as an ISO standard. Many process-mapping and workflow tools use it.
@@ -270,6 +312,79 @@ Cub Supply Inc.'s BPMN diagram of cash receipts has three lanes. The mailroom la
   > Merging the lanes concentrates even more duties in one role, which makes the conflict worse.
 
 In BPMN, each activity sits in the lane of the role that performs it, so one lane holding custody of an asset and the records for it shows a segregation of duties conflict at a glance. Cub's clerk lists and deposits the checks (custody) and posts them to customer accounts (recording), the setup for lapping, where one customer's payment is stolen and covered with the next customer's. The fix is to have the mailroom, or a cashier independent of accounts receivable, list the checks and make the deposit, to have the clerk post from that list, and to have someone independent compare the list, the deposit, and the postings.
+
+</MultipleChoice>
+
+#### Gateway Types {/* #gateway-types */}
+
+The X in a gateway's diamond marks only one kind of gateway. BPMN uses the marker to say how the flow splits, and how it merges again:
+
+| Gateway | Marker | When the flow splits | When flows merge |
+|---|---|---|---|
+| **Exclusive** | X (or none) | Exactly one path is taken, chosen by its condition | Each arriving flow passes straight through |
+| **Parallel** | + | Every path is taken, with no conditions | The flow waits until every incoming path arrives |
+| **Inclusive** | O | Every path whose condition is true is taken, one or more | The flow waits for every path that was started |
+
+The difference matters when reading a model. Activities after a parallel split run at the same time, so together they take as long as the longest path, not the sum of all of them. A parallel or inclusive merge means the next activity cannot start until the work on every path that was started is done. And mistaking one gateway for another misreads the controls: an X before two approvals means one approval or the other, while a + means both.
+
+**Example:** after "Receive order," Bear Co.'s order process splits at a parallel gateway into "Check credit" (4 hours) and "Check inventory" (3 hours), and a second parallel gateway merges the two paths before "Release order." Every order gets both checks, it is released only after both are done, and the checks together take 4 hours rather than 7. Drawn with exclusive gateways, the same diagram would mean that each order gets one check or the other.
+
+<MultipleChoice>
+
+Panda Industries' BPMN diagram of vendor setup shows, after "Receive vendor request," a gateway marked O with three outgoing paths: "Foreign vendor" leads to "Review tax forms," "Bank account supplied" leads to "Call back to verify bank account," and "Expected annual spend over \$100,000" leads to "Obtain credit report." A second gateway marked O merges the paths before "Activate vendor." A domestic vendor supplies its bank account and expects annual spend of \$250,000. Which activities does Panda perform, and when can it activate the vendor?
+
+- All three activities, activating after all three are done
+  > This reads the O as a parallel gateway, which takes every path whatever its condition. The vendor is domestic, so the tax forms review is never started.
+- [o] The callback and credit report, activating after both are done
+  > Two of the three conditions are true, so an inclusive gateway takes both of those paths, and the inclusive merge waits for both before the vendor is activated.
+- The callback and credit report, activating after either is done
+  > The split is read correctly, but an inclusive merge does not pass the first arrival straight through. It waits for every path that was started.
+- Only the callback to verify the bank account
+  > This reads the O as an exclusive gateway, which takes a single path. An inclusive gateway takes every path whose condition is true.
+
+An inclusive gateway, marked O, takes every outgoing path whose condition is true, one or more, and the matching inclusive merge waits until every path that was started has arrived. For this vendor, "Foreign vendor" is false, while "Bank account supplied" and "Expected annual spend over \$100,000" are true. Panda therefore calls back to verify the bank account and obtains a credit report, and it activates the vendor only when both are done. An exclusive gateway would take one path, and a parallel gateway would take all three.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc.'s BPMN diagram of order handling shows "Enter order" (1 hour), then a parallel gateway that splits into "Check credit" (5 hours) and "Check inventory" (2 hours), a second parallel gateway that merges the two paths, and then "Pick and release order" (3 hours). Each time is the average elapsed time of the activity. Grizzly receives about 400 orders a week. Ignoring any other waits, how long does one order take from the start of "Enter order" to the end of "Pick and release order"?
+
+- 5 hours
+  > This is only the longer of the two checks. The order also spends 1 hour being entered and 3 hours being picked and released.
+- 6 hours
+  > This follows the shorter path, as if the order moved on once the inventory check finished. A parallel merge waits for both paths, so the 5-hour credit check sets the pace.
+- [o] 9 hours
+  > The two checks run at the same time, so together they take as long as the longer one, 5 hours: 1 + 5 + 3 = 9 hours.
+- 11 hours
+  > This adds both checks as if they ran one after the other. A parallel gateway starts them at the same time.
+
+A parallel gateway starts every outgoing path at once, and the matching parallel merge waits until all of them arrive. So the time between the two gateways is that of the longest path, the 5-hour credit check, not the sum of both checks: 1 hour + 5 hours + 3 hours = 9 hours. Drawn in sequence, the same activities would take 11 hours, which is why running independent checks in parallel is a common way to shorten a process. The weekly order volume does not affect the time one order takes.
+
+</MultipleChoice>
+
+#### Intermediate and Boundary Events {/* #intermediate-and-boundary-events */}
+
+Events can also happen in the middle of a process. An **intermediate event** is a circle with a double thin border, drawn on the sequence flow between two activities, and the symbol inside says what kind it is: a clock for a **timer** event, which waits for a period or until a date, and an envelope for a **message** event, which waits for, or sends, a message to or from another pool. A timer reading "30 days" between "Send payment reminder" and "Refer to collections" shows a wait built into the process.
+
+An event can also sit on the edge of an activity. A **boundary timer event** fires if the activity is still under way when the time runs out, and the flow leaving it shows what happens then, usually an escalation. A solid double border means the event **interrupts** the activity, which stops and gives way to the new path. A dashed double border means it is **non-interrupting**: the activity carries on, and the new path runs alongside it.
+
+For a reviewer, timer events are where waiting shows on a BPMN diagram, and boundary timers show how a process deals with work that stalls. **Example:** Polar Inc. could attach a non-interrupting timer reading "3 days" to the AP manager's "Approve invoice" activity, with a flow to "Notify controller." An approval still pending after three days would then be reported to the controller, while the manager could still approve it, an answer to the approvals that stall while the manager travels in the case below.
+
+<MultipleChoice>
+
+Bear Co.'s BPMN diagram of purchase requisitions shows a circle with a clock inside and a dashed double border, labeled "2 days," on the edge of the activity "Department head approves requisition." A sequence flow leads from it to "Notify purchasing manager." What does this show?
+
+- Every requisition waits 2 days before the department head may review it
+  > A built-in wait would be an intermediate timer drawn on the sequence flow before the activity. A timer on the activity's edge fires only if the activity runs too long.
+- The department head must approve within 2 days, or the requisition is rejected outright
+  > Nothing in the diagram rejects the requisition. The flow from the timer leads to a notification, not to a rejection or an end event.
+- After 2 days without approval, the approval is canceled and the manager decides
+  > That is how an interrupting boundary timer works, drawn with a solid double border. A dashed border leaves the approval activity running.
+- [o] After 2 days without approval, the manager is notified while approval continues
+  > The timer on the activity's edge fires after 2 days if approval is still pending, and its dashed border makes it non-interrupting, so the department head can still approve.
+
+A boundary event sits on the edge of an activity and fires while the activity is under way. A timer fires when its time runs out, here 2 days without approval, and the flow leaving it shows what happens next. The dashed double border makes it non-interrupting: the purchasing manager is notified, and the department head's approval activity continues, so the requisition can still be approved in the normal way. A solid double border would interrupt the activity and send the requisition down the escalation path instead. An escalation like this keeps stalled approvals from pushing work outside the system.
 
 </MultipleChoice>
 
@@ -371,6 +486,71 @@ Grizzly Inc.'s flowchart of its weekly vendor payment run shows every approved i
   > Eliminating a step makes sense only when it adds nothing. Payments are essential, and checks would still need someone to prepare them.
 
 Reading a model means asking of each step whether it adds value, whether it is controlled, and whether it could be done with less risk. One person on the only path, with no backup anywhere on the diagram, is a single point of failure, and the late payments and lost discounts show its cost. The usual improvements are to cross-train a backup and document the procedure, while keeping the treasurer's approval so that whoever builds the file still cannot approve the batch.
+
+</MultipleChoice>
+
+### Value-Added Analysis {/* #value-added-analysis */}
+
+A second way to read a model is to sort its steps by whom they serve. A **value-adding** step does work the customer of the process would pay for: in purchase to pay, buying what was needed and paying the right vendor the right amount on time. A **business value-adding** step adds nothing the customer would notice but is needed to run or control the business, such as an approval, a three-way match, a reconciliation, or a step a law requires. A **non-value-adding** step is neither: waiting, moving documents from desk to desk, keying data that already exists electronically, rework, and copies no one uses.
+
+Each class calls for a different response. Non-value-adding steps are the ones to eliminate. Business value-adding steps stay, because dropping a control to save a few minutes trades a small cost for a large risk, but they can often be made cheaper, usually by automating them. Value-adding steps are kept and made faster.
+
+**Example:** in Polar Inc.'s documented process, typing invoice data that already exists in the vendor's PDF is non-value-adding (the invoice must be recorded, but not typed again); the three-way match, the manager's approval, and the monthly reconciliation are business value-adding; and paying the vendor is value-adding. That sorting points to the improved process in the case below: capture the invoice data instead of typing it, automate the match, and keep the approval in the system.
+
+<MultipleChoice>
+
+Panda Industries' flowchart of its employee expense reimbursement process includes the four steps below. Which step is business value-adding?
+
+- Reports wait in a tray until the weekly batch is keyed in
+  > Waiting adds time and nothing else, so it is non-value-adding and a candidate for elimination.
+- An assistant photocopies every receipt before filing the original in a binder
+  > A copy that no one uses is a duplicate record, which is non-value-adding.
+- The employee receives the reimbursement by direct deposit
+  > Paying the employee is the outcome the process exists to deliver, so it is value-adding rather than business value-adding.
+- [o] The manager approves each report against the travel policy
+  > The approval adds nothing the employee would pay for, but it controls the business's spending, so it is business value-adding: keep it, and make it cheaper if possible.
+
+Value-added analysis sorts every step by whom it serves. Value-adding steps deliver what the process's customer wants, here the employee's reimbursement. Business value-adding steps serve the business rather than the customer, chiefly controls such as the manager's approval, and they stay in the process, though they can often be automated. Non-value-adding steps, such as waiting for a batch and copying receipts no one uses, are candidates for elimination. Only the manager's approval is business value-adding.
+
+</MultipleChoice>
+
+### Cycle Time and Capacity {/* #cycle-time-and-capacity */}
+
+Two measures put numbers on the waiting and the bottlenecks a diagram shows. **Cycle time** is the elapsed time from the start of a process to its end for one item, such as an invoice from receipt to approval for payment. **Touch time** is the time someone, or some system, actually works on the item. Touch time divided by cycle time, often called **cycle time efficiency**, shows how much of the cycle is spent working rather than waiting, and in administrative processes it is usually tiny. An invoice that takes 5 working days of 8 hours (2,400 minutes) to approve but only 12 minutes of work has an efficiency of 12 ÷ 2,400 = 0.5%. Working faster would hardly change the cycle time; removing the waits would.
+
+**Capacity** is how many items a step can handle in a period. The step with the lowest capacity is the **bottleneck**, and the process as a whole can handle no more than its bottleneck. If invoices are captured at 120 an hour, matched at 90 an hour, and approved at 60 an hour, the process can handle 60 an hour, however fast the other steps run. Adding staff anywhere else adds nothing to the output; it only lengthens the queue in front of the bottleneck. And once the bottleneck is relieved, the next slowest step becomes the limit: an extra approver who raises approval to 90 an hour raises the process to 90, not beyond, because matching, also at 90, now limits it.
+
+<MultipleChoice>
+
+Grizzly Inc. timed a sample of vendor invoices through its approval process. On average, an invoice took 5 working days of 8 hours (40 working hours) from receipt to approval for payment. A clerk spent 18 minutes keying and matching it, and the approver spent 6 minutes reviewing it. Grizzly's clerks are paid \$40 an hour. What is the process's cycle time efficiency?
+
+- 0.75%
+  > This counts only the clerk's 18 minutes. The approver's 6 minutes of review are touch time too.
+- [o] 1.00%
+  > Touch time is 18 + 6 = 24 minutes, and cycle time is 40 hours, or 2,400 minutes, so the efficiency is 24 ÷ 2,400 = 1%.
+- 60.00%
+  > This divides 24 minutes by 40 hours without converting the hours to minutes. Both times must be in the same unit.
+- 99.00%
+  > This is the share of the cycle spent waiting (2,376 of 2,400 minutes), not the share spent working.
+
+Cycle time efficiency is touch time divided by cycle time. Touch time is the work actually done on the invoice: 18 minutes by the clerk and 6 by the approver, or 24 minutes. Cycle time is 40 working hours, or 2,400 minutes. 24 ÷ 2,400 = 1%, so the invoice spends 99% of its cycle waiting. The clerks' pay rate does not enter the calculation. The improvement to look for is removing the waits, for example by routing approvals through workflow, rather than speeding up the 24 minutes of work.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s invoice process has three steps in sequence, each staffed by its own team. Capture has 4 clerks, each handling 30 invoices an hour; matching has 3 clerks, each handling 25 an hour; and approval has 2 approvers, each handling 45 an hour. In peak season, 85 invoices arrive an hour. Kodiak adds one clerk to matching. After the change, how many invoices an hour can the process handle?
+
+- 85
+  > This is the number of invoices arriving each hour, the demand on the process, not its capacity.
+- [o] 90
+  > Matching rises to 100 an hour, which makes approval, at 90 an hour, the new bottleneck. The process can handle no more than its slowest step.
+- 100
+  > This is matching's new capacity. Once matching rises above approval's 90 an hour, approval becomes the bottleneck.
+- 120
+  > This is capture's capacity. Invoices can be captured that fast, but they then queue in front of the slower steps.
+
+A process can handle no more than its bottleneck, the step with the lowest capacity. Before the change, capture handles 4 × 30 = 120 invoices an hour, matching 3 × 25 = 75, and approval 2 × 45 = 90, so matching is the bottleneck at 75. A fourth matching clerk raises matching to 100, and approval, at 90, becomes the bottleneck. The process can now handle 90 invoices an hour, enough for the peak of 85. More matching clerks would add nothing until approval's capacity rises too.
 
 </MultipleChoice>
 
@@ -476,6 +656,48 @@ Two questions sort a finding: does it affect a control, and would the control as
 
 </MultipleChoice>
 
+#### Compensating Controls {/* #compensating-controls */}
+
+Before deciding how much a control gap or deviation matters, look for a **compensating control**: another control that addresses the same risk, often a detective one later in the process. A compensating control does not erase the finding. The gap or deviation is still recorded and still fixed, but the risk it leaves is lower, because an error or fraud that gets past the weakness would probably be caught elsewhere.
+
+A control compensates only if it addresses the same risk, is performed by someone independent of the weakness (a clerk reviewing her own work catches nothing she wants hidden), and is precise enough, and frequent enough, to catch the problem the missing control would have stopped. Like any control the reviewer relies on, it must also actually operate. A quarterly comparison of total spending with the budget fails the precision test for unmatched small invoices: a \$1,250 bill for goods never received disappears inside a department's quarterly total.
+
+**Example:** Polar Inc.'s AP clerks can change vendor records, a control gap the case below describes. A monthly review, by someone outside AP and Purchasing, of a system report listing every vendor master change, with a call to each vendor whose bank account changed, would compensate: it addresses the risk of redirected payments, it is independent, and it would catch a changed bank account within a month. The gap would still be reported and closed by fixing the clerks' roles, but until then a redirected payment would be far less likely to go unnoticed.
+
+<MultipleChoice>
+
+Kodiak Corp.'s ERP system lets the cash receipts clerk, who posts customer payments, also issue credit memos to customer accounts, so the clerk could keep a customer's check and hide the theft with a credit memo. Until the clerk's role is changed, which existing control would best compensate for this weakness?
+
+- The clerk initials each credit memo she issues to show who prepared it
+  > Initials record who issued a memo, but no one else looks at it. The clerk would not flag her own concealment.
+- The controller compares each month's total sales with the budget
+  > A comparison of monthly totals is far too coarse to reveal one credit memo that hides one stolen payment.
+- [o] The credit manager reviews every credit memo against its support weekly
+  > The review addresses the same risk, is performed by someone independent of cash receipts, and looks at each memo, so a memo with no valid support would surface within a week.
+- Internal audit reviews the whole credit memo process once every three years
+  > A review every three years is far too infrequent to catch a concealment in time, and it examines the process rather than each memo.
+
+A compensating control addresses the same risk as the weakness, is performed by someone independent of it, and is precise and frequent enough to catch the error or fraud the weakness allows. A weekly review by the credit manager of every credit memo against its support meets all three tests: an unsupported memo hiding a stolen payment would surface within a week. The clerk's initials lack independence, a monthly comparison of sales with the budget lacks precision, and a review every three years comes too seldom. The weakness itself is still reported, and fixed by removing credit memo rights from the clerk's role.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In a walkthrough of Grizzly Inc.'s payroll process, the auditor finds that the payroll clerk's system role can change employees' pay rates, though the narrative says only human resources can. The auditor also finds that each pay period an HR manager reviews a system report of every pay rate change against approved change forms, and tests of that review show it operated throughout the year. How should the auditor treat the finding about the clerk's access?
+
+- [o] Report it as a control gap whose severity the HR review lowers
+  > The restriction the narrative describes was never set up in the system, a control gap. The HR review is an effective compensating control, so the gap matters less, but it is still reported and the clerk's access removed.
+- Report it as a deviation, because a different control was performed
+  > A deviation is a well-designed control that was not performed. Here the documented restriction was never set up, which is a problem of design.
+- Report it as a documentation update that describes the HR review
+  > A documentation update fits a process that changed for an acceptable reason with the risk still covered by design. The access the narrative forbids still exists.
+- Close the finding, since the HR review fully covers the risk
+  > A compensating control lowers the risk a weakness leaves; it does not remove the weakness. The clerk can still change pay rates, so the finding stands.
+
+A compensating control lowers the severity of a weakness without erasing it. The clerk's ability to change pay rates is a control gap: the documented restriction does not exist in the system. The HR manager's review addresses the same risk, is independent of payroll, examines every change, and operated all year, so a raised pay rate would probably be caught within a pay period. The auditor reports the gap, takes the compensating control into account in judging how serious it is, and recommends removing the right from the clerk's role, which would prevent the problem rather than detect it.
+
+</MultipleChoice>
+
 ### What a Walkthrough Does Not Show {/* #what-a-walkthrough-does-not-show */}
 
 A walkthrough shows how a process works and whether a control has been implemented. It does not show that the control operated throughout a period: one invoice matched correctly in November says nothing about the other 17,999 that year. That takes testing a sample over the period, or testing an automated control along with the IT general controls that keep it from changing. A walkthrough that finds a deviation, though, already shows the control failed at least once; the next question is how often.
@@ -511,6 +733,48 @@ In a walkthrough of Bear Co.'s purchasing process, the auditor traces one \$40,0
   > Implementation is only the first question. Relying on the control still requires evidence that it operated throughout the period.
 
 A walkthrough shows how a process works and whether a control has been implemented, not that it operated throughout a period. Bear's one approved order shows that the approval step exists in practice. To conclude that it operated all year, the auditor tests a sample of the 600 large orders from across the year, or, if the ERP itself blocks unapproved orders, tests that configuration along with the IT general controls that keep it from changing. Had the walkthrough found an unapproved order instead, it would already show that the control failed at least once.
+
+</MultipleChoice>
+
+### Process Mining {/* #process-mining */}
+
+A walkthrough traces one transaction down each path; **process mining** looks at every transaction. Process mining software reads the **event log** that an ERP system writes as it works and rebuilds the process from it. Each event needs three fields: a **case ID** that ties the event to one transaction (an invoice number, say), the **activity** performed (invoice recorded, invoice matched, invoice approved, payment released), and a **timestamp**. Most logs also carry the user ID that performed the activity, which shows who did each step.
+
+From those fields the software **discovers** the process as it actually ran: a map of every path the cases took, how many cases took each one, and how long they waited between steps. **Conformance checking** then compares each case with the documented process and lists every case that departed from it, such as invoices paid without a match, payments released before approval, or invoices approved by the user who entered them. Where a walkthrough of Polar Inc.'s accounts payable found one large invoice released by a clerk, conformance checking of a year's events would list every such invoice, with the user who released it.
+
+Process mining sees only what the system records. An approval given by email, a spreadsheet kept on the side, or a step done on paper leaves no event, so mining complements the walkthrough rather than replacing it: the walkthrough shows how people work and why, and mining shows how often each path occurs across the whole population.
+
+<MultipleChoice>
+
+Bear Co.'s internal auditors plan to apply process mining to the order-to-cash events recorded in Bear's ERP system. Which fields must every record in the event log contain?
+
+- [o] A case ID, an activity, and a timestamp
+  > The case ID ties each event to one transaction, the activity says what happened, and the timestamp puts the events in order. Those three are enough to rebuild the process.
+- A user ID, an activity, and a document amount
+  > Without a case ID the events cannot be grouped into transactions, and without a timestamp they cannot be put in order. A user ID and an amount are useful extras.
+- A case ID, a customer ID, and a document amount
+  > This identifies the transactions but says nothing about what happened to them or when, so no process can be rebuilt.
+- A user ID, a department, and a timestamp
+  > This records who acted and when, but not on which transaction or what was done, so the events cannot be linked into cases.
+
+Process mining rebuilds a process from an event log in which each event has at least a case ID, an activity, and a timestamp. The case ID groups events into transactions (one sales order, say), the activity names each step, and the timestamps put the steps in order and measure the waits between them. User IDs, amounts, and other attributes enrich the analysis, for example by showing who performed each step, but the three core fields are what make discovery and conformance checking possible.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s internal auditors have completed a walkthrough of purchasing and now apply process mining to a year of purchasing events from the ERP system. Which question can process mining answer that the walkthrough could not?
+
+- Why buyers phone some urgent orders to vendors before entering them
+  > The reason for a practice comes from asking the people involved. An event log records what happened in the system, not why.
+- Whether a buyer keeps a personal spreadsheet of open orders
+  > A spreadsheet outside the ERP system leaves no event in its log. Only a walkthrough, by observing and asking, would find it.
+- How the purchasing manager approves orders while traveling
+  > If approvals are given outside the system, by email or phone, the log shows only what was entered later. The walkthrough is the way to see how they are given.
+- [o] How many orders this year were issued before approval
+  > Conformance checking compares every case in the log with the documented sequence, so it can count each order issued before its approval event across the whole year.
+
+A walkthrough traces one transaction down each path and shows how people work and why; process mining reads the system's event log for every transaction and shows how often each path occurs. Only mining can count the orders issued before approval across a year, by checking each case's sequence of events against the documented process. Mining cannot see what the system does not record, such as phone calls, personal spreadsheets, and approvals given outside the system, or the reasons behind a practice, which is why the two techniques are used together.
 
 </MultipleChoice>
 
@@ -636,6 +900,61 @@ Which option has the shorter payback period, and which has the higher 3-year net
 | ERP invoice-capture module | 70,000 | 10.3 months | 150,000 |
 
 Each annual saving is \$120,000 less the option's annual cost. Payback is the one-time cost divided by the annual saving (\$10,000 ÷ \$40,000 × 12 = 3.0 months; \$60,000 ÷ \$70,000 × 12 = 10.3 months), and the 3-year net benefit is three years of savings less the one-time cost. Payback measures only how fast the one-time cost comes back and ignores everything after that, so the two measures can disagree. When both options pay back within a year, the net benefit and the qualitative questions, such as whether the change removes the root cause and keeps the control in the system of record, decide; here both favor the module.
+
+</MultipleChoice>
+
+#### Benefits Beyond Clerk Time {/* #benefits-beyond-clerk-time */}
+
+The comparison above counts only clerk hours and fees, but a faster, better-controlled process often brings other benefits that can be measured. The largest is often **early-payment discounts**. Terms of 2/10, net 30 offer a 2% discount for paying within 10 days of the invoice date instead of 30, so an invoice that takes two weeks to approve loses the discount. Others are duplicate and erroneous payments avoided, late-payment fees no longer charged, and staff time freed for other work, though saved hours become a cash saving only if the work, or the cost of the staff, actually goes away.
+
+Count a benefit only if it follows from the change and can be estimated reasonably, and count it for every option that produces it.
+
+**Example:** Panda Industries buys \$500,000 a month from vendors whose terms are 2/10, net 30. Approval takes about 15 days, so Panda takes almost no discounts. A workflow change that let it pay 80% of those invoices within 10 days would earn \$500,000 × 12 × 80% × 2% = \$96,000 a year in discounts, a benefit that can outweigh the saving in clerk time and belongs in the comparison beside it.
+
+<MultipleChoice>
+
+Grizzly Inc. buys \$600,000 a month from vendors whose terms are 2/10, net 30. Its approval process takes about 18 days, so Grizzly now takes no discounts. An ERP workflow module would let Grizzly pay 75% of those invoices within 10 days and would save 200 clerk hours a year at \$40 an hour. The module costs \$25,000 to set up and \$9,000 a year. What is the module's 3-year net benefit?
+
+- (\$28,000)
+  > This counts only clerk time and the fee, as the comparison of options above does. The module's main benefit is the discounts, \$108,000 a year.
+- \$272,000
+  > This leaves out the \$8,000 a year of clerk time the module saves.
+- [o] \$296,000
+  > Discounts of \$108,000 plus clerk time of \$8,000, less the \$9,000 fee, give \$107,000 a year. Three years is \$321,000, less the \$25,000 setup cost.
+- \$404,000
+  > This assumes every invoice is paid within the discount period. Only 75% will be, so the discounts are \$108,000 a year, not \$144,000.
+
+| Item | Annual amount |
+|---|---:|
+| Discounts: \$600,000 × 12 × 75% × 2% | \$108,000 |
+| Clerk time: 200 hours × \$40 | 8,000 |
+| Module fee | (9,000) |
+| Net annual benefit | \$107,000 |
+
+Three years of \$107,000 is \$321,000; less the \$25,000 setup cost, the 3-year net benefit is \$296,000. Counted on clerk time alone, the module would look like a loss of \$28,000, which is why benefits beyond clerk time belong in the comparison.
+
+</MultipleChoice>
+
+### Blocking and Warning Controls {/* #blocking-and-warning-controls */}
+
+Configuring a control in the ERP system raises a design choice: should the system **block** the transaction or only **warn** the user? A blocking control, often called a hard stop, will not let the transaction go on until the condition is met, such as refusing to release an invoice over \$10,000 until the manager's approval is recorded. A warning control, or soft stop, shows a message that the user can acknowledge before carrying on, such as a notice that an invoice's vendor, amount, and date match an invoice already recorded.
+
+Warnings have their place where legitimate exceptions are common and a block would stop good work: a vendor may really send two invoices for the same amount on the same day. But a warning is only as strong as the review of the overrides. Each warning control needs a log of who passed each warning and when, and a regular review of that log by someone independent of the users who passed the warnings. A block needs less follow-up, provided no one can get around it: a block that a user's role can override is in effect a warning without a review. That is what the Polar Inc. case below shows, where the system was meant to block release without approval but the clerks' role allowed an override.
+
+<MultipleChoice>
+
+Bear Co. configures its ERP system to compare each new vendor invoice with the invoices already recorded for the same vendor. When an invoice's amount and date match an earlier one, the system shows a warning that the AP clerk can acknowledge before posting the invoice. Bear records about 2,000 invoices a month. Which additional control does this design most need?
+
+- A second warning when the clerk acknowledges the first one
+  > A second message is still answered by the same clerk. It adds a click, not an independent review.
+- Training for clerks on reading each warning before posting
+  > Training helps clerks judge warnings, but the clerk who passes a warning is still the only one who sees it.
+- A monthly reconciliation of the AP subledger to the general ledger
+  > A duplicate invoice is recorded in both ledgers, so they still agree. The reconciliation cannot find it.
+- [o] An independent review of a report of overridden warnings
+  > A warning is only as strong as the review of its overrides. Someone independent of the clerks reviewing each override would find a duplicate posted in error or on purpose.
+
+A warning control lets the user carry on, so it depends on the review of overrides. A warning suits Bear's duplicate check, since a vendor may send two genuine invoices for the same amount on the same day, but each override should be logged and reviewed by someone independent of the clerks, who confirms that each invoice passed was not a duplicate. A second warning or more training still leaves the clerk as the only check, and a subledger reconciliation cannot detect a duplicate that is recorded in both ledgers. The invoice volume does not change what the design needs.
 
 </MultipleChoice>
 
@@ -955,3 +1274,247 @@ A diagram shows who is supposed to do what; system access decides who can. Polar
 7. Today: 2,000 × 9 minutes = 300 hours a month, or 3,600 hours and \$162,000 a year. With the bot: 400 reports, 60 hours a month, or 720 hours (\$32,400) plus \$15,000, for \$47,400. The **annual saving is \$114,600**, **payback about 3.1 months** (\$30,000 ÷ \$114,600 × 12), and the **3-year net benefit \$313,800** (3 × \$114,600 - \$30,000). Also consider whether the policy rules are stable enough to automate, whether the expense system could do the checks itself, the bot's own controls, and sampling of auto-approved reports, which no longer get a human review.
 
 :::
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice>
+
+Bear Co.'s flowchart of sales order processing ends at the bottom of the page with a symbol shaped like home plate, marked B. The billing flowchart, filed behind it, begins with the same symbol, also marked B. What does the symbol show?
+
+- [o] The flow continues on another page
+  > The pentagon shaped like home plate is an off-page connector. The matching letter B shows where the sales order flow picks up on the billing flowchart.
+- The flow continues elsewhere on this page
+  > A flow that continues on the same page uses an on-page connector, a small circle with a letter.
+- The process ends at this point
+  > The start or end of a process is a terminal symbol, a box with rounded ends. A connector means the flow goes on.
+- A document is sent to the billing department
+  > A document is drawn with a wavy bottom. A connector carries the flow itself onward, whatever moves along it.
+
+Connectors keep a flowchart readable without long lines across it. An on-page connector, a small circle with a letter, joins two points on the same page; an off-page connector, shaped like home plate, continues the flow on another page, where a symbol with the same letter picks it up. Bear's sales order flowchart therefore hands off to its billing flowchart at connector B. Mermaid has no off-page symbol, which is why this chapter draws connector A, which continues on the cash disbursements flowchart, as a circle.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s flowchart of invoice processing shows a cylinder labeled "Vendor master" feeding the step where the clerk keys each invoice. An analyst is now drawing a level 0 data flow diagram of the same process. How should the vendor master appear on the DFD?
+
+- As an external entity, drawn as a rectangle, that sends vendor data
+  > External entities are people, organizations, or systems outside the process. The vendor master is data kept inside it.
+- As a process, drawn as a rounded rectangle, that supplies vendor data
+  > A process does work that transforms data. The vendor master holds data at rest and does no work.
+- [o] As a data store, drawn as two parallel lines, read by a process
+  > A database on a flowchart is data at rest, which a DFD draws as a data store. The process that records invoices reads vendor data from it.
+- As a data flow, drawn as an arrow labeled with vendor data
+  > The arrow from the store to the process is a data flow, but the vendor master itself is where the data is kept.
+
+The two notations draw the same thing differently. A flowchart shows a database as a cylinder; a DFD shows data at rest as a data store, drawn as two parallel lines, and connects it to a process with a labeled data flow. In this chapter's level 0 diagram, "D1 Vendor master" sends vendor data to "1 Record invoice." Because every data flow starts or ends at a process, the store connects to the recording process, never directly to the vendor or to another store.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s level 0 data flow diagram of cash disbursements shows the process "3 Print payment register" sending a payment register to the treasurer, an external entity. No data flow enters process 3 from any process, data store, or entity. What is wrong with the diagram?
+
+- Process 3 is a black hole, a process with no output
+  > A black hole has inputs and no output. Process 3 has an output, the register, and no inputs.
+- [o] Process 3 is a miracle, a process with no inputs
+  > A process that produces output from nothing is a miracle. Either the diagram leaves out its input, such as payment data from a data store, or the process cannot work as drawn.
+- The diagram does not balance with its context diagram
+  > Balancing compares the flows that cross the boundary with those on the context diagram. Nothing suggests a boundary flow is missing; one process lacks an input.
+- A process cannot send data to an external entity
+  > Every data flow must start or end at a process, and this one starts at process 3, so a flow to an external entity is allowed.
+
+A DFD process transforms inputs into outputs, so it needs both. A process with inputs but no output is a black hole; one with outputs but no inputs, like process 3, is a miracle. A payment register must be built from payment data, so the diagram probably leaves out a flow into process 3 from a data store of payments made. The reviewer should correct the diagram before relying on it, and confirm where the register's data actually comes from.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. is drawing its order-to-cash process in BPMN. Grizzly's ERP system performs the credit check on each order automatically, and Grizzly's customers and its bank also take part in the process. How should the diagram show the ERP system?
+
+- As a separate pool that exchanges messages with Grizzly
+  > A pool is a participant, such as Grizzly, a customer, or the bank. The ERP system is part of Grizzly, not a separate participant.
+- As a gateway that routes each order down one path
+  > A gateway splits or merges the flow. The ERP system performs work, and work belongs to a lane.
+- As an event that starts each credit check
+  > An event is something that happens, such as an order arriving. The ERP system is what performs the check.
+- [o] As a lane in Grizzly's pool holding its activities
+  > A lane is a role or system within a participant. Putting the credit check in the ERP system's lane shows that the system performs it.
+
+In BPMN, a pool is a participant and a lane is a role or system within it. Grizzly, its customers, and its bank are separate participants, each with its own pool, and communication among them is drawn as message flows. The ERP system belongs to Grizzly, so it is a lane in Grizzly's pool beside the lanes for people, and the activities it performs, such as the automated credit check, sit in that lane, as they do in the ERP system's lane in this chapter's diagram of Polar Inc.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co.'s auditor wants a one-page model that shows every flow of data between Bear's payroll process and the parties outside it (employees, Bear's bank, and the tax authorities), without any of the internal steps. Which model fits best?
+
+- [o] A context diagram of payroll
+  > A context diagram shows the whole process as one process with every external entity around it, so it shows what crosses the boundary and nothing else.
+- A level 0 data flow diagram of payroll
+  > A level 0 DFD keeps the same boundary flows but opens payroll into its internal processes and data stores, which the auditor wants to leave out.
+- A document flowchart of payroll
+  > A document flowchart follows documents among departments step by step. It shows the internal flow, not a one-page summary of the boundary.
+- A BPMN diagram with a lane for each payroll role
+  > Message flows to other pools would show what crosses the boundary, but the lanes would show every internal activity as well.
+
+Each model answers its own question. What crosses the boundary between a process and the parties outside it is shown by a DFD context diagram, or by BPMN message flows, but only the context diagram shows nothing else: payroll as a single process, numbered 0, with time data coming in from employees and pay, payments, and returns going out to employees, the bank, and the tax authorities. Lower-level DFDs, flowcharts, and BPMN diagrams add the internal steps the auditor does not want here.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s flowchart of accounts payable shows an arrow from "Buyer resolves exception" back up to "ERP matches invoice." Of the 2,000 invoices Kodiak receives each month, 20% fail the first match, nearly all because purchase order prices are out of date. Each failure takes 15 minutes of a buyer's time and 6 minutes of a clerk's time, and both cost \$40 an hour. What does the loop cost Kodiak a year?
+
+- \$5,600
+  > This is one month's cost, 140 hours at \$40. The question asks for a year.
+- \$48,000
+  > This counts only the buyers' 15 minutes a failure. The clerks' 6 minutes are part of the rework too.
+- [o] \$67,200
+  > 400 failures a month at 21 minutes each is 140 hours a month, or 1,680 hours a year, which at \$40 an hour is \$67,200.
+- \$336,000
+  > This applies the 21 minutes to all 2,000 invoices. Only the 20% that fail the first match go around the loop.
+
+An arrow back to an earlier step is rework. 20% of 2,000 is 400 failed matches a month, each taking 15 + 6 = 21 minutes: 8,400 minutes, or 140 hours, a month. Over a year that is 1,680 hours, or \$67,200 at \$40 an hour. The improvement is to fix the cause upstream, by keeping purchase order prices current so that invoices pass the first match, rather than to staff the exception queue the loop feeds.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+During a walkthrough of Panda Industries' payroll process, the reviewer finds that the monthly reconciliation of the payroll clearing account was prepared, reviewed, and approved exactly as the narrative describes. How should the reviewer treat this step in the reconciliation table?
+
+- Leave it out, because the table records only differences
+  > The table compares every documented step with what was observed. A step left out cannot be told apart from one that was never examined.
+- [o] Record it as agreeing, with the evidence inspected
+  > Recording what agrees, with the evidence seen, shows that the step was examined and found as documented, which completes the comparison.
+- Classify it as a documentation update to confirm the narrative
+  > A documentation update applies when the process has changed. This step has not changed, so the narrative needs nothing.
+- Classify it as an inefficiency, since it raised no exceptions
+  > A reconciliation that finds nothing is still a control. Finding no exceptions does not take away a step's control purpose.
+
+A reconciliation compares every documented step, document, person, and tool with what was observed, so the result covers each step, not only the differences. A step that agrees is recorded as no difference, with the evidence inspected, as difference 6 is in the Polar Inc. case. Leaving it out would make a step that agreed look the same as one that was never examined. Agreement in a walkthrough shows that the step has been implemented; whether it operated all year still takes testing over the period.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s accounts payable team prints a 40-page vendor aging report each week and delivers copies to five managers. Asked about it, none of the managers uses the report, and none relies on it for any approval or review. The IT team proposes a software bot that would email the report automatically each week. What should Kodiak do?
+
+- [o] Stop producing the report
+  > The report is used by no one and serves no control, so the best change is to eliminate it. Automating a useless step only makes it faster.
+- Have the bot email the report each week
+  > This automates a step that adds nothing, and it adds a bot to maintain and control. Eliminate before you automate.
+- Outsource preparing the report to a provider
+  > Outsourcing moves the work and adds a provider to oversee, all for a report no one uses.
+- Print the report monthly instead of weekly
+  > Printing less often cuts the cost, but it still pays for a report no one uses.
+
+Improvements are considered roughly in order: eliminate, then configure, automate, outsource, or change systems. A report no one reads is a document never used, and because the managers do not rely on it for any approval or review, it is not a control, so eliminating it loses nothing. Automating it, outsourcing it, or printing it less often all keep paying for something no one needs, and the bot would add an account and a set of rules that need controls of their own.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Grizzly Inc. is replacing its accounts payable system and will move 3,200 open vendor invoices, totaling \$4.6 million, from the old system to the new one over a weekend. Which control best addresses the risk that invoices are lost or changed in the move?
+
+- Approval of the conversion plan by the project steering committee
+  > Approving the plan is part of project governance, but it does not show whether the invoices arrived intact.
+- Training for AP clerks on the new system before it goes live
+  > Training prepares the clerks to use the system. It does not check the data moved into it.
+- [o] Agreement of the invoices' count and total to the old system
+  > Comparing the number of invoices and their total in the new system with the same figures from the old one shows whether invoices were lost, duplicated, or changed in amount in the move.
+- Restriction of access to the new system by user role
+  > Role-based access controls who can use the new system, not whether the converted data is complete and accurate.
+
+A system change needs project governance, testing, controls over data conversion, and a review after go-live. The risk named here lies in the conversion: invoices dropped, duplicated, or altered as they move. Agreeing the record count and total amount loaded into the new system to the same figures from the old system, 3,200 invoices and \$4.6 million, shows whether anything was lost or changed; a hash total of invoice numbers, or a comparison invoice by invoice, adds detail and catches errors that happen to offset. Plan approval, training, and access restrictions are needed too, but none of them would detect a missing invoice.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc. chooses option C from the comparison of improvements, outsourcing invoice entry and matching to a provider at \$4.00 an invoice. Which of the following tasks stays with Polar's own staff?
+
+- Keying each vendor invoice into the provider's system
+  > The provider enters the invoices; that is the work Polar pays \$4.00 an invoice for.
+- Matching each invoice to its purchase order and receipt
+  > Matching is also part of the outsourced work.
+- [o] Reviewing the provider's SOC 1® report
+  > Polar keeps responsibility for the process, so it evaluates the provider's controls through the SOC 1® report and performs the user controls the report assumes, along with handling exceptions and the vendor master file.
+- Issuing the opinion in the provider's SOC 1® report
+  > The opinion belongs to the service auditor, an independent CPA firm the provider engages. Polar uses the report; it does not prepare it.
+
+Outsourcing moves the work but not the responsibility. Under option C, the provider enters and matches invoices for \$4.00 each, or \$72,000 a year, but Polar keeps 240 hours a year of oversight: resolving exceptions, maintaining the vendor master file, and reviewing the provider's SOC 1® report, including the complementary user entity controls it expects Polar to perform. Those hours are part of option C's annual cost of \$81,600 (\$72,000 plus 240 × \$40 = \$9,600). The report itself comes from the provider and its service auditor, who issues the opinion.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. is comparing two ways to improve invoice processing. An RPA bot would key each invoice into the ERP system and run the match through its screens. Configuring the ERP system's own invoice-capture module would capture each invoice's data once and match it within the system. Both options have the same 3-year net benefit, and both pay back within six months. Which consideration should decide between them?
+
+- Which option recovers its one-time cost sooner
+  > Both pay back within six months, so a difference of a few weeks says little, and payback ignores everything after the cost is recovered.
+- Which option requires the smaller one-time outlay
+  > The one-time cost is already in the 3-year net benefit, which is the same for both.
+- Which option charges the lower fee each year
+  > Annual fees are already in the 3-year net benefit, which is the same for both.
+- [o] Which option removes the root cause, the keying
+  > The module captures each invoice once and keeps the match, with its evidence, in the system of record. The bot leaves the keying in place, done by software, and adds a bot to maintain and control.
+
+When the numbers tie, the qualitative questions decide, and the chapter's test is whether a change removes the root cause and keeps the control in the system of record. Keying data that already exists electronically is the root cause of the cost and the errors. The bot keeps the keying, merely moving it to software that reads screens and breaks when they change, and it adds a bot account and rules that need their own controls. The ERP module captures each invoice once and keeps the match and its evidence in the ERP system. Payback, one-time cost, and annual fees are already reflected in the equal net benefits and short payback periods.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s internal auditors apply process mining to a year of accounts payable events from the ERP system, including its log of vendor master changes. Which of these differences from the walkthrough notes leaves no trace in the ERP system's event log?
+
+- Clerks skip the match on invoices of \$5,000 or less
+  > The log would show each of these invoices posted with no match event, so conformance checking would list them.
+- [o] Clerks log each invoice in a shared spreadsheet first
+  > The spreadsheet sits outside the ERP system, so logging an invoice in it leaves no event in the ERP's log. Only observation found it.
+- Clerks release large invoices by override without approval
+  > Each release under a clerk's user ID, with no approval event by the manager, would appear in the log.
+- Clerks create and change vendor records, bank accounts included
+  > The ERP's change log records each vendor master change and the user who made it, so the clerks' changes would surface.
+
+Process mining sees only what the ERP system records. Three of these differences leave events: invoices posted without a match event, releases under a clerk's user ID with no manager approval, and vendor master changes made by clerks, all of which conformance checking or a query of the change log would list across the whole year. The AP log is a spreadsheet outside the system, so nothing in the ERP's log shows it; the walkthrough found it by watching the clerk and asking what she does. That is why mining complements a walkthrough rather than replacing it.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s walkthrough notes say that each Thursday a treasury analyst exports the ERP system's payment file to a shared folder and uploads it to the bank portal, where the treasurer approves the batch. No one compares the batch in the portal with the ERP's payment proposal. Which control best addresses the risk that a payment is added, or an amount changed, after the file leaves the ERP system?
+
+- [o] Agreeing the batch's count and total to the ERP proposal
+  > The comparison ties what the bank will pay back to what the ERP proposed, so a payment added or an amount changed in the folder would show as a difference before the treasurer approves.
+- Having the treasurer also approve each invoice in the ERP
+  > Invoice approval happens before the payment file exists, so it cannot detect a change made to the file afterward.
+- Having a second analyst upload the file each week
+  > A second person moving the same file compares nothing, so an altered file would be uploaded just the same.
+- Reconciling the AP subledger to the ledger each month
+  > Both ledgers record the payments the ERP proposed, so they would still agree with each other after the file was altered.
+
+Between the ERP export and the bank upload, the payment file sits in a shared folder, where a payment could be added or an amount changed. The treasurer's approval in the portal would then approve the altered batch, because nothing ties it back to what the ERP proposed. Agreeing the batch's record count and total to the ERP's payment proposal before approval closes that gap. The case also recommends restricting the folder, or sending the file from the ERP to the bank over a secured connection, which removes the exposure altogether; a bank account number changed in the file with no change in amount would need those stronger measures, since the count and total would still agree.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In Polar Inc.'s improved process, the ERP system captures all 1,500 invoices a month, a clerk spends 1 minute checking each invoice's captured data, and the clerk spends 6 minutes on each invoice that fails the automatic match. At an 85% match rate, the work takes 47.5 hours a month. If better purchase order data raised the match rate to 95%, how many clerk hours a month would the process take?
+
+- 7.5 hours
+  > This counts only the 75 exceptions. The clerk still checks the captured data on all 1,500 invoices.
+- 15.0 hours
+  > This is the reduction from 47.5 hours, not the hours that remain.
+- 25.0 hours
+  > This counts only the checking of captured data and leaves out the 75 invoices that still fail the match.
+- [o] 32.5 hours
+  > Checking 1,500 invoices at 1 minute each takes 25 hours, and 75 exceptions at 6 minutes each take 7.5 hours, for 32.5 hours a month.
+
+The clerk's time has two parts. Checking captured data takes 1,500 × 1 minute = 25 hours a month, whatever the match rate. Exceptions depend on it: at 95%, 5% of 1,500 = 75 invoices fail the match, and 75 × 6 minutes = 7.5 hours. The total is 32.5 hours, down from 47.5 hours at 85% (225 exceptions, 22.5 hours). Improving the purchase order data upstream so that fewer invoices fail is the same root-cause fix that a rework loop calls for.
+
+</MultipleChoice>
