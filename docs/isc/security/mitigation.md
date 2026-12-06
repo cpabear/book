@@ -101,11 +101,45 @@ Hidden network names and MAC address filtering add a little obscurity but are ea
 | **Device encryption** | Protects stored data if the device is lost or stolen |
 | **Mobile device management (MDM)** | Enforces security settings on mobile devices and allows remote wipe |
 
+<MultipleChoice>
+
+Polar Inc.'s sales staff often connect their laptops to public Wi-Fi in hotels and airports. The laptops already run antivirus software and have full-disk encryption. Polar's IT team wants each laptop itself to refuse incoming connections from other devices on the same public network, following rules that IT sets, wherever the laptop is connected. Which endpoint control meets this need?
+
+- Device encryption
+  > Encryption protects the data stored on a laptop if it is lost or stolen. Polar already has it, and it does nothing about connections reaching a running laptop.
+- Endpoint detection and response (EDR)
+  > EDR watches a device continuously for suspicious behavior and responds to what it finds. It does not decide, by rule, which network connections may reach the laptop.
+- [o] Host-based firewall
+  > A host-based firewall controls the traffic into and out of the individual device, so it applies IT's rules on any network the laptop joins.
+- Antivirus and anti-malware software
+  > Antivirus detects and removes malicious software already on the device. It does not filter incoming network connections.
+
+Endpoint security protects each device on its own, which matters most when the device leaves the protection of the corporate network. Each control has its own job: encryption protects stored data, antivirus removes malware, EDR watches for suspicious behavior and responds, and a host-based firewall controls the traffic into and out of the device. Only the host-based firewall blocks incoming connections by rule, so it is the control that protects a laptop on a hotel's network.
+
+</MultipleChoice>
+
 ### System Hardening {/* #system-hardening */}
 
 **System hardening** shrinks a system's attack surface by removing everything it does not need: disabling unused services and ports, removing default accounts and changing default passwords, uninstalling unneeded software, restricting administrator rights, turning on logging, and applying a secure configuration baseline such as the CIS Benchmarks.
 
 **Example:** **Polar Inc.** builds every new server from a hardened image that disables non-essential services, removes default accounts, and applies current patches before the server is connected to the production network.
+
+<MultipleChoice>
+
+Grizzly Inc. is preparing a new web server for its customer portal. The server arrived from the vendor with file-sharing and remote-desktop services turned on and several network ports open that the portal never uses. Before connecting the server to the production network, Grizzly's IT team considers four steps. Which step is an example of system hardening?
+
+- [o] Disabling services and ports the server does not use
+  > Hardening shrinks a system's attack surface by removing what it does not need, and unused services and open ports are ways in that the portal does not require.
+- Installing an intrusion detection system on the server's segment
+  > An IDS watches traffic and raises alerts about suspicious activity. It is a detective control that watches the attack surface rather than shrinking it.
+- Adding a second server so the website stays available during outages
+  > Redundancy keeps the portal running if one server fails. It adds another server to protect rather than removing anything from this one.
+- Encrypting the backups the server writes each night
+  > Encrypting backups protects the data in them. It does not change what the running server exposes to an attacker.
+
+System hardening removes everything a system does not need: unused services and ports, default accounts and passwords, unneeded software, and excess administrator rights. It also turns on logging and applies a secure configuration baseline, such as the CIS Benchmarks. Each item removed is one less way for an attacker to get in. The other steps are sound controls of other kinds: an IDS detects, a second server supports availability, and encrypted backups protect data at rest.
+
+</MultipleChoice>
 
 ### Intrusion Detection and Prevention {/* #intrusion-detection-and-prevention */}
 
@@ -138,6 +172,23 @@ Kingfisher Industries is choosing between an intrusion detection system (IDS) an
   > An IPS sits inline and automatically blocks traffic that matches attack signatures, stopping the attack before it succeeds, which makes it a preventive control.
 
 An IDS is passive: it watches a copy of the traffic and alerts people to investigate, so it is a detective control. An IPS is inline: it detects suspicious traffic and blocks it automatically, so it is a preventive control. The price of automatic blocking is the risk of false positives that stop legitimate traffic, which Kingfisher has accepted.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s intrusion detection system relies only on signature-based detection, and its vendor updates the signatures daily. Kodiak learns that attackers in its industry are using new (zero-day) techniques for which no signatures exist yet. Kodiak's security team says it can live with more false alarms if that is the price of catching such attacks. Which change best addresses the concern?
+
+- Updating the signature database every hour instead of daily
+  > More frequent updates add signatures sooner, but a zero-day attack has no signature yet, however often the database is updated.
+- Replacing the IDS with an inline IPS that uses the same signatures
+  > An IPS can block what it detects, but with the same signatures it still detects only known attacks.
+- [o] Adding anomaly-based detection to the IDS
+  > Anomaly-based detection learns normal behavior and flags departures from it, so it can catch some new attacks that no signature describes, at the cost of more false positives.
+- Adding a second sensor that uses the same signatures
+  > A second sensor watches more of the network, but with the same signatures it misses the same new attacks.
+
+Signature-based detection compares traffic with known attack patterns. It works well against known threats and produces few false alarms, but it cannot recognize an attack no one has described yet. Anomaly-based detection learns what normal traffic looks like and flags departures from it, which catches some zero-day attacks but also flags unusual legitimate activity. Kodiak has accepted that trade-off, so adding anomaly-based detection is the change that addresses new attacks.
 
 </MultipleChoice>
 
@@ -268,6 +319,23 @@ The difference between the two list approaches is the default. A denylist allows
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Panda Industries has six HR generalists, each assigned to support certain departments. All six have the same rights in the HR system: they can view and update personnel files but cannot approve pay changes. Panda wants each generalist to see only the personnel files of employees in the departments that generalist supports. Which principle does Panda want to apply?
+
+- Least privilege
+  > Least privilege limits the level of access, such as read, change, or approve. The generalists' level of access stays the same; what changes is which files each can see.
+- Zero trust
+  > Zero trust means no user, device, or location is trusted by default, so every request is verified. It concerns how each request is checked, not which employees' files a generalist's job requires.
+- [o] Need to know
+  > Need to know limits access to specific information to the people who need it for their jobs, here the files of the departments each generalist supports.
+- Allowlisting
+  > Allowlisting permits only explicitly approved items, such as applications, IP addresses, or email senders. It does not divide information among users.
+
+Least privilege and need to know are close cousins, and the difference is what they limit. Least privilege sets the level of access a user gets, which Panda has already done by letting the generalists view and update files but not approve pay changes. Need to know sets which information a user can see at that level. Restricting each generalist to the files of the departments they support is need to know.
+
+</MultipleChoice>
+
 ### Zero Trust {/* #zero-trust */}
 
 Traditional security drew a hard perimeter and trusted everyone inside it, sometimes called the "castle and moat" approach. Once an attacker crossed the moat, they could move freely. **Zero trust** drops the idea of a trusted inside. It rests on three ideas:
@@ -309,6 +377,23 @@ A **technology acceptable use policy (AUP)** sets the rules for how employees an
 | **Security responsibilities** | Password rules, locking screens, reporting suspected incidents |
 | **Monitoring** | Notice that the organization may monitor use of its systems |
 | **Consequences** | Discipline for violations |
+
+<MultipleChoice>
+
+Kodiak Corp. suspected that an employee was sending confidential price lists to a competitor, so its security team reviewed her messages on the company email system. The employee objects that she never agreed to have her email read, and she points out that Kodiak's policy allows limited personal use of email. Kodiak's acceptable use policy applies to all employees and contractors. Which section of the policy should have told her that Kodiak may review her use of its systems?
+
+- Scope
+  > The scope section says who the policy applies to and which systems it covers, here all employees and contractors. It does not tell them their use may be watched.
+- [o] Monitoring
+  > The monitoring section gives notice that the organization may monitor use of its systems, including email, so users know not to expect privacy there.
+- Permitted use
+  > Permitted use says what business and personal use is allowed. Allowing some personal use does not make that use private; whether Kodiak may review it is a monitoring question.
+- Consequences
+  > The consequences section sets out discipline for violations. It applies after a review finds a violation and does not give notice of the review itself.
+
+An acceptable use policy sets clear expectations for how people may use the organization's technology. Its sections each do a job: scope says who and what it covers, permitted use and prohibited activities set the rules, security responsibilities list the user's duties, monitoring gives notice that the organization may watch use of its systems, and consequences set the discipline. Notice of monitoring is what supports a review like Kodiak's, so the monitoring section is the one that should have told the employee her email could be reviewed.
+
+</MultipleChoice>
 
 ### BYOD and Mobile Devices {/* #byod-and-mobile-devices */}
 
@@ -468,6 +553,32 @@ Kingfisher Industries wants to require multi-factor authentication for access to
   > Both are something you know, so an attacker who learns them both, as through phishing, gets in.
 
 Multi-factor authentication requires factors from at least two different categories: something you know (knowledge), something you have (possession), and something you are (inherence). Adding a second credential from the same category makes logging in more tedious without adding a factor. Only the smart card and PIN combine two categories.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Bear Co. is choosing a fingerprint reader for its server room. The vendors report each reader's false acceptance rate (FAR) and false rejection rate (FRR) at its factory sensitivity setting, and its crossover error rate (CER):
+
+| Reader | FAR at factory setting | FRR at factory setting | CER |
+|---|---:|---:|---:|
+| W | 0.5% | 6.0% | 2.4% |
+| X | 2.8% | 4.0% | 3.2% |
+| Y | 3.0% | 0.4% | 1.8% |
+| Z | 1.2% | 1.5% | 1.3% |
+
+Each reader's sensitivity can be adjusted after installation. Which reader is the most accurate?
+
+- Reader W
+  > Reader W lets in the fewest unauthorized users at its factory setting, but only by turning away 6.0% of authorized users. Its CER, 2.4%, is not the lowest.
+- Reader X
+  > Reader X has the highest CER, 3.2%. A lower CER, not a higher one, means a more accurate system.
+- Reader Y
+  > Reader Y turns away the fewest authorized users at its factory setting, but it lets in 3.0% of unauthorized users. Its CER, 1.8%, is higher than Reader Z's.
+- [o] Reader Z
+  > Reader Z has the lowest CER, 1.3%, the point at which its false acceptance and false rejection rates are equal. A lower CER means a more accurate system.
+
+Adjusting a biometric reader's sensitivity trades one error for the other: a stricter setting lets in fewer unauthorized users but turns away more authorized ones. Comparing readers at their factory settings is misleading, because each vendor set its reader at a different point on that trade-off. The CER, where the two rates are equal, compares the readers on the same footing, and the lowest CER marks the most accurate reader: Reader Z at 1.3%, then Y at 1.8%, W at 2.4%, and X at 3.2%. Bear can then make Reader Z stricter for its server room if it would rather turn away an authorized user than let in an intruder.
 
 </MultipleChoice>
 

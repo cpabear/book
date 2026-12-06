@@ -44,6 +44,23 @@ CustomerID is the **primary key** of Customers: it identifies each customer. In 
 - **Invoice 5007** points to customer 199, who does not exist. The database is not enforcing referential integrity.
 - **Sun Bear Sporting** has no credit limit on file. Its CreditLimit is **NULL**, which means unknown or missing, not zero.
 
+<MultipleChoice>
+
+In Bear Co.'s sample tables, invoice 5007 carries CustomerID 199, but the Customers table has no customer 199. Which data integrity rule does this show the database is not enforcing?
+
+- [o] Referential integrity, which requires foreign keys to match
+  > CustomerID in Invoices is a foreign key to Customers. Referential integrity requires every foreign key value to match a primary key in the parent table, and 199 matches none.
+- Entity integrity, which requires unique, non-null primary keys
+  > Entity integrity concerns each table's own primary key. Invoice 5007 has a unique, non-null InvoiceID; what is wrong is the customer it points to.
+- Domain integrity, which limits each column to allowed values
+  > Domain integrity keeps each value within the column's allowed type and values, such as a status from a fixed list. An invoice that points to a customer who does not exist breaks the link between two related tables.
+- Normalization, which stores each fact in exactly one place
+  > The sample tables are normalized: customer details sit in Customers, not on every invoice. An invoice with no matching customer is an integrity problem, not redundancy.
+
+CustomerID is the primary key of Customers and a foreign key in Invoices, linking each invoice to the customer billed. Referential integrity requires every foreign key value to match a primary key in the parent table. A database that enforced it, through a `REFERENCES` constraint, would have refused to save invoice 5007. Because Bear's does not, the queries in this chapter have to reckon with an invoice whose customer cannot be checked for credit or found by an inner join.
+
+</MultipleChoice>
+
 ---
 
 ## Reading a SELECT Query {/* #reading-a-select-query */}
@@ -92,6 +109,30 @@ FROM Invoices
   > This is the number of invoices, the result without `DISTINCT`. Invoices 5002 and 5005 produce the same output row, and `DISTINCT` keeps one of them.
 
 `DISTINCT` compares whole output rows, every selected column together. The eight invoices give these pairs: 101 Paid, 102 Open, 101 Open, 103 Disputed, 102 Open again, 104 Open, 199 Open, and 103 Open. Only the second 102 Open is a repeat, so seven rows remain. Listing the combinations of two fields this way is a quick profile of the data, but its row count is a count of combinations, not of customers or of statuses.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Using Bear Co.'s sample Customers table, which customer is listed first in the result of this query?
+
+```sql
+SELECT CustomerName, CreditLimit
+FROM Customers
+WHERE CreditLimit >= 30000
+ORDER BY CreditLimit
+```
+
+- Grizzly Inc.
+  > Grizzly has the highest limit, \$60,000, so it would come first only with `DESC`. `ORDER BY` sorts ascending unless `DESC` is stated.
+- Kodiak Partners
+  > Kodiak has the lowest limit in the table, \$20,000, but `WHERE` keeps only limits of \$30,000 or more, so Kodiak is not in the result at all.
+- [o] Panda Industries
+  > `WHERE` keeps Polar, Grizzly, and Panda, and with no direction stated `ORDER BY` sorts ascending, so Panda's \$30,000, the smallest limit kept, comes first.
+- Sun Bear Sporting
+  > Some databases sort NULLs first, but Sun Bear Sporting never reaches the sort: its NULL limit makes the `WHERE` condition unknown, so the row is dropped.
+
+The query filters first and sorts last. `>=` keeps a limit of exactly \$30,000, so Panda Industries stays in; Kodiak Partners (\$20,000) fails the test, and Sun Bear Sporting's NULL limit makes the comparison unknown, so it is dropped too. `ORDER BY CreditLimit` with no direction sorts ascending: Panda Industries (\$30,000), Polar Inc. (\$50,000), and Grizzly Inc. (\$60,000). The sort changes only the order of the three rows, never which rows are returned.
 
 </MultipleChoice>
 
@@ -256,6 +297,23 @@ What total does the query return?
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+In Bear Co.'s sample Invoices table, which `WHERE` clause returns the same rows as `WHERE CustomerID IN (102, 104)`?
+
+- `WHERE CustomerID = 102 AND CustomerID = 104`
+  > No row can hold two customer IDs at once, so this returns nothing. `IN` stands for equality tests joined by `OR`, not `AND`.
+- `WHERE CustomerID BETWEEN 102 AND 104`
+  > `BETWEEN` matches the whole range, both endpoints included, so it also returns customer 103's invoices, 5004 and 5008.
+- `WHERE CustomerID NOT IN (101, 103)`
+  > This keeps every invoice whose customer is neither 101 nor 103, which includes invoice 5007 for customer 199. Listing what to leave out is not the same as listing what to keep.
+- [o] `WHERE CustomerID = 102 OR CustomerID = 104`
+  > `IN` matches any value in its list, so it is shorthand for one equality test per value, joined by `OR`.
+
+`IN (102, 104)` returns invoices 5002 and 5005 for Grizzly Inc. and 5006 for Kodiak Partners, \$82,000 in all. Written out, it is `CustomerID = 102 OR CustomerID = 104`. A range test sweeps in every value between its endpoints, and a `NOT IN` list sweeps in every value not listed, including values nobody expected, such as the orphan customer 199. When the population is a known list of values, `IN` states it exactly.
+
+</MultipleChoice>
+
 ### Missing Values: NULL {/* #missing-values-null */}
 
 **NULL** marks a value that is missing or unknown. It is not zero and not blank text, and it does not behave like an ordinary value. Any comparison with NULL, even `= NULL`, is neither true nor false but unknown, and `WHERE` keeps only rows whose condition is true. Three consequences follow:
@@ -288,6 +346,42 @@ Which customers does the query return?
   > A NULL in a `NOT IN` list can empty a whole result, but here the NULL affects only its own row. The other four customers are tested normally.
 
 A comparison with NULL is unknown, and `NOT` does not change that: not unknown is still unknown. So the query returns Panda Industries and Kodiak Partners and silently leaves out Sun Bear Sporting, the customer with no limit at all, which a credit review most needs to see. Adding `OR CreditLimit IS NULL` brings it in. Whenever a filtered field can be empty, write the test for the empty rows explicitly.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp.'s Orders table holds these rows. Two orders were saved with no status.
+
+| OrderID | Status | Amount |
+|---:|---|---:|
+| 801 | Paid | 2200 |
+| 802 | Open | 3500 |
+| 803 | NULL | 1200 |
+| 804 | Disputed | 800 |
+| 805 | Open | 1500 |
+| 806 | NULL | 2600 |
+
+To total the orders that have not been paid, an analyst runs:
+
+```sql
+SELECT SUM(Amount) AS Unpaid
+FROM Orders
+WHERE Status <> 'Paid'
+```
+
+What total does the query return?
+
+- \$0
+  > This assumes a NULL anywhere in the column empties the result, as a NULL in a `NOT IN` list does. Here each row is compared with 'Paid' on its own, so the NULLs affect only their own rows.
+- \$5,000
+  > This keeps only the open orders, as if `<> 'Paid'` meant `= 'Open'`. Disputed order 804 has not been paid either, so it is included.
+- [o] \$5,800
+  > Orders 802, 804, and 805 have a status known to differ from Paid: \$3,500 + \$800 + \$1,500. For the two NULL rows the comparison is unknown, so `WHERE` drops them.
+- \$9,600
+  > This counts the two orders with no status as unpaid. A comparison with NULL is unknown, not true, so `WHERE` drops orders 803 and 806.
+
+`<>` keeps the rows whose status is known to differ from Paid. Orders 803 and 806 have a NULL status, so the comparison is unknown and `WHERE` discards them, leaving \$3,500 + \$800 + \$1,500 = \$5,800. The \$3,800 of orders with no status may well be unpaid, and a total of unpaid orders should include them or report them separately: `WHERE Status <> 'Paid' OR Status IS NULL` returns \$9,600.
 
 </MultipleChoice>
 
@@ -345,6 +439,29 @@ WHERE Department = 'Sales'
   > This leaves out the zero as well as the NULL, dividing \$6,000 by 2. A zero is a known value, not a missing one, so `AVG` counts it.
 
 `WHERE` keeps the four Sales rows. Aggregate functions other than `COUNT(*)` ignore NULLs, so `AVG` skips employee 22 and averages the other three, including employee 24's zero: \$6,000 ÷ 3 = \$2,000. A NULL means unknown; a zero is a known amount. For the same rows, `COUNT(*)` would return 4 and `COUNT(Bonus)` 3, and that gap is a quick measure of missing data.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Using Bear Co.'s sample Invoices table, what number does this query return?
+
+```sql
+SELECT COUNT(DISTINCT CustomerID) AS Customers
+FROM Invoices
+WHERE Amount < 10000
+```
+
+- 2
+  > This leaves out customer 199, as if the count checked the Customers table. The query reads only Invoices, where 199 is a value like any other.
+- [o] 3
+  > Four invoices are under \$10,000 (5004, 5006, 5007, and 5008), billed to customers 103, 104, 199, and 103 again, which are three different values.
+- 4
+  > This counts the four invoices. `DISTINCT` counts each different customer ID once, and customer 103 has two of the invoices.
+- 5
+  > This is the number of different customers in the whole table. `WHERE` keeps only invoices under \$10,000, and customers 101 and 102 have none.
+
+`WHERE` runs first and keeps invoices 5004 (\$9,500), 5006 (\$7,000), 5007 (\$4,000), and 5008 (\$6,000). `COUNT(DISTINCT CustomerID)` then counts the different customer IDs among them: 103, 104, and 199, or 3. For the same rows, `COUNT(*)` would return 4. Because the count comes from Invoices alone, the orphan customer 199 is counted even though it has no master record.
 
 </MultipleChoice>
 
@@ -471,6 +588,23 @@ What total does the query return?
   > This counts Grizzly's invoices twice but keeps the \$11,000 of invoices for customers 104 and 199. An inner join drops rows that have no match.
 
 The join changes the population in two directions at once. Invoices 5006 (customer 104) and 5007 (customer 199) have no contact, so they are dropped, and the total misses \$11,000. Grizzly's invoices 5002 and 5005 each match two contacts, so each appears twice, and the total gains \$75,000. The result, \$174,000, is both incomplete and overstated, and reconciling it to the \$110,000 of open invoices in Invoices exposes both errors. Joining to a table whose join column is unique, such as Customers, avoids the duplication.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+An analyst at Bear Co. joins the sample Invoices and Customers tables with an inner join to list every invoice with its customer's name. The query runs without an error. Which procedure would best show whether the result is missing any invoices?
+
+- [o] Reconcile its record count and amount total to Invoices
+  > An inner join drops unmatched rows without a warning. Comparing the result's count and total with the source table shows a gap: seven rows and \$127,500 against eight rows and \$131,500.
+- Scan the result for invoices with a NULL customer name
+  > An inner join returns only matched rows, so an invoice with no customer is dropped, not shown with a NULL. A left join would show the NULL.
+- Run the query a second time and compare the two results
+  > The second run drops the same row as the first. Getting the same answer twice shows consistency, not completeness.
+- Confirm that each customer name in the result is in Customers
+  > Every name in the result came from Customers through the join, so this check always passes. It looks only at rows that are there.
+
+An inner join drops rows that have no match in the other table, silently. Here invoice 5007, billed to customer 199, disappears: the result has seven rows totaling \$127,500, against eight rows and \$131,500 in Invoices. Reading the result cannot reveal a row that is not there, and rerunning the query only repeats the omission. Reconciling the record count and control total to the source table finds the \$4,000 gap at once, and a left join with an `IS NULL` test then identifies the missing invoice.
 
 </MultipleChoice>
 
@@ -615,6 +749,31 @@ The full outer join returns four rows: the two matched deposits (D-11 and D-12),
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+An analyst wrote this query against Bear Co.'s sample tables:
+
+```sql
+SELECT c.CustomerName, i.InvoiceID
+FROM Invoices AS i
+RIGHT JOIN Customers AS c ON i.CustomerID = c.CustomerID
+```
+
+Keeping the same `SELECT` list and `ON` condition, which `FROM` clause returns the same rows?
+
+- [o] `FROM Customers AS c LEFT JOIN Invoices AS i`
+  > A right join keeps every row of the second table. Swapping the tables and making it a left join keeps every customer, matched to its invoices, with Sun Bear Sporting on a row of its own.
+- `FROM Customers AS c INNER JOIN Invoices AS i`
+  > An inner join keeps only matched rows, so Sun Bear Sporting, which has no invoices, drops out.
+- `FROM Customers AS c FULL OUTER JOIN Invoices AS i`
+  > A full outer join keeps every row from both tables, so it adds orphan invoice 5007 with no customer name.
+- `FROM Invoices AS i LEFT JOIN Customers AS c`
+  > This changes the join type without swapping the tables, so it keeps every invoice instead of every customer: orphan invoice 5007 comes in, and Sun Bear Sporting drops out.
+
+The right join keeps every row of Customers, the table on its right, and matches invoices where it can: seven matched rows plus Sun Bear Sporting with a NULL invoice, 8 rows in all. Any right join can be rewritten as a left join by swapping the tables, which is why many analysts write only left joins and put the table that must be complete first. Changing the word without moving the tables reverses which table is kept whole.
+
+</MultipleChoice>
+
 ### Subqueries {/* #subqueries */}
 
 A **subquery** is a query inside another query, usually in the `WHERE` clause. This one returns invoices billed to Illinois customers (5001, 5003, and 5006):
@@ -669,6 +828,31 @@ How many rows does the query return?
   > This assumes the NULL makes every comparison true. Comparisons with NULL are unknown, never true, so they remove rows rather than add them.
 
 `PostedBy NOT IN (list)` means PostedBy differs from every value in the list. For entry 703, xpark differs from jlee, mkim, and tnoor, but its comparison with the NULL is unknown, so the whole test is unknown and the row is dropped. Entries by listed users fail the test anyway, so the query returns nothing, and a test for unauthorized posting reports no exceptions and looks clean. Adding `WHERE UserID IS NOT NULL` inside the subquery returns entry 703. A left join from JournalEntries to AuthorizedUsers, keeping the rows with no match, returns 703 and 706, and entry 706, posted with no user recorded, deserves follow-up as well.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+To find invoices billed to customers that do not exist, an auditor runs this query against Bear Co.'s sample tables:
+
+```sql
+SELECT InvoiceID
+FROM Invoices
+WHERE CustomerID NOT IN (SELECT CustomerID FROM Customers)
+```
+
+What does the query return?
+
+- No rows
+  > The trap that empties a `NOT IN` result needs a NULL in the subquery's list. The subquery returns CustomerID, and no customer row has a NULL ID; Sun Bear Sporting's NULL is in another column.
+- [o] One row: invoice 5007
+  > The subquery lists customers 101 through 105. Only invoice 5007's customer, 199, is not on the list, and with no NULL in the list the test is true for it.
+- One row: customer 105, which has no invoices
+  > The query tests each invoice against the list of customers, so it can return only invoices. Finding customers with no invoices takes a query that starts from Customers.
+- Seven rows: every invoice except 5007
+  > This is the result of `IN`, which keeps invoices whose customer is on the list. `NOT IN` keeps those whose customer is not.
+
+`NOT IN` keeps an invoice when its CustomerID differs from every value the subquery returns. The subquery lists the five customer IDs, and none of them is NULL, as a primary key never is, so the trap that empties a `NOT IN` result does not arise. Only invoice 5007 (customer 199, \$4,000) is returned, the same orphan the left join test finds. The trap arises only when the column the subquery returns can hold a NULL, as AuthorizedUsers.UserID did.
 
 </MultipleChoice>
 
@@ -1070,6 +1254,23 @@ Using Bear Co.'s sample tables, which customer IDs does the result list?
   > Customer 199 belongs, but Sun Bear Sporting does not: with no invoices, it has no row in a query that starts from Invoices.
 
 Starting from Invoices with a left join keeps every open or disputed invoice, including orphan 5007, and the `IS NULL` test reports any customer with no limit available, whether the customer record or only the limit is missing. The result lists Grizzly Inc. (\$75,000 against \$60,000) and customer 199 (\$4,000 with no master record). It still cannot list Sun Bear Sporting, whose missing limit is a risk even before it is billed. Finding it takes a second query that starts from Customers, `WHERE CreditLimit IS NULL`.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+In the credit limit example, suppose Bear Co. bills Sun Bear Sporting (customer 105), whose credit limit is NULL, an open invoice of \$80,000, and the credit manager reruns the original query, with its inner join and `HAVING SUM(i.Amount) > c.CreditLimit`. Which customers does the result list?
+
+- No customers
+  > A NULL limit affects only Sun Bear's own group. Grizzly's \$75,000 is still compared with its \$60,000 limit in the normal way.
+- Grizzly Inc. and customer 199
+  > Invoice 5007 never reaches the `HAVING` test: the inner join drops it, because customer 199 has no row in Customers.
+- Grizzly Inc. and Sun Bear Sporting
+  > This treats the NULL limit as zero, or as a limit that any balance exceeds. A comparison with NULL is unknown, and `HAVING` keeps only groups whose condition is true.
+- [o] Grizzly Inc. only
+  > Grizzly's \$75,000 exceeds its \$60,000 limit. Sun Bear's \$80,000 is compared with a NULL limit, which makes the condition unknown, so `HAVING` drops the group.
+
+The query compares each customer's open and disputed total with its credit limit in `HAVING`. Sun Bear Sporting's \$80,000 now joins to its customer row, but its limit is NULL, so `SUM(i.Amount) > c.CreditLimit` is unknown and the group is dropped. Polar (\$18,000 open against \$50,000), Panda (\$15,500 against \$30,000), and Kodiak Partners (\$7,000 against \$20,000) are under their limits. The customer with no approved limit and the largest balance is exactly the one the report cannot show; adding `OR c.CreditLimit IS NULL` to `HAVING` brings it in.
 
 </MultipleChoice>
 

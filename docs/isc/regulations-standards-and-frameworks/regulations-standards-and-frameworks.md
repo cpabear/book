@@ -355,6 +355,23 @@ The **Payment Card Industry Data Security Standard (PCI DSS)** is a set of secur
 
 The current version is **PCI DSS v4.0.1**, published in June 2024 as a limited revision of v4.0 with clarifications and no new requirements. Version 4.0 was retired at the end of 2024, so v4.0.1 is the only active version, and the requirements that v4.0 had marked as future-dated became effective on March 31, 2025. The exam References cite "PCI DSS v4.x."
 
+<MultipleChoice>
+
+Kodiak Outfitters built its card security program on PCI DSS v4.0 and completes a Self-Assessment Questionnaire each year. When Kodiak adopted v4.0, a number of its requirements were marked as future-dated, and Kodiak treated them as best practices and has not put them in place. Kodiak's IT manager says it may keep treating them as best practices until it next revises its program. Which statement about Kodiak's position is correct?
+
+- [o] The future-dated requirements are now effective and must be met
+  > The requirements v4.0 marked as future-dated were best practices only until their effective date, which has passed. They now apply in full.
+- Version 4.0 remains active, so Kodiak may keep following it as written
+  > Version 4.0 has been retired. PCI DSS v4.0.1 is now the only active version of the standard.
+- Version 4.0.1 dropped the future-dated requirements from the standard
+  > Version 4.0.1 was a limited revision that clarified wording and added no new requirements. It did not remove the future-dated ones, which are now in effect.
+- PCI DSS is not a law, so Kodiak need not meet any of its requirements
+  > PCI DSS is not a law, but the card brands and the banks that process card payments make compliance a condition of accepting cards, so it binds Kodiak by contract.
+
+The current version of PCI DSS is v4.0.1, a limited revision of v4.0 with clarifications and no new requirements. Version 4.0 has been retired, and the requirements it marked as future-dated are now effective. Kodiak must put them in place to be compliant, whether it validates with a Self-Assessment Questionnaire or a Report on Compliance, because its acquiring bank makes compliance a condition of its contract.
+
+</MultipleChoice>
+
 ### Scope {/* #scope-1 */}
 
 PCI DSS protects **account data**, which has two parts:

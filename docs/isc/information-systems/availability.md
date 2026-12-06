@@ -40,6 +40,23 @@ Disaster recovery tests trade realism against disruption. A tabletop exercise an
 
 </MultipleChoice>
 
+<MultipleChoice>
+
+Grizzly Inc. is preparing a business continuity plan and a disaster recovery plan for its sales operations. Which item belongs in the business continuity plan rather than in the disaster recovery plan?
+
+- Steps to restore the ERP database from the latest backup
+  > Restoring a database is restoring technology, which is the subject of the disaster recovery plan.
+- [o] Where staff will take customer orders if the office is closed
+  > Keeping a critical business function running, with people, processes, and facilities, is the job of the business continuity plan. The DRP covers bringing back the systems the function uses.
+- The recovery site where replacement servers will be started
+  > The disaster recovery plan says where processing will resume if the primary site is lost, as part of restoring IT systems and data.
+- The order in which network devices and servers are brought back
+  > The sequence for restoring network devices and servers is technology recovery, which the disaster recovery plan covers.
+
+Business resiliency is the broad goal, and two plans put it into practice. The business continuity plan covers the whole organization and keeps critical business functions running during and after a disruption, so it deals with people, processes, and facilities, such as where staff will work. The disaster recovery plan, usually a component of the BCP, restores the IT systems and data behind those functions: the backups, the recovery site, and the order in which servers and networks come back.
+
+</MultipleChoice>
+
 ### Alternate Processing Sites {/* #alternate-processing-sites */}
 
 A DRP also says **where** processing will resume if the primary site is lost. The choice of recovery site is a trade-off between cost and recovery speed:
@@ -102,6 +119,23 @@ Grizzly Inc. mirrors its accounting database to a second data center in real tim
   > The mirror is an exact, real-time copy, so it lost the table when the primary did. There is nothing to copy.
 
 Mirroring and replication protect against the loss of a disk, a server, or a whole site, because a current copy is ready to take over. They do not protect against a bad change: a deletion, a corrupting program, or ransomware is copied to the mirror as faithfully as a good transaction. Only a backup taken before the event lets the organization go back in time, which is why mirroring supplements backups and never replaces them. The day's work lost between the last backup and the error is also why the backup frequency must meet the recovery point objective.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Kodiak Corp. copies its order database to a secondary data center 1,500 miles away. To keep order entry fast, each change is sent to the secondary site shortly after it is saved at the primary, and transactions do not wait for the secondary to confirm it. Which technique is Kodiak using, and what is its main drawback, respectively?
+
+- Synchronous replication; each transaction waits for the distant site
+  > Synchronous replication confirms each change at the secondary before the transaction completes. Kodiak's transactions do not wait for confirmation, which makes its replication asynchronous.
+- [o] Asynchronous replication; the latest changes can be lost
+  > Copying changes shortly after they occur, without waiting for confirmation, is asynchronous replication. It suits long distances, but changes not yet copied when the primary fails are lost.
+- Asynchronous replication; each transaction waits for the distant site
+  > The technique is right, but waiting for the distant site is the drawback of synchronous replication. Asynchronous replication avoids that delay.
+- Mirroring; a mistaken deletion is copied to the second site
+  > Mirroring writes every change to both copies at the same moment. Kodiak's copies are made shortly after each change, so this is replication, not mirroring.
+
+Mirroring keeps an exact, real-time copy. Synchronous replication confirms each change at the secondary before the transaction completes, so no data is lost, but every transaction waits, which suits shorter distances. Asynchronous replication copies changes shortly after they occur, which keeps transactions fast and suits long distances, at the cost of losing the most recent changes if the primary fails. If Kodiak's primary site loses power, the secondary can take over within minutes, missing only the orders saved in the moments before the outage. All three techniques copy mistakes too, which is why none replaces backups.
 
 </MultipleChoice>
 
@@ -253,6 +287,23 @@ Bear Co. takes a full backup of its general ledger database every Saturday night
   > Restoring only the full backup loses every change made from Sunday through Tuesday, which the incrementals hold.
 
 An incremental backup copies only what changed since the last backup of any type, so it is the fastest to take and uses the least storage, but the restore is the slowest: the last full backup, then every incremental since, in order. Bear restores Saturday's full backup and then the Sunday, Monday, and Tuesday incrementals. Under a differential scheme it would need only Saturday's full backup and Tuesday's differential. Either way, the work entered on Wednesday before the corruption is lost unless Bear also backs up during the day, which is why the backup frequency must meet the recovery point objective.
+
+</MultipleChoice>
+
+<MultipleChoice>
+
+Polar Inc.'s accounting database holds 400 GB of data. Polar takes a full backup every Sunday night and a differential backup every other night. Users change 10 GB of data on Monday, 6 GB on Tuesday, and 8 GB on Wednesday, each day in records not changed earlier in the week, and the database stays at 400 GB. How much data does Wednesday night's differential backup copy?
+
+- 8 GB
+  > This is what an incremental backup would copy: the changes since the last backup of any type, Tuesday night's. A differential copies everything changed since the last full backup.
+- 16 GB
+  > This is Tuesday night's differential, the changes through Tuesday. Wednesday night's also includes Wednesday's 8 GB.
+- [o] 24 GB
+  > A differential copies all data changed since the last full backup, Sunday's: 10 GB + 6 GB + 8 GB = 24 GB.
+- 400 GB
+  > This is the size of a full backup. A differential copies only the data changed since the last full backup.
+
+A differential backup copies everything changed since the last full backup, so it grows each night until the next full backup: 10 GB on Monday, 16 GB on Tuesday, and 24 GB on Wednesday. An incremental backup copies only the changes since the previous backup of any type, 8 GB on Wednesday, which is quicker to take but means restoring every incremental in order. To restore the database on Thursday morning, Polar needs only Sunday's full backup and Wednesday's 24 GB differential.
 
 </MultipleChoice>
 
