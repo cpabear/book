@@ -660,18 +660,18 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-gejc3h">
 
-Honeycomb & Hollow LLP is planning the single audit of Bear County, a county. Which AICPA standard sets the auditor's requirements for the audit of Bear County's compliance with the requirements of each major program?
+Honeycomb & Hollow LLP is planning the single audit of Bear County, a county. Which AICPA standards set the auditor's requirements for the audit of Bear County's compliance with the requirements of each major program?
 
-- [o] AU-C 935, for compliance audits
-  > GAAS is the foundation of a single audit, and AU-C 935 adds the requirements for the compliance audit of the major programs.
-- AU-C 806, for compliance reports in a financial statement audit
-  > AU-C 806 covers a report, given with audited financial statements, on compliance with aspects of contracts or regulations, in the form of negative assurance. A single audit gives an opinion on each major program.
-- AT-C 315, for compliance attestation
-  > AT-C 315 governs compliance examinations and agreed-upon procedures performed as attestation engagements. A single audit's compliance audit is performed under GAAS.
-- AR-C 90, for review engagements
-  > AR-C 90 governs reviews of financial statements, which give limited assurance. A single audit tests compliance to support an opinion on each major program.
+- [o] The GAAS requirements for compliance audits
+  > GAAS is the foundation of a single audit, and its compliance audit section (AU-C 935) adds the requirements for the compliance audit of the major programs.
+- The GAAS requirements for compliance reports on contracts
+  > This GAAS section (AU-C 806) covers a report, given with audited financial statements, on compliance with aspects of contracts or regulations, in the form of negative assurance. A single audit gives an opinion on each major program.
+- The SSAEs' requirements for compliance examinations
+  > The attestation standards (AT-C 315) govern compliance examinations and agreed-upon procedures performed as attestation engagements. A single audit's compliance audit is performed under GAAS.
+- The SSARSs' requirements for review engagements
+  > The accounting and review standards (AR-C 90) govern reviews of financial statements, which give limited assurance. A single audit tests compliance to support an opinion on each major program.
 
-A single audit stacks three layers. GAAS is the foundation, with AU-C 935 for the compliance audit; Government Auditing Standards add ethics, competence, quality management, and the GAGAS reports; and the Uniform Guidance adds major program determination, the SEFA, and the schedule of findings and questioned costs. The audit of compliance with each major program's requirements therefore follows AU-C 935, not the attestation standards.
+A single audit stacks three layers. GAAS is the foundation, with AU-C 935 for the compliance audit; Government Auditing Standards add ethics, competence, quality management, and the GAGAS reports; and the Uniform Guidance adds major program determination, the SEFA, and the schedule of findings and questioned costs. The audit of compliance with each major program's requirements therefore follows the GAAS requirements for compliance audits (AU-C 935), not the attestation standards (the SSAEs, Statements on Standards for Attestation Engagements) or the accounting and review standards (the SSARSs).
 
 </MultipleChoice>
 

@@ -48,8 +48,8 @@ Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer whose board has an au
   > The auditor accumulates, and reports to those charged with governance, misstatements other than those that are clearly trivial. Clearly trivial amounts fall below that cutoff.
 - [o] A disagreement over revenue recognition, resolved in the auditor's favor
   > Disagreements with management about accounting, the scope of the audit, or the report are significant findings whether or not they were resolved, because they show how management approaches its financial reporting.
-- A written affirmation of independence as required by PCAOB Rule 3526
-  > Rule 3526 applies to auditors of issuers. AU-C 260 has no comparable requirement for a nonissuer, although the auditor may discuss independence matters with the committee.
+- A written affirmation of independence like the one PCAOB rules require
+  > The written affirmation comes from PCAOB Rule 3526, which applies only to auditors of issuers. AU-C 260 has no comparable requirement for a nonissuer, although the auditor may discuss independence matters with the committee.
 
 Under AU-C 260, the significant findings the auditor communicates to those charged with governance include disagreements with management, whether or not they were satisfactorily resolved. A disagreement that ended with management adopting the auditor's view still tells the committee how management approaches its reporting. The other three are not required: the overview of planned scope and timing stays general so that procedures such as surprise counts remain unpredictable, misstatements below the clearly trivial threshold are not accumulated or communicated, and the written independence communication under Rule 3526 is an issuer requirement.
 
@@ -86,7 +86,7 @@ AS 1301 requires a longer list for issuers. Among other items, the auditor commu
 
 <MultipleChoice id="q-axkk7q">
 
-Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Kodiak Partners, a nonissuer. Which of the following must the auditor communicate to Polar's audit committee under AS 1301 but is not required to communicate to Kodiak's audit committee under AU-C 260?
+Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Kodiak Partners, a nonissuer. Which of the following must the auditor communicate to Polar's audit committee under PCAOB standards but is not required to communicate to Kodiak's audit committee under generally accepted auditing standards?
 
 - Disagreements with management, whether or not they were resolved
   > AU-C 260 requires this too. Disagreements about accounting, the scope of the audit, or the wording of the report are significant findings for nonissuers and issuers alike.
@@ -181,7 +181,7 @@ For **nonissuers**, AU-C 260 contains no comparable requirement for a written in
 
 <MultipleChoice id="q-sqk7v9">
 
-Honeycomb & Hollow LLP has been offered its first engagement to audit Polar Inc., an issuer. The firm provides no nonaudit services to Polar, and one of its managers has a brother who works in Polar's treasury department. Before the firm accepts the engagement, what does PCAOB Rule 3526 require it to do?
+Honeycomb & Hollow LLP has been offered its first engagement to audit Polar Inc., an issuer. The firm provides no nonaudit services to Polar, and one of its managers has a brother who works in Polar's treasury department. Before the firm accepts the engagement, what do PCAOB rules require it to do?
 
 - Discuss independence orally, since a written description is needed only annually
   > Rule 3526 requires the written description before an initial engagement is accepted, not only in the annual communications that follow.
@@ -235,7 +235,7 @@ Finally, the auditor often discusses a matter with **management first**, to clar
 
 <MultipleChoice id="q-unstdj">
 
-Honeycomb & Hollow LLP audits Cub Entertainment, a nonissuer whose sole owner is also its chief executive. Cub has no board of directors, and no one else has a governance role. Cub's bank requires audited financial statements each year. At the end of the audit, the engagement partner discusses the auditor's significant findings with the owner in her role as chief executive. What more does AU-C 260 require the auditor to do about these findings?
+Honeycomb & Hollow LLP audits Cub Entertainment, a nonissuer whose sole owner is also its chief executive. Cub has no board of directors, and no one else has a governance role. Cub's bank requires audited financial statements each year. At the end of the audit, the engagement partner discusses the auditor's significant findings with the owner in her role as chief executive. What more do generally accepted auditing standards require the auditor to do about these findings?
 
 - Repeat the findings to the owner in a separate governance meeting
   > The owner is the only person charged with governance. Matters already communicated to her as a manager need not be communicated to her again in her governance role.

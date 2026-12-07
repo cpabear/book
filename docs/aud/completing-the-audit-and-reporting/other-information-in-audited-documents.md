@@ -28,7 +28,7 @@ The auditor discusses with management which documents will make up the annual re
 
 <MultipleChoice id="q-h7pzmt">
 
-Kodiak Partners, a nonissuer, sends its owners an annual report that includes its audited financial statements. It also issues a press release on its annual results, separately from the annual report. Which of the following is other information that the auditor must read and consider under AU-C 720?
+Kodiak Partners, a nonissuer, sends its owners an annual report that includes its audited financial statements. It also issues a press release on its annual results, separately from the annual report. Which of the following is other information that the auditor must read and consider?
 
 - The notes to Kodiak's audited financial statements
   > The notes are part of the financial statements, which the auditor audits. Other information is what the annual report contains besides the statements and the auditor's report.
@@ -80,7 +80,7 @@ An annual report is a document, or combination of documents, prepared each year 
 
 <MultipleChoice id="q-9j54sq">
 
-Bear City's annual comprehensive financial report (ACFR) includes each of the following. Which is other information that the auditor reads and considers under AU-C 720?
+Bear City's annual comprehensive financial report (ACFR) includes each of the following. Which is other information that the auditor reads and considers?
 
 - Management's discussion and analysis
   > For a business, MD&A is other information. For a government, GASB requires MD&A, so it is required supplementary information, to which the auditor applies the limited procedures of AU-C 730.
@@ -267,7 +267,7 @@ Under AU-C 720, the auditor's report includes an Other Information section when 
 
 <MultipleChoice id="q-yb9jyc">
 
-Grizzly Industries, an issuer, includes its audited financial statements in its annual report on Form 10-K. The MD&A says that operating income rose 30% over the prior year, while the audited income statement, which is correct, shows an increase of 12%. Grizzly's management refuses to revise the MD&A. Under PCAOB AS 2710, which action should the auditor consider?
+Grizzly Industries, an issuer, includes its audited financial statements in its annual report on Form 10-K. The MD&A says that operating income rose 30% over the prior year, while the audited income statement, which is correct, shows an increase of 12%. Grizzly's management refuses to revise the MD&A. Under PCAOB auditing standards, which action should the auditor consider?
 
 - Expressing a qualified opinion on the financial statements
   > The financial statements are correct, so there is no basis for modifying the opinion on them.
@@ -292,18 +292,18 @@ Within its scope, AS 2710 asks no more of the auditor than AU-C 720 does. The au
 
 <MultipleChoice id="q-7mzsr7">
 
-Panda Industries, an issuer, includes its audited financial statements and its MD&A in its annual report on Form 10-K. Later in the year, it includes the same statements and an updated MD&A in a registration statement filed under the Securities Act of 1933 for a new stock offering. Which PCAOB standard governs the auditor's responsibilities for the Form 10-K and for the registration statement, respectively?
+Panda Industries, an issuer, includes its audited financial statements and its MD&A in its annual report on Form 10-K. Later in the year, it includes the same statements and an updated MD&A in a registration statement filed under the Securities Act of 1933 for a new stock offering. Which standards govern the auditor's responsibilities for the Form 10-K and for the registration statement, respectively?
 
-- AS 2710; AS 2710
-  > This extends AS 2710 to the registration statement. AS 2710 does not apply when the statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933.
-- [o] AS 2710; AS 4101
-  > AS 2710 covers other information in annual reports filed under the Securities Exchange Act of 1934, such as Form 10-K. For a registration statement under the Securities Act of 1933, AS 4101 applies.
-- AS 4101; AS 2710
-  > This reverses the two. The Form 10-K is an annual report filed under the Securities Exchange Act of 1934, which AS 2710 covers; the registration statement falls under AS 4101.
-- AU-C 720; AS 4101
-  > AU-C 720 is the AICPA standard for nonissuers. Panda is an issuer, so its auditor follows PCAOB standards, and AS 2710 covers the Form 10-K.
+- PCAOB other-information standard; PCAOB other-information standard
+  > This extends the PCAOB standard on other information (AS 2710) to the registration statement. That standard does not apply when the statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933.
+- [o] PCAOB other-information standard; PCAOB securities-filings standard
+  > The PCAOB standard on other information (AS 2710) covers annual reports filed under the Securities Exchange Act of 1934, such as Form 10-K. For a registration statement under the Securities Act of 1933, the standard on filings under federal securities statutes (AS 4101) applies.
+- PCAOB securities-filings standard; PCAOB other-information standard
+  > This reverses the two. The Form 10-K is an annual report filed under the Securities Exchange Act of 1934, which the other-information standard (AS 2710) covers; the registration statement falls under the securities-filings standard (AS 4101).
+- AICPA other-information standard; PCAOB securities-filings standard
+  > The AICPA standard on other information (AU-C 720) applies to audits of nonissuers. Panda is an issuer, so its auditor follows PCAOB standards, and the PCAOB's other-information standard (AS 2710) covers the Form 10-K.
 
-AS 2710 applies to other information in annual reports to security holders, annual reports of charitable organizations distributed to the public, annual reports filed under the Securities Exchange Act of 1934 such as Form 10-K, and other documents to which the auditor devotes attention at the company's request. It does not apply when the statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933. AS 4101 governs those filings, including extending subsequent events procedures toward the effective date. Panda's Form 10-K falls under AS 2710, and its registration statement under AS 4101.
+AS 2710, the PCAOB's standard on other information, applies to other information in annual reports to security holders, annual reports of charitable organizations distributed to the public, annual reports filed under the Securities Exchange Act of 1934 such as Form 10-K, and other documents to which the auditor devotes attention at the company's request. It does not apply when the statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933. AS 4101, the PCAOB's standard on filings under federal securities statutes, governs those filings, including extending subsequent events procedures toward the effective date. Panda's Form 10-K falls under AS 2710, and its registration statement under AS 4101.
 
 </MultipleChoice>
 
@@ -364,7 +364,7 @@ When the auditor obtains the other information by the report date, the report in
 
 <MultipleChoice id="q-eccf7q">
 
-Grizzly Industries, an issuer, includes its audited financial statements in its Form 10-K. In the business section, Grizzly states that all of its products are made in the United States. From its audit work, the auditor knows that about 40% of Grizzly's production comes from a plant in another country; the financial statements do not discuss where products are made. The auditor discusses the matter with management and suggests that Grizzly consult its legal counsel, but management will not revise the statement. Under PCAOB AS 2710, which action should the auditor consider?
+Grizzly Industries, an issuer, includes its audited financial statements in its Form 10-K. In the business section, Grizzly states that all of its products are made in the United States. From its audit work, the auditor knows that about 40% of Grizzly's production comes from a plant in another country; the financial statements do not discuss where products are made. The auditor discusses the matter with management and suggests that Grizzly consult its legal counsel, but management will not revise the statement. Under PCAOB auditing standards, which action should the auditor consider?
 
 - Expressing a qualified opinion on the financial statements
   > The financial statements are not misstated, so there is no basis for modifying the opinion on them.

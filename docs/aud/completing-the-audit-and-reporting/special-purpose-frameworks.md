@@ -24,7 +24,7 @@ The cash, tax, regulatory, and other bases were long called **other comprehensiv
 
 <MultipleChoice id="q-jac96z">
 
-Kodiak Partners, a nonissuer, has agreed to sell its business to Polar Inc. The purchase agreement requires Kodiak to prepare a closing statement of net assets that values inventory at standard costs fixed in the agreement and leaves out goodwill and deferred taxes, and Honeycomb & Hollow LLP will audit the statement. No regulator oversees Kodiak's industry. Under AU-C 800, which special-purpose framework does the closing statement follow?
+Kodiak Partners, a nonissuer, has agreed to sell its business to Polar Inc. The purchase agreement requires Kodiak to prepare a closing statement of net assets that values inventory at standard costs fixed in the agreement and leaves out goodwill and deferred taxes, and Honeycomb & Hollow LLP will audit the statement. No regulator oversees Kodiak's industry. Which special-purpose framework does the closing statement follow?
 
 - Regulatory basis
   > A regulatory basis is one that a regulatory agency requires entities under its jurisdiction to use. Polar is a buyer, not a regulator.
@@ -86,8 +86,8 @@ Ursa Security, a nonissuer, prepares its financial statements on the income tax 
   > The direct write-off method is generally the tax method for bad debts, so it is consistent with the tax basis.
 - No deferred tax assets or liabilities recorded at year-end
   > Deferred taxes arise from differences between GAAP and tax amounts. Tax-basis statements do not record them.
-- [o] An allowance for expected credit losses measured under ASC 326
-  > An allowance for expected credit losses is the GAAP approach. On the tax basis, bad debts are generally deducted only when specific accounts are written off, so the allowance departs from the framework Ursa says it follows.
+- [o] An allowance for expected credit losses on year-end receivables
+  > An allowance for expected credit losses is the GAAP approach (ASC 326). On the tax basis, bad debts are generally deducted only when specific accounts are written off, so the allowance departs from the framework Ursa says it follows.
 
 Special-purpose financial statements must follow their own framework consistently. On the income tax basis, the statements use the methods of the tax return: tax depreciation such as MACRS and bonus depreciation, the direct write-off method for bad debts, and no deferred taxes. An allowance for expected credit losses belongs to GAAP, so recording one is a departure from the income tax basis that the auditor would evaluate like any other misstatement.
 
@@ -126,7 +126,7 @@ Going the other way, a framework written by a respected body can still be specia
 
 <MultipleChoice id="q-rsbyvu">
 
-Honeycomb & Hollow LLP has been engaged to audit the financial statements of four clients, each prepared under the framework named below and each fairly presented under it. Which client's statements should the firm audit and report on under AU-C 800, the standard for special-purpose frameworks?
+Honeycomb & Hollow LLP has been engaged to audit the financial statements of four clients, each prepared under the framework named below and each fairly presented under it. Which client's statements should the firm audit and report on under the auditing standard for special-purpose frameworks?
 
 - Grizzly Industries', prepared under IFRS as issued by the IASB
   > IFRS as issued by the International Accounting Standards Board is a general-purpose framework, so the audit and report follow AU-C 700. A framework other than U.S. GAAP is not automatically special-purpose.
@@ -438,17 +438,17 @@ Kodiak Partners, a nonissuer, prepares its Year 2 financial statements on the in
 | Depreciation under MACRS | \$260,000 |
 | Depreciation under the straight-line method | \$150,000 |
 | Customer accounts written off as uncollectible | \$20,000 |
-| Credit loss expense under ASC 326 | \$35,000 |
+| Credit loss expense under GAAP's expected-loss model | \$35,000 |
 | Distributions to partners | \$200,000 |
 
 As a partnership, Kodiak pays no income tax. What amount should Kodiak report as net income in its statement of revenues and expenses (income tax basis) for Year 2?
 
 - \$305,000
-  > This deducts the \$35,000 of ASC 326 credit loss expense. On the tax basis, bad debts are generally deducted only when specific accounts are written off.
+  > This deducts the \$35,000 of GAAP credit loss expense. On the tax basis, bad debts are generally deducted only when specific accounts are written off.
 - [o] \$320,000
   > The tax basis uses MACRS depreciation and deducts the \$20,000 of accounts written off: \$1,500,000 - \$900,000 - \$260,000 - \$20,000.
 - \$415,000
-  > This is GAAP net income, with straight-line depreciation and ASC 326 credit loss expense. Tax-basis statements follow the methods of the tax return.
+  > This is GAAP net income, with straight-line depreciation and the GAAP credit loss expense. Tax-basis statements follow the methods of the tax return.
 - \$430,000
   > This uses straight-line depreciation. Tax-basis statements use the depreciation method on the return, MACRS.
 

@@ -454,7 +454,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-aa6jnf">
 
-In planning the integrated audit of Polar Inc., an issuer, the auditor is deciding how much evidence to obtain about each control it has selected for testing. Polar has an internal audit function whose competence and objectivity the auditor has assessed as high. Which approach is consistent with AS 2201?
+In planning the integrated audit of Polar Inc., an issuer, the auditor is deciding how much evidence to obtain about each control it has selected for testing. Polar has an internal audit function whose competence and objectivity the auditor has assessed as high. Which approach is consistent with PCAOB auditing standards?
 
 - Obtain the same amount of evidence for every control selected for testing
   > AS 2201 is risk-based. The evidence the auditor needs for each control depends on the risk associated with it, so it is not the same for every control.

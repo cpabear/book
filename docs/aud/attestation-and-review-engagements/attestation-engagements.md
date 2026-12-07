@@ -124,12 +124,12 @@ In an assertion-based examination under AT-C 205, the practitioner may usually r
 
 Kodiak Partners engages a CPA to measure its Year 2 greenhouse gas emissions against a published emissions protocol and to express an opinion on the results. The protocol is suitable and publicly available. Kodiak's management accepts responsibility for its emissions but has not measured them itself and will not provide a written assertion about them. Which engagement may the CPA perform?
 
-- [o] A direct examination under AT-C 206
-  > In a direct examination, the practitioner does the measuring or evaluating against the criteria. No assertion from the responsible party is needed, and the opinion conveys the results of the practitioner's own measurement.
-- An assertion-based examination under AT-C 205
-  > An assertion-based examination requires the responsible party to measure the subject matter and provide a written assertion. Kodiak has done neither.
-- A review under AT-C 210
-  > A review gives limited assurance and a negative-form conclusion, not the opinion Kodiak asked for.
+- [o] A direct examination of the emissions
+  > In a direct examination (AT-C 206), the practitioner does the measuring or evaluating against the criteria. No assertion from the responsible party is needed, and the opinion conveys the results of the practitioner's own measurement.
+- An assertion-based examination of the emissions
+  > An assertion-based examination (AT-C 205) requires the responsible party to measure the subject matter and provide a written assertion. Kodiak has done neither.
+- A review of the emissions
+  > A review (AT-C 210) gives limited assurance and a negative-form conclusion, not the opinion Kodiak asked for.
 - No examination, because one requires an assertion
   > This was true before SSAE 21. Direct examinations under AT-C 206 now let the practitioner examine subject matter without an assertion.
 
@@ -333,8 +333,8 @@ A compilation of prospective financial information is an SSARS engagement under 
 
 Bear Co. acquires Polar Inc., a significant business, and prepares pro forma financial information showing combined results for Year 2 as if the acquisition had occurred on January 1, Year 2. Bear's Year 2 financial statements were audited; Polar's were reviewed but not audited. Bear asks its CPA for the highest level of assurance available on the pro forma information. What may the CPA provide?
 
-- A compilation under AT-C 310
-  > Compiling pro forma information is an SSARS engagement under AR-C 120, not an attestation engagement, and it gives no assurance.
+- A compilation, since Polar's statements were not audited
+  > Reviewed statements support more than a compilation, which gives no assurance at all. Compiling pro forma information is also an SSARS engagement under AR-C 120, not an attestation engagement.
 - An examination, supported by Bear's audited statements
   > For a business combination, the assurance test applies to each significant constituent part. Looking only at the acquirer's audited statements overlooks Polar's.
 - None until Polar's statements are audited
@@ -389,7 +389,7 @@ Some attestation engagements involve more than one firm. **SSAE 23** aligned the
 
 <MultipleChoice id="q-nt7hy7">
 
-Bear Co. engages Honeycomb & Hollow LLP to examine its statement of greenhouse gas emissions for Year 2. Two other firms help. Thicket & Den LLP lends staff who test emissions data at Bear's plants under the direction and supervision of Honeycomb & Hollow's engagement partner. Birch & Burrow CPAs examines the emissions of Bear's foreign subsidiary, issues its own report on that part, and is not on Honeycomb & Hollow's engagement team; Honeycomb & Hollow plans to refer to that report. Under SSAE 23, how should Honeycomb & Hollow describe Thicket & Den and Birch & Burrow, respectively?
+Bear Co. engages Honeycomb & Hollow LLP to examine its statement of greenhouse gas emissions for Year 2. Two other firms help. Thicket & Den LLP lends staff who test emissions data at Bear's plants under the direction and supervision of Honeycomb & Hollow's engagement partner. Birch & Burrow CPAs examines the emissions of Bear's foreign subsidiary, issues its own report on that part, and is not on Honeycomb & Hollow's engagement team; Honeycomb & Hollow plans to refer to that report. Under the AICPA attestation standards, how should Honeycomb & Hollow describe Thicket & Den and Birch & Burrow, respectively?
 
 - Participating practitioner; participating practitioner
   > Birch & Burrow is not on the engagement team and reports on its part separately. Doing work on part of the subject matter does not by itself make a firm a participating practitioner.
@@ -428,11 +428,11 @@ Kodiak Partners processes payroll for hundreds of employers. The auditors of tho
 
 - A SOC 2 examination against the trust services criteria
   > A SOC 2 report covers controls relevant to security, availability, processing integrity, confidentiality, or privacy, measured against the trust services criteria. User auditors need controls relevant to financial reporting.
-- [o] A SOC 1 examination under AT-C 320
-  > A SOC 1 engagement is an examination of a service organization's controls relevant to user entities' internal control over financial reporting, and it ends in an opinion.
-- A review of its controls under AT-C 210
+- [o] A SOC 1 examination of its controls
+  > A SOC 1 engagement (AT-C 320) is an examination of a service organization's controls relevant to user entities' internal control over financial reporting, and it ends in an opinion.
+- A review of its controls
   > The SSAEs do not permit a review of internal control, and a review would give only limited assurance.
-- Agreed-upon procedures on its controls under AT-C 215
+- Agreed-upon procedures on its controls
   > An agreed-upon procedures report presents findings with no opinion, and the user auditors want an opinion.
 
 Controls at a service organization that matter to user entities' financial reporting are reported on in a SOC 1 engagement, an examination under AT-C 320 that gives reasonable assurance and ends in an opinion on the description of the system and on the design and operating effectiveness of the controls. A SOC 2 engagement measures controls against the trust services criteria instead. The SSAEs do not permit a review of internal control, and agreed-upon procedures give findings rather than an opinion.
@@ -458,7 +458,7 @@ An examination follows the same logic as an audit. A material misstatement that 
 
 <MultipleChoice id="q-ufsy3m">
 
-Polar Inc. engages a CPA who is independent of it to review its statement of greenhouse gas emissions for Year 2 under AT-C 210, measured against a published emissions protocol. Polar's lenders accept limited assurance, and the review finds no problems. Which of the following statements should the CPA's review report include?
+Polar Inc. engages a CPA who is independent of it to review its statement of greenhouse gas emissions for Year 2, measured against a published emissions protocol. Polar's lenders accept limited assurance, and the review finds no problems. Which of the following statements should the CPA's review report include?
 
 - Our review was designed to obtain reasonable assurance about the statement
   > Reasonable assurance is the aim of an examination. A review aims for limited assurance, mainly through inquiry and analytical procedures.

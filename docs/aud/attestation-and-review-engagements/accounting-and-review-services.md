@@ -72,18 +72,18 @@ Accountants who provide client advisory services often produce financial stateme
 
 <MultipleChoice id="q-cdd4fh">
 
-Grizzly Inc., a nonissuer, hires a CPA under the AICPA's consulting standards (CS 100) to build a model that forecasts Grizzly's cash flows. To test the model, the CPA prepares monthly financial statements from Grizzly's records, and Grizzly's managers also use them to run the business. Preparing the statements is not the primary objective of the engagement, and SSARS 27 is in effect. Which standards govern the CPA's work, including the monthly statements?
+Grizzly Inc., a nonissuer, hires a CPA under the AICPA's consulting standards to build a model that forecasts Grizzly's cash flows. To test the model, the CPA prepares monthly financial statements from Grizzly's records, and Grizzly's managers also use them to run the business. Preparing the statements is not the primary objective of the engagement. Which standards govern the CPA's work, including the monthly statements?
 
-- [o] CS 100, the consulting standards
-  > SSARS 27 clarifies that AR-C 70 does not apply to statements prepared during a consulting engagement under CS 100 when preparing them is not the engagement's primary objective.
-- AR-C 70, the preparation section
-  > AR-C 70 would apply if preparing the statements were the primary objective, whatever the engagement is called. Here the statements are a by-product of building the model.
-- AR-C 80, the compilation section
-  > AR-C 80 applies when the accountant is engaged to compile statements and issue a compilation report. Producing statements along the way does not create a compilation.
+- [o] The AICPA consulting standards
+  > SSARS 27 clarifies that AR-C 70, the SSARS section on preparation engagements, does not apply to statements prepared during a consulting engagement under the consulting standards (CS 100) when preparing them is not the engagement's primary objective.
+- The SSARS preparation requirements
+  > The preparation requirements (AR-C 70) would apply if preparing the statements were the primary objective, whatever the engagement is called. Here the statements are a by-product of building the model.
+- The SSARS compilation requirements
+  > The compilation requirements (AR-C 80) apply when the accountant is engaged to compile statements and issue a compilation report. Producing statements along the way does not create a compilation.
 - The SSAEs, the attestation standards
   > The attestation standards apply when a practitioner examines, reviews, or performs agreed-upon procedures on subject matter. Building a forecasting model for management is a consulting service.
 
-SSARS 27 clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under CS 100 when preparing the statements is not the primary objective of that engagement. Grizzly hired the CPA to build a cash flow model, and the monthly statements are a by-product, so the whole engagement is a consulting service under CS 100. That Grizzly's managers also use the statements does not change the engagement's primary objective. Had Grizzly hired the CPA mainly to prepare monthly statements, AR-C 70 would apply, whatever the engagement was called, and each page would need a statement that no assurance is provided.
+SSARS 27, an amendment to the Statements on Standards for Accounting and Review Services (SSARSs), clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. Grizzly hired the CPA to build a cash flow model, and the monthly statements are a by-product, so the whole engagement is a consulting service under CS 100. That Grizzly's managers also use the statements does not change the engagement's primary objective. Had Grizzly hired the CPA mainly to prepare monthly statements, AR-C 70 would apply, whatever the engagement was called, and each page would need a statement that no assurance is provided.
 
 </MultipleChoice>
 
@@ -97,7 +97,7 @@ The exception is disclosure. Historical statements may omit substantially all di
 
 <MultipleChoice id="q-pnc3qr">
 
-Grizzly Inc., a nonissuer, engages a CPA under AR-C 70 to prepare a financial projection of its results for the next two years, assuming Grizzly opens three new stores that its board has not yet approved. Grizzly will give the projection to a bank that is considering a \$2,000,000 loan to build the stores. Grizzly's owner wants the projection kept to a single page with no notes, and the CPA's brother is Grizzly's controller. Which of the following must the projection include?
+Grizzly Inc., a nonissuer, engages a CPA in a preparation engagement to prepare a financial projection of its results for the next two years, assuming Grizzly opens three new stores that its board has not yet approved. Grizzly will give the projection to a bank that is considering a \$2,000,000 loan to build the stores. Grizzly's owner wants the projection kept to a single page with no notes, and the CPA's brother is Grizzly's controller. Which of the following must the projection include?
 
 - A compilation report disclaiming assurance
   > A preparation engagement ends in no report, whether the information is historical or prospective; a statement on each page that no assurance is provided takes its place. A compilation report comes only from a compilation under AR-C 80.
@@ -120,7 +120,7 @@ In a **compilation engagement**, the accountant applies accounting and financial
 
 <MultipleChoice id="q-yjk65w">
 
-Kodiak Corp., a nonissuer, engages a CPA to compile its Year 2 financial statements under AR-C 80. While reading the statements, the CPA notices that they report no depreciation expense, although the balance sheet shows \$2,400,000 of equipment that Kodiak used all year. Kodiak's controller provided all of the amounts, and Kodiak's bank will receive the statements. What should the CPA do?
+Kodiak Corp., a nonissuer, engages a CPA to compile its Year 2 financial statements. While reading the statements, the CPA notices that they report no depreciation expense, although the balance sheet shows \$2,400,000 of equipment that Kodiak used all year. Kodiak's controller provided all of the amounts, and Kodiak's bank will receive the statements. What should the CPA do?
 
 - Issue the compilation report, because a compilation does not involve verifying information
   > A compilation does not require verification, but the CPA may not ignore an obvious material misstatement noticed while reading the statements.
@@ -149,7 +149,7 @@ A title is **not required**. If management elects to omit substantially all disc
 
 <MultipleChoice id="q-rnnf3z">
 
-Grizzly Inc., a nonissuer, engages a CPA to compile its Year 2 financial statements under AR-C 80. The CPA is independent of Grizzly, the statements include all the disclosures GAAP requires, and in reading them the CPA finds no obvious material misstatements. Which of the following statements belongs in the compilation report?
+Grizzly Inc., a nonissuer, engages a CPA to compile its Year 2 financial statements. The CPA is independent of Grizzly, the statements include all the disclosures GAAP requires, and in reading them the CPA finds no obvious material misstatements. Which of the following statements belongs in the compilation report?
 
 - Based on our compilation, we are not aware of any material modifications
   > Not being aware of material modifications is a review conclusion, which gives limited assurance. A compilation report gives no conclusion or assurance of any kind.
@@ -267,7 +267,7 @@ An accountant who is **not independent cannot perform a review** and must declin
 
 <MultipleChoice id="q-vmtgvt">
 
-Birch & Burrow CPAs has completed a review of the Year 2 financial statements of Polar Inc., a nonissuer, under AR-C 90. The review found no material departures from GAAP, and Polar's management signed a representation letter. Which of the following statements should the review report include?
+Birch & Burrow CPAs has completed a review of the Year 2 financial statements of Polar Inc., a nonissuer. The review found no material departures from GAAP, and Polar's management signed a representation letter. Which of the following statements should the review report include?
 
 - The statements present fairly, in all material respects, Polar's financial position
   > This is positive assurance, the wording of an audit opinion. A review is substantially less in scope than an audit, and its report states that no opinion is expressed.
@@ -446,7 +446,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-bdn3nr">
 
-A CPA prepares the Year 2 financial statements of Bear Co., a nonissuer, under AR-C 70, including all the notes GAAP requires. Bear's management insists on carrying land at its \$900,000 appraised value rather than its \$600,000 cost, and it refuses to change the statements after the CPA explains the departure from GAAP. The CPA is not independent of Bear. If the CPA does not withdraw, what should the CPA do about the departure?
+A CPA prepares the Year 2 financial statements of Bear Co., a nonissuer, in a preparation engagement, including all the notes GAAP requires. Bear's management insists on carrying land at its \$900,000 appraised value rather than its \$600,000 cost, and it refuses to change the statements after the CPA explains the departure from GAAP. The CPA is not independent of Bear. If the CPA does not withdraw, what should the CPA do about the departure?
 
 - Describe the departure in a separate paragraph of the accountant's report
   > A separate paragraph in the report is how a compilation discloses a departure. A preparation engagement has no report, so there is no paragraph to add.
@@ -463,7 +463,7 @@ Each rung of the ladder handles a known departure that management will not corre
 
 <MultipleChoice id="q-k63uth">
 
-Polar Inc., a nonissuer, engages a CPA to compile its Year 2 financial statements under AR-C 80. Polar's management elects to omit substantially all the disclosures GAAP requires, and the omission is not intended to mislead Polar's bank, which will receive the statements. The CPA's spouse owns 6% of Polar's common stock. Which of the following must the compilation report include?
+Polar Inc., a nonissuer, engages a CPA to compile its Year 2 financial statements. Polar's management elects to omit substantially all the disclosures GAAP requires, and the omission is not intended to mislead Polar's bank, which will receive the statements. The CPA's spouse owns 6% of Polar's common stock. Which of the following must the compilation report include?
 
 - A legend on each page of the statements stating that no assurance is provided
   > A no-assurance statement on each page takes the place of a report in a preparation engagement. A compilation has a report, and the report itself says that no assurance is provided.

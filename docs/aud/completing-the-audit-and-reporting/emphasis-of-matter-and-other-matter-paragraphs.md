@@ -51,7 +51,7 @@ Going concern used to appear on this list. Under current AICPA standards, substa
 
 <MultipleChoice id="q-g5ndfg">
 
-Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statements of each of the following nonissuers under current AICPA standards. For which client does an AU-C section require an emphasis-of-matter paragraph in the auditor's report?
+Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statements of each of the following nonissuers under current AICPA standards. For which client do generally accepted auditing standards require an emphasis-of-matter paragraph in the auditor's report?
 
 - Bear Co., whose disclosed losses raise substantial doubt about going concern
   > Under the current AU-C 570, substantial doubt is reported in a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern," not in an emphasis-of-matter paragraph.
