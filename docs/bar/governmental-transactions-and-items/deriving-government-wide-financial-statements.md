@@ -360,7 +360,7 @@ For example, Bear City's general fund contributes \$1,200,000 to its pension pla
 
 <MultipleChoice id="q-992tbj">
 
-Kodiak County's governmental funds report a net change in fund balances of \$2,400,000 for Year 2. The general fund's pension expenditures equal its required contributions of \$900,000, all paid during the year. After strong returns on plan investments, pension expense measured under GASB 68 is \$650,000 for Year 2. Kodiak's net pension liability at year-end is \$6,000,000. There are no other reconciling items. What amount should Kodiak report as the change in net position of governmental activities for Year 2?
+Kodiak County's governmental funds report a net change in fund balances of \$2,400,000 for Year 2. The general fund's pension expenditures equal its required contributions of \$900,000, all paid during the year. After strong returns on plan investments, pension expense for the government-wide statements is \$650,000 for Year 2. Kodiak's net pension liability at year-end is \$6,000,000. There are no other reconciling items. What amount should Kodiak report as the change in net position of governmental activities for Year 2?
 
 - \$1,750,000
   > This subtracts pension expense without adding back the contributions. The funds already charged \$900,000 for pensions, so subtracting \$650,000 more counts pension cost twice.

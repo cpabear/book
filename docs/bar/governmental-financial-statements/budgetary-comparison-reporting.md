@@ -109,7 +109,7 @@ Because the schedule is RSI, it sits after the notes to the basic financial stat
 
 <MultipleChoice id="q-x3fegv">
 
-Bear City has adopted GASB Statement No. 103, *Financial Reporting Model Improvements*. A staff accountant's draft of the general fund budgetary comparison places it among the basic financial statements, right after the statement of revenues, expenditures, and changes in fund balances. The draft shows the original budget, the final budget, actual amounts on the budgetary basis, and one variance column, final budget to actual. What change does GASB 103 require?
+A staff accountant's draft of Bear City's general fund budgetary comparison places it among the basic financial statements, right after the statement of revenues, expenditures, and changes in fund balances. The draft shows the original budget, the final budget, actual amounts on the budgetary basis, and one variance column, final budget to actual. What change must Bear City make to the draft to comply with current GASB requirements?
 
 - Report the actual amounts on the GAAP basis
   > The actual column stays on the budgetary basis, the same basis as the budget, so that it shows compliance with the budget. Differences from GAAP are reconciled separately.
@@ -315,8 +315,8 @@ Bear City's budget treats a \$600,000 transfer from the general fund to its debt
   > This follows the budget's treatment. The general fund is not paying debt service itself; it is moving resources to another fund of the same government, which GAAP reports as a transfer.
 - As a reduction of revenues
   > A transfer out is not a refund or an offset to revenue. Revenues are reported in full, and the transfer appears below the excess of revenues over expenditures.
-- As a special item
-  > Special items are significant transactions within management's control that are unusual in nature or infrequent. A routine transfer to service debt is neither.
+- As an unusual or infrequent item
+  > Unusual or infrequent items, which replaced special items under GASB 103, are transactions or events that are unusual in nature or infrequent in occurrence. A routine transfer to service debt is neither.
 - [o] As an other financing use
   > Under GAAP, transfers between governmental funds are reported as other financing sources (uses), after the excess of revenues over expenditures.
 

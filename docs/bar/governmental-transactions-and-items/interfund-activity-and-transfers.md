@@ -252,7 +252,7 @@ In governmental funds, transfers in are **other financing sources** and transfer
 
 <MultipleChoice id="q-m3w3n7">
 
-During Year 2, Bear City's transit system, an enterprise fund, collected \$2,000,000 of fares from riders and \$40,000 from the General Fund for employee bus passes at standard fares. It also received two transfers from the General Fund: a \$300,000 operating subsidy and \$500,000 restricted to buying new buses. Under GASB 103, what amounts should the transit fund report as noncapital subsidies and as other nonoperating revenues, respectively, in its Year 2 statement of revenues, expenses, and changes in fund net position?
+During Year 2, Bear City's transit system, an enterprise fund, collected \$2,000,000 of fares from riders and \$40,000 from the General Fund for employee bus passes at standard fares. It also received two transfers from the General Fund: a \$300,000 operating subsidy and \$500,000 restricted to buying new buses. What amounts should the transit fund report as noncapital subsidies and as other nonoperating revenues, respectively, in its Year 2 statement of revenues, expenses, and changes in fund net position?
 
 - \$0; \$0
   > This puts both transfers on a separate transfers line after the nonoperating items, the superseded GASB 34 format. Under GASB 103, transfers are subsidies or other nonoperating items.
@@ -689,7 +689,7 @@ During Year 2, Bear City's motor pool, an internal service fund that serves main
 | Transfer from the general fund, restricted to buying new vehicles | 300,000 |
 | Loan from the water utility fund, repayable in Year 3 | 100,000 |
 
-Under GASB 103, what amount should the motor pool report as operating revenues in its Year 2 statement of revenues, expenses, and changes in fund net position?
+What amount should the motor pool report as operating revenues in its Year 2 statement of revenues, expenses, and changes in fund net position?
 
 - \$80,000
   > This eliminates the billings to the general fund's departments, a step taken only in the government-wide statements. In the motor pool's own fund statements, every billing for its services is operating revenue.

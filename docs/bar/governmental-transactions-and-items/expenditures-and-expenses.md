@@ -203,7 +203,7 @@ Under **GASB 101** (testable since January 1, 2024), a governmental fund recogni
 
 <MultipleChoice id="q-naz8xu">
 
-At December 31, Year 2, Polar County's compensated absences liability for its General Fund employees, measured under GASB 101, is \$900,000. It includes \$30,000 of accumulated vacation owed to employees who retired in December and have not been paid, and \$18,000 of leave that employees used in late December, which will be paid with the first January payroll. The rest is leave expected to be used in future years. During Year 2, employees used and were paid for \$400,000 of leave. What amount should Polar report as the compensated absences liability in its General Fund balance sheet at December 31, Year 2?
+At December 31, Year 2, Polar County's compensated absences liability for its General Fund employees is \$900,000. It includes \$30,000 of accumulated vacation owed to employees who retired in December and have not been paid, and \$18,000 of leave that employees used in late December, which will be paid with the first January payroll. The rest is leave expected to be used in future years. During Year 2, employees used and were paid for \$400,000 of leave. What amount should Polar report as the compensated absences liability in its General Fund balance sheet at December 31, Year 2?
 
 - \$0
   > This reports the whole liability only in the government-wide statements. The fund reports the matured portion, which will be paid with expendable available financial resources.
@@ -253,7 +253,7 @@ Under modified accrual, an expenditure is recognized when the fund liability is 
 
 <MultipleChoice id="q-szu334">
 
-During Year 2, Bear City's General Fund paid \$700,000 of pension contributions, including \$50,000 that was due to the plan at December 31, Year 1. At December 31, Year 2, \$80,000 of required contributions was due to the plan and unpaid. In December, Year 2, the city also settled a lawsuit for \$300,000, payable \$100,000 on December 31, Year 2, which it paid, and \$200,000 on March 1, Year 3. Pension expense measured under GASB 68 is \$950,000. What total amount should Bear report as General Fund expenditures for the pension contributions and the settlement for Year 2?
+During Year 2, Bear City's General Fund paid \$700,000 of pension contributions, including \$50,000 that was due to the plan at December 31, Year 1. At December 31, Year 2, \$80,000 of required contributions was due to the plan and unpaid. In December, Year 2, the city also settled a lawsuit for \$300,000, payable \$100,000 on December 31, Year 2, which it paid, and \$200,000 on March 1, Year 3. Pension expense for the government-wide statements is \$950,000. What total amount should Bear report as General Fund expenditures for the pension contributions and the settlement for Year 2?
 
 - \$730,000
   > This leaves out the \$100,000 installment. The part of a settlement that is due and payable at year-end is a fund expenditure; only the \$200,000 due in Year 3 is a long-term liability.
@@ -391,7 +391,7 @@ Bear City's general fund uses the purchase method for supplies. For Year 2:
 | Vacation leave earned by employees, all of it expected to be used | 120,000 |
 | Vacation leave used and paid during the year | 90,000 |
 | Required pension contribution, paid in full | 800,000 |
-| Pension expense measured under GASB 68 | 1,050,000 |
+| Pension expense for the government-wide statements | 1,050,000 |
 
 What total amounts should Bear City report for these items as general fund expenditures and as governmental activities expenses, respectively?
 

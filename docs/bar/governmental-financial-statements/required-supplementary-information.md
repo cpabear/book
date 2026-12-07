@@ -107,7 +107,7 @@ The budget entries behind these schedules are covered in [Budgetary Accounting a
 
 <MultipleChoice id="q-w9yyc9">
 
-Grizzly County is preparing the budgetary comparison for its general fund for the current year. The county budgets on a basis that differs from GAAP: it charges outstanding encumbrances against appropriations. Under GASB 103, how should Grizzly present the comparison?
+Grizzly County is preparing the budgetary comparison for its general fund for the current year. The county budgets on a basis that differs from GAAP: it charges outstanding encumbrances against appropriations. How should Grizzly present the comparison?
 
 - As a basic statement or RSI, at the county's option, with a variance column encouraged
   > This describes the superseded GASB 34 rules. GASB 103 removed both the option to present the comparison as a basic financial statement and the optional variance column.
@@ -154,7 +154,7 @@ Ten years of data are not required on day one. A government builds the schedules
 
 <MultipleChoice id="q-sg2vvc">
 
-Grizzly County, a single employer, first applied GASB 68 in Year 1 and is preparing its annual report for Year 4. In Year 3, its actuary adopted new mortality assumptions that increased the total pension liability. How should Grizzly present its schedule of changes in the net pension liability and related ratios?
+Grizzly County, a single employer, first applied GASB's current pension reporting standard in Year 1 and is preparing its annual report for Year 4. In Year 3, its actuary adopted new mortality assumptions that increased the total pension liability. How should Grizzly present its schedule of changes in the net pension liability and related ratios?
 
 - Ten years, using actuarial estimates for years before Year 1
   > The schedules are built prospectively from the year the standard was first applied. Earlier years are not estimated after the fact.
@@ -481,7 +481,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-qfaggu">
 
-Bear City has adopted GASB 103. Its annual comprehensive financial report includes MD&A, the basic financial statements and their notes, a budgetary comparison schedule for the general fund, combining statements for its nonmajor funds, and a statistical section. Which of the following comes immediately after the notes to the basic financial statements?
+Bear City's annual comprehensive financial report includes MD&A, the basic financial statements and their notes, a budgetary comparison schedule for the general fund, combining statements for its nonmajor funds, and a statistical section. Which of the following comes immediately after the notes to the basic financial statements?
 
 - [o] The general fund's budgetary comparison schedule
   > Under GASB 103 the budgetary comparison is RSI only, and all RSI other than MD&A follows the notes to the basic financial statements.

@@ -276,7 +276,7 @@ Discretely presented component units appear **only** in the government-wide stat
 
 <MultipleChoice id="q-p2mgnh">
 
-Grizzly County has three discretely presented component units: a hospital authority and an airport authority, both of which are major, and a library foundation, which is nonmajor. Grizzly determines that separate columns for its major component units would not reduce the readability of its government-wide statements. Under GASB 103, how should Grizzly present the component units in its government-wide statement of net position?
+Grizzly County has three discretely presented component units: a hospital authority and an airport authority, both of which are major, and a library foundation, which is nonmajor. Grizzly determines that separate columns for its major component units would not reduce the readability of its government-wide statements. How should Grizzly present the component units in its government-wide statement of net position?
 
 - [o] A column for each major component unit and one column for the nonmajor unit
   > Each major component unit gets its own column when that does not reduce readability, and nonmajor component units are aggregated in a single column.
@@ -293,7 +293,7 @@ Under GASB 103, each major component unit is presented separately in the governm
 
 <MultipleChoice id="q-u3sdck">
 
-Grizzly County has several discretely presented component units. One is a small water authority whose assets, liabilities, revenues, and expenses are each less than 3% of the totals for all of the county's component units. The county guarantees all of the authority's bonds, which the authority repays from water charges, and the county has concluded that this financial burden is significant. Separate columns for major component units would not reduce the readability of the county's government-wide statements. Under GASB Statement No. 103, how should the county present the water authority in its government-wide statement of net position?
+Grizzly County has several discretely presented component units. One is a small water authority whose assets, liabilities, revenues, and expenses are each less than 3% of the totals for all of the county's component units. The county guarantees all of the authority's bonds, which the authority repays from water charges, and the county has concluded that this financial burden is significant. Separate columns for major component units would not reduce the readability of the county's government-wide statements. How should the county present the water authority in its government-wide statement of net position?
 
 - In the nonmajor column, because it falls below the 10% and 5% thresholds
   > The 10% and 5% tests decide which funds are major. Whether a component unit is major is a judgment about its relationship to the primary government, not a size test.
@@ -489,7 +489,7 @@ The authority is legally separate, so it is analyzed as a potential component un
 
 <MultipleChoice id="q-9rzyyf">
 
-The Bear City Library Foundation is a legally separate, tax-exempt organization whose board is elected by its own members; Bear City appoints none of them. The foundation's resources are used almost entirely to buy books and equipment for the city's libraries, the city can access most of those resources, and they are significant to the city. The foundation makes large grants to the city each year, which the library system depends on. Bear City has several other discretely presented component units, and separate columns for major component units would not reduce the readability of its statements. Under GASB Statement No. 103, how should Bear City present the foundation in its government-wide statement of net position?
+The Bear City Library Foundation is a legally separate, tax-exempt organization whose board is elected by its own members; Bear City appoints none of them. The foundation's resources are used almost entirely to buy books and equipment for the city's libraries, the city can access most of those resources, and they are significant to the city. The foundation makes large grants to the city each year, which the library system depends on. Bear City has several other discretely presented component units, and separate columns for major component units would not reduce the readability of its statements. How should Bear City present the foundation in its government-wide statement of net position?
 
 - In the governmental activities column, as a blended unit
   > An organization that meets the GASB 39 criteria is discretely presented, even though it exists to benefit the primary government.

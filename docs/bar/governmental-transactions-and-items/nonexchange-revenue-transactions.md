@@ -21,7 +21,7 @@ The BAR blueprint asks you to calculate nonexchange revenue, with journal entrie
 
 <MultipleChoice id="q-rfpwz7">
 
-Bear City is sorting its Year 2 nonexchange revenues into the four GASB 33 classes so that it can apply the right recognition rule to each. Which of the following is an imposed nonexchange revenue?
+Bear City is sorting its Year 2 nonexchange revenues into the four classes of nonexchange transactions so that it can apply the right recognition rule to each. Which of the following is an imposed nonexchange revenue?
 
 - [o] Traffic fines imposed by the municipal court
   > Fines are assessed by the government on people, not on an exchange between other parties, so they are imposed nonexchange revenues, like property taxes.
@@ -640,7 +640,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-32tte8">
 
-Bear City levies a 5% tax on hotel room rentals in the city. Hotels collect the tax from their guests and remit it to the city by the 20th of the following month. How should Bear City classify the tax, and when should it recognize the revenue in its government-wide statements?
+Bear City levies a 5% tax on hotel room rentals in the city. Hotels collect the tax from their guests and remit it to the city by the 20th of the following month. In its government-wide statements, how should Bear City classify the tax and when should it recognize the revenue, respectively?
 
 - [o] Derived tax revenue; when the guests' hotel stays occur
   > The tax is imposed on an exchange between other parties, the hotel and its guest, so it is a derived tax revenue, recognized when that exchange occurs.
@@ -657,7 +657,7 @@ GASB 33 classifies a tax by what it is imposed on. A hotel occupancy tax, like a
 
 <MultipleChoice id="q-2cq7dy">
 
-Grizzly County receives money from the state under programs that state law requires it to carry out, and from private donors and the federal government under grants it applies for. GASB 33 lists four kinds of eligibility requirements for government-mandated and voluntary nonexchange transactions. Which kind can apply to Grizzly's voluntary nonexchange transactions but never to its government-mandated ones?
+Grizzly County receives money from the state under programs that state law requires it to carry out, and from private donors and the federal government under grants it applies for. GASB lists four kinds of eligibility requirements for government-mandated and voluntary nonexchange transactions. Which kind can apply to Grizzly's voluntary nonexchange transactions but never to its government-mandated ones?
 
 - Time requirements
   > Time requirements apply to both kinds of transactions. A state that requires and funds a program may specify the fiscal year in which the money is to be used.

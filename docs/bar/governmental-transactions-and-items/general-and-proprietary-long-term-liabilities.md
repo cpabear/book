@@ -935,7 +935,7 @@ In the notes, GASB 101 lets the government disclose just the **net change** in t
 
 <MultipleChoice id="q-er7txw">
 
-At December 31, Year 2, Bear City's compensated absences liability, measured under GASB 101, is \$900,000 for employees paid from the General Fund and \$200,000 for employees of its water utility, an enterprise fund. Of these amounts, \$40,000 and \$15,000, respectively, are owed to employees who left before year-end and have not yet been paid. What total amount of compensated absences liabilities should Bear report in the General Fund balance sheet and the water utility's statement of net position combined?
+At December 31, Year 2, Bear City's compensated absences liability is \$900,000 for employees paid from the General Fund and \$200,000 for employees of its water utility, an enterprise fund. Of these amounts, \$40,000 and \$15,000, respectively, are owed to employees who left before year-end and have not yet been paid. What total amount of compensated absences liabilities should Bear report in the General Fund balance sheet and the water utility's statement of net position combined?
 
 - \$55,000
   > This reports only matured amounts in both funds. That limit applies to governmental funds; an enterprise fund reports its full liability.

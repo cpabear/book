@@ -295,7 +295,7 @@ The financial summary presents **condensed information from the government-wide 
 
 <MultipleChoice id="q-ce4d9p">
 
-Panda City is drafting the financial summary section of its MD&A under GASB 103. Which of the following should the financial summary present?
+Panda City is drafting the financial summary section of its MD&A. Which of the following should the financial summary present?
 
 - [o] Condensed government-wide data for this year and last year
   > The financial summary presents condensed information from the government-wide statements, comparing the current year with the prior year for governmental and business-type activities.
@@ -329,7 +329,7 @@ The numbers in the financial summary are only the starting point. GASB 103 stres
 
 <MultipleChoice id="q-ufw96x">
 
-During the current year, the net position of Panda City's governmental activities increased from \$55,000,000 to \$56,000,000. Property tax revenue rose \$500,000 because new construction added to the tax base. Which of the following sentences best meets GASB 103's requirements for the government-wide analysis in Panda City's MD&A?
+During the current year, the net position of Panda City's governmental activities increased from \$55,000,000 to \$56,000,000. Property tax revenue rose \$500,000 because new construction added to the tax base. Which of the following sentences best meets GASB's requirements for the government-wide analysis in Panda City's MD&A?
 
 - Net position of governmental activities increased \$1,000,000, or 1.8%, over the prior year.
   > This only restates the change shown in the financial summary. The analysis must explain why net position changed, not just by how much.
@@ -346,7 +346,7 @@ GASB 103's detailed analyses must explain why the government's financial positio
 
 <MultipleChoice id="q-2vea3h">
 
-Panda City's funds are the general fund, a major capital projects fund, six nonmajor special revenue funds, a major water utility enterprise fund, two internal service funds, and a pension trust fund. During the current year, the balance of one nonmajor special revenue fund fell by half. Under GASB 103, which of the following must Panda City explain in the major fund analysis of its MD&A?
+Panda City's funds are the general fund, a major capital projects fund, six nonmajor special revenue funds, a major water utility enterprise fund, two internal service funds, and a pension trust fund. During the current year, the balance of one nonmajor special revenue fund fell by half. Which of the following must Panda City explain in the major fund analysis of its MD&A?
 
 - The change in the nonmajor special revenue fund's balance
   > Nonmajor funds need no analysis in MD&A, even when their balances change sharply. GASB proposed an analysis of nonmajor funds in the aggregate but dropped it from the final standard.
@@ -413,7 +413,7 @@ These items may or may not also be subsequent events. A tax rate increase approv
 
 <MultipleChoice id="q-gg7z8q">
 
-Panda City is preparing its MD&A for Year 2 under GASB 103. Which of the following belongs in the section on currently known facts, decisions, or conditions?
+Panda City is preparing its MD&A for Year 2. Which of the following belongs in the section on currently known facts, decisions, or conditions?
 
 - A description of how the government-wide and fund statements differ
   > This belongs in the overview of the financial statements, which explains what each set of statements shows and how they differ.
@@ -467,7 +467,7 @@ When a question asks whether an item belongs in MD&A, test it against the five s
 
 <MultipleChoice id="q-3qpxp3">
 
-Panda City is preparing its MD&A for the current year under GASB 103. Which of the following should Panda City include in its MD&A?
+Panda City is preparing its MD&A for the current year. Which of the following should Panda City include in its MD&A?
 
 - [o] An explanation of why the general fund's balance decreased during the year
   > The detailed analyses section explains the significant changes in the fund balance and results of each major fund, and the general fund is always a major fund.
@@ -541,7 +541,7 @@ Both items are required supplementary information: GASB requires them, but they 
 
 <MultipleChoice id="q-dazn6m">
 
-Grizzly County uses the modified approach for its road network. Under GASB 103, where should the county discuss significant changes in the roads' assessed condition and the difference between the estimated and actual costs of preserving them?
+Grizzly County uses the modified approach for its road network. Where should the county discuss significant changes in the roads' assessed condition and the difference between the estimated and actual costs of preserving them?
 
 - In MD&A's capital asset and long-term financing section
   > GASB 34 placed this discussion in MD&A, but GASB 103 moved it out. That MD&A section still covers significant capital asset additions and disposals.
@@ -575,7 +575,7 @@ The first section of MD&A, the overview of the financial statements, orients rea
 
 <MultipleChoice id="q-v4qspz">
 
-Panda City's financial summary in MD&A presents condensed information from its government-wide statement of net position. Under GASB 103, how should the summary present total liabilities?
+Panda City's financial summary in MD&A presents condensed information from its government-wide statement of net position. How should the summary present total liabilities?
 
 - Separating governmental fund liabilities from proprietary fund liabilities
   > The financial summary is drawn from the government-wide statements, by governmental and business-type activities, not from the fund statements.

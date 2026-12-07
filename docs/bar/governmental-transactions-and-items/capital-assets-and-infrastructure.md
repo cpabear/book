@@ -283,7 +283,7 @@ Without that evidence of renewal, the county would amortize the right over its 2
 
 <MultipleChoice id="q-qnzsgj">
 
-On January 1, Year 2, Grizzly County acquired the following intangible assets. The county counts renewal periods in useful life whenever GASB 51 permits.
+On January 1, Year 2, Grizzly County acquired the following intangible assets. The county counts renewal periods in useful life whenever GASB's criteria for doing so are met.
 
 | Intangible asset | Cost | Terms |
 |---|--:|---|
@@ -622,7 +622,7 @@ The capital asset note presents a rollforward (beginning balance, increases, dec
 
 <MultipleChoice id="q-c9s3h3">
 
-Polar County is preparing the capital asset note for its financial statements for the year ended December 31, Year 2. The county owns four garages with similar carrying amounts, none of which secures any debt. Under GASB 104, which of the following garages should Polar disclose as a capital asset held for sale?
+Polar County is preparing the capital asset note for its financial statements for the year ended December 31, Year 2. The county owns four garages with similar carrying amounts, none of which secures any debt. Which of the following garages should Polar disclose as a capital asset held for sale?
 
 - [o] A garage it has decided to sell, with a sale probable in Year 3
   > The county has decided to pursue the sale, and the sale is probable within one year of the December 31, Year 2, statement date, so both conditions are met.

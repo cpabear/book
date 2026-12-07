@@ -159,7 +159,7 @@ The capital asset note rolls each class forward: beginning balance, increases, d
 
 <MultipleChoice id="q-nvzr9d">
 
-Grizzly County leases an office building for its health department under a 10-year lease and reports a \$4,000,000 lease asset for governmental activities. The county also owns several office buildings, reported at a historical cost of \$45,000,000. Under GASB 104, how should the county present the lease asset in its capital asset note?
+Grizzly County leases an office building for its health department under a 10-year lease and reports a \$4,000,000 lease asset for governmental activities. The county also owns several office buildings, reported at a historical cost of \$45,000,000. How should the county present the lease asset in its capital asset note?
 
 - Within the buildings class, combined with owned buildings
   > GASB 104 does not allow a right to use a building to be lumped in with the buildings the government owns.
@@ -327,15 +327,15 @@ The statement of net position may show long-term liabilities on just two lines, 
 
 <MultipleChoice id="q-yrb5wf">
 
-Grizzly County's compensated absences liability for governmental activities rose from \$2,500,000 to \$2,800,000 during Year 2: employees earned \$1,100,000 of leave and used \$800,000. Of the ending balance, \$900,000 is due within one year. Under GASB 101, which of the following presentations of compensated absences in the long-term liabilities note is acceptable?
+Grizzly County's compensated absences liability for governmental activities rose from \$2,500,000 to \$2,800,000 during Year 2: employees earned \$1,100,000 of leave and used \$800,000. Of the ending balance, \$900,000 is due within one year. Which of the following statements about how the county presents compensated absences in its long-term liabilities note is correct?
 
-- Gross increases and decreases only, since a net change is not allowed
-  > GASB 101 allows a government to show only the net change in compensated absences, instead of gross increases and decreases.
-- Ending balance only, with the funds that typically liquidate it
-  > The liability still needs a rollforward row. GASB 101 also dropped the requirement to disclose which governmental funds have typically liquidated it.
-- Outside the rollforward, because leave is not long-term debt
+- The county must show the gross \$1,100,000 increase and \$800,000 decrease
+  > This was the rule before GASB 101. A government may now show only the net change in compensated absences instead of gross increases and decreases.
+- The county must name the governmental funds that typically liquidate the liability
+  > GASB 101 dropped the requirement to disclose which governmental funds have typically liquidated the compensated absences liability.
+- The county may leave compensated absences out of the rollforward
   > Compensated absences are a long-term liability of governmental activities, so they appear in the rollforward with the bonds and the other long-term liabilities.
-- [o] A \$300,000 increase, identified as a net change
+- [o] The county may show a \$300,000 increase, labeled as a net change
   > GASB 101 lets a government disclose the \$300,000 net change (the \$2,800,000 ending balance less the \$2,500,000 beginning balance), as long as it is labeled as a net change.
 
 The long-term liabilities note rolls each liability forward and shows the amount due within one year. GASB 101 eased two requirements for compensated absences: a government may present only the net change in the liability, as long as it is identified as a net change, and it no longer has to disclose which governmental funds have typically liquidated it. Grizzly can show a net increase of \$300,000 (or the gross \$1,100,000 and \$800,000), along with the \$900,000 due within one year.
@@ -457,7 +457,7 @@ GASB 100 requires error corrections, like changes in accounting principle, to be
 
 <MultipleChoice id="q-urvvqg">
 
-Grizzly County is applying GASB 102 to its Year 2 financial statements. Sales taxes provide half of the county's general revenues. Which of the following situations requires the county to disclose a concentration or constraint?
+Grizzly County is preparing its Year 2 financial statements. Sales taxes provide half of the county's general revenues. Which of the following situations requires the county to disclose a concentration or constraint in its notes?
 
 - [o] One shopping mall yields 45% of sales tax revenue, and its owner has announced it will close in six months
   > This is a concentration in a significant revenue source, the mall's closing would have a substantial impact, and the event is more likely than not to begin within 12 months of the date the statements are issued.
@@ -541,7 +541,7 @@ A government that uses the modified approach describes the election in its summa
 
 <MultipleChoice id="q-bpdp6q">
 
-Grizzly County's summary of significant accounting policies identifies the Grizzly County Hospital Authority as the county's only component unit, a major component unit that is discretely presented. Under GASB 103, where should the county present the authority's financial information?
+Grizzly County's summary of significant accounting policies identifies the Grizzly County Hospital Authority as the county's only component unit, a major component unit that is discretely presented. Where should the county present the authority's financial information?
 
 - In condensed financial statements in the component unit note
   > Presenting major component unit information in the notes was an option before GASB 103, which removed it.
@@ -602,7 +602,7 @@ The long-term liabilities note discloses the terms of the government's debt. For
 
 <MultipleChoice id="q-b2ae4d">
 
-Grizzly County's Year 2 government-wide statement of activities displays a \$3,000,000 loss as an unusual or infrequent item: a storm destroyed a county marina that was not insured. Under GASB 103, what must the county disclose about this item in its notes?
+Grizzly County's Year 2 government-wide statement of activities displays a \$3,000,000 loss as an unusual or infrequent item: a storm destroyed a county marina that was not insured. What must the county disclose about this item in its notes?
 
 - A restatement table for its effect on net position
   > A restatement table is the GASB 100 disclosure for changes in accounting principle and error corrections. The loss is a current-year event, reported in the Year 2 statement of activities.
