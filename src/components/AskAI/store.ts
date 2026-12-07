@@ -6,7 +6,6 @@ import {
   type ChatContext,
   type ChatRequest,
   type FeedbackRating,
-  type Provider,
   type Status,
   type StreamEvent,
   type Usage,
@@ -278,9 +277,9 @@ function setUsage(usage: Usage | null | undefined): void {
   set({ status: { ...state.status, usage } });
 }
 
-/** Sends the reader to Google or GitHub, then back to this page with the
- *  panel open and what they had attached. */
-export async function signIn(provider: Provider): Promise<void> {
+/** Sends the reader to the sign-in or sign-up page, then back to this page
+ *  with the panel open and what they had attached. */
+export function goToSignIn(page: "sign-in" | "sign-up"): void {
   const resume = {
     question: state.question,
     quotes: state.quotes,
@@ -291,30 +290,10 @@ export async function signIn(provider: Provider): Promise<void> {
   } catch {
     // Without storage the panel still opens, just without the attachments.
   }
-  const back = `${window.location.pathname}${window.location.search}`;
   const url = new URL(window.location.href);
   url.searchParams.set("ask-ai", "1");
-  const callbackURL = `${url.pathname}${url.search}`;
-  const response = await fetch("/api/auth/sign-in/social", {
-    method: "POST",
-    credentials: "same-origin",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({
-      provider,
-      callbackURL,
-      errorCallbackURL: back,
-    }),
-  });
-  const result = (await response.json().catch(() => null)) as {
-    url?: string;
-  } | null;
-  if (response.ok && result?.url) {
-    window.location.href = result.url;
-  } else {
-    set({
-      notice: { kind: "error", message: "Sign-in did not start. Try again." },
-    });
-  }
+  const next = `${url.pathname}${url.search}`;
+  window.location.assign(`/${page}?next=${encodeURIComponent(next)}`);
 }
 
 export async function signOut(): Promise<void> {

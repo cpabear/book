@@ -27,6 +27,7 @@ import {
 import type { Env } from "./env";
 import { apiError, fromOwnSite, onOwnHost, readJson } from "./http";
 import { SYSTEM_PROMPT } from "./prompts";
+import { emailConfigured } from "./email";
 import { questionLimit } from "./plans";
 import { refundQuestion, takeQuestion } from "./usage";
 
@@ -58,7 +59,7 @@ export function isAvailable(request: Request, env: Env): boolean {
     onOwnHost(request, env) &&
       env.ANTHROPIC_API_KEY &&
       env.BETTER_AUTH_SECRET &&
-      configuredProviders(env).length > 0,
+      (configuredProviders(env).length > 0 || emailConfigured(env)),
   );
 }
 

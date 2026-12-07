@@ -2,13 +2,24 @@ import { betterAuth, type BetterAuthOptions } from "better-auth";
 import { admin } from "better-auth/plugins";
 import { waitUntil } from "cloudflare:workers";
 import type { Provider } from "../src/components/AskAI/protocol";
+import {
+  emailConfigured,
+  resetPasswordMessage,
+  sendEmail,
+  verifyEmailMessage,
+} from "./email";
 import type { Env } from "./env";
 import { hostPatterns } from "./http";
 import { adminEmails, DEFAULT_PLAN, type Member } from "./plans";
 
-// Sign-in with better-auth, stored in D1. Readers sign in with Google or
-// GitHub; the panel (src/components/AskAI) calls better-auth's routes under
-// /api/auth/ on the same domain, so the session is a first-party cookie.
+// Sign-in with better-auth, stored in D1. Readers sign in with Google,
+// GitHub, or an email and password on the sign-in pages (src/pages/sign-in
+// and its siblings), which call better-auth's routes under /api/auth/ on the
+// same domain, so the session is a first-party cookie.
+//
+// A password account needs a verified email: better-auth sends a link when
+// the reader signs up (worker/email.ts), and they can sign in once they
+// follow it. So email and password sign-in is on only when email can go out.
 //
 // Each OAuth app needs its callback URL registered:
 //   https://book.cpabear.com/api/auth/callback/google
@@ -52,6 +63,47 @@ function createAuth(env: Env) {
     baseURL: { allowedHosts: hostPatterns(env), protocol: "auto" },
     basePath: "/api/auth",
     socialProviders,
+    emailAndPassword: {
+      enabled: emailConfigured(env),
+      requireEmailVerification: true,
+      minPasswordLength: 8,
+      maxPasswordLength: 128,
+      // A reset signs the account out everywhere.
+      revokeSessionsOnPasswordReset: true,
+      resetPasswordTokenExpiresIn: 60 * 60,
+      sendResetPassword: async ({ user, url }) => {
+        await sendEmail(env, user.email, resetPasswordMessage(url), url);
+      },
+    },
+    emailVerification: {
+      sendOnSignUp: true,
+      // Signing in before verifying sends a fresh link.
+      sendOnSignIn: true,
+      autoSignInAfterVerification: true,
+      expiresIn: 60 * 60 * 24,
+      sendVerificationEmail: async ({ user, url }) => {
+        await sendEmail(env, user.email, verifyEmailMessage(url), url);
+      },
+    },
+    // A failed Google or GitHub sign-in lands on the sign-in page, which
+    // explains the error code it is given.
+    onAPIError: { errorURL: "/sign-in" },
+    // Limit attempts per visitor address, counted in D1 so the limits hold
+    // across the Worker's instances. Sign-in, sign-up, and the requests
+    // that send email get tighter limits.
+    rateLimit: {
+      enabled: true,
+      storage: "database",
+      window: 60,
+      max: 60,
+      customRules: {
+        "/sign-in/email": { window: 60, max: 5 },
+        "/sign-up/email": { window: 60, max: 3 },
+        "/request-password-reset": { window: 300, max: 3 },
+        "/send-verification-email": { window: 300, max: 3 },
+        "/reset-password": { window: 60, max: 5 },
+      },
+    },
     user: {
       additionalFields: {
         // The membership plan (worker/plans.ts). Readers cannot set it.

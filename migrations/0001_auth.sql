@@ -1,6 +1,7 @@
 -- Sign-in tables for better-auth (worker/auth.ts): users, their sessions, the
 -- Google and GitHub accounts and passwords linked to them, and short-lived
--- verification values used during sign-in. The user's role, ban fields, and
+-- verification values used during sign-in, and the rate limit counts for
+-- sign-in attempts. The user's role, ban fields, and
 -- the session's impersonatedBy come from better-auth's admin plugin; plan is
 -- the reader's membership (worker/plans.ts). This is the SQL better-auth generates for
 -- SQLite with the options in worker/auth.ts; its command-line tool cannot
@@ -14,6 +15,8 @@ create table "session" ("id" text not null primary key, "expiresAt" date not nul
 create table "account" ("id" text not null primary key, "accountId" text not null, "providerId" text not null, "userId" text not null references "user" ("id") on delete cascade, "accessToken" text, "refreshToken" text, "idToken" text, "accessTokenExpiresAt" date, "refreshTokenExpiresAt" date, "scope" text, "password" text, "createdAt" date not null, "updatedAt" date not null);
 
 create table "verification" ("id" text not null primary key, "identifier" text not null, "value" text not null, "expiresAt" date not null, "createdAt" date not null, "updatedAt" date not null);
+
+create table "rateLimit" ("id" text not null primary key, "key" text not null unique, "count" integer not null, "lastRequest" bigint not null);
 
 create index "session_userId_idx" on "session" ("userId");
 

@@ -93,6 +93,8 @@ export type Status = {
   /** False until the site's API key and sign-in are set up. */
   available: boolean;
   providers: Provider[];
+  /** Whether readers can sign in with an email and password. */
+  email: boolean;
   /** Questions a reader on the free plan may ask each day. */
   limit: number;
   user: {

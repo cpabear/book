@@ -767,6 +767,31 @@
   gap: 0.5rem;
 }
 
+/* Sign in: filled in the text color, like the launcher, above the quieter
+   "Create an account". */
+.signInButton {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background: var(--ifm-color-content);
+  color: var(--cpab-page-background);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity var(--ifm-transition-fast);
+}
+
+.signInButton:hover {
+  opacity: 0.88;
+}
+
+.signInButton:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
 .providerButton {
   display: flex;
   align-items: center;
