@@ -101,7 +101,7 @@ By what amount should Panda reduce the pretax income in its draft Year 1 income 
 - [o] \$58,000
   > The lawsuit needs \$40,000 more than the \$50,000 already accrued, and the inventory needs an \$18,000 write-down to net realizable value. The fire arose after year-end and is only disclosed.
 - \$108,000
-  > This records the whole \$90,000 settlement as a new loss. The draft statements already include the \$50,000 accrual, so only the \$40,000 increase is added.
+  > This records the whole \$90,000 settlement as a new loss, plus the \$18,000 inventory write-down. The draft statements already include the \$50,000 accrual, so only the \$40,000 increase is added.
 - \$178,000
   > This also records the \$120,000 fire loss. The fire is a condition that arose after the balance sheet date, so it is a nonrecognized event: Panda discloses it but does not adjust Year 1.
 
@@ -157,7 +157,7 @@ At December 31, Year 1, Bear Co. had a \$400,000 taxable temporary difference fr
 - \$100,000
   > This applies the 25% rate to the whole difference. Deferred taxes use the enacted rate for each year in which the difference reverses, and the rate enacted at year-end for Year 3 and later was 20%.
 - \$115,000
-  > This applies the rate enacted in February, Year 2, to the reversals in Years 3 through 5. A change in tax law is recognized in the period that includes its enactment date, so the new rate affects Year 2, not Year 1.
+  > This applies the rate enacted in February, Year 2, to the reversals in Years 3 through 5: \$100,000 × 25% + \$300,000 × 30% = \$115,000. A change in tax law is recognized in the period that includes its enactment date, so the new rate affects Year 2, not Year 1.
 - \$120,000
   > This applies the new 30% rate to the whole difference. The law was enacted after the balance sheet date, and even under the new law the Year 2 reversal is taxed at 25%.
 
@@ -226,9 +226,9 @@ A subsequent event is recognized when it gives more evidence about a condition t
 Panda Industries had 200,000 shares of common stock outstanding throughout Year 1 and no other equity securities. It reported net income of \$660,000 for Year 1 and paid \$66,000 of cash dividends on its common stock during the year. On January 20, Year 2, Panda distributed a 10% stock dividend, and on February 15, Year 2, it sold 30,000 new shares for cash. Panda issued its Year 1 financial statements on March 1, Year 2. What amount should Panda report as basic earnings per share for Year 1?
 
 - \$2.64
-  > This also counts the 30,000 shares sold in February. Selling shares after year-end is a new financing transaction that brings in resources, so it is disclosed but does not change the Year 1 share count.
+  > This also counts the 30,000 shares sold in February: \$660,000 ÷ 250,000. Selling shares after year-end is a new financing transaction that brings in resources, so it is disclosed but does not change the Year 1 share count.
 - \$2.70
-  > This subtracts the common dividends from net income. Only preferred dividends reduce the income available to common shareholders; dividends on common stock are a distribution of that income.
+  > This subtracts the common dividends from net income: (\$660,000 - \$66,000) ÷ 220,000. Only preferred dividends reduce the income available to common shareholders; dividends on common stock are a distribution of that income.
 - [o] \$3.00
   > The stock dividend is applied retroactively, so Year 1 EPS uses 220,000 shares: \$660,000 ÷ 220,000 = \$3.00.
 - \$3.30

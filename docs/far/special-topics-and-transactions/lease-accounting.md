@@ -196,7 +196,7 @@ What amount should Grizzly record as its right-of-use asset at commencement?
 - \$205,010
   > This is the lease liability after the first payment. The ROU asset also includes the payment made at commencement and the initial direct costs, less the incentive.
 - \$232,327
-  > This uses the ordinary annuity factor (\$50,000 × 4.766540 = \$238,327), as if payments came at year-end. Grizzly pays at the start of each year, so the annuity due factor applies.
+  > This uses the ordinary annuity factor (\$50,000 × 4.766540 = \$238,327, plus the \$4,000 commission, less the \$10,000 incentive), as if payments came at year-end. Grizzly pays at the start of each year, so the annuity due factor applies.
 - [o] \$249,010
   > The present value of all six payments, \$255,010 (\$50,000 × 5.100197), plus the \$4,000 commission, less the \$10,000 incentive.
 - \$259,010
@@ -281,7 +281,7 @@ Initial direct costs and lease incentives change the straight-line amount, becau
 On January 1, Year 1, Polar Co. leases retail space for four years and classifies the lease as an operating lease. Fixed payments, due each December 31, are \$40,000 for Year 1, \$42,000 for Year 2, \$44,000 for Year 3, and \$46,000 for Year 4. Polar also pays rent of 1% of its annual sales above \$1,000,000; its Year 1 sales were \$1,250,000. Polar paid a \$2,000 commission to obtain the lease, and its incremental borrowing rate is 6%. What amount should Polar report as lease cost for Year 1?
 
 - \$42,500
-  > This is the cash Polar paid in Year 1 (\$40,000 + \$2,500). An operating lease's fixed cost is recognized on a straight-line basis, not as paid.
+  > This is the rent Polar paid in Year 1, the \$40,000 fixed payment plus \$2,500 of sales-based rent. An operating lease's fixed cost, including the commission, is recognized on a straight-line basis, not as paid.
 - \$43,500
   > This is the straight-line cost of the fixed payments and the commission, but it leaves out the \$2,500 of sales-based rent, which is added to lease cost in the period it is incurred.
 - \$45,500
@@ -665,7 +665,7 @@ What amount should Polar record as its lease liability at January 1, Year 1?
 - [o] \$285,992
   > Polar is reasonably certain not to terminate, so the lease term is six years: \$60,000 × 4.766540.
 - \$301,250
-  > This adds the discounted penalty to the six years of payments. Polar does not expect to terminate, so it does not expect to pay the penalty.
+  > This adds the penalty, discounted from the end of Year 4, to the six years of payments (\$285,992 + \$20,000 × 0.762895). Polar does not expect to terminate, so it does not expect to pay the penalty.
 
 The lease term includes periods covered by an option to terminate that the lessee is reasonably certain not to exercise, so Polar's lease term is the full six years. A termination penalty is a lease payment only when the lease term assumes the lessee terminates. The liability is the present value of six payments: \$60,000 × 4.766540 = \$285,992.
 
@@ -682,7 +682,7 @@ On January 1, Year 1, Kodiak Partners leased office space for four years and cla
 - \$36,000
   > This is the annual payment, which ignores the incentive. A lease incentive reduces the total cost that the straight-line lease cost spreads over the term.
 - \$38,000
-  > This adds the incentive to the cost of the lease, as for an initial direct cost. An incentive is received from the lessor, so it reduces the cost.
+  > This adds the incentive to the cost of the lease, as for an initial direct cost: (\$144,000 + \$8,000) ÷ 4. An incentive is received from the lessor, so it reduces the cost.
 
 The right-of-use asset starts at the \$127,654 liability less the \$8,000 incentive received, \$119,654. An operating lease's single lease cost spreads the total net cost of the lease evenly over its term: four payments of \$36,000, less the \$8,000 incentive, is \$136,000, or \$34,000 a year.
 

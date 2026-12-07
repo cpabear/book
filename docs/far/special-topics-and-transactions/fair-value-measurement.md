@@ -34,13 +34,13 @@ At December 31, Year 1, Panda Industries holds 500 units of a raw material that 
 What is the fair value of the 500 units?
 
 - \$22,500
-  > This uses the forced liquidation price. Fair value assumes an orderly transaction with normal exposure to the market, not a forced sale.
+  > This uses the forced liquidation price: 500 × \$45. Fair value assumes an orderly transaction with normal exposure to the market, not a forced sale.
 - [o] \$29,000
   > Fair value is the exit price in an orderly transaction in the principal market: 500 units × \$58.
 - \$31,000
-  > This uses the price Panda would pay to buy the units, an entry price. Fair value is the price that would be received to sell the asset.
+  > This uses the price Panda would pay to buy the units, an entry price: 500 × \$62. Fair value is the price that would be received to sell the asset.
 - \$33,000
-  > This uses the value of the units to Panda itself. Fair value is market-based and uses market participants' assumptions, not the entity's own plans.
+  > This uses the value of the units to Panda itself: 500 × \$66. Fair value is market-based and uses market participants' assumptions, not the entity's own plans.
 
 Each of the three features of the definition rules out one price. Fair value is an exit price, so the \$62 purchase price is out. It assumes an orderly transaction, so the \$45 liquidation price is out. It is market-based rather than entity-specific, so the \$66 value to Panda is out. What remains is the price Panda would receive in an orderly sale in its principal market: 500 × \$58 = \$29,000.
 
@@ -93,7 +93,7 @@ On December 31, Year 2, Polar Co. has \$5,000,000 face amount of bonds payable o
 - \$5,000,000
   > This is the amount Polar would pay at maturity. Fair value assumes the liability is transferred to a market participant, not settled with the creditor.
 - \$5,150,000
-  > This is the amount Polar would pay to call the bonds now. Fair value is a transfer price, which assumes the bonds stay outstanding, not the cost of settling them early.
+  > This is the amount Polar would pay to call the bonds now: 103% × \$5,000,000. Fair value is a transfer price, which assumes the bonds stay outstanding, not the cost of settling them early.
 
 The fair value of a liability is the price to transfer it. When no transfer price is quoted, it is measured from the perspective of a market participant that holds the identical item as an asset. The bonds trade actively at 96, so their fair value is \$4,800,000, a Level 1 measurement because the quoted price needs no adjustment. The call price and the face amount are settlement amounts, which fair value does not use.
 
@@ -136,13 +136,13 @@ Polar Co. holds 1,000 units of a commodity that trades in two active markets. Ma
 What is the fair value of Polar's 1,000 units at the measurement date?
 
 - \$45,000
-  > This deducts transaction costs as well as transport costs. Transaction costs belong to the sale, not to the commodity, so they are never deducted in measuring fair value.
+  > This deducts transaction costs as well as transport costs: (\$50 - \$3 - \$2) × 1,000. Transaction costs belong to the sale, not to the commodity, so they are never deducted in measuring fair value.
 - \$47,000
-  > This deducts the \$3 transaction cost instead of the \$2 transport cost. It is the other way around: transport cost is deducted because location is a characteristic of the asset.
+  > This deducts the \$3 transaction cost instead of the \$2 transport cost: (\$50 - \$3) × 1,000. It is the other way around: transport cost is deducted because location is a characteristic of the asset.
 - [o] \$48,000
   > Fair value is the principal market's \$50 price less the \$2 cost to transport the commodity there, times 1,000 units.
 - \$55,000
-  > This uses Market Y, which would leave Polar more after all costs (\$51 a unit against \$45). But when a principal market exists, its price is used even if a better price is available elsewhere.
+  > This uses Market Y's price less its transport cost, (\$56 - \$1) × 1,000. Market Y would leave Polar more after all costs (\$51 a unit against \$45), but when a principal market exists, its price is used even if a better price is available elsewhere.
 
 Polar has a principal market, so it measures fair value there without looking for a better price: (\$50 - \$2) × 1,000 = \$48,000. The most advantageous market, chosen by comparing net proceeds after transaction and transport costs, matters only when there is no principal market. Even then, the fair value reported is that market's price less transport costs alone.
 
@@ -237,13 +237,13 @@ Grizzly Inc. owns a specialized machine. A new equivalent machine costs \$200,00
 Grizzly Inc. measures a specialized machine at fair value using the cost approach. Grizzly bought the machine six years ago for \$250,000, and its carrying amount is now \$140,000. A new machine with the same service capacity would cost \$300,000 today. Market participants would deduct \$90,000 for the existing machine's physical deterioration, \$20,000 for functional obsolescence, and \$10,000 for economic obsolescence. What is the fair value of the machine?
 
 - \$130,000
-  > This starts from the \$250,000 Grizzly paid six years ago. The cost approach starts from what it would cost today to replace the machine's service capacity.
+  > This starts from the \$250,000 Grizzly paid six years ago: \$250,000 - \$90,000 - \$20,000 - \$10,000. The cost approach starts from what it would cost today to replace the machine's service capacity.
 - \$140,000
   > This is the machine's carrying amount, which reflects historical cost and Grizzly's own depreciation. Fair value is a current, market-based measure.
 - [o] \$180,000
   > The \$300,000 current replacement cost, less \$90,000 of physical deterioration and \$30,000 of functional and economic obsolescence.
 - \$210,000
-  > This deducts only physical deterioration. Under the cost approach, replacement cost is also reduced for functional and economic obsolescence.
+  > This deducts only physical deterioration: \$300,000 - \$90,000. Under the cost approach, replacement cost is also reduced for functional and economic obsolescence.
 
 The cost approach measures what a market participant would pay today for an asset of comparable utility, adjusted for obsolescence: \$300,000 - \$90,000 - \$20,000 - \$10,000 = \$180,000. Neither the original cost nor the carrying amount enters the measurement.
 
@@ -273,11 +273,11 @@ What is the fair value of the license?
 - [o] \$126,795
   > The four end-of-year cash flows discounted at the 10% rate market participants would use: \$40,000 × 3.169865.
 - \$132,485
-  > This discounts at Panda's own 8% borrowing rate. Fair value uses market participants' assumptions, including the rate they would require for the risk of these cash flows.
+  > This discounts at Panda's own 8% borrowing rate: \$40,000 × 3.312127. Fair value uses market participants' assumptions, including the rate they would require for the risk of these cash flows.
 - \$139,474
-  > This uses the annuity due factor, as if each cash flow arrived at the start of a year. The cash flows come at the end of each year, so the ordinary annuity factor applies.
+  > This uses the 10% annuity due factor, as if each cash flow arrived at the start of a year: \$40,000 × 3.486852. The cash flows come at the end of each year, so the ordinary annuity factor applies.
 - \$160,000
-  > This adds up the cash flows without discounting them. The income approach converts future amounts to a single present value.
+  > This adds up the cash flows without discounting them: 4 × \$40,000. The income approach converts future amounts to a single present value.
 
 The income approach discounts the expected cash flows to a single present value at a rate that reflects market participants' assumptions about risk. The cash flows arrive at the end of each year, so the ordinary annuity factor applies: \$40,000 × 3.169865 = \$126,795. Panda's own borrowing rate is entity-specific and plays no part.
 
@@ -300,13 +300,13 @@ Kodiak Corp. measures the fair value of an investment using the expected present
 What is the fair value of the investment?
 
 - \$128,601
-  > This discounts the most likely amount, \$150,000. The expected present value technique discounts the probability-weighted expected cash flow, \$160,000.
+  > This discounts the most likely amount: \$150,000 × 0.857339. The expected present value technique discounts the probability-weighted expected cash flow, \$160,000.
 - [o] \$137,174
   > The expected cash flow of \$160,000 (\$10,000 + \$90,000 + \$60,000), discounted for two years at the 8% risk-adjusted rate: \$160,000 × 0.857339.
 - \$142,890
-  > This uses a simple average of the three outcomes (\$166,667). The expected cash flow weights each outcome by its probability.
+  > This discounts a simple average of the three outcomes: (\$50,000 + \$150,000 + \$300,000) ÷ 3 = \$166,667, and \$166,667 × 0.857339 = \$142,890. The expected cash flow weights each outcome by its probability.
 - \$147,929
-  > This discounts the expected cash flow at the 4% risk-free rate with no adjustment for risk. The cash flows carry no risk adjustment, so the rate must include the risk premium.
+  > This discounts the expected cash flow at the 4% risk-free rate with no adjustment for risk: \$160,000 × 0.924556. The cash flows carry no risk adjustment, so the rate must include the risk premium.
 
 The expected cash flow is 20% × \$50,000 + 60% × \$150,000 + 20% × \$300,000 = \$160,000. Because the cash flows themselves carry no risk adjustment, they are discounted at the 8% rate that includes market participants' risk premium: \$160,000 × 0.857339 = \$137,174. Discounting at the risk-free rate would be right only after deducting a risk adjustment from the cash flows.
 
@@ -540,13 +540,13 @@ Grizzly Inc. holds 2,000 units of a commodity that trades in two active markets,
 What is the fair value of Grizzly's 2,000 units?
 
 - \$150,000
-  > This deducts transaction costs as well as transport costs from East's price. Transaction costs are used to choose the most advantageous market, but they are not deducted in measuring fair value.
+  > This deducts transaction costs as well as transport costs from East's price: (\$80 - \$1 - \$4) × 2,000. Transaction costs are used to choose the most advantageous market, but they are not deducted in measuring fair value.
 - [o] \$152,000
   > East is the most advantageous market, with net proceeds of \$75 a unit against West's \$74, and fair value is its price less transport costs: (\$80 - \$4) × 2,000.
 - \$160,000
-  > This uses East's quoted price without deducting the \$4 transport cost. Location is a characteristic of the asset, so transport costs are deducted.
+  > This uses East's quoted price without deducting the \$4 transport cost: \$80 × 2,000. Location is a characteristic of the asset, so transport costs are deducted.
 - \$162,000
-  > This picks West because its price less transport costs, \$81, is higher. The most advantageous market is chosen after both transaction and transport costs, and on that basis East is better.
+  > This picks West because its price less transport costs, \$81, is higher: \$81 × 2,000. The most advantageous market is chosen after both transaction and transport costs, and on that basis East is better.
 
 With no principal market, Grizzly uses the most advantageous market, the one that leaves it the most after transaction and transport costs: East \$80 - \$1 - \$4 = \$75, and West \$84 - \$7 - \$3 = \$74. Fair value is East's price less transport costs only: (\$80 - \$4) × 2,000 = \$152,000. The \$70 Grizzly paid is an entry price from the past and plays no part.
 
@@ -605,7 +605,7 @@ Bear uses an income approach technique, and the level comes from its inputs. A m
 
 <MultipleChoice id="q-xbnsfh">
 
-Kodiak Corp. made each of the following measurements during Year 2. Which of them is a nonrecurring fair value measurement under ASC 820, for which Kodiak must disclose the reason for the measurement?
+Kodiak Corp. made each of the following measurements during Year 2. Which of them is a nonrecurring measurement under the fair value measurement guidance, for which Kodiak must disclose the reason for the measurement?
 
 - The grant-date value of stock options awarded to employees
   > Share-based payment awards are measured under their own standard, ASC 718, which is outside ASC 820.
@@ -627,7 +627,7 @@ Grizzly Inc. holds a \$500,000 note receivable from Kodiak Corp. and elected the
 - \$0
   > This treats the whole change as other comprehensive income, as for an available-for-sale debt security. Under the fair value option, changes in fair value are reported in earnings.
 - \$12,000
-  > This sends the \$18,000 credit-related part to other comprehensive income. That rule applies only to a liability's instrument-specific credit risk, the entity's own credit, not to a borrower's credit on an asset.
+  > This sends the \$18,000 credit-related part to other comprehensive income and reports the rest, \$30,000 - \$18,000, as a loss. That rule applies only to a liability's instrument-specific credit risk, the entity's own credit, not to a borrower's credit on an asset.
 - \$18,000
   > This reports only the credit-related part, as if the part caused by interest rates went to other comprehensive income. Under the fair value option, the whole change in an asset's fair value is reported in earnings.
 - [o] \$30,000

@@ -56,7 +56,7 @@ Intercompany items are eliminated **at 100%**, regardless of the parent's owners
 At December 31, Year 1, Bear Co. owns 70% of the voting stock of Polar Co. Bear's accounts payable of \$250,000 include \$30,000 it owes Polar for services. Polar's accounts payable of \$120,000 are all owed to outside suppliers, and its accounts receivable of \$90,000 include the \$30,000 due from Bear. What amount should be reported as accounts payable in the consolidated balance sheet at December 31, Year 1?
 
 - \$304,000
-  > This includes only 70% of Polar's payables. Consolidation includes all of a subsidiary's liabilities; the noncontrolling interest's share of the subsidiary appears in equity instead.
+  > This includes only 70% of Polar's payables: \$250,000 + 70% × \$120,000 - \$30,000. Consolidation includes all of a subsidiary's liabilities; the noncontrolling interest's share of the subsidiary appears in equity instead.
 - [o] \$340,000
   > All of both companies' payables, \$370,000, less the full \$30,000 Bear owes Polar, which the group owes to itself.
 - \$349,000

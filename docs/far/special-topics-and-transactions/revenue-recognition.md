@@ -30,7 +30,7 @@ If a contract does not meet all five criteria, any consideration received is rec
 
 <MultipleChoice id="q-xyfjnw">
 
-Panda Industries has agreed to build and deliver custom equipment to a customer. Which of the following, by itself, would keep the agreement from being accounted for as a contract with a customer under ASC 606?
+Panda Industries has agreed to build and deliver custom equipment to a customer. Which of the following, by itself, would keep the agreement from being accounted for as a contract with a customer under the revenue recognition guidance?
 
 - The customer has not paid anything and will pay only after delivery
   > Payment after delivery is an ordinary payment term. The criterion is that payment terms can be identified, not that the customer has already paid.
@@ -65,7 +65,7 @@ Polar Co. contracts to sell a customer 1,000 units of a product for \$50 each; e
 - \$22,500
   > This uses the \$45 standalone selling price. Revenue comes from the consideration in the contract; standalone selling prices only help allocate it.
 - \$22,750
-  > This is a cumulative catch-up, which applies only when the remaining goods are not distinct from those already delivered. Each unit here is distinct, so the modification is accounted for prospectively.
+  > This is a cumulative catch-up: the \$57,000 total price (\$50,000 + \$7,000) spread over 1,200 units is \$47.50 each, and 900 units × \$47.50 = \$42,750, less the \$20,000 already recognized. A catch-up applies only when the remaining goods are not distinct from those already delivered. Each unit here is distinct, so the modification is accounted for prospectively.
 - [o] \$23,125
   > The \$37,000 of consideration not yet recognized (600 × \$50 + 200 × \$35) is spread over the 800 undelivered units, \$46.25 each, and 500 × \$46.25 = \$23,125.
 - \$25,000
@@ -152,7 +152,7 @@ The adjustment works in both directions. When the entity delivers first and the 
 On January 1, Year 1, a customer pays Panda Industries \$100,000 for a machine that Panda will build and deliver on December 31, Year 2, when control will transfer to the customer. The customer accepted a lower price in return for paying two years in advance, and the contract has a significant financing component. The rate Panda would pay to borrow from the customer in a separate financing transaction is 6%. What amount of revenue should Panda recognize when it delivers the machine?
 
 - \$89,000
-  > This discounts the payment, as if Panda were the lender. Panda received the cash two years early, so it is the borrower: the contract liability grows with interest, and revenue grows with it.
+  > This discounts the payment, as if Panda were the lender: \$100,000 ÷ (1.06 × 1.06) is about \$89,000. Panda received the cash two years early, so it is the borrower: the contract liability grows with interest, and revenue grows with it.
 - \$100,000
   > This ignores the financing component. The practical expedient applies only when payment and transfer are one year or less apart, and here they are two years apart.
 - \$106,000

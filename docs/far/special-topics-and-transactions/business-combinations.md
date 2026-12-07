@@ -84,7 +84,7 @@ Goodwill is (\$560,000 + \$240,000) - \$650,000 = \$150,000. It is recorded in t
 
 <MultipleChoice id="q-e8qfm2">
 
-On January 1, Year 1, Grizzly Inc. acquired 80% of the voting stock of Sloth Security for \$340,000 in cash. The fair value of the noncontrolling interest was \$85,000. Grizzly first measured Sloth's identifiable net assets at a fair value of \$540,000. Because the price looked like a bargain, Grizzly reassessed its measurements and found a \$40,000 warranty obligation for past sales that Sloth had assumed but not recorded. The carrying amount of Sloth's net assets was \$380,000. What amount should Grizzly recognize as a gain on bargain purchase?
+On January 1, Year 1, Grizzly Inc. acquired 80% of the voting stock of Sloth Security for \$340,000 in cash. The fair value of the noncontrolling interest was \$85,000. Grizzly first measured Sloth's identifiable net assets at a fair value of \$540,000. Because the price looked like a bargain, Grizzly reassessed its measurements and found a \$40,000 warranty obligation for Sloth's past sales that Sloth had not recorded. The carrying amount of Sloth's net assets was \$380,000. What amount should Grizzly recognize as a gain on bargain purchase?
 
 - [o] \$75,000
   > After the reassessment, the identifiable net assets are worth \$500,000, which exceeds the \$425,000 of consideration and noncontrolling interest by \$75,000.

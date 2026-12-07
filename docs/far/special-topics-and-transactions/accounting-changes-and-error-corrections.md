@@ -54,7 +54,7 @@ On January 1, Year 1, Panda Industries bought a machine for \$250,000. It estima
 - \$35,600
   > This spreads the \$178,000 book value over the 5 remaining years but ignores the \$4,000 salvage value, which is never depreciated.
 - \$51,000
-  > This adds a catch-up for Years 1-3: \$123,000 of depreciation under the new estimates less the \$72,000 recorded. A change in estimate is applied prospectively, with no catch-up for earlier years.
+  > This records a cumulative catch-up: four years of depreciation under the new estimates (4 × \$30,750 = \$123,000) less the \$72,000 recorded for Years 1-3. A change in estimate is applied prospectively, with no catch-up for earlier years.
 
 Through Year 3, depreciation was (\$250,000 - \$10,000) ÷ 10 = \$24,000 a year, so accumulated depreciation is \$72,000 and book value is \$178,000. A change in estimate is applied prospectively: the book value less the revised salvage value is depreciated over the remaining life of 8 - 3 = 5 years, so Year 4 depreciation is (\$178,000 - \$4,000) ÷ 5 = \$34,800. Years 1 through 3 are not restated.
 
@@ -464,7 +464,7 @@ On January 1, Year 1, Polar Co. bought a delivery truck for \$40,000, with a fiv
 - \$300,000
   > This leaves Year 2 as previously reported and puts the whole correction into opening retained earnings. When Year 2 is presented for comparison, its statements are restated.
 - \$332,000
-  > This adds the \$40,000 cost back to Year 2 income. Polar charged the truck to Year 1 expense, so that correction belongs to Year 1 and reaches the comparative statements through opening retained earnings.
+  > This adds the \$40,000 cost back to Year 2 income and deducts Year 2's \$8,000 of depreciation (\$300,000 + \$40,000 - \$8,000). Polar charged the truck to Year 1 expense, so that correction belongs to Year 1 and reaches the comparative statements through opening retained earnings.
 
 Restatement presents each period as if the truck had been capitalized from the start. Year 2 should have recorded \$40,000 ÷ 5 = \$8,000 of depreciation, so restated Year 2 net income is \$300,000 - \$8,000 = \$292,000. Year 1 is not presented, so its effect (\$40,000 of expense removed, less \$8,000 of depreciation) increases retained earnings at January 1, Year 2, by \$32,000. The depreciation on other assets does not change.
 

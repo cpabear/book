@@ -341,7 +341,7 @@ Polar Co. reported pretax financial income of \$900,000 in its first year of ope
 What amount should Polar report as total income tax expense for Year 1?
 
 - \$163,800
-  > This reverses the signs of the deferred taxes, treating the new deferred tax liability as a benefit and the new deferred tax asset as an expense.
+  > This reverses the signs of the deferred taxes, treating the new deferred tax liability as a benefit and the new deferred tax asset as an expense: \$173,250 - \$14,700 + \$5,250.
 - \$168,000
   > This records the \$5,250 deferred tax benefit for the unearned rent but leaves out the \$14,700 deferred tax expense for the excess depreciation.
 - \$173,250
@@ -829,7 +829,7 @@ At January 1, Year 2, Polar Co. had a deferred tax liability of \$21,000 for dep
 - \$136,500
   > This adds the \$10,500 increase in the deferred tax liability but leaves out the \$2,100 increase in the deferred tax asset, which is a deferred tax benefit.
 - \$138,600
-  > This treats the increase in the deferred tax asset as an expense. A larger deferred tax asset means more future deductions, which reduces tax expense.
+  > This treats the increase in the deferred tax asset as an expense: \$126,000 + \$10,500 + \$2,100. A larger deferred tax asset means more future deductions, which reduces tax expense.
 - \$151,200
   > This adds the year-end deferred tax balances (\$31,500 - \$6,300) instead of their changes. Deferred tax expense is the change in the balances during the year.
 
@@ -856,7 +856,7 @@ Bear Co. had a federal net operating loss of \$400,000 in Year 1, its first year
 - \$84,000
   > This recognizes the full deferred tax asset. The part that is more likely than not to go unused must be reduced by a valuation allowance.
 - \$115,500
-  > This adds the valuation allowance to the benefit instead of deducting it. The allowance reduces both the deferred tax asset and the benefit.
+  > This adds the valuation allowance to the benefit instead of deducting it: \$84,000 + \$31,500. The allowance reduces both the deferred tax asset and the benefit.
 
 An NOL carryforward creates a deferred tax asset of \$400,000 × 21% = \$84,000. Only \$250,000 of the loss is more likely than not to be used, so Bear records a valuation allowance for the tax effect of the other \$150,000, \$31,500. The net deferred tax asset, and the income tax benefit, is \$84,000 - \$31,500 = \$52,500.
 
@@ -874,9 +874,9 @@ Dr. Deferred tax asset[a] 84,000
 At December 31, Year 1, Grizzly Inc. had a deferred tax asset of \$50,000 for \$200,000 of deductible temporary differences, measured at the enacted rate of 25%. During Year 2, a law was enacted that lowers the tax rate to 20% for Year 3 and later years; the Year 2 rate stays at 25%. At December 31, Year 2, the deductible differences are still \$200,000, all expected to reverse in Year 3 or later, and no valuation allowance is needed. Grizzly's taxable income for Year 2 is \$500,000. What amount should Grizzly report as total income tax expense for Year 2?
 
 - \$110,000
-  > This applies the new 20% rate to Year 2 taxable income. The lower rate takes effect in Year 3, so Year 2's current tax is still 25%.
+  > This applies the new 20% rate to Year 2 taxable income (\$500,000 × 20% = \$100,000) and adds the \$10,000 of deferred tax expense. The lower rate takes effect in Year 3, so Year 2's current tax is still 25%.
 - \$115,000
-  > This treats the decrease in the deferred tax asset as a benefit. A smaller deferred tax asset means smaller future tax savings, which adds to tax expense.
+  > This treats the \$10,000 decrease in the deferred tax asset as a benefit: \$125,000 - \$10,000. A smaller deferred tax asset means smaller future tax savings, which adds to tax expense.
 - \$125,000
   > This is current tax expense alone. Remeasuring the deferred tax asset at the new rate adds \$10,000 of deferred tax expense in Year 2, the period of enactment.
 - [o] \$135,000

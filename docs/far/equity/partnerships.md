@@ -334,7 +334,7 @@ Kodiak Partners has total capital of \$200,000: Bear \$120,000 and Polar \$80,00
 - [o] \$40,000; \$200,000
   > The partnership transfers half of Polar's \$80,000 capital to Cub. Its assets and total capital do not change, because Cub paid Polar personally.
 - \$54,000; \$270,000
-  > This treats the \$70,000 as a contribution to the partnership under the bonus method, giving Cub 20% of \$270,000. Cub paid Polar, not the partnership, so no assets came in.
+  > This treats the \$70,000 as a contribution to the partnership under the bonus method, giving Cub 20% (half of Polar's 40% interest) of \$270,000. Cub paid Polar, not the partnership, so no assets came in.
 - \$70,000; \$270,000
   > This credits Cub with the price paid and adds it to partnership capital. The price is a private matter between Cub and Polar; the partnership records only a transfer at book value.
 - \$70,000; \$350,000
@@ -443,7 +443,7 @@ Kodiak Partners has capital balances of Bear \$80,000 and Polar \$120,000, and B
 - [o] \$140,000
   > Grizzly's \$160,000 for one-third implies a \$480,000 partnership. Recorded capital after the contribution is \$360,000, so goodwill of \$120,000 is credited equally to Bear and Polar.
 - \$220,000
-  > This measures goodwill as the \$480,000 implied value less capital before Grizzly's contribution. The \$160,000 Grizzly contributes is recorded too, so goodwill is \$480,000 - \$360,000.
+  > This measures goodwill as the \$480,000 implied value less the \$200,000 of capital before Grizzly's contribution, \$280,000, and credits Bear with half (\$80,000 + \$140,000). The \$160,000 Grizzly contributes is recorded too, so goodwill is only \$480,000 - \$360,000 = \$120,000.
 
 Grizzly paid more than one-third of recorded capital, so the goodwill goes to the existing partners. The implied value of the partnership is \$160,000 ÷ 1/3 = \$480,000, and recorded capital after the contribution is \$200,000 + \$160,000 = \$360,000, so goodwill is \$120,000:
 
@@ -779,11 +779,11 @@ At year-end, the drawing account is closed to Bear's capital account.
 On January 1, Year 2, Bear and Polar formed Kodiak Partners. Bear contributed \$120,000 of cash. Polar contributed equipment with a fair value of \$90,000 and a carrying amount on Polar's books of \$60,000, and the partnership assumed a \$30,000 note payable on the equipment. The partnership agreement allows each partner interest of 10% on beginning capital and divides the remainder equally. Kodiak's net income for Year 2 was \$50,000. What amount of the net income should be allocated to Polar?
 
 - \$20,500
-  > This bases Polar's capital, and so its interest, on the equipment's \$60,000 carrying amount on Polar's books. Contributed assets are recorded at fair value, so Polar's capital is \$60,000 after the note.
+  > This bases Polar's capital on the equipment's \$60,000 carrying amount on Polar's books, so capital is \$30,000 after the note, interest is \$3,000, and Polar gets half of the \$35,000 remainder (\$3,000 + \$17,500). Contributed assets are recorded at fair value, so Polar's capital is \$60,000 after the note.
 - [o] \$22,000
   > Polar's capital is \$60,000 (\$90,000 less the \$30,000 note), so its interest is \$6,000, and it receives half of the \$32,000 left after both partners' interest.
 - \$23,500
-  > This credits Polar's capital with the equipment's full \$90,000 fair value. The note the partnership assumes reduces Polar's net contribution to \$60,000.
+  > This credits Polar's capital with the equipment's full \$90,000 fair value, so its interest is \$9,000 and it gets half of the \$29,000 remainder (\$9,000 + \$14,500). The note the partnership assumes reduces Polar's net contribution to \$60,000.
 - \$25,000
   > This splits net income equally and ignores the interest on capital. The agreement allocates interest on beginning capital before the equal split.
 
@@ -846,7 +846,7 @@ Polar's capital becomes \$60,000 and Bear's \$165,000.
 Bear, Polar, and Grizzly share the profits and losses of Kodiak Partners 50:30:20, and their capital balances are \$120,000, \$80,000, and \$60,000. Grizzly retires, and the partnership pays Grizzly \$52,000 of its cash for Grizzly's interest. The partners use the bonus method. What is Bear's capital balance after Grizzly's withdrawal?
 
 - \$115,000
-  > This charges Bear with part of a bonus, as if Grizzly had been paid more than its capital balance. Grizzly accepted \$8,000 less, so the bonus goes to Bear and Polar.
+  > This charges Bear with five-eighths of the \$8,000 (\$5,000), as if Grizzly had been paid more than its capital balance. Grizzly accepted \$8,000 less, so the bonus goes to Bear and Polar.
 - \$124,000
   > This gives Bear 50% of the \$8,000 bonus, its share in the original three-way ratio. Between the remaining partners, the bonus is shared in their relative ratio, 50:30, or 5:3.
 - \$124,800

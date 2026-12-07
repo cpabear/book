@@ -223,7 +223,7 @@ At December 31, Year 1, the forward rate for delivery of pounds on February 1, Y
 - \$12,000
   > This remeasures the whole £200,000 at the year-end rate, as if nothing had been collected. The £80,000 collected December 1 was settled at \$1.28.
 - \$13,200
-  > This remeasures the year-end balance at the forward rate. A foreign currency receivable is adjusted to the spot rate at the balance sheet date.
+  > This remeasures the year-end balance at the forward rate: £120,000 × (\$1.34 - \$1.25) = \$10,800, plus the \$2,400 on the December 1 collection. A foreign currency receivable is adjusted to the spot rate at the balance sheet date.
 
 The sale is recorded once, at £200,000 × \$1.25 = \$250,000, and later rate changes affect only the receivable. The December 1 collection realized a gain of £80,000 × (\$1.28 - \$1.25) = \$2,400. At December 31, the £120,000 still owed is remeasured to the spot rate, a gain of £120,000 × (\$1.31 - \$1.25) = \$7,200. Bear reports \$9,600 of transaction gains in Year 1 net income; any change between December 31 and February 1 belongs to Year 2.
 
