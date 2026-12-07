@@ -818,6 +818,22 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   color: var(--ifm-footer-link-hover-color);
 }
 
+/* The GitHub icon after the version note: no underline, a little dimmer than
+   the footer text until hovered. */
+.footer__copyright a.footer__github {
+  display: inline-flex;
+  margin-left: 0.4em;
+  vertical-align: -0.15em;
+  text-decoration: none;
+  opacity: 0.75;
+  transition: opacity var(--ifm-transition-fast);
+}
+
+.footer__copyright a.footer__github:hover,
+.footer__copyright a.footer__github:focus-visible {
+  opacity: 1;
+}
+
 /* Design tokens for the home page and the blueprint guide. Both pages wrap
    their content in `.landing` and read every color from these variables.
    They follow the book's palette: neutral grays, a near-black hero band, the

@@ -8,12 +8,14 @@ import React, {
 } from "react";
 import clsx from "clsx";
 import { useColorMode } from "@docusaurus/theme-common";
-import { Moon, Settings, Sun } from "lucide-react";
+import { Drawer } from "@base-ui/react/drawer";
+import { Moon, Settings, Sun, X } from "lucide-react";
 import styles from "./styles.module.css";
 
-// Reader settings: a gear button in the navbar that opens a small panel with
-// the reader's text size, light or dark mode, and whether practice questions
-// show in chapters.
+// Reader settings: a gear button in the navbar that opens the reader's text
+// size, light or dark mode, and whether practice questions show in chapters.
+// On desktop they open in a small panel under the button; on phones, in a
+// bottom sheet (Base UI's Drawer) that swipes down to close.
 //
 // Text size is a slider with seven stops from 90% to 150%. The choice is
 // stored in localStorage and applied as the --cpab-text-scale custom property
@@ -34,6 +36,9 @@ const TEXT_SIZE_EVENT = "cpabear-text-size-change";
 const QUESTIONS_EVENT = "cpabear-questions-change";
 const SCALE_PROPERTY = "--cpab-text-scale";
 const QUESTIONS_ATTRIBUTE = "data-questions";
+
+// Docusaurus's phone breakpoint: below it the navbar collapses into a drawer
+const PHONE_QUERY = "(max-width: 996px)";
 
 const STOPS = [0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5];
 const DEFAULT_INDEX = 1;
@@ -180,8 +185,11 @@ function TextSizeSetting(): React.JSX.Element {
           A
         </span>
         <div className={styles.sliderTrack}>
+          {/* Horizontal drags move the slider; in the phone sheet, vertical
+              drags still swipe the sheet closed. */}
           <input
             type="range"
+            data-base-ui-swipe-ignore="x"
             className={styles.slider}
             min={0}
             max={STOPS.length - 1}
@@ -286,8 +294,58 @@ function QuestionsSetting(): React.JSX.Element {
   );
 }
 
+function SettingsList(): React.JSX.Element {
+  return (
+    <>
+      <TextSizeSetting />
+      <ColorModeSetting />
+      <QuestionsSetting />
+    </>
+  );
+}
+
+/** Phones: a bottom sheet with a drag handle, a title, and a close button.
+ *  It swipes down to close, and a tap on the dimmed page closes it too. */
+function SettingsSheet({
+  open,
+  onOpenChange,
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}): React.JSX.Element {
+  return (
+    <Drawer.Root open={open} onOpenChange={onOpenChange}>
+      <Drawer.Portal>
+        <Drawer.Backdrop className={styles.backdrop} />
+        <Drawer.Viewport className={styles.viewport}>
+          <Drawer.Popup className={styles.sheet}>
+            <div className={styles.handle} aria-hidden="true" />
+            <Drawer.Content className={styles.sheetContent}>
+              <div className={styles.sheetHeader}>
+                <Drawer.Title className={styles.sheetTitle}>
+                  Reader settings
+                </Drawer.Title>
+                <Drawer.Close
+                  className={clsx("clean-btn", styles.sheetClose)}
+                  aria-label="Close settings"
+                >
+                  <X size={20} strokeWidth={1.8} aria-hidden="true" />
+                </Drawer.Close>
+              </div>
+              <SettingsList />
+            </Drawer.Content>
+          </Drawer.Popup>
+        </Drawer.Viewport>
+      </Drawer.Portal>
+    </Drawer.Root>
+  );
+}
+
 function ReaderSettingsButton(): React.JSX.Element {
+  // The desktop panel and the phone sheet have their own open states; the
+  // button opens whichever fits the screen when it is pressed.
   const [open, setOpen] = useState(false);
+  const [sheetOpen, setSheetOpen] = useState(false);
   const wrapperRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -316,6 +374,15 @@ function ReaderSettingsButton(): React.JSX.Element {
     };
   }, [open, close]);
 
+  const onClick = () => {
+    if (window.matchMedia(PHONE_QUERY).matches) {
+      setOpen(false);
+      setSheetOpen(true);
+    } else {
+      setOpen((value) => !value);
+    }
+  };
+
   return (
     <div className={styles.wrapper} ref={wrapperRef}>
       <button
@@ -324,9 +391,10 @@ function ReaderSettingsButton(): React.JSX.Element {
         className={clsx("clean-btn", styles.toggle)}
         aria-label="Reader settings"
         title="Reader settings"
-        aria-expanded={open}
-        aria-controls={panelId}
-        onClick={() => setOpen((value) => !value)}
+        aria-haspopup="dialog"
+        aria-expanded={open || sheetOpen}
+        aria-controls={open ? panelId : undefined}
+        onClick={onClick}
       >
         <Settings size={20} strokeWidth={1.8} aria-hidden="true" />
       </button>
@@ -338,10 +406,9 @@ function ReaderSettingsButton(): React.JSX.Element {
         aria-label="Reader settings"
         hidden={!open}
       >
-        <TextSizeSetting />
-        <ColorModeSetting />
-        <QuestionsSetting />
+        <SettingsList />
       </div>
+      <SettingsSheet open={sheetOpen} onOpenChange={setSheetOpen} />
     </div>
   );
 }

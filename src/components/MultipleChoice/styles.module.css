@@ -151,20 +151,20 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  margin: -4px 0 -4px auto; /* keeps the header the same height */
+  /* No border: a text button whose label lines up with the header's right
+     padding. The negative margins keep the header the same height. */
+  margin: -4px -9px -4px auto;
   padding: 3px 9px;
-  border: 1px solid var(--mc-border);
+  border: none;
   border-radius: 6px;
-  background: var(--mc-bg);
+  background: transparent;
   color: var(--mc-text);
   font-family: var(--mc-font-ui);
   font-size: 0.8571em; /* 12px */
   font-weight: 500;
   line-height: 1.5;
   cursor: pointer;
-  transition:
-    background 0.12s,
-    border-color 0.12s;
+  transition: background 0.12s;
 }
 
 .headerRetryBtn svg {
@@ -174,11 +174,12 @@
 
 .headerRetryBtn:hover {
   background: var(--mc-bg-hover);
-  border-color: var(--ds-gray-300);
 }
 
-:global([data-theme="dark"]) .headerRetryBtn:hover {
-  border-color: #3a3a3a;
+.headerRetryBtn:focus-visible,
+.retryBtn:focus-visible {
+  outline: 2px solid var(--ds-blue-500);
+  outline-offset: 1px;
 }
 
 /* Question body */
@@ -499,9 +500,11 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: var(--ds-white);
+  /* No border: a text button whose icon lines up with the card's text. */
+  margin-left: -12px;
+  background: transparent;
   color: var(--mc-text);
-  border: 1px solid var(--mc-border);
+  border: none;
   border-radius: 6px;
   padding: 7px 12px;
   font-family: var(--mc-font-ui);
@@ -510,7 +513,6 @@
   cursor: pointer;
   transition:
     background 0.12s,
-    border-color 0.12s,
     color 0.12s;
 }
 
@@ -521,7 +523,6 @@
 
 .retryBtn:hover {
   background: var(--mc-bg-hover);
-  border-color: var(--ds-gray-300);
   color: var(--mc-text);
 }
 
@@ -692,18 +693,6 @@
 :global([data-theme="dark"]) .choice[data-verdict="wrong-selected"] .choiceMark {
   background: color-mix(in srgb, var(--ds-red) 20%, transparent);
   color: var(--ds-red-300);
-}
-
-/* The retry button is white in light mode. */
-:global([data-theme="dark"]) .retryBtn {
-  background: var(--mc-bg-subtle);
-  border-color: var(--mc-border);
-  color: var(--mc-text);
-}
-
-:global([data-theme="dark"]) .retryBtn:hover {
-  background: var(--mc-bg-hover);
-  border-color: #3a3a3a;
 }
 
 /* Choice hover in dark mode uses the dark hover token instead of the light

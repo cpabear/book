@@ -59,19 +59,137 @@
   display: none;
 }
 
-/* Phones: the panel spans the screen under the navbar, with a small margin,
-   rather than hanging from the button near the right edge. */
-@media (max-width: 996px) {
-  .wrapper {
-    position: static;
-  }
+/* Phones: a bottom sheet (Base UI's Drawer) instead of the panel. The page
+   dims behind it, and the sheet slides up from the bottom edge. Its bottom
+   runs on past the screen by --bleed, so an upward overswipe shows sheet
+   rather than a gap. */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  min-height: 100dvh;
+  background: #000000;
+  opacity: calc(0.3 * (1 - var(--drawer-swipe-progress)));
+  transition: opacity 450ms cubic-bezier(0.32, 0.72, 0, 1);
+  z-index: calc(var(--ifm-z-index-fixed) + 10);
+}
 
-  .panel {
-    top: calc(var(--ifm-navbar-height) + 0.25rem);
-    left: 0.75rem;
-    right: 0.75rem;
-    width: auto;
-  }
+[data-theme="dark"] .backdrop {
+  opacity: calc(0.6 * (1 - var(--drawer-swipe-progress)));
+}
+
+.backdrop[data-starting-style],
+.backdrop[data-ending-style] {
+  opacity: 0;
+}
+
+.backdrop[data-swiping] {
+  transition-duration: 0ms;
+}
+
+.backdrop[data-ending-style] {
+  transition-duration: calc(var(--drawer-swipe-strength) * 400ms);
+}
+
+.viewport {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--ifm-z-index-fixed) + 11);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.sheet {
+  --bleed: 3rem;
+  box-sizing: border-box;
+  width: 100%;
+  max-height: calc(85vh + var(--bleed));
+  margin-bottom: calc(-1 * var(--bleed));
+  padding: 0.5rem 1.25rem
+    calc(1rem + env(safe-area-inset-bottom, 0px) + var(--bleed));
+  border-radius: 1rem 1rem 0 0;
+  background: var(--ifm-dropdown-background-color);
+  color: var(--ifm-font-color-base);
+  box-shadow: 0 -4px 24px rgb(0 0 0 / 12%);
+  outline: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  transform: translateY(var(--drawer-swipe-movement-y));
+  transition: transform 450ms cubic-bezier(0.32, 0.72, 0, 1);
+  will-change: transform;
+}
+
+.sheet[data-starting-style],
+.sheet[data-ending-style] {
+  transform: translateY(calc(100% - var(--bleed) + 2px));
+}
+
+.sheet[data-swiping] {
+  user-select: none;
+}
+
+.sheet[data-ending-style] {
+  transition-duration: calc(var(--drawer-swipe-strength) * 400ms);
+}
+
+/* The grab handle: a short rounded bar at the top center */
+.handle {
+  width: 2.5rem;
+  height: 0.3rem;
+  margin: 0 auto 0.5rem;
+  border-radius: 0.15rem;
+  background: var(--ifm-color-emphasis-300);
+}
+
+.sheetContent {
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.sheetHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.25rem;
+}
+
+.sheetTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: var(--ifm-letter-spacing-headings);
+}
+
+.sheetClose {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  margin-right: -0.4rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.sheetClose:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.sheetClose:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* In the sheet, the settings get a little more room for fingers */
+.sheet .label,
+.sheet .value {
+  font-size: 0.9rem;
+}
+
+.sheet .segment {
+  padding: 0.55rem 0.5rem;
+  font-size: 0.9rem;
 }
 
 /* One section per setting, divided by a hairline */
@@ -265,15 +383,13 @@
   outline-offset: 2px;
 }
 
-/* Appearance: two segments, Light and Dark. The current mode takes the
-   soft gray of the navbar buttons' hover and the full text color. */
+/* Appearance: two segments, Light and Dark, with no borders or rings. A
+   segment takes a faint gray on hover, and the current mode the soft gray of
+   the navbar buttons' hover, with the full text color. */
 .segmented {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0.25rem;
-  padding: 0.2rem;
-  border-radius: calc(var(--ifm-global-radius) + 0.2rem);
-  background: var(--ifm-color-emphasis-100);
 }
 
 .segment {
@@ -301,13 +417,13 @@
 }
 
 .segment:hover {
+  background: var(--ifm-color-emphasis-100);
   color: var(--ifm-font-color-base);
 }
 
 .segment[aria-pressed="true"] {
-  background: var(--ifm-dropdown-background-color);
+  background: var(--ifm-color-emphasis-200);
   color: var(--ifm-font-color-base);
-  box-shadow: 0 0 0 1px var(--ifm-color-emphasis-300);
 }
 
 .segment:focus-visible {

@@ -10,7 +10,6 @@ import {
   useNavbarMobileSidebar,
 } from "@docusaurus/theme-common/internal";
 import NavbarItem, { type Props as NavbarItemConfig } from "@theme/NavbarItem";
-import NavbarColorModeToggle from "@theme/Navbar/ColorModeToggle";
 import SearchBar from "@theme/SearchBar";
 import NavbarMobileSidebarToggle from "@theme/Navbar/MobileSidebar/Toggle";
 import NavbarLogo from "@theme/Navbar/Logo";
@@ -22,7 +21,9 @@ import styles from "./styles.module.css";
 // the same group as the logo; this version gives them a group of their own
 // between the logo and the right-hand buttons, so the six exam section links
 // (FAR, AUD, REG, BAR, ISC, TCP) can be centered on the navbar on desktop.
-// Everything else follows Docusaurus's component.
+// It also leaves out the color mode toggle: light and dark mode are in the
+// reader settings (src/components/ReaderSettings), and the GitHub link is in
+// the footer. Everything else follows Docusaurus's component.
 
 function useNavbarItems() {
   // TODO temporary casting until ThemeConfig type is improved
@@ -103,7 +104,6 @@ export default function NavbarContent(): ReactNode {
       right={
         <>
           <NavbarItems items={rightItems} />
-          <NavbarColorModeToggle className={styles.colorModeToggle} />
           {!searchBarItem && (
             <NavbarSearch>
               <SearchBar />
