@@ -8,7 +8,7 @@ uid: reg-cost-recovery-depreciation-and-amortization
 
 A business that buys an asset lasting more than a year generally cannot deduct the cost right away. It recovers the cost over time through **depreciation** (for tangible property) or **amortization** (for intangibles). For most tangible property, the rules come from the **Modified Accelerated Cost Recovery System (MACRS)**. Two provisions let a business deduct much more in the first year: **bonus depreciation** and the **Section 179** election. Both were expanded by the One Big Beautiful Bill Act (OBBBA) in 2025, so they matter more on the exam than ever.
 
-This chapter covers MACRS recovery periods, methods, and conventions; then bonus depreciation and Section 179 and how they fit together; then listed property, amortization of intangibles, and research expenditures. The blueprint also tests reviewing a depreciation schedule against its source data, which has its own chapter, [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md).
+This chapter covers MACRS recovery periods, methods, and conventions; then bonus depreciation and Section 179 and how they fit together; then listed property, amortization of intangibles, and research expenditures. The blueprint also tests reviewing a depreciation schedule against its source data, which has two chapters of its own, [How to Review a Depreciation Schedule](./how-to-review-a-depreciation-schedule.md) and [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md).
 
 ---
 
@@ -588,7 +588,7 @@ Under §174A, domestic research or experimental expenditures paid or incurred in
 
 ## Reviewing a Depreciation Schedule {/* #reviewing-a-depreciation-schedule */}
 
-The blueprint asks candidates to review a depreciation and amortization schedule against its source data and to resolve the discrepancies that tax software flags. A reviewer ties each addition to its invoice and placed-in-service date, checks every class, convention, and election against the rules in this chapter, and agrees the schedule to Form 4562 and the return. [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) walks through that review and a full exercise with planted errors, software messages, and a worked solution.
+The blueprint asks candidates to review a depreciation and amortization schedule against its source data and to resolve the discrepancies that tax software flags. A reviewer ties each addition to its invoice and placed-in-service date, checks every class, convention, and election against the rules in this chapter, and agrees the schedule to Form 4562 and the return. [How to Review a Depreciation Schedule](./how-to-review-a-depreciation-schedule.md) walks through that review, and [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) works a full exercise with planted errors, software messages, and a worked solution.
 
 ---
 

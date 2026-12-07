@@ -486,7 +486,7 @@ Each asset uses the same \$600,000 of exclusion (less the annual exclusion), bec
 
 ### Shifting Income to Lower-Bracket Family Members {/* #shifting-income-to-lower-bracket-family-members */}
 
-Giving income-producing or appreciated property to a family member in a lower bracket shifts future income and gain to that person. The **kiddie tax** limits the benefit for children: a child under 18, or a child who is 18 or a full-time student under 24 whose earned income does not exceed half of the child's support, pays tax at the parent's rate on unearned income above an indexed threshold (see [Individual Compliance and Tax Planning](../individual-compliance-and-tax-planning/individual-compliance-and-tax-planning.md)).
+Giving income-producing or appreciated property to a family member in a lower bracket shifts future income and gain to that person. The **kiddie tax** limits the benefit for children: a child under 18, or a child who is 18 or a full-time student under 24 whose earned income does not exceed half of the child's support, pays tax at the parent's rate on unearned income above an indexed threshold (see [the kiddie tax](../individual-compliance-and-tax-planning/individual-compliance-and-tax-planning.md#tax-on-a-childs-unearned-income-kiddie-tax)).
 
 ### Gifts of Minority Interests in a Family Business {/* #gifts-of-minority-interests-in-a-family-business */}
 

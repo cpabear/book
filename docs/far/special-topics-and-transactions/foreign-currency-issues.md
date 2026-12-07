@@ -420,7 +420,7 @@ Dr. Accounts payable[l] 228,000
 | Its local (foreign) currency | **Translation** (current rate method) | Other comprehensive income, as the cumulative translation adjustment (CTA) |
 | The U.S. dollar | **Remeasurement** (temporal method) | Net income |
 
-A subsidiary in a highly inflationary economy (cumulative inflation of about 100% or more over three years) is remeasured as if its functional currency were the dollar. Both methods are worked through in the BAR [Foreign Currency Translation and Remeasurement](../../bar/technical-accounting-combinations-and-reporting/foreign-currency-translation.md) chapter.
+A subsidiary in a highly inflationary economy (cumulative inflation of about 100% or more over three years) is remeasured as if its functional currency were the dollar. Both methods are worked through in the BAR chapters [Foreign Currency Translation](../../bar/technical-accounting-combinations-and-reporting/foreign-currency-translation.md) and [Foreign Currency Remeasurement and Consolidation](../../bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation.md).
 
 ---
 

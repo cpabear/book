@@ -10,9 +10,8 @@ The ISC blueprint tests the description at two skill levels:
 
 - **Remembering and Understanding:** "Explain the purpose and common sections of a system description subject to SOC 1® or SOC 2® engagements."
 - **Application:** "Obtain an understanding of the system addressed by a SOC 2® engagement, including the clear identification of the boundaries of the system as defined by the service organization."
-- **Application:** "Prepare a comparison of management's system description to suitable criteria in a SOC 1® engagement or to the description criteria in a SOC 2® engagement."
 
-This chapter covers what the description is and who relies on it, its common sections, the SOC 1® criteria in AT-C section 320, and the nine SOC 2® description criteria. It then shows how the service auditor understands the system and its boundaries, with a worked example for **Bear Co.**, and how the comparison is prepared and judged. The centerpiece is a case comparing **Polar Inc.**'s draft SOC 2® description with the criteria, followed by a shorter SOC 1® comparison. The parties and subservice organizations are introduced in [Planning and Performing SOC Engagements](./planning-and-performing-soc-engagements.md), and the report wording is in [Reporting on SOC Engagements](./reporting-on-soc-engagements.md).
+This chapter covers what the description is and who relies on it, its common sections, the SOC 1® criteria in AT-C section 320, and the nine SOC 2® description criteria. It then shows how the service auditor understands the system and its boundaries, with a worked example for **Bear Co.** That understanding is what the service auditor measures management's draft against. A third blueprint task, preparing a comparison of management's description with the criteria, is the subject of [Evaluating the System Description](./evaluating-the-system-description.md), which shows how the comparison is prepared and judged and works a case comparing **Polar Inc.**'s draft SOC 2® description with the criteria, followed by a shorter SOC 1® comparison. The parties and subservice organizations are introduced in [Planning and Performing SOC Engagements](./planning-and-performing-soc-engagements.md), and the report wording is in [Reporting on SOC Engagements](./reporting-on-soc-engagements.md).
 
 ---
 
@@ -652,7 +651,7 @@ Before judging a description, the service auditor builds its own understanding o
 
 A subservice organization's own SOC report usually lists CUECs of its own. The service organization is that provider's user entity, so those controls fall on it: if it does not perform them, the provider's controls may not work as the service organization assumes. The service auditor looks for them among the service organization's controls for monitoring the provider.
 
-A **walkthrough** follows one transaction or event from origination to final disposition through the same people, systems, and documents the staff use, asking at each step what happens and inspecting the evidence. The technique is the one in [Business Process Models](../data-management/business-process-models.md#the-walkthrough), with the same limit: it shows that a control exists, not that it operated all period (see [What a Walkthrough Does Not Show](../data-management/business-process-models.md#what-a-walkthrough-does-not-show)).
+A **walkthrough** follows one transaction or event from origination to final disposition through the same people, systems, and documents the staff use, asking at each step what happens and inspecting the evidence. The technique is the one in [Business Process Models](../data-management/reconciling-and-improving-processes.md#the-walkthrough), with the same limit: it shows that a control exists, not that it operated all period (see [What a Walkthrough Does Not Show](../data-management/reconciling-and-improving-processes.md#what-a-walkthrough-does-not-show)).
 
 <MultipleChoice id="q-qwvh2q">
 
@@ -820,431 +819,6 @@ Change logs record what goes through change management, typically software and i
 
 ---
 
-## Comparing the Description to the Criteria {/* #comparing-the-description-to-the-criteria */}
-
-The comparison is a worksheet with one row for each criterion: DC1 to DC9 for SOC 2®, or the AT-C 320.15 elements and .25 matters for SOC 1®. Work it in this order:
-
-1. **Set expectations** from your understanding: the vendors that belong under DC7, the incidents under DC4, the changes under DC9.
-2. **Map the draft**, noting which passage answers each criterion. A criterion with no passage is already a finding.
-3. **Corroborate** each statement of fact: does the component exist, is the control performed, is the vendor's role as described?
-4. **Look for omissions** by comparing the draft with your expectations.
-5. **Look for overstatements**: controls never implemented, components that do not exist, claims that cannot be evaluated, and criteria declared not relevant without a valid reason.
-6. **Conclude** on each row, ask management to correct each misstatement, and accumulate those not corrected, other than clearly trivial ones, to evaluate together.
-
-A **description misstatement** is a difference between the description and the criteria, including an omission. The SOC 2® guide gives four kinds:
-
-| Kind | Example |
-|---|---|
-| **Inappropriate information** | "World-class security," or controls for a category not in scope |
-| **Omission of necessary information** | A missing commitment, CUEC, CSOC, incident, change, or subsequent event |
-| **Change without reasonable justification** | Switching a subservice organization from the inclusive to the carve-out method partway through the engagement without good reason |
-| **Misstatement of fact** | A control described that has not been implemented |
-
-<MultipleChoice id="q-gkgh2g">
-
-Bear Co.'s draft SOC 2® description states that a security analyst reviews all privileged accounts every week and removes any that are no longer needed. The service auditor learns that the review was added to Bear Co.'s security policy at the start of the period but has never been performed. How should the service auditor treat this finding?
-
-- As an operating deviation to report in the results of tests
-  > A deviation is an instance in which an implemented control did not operate as designed. A control that was never put in place cannot deviate; the description itself is wrong.
-- [o] As a misstatement of fact in the description
-  > The description states that a control is performed when it is not. That is a misstatement of fact, which management should correct by removing the control.
-- As inappropriate information that cannot be evaluated
-  > Puffery such as "world-class security" cannot be evaluated. A weekly review is a specific, testable claim; the problem is that it is false.
-- As an omission of necessary information
-  > Nothing required was left out. The problem is a statement that is in the description and should not be.
-
-A description is not presented in accordance with the description criteria if it states or implies that controls have been implemented when they are not being performed. Here the description presents a control that exists only in policy, a misstatement of fact. Management should remove it, and the service auditor then evaluates whether the related criteria are met without it, which may reveal a design deficiency. If management refused, the service auditor would modify the opinion on the description. Either way, the finding is not reported as a deviation, because there was never a control to deviate from.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-gsutnx">
-
-Honeycomb & Hollow LLP has compared Bear Co.'s draft SOC 2® description with the description criteria. Bear Co. corrected most of the misstatements the comparison found but declines to correct the three that remain. The service auditor judges each of the three immaterial by itself, and none is clearly trivial. What should the service auditor do with the three?
-
-- Disregard them, since none of them is material by itself
-  > Misstatements that are immaterial one by one can be material together. They are not set aside until the service auditor has evaluated them in the aggregate.
-- Qualify the opinion on the description, since management refused to correct them
-  > A refusal to correct leads to a modified opinion only if the uncorrected misstatements are material. The service auditor must first decide whether they are, taken together.
-- List them in the results of tests, alongside any control deviations
-  > The results describe the service auditor's tests of controls. Description misstatements are evaluated for their effect on the opinion on the description.
-- [o] Evaluate them together to decide whether they are material in total
-  > Uncorrected misstatements, other than clearly trivial ones, are accumulated and evaluated together. If, alone or together, they would influence users' judgments, the opinion on the description is modified.
-
-The service auditor asks management to correct each description misstatement it finds and accumulates those not corrected, other than clearly trivial ones, to evaluate together. Materiality asks whether there is a substantial likelihood that a misstatement, alone or with others, would influence the judgments of the report's users. If the three together are material, the service auditor modifies the opinion on the description; if not, the opinion on the description can be unmodified despite them.
-
-</MultipleChoice>
-
-### Materiality and the Effect on the Report {/* #materiality-and-the-effect-on-the-report */}
-
-Because the description is mostly narrative, materiality is mostly qualitative: is there a substantial likelihood that a misstatement, alone or with others, would influence the judgments of the report's specified parties? Factors include the importance of the disclosure, whether the wording omits or distorts, whether deficiencies found in the controls contradict the description, whether laws are involved, and whether the misstatement was intentional. The SOC 2® guide's examples show the range: omitting the CSOCs for a carved-out vendor that runs the back office is material, while omitting physical controls over a site storing encrypted backup tapes is not, because the encryption protects the data. ([Materiality](./planning-and-performing-soc-engagements.md#materiality) covers the controls.)
-
-Most misstatements end with an amended description. If management refuses to amend a material misstatement, the service auditor modifies the **opinion on the description** and describes the matter in a paragraph before the opinion:
-
-| Situation | Likely Effect |
-|---|---|
-| Material misstatement confined to a specific part of the description | Qualified opinion on the description ("except for") |
-| Material and pervasive: not confined, a substantial part, or fundamental to users' understanding | Adverse opinion on the description |
-| A subservice organization omitted altogether | Often pervasive, because it distorts DC3, DC5, and DC7 at once |
-| An applicable Trust Services criterion omitted | Disclaimer of opinion, or withdrawal |
-
-The opinion on the description is separate from the opinions on design and operating effectiveness, so one can be qualified while the others are not, but the SOC 2® guide says that if any of the three is adverse, the others should be adverse too. A SOC 1® report works the same way, with "fairly presented" in place of "in accordance with the description criteria"; AT-C 320 also requires the service auditor to describe in its report any significant changes the description leaves out. The wording is in [Types of Opinions and Report Modifications](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications).
-
-<MultipleChoice id="q-pdxaz9">
-
-During the period of Bear Co.'s SOC 2® Type 2 examination, Bear Co. replaced its backup software on June 1. Its description presents only the new software and does not mention the change, and management refuses to add it. The service auditor tested the backup controls before and after June 1 and found that both operated effectively. It concludes that the omission is material but confined to the description of backups. What should the service auditor's report contain?
-
-- An unmodified opinion, since both backup tools operated effectively
-  > The opinion on the description is separate from the opinions on the controls. Controls that worked do not cure a description that omits required information.
-- A qualified opinion on operating effectiveness for backups
-  > The backup controls operated effectively before and after the change. The misstatement is in the description, so that is the opinion to modify.
-- [o] A qualified opinion on the description, explaining the omission
-  > A material misstatement confined to one part of the description leads to a qualified opinion on the description, with a paragraph before the opinion that explains it.
-- An adverse opinion on the description and on the controls
-  > An adverse opinion requires effects that are material and pervasive. This omission is confined to backups, and the controls themselves met the criteria.
-
-DC9 requires a Type 2 description to give the relevant details of significant changes during the period, including the date of each and how the system worked before and after it. The opinion on the description is separate from the opinions on design and operating effectiveness. A material misstatement in the description that management will not correct leads to a modified opinion on the description: qualified when the misstatement is confined to a specific part, and adverse when it is pervasive. Here the omission is material but confined, and the backup controls passed their tests, so only the opinion on the description is qualified.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-seqnrp">
-
-Polar Inc.'s draft SOC 2® Type 2 description, which covers security, omits each of the following. Which omission would the service auditor most likely judge not material?
-
-- The CSOCs for a carved-out vendor that runs Polar's customer support
-  > When a carved-out vendor performs an important function, users need the CSOCs to know what Polar assumes the vendor does. Omitting them is material.
-- A breach in which an attacker read 2,000 customers' records
-  > A breach that exposed customer records is a system incident DC4 requires, and users of a security report would weigh it heavily.
-- The replacement of its change approval board by a pipeline in July
-  > A change in how changes were approved for much of the year is a significant change under DC9, and users would want to know how controls worked before and after it.
-- [o] Physical controls over a site storing encrypted backups
-  > Because the backups are encrypted, someone who reached them could not read customer data, so omitting these controls is unlikely to influence users' judgments.
-
-Materiality for the description is mostly qualitative: is there a substantial likelihood that the omission, alone or with others, would influence the judgments of the report's users? Factors include the importance of the information, whether the omission distorts the picture of the system, and whether it hides deficiencies or incidents. Omitting the CSOCs for a vendor that runs a key function, a breach, or a significant change to change management would mislead users of a security report. Physical controls at a site that stores only encrypted backups matter little, because the encryption protects the data even if someone gets to the backups.
-
-</MultipleChoice>
-
-#### Intentional Misstatements {/* #intentional-misstatements */}
-
-Whether a misstatement was intentional is one of the qualitative factors listed above, and it can outweigh size. A misstatement management made on purpose, such as deleting an incident from the draft to protect contract renewals, is more likely to be material than the same omission made by oversight, because the description was shaped to influence the users who rely on it.
-
-Intent also reaches beyond the misstatement itself. A deliberate misstatement raises doubt about management's integrity, so the service auditor reconsiders how far it can rely on management's written representations and on other evidence that comes from management, such as the incident log and the answers given in inquiries, and considers whether to extend its procedures. If the doubt is serious enough, the service auditor considers withdrawing from the engagement, where law or regulation permits.
-
-**Example:** Kodiak Corp.'s draft SOC 2® description disclosed a two-hour outage caused by a change deployed without the required testing, a control failure that DC4 requires the description to disclose. The service auditor learns that the compliance director deleted the disclosure from the final draft after the chief executive said it would "look bad during the renewal season." Left out by mistake, a short outage might have been a borderline matter. Deleted on purpose to influence customers, the omission is likely material, and the service auditor now also tests more of what management has told it, starting with the completeness of the incident log.
-
-<MultipleChoice id="q-er29mh">
-
-Grizzly Inc.'s draft SOC 2® description disclosed a three-hour outage caused by a firewall change made without the required approval. The service auditor learns that Grizzly's chief operating officer removed the disclosure from the final draft so that a large customer considering renewal would not see it. Grizzly has 2,400 customers. How does the reason for the removal bear on the service auditor's evaluation of the omission?
-
-- It has no effect, since materiality depends on the outage's size
-  > For a description, materiality is mostly qualitative. Size is one consideration, not the only one, and intent is a factor of its own.
-- [o] It makes the omission more likely to be material to users
-  > Intent is one of the qualitative factors in judging materiality. An omission made on purpose to influence users is more likely to be material than the same omission made by oversight.
-- It has no effect, since management's motives are outside the criteria
-  > The criteria measure the description, but materiality asks whether a misstatement would influence users' judgments, and whether it was intentional is part of that judgment.
-- It requires adverse opinions on the description and the controls
-  > An adverse opinion requires a misstatement that is material and pervasive. Intent bears on materiality, but one omitted outage is confined to the incident disclosures.
-
-Materiality for the description is mostly qualitative: would the misstatement, alone or with others, influence the judgments of the report's users? Whether it was intentional is one of the factors. A deliberate removal, made so that a customer would not see the outage, shows that the description was shaped to influence users, so the omission is more likely to be material. If management will not restore the disclosure, the service auditor modifies the opinion on the description, qualified if the effect is confined, and reconsiders its reliance on management's representations. The number of customers does not affect the answer.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-4u9zaz">
-
-During Kodiak Corp.'s SOC 2® Type 2 examination, the service auditor learns that management deliberately removed a required incident disclosure from the draft description and restored it only after the service auditor raised the matter. Earlier in the examination, the service auditor relied on the incident log and on inquiries of management, and it will obtain management's written representations at the end. What else should the service auditor do?
-
-- Nothing more, since management has restored the disclosure
-  > Restoring the disclosure corrects the description, but not the doubt the removal raises about management's integrity, which affects other evidence.
-- Qualify the opinion on the description for the removal
-  > The description has been corrected, so no misstatement remains to qualify the opinion for. The concern is the reliability of other evidence from management.
-- Reduce testing elsewhere, since management cooperated in the end
-  > Restoring the disclosure only after it was found is not a sign of reliability. The removal calls for more skepticism, not less testing.
-- [o] Reconsider its reliance on management's representations
-  > A deliberate misstatement raises doubt about management's integrity, so the service auditor reconsiders how far it can rely on management's representations and other evidence from management, and extends its procedures where needed.
-
-A deliberate misstatement matters beyond the misstatement itself. Even after the disclosure is restored, the removal raises doubt about management's integrity, so the service auditor reconsiders how far it can rely on management's written representations and on other evidence from management, such as the incident log and answers to inquiries, and extends its procedures where needed. If the doubt were serious enough, it would consider withdrawing from the engagement where law or regulation permits. Because the description was corrected, there is no misstatement left to qualify the opinion for.
-
-</MultipleChoice>
-
-#### Scope Limitations on the Description {/* #scope-limitations-on-the-description */}
-
-Sometimes the problem is not a misstatement the service auditor has found but evidence it cannot get. If management will not let the service auditor see the help desk records, or a year's records were lost when a system was replaced, the service auditor cannot tell whether the description's disclosures are complete. That is a **scope limitation**. A misstatement is a known difference between the description and the criteria; a scope limitation leaves an unknown, and the opinion is worded to match.
-
-When the service auditor cannot obtain sufficient appropriate evidence about part of the description and other procedures do not fill the gap, it considers how far the possible effects reach. If they could be material but are confined to a specific part of the description, it expresses a qualified opinion: except for the possible effects of the matter, the description is presented in accordance with the criteria. If they could be both material and pervasive, it disclaims an opinion. When management imposes the limitation, the service auditor also considers whether to withdraw from the engagement, if law or regulation permits, because a refusal says something about management's cooperation as well.
-
-**Example:** Bear Co. replaced its help desk system in May, and the tickets for January through April could not be recovered. The service auditor turns to other records, such as the schedule of service credits and complaints clients sent by email. If they were not enough, and the possible effect were material but confined to the incident disclosures, the opinion on the description would be qualified for the possible effects.
-
-<MultipleChoice id="q-ezvt92">
-
-Panda Industries' SOC 2® Type 2 examination covers security and availability. Management refuses to let the service auditor inspect its help desk tickets, citing confidential customer details, and no other records show whether the description's incident disclosures are complete. The service auditor decides not to withdraw and judges that the possible effects are material but confined to the incident disclosures. Panda has 900 customers. Which opinion on the description is most appropriate?
-
-- A qualified opinion stating that incidents were omitted
-  > No omitted incident has been found. Stating that incidents were omitted would describe a known misstatement, when the problem is evidence the service auditor could not obtain.
-- An adverse opinion, since management refused the request
-  > An adverse opinion answers a known misstatement that is material and pervasive. A scope limitation leads to a qualified opinion or a disclaimer, not an adverse opinion.
-- [o] A qualified opinion for the possible effects of the limitation
-  > When the possible effects of a scope limitation could be material but are confined to one part of the description, the opinion is qualified for those possible effects.
-- A disclaimer of opinion, since management imposed the limitation
-  > A disclaimer is for possible effects that could be both material and pervasive. A limitation imposed by management calls for considering withdrawal, but here the effects are confined and the service auditor stays.
-
-The service auditor has not found a misstatement; it lacks evidence about whether the incident disclosures are complete. That is a scope limitation. When the possible effects could be material but are confined to a specific part of the description, the service auditor expresses a qualified opinion on the description, except for the possible effects of the matter; when they could be material and pervasive, it disclaims an opinion. Because management imposed the limitation, the service auditor also considered withdrawing, and decided to stay. The number of customers does not affect the answer.
-
-</MultipleChoice>
-
-#### When Management Corrects the Description {/* #when-management-corrects-the-description */}
-
-Most description misstatements end with an amended description, and once management corrects one, it leaves no trace in the service auditor's report. The opinion addresses the description as finally presented, so a misstatement fixed before the report is issued is not mentioned in the opinion, in a paragraph before it, or anywhere else in the service auditor's report. Users read the corrected description and have no need to know what the draft said.
-
-Deviations in a Type 2 report work differently. The service auditor's description of tests of controls and results reports the deviations it found, even when management later fixed the control and even when the service auditor concluded that the criteria were met despite them. The results describe what happened during the period, and a control fixed in November did not operate as designed in March. Management may explain its corrective action in its own words, as other information that the opinion does not cover, but the deviation stays in the results.
-
-**Example:** Honeycomb & Hollow LLP's comparison of a client's draft found an advertising claim and an omitted CUEC, and management corrected both. Testing found two quarterly access reviews performed late, after which management added a reminder in its ticketing system. The report says nothing about the advertising claim or the CUEC, and it lists the two late reviews in the results of tests.
-
-<MultipleChoice id="q-vqugjx">
-
-During Polar Inc.'s SOC 2® Type 2 examination, the service auditor's comparison found that the draft description called Polar's security "bank-grade" and omitted a CUEC, and Polar corrected both before the report was issued. Testing found that two of the four quarterly access reviews were performed late. In November, Polar added a reminder so that reviews are performed on time, and the service auditor concluded that the related criteria were met. What does the service auditor present about these matters in its report, including its description of tests and results?
-
-- [o] The late reviews in the test results, but not the misstatements
-  > Deviations stay in the results of tests even when the control is later fixed and the criteria were met. Corrected description misstatements leave no trace, because the opinion addresses the description as finally presented.
-- The late reviews and the corrected misstatements, each with Polar's fix
-  > A corrected misstatement is not reported, because the opinion covers the corrected description. Polar may describe its fix to the reviews as other information, outside the service auditor's tests.
-- Neither the late reviews nor the misstatements, since both were fixed
-  > Fixing a control does not erase the deviations: the results of tests report what happened during the period. Only the corrected description misstatements go unmentioned.
-- The corrected misstatements in a paragraph before an unmodified opinion
-  > A paragraph before the opinion explains a material misstatement that remains in the description. Once corrected, a misstatement is not mentioned.
-
-The opinion on the description addresses the description as finally presented, so misstatements that management corrected before the report was issued, such as the "bank-grade" claim and the omitted CUEC, are not mentioned anywhere in the service auditor's report. Deviations are different: the description of tests and results reports the two late access reviews, because they happened during the period, even though Polar fixed the control in November and the criteria were met. Polar may explain its fix as other information that the opinion does not cover.
-
-</MultipleChoice>
-
----
-
-## Case: Polar Inc.'s Draft SOC 2® Description {/* #case-polar-incs-draft-soc-2-description */}
-
-**Polar Inc.** sells Polar Ledger, a cloud accounting platform used by 1,850 small and midsize businesses, **Illini Entertainment** among them. **Honeycomb & Hollow LLP** is performing Polar's SOC 2® Type 2 examination of Polar Ledger for January 1 to December 31, 2026, covering security and availability. Polar's systems run in two data centers operated by **Kingfisher Industries**, presented by the carve-out method. In January 2027 the engagement team compares management's draft description with the criteria. Try the comparison before reading the solution.
-
-### Excerpts From the Draft {/* #excerpts-from-the-draft */}
-
-> 1. **Services (Section III.A).** Polar Inc. provides Polar Ledger, a cloud accounting platform that small and midsize businesses use to keep their general ledger, bill their customers, and pay their vendors.
-> 2. **Commitments and requirements (III.B).** Polar commits to (a) make Polar Ledger available at least 99.95% of each calendar month, excluding maintenance announced 72 hours in advance; (b) encrypt customer data in transit and at rest and restrict access to it to authorized users; and (c) notify customers within 72 hours of a security breach affecting their data. To meet these commitments, Polar requires redundant data centers with automatic failover and round-the-clock monitoring of security and system health alerts.
-> 3. **Infrastructure (III.C).** Polar Ledger runs in two Kingfisher Industries data centers, with automatic failover between them, and is protected by industry-leading, bank-grade security.
-> 4. **People (III.D).** Polar's security operations team monitors security and system health alerts 24 hours a day, 7 days a week.
-> 5. **Boundaries (III.E).** The system consists of the Polar Ledger application, its production databases, and the supporting infrastructure. Polar's billing system, marketing website, and customer support tools are outside the boundaries.
-> 6. **Controls (III.F, excerpt).** Every change to production is approved by a second engineer in the code repository and deployed through an automated pipeline that runs the required tests. The network team reviews firewall rules each quarter and removes rules no longer needed.
-> 7. **Subservice organizations (III.G).** Kingfisher Industries provides data center facilities, servers, and storage (carve-out method). Polar assumes that Kingfisher restricts physical access to its data centers to authorized personnel (CC6.4) and protects them against fire, flooding, and power loss (A1.2). Polar reviews Kingfisher's SOC 2® Type 2 report each year.
-> 8. **CUECs (III.H).** User entities are responsible for removing access for their own employees who leave.
-> 9. **System incidents (III.I).** No significant system incidents occurred during the period.
-> 10. **Criteria not relevant (III.J).** Criterion CC6.4 is not relevant because Polar operates no data centers of its own.
-> 11. **Changes (III.K).** There were no significant changes to the system during the period.
-
-### What the Engagement Team Found {/* #what-the-engagement-team-found */}
-
-1. **Monitoring.** Since 2024 **Sun Bear Security**, a managed security provider, has monitored Polar's alerts outside business hours. Polar's team covers weekdays from 8 a.m. to 6 p.m., 50 of the 168 hours in a week; Sun Bear covers the other 118 (70.2%), triaging alerts and escalating incidents to Polar's on-call engineer within 30 minutes. Polar reviews Sun Bear's SOC 2® report each year and a monthly escalation report.
-2. **Incidents.** The help desk portal logged 214 security and availability events in 2026; Polar classified 9 as incidents, and the team's reevaluation found eight of them minor. The ninth began at 2:10 a.m. on Tuesday, March 10, 2026, when a failed database update took Polar Ledger down. Sun Bear escalated at 2:25 a.m. Failover to the second data center did not work, because its configuration had not been updated after a February database upgrade, and service returned at 11:10 a.m., 9 hours later. No maintenance was scheduled in March. Polar paid service credits and, since April, tests failover after every database change. Management says the outage "was not a security incident."
-3. **Changes.** The automated pipeline went live on July 1, 2026. Before that, a Change Advisory Board (CAB) approved changes weekly; it last met on June 26. Of 456 production changes in 2026, 146 (32.0%) went through the CAB and 310 (68.0%) through the pipeline.
-4. **Firewall rules.** No firewall rule review was performed in any quarter of 2026. The review was written into policy in 2025 but never started.
-5. **Support.** A walkthrough of a support request showed that Polar's 24 support agents use a support console to view a customer's ledger once the customer grants permission, 3,100 times in 2026. Customers report outages and suspected security problems through the help desk portal, licensed software where the 214 events were logged.
-6. **Sign-in and integrations.** 420 of the 1,850 customers (22.7%) have users sign in through the customer's own identity provider; for them Polar Ledger skips its own password and multi-factor authentication settings. 610 customers (33.0%) have created API keys that let other systems, such as bank feeds, read and post to their ledgers.
-7. **Physical access.** Kingfisher's SOC 2® report covers physical access to both data centers.
-8. **Services and commitments.** Excerpts 1 and 2 agree with the subscription agreement, the published service level agreement, and the website.
-
-### The Comparison Worksheet {/* #the-comparison-worksheet */}
-
-| Criterion | The Draft Says | The Team Found | Conclusion |
-|---|---|---|---|
-| **DC1** | Cloud accounting platform (1) | Agrees (note 8) | Met |
-| **DC2** | 99.95% monthly availability and other commitments (2) | Agrees (note 8) | Met |
-| **DC3** | Support tools outside; Polar staff monitor 24/7 (4, 5) | Support console and portal deliver the service; Sun Bear covers 70.2% of hours (1, 5) | Not met |
-| **DC4** | No incidents (9) | March 10 outage (2) | Not met |
-| **DC5** | Pipeline for all changes; quarterly firewall review (6) | Pipeline only from July 1; review never performed (3, 4) | Not met |
-| **DC6** | One CUEC (8) | Sign-in and API keys depend on customers (6) | Not met |
-| **DC7** | Kingfisher (7) | Kingfisher adequate; Sun Bear omitted (1) | Not met |
-| **DC8** | CC6.4 not relevant (10) | CC6.4 met through Kingfisher (7) | Not met |
-| **DC9** | No changes (11) | CAB replaced on July 1 (3) | Not met |
-| **Overall** | "Industry-leading, bank-grade" (3) | Cannot be evaluated | Misstatement |
-
-### Solution {/* #solution */}
-
-**DC1 and DC2: met.** The services and commitments agree with what customers actually receive. The March outage shows the availability commitment was missed, but DC2 asks only that it be disclosed.
-
-**DC3: components left outside the boundaries.** The support console is software that reaches customer data, the 24 agents are people with that access, and the help desk portal is how customers report outages and security problems. All are needed to provide the service and to meet the commitment to restrict access to authorized users, so they belong inside, with the controls over support access described; that the portal is another company's software does not move it outside. The billing system and website can stay out.
-
-**DC4: an incident is missing.** The outage qualifies on both grounds: a control failed (the failover configuration was not updated when the database changed), and a principal commitment was significantly missed. A 99.95% commitment allows about 22 minutes of downtime in a 31-day month; 9 hours is more than 24 times that, and March availability was 98.79%. That it was not a security incident is irrelevant, because DC4 covers availability failures. A suitable disclosure: "On March 10, 2026, a failed database update made Polar Ledger unavailable for nine hours because automatic failover did not occur. Availability for March was 98.79%, below the 99.95% commitment, and affected customers received service credits. Since April, Polar tests failover after every database change."
-
-**DC5: three statements about controls are wrong.** The pipeline governed changes only from July 1, so the CAB approval that operated before then must be described too, and the team will test both. The firewall review does not exist, so it comes out, and the team then judges whether criterion CC6.6 (protection against threats from outside the system's boundaries) is met without it. And the monitoring controls under CC7.2 must say who performs them.
-
-**DC6: CUECs are missing.** Polar's access controls assume that customers using their own identity provider enforce strong authentication there, including multi-factor authentication, and that customers keep API keys to authorized integrations and revoke unneeded ones. Both are necessary, and they affect 22.7% and 33.0% of customers. Two CUECs must be added.
-
-**DC7: an undisclosed subservice organization.** Sun Bear's triage and escalation are necessary, with Polar's controls, to meet the monitoring and incident criteria (CC7.2 and CC7.3) and the availability commitment; on March 10 it was Sun Bear that raised the alarm. Under the carve-out method the description gives Sun Bear's services, the criteria its controls are intended to meet, the CSOCs (such as escalating incidents within 30 minutes), and Polar's monitoring of Sun Bear. The Kingfisher disclosures already meet DC7.
-
-**DC8: CC6.4 is relevant.** Outsourcing does not make a criterion irrelevant, and excerpt 7 itself relies on Kingfisher for physical access. Excerpt 10 comes out, replaced by a note that CC6.4 is met through Kingfisher's CSOC.
-
-**DC9: a significant change is missing.** Replacing the CAB with a pipeline changed how 68.0% of the year's changes were approved. The description must give the date and how approval worked before and after it. [Change Management](../information-systems/change-management.md#continuous-integration-and-continuous-deployment-cicd) explains how controls move into a pipeline.
-
-**Overall: puffery.** "Industry-leading, bank-grade security" cannot be measured against any criterion and should be removed.
-
-<MultipleChoice id="q-b2z9s3">
-
-Polar Inc.'s SOC 2® description covers security. For 420 of its 1,850 customers, users sign in through the customer's own identity provider, and Polar Ledger then skips its own password and multi-factor authentication settings. Polar's draft lists one complementary user entity control (CUEC): customers remove access for their own employees who leave. Which CUEC does the sign-in arrangement require Polar to add?
-
-- Customers remove access for their own employees who leave
-  > This CUEC is already listed. It covers departed users, not how the remaining users prove who they are.
-- [o] Customers enforce MFA at their own identity provider
-  > For these customers, the customer's identity provider authenticates users in place of Polar Ledger, so Polar's access controls assume the customer enforces strong authentication, including multi-factor authentication, there.
-- Customers limit API keys to integrations they authorize
-  > Polar does need a CUEC over API keys, but it addresses other systems that read and post to ledgers, not users signing in.
-- Polar requires MFA for every customer's users at sign-in
-  > A control Polar performs would be described under DC5, not as a CUEC. And for these customers, Polar skips its own settings, so the statement would not describe the system.
-
-DC6 asks for the controls that management, in designing the system, assumed user entities would perform and that are necessary with the service organization's controls to meet the commitments. When a customer's own identity provider authenticates its users, Polar's commitment to restrict access to authorized users depends on that customer enforcing strong authentication, including multi-factor authentication. Because 22.7% of customers sign in this way, the CUEC is necessary and must be added, along with a second CUEC for API keys.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-m8kd6n">
-
-Polar Inc.'s SOC 2® description presents its principal service commitments, including 99.95% monthly availability, exactly as they appear in its subscription agreement and published service level agreement. During the period, a nine-hour outage brought March availability down to 98.79%. How does the missed commitment affect the evaluation of the description against DC2?
-
-- [o] It does not; DC2 asks only that the commitments be presented
-  > DC2 asks for the principal commitments and requirements the service organization made. Whether they were achieved is a matter for DC4, which requires the outage to be disclosed, and for the evaluation of the controls.
-- DC2 is not met, since the commitment was not achieved in March
-  > DC2 is about presenting the commitments, not achieving them. Missing one does not make its presentation wrong.
-- DC2 is not met, since the stated 99.95% could mislead users
-  > The figure is what Polar promised, and users need it to judge the service. What keeps them from being misled about March is the disclosure of the outage under DC4.
-- DC2 is not met unless March's availability is disclosed under it
-  > The outage is disclosed as a system incident under DC4, with its nature, timing, extent, and disposition. DC2 needs no addition.
-
-DC2 asks only that the principal service commitments and system requirements be presented, and Polar's agree with its contracts and published service level agreement, so DC2 is met. The missed commitment matters elsewhere: the outage is a system incident that DC4 requires the description to disclose, and the control failure behind it bears on whether the related criteria were met. Keeping these questions apart avoids treating a control failure as a description problem, or the reverse.
-
-</MultipleChoice>
-
-### Conclusions and Report Effect {/* #conclusions-and-report-effect */}
-
-Polar's management accepts every change but one. It adds Sun Bear with its CSOCs, corrects the monitoring description, adds the two CUECs, discloses the March incident, describes the CAB and the July 1 change, deletes the firewall review and the advertising claim, and replaces excerpt 10. It refuses to bring the support console and help desk portal inside the boundaries, saying support "is not part of the product."
-
-The remaining misstatement is **material**: 24 people can view customer ledgers through a path the report would not cover, which bears directly on the access commitment users of a security report rely on. It is **not pervasive**: it is confined to the support function, and the rest of the description now meets the criteria. The result is a **qualified opinion on the description**, with a paragraph before the opinion such as:
-
-> The accompanying description states that Polar Inc.'s customer support tools are outside the boundaries of the system. Based on inquiries of personnel, observation, and inspection of records, we determined that Polar Inc.'s support agents use a support console to view customer data in Polar Ledger and that customers report outages and suspected security incidents through a help desk portal. Description criterion DC3 requires disclosure of the components of the system used to provide the services.
-
-The opinions on design and operating effectiveness rest on separate evaluations that the comparison set up: whether the failed failover means criteria A1.2 (recovery infrastructure) and CC8.1 (changes) were not met, whether CC6.6 is met without a firewall review, and whether the access criteria are met with support access left out. Had management refused more, the outcome would have been worse:
-
-| If Management Had Refused To... | Likely Effect |
-|---|---|
-| Disclose Sun Bear | Likely pervasive (DC3, DC5, and DC7 all misstated), so an adverse opinion on the description, and then on design and operating effectiveness too |
-| Treat CC6.4 as relevant | An applicable criterion omitted: disclaim an opinion or withdraw |
-| Delete the firewall review | A paragraph stating the control was not implemented, a modified opinion on the description, and a likely design deficiency |
-| Delete the advertising claim | A paragraph stating the claim cannot be objectively evaluated, and a modified opinion on the description |
-
-<MultipleChoice id="q-uhapha">
-
-Polar Inc.'s SOC 2® Type 2 examination covers security and availability. During the period, automatic failover did not work because its configuration had not been updated after a database upgrade, and Polar Ledger was unavailable for nine hours, far beyond Polar's availability commitment. At the service auditor's request, Polar adds a disclosure of the outage under DC4, with its nature, timing, extent, and disposition. What remains for the service auditor regarding the outage?
-
-- [o] Evaluating whether the related criteria were met despite the failure
-  > Disclosure makes the description right but does not cure the control failure. The service auditor still evaluates whether criteria such as A1.2 (recovery infrastructure) and CC8.1 (changes) were met, which may lead to modified opinions on design or operating effectiveness.
-- Nothing, since the disclosure corrects both the description and the controls
-  > Disclosure corrects the description only. The failure behind the outage still bears on the opinions on the controls.
-- Qualifying the opinion on the description because of the outage
-  > Once the incident is properly disclosed, the description meets DC4, so the outage no longer gives a reason to modify the opinion on the description.
-- Requiring Polar to lower the availability commitment it describes
-  > DC2 asks for the commitments Polar actually made. Rewriting them to fit what happened would misstate them; the incident disclosure shows that the commitment was missed.
-
-Disclosure and evaluation are separate. DC4 requires the description to disclose the incident, and once it does, the description is right on that point. But the failure behind the outage, a failover configuration not updated when the database changed, still bears on whether the controls were suitably designed and operated effectively. The service auditor evaluates whether criteria such as A1.2 and CC8.1 were met; if they were not, the opinions on design or operating effectiveness are modified even though the opinion on the description is not.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-dtbr8m">
-
-Polar Inc.'s SOC 2® Type 2 examination covers security and availability. Polar's servers are in data centers operated by Kingfisher Industries, presented by the carve-out method, and the description lists a CSOC for Kingfisher's physical access controls. The draft also states that criterion CC6.4 (restricting physical access) is not relevant because Polar operates no data centers of its own. If Polar's management refuses to treat CC6.4 as relevant, what is the likely effect on the service auditor's report?
-
-- No effect, since Kingfisher's own report covers physical access
-  > Kingfisher's report gives users separate assurance about Kingfisher's controls, but CC6.4 still applies to Polar's system, met through the CSOC. Declaring it not relevant omits an applicable criterion.
-- A qualified opinion on the description only
-  > A qualified opinion on the description answers a material misstatement confined to one part of it. The omission of an applicable criterion leads to a more severe result.
-- An adverse opinion on the description only
-  > An adverse opinion on the description answers a material and pervasive misstatement. The omission of an applicable criterion leads instead to a disclaimer or withdrawal.
-- [o] A disclaimer of opinion, or withdrawal from the engagement
-  > When an applicable Trust Services criterion is omitted, the service auditor disclaims an opinion or withdraws from the engagement.
-
-Outsourcing an activity does not make its criterion irrelevant: Polar's description itself relies on Kingfisher for physical access, so CC6.4 is met through Kingfisher's CSOC and should be described that way. Most uncorrected description misstatements lead to a qualified or adverse opinion on the description, depending on pervasiveness. Omitting an applicable criterion is treated more severely: the service auditor disclaims an opinion or withdraws. That is far worse for Polar than the qualified opinion that resulted from leaving its support tools outside the boundaries.
-
-</MultipleChoice>
-
----
-
-## A Shorter SOC 1® Comparison: Bear Co. {/* #a-shorter-soc-1-comparison-bear-co */}
-
-**Bear Co.** is having a SOC 1® Type 2 examination for October 1, 2025 to September 30, 2026. Besides processing payroll for 640 clients, it calculates, deposits, and files payroll taxes for 544 of them (85.0%). Its draft description states six control objectives (client input, master file changes, payroll calculation, direct deposits and output reports, logical access, and program changes), carves out Kingfisher Industries with CSOCs, and lists one CUEC: user entities reconcile payroll registers to their general ledger each pay period. The service auditor finds that Bear Co. reviews Kingfisher's SOC report each year and that the change log shows no significant changes.
-
-| AT-C 320 Criterion | The Draft Says | Finding | Conclusion |
-|---|---|---|---|
-| Item 1: Services | Payroll processing | Tax service for 85.0% of clients not described | Not met |
-| Item 7 and .25a: Control objectives | Six, none for taxes | Taxes affect clients' payroll tax liabilities and expense | Not reasonable in the circumstances |
-| Item 6 and .25d: Subservice organization | Kingfisher, carve-out, CSOCs | Bear Co.'s monitoring of Kingfisher not described | Not met |
-| Item 7 and .25c: CUECs | Reconcile payroll registers | Agrees with the design | Met |
-| Changes (Type 2) | None | Agrees with the change log | Met |
-
-The tax service is the serious finding: it produces amounts in most clients' financial statements, so leaving it out omits information user auditors need and leaves the control objectives incomplete. Bear Co. adds the service and an objective such as "Controls provide reasonable assurance that payroll taxes are calculated, deposited, and filed accurately and on time," with the related controls for the service auditor to evaluate and test, and it describes its monitoring of Kingfisher. Had it refused, the service auditor would have modified the opinion on fair presentation. Notice what the SOC 1® comparison did not need (incidents, commitments, criteria declared not relevant) and what it needed instead: a judgment on whether management's own control objectives fit the services.
-
-The same judgment works in the other direction. A SOC 1® examination addresses controls likely to be relevant to user entities' internal control over financial reporting, so the description must cover the services that feed clients' financial statements and the records behind them, but it need not cover a service that produces nothing for them. The tax service had to come in because it creates liabilities and expense that clients record; an advisory service with no effect on clients' accounting could stay out without making the description unfair or the control objectives incomplete.
-
-<MultipleChoice id="q-9sty5m">
-
-Kodiak Corp. processes medical claims for employers' self-insured health plans and is having a SOC 1® Type 2 examination. Its draft description covers claims adjudication and payment and the monthly claims reports employers use to record plan costs. It omits a wellness newsletter service, bought by 30% of Kodiak's clients, that sends health tips to the clients' employees. How should the service auditor view the omission?
-
-- As an omitted service, so the description is not fairly presented
-  > A SOC 1® description need not cover every service. It must cover the services likely to be relevant to user entities' internal control over financial reporting.
-- As a sign that the control objectives are not reasonable in the circumstances
-  > Control objectives must cover the services that affect user entities' financial statements. A newsletter does not, so no objective is missing.
-- [o] As acceptable, since it does not affect clients' financial reporting
-  > The newsletter produces nothing that reaches clients' financial statements or the records behind them, so leaving it out of a SOC 1® description is appropriate.
-- As acceptable only if the description lists it as a criterion not relevant
-  > Identifying criteria that are not relevant is a SOC 2® requirement (DC8). A SOC 1® description simply covers the services relevant to user entities' financial reporting.
-
-A SOC 1® examination addresses controls at a service organization that are likely to be relevant to user entities' internal control over financial reporting, so the description covers those services. Kodiak's claims processing and claims reports feed the plan costs employers record, so they must be described, with control objectives that cover them. A wellness newsletter, however many clients buy it, produces nothing for their financial statements, so leaving it out is neither a misstatement nor a gap in the control objectives. Declaring criteria not relevant is a SOC 2® device with no SOC 1® counterpart.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-hdysx5">
-
-Panda Industries is having a SOC 1® Type 2 examination of its payroll system. Its draft description covers payroll processing for its 900 clients, with five control objectives. Panda also calculates, deposits, and files payroll taxes for 720 of those clients, but the description does not mention the tax service, and no control objective covers it. Management says taxes are "a separate service line." What should the service auditor conclude?
-
-- [o] The objectives are incomplete; a tax objective must be added
-  > The tax service produces payroll tax liabilities and expense in most clients' financial statements, so leaving it out makes the description incomplete and the control objectives not reasonable in the circumstances.
-- The omission is acceptable, since taxes are a separate service line
-  > How management organizes its service lines does not decide the scope. A SOC 1® description covers the services likely to be relevant to user entities' internal control over financial reporting, and payroll taxes are.
-- The tax service belongs in a separate SOC 2® examination
-  > Payroll taxes affect user entities' financial statements, the subject of a SOC 1® report. A SOC 2® report addresses the Trust Services categories, not controls over financial reporting.
-- The omission is acceptable if the clients' auditors are told of it
-  > Telling user auditors privately does not fix the report. The description itself must cover the service, or the opinion on fair presentation is modified.
-
-A SOC 1® description must cover the services likely to be relevant to user entities' internal control over financial reporting, and management's control objectives must be reasonable in the circumstances. Calculating, depositing, and filing payroll taxes for 80% of clients creates liabilities and expense those clients record, so the description must describe the service and add an objective, such as "Controls provide reasonable assurance that payroll taxes are calculated, deposited, and filed accurately and on time," with related controls for the service auditor to evaluate and test. If Panda refused, the opinion on fair presentation would be modified.
-
-</MultipleChoice>
-
-### Control Objectives for IT General Controls {/* #control-objectives-for-it-general-controls */}
-
-Four of Bear Co.'s six control objectives follow the payroll itself: client input, master file changes, payroll calculation, and direct deposits and output reports. The other two, logical access and program changes, follow the IT environment the payroll runs in, and they are there for a reason. Much of Bear Co.'s processing is automated: the application checks each upload, calculates pay, and builds the direct deposit file. An automated control keeps working the same way only if no one can change the program without authorization and no one can reach the programs and data without permission. If either fails, the automated controls under the business process objectives cannot be relied on.
-
-So when a SOC 1® description relies on automated processing or automated controls, a set of control objectives that is reasonable in the circumstances usually includes objectives for the IT general controls that support them: logical access to programs and data, changes to application programs and the infrastructure they run on, and often computer operations, such as job scheduling, monitoring of processing, and backups. A draft that states only business process objectives for a heavily automated service is incomplete in the same way as Bear Co.'s draft without a tax objective: user auditors would have nothing in the report on whether the programs stayed as they were when tested.
-
-**Example:** Bear Co.'s program change objective reads: "Controls provide reasonable assurance that changes to application programs are authorized, tested, approved, and implemented." When Bear Co. updates its calculation engine for new tax rates, the update goes through those controls before it reaches any client's payroll, and the service auditor tests them over the period.
-
-<MultipleChoice id="q-8z5pjw">
-
-Kodiak Corp. processes medical claims for employers' self-insured health plans and is preparing a SOC 1® Type 2 description. Its draft states control objectives for claims adjudication, claims payment, and the monthly claims reports employers use to record plan costs. Most claims are adjudicated by automated rules in Kodiak's claims application, which the IT team updates about 40 times a year. Which additional control objective is most needed for the set to be reasonable in the circumstances?
-
-- The claims website is available 99.9% of the time each month
-  > Availability is a Trust Services category for a SOC 2® report. A SOC 1® objective addresses controls relevant to user entities' financial reporting.
-- [o] Changes to adjudication rules are authorized, tested, and approved
-  > The automated rules decide how much each plan pays. Without an objective over changes to them, nothing in the report shows that the rules stayed reliable through 40 updates.
-- Personal information is collected only with the individual's consent
-  > Consent is a privacy matter for a SOC 2® report that includes privacy. It does not bear on the amounts employers record.
-- Employers reconcile the monthly claims reports to their own records
-  > This is a control the user entities perform, a CUEC, not an objective for Kodiak's own controls.
-
-When a SOC 1® description relies on automated processing, a reasonable set of control objectives usually includes objectives for the IT general controls that support it, such as program changes and logical access. Kodiak's adjudication rules determine the plan costs employers record, and they change about 40 times a year, so user auditors need assurance that each change was authorized, tested, and approved. Availability and consent belong to SOC 2® categories, and a reconciliation by employers is a CUEC rather than a Kodiak objective.
-
-</MultipleChoice>
-
----
-
 ## Summary {/* #summary */}
 
 | Topic | Key Point |
@@ -1256,8 +830,6 @@ When a SOC 1® description relies on automated processing, a reasonable set of c
 | Boundaries | The components needed to provide the services; say what is outside when users might be confused |
 | Understanding | Inquiry, inspection, observation, subservice organizations' reports, and walkthroughs set the expectations the draft is compared with |
 | Not in accordance | States or implies components or controls that do not exist, omits or distorts relevant information, or makes claims that cannot be evaluated |
-| Materiality | Mostly qualitative: would the misstatement influence specified parties' judgments? |
-| Report effect | Amend; otherwise a qualified (material) or adverse (material and pervasive) opinion on the description; an omitted applicable criterion leads to a disclaimer or withdrawal |
 
 ---
 
@@ -1317,8 +889,6 @@ A component that receives incident reports or reaches customer data is almost ne
 
 4. {/* #q-ec98dz */} Panda Industries processes health claims for employers, and its SOC 2® examination includes privacy. The employers collect their employees' personal information and give them notice and choices. Panda's draft says P2.1 (choice and consent) is not relevant because the employers handle consent, and that the criteria on disclosure to third parties are not relevant because Panda's policy forbids such disclosures. Evaluate both statements.
 
-5. {/* #q-ntntq8 */} Polar Inc.'s draft says that "all customer data is backed up hourly to a third data center." Backups actually run every 24 hours, and management will not change the wording because "hourly sounds better to customers." What kind of misstatement is this, and how might it affect the report?
-
 :::tip[Answers]
 
 1. **DC9**, significant changes during the period, applies only to a Type 2 description, which covers a period. **DC2** (service commitments and system requirements), **DC4** (system incidents), and **DC8** (criteria not relevant) have no counterpart in AT-C 320.15; SOC 1® relies instead on management's control objectives, which the service auditor judges for reasonableness.
@@ -1328,8 +898,6 @@ A component that receives incident reports or reaches customer data is almost ne
 3. The **database deletion**. It resulted from a control that did not operate effectively (access was not removed when the engineer changed jobs), and losing six hours of transactions is likely a significant failure to meet commitments. The disclosure gives its **nature**, **timing**, and **extent (or effect) and disposition**, without detail that would help an attacker. The denial-of-service attack is a system event the controls handled as designed, with no failure to meet a commitment, so it ordinarily need not be disclosed.
 
 4. The **P2.1 statement is acceptable** with its reason: when user entities collect the information and provide choice and consent, P2.1 can be disclosed as not relevant to Panda's system. The **third-party statement is not**: a policy prohibiting an activity does not make a criterion irrelevant, so Panda must describe the policies and the controls that prevent or detect such disclosures.
-
-5. A **misstatement of fact**: the description states that a control operates in a way it does not. Because backup frequency determines how much data customers could lose, it is likely **material**. If management will not correct it, the service auditor modifies the **opinion on the description**, usually a qualified opinion because the problem is confined to backups, and separately evaluates whether daily backups meet the availability commitments.
 
 :::
 
@@ -1351,23 +919,6 @@ Polar Inc. has a SOC 2® Type 2 report on Polar Ledger, and Bear Co. has a SOC 1
   > A SOC 1® report is intended for the service organization's management as well as for user entities and their auditors.
 
 Use of a SOC 1® report is restricted to the service organization's management, user entities of the system during some or all of the period, and the auditors of those user entities' financial statements, who rely on the description under AU-C section 402. A SOC 2® report's specified parties can be broader: besides user entities, they may include business partners, prospective customers, and regulators who know enough about the service to understand the report. A business still deciding whether to buy the service fits only the second group.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-fdwcnu">
-
-Illini Entertainment uses Polar Ledger and reads Polar Inc.'s SOC 2® Type 2 report. The service auditor's opinion on the description is unmodified, and so is the opinion on design. The opinion on operating effectiveness is qualified, because one access control did not operate effectively during the period. What should Illini conclude from these opinions?
-
-- [o] The description meets the criteria; one control did not operate effectively
-  > The opinion on the description is separate from the opinions on the controls. The description is presented in accordance with the description criteria, and the qualification tells Illini that one control did not operate effectively during the period.
-- The controls all worked, since the opinion on the description is unmodified
-  > An unmodified opinion on the description says nothing about whether the controls work. The opinion on operating effectiveness answers that, and it is qualified.
-- The description is likely misstated, since the opinions always move together
-  > The three opinions are separate, and one can be qualified while the others are not. A control that failed in operation does not make the description wrong.
-- None of the report can be used, since one modified opinion makes all adverse
-  > The SOC 2® guide's rule is that if any opinion is adverse, the others should be adverse too. A qualified opinion triggers no such rule, and the rest of the report can be relied on.
-
-The description is a subject matter of its own, and the opinion on it is separate from the opinions on design and operating effectiveness. An unmodified opinion on the description means the description is presented in accordance with the description criteria; it says nothing about whether the controls worked. That is the job of the opinion on operating effectiveness, qualified here for one access control. Illini can rely on the description and on the opinion on design, and it should consider how the failed control affects its own use of Polar Ledger.
 
 </MultipleChoice>
 
@@ -1456,6 +1007,40 @@ DC4 requires disclosure of incidents that resulted from controls not suitably de
 
 </MultipleChoice>
 
+<MultipleChoice id="q-swyycs">
+
+Grizzly Inc.'s draft SOC 2® Type 2 description for Year 2 states that every change to production is approved by a second engineer and deployed through an automated pipeline that runs the required tests. The service auditor finds that the pipeline went live on August 1, Year 2. Before then, a change advisory board approved changes at weekly meetings; 210 of the year's 500 changes went through the board. Which description criteria does the draft fail to meet because of this?
+
+- DC5 only, since the board's approvals are missing from the controls
+  > DC5 is not met, but neither is DC9: replacing the board with the pipeline was a significant change, and the description must give its date and how approval worked before and after.
+- [o] DC5 and DC9, since the board operated for part of the period
+  > A Type 2 description covers the whole period. The board approved changes for seven months, so DC5 requires that control to be described along with the pipeline, and replacing it was a significant change that DC9 requires to be disclosed.
+- DC9 only, since the pipeline was in place at the end of the period
+  > The description must present the controls that operated throughout the period, not only those in place at its end. Leaving out the board also misstates the controls under DC5.
+- DC4 and DC9, since replacing the board was a system incident
+  > A planned change in how changes are approved is not an incident: nothing failed and no commitment was missed.
+
+A Type 2 description presents the system throughout the period, not only on its last day. From January 1 to July 31, Year 2, a change advisory board approved changes, so DC5 requires that control to be described along with the pipeline, and the service auditor tests both. Replacing the board was a significant change in how 210 of the year's 500 changes, or 42%, were approved, so DC9 requires its date and how approval worked before and after it. Nothing failed, so DC4 is not involved.
+
+</MultipleChoice>
+
+<MultipleChoice id="q-66z3d5">
+
+Kodiak Corp.'s draft SOC 2® description, which covers security, states that its security team monitors alerts 24 hours a day, 7 days a week. The service auditor finds that Kodiak's team covers weekdays from 7 a.m. to 7 p.m. and that a managed security provider covers every other hour of the week, triaging alerts and escalating incidents to Kodiak's on-call engineer within 30 minutes. The provider's controls are necessary, with Kodiak's, to meet the monitoring and incident criteria. Kodiak has 120 employees. What share of the hours in a week does the provider cover, and under which description criterion must the description present the provider?
+
+- 35.7%; DC7
+  > 35.7% is Kodiak's own team's share: 60 of the week's 168 hours. The provider covers the other 108.
+- 64.3%; DC6
+  > The share is right, but a vendor whose controls the system needs is a subservice organization under DC7. DC6 covers controls that user entities perform.
+- [o] 64.3%; DC7
+  > Kodiak's team covers 12 hours on each of 5 weekdays, 60 of the week's 168 hours, so the provider covers 108, or 64.3%. Its controls are necessary to meet the criteria, so it is a subservice organization under DC7.
+- 64.3%; DC8
+  > Outsourcing an activity does not make its criteria irrelevant. The monitoring criteria are met partly through the provider, which DC7 presents.
+
+A week has 7 × 24 = 168 hours. Kodiak's team covers 12 hours (7 a.m. to 7 p.m.) on each of 5 weekdays, or 60 hours, so the provider covers 168 - 60 = 108 hours, and 108 ÷ 168 = 64.3%. Because the provider's controls are necessary, with Kodiak's, to meet the monitoring and incident criteria, it is a subservice organization: DC7 asks the description to present it by the inclusive or the carve-out method, and the draft's claim of round-the-clock monitoring by Kodiak's own team must be corrected. The number of employees does not affect the answer.
+
+</MultipleChoice>
+
 <MultipleChoice id="q-ft3jm5">
 
 Bear Co.'s SOC 2® description says that Bear Co. monitors Kingfisher Industries, its carved-out hosting provider, by reviewing Kingfisher's SOC 2® Type 2 report each year. This year's report, which covers 12 months, describes deviations in Kingfisher's quarterly review of who may enter its data centers. For Bear Co.'s review to work as a monitoring control, what should it do about the deviations?
@@ -1504,91 +1089,6 @@ Panda Industries processes payroll for 900 employers and is having a SOC 2® exa
   > The bank's processing is part of the bank's own system. Panda's service ends when the file reaches the bank.
 
 The boundaries include what is needed to provide the service and meet the commitments. Creating the direct deposit file and transmitting it are part of Panda's payroll service, and the file holds sensitive data, so both lie inside the boundaries. Once the bank receives the file, its processing is the bank's own, outside Panda's system. The edges of a payroll system are where data arrives ready to process and where it leaves for the bank, as in the worked example for Bear Co. The number of employers does not affect the answer.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-a58ery">
-
-Before reading Kodiak Corp.'s draft SOC 2® description closely, the service auditor reviews Kodiak's vendor list, incident log, and change log and notes the vendors, incidents, and changes it expects the description to present. The draft runs to 60 pages. Why does the comparison begin this way?
-
-- To choose the controls to test for operating effectiveness
-  > Selecting controls to test belongs to planning the tests of controls. These expectations are about what the description should disclose.
-- To draft the sections that management's description leaves out
-  > The service auditor does not draft the description, which would make it the author of what it reports on. It asks management to correct omissions.
-- [o] To have its own basis for spotting omissions in the draft
-  > An omission cannot be seen by reading the draft alone, because nothing in it points to what is missing. Expectations formed from the service auditor's own understanding are what the draft is compared with.
-- To set a numerical materiality threshold for the description
-  > Materiality for the description is mostly qualitative and is judged on the misstatements found, not set as a number at the start.
-
-The comparison begins by setting expectations from the service auditor's own understanding of the system: the vendors that belong under DC7, the incidents under DC4, and the changes under DC9. Only then is the draft mapped to the criteria, corroborated, and searched for omissions and overstatements. Omissions are the hardest misstatements to find, because a draft gives no sign of what it leaves out; comparing it with independently formed expectations is how they come to light. The length of the draft does not affect the answer.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-7br9kx">
-
-Kodiak Corp.'s draft SOC 2® Type 2 description, which covers security, states that the security team scans every server for vulnerabilities each month. The scan was written into Kodiak's policy but has never been performed, and management refuses to remove the statement. The service auditor concludes that, without the scans, criterion CC7.1 (detecting vulnerabilities and configuration changes that introduce them) is not met. Which opinions are most likely modified?
-
-- [o] The opinion on the description and the opinions on the controls
-  > Two problems arise. The description states a control that is not performed, a misstatement management refuses to correct, so the opinion on the description is modified. And CC7.1 is not met without the control, so the opinions on the controls are modified too.
-- The opinion on the description only, since the scan never existed
-  > The uncorrected misstatement calls for a modified opinion on the description, but the service auditor also evaluates whether the criteria are met without the scans. CC7.1 is not, which affects the opinions on the controls.
-- The opinions on the controls only, since the scan is a control
-  > The missing control does affect the opinions on the controls, but the description still claims the scans are performed. Because management will not remove the claim, the opinion on the description is modified as well.
-- None, since the missing scans are reported as deviations in the tests
-  > A deviation is an instance in which an implemented control did not operate as designed. A control that was never implemented cannot deviate; the description is wrong and the criterion is unmet.
-
-A described control that has never been performed is a misstatement of fact in the description. Because management refuses to remove it, the service auditor modifies the opinion on the description, with a paragraph stating that the control was not implemented. Separately, the service auditor evaluates whether the criteria are met without the control. CC7.1 is not, a design deficiency, so the opinions on the controls are modified as well. Nothing is reported as a deviation, because there was never a control to deviate from.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-tqxfvc">
-
-Grizzly Inc.'s SOC 2® Type 2 examination covers security. A managed service provider runs Grizzly's network operations center and administers its firewalls, and the provider's controls are necessary, with Grizzly's, to meet several security criteria. Management refuses to mention the provider and describes the provider's work as if Grizzly's own staff performed it. The service auditor concludes that the omission distorts the description's components, controls, and subservice organization disclosures and is material and pervasive. What is the likely effect on the report?
-
-- A qualified opinion on the description, since only DC7 is affected
-  > The omission distorts the components under DC3 and the controls under DC5 as well as DC7, so it is not confined to one part. A material and pervasive misstatement leads to an adverse opinion.
-- A disclaimer of opinion, since the provider's controls were not tested
-  > A disclaimer answers a scope limitation or an omitted applicable criterion. Here the service auditor knows what is wrong: the description is misstated.
-- An adverse opinion on the description, with unmodified opinions on the controls
-  > The SOC 2® guide says that if any of the three opinions is adverse, the others should be adverse too, so the opinions on design and operating effectiveness follow the opinion on the description.
-- [o] Adverse opinions on the description and on the controls
-  > A pervasive misstatement of the description leads to an adverse opinion on it, and when any of the three opinions is adverse, the SOC 2® guide says the others should be adverse too.
-
-Omitting a subservice organization altogether is often pervasive, because it distorts several criteria at once: the components under DC3, the controls under DC5, and the subservice organization disclosures under DC7. A material and pervasive misstatement that management will not correct leads to an adverse opinion on the description, and the SOC 2® guide says that if any of the three opinions is adverse, the others should be adverse too. A qualified opinion fits a misstatement confined to one part, and a disclaimer follows from omitting an applicable criterion, not from misstating the description.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-66z3d5">
-
-Kodiak Corp.'s draft SOC 2® description, which covers security, states that its security team monitors alerts 24 hours a day, 7 days a week. The service auditor finds that Kodiak's team covers weekdays from 7 a.m. to 7 p.m. and that a managed security provider covers every other hour of the week, triaging alerts and escalating incidents to Kodiak's on-call engineer within 30 minutes. The provider's controls are necessary, with Kodiak's, to meet the monitoring and incident criteria. Kodiak has 120 employees. What share of the hours in a week does the provider cover, and under which description criterion must the description present the provider?
-
-- 35.7%; DC7
-  > 35.7% is Kodiak's own team's share: 60 of the week's 168 hours. The provider covers the other 108.
-- 64.3%; DC6
-  > The share is right, but a vendor whose controls the system needs is a subservice organization under DC7. DC6 covers controls that user entities perform.
-- [o] 64.3%; DC7
-  > Kodiak's team covers 12 hours on each of 5 weekdays, 60 of the week's 168 hours, so the provider covers 108, or 64.3%. Its controls are necessary to meet the criteria, so it is a subservice organization under DC7.
-- 64.3%; DC8
-  > Outsourcing an activity does not make its criteria irrelevant. The monitoring criteria are met partly through the provider, which DC7 presents.
-
-A week has 7 × 24 = 168 hours. Kodiak's team covers 12 hours (7 a.m. to 7 p.m.) on each of 5 weekdays, or 60 hours, so the provider covers 168 - 60 = 108 hours, and 108 ÷ 168 = 64.3%. Because the provider's controls are necessary, with Kodiak's, to meet the monitoring and incident criteria, it is a subservice organization: DC7 asks the description to present it by the inclusive or the carve-out method, and the draft's claim of round-the-clock monitoring by Kodiak's own team must be corrected. The number of employees does not affect the answer.
-
-</MultipleChoice>
-
-<MultipleChoice id="q-swyycs">
-
-Grizzly Inc.'s draft SOC 2® Type 2 description for Year 2 states that every change to production is approved by a second engineer and deployed through an automated pipeline that runs the required tests. The service auditor finds that the pipeline went live on August 1, Year 2. Before then, a change advisory board approved changes at weekly meetings; 210 of the year's 500 changes went through the board. Which description criteria does the draft fail to meet because of this?
-
-- DC5 only, since the board's approvals are missing from the controls
-  > DC5 is not met, but neither is DC9: replacing the board with the pipeline was a significant change, and the description must give its date and how approval worked before and after.
-- [o] DC5 and DC9, since the board operated for part of the period
-  > A Type 2 description covers the whole period. The board approved changes for seven months, so DC5 requires that control to be described along with the pipeline, and replacing it was a significant change that DC9 requires to be disclosed.
-- DC9 only, since the pipeline was in place at the end of the period
-  > The description must present the controls that operated throughout the period, not only those in place at its end. Leaving out the board also misstates the controls under DC5.
-- DC4 and DC9, since replacing the board was a system incident
-  > A planned change in how changes are approved is not an incident: nothing failed and no commitment was missed.
-
-A Type 2 description presents the system throughout the period, not only on its last day. From January 1 to July 31, Year 2, a change advisory board approved changes, so DC5 requires that control to be described along with the pipeline, and the service auditor tests both. Replacing the board was a significant change in how 210 of the year's 500 changes, or 42%, were approved, so DC9 requires its date and how approval worked before and after it. Nothing failed, so DC4 is not involved.
 
 </MultipleChoice>
 

@@ -7,7 +7,7 @@ import TabItem from '@theme/TabItem';
 
 # Current Liabilities
 
-At the end of every period a business owes someone something: suppliers, employees, tax authorities, lenders. This chapter is about recognizing and measuring those obligations. FAR tests it with classifications, calculations, and journal entries: you will classify obligations as current or non-current, record payables under the gross and net methods, reconcile the payables subledger to the general ledger, and accrue interest, wages, bonuses, taxes, payroll, vacation pay, and self-insured claims. The chapter ends with two larger accruals, exit or disposal costs and asset retirement obligations. The harder cases, where it is not yet clear whether an obligation exists at all, such as a lawsuit, a guarantee, or a warranty, are covered in [Contingencies and Commitments](./contingencies-and-commitments.md).
+At the end of every period a business owes someone something: suppliers, employees, tax authorities, lenders. This chapter is about recognizing and measuring those obligations. FAR tests it with classifications, calculations, and journal entries: you will classify obligations as current or non-current, record payables under the gross and net methods, reconcile the payables subledger to the general ledger, and accrue interest, wages, bonuses, taxes, payroll, vacation pay, and self-insured claims. The chapter ends with two larger accruals, exit or disposal costs and asset retirement obligations. The harder cases, where it is not yet clear whether an obligation exists at all, such as a lawsuit, a guarantee, or a warranty, are covered in [Contingencies](./contingencies-and-commitments.md) and [Commitments and Warranties](./commitments-and-warranties.md).
 
 ## Payables and Accrued Liabilities {/* #payables-and-accrued-liabilities */}
 
@@ -287,7 +287,7 @@ Had the subledger been wrong instead, Grizzly would correct the subledger and le
 
 Agreement between the two records does not prove that payables are complete, because an invoice that has not arrived is in neither one. At year-end, look for **unrecorded liabilities**: goods received before year-end (shown on receiving reports) with no recorded invoice, and services received but not yet billed. Both are accrued. Accrued liability accounts are checked the same way, against supporting schedules such as a list of unused vacation by employee. Two more year-end items work in opposite directions. A check written and recorded before year-end but held and not mailed until after it has not paid anyone, so it is added back to both cash and accounts payable. A purchase order for goods not yet shipped or received is only a commitment, so it is not a liability.
 
-[Exercise 5 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-5-grizzly-inc-payables-and-accrued-liabilities) works a vendor statement reconciliation and a subledger-to-ledger reconciliation for Grizzly Inc., including an unrecorded liability found in the search and a goods-received-not-invoiced accrual.
+[Exercise 5 in Reconciling Inventory, PP&E, and Payables](../accounting-basics/reconciling-inventory-ppe-and-payables.md#exercise-5-grizzly-inc-payables-and-accrued-liabilities) works a vendor statement reconciliation and a subledger-to-ledger reconciliation for Grizzly Inc., including an unrecorded liability found in the search and a goods-received-not-invoiced accrual.
 
 <MultipleChoice id="q-y2sn8j">
 
@@ -1096,7 +1096,7 @@ A conditional asset retirement obligation is recognized when its fair value can 
 
 ## Contingencies and Commitments {/* #contingencies-and-commitments */}
 
-Some obligations are uncertain. A lawsuit may or may not be lost, a guaranteed loan may or may not go unpaid, and products already sold will need some repairs under warranty. These **contingencies** are accrued only when a loss is probable and can be reasonably estimated, and otherwise are disclosed or ignored depending on how likely the loss is, while **commitments** such as noncancelable purchase contracts are generally disclosed but not recorded. The rules, warranties and premium offers, and a review exercise based on year-end supporting documents are in [Contingencies and Commitments](./contingencies-and-commitments.md).
+Some obligations are uncertain. A lawsuit may or may not be lost, a guaranteed loan may or may not go unpaid, and products already sold will need some repairs under warranty. These **contingencies** are accrued only when a loss is probable and can be reasonably estimated, and otherwise are disclosed or ignored depending on how likely the loss is, while **commitments** such as noncancelable purchase contracts are generally disclosed but not recorded. The rules are in [Contingencies](./contingencies-and-commitments.md), and warranties, premium offers, and a review exercise based on year-end supporting documents are in [Commitments and Warranties](./commitments-and-warranties.md).
 
 ## Review Questions {/* #review-questions */}
 

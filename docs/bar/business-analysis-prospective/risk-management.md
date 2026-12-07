@@ -6,7 +6,7 @@ uid: bar-risk-management
 
 Every strategy carries risk. A new product may not sell, a key supplier may fail, interest rates may jump, or a customer may never pay. **Risk management** is the discipline of identifying such events, judging how likely and how serious they are, and deciding what to do about them. The goal is not to eliminate risk, which would mean doing nothing, but to keep it within limits the organization has chosen so it can pursue its strategy with confidence.
 
-The BAR section tests the COSO Enterprise Risk Management (ERM) framework, including its application to environmental, social, and governance (ESG) risks, along with practical tools: strategies for mitigating financial risks, SWOT analysis, and the effect of a proposed transaction on key performance measures. This chapter covers them in that order. The blueprint also lists strategies for managing working capital with these topics; a short section here introduces them, and [Working Capital Management](./working-capital-management.md) covers them in full.
+The BAR section tests the COSO Enterprise Risk Management (ERM) framework, including its application to environmental, social, and governance (ESG) risks, along with practical tools: strategies for mitigating financial risks, SWOT analysis, and the effect of a proposed transaction on key performance measures. This chapter covers them in that order. The blueprint also lists strategies for managing working capital with these topics; a short section here introduces them, and [Working Capital Management](./working-capital-management.md) and [Managing Receivables, Inventory, and Payables](./managing-receivables-inventory-and-payables.md) cover them in full.
 
 ---
 
@@ -488,7 +488,7 @@ Liquidity risk is the risk that an entity cannot meet its obligations as they co
 
 ## Working Capital Management {/* #working-capital-management */}
 
-Managing working capital is liquidity risk management in daily practice: deciding how much to hold in cash, receivables, and inventory, how quickly to pay suppliers, and how to finance the difference. The blueprint asks you to compare strategies for doing it, and the [Working Capital Management](./working-capital-management.md) chapter does so with one company's numbers, covering conservative, matching, and aggressive strategies, the cash conversion cycle, credit policy, factoring and bank lines, inventory models, and the cost of skipping a trade discount.
+Managing working capital is liquidity risk management in daily practice: deciding how much to hold in cash, receivables, and inventory, how quickly to pay suppliers, and how to finance the difference. The blueprint asks you to compare strategies for doing it, and [Working Capital Management](./working-capital-management.md) and [Managing Receivables, Inventory, and Payables](./managing-receivables-inventory-and-payables.md) do so with one company's numbers. The first covers conservative, matching, and aggressive strategies, the cash conversion cycle, and cash; the second covers credit policy, factoring and bank lines, inventory models, and the cost of skipping a trade discount.
 
 ---
 

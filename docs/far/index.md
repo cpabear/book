@@ -117,7 +117,7 @@ The FAR chapters build from foundations to specialized topics. The sidebar group
 | **Specialized Reporting** | Not-for-profit accounting, governmental accounting, modified cash basis, public company reporting, financial ratio analysis |
 | **Accounting Basics** | Types of accounts, adjusting journal entries, reconciliations and rollforwards |
 
-If your debits and credits are rusty, read the first two Accounting Basics chapters first. The third, [Reconciliations and Rollforwards](./accounting-basics/reconciliations-and-rollforwards.md), works bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II; it draws on the asset and liability chapters, so read it after them.
+If your debits and credits are rusty, read the first two Accounting Basics chapters first. The third and fourth, [Reconciliations and Rollforwards](./accounting-basics/reconciliations-and-rollforwards.md) and [Reconciling Inventory, PP&E, and Payables](./accounting-basics/reconciling-inventory-ppe-and-payables.md), work bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II; they draw on the asset and liability chapters, so read them after those.
 
 ### Conventions {/* #conventions */}
 

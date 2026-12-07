@@ -73,15 +73,17 @@ The blueprint adds three assumptions that shape how questions are written:
 
 This is the largest area. It covers nonroutine individual compliance and the planning advice a CPA gives while reviewing a return.
 
-- **[Individual Compliance and Tax Planning](/tcp/individual-compliance-and-tax-planning)**: equity compensation, the alternative minimum tax (AMT), the kiddie tax, imputed interest, income earned abroad, FSAs and HSAs, itemizing versus the standard deduction, the temporary deductions for tips, overtime, car loan interest, and seniors, estimated taxes, and charitable gifts of noncash property.
-- **[Year-End Tax Planning](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning)**: building a year-end projection, effective marginal rates, timing income and deductions under changing law, bunching with donor-advised funds and gifts of appreciated stock, loss and gain harvesting, retirement and health accounts, and the fourth-quarter estimate, with a full planning case.
+- **[Equity Compensation, AMT, and Special Income Rules](/tcp/individual-compliance-and-tax-planning)**: equity compensation, the alternative minimum tax (AMT), the kiddie tax, imputed interest, and income earned abroad.
+- **[Health Accounts, Deductions, and Estimated Tax](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax)**: FSAs and HSAs, itemizing versus the standard deduction, the temporary deductions for tips, overtime, car loan interest, and seniors, estimated taxes, and charitable gifts of noncash property.
+- **[Year-End Tax Planning](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning)**: building a year-end projection, effective marginal rates, timing income and deductions under changing law, and bunching with donor-advised funds and gifts of appreciated stock.
+- **[Year-End Planning for Investments and Retirement](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement)**: loss and gain harvesting, retirement and health accounts, and the fourth-quarter estimate, with a full planning case.
 - **[Passive Activity and At-Risk Loss Limitations](/tcp/passive-activity-and-at-risk-loss-limitations)**: the basis, at-risk, passive activity, and excess business loss limits, and the release of suspended losses when an activity is sold.
 - **[Gift Taxation](/tcp/gift-taxation)**: the annual exclusion, the marital deduction, the unified credit, and choosing which property to give.
 - **[Personal Financial Planning](/tcp/personal-financial-planning)**: retirement plans, investment risk and after-tax returns, education funding, insurance, and how ownership and beneficiary designations affect an estate.
 
 ### Area II: Entity Tax Compliance (30-40%) {/* #area-ii-entity-tax-compliance-30-40 */}
 
-Area II covers transactions between entities and their owners: contributions and distributions of noncash property, basis, and loans. It also covers C corporation NOLs, consolidated returns, and international sourcing; partnership elections and ownership changes; trust accounting income and distributable net income; and tax-exempt status and unrelated business income. Start with [C Corporations](/tcp/entity-tax-compliance/c-corporations). [Consolidated Returns](/tcp/entity-tax-compliance/consolidated-returns) covers who may file a consolidated Form 1120, how to compute consolidated taxable income and eliminate intercompany transactions, and consolidated NOLs, with a parent and two subsidiaries worked through 2026 and 2027. [Review Exercise: Basis Schedules](/tcp/entity-tax-compliance/reviewing-basis-schedules) applies the basis rules to S corporation and partner basis schedules and a loss run through all four limits, each with a draft containing planted errors.
+Area II covers transactions between entities and their owners: contributions and distributions of noncash property, basis, and loans. It also covers C corporation NOLs, consolidated returns, and international sourcing; partnership elections and ownership changes; trust accounting income and distributable net income; and tax-exempt status and unrelated business income. Start with [C Corporations](/tcp/entity-tax-compliance/c-corporations). [Consolidated Returns](/tcp/entity-tax-compliance/consolidated-returns) covers who may file a consolidated Form 1120, how to compute consolidated taxable income, and consolidated NOLs, and [Intercompany Transactions in Consolidated Returns](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns) covers eliminating intercompany transactions and basis in subsidiary stock, with a parent and two subsidiaries worked through 2026 and 2027. [How to Review Basis Schedules](/tcp/entity-tax-compliance/how-to-review-basis-schedules) sets out the review method and the basis and loss rules a reviewer checks, and [Review Exercise: Basis Schedules](/tcp/entity-tax-compliance/reviewing-basis-schedules) applies them to S corporation and partner basis schedules and a loss run through all four limits, each with a draft containing planted errors.
 
 ### Area III: Entity Tax Planning (10-20%) {/* #area-iii-entity-tax-planning-10-20 */}
 
@@ -93,7 +95,8 @@ Area IV covers what happens when property leaves the taxpayer's hands.
 
 - **[Nontaxable Disposition of Assets](/tcp/property-transactions/nontaxable-disposition-of-assets)**: like-kind exchanges, involuntary conversions, and opportunity zone deferral.
 - **[Gains and Losses on Asset Disposition](/tcp/property-transactions/gains-and-losses-on-asset-disposition)**: Section 1231 netting, Section 1245 and 1250 recapture, unrecaptured Section 1250 gain, Section 1244 and 1202 stock, and installment sales.
-- **[Review Exercise: Asset Disposition Schedules](/tcp/property-transactions/reviewing-asset-disposition-schedules)**: reviewing a client's schedule of dispositions for completeness, amount, and character, with a map of where each disposition goes on Form 4797 and Schedule D, and two exercises (an individual and a C corporation) with planted errors and software messages.
+- **[How to Review Asset Disposition Schedules](/tcp/property-transactions/how-to-review-asset-disposition-schedules)**: reviewing a client's schedule of dispositions for completeness, amount, and character, the dispositions that need a closer look, and a map of where each disposition goes on Form 4797 and Schedule D.
+- **[Review Exercise: Asset Disposition Schedules](/tcp/property-transactions/reviewing-asset-disposition-schedules)**: two exercises (an individual and a C corporation) with planted errors and software messages.
 - **[Related Party Transactions](/tcp/property-transactions/related-party-transactions)**: who is related, constructive ownership, disallowed losses, and imputed interest.
 
 These topics also appear in REG, but TCP tests them in longer, multistep scenarios.
@@ -129,4 +132,4 @@ TCP blends compliance mechanics with planning judgment, and roughly 90% of the e
 
 ## Where to Start {/* #where-to-start */}
 
-Choose a topic from the sidebar, or begin with **[Individual Compliance and Tax Planning](/tcp/individual-compliance-and-tax-planning)**.
+Choose a topic from the sidebar, or begin with **[Equity Compensation, AMT, and Special Income Rules](/tcp/individual-compliance-and-tax-planning)**.

@@ -584,7 +584,7 @@ The loan has the features of real debt (a written agreement, a fixed maturity da
 
 ## Consolidated Tax Returns {/* #consolidated-tax-returns */}
 
-An **affiliated group** (a common parent corporation and the subsidiaries in which it and the other members own at least 80% of the vote and value) may elect to file one consolidated Form 1120 in place of separate returns. One member's losses then offset another member's income, and gains on sales between members are deferred until the group deals with an outsider. Who may file, the election, the computation of consolidated taxable income, the elimination of intercompany transactions, and consolidated NOLs are covered, with a full worked case, in [Consolidated Returns](./consolidated-returns.md).
+An **affiliated group** (a common parent corporation and the subsidiaries in which it and the other members own at least 80% of the vote and value) may elect to file one consolidated Form 1120 in place of separate returns. One member's losses then offset another member's income, and gains on sales between members are deferred until the group deals with an outsider. Who may file, the election, the computation of consolidated taxable income, and consolidated NOLs are covered in [Consolidated Returns](./consolidated-returns.md), and the elimination of intercompany transactions, with a full worked case, in [Intercompany Transactions in Consolidated Returns](./intercompany-transactions-in-consolidated-returns.md).
 
 ---
 
@@ -947,7 +947,7 @@ Bear Co. includes the \$500,000 dividend in gross income and deducts all of it u
 | Current E&P | Taxable income plus excluded income and the DRD, plus tax depreciation over ADS, minus federal income tax and other nondeductible outlays |
 | Liquidations | Corporation recognizes gain and loss (with related-party loss limits); shareholder has capital gain or loss; §332 makes an 80% subsidiary's liquidation tax-free |
 | Shareholder loans | Below-market loans impute interest (§7872); loans without real debt features may be treated as equity |
-| Consolidated returns | 80% vote and value; defer intercompany gains, exclude intercompany dividends (see [Consolidated Returns](./consolidated-returns.md)) |
+| Consolidated returns | 80% vote and value; defer intercompany gains, exclude intercompany dividends (see [Intercompany Transactions in Consolidated Returns](./intercompany-transactions-in-consolidated-returns.md)) |
 | Sourcing | Services where performed; interest by payer's residence; dividends by payer's country; produced inventory where produced |
 | Foreign corporations | ECI taxed at 21% plus branch profits tax; FDAP withheld at 30% unless a treaty reduces it |
 | CFCs | U.S. shareholders include Subpart F income and NCTI (formerly GILTI) currently; 40% §250 deduction and 90% deemed-paid credit for NCTI |

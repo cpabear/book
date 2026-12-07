@@ -1153,7 +1153,7 @@ Avery's gross profit percentage is (\$600,000 - \$240,000) ÷ \$600,000 = 60%. A
 
 ## Reviewing Asset Disposition Schedules {/* #reviewing-asset-disposition-schedules */}
 
-The blueprint also asks you to review a client's schedule of asset dispositions and the source data behind it, to confirm the amount and character of every gain and loss and to resolve the discrepancies tax software flags. The review applies this chapter's rules in order: find every disposition, confirm the amount realized and the tax basis, then apply the related party rules, recapture, §1231 netting, and the lookback. [Review Exercise: Asset Disposition Schedules](./reviewing-asset-disposition-schedules.md) shows how to work the review, maps each kind of disposition to Form 4797 and Schedule D, and works two full exercises with planted errors.
+The blueprint also asks you to review a client's schedule of asset dispositions and the source data behind it, to confirm the amount and character of every gain and loss and to resolve the discrepancies tax software flags. The review applies this chapter's rules in order: find every disposition, confirm the amount realized and the tax basis, then apply the related party rules, recapture, §1231 netting, and the lookback. [How to Review Asset Disposition Schedules](./how-to-review-asset-disposition-schedules.md) shows how to work the review and maps each kind of disposition to Form 4797 and Schedule D, and [Review Exercise: Asset Disposition Schedules](./reviewing-asset-disposition-schedules.md) works two full exercises with planted errors.
 
 ---
 

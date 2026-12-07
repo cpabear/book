@@ -6,7 +6,7 @@ uid: isc-data-management
 
 Almost every audit procedure and management decision now starts with a data set: a trial balance exported from the ledger, a list of journal entries pulled with a query, or sales figures combined from three regional systems. If the extraction misses records, or the query filters out the wrong ones, every conclusion built on that data inherits the error. That is why the ISC exam asks CPAs to understand how data is extracted, stored, structured, queried, and combined.
 
-This chapter follows data through its life: how it is extracted, where it is stored, how the data life cycle is controlled, how relational databases are structured, how SQL queries retrieve it, and how data from different sources is integrated. Relational databases and SQL queries each have their own chapter, [Relational Databases](./relational-databases.md) and [SQL Queries](./sql-queries.md), so this chapter gives an overview of each. It finishes with a short note on business process models, which also have their own chapter, [Business Process Models](./business-process-models.md). The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
+This chapter follows data through its life: how it is extracted, where it is stored, how the data life cycle is controlled, how relational databases are structured, how SQL queries retrieve it, and how data from different sources is integrated. Relational databases and SQL queries each have two chapters of their own ([Relational Databases](./relational-databases.md) and [Normalization and Database Review](./normalization-and-database-review.md); [SQL Queries](./sql-queries.md) and [SQL Joins and Query Review](./sql-joins-and-query-review.md)), so this chapter gives an overview of each. It finishes with a short note on business process models, which also have chapters of their own, [Business Process Models](./business-process-models.md) and [Reconciling and Improving Processes](./reconciling-and-improving-processes.md). The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
 
 ---
 
@@ -367,7 +367,7 @@ A retention schedule sets when each class of data is destroyed, but a legal hold
 
 ## Relational Database Structure {/* #relational-database-structure */}
 
-A **relational database** stores data in **tables** of records (rows) and fields (columns), linked through **primary and foreign keys**. The blueprint asks you to examine a database's structure to see whether it applies data integrity rules (entity, referential, and domain integrity, enforced by constraints), uses a data dictionary that agrees with the schema and the data, and normalizes its data so that each fact is stored in one place. The [Relational Databases](./relational-databases.md) chapter teaches all three on a sample Bear Co. database, then works through the examination of a purchasing database with six planted problems.
+A **relational database** stores data in **tables** of records (rows) and fields (columns), linked through **primary and foreign keys**. The blueprint asks you to examine a database's structure to see whether it applies data integrity rules (entity, referential, and domain integrity, enforced by constraints), uses a data dictionary that agrees with the schema and the data, and normalizes its data so that each fact is stored in one place. [Relational Databases](./relational-databases.md) teaches the integrity rules and the data dictionary on a sample Bear Co. database, and [Normalization and Database Review](./normalization-and-database-review.md) teaches normalization, then works through the examination of a purchasing database with six planted problems.
 
 <MultipleChoice id="q-uxfrbu">
 
@@ -392,7 +392,7 @@ The blueprint asks whether a database applies three integrity rules, enforced by
 
 **Structured Query Language (SQL)** is the standard language for working with relational databases, and the usual way data is extracted from them. A query names the columns to return (`SELECT`), the tables to read (`FROM`, with `JOIN` to combine tables), the rows to keep (`WHERE`), how to group and total them (`GROUP BY` and `HAVING`, with aggregate functions such as `SUM` and `COUNT`), and how to sort the result (`ORDER BY`). String functions such as `UPPER` and `TRIM` clean text so values can be compared.
 
-The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has its own chapter, [SQL Queries](./sql-queries.md), which works through a sample database with the results of every query.
+The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has two chapters of its own, [SQL Queries](./sql-queries.md) and [SQL Joins and Query Review](./sql-joins-and-query-review.md), which work through a sample database with the results of every query.
 
 <MultipleChoice id="q-7j89e7">
 
@@ -535,7 +535,7 @@ Consistency asks whether the same data agrees across systems and records. A cust
 
 ## Business Process Models {/* #business-process-models */}
 
-A **business process model** is a diagram of the steps, decisions, documents, data, and people in a process. The blueprint names three notations: flowcharts, which show the sequence of steps and decisions; data flow diagrams (DFDs), which show how data moves among sources, processes, and data stores; and diagrams in Business Process Model and Notation (BPMN), which show the work of each role in its own lane. It asks you to investigate a model for improvements, such as redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. The [Business Process Models](./business-process-models.md) chapter explains each notation, gives a checklist for reading a model, and works a purchase-to-pay case from the documented process through a walkthrough to an improved design.
+A **business process model** is a diagram of the steps, decisions, documents, data, and people in a process. The blueprint names three notations: flowcharts, which show the sequence of steps and decisions; data flow diagrams (DFDs), which show how data moves among sources, processes, and data stores; and diagrams in Business Process Model and Notation (BPMN), which show the work of each role in its own lane. It asks you to investigate a model for improvements, such as redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. [Business Process Models](./business-process-models.md) explains each notation and gives a checklist for reading a model, and [Reconciling and Improving Processes](./reconciling-and-improving-processes.md) works a purchase-to-pay case from the documented process through a walkthrough to an improved design.
 
 <MultipleChoice id="q-5fjcds">
 
@@ -564,10 +564,10 @@ Investigating a model means asking of each step whether it adds value, whether i
 | Storage types | Warehouses hold structured, integrated data; lakes hold raw data; marts are departmental subsets |
 | Schemas | Star schemas are denormalized and fast; snowflake schemas are normalized and use less storage |
 | Data life cycle | Creation, storage, use, archival, and disposition, each with its own controls, set through data governance and assigned to data owners |
-| Relational databases | Entity, referential, and domain integrity; a data dictionary; normalization to 3NF; see [Relational Databases](./relational-databases.md) |
-| SQL | Read queries for relevance and completeness; see [SQL Queries](./sql-queries.md) |
+| Relational databases | Entity, referential, and domain integrity; a data dictionary; normalization to 3NF; see [Relational Databases](./relational-databases.md) and [Normalization and Database Review](./normalization-and-database-review.md) |
+| SQL | Read queries for relevance and completeness; see [SQL Queries](./sql-queries.md) and [SQL Joins and Query Review](./sql-joins-and-query-review.md) |
 | Data integration | Resolve format, duplicate, quality, timing, and meaning differences, then reconcile to sources |
-| Business process models | Flowcharts, DFDs, and BPMN diagrams; look for redundancy, missing controls, and bottlenecks; see [Business Process Models](./business-process-models.md) |
+| Business process models | Flowcharts, DFDs, and BPMN diagrams; look for redundancy, missing controls, and bottlenecks; see [Business Process Models](./business-process-models.md) and [Reconciling and Improving Processes](./reconciling-and-improving-processes.md) |
 
 ---
 
