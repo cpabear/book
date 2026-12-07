@@ -286,7 +286,7 @@ ADAs can provide direct evidence about assertions: matching the full revenue pop
 
 <MultipleChoice id="q-j3apdv">
 
-To obtain evidence about the occurrence of sales, the auditor of Kodiak Corp., an issuer, matches all 250,000 of Kodiak's recorded sales for Year 2 to shipping records, using data the auditor has tested and found reliable. The analysis flags 30 sales with no matching shipment and finds a match for every other sale. The PCAOB's amendments on technology-assisted analysis apply to the audit. Which of the following must the auditor do?
+To obtain evidence about the occurrence of sales, the auditor of Kodiak Corp., an issuer, matches all 250,000 of Kodiak's recorded sales for Year 2 to shipping records, using data the auditor has tested and found reliable. The analysis flags 30 sales with no matching shipment and finds a match for every other sale. Under PCAOB auditing standards, which of the following must the auditor do?
 
 - Rely on the matched sales without considering them further
   > The amended PCAOB standards also require the auditor to consider whether items the analysis did not flag could still be materially misstated, for example sales matched to the wrong shipment.

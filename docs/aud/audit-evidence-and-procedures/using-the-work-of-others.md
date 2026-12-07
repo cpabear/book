@@ -59,7 +59,7 @@ Even a strong internal audit function cannot take over the external auditor's ju
 
 <MultipleChoice id="q-58dn33">
 
-Bear Co.'s internal audit function meets every condition in AU-C 610 for the external auditor to use its work, and during the year it performed procedures in each of the areas below. In which area should the external auditor do the most of the work directly, relying least on internal audit's work?
+The internal audit function of Bear Co., a nonissuer, meets every condition for the external auditor to use its work, and during the year it performed procedures in each of the areas below. In which area should the external auditor do the most of the work directly, relying least on internal audit's work?
 
 - Testing the approval of routine purchase orders under \$5,000
   > Routine, low-risk work that involves little judgment is where the external auditor can use the most of internal audit's work.
@@ -255,7 +255,7 @@ A **group audit** is an audit of financial statements that include the financial
 
 <MultipleChoice id="q-7ddz3h">
 
-Cub Entertainment, a nonissuer, has group pretax income of \$18,000,000. Its group engagement partner sets group materiality at \$900,000 and group performance materiality at \$675,000. A component auditor will audit Cub's largest subsidiary, which has pretax income of \$15,000,000, for the group audit. If the subsidiary were audited on its own, the component auditor would use 5% of its pretax income, \$750,000, as materiality. Under AU-C 600, as revised by SAS 149, which amount could the group auditor set as component performance materiality for the subsidiary?
+Cub Entertainment, a nonissuer, has group pretax income of \$18,000,000. Its group engagement partner sets group materiality at \$900,000 and group performance materiality at \$675,000. A component auditor will audit Cub's largest subsidiary, which has pretax income of \$15,000,000, for the group audit. If the subsidiary were audited on its own, the component auditor would use 5% of its pretax income, \$750,000, as materiality. Which amount could the group auditor set as component performance materiality for the subsidiary?
 
 - [o] \$400,000
   > This is below group performance materiality, which SAS 149 requires so that misstatements across components do not add up to a material amount for the group.
@@ -467,7 +467,7 @@ The auditor treats others' work in three ways. People who work under its directi
 
 <MultipleChoice id="q-2c6bqv">
 
-Cub Entertainment's group engagement partner uses a component auditor, a member of the engagement team, to perform audit work on a subsidiary for the group audit of Cub, a nonissuer, under AU-C 600 as revised by SAS 149. Which of the following should the component auditor communicate to the group auditor?
+Cub Entertainment's group engagement partner uses a component auditor, a member of the engagement team, to perform audit work on a subsidiary for the group audit of Cub, a nonissuer. Which of the following should the component auditor communicate to the group auditor?
 
 - The component performance materiality it has chosen for the subsidiary
   > The group auditor sets component performance materiality, below group performance materiality, and communicates it to the component auditor, not the other way around.

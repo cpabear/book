@@ -53,7 +53,7 @@ The response typically combines several procedures: confirming contract terms (i
 
 <MultipleChoice id="q-3cpy5s">
 
-Under AU-C 240, the auditor presumes that there are risks of material misstatement due to fraud in revenue recognition. For which of the following entities could the auditor most likely conclude that the presumption is overcome?
+An auditor presumes that there are risks of material misstatement due to fraud in revenue recognition. For which of the following entities could the auditor most likely conclude that the presumption is overcome?
 
 - A software company that sells multiyear licenses with bundled support
   > Bundled licenses and support require judgments about separate obligations and timing, which create room to shift revenue between periods. The presumption stands.
@@ -221,7 +221,7 @@ An auditor who does not confirm must document how the presumption was overcome.
 
 <MultipleChoice id="q-pskhh3">
 
-Bear Co., a nonissuer, reports material accounts receivable, and the auditor has assessed the risk of material misstatement for receivables as moderate. Under AU-C 330, which of the following would allow the auditor to overcome the presumption that it will confirm Bear's receivables?
+Bear Co., a nonissuer, reports material accounts receivable, and the auditor has assessed the risk of material misstatement for receivables as moderate. Which of the following would allow the auditor to overcome the presumption that it will confirm Bear's receivables?
 
 - Confirming would take longer and cost more than vouching invoices
   > Cost and inconvenience are not among the conditions. The presumption is overcome only when the balance is immaterial, confirmation would be ineffective, or the assessed risk is low and other procedures address it.

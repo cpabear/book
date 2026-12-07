@@ -57,7 +57,7 @@ External information that **reaches the auditor through the company** is a middl
 
 <MultipleChoice id="q-f4556a">
 
-Polar Inc., an issuer, values its investments in traded debt securities using year-end prices that its treasury staff download from a pricing service and store in Polar's investment system. Polar gives the auditor a file of those prices. The auditor has decided not to test Polar's controls over the price data. Under PCAOB AS 1105, as amended, which procedure would best determine whether Polar modified the prices?
+Polar Inc., an issuer, values its investments in traded debt securities using year-end prices that its treasury staff download from a pricing service and store in Polar's investment system. Polar gives the auditor a file of those prices. The auditor has decided not to test Polar's controls over the price data. Under PCAOB auditing standards, which procedure would best determine whether Polar modified the prices?
 
 - Agree the prices in the file to those recorded in Polar's investment subledger
   > Agreeing the file to Polar's own records shows that the two are consistent, but both could carry the same altered price.

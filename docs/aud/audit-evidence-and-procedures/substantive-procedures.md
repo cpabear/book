@@ -73,10 +73,10 @@ Technology has blurred the lines between procedures. An auditor can now analyze 
 
 <MultipleChoice id="q-wctt36">
 
-In the audit of Polar Inc., an issuer, the auditor uses a data analytic as a test of details: it compares each of Polar's 60,000 sales transactions for the year with shipping records and customer contracts and flags 85 transactions for follow-up. The auditor examines the 85 and finds each properly supported. Under the PCAOB's amendments to AS 1105 and AS 2301, what else must the auditor do?
+In the audit of Polar Inc., an issuer, the auditor uses a data analytic as a test of details: it compares each of Polar's 60,000 sales transactions for the year with shipping records and customer contracts and flags 85 transactions for follow-up. The auditor examines the 85 and finds each properly supported. Under PCAOB auditing standards, what else must the auditor do?
 
 - [o] Consider whether the items not selected could contain a material misstatement
-  > When a test of details covers only the items an analysis flagged, the amendments require the auditor to consider whether the rest of the population could still be materially misstated and, if so, to test it.
+  > When a test of details covers only the items an analysis flagged, PCAOB standards, as amended for technology-assisted analysis, require the auditor to consider whether the rest of the population could still be materially misstated and, if so, to test it.
 - Nothing more, because the analytic compared every transaction in the population
   > Running every transaction through an analysis is not the same as testing every one. The analytic checks only what it was designed to compare, so the unflagged items still need consideration.
 - Project the results of the 85 flagged items to the rest of the population

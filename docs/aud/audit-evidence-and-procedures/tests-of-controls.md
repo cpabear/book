@@ -215,7 +215,7 @@ The auditor may test controls at an **interim date**. Because the auditor usuall
 
 <MultipleChoice id="q-tjmkct">
 
-The auditor of Polar Inc., a nonissuer, tests the approval of purchase orders on a sample drawn from January through September, Year 1, and finds no deviations. The auditor plans to rely on the control for all of Year 1. Under AU-C 330, what must the auditor do about the period from October through December?
+The auditor of Polar Inc., a nonissuer, tests the approval of purchase orders on a sample drawn from January through September, Year 1, and finds no deviations. The auditor plans to rely on the control for all of Year 1. What must the auditor do about the period from October through December?
 
 - Nothing more, because the interim tests found no deviations
   > Interim results do not cover the rest of the year. If the auditor relies on the control for the whole year, it needs evidence that reaches year-end.
@@ -257,7 +257,7 @@ Under AU-C 330, the auditor may use evidence about operating effectiveness from 
 
 <MultipleChoice id="q-z6rvys">
 
-Honeycomb & Hollow LLP audits Polar Inc., a nonissuer, every year. In the Year 1 audit, it tested Polar's control over approving new vendors and found it operating effectively. Honeycomb plans to rely on the control in each later audit. The control does not address a significant risk, and in each audit, inquiry combined with inspection is expected to show that it has not changed. Under AU-C 330, what is the latest audit in which Honeycomb must test the control's operating effectiveness again?
+Honeycomb & Hollow LLP audits Polar Inc., a nonissuer, every year. In the Year 1 audit, it tested Polar's control over approving new vendors and found it operating effectively. Honeycomb plans to rely on the control in each later audit. The control does not address a significant risk, and in each audit, inquiry combined with inspection is expected to show that it has not changed. What is the latest audit in which Honeycomb must test the control's operating effectiveness again?
 
 - The Year 2 audit
   > Testing every relied-on control every year is the PCAOB approach for issuers. For a nonissuer, AU-C 330 lets the auditor use prior-audit evidence about an unchanged control that does not address a significant risk.

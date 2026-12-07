@@ -409,7 +409,7 @@ A reasonableness test builds the expectation from tested operating data: (120 ×
 
 <MultipleChoice id="q-uuzu5h">
 
-The auditor of Panda Industries, a nonissuer, tests interest expense with a substantive analytical procedure. The difference between the expectation and the recorded amount fell within the auditor's threshold. Under AU-C 520, which of the following must the auditor document for this procedure?
+The auditor of Panda Industries, a nonissuer, tests interest expense with a substantive analytical procedure. The difference between the expectation and the recorded amount fell within the auditor's threshold. Which of the following must the auditor document for this procedure?
 
 - [o] The expectation and the factors considered in developing it
   > AU-C 520 requires documenting the expectation and its basis, the results of the comparison, and any additional procedures performed on significant differences.

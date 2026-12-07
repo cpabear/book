@@ -52,7 +52,7 @@ If the auditor responds to a significant risk involving cash or receivables with
 
 <MultipleChoice id="q-9dnxc7">
 
-Polar Inc. is an issuer with a December 31, Year 2, year-end. It holds cash at two banks and invests its excess cash in a money market account with a broker. The auditor has assessed the risk of material misstatement of cash as low. Under PCAOB AS 2310, which procedure would meet the auditor's requirement for these balances?
+Polar Inc. is an issuer with a December 31, Year 2, year-end. It holds cash at two banks and invests its excess cash in a money market account with a broker. The auditor has assessed the risk of material misstatement of cash as low. Under PCAOB auditing standards, which procedure would meet the auditor's requirement for these balances?
 
 - Inspecting the year-end statements that Polar's treasurer downloads and sends to the auditor
   > Statements that pass through Polar's hands do not come directly from the bank or the broker. AS 2310 requires confirmation or the auditor's own direct access to the information the external source holds.
@@ -148,7 +148,7 @@ Polar Inc. is an issuer with 4,000 customer accounts, each under \$3,000 and sim
   > The four conditions come from the AICPA standards for nonissuers. AS 2310 never allows negative confirmations to be the only substantive procedure.
 - [o] Only together with other substantive procedures for the same accounts
   > AS 2310 permits negative requests for an issuer but treats them as weak evidence, so they must be combined with other substantive procedures, such as examining subsequent cash receipts.
-- Not at all, because AS 2310 requires a positive request to every customer
+- Not at all, because PCAOB standards require a positive request to every customer
   > AS 2310 does not require a positive request to every customer or forbid negative requests. It limits how much the auditor can rely on them.
 - Only after telling the audit committee that positive requests were not used
   > The audit committee communication in AS 2310 concerns a significant risk involving cash or receivables that was addressed without confirmation or direct access. It does not govern negative requests.
@@ -249,7 +249,7 @@ A client who insists on mailing the requests, or a response that arrives at the 
 
 While preparing confirmation requests for Grizzly Inc.'s receivables, the auditor notices that Grizzly's customer list gives a post office box in the same city as Grizzly's headquarters as the address of a large new customer, whose balance is \$260,000. Grizzly's controller offers to mail all the requests to save the auditor time. Which action is most appropriate?
 
-- [o] Verify the customer's address independently, such as from its website or public records
+- [o] Verify the customer's address from a source independent of Grizzly
   > Management could supply an address it controls. Checking the address against a source outside Grizzly keeps the request from being intercepted and the response from being fabricated.
 - Send the request to the address on Grizzly's list, since Grizzly authorized the request
   > The client may authorize a request, but the auditor does not rely only on management's list for contact details, especially when an address looks unusual.
@@ -498,7 +498,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-w3kn2k">
 
-Polar Inc. is an issuer whose accounts receivable are material. Most of its customers are government agencies whose policies forbid answering confirmation requests, and no direct access to their records is available. The assessed risk of material misstatement for receivables is moderate, and no significant risk was identified. Under PCAOB AS 2310, which approach meets the auditor's requirement for these receivables?
+Polar Inc. is an issuer whose accounts receivable are material. Most of its customers are government agencies whose policies forbid answering confirmation requests, and no direct access to their records is available. The assessed risk of material misstatement for receivables is moderate, and no significant risk was identified. Under PCAOB auditing standards, which approach meets the auditor's requirement for these receivables?
 
 - Sending negative confirmations, since the agencies need to reply only if they disagree
   > Under AS 2310, negative confirmations are never the only substantive procedure, and from agencies that ignore requests, silence would mean nothing.
