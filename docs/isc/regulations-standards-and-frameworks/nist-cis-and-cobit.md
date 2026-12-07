@@ -994,13 +994,13 @@ SP 800-53 states its purpose broadly: its security and privacy controls protect 
 
 Kodiak Partners uses NIST SP 800-53, Revision 5, as its control catalog and the CIS Controls v8.1 to set its priorities. It plans to train every employee to recognize and report phishing emails and to measure whether the training changes their behavior. Its email gateway already filters out known malicious attachments. In which SP 800-53 control family and which CIS Control will Kodiak find this training, respectively?
 
-- [o] Awareness and Training (AT); Control 14
+- [o] Awareness and Training (AT); Control 14, Security Awareness and Skills Training
   > SP 800-53's Awareness and Training family covers training the workforce, and CIS Control 14, Security Awareness and Skills Training, builds a program that makes the workforce security conscious.
-- Awareness and Training (AT); Control 9
+- Awareness and Training (AT); Control 9, Email and Web Browser Protections
   > The family is right, but Control 9, Email and Web Browser Protections, is the technical defense, like Kodiak's gateway. Training people is Control 14.
-- Personnel Security (PS); Control 14
+- Personnel Security (PS); Control 14, Security Awareness and Skills Training
   > The CIS Control is right, but Personnel Security covers matters such as screening, transfers, and terminations. Training is in Awareness and Training.
-- System and Information Integrity (SI); Control 14
+- System and Information Integrity (SI); Control 14, Security Awareness and Skills Training
   > The CIS Control is right, but System and Information Integrity covers technical protections such as malicious code protection and monitoring. Training people is Awareness and Training.
 
 Both frameworks treat training as a control of its own. In SP 800-53, the Awareness and Training (AT) family covers security and privacy awareness and training for the workforce. Among the CIS Controls, Control 14, Security Awareness and Skills Training, calls for a program that influences the workforce's behavior to reduce cybersecurity risk. Kodiak's email gateway is a technical control: Control 9 among the CIS Controls, and the System and Information Integrity family in SP 800-53.

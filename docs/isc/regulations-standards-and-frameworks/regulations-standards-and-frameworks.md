@@ -436,7 +436,7 @@ Storage limitation, one of the six principles in Article 5(1), requires a contro
 
 <MultipleChoice id="q-nuchfz">
 
-Sun Bear Analytics, based in Dublin, uses its employees' bank account details to pay the salaries their employment contracts promise. It also reports each employee's salary to the Irish tax authority, as Irish tax law requires. Under Article 6 of the GDPR, what is the lawful basis for paying the salaries and for reporting them to the tax authority, respectively?
+Sun Bear Analytics, based in Dublin, uses its employees' bank account details to pay the salaries their employment contracts promise. It also reports each employee's salary to the Irish tax authority, as Irish tax law requires. Under the GDPR, what is the lawful basis for paying the salaries and for reporting them to the tax authority, respectively?
 
 - Consent; legal obligation
   > Consent is not needed when processing is necessary to perform a contract with the data subject, and an employee's consent is rarely freely given because the employer holds power over the job.
@@ -476,7 +476,7 @@ In November 2025 the European Commission proposed amendments to the GDPR as part
 
 <MultipleChoice id="q-4wykee">
 
-Ursa Cloud hosts customer data for Sun Bear Analytics, a Dublin company, under a contract that meets Article 28 of the GDPR. Ursa processes the data only on Sun Bear's instructions. On Tuesday morning, Ursa discovers that an attacker has accessed Sun Bear's customer records. Under the GDPR, what must Ursa do?
+Ursa Cloud hosts customer data for Sun Bear Analytics, a Dublin company, under a contract that meets the GDPR's requirements for processors. Ursa processes the data only on Sun Bear's instructions. On Tuesday morning, Ursa discovers that an attacker has accessed Sun Bear's customer records. Under the GDPR, what must Ursa do?
 
 - [o] Notify Sun Bear without undue delay
   > Ursa is a processor, and a processor that becomes aware of a personal data breach must notify the controller without undue delay. The controller then decides on the other notices.
@@ -522,11 +522,11 @@ For example, Ursa Cloud hosts customer data for Sun Bear Analytics under a contr
 
 <MultipleChoice id="q-brhsx8">
 
-Ursa Cloud hosts customer records for Sun Bear Analytics, a Dublin company, under a contract that meets Article 28 of the GDPR. Without Sun Bear's knowledge, Ursa begins analyzing the records to build a market research product that it sells to its other clients. Under the GDPR, how is Ursa treated for the market research processing?
+Ursa Cloud hosts customer records for Sun Bear Analytics, a Dublin company, under a contract that meets the GDPR's requirements for processors. Without Sun Bear's knowledge, Ursa begins analyzing the records to build a market research product that it sells to its other clients. Under the GDPR, how is Ursa treated for the market research processing?
 
 - [o] As a controller, because it decides the purposes and means
   > A processor that determines the purposes and means of processing is treated as a controller for that processing, with a controller's obligations.
-- As a processor, because its contract with Sun Bear meets Article 28
+- As a processor, because its contract with Sun Bear meets the GDPR
   > The contract covers processing on Sun Bear's instructions. Processing that Ursa decides on for its own purposes falls outside it, and Ursa cannot claim to be a processor for it.
 - As a processor, because Sun Bear remains liable for the data
   > Sun Bear is the controller only for the processing whose purposes and means it determines. Ursa, not Sun Bear, decided on the market research.
@@ -729,7 +729,7 @@ PCI DSS v4.0.1 offers two approaches. The defined approach puts each requirement
 
 <MultipleChoice id="q-jb6kpr">
 
-Kodiak Outfitters runs an old point-of-sale server whose vendor no longer releases security patches, so Kodiak cannot keep it patched as PCI DSS Requirement 6 calls for. Kodiak has documented the constraint and plans to replace the server next year. Until then, it intends to meet the requirement under the defined approach with a compensating control. Under PCI DSS v4.0.1, which of the following must be true of the compensating control?
+Kodiak Outfitters runs an old point-of-sale server whose vendor no longer releases security patches, so Kodiak cannot keep it patched as PCI DSS requires. Kodiak has documented the constraint and plans to replace the server next year. Until then, it intends to meet the requirement under the defined approach with a compensating control. Under PCI DSS v4.0.1, which of the following must be true of the compensating control?
 
 - It may be a control that another PCI DSS requirement already calls for
   > A compensating control must go above and beyond the other PCI DSS requirements. A control Kodiak must have anyway, such as the network security controls of Requirement 1, does nothing to make up for the missing patches.
@@ -959,7 +959,7 @@ The accuracy principle in Article 5(1) requires personal data to be accurate and
 
 <MultipleChoice id="q-ywv6ht">
 
-Sun Bear Analytics, based in Dublin, runs an online marketplace. It analyzes the device and payment details of each purchase to detect and block fraudulent transactions, and the checks stop about 200 fraudulent orders a month. No law requires it to run them, and it has not asked customers for consent. Sun Bear has concluded that its customers' interests and rights do not override its interest in preventing fraud. Under Article 6 of the GDPR, which lawful basis best supports this processing?
+Sun Bear Analytics, based in Dublin, runs an online marketplace. It analyzes the device and payment details of each purchase to detect and block fraudulent transactions, and the checks stop about 200 fraudulent orders a month. No law requires it to run them, and it has not asked customers for consent. Sun Bear has concluded that its customers' interests and rights do not override its interest in preventing fraud. Under the GDPR, which lawful basis best supports this processing?
 
 - The data subject's consent
   > Sun Bear has not asked for consent, and it does not need to when another basis fits.
@@ -1065,12 +1065,12 @@ Grizzly Health, a U.S. hospital that bills insurers electronically, uses Ursa Cl
 
 - A business associate agreement; none, since Ursa is compliant
   > A business associate agreement is right for HIPAA, but Ursa's compliance does not remove the need for a written agreement under Requirement 12.8.
-- [o] A business associate agreement; a Requirement 12.8 agreement
-  > Ursa maintains PHI for a covered entity, so it is a business associate. It hosts the payment page, so it is a service provider that must acknowledge its responsibility in a written agreement under Requirement 12.8.
-- A data use agreement; a Requirement 12.8 agreement
+- [o] A business associate agreement; a service provider agreement
+  > Ursa maintains PHI for a covered entity, so it is a business associate. It hosts the payment page, so it is a third-party service provider that must acknowledge its responsibility for the account data in a written agreement, which Requirement 12.8 calls for.
+- A data use agreement; a service provider agreement
   > A data use agreement governs the disclosure of a limited data set. A vendor that maintains PHI for a covered entity needs a business associate agreement.
-- An Article 28 contract; a business associate agreement
-  > An Article 28 contract is the GDPR's processor agreement, and a business associate agreement is HIPAA's. Neither is the agreement PCI DSS calls for.
+- A GDPR processor contract; a business associate agreement
+  > A processor contract is the GDPR's agreement between a controller and a processor, and a business associate agreement is HIPAA's. Neither is the written agreement PCI DSS calls for with a service provider.
 
 One vendor needs a different agreement under each source. Under HIPAA, Ursa maintains PHI on Grizzly Health's behalf, so it is a business associate, and Grizzly Health must have a business associate agreement with it. Under PCI DSS, Ursa is a third-party service provider that hosts the payment page, so Requirement 12.8 calls for a written agreement in which Ursa acknowledges its responsibility for the security of the account data. Ursa's Attestation of Compliance is evidence Grizzly Health uses to monitor Ursa's compliance each year, not a substitute for the agreement.
 
