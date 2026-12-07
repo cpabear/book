@@ -21,12 +21,12 @@
   "routes": [{ "pattern": "book.cpabear.com", "custom_domain": true }],
   "workers_dev": false,
   // Sign-in accounts, chat messages, ratings, and daily question counts.
-  // Apply migrations/ with `npx wrangler d1 migrations apply cpabear-book`.
+  // Apply migrations/ with `npx wrangler d1 migrations apply cpabear-book-db`.
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "cpabear-book",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_name": "cpabear-book-db",
+      "database_id": "ce8eff54-fcb7-4fd3-aa76-1991fa684225",
       "migrations_dir": "migrations"
     }
   ],
@@ -59,8 +59,8 @@
     "d1_databases": [
       {
         "binding": "DB",
-        "database_name": "cpabear-book",
-        "database_id": "00000000-0000-0000-0000-000000000000",
+        "database_name": "cpabear-book-db",
+        "database_id": "ce8eff54-fcb7-4fd3-aa76-1991fa684225",
         "migrations_dir": "migrations"
       }
     ],
