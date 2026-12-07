@@ -256,7 +256,9 @@ export default function MultipleChoice({
 
         {submitted && explanation ? (
           <div className={styles.overall}>
-            <div className={styles.overallLabel}>Explanation</div>
+            {/* Names the question, such as "Explanation for Practice Question 3",
+                so a reader scrolling back up knows which question it explains. */}
+            <div className={styles.overallLabel}>Explanation for {badge}</div>
             <div className={styles.overallBody}>{explanation}</div>
           </div>
         ) : null}

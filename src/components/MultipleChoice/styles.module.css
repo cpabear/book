@@ -101,8 +101,10 @@
 .header {
   padding: 12px 0 10px;
   display: flex;
-  /* The label, "Try again", and the ID share a text baseline. */
-  align-items: baseline;
+  /* The label, the line, "Try again", and the ID are centered on one line.
+     (A shared baseline does not work here: the label and "Try again" open
+     with an icon, which sets their baseline at its bottom edge.) */
+  align-items: center;
   gap: 12px;
 }
 
@@ -139,10 +141,9 @@
 }
 
 /* The line from the label to the ID: the link color, fading out toward
-   the ID. It takes the space between them, centered on the label line. */
+   the ID. It takes the space between them. */
 .headerRule {
   flex: 1;
-  align-self: center;
   min-width: 1.5em;
   height: 1px;
   background: linear-gradient(to right, var(--ifm-color-primary), transparent);
@@ -151,7 +152,7 @@
 /* The ID, and "Try again" before it once the reader answers. */
 .headerEnd {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 12px;
 }
 
