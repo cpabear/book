@@ -266,6 +266,12 @@ const config: Config = {
           position: "left",
           label: "TCP",
         },
+        // Ask AI, on phones only: opens the chat panel (src/components/AskAI).
+        // Desktop has the launcher at the bottom right instead.
+        {
+          type: "custom-askAi",
+          position: "right",
+        },
         // Reader settings: text size, light or dark mode, and whether practice
         // questions show (src/components/ReaderSettings). Search follows it.
         {

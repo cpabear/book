@@ -1,11 +1,12 @@
-/* The ways into Ask AI: the launcher at the bottom right of every page, the
-   "Ask AI" button on practice questions, and the button by selected text. */
+/* The ways into Ask AI: the launcher at the bottom right of the page on
+   desktop, the navbar button on phones, the "Ask AI" button on practice
+   questions, and the button by selected text. */
 
 /* The launcher: a pill fixed at the bottom right of every page, lined up
    with Docusaurus's back-to-top button above it. It is set in the text color
    with the page color for its label, so it reads in both modes without a
-   border, and a soft shadow lifts it off the text it floats over. On phones
-   it shows its icon alone. */
+   border, and a soft shadow lifts it off the text it floats over. Phones
+   use the navbar button instead. */
 .launcher {
   position: fixed;
   right: 1.3rem;
@@ -58,26 +59,45 @@
 
 @media (max-width: 996px) {
   .launcher {
-    bottom: 1rem;
-    width: 3rem;
-    height: 3rem;
-    padding: 0;
-    justify-content: center;
+    display: none;
   }
+}
 
-  .launcher svg {
-    width: 1.3rem;
-    height: 1.3rem;
-  }
+/* Phones: a 2rem round icon button in the navbar, like reader settings and
+   search, as far before the settings button as search is after it. Desktop
+   hides it. */
+.navWrapper {
+  display: flex;
+  flex: none;
+  align-items: center;
+  padding: 0 0.75rem 0 0;
+}
 
-  .launcherText {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
+@media (min-width: 997px) {
+  .navWrapper {
+    display: none;
   }
+}
+
+.navToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.navToggle:hover,
+.navToggle[aria-expanded="true"] {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.navToggle:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
 }
 
 @media print {

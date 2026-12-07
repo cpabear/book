@@ -945,15 +945,12 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
   display: none !important;
 }
 
-/* Docusaurus's back-to-top button stacks above the Ask AI launcher in the
-   bottom right corner, and moves left of the panel while it is open. */
-html:not([data-ask-ai="off"]) .theme-back-to-top-button {
-  bottom: 5rem;
-}
-
-@media (max-width: 996px) {
+/* On desktop, Docusaurus's back-to-top button stacks above the Ask AI
+   launcher in the bottom right corner, and moves left of the panel while it
+   is open. Phones have no launcher, so it keeps its place there. */
+@media (min-width: 997px) {
   html:not([data-ask-ai="off"]) .theme-back-to-top-button {
-    bottom: 4.75rem;
+    bottom: 5rem;
   }
 }
 
