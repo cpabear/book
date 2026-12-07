@@ -1,40 +1,88 @@
 /* The ways into Ask AI: the navbar button, the "Ask AI" button on practice
    questions, and the button by selected text. */
 
-/* Navbar: a 2rem round icon button like reader settings and search, 0.25rem
-   before the settings button. */
-.navWrapper {
-  display: flex;
-  flex: none;
+/* The launcher: a pill fixed at the bottom right of every page, lined up
+   with Docusaurus's back-to-top button above it, in the text color with the page color for its label, so it reads in both modes without
+   a border. A soft shadow lifts it off the text it floats over. On phones it
+   shows its icon alone. */
+.launcher {
+  position: fixed;
+  right: 1.3rem;
+  bottom: 1.3rem;
+  z-index: calc(var(--ifm-z-index-fixed) - 1);
+  display: inline-flex;
   align-items: center;
-  padding: 0 0.25rem 0 var(--ifm-navbar-item-padding-horizontal);
+  gap: 0.45rem;
+  height: 2.75rem;
+  padding: 0 1.1rem 0 0.95rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--ifm-color-content);
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 10%),
+    0 6px 18px rgb(0 0 0 / 16%);
+  color: var(--cpab-page-background);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform var(--ifm-transition-fast),
+    box-shadow var(--ifm-transition-fast);
+}
+
+[data-theme="dark"] .launcher {
+  box-shadow: 0 6px 20px rgb(0 0 0 / 50%);
+}
+
+.launcher svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: none;
+}
+
+.launcher:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 2px 4px rgb(0 0 0 / 12%),
+    0 10px 24px rgb(0 0 0 / 18%);
+}
+
+.launcher:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 3px;
 }
 
 @media (max-width: 996px) {
-  .navWrapper {
-    padding: 0 0.25rem 0 0;
+  .launcher {
+    bottom: 1rem;
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .launcher svg {
+    width: 1.3rem;
+    height: 1.3rem;
+  }
+
+  .launcherText {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
 
-.navToggle {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 50%;
-  color: var(--ifm-navbar-link-color);
-  transition: background-color var(--ifm-transition-fast);
-}
-
-.navToggle:hover,
-.navToggle[aria-expanded="true"] {
-  background: var(--ifm-color-emphasis-200);
-}
-
-.navToggle:focus-visible {
-  outline: 2px solid var(--ifm-color-primary);
-  outline-offset: 2px;
+@media print {
+  .launcher {
+    display: none;
+  }
 }
 
 /* On a practice question: a text button in the link color, with no border,

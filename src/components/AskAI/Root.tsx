@@ -1,5 +1,7 @@
 import React, { Suspense, lazy, useEffect, useState } from "react";
+import { useLocation } from "@docusaurus/router";
 import { ASK_AI_FLAG, isFlagOn } from "@site/src/components/ReaderSettings";
+import Launcher from "./Launcher";
 import SelectionButton from "./SelectionButton";
 import { closeAskAI, resumeAfterSignIn, useAskAI } from "./store";
 
@@ -8,8 +10,17 @@ import { closeAskAI, resumeAfterSignIn, useAskAI } from "./store";
 
 const Panel = lazy(() => import("./Panel"));
 
+/** Pages that stand alone, with no Ask AI: sign-in and its siblings. */
+const AUTH_PAGES = ["/sign-in", "/sign-up", "/forgot-password", "/reset-password"];
+
+function isAuthPage(pathname: string): boolean {
+  const path = pathname.replace(/\/+$/, "") || "/";
+  return AUTH_PAGES.includes(path);
+}
+
 export default function AskAIRoot(): React.JSX.Element | null {
   const { open } = useAskAI();
+  const { pathname } = useLocation();
   const [mounted, setMounted] = useState(false);
   const [loaded, setLoaded] = useState(false);
 
@@ -34,9 +45,10 @@ export default function AskAIRoot(): React.JSX.Element | null {
     else root.removeAttribute("data-ask-ai-panel");
   }, [open]);
 
-  if (!mounted) return null;
+  if (!mounted || isAuthPage(pathname)) return null;
   return (
     <>
+      {open ? null : <Launcher />}
       <SelectionButton />
       {loaded ? (
         <Suspense fallback={null}>

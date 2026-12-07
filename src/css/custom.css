@@ -945,6 +945,18 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
   display: none !important;
 }
 
+/* Docusaurus's back-to-top button stacks above the Ask AI launcher in the
+   bottom right corner, and moves left of the panel while it is open. */
+html:not([data-ask-ai="off"]) .theme-back-to-top-button {
+  bottom: 5rem;
+}
+
+@media (max-width: 996px) {
+  html:not([data-ask-ai="off"]) .theme-back-to-top-button {
+    bottom: 4.75rem;
+  }
+}
+
 /* Desktop, while the panel is open: the sidebar and the table of contents
    step aside, the page leaves room for the panel on the right, and the
    chapter keeps its usual column, centered in the space left. The navbar
@@ -972,6 +984,11 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
   html[data-ask-ai-panel="open"] [class*="docItemCol"] {
     max-width: min(100%, 860px) !important;
     margin: 0 auto;
+  }
+
+  html[data-ask-ai-panel="open"] .theme-back-to-top-button {
+    right: calc(var(--ask-ai-width) + 1.3rem);
+    bottom: 1.3rem;
   }
 
   html[data-ask-ai-panel="open"] .navbar[class*="navbarHidden"] {

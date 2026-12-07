@@ -1,11 +1,11 @@
-/* A round gear button in the navbar, between Ask AI and search, that opens
-   the reader settings panel. It sits 0.25rem from each of them. */
+/* A round gear button in the navbar, before search, that opens the reader
+   settings panel. It sits 0.25rem from search. */
 .wrapper {
   position: relative;
   display: flex;
   flex: none;
   align-items: center;
-  padding: 0 0.25rem 0 0;
+  padding: 0 0.25rem 0 var(--ifm-navbar-item-padding-horizontal);
 }
 
 @media (max-width: 996px) {
