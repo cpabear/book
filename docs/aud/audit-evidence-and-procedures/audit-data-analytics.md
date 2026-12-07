@@ -32,7 +32,7 @@ The AICPA's guidance describes five steps:
 
 The planning step is where many analytics go wrong. An analysis without a clear objective produces a list of oddities, not audit evidence.
 
-<MultipleChoice id="q-vxfqeg">
+<MultipleChoice id="MCQ-AUD-00540">
 
 The audit team at Polar Inc. plans an ADA to identify Year 2 sales recorded without a matching shipment. It has defined the objective, the population, the technique, and what will count as a notable item. Polar's IT staff then extracted the sales and shipping tables, and the team transformed them into a usable form. Under the AICPA's ADA process, what should the team do next?
 
@@ -69,7 +69,7 @@ Most accounting data lives in **relational databases**, which organize data into
 
 The ISC chapters [Relational Databases](../../isc/data-management/relational-databases.md) and [Normalization and Database Review](../../isc/data-management/normalization-and-database-review.md) cover keys, integrity rules, and normalization in more depth, with an example of examining a database's structure.
 
-<MultipleChoice id="q-724mku">
+<MultipleChoice id="MCQ-AUD-00541">
 
 Bear Co.'s invoices table and shipments table are linked by order number, a foreign key in the invoices table. The shipments table holds every shipment from the start of Year 2 through February, Year 3. The auditor writes a query that lists each invoice recorded as Year 2 revenue whose order number has no matching record in the shipments table. Which assertion about Year 2 revenue does this query most directly test?
 
@@ -99,7 +99,7 @@ The type of data determines which analyses make sense:
 
 Data are also **discrete** or **continuous**. Discrete data take countable values, such as the number of invoices or employees. Continuous data can take any value in a range, such as weight or elapsed time. Averaging a nominal field such as vendor ID produces a number with no meaning, so matching the analysis to the scale matters.
 
-<MultipleChoice id="q-4tss9h">
+<MultipleChoice id="MCQ-AUD-00542">
 
 The auditor of Polar Inc. imports Polar's customer master file into an analytics tool. Which of the following fields is measured on an ordinal scale?
 
@@ -120,7 +120,7 @@ Nominal data are labels (account numbers), ordinal data are ordered categories (
 
 A good **data extraction request** is specific. It identifies the source system and tables, the fields (attributes) needed and their data types, the period covered, the file format, and the control totals (record counts and dollar totals) that should accompany the file so the auditor can check that the extraction is complete. A data dictionary describing each field helps the auditor interpret the data correctly.
 
-<MultipleChoice id="q-3ug5xz">
+<MultipleChoice id="MCQ-AUD-00543">
 
 The auditor of Polar Inc. sends Polar's IT department a request for the year's sales transactions from its ERP system. The request names the source tables and fields, covers January 1 through December 31, Year 2, asks for a delimited text file, and includes a data dictionary template for Polar to fill in. Which additional item in the request would best let the auditor confirm that the file received contains every transaction?
 
@@ -149,7 +149,7 @@ Raw data rarely arrive ready to analyze. Auditors often describe preparation as 
 
 Every transformation should be documented, and the auditor should confirm that the prepared data still reconcile to the source totals. Cleaning that silently drops records is a common way for an analysis to go wrong.
 
-<MultipleChoice id="q-kn67e8">
+<MultipleChoice id="MCQ-AUD-00544">
 
 While preparing Bear Co.'s Year 2 vendor payment file for analysis, an audit staff member removes rows that look like duplicates, converts dates stored as text into date fields, and standardizes vendor names. The source system reported 18,400 payments totaling \$62.5 million; the cleaned file holds 18,150 payments totaling \$61.9 million. Tolerable misstatement for disbursements is \$900,000. What should the auditor do before running the analysis?
 
@@ -170,7 +170,7 @@ In ETL, the transform stage cleans the data: removing duplicates, standardizing 
 
 Most ADAs use **structured data**, which fits predefined rows and fields: general ledger detail, payroll registers, inventory files. **Unstructured data**, such as emails, contracts, and scanned documents, has no predefined format and must be processed before it can be analyzed, which raises extra questions about completeness and extraction accuracy. AI tools that read contracts or summarize documents are one way auditors now work with unstructured data; their output still has to be checked against the source documents (see the AI-generated lease schedule example in [Reliability of Data and Information](./reliability-of-data-and-information.md#applying-the-four-attributes-to-an-ai-generated-schedule)).
 
-<MultipleChoice id="q-fm49n9">
+<MultipleChoice id="MCQ-AUD-00545">
 
 Kodiak Corp. has 300 equipment leases, kept as scanned contracts. The auditor uses an AI tool to read the contracts and produce a schedule of each lease's start date, term, and monthly payment, which the auditor plans to use to recalculate Kodiak's lease liabilities. What should the auditor do with the schedule?
 
@@ -200,7 +200,7 @@ Structured data fit predefined rows and fields. Unstructured data, such as scann
 
 Most audit analytics in use today are descriptive or diagnostic. Be ready to classify a described procedure into the right category.
 
-<MultipleChoice id="q-wfkcbq">
+<MultipleChoice id="MCQ-AUD-00546">
 
 Grizzly Inc.'s gross margin fell from 38% to 32% this year. To find out why, the audit team breaks the decline down by product line, region, and month, and finds that it came almost entirely from one region, where a large customer began receiving volume rebates. Which category of data analytics did the team use?
 
@@ -227,7 +227,7 @@ ADAs help identify where misstatements are most likely: unusual growth by produc
 
 **Example:** Planning the audit of Grizzly Inc., the team runs a Benford's Law analysis on all vendor payments over \$1,000. Payments beginning with the digit 8 occur far more often than expected. Investigation finds a procurement clerk who set up a fictitious vendor and billed between \$8,000 and \$8,999 each time, staying just under the \$10,000 level that requires a manager's approval.
 
-<MultipleChoice id="q-58e3ve">
+<MultipleChoice id="MCQ-AUD-00547">
 
 Planning the audit of Polar Inc., the auditor runs a Benford's Law analysis on all 40,000 employee expense reimbursements for Year 2. Reimbursements of \$5,000 or more require a vice president's approval. Benford's Law predicts that about 30% of amounts begin with the digit 1, about 10% with 4, and about 5% with 9. Which result would most likely point to a risk of misstatement?
 
@@ -259,7 +259,7 @@ In data like these, the leading digits reflect the numbering system, the cap, or
 
 **Example:** Sloth Security's auditor considers two Year 2 populations for a Benford's Law test. Sloth's 30,000 vendor payments run from \$20 to \$400,000 and come from ordinary purchasing, so they suit the test. Its 4,800 monthly monitoring charges are billed at contract rates of \$250 or \$275, so every charge begins with the digit 2. That result reflects the price list, not a misstatement, and the test would tell the auditor nothing about the charges.
 
-<MultipleChoice id="q-tk2fpw">
+<MultipleChoice id="MCQ-AUD-00548">
 
 Planning the audit of Polar Inc., the auditor wants to run a Benford's Law analysis on one of Polar's Year 2 populations to look for signs of fabricated amounts. Polar's controller says each population below was extracted from the ERP system and reconciled to the general ledger. Which population is best suited to the analysis?
 
@@ -284,7 +284,7 @@ ADAs can test a control across the whole population instead of a sample: checkin
 
 ADAs can provide direct evidence about assertions: matching the full revenue population to shipping records (occurrence and cutoff), comparing the inventory master file to the general ledger, or recalculating depreciation for every asset Bear Co. owns. When an analysis covers the whole population and the data are reliable, the auditor may not need a separate sample for that assertion. Under PCAOB amendments effective for fiscal years beginning on or after December 15, 2025, the auditor must investigate the items such an analysis flags, consider whether the items not flagged could still be materially misstated, and, if one analysis serves several purposes, achieve the objective of each (see [Substantive Procedures](./substantive-procedures.md)).
 
-<MultipleChoice id="q-j3apdv">
+<MultipleChoice id="MCQ-AUD-00549">
 
 To obtain evidence about the occurrence of sales, the auditor of Kodiak Corp., an issuer, matches all 250,000 of Kodiak's recorded sales for Year 2 to shipping records, using data the auditor has tested and found reliable. The analysis flags 30 sales with no matching shipment and finds a match for every other sale. Under PCAOB auditing standards, which of the following must the auditor do?
 
@@ -315,7 +315,7 @@ In every audit, AU-C 240 requires the auditor to test the appropriateness of jou
 
 **Second, use both dates.** Each entry carries an **effective date**, the period it affects, and a **posting date**, the day it was entered, often with the user and time. Entries posted after the books were closed but dated back into the year under audit change that year's results after the fact, and post-closing entries are among the fraud characteristics the auditor looks for. A filter on either date alone cannot find them; the auditor selects entries whose posting date falls after the close and whose effective date falls in the year under audit.
 
-<MultipleChoice id="q-9zjs3v">
+<MultipleChoice id="MCQ-AUD-00550">
 
 Before testing journal entries at Polar Inc., the auditor rolls forward accounts receivable using Polar's journal entry file for Year 2. Receivables were \$820,000 at the beginning of the year, agreed to the prior year's audited statements. The file shows debits to receivables of \$5,400,000 and credits of \$5,150,000. The trial balance shows receivables of \$1,000,000 at December 31, Year 2, and an allowance for credit losses of \$45,000. By what amount does the file fail to reconcile to the trial balance?
 
@@ -332,7 +332,7 @@ The roll-forward checks that the journal entry file is complete before the audit
 
 </MultipleChoice>
 
-<MultipleChoice id="q-z9w76d">
+<MultipleChoice id="MCQ-AUD-00551">
 
 Grizzly Inc. closed its books for Year 2 on January 10, Year 3. As part of testing journal entries for management override, the auditor wants to select entries that changed Year 2 results after the books were closed. The journal entry file shows each entry's posting date, effective date, user, and amount. Which entries should the auditor's filter select?
 
@@ -365,7 +365,7 @@ Each journal entry has an effective date, the period it affects, and a posting d
 
 A scatter plot is the natural choice for spotting outliers, and a line chart for trends over time.
 
-<MultipleChoice id="q-fcknca">
+<MultipleChoice id="MCQ-AUD-00552">
 
 The auditor of Grizzly Inc. wants to find customer invoices that took unusually long to collect for their size, because slow payment of an otherwise ordinary invoice may point to a dispute or a fictitious sale. The data include each invoice's amount, customer, invoice date, and number of days until payment. Which visualization best suits this objective?
 
@@ -390,7 +390,7 @@ Match the chart to the question. Bar charts compare categories, line charts show
 
 **Variance analysis** compares recorded amounts with budgets, prior periods, or benchmarks, such as identifying Kodiak Partners' departments that overspent budget by more than 10% and corroborating management's explanations. **Trend analysis** looks for unusual changes over time, such as a buildup of Bear Co.'s inventory over three years or a falling allowance-to-receivables ratio.
 
-<MultipleChoice id="q-dqpq9f">
+<MultipleChoice id="MCQ-AUD-00553">
 
 The auditor models Cub Entertainment's monthly revenue by regression on active subscribers and a seasonal index. The model predicts March, Year 2, revenue of \$2,400,000; recorded March revenue is \$2,750,000, and the auditor's threshold for investigation is \$150,000. Investigation shows that Cub recorded \$300,000 of annual memberships sold in March entirely as March revenue. The membership contracts, which the auditor inspected, give 12 months of access starting March 1. By what amount is March revenue overstated because of the memberships?
 
@@ -419,7 +419,7 @@ A regression's prediction is only as good as the model behind it, so before rely
 
 To use the model, the auditor applies its intercept and coefficient to the period's actual drivers. **Example:** The auditor models Cub Entertainment's monthly ticket revenue on attendance, using three years of data from a turnstile system whose controls the auditor tested. The model is revenue = \$150,000 + (\$40 × attendance), with an $R^2$ of 0.94. For a month with 50,000 visitors, the expectation is \$150,000 + (\$40 × 50,000) = \$2,150,000, which the auditor compares with recorded ticket revenue.
 
-<MultipleChoice id="q-u3mkdp">
+<MultipleChoice id="MCQ-AUD-00554">
 
 The auditor of Polar Inc. models monthly freight-out expense by regression on units shipped, using 36 months of data from a shipping system whose controls the auditor tested. The model is freight-out expense = \$20,000 + (\$3.50 × units shipped). In December, Year 2, Polar shipped 60,000 units and received orders for 62,000 units; in December, Year 1, it shipped 50,000 units. Recorded freight-out expense for December, Year 2, is \$262,000. What is the auditor's expectation of freight-out expense for December, Year 2?
 
@@ -436,7 +436,7 @@ The auditor applies the model's intercept and coefficient to the period's actual
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ap7vec">
+<MultipleChoice id="MCQ-AUD-00555">
 
 Bear Co. runs 40 retail stores. As a substantive analytical procedure for sales, its auditor will build a regression model of monthly sales by store from 36 months of data. The auditor is choosing among four models, each with a different driver. Which model would give the most reliable expectation of sales?
 
@@ -469,7 +469,7 @@ An ADA that finds **no exceptions** does not prove the assertion is free of miss
 
 :::
 
-<MultipleChoice id="q-x6agf8">
+<MultipleChoice id="MCQ-AUD-00556">
 
 To address a cutoff risk for revenue at Panda Industries, the auditor's ADA joins every invoice recorded in Year 2 to the shipments table by order number. Every invoice has a matching shipment, so the ADA reports no exceptions. The auditor extracted the shipments table directly from Panda's system and tested its reliability. What is the most appropriate conclusion about cutoff?
 
@@ -516,7 +516,7 @@ Grizzly Inc., a midsize manufacturer, reports revenue of \$48 million.
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-5zhb3m">
+<MultipleChoice id="MCQ-AUD-00557">
 
 Panda Industries' ERP system keeps a customers table, in which each record is identified by its customer number, and an invoices table, in which each record is identified by its invoice number. Each invoice record also carries the number of the customer billed. The auditor will join the two tables to compare each invoice with the customer's credit limit. As it appears in the invoices table, how is the customer number field best described?
 
@@ -533,7 +533,7 @@ A primary key uniquely identifies each record in its own table, and a foreign ke
 
 </MultipleChoice>
 
-<MultipleChoice id="q-r9q5wu">
+<MultipleChoice id="MCQ-AUD-00558">
 
 Grizzly Inc.'s auditor plans to compute, for every Year 2 invoice, the number of days between the shipment date and the invoice date, to look for sales billed before the goods shipped. In the file Grizzly provided, both date fields are stored as text, all in the same month/day/year format. On what scale are the dates measured, and what must the auditor do to the fields before computing the days, respectively?
 
@@ -550,7 +550,7 @@ Calendar dates are the standard example of interval data: they are ordered with 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-sxnmwh">
+<MultipleChoice id="MCQ-AUD-00559">
 
 Panda Industries gives customers 90 days to return goods. To evaluate Panda's refund liability at December 31, Year 2, the auditor uses three years of sales and return data to estimate how many of the units Panda sold in the last 90 days of Year 2 customers will send back. Which category of data analytics is the auditor using?
 
@@ -567,7 +567,7 @@ Descriptive analytics answer what happened, diagnostic analytics why it happened
 
 </MultipleChoice>
 
-<MultipleChoice id="q-g9d3wa">
+<MultipleChoice id="MCQ-AUD-00560">
 
 Planning the audit of Kodiak Partners, the auditor wants to see at a glance whether any of Kodiak's 25 accounting staff posted unusual numbers of journal entries late at night, which could point to a risk of management override. The auditor has every entry's user, posting date, posting time, and amount. Which visualization best suits this objective?
 
@@ -584,7 +584,7 @@ In risk assessment, ADAs look for journal entries posted at odd hours or by unus
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rk24w9">
+<MultipleChoice id="MCQ-AUD-00561">
 
 As a test of controls, the auditor of Kodiak Corp., a nonissuer, uses an ADA to check all 9,000 of Kodiak's Year 2 disbursements over \$10,000 for the second approval Kodiak's policy requires. The auditor tested the data and found them reliable. The ADA flags 6 disbursements, totaling \$84,000, with no second approval recorded. Tolerable misstatement for disbursements is \$600,000, and the auditor had planned to rely on the control. What should the auditor do next?
 

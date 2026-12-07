@@ -22,7 +22,7 @@ Two further chapters address presentation (Chapter 7) and notes to financial sta
 
 Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself (ASU 2024-02), which underlines that they guide standard setting rather than govern individual transactions. When no Codification topic addresses a transaction, an entity first looks for guidance on similar transactions within authoritative GAAP, and only then considers nonauthoritative sources such as the Concepts Statements, widely followed industry practice, and textbooks (ASC 105-10-05-2). Even then, a Concepts Statement helps the entity reason; it does not become GAAP. The Concepts Statements are still testable: the FAR blueprint lists the FASB Concepts Statements among its references.
 
-<MultipleChoice id="q-d5b363">
+<MultipleChoice id="MCQ-FAR-00013">
 
 Grizzly Inc. enters into a transaction that no topic in the FASB Accounting Standards Codification addresses, and the Codification has no guidance on similar transactions. Grizzly's controller turns to the FASB's Concepts Statements for help. Which of the following statements about the Concepts Statements is correct?
 
@@ -51,7 +51,7 @@ The key word is **decision-usefulness**, and the key audience is **capital provi
 
 Consider Polar Co., which is deciding whether to extend a \$500,000 line of credit to Panda Industries. Polar will look at whether Panda has enough assets to cover its existing obligations, whether its revenue trends suggest it can repay, and whether its operating cash flow is positive and stable. That is exactly the kind of decision the framework is designed to support.
 
-<MultipleChoice id="q-ye5hfb">
+<MultipleChoice id="MCQ-FAR-00014">
 
 Under the FASB's conceptual framework, which of the following is a primary user of Panda Industries' general purpose financial statements?
 
@@ -80,7 +80,7 @@ Third, the reports rest to a large extent on **estimates, judgments, and models*
 
 For example, Panda Industries reports total stockholders' equity of \$4,000,000 at a date when the market value of its shares is \$10,000,000. Panda's statements can be entirely correct. The \$6,000,000 difference reflects investors' own estimates of Panda's value, which the statements help them make but were never meant to report.
 
-<MultipleChoice id="q-fet5wa">
+<MultipleChoice id="MCQ-FAR-00015">
 
 Polar Co.'s December 31, Year 2, balance sheet reports total stockholders' equity of \$3,000,000. On that date, the market value of Polar's outstanding common stock is \$8,000,000. Polar's auditor has issued an unmodified opinion on the statements. Under the FASB's conceptual framework, which of the following best explains the difference between the two amounts?
 
@@ -127,7 +127,7 @@ Information is **relevant** if it can make a difference in a user's decision. It
 
 **Materiality** is discussed alongside relevance, because both turn on what makes a difference to a decision maker, but the two can be distinguished: relevance is about what type of information is useful, while materiality is entity specific. Under Chapter 3 as amended in 2018, an omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced by including or correcting it. Because materiality depends on the entity's own circumstances, there is no universal dollar threshold: an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company.
 
-<MultipleChoice id="q-yudr6w">
+<MultipleChoice id="MCQ-FAR-00016">
 
 Under the FASB's current conceptual framework, which of the following statements about materiality is correct?
 
@@ -150,7 +150,7 @@ Information **faithfully represents** an economic phenomenon when it is **comple
 
 "Faithful representation" replaced the older term "reliability" when Chapter 3 was issued in 2010. Expect the newer term on the exam.
 
-<MultipleChoice id="q-yqvqt3">
+<MultipleChoice id="MCQ-FAR-00017">
 
 Kodiak Corp.'s management can choose among several acceptable estimates of its warranty liability. Each year it picks whichever estimate lets the company meet the earnings target in its executive bonus plan, and it describes the amount accurately in the notes as an estimate. Under the FASB's conceptual framework, which quality of useful financial information does this practice most directly impair?
 
@@ -175,7 +175,7 @@ That does not make every GAAP rule symmetrical. Some standards treat gains and l
 
 For example, suppose Grizzly Inc.'s best estimate of its warranty obligation at year-end is \$100,000. If its controller records \$150,000 "to be safe," this year's income is understated by \$50,000, and a later year's income will be overstated by the same amount when the excess turns out not to be needed. Neutral reporting records the best estimate.
 
-<MultipleChoice id="q-mqj4zr">
+<MultipleChoice id="MCQ-FAR-00018">
 
 Bear Co.'s chief financial officer says that, whenever two estimates of an amount are equally well supported, the FASB's conceptual framework requires Bear to report the one that produces lower assets and lower net income. Bear's controller disagrees. Which of the following statements is consistent with the current framework?
 
@@ -201,7 +201,7 @@ The current framework does not include conservatism or prudence as a qualitative
 | **Timeliness** | Information is available to decision makers before it loses its capacity to influence decisions |
 | **Understandability** | Information is classified, characterized, and presented clearly and concisely |
 
-<MultipleChoice id="q-gr2xcv">
+<MultipleChoice id="MCQ-FAR-00019">
 
 Grizzly Inc. estimates its liability for cleaning up a contaminated site at \$2,000,000, using an engineering model. Its auditor's specialist and an outside engineering firm, working independently from the same site data, each arrive at an estimate within 2% of Grizzly's. Under the FASB's conceptual framework, which qualitative characteristic do these results most directly demonstrate?
 
@@ -228,7 +228,7 @@ Because consistency serves comparability, GAAP does not let an entity switch met
 
 For example, Polar Co. has costed its inventory under first-in, first-out (FIFO) every year since it began operations, so its own statements are consistent from year to year. Grizzly Inc., a competitor, uses the weighted-average method for similar inventory. A reader comparing the two companies' cost of goods sold has to allow for that difference, which is why each discloses its inventory method in its accounting policies note.
 
-<MultipleChoice id="q-ad7t89">
+<MultipleChoice id="MCQ-FAR-00020">
 
 Panda Industries has depreciated its delivery vehicles on the straight-line method since it was formed, and it discloses that policy each year. Kodiak Corp., a competitor of similar size, depreciates similar vehicles on the double-declining-balance method. Under the FASB's conceptual framework, which of the following statements is correct?
 
@@ -265,7 +265,7 @@ The framework defines **ten elements**, the building blocks of every financial s
 
 These definitions replaced the SFAC No. 6 versions, which described assets and liabilities as "probable" future economic benefits and sacrifices. You may still see the older wording in some study materials.
 
-<MultipleChoice id="q-9q5nyw">
+<MultipleChoice id="MCQ-FAR-00021">
 
 Under the FASB's current conceptual framework, which of the following is the definition of an asset?
 
@@ -295,7 +295,7 @@ The obligation does not have to be due immediately, and its amount can be an est
 | A Year 2 advertising budget of \$200,000 approved by the board | No: Bear can cancel or change the budget |
 | Losses expected from operating a store in Year 2 | No: future operating losses are not a present obligation |
 
-<MultipleChoice id="q-62vzf8">
+<MultipleChoice id="MCQ-FAR-00022">
 
 Polar Co. has the following items at December 31, Year 2:
 
@@ -333,7 +333,7 @@ A liability is a present obligation of an entity to transfer an economic benefit
 
 Chapter 4 dropped two phrases from the SFAC No. 6 definitions: "ongoing major or central operations" for revenues and expenses, and "peripheral or incidental" for gains and losses. Gains and losses are now defined by what they are not. The older phrases still appear in many study materials, and the Codification's definition of revenue in ASC 606 still refers to an entity's ongoing major or central operations, so the familiar distinction holds. The difference between revenue and a gain is the nature of the activity, not the effect on net assets. For Bear Co., a retailer, selling merchandise produces **revenue**, while selling a delivery truck at a profit produces a **gain**.
 
-<MultipleChoice id="q-rs7ngt">
+<MultipleChoice id="MCQ-FAR-00023">
 
 Panda Industries manufactures and sells kitchen appliances, and it also installs and repairs the appliances it sells. Which of the following should Panda report as a gain rather than as revenue?
 
@@ -360,7 +360,7 @@ The difference between revenue and a gain is the nature of the activity, not its
 
 Together these elements account for every change in equity. Equity changes either through transactions with owners (investments by owners and distributions to owners, such as dividends and purchases of treasury stock) or through comprehensive income, so comprehensive income can be found as the change in equity with the owner transactions taken out.
 
-<MultipleChoice id="q-fjk933">
+<MultipleChoice id="MCQ-FAR-00024">
 
 Kodiak Corp.'s total stockholders' equity was \$800,000 at January 1, Year 2, and \$950,000 at December 31, Year 2. During Year 2, Kodiak issued common stock for \$120,000 in cash, purchased treasury stock for \$30,000, and declared cash dividends of \$40,000, of which \$10,000 was unpaid at year-end. Kodiak's net income for Year 2 was \$85,000. What was Kodiak's comprehensive income for Year 2?
 
@@ -395,7 +395,7 @@ The older SFAC No. 5 list had four criteria, with relevance as a separate one. C
 
 **Derecognition** is the reverse: removing an asset, liability, or equity item from the statements. It occurs when an item no longer meets any one of the three recognition criteria. For example, a receivable that has been collected no longer meets the definition of an asset.
 
-<MultipleChoice id="q-dnpg69">
+<MultipleChoice id="MCQ-FAR-00025">
 
 Under the FASB's current conceptual framework, which of the following is one of the criteria an item must meet to be recognized in the financial statements?
 
@@ -444,7 +444,7 @@ In the Codification, these systems appear as specific **measurement attributes**
 
 Fair value measurement (ASC 820) is covered in its own chapter. In brief, it ranks inputs in a three-level hierarchy: Level 1 (quoted prices in active markets for identical items), Level 2 (other observable inputs), and Level 3 (unobservable inputs). Level 3 requires the most judgment.
 
-<MultipleChoice id="q-gesryd">
+<MultipleChoice id="MCQ-FAR-00026">
 
 At December 31, Year 2, Bear Co. holds the following assets:
 
@@ -483,7 +483,7 @@ Four assumptions underlie financial reporting under GAAP.
 
 **Periodicity.** The life of a business can be divided into artificial time periods (months, quarters, years). This assumption makes interim and annual reporting possible.
 
-<MultipleChoice id="q-eprpjm">
+<MultipleChoice id="MCQ-FAR-00027">
 
 At December 31, Year 1, Panda Industries' management identifies conditions that raise substantial doubt about Panda's ability to continue as a going concern. Management plans to sell a division and refinance its debt. The plans are probable of being effectively implemented and, once implemented, will alleviate the substantial doubt. What should Panda disclose in its Year 1 financial statements?
 
@@ -500,7 +500,7 @@ Under ASC 205-40, management evaluates whether conditions raise substantial doub
 
 </MultipleChoice>
 
-<MultipleChoice id="q-dkjenz">
+<MultipleChoice id="MCQ-FAR-00028">
 
 Bear Co. reports a warehouse it bought many years ago at its original cost of \$400,000 less accumulated depreciation, although general price levels have more than doubled since the purchase. Which assumption underlying financial reporting explains why Bear makes no adjustment for the change in the dollar's purchasing power?
 
@@ -527,7 +527,7 @@ Management's plans count only if two things are both probable: that the plans wi
 
 Substantial doubt does not change the basis of accounting. The statements are still prepared on the going concern basis; only when liquidation becomes imminent does an entity switch to the liquidation basis of accounting.
 
-<MultipleChoice id="q-usdest">
+<MultipleChoice id="MCQ-FAR-00029">
 
 Polar Co., which files quarterly and annual reports with the SEC, issues its financial statements for the year ended December 31, Year 1, on March 10, Year 2. Polar's next quarterly reporting period ends on March 31, Year 2. In evaluating whether there is substantial doubt about Polar's ability to continue as a going concern, through what date must management consider whether Polar can meet its obligations as they become due?
 
@@ -544,7 +544,7 @@ Under ASC 205-40, substantial doubt exists when it is probable that the entity w
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qgwbhw">
+<MultipleChoice id="MCQ-FAR-00030">
 
 At December 31, Year 2, conditions raise substantial doubt about Kodiak Corp.'s ability to continue as a going concern: \$4,000,000 of debt matures in Year 3, and Kodiak does not expect to have the cash to repay it. Management plans to raise \$5,000,000 by issuing new shares. When the statements are issued, Kodiak's board has not approved the offering, and no investor has committed to buy the shares. What should the notes to Kodiak's Year 2 financial statements include?
 
@@ -571,7 +571,7 @@ It can also be wider than one legal entity. A parent and the subsidiaries it con
 
 For example, Logan owns Brown Bear Landscaping, a sole proprietorship. During Year 1 the business earned \$250,000 of revenue and incurred \$140,000 of business expenses. It also paid \$12,000 of rent on Logan's apartment. The business reports net income of \$110,000, and the \$12,000 is a withdrawal that reduces Logan's capital.
 
-<MultipleChoice id="q-muvwqv">
+<MultipleChoice id="MCQ-FAR-00031">
 
 Logan owns Brown Bear Landscaping, a sole proprietorship. His capital account was \$80,000 at January 1, Year 2. During Year 2, the business had the following:
 
@@ -598,7 +598,7 @@ Under the economic entity assumption, the business is accounted for separately f
 
 </MultipleChoice>
 
-<MultipleChoice id="q-evmrw3">
+<MultipleChoice id="MCQ-FAR-00032">
 
 Panda Industries owns 100% of the voting stock of Polar Co. During Year 2, Panda lent Polar \$200,000 at 6% interest, and the loan is still outstanding at December 31, Year 2. On that date, Panda's separate balance sheet reports notes receivable of \$500,000, which includes the \$200,000 note from Polar. Polar's separate balance sheet reports notes receivable of \$150,000, all from outside parties, and a \$200,000 note payable to Panda. What amount should Panda report as notes receivable in its December 31, Year 2, consolidated balance sheet?
 
@@ -654,7 +654,7 @@ Dr. Unearned Revenue[l]        10
     Cr. Service Revenue[r]         10
 ```
 
-<MultipleChoice id="q-9w74b8">
+<MultipleChoice id="MCQ-FAR-00033">
 
 On October 1, Year 1, Cub Entertainment sold 600 annual streaming subscriptions at \$120 each and collected the cash. Each subscription runs for 12 months from October 1, and Cub provides the service evenly over that period. Cub spent \$9,000 on the marketing campaign that sold the subscriptions. What amounts should Cub report as subscription revenue for Year 1 and as unearned revenue at December 31, Year 1, respectively?
 
@@ -681,7 +681,7 @@ Expenses are recognized in the **same period** as the revenues they help generat
 | **Systematic and rational allocation** | The cost benefits multiple periods | Depreciation of equipment over its useful life |
 | **Immediate recognition** | The cost has no future benefit or cannot be reasonably allocated | Advertising expense, CEO salary |
 
-<MultipleChoice id="q-rn8st5">
+<MultipleChoice id="MCQ-FAR-00034">
 
 Under the expense recognition (matching) principle, which of the following costs should Bear Co. recognize as expense through systematic and rational allocation?
 
@@ -737,7 +737,7 @@ When an exam question describes an unfamiliar item, walk through the framework i
 
 :::
 
-<MultipleChoice id="q-h5xj58">
+<MultipleChoice id="MCQ-FAR-00035">
 
 Polar Co. keeps its books on the cash basis. During Year 2, it paid \$250,000 in cash for operating expenses and collected \$410,000 from customers. Its records show the following balances:
 
@@ -761,7 +761,7 @@ Accrual-basis expense is cash paid, adjusted for the changes in the related prep
 
 </MultipleChoice>
 
-<MultipleChoice id="q-snuykx">
+<MultipleChoice id="MCQ-FAR-00036">
 
 Kodiak Partners keeps its books on the cash basis. During Year 2, it collected \$500,000 from customers and paid \$300,000 for operating expenses. Its records show the following balances:
 
@@ -806,7 +806,7 @@ Accrual-basis revenue is cash collected plus the increase in accounts receivable
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-rqmbz9">
+<MultipleChoice id="MCQ-FAR-00037">
 
 Grizzly Inc. reported Year 2 sales of \$5,000,000, up from \$4,000,000 in Year 1. Before Year 2 began, analysts had forecast Grizzly's Year 2 sales at \$4,800,000. The analysts now compare the reported figure with their forecast and use it to project Grizzly's Year 3 sales. Under the FASB's conceptual framework, which of the following describes the reported Year 2 sales figure?
 
@@ -823,7 +823,7 @@ Information is relevant if it can make a difference in users' decisions, through
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7kp8py">
+<MultipleChoice id="MCQ-FAR-00038">
 
 Bear Co. has a written policy of expensing any piece of equipment that costs less than \$1,000 when it is bought, even though most such items last several years. During Year 2, these purchases totaled \$12,000. Bear's Year 2 pretax income was \$4,000,000, and its total assets were \$30,000,000. Which concept best justifies the policy?
 
@@ -840,7 +840,7 @@ Under the matching principle, an item that benefits several years would normally
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rq7y5v">
+<MultipleChoice id="MCQ-FAR-00039">
 
 Kodiak Corp. is a defendant in a lawsuit in a new area of law. At December 31, Year 2, Kodiak's attorneys conclude that Kodiak will probably have to pay damages, but no one can reasonably estimate the amount, even as a range. The lawsuit is material to Kodiak. How should Kodiak report the lawsuit in its Year 2 financial statements?
 
@@ -857,7 +857,7 @@ An item is recognized only when it meets the definition of an element, is measur
 
 </MultipleChoice>
 
-<MultipleChoice id="q-g8hbf3">
+<MultipleChoice id="MCQ-FAR-00040">
 
 During Year 2, Polar Co. had the following:
 
@@ -883,7 +883,7 @@ Each item follows its own measurement attribute. Equity securities with readily 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zbyztw">
+<MultipleChoice id="MCQ-FAR-00041">
 
 On January 1, Year 2, Grizzly Inc. sold land with a carrying amount of \$70,000 to Kodiak Corp. in exchange for a \$100,000 noninterest-bearing note due on December 31, Year 3. Neither the land nor the note has a readily determinable fair value, and the market rate of interest for a note of this kind is 10%. Present value factors at 10% are:
 
@@ -907,7 +907,7 @@ When no price is observable for the land or the note, the note is measured at th
 
 </MultipleChoice>
 
-<MultipleChoice id="q-haxbqm">
+<MultipleChoice id="MCQ-FAR-00042">
 
 Grizzly Inc. issues quarterly financial statements. On October 1, Year 2, it paid \$12,000 for a one-year insurance policy, and it reported \$3,000 of insurance expense in its statements for the quarter ended December 31, Year 2. Which underlying assumption creates the need to divide the premium among reporting periods?
 
@@ -924,7 +924,7 @@ The periodicity assumption divides an entity's life into artificial time periods
 
 </MultipleChoice>
 
-<MultipleChoice id="q-w6xhmq">
+<MultipleChoice id="MCQ-FAR-00043">
 
 Panda Industries had the following costs in Year 2:
 
@@ -949,7 +949,7 @@ Costs that benefit several periods are allocated in a systematic and rational wa
 
 </MultipleChoice>
 
-<MultipleChoice id="q-sw5pnd">
+<MultipleChoice id="MCQ-FAR-00044">
 
 Sloth Security keeps its books on the cash basis. During Year 2, it collected \$420,000 from customers, paid \$290,000 for operating expenses, and paid \$50,000 of dividends. Its records show the following balances:
 

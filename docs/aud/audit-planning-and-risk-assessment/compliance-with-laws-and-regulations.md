@@ -21,7 +21,7 @@ A practical test: if a law tells you **how much** to record or **what** to discl
 
 PCAOB AS 2405 draws the same distinction between illegal acts with a direct and material effect and those with an indirect effect. In 2023 the PCAOB proposed replacing AS 2405 with a new standard on noncompliance, but it has not adopted one, so AS 2405 remains the standard for issuer audits.
 
-<MultipleChoice id="q-xw9yz8">
+<MultipleChoice id="MCQ-AUD-00276">
 
 Kodiak Corp., a nonissuer, manufactures industrial equipment. It is subject to each of the laws below, and a violation of any of them could bring fines larger than the auditor's materiality. For which law is the auditor responsible for obtaining sufficient appropriate evidence about compliance, as for any other material misstatement?
 
@@ -48,7 +48,7 @@ Even a well-run audit may not detect material noncompliance, for reasons the sta
 
 **Example:** A plant manager at Kodiak Corp. dumps used solvent illegally to save disposal costs, and Kodiak's purchasing director is fined for evading income tax on his own rental properties. The dumping is noncompliance carried out on Kodiak's behalf, and it could bring fines against Kodiak. The director's tax evasion is personal misconduct unrelated to Kodiak's business, so it is not noncompliance by Kodiak.
 
-<MultipleChoice id="q-4rruyu">
+<MultipleChoice id="MCQ-AUD-00277">
 
 During the audit of Polar Inc., a nonissuer, the auditor learns of four matters involving Polar or people connected with it. Which of them is noncompliance with laws and regulations by Polar, as the auditing standards define the term?
 
@@ -65,7 +65,7 @@ AU-C 250 treats as noncompliance acts of omission or commission, intentional or 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7jj47k">
+<MultipleChoice id="MCQ-AUD-00278">
 
 In the audit of Bear Co., a nonissuer, which of the following instances of noncompliance would the auditor be **least** likely to detect?
 
@@ -103,7 +103,7 @@ For **other laws**, the specified procedures are to **inquire** of management an
 
 **Example:** Asked about compliance, Sloth Security's management discloses that a state attorney general has sent a notice alleging that the company violated data breach notification rules. The auditor must now evaluate whether the matter could lead to a material liability or a required disclosure.
 
-<MultipleChoice id="q-hj4gj8">
+<MultipleChoice id="MCQ-AUD-00279">
 
 Panda Industries, a nonissuer, operates chemical plants that are subject to environmental regulations. The regulations do not determine any amounts in Panda's financial statements, but violations could lead to large fines. Besides inquiring of management and those charged with governance about compliance, which of the following procedures is the auditor required to perform to help identify noncompliance with these regulations?
 
@@ -135,7 +135,7 @@ An indicator is not proof. It is a reason to apply the steps in the next section
 
 **Example:** Testing Panda Industries' selling expenses, the auditor finds that Panda paid a consultant in a foreign country a "success fee" of 15% of a government contract, three times the 5% Panda usually pays its sales agents, and that the invoice does not describe any services. The size of the fee compared with Panda's normal rate and the missing description are indicators of possible bribery, so the auditor follows up.
 
-<MultipleChoice id="q-tnpx2x">
+<MultipleChoice id="MCQ-AUD-00280">
 
 While testing the expenses of Grizzly Inc., a nonissuer, the auditor notes four payments. Which payment is most likely an indicator of possible noncompliance with laws and regulations?
 
@@ -166,7 +166,7 @@ When the auditor becomes aware of possible noncompliance, the auditor:
 
 If management or those charged with governance appear to be **involved** in the noncompliance, the auditor must question the integrity of management and the reliability of every representation it has made, and consider whether to withdraw from the engagement.
 
-<MultipleChoice id="q-na79c2">
+<MultipleChoice id="MCQ-AUD-00281">
 
 While reading the board minutes of Kodiak Corp., a nonissuer, the auditor learns that a state agency has begun investigating whether Kodiak failed to pay overtime required by state wage laws. Management tells the auditor it believes Kodiak complied. The possible back pay and penalties could be material. What should the auditor do?
 
@@ -197,7 +197,7 @@ NOCLAR also affects new engagements. Under **SAS 147**, before accepting an enga
 
 The auditor communicates to **those charged with governance** all matters involving identified or suspected noncompliance that come to the auditor's attention, other than matters that are clearly inconsequential. Noncompliance that the auditor believes is **intentional and material** is communicated as soon as practicable. If the auditor suspects that management or those charged with governance are involved, the auditor goes to the **next higher level of authority**, such as the audit committee; if there is none, the auditor considers obtaining legal advice.
 
-<MultipleChoice id="q-2hkvwp">
+<MultipleChoice id="MCQ-AUD-00282">
 
 During the audit of Bear Co., a nonissuer with an independent audit committee, the auditor finds evidence that Bear's CFO intentionally arranged payments to a purchasing agent at a government customer to win contracts. The payments and the possible penalties are material. Which action is most appropriate for the auditor?
 
@@ -225,7 +225,7 @@ The auditor's duty of confidentiality ordinarily prevents reporting noncomplianc
 | **GAGAS and single audits** | Government auditing requirements may require reporting to the funding agency or other outside parties |
 | **Issuer audits (Section 10A)** | A specific escalation process under the Securities Exchange Act, described below |
 
-<MultipleChoice id="q-7rs3ya">
+<MultipleChoice id="MCQ-AUD-00283">
 
 The auditor of Bruin Community Foundation, a nongovernmental, not-for-profit entity, identifies material noncompliance with the terms of a federal grant and communicates it to Bruin's board. Which of the following circumstances could require the auditor to report the noncompliance to a party outside Bruin?
 
@@ -253,7 +253,7 @@ Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illeg
 
 **Example:** In the audit of Grizzly Inc., an SEC registrant, the auditor finds that management paid bribes to foreign officials in violation of the FCPA. The auditor informs management and the audit committee. The amounts are material, and the board takes no remedial action. The auditor reports its conclusions to the board, which then has one business day to notify the SEC. When the auditor receives no copy of a notice, the auditor sends its report to the SEC the next business day.
 
-<MultipleChoice id="q-t59nr8">
+<MultipleChoice id="MCQ-AUD-00284">
 
 In the audit of Panda Industries, an issuer, the auditor concludes that a material illegal act has occurred, that senior management and the board have not taken timely and appropriate remedial action, and that the failure is expected to lead to a modified auditor's report. On Monday, the auditor reports these conclusions directly to Panda's board of directors. By the end of Tuesday, the auditor has not received a copy of any notice from the board to the SEC. Under Section 10A of the Securities Exchange Act, what must the auditor do?
 
@@ -281,7 +281,7 @@ Section 10A sets a sequence for illegal acts found in an audit of an issuer. The
 | The auditor cannot obtain enough evidence to evaluate whether noncompliance occurred or its effect | **Qualified** opinion or **disclaimer** (scope limitation) |
 | Noncompliance raises substantial doubt about going concern (for example, loss of an operating license) | A separate going concern section in the report (an explanatory paragraph under PCAOB standards) |
 
-<MultipleChoice id="q-cfv32u">
+<MultipleChoice id="MCQ-AUD-00285">
 
 The auditor of Grizzly Inc., a nonissuer, learns that Grizzly may have shipped products to a foreign customer in violation of export control laws. Management refuses to let the auditor speak with the lawyers handling the matter or see their files, and no other evidence is available about whether a violation occurred or what penalties might follow. The possible penalties could be material. Which opinion is appropriate?
 
@@ -313,7 +313,7 @@ The difference between what management recorded or disclosed and what ASC 450 re
 
 **Example:** A state environmental agency has cited Bear Co. for discharges from its plant. Bear's lawyers say a fine is probable and will fall between \$300,000 and \$900,000, with no amount in the range more likely than another. Bear has recorded nothing. ASC 450 requires an accrual of the minimum, \$300,000, and disclosure that the fine could be up to \$600,000 more, so Bear's liability is understated by \$300,000.
 
-<MultipleChoice id="q-pqzzz4">
+<MultipleChoice id="MCQ-AUD-00286">
 
 Kodiak Corp., a nonissuer, is negotiating with a federal agency over shipments that violated export control laws. At December 31, Year 2, Kodiak's legal counsel concludes that a penalty is probable and estimates it at between \$200,000 and \$700,000, with \$450,000 the most likely amount. Kodiak has accrued \$200,000, the low end of the range. Overall materiality is \$180,000. By what amount is Kodiak's accrued liability for the penalty understated?
 
@@ -330,7 +330,7 @@ A probable penalty that can be reasonably estimated is accrued under ASC 450 at 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-az96zt">
+<MultipleChoice id="MCQ-AUD-00287">
 
 Panda Industries, a nonissuer, is being investigated for violating state wage laws. Panda's legal counsel concludes that a fine of about \$500,000 is reasonably possible but not probable. Panda has neither accrued nor disclosed the matter and refuses to add a disclosure. The auditor concludes that the omission is material but not pervasive. Which opinion should the auditor express?
 
@@ -371,7 +371,7 @@ Two other parts of the audit often surface noncompliance. The **letter of audit 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-qa4t59">
+<MultipleChoice id="MCQ-AUD-00288">
 
 During the audit of Kodiak Corp., a nonissuer, the auditor asks management for written representations about laws and regulations. Which representation is the auditor required to request?
 
@@ -388,7 +388,7 @@ Among its procedures for laws and regulations, the auditor obtains written repre
 
 </MultipleChoice>
 
-<MultipleChoice id="q-aw6tyr">
+<MultipleChoice id="MCQ-AUD-00289">
 
 Grizzly Inc., a nonissuer, asks Honeycomb & Hollow LLP to replace its auditor. As the auditing standards require, before accepting the engagement Honeycomb asks the predecessor auditor about any identified or suspected fraud and noncompliance with laws and regulations at Grizzly. What must happen before the predecessor answers?
 
@@ -405,7 +405,7 @@ Under SAS 147, a successor must ask the predecessor about identified or suspecte
 
 </MultipleChoice>
 
-<MultipleChoice id="q-57pb6p">
+<MultipleChoice id="MCQ-AUD-00290">
 
 Sloth Security, a nonissuer, is owned and managed by its founder, who is also its only director; it has no audit committee or other level of authority above him. The auditor finds evidence that the founder has intentionally underreported Sloth's sales tax collections to the state for two years, and the unpaid taxes and penalties are material. Which action should the auditor consider?
 
@@ -422,7 +422,7 @@ AU-C 250 requires the auditor to communicate noncompliance to those charged with
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pt4cw2">
+<MultipleChoice id="MCQ-AUD-00291">
 
 In the audit of Polar Inc., an issuer, the auditor finds that Polar's sales staff made improper payments to foreign officials, an illegal act whose effects are material. The auditor informs management and the audit committee. Polar's senior management and board then take timely and appropriate remedial action, and the financial statements properly reflect the matter. What further step does Section 10A of the Securities Exchange Act require of the auditor?
 
@@ -439,7 +439,7 @@ Section 10A begins with informing management and the audit committee of an illeg
 
 </MultipleChoice>
 
-<MultipleChoice id="q-x88yyx">
+<MultipleChoice id="MCQ-AUD-00292">
 
 Cub Entertainment, a nonissuer, earns most of its revenue from concert venues whose operations depend on a state liquor license. Near year-end, the state liquor commission moves to revoke the license for repeated violations of liquor laws. The auditor concludes that there is substantial doubt about Cub's ability to continue as a going concern for a reasonable period of time, and Cub's notes describe the matter and management's plans adequately. What should the auditor's report include?
 

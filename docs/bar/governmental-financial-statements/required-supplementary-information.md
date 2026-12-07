@@ -25,7 +25,7 @@ MD&A is the only RSI that comes before the basic financial statements. Everythin
 
 The auditor's role explains why the distinction matters. The basic financial statements receive an audit opinion. For RSI, the auditor only inquires of management about how it was prepared, compares it with the statements and with what was learned in the audit, and reports in a separate RSI section of the auditor's report. No opinion is expressed on RSI. If RSI is omitted or departs from GASB requirements, the auditor says so in that section, but the opinion on the basic financial statements is **not** modified.
 
-<MultipleChoice id="q-sgdjhk">
+<MultipleChoice id="MCQ-BAR-01001">
 
 Grizzly County's annual report omits the 10-year schedule of changes in the net pension liability that GASB requires. Honeycomb & Hollow LLP has concluded that the county's basic financial statements are otherwise presented fairly in all material respects. How does the omission affect the auditor's report?
 
@@ -56,7 +56,7 @@ Other supplementary information is not needed for the basic financial statements
 
 In Bear City's annual report, then, the combining statements for its nonmajor governmental funds can carry an in-relation-to opinion, the schedule of changes in its net pension liability cannot, and the statistical tables are only read.
 
-<MultipleChoice id="q-m7rfbh">
+<MultipleChoice id="MCQ-BAR-01002">
 
 Bear City has engaged Honeycomb & Hollow LLP to report on supplementary information in its annual comprehensive financial report in relation to the financial statements as a whole. For which of the following items may the auditor express that opinion?
 
@@ -105,7 +105,7 @@ Older study materials say the variance column is "encouraged but not required" a
 
 The budget entries behind these schedules are covered in [Budgetary Accounting and Encumbrances](../governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md), and the reporting itself in more depth in [Budgetary Comparison Reporting](budgetary-comparison-reporting.md).
 
-<MultipleChoice id="q-w9yyc9">
+<MultipleChoice id="MCQ-BAR-01003">
 
 Grizzly County is preparing the budgetary comparison for its general fund for the current year. The county budgets on a basis that differs from GAAP: it charges outstanding encumbrances against appropriations. How should Grizzly present the comparison?
 
@@ -122,7 +122,7 @@ Under GASB 103, a budgetary comparison is presented only as RSI. It shows the or
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ujb6xv">
+<MultipleChoice id="MCQ-BAR-01004">
 
 Bear City's general fund budget originally appropriated \$8,000,000 for Year 2, and the council later amended appropriations to \$8,400,000. Actual expenditures were \$8,250,000 on the budgetary basis, which counts the \$150,000 of encumbrances outstanding at year-end as expenditures, and \$8,100,000 on the GAAP basis. In its budgetary comparison schedule, by what amount should the final-to-actual variance column show that actual expenditures were under budget?
 
@@ -152,7 +152,7 @@ An employer in a **cost-sharing** plan reports its **proportionate share** of th
 
 Ten years of data are not required on day one. A government builds the schedules **prospectively**: it presents as many years as are available from when it first applied the standard until ten years have accumulated, and it does not restate earlier years for later changes in benefit terms or assumptions. Instead, the notes to RSI describe factors that significantly affect the trends, such as benefit changes or new assumptions.
 
-<MultipleChoice id="q-sg2vvc">
+<MultipleChoice id="MCQ-BAR-01005">
 
 Grizzly County, a single employer, first applied GASB's current pension reporting standard in Year 1 and is preparing its annual report for Year 4. In Year 3, its actuary adopted new mortality assumptions that increased the total pension liability. How should Grizzly present its schedule of changes in the net pension liability and related ratios?
 
@@ -199,7 +199,7 @@ The pension schedules cover ten years, but a government builds them prospectivel
 
 Benefit payments appear twice because they reduce both the liability and the plan's assets. The Year 2 assumption change added \$800,000 to the liability, which is largely why the funded ratio fell that year even though plan assets grew.
 
-<MultipleChoice id="q-m3rd2n">
+<MultipleChoice id="MCQ-BAR-01006">
 
 Bear City is a single employer. Its pension plan reports the following for Year 4:
 
@@ -231,7 +231,7 @@ The total pension liability rises by service cost and interest and falls by bene
 
 </MultipleChoice>
 
-<MultipleChoice id="q-djja8b">
+<MultipleChoice id="MCQ-BAR-01007">
 
 At the end of Year 5, Bear City's schedule of changes in the net pension liability and related ratios shows a total pension liability of \$60,000,000 and a net pension liability of \$18,000,000. Covered payroll for Year 5 was \$20,000,000. What should Bear City report as plan fiduciary net position as a percentage of the total pension liability?
 
@@ -266,7 +266,7 @@ The **notes to RSI** describe the significant methods and assumptions used to ca
 
 Suppose Bear City's ADC for Year 4 is \$2,400,000, it contributes \$2,100,000, and covered payroll is \$15,000,000. The schedule shows a contribution deficiency of \$300,000 and contributions of 14.0% of covered payroll.
 
-<MultipleChoice id="q-dkt2bn">
+<MultipleChoice id="MCQ-BAR-01008">
 
 Bear City is a single employer whose contributions to its pension plan are actuarially determined. For its fiscal year ended December 31, Year 5, it reports:
 
@@ -293,7 +293,7 @@ The schedule of employer contributions compares the actuarially determined contr
 
 </MultipleChoice>
 
-<MultipleChoice id="q-764etz">
+<MultipleChoice id="MCQ-BAR-01009">
 
 Grizzly County is a single employer whose actuarially determined contribution (ADC) to its pension plan is calculated each year. Which of the following should the county present in the notes to RSI rather than in the notes to the financial statements?
 
@@ -321,7 +321,7 @@ The last column of the first schedule is the funded ratio of the plan as a whole
 
 Suppose Polar Township reports its share of a statewide plan. At the measurement date, the plan's collective net pension liability is \$500,000,000 and its fiduciary net position is 72% of its total pension liability. Polar's proportion is 0.8%, so its proportionate share is \$4,000,000. With covered payroll of \$5,000,000, its proportionate share is 80% of covered payroll, and the schedule also shows the plan's 72% funded ratio.
 
-<MultipleChoice id="q-tmsd3c">
+<MultipleChoice id="MCQ-BAR-01010">
 
 Grizzly County participates in a cost-sharing multiple-employer pension plan. At the plan's measurement date, the collective total pension liability is \$900,000,000 and the plan's fiduciary net position is \$700,000,000. Grizzly's proportion of the collective net pension liability is 1.5%. Grizzly's covered payroll is \$2,500,000, and it contributed \$350,000 to the plan, the amount required by state statute. In its schedule of the county's proportionate share of the net pension liability, what should Grizzly report as its proportionate share as a percentage of its covered payroll?
 
@@ -338,7 +338,7 @@ The collective net pension liability is \$900,000,000 - \$700,000,000 = \$200,00
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xdaqn3">
+<MultipleChoice id="MCQ-BAR-01011">
 
 Polar Township's fiscal year ends June 30. It participates in a cost-sharing pension plan, and its proportionate share of the plan's collective net pension liability is measured as of June 30 of the prior year, the plan's measurement date. In the RSI for its fiscal year ended June 30, Year 5, as of what dates are the most recent years in the schedule of the township's proportionate share of the net pension liability and in its schedule of employer contributions measured, respectively?
 
@@ -372,7 +372,7 @@ Many governments pay retiree health benefits from the General Fund as the bills 
 
 Note disclosures, not RSI, carry the sensitivity analysis: the OPEB liability recalculated with a discount rate 1 percentage point higher and lower, and with a health care cost trend rate 1 percentage point higher and lower.
 
-<MultipleChoice id="q-yua9en">
+<MultipleChoice id="MCQ-BAR-01012">
 
 Grizzly County pays its retirees' health insurance premiums from the general fund as they come due. It has also set aside \$2,000,000 in the general fund toward future retiree health costs, but the county board may spend that money for any purpose. No trust has been established for the plan. Which of the following should Grizzly present as required supplementary information for this OPEB plan?
 
@@ -389,7 +389,7 @@ Grizzly has a pay-as-you-go plan: there is no trust whose assets are irrevocable
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pd4c7z">
+<MultipleChoice id="MCQ-BAR-01013">
 
 Bear City's retiree health plan is administered through a trust in which contributions are irrevocable, the assets are dedicated to paying benefits under the plan's terms, and the assets are legally protected from creditors. The city's contributions are actuarially determined. Which OPEB liability should Bear City report, and should it present a schedule of employer contributions as RSI, respectively?
 
@@ -425,7 +425,7 @@ The numbers to remember are **three** and **five**: the three most recent condit
 
 :::
 
-<MultipleChoice id="q-brc24g">
+<MultipleChoice id="MCQ-BAR-01014">
 
 Bear City elected the modified approach for its street network in Year 1 and has completed condition assessments in Year 1, Year 3, and Year 5. Which of the following should Bear City present as RSI for the street network in its Year 6 annual report?
 
@@ -442,7 +442,7 @@ A government that uses the modified approach presents two schedules as RSI for e
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ktg74m">
+<MultipleChoice id="MCQ-BAR-01015">
 
 Bear City has reported its bridge network under the modified approach for several years. In Year 6, the city concludes that it no longer meets the approach's requirements, because the bridges are not being preserved at the condition level it established. How should Bear City account for the bridges from Year 6 on?
 
@@ -479,7 +479,7 @@ When a government no longer meets the modified approach requirements for a netwo
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-qfaggu">
+<MultipleChoice id="MCQ-BAR-01016">
 
 Bear City's annual comprehensive financial report includes MD&A, the basic financial statements and their notes, a budgetary comparison schedule for the general fund, combining statements for its nonmajor funds, and a statistical section. Which of the following comes immediately after the notes to the basic financial statements?
 
@@ -496,7 +496,7 @@ The financial section runs in a fixed order: MD&A, the basic financial statement
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3svekj">
+<MultipleChoice id="MCQ-BAR-01017">
 
 Bear City adopts budgets for several funds. In addition to its general fund, for which of the following must Bear City present a budgetary comparison schedule as RSI?
 
@@ -513,7 +513,7 @@ GASB requires a budgetary comparison schedule, presented as RSI, for the general
 
 </MultipleChoice>
 
-<MultipleChoice id="q-tz2tf7">
+<MultipleChoice id="MCQ-BAR-01018">
 
 Grizzly County's legal level of budgetary control is the fund. Its general fund appropriations for Year 2 were originally \$9,000,000, but during the year the board reduced them to \$8,700,000 because revenues fell short. Actual expenditures were \$8,850,000 on the budgetary basis, which counts outstanding encumbrances as expenditures, and \$8,780,000 on the GAAP basis. What amount should Grizzly disclose in the notes to RSI as an excess of expenditures over appropriations?
 
@@ -530,7 +530,7 @@ The notes to RSI disclose any excess of expenditures over appropriations in the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-kd843t">
+<MultipleChoice id="MCQ-BAR-01019">
 
 Bear City is a single employer. Its schedule of changes in the net pension liability and related ratios for Year 6 includes the following:
 
@@ -560,7 +560,7 @@ The total pension liability changes for service cost, interest, changes of benef
 
 </MultipleChoice>
 
-<MultipleChoice id="q-y3ybrp">
+<MultipleChoice id="MCQ-BAR-01020">
 
 Grizzly County is a single employer. Its pension plan is administered through a qualifying trust, and it pays retirees' health insurance premiums as they come due, with no trust. At the end of Year 3:
 
@@ -586,7 +586,7 @@ The pension plan has a qualifying trust, so the county's schedule of changes in 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-beqk76">
+<MultipleChoice id="MCQ-BAR-01021">
 
 Polar County depreciates all of its infrastructure, including its road network, and has never elected the modified approach. It last rated the condition of its roads in a survey in Year 4, and it spent \$2,000,000 on road maintenance in Year 5. Which of the following must Polar present as RSI about its roads in its Year 5 annual report?
 

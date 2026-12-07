@@ -45,7 +45,7 @@ HIPAA applies to three kinds of **covered entities**:
 
 A **business associate** is a person or organization that performs services for a covered entity involving the use or disclosure of PHI, such as a cloud host, a billing company, or an IT consultant. The covered entity must have a **business associate agreement (BAA)** with each one, and business associates are directly subject to parts of the HIPAA rules. The chain continues downstream: a **subcontractor** that creates, receives, maintains, or transmits PHI on behalf of a business associate is itself a business associate. The business associate, not the covered entity, must have a business associate agreement with that subcontractor.
 
-<MultipleChoice id="q-j57dtc">
+<MultipleChoice id="MCQ-ISC-00340">
 
 Each of the following organizations holds health information about individuals in the United States. Which of them is a covered entity under HIPAA?
 
@@ -62,7 +62,7 @@ HIPAA applies to three kinds of covered entities: health plans, health care clea
 
 </MultipleChoice>
 
-<MultipleChoice id="q-q4k837">
+<MultipleChoice id="MCQ-ISC-00341">
 
 Grizzly Health, a hospital that bills insurers electronically, stores its electronic patient records with Ursa Cloud under a business associate agreement. Ursa hires Den Backup Services to keep copies of all of its customers' data, including Grizzly Health's patient records, at an offsite facility. Grizzly Health has no contract with Den and did not know Ursa had hired it. Under HIPAA, which of the following is correct?
 
@@ -91,7 +91,7 @@ The conduit idea is narrow, and storage does not fit it. A company that **mainta
 
 For example, Grizzly Health's billing clerks, the cardiologist it refers patients to, and the internet provider that carries its claims to insurers need no business associate agreements. The firm that stores its encrypted backup tapes offsite needs one.
 
-<MultipleChoice id="q-xsxy3b">
+<MultipleChoice id="MCQ-ISC-00342">
 
 Panda Medical Group, a physician practice that bills insurers electronically, works with the four parties below, each of which handles its patients' protected health information. Which of them is a business associate of Panda under HIPAA?
 
@@ -127,7 +127,7 @@ Remember **TPO**: treatment, payment, and health care operations. These are the 
 
 :::
 
-<MultipleChoice id="q-e68zv2">
+<MultipleChoice id="MCQ-ISC-00343">
 
 Panda Medical Group, a physician practice that bills insurers electronically, made the following disclosures of a patient's protected health information during one week. To which of these disclosures does HIPAA's minimum necessary standard apply?
 
@@ -144,7 +144,7 @@ The minimum necessary standard limits a use or disclosure of PHI to the least in
 
 </MultipleChoice>
 
-<MultipleChoice id="q-yhcfv8">
+<MultipleChoice id="MCQ-ISC-00344">
 
 Panda Medical Group, a physician practice that bills insurers electronically, receives four requests for a patient's protected health information. The patient has signed no authorization. Which disclosure does the HIPAA Privacy Rule require Panda to make, rather than merely permit it to make?
 
@@ -169,7 +169,7 @@ A **limited data set** sits in between. It removes direct identifiers, such as n
 
 For example, Bear Co., a health insurer, can give Polar University's researchers claims data with names, street addresses, and Social Security numbers removed but dates of service and full ZIP codes kept, as a limited data set under a data use agreement. To release the data free of the Privacy Rule's restrictions, Bear would have to de-identify it.
 
-<MultipleChoice id="q-6fefmb">
+<MultipleChoice id="MCQ-ISC-00345">
 
 Bear Co., a health insurer, plans to give Polar University's researchers a file of members' claims for a study of the cost of diabetes care. Bear will remove members' names, street addresses, telephone numbers, Social Security numbers, member numbers, and other direct identifiers, but it will keep each member's date of birth, dates of service, and five-digit ZIP code. No expert has reviewed the file. Under the HIPAA Privacy Rule, which of the following is correct?
 
@@ -208,7 +208,7 @@ The two rules reach different information. The Security Rule's safeguards apply 
 
 HHS proposed a major overhaul of the Security Rule in January 2025. It is still not final (HHS's regulatory agenda now projects final action in July 2027), and the exam tests the rule as currently in force. In November 2026 HHS did finalize narrower changes to the Privacy Rule, such as cutting the time a covered entity has to act on an individual's request for access to his or her PHI from 30 days to 15. Those changes take effect in January 2027. Under the AICPA's policy, a change in federal law becomes eligible for testing in the calendar quarter that begins six months after its effective date, so they are not tested before October 2027.
 
-<MultipleChoice id="q-v6k747">
+<MultipleChoice id="MCQ-ISC-00346">
 
 On June 10, Year 1, Bear Co., a health insurer, discovers a breach of unsecured protected health information that affects 350 of its members, all of whom live in one state. Under the HIPAA Breach Notification Rule, which of the following must Bear do?
 
@@ -225,7 +225,7 @@ Every breach of unsecured PHI requires notice to the affected individuals withou
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9rqn2h">
+<MultipleChoice id="MCQ-ISC-00347">
 
 Bear Co., a health insurer, keeps its members' printed claim files in an unlocked storage room that any employee or visitor can walk into. The files have never been scanned or stored electronically, and no one is known to have looked at them without permission. Which statement best describes how HIPAA applies to this practice?
 
@@ -259,7 +259,7 @@ What remains is mostly the public interest and benefit disclosures, which the in
 
 For example, a patient asks Panda Medical Group for an accounting. Over the past year, Panda sent her records to her insurer to be paid and to a specialist who treated her, and it reported her case of a communicable disease to the state health department, as state law requires. Only the report to the health department appears in the accounting.
 
-<MultipleChoice id="q-sy6v2f">
+<MultipleChoice id="MCQ-ISC-00348">
 
 A patient asks Grizzly Health, a hospital that bills insurers electronically, for an accounting of disclosures of her protected health information. During the past year, Grizzly Health made each of the following disclosures of her PHI. Which one must appear in the accounting?
 
@@ -290,7 +290,7 @@ The Breach Notification Rule defines a **breach** as the acquisition, access, us
 
 For example, a Bear Co. claims processor who opens the wrong member's file while looking up a claim, closes it at once, and tells no one has not caused a breach. But if Bear mails a member's explanation of benefits to another member, who opens it, Bear must treat the disclosure as a breach and give notice unless its risk assessment shows a low probability of compromise.
 
-<MultipleChoice id="q-hd86yq">
+<MultipleChoice id="MCQ-ISC-00349">
 
 A nurse at Grizzly Health, a hospital that bills insurers electronically, means to email a patient's lab results to the patient's attending physician but by mistake sends them to a pharmacist who also works at Grizzly Health and is authorized to access PHI there. The pharmacist deletes the email without using or forwarding it. The results include the patient's name and diagnosis. Under the HIPAA Breach Notification Rule, how should Grizzly Health treat this event?
 
@@ -307,7 +307,7 @@ The Breach Notification Rule presumes that an impermissible use or disclosure of
 
 </MultipleChoice>
 
-<MultipleChoice id="q-dczmb6">
+<MultipleChoice id="MCQ-ISC-00350">
 
 Bear Co., a health insurer with 40,000 members, mistakenly faxes a page listing three members' names and claim numbers to a dental office outside Bear. The dental office is itself a covered entity under HIPAA. Its office manager calls Bear within minutes to say that she has not read the page and has shredded it, and she confirms this in writing. Under the HIPAA Breach Notification Rule, which of the following is correct?
 
@@ -341,7 +341,7 @@ The GDPR applies to processing of personal data by:
 
 Two points about this reach are often tested. First, for an organization outside the EU, what matters is where the people are when the organization offers them goods or services or monitors them, not their citizenship. A U.S. bank that serves French citizens living in Chicago is not brought under the GDPR by those customers, while a U.S. app that tracks users while they are in Italy is. Second, a website that people in the EU can visit does not by itself mean the organization offers goods or services to them. Signs that it does include prices in euros, a site in German or French with the option to order in that language, and delivery to EU addresses. **Monitoring** includes tracking people's behavior online, such as profiling them to target ads or predict their preferences.
 
-<MultipleChoice id="q-fugfrf">
+<MultipleChoice id="MCQ-ISC-00351">
 
 Each of the following companies is established only in the United States and has no office, employees, or agents in the European Union. Which company's processing of personal data is subject to the GDPR?
 
@@ -358,7 +358,7 @@ The GDPR applies to an organization established in the EU wherever it processes 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bz9ajq">
+<MultipleChoice id="MCQ-ISC-00352">
 
 Sun Bear Analytics is established in Dublin, and it runs its whole business from there. It sells subscriptions only to people who live in the United States, offers nothing to anyone in the EU, and processes its subscribers' personal data entirely on servers in Virginia. Does the GDPR apply to this processing?
 
@@ -383,7 +383,7 @@ Two kinds of organizations are exempt. The first is a public authority or body. 
 
 For example, Cub Entertainment, the U.S. streaming service that sells subscriptions priced in euros to people in Spain, processes its subscribers' data continuously, not occasionally. It must designate a representative in writing, established in Spain, the member state where its subscribers are. If it later began selling to people in Portugal as well, one representative established in either country would meet the rule.
 
-<MultipleChoice id="q-859cv9">
+<MultipleChoice id="MCQ-ISC-00353">
 
 Kingfisher Industries, a manufacturer established only in the United States, has sold products through its website to customers in France and Germany every day for three years, with prices in euros and delivery to EU addresses. It does not process special categories of data, and it has not designated anyone in the EU to act for it. Under the GDPR, which of the following is correct?
 
@@ -417,7 +417,7 @@ Article 5(2) adds **accountability**: the controller is responsible for complyin
 
 Processing is lawful only on one of six bases in Article 6: the data subject's consent, performance of a contract, a legal obligation, the vital interests of a person, a task in the public interest, or the legitimate interests of the controller or a third party (unless overridden by the data subject's rights).
 
-<MultipleChoice id="q-gxvtvz">
+<MultipleChoice id="MCQ-ISC-00354">
 
 Sun Bear Analytics, based in Dublin, collected its customers' names, email addresses, and purchase histories to fill their orders. It still keeps, with names attached, the records of customers who closed their accounts five years ago, although it has no further use for them and no law requires it to keep them. The records are encrypted. Which GDPR principle does this practice most directly violate?
 
@@ -434,7 +434,7 @@ Storage limitation, one of the six principles in Article 5(1), requires a contro
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nuchfz">
+<MultipleChoice id="MCQ-ISC-00355">
 
 Sun Bear Analytics, based in Dublin, uses its employees' bank account details to pay the salaries their employment contracts promise. It also reports each employee's salary to the Irish tax authority, as Irish tax law requires. Under the GDPR, what is the lawful basis for paying the salaries and for reporting them to the tax authority, respectively?
 
@@ -474,7 +474,7 @@ Article 6 lists six lawful bases: consent, performance of a contract, legal obli
 
 In November 2025 the European Commission proposed amendments to the GDPR as part of its "Digital Omnibus" package, including a longer, 96-hour deadline for notifying the supervisory authority of a breach. As of late 2026 they are still working through the EU legislative process and are not law, so the exam tests the GDPR as currently in force, with the 72-hour deadline.
 
-<MultipleChoice id="q-4wykee">
+<MultipleChoice id="MCQ-ISC-00356">
 
 Ursa Cloud hosts customer data for Sun Bear Analytics, a Dublin company, under a contract that meets the GDPR's requirements for processors. Ursa processes the data only on Sun Bear's instructions. On Tuesday morning, Ursa discovers that an attacker has accessed Sun Bear's customer records. Under the GDPR, what must Ursa do?
 
@@ -491,7 +491,7 @@ The GDPR assigns breach duties by role. The processor tells the controller witho
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ak62as">
+<MultipleChoice id="MCQ-ISC-00357">
 
 A bank established in Dublin uses software that scores each online loan application and rejects low-scoring ones automatically, with no person involved in the decision. An applicant whose loan was rejected this way asks the bank to have a person look at her application and reconsider. Which data subject right most directly supports her request?
 
@@ -520,7 +520,7 @@ HIPAA builds a similar chain by a different route: a business associate's subcon
 
 For example, Ursa Cloud hosts customer data for Sun Bear Analytics under a contract that gives Ursa general written authorization to use other processors. Before moving Sun Bear's backups to Den Backup Services, Ursa must tell Sun Bear, which may object, and must bind Den to the same obligations by contract.
 
-<MultipleChoice id="q-brhsx8">
+<MultipleChoice id="MCQ-ISC-00358">
 
 Ursa Cloud hosts customer records for Sun Bear Analytics, a Dublin company, under a contract that meets the GDPR's requirements for processors. Without Sun Bear's knowledge, Ursa begins analyzing the records to build a market research product that it sells to its other clients. Under the GDPR, how is Ursa treated for the market research processing?
 
@@ -545,7 +545,7 @@ The rights themselves have limits, and the **right to erasure** shows them most 
 
 For example, on March 3, a former customer asks Sun Bear Analytics to erase all of his data. Sun Bear must answer by April 3, or by June 3 if the request is complex and it explains the extension by April 3. It erases his marketing profile but keeps the invoices that Irish tax law requires it to retain, and it tells him why.
 
-<MultipleChoice id="q-2xgc6d">
+<MultipleChoice id="MCQ-ISC-00359">
 
 On October 5, Year 1, Sun Bear Analytics, based in Dublin, receives a customer's first request for a copy of all the personal data it holds about her. Answering requires searching six separate systems, so on October 20, Year 1, Sun Bear tells her that it needs more time and explains why. Sun Bear's processor, Ursa Cloud, hosts two of the systems. Under the GDPR, what is the latest date by which Sun Bear may respond to the request?
 
@@ -562,7 +562,7 @@ Article 12 gives a controller one month from receipt to act on a data subject's 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gkrybk">
+<MultipleChoice id="MCQ-ISC-00360">
 
 A former customer of Sun Bear Analytics, based in Dublin, asks Sun Bear to erase all the personal data it holds about him. His account closed last year, and Sun Bear no longer needs his data for the service he bought. But he has sued Sun Bear over a billing dispute, and Sun Bear's lawyers need his account records to defend the suit. This is his first request of any kind. Under the GDPR, which of the following is correct?
 
@@ -587,7 +587,7 @@ The **Payment Card Industry Data Security Standard (PCI DSS)** is a set of secur
 
 The current version is **PCI DSS v4.0.1**, published in June 2024 as a limited revision of v4.0 with clarifications and no new requirements. Version 4.0 was retired at the end of 2024, so v4.0.1 is the only active version, and the requirements that v4.0 had marked as future-dated became effective on March 31, 2025. The exam References cite "PCI DSS v4.x."
 
-<MultipleChoice id="q-dcr8t9">
+<MultipleChoice id="MCQ-ISC-00361">
 
 Kodiak Outfitters built its card security program on PCI DSS v4.0 and completes a Self-Assessment Questionnaire each year. When Kodiak adopted v4.0, a number of its requirements were marked as future-dated, and Kodiak treated them as best practices and has not put them in place. Kodiak's IT manager says it may keep treating them as best practices until it next revises its program. Which statement about Kodiak's position is correct?
 
@@ -615,7 +615,7 @@ The standard applies to every entity that stores, processes, or transmits accoun
 
 That last phrase reaches further than many entities expect. The systems that store, process, or transmit account data make up the **cardholder data environment**, and any system connected to it is in scope too. PCI DSS does not require **network segmentation**, isolating the cardholder data environment from the rest of the network with firewalls or similar controls, but segmentation is how an entity shrinks its scope. On a flat, unsegmented network, every system is in scope.
 
-<MultipleChoice id="q-dmdvfx">
+<MultipleChoice id="MCQ-ISC-00362">
 
 Kodiak Outfitters, a retailer with stores and a website, wants to keep card data after each transaction is authorized so that repeat customers can check out faster. It will encrypt anything it keeps with strong cryptography and manage the keys securely. Under PCI DSS v4.0.1, which of the following may Kodiak keep after authorization?
 
@@ -632,7 +632,7 @@ PCI DSS divides account data into cardholder data (the PAN, the cardholder's nam
 
 </MultipleChoice>
 
-<MultipleChoice id="q-t57dmv">
+<MultipleChoice id="MCQ-ISC-00363">
 
 Kodiak Outfitters' store network connects its card payment terminals, its point-of-sale server, the store managers' office computers, and a time clock that records employee hours. No firewall or other control separates any of these devices from the others. The office computers and the time clock never store, process, or transmit card data. Which devices are within the scope of PCI DSS?
 
@@ -668,7 +668,7 @@ PCI DSS applies to the cardholder data environment, the systems that store, proc
 
 How an entity proves compliance is set by the card brands and acquiring banks, not by PCI DSS. In general, the largest merchants and service providers need an annual Report on Compliance prepared by a Qualified Security Assessor (QSA), while smaller merchants complete a Self-Assessment Questionnaire (SAQ). The transaction thresholds for these "merchant levels" are card-brand programs outside the exam References.
 
-<MultipleChoice id="q-kbutk7">
+<MultipleChoice id="MCQ-ISC-00364">
 
 Kodiak Outfitters encrypts the card numbers stored in its customer database with strong cryptography and manages the keys securely. Its online checkout page, however, sends each card number to Kodiak's payment processor over the public internet without encryption. Which PCI DSS requirement does the checkout page fail?
 
@@ -685,7 +685,7 @@ PCI DSS protects account data at rest and in transit under two separate requirem
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9mwgny">
+<MultipleChoice id="MCQ-ISC-00365">
 
 Kodiak Outfitters processes about 400,000 card transactions a year. Its CFO asks whether Kodiak must hire a Qualified Security Assessor to prepare an annual Report on Compliance or may instead complete a Self-Assessment Questionnaire. Who sets the rules that answer the CFO's question?
 
@@ -710,7 +710,7 @@ A **compensating control** belongs to the defined approach. It is for an entity 
 
 For example, Kodiak Outfitters runs an old point-of-sale server whose vendor no longer releases security patches, so Kodiak cannot patch it as Requirement 6 calls for. Until it replaces the server, Kodiak documents the constraint and, as a compensating control, isolates the server on a network segment of its own that only the payment terminals can reach.
 
-<MultipleChoice id="q-cbunw6">
+<MultipleChoice id="MCQ-ISC-00366">
 
 Panda Industries, an online retailer, validates its PCI DSS compliance each year with a Report on Compliance prepared by a Qualified Security Assessor, and it has a mature risk management program. Panda could meet one PCI DSS v4.0.1 requirement exactly as written, but its security team has designed a different control that it believes meets the requirement's objective better on Panda's systems. The control does not follow the requirement's wording. How may Panda use its own control to meet the requirement?
 
@@ -727,7 +727,7 @@ PCI DSS v4.0.1 offers two approaches. The defined approach puts each requirement
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jb6kpr">
+<MultipleChoice id="MCQ-ISC-00367">
 
 Kodiak Outfitters runs an old point-of-sale server whose vendor no longer releases security patches, so Kodiak cannot keep it patched as PCI DSS requires. Kodiak has documented the constraint and plans to replace the server next year. Until then, it intends to meet the requirement under the defined approach with a compensating control. Under PCI DSS v4.0.1, which of the following must be true of the compensating control?
 
@@ -758,7 +758,7 @@ Requirement 12.9 gives service providers the matching duties: acknowledging that
 
 For example, when Kodiak Outfitters moves its checkout page to Ursa Cloud, it adds Ursa to its list, signs an agreement in which Ursa acknowledges its responsibility, and checks Ursa's Attestation of Compliance each year.
 
-<MultipleChoice id="q-9h5btk">
+<MultipleChoice id="MCQ-ISC-00368">
 
 Kodiak Outfitters moves its online checkout page to Ursa Cloud, a service provider that gives Kodiak a current Attestation of Compliance showing that Ursa's hosting service meets PCI DSS. Ursa also hosts Kodiak's blog, which handles no card data. Kodiak's CFO says that because Ursa is compliant, PCI DSS no longer concerns Kodiak's online sales. Under PCI DSS v4.0.1, which of the following must Kodiak do?
 
@@ -802,7 +802,7 @@ One vendor carries three labels, each with its own required contract. An exam qu
 
 Each source sets its own scope and its own clock, but one good control can count under more than one. Had the records been encrypted, with the key out of the attacker's reach, they would not have been "unsecured" PHI, so HIPAA's breach notices would not apply. Article 34 of the GDPR would not require notice to the patients either, though Grizzly Health would still document the breach and judge whether the authority must be told. PCI DSS takes the same view of stored card numbers, which Requirement 3 says must be rendered unreadable.
 
-<MultipleChoice id="q-ruayv4">
+<MultipleChoice id="MCQ-ISC-00369">
 
 A laptop belonging to Bear Co., a health insurer, is stolen from an employee's car. It holds the protected health information of 2,000 members, encrypted in a way that meets HHS's guidance for rendering PHI unreadable. The decryption key was not stored on the laptop and has not been compromised. Under the HIPAA Breach Notification Rule, what notice must Bear give?
 
@@ -819,7 +819,7 @@ HIPAA's breach notices apply to unsecured PHI, meaning PHI not rendered unusable
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ff5zyz">
+<MultipleChoice id="MCQ-ISC-00370">
 
 Cub Billing Services handles patient payments for Grizzly Health, a U.S. hospital that offers telehealth consultations to patients in Ireland. Cub receives the patients' names, contact details, and visit information, and it processes their card payments, all under contracts with Grizzly Health and only on Grizzly Health's instructions. Under the GDPR and PCI DSS, what is Cub, respectively?
 
@@ -853,19 +853,19 @@ The five frameworks in the blueprint (the NIST CSF and Privacy Framework, NIST S
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-9akqj7 */} **Bear Co.** is a health insurer. It contracts with a cloud provider to store member records, and the provider suffers a breach of unsecured PHI affecting 1,200 members. Which HIPAA rule applies, what notices are required, and what must the cloud provider do?
+1. {/* #PRB-ISC-00039 */} **Bear Co.** is a health insurer. It contracts with a cloud provider to store member records, and the provider suffers a breach of unsecured PHI affecting 1,200 members. Which HIPAA rule applies, what notices are required, and what must the cloud provider do?
 
-2. {/* #q-rerv47 */} **Kingfisher Industries**, a U.S. manufacturer with no European offices, sells products through its website to customers in France and Germany. It stores customer data with **Sloth Security**, a U.S. hosting company. Kingfisher's CEO says the GDPR cannot apply because the company has no presence in Europe. Is the CEO right? Which company is the controller and which is the processor? Which principle would stop Kingfisher from requiring customers' dates of birth to complete a purchase?
+2. {/* #PRB-ISC-00040 */} **Kingfisher Industries**, a U.S. manufacturer with no European offices, sells products through its website to customers in France and Germany. It stores customer data with **Sloth Security**, a U.S. hosting company. Kingfisher's CEO says the GDPR cannot apply because the company has no presence in Europe. Is the CEO right? Which company is the controller and which is the processor? Which principle would stop Kingfisher from requiring customers' dates of birth to complete a purchase?
 
-3. {/* #q-39gcmh */} **Panda Medical Group**, a physician practice that bills insurers electronically, receives four requests for patient information: (a) a specialist asks for a patient's records to treat the patient; (b) a drug maker offers to pay for a list of patients with diabetes so it can market a new drug to them; (c) the state health department asks for the reports of a communicable disease that state law requires; (d) the practice's billing company needs claim data to bill insurers. Which of these needs the patient's written authorization? Does the minimum necessary standard apply to (a)? Separately, **Cub Fitness** sells an app that records its users' heart rates for Cub Fitness's own service. Does HIPAA apply to Cub Fitness?
+3. {/* #PRB-ISC-00041 */} **Panda Medical Group**, a physician practice that bills insurers electronically, receives four requests for patient information: (a) a specialist asks for a patient's records to treat the patient; (b) a drug maker offers to pay for a list of patients with diabetes so it can market a new drug to them; (c) the state health department asks for the reports of a communicable disease that state law requires; (d) the practice's billing company needs claim data to bill insurers. Which of these needs the patient's written authorization? Does the minimum necessary standard apply to (a)? Separately, **Cub Fitness** sells an app that records its users' heart rates for Cub Fitness's own service. Does HIPAA apply to Cub Fitness?
 
-4. {/* #q-wwvajw */} **Bear Co.**'s HIPAA compliance officer lists five Security Rule measures: (a) an annual risk analysis; (b) badge readers on the server room door; (c) automatic logoff on workstations that display ePHI; (d) security training for all staff; (e) encryption of ePHI sent over the internet. Classify each as an administrative, physical, or technical safeguard.
+4. {/* #PRB-ISC-00042 */} **Bear Co.**'s HIPAA compliance officer lists five Security Rule measures: (a) an annual risk analysis; (b) badge readers on the server room door; (c) automatic logoff on workstations that display ePHI; (d) security training for all staff; (e) encryption of ePHI sent over the internet. Classify each as an administrative, physical, or technical safeguard.
 
-5. {/* #q-nkgwng */} **Sun Bear Analytics**, based in Dublin, replaces customer names in its data with random codes and keeps the key that links codes to names in a separate system. (a) Is the coded data still personal data under the GDPR? (b) A customer asks for her data in a structured, machine-readable format so she can move it to a competitor. Which right is she using? (c) Another customer asks Sun Bear to delete his data because it is no longer needed for the purpose it was collected for. Which right is he using?
+5. {/* #PRB-ISC-00043 */} **Sun Bear Analytics**, based in Dublin, replaces customer names in its data with random codes and keeps the key that links codes to names in a separate system. (a) Is the coded data still personal data under the GDPR? (b) A customer asks for her data in a structured, machine-readable format so she can move it to a competitor. Which right is she using? (c) Another customer asks Sun Bear to delete his data because it is no longer needed for the purpose it was collected for. Which right is he using?
 
-6. {/* #q-qpgkn6 */} **Kodiak Outfitters**, an online and in-store retailer, receives five findings from its PCI DSS assessor: (a) the database keeps each customer's card verification code, encrypted, to speed up repeat purchases; (b) the store's point-of-sale terminals still use the vendor's default passwords; (c) cashiers share one administrator account; (d) no one keeps or reviews logs of access to cardholder data; (e) no penetration test has been run in two years. Which of the 12 requirements does each finding relate to? Is (a) acceptable because the codes are encrypted? Kodiak's CFO adds that PCI DSS cannot be enforced because it is not a law. Is the CFO right?
+6. {/* #PRB-ISC-00044 */} **Kodiak Outfitters**, an online and in-store retailer, receives five findings from its PCI DSS assessor: (a) the database keeps each customer's card verification code, encrypted, to speed up repeat purchases; (b) the store's point-of-sale terminals still use the vendor's default passwords; (c) cashiers share one administrator account; (d) no one keeps or reviews logs of access to cardholder data; (e) no penetration test has been run in two years. Which of the 12 requirements does each finding relate to? Is (a) acceptable because the codes are encrypted? Kodiak's CFO adds that PCI DSS cannot be enforced because it is not a law. Is the CFO right?
 
-7. {/* #q-6eqypm */} For each organization, state which of HIPAA, the GDPR, and PCI DSS apply: (a) a U.S. dental practice that bills insurers electronically, has no patients outside the United States, and accepts only cash and checks; (b) a U.S. online bookstore that accepts credit cards and does not sell to or monitor anyone in the EU; (c) a retailer established in Germany that accepts credit cards; (d) a U.S. company that hosts electronic health records for U.S. hospitals and has no EU customers or card payments.
+7. {/* #PRB-ISC-00045 */} For each organization, state which of HIPAA, the GDPR, and PCI DSS apply: (a) a U.S. dental practice that bills insurers electronically, has no patients outside the United States, and accepts only cash and checks; (b) a U.S. online bookstore that accepts credit cards and does not sell to or monitor anyone in the EU; (c) a retailer established in Germany that accepts credit cards; (d) a U.S. company that hosts electronic health records for U.S. hospitals and has no EU customers or card payments.
 
 :::tip[Answers]
 
@@ -889,7 +889,7 @@ The five frameworks in the blueprint (the NIST CSF and Privacy Framework, NIST S
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-cc6c72">
+<MultipleChoice id="MCQ-ISC-00371">
 
 At Grizzly Health, a hospital that bills insurers electronically, a physician discusses a patient's diagnosis with her at her bedside in a semi-private room. The physician draws the curtain, speaks quietly, and shares no more than the discussion requires, but the patient in the next bed overhears the diagnosis. Under HIPAA, how should Grizzly Health treat what the roommate overheard?
 
@@ -906,7 +906,7 @@ The Privacy Rule permits uses and disclosures incident to an otherwise permitted
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ssk8fd">
+<MultipleChoice id="MCQ-ISC-00372">
 
 Panda Medical Group, a small physician practice that bills insurers electronically, keeps its patients' records in an electronic system. Its office manager asks which specific security products the HIPAA Security Rule requires a practice to buy, noting that Panda has 3,000 patients and a security budget of \$20,000 for the year. Which statement best describes the Security Rule's approach?
 
@@ -923,7 +923,7 @@ The Security Rule requires administrative, physical, and technical safeguards th
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8mr88k">
+<MultipleChoice id="MCQ-ISC-00373">
 
 A software error at Bear Co., a health insurer, prints 620 members' explanation of benefits forms with other members' mailing addresses, so each form goes to the wrong member. The recipients opened and read the letters, and Bear's risk assessment cannot show a low probability that the information was compromised. Of the 620 affected members, 540 live in Ohio and 80 live in Kentucky. Under the HIPAA Breach Notification Rule, whom must Bear notify?
 
@@ -940,7 +940,7 @@ An impermissible disclosure is presumed to be a breach unless a risk assessment 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-72urqg">
+<MultipleChoice id="MCQ-ISC-00374">
 
 A customer of Sun Bear Analytics, based in Dublin, moves and tells Sun Bear her new address. Three months later, Sun Bear's records still show her old address, and it keeps mailing her invoices there. Sun Bear collected the address only to send invoices, and it deletes customer records two years after an account closes. Under the GDPR, which principle has Sun Bear failed to meet, and which right lets her require it to fix the record, respectively?
 
@@ -957,7 +957,7 @@ The accuracy principle in Article 5(1) requires personal data to be accurate and
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ywv6ht">
+<MultipleChoice id="MCQ-ISC-00375">
 
 Sun Bear Analytics, based in Dublin, runs an online marketplace. It analyzes the device and payment details of each purchase to detect and block fraudulent transactions, and the checks stop about 200 fraudulent orders a month. No law requires it to run them, and it has not asked customers for consent. Sun Bear has concluded that its customers' interests and rights do not override its interest in preventing fraud. Under the GDPR, which lawful basis best supports this processing?
 
@@ -974,7 +974,7 @@ Article 6 lists six lawful bases: consent, performance of a contract, legal obli
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3ryxba">
+<MultipleChoice id="MCQ-ISC-00376">
 
 Sun Bear Analytics, based in Dublin, holds the following data about its 120 employees. Which is a special category of personal data under the GDPR?
 
@@ -991,7 +991,7 @@ The GDPR gives special protection to certain sensitive data: health data, geneti
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8tkduf">
+<MultipleChoice id="MCQ-ISC-00377">
 
 Sun Bear Analytics, based in Dublin, asks visitors to its website whether they want its marketing emails. A visitor agrees by ticking an empty box next to a short, clear description of the emails. To stop the emails later, a customer must mail a signed letter to Sun Bear's head office. Under the GDPR, which condition for valid consent does this practice fail?
 
@@ -1008,7 +1008,7 @@ Under the GDPR, consent must be freely given, specific, informed, and unambiguou
 
 </MultipleChoice>
 
-<MultipleChoice id="q-strwtj">
+<MultipleChoice id="MCQ-ISC-00378">
 
 On Tuesday at 2:00 p.m., Grizzly Health, a U.S. hospital system that markets telehealth consultations to patients in Ireland, confirms that an attacker read the unencrypted telehealth records of 60 Irish patients, including their diagnoses. The exposure puts the patients at high risk. Grizzly Health has no establishment in the EU, and Ireland's supervisory authority is the Data Protection Commission. Under the GDPR, which notices must Grizzly Health give?
 
@@ -1025,7 +1025,7 @@ The GDPR reaches Grizzly Health because it offers its telehealth service to peop
 
 </MultipleChoice>
 
-<MultipleChoice id="q-uh3yx2">
+<MultipleChoice id="MCQ-ISC-00379">
 
 Cub Payments runs a payment gateway. It receives card numbers from online merchants' checkout pages and passes them to the merchants' acquiring banks for authorization, but it never stores them. Cub sells nothing to cardholders itself. Is Cub subject to PCI DSS?
 
@@ -1042,7 +1042,7 @@ PCI DSS applies to every entity that stores, processes, or transmits account dat
 
 </MultipleChoice>
 
-<MultipleChoice id="q-d8awyd">
+<MultipleChoice id="MCQ-ISC-00380">
 
 Kodiak Outfitters gives every employee in its warehouse a user account on the server that stores customers' encrypted card numbers. Each account has its own user ID and requires multi-factor authentication, but no warehouse job requires access to the server. Which PCI DSS requirement does this practice fail?
 
@@ -1059,7 +1059,7 @@ PCI DSS separates two access questions. Requirement 8 asks who a user is, throug
 
 </MultipleChoice>
 
-<MultipleChoice id="q-yzb3ye">
+<MultipleChoice id="MCQ-ISC-00381">
 
 Grizzly Health, a U.S. hospital that bills insurers electronically, uses Ursa Cloud to host its patient portal, which holds patients' records, and the payment page where patients pay copays by credit card. Ursa gives Grizzly Health a current Attestation of Compliance. Under HIPAA and PCI DSS, respectively, what agreement must Grizzly Health have with Ursa?
 
@@ -1076,7 +1076,7 @@ One vendor needs a different agreement under each source. Under HIPAA, Ursa main
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7ag96z">
+<MultipleChoice id="MCQ-ISC-00382">
 
 Kodiak Outfitters discovers that an attacker planted a script on its online payment page that copied customers' card numbers as they typed them. About 3,000 customers, all in the United States, were affected. Kodiak is not a HIPAA covered entity and offers nothing to people in the EU. Under PCI DSS v4.0.1, what notice does Kodiak's response to the incident call for?
 

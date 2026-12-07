@@ -44,7 +44,7 @@ CustomerID is the **primary key** of Customers: it identifies each customer. In 
 - **Invoice 5007** points to customer 199, who does not exist. The database is not enforcing referential integrity.
 - **Sun Bear Sporting** has no credit limit on file. Its CreditLimit is **NULL**, which means unknown or missing, not zero.
 
-<MultipleChoice id="q-7zwcdk">
+<MultipleChoice id="MCQ-ISC-00223">
 
 In Bear Co.'s sample tables, invoice 5007 carries CustomerID 199, but the Customers table has no customer 199. Which data integrity rule does this show the database is not enforcing?
 
@@ -90,7 +90,7 @@ A few conventions help you read any query:
 - `SELECT DISTINCT Status FROM Invoices` returns each value once: Paid, Open, and Disputed. `DISTINCT` is useful for seeing what values a column actually holds before you filter on it.
 - SQL keywords are not case-sensitive, and line breaks do not matter. Writing keywords in capitals is only a convention.
 
-<MultipleChoice id="q-ykczwq">
+<MultipleChoice id="MCQ-ISC-00224">
 
 Using Bear Co.'s sample Invoices table, how many rows does this query return?
 
@@ -112,7 +112,7 @@ FROM Invoices
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3hjk7t">
+<MultipleChoice id="MCQ-ISC-00225">
 
 Using Bear Co.'s sample Customers table, which customer is listed first in the result of this query?
 
@@ -152,7 +152,7 @@ A query is written in one order but processed in another. Knowing the processing
 
 When you examine a query for completeness, the rows are lost in steps 1 to 4. Read those clauses most carefully.
 
-<MultipleChoice id="q-ww4uks">
+<MultipleChoice id="MCQ-ISC-00226">
 
 An analyst wants the customers in Bear Co.'s sample Invoices table whose invoices total more than \$20,000, and writes:
 
@@ -215,7 +215,7 @@ SQL reads the condition as `Status = 'Open' OR (Status = 'Disputed' AND Amount >
 
 Parentheses fix it. `WHERE (Status = 'Open' OR Status = 'Disputed') AND Amount > 10000` returns only invoices 5002, 5003, and 5005. Whenever a `WHERE` clause mixes `AND` and `OR` without parentheses, work out what it really says before you trust the result.
 
-<MultipleChoice id="q-a7rbgq">
+<MultipleChoice id="MCQ-ISC-00227">
 
 An analyst wants the total of the open invoices billed to Polar Inc. (customer 101) and Panda Industries (customer 103) in Bear Co.'s sample Invoices table, and writes:
 
@@ -252,7 +252,7 @@ WHERE Status <> 'Paid' AND Status <> 'Disputed'
 
 This returns the six open invoices. The rule behind it, from logic (De Morgan's law), is that `NOT (A OR B)` means `NOT A AND NOT B`, so `WHERE NOT (Status = 'Paid' OR Status = 'Disputed')` returns the same six rows, and so does the shorter `WHERE Status NOT IN ('Paid', 'Disputed')`. Watch the parentheses: `NOT` binds even more tightly than `AND` and applies only to the condition right after it, so `WHERE NOT Status = 'Paid' OR Status = 'Disputed'` means `(NOT Status = 'Paid') OR Status = 'Disputed'` and returns seven rows, every invoice except 5001. A list of `<>` conditions joined by `OR` is almost always a mistake: it is true for every row that has a value.
 
-<MultipleChoice id="q-qwaar9">
+<MultipleChoice id="MCQ-ISC-00228">
 
 Kodiak Corp.'s JournalEntries table records the Source of every entry as AP, AR, Payroll, or Manual, and no Source is NULL. An auditor wants only the entries that came from neither the AP nor the AR interface. Which `WHERE` clause returns them?
 
@@ -301,7 +301,7 @@ That is right here, because InvoiceDate holds dates only. But many systems store
 WHERE InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'
 ```
 
-<MultipleChoice id="q-hwp4b2">
+<MultipleChoice id="MCQ-ISC-00229">
 
 An auditor at Bear Co. wants the invoices in the sample Invoices table with amounts from \$7,000 to \$18,000, and runs:
 
@@ -326,7 +326,7 @@ What total does the query return?
 
 </MultipleChoice>
 
-<MultipleChoice id="q-caqy42">
+<MultipleChoice id="MCQ-ISC-00230">
 
 In Bear Co.'s sample Invoices table, which `WHERE` clause returns the same rows as `WHERE CustomerID IN (102, 104)`?
 
@@ -353,7 +353,7 @@ In Bear Co.'s sample Invoices table, which `WHERE` clause returns the same rows 
 
 The same logic catches `<>`. If some invoices had no Status recorded, `WHERE Status <> 'Paid'` would skip them, because NULL is not known to be different from 'Paid'. When a column can be empty, ask what the query does with the empty rows.
 
-<MultipleChoice id="q-qzbfuq">
+<MultipleChoice id="MCQ-ISC-00231">
 
 To list the customers whose credit limit is not more than \$40,000, an analyst runs this query against Bear Co.'s sample Customers table:
 
@@ -378,7 +378,7 @@ A comparison with NULL is unknown, and `NOT` does not change that: not unknown i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-72cyvh">
+<MultipleChoice id="MCQ-ISC-00232">
 
 Kodiak Corp.'s Orders table holds these rows. Two orders were saved with no status.
 
@@ -420,7 +420,7 @@ NULL also spreads through arithmetic. Any calculation that includes a NULL retur
 
 The function **`COALESCE`** replaces a NULL with a value you choose. It returns the first of its arguments that is not NULL, so `COALESCE(CreditLimit, 0)` returns the limit where there is one and 0 where there is not. (SQL Server also offers `ISNULL`, and Oracle `NVL`, for the same job.) That makes a NULL row behave like a known value, which helps or hurts depending on the objective. In a credit review, `WHERE COALESCE(CreditLimit, 0) < 25000` returns Kodiak Partners and Sun Bear Sporting, treating a customer with no limit on file as a customer approved for no credit, which is what the review needs. In a summary, though, `AVG(COALESCE(CreditLimit, 0))` returns \$32,000, the \$160,000 of limits divided by all 5 customers, which mixes a limit nobody set into the average. Replace a NULL only when the replacement means what the procedure needs, and say in the workpapers what was replaced.
 
-<MultipleChoice id="q-dm4dfj">
+<MultipleChoice id="MCQ-ISC-00233">
 
 Panda Industries' SalesLines table holds these rows. A NULL discount means none was keyed for the line.
 
@@ -451,7 +451,7 @@ Each row's expression is computed first, and the results are then summed. Line 1
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nazk6v">
+<MultipleChoice id="MCQ-ISC-00234">
 
 Using Bear Co.'s sample Customers table, what does this query return?
 
@@ -498,7 +498,7 @@ FROM Customers
 
 `COUNT(*)` counts rows, so it finds all 5 customers. `COUNT(CreditLimit)` counts only rows where that column has a value, so it finds 4. The gap between the two is a quick way to measure missing data. `AVG` divides the \$160,000 total by the 4 customers that have a limit, giving \$40,000, not by all 5 (which would give \$32,000). `COUNT(DISTINCT CustomerID)` counts different values: run against Invoices it returns 5, because customer 199 counts too.
 
-<MultipleChoice id="q-rzefhj">
+<MultipleChoice id="MCQ-ISC-00235">
 
 Kodiak Corp.'s Bonuses table holds these rows. A NULL bonus means the employee's bonus has not been set yet.
 
@@ -531,7 +531,7 @@ WHERE Department = 'Sales'
 
 </MultipleChoice>
 
-<MultipleChoice id="q-s5xsrg">
+<MultipleChoice id="MCQ-ISC-00236">
 
 Using Bear Co.'s sample Invoices table, what number does this query return?
 
@@ -572,7 +572,7 @@ The difference matters when the result is used. A report may show the NULL total
 
 With `GROUP BY`, an empty input gives a different result again: no rows means no groups, so the query returns no rows at all rather than one row of zeros.
 
-<MultipleChoice id="q-s833ws">
+<MultipleChoice id="MCQ-ISC-00237">
 
 Using Bear Co.'s sample Invoices table, what does this query return?
 
@@ -631,7 +631,7 @@ HAVING SUM(Amount) > 20000
 
 `WHERE` first removes the paid and disputed invoices, so customer 101's total drops to the \$18,000 still open, and `HAVING` then drops customer 101. The rule of thumb: **`WHERE` filters rows, `HAVING` filters totals.**
 
-<MultipleChoice id="q-nhgun4">
+<MultipleChoice id="MCQ-ISC-00238">
 
 Using Bear Co.'s sample Invoices table, what does this query return?
 
@@ -677,7 +677,7 @@ GROUP BY Status
 
 The NULL group holds the two orders with no status, \$1,200 and \$2,600. Inside it the usual rules apply: `COUNT(*)` counts its 2 rows, but `COUNT(Status)` counts 0, because it counts only values that are present. The four groups add up to all 6 orders and \$11,800, so the summary reconciles to the table, which the result of a `WHERE Status <> 'Paid'` filter would not. Where the NULL group appears in a sorted result, first or last, depends on the database.
 
-<MultipleChoice id="q-5dpk4m">
+<MultipleChoice id="MCQ-ISC-00239">
 
 Panda Industries' Expenses table holds these claims. A NULL ApproverID means the claim was paid without a recorded approval.
 
@@ -738,7 +738,7 @@ Invoice 5002 (\$45,000) also meets the Medium test, but `CASE` stops at the firs
 
 Two checks catch most `CASE` errors. Read the bands for overlaps and gaps the objective does not intend, and reconcile the band totals to the source table, here 8 invoices and \$131,500. A row that fits no band, in a `CASE` with no `ELSE`, lands in a NULL group, which the reconciliation shows. `CASE` can also total by condition in one pass: `SUM(CASE WHEN Status = 'Open' THEN Amount ELSE 0 END)` adds only the open amounts, so one query can show open and paid totals side by side.
 
-<MultipleChoice id="q-qt4b3m">
+<MultipleChoice id="MCQ-ISC-00240">
 
 Kodiak Corp.'s analyst ages its open receivables:
 
@@ -780,7 +780,7 @@ How many rows does the result have, and what total does it show for the Over 30 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bjdpsb">
+<MultipleChoice id="MCQ-ISC-00241">
 
 An analyst summarizes Bear Co.'s sample Invoices table:
 
@@ -830,7 +830,7 @@ With no `ELSE`, `CASE` returns NULL for any row that meets none of its condition
 
 Questions 1, 2, and 5 use the sample Customers and Invoices tables. Question 4 uses the names in the Vendors table from [String Functions](./sql-joins-and-query-review.md#string-functions): Honey Supply LLC, Den Builders, Salmon Logistics, and Cub Consulting.
 
-1. {/* #q-rqrmv6 */} What does this query return?
+1. {/* #PRB-ISC-00024 */} What does this query return?
 
    ```sql
    SELECT CustomerID, SUM(Amount) AS OpenTotal
@@ -840,13 +840,13 @@ Questions 1, 2, and 5 use the sample Customers and Invoices tables. Question 4 u
    HAVING SUM(Amount) > 10000
    ```
 
-2. {/* #q-hemf9e */} An auditor wants every 2026 invoice that has not been paid. The query uses `WHERE Status = 'Open' AND InvoiceDate BETWEEN '2026-01-01' AND '2026-12-31'`. Is the data set relevant and complete?
+2. {/* #PRB-ISC-00025 */} An auditor wants every 2026 invoice that has not been paid. The query uses `WHERE Status = 'Open' AND InvoiceDate BETWEEN '2026-01-01' AND '2026-12-31'`. Is the data set relevant and complete?
 
-3. {/* #q-5rufww */} `SELECT COUNT(*) FROM JournalEntries` returns 1,000, and `SELECT COUNT(ApprovedBy) FROM JournalEntries` returns 940. What do the 60 missing entries represent, and how would you list them?
+3. {/* #PRB-ISC-00026 */} `SELECT COUNT(*) FROM JournalEntries` returns 1,000, and `SELECT COUNT(ApprovedBy) FROM JournalEntries` returns 940. What do the 60 missing entries represent, and how would you list them?
 
-4. {/* #q-8fkuft */} Which vendor names match `VendorName LIKE '_e%'`?
+4. {/* #PRB-ISC-00027 */} Which vendor names match `VendorName LIKE '_e%'`?
 
-5. {/* #q-qvq9fy */} What does this query return, and what did its author probably intend?
+5. {/* #PRB-ISC-00028 */} What does this query return, and what did its author probably intend?
 
    ```sql
    SELECT CustomerName, State, CreditLimit
@@ -872,7 +872,7 @@ Questions 1, 2, and 5 use the sample Customers and Invoices tables. Question 4 u
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-g7arfn">
+<MultipleChoice id="MCQ-ISC-00242">
 
 Using Bear Co.'s sample Invoices table, what is the first row of this query's result?
 
@@ -896,7 +896,7 @@ Processing order explains the result. `GROUP BY` forms one group per customer, `
 
 </MultipleChoice>
 
-<MultipleChoice id="q-aqcff5">
+<MultipleChoice id="MCQ-ISC-00243">
 
 Using Bear Co.'s sample Customers table, what does this query return for Customers and Limits, respectively?
 
@@ -919,7 +919,7 @@ WHERE CustomerName NOT LIKE '%Inc.'
 
 </MultipleChoice>
 
-<MultipleChoice id="q-h6wmws">
+<MultipleChoice id="MCQ-ISC-00244">
 
 Kodiak Corp.'s Orders table holds six orders with these statuses: Paid, Open, NULL, Disputed, Open, and NULL. How many rows does `SELECT DISTINCT Status FROM Orders` return, and what does `SELECT COUNT(DISTINCT Status) FROM Orders` return, respectively?
 
@@ -936,7 +936,7 @@ Kodiak Corp.'s Orders table holds six orders with these statuses: Paid, Open, NU
 
 </MultipleChoice>
 
-<MultipleChoice id="q-euzeyc">
+<MultipleChoice id="MCQ-ISC-00245">
 
 Which of these queries against Bear Co.'s sample Invoices table fails with an error?
 
@@ -953,7 +953,7 @@ Every column in a grouped query's `SELECT` list must either appear in the `GROUP
 
 </MultipleChoice>
 
-<MultipleChoice id="q-j4vvj6">
+<MultipleChoice id="MCQ-ISC-00246">
 
 Using Bear Co.'s sample Customers table, what does this query return?
 

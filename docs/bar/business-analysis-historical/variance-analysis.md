@@ -21,7 +21,7 @@ Every variance compares an actual amount with a benchmark, and the skill lies in
 
 A variance is **favorable (F)** if it makes operating income higher than the benchmark and **unfavorable (U)** if it makes operating income lower. More revenue is favorable; more cost is unfavorable.
 
-<MultipleChoice id="q-ya5bkd">
+<MultipleChoice id="MCQ-BAR-00127">
 
 Cub Co.'s plant budgeted manufacturing costs for 10,000 units: variable costs of \$20 a unit and fixed costs of \$50,000. Demand was strong, and the plant made 12,000 units at a total cost of \$280,000. The plant manager's report compares that with the \$250,000 budget and shows costs \$30,000 over budget. What is the plant's flexible budget variance for manufacturing costs?
 
@@ -52,7 +52,7 @@ The flexible budget restates the budget for the 12,000 units actually made: vari
 
 Polar missed its static budget by \$16,000, and the flexible budget shows why. Selling 1,000 fewer units than planned cost \$20,000 of contribution margin (1,000 × \$20). Given the units it did sell, Polar did \$4,000 better than the flexible budget: the \$2 higher price added \$18,000, which more than covered \$9,000 of extra variable cost and \$5,000 of extra fixed cost. Compared with the static budget, variable costs look \$21,000 favorable, but only because Polar made fewer units. Against the flexible budget they ran \$9,000 over, and the materials, labor, and variable overhead variances described below would show where.
 
-<MultipleChoice id="q-zqfpek">
+<MultipleChoice id="MCQ-BAR-00128">
 
 Sun Bear Co. budgeted to sell 20,000 units at \$25 each, with variable costs of \$15 per unit and fixed costs of \$120,000. It actually sold 22,000 units at \$24 each, with variable costs of \$15.50 per unit and fixed costs of \$125,000. What is Sun Bear's flexible budget variance for operating income?
 
@@ -88,7 +88,7 @@ flowchart LR
 
 One variance is missing from the map on purpose: the fixed overhead **production volume variance**. A flexible budget holds fixed costs at the budgeted amount whatever the volume, so fixed costs never create a volume effect in the flexible budget. The production volume variance arises only when a standard costing system applies fixed overhead to each unit, as the overhead section below explains.
 
-<MultipleChoice id="q-rmxgg6">
+<MultipleChoice id="MCQ-BAR-00129">
 
 Grizzly Inc. compares actual results with a flexible budget each month, and it also uses a standard costing system that applies fixed manufacturing overhead to each unit at a predetermined rate. In April, actual fixed overhead equaled the budget, so the flexible budget report showed no variance for fixed costs. Grizzly made 9,000 units against the 10,000 units its fixed overhead rate assumed, and its standard cost report showed \$12,000 of fixed overhead underapplied. Which variance is the \$12,000?
 
@@ -105,7 +105,7 @@ Because actual fixed overhead equaled the budget, the whole underapplied balance
 
 </MultipleChoice>
 
-<MultipleChoice id="q-njjgnn">
+<MultipleChoice id="MCQ-BAR-00130">
 
 Panda Industries sells two models of storage crate. In Year 2 it sold the total number of crates it had budgeted, at budgeted prices and costs, but a larger share of its sales were the model with the lower contribution margin. Which variance measures the effect of the change in the proportion of models sold, and which broader variance is it part of, respectively?
 
@@ -128,7 +128,7 @@ A flexible budget is only as good as its cost formula, and a formula of a fixed 
 
 Suppose Sun Bear Co.'s packing department budgets variable costs of \$4 a carton and supervision of \$12,000 a month for up to 10,000 cartons, rising to \$18,000 for 10,001 to 15,000 cartons because a second supervisor is needed. The static budget was 9,000 cartons: 9,000 × \$4 + \$12,000 = \$48,000. The department packed 11,000 cartons at a cost of \$63,000. Flexing only the variable costs gives 11,000 × \$4 + \$12,000 = \$56,000 and an apparent overrun of \$7,000. The correct flexible budget includes the second supervisor, 11,000 × \$4 + \$18,000 = \$62,000, so the flexible budget variance is only \$1,000 unfavorable. The extra \$6,000 of supervision is a result of the higher volume, so it belongs in the difference between the flexible and static budgets, not in the flexible budget variance.
 
-<MultipleChoice id="q-mbpp2y">
+<MultipleChoice id="MCQ-BAR-00131">
 
 Polar Inc.'s warehouse budgets variable costs of \$3 per order shipped. It leases forklifts for \$20,000 a month, enough for up to 8,000 orders; above 8,000 orders it must lease more, and the monthly lease cost rises to \$26,000 for up to 12,000 orders. The static budget for June assumed 7,500 orders. In June the warehouse shipped 9,000 orders, and its actual costs were \$54,500. What is the warehouse's flexible budget variance for June?
 
@@ -153,7 +153,7 @@ A **standard cost** is a predetermined cost for one unit of output: how much of 
 
 Each input cost splits into a **price effect** (paying more or less per unit of input than standard) and a **quantity effect** (using more or less input than standard for the output achieved). In every cost variance formula below, a positive result is **unfavorable** (actual exceeded standard) and a negative result is **favorable**.
 
-<MultipleChoice id="q-6ft5ve">
+<MultipleChoice id="MCQ-BAR-00132">
 
 Grizzly Inc. sets its direct labor standards at ideal levels, which assume no breaks, machine downtime, or waste. Its competitors use attainable standards. Which result is most likely at Grizzly?
 
@@ -192,7 +192,7 @@ In March, Panda made 2,000 crates. Its actual results were:
 
 The standard cost of 2,000 crates is 2,000 × \$43 = \$86,000. Each quantity variance compares actual inputs with the **standard quantity allowed for the actual output**: 6,000 lbs of material (2,000 × 3) and 1,000 labor hours (2,000 × 0.5). That is the flexible budget idea applied to inputs: Panda is judged against what 2,000 crates should have used, not against the 2,200 it planned to make.
 
-<MultipleChoice id="q-wsyg3s">
+<MultipleChoice id="MCQ-BAR-00133">
 
 Cub Co.'s standard cost card allows 2 pounds of material at \$6.00 a pound and 1.5 direct labor hours at \$20.00 an hour for each unit. Cub planned to make 4,000 units in June but made 3,600. It used 7,500 pounds of material that cost \$6.20 a pound and worked 5,600 hours at \$21.00 an hour. What total standard cost of direct materials and direct labor is allowed for June's output?
 
@@ -209,7 +209,7 @@ The standard cost allowed is the standard quantity for the actual output at stan
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qzv7nm">
+<MultipleChoice id="MCQ-BAR-00134">
 
 Moon Bear Outdoors' standard cost card for a camp chair allows 2 pounds of material at \$4.00 a pound and 0.4 direct labor hours at \$20.00 an hour. It applies variable overhead at \$6.00 per direct labor hour, and it applies fixed overhead on direct labor hours using a monthly budget of \$48,000 and a denominator level of 2,000 hours (5,000 chairs). In March, Moon Bear made 4,500 chairs. What is the standard cost of one chair?
 
@@ -241,7 +241,7 @@ Suppose Panda Industries' assembly department adds all materials at the start an
 
 At 0.5 labor hours per crate, April's output allows 1,990 × 0.5 = 995 standard hours, not the 1,000 hours that 2,000 completed crates would suggest, and at 3 pounds per crate it allows 1,900 × 3 = 5,700 pounds of material. Using units completed would credit or charge the department for work done in another month.
 
-<MultipleChoice id="q-z6jgqy">
+<MultipleChoice id="MCQ-BAR-00135">
 
 Sun Bear Co.'s assembly department adds all materials at the start of the process and adds conversion costs evenly. Its standard allows 2 direct labor hours per unit at \$20 an hour. In May the department began with 500 units in process, 60% converted, started 4,000 units, completed 3,800 units, and ended with 700 units in process, 30% converted. Employees worked 7,700 hours. What was the department's labor efficiency variance for May?
 
@@ -292,7 +292,7 @@ Cr. Raw Materials[a] 31,500
 
 The choice matters for two reasons. Measuring at purchase is the more common method and the better control, because it reports the variance when the purchasing manager acts, not weeks later when production happens to draw the materials, and it lets all raw materials be carried at standard. Measuring at use matches the variance to production, so the materials variances add up exactly to the difference between the actual cost of materials used and their standard cost. The \$40 difference between the two is the price variance on the 200 lbs still in the storeroom (200 × \$0.20). When purchases equal usage, the two methods give the same answer. Exam questions often give both quantities, so read whether the price variance is to be measured at purchase or at use.
 
-<MultipleChoice id="q-br9653">
+<MultipleChoice id="MCQ-BAR-00136">
 
 Bear Co.'s standard cost card allows 4 pounds of material per unit at \$6.00 per pound. In June, Bear bought 50,000 pounds of material for \$315,000 and used 46,000 pounds to make 11,000 units. Bear records the materials price variance when it buys materials. What are the materials price variance and the materials quantity variance for June, respectively?
 
@@ -309,7 +309,7 @@ The standard quantity allowed for 11,000 units is 44,000 pounds. The price varia
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qbz86m">
+<MultipleChoice id="MCQ-BAR-00137">
 
 Black Bear Outfitters' standard price for plastic resin is \$3.00 a pound, and it records the materials price variance when it buys materials. In April it bought 18,000 pounds of resin for \$56,700 and used 16,500 pounds. The standard quantity allowed for April's output was 16,000 pounds. What amount should Black Bear debit to Raw Materials for the April purchase?
 
@@ -352,7 +352,7 @@ AH is actual hours, AR the actual rate, SR the standard rate, and SH the standar
 
 The two labor variances may be linked. Panda may have used less experienced workers at a lower rate, who then took longer to do the work.
 
-<MultipleChoice id="q-zec46e">
+<MultipleChoice id="MCQ-BAR-00138">
 
 Polar Inc.'s standard allows 0.75 direct labor hours per unit at \$24.00 an hour. In August, Polar made 8,000 units. Its employees worked 6,300 hours, and the August direct labor payroll was \$148,050. What were Polar's labor rate variance and labor efficiency variance for August, respectively?
 
@@ -369,7 +369,7 @@ The actual rate is \$148,050 ÷ 6,300 hours = \$23.50. The rate variance is AH �
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jnsskf">
+<MultipleChoice id="MCQ-BAR-00139">
 
 Kodiak Inc.'s standard allows 1.5 direct labor hours per unit at \$22.00 an hour. In September, Kodiak made 4,000 units. Its labor efficiency variance was \$4,400 favorable, and its labor rate variance was \$2,900 unfavorable. What was Kodiak's direct labor payroll for September?
 
@@ -400,7 +400,7 @@ Cr. Wages Payable[l] 18,375
 
 The debits and the credits each total \$18,900, the actual hours at the standard rate (1,050 × \$18). Because Work in Process receives only the standard cost, every crate carries the same \$9 of labor however much the crew was paid or however long it took, and the variance accounts collect the differences until they are closed at the end of the period.
 
-<MultipleChoice id="q-pww6xh">
+<MultipleChoice id="MCQ-BAR-00140">
 
 Bear Co.'s standard allows 1.5 direct labor hours per unit at \$24 an hour. In October, Bear made 3,000 units. Its employees worked 4,400 hours at \$23 an hour, for a payroll of \$101,200. What amount should Bear debit to Work in Process for October's direct labor?
 
@@ -443,7 +443,7 @@ For Panda, the spending variance is \$8,820 - (1,050 × \$8) = \$8,820 - \$8,400
 
 Despite its name, the efficiency variance says nothing about using overhead efficiently. It measures the extra overhead that the 50 extra labor hours are assumed to have driven, so it moves with the labor efficiency variance whenever both use the same base. The spending variance captures everything else: paying more for supplies and power, or using more of them per labor hour (Panda spent \$8.40 per actual hour against a standard of \$8.00).
 
-<MultipleChoice id="q-m75xqk">
+<MultipleChoice id="MCQ-BAR-00141">
 
 Kodiak Inc. applies variable overhead on machine hours at a standard rate of \$12 per machine hour, and its standard allows 2 machine hours per unit. In October, Kodiak made 5,000 units. It ran 10,400 machine hours, and its employees worked 7,800 direct labor hours against the 7,500 the standard allows for that output. Actual variable overhead was \$121,680. What were Kodiak's variable overhead spending variance and variable overhead efficiency variance for October, respectively?
 
@@ -460,7 +460,7 @@ The variable overhead variances use whatever base the overhead is applied on, he
 
 </MultipleChoice>
 
-<MultipleChoice id="q-drb3dw">
+<MultipleChoice id="MCQ-BAR-00142">
 
 Polar Inc. applies variable overhead at \$8 per direct labor hour. In September its crews worked 200 hours more than the standard allows for their output, and its variable overhead efficiency variance was \$1,600 unfavorable. What does the \$1,600 represent?
 
@@ -496,7 +496,7 @@ The volume variance can also be written as (Denominator Hours - SH Allowed) × F
 
 The spending variance is a control measure: Panda spent \$1,000 more on fixed costs than it budgeted. The production volume variance is not about spending at all. Panda budgeted \$33,000 of fixed costs to support 2,200 crates and applied \$15 of them to each crate it made. It made only 2,000, so 200 crates' worth of fixed cost (\$3,000) was never applied to production. That is the cost of capacity left unused. An unfavorable volume variance signals output below the denominator level, and a favorable one signals output above it. Neither changes the fixed costs actually incurred.
 
-<MultipleChoice id="q-veqx4n">
+<MultipleChoice id="MCQ-BAR-00143">
 
 Panda Industries budgets fixed manufacturing overhead of \$180,000 a month and applies it at \$15 per machine hour, based on a denominator level of 12,000 machine hours. In November, strong demand let Panda make output that allowed 12,800 standard machine hours, and the plant actually ran 13,100 machine hours. Actual fixed overhead was \$184,500. What were Panda's fixed overhead spending variance and production volume variance for November, respectively?
 
@@ -521,7 +521,7 @@ Suppose Panda had set its rate on practical capacity of 1,320 hours rather than 
 
 **Variable costing** has no production volume variance at all. It treats fixed manufacturing overhead as a period cost, expensed in full as incurred rather than applied to units, so no fixed overhead is left unabsorbed. Its only fixed overhead variance is the spending (budget) variance.
 
-<MultipleChoice id="q-vc9pje">
+<MultipleChoice id="MCQ-BAR-00144">
 
 Cub Co. budgets fixed manufacturing overhead of \$480,000 for Year 2. Its plant's practical capacity is 40,000 machine hours, and its normal capacity utilization is 32,000 machine hours. Cub sets its fixed overhead rate on practical capacity. In Year 2 the output allowed 30,000 standard machine hours, and actual fixed overhead was \$486,000. What was Cub's production volume variance for Year 2?
 
@@ -538,7 +538,7 @@ The rate is \$480,000 ÷ 40,000 practical capacity hours = \$12 per machine hour
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fzza82">
+<MultipleChoice id="MCQ-BAR-00145">
 
 Sun Bear Co. budgets fixed manufacturing overhead of \$120,000 a month. For its external reports, it applies fixed overhead at \$15 per machine hour, based on a denominator level of 8,000 machine hours. For its internal reports, it uses standard costs on a variable costing basis. In July the output allowed 7,400 standard machine hours, and actual fixed overhead was \$122,500. What total fixed overhead variance does Sun Bear's variable costing report show for July?
 
@@ -567,7 +567,7 @@ Panda's actual overhead was \$42,820 (\$8,820 + \$34,000), and it applied 1,000 
 
 The three-way **spending variance** is actual overhead minus the flexible budget for actual hours: \$42,820 - (\$33,000 + 1,050 × \$8) = **\$1,420 U**. The two-way **budget (controllable) variance** is actual overhead minus the flexible budget for standard hours allowed: \$42,820 - (\$33,000 + 1,000 × \$8) = **\$1,820 U**. Every version ends with the same volume variance, and every version adds up to the \$4,820 underapplied.
 
-<MultipleChoice id="q-3truqk">
+<MultipleChoice id="MCQ-BAR-00146">
 
 Grizzly Inc. applies overhead on direct labor hours. Its monthly budget is \$90,000 of fixed overhead, based on a denominator level of 6,000 hours, plus variable overhead of \$4 per hour. In May, the standard hours allowed for actual output were 5,500, and employees worked 5,800 hours. Actual overhead was \$116,500, of which \$24,000 was variable and \$92,500 fixed. Using two-way analysis, what is Grizzly's overhead budget (controllable) variance for May?
 
@@ -584,7 +584,7 @@ The fixed overhead rate is \$90,000 ÷ 6,000 = \$15 per hour, so overhead is app
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rjsque">
+<MultipleChoice id="MCQ-BAR-00147">
 
 Sun Bear Co. applies overhead on machine hours. Its monthly budget is \$120,000 of fixed overhead, based on a denominator level of 8,000 machine hours, plus variable overhead of \$5 per machine hour. In June, the plant ran 7,600 machine hours, the standard hours allowed for actual output were 7,200, and actual overhead was \$161,000. Using three-way analysis, what is Sun Bear's overhead spending variance for June?
 
@@ -631,7 +631,7 @@ Measured at purchase, the materials price variance would be \$1,300 and the vari
 
 Read the list as a manager would. The largest item, the \$3,000 volume variance, is not a cost overrun: it reflects making 200 fewer crates than planned. Materials cost \$2,760 more than standard, \$1,260 for price and \$1,500 for 300 extra pounds. Labor and variable overhead together ran \$1,195 over standard: \$775 traces to the crew's lower rate and longer hours, which is taken up in [Mix, Yield, and Sales Variances](./mix-yield-and-sales-variances.md#interrelated-variances), and \$420 to overhead spending.
 
-<MultipleChoice id="q-hrzapr">
+<MultipleChoice id="MCQ-BAR-00148">
 
 Bear Co.'s standard price for material is \$4.00 a pound, and it records the materials price variance when it buys materials. Bear had no material on hand at the start of May. In May, it bought 12,500 pounds and recorded a materials price variance of \$3,000 unfavorable. It used 12,000 pounds, and the standard quantity allowed for May's output was 11,400 pounds. What was the actual cost of the material Bear used in May?
 
@@ -654,7 +654,7 @@ The variance accounts are closed at the end of the year, and how they are closed
 
 Suppose Grizzly Inc. ends the year with a \$40,000 unfavorable labor efficiency variance, which is material. The standard direct labor cost of the year's production is \$20,000 in ending work in process, \$60,000 in ending finished goods, and \$320,000 in cost of goods sold, \$400,000 in all. Proration assigns 5% of the variance to work in process (\$2,000), 15% to finished goods (\$6,000), and 80% to cost of goods sold (\$32,000). Only \$32,000 reduces this year's income; the other \$8,000 stays in inventory until those units are sold. Closing the whole variance to cost of goods sold would have reduced this year's income by \$40,000.
 
-<MultipleChoice id="q-pufx4w">
+<MultipleChoice id="MCQ-BAR-00149">
 
 Black Bear Outfitters ends Year 2 with a materials quantity variance of \$40,000 unfavorable, which it considers material. The standard cost of materials in the year's production is \$100,000 in ending work in process, \$60,000 in ending finished goods, and \$240,000 in cost of goods sold. Black Bear prorates material variances in proportion to these amounts. What amount of the variance should Black Bear add to cost of goods sold?
 
@@ -671,7 +671,7 @@ The standard materials cost totals \$100,000 + \$60,000 + \$240,000 = \$400,000.
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mha2ev">
+<MultipleChoice id="MCQ-BAR-00150">
 
 Polar Inc. ended Year 2 with the following standard cost variance balances, which together are immaterial:
 
@@ -717,7 +717,7 @@ Suppose Panda Industries plans its crates in batches of 250, with 5 setup hours 
 
 Together they explain the \$740 by which setup costs exceeded the flexible budget. Most of the efficiency variance traces to batch size: 10 batches at the standard 5 hours would have taken 50 hours, so 10 of the 12 extra hours came from running 2 extra batches, and only 2 from setups that took longer than standard. Before asking whether the setup crew worked well, a manager should ask why production ran smaller batches, which is usually a scheduling decision.
 
-<MultipleChoice id="q-w93tyc">
+<MultipleChoice id="MCQ-BAR-00151">
 
 Kodiak Inc. makes cable assemblies in batches and uses activity-based costing. Its budget assumes batches of 400 units, 3 setup hours per batch, and variable setup costs of \$60 per setup hour. In June, Kodiak made 12,000 units in 40 batches of 300 units, using 126 setup hours at a total cost of \$7,434. What was Kodiak's setup efficiency variance for June?
 
@@ -760,13 +760,13 @@ For cost variances, a positive result is unfavorable. For sales variances, a pos
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-3r7gmj */} A component has a standard price of \$3.00 per lb. **Sun Bear Co.** bought 10,000 lbs at \$3.10 and used 9,200 lbs, and the standard quantity allowed for actual output was 9,000 lbs. Compute the materials price variance at purchase and at use, and the materials quantity variance.
+1. {/* #PRB-BAR-00009 */} A component has a standard price of \$3.00 per lb. **Sun Bear Co.** bought 10,000 lbs at \$3.10 and used 9,200 lbs, and the standard quantity allowed for actual output was 9,000 lbs. Compute the materials price variance at purchase and at use, and the materials quantity variance.
 
-2. {/* #q-3nrgsk */} **Panda Industries'** standard labor rate in another plant is \$20 per hour. Standard hours allowed for actual output were 4,000, the labor efficiency variance was \$2,000 favorable, and actual payroll was \$79,950. How many hours were worked, and what is the labor rate variance?
+2. {/* #PRB-BAR-00010 */} **Panda Industries'** standard labor rate in another plant is \$20 per hour. Standard hours allowed for actual output were 4,000, the labor efficiency variance was \$2,000 favorable, and actual payroll was \$79,950. How many hours were worked, and what is the labor rate variance?
 
-3. {/* #q-c8adgw */} **Polar Inc.** budgets fixed overhead of \$60,000 a month on a denominator of 12,000 machine hours. Standard hours allowed for actual output were 11,000, and actual fixed overhead was \$61,200. Compute the fixed overhead spending and production volume variances. Which one should the production manager answer for?
+3. {/* #PRB-BAR-00011 */} **Polar Inc.** budgets fixed overhead of \$60,000 a month on a denominator of 12,000 machine hours. Standard hours allowed for actual output were 11,000, and actual fixed overhead was \$61,200. Compute the fixed overhead spending and production volume variances. Which one should the production manager answer for?
 
-4. {/* #q-2cre7f */} **Bear Co.'s** static budget called for 5,000 units at \$80, with variable cost of \$50 per unit and fixed costs of \$100,000. It actually sold 5,400 units at \$78, with variable cost of \$51 per unit and fixed costs of \$98,000. Compute the sales volume variance and the flexible budget variance in operating income, and break the flexible budget variance into its parts.
+4. {/* #PRB-BAR-00012 */} **Bear Co.'s** static budget called for 5,000 units at \$80, with variable cost of \$50 per unit and fixed costs of \$100,000. It actually sold 5,400 units at \$78, with variable cost of \$51 per unit and fixed costs of \$98,000. Compute the sales volume variance and the flexible budget variance in operating income, and break the flexible budget variance into its parts.
 
 :::tip[Answers]
 
@@ -786,7 +786,7 @@ For cost variances, a positive result is unfavorable. For sales variances, a pos
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-9zatpa">
+<MultipleChoice id="MCQ-BAR-00152">
 
 Sun Bear Co. budgeted to make and sell 20,000 units, with variable costs of \$15 a unit. Strong demand let it make and sell 22,000 units, and its variable costs came to \$341,000, which is \$41,000 above the static budget. To judge how well the plant manager controlled variable costs, which comparison should Sun Bear use?
 
@@ -803,7 +803,7 @@ To judge cost control, compare actual costs with what the actual volume should h
 
 </MultipleChoice>
 
-<MultipleChoice id="q-kgfw9y">
+<MultipleChoice id="MCQ-BAR-00153">
 
 Moon Bear Outdoors budgeted to sell 8,000 lanterns at \$40 each, with a variable cost of \$25 a lantern. It sold 8,500 lanterns at \$38 each, and its variable cost per lantern was as budgeted. What is Moon Bear's flexible budget variance for revenue?
 
@@ -820,7 +820,7 @@ The flexible budget restates budgeted revenue for the 8,500 lanterns actually so
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qy497d">
+<MultipleChoice id="MCQ-BAR-00154">
 
 Sun Bear Co.'s standard price for material is \$4.00 a pound, and in July it bought exactly the amount of material it used. Its materials quantity variance for July was \$2,000 favorable, the standard quantity allowed for July's output was 12,000 pounds, and the material cost \$47,150 in total. What was Sun Bear's materials price variance for July?
 
@@ -837,7 +837,7 @@ Work backward from the quantity variance: (AQ - 12,000) × \$4.00 = -\$2,000, so
 
 </MultipleChoice>
 
-<MultipleChoice id="q-d7pcpy">
+<MultipleChoice id="MCQ-BAR-00155">
 
 Cub Co. assembles bunk beds with a standard of 2 labor hours per bed at \$24 an hour, and it applies variable overhead at \$10 per labor hour. In August its labor efficiency variance was \$3,600 unfavorable and its labor rate variance was \$2,400 favorable. What was Cub's variable overhead efficiency variance for August?
 
@@ -854,7 +854,7 @@ Because Cub applies variable overhead on labor hours, both efficiency variances 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8gm6q8">
+<MultipleChoice id="MCQ-BAR-00156">
 
 Kodiak Inc.'s four-way overhead analysis for May showed a variable overhead spending variance of \$1,200 favorable, a variable overhead efficiency variance of \$2,000 unfavorable, a fixed overhead spending variance of \$3,000 unfavorable, and a production volume variance of \$6,000 unfavorable. Using two-way analysis, what was Kodiak's overhead budget (controllable) variance for May?
 
@@ -871,7 +871,7 @@ Every version of overhead analysis ends with the same production volume variance
 
 </MultipleChoice>
 
-<MultipleChoice id="q-5uh6yk">
+<MultipleChoice id="MCQ-BAR-00157">
 
 Panda Industries' standard cost of a crate is \$43: \$15 of direct materials, \$9 of direct labor, \$4 of variable overhead, and \$15 of fixed overhead, based on planned production of 2,200 crates a month. In May, Panda made 2,100 crates, and its actual manufacturing costs totaled \$93,000. Panda measures the materials price variance when materials are used. What is the net total of all of Panda's manufacturing cost variances for May?
 

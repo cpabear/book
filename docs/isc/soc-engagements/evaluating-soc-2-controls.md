@@ -46,7 +46,7 @@ Design asks: if the control were performed perfectly, by the right person or sys
 
 A **design deficiency** exists when a control needed to meet a criterion is missing, or when an existing control would not provide that assurance even if it operated exactly as described. If Polar Inc.'s only control over removing access were a monthly review of user lists, no amount of care could remove a departed employee's access within 24 hours: a design deficiency for CC6.2.
 
-<MultipleChoice id="q-yx8egd">
+<MultipleChoice id="MCQ-ISC-00729">
 
 Polar Inc. commits to its customers that critical security patches will be applied within 7 days after a vendor releases them. Its control: on the second Tuesday of each month, the infrastructure team installs every patch released since the prior cycle, and the infrastructure manager signs off. In Polar's SOC 2® Type 2 examination, the service auditor finds that every monthly cycle ran on schedule and was signed off. How should the service auditor classify this matter?
 
@@ -67,7 +67,7 @@ Ask first whether the control, operating exactly as described, would provide rea
 
 Operation asks whether the control actually worked as described, for every instance, throughout the period. The service auditor tests how the control was applied, how consistently, and by whom or by what means, always combining inquiry with inspection, observation, or reperformance. An **operating deviation** (the standards simply say "deviation") is an instance in which a suitably designed control did not operate as designed: it was skipped, performed late or by someone without the required authority, or, for an automated control, turned off or changed. A control with no evidence that it was performed counts as a deviation. If Polar Inc.'s identity system, which disables accounts automatically within 24 hours of a termination, missed 3 accounts during the year, the design is fine and the 3 misses are deviations.
 
-<MultipleChoice id="q-jb478r">
+<MultipleChoice id="MCQ-ISC-00730">
 
 Polar Inc.'s control requires the security manager to review a weekly report of firewall rule changes and sign it to show the review was done. Testing 5 of the period's 52 weeks, the service auditor finds that the report for one week has no signature and no other record of review. The security manager says she reviewed it but forgot to sign, and the service auditor confirms that no unauthorized rule changes were made that week. How should the service auditor classify that week?
 
@@ -84,7 +84,7 @@ An operating deviation is an instance in which a suitably designed control did n
 
 </MultipleChoice>
 
-<MultipleChoice id="q-v9mya8">
+<MultipleChoice id="MCQ-ISC-00731">
 
 Polar Inc.'s control requires the change manager to approve each production change before it is deployed (CC8.1). The control provides no other approval path. Of 25 changes the service auditor sampled, 23 have the change manager's prior approval. The other 2 were approved before deployment by a senior developer while the change manager was on vacation; the developer had no authority to approve changes. Neither change caused a problem. How should the service auditor classify the 2 changes?
 
@@ -105,7 +105,7 @@ An operating deviation is an instance in which a suitably designed control did n
 
 A **Type 1** report covers design and implementation **as of a date**. It has no tests of operation and so no operating deviations, but a design deficiency goes straight to the design opinion. A **Type 2** report covers a **period** and adds operating effectiveness. There, a design deficiency affects both parts of the opinion for its criterion, because a control that could not meet the criterion even when performed perfectly cannot have operated effectively to meet it.
 
-<MultipleChoice id="q-nqzzfe">
+<MultipleChoice id="MCQ-ISC-00732">
 
 Panda Industries engages Honeycomb & Hollow LLP for its first SOC 2® examination, a Type 1 report as of June 30, Year 2. One control in Panda's description: the identity system disables a departing employee's accounts within 24 hours after HR records the termination. Which procedure for this control fits the engagement?
 
@@ -141,7 +141,7 @@ Ask: "If this control worked perfectly every time, would it meet the criterion?"
 
 The cause of a finding can move it from one row to another. When several deviations share a cause built into the process, such as contractor terminations that never reach the HR system and so never trigger access removal, the real problem is design: the control would miss every contractor even if it worked perfectly. That is why every deviation is investigated before it is classified.
 
-<MultipleChoice id="q-uaxt39">
+<MultipleChoice id="MCQ-ISC-00733">
 
 Polar Inc.'s description states that the change manager approves each production change before deployment, except that an emergency change may be approved by the on-call engineering lead and must then be ratified by the change manager within 2 business days. Of 25 changes the service auditor sampled, 23 had the change manager's prior approval. The other 2 were emergency changes approved by the on-call lead and ratified by the change manager the next business day. How should the service auditor classify the 2 emergency changes?
 
@@ -158,7 +158,7 @@ Compare each item with the control as described, including any exceptions the co
 
 </MultipleChoice>
 
-<MultipleChoice id="q-m6s4mx">
+<MultipleChoice id="MCQ-ISC-00734">
 
 Bear Co.'s control: when HR records a termination in the HR system, the identity system disables the person's accounts within 24 hours (CC6.2). The service auditor selects 25 of the 230 people whose work for Bear ended during the period, drawn from both HR records and the procurement department's list of contractors. Three accounts were disabled 20 to 40 days late, all belonging to contractors. Contractors are engaged through procurement and are never entered in the HR system, so their departures never reach the identity system. How should the service auditor classify the matter?
 
@@ -183,7 +183,7 @@ Management's statement that the event never occurred is inquiry, so the service 
 
 **Example:** **Polar Inc.**'s description provides an emergency path for production changes, approved by the on-call engineering lead and ratified by the change manager within 2 business days. Polar deployed 1,140 changes during the period. Honeycomb & Hollow queries the change system and finds none flagged as an emergency, and agrees every deployment in the pipeline log to a ticket with the change manager's prior approval. Its results for the emergency path read: "No emergency changes were made during the period. Therefore, the operating effectiveness of this control was not tested."
 
-<MultipleChoice id="q-52nm5p">
+<MultipleChoice id="MCQ-ISC-00735">
 
 Polar Inc.'s description states that when its intrusion detection system raises a critical alert, the on-call security engineer opens an incident ticket within 1 hour and notifies the security manager (CC7.3). The security manager tells the service auditor that no critical alerts occurred during the period, so there are no tickets to test. The ticket system holds 14 incident tickets for lower-priority alerts. What should the service auditor do next?
 
@@ -200,7 +200,7 @@ A control that acts only when an event occurs may never operate during the perio
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7bhpr6">
+<MultipleChoice id="MCQ-ISC-00736">
 
 Bear Co.'s description states that the security manager must approve any request to send a client's files unencrypted before the request takes effect (CC6.7). The service auditor's query of the file transfer system's request log for the whole period, agreed to the system's configuration history, shows that no such requests were made and that encryption was never turned off. Which results entry should appear in the report for this control?
 
@@ -227,7 +227,7 @@ AT-C section 320 sets out the steps, and the SOC 2® guide applies the same appr
 
 What exactly went wrong, and why? A review done two days late differs from one never done. The cause might be human error, an absence with no backup assigned, a system change, or deliberate circumvention. Management's explanation is itself evidence to corroborate: if a manager says a file was kept on purpose, the service auditor inspects the document that authorized it.
 
-<MultipleChoice id="q-4wh26u">
+<MultipleChoice id="MCQ-ISC-00737">
 
 Testing Bear Co.'s control that requires a manager's approval before any account is created in its payroll system (CC6.2), the service auditor finds an administrator account that a system administrator created for himself. The approval ticket attached to the account was created after the account and backdated so that the account would appear approved. Besides evaluating the deviation itself, what should the service auditor do?
 
@@ -248,7 +248,7 @@ The service auditor investigates the nature and cause of every deviation. When t
 
 An **isolated** deviation has a one-time cause, such as a ticket closed by mistake; extending the sample and finding nothing more helps confirm it. A **systematic** deviation has a cause that affects every item it touches, such as a broken interface. More sampling adds little, so the service auditor identifies every affected item instead. Deviations that cluster in one month, location, or employee point to a systematic cause.
 
-<MultipleChoice id="q-r8j9kt">
+<MultipleChoice id="MCQ-ISC-00738">
 
 Bear Co.'s control requires a manager's approval before a user account is created in its payroll system (CC6.2). The service auditor tests 25 of the 240 accounts created during the period and finds 3 created without approval. All 3 were created by the same administrator during the two weeks he covered the help desk, when, he explains, he did not know approval was required. What should the service auditor do next?
 
@@ -265,7 +265,7 @@ Every deviation is investigated for its nature and cause before the service audi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bqt2qc">
+<MultipleChoice id="MCQ-ISC-00739">
 
 Polar Inc.'s help desk must confirm a caller's identity with a one-time code sent to the employee's registered phone before resetting a password, and record the confirmation in the ticket (CC6.1). Resets happen many times a day. In a sample of 25 tickets, the service auditor finds one with no confirmation recorded. Inquiry, corroborated by the building's evacuation log, shows that a fire drill interrupted the technician partway through the call, and his other tickets in the sample are complete. Before testing, the service auditor set a tolerable deviation rate of 10%. What should the service auditor do next?
 
@@ -286,7 +286,7 @@ Samples are planned on the expectation of no deviations, so one deviation in 25 
 
 A **redundant** control independently addresses the same risk; a **compensating** control makes up for a weakness in another. Either counts only if it is in the description, was tested and operated effectively, and addresses the risk **in time to meet the commitment**. A quarterly access review does not make up for a failure to remove access within 24 hours.
 
-<MultipleChoice id="q-anq6yu">
+<MultipleChoice id="MCQ-ISC-00740">
 
 Bear Co. commits to disabling a departing employee's access within 24 hours of termination (CC6.2). The service auditor finds that 4 of 25 sampled departures were disabled 3 to 6 days late, more than its methodology tolerates. Management points out that signing in to any Bear system also requires a hardware token, which HR collects from every departing employee on the last day, and HR's checkout records show every token was collected on time. The token collection does not appear in Bear's description of its system. Which of the following keeps the service auditor from relying on the token collection to conclude that CC6.2 was met?
 
@@ -303,7 +303,7 @@ Another control can carry a criterion only if it is in the description, was test
 
 </MultipleChoice>
 
-<MultipleChoice id="q-egzxmj">
+<MultipleChoice id="MCQ-ISC-00741">
 
 Bear Co. commits to disabling a departing user's access within 24 hours of termination (CC6.2). Its automated removal control was late for 4 of 25 sampled departures, more than the service auditor's methodology tolerates. Management points to a second control in Bear's description: each evening, the identity team compares the terminations HR recorded that day with the list of active accounts and disables any it finds. The service auditor tested that comparison and found no evidence that it was performed on 3 of 25 days sampled, also more than the methodology tolerates. Can the evening comparison support a conclusion that CC6.2 was met?
 
@@ -324,7 +324,7 @@ A redundant or compensating control counts only if it is in the description, was
 
 The conclusion that drives the opinion is reached for the criterion as a whole, considering every control that addresses it. The service auditor weighs the deviation rate against the tolerable rate along with qualitative factors: whether privileged access or sensitive data was involved, how long the failure lasted, whether it was intentional, and whether a commitment actually failed. Whether harm occurred is not the test.
 
-<MultipleChoice id="q-xguh4t">
+<MultipleChoice id="MCQ-ISC-00742">
 
 Bear Co.'s security team is supposed to review a report of failed sign-in attempts each day (CC7.2). The service auditor tested 40 days and found 3 with no evidence of review, more deviations than its methodology tolerates. Which additional finding would most likely support a conclusion that CC7.2 was still met?
 
@@ -341,7 +341,7 @@ A control that did not operate effectively does not decide the opinion by itself
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vqehun">
+<MultipleChoice id="MCQ-ISC-00743">
 
 Bear Co. commits to disabling a departing user's access within 24 hours of termination (CC6.2). After extending its sample, the service auditor finds 1 late removal in 40 departures, within the rate its methodology tolerates. The account was disabled 5 days after the user left. In deciding whether CC6.2 was met, which additional finding would weigh most toward a conclusion that it was not met?
 
@@ -366,7 +366,7 @@ The service auditor treats a deviation found this way like one found in testing.
 
 **Example:** Honeycomb & Hollow tests 25 of the 300 firewall rules added at Polar Inc. during the period and finds that each was approved by the security manager before it was applied (CC6.6). Polar's internal audit report, which the service auditor reads, lists 4 rules applied without approval in the two weeks after a firewall upgrade in August. Because the cause is tied to the upgrade, the service auditor examines every rule added in those two weeks, and it reports the deviations it confirms along with its sample of 25.
 
-<MultipleChoice id="q-zzjbx7">
+<MultipleChoice id="MCQ-ISC-00744">
 
 Bear Co.'s control requires the change manager to approve each change to its payroll application before deployment (CC8.1). The service auditor tests 25 of the period's 400 changes and finds that every one was approved. Bear's monthly IT monitoring report for October, which the service auditor reads, lists 3 changes that a developer deployed directly to production without approval; none of them was in the sample. What should the service auditor do?
 
@@ -401,7 +401,7 @@ Samples are planned on the expectation of no deviations. If a sample of 25 finds
 
 In plain terms, these sizes are built around tolerating about 1 failure in 10. If a control really failed 10% of the time, a random sample of 25 would come back clean only about 7% of the time. At 90% confidence, a clean sample of 25 shows that the population deviation rate is no more than 8.8%, and 1 deviation in 40 shows no more than 9.4%. Two deviations in 40 leave open a rate as high as 12.8%, more than the samples are built to tolerate. [Sampling for Tests of Controls](../../aud/audit-sampling/sampling-for-tests-of-controls.md#tolerable-deviation-rate) in AUD explains tolerable rates and the [upper deviation rate](../../aud/audit-sampling/sampling-for-tests-of-controls.md#step-2-determine-the-upper-deviation-rate). The exam tests the logic, not any firm's table.
 
-<MultipleChoice id="q-ryve8g">
+<MultipleChoice id="MCQ-ISC-00745">
 
 Honeycomb & Hollow LLP is planning its test of Polar Inc.'s daily review of security alerts in a SOC 2® Type 2 examination. Which of the following would allow the service auditor to select a smaller sample?
 
@@ -418,7 +418,7 @@ Three planning choices drive the sample size for a test of controls: the tolerab
 
 </MultipleChoice>
 
-<MultipleChoice id="q-6hbxz3">
+<MultipleChoice id="MCQ-ISC-00746">
 
 Honeycomb & Hollow LLP tests Polar Inc.'s daily review of the backup job report. Its methodology, whose sample sizes are built around tolerating about 1 failure in 10, calls for 25 of the period's 365 days, and the sample comes back with no deviations. The same review had no exceptions in last year's examination. Why does the clean sample support a conclusion that the review operated effectively?
 
@@ -441,7 +441,7 @@ An automated control, such as a setting that rejects short passwords or a job th
 
 When those general controls did not operate effectively, a test of one shows only that the control worked on the day it was tested. The service auditor then needs direct evidence about the rest of the period, such as the system's record of changes to the setting, or tests of the control at points spread across the period. Deviations in the general controls are reported under those controls and their criteria, not as deviations in the automated control.
 
-<MultipleChoice id="q-gc8wj3">
+<MultipleChoice id="MCQ-ISC-00747">
 
 Polar Inc.'s identity platform is configured to reject any password shorter than 14 characters (CC6.1). The service auditor inspects the setting and observes the platform reject a 13-character password. Separately, its tests of change management (CC8.1) find that administrators can change identity platform settings without approval, and 3 of 25 sampled changes to the platform had none. What should the service auditor do about the password control?
 
@@ -458,7 +458,7 @@ An automated control can usually be tested once, because it does the same thing 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qpmzg8">
+<MultipleChoice id="MCQ-ISC-00748">
 
 Polar Inc.'s identity platform automatically disables a user's accounts when HR records a termination (CC6.2). The service auditor's tests found that the change management controls (CC8.1) and the logical access controls over the platform's configuration (CC6) operated effectively all period. HR recorded 210 terminations during the period. What is the least testing of the automated control's operation that would ordinarily support a conclusion that it operated effectively throughout the period?
 
@@ -483,7 +483,7 @@ The same applies to a report that a control itself relies on. When a manager rev
 
 **Example:** Before sampling Polar Inc.'s production changes, Honeycomb & Hollow obtains the change system's list of 1,140 changes for the period and agrees it to the deployment pipeline's log of every deployment. The two agree, so the population is complete. Had the log shown deployments with no ticket, those changes would have been missing from the population, and each would also have been a change made outside the approval control.
 
-<MultipleChoice id="q-e6etkm">
+<MultipleChoice id="MCQ-ISC-00749">
 
 To test Bear Co.'s control that disables a departing employee's access within 24 hours (CC6.2), the service auditor obtains a list of 190 terminations from Bear's HR system. The examination covers January 1 through December 31, Year 2, but the list was run on December 1 and includes only terminations through November 30. The service auditor plans to sample 25 terminations. What should the service auditor do before selecting the sample?
 
@@ -500,7 +500,7 @@ A sample speaks only for the population it is drawn from, so the service auditor
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nfpvsp">
+<MultipleChoice id="MCQ-ISC-00750">
 
 Polar Inc.'s security manager reviews a weekly system report listing new privileged accounts and investigates any she does not recognize (CC6.3). Testing 5 of the period's 52 weeks, the service auditor inspects the signed reports and the security manager's follow-up notes and finds no deviations. What other evidence does the service auditor need to conclude that the review operated effectively?
 
@@ -525,7 +525,7 @@ Testing need not wait until the period ends. The service auditor often tests at 
 
 **Example:** Polar Inc.'s daily backup review calls for 25 days. At an October interim visit, Honeycomb & Hollow selects 19 days at random from January through September, about three quarters of the year. After year-end it selects 6 more from October through December, so the 25 days span the whole period.
 
-<MultipleChoice id="q-kznw4u">
+<MultipleChoice id="MCQ-ISC-00751">
 
 The service auditor is about to sample Bear Co.'s 600 production changes for the period to test its change approval control (CC8.1). To save time, Bear's IT manager offers 25 change tickets she has already pulled and organized, which she describes as representative of the year's changes. What should the service auditor do?
 
@@ -558,7 +558,7 @@ Each entry gives the criterion, the control as stated in the description, the te
 
 It also helps users to give the **cause**, where the service auditor has identified it. Write facts, in the service auditor's voice. "Minor exception noted" minimizes the deviation and gives no count, "isolated and not significant" puts a conclusion where only facts belong, and "management has since corrected the issue" is management's claim, which does not change what happened during the period. Case 2 in [SOC 2® Control Cases](./soc-2-control-cases.md#case-2-availability) shows a result written properly.
 
-<MultipleChoice id="q-4txpmy">
+<MultipleChoice id="MCQ-ISC-00752">
 
 Polar Inc.'s control requires a second engineer to approve each production change before deployment (CC8.1). The service auditor inspected approvals for 25 of the 1,140 changes made during the period and found 2 deployed without a second engineer's approval. It concluded that CC8.1 was still met because another tested control addressed the risk. Which results entry should appear in the report?
 
@@ -575,7 +575,7 @@ When a test finds deviations, the results state the extent of testing, including
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vya8t7">
+<MultipleChoice id="MCQ-ISC-00753">
 
 Polar Inc.'s database administrator reviews and signs a daily report of changes to database permissions (CC6.3). The service auditor inspected the signed report for a random selection of 25 of the 365 days in the period and found no deviations. Which test description should appear next to the control in Polar's SOC 2® report?
 
@@ -596,7 +596,7 @@ Each entry gives the criterion, the control as stated in the description, the te
 
 Management's explanations and fixes are its own statements, so they do not go in the results. If included in the report, they go in a separate section of other information provided by the service organization, usually the fifth. The service auditor reads it for material inconsistencies with the description and results, and asks management to correct any, but does not cover it in the opinion.
 
-<MultipleChoice id="q-5bmxsv">
+<MultipleChoice id="MCQ-ISC-00754">
 
 Polar Inc.'s SOC 2® Type 2 report will include a section of other information containing management's responses to exceptions. The service auditor's results report that the quarterly restore test was not performed in 2 of the 4 quarters. Management's draft response reads: "Restore tests were performed every quarter, as our policy requires." What should the service auditor do?
 
@@ -623,7 +623,7 @@ Many unmodified Type 2 reports list exceptions. The opinion is modified only whe
 
 A paragraph before the opinion explains the modification, and the opinion reads "except for" that matter. Separately, if a deficiency or deviation caused a **system incident**, a significant failure to achieve a commitment or requirement, description criterion DC4 requires the description to disclose it; if it does not, the opinion on the description is modified too. [Reporting on SOC Engagements](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications) covers opinion types and wording.
 
-<MultipleChoice id="q-vu2nsv">
+<MultipleChoice id="MCQ-ISC-00755">
 
 Bear Co. commits to encrypting all client data in transit. In Bear Co.'s SOC 2® Type 2 examination, the service auditor finds that its file transfer service, configured exactly as the description states, accepts unencrypted connections from clients that request them. No other control addresses the risk, so criterion CC6.7 is not met. The problem is confined to that criterion. Which opinions should the service auditor modify?
 
@@ -640,7 +640,7 @@ A design deficiency means the control would not meet the criterion even if it op
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vwk87h">
+<MultipleChoice id="MCQ-ISC-00756">
 
 Bear Co.'s VPN is configured, as its description states, to require multi-factor authentication, and an alert reporting any change to that setting is reviewed daily (CC6.1). In Bear Co.'s SOC 2® Type 2 examination, the service auditor finds that an upgrade switched multi-factor authentication off for five weeks and that the alerts went unreviewed during that time. Sign-in logs show no unauthorized access during the five weeks. No other control addresses the risk, so CC6.1 is not met, and the problem is confined to that criterion. Which opinion should the service auditor modify?
 
@@ -665,7 +665,7 @@ The use shows up in the report in the description of tests and results, which de
 
 **Example:** Polar Inc.'s internal audit team, which reports to the audit committee, inspected evidence of the weekly firewall rule review for all 52 weeks. Honeycomb & Hollow evaluates the team, reperforms its inspection for 5 of the weeks, and gets the same results. Its test description reads: "Internal audit inspected evidence of the review for each of the 52 weeks in the period. The service auditor reperformed internal audit's inspection for 5 of the 52 weeks and noted no differences." The result reads "No exceptions noted."
 
-<MultipleChoice id="q-y75ctp">
+<MultipleChoice id="MCQ-ISC-00757">
 
 In Polar Inc.'s SOC 2® Type 2 examination, Honeycomb & Hollow LLP evaluated the objectivity and competence of Polar's internal audit function, reperformed some of its tests, and used its testing of Polar's quarterly access review as evidence. Polar's internal audit function reports to the audit committee and has six staff. Where in the report should the use of internal audit's work be described?
 
@@ -682,7 +682,7 @@ When the service auditor uses the work of the internal audit function in testing
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9hmsn5">
+<MultipleChoice id="MCQ-ISC-00758">
 
 Honeycomb & Hollow LLP is deciding whether to use the work of Polar Inc.'s internal audit function, which tested Polar's change management controls (CC8.1) during the year and found no deviations. Which finding would most limit the service auditor's use of that work?
 
@@ -724,7 +724,7 @@ Before using internal audit's work, the service auditor evaluates the function's
 - **Know whose control failed.** A skipped CUEC, or a failed control at a carved-out subservice organization, is not a deviation in the service organization's controls. The service auditor tests the service organization's own monitoring of the subservice organization instead.
 - **A described control that was never put in place is not a deviation.** The description does not present the system as implemented, and the criterion may be left without a suitably designed control.
 
-<MultipleChoice id="q-4xqcwe">
+<MultipleChoice id="MCQ-ISC-00759">
 
 Polar Inc. presents Kingfisher Industries, which operates its data centers, using the carve-out method. Polar's description includes a control under which its security team reviews Kingfisher's SOC 2® report each year and follows up on any exceptions. Kingfisher's latest report discloses that for three months, badge access to a server room was not removed for departed Kingfisher staff. How should Polar's service auditor treat Kingfisher's exception?
 
@@ -741,7 +741,7 @@ Know whose control failed. Under the carve-out method, the subservice organizati
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nkqhrq">
+<MultipleChoice id="MCQ-ISC-00760">
 
 Polar Inc.'s description states that a data loss prevention tool blocks any email containing a customer's bank account number from leaving the company (CC6.7). During Polar's SOC 2® Type 2 examination, the service auditor learns that Polar bought the tool but never installed it. No other control addresses the risk. How should the service auditor view this matter?
 
@@ -766,7 +766,7 @@ So the first question about any failure at a vendor is how the vendor is present
 
 **Example:** **Bear Co.** presents Kingfisher Industries, which operates its data center, by the inclusive method. Kingfisher's quarterly review of who holds server room badges (CC6.4) is in Bear's description. Honeycomb & Hollow selects 2 of the 4 quarters and finds that one review was not performed. For a quarterly control, one miss means the control did not operate effectively, so the service auditor reports the exception and considers whether another tested control, at Bear or at Kingfisher, addressed physical access in time.
 
-<MultipleChoice id="q-zk98ye">
+<MultipleChoice id="MCQ-ISC-00761">
 
 Bear Co. presents Kingfisher Industries, which operates the data centers for Bear's platform, by the inclusive method, and Kingfisher's management provides a written assertion. Bear's description includes Kingfisher's control requiring that a departing Kingfisher employee's badge access be removed on the last day of work (CC6.4), and Bear's own annual review of Kingfisher's performance. Testing 25 of Kingfisher's 90 departures, the service auditor finds 4 badges removed 2 to 3 weeks late. How should the service auditor treat the 4 late removals?
 
@@ -787,13 +787,13 @@ How a failure at a vendor is treated depends on how the vendor is presented. Und
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-h9hg2v */} In Polar Inc.'s Type 2 examination, classify each finding as a design deficiency, an operating deviation, or neither. (a) Polar Inc. requires backups to be encrypted (CC6.1), but encryption was turned off for 6 weeks during a backup tool upgrade. (b) The vulnerability scanning procedure (CC7.1) covers Polar Inc.'s servers but not the container images the platform runs on. (c) A customer never removed its departed bookkeeper's access to the platform; the description lists removing customers' own users as a CUEC.
+1. {/* #PRB-ISC-00076 */} In Polar Inc.'s Type 2 examination, classify each finding as a design deficiency, an operating deviation, or neither. (a) Polar Inc. requires backups to be encrypted (CC6.1), but encryption was turned off for 6 weeks during a backup tool upgrade. (b) The vulnerability scanning procedure (CC7.1) covers Polar Inc.'s servers but not the container images the platform runs on. (c) A customer never removed its departed bookkeeper's access to the platform; the description lists removing customers' own users as a CUEC.
 
-2. {/* #q-h58y8c */} Polar Inc.'s security team reviews a report of failed sign-in attempts every day (CC7.2). Honeycomb & Hollow tests 25 days and finds one with no evidence of review, then tests 15 more and finds another. What is the deviation rate, and what should the service auditor conclude and report?
+2. {/* #PRB-ISC-00077 */} Polar Inc.'s security team reviews a report of failed sign-in attempts every day (CC7.2). Honeycomb & Hollow tests 25 days and finds one with no evidence of review, then tests 15 more and finds another. What is the deviation rate, and what should the service auditor conclude and report?
 
-3. {/* #q-wp9zvx */} Polar Inc.'s control states that support tickets reporting a suspected security incident are escalated to the security team within 1 hour (CC7.3). The service auditor tests 25 of the 64 such tickets and finds 2 escalated after 3 hours and 5 hours. The support manager explains that both arrived overnight, when the queue is not monitored. Write the results entry, then say what the cause suggests.
+3. {/* #PRB-ISC-00078 */} Polar Inc.'s control states that support tickets reporting a suspected security incident are escalated to the security team within 1 hour (CC7.3). The service auditor tests 25 of the 64 such tickets and finds 2 escalated after 3 hours and 5 hours. The support manager explains that both arrived overnight, when the queue is not monitored. Write the results entry, then say what the cause suggests.
 
-4. {/* #q-uvsyqd */} **Panda Industries** is getting its first SOC 2® report, a Type 1 as of March 31, 2026, covering security and availability. It commits to recovering from the loss of an entire cloud region within 4 hours, but copies its backups only within the same region as production. What is the finding, and how does it affect the report?
+4. {/* #PRB-ISC-00079 */} **Panda Industries** is getting its first SOC 2® report, a Type 1 as of March 31, 2026, covering security and availability. It commits to recovering from the loss of an entire cloud region within 4 hours, but copies its backups only within the same region as production. What is the finding, and how does it affect the report?
 
 :::tip[Answers]
 
@@ -811,7 +811,7 @@ How a failure at a vendor is treated depends on how the vendor is presented. Und
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-6wq5xh">
+<MultipleChoice id="MCQ-ISC-00762">
 
 Honeycomb & Hollow LLP is performing Panda Industries' SOC 2® Type 2 examination for Year 2. It is evaluating whether Panda's controls are suitably designed to meet Panda's commitment that customer data is backed up every day (A1.2). Which procedure is part of that evaluation of design?
 
@@ -828,7 +828,7 @@ Design asks whether the controls, operating as described, would provide reasonab
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jxx47a">
+<MultipleChoice id="MCQ-ISC-00763">
 
 Grizzly Inc. commits to its customers to apply critical security patches within 10 days after their release. Its monthly patch cycle alone could leave a critical patch uninstalled for weeks. Grizzly's description also includes a second control: the security team reads vendor alerts every day and installs any critical patch within 4 days through an expedited process. In Grizzly's SOC 2® Type 2 examination, the service auditor tested the expedited process and found that it operated effectively all year. How should the opinion on suitability of design be affected for the related criterion?
 
@@ -845,7 +845,7 @@ A monthly cycle could not meet a 10-day commitment by itself, but the opinion tu
 
 </MultipleChoice>
 
-<MultipleChoice id="q-h7knsn">
+<MultipleChoice id="MCQ-ISC-00764">
 
 Bear Co.'s automated removal of departing users' access (CC6.2) was late for 4 of 25 sampled departures, more than the service auditor's methodology tolerates. Bear's description also includes a control under which IT collects each departing employee's laptop on the last day of work; the service auditor tested it and found that it operated effectively all year. Bear's staff sign in to its systems from any web browser with a password and an authenticator app on their own phones. Can the laptop collection support a conclusion that CC6.2 was met?
 
@@ -862,7 +862,7 @@ Another control can carry a criterion only if it is in the description, was test
 
 </MultipleChoice>
 
-<MultipleChoice id="q-t839xd">
+<MultipleChoice id="MCQ-ISC-00765">
 
 Before testing Polar Inc.'s daily review of security alerts (CC7.2), the service auditor set a tolerable deviation rate of 10%, expected no deviations, and selected 25 days. It found 2 days with no evidence of review. The engagement senior proposes raising the tolerable rate to 20% so that the review can still be considered effective. What should the service auditor do?
 
@@ -879,7 +879,7 @@ The tolerable rate of deviation, the highest rate at which a control can fail an
 
 </MultipleChoice>
 
-<MultipleChoice id="q-x6fg88">
+<MultipleChoice id="MCQ-ISC-00766">
 
 Polar Inc.'s identity platform is set to reject passwords shorter than 14 characters (CC6.1). Because its change management controls (CC8.1) did not operate effectively, the service auditor inspected the platform's log of setting changes. The log shows that an administrator, without approval, lowered the minimum to 8 characters on March 1 and restored it to 14 on April 30. The setting was 14 when the service auditor tested it in December. How should the service auditor treat the two months?
 
@@ -896,7 +896,7 @@ An automated control can usually be tested once, but only if the general IT cont
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wwxtfy">
+<MultipleChoice id="MCQ-ISC-00767">
 
 Before sampling Bear Co.'s terminations to test its access removal control (CC6.2), the service auditor agrees the number of terminations on the HR system's list for the period to the final paychecks recorded in payroll, and traces 10 final paychecks back to the list. Bear recorded 210 terminations during the period. What does this procedure mainly test?
 
@@ -913,7 +913,7 @@ A sample can speak only for the population it is drawn from, so the service audi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ernvcw">
+<MultipleChoice id="MCQ-ISC-00768">
 
 Polar Inc.'s SOC 2® Type 2 examination covers the calendar year. At an interim visit in September, the service auditor tested Polar's daily backup review for 17 days selected at random from January through August and found no deviations. The service auditor's methodology calls for 25 days for a daily control. What should the service auditor do before concluding on the review for the year?
 
@@ -930,7 +930,7 @@ A Type 2 opinion covers the whole period. Testing at an interim date is common, 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3ankv3">
+<MultipleChoice id="MCQ-ISC-00769">
 
 Panda Industries' control disables a departing employee's access within 24 hours of termination (CC6.2). The service auditor sampled 25 of the period's 200 terminations and found 3 disabled late, all during a two-week system maintenance window. It then inspected all 14 terminations recorded in that window and found each disabled 3 to 9 days late. Its draft results entry states the 3 late items in the sample of 25 and their cause. What else should the entry include?
 
@@ -947,7 +947,7 @@ When deviations have a systematic cause, the service auditor identifies every it
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gawa8u">
+<MultipleChoice id="MCQ-ISC-00770">
 
 Panda Industries' control disables a departing user's access within 24 hours (CC6.2). The control is suitably designed, but deviations had a systematic cause for six weeks, no other control addressed the risk in time, and the service auditor concludes that CC6.2 was not met, a problem confined to that criterion. During those weeks, a former employee used an account that should have been disabled to download 5,000 customer records, a significant failure of Panda's confidentiality commitment. Panda's description does not mention the download. Which opinions should be modified?
 

@@ -21,7 +21,7 @@ The difference between the two plan types comes down to what is promised and who
 
 Keep the plan-level statements separate in your mind from the sponsor's own pension accounting under ASC 715, which reports the employer's pension cost and funded status. The statements in this chapter report on the plan itself as a separate entity. The blueprint's tasks for this group cover only the plan's statements, so this chapter does not teach the sponsor's side (net periodic pension cost, the funded status on the sponsor's balance sheet, and the related amounts in OCI). Health and welfare plans (ASC 965) follow a similar framework but are outside the blueprint's tasks.
 
-<MultipleChoice id="q-kx55bp">
+<MultipleChoice id="MCQ-BAR-00803">
 
 Polar Inc. sponsors a profit-sharing plan. Each year Polar contributes 5% of each employee's salary to an individual account, and each employee chooses how the account is invested. In Year 2, the plan's investments lose 8% of their value, and Polar's contribution for the year does not change. Who bears the investment loss, and do the plan's financial statements report a benefit obligation, respectively?
 
@@ -56,7 +56,7 @@ Items 3 and 4 may be presented as separate statements, combined with the net ass
 
 A defined contribution plan has no benefit obligation to report, because the benefit is simply whatever is in each participant's account.
 
-<MultipleChoice id="q-k6vnfj">
+<MultipleChoice id="MCQ-BAR-00804">
 
 Bear Co. sponsors a defined benefit pension plan, and Polar Inc. sponsors a 401(k) plan, which is a defined contribution plan. Which of the following must the Bear Co. plan's financial statements present, as a statement or in the notes, that the Polar Inc. plan's statements do not?
 
@@ -73,7 +73,7 @@ Both kinds of plan present a statement of net assets available for benefits and 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2as7ch">
+<MultipleChoice id="MCQ-BAR-00805">
 
 The Kodiak Corp. Pension Plan, a defined benefit plan, presents the actuarial present value of its accumulated plan benefits as of January 1, Year 3, the beginning of its plan year, rather than as of December 31, Year 3. Besides its statement of net assets available for benefits at December 31, Year 3, and its statement of changes in net assets available for benefits for Year 3, which of the following must the plan present?
 
@@ -98,7 +98,7 @@ A plan may still add a statement of cash flows, and it is encouraged to when the
 
 So the complete set for a defined contribution plan is the two net asset statements and the notes. A defined benefit plan adds the accumulated plan benefit information.
 
-<MultipleChoice id="q-9drarf">
+<MultipleChoice id="MCQ-BAR-00806">
 
 The Bear Co. Pension Plan, a defined benefit plan, invests a large part of its assets in real estate partnerships that cannot be sold quickly, and it borrows from a bank to finance some of its investments. Which of the following describes the plan's reporting of a statement of cash flows?
 
@@ -128,7 +128,7 @@ There are two notable exceptions to fair value:
 
 Receivables for contributions owed to the plan at year-end (from the employer or from participants' payroll deductions) are also assets of the plan.
 
-<MultipleChoice id="q-3nvufn">
+<MultipleChoice id="MCQ-BAR-00807">
 
 At December 31, Year 2, the Polar Inc. 401(k) Plan, a defined contribution plan, reports the following:
 
@@ -157,7 +157,7 @@ Plan investments are generally reported at fair value, with two exceptions in a 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9u4ne9">
+<MultipleChoice id="MCQ-BAR-00808">
 
 The Bear Co. Pension Plan measures its investments at fair value, using net asset value as a practical expedient where it is permitted. In its fair value disclosures, which of the following investments does the plan report outside the three levels of the fair value hierarchy?
 
@@ -187,7 +187,7 @@ The sponsor's accrued pension cost under ASC 715 is not enough by itself. Pensio
 
 For example, if Bear Co.'s board approves a \$350,000 contribution for Year 2 on December 15, Year 2, and Bear pays it the following February, the Bear Co. Pension Plan reports a \$350,000 employer contribution receivable at December 31, Year 2, and includes the \$350,000 in its Year 2 employer contributions. A contribution that the board first approves in January, Year 3, for Year 3 is not a receivable at December 31, Year 2.
 
-<MultipleChoice id="q-4ns9th">
+<MultipleChoice id="MCQ-BAR-00809">
 
 At December 31, Year 2, the Panda Industries Pension Plan, a defined benefit plan, has the following information about contributions:
 
@@ -242,7 +242,7 @@ This statement lists the plan's assets (investments, receivables, and cash) and 
 | **Total liabilities** | **300,000** |
 | **Net assets available for benefits** | **\$17,850,000** |
 
-<MultipleChoice id="q-uenkku">
+<MultipleChoice id="MCQ-BAR-00810">
 
 At December 31, Year 2, the Kodiak Corp. Pension Plan, a defined benefit plan, reports the following:
 
@@ -279,7 +279,7 @@ Settlement-date accounting is acceptable only when it would make no real differe
 
 For example, on December 30, Year 2, the Bear Co. Pension Plan sells corporate bonds for \$300,000, settling January 3, Year 3, and its custodian still lists the bonds among its holdings at December 31. On the trade-date basis, the plan removes the bonds from investments and reports a \$300,000 receivable for securities sold. If the bonds are still worth about \$300,000 at year-end, net assets are nearly the same on either basis, but the mix differs: investments are \$300,000 lower and receivables \$300,000 higher.
 
-<MultipleChoice id="q-36kfx8">
+<MultipleChoice id="MCQ-BAR-00811">
 
 The Grizzly Inc. Pension Plan's custodian reports holdings on the settlement date. At December 31, Year 2, its statement shows investments at a fair value of \$9,800,000. That amount includes \$200,000 of bonds that the plan sold on December 30, Year 2, for \$200,000, settling January 3, Year 3. It excludes stocks that the plan bought on December 29, Year 2, for \$150,000, settling January 2, Year 3, whose fair value at December 31 is also \$150,000. Both trades significantly change the mix of the plan's assets. What amount should the plan report as investments at fair value in its December 31, Year 2, statement of net assets available for benefits?
 
@@ -296,7 +296,7 @@ A plan records purchases and sales of investments on the trade date. Adjusting t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-6x82gp">
+<MultipleChoice id="MCQ-BAR-00812">
 
 The Kodiak Corp. 401(k) Plan, a defined contribution plan, bought and sold mutual fund shares in the last days of Year 2 in trades that settle in early Year 3. In which situation may the plan account for these trades on the settlement date rather than the trade date?
 
@@ -324,7 +324,7 @@ This statement explains why net assets changed during the year. It groups activi
 
 **Net appreciation in fair value** combines the realized gains and losses on investments sold during the year with the unrealized gains and losses on investments still held, and plans generally report it as a single line. Ending net assets always equal beginning net assets plus additions minus deductions.
 
-<MultipleChoice id="q-8rk8v6">
+<MultipleChoice id="MCQ-BAR-00813">
 
 The Grizzly Inc. Pension Plan, a defined benefit plan, reports the following investment results for Year 2:
 
@@ -375,7 +375,7 @@ Net appreciation in fair value combines the realized gains and losses on investm
 
 The ending balance agrees with the statement of net assets: \$16,800,000 + \$4,060,000 - \$3,010,000 = \$17,850,000.
 
-<MultipleChoice id="q-sapzn8">
+<MultipleChoice id="MCQ-BAR-00814">
 
 The Kodiak Corp. Pension Plan, a defined benefit plan, reports the following for Year 2:
 
@@ -425,7 +425,7 @@ Additions are \$1,200,000 + \$2,000,000 + \$2,500,000 = \$5,700,000, and deducti
 
 Comparing the two amounts at the same date shows the plan's funded status: net assets of \$17,850,000 exceed accumulated plan benefits of \$16,500,000, so the plan is **overfunded** by \$1,350,000. If the obligation were larger, the plan would be underfunded.
 
-<MultipleChoice id="q-eva8fb">
+<MultipleChoice id="MCQ-BAR-00815">
 
 The Panda Industries Pension Plan, a defined benefit plan, reports net assets available for benefits of \$21,000,000 at January 1, Year 3, and \$24,000,000 at December 31, Year 3. Its actuary reports the following as of December 31, Year 3:
 
@@ -468,7 +468,7 @@ This statement reconciles the obligation from the beginning of the year to the e
 | **Net decrease** | **(800,000)** |
 | **Actuarial present value of accumulated plan benefits, end of year** | **\$16,500,000** |
 
-<MultipleChoice id="q-a6ps2d">
+<MultipleChoice id="MCQ-BAR-00816">
 
 The Grizzly Inc. Pension Plan, a defined benefit plan, reports the following for Year 3:
 
@@ -545,7 +545,7 @@ A defined contribution plan presents only the two net asset statements. Its stat
 
 Participant loans move money within the plan without changing net assets. When a participant borrows from his or her account, the plan sells investments and records a note receivable; when the participant repays principal, the note shrinks and the cash is reinvested. Neither step is an addition or a deduction. Only the interest participants pay on their loans is an addition, as investment income.
 
-<MultipleChoice id="q-u89tpt">
+<MultipleChoice id="MCQ-BAR-00817">
 
 The Panda Industries 401(k) Plan, a defined contribution plan, reports the following for Year 3:
 
@@ -585,7 +585,7 @@ Unlike a new loan or a repayment, a default changes net assets. A loan in good s
 
 For example, the Polar Inc. 401(k) Plan begins Year 3 with notes receivable from participants of \$450,000. During the year, participants borrow \$200,000 and repay \$120,000 of principal, and loans of \$30,000 go into default and are treated as distributions. Notes receivable at December 31, Year 3, are \$450,000 + \$200,000 - \$120,000 - \$30,000 = \$500,000, and the plan's benefits paid include the \$30,000.
 
-<MultipleChoice id="q-gz67yb">
+<MultipleChoice id="MCQ-BAR-00818">
 
 The Panda Industries 401(k) Plan, a defined contribution plan, reports notes receivable from participants of \$600,000 at January 1, Year 3. During Year 3, participants take new loans of \$250,000 and repay \$180,000 of loan principal. Loans with unpaid balances of \$40,000 go into default and, under the plan document, are treated as distributions. The plan also pays \$2,100,000 in cash to participants who retire or leave. What amounts should the plan report as notes receivable from participants at December 31, Year 3, and as benefits paid to participants for Year 3, respectively?
 
@@ -610,7 +610,7 @@ The plan document says how forfeitures are used. Most plans use them to reduce t
 
 For example, a participant in the Polar Inc. 401(k) Plan leaves with an account of \$50,000, of which \$20,000 is nonvested employer contributions and earnings on them. The plan pays her \$30,000, a benefit paid, and the \$20,000 stays in the plan as forfeitures. The next year, Polar's matching contribution under the plan formula is \$1,500,000. The plan applies the \$20,000 against it, so Polar pays in \$1,480,000, and the plan reports employer contributions of \$1,480,000.
 
-<MultipleChoice id="q-gdvu7s">
+<MultipleChoice id="MCQ-BAR-00819">
 
 During Year 3, three participants leave Grizzly Inc. and close their accounts in the Grizzly Inc. 401(k) Plan, a defined contribution plan. Their account balances total \$400,000: \$250,000 from their own contributions and earnings on them, \$110,000 of vested employer contributions and earnings, and \$40,000 of nonvested employer contributions and earnings. The plan pays each participant his or her vested balance. Under the plan document, forfeitures are held to reduce Grizzly's future contributions, and none are used in Year 3. By what amount do these departures reduce the plan's net assets available for benefits for Year 3?
 
@@ -627,7 +627,7 @@ Participants are always fully vested in their own contributions, and these parti
 
 </MultipleChoice>
 
-<MultipleChoice id="q-f5rmgm">
+<MultipleChoice id="MCQ-BAR-00820">
 
 Under the Kodiak Corp. 401(k) Plan's formula, Kodiak's matching contribution for Year 3 is \$1,500,000. The plan document says forfeitures reduce Kodiak's contributions, so the plan applies \$90,000 of forfeitures, held in the plan from earlier years, against the Year 3 match, and Kodiak pays \$1,410,000 into the plan. Participants contribute \$3,200,000 during Year 3. What amount should the plan report as employer contributions for Year 3, and what is the effect on net assets of applying the forfeitures, respectively?
 
@@ -668,7 +668,7 @@ Defined contribution plans add disclosures about how the accounts work, such as 
 
 Two disclosures that older materials list are no longer required: individual investments that represent 5% or more of net assets, and net appreciation broken down by type of investment. ASU 2015-12 removed both.
 
-<MultipleChoice id="q-p98rcr">
+<MultipleChoice id="MCQ-BAR-00821">
 
 The Grizzly Inc. Pension Plan is a defined benefit pension plan. Which of the following must the plan disclose in the notes to its financial statements?
 
@@ -738,7 +738,7 @@ The Grizzly Inc. Pension Plan, a defined benefit plan, reports the following for
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-pybddy">
+<MultipleChoice id="MCQ-BAR-00822">
 
 Panda Industries sponsors a pension plan that pays each retiree an annual benefit of 1.5% of final average salary for each year of service. Panda contributes the amounts its actuary recommends, and the plan's trustee invests the assets in a single pool. Which of the following must the plan's financial statements include?
 
@@ -755,7 +755,7 @@ A plan that promises a specified benefit from a formula based on salary and serv
 
 </MultipleChoice>
 
-<MultipleChoice id="q-m7nyhr">
+<MultipleChoice id="MCQ-BAR-00823">
 
 The Kodiak Corp. Pension Plan, a defined benefit plan, presents the actuarial present value of its accumulated plan benefits as of December 31, Year 3, the end of its plan year. It plans to show the vested benefits on the face of its statement of net assets available for benefits and to report the nonvested benefits, along with the changes in accumulated plan benefits during the year, in the notes. Is this presentation acceptable?
 
@@ -772,7 +772,7 @@ A defined benefit plan's accumulated plan benefit information, and the informati
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8h2xtg">
+<MultipleChoice id="MCQ-BAR-00824">
 
 The Grizzly Inc. Pension Plan, a defined benefit plan, reported employer contributions receivable of \$150,000 at December 31, Year 1, and \$200,000 at December 31, Year 2, each for a contribution Grizzly's board approved before year-end. During Year 2, the plan received \$1,000,000 in cash from Grizzly, including the \$150,000 owed at the end of Year 1. Grizzly's net periodic pension cost for Year 2, in its own financial statements, was \$1,300,000. What amount should the plan report as employer contributions in its statement of changes in net assets available for benefits for Year 2?
 
@@ -789,7 +789,7 @@ Plan statements are prepared on the accrual basis, so employer contributions for
 
 </MultipleChoice>
 
-<MultipleChoice id="q-6auzww">
+<MultipleChoice id="MCQ-BAR-00825">
 
 The Kodiak Corp. Pension Plan, a defined benefit plan, reports the following for Year 3:
 
@@ -817,7 +817,7 @@ The statement of changes gives ending net assets: \$18,000,000 + (\$700,000 + \$
 
 </MultipleChoice>
 
-<MultipleChoice id="q-szrw5m">
+<MultipleChoice id="MCQ-BAR-00826">
 
 At January 1, Year 3, the Panda Industries Pension Plan, a defined benefit plan, had net assets available for benefits that exceeded the actuarial present value of accumulated plan benefits by \$1,000,000. For Year 3, the plan reports:
 
@@ -846,7 +846,7 @@ Net assets changed by \$2,000,000 + \$2,600,000 - \$2,400,000 - \$200,000 = \$2,
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7j8rbg">
+<MultipleChoice id="MCQ-BAR-00827">
 
 The Polar Inc. 401(k) Plan, a defined contribution plan, reports the following for Year 3:
 
@@ -877,7 +877,7 @@ Additions are \$3,000,000 + \$1,300,000 + \$200,000 + \$30,000 + \$400,000 + \$9
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jbn9ky">
+<MultipleChoice id="MCQ-BAR-00828">
 
 The Polar Inc. 401(k) Plan is a defined contribution plan. Which of the following must the plan disclose in the notes to its financial statements?
 

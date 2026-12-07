@@ -16,7 +16,7 @@ This chapter works two exercises for tax year 2026, each with source data, a dra
 
 ## Exercise 1: Nina and Owen (Income and Deductions) {/* #exercise-1-nina-and-owen-income-and-deductions */}
 
-{/* #q-scsjbd */}
+{/* #EX-REG-00002 */}
 
 Nina and Owen are married, file jointly, and are both 45, with no dependents. Owen is the marketing director of Polar Inc. Nina is a partner in Honeycomb & Hollow LLP, a CPA firm. The couple had family coverage under a high-deductible health plan through Polar Inc. all year. A staff accountant prepared their 2026 return from the documents below.
 
@@ -140,7 +140,7 @@ The corrections pull in opposite directions:
 
 Look at how little the totals moved. The draft included \$206,000 of excluded items (the municipal interest and the life insurance) and left out \$180,000 of taxable items (the punitive damages and the guaranteed payments), so total income was off by only \$26,000. A reviewer who compared total income with last year's would have seen nothing wrong; only tracing each line to its source found the errors. And AGI fell by \$24,142 while taxable income rose by \$6,137, because the SALT phase-down took back more than the AGI corrections gave.
 
-<MultipleChoice id="q-jzwwub">
+<MultipleChoice id="MCQ-REG-00638">
 
 Hugo and Mei file a joint 2026 return and had family coverage under a high-deductible health plan all year. Hugo's Form W-2 shows \$3,000 in box 12 with code W, and the Form 5498-SA for his HSA shows 2026 contributions of \$8,000: the \$3,000 from his employer and \$5,000 that Hugo deposited from the couple's checking account. The 2026 HSA limit for family coverage is \$8,750. The draft return deducts \$8,000 on Form 8889 and Schedule 1. What is the correct HSA deduction?
 
@@ -157,7 +157,7 @@ Employer contributions to an HSA, reported in Form W-2, box 12, with code W, are
 
 </MultipleChoice>
 
-<MultipleChoice id="q-kjnx5t">
+<MultipleChoice id="MCQ-REG-00639">
 
 In 2026, Lia and Max file jointly. Max is an active participant in his employer's 401(k) plan, and Lia is not covered by any employer plan. Lia contributes \$7,500 to a traditional IRA, and the couple's modified AGI for the IRA deduction is \$245,000. For 2026, the deduction phases out between MAGI of \$242,000 and \$252,000 for a contributor who is not an active participant but whose spouse is, and between \$129,000 and \$149,000 for an active participant filing jointly. The draft return deducts nothing and reports the whole contribution as nondeductible on Form 8606. What is Lia's IRA deduction?
 
@@ -178,7 +178,7 @@ Because Max is an active participant, Lia's deduction phases out between \$242,0
 
 ## Exercise 2: Avery (Losses) {/* #exercise-2-avery-losses */}
 
-{/* #q-xdjhpu */}
+{/* #EX-REG-00003 */}
 
 Avery is single and 40. She works full time as vice president of operations for Kodiak Outfitters Inc., an S corporation in which she owns 40% of the stock, and earned \$120,000 of W-2 wages in 2026. She takes the standard deduction.
 
@@ -296,7 +296,7 @@ The corrected return also carries these amounts into 2027, and the reviewer shou
 
 The \$30,000 allowed loss also gives Avery no QBI deduction for 2026 and carries forward to reduce her qualified business income in 2027.
 
-<MultipleChoice id="q-d5ss6n">
+<MultipleChoice id="MCQ-REG-00640">
 
 Dale, who files single, has the following for 2026: a \$4,000 short-term gain from selling stock, a \$5,000 long-term loss from selling stock, and a \$9,000 long-term capital loss carryover from 2025. Dale also sold the car he drove to work and on vacations at a \$6,000 loss. What is Dale's capital loss carryover to 2027?
 
@@ -313,7 +313,7 @@ Net each group first. Short-term: a \$4,000 gain. Long-term: the \$5,000 loss pl
 
 </MultipleChoice>
 
-<MultipleChoice id="q-eytp9w">
+<MultipleChoice id="MCQ-REG-00641">
 
 Mara owns 30% of Grizzly Inc., an S corporation, and works full time in its business. Her stock basis at January 1, 2026, is \$12,000. She has lent Grizzly \$8,000 under a written note, and she has personally guaranteed Grizzly's \$100,000 loan from Kodiak Bank. For 2026, her Schedule K-1 reports an ordinary business loss of \$60,000 and no other items. The draft return deducts the whole \$60,000 on Schedule E. What amount of the loss may Mara deduct for 2026?
 
@@ -348,7 +348,7 @@ For each flagged item, ask two questions: which line is it on, and which line sh
 
 :::
 
-<MultipleChoice id="q-vpywr3">
+<MultipleChoice id="MCQ-REG-00642">
 
 A draft 2026 return for Kim reports the following items on Schedule 1 as other income:
 
@@ -374,7 +374,7 @@ Reading the "other income" lines against the source documents sorts these items.
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hj6svq">
+<MultipleChoice id="MCQ-REG-00643">
 
 Ray and Jun file a joint 2026 return with AGI of \$150,000. The draft Schedule A deducts \$39,000: \$14,000 of unreimbursed medical expenses, entered without the AGI floor, \$15,000 of state and local taxes, and \$10,000 of home mortgage interest. The 2026 standard deduction for a joint return is \$32,200. By what amount does the reviewer's correction increase the couple's taxable income?
 
@@ -399,7 +399,7 @@ Reviewing Form 1040 means tracing every line to its source: each information ret
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-tub86n">
+<MultipleChoice id="MCQ-REG-00644">
 
 Sage is a general partner in Arctic Freight Partners. Her 2026 Schedule K-1 (Form 1065) reports \$50,000 of ordinary business income in box 1, \$30,000 of guaranteed payments for services in boxes 4a and 4c, and \$40,000 of cash distributions in box 19. The draft return reports only the \$50,000 on Schedule E. What total amount from the K-1 should Sage report as income on Schedule E?
 
@@ -416,7 +416,7 @@ A partner is taxed on her distributive share of partnership income and on her gu
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ajnaaa">
+<MultipleChoice id="MCQ-REG-00645">
 
 Ty and Zoe file jointly and itemize deductions. Their draft 2026 return shows AGI of \$500,000 and deducts \$40,400 of state and local taxes, the full 2026 cap, out of \$45,000 they paid, plus \$40,000 of home mortgage interest. The reviewer finds a Form 1099-MISC reporting \$30,000 of punitive damages that the draft left off. Their MAGI equals their AGI. By what amount does the correction increase the couple's taxable income?
 
@@ -433,7 +433,7 @@ Punitive damages are taxable, so AGI rises to \$530,000. The 2026 SALT cap of \$
 
 </MultipleChoice>
 
-<MultipleChoice id="q-39tr59">
+<MultipleChoice id="MCQ-REG-00646">
 
 Ida, who files single, inherited shares of Polar Co. from her mother, who died in June 2026, when the shares were worth \$50,000. Her mother had bought them for \$8,000. Ida sold the shares in September 2026 for \$44,000. She also had a \$2,000 short-term gain on other stock and a \$1,000 long-term capital loss carryover from 2025. What is Ida's capital loss carryover to 2027?
 
@@ -450,7 +450,7 @@ Ida's basis is the \$50,000 fair market value at her mother's death, so the sale
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3udb3e">
+<MultipleChoice id="MCQ-REG-00647">
 
 After correcting a 2026 return with several losses, a reviewer lists the items that carry into 2027. Which of the following does **not** carry forward to a later year?
 
@@ -467,7 +467,7 @@ A loss review is not finished at taxable income. A capital loss above the \$3,00
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3wnfx5">
+<MultipleChoice id="MCQ-REG-00648">
 
 Each of the following describes how a draft 2026 return handled an item that the software flagged. Which treatment is correct as reported, so that the reviewer clears the message with a note rather than a change?
 

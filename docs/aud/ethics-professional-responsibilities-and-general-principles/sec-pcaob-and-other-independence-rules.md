@@ -20,7 +20,7 @@ The AICPA Code sets the baseline, but it is not the only independence rulebook. 
 
 The rules stack rather than replace each other. An AICPA member auditing an issuer must comply with the Code and with the SEC and PCAOB rules, so in practice the stricter requirement governs. For a nonissuer audit, the Code applies, plus any state board rules and, where relevant, GAO or DOL requirements.
 
-<MultipleChoice id="q-zvmymd">
+<MultipleChoice id="MCQ-AUD-00053">
 
 Honeycomb & Hollow LLP, whose partners are AICPA members, audits Bear City under Government Auditing Standards, as the terms of the city's federal awards require. Which independence requirements must the firm meet on the engagement?
 
@@ -62,7 +62,7 @@ Those four principles explain most of the differences between the SEC and AICPA 
 
 **Example:** Bear Co. is a public company. Its audit firm offers to run Bear Co.'s internal audit function. Under the AICPA Code, a firm can perform some internal audit services for a nonissuer attest client if management keeps responsibility for the function. For an issuer, internal audit outsourcing is one of the prohibited services, and no safeguard makes it acceptable.
 
-<MultipleChoice id="q-nemh4x">
+<MultipleChoice id="MCQ-AUD-00054">
 
 Polar Inc., an issuer, asks its auditor to serve as an expert witness in a patent lawsuit unrelated to the audit, testifying in support of the damages Polar claims from a competitor. Polar's audit committee is willing to approve the service. Which of the SEC's four principles of auditor independence would the service most directly violate?
 
@@ -92,7 +92,7 @@ A covered person, or a covered person's **immediate family** (spouse, spousal eq
 
 **Example:** The lead partner on the Polar Inc. audit practices from the firm's Chicago office. A Chicago tax partner who has never served Polar may not own Polar stock, because she is a partner in the lead partner's office. A Chicago audit senior with no Polar work may, because the office category covers only partners, principals, and shareholders.
 
-<MultipleChoice id="q-yzy639">
+<MultipleChoice id="MCQ-AUD-00055">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. Kodiak's lead audit engagement partner primarily practices from the firm's Chicago office. Each person below owns a small number of Kodiak shares, is not on the audit engagement team or in its chain of command, and has never worked on Kodiak's audit. Under the SEC's rules, whose holding impairs the firm's independence?
 
@@ -109,7 +109,7 @@ The SEC's investment rules apply to the firm and to covered persons in the firm:
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3gp2h8">
+<MultipleChoice id="MCQ-AUD-00056">
 
 Honeycomb & Hollow LLP audits Grizzly Industries, an issuer. Under the SEC's rules, which of the following relationships impairs the firm's independence?
 
@@ -146,7 +146,7 @@ Section 201 of SOX, implemented by the SEC's rules, prohibits a registered firm 
 
 Services not on the list, most notably **tax compliance and tax planning**, remain permitted if the audit committee preapproves them and they do not fall within the PCAOB's specific tax prohibitions described below. A related SEC rule keeps partners from pushing those services: the firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client.
 
-<MultipleChoice id="q-ndrs6n">
+<MultipleChoice id="MCQ-AUD-00057">
 
 Polar Inc. is an issuer. Its audit committee is willing to preapprove any service that the independence rules allow. Which of the following services may Polar's auditor provide?
 
@@ -163,7 +163,7 @@ SOX Section 201 and the SEC's rules prohibit nine categories of nonaudit service
 
 </MultipleChoice>
 
-<MultipleChoice id="q-e2hk6d">
+<MultipleChoice id="MCQ-AUD-00058">
 
 Bear Co. is an issuer. Its audit committee preapproved tax compliance services from Bear's auditor, Honeycomb & Hollow LLP, after the written description and discussion that PCAOB rules require. The partner who leads Bear's audit receives an annual bonus based partly on the tax fees she brings in from Bear. Which of the following is accurate?
 
@@ -192,7 +192,7 @@ The PCAOB adds communication rules of its own. Before the audit committee preapp
 
 **Example:** At the start of each year, Grizzly Industries' audit committee preapproves a list of permitted tax compliance services and estimated fees. In July, the audit firm proposes a new advisory project. Because it is not covered by the existing preapproval, the firm must obtain the committee's specific approval before starting the work.
 
-<MultipleChoice id="q-nvvkrk">
+<MultipleChoice id="MCQ-AUD-00059">
 
 Grizzly Industries is an issuer. Its audit committee meets quarterly, and between meetings its auditor sometimes proposes small permitted nonaudit services. To whom may the audit committee delegate the authority to preapprove those services?
 
@@ -209,7 +209,7 @@ The audit committee must preapprove every audit service and every permitted nona
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fhhsga">
+<MultipleChoice id="MCQ-AUD-00060">
 
 For Year 2, Grizzly Industries, an issuer, paid its auditor total fees of \$3,000,000: \$2,200,000 for the audit, \$660,000 for preapproved tax compliance services, and \$140,000 for two advisory projects that were not recognized as nonaudit services when the engagement began and so were not preapproved. When the firm identified them, it promptly brought them to Grizzly's audit committee, which approved them before the audit was completed. Do the advisory projects qualify for the de minimis exception to preapproval?
 
@@ -246,7 +246,7 @@ Remember the pairs **5 and 5** for the lead and engagement quality review partne
 
 :::
 
-<MultipleChoice id="q-x398ha">
+<MultipleChoice id="MCQ-AUD-00061">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. This year two partners must rotate off the engagement: the lead engagement partner, who has served in that role for five consecutive years, and another audit partner with significant responsibility for the engagement, who has served for seven consecutive years. What is the minimum time-out before the lead engagement partner and the other audit partner, respectively, may return to the engagement?
 
@@ -263,7 +263,7 @@ The SEC's rotation rules pair 5 and 5 for the lead engagement partner and the en
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hepqk8">
+<MultipleChoice id="MCQ-AUD-00062">
 
 A partner of Honeycomb & Hollow LLP has served as lead engagement partner on the audits of Kodiak Partners, an issuer, and Panda Industries, a nonissuer, for the past five consecutive years. The firm's quality management system addresses the familiarity threat from long association. From which audits must the partner rotate off for the coming year?
 
@@ -286,7 +286,7 @@ When a member of the audit engagement team leaves the firm to join an issuer aud
 
 **Example:** A senior manager on the Polar Inc. audit accepts a job as Polar Inc.'s controller. If she worked on the Polar Inc. audit during the year before the current audit began, the firm is not independent. Polar Inc. would have to engage a different firm or wait until the cooling-off period has passed. The AICPA, by contrast, has no fixed waiting period; it looks at the amounts owed to the former employee, her continuing ties to the firm, and the familiarity threat.
 
-<MultipleChoice id="q-azapw7">
+<MultipleChoice id="MCQ-AUD-00063">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. This year four people from the firm accept jobs at Kodiak. Unless stated otherwise, each worked on Kodiak's audit during the one-year period before the audit procedures began for the period that includes the hiring date. Which hire impairs the firm's independence?
 
@@ -315,7 +315,7 @@ Tax services are not banned for issuer audit clients, but the PCAOB restricts th
 
 **Example:** Kodiak Partners, a public company, asks its audit firm to prepare its corporate income tax return. That is permitted once the audit committee preapproves it. If the firm also offered to prepare the personal tax return of Kodiak Partners' CFO, or to design and market a tax shelter to Kodiak Partners, independence would be impaired.
 
-<MultipleChoice id="q-r4aftc">
+<MultipleChoice id="MCQ-AUD-00064">
 
 Grizzly Industries is an issuer, and its audit committee would preapprove any service the independence rules allow. Grizzly's directors have no role at the company other than serving on its board. Grizzly asks its auditor to provide the tax services below. Which service could the auditor provide without impairing its independence?
 
@@ -332,7 +332,7 @@ Tax services are not among the services SOX prohibits, so the auditor of an issu
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vqxut2">
+<MultipleChoice id="MCQ-AUD-00065">
 
 Honeycomb & Hollow LLP initially recommended to Grizzly Industries, an issuer audit client, a restructuring transaction that has a significant purpose of tax avoidance. The transaction is neither a listed transaction nor a confidential transaction, and the firm concludes that the proposed tax treatment is at least more likely than not to be allowed. Grizzly's audit committee will preapprove the service after the written description and discussion that PCAOB rules require. May the firm plan the transaction without impairing its independence?
 
@@ -362,7 +362,7 @@ Rule 3523 has one more exception besides the one for directors: a person whose o
 
 **Example:** Honeycomb & Hollow LLP signed an engagement letter in January to prepare the personal return of Polar Inc.'s plant manager and began the work in February. On March 1, Polar promotes her to CFO. The firm may finish that return if it does so by August 28, 180 days after the promotion. It may not prepare her next year's return while she remains CFO.
 
-<MultipleChoice id="q-2n3vpr">
+<MultipleChoice id="MCQ-AUD-00066">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. On April 1, Kodiak hires a longtime individual tax client of the firm as its controller; before that date, she held no role at Kodiak. Under the PCAOB's rules on tax services, which engagement to prepare her personal tax return may the firm perform without impairing its independence?
 
@@ -395,7 +395,7 @@ GAGAS uses a conceptual framework much like the AICPA's: identify threats, evalu
 
 The current edition of GAGAS is the 2024 revision, effective for financial audits, attestation engagements, and reviews of financial statements for periods beginning on or after December 15, 2025. Its main changes were to quality management; the independence framework described here carries forward. The [Governmental Auditing](/aud/attestation-and-review-engagements/governmental-auditing) chapter covers GAGAS engagements in more detail.
 
-<MultipleChoice id="q-ty9bfw">
+<MultipleChoice id="MCQ-AUD-00067">
 
 Bear City's auditor, who audits the city under Government Auditing Standards, is asked to prepare the city's financial statements in their entirety from the trial balance. The auditor concludes that safeguards can reduce the threats the service creates to an acceptable level. Before providing the service, which of the following must the auditor determine and document?
 
@@ -423,7 +423,7 @@ Structural threats are usually addressed by how the government is organized rath
 
 **Example:** Bear City's city auditor is elected by the city's voters and reports her results to the city council. Her office can audit the departments that report to the mayor without the structural threat that would arise if she worked for the mayor.
 
-<MultipleChoice id="q-avrsfr">
+<MultipleChoice id="MCQ-AUD-00068">
 
 Bear City's internal audit division reports to the city's director of finance, who also sets the division's annual work plan. The city council asks the division to audit the finance department's procurement process under Government Auditing Standards. Under GAGAS, which threat to independence does the division's placement create?
 
@@ -456,7 +456,7 @@ Some relationships are expressly allowed. The firm may be engaged by the plan sp
 
 **Example:** Bear Co. sponsors a 401(k) plan, and Bear Co.'s audit firm keeps the plan's accounting records. Under the AICPA Code, bookkeeping for an attest client can be acceptable if management oversees it. Under the DOL rules, maintaining the plan's financial records means the firm is not independent of the plan and cannot audit its financial statements.
 
-<MultipleChoice id="q-txcmdn">
+<MultipleChoice id="MCQ-AUD-00069">
 
 In January, Year 3, Honeycomb & Hollow LLP is engaged to audit the Year 2 financial statements of the Ursa Security 401(k) plan, which is subject to ERISA. Ursa Security, the plan sponsor, is a nonissuer. Which of the following would impair the firm's independence under the Department of Labor's rules?
 
@@ -473,7 +473,7 @@ The DOL's independence rules for ERISA plan audits are stricter than the AICPA C
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4d9sdg">
+<MultipleChoice id="MCQ-AUD-00070">
 
 Honeycomb & Hollow LLP maintains the accounting records of two audit clients: Panda Industries, a nonissuer, and the Panda Industries 401(k) plan, which is subject to ERISA. For both, a Panda manager with suitable skill, knowledge, and experience oversees the work, management takes responsibility for the records, and the firm meets the AICPA Code's other requirements for nonattest services. Is the firm independent for the audit of Panda's financial statements and for the audit of the plan's financial statements, respectively?
 
@@ -505,7 +505,7 @@ For partners, this is wider than the SEC's rule. A partner of an issuer's audito
 
 **Example:** Honeycomb & Hollow LLP's Chicago office audits the Panda Industries 401(k) plan. A tax partner in the firm's Miami office owns Panda shares. She has never worked on Panda, but as a partner she is a member of the firm, so her holding impairs the firm's independence of the plan. A Miami staff accountant with the same shares is not a member, because neither he nor his office takes part in the audit.
 
-<MultipleChoice id="q-we5sak">
+<MultipleChoice id="MCQ-AUD-00071">
 
 Honeycomb & Hollow LLP's Chicago office has audited the Cub Entertainment 401(k) plan, which is subject to ERISA, for several years. The firm's Denver office has no part in the audit. Each person below owned a small number of shares of Cub Entertainment, the plan sponsor, during the year covered by the plan's financial statements, and none of them works on the plan audit. Under the DOL's rules, whose holding impairs the firm's independence?
 
@@ -533,7 +533,7 @@ Publicly traded securities are those listed on a registered stock exchange with 
 
 **Example:** Polar Inc., a listed company, engages Honeycomb & Hollow LLP for the first time to audit its 401(k) plan's Year 4 financial statements; another firm audited Year 3. A Honeycomb & Hollow partner owned Polar shares throughout Year 4. If she sells them before the firm signs the engagement letter or starts planning, whichever comes first, her Year 4 holding does not impair the firm's independence.
 
-<MultipleChoice id="q-5j94pr">
+<MultipleChoice id="MCQ-AUD-00072">
 
 Kodiak Corp., whose stock trades on a national stock exchange, sponsors a 401(k) plan subject to ERISA. The plan changes auditors and engages Honeycomb & Hollow LLP for the first time to audit its Year 2 financial statements. A partner of the firm owned Kodiak shares throughout Year 2. Under the DOL's rules, by when must the partner dispose of the shares for the firm to be independent of the plan?
 
@@ -583,7 +583,7 @@ Start every independence question by identifying the client. A public company me
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-r3ra54">
+<MultipleChoice id="MCQ-AUD-00073">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. Kodiak proposes an arrangement with the firm that none of the specific provisions of the SEC's independence rule addresses. How does the SEC judge whether the arrangement impairs the firm's independence?
 
@@ -600,7 +600,7 @@ The SEC's rule lists specific relationships and services that impair independenc
 
 </MultipleChoice>
 
-<MultipleChoice id="q-z9ztfm">
+<MultipleChoice id="MCQ-AUD-00074">
 
 Honeycomb & Hollow LLP is about to accept an initial engagement to audit Kodiak Partners, an issuer. Under PCAOB rules, what must the firm do about its independence before accepting the engagement?
 
@@ -617,7 +617,7 @@ SOX puts the audit committee in charge of the auditor relationship, and PCAOB Ru
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vnr7bp">
+<MultipleChoice id="MCQ-AUD-00075">
 
 Honeycomb & Hollow LLP audits Polar Inc., an issuer. A tax partner who works in the office where Polar's lead audit partner practices has never served Polar, never worked on its audit, and is not in the audit's chain of command. She retires from the firm, keeps no capital balance in it or influence over it, and receives only fixed payments from a fully funded retirement plan. Polar immediately hires her as its CFO. Which of the following is accurate?
 
@@ -634,7 +634,7 @@ This question combines covered persons with the employment cooling-off period. P
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zy4ff2">
+<MultipleChoice id="MCQ-AUD-00076">
 
 Kodiak Partners' audit committee is considering whether to preapprove tax compliance services from its auditor, Honeycomb & Hollow LLP. Under PCAOB rules, which of the following must the firm do before the committee preapproves the services?
 
@@ -651,7 +651,7 @@ This question combines the audit committee's preapproval role with the PCAOB's t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2nkdx8">
+<MultipleChoice id="MCQ-AUD-00077">
 
 Honeycomb & Hollow LLP is auditing Bear City's affordable housing program under Government Auditing Standards. A senior on the engagement team has campaigned publicly for years, as a private citizen, for the program to be abolished. Under GAGAS, which threat to independence does the senior's involvement create?
 
@@ -668,7 +668,7 @@ GAGAS sorts threats into seven categories. Five match the AICPA Code's: self-int
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2vzfgk">
+<MultipleChoice id="MCQ-AUD-00078">
 
 Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, and has audited the Grizzly Industries 401(k) plan, which is subject to ERISA, for several years. Both audits are led from the firm's Chicago office. A tax partner in the firm's Denver office, who has never provided services to Grizzly or its plan and is not in the chain of command for either audit, owned Grizzly shares throughout the year. Is the firm independent of Grizzly under the SEC's rules and of the plan under the DOL's rules, respectively?
 

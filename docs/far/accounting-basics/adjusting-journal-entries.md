@@ -48,7 +48,7 @@ Dr. Interest expense[x]            900
 
 The rate on a note is an annual rate even when the note runs for less than a year, so always multiply by the fraction of the year. Count the months from the date the note was signed, or from the last interest payment, to the balance sheet date. The interest for the months after year-end belongs to the next period, even though it will be paid in the same check.
 
-<MultipleChoice id="q-tatwtz">
+<MultipleChoice id="MCQ-FAR-00892">
 
 On September 1, Year 1, Grizzly Inc. borrowed \$120,000 from its bank on a two-year, 8% note. Interest is payable each August 31, beginning August 31, Year 2, and the principal is due at maturity. At December 31, Year 1, the bank's prime rate was 7%. Grizzly has recorded no interest on the note. What amount should Grizzly report as interest payable in its December 31, Year 1, balance sheet?
 
@@ -121,7 +121,7 @@ Dr. Depreciation expense[x]      6,750
 
 The van's carrying amount at December 31 is \$43,250 (\$50,000 - \$6,750). Like the other adjustments, the entry pairs one income statement account with one balance sheet account and involves no cash.
 
-<MultipleChoice id="q-hmfv54">
+<MultipleChoice id="MCQ-FAR-00893">
 
 On October 1, Year 1, Polar Co. bought equipment for \$84,000. Polar expects to use it for eight years and then sell it for \$12,000, and it uses the straight-line method. At December 31, Year 1, the equipment's fair value is \$80,000. What amount should Polar report as the equipment's carrying amount in its December 31, Year 1, balance sheet?
 
@@ -153,7 +153,7 @@ Dr. Depreciation expense[x] 2,250
 | Collected before earned | Liability decreases (unearned revenue) | Revenue increases |
 | Paid before incurred | Asset decreases (prepaid) | Expense increases |
 
-<MultipleChoice id="q-tu93bv">
+<MultipleChoice id="MCQ-FAR-00894">
 
 Kodiak Partners reports unadjusted pretax income of \$150,000 for Year 1 and has made no adjusting entries. At December 31, Year 1, interest of \$2,000 has accrued on a note receivable, and employees have earned \$7,000 of wages that Kodiak will pay on January 6, Year 2. On October 1, Year 1, Kodiak paid \$18,000 for one year of insurance and debited prepaid insurance. On December 1, Year 1, a client paid \$12,000 in advance for four months of services beginning that day, and Kodiak credited unearned revenue. What amount should Kodiak report as pretax income for Year 1?
 
@@ -178,7 +178,7 @@ When you work an adjustment problem, start by asking whether cash or performance
 
 The direction of a deferral adjustment also depends on how the cash was first recorded. Some companies post a prepayment straight to expense, or a customer's advance straight to revenue, and adjust at year-end. The adjustment then runs the other way: it moves the part not yet used or earned back to the balance sheet. Had Bear Co. debited the \$24,000 to insurance expense on July 1, its December 31 entry would debit prepaid insurance and credit insurance expense for \$12,000. The adjusted balances are the same either way, but a missed adjustment now has the opposite effect: prepaid insurance is understated by \$12,000, and pretax income is understated by \$12,000.
 
-<MultipleChoice id="q-9q2kbd">
+<MultipleChoice id="MCQ-FAR-00895">
 
 On November 1, Year 1, Polar Co. collected \$18,000 in advance for six months of maintenance services, which it performs evenly from November 1, Year 1, through April 30, Year 2. Polar credited the full \$18,000 to service revenue and made no adjusting entry for the advance at December 31, Year 1. Ignore income taxes. What is the effect of the omission on Polar's total liabilities at December 31, Year 1, and on its Year 1 net income, respectively?
 
@@ -217,7 +217,7 @@ Suppose Panda Industries forgets to accrue the \$12,000 of wages its employees e
 
 A missed deferral works the same way. If Bear Co. never moves the expired \$12,000 out of prepaid insurance at the end of Year 1, that cost reaches expense when the policy runs out in Year 2, overstating Year 1 income and understating Year 2 income by the same amount. Not every error counterbalances, though. A missed depreciation entry leaves accumulated depreciation understated and retained earnings overstated until it is corrected or the asset is retired, because nothing in the next year's routine entries brings it back.
 
-<MultipleChoice id="q-efk7uf">
+<MultipleChoice id="MCQ-FAR-00896">
 
 Grizzly Inc. failed to accrue \$9,000 of interest owed on a bank loan at December 31, Year 1. It paid the interest on January 15, Year 2, debiting interest expense, and it accrued all interest correctly at December 31, Year 2. The error was never discovered. Ignore income taxes. What is the effect of the error on Grizzly's Year 2 net income and on its retained earnings at December 31, Year 2, respectively?
 
@@ -238,7 +238,7 @@ The missed accrual is a counterbalancing error. In Year 1, interest expense is u
 
 An adjusting entry updates timing. A **correcting entry** fixes an error, such as a payment posted to the wrong account. Correcting entries may involve cash and may touch two balance sheet accounts or two income statement accounts; adjusting entries do not. Errors discovered after the statements are issued are corrected under the error correction rules covered in the accounting changes chapter.
 
-<MultipleChoice id="q-y4n972">
+<MultipleChoice id="MCQ-FAR-00897">
 
 Before issuing its Year 1 financial statements, Bear Co.'s accountant prepared the following entries at December 31, Year 1. Each one debits the first account named and credits the second. Which of them is an adjusting entry rather than a correcting entry?
 
@@ -259,7 +259,7 @@ Ask what the entry is for. An adjusting entry updates timing at period-end, so t
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-hkvady">
+<MultipleChoice id="MCQ-FAR-00898">
 
 Kodiak Partners collected \$410,000 from clients during Year 2 and paid \$140,000 of salaries. Its fees receivable, for work performed but not yet collected, were \$22,000 at January 1, Year 2, and \$30,000 at December 31, Year 2. Its unearned fees, for work clients paid for in advance, were \$15,000 at January 1 and \$9,000 at December 31. What amount should Kodiak report as fee revenue for Year 2?
 
@@ -276,7 +276,7 @@ Revenue is the cash collected, adjusted for the two accounts that separate earni
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fjnevx">
+<MultipleChoice id="MCQ-FAR-00899">
 
 Panda Industries debits all purchases of office supplies to supplies on hand and adjusts the account at year-end. The account had a balance of \$3,200 at January 1, Year 2. During Year 2, Panda received and recorded \$18,500 of supplies, of which \$1,500 was still unpaid at December 31. On December 28, it also ordered \$2,000 of supplies that had not arrived by year-end and were not recorded. A count at December 31, Year 2, found \$2,700 of supplies on hand. What amount should Panda report as supplies expense for Year 2?
 
@@ -299,7 +299,7 @@ Dr. Supplies expense[x] 19,000
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9wuuz4">
+<MultipleChoice id="MCQ-FAR-00900">
 
 On April 1, Year 1, Grizzly Inc. paid \$36,000 for 12 months of warehouse rent, beginning that day, and debited the payment to rent expense. The lease can be renewed for another 12 months at \$39,000. Which adjusting entry should Grizzly record at December 31, Year 1?
 
@@ -316,7 +316,7 @@ Ask how the cash was first recorded. Grizzly debited \$36,000 to rent expense, b
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jgkcva">
+<MultipleChoice id="MCQ-FAR-00901">
 
 On July 1, Year 1, Bear Co. paid \$20,000 for a machine, placed it in service that day, and debited the payment to repairs expense. Bear depreciates machinery by the straight-line method over five years with a \$4,000 salvage value, starting in the month an asset is placed in service. Bear found the error on December 31, Year 1, while preparing its adjusting entries, before the books were closed. Ignore income taxes. By what amount will the correcting entry and the related depreciation adjustment together increase Bear's Year 1 pretax income?
 

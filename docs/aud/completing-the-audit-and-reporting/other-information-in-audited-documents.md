@@ -26,7 +26,7 @@ Under AU-C 720, **other information** is financial or nonfinancial information, 
 
 The auditor discusses with management which documents will make up the annual report and when they will be issued, and arranges to obtain the final versions, before the report date if possible. If some of the other information will not be available until after the report date, the auditor obtains a written representation that management will provide it when it is ready.
 
-<MultipleChoice id="q-h7pzmt">
+<MultipleChoice id="MCQ-AUD-01076">
 
 Kodiak Partners, a nonissuer, sends its owners an annual report that includes its audited financial statements. It also issues a press release on its annual results, separately from the annual report. Which of the following is other information that the auditor must read and consider?
 
@@ -61,7 +61,7 @@ Note the contrast with a business. A company's MD&A is other information, but GA
 
 **Example.** Bear City's ACFR includes a letter of transmittal, MD&A, the basic financial statements, a budgetary comparison schedule for the general fund presented as RSI, combining statements for nonmajor funds, and a statistical section. The auditor reads and considers the letter of transmittal and the statistical section as other information and identifies them in the Other Information section of its report.
 
-<MultipleChoice id="q-rhvn9d">
+<MultipleChoice id="MCQ-AUD-01077">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, publishes a document each year titled "Our Year in Review" to report to its donors on its programs and finances. It contains a letter from the board chair, program statistics, and the audited financial statements with the auditor's report. No law or regulation requires Bruin to publish it. Which of the following is correct?
 
@@ -78,7 +78,7 @@ An annual report is a document, or combination of documents, prepared each year 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9j54sq">
+<MultipleChoice id="MCQ-AUD-01078">
 
 Bear City's annual comprehensive financial report (ACFR) includes each of the following. Which is other information that the auditor reads and considers?
 
@@ -112,7 +112,7 @@ Under the revised AU-C 720, the umbrella term is a **misstatement of the other i
 
 **Example.** Honey Entertainment's annual report says the company operates "500 retail locations across 48 states." From the audit, the auditor knows it operates 320 locations in 35 states. The auditor raises the apparent misstatement with management.
 
-<MultipleChoice id="q-k4guv9">
+<MultipleChoice id="MCQ-AUD-01079">
 
 Cub Entertainment, a nonissuer, includes its audited financial statements in an annual report. The CEO's letter in the annual report says that Cub employs about 2,000 people. The auditor's tests of payroll showed that Cub has about 900 employees. Headcount does not appear anywhere in the financial statements. What is the auditor's responsibility for the statement in the CEO's letter?
 
@@ -137,7 +137,7 @@ Items with no counterpart in the statements, such as headcount, store count, or 
 
 **Example.** Polar Inc.'s annual report states that revenue was \$52 million, shows a table splitting that revenue among three product lines, reports a gross margin of 38%, and says Polar has the leading share of its regional market. The auditor compares the \$52 million with the income statement, checks that the product lines add to the same total and agree with the revenue disclosures in the notes, and recomputes the 38% from the income statement. The market share claim has no counterpart in the statements, so the auditor considers it in light of what it learned in the audit, without seeking evidence to verify it.
 
-<MultipleChoice id="q-eydz36">
+<MultipleChoice id="MCQ-AUD-01080">
 
 Grizzly Industries, a nonissuer, includes its audited financial statements in an annual report. In reading the other information, which of the following items is the auditor expected to compare with the financial statements?
 
@@ -167,7 +167,7 @@ If the auditor obtains the other information **after** the report date and finds
 
 The auditor is not expected to be an expert in everything the other information covers. When a statement falls outside the auditor's knowledge, such as a scientific claim about a product, discussing it with management, and asking whether management has consulted a qualified party such as legal counsel, is usually enough.
 
-<MultipleChoice id="q-tzzee7">
+<MultipleChoice id="MCQ-AUD-01081">
 
 Bear Co., a nonissuer, includes its audited financial statements in an annual report. The letter to shareholders says that operating income rose 25% over the prior year, but the audited income statement, which is correct, shows an increase of 9%. Management refuses to revise the letter, and those charged with governance, after hearing from the auditor, do not require a correction. The auditor decides not to withdraw from the engagement. What should the auditor do?
 
@@ -184,7 +184,7 @@ The auditor reads the other information and considers whether it is materially i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9ecnfq">
+<MultipleChoice id="MCQ-AUD-01082">
 
 Polar Inc., a nonissuer, includes its audited financial statements in an annual report. The MD&A reports revenue of \$48 million, but the income statement shows \$52 million because Polar recognized \$4 million of revenue for services it will not perform until the following year. After discussing the difference with management, the auditor concludes that the MD&A amount is correct and that the \$4 million overstatement of revenue is material but not pervasive. Management refuses to adjust the income statement. What should the auditor do?
 
@@ -221,7 +221,7 @@ When the auditor has obtained some or all of the other information by the report
 
 If the auditor has obtained none of the other information by the report date, the section is not included.
 
-<MultipleChoice id="q-9dxpkx">
+<MultipleChoice id="MCQ-AUD-01083">
 
 Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer, and obtains Bear's annual report, including a letter to shareholders and selected financial data, before the report date. It finds no material misstatement of the other information. Which of the following statements belongs in the Other Information section of its report?
 
@@ -248,7 +248,7 @@ The auditor provides **no assurance** on other information. It is not limited as
 
 :::
 
-<MultipleChoice id="q-tnz83b">
+<MultipleChoice id="MCQ-AUD-01084">
 
 Bear Co., a nonissuer, will publish an annual report containing its audited financial statements, a letter to shareholders, and operating highlights. Management tells the auditor that the letter and the highlights will not be ready until two weeks after the date of the auditor's report, and gives the auditor a written representation that it will provide them when they are ready. How should the auditor's report deal with the other information?
 
@@ -265,7 +265,7 @@ Under AU-C 720, the auditor's report includes an Other Information section when 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-yb9jyc">
+<MultipleChoice id="MCQ-AUD-01085">
 
 Grizzly Industries, an issuer, includes its audited financial statements in its annual report on Form 10-K. The MD&A says that operating income rose 30% over the prior year, while the audited income statement, which is correct, shows an increase of 12%. Grizzly's management refuses to revise the MD&A. Under PCAOB auditing standards, which action should the auditor consider?
 
@@ -290,7 +290,7 @@ Within its scope, AS 2710 asks no more of the auditor than AU-C 720 does. The au
 
 **Example.** Polar Inc., an issuer, includes its audited financial statements and its MD&A in its Form 10-K. Later in the year, it files a registration statement under the Securities Act of 1933 for a new stock offering that includes the same statements. The auditor reads and considers the MD&A in the Form 10-K under AS 2710; for the registration statement, it follows AS 4101.
 
-<MultipleChoice id="q-7mzsr7">
+<MultipleChoice id="MCQ-AUD-01086">
 
 Panda Industries, an issuer, includes its audited financial statements and its MD&A in its annual report on Form 10-K. Later in the year, it includes the same statements and an updated MD&A in a registration statement filed under the Securities Act of 1933 for a new stock offering. Which standards govern the auditor's responsibilities for the Form 10-K and for the registration statement, respectively?
 
@@ -311,7 +311,7 @@ AS 2710, the PCAOB's standard on other information, applies to other information
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-sr98wb">
+<MultipleChoice id="MCQ-AUD-01087">
 
 Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Kodiak Partners, a nonissuer, March 10, Year 2, before Kodiak's annual report was ready, and obtained management's written representation that the final annual report would be provided before it was issued. When Honeycomb reads the annual report in April, it finds that the letter to owners says Year 1 net income was \$6 million; the audited income statement, which is correct, shows \$4 million. Management refuses to revise the letter. What should Honeycomb do?
 
@@ -328,7 +328,7 @@ The auditor reads other information obtained after the report date just as it wo
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vcqaqd">
+<MultipleChoice id="MCQ-AUD-01088">
 
 Polar Inc., a nonissuer, includes its audited financial statements in an annual report. In the annual report, management states that Polar's new water filter removes 99.9% of microplastics. The auditor has no expertise to judge the claim, but the high level of filter returns it saw while auditing Polar's allowance for sales returns makes it doubt the statement. The financial statements are fairly presented. What should the auditor do?
 
@@ -345,7 +345,7 @@ The auditor reads the other information, considers it in light of its knowledge 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7nzzj7">
+<MultipleChoice id="MCQ-AUD-01089">
 
 Bear Co., a nonissuer, gives its auditor the final annual report before the report date. The auditor finds that the letter to shareholders says total debt fell to \$20 million, while the audited balance sheet, which is correct, shows \$32 million. After the auditor raises the matter, management corrects the letter before the report is dated. How should the auditor's report deal with the other information?
 
@@ -362,7 +362,7 @@ When the auditor obtains the other information by the report date, the report in
 
 </MultipleChoice>
 
-<MultipleChoice id="q-eccf7q">
+<MultipleChoice id="MCQ-AUD-01090">
 
 Grizzly Industries, an issuer, includes its audited financial statements in its Form 10-K. In the business section, Grizzly states that all of its products are made in the United States. From its audit work, the auditor knows that about 40% of Grizzly's production comes from a plant in another country; the financial statements do not discuss where products are made. The auditor discusses the matter with management and suggests that Grizzly consult its legal counsel, but management will not revise the statement. Under PCAOB auditing standards, which action should the auditor consider?
 

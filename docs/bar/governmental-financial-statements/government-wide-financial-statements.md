@@ -54,7 +54,7 @@ A total column for the entire reporting entity (primary government plus componen
 
 **Fiduciary activities** (pension trust, investment trust, private-purpose trust, and custodial funds, plus any fiduciary component units) are **never** included. Those resources belong to others and cannot be used for the government's own programs.
 
-<MultipleChoice id="q-w7ecgr">
+<MultipleChoice id="MCQ-BAR-00829">
 
 Bear City's fleet maintenance fund, an internal service fund, bills the city's water and sewer enterprise funds for about 80% of its services and general fund departments for the rest. How should Bear City report the fleet fund's assets and liabilities in its government-wide statement of net position?
 
@@ -71,7 +71,7 @@ Internal service funds are proprietary funds, but in the government-wide stateme
 
 </MultipleChoice>
 
-<MultipleChoice id="q-shtykd">
+<MultipleChoice id="MCQ-BAR-00830">
 
 Grizzly County has three discretely presented component units, two of which are major: a library district and a housing authority. Under current GASB standards, how may Grizzly County present its major component units in its government-wide statements?
 
@@ -96,7 +96,7 @@ In the government-wide statement of net position, GASB 34 reports amounts receiv
 
 For example, at June 30 Bear City's general fund owes its employees' pension trust fund \$300,000 of employer contributions for June. The general fund reports a \$300,000 liability due to the pension trust fund. In the government-wide statement of net position, governmental activities report the \$300,000 as a payable to an outside party, and nothing offsets it, because the pension trust fund's \$300,000 receivable appears only in the fiduciary fund statements. Compare a \$300,000 balance between the general fund and the water utility, an enterprise fund: that one is an internal balance, which offsets to zero in the total column.
 
-<MultipleChoice id="q-9ah33t">
+<MultipleChoice id="MCQ-BAR-00831">
 
 At June 30, Year 2, Bear City's general fund owes the city's employees' pension trust fund \$300,000 of employer contributions for June, which it will pay in July. The general fund also owes the water utility, an enterprise fund, \$120,000 for water service. How should Bear City report the \$300,000 owed to the pension trust fund in its June 30, Year 2, government-wide statement of net position?
 
@@ -133,7 +133,7 @@ The most common exam trap is mixing up modified accrual (fund level) and full ac
 
 :::
 
-<MultipleChoice id="q-qavsjq">
+<MultipleChoice id="MCQ-BAR-00832">
 
 In Year 2, Bear City's capital projects fund issued \$6,000,000 of general obligation bonds at par to build a fire station, and it spent \$2,000,000 of the proceeds by year-end. How should Bear City report the bond issuance in its governmental fund statements and in its government-wide statements, respectively?
 
@@ -164,7 +164,7 @@ $$
 
 A balance sheet format (assets plus deferred outflows equal liabilities plus deferred inflows plus net position) is also allowed. Assets and liabilities may be listed in order of liquidity or classified as current and noncurrent. Long-term liabilities show separately the amounts due within one year and the amounts due later.
 
-<MultipleChoice id="q-nt7k3w">
+<MultipleChoice id="MCQ-BAR-00833">
 
 Grizzly County is preparing its government-wide statement of net position for Year 2. Which of the following presentations does GASB permit?
 
@@ -195,7 +195,7 @@ $$
 
 If bond proceeds have not yet been spent on capital assets, the debt related to them does not reduce net investment in capital assets. Only debt whose proceeds have been spent on capital assets does.
 
-<MultipleChoice id="q-xkcanb">
+<MultipleChoice id="MCQ-BAR-00834">
 
 At December 31, Year 2, the governmental activities of Grizzly County report capital assets of \$50,000,000, with accumulated depreciation of \$18,000,000. General obligation bonds of \$20,000,000 were issued to build capital assets, and \$4,000,000 of their proceeds is still unspent. Governmental activities also report compensated absences of \$1,500,000 and a net pension liability of \$9,000,000. What amount should Grizzly County report as net investment in capital assets for governmental activities?
 
@@ -212,7 +212,7 @@ Net investment in capital assets is capital assets net of accumulated depreciati
 
 </MultipleChoice>
 
-<MultipleChoice id="q-yhyxf2">
+<MultipleChoice id="MCQ-BAR-00835">
 
 At December 31, Year 2, Grizzly County's governmental activities hold the following resources, with no related liabilities:
 
@@ -246,7 +246,7 @@ For example, Grizzly County holds \$800,000 of unspent cash from a state grant r
 
 The same idea settles where debt goes when bond proceeds are still unspent. Debt whose proceeds have not yet been spent on capital assets is left out of net investment in capital assets, as the definition above says. Instead, that portion of the debt is included in the same component as the unspent proceeds. If \$4,000,000 of unspent bond proceeds is restricted by the bond covenants to construction, the \$4,000,000 of debt attributable to it is subtracted within restricted net position, so the two offset and add nothing to the component. If the proceeds were not restricted, both would fall in unrestricted net position.
 
-<MultipleChoice id="q-ryzasz">
+<MultipleChoice id="MCQ-BAR-00836">
 
 At December 31, Year 2, Bear City's governmental activities report the following:
 
@@ -273,7 +273,7 @@ Restricted net position is restricted assets less the liabilities related to the
 
 </MultipleChoice>
 
-<MultipleChoice id="q-knnv5w">
+<MultipleChoice id="MCQ-BAR-00837">
 
 In Year 2, Grizzly County issued \$3,000,000 of general obligation bonds to build a new jail. At December 31, Year 2, none of the proceeds had been spent, and the bond covenants restrict the \$3,000,000 of cash to construction of the jail. How do the unspent proceeds and the related debt affect the components of net position of governmental activities?
 
@@ -317,7 +317,7 @@ Debt whose proceeds have not been spent on capital assets is excluded from net i
 
 Notice the **internal balances** line. Amounts owed between governmental and business-type activities appear as an asset in one column and a liability in the other, and they offset to zero in the total column. Only the net amount owed between the two activity types is reported, so amounts that business-type activities owe governmental activities are netted against amounts owed the other way. Balances between two funds of the same activity type (for example, two governmental funds) are eliminated entirely and do not appear at all.
 
-<MultipleChoice id="q-nduneh">
+<MultipleChoice id="MCQ-BAR-00838">
 
 At December 31, Year 2, Bear City's funds report the following interfund balances:
 
@@ -365,7 +365,7 @@ The statement of activities has a format found nowhere else in accounting. For e
 
 Below the general revenues, the statement reports, in this order: contributions to term and permanent endowments and to permanent fund principal, **transfers** between governmental and business-type activities, and **unusual or infrequent items**. GASB 103 replaced the old categories of special items and extraordinary items with a single category: transactions and events that are **unusual in nature or infrequent in occurrence**. Each such item is shown separately, as the last flow before the change in net position, and its inflows and outflows are not netted. A flood that brings \$2,500,000 of state cleanup grants and \$10,000,000 of cleanup costs, for example, shows both amounts.
 
-<MultipleChoice id="q-hhy8sx">
+<MultipleChoice id="MCQ-BAR-00839">
 
 Bear City's public works function reports the following for Year 2:
 
@@ -402,7 +402,7 @@ Two rules decide which function a program revenue belongs to. Charges for servic
 
 For example, Bear City receives a \$900,000 state grant whose award specifies \$600,000 for police training and \$300,000 for road repairs. The city reports \$600,000 as an operating grant of public safety and \$300,000 as an operating grant of public works. A \$500,000 state grant that the city may spend as it chooses is reported with general revenues, below the functions.
 
-<MultipleChoice id="q-hqqacd">
+<MultipleChoice id="MCQ-BAR-00840">
 
 Grizzly County's public safety function, which includes the sheriff's office, the county jail, and ambulance service, reports the following inflows for Year 2:
 
@@ -429,7 +429,7 @@ Charges for services include fees, payments from other governments for services,
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mc38ja">
+<MultipleChoice id="MCQ-BAR-00841">
 
 During Year 2, Bear City received three state grants:
 
@@ -469,7 +469,7 @@ The expenses column of the statement of activities must show, at a minimum, each
 
 A government may also allocate indirect expenses, such as the costs of central administration, to the functions. If it does, the allocated amounts appear in a column of their own, separate from direct expenses, so readers can still see each function's direct expenses.
 
-<MultipleChoice id="q-rafy6y">
+<MultipleChoice id="MCQ-BAR-00842">
 
 Bear City's public safety function reports the following for Year 2:
 
@@ -496,7 +496,7 @@ Direct expenses are those clearly identifiable to the function: \$8,000,000 of o
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bcgqrk">
+<MultipleChoice id="MCQ-BAR-00843">
 
 Bear City reports \$1,500,000 of depreciation on its streets, sidewalks, and storm drains, general infrastructure assets that serve every function. How should Bear City report this depreciation in its statement of activities?
 
@@ -545,7 +545,7 @@ Depreciation of general infrastructure is not allocated among the functions. It 
 
 The ending net position ties to the statement of net position. Read the net (expense) revenue column as the burden each function places on general revenues. Negative amounts are functions supported by taxes, which is typical of governmental activities. Positive amounts are self-supporting, which is typical of business-type activities. Bear City had no unusual or infrequent items this year; if it had, they would appear after transfers.
 
-<MultipleChoice id="q-9e4d9h">
+<MultipleChoice id="MCQ-BAR-00844">
 
 In Year 2, a tornado, the first in Grizzly County's history, damaged several county buildings. The county incurred \$4,000,000 of cleanup costs and received a \$1,500,000 state disaster grant to help pay them. Under current GASB standards, how should Grizzly County report these amounts in its Year 2 government-wide statement of activities?
 
@@ -573,7 +573,7 @@ GASB 103 replaced extraordinary items and special items with one category: trans
 | Interfund services provided and used (for example, the general fund buying water from the utility) | Not eliminated; reported as revenue and expense |
 | Internal service fund activity | Folded into the activity it mainly serves, usually governmental activities |
 
-<MultipleChoice id="q-ws75t9">
+<MultipleChoice id="MCQ-BAR-00845">
 
 During Year 2, Bear City's general fund paid the city's water utility, an enterprise fund, \$150,000 for water used in city buildings, billed at the rates charged to other customers. The general fund also transferred \$400,000 to a capital projects fund to help pay for a new library. How should Bear City report the water purchase and the transfer, respectively, in its Year 2 government-wide statement of activities?
 
@@ -659,7 +659,7 @@ Dr. Interest Expense[x] 150,000
     Cr. Accrued Interest Payable[l] 150,000
 ```
 
-<MultipleChoice id="q-sh4q5z">
+<MultipleChoice id="MCQ-BAR-00846">
 
 For Year 2, Grizzly County's governmental funds report the following:
 
@@ -733,7 +733,7 @@ When converting governmental fund data to government-wide amounts, run through t
 
 :::
 
-<MultipleChoice id="q-dnavjz">
+<MultipleChoice id="MCQ-BAR-00847">
 
 At December 31, Year 2, the governmental activities of Bear County report the following. There are no deferred outflows or inflows of resources.
 
@@ -768,7 +768,7 @@ Total assets are \$9,000,000 + \$2,000,000 + \$50,000,000 = \$61,000,000, and to
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-wwh6g3">
+<MultipleChoice id="MCQ-BAR-00848">
 
 Which of the following should Bear City include in its government-wide statement of net position?
 
@@ -785,7 +785,7 @@ The government-wide statements report the primary government's governmental and 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bdkzdx">
+<MultipleChoice id="MCQ-BAR-00849">
 
 On July 1, Year 2, Bear City's general fund paid \$600,000 for a fire truck with a 10-year useful life and no salvage value. Bear City's fiscal year ends December 31, and it uses straight-line depreciation, computed for the months an asset is in service. What amounts should Bear City report as general fund expenditures for the fire truck and as depreciation expense of public safety in its government-wide statement of activities for Year 2, respectively?
 
@@ -802,7 +802,7 @@ The general fund uses the current financial resources measurement focus, so the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7r8z4m">
+<MultipleChoice id="MCQ-BAR-00850">
 
 At December 31, Year 2, Grizzly County's governmental activities report the following liabilities:
 
@@ -827,7 +827,7 @@ The statement of net position shows long-term liabilities in two parts, the amou
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zwqb85">
+<MultipleChoice id="MCQ-BAR-00851">
 
 At December 31, Year 2, Bear City's governmental activities report capital assets, net of accumulated depreciation, of \$60,000,000. Their \$25,000,000 of outstanding general obligation bonds were issued to refund bonds that had financed capital assets, and the refunding produced a deferred outflow of resources (a deferred loss on refunding) of \$500,000. Governmental activities also report \$2,000,000 of deferred outflows of resources related to pensions. What amount should Bear City report as net investment in capital assets?
 
@@ -844,7 +844,7 @@ Net investment in capital assets is capital assets net of accumulated depreciati
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fpfxfa">
+<MultipleChoice id="MCQ-BAR-00852">
 
 During Year 2, a resident gave Bear City \$1,000,000 to create a permanent endowment. The gift must be kept intact, and its earnings must be used to buy library books. Bear City reports the endowment in a permanent fund. How should Bear City report the \$1,000,000 gift in its Year 2 government-wide statement of activities?
 
@@ -861,7 +861,7 @@ Below the general revenues, the statement of activities reports, in order, contr
 
 </MultipleChoice>
 
-<MultipleChoice id="q-j5mpfy">
+<MultipleChoice id="MCQ-BAR-00853">
 
 For Year 2, the functions of Bear City's governmental activities report total net expense of \$14,000,000, and governmental activities report general revenues of \$15,500,000. During the year, the general fund transferred \$700,000 to the city's transit system, an enterprise fund, and \$400,000 to the debt service fund. There were no other items. What amount should Bear City report as the change in net position of governmental activities?
 
@@ -878,7 +878,7 @@ The change in net position of governmental activities is net (expense) revenue p
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bddmjt">
+<MultipleChoice id="MCQ-BAR-00854">
 
 At December 31, Year 2, Bear City's governmental funds report total fund balances of \$5,000,000. Governmental activities also have capital assets with a cost of \$55,000,000 and accumulated depreciation of \$15,000,000, general obligation bonds payable of \$18,000,000, and accrued interest payable on the bonds of \$200,000, none of which the governmental funds report. There are no other differences. What amount should Bear City report as total net position of governmental activities?
 

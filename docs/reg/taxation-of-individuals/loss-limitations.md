@@ -22,7 +22,7 @@ Capital gains and losses are first netted within each holding-period group, then
 
 > **Example:** Pat has a short-term gain of \$8,000, a short-term loss of \$3,000, a long-term gain of \$2,000, and a long-term loss of \$10,000. Net short-term is a \$5,000 gain, and net long-term is an \$8,000 loss. Offsetting them leaves a **\$3,000 net capital loss** (long-term in character).
 
-<MultipleChoice id="q-mjetah">
+<MultipleChoice id="MCQ-REG-00521">
 
 In 2026, Jules, who files single, earns \$85,000 of wages and has the following capital gains and losses: a short-term gain of \$9,000, a short-term loss of \$12,000, a long-term gain of \$15,000, and a long-term loss of \$4,000. After netting, what is Jules's net capital gain or loss for 2026?
 
@@ -49,7 +49,7 @@ When both groups end in a loss, the annual deduction comes out of the **net shor
 
 See [Gains and Losses](../property-transactions/gains-and-losses.md) for the rate groups within long-term gains and the order in which a net short-term loss offsets them.
 
-<MultipleChoice id="q-jcajee">
+<MultipleChoice id="MCQ-REG-00522">
 
 Dana is married and files separately for 2026. She has \$70,000 of wages, a \$1,000 short-term capital gain, a \$3,000 short-term capital loss, and a \$6,000 long-term capital loss. She has no capital loss carryovers from earlier years. What is Dana's capital loss carryover to 2027?
 
@@ -85,7 +85,7 @@ flowchart TD
     E -->|Allowed| F["Deductible on<br/>Form 1040"]
 ```
 
-<MultipleChoice id="q-b2xhqs">
+<MultipleChoice id="MCQ-REG-00523">
 
 Kai is a limited partner in Polar Partners and does not participate in its business, so the partnership is a passive activity for Kai. Before the 2026 loss, Kai's basis in the partnership interest is \$40,000, and Kai's amount at risk is \$25,000. For 2026, Polar allocates Kai an ordinary loss of \$60,000. Kai has \$10,000 of passive income from another activity and \$120,000 of wages, and the excess business loss limit does not apply. What amount of the loss is suspended under the passive activity rules for 2026?
 
@@ -115,7 +115,7 @@ The difference in the second column is a favorite exam point. A partner's share 
 
 > **Example:** Lee invested \$50,000 in an S corporation and has received no distributions. The corporation allocates a \$70,000 loss to Lee, who has made no loans to it. Lee may deduct only **\$50,000**. The other \$20,000 is suspended and carries forward indefinitely until Lee has new basis.
 
-<MultipleChoice id="q-bsdmwa">
+<MultipleChoice id="MCQ-REG-00524">
 
 Eli owns a 25% interest in Panda Partners, a general partnership, and works full time in its business. Before the 2026 loss, Eli's basis from his contributions and earlier years' results is \$10,000, not counting partnership liabilities. Panda's only liabilities are a \$60,000 bank loan for which the partners are personally liable and a \$20,000 nonrecourse loan secured by equipment, and Eli's share of each is 25%. Eli's share of Panda's 2026 ordinary loss is \$50,000. What amount of Eli's loss is suspended under the basis limitation?
 
@@ -145,7 +145,7 @@ Other **nonrecourse** debt does not count. That is the usual gap between basis a
 
 > **Example:** Nora contributes \$20,000 cash to Grizzly Partners, which buys equipment with a nonrecourse loan; Nora's share of the loan is \$30,000. Her basis is \$50,000, but she has only \$20,000 at risk. If the partnership allocates her a \$35,000 loss, all of it clears the basis hurdle, but the at-risk rule allows only **\$20,000**. The other \$15,000 is suspended until her amount at risk increases.
 
-<MultipleChoice id="q-4afq3u">
+<MultipleChoice id="MCQ-REG-00525">
 
 At the start of 2026, Rory contributes \$30,000 of cash to Polar Partners for a 25% interest. Rory's share of the partnership's liabilities is \$20,000 of recourse debt, for which Rory is personally liable, and \$40,000 of nonrecourse debt that is not qualified nonrecourse financing. For 2026, Polar allocates Rory an ordinary loss of \$100,000. Rory materially participates in the business, and the excess business loss limit does not apply. What amount of the loss may Rory deduct for 2026?
 
@@ -184,7 +184,7 @@ The 500-hour test is the one most often tested. A question that says the taxpaye
 
 The tests apply to a trade or business. A **rental activity** is passive however many hours the owner puts in, unless the owner is a **real estate professional**: someone who spends more than half of his or her working hours, and more than 750 hours, in real property businesses in which he or she materially participates. Someone with a full-time job outside real estate cannot qualify.
 
-<MultipleChoice id="q-zqsppv">
+<MultipleChoice id="MCQ-REG-00526">
 
 For which of the following individuals is the activity described a nonpassive activity for 2026?
 
@@ -207,7 +207,7 @@ An individual who owns at least 10% of a rental real estate activity and **activ
 
 > **Example:** Sam actively participates in a rental property that produces a \$30,000 loss, and Sam's modified AGI is \$120,000. The allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Sam deducts **\$15,000** and suspends the other \$15,000.
 
-<MultipleChoice id="q-xhyhfh">
+<MultipleChoice id="MCQ-REG-00527">
 
 In 2026, Carla owns a rental house outright and actively participates in managing it: she approves tenants, sets the rent, and arranges repairs. The house produces a \$28,000 net loss. Carla files single, her modified AGI is \$112,000, and she has no passive income. What amount of the rental loss may Carla deduct in 2026?
 
@@ -235,7 +235,7 @@ Other dispositions do not free the losses that way:
 - At **death**, the suspended losses are deductible on the decedent's final return only to the extent they exceed the step-up in the interest's basis.
 - A sale of **part** of an interest does not release the losses, although they can offset any passive gain on that sale.
 
-<MultipleChoice id="q-72c96x">
+<MultipleChoice id="MCQ-REG-00528">
 
 Nora owns a limited partnership interest in Kodiak Partners, which is a passive activity for her, and she has \$40,000 of suspended losses from it. She has no other passive activities. Which of the following 2026 transactions allows Nora to deduct all \$40,000 of the suspended losses in 2026?
 
@@ -252,7 +252,7 @@ The suspended losses are released when the taxpayer disposes of the entire inter
 
 </MultipleChoice>
 
-<MultipleChoice id="q-j2ve4t">
+<MultipleChoice id="MCQ-REG-00529">
 
 Pia owned a limited partnership interest in Kodiak Partners, a passive activity for her, and had \$30,000 of suspended losses from it. She had no other passive activities. Pia died in 2026. At her death, her basis in the interest was \$50,000, and its fair market value, which becomes the basis of the heir who inherits it, was \$62,000. What amount of the suspended losses may be deducted on Pia's final return?
 
@@ -277,7 +277,7 @@ Portfolio income keeps its character even when it is earned inside a passive act
 
 > **Example:** Gray has a \$30,000 loss from a limited partnership interest, \$8,000 of net income from another passive activity, \$12,000 of dividends, and \$5,000 of interest. Only the \$8,000 of passive income absorbs the loss. The other \$22,000 is suspended, even though Gray has \$17,000 of portfolio income.
 
-<MultipleChoice id="q-jzv23s">
+<MultipleChoice id="MCQ-REG-00530">
 
 In 2026, Fern, a limited partner in both Polar Partners and Grizzly Partners, does not participate in either business. Polar allocates her a \$40,000 ordinary loss, which clears the basis and at-risk limits. Grizzly allocates her \$9,000 of ordinary business income and \$6,000 of interest income from bonds it holds as an investment. Fern also has \$10,000 of qualified dividends from her own brokerage account and \$90,000 of wages. What amount of the Polar loss is suspended under the passive activity rules for 2026?
 
@@ -302,7 +302,7 @@ Filing separately changes the numbers. As noted above, a spouse filing separatel
 
 > **Example:** Mae and her husband lived apart all year and file separate returns. Mae actively participates in a rental house that produces a \$16,000 loss, and her modified AGI is \$58,000. Her allowance is \$12,500 - 50% × (\$58,000 - \$50,000) = \$8,500. She deducts **\$8,500** and suspends the other \$7,500.
 
-<MultipleChoice id="q-2ee6c3">
+<MultipleChoice id="MCQ-REG-00531">
 
 Cole and his wife, Bree, lived apart for all of 2026 and file separate returns. Cole owns a condominium that he rents out, and he actively participates in managing it. For 2026, the condominium produces a \$15,000 loss. Cole's modified AGI is \$62,000, and Bree's is \$40,000. Cole has no passive income. What amount of the rental loss may Cole deduct for 2026?
 
@@ -325,7 +325,7 @@ After the first three hurdles, a noncorporate taxpayer's **net business losses**
 
 > **Example:** In 2026, Morgan and Casey file jointly. After the basis, at-risk, and passive limits, Morgan has an \$800,000 net loss from a partnership in which Morgan materially participates, and the couple has no other business income. The excess business loss is \$800,000 - \$512,000 = **\$288,000**. They deduct \$512,000 in 2026, and the \$288,000 becomes an NOL carryforward.
 
-<MultipleChoice id="q-ygfumh">
+<MultipleChoice id="MCQ-REG-00532">
 
 In 2026, Gwen, who files single, has a \$400,000 net loss from a sole proprietorship and \$60,000 of ordinary income from a partnership, both businesses in which she materially participates. She also has \$300,000 of wages and \$10,000 of interest income. The losses clear the basis, at-risk, and passive activity limits. For 2026, the excess business loss threshold is \$256,000 for a single filer. What is Gwen's excess business loss for 2026?
 
@@ -364,7 +364,7 @@ Once an activity is a hobby, its gross income is fully taxable as other income o
 
 > **Example:** Alex breeds show dogs as a hobby, selling puppies for \$8,000 and spending \$15,000 on the activity. Alex reports the \$8,000 as income and deducts **none** of the expenses, so the hobby adds \$8,000 to taxable income even though it lost money.
 
-<MultipleChoice id="q-82fw2f">
+<MultipleChoice id="MCQ-REG-00533">
 
 In 2026, Rowan makes pottery and sells it at craft fairs, an activity not engaged in for profit. Rowan's sales are \$9,000. The clay, glazes, and kiln firing for the pieces sold cost \$3,000, and Rowan spends another \$7,000 on booth fees and travel to the fairs. What amount from the activity should Rowan include in gross income for 2026?
 
@@ -381,7 +381,7 @@ Income from an activity not engaged in for profit is included in gross income on
 
 </MultipleChoice>
 
-<MultipleChoice id="q-uaekn2">
+<MultipleChoice id="MCQ-REG-00534">
 
 Each of the following taxpayers has a net loss from an activity for 2026. Which taxpayer's activity is presumed to be engaged in for profit?
 
@@ -417,7 +417,7 @@ The window counts calendar days and ignores the end of the tax year. A loss sale
 
 The statute covers "stock or securities." Under current law, no statute or guidance extends it to digital assets such as bitcoin that are not securities, so a taxpayer may sell such an asset at a loss and buy it back right away and still deduct the loss.
 
-<MultipleChoice id="q-vxcvgx">
+<MultipleChoice id="MCQ-REG-00535">
 
 On December 20, 2026, Casey sells 100 shares of Grizzly Inc. stock for \$8,000. Casey bought the shares in 2024 for \$11,000. On January 10, 2027, Casey buys 100 shares of Grizzly Inc. stock for \$8,500. What is Casey's basis in the shares bought on January 10, 2027?
 
@@ -434,7 +434,7 @@ Casey's \$3,000 loss (\$11,000 of basis less \$8,000 of proceeds) is a wash sale
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2m3y4k">
+<MultipleChoice id="MCQ-REG-00536">
 
 Each of the following taxpayers, none of them a dealer, sold an asset at a loss in late 2026. Which of them may deduct the loss on his or her 2026 return?
 
@@ -459,7 +459,7 @@ The rule also looks beyond the taxpayer's own brokerage account. A purchase of s
 
 > **Example:** Rafe owns 200 shares of Polar Co. stock that cost \$10,000, or \$50 a share, and sells all 200 for \$6,000, a \$4,000 loss (\$20 a share). Two weeks later he buys 50 Polar shares for \$1,600. The loss on 50 shares, \$1,000, is disallowed and added to the new shares' basis, which becomes \$2,600, and Rafe deducts the other \$3,000. The same \$1,000 would be disallowed if his wife had bought the 50 shares instead.
 
-<MultipleChoice id="q-ge7k3m">
+<MultipleChoice id="MCQ-REG-00537">
 
 On October 10, 2026, Abe sells 300 shares of Grizzly Inc. stock for \$9,000. He bought the shares in 2024 for \$15,000. On October 25, 2026, he buys 100 shares of Grizzly Inc. stock for \$3,200. Abe also has a \$12,000 long-term capital gain from other sales in 2026. What amount of loss on the October 10 sale is allowed for 2026?
 
@@ -476,7 +476,7 @@ Abe's loss is \$15,000 - \$9,000 = \$6,000, or \$20 a share. He bought 100 subst
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7raus2">
+<MultipleChoice id="MCQ-REG-00538">
 
 Each of the following taxpayers sells Polar Co. stock at a loss on November 10, 2026. Which taxpayer's loss is disallowed under the wash sale rule?
 
@@ -507,7 +507,7 @@ A loss on the sale of **personal-use property**, such as a personal residence, c
 
 > **Example:** Kim sells the car she drove to work and on vacations for \$9,000. It cost her \$30,000. The \$21,000 loss is nondeductible. If she had sold the car for more than \$30,000, the gain would be a taxable capital gain.
 
-<MultipleChoice id="q-7pd7me">
+<MultipleChoice id="MCQ-REG-00539">
 
 In 2026, Wes, who files single, sells three assets, each owned for more than one year: the car he drove to work and on vacations, which cost \$28,000, for \$10,000; a sailboat he used for weekend recreation, which cost \$12,000, for \$15,000; and Polar Co. stock he held as an investment, which cost \$9,000, for \$4,000. What is Wes's net capital gain or loss for 2026?
 
@@ -538,7 +538,7 @@ When the home is used as a residence, the expenses allocated to the rental days 
 
 > **Example:** Ada rents her beach house at a fair rental for 120 days and uses it herself for 30 days, more than the greater of 14 days or 12 days (10% of 120), so she used it as a residence. The rent is \$11,000, and the expenses allocated to the rental days are \$14,000. Ada deducts expenses only up to the \$11,000 of rent and carries the other \$3,000 forward to next year, when it will again be limited by that year's rental income.
 
-<MultipleChoice id="q-4ndkqk">
+<MultipleChoice id="MCQ-REG-00540">
 
 Each of the following owners rents a vacation home at a fair rental during 2026 and uses it as stated on other days. Which owner's rental expenses are deductible only up to the rental income?
 
@@ -555,7 +555,7 @@ The deductions are limited to rental income when the owner used the home as a re
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ephx9g">
+<MultipleChoice id="MCQ-REG-00541">
 
 In 2026, Hope rents her lake cabin at a fair rental for 90 days and receives \$13,500 of rent. She and her family use the cabin for 30 days. The expenses allocated to the rental days are \$4,000 of mortgage interest and property taxes, \$6,500 of utilities, insurance, and maintenance, and \$5,000 of depreciation. Hope's modified AGI is \$80,000, she actively participates in renting the cabin, and she has no passive income. What amount of rental expenses may Hope deduct for 2026, and what amount carries forward to 2027, respectively?
 
@@ -587,7 +587,7 @@ An individual has a **net operating loss (NOL)** when business deductions exceed
 
 > **Example:** Morgan has a \$100,000 NOL carryforward from 2025. In 2026, Morgan's taxable income before the NOL deduction is \$80,000. The NOL deduction is limited to 80% × \$80,000 = **\$64,000**, and the remaining \$36,000 carries forward to 2027.
 
-<MultipleChoice id="q-h4t39j">
+<MultipleChoice id="MCQ-REG-00542">
 
 Lin has a \$90,000 net operating loss carryforward from her sole proprietorship's 2024 loss, none of which she has used. She closed the business in 2025 and now works as an employee. In 2026, her taxable income before any NOL deduction is \$70,000, and she has no QBI deduction. In 2022, before the loss, she had \$40,000 of taxable income. What is Lin's NOL deduction for 2026?
 
@@ -610,7 +610,7 @@ An individual's NOL is not simply negative taxable income. Section 172(d) adjust
 
 > **Example:** Remy, who files single, has a \$70,000 loss from his sole proprietorship, \$20,000 of wages, \$3,000 of interest, and a \$16,100 standard deduction. His taxable income is \$20,000 + \$3,000 - \$70,000 - \$16,100, a negative \$63,100. The standard deduction is allowed only up to his \$3,000 of nonbusiness income, so the other \$13,100 is added back, and his NOL is **\$50,000**: the business loss less the wages.
 
-<MultipleChoice id="q-h937as">
+<MultipleChoice id="MCQ-REG-00543">
 
 In 2026, Tai, who files single, has a \$90,000 loss from his sole proprietorship, \$25,000 of wages, \$4,000 of interest, and \$2,000 of dividends. He takes the \$16,100 standard deduction and has no capital gains or losses. What is Tai's net operating loss for 2026?
 
@@ -649,7 +649,7 @@ Tai's taxable income is \$25,000 + \$4,000 + \$2,000 - \$90,000 - \$16,100, a ne
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-s77udd">
+<MultipleChoice id="MCQ-REG-00544">
 
 Ida, who files single, has a \$12,000 long-term capital loss carryforward from 2025. In 2026, she has \$80,000 of wages, a \$5,000 short-term capital gain, and a \$2,000 long-term capital loss. What is Ida's capital loss carryforward to 2027?
 
@@ -666,7 +666,7 @@ The \$12,000 carryforward keeps its long-term character and joins the 2026 netti
 
 </MultipleChoice>
 
-<MultipleChoice id="q-chrjdk">
+<MultipleChoice id="MCQ-REG-00545">
 
 Rex owns all of the stock of Kodiak Corp., an S corporation, and materially participates in its business. At the start of 2026, his stock basis is \$0, and he has a \$30,000 loss from 2025 that was suspended under the basis limit. During 2026, Rex lends Kodiak \$20,000 directly and personally guarantees a \$50,000 bank loan to Kodiak. Kodiak allocates Rex a \$10,000 ordinary loss for 2026. The at-risk and excess business loss limits do not reduce the loss further. What amount of loss may Rex deduct for 2026?
 
@@ -683,7 +683,7 @@ An S corporation shareholder's basis is his stock basis plus debt basis from loa
 
 </MultipleChoice>
 
-<MultipleChoice id="q-62mv79">
+<MultipleChoice id="MCQ-REG-00546">
 
 Theo owns a rental house and actively participates in renting it. At the start of 2026, he has \$22,000 of suspended passive losses from the house. In 2026, the house produces a \$6,000 operating loss before Theo sells it on December 1 to an unrelated buyer in a fully taxable sale, at a \$10,000 gain. Theo's modified AGI is \$160,000, and he has no other passive activities. What amount of the rental losses may Theo deduct for 2026?
 
@@ -700,7 +700,7 @@ Before the sale, Theo's losses could offset only passive income: the \$25,000 al
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bcfjwm">
+<MultipleChoice id="MCQ-REG-00547">
 
 Gus and Lia file a joint return for 2026. Gus has a \$600,000 loss from a sole proprietorship in which he materially participates, and Lia has \$20,000 of ordinary income from an S corporation in which she materially participates. They also have a \$50,000 loss from a limited partnership interest, a passive activity, and no passive income. Their wages and investment income total \$700,000. All of the losses clear the basis and at-risk limits. For 2026, the excess business loss threshold is \$512,000 for a joint return. What is the couple's excess business loss for 2026?
 
@@ -717,7 +717,7 @@ The hurdles apply in order. The \$50,000 limited partnership loss is passive, an
 
 </MultipleChoice>
 
-<MultipleChoice id="q-f8hs2x">
+<MultipleChoice id="MCQ-REG-00548">
 
 Tess, a physician, breeds and shows dogs and has reported a loss from the activity in each of the last six years. Which of the following facts most supports her position that she engages in the activity for profit?
 
@@ -734,7 +734,7 @@ Whether an activity is engaged in for profit depends on all the facts, weighed t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qubqhb">
+<MultipleChoice id="MCQ-REG-00549">
 
 In 2026, Ava, who files single, has \$90,000 of wages and the following transactions, all in assets she held for more than one year. On November 20, she sells Polar Co. stock at a \$4,000 loss, and on December 5 she buys the same number of Polar Co. shares. She also sells Grizzly Inc. bonds at a \$2,000 loss and Panda Industries stock at a \$500 gain. She has no capital loss carryforwards. What amount of net capital loss may Ava deduct for 2026?
 
@@ -751,7 +751,7 @@ Ava bought substantially identical Polar shares 15 days after selling, so the \$
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jynm4w">
+<MultipleChoice id="MCQ-REG-00550">
 
 Bo has unused NOL carryforwards of \$20,000 from 2016 and \$50,000 from 2023. In 2026, his taxable income before any NOL deduction is \$60,000, and he has no QBI deduction. What is Bo's NOL deduction for 2026?
 

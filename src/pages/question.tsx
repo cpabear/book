@@ -3,14 +3,24 @@ import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
 
 // The /question page: finds a practice question by its ID and goes to it.
-// A question's permanent link, /ref/q-4k7p2x, redirects here as
-// /question?id=q-4k7p2x (a rule that plugins/book-refs.ts adds to
-// _redirects). The build writes one small lookup file per first letter of
-// the ID, /questions/<letter>.json, mapping each ID, retired ones included,
-// to its page and anchor. With no ID in the address, the page shows a box to
-// type one into.
+// A question's permanent link, /ref/MCQ-REG-00425, redirects here as
+// /question?id=MCQ-REG-00425 (rules that plugins/book-refs.ts adds to
+// _redirects). The build writes small lookup files, one per kind, exam
+// section, and thousand, named for the ID without its last three digits
+// (/questions/mcq-reg-00.json), mapping each ID, retired ones included, to
+// its page and anchor. With no ID in the address, the page shows a box to
+// type one into. IDs are matched in any case and with spaces for hyphens.
 
-const QUESTION_ID = /^q-[23456789abcdefghjkmnpqrstuvwxyz]{6}$/;
+const QUESTION_ID = /^(MCQ|PRB|EX)-(FAR|AUD|REG|BAR|ISC|TCP)-\d{5}$/;
+
+/** "mcq reg 425" or "mcq-reg-00425" as MCQ-REG-00425. */
+function normalize(raw: string): string {
+  const parts = raw.trim().toUpperCase().split(/[\s-]+/);
+  if (parts.length === 3 && /^\d{1,5}$/.test(parts[2])) {
+    parts[2] = parts[2].padStart(5, "0");
+  }
+  return parts.join("-");
+}
 
 type State =
   | { kind: "idle" }
@@ -20,7 +30,9 @@ type State =
   | { kind: "error"; id: string };
 
 async function find(id: string): Promise<string | null> {
-  const response = await fetch(`/questions/${id.charAt(2)}.json`);
+  const response = await fetch(
+    `/questions/${id.slice(0, -3).toLowerCase()}.json`,
+  );
   if (response.status === 404) return null;
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const index = (await response.json()) as Record<string, string>;
@@ -32,7 +44,7 @@ export default function QuestionLookup(): React.JSX.Element {
   const [input, setInput] = useState("");
 
   const go = (raw: string) => {
-    const id = raw.trim().toLowerCase();
+    const id = normalize(raw);
     if (!QUESTION_ID.test(id)) {
       setState({ kind: "invalid", id });
       return;
@@ -73,15 +85,15 @@ export default function QuestionLookup(): React.JSX.Element {
           <>
             <p>
               Every practice question in the book has an ID, such as{" "}
-              <code>q-4k7p2x</code>, shown at the top of the question. Type
-              one to go to it.
+              <code>MCQ-REG-00425</code>, shown at the top right of the
+              question. Type one to go to it.
             </p>
             <form onSubmit={onSubmit} style={{ display: "flex", gap: "0.5rem" }}>
               <input
                 aria-label="Question ID"
                 value={input}
                 onChange={(event) => setInput(event.target.value)}
-                placeholder="q-4k7p2x"
+                placeholder="MCQ-REG-00425"
                 autoComplete="off"
                 spellCheck={false}
                 style={{
@@ -100,8 +112,9 @@ export default function QuestionLookup(): React.JSX.Element {
             </form>
             {state.kind === "invalid" ? (
               <p className="margin-top--md">
-                "{state.id}" is not a question ID. IDs start with q- and
-                have six more letters and digits.
+                "{state.id}" is not a question ID. An ID is MCQ, PRB, or EX,
+                then the exam section and a five-digit number, such as
+                MCQ-REG-00425.
               </p>
             ) : null}
             {state.kind === "missing" ? (

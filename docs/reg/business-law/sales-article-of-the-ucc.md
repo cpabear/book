@@ -14,7 +14,7 @@ When a contract mixes goods and services, courts apply the **predominant purpose
 
 The **2022 amendments** to the UCC, now adopted by most states, soften the all-or-nothing result for these **hybrid transactions**. If the goods predominate, Article 2 still governs the whole contract. If the services predominate, the Article 2 rules that relate mainly to the goods still apply to the goods part of the deal. In the HVAC example, the UCC warranties would cover the unit itself even if the installation work predominates.
 
-<MultipleChoice id="q-h5ns4r">
+<MultipleChoice id="MCQ-REG-00225">
 
 Bear Co. contracts with Cub Systems for a security system for its warehouse. Cub will supply cameras and control equipment priced at \$42,000 and install them in one day for \$8,000. Before installation, the parties disagree about whether Bear may reject equipment that has a minor defect. Which law governs the contract?
 
@@ -60,7 +60,7 @@ A contract for the sale of goods does not fail for indefiniteness if the parties
 - Open **delivery**, **place**, and **payment** terms are filled by UCC gap-fillers (for example, payment is due at the time and place the buyer receives the goods).
 - **Quantity** is the one term that generally must be stated. **Output** and **requirements** contracts are the exception: the quantity is whatever the seller produces or the buyer needs, in good faith.
 
-<MultipleChoice id="q-jsqtcv">
+<MultipleChoice id="MCQ-REG-00226">
 
 Kodiak Inc. and Grizzly Inc., both merchants, sign a written agreement under which Grizzly will buy from Kodiak all the packing foam it requires for its shipping operations over the next 12 months. The agreement says nothing about price, the place of delivery, or the time of payment. Before the first delivery, the market price of packing foam rises, and Kodiak claims that no contract exists. Which of the following is correct?
 
@@ -83,7 +83,7 @@ At common law, an offer can be revoked at any time before acceptance unless the 
 
 > **Example:** Polar Co., a merchant, sends Bear Co. a signed letter promising to hold its offer open for 6 months. The offer is firm for only **3 months**. After that, Polar Co. may revoke it at any time before Bear Co. accepts.
 
-<MultipleChoice id="q-tyqrjf">
+<MultipleChoice id="MCQ-REG-00227">
 
 On February 1, Polar Co., an office furniture dealer, sent Bear Co. a signed letter offering to sell 500 desks at \$300 each and promising to keep the offer open until September 1. Bear gave nothing in exchange for the promise. On June 10, Polar notified Bear that it was revoking the offer, and on June 20, Bear tried to accept it. Which of the following is correct?
 
@@ -109,7 +109,7 @@ The UCC rejects the common law mirror image rule. Under **UCC §2-207**, a defin
 
 > **Example:** Kodiak Inc. offers to sell 500 units of inventory to Salmon Entertainment at \$20 each. Salmon replies, "We accept; delivery to our loading dock by 8 a.m." Both are merchants, and the delivery-time term does not materially alter the deal, so it becomes part of the contract unless Kodiak objects within a reasonable time. A new term requiring arbitration of all disputes is more likely to be a material alteration that does not become part of the contract without Kodiak's agreement.
 
-<MultipleChoice id="q-g7ugc5">
+<MultipleChoice id="MCQ-REG-00228">
 
 Polar Co., an appliance dealer, sends Ann a signed written offer to sell her a refrigerator for her home for \$1,800. Ann replies in writing: "I accept your offer. Delivery and installation are to be free." Polar does not respond to the new term. Which of the following is correct?
 
@@ -130,7 +130,7 @@ Under UCC §2-207, Ann's definite and timely acceptance formed a contract even t
 
 Unless the offer requires a particular method, a seller may accept an offer to buy goods for prompt shipment by **promising to ship** or by **promptly shipping**. Shipping **nonconforming goods** is both an acceptance and a breach, unless the seller notifies the buyer that the shipment is only an **accommodation**. In that case the shipment is a counteroffer, which the buyer may accept or reject.
 
-<MultipleChoice id="q-zj7a34">
+<MultipleChoice id="MCQ-REG-00229">
 
 Kodiak Inc. sends Polar Co. a purchase order for 500 blue storage bins at \$12 each, for prompt shipment. Polar is out of blue bins and promptly ships 500 green bins without any explanation. Which of the following is correct?
 
@@ -157,7 +157,7 @@ A good-faith agreement to **modify** a contract for the sale of goods needs **no
 
 An auction is **with reserve** unless announced otherwise, meaning the auctioneer may withdraw the goods at any time before the hammer falls. In an auction **without reserve**, the goods cannot be withdrawn once bidding starts. Each bid is an offer, the fall of the hammer is the acceptance, and a bidder may retract a bid before the hammer falls.
 
-<MultipleChoice id="q-tjr323">
+<MultipleChoice id="MCQ-REG-00230">
 
 At an auction announced as "without reserve," the auctioneer calls for bids on a used forklift owned by Polar Co. Bear Co. bids \$5,000, and no one bids higher. Unhappy with the price, the auctioneer withdraws the forklift before the hammer falls. Which of the following is correct?
 
@@ -193,7 +193,7 @@ Four exceptions, remembered as **SWAP**, make an oral contract enforceable:
 
 > **Example:** Honey Security, a merchant, orally agrees to buy \$5,000 of surveillance cameras from Polar Co., also a merchant. Polar Co. sends a signed written confirmation. If Honey Security does not object in writing within **10 days**, the contract is enforceable against it, even though Honey Security signed nothing.
 
-<MultipleChoice id="q-uvr6x3">
+<MultipleChoice id="MCQ-REG-00231">
 
 Polar Co. and Bear Co., both merchants, orally agree that Polar will sell Bear 1,000 standard storage bins at \$10 each. Later that day, Bear's purchasing manager sends Polar a signed email: "Confirming our order of 600 storage bins at \$10 each." Polar signs nothing. Polar delivers 400 bins, which Bear accepts, and Bear then refuses to take any more, arguing that the Statute of Frauds bars enforcement. What is the largest amount of the contract that Polar can enforce against Bear?
 
@@ -223,7 +223,7 @@ When these sources conflict, express terms control over course of performance, c
 
 > **Example:** Polar Co. signs a contract to sell Bear Co. 1,000 crates of apples at \$25 a crate. The writing says nothing about the size of the apples. Polar may prove that in the apple trade, a crate of this grade means apples at least 2.5 inches across. Bear may not prove an oral agreement, made the day before signing, that the price would be \$20 a crate.
 
-<MultipleChoice id="q-farg8h">
+<MultipleChoice id="MCQ-REG-00232">
 
 Kodiak Inc. and Grizzly Inc., both lumber dealers, sign a written contract for Kodiak to sell Grizzly 10,000 board feet of pine at \$4 per board foot. The writing states that it is the parties' complete and exclusive agreement, and it says nothing about how dry the lumber must be. In a later dispute, Grizzly offers four kinds of evidence. Which of them is admissible?
 
@@ -247,7 +247,7 @@ The general contract defenses, such as **fraud**, **duress**, and **mistake**, a
 - **Unconscionability.** A court may refuse to enforce a contract or clause that was grossly unfair when the contract was made.
 - **Statute of limitations.** A suit for breach of a sales contract must be brought within **4 years** after the breach occurs, which for a breach of warranty is usually when the goods are delivered, whether or not the buyer knows of the breach. The parties may shorten the period to as little as **1 year** but may not lengthen it.
 
-<MultipleChoice id="q-b5xuv3">
+<MultipleChoice id="MCQ-REG-00233">
 
 On January 15, Year 1, Kodiak Inc. contracts to buy a packaging machine from Polar Co. The contract shortens the statute of limitations for any breach to 2 years. Polar delivers the machine on March 1, Year 1. On August 1, Year 1, Kodiak discovers that the machine did not meet the contract's specifications when it was delivered, which breaches Polar's express warranty. What is the last day on which Kodiak can sue Polar for the breach of warranty?
 
@@ -272,7 +272,7 @@ A seller is excused from delivering if performance becomes **commercially imprac
 
 If an agreed method of delivery becomes unavailable, a **commercially reasonable substitute** must be offered and accepted if one exists.
 
-<MultipleChoice id="q-a2jn7y">
+<MultipleChoice id="MCQ-REG-00234">
 
 Panda Industries, an ore dealer, contracts to deliver 5,000 tons of copper ore to Bear Co. over the next year at a fixed price. The contract states that Panda will obtain the ore only from the Ridge Mine, which Panda does not own, and will ship it by rail. Which of the following events is most likely to excuse Panda's performance as commercially impracticable?
 
@@ -310,7 +310,7 @@ Unless the parties agree otherwise, the seller's basic duty is to make the goods
 
 **Identification** occurs when specific goods are designated as the goods the contract covers. It gives the buyer an **insurable interest** in them. Existing goods are identified when the contract is made, unless the parties agree otherwise. Future goods are identified when the seller ships, marks, or otherwise designates them, and crops and unborn animals when they are planted or conceived.
 
-<MultipleChoice id="q-c3wv6e">
+<MultipleChoice id="MCQ-REG-00235">
 
 On May 1, Bear Co. contracts to buy 500 standard display racks from Kodiak Inc., which has not yet made them. On June 1, Kodiak finishes a production run of 2,000 racks of that model for many customers. On June 5, Kodiak tags 500 of the finished racks with Bear's name and sets them aside. Kodiak ships those racks to Bear on June 10. On what date did Bear first have an insurable interest in the racks?
 
@@ -348,7 +348,7 @@ A party that **breaches** may bear the risk of loss even when it would otherwise
 
 > **Example:** Kodiak Inc. ships nonconforming goods to Grizzly Inc. under a shipment contract, and the goods are damaged in transit. Risk would normally pass to Grizzly at the carrier, but because Kodiak's shipment was nonconforming, Kodiak bears the loss.
 
-<MultipleChoice id="q-mu7a4v">
+<MultipleChoice id="MCQ-REG-00236">
 
 Kodiak Inc. contracts to sell 200 security cameras to Bear Co. for \$40,000, "CIF Bear's city." As the term requires, Kodiak pays the freight and buys insurance for the shipment. Kodiak delivers conforming cameras to a carrier, and they are destroyed in a highway accident on the way, through no fault of either party. Who bears the risk of loss?
 
@@ -374,7 +374,7 @@ Unless the parties agree otherwise, a contract that requires the seller to ship 
 | **Buyer's creditors** | Cannot reach the goods before approval | Can reach the goods while the buyer holds them |
 | **Return** | At the seller's risk and expense | At the buyer's risk and expense |
 
-<MultipleChoice id="q-qmypcc">
+<MultipleChoice id="MCQ-REG-00237">
 
 Polar Co., a jacket maker, delivers 200 jackets to Grizzly Inc., a clothing retailer, on "sale or return" terms: Grizzly may resell them and return any unsold jackets within 90 days. Before Grizzly sells any of them, one of its creditors obtains a court judgment against Grizzly and has the sheriff seize the jackets. Polar claims the jackets are still its property. Who has the better claim to the jackets?
 
@@ -395,7 +395,7 @@ A sale or return is a sale to a buyer who takes the goods mainly to resell them,
 
 Unless the parties agree otherwise, title passes when the seller **completes physical delivery**: at the carrier in a shipment contract, and at the destination in a destination contract. If the goods are not to be moved, title passes when the seller delivers a document of title or, if there is none, when the contract is made, provided the goods are identified.
 
-<MultipleChoice id="q-ysdt7m">
+<MultipleChoice id="MCQ-REG-00238">
 
 On March 1, Bear Co., a dealer in used machine tools, contracts to sell Polar Co. a specific used lathe on display in Bear's showroom, for \$18,000. Polar will pick up the lathe itself, and no document of title is involved. On March 5, Bear tells Polar the lathe is ready, and Polar picks it up on March 10. Unless the parties agreed otherwise, on what dates did title and the risk of loss pass to Polar, respectively?
 
@@ -422,7 +422,7 @@ An **express warranty** arises from an **affirmation of fact or promise** about 
 
 > **Example:** Salmon Entertainment's sales brochure says a sound system "produces 500 watts of power." That is an express warranty, and fine print stating "no warranties, express or implied" does not remove it.
 
-<MultipleChoice id="q-us5hen">
+<MultipleChoice id="MCQ-REG-00239">
 
 Bear Co., a used-equipment dealer, sells Kodiak Inc. a forklift under a written contract that describes the forklift as having "a new battery installed this year" and states that it is sold "as is." Before the sale, Bear's salesperson told Kodiak, "This is the best forklift on our lot." After delivery, Kodiak learns that the battery is five years old, and the forklift's hydraulic pump wears out within a week. Which of the following is correct?
 
@@ -445,7 +445,7 @@ In every sale, the seller warrants that it has **good title**, that the transfer
 
 > **Example:** Bear Co. buys equipment from Polar Co. and later learns that a bank holds a security interest in it that Polar Co. never disclosed. Polar Co. has breached the warranty of title.
 
-<MultipleChoice id="q-pa5bhv">
+<MultipleChoice id="MCQ-REG-00240">
 
 Grizzly Inc., a software company, sells a used generator from its offices to Kodiak Inc. for \$6,000 under a written contract stating that the generator is sold "as is." Neither party knows that the generator had been stolen from Polar Co. before Grizzly bought it, in good faith, from a stranger. Polar later finds the generator and reclaims it from Kodiak. Which of the following is correct?
 
@@ -474,7 +474,7 @@ This warranty arises when the seller has reason to know the buyer's **particular
 
 > **Example:** Honey Security tells Kodiak Inc., a chemical supplier, that it needs a solution that removes adhesive residue from camera lenses without harming their coatings, and Kodiak recommends Product X. If Product X damages the coatings, Kodiak has breached the warranty of fitness for a particular purpose, even if Product X works well for ordinary cleaning.
 
-<MultipleChoice id="q-ght938">
+<MultipleChoice id="MCQ-REG-00241">
 
 Grizzly Inc., a software company, is selling three used pickup trucks from its fleet. Panda Industries tells Grizzly's office manager that it needs a truck able to tow its 9,000-pound equipment trailer and asks him to pick the right one. The manager picks a truck, saying nothing about its towing capacity, and Panda buys it. The truck can safely tow only 6,000 pounds, though it is otherwise in good working order. Which warranty, if any, did Grizzly breach?
 
@@ -503,7 +503,7 @@ The warranty of fitness for a particular purpose arises when the seller has reas
 
 An "as is" sale does **not** disclaim express warranties or the warranty of title. Because only a written disclaimer of merchantability must be conspicuous, an oral disclaimer that mentions merchantability can also be effective; a disclaimer of fitness, by contrast, must be in writing.
 
-<MultipleChoice id="q-ky4ar5">
+<MultipleChoice id="MCQ-REG-00242">
 
 Polar Co., a dealer in restaurant equipment, sells an oven to Bear Co. Which of the following, made part of the parties' agreement, would most likely exclude the implied warranty of merchantability?
 
@@ -528,7 +528,7 @@ Under **Alternative A**, the version most states use, a seller's express or impl
 
 > **Example:** Ava buys a space heater from Polar Co., an appliance dealer, and it overheats and burns Ben, a friend staying in her home. In a state that uses Alternative A, Ben can sue Polar for breach of the implied warranty of merchantability, even though he made no contract with Polar. A passerby burned through Ava's window could not, because he is neither in her household nor a guest in her home.
 
-<MultipleChoice id="q-t52qzz">
+<MultipleChoice id="MCQ-REG-00243">
 
 Ava buys a pressure cooker for her kitchen from Grizzly Inc., an appliance dealer, for \$180. The cooker has a defect that makes it unfit for ordinary use. Grizzly's state has adopted the version of the UCC rule extending warranties to people other than the buyer that most states use. In which of the following situations can the person described most likely recover from Grizzly for breach of the implied warranty of merchantability?
 
@@ -557,7 +557,7 @@ When **reasonable grounds for insecurity** arise about the other party's perform
 
 > **Example:** Grizzly Inc. has contracted to buy \$100,000 of inventory from Polar Co., then learns that Polar Co. has defaulted on payments to several suppliers. Grizzly may demand written assurance that Polar Co. will perform. If Polar Co. gives none within 30 days, Grizzly may treat the contract as repudiated.
 
-<MultipleChoice id="q-bnmcut">
+<MultipleChoice id="MCQ-REG-00244">
 
 On March 1, Polar Co. contracts to deliver 800 cases of paper to Kodiak Inc. on June 1 at \$30 a case. On April 1, Polar tells Kodiak that it will not deliver. Kodiak does not reply, makes no other arrangements, and does not cancel. On April 10, Polar notifies Kodiak that it retracts the repudiation and will deliver on June 1 as agreed. The market price has since fallen to \$25 a case, and Kodiak now wants out of the contract. Which of the following is correct?
 
@@ -587,7 +587,7 @@ When the **buyer** breaches or repudiates, the seller may:
 | **Recover damages for nonacceptance** | The contract price minus the market price at the time and place of tender, plus incidental damages, minus expenses saved |
 | **Recover the price** | Available only if the buyer accepted the goods, if conforming goods were lost or damaged after the risk passed to the buyer, or if the seller cannot resell identified goods at a reasonable price |
 
-<MultipleChoice id="q-qz37vd">
+<MultipleChoice id="MCQ-REG-00245">
 
 Kodiak Inc. contracts to sell 1,000 units of a part to Bear Co. for \$50 each, for delivery in 30 days. Before delivery, Bear repudiates. After notifying Bear, Kodiak promptly resells the 1,000 units in a commercially reasonable private sale for \$42 each. It spends \$1,500 on storage and a sales commission for the resale, and it saves \$800 of delivery costs it would have paid under Bear's contract. The market price at the time and place for tender was \$44 a unit. What amount of damages can Kodiak recover from Bear?
 
@@ -612,7 +612,7 @@ A seller that discovers the buyer **received goods on credit while insolvent** m
 
 > **Example:** Kodiak Inc. sells 100 chairs to Bear Co. on 30-day credit and delivers them on March 1. On March 6, Kodiak learns that Bear has not been paying its debts as they come due, and on March 8 it demands the chairs back. The demand came within 10 days of receipt, so Kodiak may reclaim the chairs Bear still holds. Had Kodiak waited until March 15, it could reclaim them only if Bear had given Kodiak a false written statement of its solvency in the 3 months before March 1.
 
-<MultipleChoice id="q-vuxm5b">
+<MultipleChoice id="MCQ-REG-00246">
 
 On June 1, Polar Co. delivers 300 printers to Kodiak Inc. under a contract that gives Kodiak 60 days to pay \$90,000. Kodiak was insolvent when it received them but made no statements about its finances to Polar. On June 15, Polar learns of Kodiak's insolvency and demands the printers back. By then, Kodiak has sold 50 of them to customers in the ordinary course of business. Kodiak has not filed for bankruptcy. Which of the following is correct?
 
@@ -629,7 +629,7 @@ A seller that discovers the buyer received goods on credit while insolvent may r
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jszdh3">
+<MultipleChoice id="MCQ-REG-00247">
 
 On June 1, Panda Industries delivers 400 lamps to Grizzly Inc. on 30-day credit. Grizzly was insolvent when it received them. On July 10, Panda learns of the insolvency and demands the lamps back, and Grizzly still holds all of them. Which of the following facts, if true, would allow Panda to reclaim the lamps?
 
@@ -669,7 +669,7 @@ Under common law, substantial performance satisfies a contract. Under the UCC, a
 
 :::
 
-<MultipleChoice id="q-x55y5n">
+<MultipleChoice id="MCQ-REG-00248">
 
 Bear Co. contracts to buy 2,000 units of a part from Kodiak Inc. at \$15 each. Before delivery, Kodiak repudiates. Bear promptly buys 2,000 similar units elsewhere, in good faith, at \$17.50 each and pays \$400 of extra shipping charges to get them. The market price when Bear learned of the repudiation was \$16.50 a unit. Bear also lost \$1,500 of profit on a resale contract that Kodiak had no reason to know about when the contract was made. What amount of damages can Bear recover from Kodiak?
 
@@ -694,7 +694,7 @@ The buyer may **reject an installment** only if its nonconformity **substantiall
 
 > **Example:** Grizzly Inc. contracts to buy 12,000 cartons from Panda Industries, delivered in 12 monthly lots of 1,000. The March lot includes 40 cartons with smudged printing, and Panda promptly promises to replace them within the week. Under the perfect tender rule, Grizzly could reject the whole March lot. Because this is an installment contract and Panda has given adequate assurance of cure, Grizzly must accept the lot, and the rest of the contract continues. If every lot so far had been unusable and Grizzly's production depended on them, the defects might impair the whole contract, and Grizzly could cancel it.
 
-<MultipleChoice id="q-e7atqd">
+<MultipleChoice id="MCQ-REG-00249">
 
 Bear Co. contracts to buy 6,000 office chairs from Kodiak Inc. at \$50 each, delivered in six monthly lots of 1,000 chairs. In the second lot, 30 chairs are the wrong color. Kodiak promptly gives Bear adequate assurance that it will replace the 30 chairs within a week, and the defect does not affect the value of the later lots. Which of the following is correct?
 
@@ -723,7 +723,7 @@ An exclusive remedy has two limits. First, if it **fails of its essential purpos
 
 > **Example:** Panda Industries sells Grizzly Inc. a packaging machine under a contract that makes repair or replacement of defective parts Grizzly's exclusive remedy. The machine keeps jamming, and after Panda's technicians try for three months without fixing it, the repair remedy has failed of its essential purpose. Grizzly may now pursue its general UCC remedies, such as revoking acceptance or recovering damages for the defective machine.
 
-<MultipleChoice id="q-mthuyp">
+<MultipleChoice id="MCQ-REG-00250">
 
 Polar Co. sells Bear Co. a commercial freezer for \$40,000. The written contract states that Bear's exclusive remedy for any defect is repair or replacement of defective parts by Polar, and it says nothing else about damages. The freezer begins failing within a month. Over the next three months, Polar's technicians make five repair visits, and the freezer still shuts down every few days. Which of the following is correct?
 
@@ -740,7 +740,7 @@ Under UCC §2-719, the parties may make a limited remedy, such as repair or repl
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rddhk2">
+<MultipleChoice id="MCQ-REG-00251">
 
 Each of the following clauses appears in a contract for the sale of goods. Which clause is most likely unenforceable?
 
@@ -776,7 +776,7 @@ The rule protects only a buyer in the ordinary course. A buyer who knows the mer
 
 Entrusting also differs from theft. A thief has no title at all and cannot pass any, even to a good-faith buyer from a dealer, so the owner can recover stolen goods from whoever holds them. Entrusting protects the buyer because the owner chose to hand the goods to a merchant who sells goods of that kind.
 
-<MultipleChoice id="q-7583zv">
+<MultipleChoice id="MCQ-REG-00252">
 
 Each of the following describes a sale of Bear Co.'s property made without Bear's permission. In which situation does the buyer most likely acquire good title?
 
@@ -807,7 +807,7 @@ The purchaser must act in good faith and must give **value**, which means any co
 
 > **Example:** Ben buys a tractor from Grizzly Inc. with a check that bounces, and before Grizzly learns of it, Ben sells the tractor to Cara, who pays a fair price and knows nothing of the bad check. Cara keeps the tractor. Grizzly's remedy is a claim against Ben.
 
-<MultipleChoice id="q-nsest7">
+<MultipleChoice id="MCQ-REG-00253">
 
 Ava sells her piano to Ben for \$5,000 and takes his personal check. Ben's bank dishonors the check for insufficient funds. Before Ava can act, Ben sells the piano for \$4,800 to Cara, who knows nothing about the bad check. Ava discovers where the piano is and demands it from Cara. Who is entitled to the piano?
 
@@ -824,7 +824,7 @@ Ben received the piano in a sale, paid with a check that was later dishonored, a
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4wc8pe">
+<MultipleChoice id="MCQ-REG-00254">
 
 Ben buys a used forklift from Grizzly Inc., a dealer in used equipment, and pays with a cashier's check that turns out to be forged. Ben then gives the forklift to his brother Dan as a birthday present. Dan knows nothing about the forged check. When Grizzly learns of the forgery, it demands the forklift from Dan. Which of the following is correct?
 
@@ -864,7 +864,7 @@ Ben obtained the forklift by fraud, so he had voidable title. Under UCC §2-403,
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-8g54c3">
+<MultipleChoice id="MCQ-REG-00255">
 
 Cub Remodeling sells kitchen cabinets and installs them. It contracts to remodel Bear Co.'s office kitchen for \$36,000: \$30,000 for design and six weeks of labor, and \$6,000 for cabinets from Cub's stock. Cub's state has adopted the 2022 amendments to the UCC, and the contract says nothing about warranties. Soon after the job is finished, the cabinet doors warp in normal use. Which of the following is correct?
 
@@ -881,7 +881,7 @@ Under the predominant purpose test, the \$30,000 of design and labor outweighs t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-tzyxpd">
+<MultipleChoice id="MCQ-REG-00256">
 
 Kodiak Inc. sends Polar Co. a purchase order for 400 steel shelving units at \$150 each. Both companies deal in shelving. Polar replies with its acknowledgment form, which states "We accept your order" and adds two terms the order did not mention: interest of 1% a month on overdue invoices, a rate common in the shelving trade, and a conspicuous clause stating that Polar disclaims the implied warranty of merchantability. Kodiak does not respond to the form. Which of the added terms became part of the contract?
 
@@ -898,7 +898,7 @@ Under UCC §2-207, Polar's definite acceptance formed a contract even though it 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mx99xa">
+<MultipleChoice id="MCQ-REG-00257">
 
 Ava, a teacher, visits the showroom of Polar Co., a furniture dealer, and orally agrees to buy a dining set from its stock for \$4,000, to be delivered the next week. The next day, Polar mails Ava a signed confirmation stating the item, the quantity, and the price. Ava receives it and does not respond. A week later, she tells Polar she has changed her mind. Ava has signed nothing and has paid nothing. Can Polar enforce the contract against Ava?
 
@@ -915,7 +915,7 @@ A contract for the sale of goods for \$500 or more must be evidenced by a writin
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vezeeb">
+<MultipleChoice id="MCQ-REG-00258">
 
 Bear Co. orally orders 2,000 shipping boxes printed with Bear's logo from Kodiak Inc. for \$8,000. Kodiak finishes making the boxes, and Bear then refuses to take them, pointing out that it never signed anything. No one else would buy boxes printed with Bear's logo, so Kodiak holds them for Bear. After Bear's refusal, Kodiak pays \$300 to store the boxes, and a recycler has offered \$500 for them as scrap. What is the largest amount Kodiak can recover from Bear?
 
@@ -932,7 +932,7 @@ The contract is for \$500 or more and Bear signed nothing, but the boxes were sp
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qnfufw">
+<MultipleChoice id="MCQ-REG-00259">
 
 Bear Co. owns 5,000 cases of canned soup stored at Cub Storage, a warehouse. On May 1, Bear sells all of them to Polar Co. for \$60,000, and the cases are to stay in the warehouse until Polar resells them. On May 3, Bear delivers to Polar a negotiable warehouse receipt covering the cases. On May 5, before Polar has presented the receipt or told the warehouse of the sale, a fire destroys the warehouse through no fault of Cub Storage. Who bears the risk of loss?
 
@@ -949,7 +949,7 @@ When goods held by a bailee are sold without being moved, the risk of loss passe
 
 </MultipleChoice>
 
-<MultipleChoice id="q-6w9p45">
+<MultipleChoice id="MCQ-REG-00260">
 
 Polar Co., an office equipment dealer, ships a \$6,000 copier to Ava, an accountant, for use in her practice. Under the contract, Ava may use the copier for 30 days and return it if she is not satisfied, and it is shipped "FOB Polar's warehouse." On the tenth day of the trial, before Ava has decided whether to keep the copier, lightning starts a fire that destroys her office and the copier. Who bears the loss of the copier?
 
@@ -966,7 +966,7 @@ A sale on approval is one in which the buyer takes goods to try them for its own
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ph6cu7">
+<MultipleChoice id="MCQ-REG-00261">
 
 Each of the following buyers bought goods that later proved unsatisfactory, and none of the contracts mentions warranties. Which buyer most likely has a claim for breach of the implied warranty of merchantability?
 
@@ -983,7 +983,7 @@ The implied warranty of merchantability arises only in a sale by a merchant who 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-q66xzx">
+<MultipleChoice id="MCQ-REG-00262">
 
 Polar Co. sells 20 cartons of tools to Grizzly Inc. for \$12,000 on 30-day credit, "FOB Polar's warehouse." Polar delivers the cartons to a carrier on May 1. On May 3, while the cartons are still with the carrier, Polar learns that Grizzly is insolvent. May Polar stop the carrier from delivering the cartons to Grizzly?
 
@@ -1000,7 +1000,7 @@ Polar Co. sells 20 cartons of tools to Grizzly Inc. for \$12,000 on 30-day credi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8sxe38">
+<MultipleChoice id="MCQ-REG-00263">
 
 Polar Co. sells Bear Co. 100 desks for \$20,000 under a contract that describes them as solid oak. Bear accepts and pays for the desks, then discovers that their tops are oak veneer over particleboard. Bear promptly notifies Polar of the breach and decides to keep the desks. Solid oak desks would have been worth \$22,000, and the desks as delivered are worth \$19,000. What amount of damages can Bear recover from Polar?
 

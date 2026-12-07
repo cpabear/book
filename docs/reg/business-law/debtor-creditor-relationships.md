@@ -23,7 +23,7 @@ A **guarantor** promises to pay if the debtor does not, and the terms of the gua
 
 A promise to answer for another person's debt must be **in writing** under the Statute of Frauds, unless the promisor's main purpose is to benefit itself (the **main purpose rule**).
 
-<MultipleChoice id="q-xkkmgu">
+<MultipleChoice id="MCQ-REG-00143">
 
 Kodiak Corp. borrows \$90,000 from Polar Bank. Grizzly Inc. signs a written guaranty of payment for the loan, and Panda Industries signs a written guaranty of collection. Kodiak, which has enough assets to pay, misses a payment and is in default. Without suing Kodiak or notifying either guarantor, Polar Bank demands that both guarantors pay the loan. From which guarantor may Polar Bank collect at this point?
 
@@ -49,7 +49,7 @@ The terms of a guaranty decide how quickly the creditor can come after the guara
 | **Subrogation** | After paying, step into the creditor's shoes, including its rights in any collateral |
 | **Contribution** | After paying more than its share, recover the excess from co-sureties |
 
-<MultipleChoice id="q-6kk4tn">
+<MultipleChoice id="MCQ-REG-00144">
 
 Kodiak Corp. borrows \$40,000 from Polar Bank, which takes a perfected security interest in Kodiak's delivery truck. Grizzly Inc. is the only surety on the loan. When Kodiak defaults, Grizzly pays Polar Bank the full \$40,000. The truck is worth \$25,000, and Kodiak has few other assets. Which of Grizzly's rights lets it enforce Polar Bank's security interest in the truck?
 
@@ -78,7 +78,7 @@ A surety can use most defenses the debtor could raise on the underlying contract
 | Fraud or duress by the creditor on the surety | The debtor's fraud that induced the surety to sign, unless the creditor knew of it |
 | The creditor's release of the debtor without reserving its rights against the surety | |
 
-<MultipleChoice id="q-sprhhv">
+<MultipleChoice id="MCQ-REG-00145">
 
 Kodiak Corp. borrows \$100,000 from Polar Bank. The loan is secured by Kodiak's equipment, worth \$30,000, and Grizzly Inc. signs as surety. Without Grizzly's consent, Polar Bank later releases its security interest in the equipment. Kodiak then becomes insolvent and defaults on the full \$100,000, and Polar Bank demands payment from Grizzly without first suing Kodiak or notifying Grizzly of the default. What amount, if any, must Grizzly pay Polar Bank?
 
@@ -101,7 +101,7 @@ When several sureties guarantee the same debt, each bears a share in proportion 
 
 > **Example:** Polar Co. borrows \$120,000. Three co-sureties guarantee the loan for up to \$120,000, \$80,000, and \$40,000. Their total exposure is \$240,000, so their shares are 50%, 33⅓%, and 16⅔%. If Surety A pays the entire \$120,000, A's share is only \$60,000, and A may recover \$40,000 from Surety B and \$20,000 from Surety C.
 
-<MultipleChoice id="q-wpmswa">
+<MultipleChoice id="MCQ-REG-00146">
 
 Polar Co. borrows \$200,000 from a bank. Three co-sureties guarantee the loan: Surety A for up to \$200,000, Surety B for up to \$100,000, and Surety C for up to \$100,000. After repaying \$80,000, Polar defaults on the remaining \$120,000, and the bank collects the full \$120,000 from Surety A. What amount can Surety A recover from Surety B?
 
@@ -126,7 +126,7 @@ Because the right of contribution protects each co-surety, the creditor may not 
 
 > **Example:** Kodiak Corp. owes Polar Bank \$60,000. Grizzly Inc. guarantees the loan for up to \$60,000 and Panda Industries for up to \$30,000, so Grizzly bears two-thirds of any loss and Panda one-third. Without Grizzly's consent, Polar Bank releases Panda, and Kodiak then defaults on the full \$60,000. Panda's share would have been \$20,000, so Grizzly is released to that extent and owes Polar Bank \$40,000.
 
-<MultipleChoice id="q-6gvqv6">
+<MultipleChoice id="MCQ-REG-00147">
 
 Bear Co. borrows \$100,000 from Polar Bank. Grizzly Inc. and Panda Industries sign as co-sureties, Grizzly for up to \$100,000 and Panda for up to \$25,000. Bear repays \$40,000 of the loan. Polar Bank then releases Panda from its guaranty without Grizzly's consent, and Bear, now insolvent, defaults on the remaining \$60,000. What is the most Polar Bank can collect from Grizzly?
 
@@ -171,7 +171,7 @@ Article 9 sorts goods used as collateral into four classes, and the class decide
 
 The same item can fall into different classes in different hands. A sofa in a furniture store's showroom is the store's inventory. Once a family buys it for its living room, it is consumer goods, and if a law firm buys the same sofa for its lobby, it is equipment. When the store sells the sofa on credit and keeps a security interest, the collateral is classified by the buyer's use, not the store's.
 
-<MultipleChoice id="q-jv6jft">
+<MultipleChoice id="MCQ-REG-00148">
 
 Polar Co., an electronics store, sells a large television on credit to Ava, a dentist, who mounts it in her office's waiting room for her patients to watch. Ava signs a security agreement giving Polar a security interest in the television to secure its price, and Polar does not file a financing statement. How should the television be classified as collateral?
 
@@ -196,7 +196,7 @@ A security interest **attaches**, meaning it becomes enforceable against the deb
 2. The debtor has **rights in the collateral**.
 3. The debtor has **signed** a **security agreement** that describes the collateral, or the secured party has **possession** or **control** of the collateral. An electronic signature on an electronic record counts.
 
-<MultipleChoice id="q-mye68k">
+<MultipleChoice id="MCQ-REG-00149">
 
 Bear Co. borrows \$10,000 from Kodiak Inc. to cover a cash shortfall. The parties orally agree that a painting Bear owns, worth \$15,000, will secure the loan, and Bear hands the painting to Kodiak to hold until the loan is repaid. Bear never signs a security agreement, and Kodiak never files a financing statement. Which of the following is correct about Kodiak's security interest in the painting?
 
@@ -221,7 +221,7 @@ A security interest also follows the collateral into its **proceeds**: whatever 
 
 Proceeds matter most when the debtor sells inventory. As the priority rules below explain, a buyer in the ordinary course of business takes the goods free of the security interest the dealer gave its lender, but the lender's interest continues in the money the buyer paid.
 
-<MultipleChoice id="q-xgxnh4">
+<MultipleChoice id="MCQ-REG-00150">
 
 On May 28, Ava, a retired teacher, signs a security agreement with Polar Bank covering "all paintings Ava now owns or later acquires" to secure a personal loan, and Polar Bank files a financing statement. Polar Bank advances the \$8,000 loan on June 1, when Ava owns paintings worth \$4,000 that hang in her home. Paying cash each time, she later buys a print on June 6, a painting on June 9, and another painting on June 20, all for her home. Which of these later purchases are subject to Polar Bank's security interest?
 
@@ -238,7 +238,7 @@ Ava holds the paintings for personal use, so they are consumer goods. An after-a
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bwzzmt">
+<MultipleChoice id="MCQ-REG-00151">
 
 Grizzly Inc., a tractor dealer, gives Polar Bank a security interest in its inventory under a signed security agreement that does not mention proceeds, and Polar Bank files a financing statement covering the inventory. Ben, a farmer, buys a tractor from Grizzly's lot for \$30,000 in the ordinary course of business, without knowing of Polar Bank's interest, and pays by check. Grizzly deposits the check in a separate bank account that holds nothing else. Two weeks later, Grizzly defaults on its loan. Which of the following is correct?
 
@@ -276,7 +276,7 @@ A **PMSI in consumer goods** is perfected automatically. A PMSI in inventory or 
 
 :::
 
-<MultipleChoice id="q-2b4fc2">
+<MultipleChoice id="MCQ-REG-00152">
 
 Bear Co. owns a packaging machine. On March 5, Bear signs a security agreement giving Polar Bank a security interest in the machine to secure a loan Polar Bank has agreed to make. Polar Bank advances the \$80,000 loan on March 10 and files a financing statement covering the machine on March 25. On what dates did Polar Bank's security interest attach and become perfected, respectively?
 
@@ -306,7 +306,7 @@ When two or more creditors claim the same collateral, these rules decide who is 
 
 > **Example:** Kodiak Inc. borrows from Bank A, which files a UCC-1 on January 1, and from Bank B, which files on March 1. Both loans are secured by the same equipment, and neither is a PMSI. Bank A has priority because it filed first.
 
-<MultipleChoice id="q-aq6pwg">
+<MultipleChoice id="MCQ-REG-00153">
 
 On February 1, Panda Industries gave Polar Bank a security interest in all of its present and after-acquired equipment, and Polar Bank filed a financing statement that day. On May 1, Panda bought a machine for its factory from Kodiak Inc. on credit, and Kodiak kept a security interest in the machine to secure the price. Panda received the machine on May 1. Kodiak filed a financing statement on May 15 and never notified Polar Bank. Panda later defaults on both debts. Which creditor has priority in the machine?
 
@@ -331,7 +331,7 @@ Instead of selling, the secured party may propose to keep the collateral in full
 
 > **Example:** Grizzly Inc. defaults on a \$50,000 loan secured by equipment. The bank repossesses the equipment peacefully and sells it at a properly advertised auction for \$35,000, spending \$5,000 on repossession and sale. The bank applies \$30,000 to the loan, and Grizzly still owes a \$20,000 deficiency.
 
-<MultipleChoice id="q-akawbu">
+<MultipleChoice id="MCQ-REG-00154">
 
 Grizzly Inc. defaults on a \$45,000 loan from Polar Bank that is secured by Grizzly's equipment. Kodiak Corp. holds a junior security interest in the same equipment, securing an \$8,000 debt. Polar Bank peacefully repossesses the equipment and sells it at a commercially reasonable auction for \$60,000, spending \$3,000 on the repossession and sale. Before the proceeds are distributed, Kodiak sends Polar Bank a signed demand for payment from them. What amount should Grizzly receive from the sale proceeds?
 
@@ -366,7 +366,7 @@ For an **involuntary petition**:
 
 The minimum is adjusted every three years for inflation; for cases filed on or after April 1, 2025, it is \$21,050. The claims that count toward the minimum must be unsecured (only the part of a claim above the value of its collateral counts), not contingent, and not subject to a genuine dispute. Individual debtors must also complete **credit counseling** within the 180 days before filing.
 
-<MultipleChoice id="q-ukzhcy">
+<MultipleChoice id="MCQ-REG-00155">
 
 Bear Co. has 15 creditors and is generally not paying its debts as they come due. For an involuntary petition filed this year, the petitioning creditors' claims must total at least \$21,050. Which of the following groups of creditors may file an involuntary Chapter 7 petition against Bear?
 
@@ -387,7 +387,7 @@ When the debtor has 12 or more creditors, an involuntary petition needs at least
 
 Filing a petition creates an **automatic stay** that immediately halts most collection efforts against the debtor and its property, including lawsuits, foreclosures, repossessions, wage garnishments, and collection calls and letters. The stay does **not** stop criminal proceedings or the collection of domestic support obligations (alimony and child support).
 
-<MultipleChoice id="q-k35z92">
+<MultipleChoice id="MCQ-REG-00156">
 
 Ava, an individual, files a voluntary Chapter 7 petition on March 1. Several matters against her are under way on that date. Which of the following may continue after the filing without the bankruptcy court's permission?
 
@@ -412,7 +412,7 @@ Filing a petition creates an automatic stay that immediately halts most collecti
 
 **Chapter 13 (adjustment of debts of an individual).** Available only to **individuals with regular income** whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a **3- to 5-year plan**.
 
-<MultipleChoice id="q-hu2r9g">
+<MultipleChoice id="MCQ-REG-00157">
 
 Each of the following debtors is behind on its debts and wants to keep its property while repaying creditors over time from future income. Which of them may file a petition under Chapter 13?
 
@@ -439,7 +439,7 @@ Chapter 13 works differently, because the plan is paid from future income. A Cha
 
 > **Example:** Ben files a Chapter 7 petition on March 1. On April 10, his aunt dies and leaves him \$30,000, and in the months after filing he earns \$20,000 of wages. Because he became entitled to the inheritance within 180 days after filing, it goes to the trustee for his creditors. The wages are his to keep.
 
-<MultipleChoice id="q-rf5cxu">
+<MultipleChoice id="MCQ-REG-00158">
 
 Ava, an individual, files a Chapter 7 petition on February 1. Which of the following becomes property of her bankruptcy estate?
 
@@ -456,7 +456,7 @@ A Chapter 7 estate consists of the debtor's property as of the filing date. Prop
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2dw7a2">
+<MultipleChoice id="MCQ-REG-00159">
 
 Ben, an individual with a steady salary, is behind on his debts and is choosing between Chapter 7 and Chapter 13. In the year after he files, he expects to earn \$60,000 of wages. In which case would those wages be property of his bankruptcy estate?
 
@@ -490,7 +490,7 @@ The two chapters draw the estate differently. A Chapter 7 estate is the debtor's
 
 The wage cap, like other bankruptcy dollar amounts, is adjusted every three years; for cases filed on or after April 1, 2025, it is \$17,150 per person. Any amount above a cap is a general unsecured claim.
 
-<MultipleChoice id="q-xpvebk">
+<MultipleChoice id="MCQ-REG-00160">
 
 Polar Co., a corporation, is liquidated in a Chapter 7 case. The trustee sells the equipment that secures a \$120,000 bank loan for \$90,000 and sells Polar's other property for \$150,000. Polar's other claims are:
 
@@ -531,7 +531,7 @@ A **discharge** releases the debtor from personal liability for most debts that 
 
 A court may also **deny** a discharge entirely, for example if the debtor concealed or destroyed property, made fraudulent transfers, failed to explain a loss of assets, or received a Chapter 7 discharge within the prior **8 years**.
 
-<MultipleChoice id="q-bkk5ss">
+<MultipleChoice id="MCQ-REG-00161">
 
 Ava, an individual, files a Chapter 7 petition and receives a discharge. Which of the following debts is most likely discharged?
 
@@ -558,7 +558,7 @@ A debtor sometimes wants to keep paying a debt that the discharge would otherwis
 
 > **Example:** Ava signs an agreement to reaffirm her car loan, and it is filed with the court on May 1. Her discharge is granted on May 20. She may rescind until June 30, 60 days after the filing, because that is later than the discharge.
 
-<MultipleChoice id="q-9kgmud">
+<MultipleChoice id="MCQ-REG-00162">
 
 Ava files a Chapter 7 petition. To keep her car, she signs an agreement with Polar Bank on April 1 to reaffirm her \$12,000 car loan, and the agreement is filed with the bankruptcy court, with her lawyer's declaration, on April 5. Ava receives her discharge on May 20. What is the last day on which Ava may rescind the reaffirmation agreement?
 
@@ -586,7 +586,7 @@ The trustee can recover certain transfers the debtor made before filing:
 
 Two kinds of payments within the window are not preferences. A payment to a **fully secured** creditor gives it no more than it would receive from its collateral in a Chapter 7 case. A **contemporaneous exchange**, such as paying cash for supplies when they are delivered, is not a payment on an existing debt.
 
-<MultipleChoice id="q-dnmfmd">
+<MultipleChoice id="MCQ-REG-00163">
 
 Polar Co. files a Chapter 7 petition on December 1. It was insolvent throughout the year. Which of the following transfers can the trustee most likely recover as a preference?
 
@@ -628,7 +628,7 @@ A preference is a transfer to a creditor on an existing debt, made while the deb
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-mdneey">
+<MultipleChoice id="MCQ-REG-00164">
 
 Ben, a friend of the owner of Kodiak Corp., signs without pay as surety on Kodiak's \$50,000 loan from Polar Bank, due December 31. In June, without Ben's consent, Polar Bank and Kodiak agree to extend the due date by one year in exchange for raising the interest rate from 6% to 9%. Kodiak later defaults, and Polar Bank demands payment from Ben. Which of the following is correct?
 
@@ -645,7 +645,7 @@ A surety may raise a material modification of the debtor's obligation made witho
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8ctqak">
+<MultipleChoice id="MCQ-REG-00165">
 
 Ben, a sole proprietor, borrows \$40,000 from Polar Bank, and Grizzly Inc. and Panda Industries sign as co-sureties, each for up to \$40,000. Ben later files a Chapter 7 petition. The trustee pays Polar Bank \$12,000 on its claim, and Ben receives a discharge of the rest of the loan. Polar Bank then demands the unpaid balance from Grizzly alone. What is the most Polar Bank can collect from Grizzly?
 
@@ -662,7 +662,7 @@ A discharge releases the debtor from personal liability, but it does not affect 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jkpvyx">
+<MultipleChoice id="MCQ-REG-00166">
 
 On March 1, Panda Industries signs a security agreement giving Polar Bank a security interest in a valuable painting that hangs in Panda's lobby, and Polar Bank files a financing statement covering the painting that day. Polar Bank does not advance its \$50,000 loan until April 10. Meanwhile, on March 15, Panda borrows \$30,000 from Kodiak Lending, signs a security agreement covering the same painting, and delivers the painting to Kodiak to hold. Panda later defaults on both loans. Which creditor has priority in the painting?
 
@@ -679,7 +679,7 @@ Polar Bank's interest attached on April 10, when it gave value, and was perfecte
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rqmbrk">
+<MultipleChoice id="MCQ-REG-00167">
 
 Ava buys a \$10,000 piano for her home from Polar Co., a music store, on credit, and Polar keeps a purchase money security interest in it. After paying \$7,000 of the price, Ava loses her job and defaults. Polar peacefully repossesses the piano, which is now worth \$6,000, and would like to keep it in full satisfaction of the \$3,000 balance. Which of the following is correct?
 
@@ -696,7 +696,7 @@ After a default, a secured party may usually propose to keep the collateral in f
 
 </MultipleChoice>
 
-<MultipleChoice id="q-njkugs">
+<MultipleChoice id="MCQ-REG-00168">
 
 Ben, an individual with a steady salary and debts within the Chapter 13 limits, owes money to 8 creditors and is generally not paying his debts as they come due. Polar Bank, one of the 8, holds an undisputed, unsecured claim of \$25,000 and wants to start a bankruptcy case against him. The minimum total for petitioning creditors' claims is \$21,050. Which of the following is correct?
 
@@ -713,7 +713,7 @@ An involuntary petition is available only under Chapters 7 and 11. When the debt
 
 </MultipleChoice>
 
-<MultipleChoice id="q-aubf4y">
+<MultipleChoice id="MCQ-REG-00169">
 
 Polar Co., a corporation, is liquidated under Chapter 7. Polar Bank had lent Polar \$100,000 under a signed security agreement covering Polar's equipment, but it never filed a financing statement, and the equipment stayed in Polar's possession. The trustee sells the equipment for \$50,000 and Polar's other property for \$100,000. The other claims are administrative expenses of \$25,000, taxes entitled to priority of \$15,000, and general unsecured trade claims of \$100,000. What total amount will Polar Bank receive?
 
@@ -730,7 +730,7 @@ Perfection makes a security interest effective against third parties, including 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-39tpud">
+<MultipleChoice id="MCQ-REG-00170">
 
 Grizzly Inc. files a Chapter 7 petition. It has been insolvent for several years. Which of the following transfers can the trustee most likely recover as a fraudulent transfer?
 

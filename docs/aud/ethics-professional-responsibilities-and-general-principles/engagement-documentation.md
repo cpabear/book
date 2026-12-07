@@ -22,7 +22,7 @@ An experienced auditor here means someone who understands audit processes, the s
 
 Beyond supporting the opinion, documentation helps the team plan and supervise the work, lets reviewers and engagement quality reviewers evaluate it, provides a record for next year's audit, and supports external inspections and peer reviews.
 
-<MultipleChoice id="q-zv3hbb">
+<MultipleChoice id="MCQ-AUD-00117">
 
 The engagement partner on the audit of Panda Industries, a nonissuer, reviews the workpapers for Panda's warranty reserve. The senior who did the work explains that the file is brief because everyone on the team knows what was done and can explain it if asked. Under generally accepted auditing standards, the documentation must be sufficient to enable whom to understand the procedures performed, the evidence obtained, and the significant judgments made?
 
@@ -47,7 +47,7 @@ When the engagement partner performs all of the audit work alone, some documenta
 
 **Example:** Kodiak Partners is audited by a sole practitioner who plans, performs, and concludes on every area herself. Her file has no record of team discussions and no review sign-offs by others, and she combines her understanding of Kodiak, her risk assessment, and her planned responses in one planning memo. Each test still identifies the items examined and records the results and her conclusions, and her memo explains her significant judgments, so a peer reviewer could follow the audit without asking her what she did.
 
-<MultipleChoice id="q-fjpw5f">
+<MultipleChoice id="MCQ-AUD-00118">
 
 Grizzly Industries, a small nonissuer, is audited by a sole practitioner who performs every part of the audit herself. She reasons that, because no one else worked on the engagement, her file needs to record her final conclusions but not the significant judgments she made in reaching them. Which of the following is accurate?
 
@@ -79,7 +79,7 @@ The auditor also documents discussions of significant findings or issues with ma
 
 **Example:** For Bear Co.'s accounts receivable, the team confirms 40 customer balances. The file shows how the sample was selected, lists each customer and balance, includes the confirmations sent and received, describes the alternative procedures for nonresponses, and concludes on whether receivables are materially misstated. The staff accountant who did the work and the senior who reviewed it each sign off with the date.
 
-<MultipleChoice id="q-566g6m">
+<MultipleChoice id="MCQ-AUD-00119">
 
 To test sales cutoff for Bear Co., a nonissuer, a staff accountant selects 25 sales haphazardly from those recorded in the last five days of Year 1 and the first five days of Year 2 and compares each with its shipping document. Which of the following entries in the workpaper best meets the requirement to record the identifying characteristics of the specific items tested?
 
@@ -102,7 +102,7 @@ The most important part of the file is the record of the hard calls. Significant
 
 **Example:** Honey Entertainment's goodwill impairment test uses a revenue growth rate well above industry forecasts. The workpapers document the team's evaluation of the rate, the alternative scenarios it ran, its discussion with the engagement partner and a valuation specialist, and its conclusion that an additional \$2.3 million impairment was needed.
 
-<MultipleChoice id="q-nnjbky">
+<MultipleChoice id="MCQ-AUD-00120">
 
 Ursa Security, a nonissuer, measures its allowance for credit losses using a loss rate well below its recent experience, a matter the auditor has identified as a significant risk. The team runs alternative loss-rate scenarios, consults the firm's credit risk specialists, and concludes that Ursa must increase the allowance by \$900,000, which Ursa records. In addition to the basis for that conclusion, what must the file document for this matter?
 
@@ -129,7 +129,7 @@ Documentation is also not a substitute for the entity's own accounting records. 
 
 **Example:** A reviewer of Polar Inc.'s audit file suggests adding a checklist confirming that the team planned the audit and agreed the terms with management. The engagement partner points out that the file already contains the documented audit plan and the engagement letter signed by Polar's CFO, which demonstrate both, so the checklist would add nothing. The partner also has the senior remove three earlier drafts of the inventory memo, keeping only the final, reviewed version.
 
-<MultipleChoice id="q-82x588">
+<MultipleChoice id="MCQ-AUD-00121">
 
 While reviewing the audit file for Ursa Security, a nonissuer, a newly hired manager asks the senior to add a checklist confirming that the team planned the audit and agreed on the terms of the engagement with management. The file already contains a documented audit plan and an engagement letter signed by Ursa's CFO. Is the checklist required?
 
@@ -171,7 +171,7 @@ Watch the entity type. Nonissuer: **60 days and 5 years**. Issuer: **14 days and
 
 :::
 
-<MultipleChoice id="q-x8m67g">
+<MultipleChoice id="MCQ-AUD-00122">
 
 Honeycomb & Hollow LLP completed its audit of Honey Entertainment, a nonissuer, and dated its report March 2, Year 2. On March 9, Year 2, the firm gave Honey Entertainment permission to use the report, and Honey Entertainment sent its financial statements to its lenders on March 20, Year 2. What is the latest date by which the firm must complete the assembly of the final audit file?
 
@@ -188,7 +188,7 @@ The documentation completion date for an audit of a nonissuer is no later than 6
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qka5s8">
+<MultipleChoice id="MCQ-AUD-00123">
 
 Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Polar Inc., an issuer, March 3, Year 2. It gave Polar permission to use the report on March 10, Year 2, and completed the assembly of the final audit file on March 20, Year 2. Until what date, at a minimum, must the firm retain the audit documentation?
 
@@ -213,7 +213,7 @@ After the report date, the assembly period is for administrative work. Besides d
 
 **Example:** Fieldwork on Bear Co.'s audit ends on February 20. The engagement partner finishes reviewing the documentation on February 25, and on February 27 management completes the notes and asserts its responsibility for the statements in its representation letter. The firm dates its report February 27. During assembly in March, the senior writes up a cutoff test that she performed and discussed with the manager on February 24. The write-up is a normal part of assembly, because the evidence was obtained and agreed before the report date.
 
-<MultipleChoice id="q-s5uryy">
+<MultipleChoice id="MCQ-AUD-00124">
 
 Honeycomb & Hollow LLP completes fieldwork on the audit of Polar Inc., a nonissuer, on February 18, Year 2. The engagement partner completes her review of the audit documentation on February 24, Year 2. Polar's management finishes the notes to the financial statements and asserts its responsibility for the statements on February 26, Year 2. The firm grants Polar permission to use the report on March 3, Year 2. What is the earliest date the firm may date its report?
 
@@ -230,7 +230,7 @@ AU-C 700 requires the report to be dated no earlier than the date on which the a
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mzxp4x">
+<MultipleChoice id="MCQ-AUD-00125">
 
 Honeycomb & Hollow LLP dated its report on the financial statements of Kodiak Partners, a nonissuer, March 1, Year 2, and released it March 6, Year 2. Which of the following may the senior do during the assembly period?
 
@@ -257,7 +257,7 @@ Additions typically arise when the auditor learns of a fact that existed at the 
 
 **Example:** Six months after the documentation completion date for Ursa Security's audit, the firm learns that a large receivable it confirmed was fictitious. The auditor adds a dated memorandum describing the discovery, the additional procedures performed, and the effect on the report. The original confirmation workpaper is not removed; it stays in the file alongside the new memo.
 
-<MultipleChoice id="q-qmgg6g">
+<MultipleChoice id="MCQ-AUD-00126">
 
 Eight months after the documentation completion date for the audit of Ursa Security, a nonissuer, the firm's internal inspection asks how the team concluded on the inventory obsolescence reserve. Before the report was dated, the senior and the engagement partner discussed the reserve and agreed that it was reasonable, but the file contains only the reserve schedule with the senior's sign-off. What should the firm do?
 
@@ -287,7 +287,7 @@ The two standards share the experienced auditor test and most of the content req
 
 **Example:** In Polar Inc.'s audit, the team tests journal entries for management override. The file lists each entry tested by entry number, date, and amount, along with the selection criteria and results. A note saying only "tested a sample of journal entries; no exceptions" would not meet either standard, because another auditor could not identify what was tested.
 
-<MultipleChoice id="q-q8t9ck">
+<MultipleChoice id="MCQ-AUD-00127">
 
 Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Panda Industries, a nonissuer. Which of the following documentation requirements applies to the Polar Inc. audit but not to the Panda Industries audit?
 
@@ -304,7 +304,7 @@ AU-C 230 and AS 1215 share the experienced auditor test and most of the content 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nt8j88">
+<MultipleChoice id="MCQ-AUD-00128">
 
 During a PCAOB inspection of Honeycomb & Hollow LLP's audit of Grizzly Industries, an issuer, the inspector finds no documentation that the team tested the operating effectiveness of controls over payroll, as the audit plan called for. The senior assigned to the work says she remembers performing the tests and finding no exceptions. Under PCAOB auditing standards, which of the following is accurate?
 
@@ -338,7 +338,7 @@ AS 1215 presumes that work the documentation does not show was not performed. To
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-tutcgh">
+<MultipleChoice id="MCQ-AUD-00129">
 
 New staff at Honeycomb & Hollow LLP ask why the firm insists on complete documentation even for audit areas where no problems were found. Besides providing the main support for the auditor's report, which of the following is a purpose of audit documentation?
 
@@ -355,7 +355,7 @@ Documentation is the main support for the auditor's report. It also helps the te
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bgrrsp">
+<MultipleChoice id="MCQ-AUD-00130">
 
 A staff accountant's workpaper for the payroll test at Panda Industries, a nonissuer, lists the employee number and pay date of each of the 25 paychecks tested, shows the staff accountant's initials and the date she finished the test, and states her conclusion that payroll expense is not materially misstated. The senior reviewed the workpaper but left no record of the review. What must be added to meet the documentation requirements of generally accepted auditing standards?
 
@@ -372,7 +372,7 @@ For the audit procedures performed, AU-C 230 requires the auditor to record the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3ccprc">
+<MultipleChoice id="MCQ-AUD-00131">
 
 During the audit of Bear Co., a nonissuer, the engagement partner and Bear's CFO disagree about whether a bill-and-hold arrangement supports recognizing revenue. After several meetings with the CFO, the partner raises the matter in a phone call with the chair of Bear's audit committee, and Bear ultimately accepts the firm's position and adjusts revenue. Besides the basis for the conclusion and the alternatives considered, what must the file record about the discussions?
 
@@ -389,7 +389,7 @@ A disagreement with management over revenue recognition is a significant finding
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7uju8c">
+<MultipleChoice id="MCQ-AUD-00132">
 
 Honeycomb & Hollow LLP released its report on the financial statements of Grizzly Industries, an issuer, on March 2, Year 2. On March 12, Year 2, the senior discards superseded drafts of the revenue memo. On April 10, Year 2, she finds a superseded draft of the inventory memo that she overlooked and wants to discard it as well. Which of the following is accurate?
 
@@ -406,7 +406,7 @@ For an issuer, AS 1215 requires the complete and final audit file to be assemble
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zbzm69">
+<MultipleChoice id="MCQ-AUD-00133">
 
 Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Polar Inc., an issuer, on March 10, Year 2. In Year 5, the firm moves its archived audit files, including Polar's, to a new document management system. Which of the following must the firm do with Polar's audit file?
 

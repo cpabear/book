@@ -36,7 +36,7 @@ The yield variance is (10,500 - 10,000) × \$4.00 = **\$2,000 U**. Together they
 
 Sun Bear saved \$2,625 by using less honey than the recipe calls for, but it took 500 more pounds of input to make the same granola, which cost \$2,000. The net saving is \$625, before asking whether customers notice the difference. The same split works for labor: a labor mix variance for staffing a job with more senior workers than planned, and a labor yield variance for the total hours.
 
-<MultipleChoice id="q-nkjxau">
+<MultipleChoice id="MCQ-BAR-00158">
 
 Polar Inc. makes sorbet from fruit puree, with a standard price of \$3.00 a pound, and sugar syrup, at \$1.00 a pound, blended 70% puree and 30% syrup. The standard yield is 9 pounds of sorbet from every 10 pounds of input. In July, Polar made 18,000 pounds of sorbet from 14,000 pounds of puree and 7,000 pounds of syrup. What was Polar's materials yield variance for July?
 
@@ -53,7 +53,7 @@ The standard input allowed for 18,000 pounds of sorbet is 18,000 ÷ 0.9 = 20,000
 
 </MultipleChoice>
 
-<MultipleChoice id="q-aata2v">
+<MultipleChoice id="MCQ-BAR-00159">
 
 Sun Bear Foods also makes trail mix from peanuts, with a standard price of \$2.00 a pound, and almonds, at \$6.00 a pound, blended 75% peanuts and 25% almonds. The standard yield is 9 pounds of trail mix from every 10 pounds of input. In May, Sun Bear made 9,000 pounds of trail mix from 7,200 pounds of peanuts and 3,600 pounds of almonds. What was Sun Bear's materials mix variance for May?
 
@@ -81,7 +81,7 @@ Kodiak Partners, a tax practice, staffs its returns 40% with senior staff at a s
 
 Together they equal the \$13,500 unfavorable labor efficiency variance: senior staff (1,550 - 1,200) × \$60 = \$21,000 U and junior staff (1,550 - 1,800) × \$30 = \$7,500 F. Leaning on senior staff cost \$9,300, and it did not save time: the returns still took 100 hours more than standard. Paying more or less than the standard rate per hour is a separate matter, measured by the labor rate variance.
 
-<MultipleChoice id="q-dakd2z">
+<MultipleChoice id="MCQ-BAR-00160">
 
 Grizzly Inc.'s field service department staffs repair jobs 25% with master technicians, at a standard rate of \$48 an hour, and 75% with apprentices, at \$24 an hour, and allows 4 hours per job. In June it completed 500 jobs using 700 master technician hours and 1,400 apprentice hours. The master technicians were paid \$50 an hour. What was the department's labor mix variance for June?
 
@@ -128,7 +128,7 @@ $$
 
 In all of these, a positive result is favorable. Some questions measure the volume variance in revenue terms, multiplying by the budgeted price instead of the budgeted CM. Read the requirement to see which one is asked for. When industry data is available, the quantity variance can be split once more, into a **market size variance** (the whole market grew or shrank) and a **market share variance** (the company won or lost share of it).
 
-<MultipleChoice id="q-zaeubq">
+<MultipleChoice id="MCQ-BAR-00161">
 
 Moon Bear Outdoors budgeted to sell 12,000 tents at \$80 each, with a variable cost of \$50 a tent. It sold 11,000 tents at \$83 each, and its variable cost was \$51 a tent. What were Moon Bear's sales price variance and its sales volume variance measured in contribution margin, respectively?
 
@@ -174,7 +174,7 @@ A favorable mix variance means the mix shifted toward products with **higher con
 
 :::
 
-<MultipleChoice id="q-22972g">
+<MultipleChoice id="MCQ-BAR-00162">
 
 Kodiak Inc. sells two tents. Its Year 2 budget and actual unit sales were:
 
@@ -198,7 +198,7 @@ Kodiak sold 11,000 tents against a budget of 10,000, and the mix moved toward th
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pqsz7f">
+<MultipleChoice id="MCQ-BAR-00163">
 
 Grizzly Inc. sells two lines of steel shelving. Its Year 2 budget and actual unit sales were:
 
@@ -238,7 +238,7 @@ The budgeted average CM per unit is the one used for the quantity variance, weig
 
 Suppose Bear Co.'s budget of 10,000 units assumed a 10% share of a 100,000-unit market. The market actually grew to 120,000 units, and Bear's 11,000 units were a share of about 9.2%. At Bear's budgeted average CM of \$21.60, the market size variance is (120,000 - 100,000) × 10% × \$21.60 = **\$43,200 F**, and the market share variance is (11,000 - 12,000) × \$21.60 = **\$21,600 U**, since a 10% share of the actual market would have been 12,000 units. Together they equal the \$21,600 favorable quantity variance. The story changes: Bear's extra sales came from a growing market, and it actually lost ground to its competitors.
 
-<MultipleChoice id="q-87w47c">
+<MultipleChoice id="MCQ-BAR-00164">
 
 Cub Co. budgeted Year 2 sales of 12,000 bunk beds, a 15% share of an expected market of 80,000 beds, with a budgeted contribution margin of \$150 a bed. The market turned out to be 70,000 beds, and Cub sold 11,200 beds at budgeted prices and costs. What was Cub's market share variance for Year 2?
 
@@ -255,7 +255,7 @@ Cub sold 800 fewer beds than budgeted, a sales quantity variance of \$120,000 un
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jmff66">
+<MultipleChoice id="MCQ-BAR-00165">
 
 Panda Industries budgeted Year 2 sales of 30,000 crates, a 12% share of an expected market of 250,000 crates, with a budgeted contribution margin of \$20 a crate. The market grew to 300,000 crates, and Panda sold 33,000 crates at budgeted prices and costs. What was Panda's market size variance for Year 2?
 
@@ -288,7 +288,7 @@ The question is whether the volume the cut won was worth the margin it gave up, 
 
 Contribution margin rose from \$240,000 to 13,000 × \$19 = \$247,000, so the cut paid off, but by \$7,000, nothing like the \$115,000 increase in revenue. Revenue overstates the gain because each extra bag carries its \$36 variable cost, and every bag, including the 10,000 Moon Bear expected to sell anyway, now earns \$5 less. Selling about 370 fewer bags, or taking on more than \$7,000 of new fixed costs to serve the customer, such as added warehouse space, would have turned the result unfavorable. The price variance alone would have condemned the decision, and revenue alone would have overpraised it; only the two variances together answer the question.
 
-<MultipleChoice id="q-5ur5ps">
+<MultipleChoice id="MCQ-BAR-00166">
 
 Grizzly Inc. budgeted to sell 20,000 storage cabinets at \$40 each, with a variable cost of \$25 a cabinet. To match a competitor's promotion, it cut the price to \$37 and sold 24,000 cabinets. Variable cost per cabinet and fixed costs were as budgeted. What was the net effect of the price cut on Grizzly's contribution margin, compared with the budget?
 
@@ -328,7 +328,7 @@ Responsibility follows control. A variance should be charged to the manager who 
 
 If production demands a rush order that forces purchasing to pay express prices, the unfavorable price variance belongs to production's scheduling, not to purchasing.
 
-<MultipleChoice id="q-zw5zgq">
+<MultipleChoice id="MCQ-BAR-00167">
 
 Black Bear Outfitters' production department finished its weekly schedule late and did not tell purchasing that it needed more fabric until the day before the fabric was due on the line. Purchasing had to buy from a local supplier at express prices, which produced a \$6,000 unfavorable materials price variance. The fabric met specifications, and the market price of fabric did not change. Who should be held responsible for the variance?
 
@@ -351,7 +351,7 @@ Variances often have one cause that shows up in several places. Panda's labor va
 
 The classic chain starts in purchasing. Cheap, lower-grade materials produce a favorable price variance, then an unfavorable quantity variance as more material is scrapped, and an unfavorable labor efficiency variance as workers struggle with it or rework it. A purchasing manager judged only on the price variance is rewarded for a decision that cost the company money. Evaluate linked variances together, and judge the decision that caused them.
 
-<MultipleChoice id="q-bvhj8j">
+<MultipleChoice id="MCQ-BAR-00168">
 
 Cub Co. assembles bunk beds from lumber and applies overhead on direct labor hours. To cut costs, its purchasing manager switched to a lower grade of lumber, which the supplier sells for less than Cub's standard price. Nothing else changed. Which pattern of materials price, materials quantity, and labor efficiency variances, respectively, is most likely to result?
 
@@ -378,7 +378,7 @@ Favorable is an arithmetic label. Some favorable variances signal problems:
 - A favorable labor efficiency variance from rushing work, followed by returns and warranty claims.
 - A favorable sales price variance that comes with a larger unfavorable sales volume variance, because the price increase drove customers away.
 
-<MultipleChoice id="q-nmhb5f">
+<MultipleChoice id="MCQ-BAR-00169">
 
 Grizzly Inc.'s March performance report shows four favorable variances, each with the cause its managers gave. Which one most likely signals a problem rather than good performance?
 
@@ -399,7 +399,7 @@ Favorable is an arithmetic label: it says actual cost was below standard or budg
 
 Investigating every variance costs more than it saves, so managers use **management by exception**. A variance is worth investigating when it is material (beyond a threshold set both as a percentage of the standard and as a dollar amount), when it recurs or trends in one direction even if each month is small, when it is controllable so that the investigation can lead to action, and when the likely benefit of correcting the cause exceeds the cost of investigating. Some companies set statistical control limits from a variance's normal fluctuation and investigate only what falls outside them. Large favorable variances deserve a look too: they may reveal a standard that is out of date, or a saving that other departments could copy.
 
-<MultipleChoice id="q-6tcjs8">
+<MultipleChoice id="MCQ-BAR-00170">
 
 Panda Industries uses management by exception. It treats a variance as material when it exceeds both 5% of the standard and \$5,000. Which of the following variances on its October report most deserves investigation?
 
@@ -426,7 +426,7 @@ $$
 
 Setting the two sides equal gives the break-even probability: the cost of investigating divided by the net saving. Suppose investigating a labor efficiency variance at Panda's plant would cost \$3,000, and if a problem is found, fixing it would cost \$1,000 and save \$21,000 over the coming months, a net saving of \$20,000. The break-even probability is \$3,000 ÷ \$20,000 = 15%. If the size and trend of the variance suggest a 25% chance that something is wrong, the expected benefit is \$5,000, more than the \$3,000 cost, so Panda should investigate. A small variance within its normal range might suggest only a 5% chance, an expected benefit of \$1,000, which is not worth \$3,000. The probabilities are judgments, often guided by statistical control limits, but the model shows why a large or recurring variance in a costly process earns attention first.
 
-<MultipleChoice id="q-jy32f5">
+<MultipleChoice id="MCQ-BAR-00171">
 
 Grizzly Inc.'s controller estimates that investigating an unfavorable materials quantity variance in its stamping department would cost \$5,600. If the process is out of control, correcting it would cost \$2,000 and would save \$30,000 over the rest of the year. If the process is in control, nothing needs to change. What is the lowest probability that the process is out of control at which an investigation is worthwhile?
 
@@ -460,7 +460,7 @@ The Analysis task asks you to work backward from a business question to the vari
 | Selling a different number of units | Sales volume variance, split into quantity and mix |
 | Performance at the volume actually achieved | Flexible budget variance |
 
-<MultipleChoice id="q-9vy5yx">
+<MultipleChoice id="MCQ-BAR-00172">
 
 Cub Co. rearranged its bunk bed assembly line in June to cut handling time. The same month, a new union contract raised wage rates by \$1.50 an hour. The plant manager wants to know whether the new layout let the crews build beds faster. Which variance answers that question?
 
@@ -483,7 +483,7 @@ Name the cost driver the question is about, then choose the variance that isolat
 
 The question is about the price paid, so the answer is the materials price variance, measured at purchase because that is when the higher price was paid: 40,000 × (\$2.55 - \$2.40) = **\$6,000 U**. It belongs to purchasing, or, if the increase is market-wide and lasting, to the standard itself, which should be updated. The production manager answers only for the quantity variance, (38,000 - 37,500) × \$2.40 = **\$1,200 U**, which is priced at standard so that the supplier's increase cannot leak into it. If the controller wanted only the price effect on the steel used, the variance at use would be 38,000 × \$0.15 = \$5,700 U.
 
-<MultipleChoice id="q-wbs7xs">
+<MultipleChoice id="MCQ-BAR-00173">
 
 Kodiak Inc. sets a standard price of \$8.00 a pound for copper wire. In April its supplier raised the price to \$8.50. Kodiak bought 12,000 pounds and used 11,600 pounds, and the standard quantity allowed for April's output was 11,000 pounds. Kodiak records the materials price variance at purchase. What amount of materials variance should the production manager answer for?
 
@@ -515,7 +515,7 @@ The question is whether the crew's lower wage was worth its slower pace, so spli
 
 The favorable rate variance is real, but the 300 extra hours cost more than it saved. Counting the overhead driven by labor hours, the crew cost \$3,600 more than standard, not \$600. If training brings the crew up to standard within a few months, the decision may still pay off, and that is the question to ask next.
 
-<MultipleChoice id="q-pqx82u">
+<MultipleChoice id="MCQ-BAR-00174">
 
 Grizzly Inc.'s standard allows 1.5 labor hours per unit at \$20 an hour, and it applies variable overhead at \$8 per labor hour. To save money, Grizzly staffed a new product line with a crew paid \$18 an hour. In July the crew made 2,000 units in 3,400 hours, and its work met Grizzly's quality standards. What was the net effect of the crew decision on Grizzly's costs, compared with standard?
 
@@ -543,7 +543,7 @@ Split the underapplied amount into its two drivers:
 
 The answer is no: almost all of the underapplied overhead is a volume effect. The volume variance does not mean Kodiak spent \$30,000 more than planned; its fixed costs were close to budget. It means there were fewer units to absorb them.
 
-<MultipleChoice id="q-wufrcd">
+<MultipleChoice id="MCQ-BAR-00175">
 
 Polar Inc. budgets fixed manufacturing overhead of \$300,000 a quarter and applies it at \$25 per machine hour, based on a denominator of 12,000 machine hours. In the second quarter, a large customer canceled its orders. The output Polar made allowed 10,800 standard machine hours, the plant ran 11,000 machine hours, and actual fixed overhead was \$296,000. The CFO asks whether the plant manager kept fixed costs under control. Which variance answers the CFO's question, and what is its amount?
 
@@ -574,7 +574,7 @@ Total units are on budget, so the sales quantity variance is zero. The question 
 
 The whole \$21,000 shortfall is mix. The budgeted mix earned an average contribution margin of \$26 per cooler, and the actual mix earned \$23.90. A unit target rewarded the sales team for selling whichever cooler was easier to sell. A target set in contribution margin, or a separate target for Deluxe coolers, would tie the team to profit.
 
-<MultipleChoice id="q-8ttrhb">
+<MultipleChoice id="MCQ-BAR-00176">
 
 Moon Bear Outdoors budgeted sales of 6,000 Basic grills, at a price of \$120 and a contribution margin of \$30 each, and 4,000 Premium grills, at a price of \$250 and a contribution margin of \$80 each. It sold 10,000 grills, as budgeted, at budgeted prices and costs, but 7,000 were Basic and 3,000 Premium. What was Moon Bear's sales volume variance, measured in contribution margin?
 
@@ -610,11 +610,11 @@ For cost variances, a positive result is unfavorable. For sales variances, a pos
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-vazmgn */} **Moon Bear Outdoors** budgeted sales of 3,000 tents (budgeted CM \$40 each) and 7,000 backpacks (budgeted CM \$10 each). It sold 2,400 tents and 9,600 backpacks at budgeted prices and costs. Compute the sales mix, quantity, and volume variances, and explain the result.
+1. {/* #PRB-BAR-00013 */} **Moon Bear Outdoors** budgeted sales of 3,000 tents (budgeted CM \$40 each) and 7,000 backpacks (budgeted CM \$10 each). It sold 2,400 tents and 9,600 backpacks at budgeted prices and costs. Compute the sales mix, quantity, and volume variances, and explain the result.
 
-2. {/* #q-mjczhq */} After switching to a cheaper supplier, a plant reports a \$12,000 favorable materials price variance and a \$15,000 unfavorable materials quantity variance, and its labor efficiency variance has turned unfavorable. The purchasing manager asks for a bonus. What should management conclude?
+2. {/* #PRB-BAR-00014 */} After switching to a cheaper supplier, a plant reports a \$12,000 favorable materials price variance and a \$15,000 unfavorable materials quantity variance, and its labor efficiency variance has turned unfavorable. The purchasing manager asks for a bonus. What should management conclude?
 
-3. {/* #q-p7bqz4 */} Name the variance that answers each question. (a) How much of the drop in operating income came from selling fewer units than planned? (b) Did the plant pay more for electricity per machine hour than planned? (c) Did the night shift take longer than standard to make its output? (d) How much fixed overhead went unabsorbed because the plant ran below its planned capacity? (e) Did replacing some honey with oats in the granola recipe save money overall?
+3. {/* #PRB-BAR-00015 */} Name the variance that answers each question. (a) How much of the drop in operating income came from selling fewer units than planned? (b) Did the plant pay more for electricity per machine hour than planned? (c) Did the night shift take longer than standard to make its output? (d) How much fixed overhead went unabsorbed because the plant ran below its planned capacity? (e) Did replacing some honey with oats in the granola recipe save money overall?
 
 :::tip[Answers]
 
@@ -632,7 +632,7 @@ For cost variances, a positive result is unfavorable. For sales variances, a pos
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-5u3xxg">
+<MultipleChoice id="MCQ-BAR-00177">
 
 Sun Bear Foods' June report for its granola line shows a materials mix variance of \$3,000 favorable and a materials yield variance of \$4,500 unfavorable. During June the plant manager had replaced some of the honey in the recipe with oats, the cheaper ingredient. Which conclusion is best supported?
 
@@ -649,7 +649,7 @@ The mix and yield variances split the materials quantity variance. The favorable
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fak48u">
+<MultipleChoice id="MCQ-BAR-00178">
 
 Sun Bear Foods sells granola and trail mix. Its Year 2 budget and actual results were:
 
@@ -673,7 +673,7 @@ The sales price variance is (actual price - budgeted price) × actual quantity, 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3gqmkd">
+<MultipleChoice id="MCQ-BAR-00179">
 
 Black Bear Outfitters' purchasing manager, who earns a bonus for favorable materials price variances, switched to a cheaper grade of plastic resin without consulting production. The new resin cracked more often during molding, and the molding crews spent extra hours reworking parts, which produced an \$8,000 unfavorable labor efficiency variance. Who should be held responsible for the labor efficiency variance?
 
@@ -690,7 +690,7 @@ A variance is charged to the manager who could have influenced it, which is not 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qjchpv">
+<MultipleChoice id="MCQ-BAR-00180">
 
 Bear Co. applies fixed manufacturing overhead at \$10 a unit, based on a denominator level of 12,000 units a year. Its plant manager, whose bonus depends on absorption costing operating income, produced 14,000 units in Year 2, although only 11,000 were sold and demand is not expected to grow. Bear had no inventory at the start of Year 2. Which statement is best supported?
 
@@ -707,7 +707,7 @@ The production volume variance is (14,000 - 12,000) × \$10 = \$20,000 favorable
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3hu63r">
+<MultipleChoice id="MCQ-BAR-00181">
 
 Panda Industries' labor efficiency variance in its finishing department has been about 15% favorable every month since a new fixture was installed four months ago, and quality has not changed. The variance is well above Panda's materiality threshold. What should Panda's management do?
 
@@ -724,7 +724,7 @@ Large favorable variances deserve a look too. Here the likely cause is plain: th
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vc3r8q">
+<MultipleChoice id="MCQ-BAR-00182">
 
 Polar Inc.'s contribution margin fell short of budget because it sold fewer units than planned. Industry data show that the total market for its product also shrank during the year. The CFO wants to know how much of the shortfall came from losing customers to competitors. Which variance answers the CFO's question?
 

@@ -5,8 +5,8 @@
 // Questions" in AGENTS.md). This plugin moves each answer under its question,
 // so a reader can check one question at a time without seeing the others:
 //
-//   1. {/* #q-9wd3mt */} A component has ...      <PracticeQuestion
-//   2. {/* #q-h62kx8 */} Panda's standard ...  =>    id="q-9wd3mt" number="1">
+//   1. {/* #PRB-BAR-00004 */} A component ...    <PracticeQuestion
+//   2. {/* #PRB-BAR-00005 */} Panda's ...     =>   id="PRB-BAR-00004" number="1">
 //   :::tip[Answers]                                 A component has ...
 //   1. At purchase: ...                             <div data-practice="answer">
 //   2. The efficiency variance ...                    At purchase: ...
@@ -15,7 +15,7 @@
 // src/components/PracticeQuestion renders each one with its label, its ID,
 // and a "Show answer" toggle. It runs after remark-question-ids.ts, which has
 // already taken each question's ID out of its comment. A question written as
-// a numbered paragraph (`**1.** {/* #q-... */} ...`) takes the blocks under
+// a numbered paragraph (`**1.** {/* #PRB-... */} ...`) takes the blocks under
 // it, such as a list of choices, up to the next question. The build fails
 // when the questions and answers do not pair up.
 
@@ -40,7 +40,8 @@ function textOf(node: Node): string {
 
 function idOf(node: Node): string | undefined {
   const props = node.data?.hProperties as { id?: unknown } | undefined;
-  return typeof props?.id === "string" && props.id.startsWith("q-")
+  // A question ID (see plugins/question-ids.ts), not a heading's.
+  return typeof props?.id === "string" && /^(MCQ|PRB|EX)-/.test(props.id)
     ? props.id
     : undefined;
 }

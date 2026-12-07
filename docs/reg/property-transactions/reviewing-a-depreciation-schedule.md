@@ -14,7 +14,7 @@ This chapter works a full exercise for Kodiak Coffee Inc., a C corporation, for 
 
 ## Exercise: Kodiak Coffee Inc. {/* #exercise-kodiak-coffee-inc */}
 
-{/* #q-xrvacs */}
+{/* #EX-REG-00001 */}
 
 Kodiak Coffee Inc. is a calendar-year C corporation that roasts coffee and sells it wholesale to cafes and grocers. Its roasting and handling equipment is 7-year property (asset class 20.4, manufacture of other food products). Kodiak deducts all of its depreciation on Form 1120, line 20; none is included in cost of goods sold. Its controller prepared the 2026 depreciation schedule, and you are the reviewer.
 
@@ -39,7 +39,7 @@ Notes from the client file for 2026:
 7. **Roasting line.** Kodiak signed a written binding contract for a new roasting line on December 10, 2024. The contract has no cancellation clause. The line was installed and placed in service in November 2026 at a cost of \$500,000, and Kodiak elected to expense \$300,000 of it under Section 179, about the amount of taxable income it projected for the year.
 8. **Elections and income.** Kodiak did not elect out of bonus depreciation for any class of property in 2026. Its taxable income before depreciation, amortization, and the Section 179 deduction is \$640,000, and it has no net operating loss carryforward, charitable contributions, or dividends received.
 
-<MultipleChoice id="q-95tcba">
+<MultipleChoice id="MCQ-REG-00371">
 
 In April 2026, Bear Co., a calendar-year corporation, buys a new crossover SUV with a gross vehicle weight rating of 5,800 pounds for \$48,000. The SUV is driven by Bear's president, who owns 30% of its stock, and the written mileage log shows 15,000 of the year's 20,000 miles for business and the rest for commuting and personal trips. Bear did not elect out of bonus depreciation and makes no Section 179 election. For a passenger automobile placed in service in 2026, the first-year depreciation cap is \$20,300 with bonus depreciation and \$12,300 without it, and the first-year MACRS rate for 5-year property under the half-year convention is 20%. What is Bear's 2026 depreciation deduction for the SUV?
 
@@ -56,7 +56,7 @@ The log shows 15,000 ÷ 20,000 = 75% business use, and because the president own
 
 </MultipleChoice>
 
-<MultipleChoice id="q-e2zbz7">
+<MultipleChoice id="MCQ-REG-00372">
 
 In February 2026, Cub Bakery Inc., a calendar-year corporation, signed a letter of intent to buy the wholesale customer list of a retiring competitor and paid a \$25,000 deposit. The purchase closed on September 10, 2026, for a total price of \$270,000, including the deposit. The draft depreciation schedule amortizes the list from February. What is Cub's 2026 amortization deduction for the customer list?
 
@@ -104,7 +104,7 @@ The roasting line's \$362,864 is the \$300,000 Section 179 deduction, a 20% bonu
 | Form 4562-B, line 3, amortization (in Form 1120, line 26) | \$12,000 |
 | Form 1120, line 28, taxable income before NOL and special deductions | (\$31,677) |
 
-<MultipleChoice id="q-xnv9ue">
+<MultipleChoice id="MCQ-REG-00373">
 
 On November 15, 2024, Panda Industries signed a written binding contract, with no cancellation clause, to buy a new machine for \$400,000. The machine is 7-year property, and Panda placed it in service in June 2026, its only addition for the year. Panda elects to expense \$100,000 of the machine under Section 179, and neither Section 179 limit binds. Panda did not elect out of bonus depreciation. The first-year MACRS rate for 7-year property under the half-year convention is 14.29%. What is Panda's total 2026 deduction for the machine?
 
@@ -121,7 +121,7 @@ Because Panda signed the binding contract before January 20, 2025, the machine w
 
 </MultipleChoice>
 
-<MultipleChoice id="q-dke8um">
+<MultipleChoice id="MCQ-REG-00374">
 
 In 2026, Sun Bear Foods Inc., a calendar-year corporation, places in service new 7-year machinery costing \$100,000 in February and qualified improvement property costing \$150,000 in November, its only additions for the year. It elects out of bonus depreciation for 7-year property but not for 15-year property, and it makes no Section 179 election. First-year MACRS rates for 7-year property are 14.29% under the half-year convention, 25.00% for property placed in service in the first quarter under the mid-quarter convention, and 3.57% for the fourth quarter. What is Sun Bear's 2026 depreciation deduction for the machinery?
 
@@ -153,7 +153,7 @@ Qualified improvement property is 15-year property, not nonresidential real prop
 
 Before reading the solution, work each message against the source data, and check the rows that raised no message as well. Decide what each deduction should be.
 
-<MultipleChoice id="q-xt5muj">
+<MultipleChoice id="MCQ-REG-00375">
 
 Tax software flags an asset on Polar Co.'s draft 2026 depreciation schedule: a forklift that cost \$40,000 is coded as used property, no special depreciation allowance was computed, and no election out is on file for 7-year property. Polar bought the forklift in March 2026 from Grizzly Inc., which owns 90% of Polar's stock and had used it in its own warehouse for three years. Polar had never used the forklift before. How should the reviewer resolve the message?
 
@@ -170,7 +170,7 @@ Used property qualifies for bonus depreciation only if the taxpayer did not use 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-b9vhkk">
+<MultipleChoice id="MCQ-REG-00376">
 
 Tax software flags Grizzly Inc.'s draft 2026 depreciation schedule: ending cost on the tax schedule exceeds the book fixed-asset register by \$75,000. The book register shows a delivery truck that cost \$75,000, placed in service in 2024 under the half-year convention, as sold in September 2026, and the sale is reported on Form 4797. The draft schedule still carries the truck and claims a full year of 2026 depreciation for it. How should the reviewer resolve the message?
 
@@ -262,7 +262,7 @@ Line 14a now holds the bonus depreciation on the build-out (\$240,000), the fork
 
 Three things stand out. First, corrected taxable income before the NOL deduction is exactly zero. That is the signature of a binding business income limit: Section 179 can bring taxable income down to zero but never below, while bonus depreciation can create a loss, so the draft's \$31,677 loss was itself a sign that something was wrong. Second, the six depreciation corrections net to only \$11,141, although they range from \$2,498 to \$34,284. Comparing the total with last year's would miss almost all of them; only an asset-by-asset review against source documents finds them. Third, several corrections carry into later years: the land comes off for good, the roasting line follows the mid-quarter tables until it is fully depreciated, and the \$35,818 carryover goes on line 10 of the 2027 Form 4562.
 
-<MultipleChoice id="q-2pm8pu">
+<MultipleChoice id="MCQ-REG-00377">
 
 In 2026, Grizzly Inc. places in service the following new property, all acquired during the year. It elects to expense \$60,000 of the computers under Section 179 and elects out of bonus depreciation for every class of property.
 
@@ -287,7 +287,7 @@ The 40% test compares the basis placed in service in the fourth quarter with the
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mfemtw">
+<MultipleChoice id="MCQ-REG-00378">
 
 Bear Co., a calendar-year C corporation, elects to expense \$150,000 of new equipment under Section 179 for 2026, and its 2025 Form 4562 shows a \$30,000 Section 179 carryover to 2026. Bear's 2026 taxable income before depreciation, amortization, and the Section 179 deduction is \$400,000. Its other 2026 depreciation is \$210,000 of bonus depreciation and \$50,000 of regular MACRS, and it has no amortization. The Section 179 dollar limit does not bind. What are Bear's 2026 Section 179 deduction and its Section 179 carryover to 2027, respectively?
 
@@ -322,7 +322,7 @@ Diagnostic flags in a simulation often point to a handful of errors: depreciatin
 
 :::
 
-<MultipleChoice id="q-pqeakf">
+<MultipleChoice id="MCQ-REG-00379">
 
 Tax software raises four messages on Grizzly Inc.'s draft 2026 depreciation schedule. Each message concerns property Grizzly acquired in 2026, and Grizzly did not elect out of bonus depreciation for any class of property. Which message should the reviewer clear with a workpaper note rather than a change to the schedule?
 
@@ -339,7 +339,7 @@ Expect at least one message that is right as reported. A roof is a structural co
 
 </MultipleChoice>
 
-<MultipleChoice id="q-d7t2b3">
+<MultipleChoice id="MCQ-REG-00380">
 
 In February 2026, Polar Co. buys and places in service new computers for \$30,000, new copiers for \$40,000, and new office furniture for \$50,000, its only additions for the year. With its 2026 return, Polar attaches an election out of bonus depreciation for 5-year property, and it makes no Section 179 election. The first-year MACRS rates under the half-year convention are 20% for 5-year property and 14.29% for 7-year property. What is Polar's 2026 depreciation deduction for these assets?
 
@@ -371,7 +371,7 @@ A taxpayer elects out of bonus depreciation by class, not asset by asset: Polar'
 | Disposals | Half a year's depreciation under the half-year convention |
 | Section 197 | 180 months from the month acquired, reported as amortization |
 
-<MultipleChoice id="q-kfej9k">
+<MultipleChoice id="MCQ-REG-00381">
 
 On November 4, 2024, Kodiak Corp. signed a written binding contract, with no cancellation clause, to buy a new packaging machine for \$250,000. Delivery slipped, and the machine was placed in service in February 2027. It is 7-year property and Kodiak's only addition for 2027, and Kodiak made no Section 179 election and no election out of bonus depreciation. The first-year MACRS rate for 7-year property under the half-year convention is 14.29%. What is Kodiak's 2027 depreciation deduction for the machine?
 
@@ -388,7 +388,7 @@ The bonus rate depends on when the property was acquired and when it was placed 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-89bkhb">
+<MultipleChoice id="MCQ-REG-00382">
 
 In June 2026, Grizzly Inc. buys a new sport utility vehicle with a gross vehicle weight rating of 6,500 pounds for \$70,000. Its mileage log shows 80% business use. Grizzly did not elect out of bonus depreciation and makes no Section 179 election. For 2026, the first-year depreciation cap for a passenger automobile is \$20,300 with bonus depreciation and \$12,300 without it, and the Section 179 limit for a sport utility vehicle over 6,000 pounds is \$32,000. What is Grizzly's 2026 depreciation deduction for the vehicle?
 
@@ -409,7 +409,7 @@ A vehicle with a gross vehicle weight rating over 6,000 pounds is not a passenge
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-b5rt9h">
+<MultipleChoice id="MCQ-REG-00383">
 
 In April 2026, Grizzly Inc. buys a new sport utility vehicle with a gross vehicle weight rating of 6,400 pounds for \$70,000, its only addition for the year, and uses it 100% for business. Grizzly elects out of bonus depreciation for 5-year property and elects the largest Section 179 deduction allowed for the vehicle. For 2026, the Section 179 limit for a sport utility vehicle over 6,000 pounds is \$32,000, and the first-year MACRS rate for 5-year property under the half-year convention is 20%. Neither the overall Section 179 dollar limit nor the business income limit binds. What is Grizzly's total 2026 deduction for the vehicle?
 
@@ -426,7 +426,7 @@ The vehicle is rated over 6,000 pounds, so it is not a passenger automobile and 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-smnvkv">
+<MultipleChoice id="MCQ-REG-00384">
 
 In March 2026, Polar Co., a calendar-year corporation, buys a new sedan for \$50,000 and assigns it to its sales manager, who owns no Polar stock and is not related to any owner. The manager's log shows 40% business use; the rest is commuting and personal driving, whose value Polar includes in the manager's wages, with income tax withheld. The sedan is Polar's only 2026 addition, and Polar did not elect out of bonus depreciation. For a passenger automobile placed in service in 2026, the first-year depreciation cap is \$20,300 with bonus depreciation and \$12,300 without it, and the first-year ADS rate for 5-year property is 10%. What is Polar's 2026 depreciation deduction for the sedan?
 
@@ -443,7 +443,7 @@ For an employer, an employee's personal use of a company car counts as qualified
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fmj4fp">
+<MultipleChoice id="MCQ-REG-00385">
 
 A reviewer is told that the tax software's validation checks and diagnostics raised no messages on Polar Co.'s 2026 depreciation schedule. Which of the following errors could still be on the schedule?
 
@@ -460,7 +460,7 @@ Validation checks test whether the return agrees with itself, and diagnostics fl
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qstk5j">
+<MultipleChoice id="MCQ-REG-00386">
 
 In May 2026, Grizzly Inc., a calendar-year corporation, places in service a new \$250,000 machine, 7-year property and its only addition for the year. Grizzly elects out of bonus depreciation for 7-year property and elects to expense \$100,000 of the machine under Section 179. Its taxable income figured after every other deduction, including MACRS on the machine, but before the Section 179 deduction is \$60,000. The first-year MACRS rate for 7-year property under the half-year convention is 14.29%. What is Grizzly's total 2026 deduction for the machine?
 

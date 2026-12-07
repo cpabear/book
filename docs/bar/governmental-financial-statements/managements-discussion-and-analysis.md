@@ -27,7 +27,7 @@ MD&A lets the government's financial managers, who know the transactions, the fi
 
 MD&A is **required**, but it is RSI, not part of the basic financial statements. That matters for the audit: the auditor applies **limited procedures** to RSI and does not express an opinion on it.
 
-<MultipleChoice id="q-6kb648">
+<MultipleChoice id="MCQ-BAR-00961">
 
 Honeycomb & Hollow LLP audits Grizzly County's basic financial statements. The county's annual comprehensive financial report also includes MD&A, a letter of transmittal, and combining statements for nonmajor funds. Which of the following describes the auditor's responsibility for the MD&A?
 
@@ -44,7 +44,7 @@ GASB requires MD&A, but it is required supplementary information, not part of th
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8tze79">
+<MultipleChoice id="MCQ-BAR-00962">
 
 Grizzly County's finance director is planning the county's MD&A for the current year. Which of the following approaches is consistent with GASB's requirements for MD&A?
 
@@ -67,7 +67,7 @@ Because MD&A is RSI rather than part of the basic financial statements, a proble
 
 For example, Grizzly County's finance office runs short of time and issues its Year 2 statements without MD&A. If the statements are otherwise presented fairly, Honeycomb & Hollow LLP still issues an unmodified opinion, and the required supplementary information section of its report notes that MD&A was omitted.
 
-<MultipleChoice id="q-6utxju">
+<MultipleChoice id="MCQ-BAR-00963">
 
 Grizzly County issued its Year 2 basic financial statements without MD&A. Honeycomb & Hollow LLP, the county's auditor, concluded that the basic financial statements are otherwise presented fairly in accordance with GAAP. How does the omission affect the auditor's report?
 
@@ -92,7 +92,7 @@ That separately issued report has an MD&A of its own, because MD&A is required o
 
 For example, Panda City's MD&A discusses its parking authority, a discretely presented component unit that is large compared with the city's other component units and depends on the city for operating subsidies, and refers readers to the authority's separately issued report for detail. That report opens with the parking authority's own MD&A.
 
-<MultipleChoice id="q-zs6qa9">
+<MultipleChoice id="MCQ-BAR-00964">
 
 Grizzly County has three discretely presented component units. Its airport authority holds 80% of the component units' total assets, depends on the county for operating subsidies, and issues separately audited financial statements. The other two, a library foundation and a housing corporation, are small. Which of the following approaches to the airport authority is most appropriate for Grizzly County's MD&A?
 
@@ -109,7 +109,7 @@ MD&A focuses on the primary government and distinguishes it from the discretely 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2n5tvh">
+<MultipleChoice id="MCQ-BAR-00965">
 
 The Panda Regional Water Authority is a special-purpose government engaged only in business-type activities, and it issues its own financial statements. Which of the following describes the MD&A requirement for the authority?
 
@@ -159,7 +159,7 @@ Do not confuse MD&A with the **letter of transmittal**. The letter is in the int
 
 :::
 
-<MultipleChoice id="q-bqdtqq">
+<MultipleChoice id="MCQ-BAR-00966">
 
 Panda City's annual comprehensive financial report includes the following items. Which of them is supplementary information rather than required supplementary information (RSI)?
 
@@ -190,7 +190,7 @@ The third section of the ACFR, the **statistical section**, is easy to confuse w
 
 So a ten-year history of property tax levies and collections belongs in the statistical section, while an explanation of why this year's property tax revenue rose belongs in MD&A's detailed analyses.
 
-<MultipleChoice id="q-2w8q47">
+<MultipleChoice id="MCQ-BAR-00967">
 
 Panda City is assembling its annual comprehensive financial report. Which of the following belongs in the statistical section rather than in MD&A?
 
@@ -207,7 +207,7 @@ MD&A analyzes the current year against the prior year in five sections. The stat
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jh5hba">
+<MultipleChoice id="MCQ-BAR-00968">
 
 Panda City's statistical section lists the city's ten largest property taxpayers for the current year and for nine years earlier, with each one's share of the total taxable assessed value. In which category of the statistical section does this schedule belong?
 
@@ -293,7 +293,7 @@ The financial summary presents **condensed information from the government-wide 
 | Net position, beginning | 55,000,000 | 54,850,000 | 20,600,000 | 19,520,000 |
 | **Net position, ending** | **\$56,000,000** | **\$55,000,000** | **\$22,100,000** | **\$20,600,000** |
 
-<MultipleChoice id="q-ce4d9p">
+<MultipleChoice id="MCQ-BAR-00969">
 
 Panda City is drafting the financial summary section of its MD&A. Which of the following should the financial summary present?
 
@@ -327,7 +327,7 @@ The numbers in the financial summary are only the starting point. GASB 103 stres
 | **Major capital projects funds** | Project progress; bond proceeds received and spent |
 | **Major enterprise funds** | Changes in operating income; rate changes; capital investment |
 
-<MultipleChoice id="q-ufw96x">
+<MultipleChoice id="MCQ-BAR-00970">
 
 During the current year, the net position of Panda City's governmental activities increased from \$55,000,000 to \$56,000,000. Property tax revenue rose \$500,000 because new construction added to the tax base. Which of the following sentences best meets GASB's requirements for the government-wide analysis in Panda City's MD&A?
 
@@ -344,7 +344,7 @@ GASB 103's detailed analyses must explain why the government's financial positio
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2vea3h">
+<MultipleChoice id="MCQ-BAR-00971">
 
 Panda City's funds are the general fund, a major capital projects fund, six nonmajor special revenue funds, a major water utility enterprise fund, two internal service funds, and a pension trust fund. During the current year, the balance of one nonmajor special revenue fund fell by half. Which of the following must Panda City explain in the major fund analysis of its MD&A?
 
@@ -382,7 +382,7 @@ This section describes the year's significant **capital asset activity** (additi
 
 A short narrative would then explain the main items, for example that the \$5,000,000 of new governmental debt was a bond issue for the Main Street bridge, and whether the city's credit rating changed.
 
-<MultipleChoice id="q-du3qzd">
+<MultipleChoice id="MCQ-BAR-00972">
 
 During the current year, a rating agency lowered its rating on Panda City's general obligation bonds from AA to A. Panda City issued no new debt during the year, and its legal debt limit did not change. In which section of its MD&A should Panda City describe the rating change?
 
@@ -411,7 +411,7 @@ The final section looks ahead, but only on the basis of what management **curren
 
 These items may or may not also be subsequent events. A tax rate increase approved this year but effective next year is not a subsequent event, yet it belongs in this section.
 
-<MultipleChoice id="q-gg7z8q">
+<MultipleChoice id="MCQ-BAR-00973">
 
 Panda City is preparing its MD&A for Year 2. Which of the following belongs in the section on currently known facts, decisions, or conditions?
 
@@ -428,7 +428,7 @@ Each item in MD&A belongs in one of GASB 103's five sections. The section on cur
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zz7u34">
+<MultipleChoice id="MCQ-BAR-00974">
 
 In February, Year 3, before Panda City issued its Year 2 financial statements, the city's largest private employer announced that it will close its local plant later in Year 3. The plant pays a large share of the city's property taxes. How should Panda City address the closing in its Year 2 MD&A?
 
@@ -465,7 +465,7 @@ When a question asks whether an item belongs in MD&A, test it against the five s
 
 :::
 
-<MultipleChoice id="q-3qpxp3">
+<MultipleChoice id="MCQ-BAR-00975">
 
 Panda City is preparing its MD&A for the current year. Which of the following should Panda City include in its MD&A?
 
@@ -482,7 +482,7 @@ MD&A is limited to topics in five sections: an overview of the financial stateme
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qfcvp9">
+<MultipleChoice id="MCQ-BAR-00976">
 
 Panda City's government-wide analysis in MD&A explains that new labor contracts raised public safety costs by \$700,000. The same contracts caused most of the decrease in the general fund's balance. How should Panda City handle that explanation in its major fund analysis of the general fund?
 
@@ -505,7 +505,7 @@ MD&A explains why balances and results changed, both government-wide and for eac
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-q6z2bf">
+<MultipleChoice id="MCQ-BAR-00977">
 
 Which of the following questions is MD&A primarily intended to help readers of a government's financial statements answer?
 
@@ -522,7 +522,7 @@ MD&A is management's objective, easily readable analysis of the government's fin
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pfk949">
+<MultipleChoice id="MCQ-BAR-00978">
 
 Grizzly County's annual comprehensive financial report includes MD&A and a budgetary comparison schedule for the general fund. Which of the following is true of both?
 
@@ -539,7 +539,7 @@ Both items are required supplementary information: GASB requires them, but they 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-dazn6m">
+<MultipleChoice id="MCQ-BAR-00979">
 
 Grizzly County uses the modified approach for its road network. Where should the county discuss significant changes in the roads' assessed condition and the difference between the estimated and actual costs of preserving them?
 
@@ -556,7 +556,7 @@ Under the modified approach, the government presents RSI schedules of its recent
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2gupr8">
+<MultipleChoice id="MCQ-BAR-00980">
 
 Panda City's MD&A explains that the governmental fund statements report only current financial resources on the modified accrual basis, while the government-wide statements also report capital assets and long-term debt on the full accrual basis. In which section of MD&A does this explanation belong?
 
@@ -573,7 +573,7 @@ The first section of MD&A, the overview of the financial statements, orients rea
 
 </MultipleChoice>
 
-<MultipleChoice id="q-v4qspz">
+<MultipleChoice id="MCQ-BAR-00981">
 
 Panda City's financial summary in MD&A presents condensed information from its government-wide statement of net position. How should the summary present total liabilities?
 
@@ -590,7 +590,7 @@ The financial summary presents condensed government-wide information comparing t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-b5egpf">
+<MultipleChoice id="MCQ-BAR-00982">
 
 Panda City's general fund balance increased \$2,000,000 during the current year. However, an ordinance the city council adopted this year commits \$1,800,000 of the balance to a three-year youth employment program. How should Panda City's MD&A address the commitment?
 
@@ -607,7 +607,7 @@ GASB 103's detailed analyses include an analysis of each major fund, explaining 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fh7syj">
+<MultipleChoice id="MCQ-BAR-00983">
 
 Panda City's capital asset note presents a full rollforward of each major class of capital assets. How should the MD&A section on significant capital asset and long-term financing activity handle this information?
 

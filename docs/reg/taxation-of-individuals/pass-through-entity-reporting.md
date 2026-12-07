@@ -21,7 +21,7 @@ On the exam, this shows up as a translation task: given a **Schedule K-1** or a 
 
 A **disregarded entity** is a single-member LLC that has not elected to be taxed as a corporation (Reg. §301.7701-3). It files no income tax return of its own, and all of its income and expenses appear on the owner's return. Each activity goes where it would go if the owner ran it directly: a business on Schedule C, subject to self-employment tax, and rental real estate on Schedule E, which is not self-employment income.
 
-<MultipleChoice id="q-chdr3t">
+<MultipleChoice id="MCQ-REG-00501">
 
 Ursa owns Polar Rentals LLC, a single-member LLC that has not elected to be taxed as a corporation. The LLC owns an apartment building, and in 2026 it has \$40,000 of net rental income. Ursa approves tenants and sets the rents, but she is not a real estate dealer and the LLC provides no hotel-type services. How should Ursa report the net rental income?
 
@@ -48,7 +48,7 @@ The K-1 is the bridge between the entity's return and the owner's Form 1040. It 
 
 Common separately stated items include rental real estate income, interest, dividends, capital gains and losses, §1231 gains and losses, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes paid, and (for partnerships) guaranteed payments and self-employment earnings. Distributions also appear on the K-1, but they are not income; they reduce the owner's basis. The owner is taxed on his or her share of the entity's income whether or not any cash is distributed. That share follows the partnership agreement for a partner, and is strictly pro rata by shares owned and days held for an S corporation shareholder. When a shareholder sells his or her entire interest during the year, the S corporation spreads the year's items evenly over every day of the year, and the seller counts the day of the sale. The only alternative is to close the books on the date of the sale and allocate the items actually earned before and after it, which requires the agreement of the corporation and every affected shareholder (the seller and the buyers).
 
-<MultipleChoice id="q-actyu3">
+<MultipleChoice id="MCQ-REG-00502">
 
 Kodiak Inc., a calendar-year S corporation, has \$365,000 of ordinary business income for 2026, of which \$100,000 was earned from January 1 through May 26. Lee owned 40% of Kodiak's stock from January 1 until May 26, when he sold all of it to Mia, so Lee is treated as holding the shares for 146 days. Before the sale, Kodiak distributed \$30,000 to Lee. The corporation and its shareholders do not elect to close the books. What amount of Kodiak's ordinary business income should Lee report for 2026?
 
@@ -73,7 +73,7 @@ The netting also brings in the owner's own history. A net §1231 gain is ordinar
 
 > **Example:** Sven's K-1 from Grizzly Partners reports a net §1231 gain of \$12,000, and his own sole proprietorship sold equipment at a §1231 loss of \$20,000. On Form 4797 he nets them to an \$8,000 net §1231 loss, which he deducts in full as an ordinary loss. Had the K-1 shown a \$20,000 gain and his own loss been \$12,000, he would have an \$8,000 net §1231 gain, taxed as long-term capital gain unless he had unrecaptured §1231 losses from the past five years.
 
-<MultipleChoice id="q-zaewnk">
+<MultipleChoice id="MCQ-REG-00503">
 
 In 2026, Opal's Schedule K-1 from Kodiak Partners reports \$40,000 of ordinary business income and a net §1231 gain of \$15,000. Her own sole proprietorship sold a delivery van, held four years, at a §1231 loss of \$9,000. On her 2024 return she deducted a \$4,000 net §1231 loss, none of which has been recaptured, and she had no other §1231 items from 2021 through 2025. What amount of Opal's 2026 §1231 gains is taxed as long-term capital gain?
 
@@ -120,7 +120,7 @@ The K-1 states the \$15,000 net §1231 gain separately so that Opal can net it w
 
 The QBI deduction is figured on the owner's return, not the entity's. The K-1 supplies each business's QBI, W-2 wages, and UBIA so the owner can apply the limits described in [Adjustments and Deductions](./adjustments-and-deductions.md). Guaranteed payments to a partner and reasonable compensation paid to an S corporation shareholder are not QBI. Neither are investment items that pass through on the K-1, such as interest, dividends, and capital gains, and distributions are never income at all.
 
-<MultipleChoice id="q-xxpgkh">
+<MultipleChoice id="MCQ-REG-00504">
 
 Rene is a general partner in Grizzly Partners, a manufacturing business that is not a specified service trade or business. Rene's 2026 Schedule K-1 reports the following:
 
@@ -147,7 +147,7 @@ QBI is the net income from a qualified trade or business, which for a partner is
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xcg9b7">
+<MultipleChoice id="MCQ-REG-00505">
 
 Dana owns shares of Salmon Entertainment, an S corporation. Her 2026 Schedule K-1 reports \$4,000 of tax-exempt interest in addition to her share of ordinary business income. How should Dana treat the tax-exempt interest on her return and in her stock basis?
 
@@ -170,7 +170,7 @@ The QBI shown on a K-1 or a Schedule C is not always the amount the owner uses. 
 
 > **Example:** Bo makes furniture through a single-member LLC and reports \$100,000 of net profit on Schedule C. His SE tax is \$14,130, so he deducts half of it, \$7,065. He also deducts \$6,000 of self-employed health insurance and a \$15,000 contribution to his SEP. His QBI is \$100,000 - \$7,065 - \$6,000 - \$15,000 = **\$71,935**, and if his taxable income is below the threshold, his QBI deduction is the lesser of 20% of that, \$14,387, or 20% of taxable income before the deduction.
 
-<MultipleChoice id="q-kdx9eq">
+<MultipleChoice id="MCQ-REG-00506">
 
 In 2026, Rhea runs a landscaping business as a sole proprietor and reports \$80,000 of net profit on Schedule C. Her self-employment tax is \$11,304, and she pays \$9,000 of health insurance premiums for herself that qualify for the self-employed health insurance deduction. She also has \$2,000 of interest from her personal savings account and no other business. What amount of qualified business income should Rhea use in computing her QBI deduction?
 
@@ -204,7 +204,7 @@ Guaranteed payments for services are self-employment income for every partner, i
 
 Because the partnership deducts a guaranteed payment before it figures ordinary business income, a large guaranteed payment can turn a profit into a loss. The partner who receives the payment then reports the full guaranteed payment as income and also his or her share of the partnership's loss.
 
-<MultipleChoice id="q-s87jq7">
+<MultipleChoice id="MCQ-REG-00507">
 
 Ravi is a general partner with a 40% interest in the profits and losses of Kodiak Partners, and he works full time in its business. In 2026, Kodiak pays Ravi a guaranteed payment of \$50,000 for his services. Kodiak's ordinary business income before deducting the guaranteed payment is \$30,000, and it has no other items. Ravi has enough basis and amount at risk to deduct any loss. What net amount of ordinary income from Kodiak should Ravi report for 2026?
 
@@ -238,7 +238,7 @@ The IRS scrutinizes S corporation shareholder-employees who pay themselves an un
 
 :::
 
-<MultipleChoice id="q-nbcs3x">
+<MultipleChoice id="MCQ-REG-00508">
 
 Jordan is a general partner in Kodiak Partners and works full time in its business. For 2026, Jordan's Schedule K-1 reports the following:
 
@@ -281,7 +281,7 @@ The owner of a single-member LLC (or a sole proprietor) reports the business dir
 
 > **Example:** Maria operates her consulting practice as a single-member LLC. She earns \$150,000 of revenue and has \$30,000 of deductible expenses. She reports \$120,000 of net profit on Schedule C and pays self-employment tax on it through Schedule SE.
 
-<MultipleChoice id="q-shj82d">
+<MultipleChoice id="MCQ-REG-00509">
 
 Rita makes and sells furniture through a single-member LLC that has not elected to be taxed as a corporation. For 2026, the LLC's records show the following:
 
@@ -315,7 +315,7 @@ A business that a married couple owns and runs together is generally a partnersh
 
 > **Example:** Kai and Ana file jointly and own a bakery 50-50 as an unincorporated business, not through an LLC. Both work in it full time, and it earns \$90,000 of net profit. If they elect to treat it as a qualified joint venture, each reports \$45,000 on his or her own Schedule C and pays self-employment tax on it on his or her own Schedule SE. Without the election, the bakery files Form 1065.
 
-<MultipleChoice id="q-hru8qm">
+<MultipleChoice id="MCQ-REG-00510">
 
 Max and Joy file a joint return for 2026. They own a pet grooming shop as an unincorporated business, not through an LLC or other state law entity, with Max owning 60% and Joy 40%. Both work in the shop full time, and they elect to treat it as a qualified joint venture. The shop has \$90,000 of net profit for 2026, and Joy also earns \$12,000 of wages from Polar Co. What amount of net earnings from self-employment, before the 92.35% factor, should Joy report on her Schedule SE?
 
@@ -345,7 +345,7 @@ Partners and S corporation shareholders report their share of entity items in th
 
 An S corporation generally must use a calendar year. A partnership generally must use the tax year of its majority partners, but it may elect a fiscal year under §444, limited to a three-month deferral and conditioned on a required payment.
 
-<MultipleChoice id="q-agmnm4">
+<MultipleChoice id="MCQ-REG-00511">
 
 Grizzly Partners uses a fiscal year ending September 30 under a §444 election. Morgan, a calendar-year partner, receives guaranteed payments of \$5,000 a month for the partnership year from October 1, 2025, through September 30, 2026, and \$6,000 a month starting October 1, 2026. What amount of guaranteed payments should Morgan report on the 2026 return?
 
@@ -370,7 +370,7 @@ The year does not close for a partner who sells or gives away only part of an in
 
 > **Example:** Grizzly Partners uses a fiscal year ending September 30. Nell, a calendar-year partner, sells her entire interest on December 31, 2026. Her 2026 return includes her share for Grizzly's year ended September 30, 2026, and her share for October 1 through December 31, 2026, because the partnership's year closed for her on the sale: 15 months of income on one return. Had she sold only half of her interest, the year would not have closed for her, and her share for October through December would go on her 2027 return, with the rest of Grizzly's year ending September 30, 2027.
 
-<MultipleChoice id="q-tgteew">
+<MultipleChoice id="MCQ-REG-00512">
 
 Kodiak Partners uses a fiscal year ending October 31 under a §444 election. Pia, a calendar-year individual, is a partner. Her distributive share of Kodiak's ordinary business income is \$48,000 for the year ended October 31, 2026, and \$10,000 for November 1 through December 31, 2026. She received \$20,000 of distributions during 2026, and on December 31, 2026, she sold her entire interest to Quinn. What amount of Kodiak's ordinary business income should Pia report on her 2026 return?
 
@@ -387,7 +387,7 @@ The partnership year ended October 31, 2026, falls within Pia's 2026 year, so sh
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ns4vzb">
+<MultipleChoice id="MCQ-REG-00513">
 
 Grizzly Partners uses a fiscal year ending September 30. Rob, a calendar-year partner, gives one-third of his interest to his son on December 1, 2026, and keeps the rest. Rob's share of Grizzly's ordinary business income is \$36,000 for the year ended September 30, 2026, and \$8,000 for October 1 through December 1, 2026. What amount of Grizzly's ordinary business income should Rob report on his 2026 return?
 
@@ -412,7 +412,7 @@ Each pass-through item is also classified as **passive** or **nonpassive** on th
 
 > **Example:** Taylor owns 30% of Kodiak Inc., an S corporation, but does not work in the business. Taylor's \$25,000 share of its ordinary loss (assuming enough basis and amount at risk) is a **passive loss** that can offset only Taylor's passive income from other sources.
 
-<MultipleChoice id="q-4uezdv">
+<MultipleChoice id="MCQ-REG-00514">
 
 Uma owns 30% of the stock of Kodiak Inc., an S corporation, but does not work in its business. Her share of Kodiak's 2026 ordinary loss is \$25,000, and she has enough stock basis and amount at risk to absorb it. Uma is also a limited partner in Grizzly Partners, which allocates her \$8,000 of ordinary income for 2026; she does not participate in its business either. Her other income is \$90,000 of wages and \$4,000 of dividends. What amount of Uma's Kodiak loss is suspended for 2026?
 
@@ -449,7 +449,7 @@ Uma does not materially participate in Kodiak, so her \$25,000 share of its loss
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-vgghc8">
+<MultipleChoice id="MCQ-REG-00515">
 
 Which of the following owners reports the activity's income on Schedule E, Part II?
 
@@ -466,7 +466,7 @@ Partnerships and S corporations file their own information returns and report ea
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mttdpj">
+<MultipleChoice id="MCQ-REG-00516">
 
 Wes is a partner in Grizzly Partners. His 2026 Schedule K-1 reports the following:
 
@@ -494,7 +494,7 @@ Each K-1 item goes where it would go if Wes had earned it directly. The \$30,000
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zu68u3">
+<MultipleChoice id="MCQ-REG-00517">
 
 Lia is a limited partner in Kodiak Partners. She invested cash and takes no part in running the business, but under a separate arrangement she designed the partnership's website, for which Kodiak paid her a \$24,000 guaranteed payment for services. Her 2026 Schedule K-1 also reports \$36,000 of ordinary business income, \$3,000 of interest income, and \$10,000 of cash distributions. What are Lia's net earnings from self-employment from Kodiak, before the 92.35% factor?
 
@@ -511,7 +511,7 @@ Under §1402(a)(13), a limited partner's distributive share of partnership incom
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gttrp5">
+<MultipleChoice id="MCQ-REG-00518">
 
 Bea owns all of the stock of Grizzly Inc., an S corporation, and works full time in its business. For 2026, Grizzly pays her a salary of \$70,000, reported on Form W-2, and her Schedule K-1 reports \$110,000 of ordinary business income and \$2,000 of interest income. Grizzly also distributes \$50,000 to her. What amount of Bea's income from Grizzly is subject to self-employment tax?
 
@@ -528,7 +528,7 @@ A shareholder who works for an S corporation is its employee. Bea's \$70,000 sal
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9mpgxa">
+<MultipleChoice id="MCQ-REG-00519">
 
 Bruin Partners is formed in 2026, and all of its partners are calendar-year individuals. It has no business purpose for using a fiscal year, but it wants one and makes a §444 election. Which of the following tax years may Bruin adopt?
 
@@ -545,7 +545,7 @@ A partnership generally must use the tax year of its majority partners, here the
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8qr2kk">
+<MultipleChoice id="MCQ-REG-00520">
 
 Ned owns 20% of Bear Lofts LLC, which is taxed as a partnership and rents out an apartment building. He spends about 600 hours a year screening tenants and arranging repairs for it, and he works 2,000 hours a year as an engineer for Polar Co., so he is not a real estate professional. His 2026 Schedule K-1 reports a \$15,000 rental real estate loss. How is the loss classified on Ned's return?
 

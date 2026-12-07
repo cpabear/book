@@ -43,7 +43,7 @@ The balancing figure is a **remeasurement gain or loss**, and it is reported in 
 
 :::
 
-<MultipleChoice id="q-a64pef">
+<MultipleChoice id="MCQ-BAR-00681">
 
 Panda Industries, a subsidiary of Bear Co., keeps its books in Mexican pesos (MXN), but its functional currency is the U.S. dollar. It uses the FIFO method. For Year 2:
 
@@ -68,7 +68,7 @@ Under the temporal method, cost of goods sold follows the historical rates of th
 
 </MultipleChoice>
 
-<MultipleChoice id="q-byv3qu">
+<MultipleChoice id="MCQ-BAR-00682">
 
 Panda Industries, a subsidiary of Bear Co., keeps its books in Mexican pesos, but its functional currency is the U.S. dollar. Which of the following items in Panda's December 31, Year 2, balance sheet should be remeasured into dollars at the exchange rate on that date?
 
@@ -126,7 +126,7 @@ $$
 
 Ending retained earnings are \$297,500 + \$105,000 = \$402,500, and total equity is \$350,000 + \$402,500 = \$752,500. The gain makes sense: Panda owes more pesos (MXN 7,500,000 of monetary liabilities) than it holds (MXN 5,000,000 of monetary assets), and the peso weakened (the year-end rate of \$0.055 is below the average of \$0.058), so its net peso debt now costs fewer dollars.
 
-<MultipleChoice id="q-nws6mj">
+<MultipleChoice id="MCQ-BAR-00683">
 
 Sloth SARL, a French subsidiary of Bear Co., keeps its books in euros, but its functional currency is the U.S. dollar. At December 31, Year 2, Sloth reports the following assets, along with accounts payable of €120,000:
 
@@ -152,7 +152,7 @@ The temporal method produces the dollar amounts Sloth would have reported had it
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gn8c2d">
+<MultipleChoice id="MCQ-BAR-00684">
 
 Cub Mining Ltd., an Australian subsidiary of Bear Co., keeps its books in Australian dollars, but its functional currency is the U.S. dollar. Throughout Year 2, its monetary liabilities, mainly Australian-dollar bank loans, exceed its monetary assets, while most of its assets are equipment and inventory and its total assets exceed its total liabilities. During Year 2, the Australian dollar strengthens against the U.S. dollar. What is the effect of converting Cub's Year 2 statements into U.S. dollars on Bear's consolidated net income and other comprehensive income, respectively?
 
@@ -184,7 +184,7 @@ Suppose that in the year after the [example](#example-bear-co-remeasures-panda-i
 
 Panda gains on the debt it owed while the peso fell, loses on the pesos it collected during the year, and avoids part of that loss by spending pesos on equipment before the peso fell further.
 
-<MultipleChoice id="q-bk4t3b">
+<MultipleChoice id="MCQ-BAR-00685">
 
 Sloth SARL, a French subsidiary of Bear Co., keeps its books in euros, but its functional currency is the U.S. dollar. On January 1, Year 2, its monetary assets are €300,000 and its monetary liabilities are €800,000; it also holds inventory of €250,000 and equipment of €600,000. During Year 2, its operations add a net €200,000 to its monetary items, evenly over the year, and it has no other transactions that affect its monetary items. The euro was worth \$1.20 on January 1, averaged \$1.15 for the year, and was worth \$1.10 on December 31, Year 2. What amount should Sloth report as the remeasurement gain in its Year 2 income statement remeasured into dollars?
 
@@ -207,7 +207,7 @@ The temporal method takes its name from timing: each nonmonetary item is remeasu
 
 The same idea makes lower of cost and net realizable value tricky. The test is applied in the functional currency, the dollar: cost at historical rates is compared with net realizable value at the current rate. A write-down can therefore be needed in dollars when none is needed in pesos, and a write-down in the peso books may have to be reversed in dollars if dollar NRV still exceeds dollar cost. Suppose the inventory in the Panda example, which cost MXN 4,000,000 at \$0.060 (\$240,000), had an NRV of MXN 4,200,000. In pesos there is no write-down. In dollars, NRV is MXN 4,200,000 × \$0.055 = \$231,000, so the inventory is written down by \$9,000 to \$231,000, and the loss goes to remeasured net income.
 
-<MultipleChoice id="q-njwyu8">
+<MultipleChoice id="MCQ-BAR-00686">
 
 Panda Industries, a subsidiary of Bear Co., keeps its books in Mexican pesos, but its functional currency is the U.S. dollar. At December 31, Year 3, it holds inventory that cost MXN 2,000,000 when the peso was worth \$0.060. The inventory's net realizable value is MXN 2,100,000, and Panda's normal profit on it would be MXN 210,000. The peso is worth \$0.055 at December 31, Year 3, and averaged \$0.057 during Year 3. What amount should Panda report as inventory in its December 31, Year 3, balance sheet remeasured into dollars?
 
@@ -224,7 +224,7 @@ The lower of cost and net realizable value test is applied in the functional cur
 
 </MultipleChoice>
 
-<MultipleChoice id="q-usu32f">
+<MultipleChoice id="MCQ-BAR-00687">
 
 Sloth SARL, a French subsidiary of Bear Co., keeps its books in euros, but its functional currency is the U.S. dollar. During Year 1, it bought equity securities for €100,000 when the euro was worth \$1.05. It measures them at fair value through net income, and their fair value is €130,000 at December 31, Year 2. The euro averaged \$1.15 during Year 2 and was worth \$1.20 at December 31, Year 2. What amount should Sloth report for the equity securities in its December 31, Year 2, balance sheet remeasured into dollars?
 
@@ -251,7 +251,7 @@ So ASC 830 overrides the indicators. The statements of a foreign entity in a **h
 
 An economy's status can change, and the change is applied prospectively. When an economy becomes highly inflationary, the translated dollar amounts of nonmonetary assets and liabilities at the end of the prior period become their historical basis going forward, and the CTA already in AOCI stays there until a sale or liquidation; the change of method does not release it. When an economy stops being highly inflationary, the dollar amounts of nonmonetary items are converted back into the local currency at the current rate on the date of the change, and those amounts become the new local currency basis for translation.
 
-<MultipleChoice id="q-t4m6ue">
+<MultipleChoice id="MCQ-BAR-00688">
 
 Polar Inc. owns a foreign subsidiary whose functional currency, judged from the indicators, is its local currency unit (LCU). The subsidiary bought land for LCU 5,000,000 when one LCU was worth \$0.20. Through December 31, Year 2, Polar translated the subsidiary's statements with the current rate method. Cumulative inflation in the subsidiary's country for the three years ended December 31, Year 2, was 120%, so the economy is treated as highly inflationary beginning January 1, Year 3. Exchange rates were:
 
@@ -276,7 +276,7 @@ The statements of a foreign entity in a highly inflationary economy are remeasur
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qvac4d">
+<MultipleChoice id="MCQ-BAR-00689">
 
 Bear Co. owns a foreign subsidiary whose functional currency, judged from the economic indicators, is its local currency. Annual inflation in the subsidiary's country was 25% in Year 1, 30% in Year 2, and 30% in Year 3. How should Bear convert the subsidiary's Year 4 financial statements into U.S. dollars?
 
@@ -306,7 +306,7 @@ Occasionally a subsidiary keeps its books in a local currency that is neither it
 
 Always remeasure first, then translate: the first step produces the statements the subsidiary would have kept in its functional currency, and the second translates them like any others.
 
-<MultipleChoice id="q-gzwy5j">
+<MultipleChoice id="MCQ-BAR-00690">
 
 Kodiak Asia Pte. Ltd., a Singapore subsidiary of Bear Co., keeps its books in Singapore dollars, but its business is tied to the Japanese market, so its functional currency is the yen. Bear reports in U.S. dollars. How should Bear convert Kodiak Asia's financial statements for consolidation?
 
@@ -362,7 +362,7 @@ Common stock and net income total \$167,300, which is \$18,620 more than net ass
 
 Cub therefore adds \$39,300 to consolidated net income, including the remeasurement gain of ¥1,100,000 × \$0.0075 = \$8,250, and an \$18,620 loss to OCI, for comprehensive income of \$20,680. The same year's rate movements land in two places: the Hong Kong dollar's rise against the functional currency in net income, and the functional currency's fall against the dollar in OCI.
 
-<MultipleChoice id="q-j4qefg">
+<MultipleChoice id="MCQ-BAR-00691">
 
 Cub Holdings Ltd., a Hong Kong subsidiary of Bear Co., keeps its books in Hong Kong dollars (HK\$), but its functional currency is the Japanese yen. Bear reports in U.S. dollars. Throughout Year 2, Cub's only asset is HK\$500,000 of cash, and it has no liabilities and no other transactions. Exchange rates were:
 
@@ -387,7 +387,7 @@ Remeasure first, then translate. In yen, the cash was ¥8,000,000 on January 1 (
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8awe4m">
+<MultipleChoice id="MCQ-BAR-00692">
 
 Grizzly Trading Ltd., a Hong Kong subsidiary of Bear Co., keeps its books in Hong Kong dollars (HK\$), but its functional currency is the Japanese yen. Bear reports in U.S. dollars. On January 1, Year 1, Grizzly Trading bought equipment for HK\$800,000 and began depreciating it straight-line over 10 years with no salvage value. Exchange rates were:
 
@@ -439,7 +439,7 @@ The CTA survives in consolidated equity once, through Bear Co.'s own AOCI. Two o
 - **Goodwill and fair value adjustments** from acquiring a foreign entity are assets and liabilities of that entity. They are kept in its functional currency and translated at the current rate, so they change with the rate. Suppose goodwill of £100,000 arose when Bear Co. bought Grizzly, when the pound was worth \$1.40. It was first reported at \$140,000; at the end of Year 2 it is reported at £100,000 × \$1.20 = \$120,000. The \$20,000 decline has gone through OCI as part of the translation adjustments since the acquisition (\$5,000 of it in Year 2, as the pound fell from \$1.25 to \$1.20). It is not an impairment loss.
 - **Intercompany balances** must agree in dollars before they can be eliminated. A balance denominated in one party's currency is a foreign currency transaction for the other, which records a transaction gain or loss in net income (see the FAR [Foreign Currency Issues](../../far/special-topics-and-transactions/foreign-currency-issues.md) chapter). That gain or loss is not eliminated, because the group really is exposed to the rate. The exception is an intercompany balance of a **long-term investment nature**, one whose settlement is not planned or anticipated in the foreseeable future: its exchange gains and losses go to OCI with the translation adjustment.
 
-<MultipleChoice id="q-wbtyye">
+<MultipleChoice id="MCQ-BAR-00693">
 
 Bear Co. acquired 100% of Grizzly Ltd., a U.K. subsidiary whose functional currency is the British pound, when the pound was worth \$1.40. The acquisition produced goodwill of £200,000, which has never been impaired. Exchange rates since then were:
 
@@ -464,7 +464,7 @@ Goodwill and fair value adjustments from acquiring a foreign entity are treated 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zjynzw">
+<MultipleChoice id="MCQ-BAR-00694">
 
 Bear Co. reports in U.S. dollars, and its U.K. subsidiary, Grizzly Ltd., uses the British pound as its functional currency. Throughout Year 2, Bear has a £1,000,000 loan receivable from Grizzly, denominated in pounds, that Bear neither plans nor expects Grizzly to repay in the foreseeable future. On October 1, Year 2, Bear sells inventory to Grizzly for £200,000, payable in pounds on January 30, Year 3; Grizzly resells the inventory to outside customers before year-end. The pound was worth \$1.30 on January 1, \$1.28 on October 1, and \$1.25 on December 31, Year 2. What amount of foreign currency loss on these two receivables should Bear report in its Year 2 consolidated net income?
 
@@ -495,7 +495,7 @@ Cr. Inventory[a] 24,200
 
 The same rule applies to a downstream sale from the parent to the subsidiary: the profit eliminated is the profit measured at the rate on the date of the sale.
 
-<MultipleChoice id="q-vzgzpz">
+<MultipleChoice id="MCQ-BAR-00695">
 
 Sun Bear GmbH, a wholly owned German subsidiary of Bear Co., uses the euro as its functional currency. On October 1, Year 2, Sun Bear sold goods that cost it €150,000 to Bear for €200,000, when the euro was worth \$1.10. At December 31, Year 2, Bear still held half of the goods; it had resold the other half to outside customers for \$140,000. The euro averaged \$1.12 during Year 2 and was worth \$1.15 at December 31, Year 2. What amount of unrealized intercompany profit should Bear eliminate in its December 31, Year 2, consolidated statements?
 
@@ -527,7 +527,7 @@ Suppose Bear Co. acquires 100% of Polar Iberia SA, whose functional currency is 
 
 The \$41,200 loss in OCI is €800,000 × \$0.05 = \$40,000 on the net assets acquired, plus €60,000 × \$0.02 = \$1,200 on the income earned after the acquisition. The €60,000 earned before July 1 is part of the net assets Bear paid for, not part of consolidated net income.
 
-<MultipleChoice id="q-4ycp9y">
+<MultipleChoice id="MCQ-BAR-00696">
 
 On April 1, Year 2, Grizzly Inc. acquires 100% of Cub Nordic AB, whose functional currency is the Swedish krona (SEK). On that date, Cub Nordic's net assets, after fair value adjustments, are SEK 10,000,000. Cub Nordic earns SEK 1,200,000 in Year 2, SEK 900,000 of it after April 1, evenly, and pays no dividends. Exchange rates, in U.S. dollars per krona, were:
 
@@ -554,7 +554,7 @@ The acquisition date is the starting point: the net assets acquired are translat
 
 </MultipleChoice>
 
-<MultipleChoice id="q-62jyv6">
+<MultipleChoice id="MCQ-BAR-00697">
 
 On October 1, Year 2, Bear Co. acquires 100% of Kodiak Australia Pty Ltd., whose functional currency is the Australian dollar. Kodiak Australia earns net income of A\$400,000 in Year 2, evenly through the year. Exchange rates, in U.S. dollars per Australian dollar, were:
 
@@ -604,11 +604,11 @@ Consolidated net income includes a subsidiary's income only from the acquisition
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-a5hms8 */} Panda Industries' functional currency is the U.S. dollar. At which rate is each of these remeasured: (a) equipment, (b) accounts payable, (c) depreciation expense, (d) sales, (e) prepaid insurance?
+1. {/* #PRB-BAR-00038 */} Panda Industries' functional currency is the U.S. dollar. At which rate is each of these remeasured: (a) equipment, (b) accounts payable, (c) depreciation expense, (d) sales, (e) prepaid insurance?
 
-2. {/* #q-xrbyjj */} A subsidiary's functional currency, judged from the indicators, is its local currency. Inflation in its country was 20%, 25%, and 40% in the last three years. How are its statements converted into dollars, and where does the adjustment go?
+2. {/* #PRB-BAR-00039 */} A subsidiary's functional currency, judged from the indicators, is its local currency. Inflation in its country was 20%, 25%, and 40% in the last three years. How are its statements converted into dollars, and where does the adjustment go?
 
-3. {/* #q-pampqg */} A staff accountant converting the statements of a subsidiary whose functional currency is the euro translated inventory and equipment at historical rates, cash and payables at the current rate, and reported the balancing figure as a gain in net income. What went wrong?
+3. {/* #PRB-BAR-00040 */} A staff accountant converting the statements of a subsidiary whose functional currency is the euro translated inventory and equipment at historical rates, cash and payables at the current rate, and reported the balancing figure as a gain in net income. What went wrong?
 
 :::tip[Answers]
 
@@ -624,7 +624,7 @@ Consolidated net income includes a subsidiary's income only from the acquisition
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-a9hf2f">
+<MultipleChoice id="MCQ-BAR-00698">
 
 Panda Industries, a subsidiary of Bear Co., keeps its books in Mexican pesos, but its functional currency is the U.S. dollar. Its Year 2 expenses, other than cost of goods sold, were:
 
@@ -649,7 +649,7 @@ Under the temporal method, an expense that uses up a nonmonetary asset takes tha
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mwfzqt">
+<MultipleChoice id="MCQ-BAR-00699">
 
 Polar Inc. owns a foreign subsidiary whose functional currency, judged from the indicators, is its local currency unit (LCU). While the subsidiary's economy was highly inflationary, its statements were remeasured into dollars, and its land, bought for LCU 1,500,000 when one LCU was worth \$0.30, was carried at \$450,000. On January 1, Year 5, the economy stops being highly inflationary, when the LCU is worth \$0.09. The LCU averaged \$0.088 during Year 5 and was worth \$0.085 on December 31, Year 5. What amount should Polar report for the land in its December 31, Year 5, consolidated balance sheet?
 
@@ -666,7 +666,7 @@ When an economy stops being highly inflationary, the dollar amounts of nonmoneta
 
 </MultipleChoice>
 
-<MultipleChoice id="q-kc4acp">
+<MultipleChoice id="MCQ-BAR-00700">
 
 Cub Alpine AG, a subsidiary of Bear Co., keeps its books in Swiss francs, but its functional currency is the euro. Bear reports in U.S. dollars. Throughout Year 2, Cub Alpine's monetary liabilities, all in francs, exceed its monetary assets, and its total assets exceed its total liabilities. During Year 2, the franc strengthens against the euro, and the euro strengthens against the U.S. dollar. What is the effect of converting Cub Alpine's Year 2 statements into U.S. dollars on Bear's consolidated net income and other comprehensive income, respectively?
 
@@ -683,7 +683,7 @@ Two steps apply. First, the franc books are remeasured into euros: monetary item
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rcr5tk">
+<MultipleChoice id="MCQ-BAR-00701">
 
 Bear Co. acquired 100% of Grizzly Ltd., a U.K. subsidiary whose functional currency is the British pound, on January 1, Year 1, when the pound was worth \$1.40. At the acquisition, Grizzly's equipment had a fair value £100,000 above its carrying amount, and the equipment had a remaining life of 10 years with no salvage value. Exchange rates for Year 2, in U.S. dollars per pound, were:
 
@@ -708,7 +708,7 @@ Fair value adjustments from acquiring a foreign entity are treated as that entit
 
 </MultipleChoice>
 
-<MultipleChoice id="q-6289rp">
+<MultipleChoice id="MCQ-BAR-00702">
 
 Bear Co. acquired 100% of Panda Industries, a Mexican subsidiary whose functional currency is the U.S. dollar, when the peso was worth \$0.065. The acquisition produced goodwill of MXN 20,000,000, or \$1,300,000 at that rate, which has never been impaired. The peso was worth \$0.055 on January 1, Year 3, averaged \$0.052 during Year 3, and was worth \$0.050 on December 31, Year 3. What amount should Bear report as goodwill in its December 31, Year 3, consolidated balance sheet?
 

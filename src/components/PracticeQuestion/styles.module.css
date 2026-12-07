@@ -27,21 +27,17 @@
   color: var(--ifm-color-primary);
 }
 
-/* (Three classes, to outrank the chapter's underlined links,
-   `.markdown a:not(.hash-link)`.) */
-.question .label .idLink {
+/* The question's ID: quiet text a reader can copy or cite. One click
+   selects all of it. */
+.idText {
   font-weight: 500;
   font-variant-numeric: tabular-nums;
   color: var(--ifm-color-gray-700);
-  text-decoration: none;
+  white-space: nowrap;
+  user-select: all;
 }
 
-.question .label .idLink:hover {
-  color: var(--ifm-font-color-base);
-  text-decoration: underline;
-}
-
-[data-theme="dark"] .question .label .idLink {
+[data-theme="dark"] .idText {
   color: var(--ifm-color-gray-600);
 }
 

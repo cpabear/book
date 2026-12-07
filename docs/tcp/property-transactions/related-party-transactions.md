@@ -40,7 +40,7 @@ The rule matters most for year-end bonuses. An accrual-method employer normally 
 
 > **Example:** Bear Co., an accrual-method, calendar-year corporation, accrues year-end bonuses of \$50,000 to Derek, who owns all of its stock, and \$30,000 to an unrelated manager. Both bonuses are fixed on December 31, 2026, and paid on February 15, 2027, and both employees use the cash method. Bear deducts the manager's bonus in 2026, but Derek's only in 2027, the year Derek reports it.
 
-<MultipleChoice id="q-63jn5c">
+<MultipleChoice id="MCQ-TCP-00779">
 
 Kodiak Corp., an accrual-method, calendar-year C corporation, accrues the following 2026 bonuses, all fixed on December 31, 2026, and paid on March 1, 2027, to cash-method employees:
 
@@ -73,7 +73,7 @@ Employees who own no stock and are not related to a shareholder are unaffected. 
 
 > **Example:** Polar Inc., an accrual-method, calendar-year S corporation, accrues a \$15,000 bonus to Kai, who owns 2% of its stock, and a \$15,000 bonus to a manager who owns none and is unrelated to the shareholders. Both are cash-method employees, and both bonuses are fixed on December 31, 2026, and paid on January 20, 2027. Polar deducts the manager's bonus for 2026, but Kai's only for 2027, the year Kai reports it. If Polar were a C corporation other than a personal service corporation, Kai's 2% would not make him related, and Polar would deduct both bonuses for 2026.
 
-<MultipleChoice id="q-76k6qp">
+<MultipleChoice id="MCQ-TCP-00780">
 
 Kodiak Corp., an accrual-method, calendar-year S corporation, accrues the following 2026 bonuses, all fixed on December 31, 2026, and paid on January 15, 2027, to cash-method employees:
 
@@ -103,7 +103,7 @@ Under §267(e), an S corporation and every shareholder are related for the match
 
 Section 707(b) applies the same idea to partnerships. A loss on a sale between a partnership and a partner who owns **more than 50%** of its capital or profits (directly or constructively) is disallowed, and so is a loss between two partnerships in which the same persons own more than 50%. Gain on a sale between those parties is ordinary income if the property is not a capital asset in the buyer's hands.
 
-<MultipleChoice id="q-8kp7ag">
+<MultipleChoice id="MCQ-TCP-00781">
 
 Morgan owns a 60% capital and profits interest in Kodiak Partners. In 2027, Kodiak sells Morgan two parcels of land it has held as investments for several years, each at its fair market value. Parcel A, with a basis of \$100,000, sells for \$250,000, and Morgan will subdivide it into lots to sell to customers. Parcel B, with a basis of \$140,000, sells for \$100,000, and Morgan will hold it as an investment. What amounts of ordinary income and deductible loss does Kodiak Partners recognize on the sales, respectively?
 
@@ -133,7 +133,7 @@ The more-than-50% tests count shares a taxpayer owns **directly** and shares the
 
 The stock redemption rules use a different set of attribution rules, §318, covered in [Tax Planning for C Corporations](/tcp/entity-tax-planning/tax-planning-for-c-corporations). Its family group (spouse, children, grandchildren, and parents) leaves out siblings and grandparents, and it adds attribution from owners to entities. Use §267(c) for related party sales and §318 for redemptions.
 
-<MultipleChoice id="q-8rpbhs">
+<MultipleChoice id="MCQ-TCP-00782">
 
 Panda Industries has 1,000 shares of stock outstanding, owned as follows:
 
@@ -182,7 +182,7 @@ Family attribution includes siblings under §267, and the no-double-attribution 
 
 > **Example:** Taylor owns 30% of Honey Entertainment, and Taylor's brother Drew owns 25%. Taylor is treated as owning Drew's shares, for a total of 55%, so Taylor and Honey Entertainment are related. Taylor's spouse is treated as owning Taylor's 30%, but not Drew's 25%: those shares reached Taylor through family attribution and cannot be passed along again, and a brother-in-law is not family.
 
-<MultipleChoice id="q-jfpq9x">
+<MultipleChoice id="MCQ-TCP-00783">
 
 Honey Entertainment has 1,000 shares of stock outstanding, owned as follows:
 
@@ -222,7 +222,7 @@ Under §267(c), an individual is treated as owning the stock of a spouse, siblin
 >
 > Priya and Grizzly Inc. are related parties (70% > 50%). Because she owns Grizzly stock directly, the partner rule also gives her the stock her partners own indirectly through Kodiak, so she is treated as owning all of Kodiak's 40%. Without the partner rule she would still be related, at 54%.
 
-<MultipleChoice id="q-kupfy9">
+<MultipleChoice id="MCQ-TCP-00784">
 
 Panda Industries has 1,000 shares of stock outstanding. Logan owns 300 shares, and his wife, Priya, owns 100. Priya also owns a 60% capital and profits interest in Kodiak Partners, which owns 400 shares of Panda. Unrelated investors own the other 200 shares. Under §267(c), what percentage of Panda's stock is Logan treated as owning?
 
@@ -260,7 +260,7 @@ When a question gives a chain of ownership percentages, **multiply through** the
 
 :::
 
-<MultipleChoice id="q-362uqg">
+<MultipleChoice id="MCQ-TCP-00785">
 
 Polar Inc. has 1,000 shares of stock outstanding, owned as follows:
 
@@ -297,7 +297,7 @@ When a taxpayer sells or exchanges property **at a loss** to a related party, th
 
 The **buyer** gets a limited benefit. The buyer's basis is what it paid, but if the buyer later sells the property to an **unrelated** party at a gain, the seller's disallowed loss can reduce that gain.
 
-<MultipleChoice id="q-zhh85r">
+<MultipleChoice id="MCQ-TCP-00786">
 
 Polar Inc. owns 80% of the stock of Grizzly Inc., so the two corporations are members of the same controlled group. In 2026, Polar sells Grizzly land with an adjusted basis of \$500,000 for its \$420,000 fair market value. In 2027, Grizzly sells the land to an unrelated buyer for \$450,000. Which of the following describes the treatment of Polar's \$80,000 loss?
 
@@ -324,7 +324,7 @@ Section 267 generally disallows a loss on a sale to a related party, but under �
 
 The rule applies to any property. The wash sale rule (§1091), by contrast, applies only to stock and securities, and under current law it does not reach digital assets, such as bitcoin, that are not securities. Selling cryptocurrency at a loss on an exchange and buying it back is not a wash sale, but selling it at a loss directly to a related party produces a disallowed §267 loss.
 
-<MultipleChoice id="q-w2tw23">
+<MultipleChoice id="MCQ-TCP-00787">
 
 In December 2026, Drew, who is not a dealer in securities or digital assets, sells the following property at a loss. Which of the losses can Drew recognize for 2026?
 
@@ -369,7 +369,7 @@ Think of the disallowed loss as a coupon the buyer holds. It can **reduce a gain
 
 :::
 
-<MultipleChoice id="q-txfgga">
+<MultipleChoice id="MCQ-TCP-00788">
 
 In 2025, Kai sold shares of Sloth Security stock with a basis of \$50,000 to his sister, Sasha, for their \$35,000 fair market value. In 2027, Sasha sells the shares to an unrelated buyer for \$28,000. What amount of loss does Sasha recognize on the 2027 sale?
 
@@ -394,7 +394,7 @@ Siblings are related under §267, so Kai's \$15,000 loss (\$35,000 - \$50,000) w
 > - **Jordan's loss:** \$55,000 - \$80,000 = (\$25,000), disallowed. Ursa Security's basis is \$55,000.
 > - **Ursa Security's later sale:** \$72,000 - \$55,000 = \$17,000 of realized gain. That is less than the \$25,000 disallowed loss, so Ursa Security recognizes \$0. The remaining \$8,000 of disallowed loss is gone for good.
 
-<MultipleChoice id="q-sxxrk2">
+<MultipleChoice id="MCQ-TCP-00789">
 
 Riley owns 45% of the stock of Bear Co., and Riley's grandfather owns 10%; unrelated investors own the rest. In 2025, Riley sold investment land with an adjusted basis of \$140,000 to Bear Co. for its \$110,000 FMV. In 2027, Bear Co. sells the land to an unrelated buyer for \$165,000. What amount of loss can Riley deduct for 2025, and what amount of gain does Bear Co. recognize in 2027, respectively?
 
@@ -419,7 +419,7 @@ Second, only the original buyer can use the seller's disallowed loss, and only t
 
 > **Example:** In March 2026, Ellis sells land he has held as an investment for 10 years (basis \$90,000) to his daughter, Quinn, for its \$70,000 FMV, and his \$20,000 loss is disallowed. In November 2026, Quinn sells the land to an unrelated buyer for \$95,000. Her \$25,000 realized gain is reduced by Ellis's \$20,000 loss, so she recognizes \$5,000, a short-term capital gain because she held the land only 8 months. Had Quinn instead given the land to her son, who sold it for \$95,000, he would have recognized the full \$25,000 gain.
 
-<MultipleChoice id="q-muenr4">
+<MultipleChoice id="MCQ-TCP-00790">
 
 On June 1, 2026, Morgan sells his son, Casey, land that Morgan has held as an investment since 2015 (adjusted basis \$150,000) for its \$120,000 fair market value. Casey holds the land as an investment and, on March 1, 2027, sells it to an unrelated buyer for \$175,000. What amount and character of gain does Casey recognize on the sale?
 
@@ -436,7 +436,7 @@ Morgan's \$30,000 loss (\$120,000 - \$150,000) is disallowed because Casey is hi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fg2jtk">
+<MultipleChoice id="MCQ-TCP-00791">
 
 In 2025, Pat sold shares of Panda Industries stock with a basis of \$80,000 to Pat's daughter, Jamie, for their \$50,000 fair market value. In 2026, when the shares are worth \$70,000, Jamie gives them to her son, who sells them in 2027 for \$95,000. Who can use Pat's \$30,000 disallowed loss?
 
@@ -461,7 +461,7 @@ The spouse who receives the property is treated as getting it by gift, with one 
 
 > **Example:** Alex sells stock with a basis of \$50,000 to his wife, Dana, for its \$35,000 FMV. Alex recognizes no loss, and Dana takes his \$50,000 basis and his holding period. When Dana later sells the stock for \$30,000, she deducts a \$20,000 loss. Had Alex sold the stock to his brother, Blake, instead, Alex's \$15,000 loss would have been disallowed, and Blake, with a \$35,000 cost basis, would have deducted only \$5,000 on a sale for \$30,000.
 
-<MultipleChoice id="q-mtfens">
+<MultipleChoice id="MCQ-TCP-00792">
 
 In 2026, Taylor sells shares of Grizzly Inc. stock that he bought in 2019 for \$80,000 to his wife, Rowan, for their \$55,000 fair market value. In 2027, Rowan sells the shares to an unrelated buyer for \$48,000. What loss does Taylor recognize for 2026, and what loss does Rowan recognize for 2027, respectively?
 
@@ -478,7 +478,7 @@ Section 1041 applies to a sale between spouses as well as a gift, so Taylor reco
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2tqaku">
+<MultipleChoice id="MCQ-TCP-00793">
 
 Alex sells stock to each of the following buyers for its fair market value, which is less than his basis. None of the sales is required by a divorce instrument or related to ending a marriage. In which sale does the buyer take Alex's adjusted basis in the stock?
 
@@ -509,7 +509,7 @@ Without a special rule, an owner could sell an appreciated building to his own c
 | **Depreciable property** | The property is depreciable **by the buyer** |
 | **Related persons** | Under §1239's own definition, below |
 
-<MultipleChoice id="q-9pp3pp">
+<MultipleChoice id="MCQ-TCP-00794">
 
 Kai owns 80% of the stock of Panda Industries Inc. and 70% of the stock of Polar Inc.; unrelated investors own the rest of each. In 2027, Panda sells Polar a warehouse, excluding land, for \$650,000, and Polar will depreciate it in its business. Panda's cost for the building was \$500,000, and it has claimed \$200,000 of straight-line depreciation. What amount of Panda's gain on the building is ordinary income?
 
@@ -547,7 +547,7 @@ Control is measured with the §267(c) attribution rules (other than the partner 
 
 > **Example:** Ellis sells a business computer (cost \$6,000, adjusted basis \$2,000) to Ellis's sibling, Lee, for \$5,000, and Lee uses it in a sole proprietorship. Siblings are related under §267 but **not** under §1239, because no entity is involved. The \$3,000 gain keeps its normal character, which here is ordinary income anyway under §1245, because it is less than the \$4,000 of depreciation taken.
 
-<MultipleChoice id="q-eyzjut">
+<MultipleChoice id="MCQ-TCP-00795">
 
 Harper owns 20% of the stock of Kodiak Corp., and Harper's son owns 35%; unrelated investors own the rest. Harper sells Kodiak a building and its land that she had used in her sole proprietorship, and Kodiak will use the building in its business. The price allocates \$330,000 to the building, whose adjusted basis is \$210,000 after \$90,000 of straight-line depreciation, and \$70,000 to the land, which equals its basis. What amount of ordinary income does Harper recognize on the sale?
 
@@ -564,7 +564,7 @@ Section 1239 measures control with the §267(c) attribution rules: Harper owns 2
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wnvdqk">
+<MultipleChoice id="MCQ-TCP-00796">
 
 Priya owns 20% of the stock of Grizzly Inc. Kendall, Priya's partner in Kodiak Partners but not a family member, owns 35%; unrelated investors own the rest, and Kodiak Partners owns no Grizzly stock. Priya sells Grizzly two assets she has used in her sole proprietorship: land, at a \$30,000 loss, and a building that Grizzly will depreciate, at a \$100,000 gain. Priya has claimed \$60,000 of straight-line depreciation on the building. What amount of loss can Priya deduct, and what amount of ordinary income does she recognize, respectively?
 
@@ -633,7 +633,7 @@ For a **term loan** (with a fixed repayment date) that is not a gift loan, the l
 > - Jamie is treated as paying **\$8,000 of interest** to Pat, deductible only if it qualifies (for example, as investment interest or home mortgage interest).
 > - Pat reports **\$10,000 of interest income**: the \$2,000 actually received plus the \$8,000 imputed.
 
-<MultipleChoice id="q-zv7a4b">
+<MultipleChoice id="MCQ-TCP-00797">
 
 On January 1, 2027, Bear Co., a C corporation with ample earnings and profits, lends \$250,000 to Jordan, who owns 70% of its stock, as an interest-free demand loan. The loan is outstanding all year. The applicable federal rates for 2027 are 4% short-term, 5% mid-term, and 6% long-term; ignore compounding. By what amount does the loan increase Bear's 2027 taxable income?
 
@@ -650,7 +650,7 @@ A corporation-to-shareholder loan of more than \$10,000 at below the AFR is reca
 
 </MultipleChoice>
 
-<MultipleChoice id="q-uesf4q">
+<MultipleChoice id="MCQ-TCP-00798">
 
 On January 1, 2027, Riley, who owns 60% of the stock of Grizzly Inc., lends Grizzly \$300,000 as an interest-free demand loan to help it buy equipment. The loan is outstanding all year. The applicable federal rates for 2027 are 4% short-term, 5% mid-term, and 6% long-term; ignore compounding. What amount of interest income does Riley report for 2027, and by what amount does the loan increase her basis in her Grizzly stock, respectively?
 
@@ -675,7 +675,7 @@ The employee does not come out even. The deemed compensation is taxable, but the
 
 > **Example:** On January 1, 2027, Bear Co. lends Logan, an employee who owns none of its stock, \$100,000 as an interest-free demand loan, which Logan uses to pay personal debts. The short-term AFR is 4%. Bear is treated as paying Logan \$4,000 of compensation, which it deducts, and receiving \$4,000 of interest income, so its taxable income does not change. Logan reports \$4,000 of compensation and cannot deduct the \$4,000 of personal interest, so his taxable income rises by \$4,000.
 
-<MultipleChoice id="q-4kaj6z">
+<MultipleChoice id="MCQ-TCP-00799">
 
 On January 1, 2027, Grizzly Inc. lends \$150,000 to Casey, its marketing director, as an interest-free demand loan, and Casey uses the money to buy a car for personal use. Casey owns no Grizzly stock and is not related to its owners. The loan is outstanding all year and has no tax avoidance purpose. The applicable federal rates for 2027 are 4% short-term, 5% mid-term, and 6% long-term; ignore compounding. By what amounts does the loan increase Grizzly's and Casey's 2027 taxable income, respectively?
 
@@ -698,7 +698,7 @@ A term loan that is not a gift loan is taxed differently from a demand loan: the
 
 > **Example:** On January 1, 2027, Panda Industries, a C corporation with ample E&P, lends \$500,000 to Reese, who owns 80% of its stock. The loan is interest-free, and the whole amount is due on December 31, 2029. The short-term AFR is 4%, compounded annually for simplicity, and the present value of \$1 for three periods at 4% is 0.888996. The payment's present value is \$500,000 × 0.888996 = \$444,498, so Reese has a \$55,502 dividend in 2027. Panda reports interest income of \$444,498 × 4% = \$17,780 in 2027, \$18,491 in 2028, and \$19,231 in 2029, which add up to the \$55,502. Reese is treated as paying that interest, deductible only if it qualifies.
 
-<MultipleChoice id="q-jt3z8g">
+<MultipleChoice id="MCQ-TCP-00800">
 
 On January 1, 2027, Kodiak Corp., a C corporation with ample earnings and profits, lends \$300,000 to Harper, who owns 60% of its stock. The loan is interest-free, and the whole amount is due on December 31, 2029. The applicable federal rates, compounded annually for simplicity, and the present value of \$1 for three periods at each rate are:
 
@@ -722,7 +722,7 @@ A 3-year term loan takes the short-term AFR. The \$300,000 payment due in 3 year
 
 </MultipleChoice>
 
-<MultipleChoice id="q-g28kcb">
+<MultipleChoice id="MCQ-TCP-00801">
 
 On January 1, 2027, Polar Inc. lends \$400,000 to Kai, who owns 90% of its stock. The loan is interest-free, and the whole amount is due on December 31, 2029. The short-term AFR is 5%, compounded annually for simplicity, and the present value of \$1 for three periods at 5% is 0.863838. What amount of interest income does Polar report for 2027 because of the loan?
 
@@ -751,7 +751,7 @@ The payment's present value is \$400,000 × 0.863838 = \$345,535, so the loan ca
 
 > **Example:** Harper lends \$60,000 interest-free to her daughter Reese, whose net investment income for the year is \$750. The loan exceeds \$10,000 but not \$100,000, so imputed interest is capped at Reese's net investment income. Because that income is \$1,000 or less, it is treated as \$0, and no interest is imputed this year.
 
-<MultipleChoice id="q-c5sj6y">
+<MultipleChoice id="MCQ-TCP-00802">
 
 On January 1, 2027, Pat lends \$90,000 to Pat's daughter, Jamie, as a demand loan at 1% interest, and Jamie pays the \$900 of interest on December 31. Jamie uses the money toward a home. The short-term AFR is 5% for all of 2027; ignore compounding. Jamie's net investment income for 2027 is \$1,800, and the loan has no tax avoidance purpose. What amount of interest income does Pat report for 2027?
 
@@ -768,7 +768,7 @@ Forgone interest is \$90,000 × (5% - 1%) = \$3,600. Because this gift loan betw
 
 </MultipleChoice>
 
-<MultipleChoice id="q-axycaw">
+<MultipleChoice id="MCQ-TCP-00803">
 
 On January 1, 2027, Morgan lends his son, Casey, \$9,000 as an interest-free demand loan, and Casey uses the money to buy dividend-paying stock. It is the only loan between them, and it is outstanding all year. The short-term AFR is 5% and the mid-term AFR is 6% for all of 2027; ignore compounding. Casey's net investment income for 2027 is \$1,500, and the loan has no tax avoidance purpose. What amount of interest income does Morgan report for 2027 from the loan?
 
@@ -820,7 +820,7 @@ Do not confuse the **\$10,000** de minimis rule for loans under §7872 with the 
 
 :::
 
-<MultipleChoice id="q-hy3wu6">
+<MultipleChoice id="MCQ-TCP-00804">
 
 On January 1, 2027, Morgan sells investment land with an adjusted basis of \$150,000 to Bear Co., which Morgan owns entirely, for \$400,000. Bear Co. gives a note with no stated interest, payable in a single \$400,000 payment on December 31, 2029. The applicable federal rates, compounded annually for simplicity, and the present value of \$1 for three periods at each rate are:
 
@@ -845,7 +845,7 @@ The note's term is 3 years, so the short-term AFR applies. Its present value is 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7dzheu">
+<MultipleChoice id="MCQ-TCP-00805">
 
 On January 1, 2027, Avery sells investment land with an adjusted basis of \$80,000 to Polar Inc., a corporation she owns entirely, for \$200,000. Polar gives her a note with no stated interest, payable in a single \$200,000 payment on December 31, 2029. The short-term AFR is 4%. Which of the following is true of the note?
 
@@ -877,7 +877,7 @@ Most related party problems can be avoided with planning before the deal. A clie
 
 For loans and seller financing, the simplest protection is to charge at least the AFR and put the terms in writing: a promissory note, a repayment schedule, and actual payments. A sale between family members at a price well below fair market value can be treated as part sale and part gift, so independent appraisals are worth the cost for significant transfers.
 
-<MultipleChoice id="q-gqjyah">
+<MultipleChoice id="MCQ-TCP-00806">
 
 Morgan owns investment land with an adjusted basis of \$200,000 and a fair market value of \$150,000. He plans to sell it at its fair market value and wants to deduct the loss. To which of the following buyers can he sell the land and deduct the loss?
 
@@ -902,7 +902,7 @@ The buyer's basis is the greater of the price paid or the seller's adjusted basi
 
 > **Example:** Morgan sells land (adjusted basis \$50,000, FMV \$200,000) to his son, Casey, for \$80,000, and no gift tax is paid. Morgan's gain is \$80,000 - \$50,000 = \$30,000, and he has made a \$120,000 gift. Casey's basis is \$80,000, the greater of the price or Morgan's basis. Had Casey paid only \$40,000, Morgan would have no gain or loss, and Casey's basis would be Morgan's \$50,000.
 
-<MultipleChoice id="q-fuyhxz">
+<MultipleChoice id="MCQ-TCP-00807">
 
 Harper sells a rental house (adjusted basis \$140,000, FMV \$400,000) to her daughter, Reese, for \$180,000. No gift tax is paid. What amount of gain does Harper recognize on the sale?
 
@@ -919,7 +919,7 @@ A sale to a family member for less than fair market value is part sale and part 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-szb59x">
+<MultipleChoice id="MCQ-TCP-00808">
 
 Kai sells investment land (adjusted basis \$90,000, FMV \$250,000) to his sister, Sasha, for \$60,000. No gift tax is paid. What is Sasha's basis in the land for figuring gain on a later sale?
 
@@ -957,7 +957,7 @@ Kai's \$60,000 price is below his \$90,000 basis, so he has no gain, and because
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-efnmc4">
+<MultipleChoice id="MCQ-TCP-00809">
 
 Each of the following sales is made at fair market value and produces a loss for the seller. In which sale can the seller deduct the loss?
 
@@ -974,7 +974,7 @@ Section 267(b) makes an estate's executor and the estate's beneficiaries related
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2tbnth">
+<MultipleChoice id="MCQ-TCP-00810">
 
 Drew owns 30% of the stock of Polar Inc., an accrual-method, calendar-year C corporation. Kodiak Partners, in which Drew has a 60% capital and profits interest, owns another 40%, and unrelated investors own the rest. Drew, a cash-method taxpayer, has lent money to Polar, and Polar accrues \$20,000 of interest on the loan for 2026. Polar pays \$12,000 of that interest on January 10, 2027, and the other \$8,000 on January 10, 2028. What amount of the interest may Polar deduct for 2026 and for 2027, respectively?
 
@@ -991,7 +991,7 @@ Drew owns 30% of Polar directly and 60% × 40% = 24% through Kodiak Partners, or
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pjzfk6">
+<MultipleChoice id="MCQ-TCP-00811">
 
 Bear Co. owns 70% of the stock of Kodiak Corp., so the two corporations are members of the same controlled group. In 2026, Bear sells Kodiak land with an adjusted basis of \$300,000 for its \$240,000 fair market value. In 2027, Kodiak sells the land to an unrelated buyer for \$225,000. What losses do Bear and Kodiak recognize for 2027, respectively?
 
@@ -1008,7 +1008,7 @@ Under §267(f), Bear's \$60,000 loss (\$240,000 - \$300,000) on the sale to a me
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mutw8p">
+<MultipleChoice id="MCQ-TCP-00812">
 
 Ellis owns 30% of the stock of Bear Co. Reese, Ellis's partner in Kodiak Partners and not a family member, owns another 25%; unrelated investors own the rest, and Kodiak Partners owns no Bear stock. Ellis sells Bear land he held as an investment (adjusted basis \$140,000) for its \$100,000 fair market value. Later, Bear sells the land to an unrelated buyer for \$125,000. What loss can Ellis deduct, and what gain or (loss) does Bear recognize, respectively?
 
@@ -1025,7 +1025,7 @@ Because Ellis owns Bear stock directly, the partner rule treats him as owning Re
 
 </MultipleChoice>
 
-<MultipleChoice id="q-u763q8">
+<MultipleChoice id="MCQ-TCP-00813">
 
 Sasha owns 30% of the stock of Grizzly Inc. Kodiak Partners, in which Sasha has a 50% capital and profits interest, owns another 50% of Grizzly, and unrelated parties own the rest of each. Sasha sells Grizzly a building she used in her sole proprietorship, and Grizzly will depreciate it in its business. Her gain on the building is \$100,000, and she had claimed \$30,000 of straight-line depreciation on it. What amounts of ordinary income and §1231 gain does Sasha recognize, respectively?
 
@@ -1042,7 +1042,7 @@ Section 1239 measures control with the §267(c) rules other than the partner rul
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9sh3fy">
+<MultipleChoice id="MCQ-TCP-00814">
 
 Each of the following sales by Ellis is at a gain, and in each the buyer will use the property in its business or rent it to tenants. No one related to Ellis owns stock in either corporation. In which sale is Ellis's gain ordinary income under §1239?
 
@@ -1059,7 +1059,7 @@ Section 1239 makes gain ordinary when depreciable property is sold between relat
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2quxz6">
+<MultipleChoice id="MCQ-TCP-00815">
 
 On January 1, 2026, Harper lends her daughter, Reese, \$150,000 as an interest-free demand loan to help Reese buy a home. It is the only loan between them, it is outstanding all year, and it has no tax avoidance purpose. The short-term AFR is 4% for all of 2026; ignore compounding. Reese's net investment income for 2026 is \$800. The annual gift tax exclusion is \$19,000, and Harper makes no other gifts to Reese in 2026. What amount of interest income does Harper report for 2026, and what is her taxable gift to Reese from the loan, respectively?
 
@@ -1076,7 +1076,7 @@ A gift loan between individuals of more than \$100,000 gets neither de minimis r
 
 </MultipleChoice>
 
-<MultipleChoice id="q-w3a5q4">
+<MultipleChoice id="MCQ-TCP-00816">
 
 On January 1, 2027, Bear Co. makes three interest-free demand loans, each outstanding all year and none with a tax avoidance purpose: \$8,000 to Logan, an employee; \$12,000 to Quinn, another employee; and \$9,000 to Jordan, who owns 70% of Bear's stock. None of the borrowers owes Bear anything else. The short-term AFR is 4% and the mid-term AFR is 5%; ignore compounding. What amount of imputed interest income does Bear report for 2027?
 
@@ -1093,7 +1093,7 @@ For compensation-related and corporation-shareholder loans, no interest is imput
 
 </MultipleChoice>
 
-<MultipleChoice id="q-tpe46x">
+<MultipleChoice id="MCQ-TCP-00817">
 
 On January 1, 2027, Drew sells investment land with an adjusted basis of \$400,000 to Grizzly Inc., which Drew owns entirely, for \$420,000. Grizzly gives a note with no stated interest, payable in a single \$420,000 payment on December 31, 2029. The short-term AFR is 4%, compounded annually for simplicity, and the present value of \$1 for three periods at 4% is 0.888996. What loss can Drew deduct on the sale, and what is Grizzly's basis in the land, respectively?
 
@@ -1110,7 +1110,7 @@ The note's present value is \$420,000 × 0.888996 = \$373,378, which becomes the
 
 </MultipleChoice>
 
-<MultipleChoice id="q-evueab">
+<MultipleChoice id="MCQ-TCP-00818">
 
 Bear Co. plans to lend \$300,000 to Jordan, who owns 80% of its stock, for 5 years. Which of the following terms would keep §7872 from imputing interest on the loan?
 

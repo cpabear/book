@@ -22,7 +22,7 @@ A simple way to keep the three apart: each step up the ladder adds something. A 
 
 All three also follow **AR-C 60**, the general principles section, which covers ethics, professional judgment, and quality management for every SSARS engagement. **SSARS 26** updated AR-C 60 and the engagement sections to match the AICPA's quality management standards, effective for engagements on financial statements for periods beginning on or after December 15, 2025. Under it, the engagement partner takes overall responsibility for managing and achieving quality on the engagement.
 
-<MultipleChoice id="q-scxm2f">
+<MultipleChoice id="MCQ-AUD-01152">
 
 Bear Co., a nonissuer, has not yet decided whether it needs a preparation, a compilation, or a review of its Year 2 financial statements. Bear's CPA is independent of Bear, and Bear's bank has asked for a copy of whatever statements Bear produces. Which of the following is required in all three engagements?
 
@@ -49,7 +49,7 @@ Independence is not required, and because there is no report, a lack of independ
 
 **Example:** Bear Co.'s management wants monthly financial statements for internal decision-making. Its CPA prepares a balance sheet and income statement, omits the notes, and puts this legend on each page: "No assurance is provided on these financial statements. Substantially all disclosures required by accounting principles generally accepted in the United States of America are not included."
 
-<MultipleChoice id="q-2gfyst">
+<MultipleChoice id="MCQ-AUD-01153">
 
 Polar Inc.'s owner engages a CPA to prepare monthly financial statements from Polar's records for use in running the business. The CPA owns 5% of Polar's common stock, and the owner wants the notes left out. Which of the following must the CPA do?
 
@@ -70,7 +70,7 @@ AR-C 70 governs preparation engagements. The accountant prepares the statements 
 
 Accountants who provide client advisory services often produce financial statements along the way. **SSARS 27**, issued in April 2025, clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. A CPA who is hired to build a cash flow model and produces monthly statements as a by-product is performing a consulting service, not a preparation engagement. If preparing the statements is the primary objective, AR-C 70 still applies, whatever the engagement is called. SSARS 27 is effective for periods ending on or after December 15, 2026, and is eligible for testing starting January 1, 2027.
 
-<MultipleChoice id="q-cdd4fh">
+<MultipleChoice id="MCQ-AUD-01154">
 
 Grizzly Inc., a nonissuer, hires a CPA under the AICPA's consulting standards to build a model that forecasts Grizzly's cash flows. To test the model, the CPA prepares monthly financial statements from Grizzly's records, and Grizzly's managers also use them to run the business. Preparing the statements is not the primary objective of the engagement. Which standards govern the CPA's work, including the monthly statements?
 
@@ -95,7 +95,7 @@ The exception is disclosure. Historical statements may omit substantially all di
 
 **Example:** Panda Industries asks its CPA to prepare a two-year projection for its bank, assuming Panda builds a second plant that its board has not yet approved. The CPA can prepare it without a report and without being independent. But the projection must summarize the significant assumptions (sales volume, selling prices, construction cost, and financing), identify the second plant as the hypothetical assumption, and warn that, because it rests on a plan that may never happen, it is not a presentation of expected results and may not be useful for other purposes. If Panda's owner insists on a one-page projection with none of this, the CPA does not prepare it.
 
-<MultipleChoice id="q-pnc3qr">
+<MultipleChoice id="MCQ-AUD-01155">
 
 Grizzly Inc., a nonissuer, engages a CPA in a preparation engagement to prepare a financial projection of its results for the next two years, assuming Grizzly opens three new stores that its board has not yet approved. Grizzly will give the projection to a bank that is considering a \$2,000,000 loan to build the stores. Grizzly's owner wants the projection kept to a single page with no notes, and the CPA's brother is Grizzly's controller. Which of the following must the projection include?
 
@@ -118,7 +118,7 @@ AR-C 70 governs the preparation of prospective financial information as well as 
 
 In a **compilation engagement**, the accountant applies accounting and financial reporting expertise to help management present financial statements, and then issues a **compilation report**. The work is still not designed to find errors. The accountant must understand the applicable financial reporting framework and the entity's significant accounting policies, then **read the financial statements** to consider whether they are appropriate in form and free from obvious material misstatement. The accountant is not required to make inquiries, perform analytical procedures, or verify anything. If the accountant learns that information supplied by management is incorrect or incomplete, the accountant asks for corrected information.
 
-<MultipleChoice id="q-yjk65w">
+<MultipleChoice id="MCQ-AUD-01156">
 
 Kodiak Corp., a nonissuer, engages a CPA to compile its Year 2 financial statements. While reading the statements, the CPA notices that they report no depreciation expense, although the balance sheet shows \$2,400,000 of equipment that Kodiak used all year. Kodiak's controller provided all of the amounts, and Kodiak's bank will receive the statements. What should the CPA do?
 
@@ -147,7 +147,7 @@ The compilation report is short. It must include:
 
 A title is **not required**. If management elects to omit substantially all disclosures, the report adds a paragraph saying so.
 
-<MultipleChoice id="q-rnnf3z">
+<MultipleChoice id="MCQ-AUD-01157">
 
 Grizzly Inc., a nonissuer, engages a CPA to compile its Year 2 financial statements. The CPA is independent of Grizzly, the statements include all the disclosures GAAP requires, and in reading them the CPA finds no obvious material misstatements. Which of the following statements belongs in the compilation report?
 
@@ -170,7 +170,7 @@ An accountant who is not independent may still perform a compilation but must ad
 
 **Example:** Polar Inc. engages its CPA to compile its annual financial statements. The CPA's spouse owns 10% of Polar Inc., so the CPA is not independent. The CPA can still perform the compilation, with the independence statement in the report, but could not perform a review.
 
-<MultipleChoice id="q-e8fjds">
+<MultipleChoice id="MCQ-AUD-01158">
 
 Kodiak Corp., a nonissuer, engages a CPA to compile its Year 2 financial statements, which Kodiak will give to its bank. The CPA is not independent of Kodiak for two reasons: the CPA's spouse owns 10% of Kodiak's stock, and the CPA has an outstanding loan from Kodiak. Which of the following should the CPA do?
 
@@ -207,7 +207,7 @@ Three requirements set a review apart from a compilation: the accountant must be
 
 **Analytical procedures** compare recorded amounts with expectations the accountant develops, for example current-year amounts against the prior year or budget, or gross margin trends against the industry. Unexpected differences are investigated, usually through further inquiry. The accountant also obtains evidence that the financial statements agree or reconcile with the accounting records.
 
-<MultipleChoice id="q-bhjwm2">
+<MultipleChoice id="MCQ-AUD-01159">
 
 During a review of the Year 2 financial statements of Grizzly Inc., a nonissuer, the accountant's analytical procedures show that accounts receivable rose 40% from Year 1 while sales rose only 5%. Grizzly's credit terms and customer base did not change. Which of the following procedures would the accountant most likely perform next?
 
@@ -234,7 +234,7 @@ The letter is **dated as of the date of the accountant's review report**, so man
 
 **Example:** Birch & Burrow CPAs reviews Bear Co.'s comparative Year 2 and Year 1 statements. It obtains sufficient review evidence and dates its review report March 9, Year 3. The representation letter covers both years, is signed by Bear's CEO and CFO, and is dated March 9, Year 3.
 
-<MultipleChoice id="q-x6c769">
+<MultipleChoice id="MCQ-AUD-01160">
 
 Birch & Burrow CPAs is reviewing the financial statements of Kodiak Corp., a nonissuer, for the year ended December 31, Year 2. Kodiak's controller delivered the trial balance on February 2, Year 3. The accountant completed its inquiries and analytical procedures, obtained sufficient review evidence on March 9, Year 3, and dated its review report that day. Kodiak will deliver the report to its bank on March 16, Year 3. As of what date should Kodiak's management date its representation letter?
 
@@ -265,7 +265,7 @@ An accountant who is **not independent cannot perform a review** and must declin
 
 :::
 
-<MultipleChoice id="q-vmtgvt">
+<MultipleChoice id="MCQ-AUD-01161">
 
 Birch & Burrow CPAs has completed a review of the Year 2 financial statements of Polar Inc., a nonissuer. The review found no material departures from GAAP, and Polar's management signed a representation letter. Which of the following statements should the review report include?
 
@@ -298,7 +298,7 @@ The going concern section may not use conditional language: it says that substan
 
 **Example:** Polar Inc. has lost money for three years and has a loan due in six months that it cannot repay without new financing. Management's note describes the conditions, its plan to raise equity, and its conclusion that substantial doubt exists. The accountant agrees that the doubt remains and that the note is adequate, so the review report keeps its unmodified conclusion and adds the going concern section.
 
-<MultipleChoice id="q-gjbwdw">
+<MultipleChoice id="MCQ-AUD-01162">
 
 During a review of the Year 2 financial statements of Panda Industries, a nonissuer, the accountant learns that Panda has lost money for two years and must repay a \$3,000,000 note in eight months. Management's plan to sell a warehouse does not alleviate the substantial doubt about Panda's ability to continue as a going concern, and a note to the statements describes the conditions, management's plan, and the substantial doubt. The accountant finds no other problems. How should the accountant report?
 
@@ -315,7 +315,7 @@ After considering the conditions and management's plan, the accountant concludes
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nbeaqq">
+<MultipleChoice id="MCQ-AUD-01163">
 
 During a review of the Year 2 financial statements of Grizzly Inc., a nonissuer, the accountant identifies conditions that raised substantial doubt about Grizzly's ability to continue as a going concern: the bankruptcy of its largest customer and a loan covenant violation. Grizzly's owner has since signed a binding commitment to contribute \$1,500,000 of new equity, and the accountant agrees that this plan alleviates the substantial doubt. Management refuses to describe the conditions or its plan in the notes, as GAAP requires, and the accountant concludes that the omission is material but not pervasive. How should the accountant report?
 
@@ -356,7 +356,7 @@ The pattern follows the ladder: the accountant never gives more assurance on the
 
 **Example:** Birch & Burrow CPAs reviews Polar Inc.'s statements, and Polar adds a schedule of selling expenses. If the accountant applies its inquiries and analytical procedures to the schedule, the other-matter paragraph says it is not aware of any material modifications that should be made to it. If not, the paragraph says the schedule was not audited or reviewed and that no assurance is provided on it.
 
-<MultipleChoice id="q-rxhdsm">
+<MultipleChoice id="MCQ-AUD-01164">
 
 Birch & Burrow CPAs reviewed the Year 2 financial statements of Kodiak Corp., a nonissuer. Kodiak included a schedule of general and administrative expenses after the notes, and the accountant applied the same inquiries and analytical procedures to the schedule that it applied to the basic statements. The procedures found no problems, and Kodiak's bank asked for the schedule. Which of the following statements belongs in the other-matter paragraph on the schedule?
 
@@ -385,7 +385,7 @@ If the accountant becomes aware during a compilation or review that the statemen
 
 A review has no disclaimer. If the accountant cannot complete the review procedures (for example, because management will not answer key inquiries or refuses to sign the representation letter), the review is incomplete and **no review report is issued**.
 
-<MultipleChoice id="q-f55f2e">
+<MultipleChoice id="MCQ-AUD-01165">
 
 During a review of the Year 2 financial statements of Panda Industries, a nonissuer, the accountant finds that Panda expensed \$400,000 of equipment costs that GAAP requires it to capitalize. The accountant concludes that the effect is material but not pervasive. Management declines to correct the statements. How should the accountant report?
 
@@ -413,7 +413,7 @@ Sometimes the accountant learns, after the report date, of facts that existed at
 3. If they do, consider whether management is taking **appropriate action** to inform users who are likely to rely on the statements
 4. If management does not act, notify management and those charged with governance that the accountant will seek to prevent further use of the report, and consider whether to obtain legal advice
 
-<MultipleChoice id="q-358hxr">
+<MultipleChoice id="MCQ-AUD-01166">
 
 Birch & Burrow CPAs issued its review report on the Year 2 financial statements of Polar Inc., a nonissuer, on March 14, Year 3. In May, Year 3, the accountant learns that \$600,000 of inventory included in Polar's December 31, Year 2, balance sheet had been destroyed by a flood in late December, Year 2. Polar's bank relies on the reviewed statements. What should the accountant do first?
 
@@ -444,7 +444,7 @@ The flood destroyed the inventory before the balance sheet date, so this is a fa
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-bdn3nr">
+<MultipleChoice id="MCQ-AUD-01167">
 
 A CPA prepares the Year 2 financial statements of Bear Co., a nonissuer, in a preparation engagement, including all the notes GAAP requires. Bear's management insists on carrying land at its \$900,000 appraised value rather than its \$600,000 cost, and it refuses to change the statements after the CPA explains the departure from GAAP. The CPA is not independent of Bear. If the CPA does not withdraw, what should the CPA do about the departure?
 
@@ -461,7 +461,7 @@ Each rung of the ladder handles a known departure that management will not corre
 
 </MultipleChoice>
 
-<MultipleChoice id="q-k63uth">
+<MultipleChoice id="MCQ-AUD-01168">
 
 Polar Inc., a nonissuer, engages a CPA to compile its Year 2 financial statements. Polar's management elects to omit substantially all the disclosures GAAP requires, and the omission is not intended to mislead Polar's bank, which will receive the statements. The CPA's spouse owns 6% of Polar's common stock. Which of the following must the compilation report include?
 
@@ -478,7 +478,7 @@ A compilation report is short, but two facts add to it here. Because management 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-z32792">
+<MultipleChoice id="MCQ-AUD-01169">
 
 A CPA is compiling the Year 2 financial statements of Panda Industries, a nonissuer, which are meant to include all the disclosures GAAP requires. During the engagement, management tells the CPA that Panda's only lender has called a \$5,000,000 loan that Panda cannot repay, and management agrees that substantial doubt exists about Panda's ability to continue as a going concern. Management refuses to add a going concern note. The CPA concludes that modifying the report would adequately communicate the problem. How should the CPA report?
 
@@ -495,7 +495,7 @@ Panda's statements are meant to include all GAAP disclosures, so leaving out the
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jxrewq">
+<MultipleChoice id="MCQ-AUD-01170">
 
 Birch & Burrow CPAs is reviewing the Year 2 financial statements of Grizzly Inc., a nonissuer. Its inquiries and analytical procedures found no material departures from GAAP. When the accountant asks for the representation letter, Grizzly's CEO refuses to sign it, saying that management has already answered every question orally. Grizzly's bank expects a review report by March 31, Year 3. How should the accountant respond?
 
@@ -512,7 +512,7 @@ AR-C 90 requires written representations from management for all statements and 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qpasxc">
+<MultipleChoice id="MCQ-AUD-01171">
 
 Birch & Burrow CPAs dated its review report on the Year 2 financial statements of Kodiak Corp., a nonissuer, March 10, Year 3, and Kodiak gave the reviewed statements to its bank. On June 5, Year 3, a fire destroys Kodiak's main warehouse and \$800,000 of inventory. The bank still uses the Year 2 statements in monitoring Kodiak's loan. What is the accountant's responsibility for the fire?
 

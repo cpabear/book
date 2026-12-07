@@ -18,7 +18,7 @@ Before planning in earnest, the auditor performs three preliminary activities at
 
 These steps make sure there are no issues, such as a threat to independence or doubts about management's integrity, that would make the auditor unwilling to proceed. The [Engagement Acceptance and Terms](../ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms.md) chapter covers them in detail.
 
-<MultipleChoice id="q-e45nnh">
+<MultipleChoice id="MCQ-AUD-00176">
 
 Honeycomb & Hollow LLP is beginning its fourth annual audit of Grizzly Inc., a nonissuer. Grizzly's year-end and its senior management are the same as last year. Which of the following is one of the preliminary engagement activities the firm performs at the start of this engagement?
 
@@ -68,7 +68,7 @@ Think of the strategy as the "what and why" and the plan as the "how." The strat
 
 **Example:** For Bear Co., the engagement partner sets the strategy: all five operating segments are in scope, interim fieldwork begins October 15 and year-end work finishes in February, and two staff members with industry experience are assigned because the revenue arrangements are complex. The audit plan then lists the specific procedures for each segment, such as revenue cutoff testing, receivable confirmations, and inventory observations.
 
-<MultipleChoice id="q-9dn3bk">
+<MultipleChoice id="MCQ-AUD-00177">
 
 In planning the audit of Polar Inc., which of the following decisions would the auditor most likely document in the audit plan rather than in the overall audit strategy?
 
@@ -85,7 +85,7 @@ The overall audit strategy sets the scope, timing, and direction of the audit: w
 
 </MultipleChoice>
 
-<MultipleChoice id="q-k4833w">
+<MultipleChoice id="MCQ-AUD-00178">
 
 The overall audit strategy and audit plan for Panda Industries were documented in September, with Panda's three domestic plants in scope. During interim fieldwork in November, the auditor learns that Panda bought a manufacturing company in another country in October. How should the auditor respond?
 
@@ -117,7 +117,7 @@ Risk is the main driver. A higher assessed risk in an area ordinarily calls for 
 
 **Example:** For the audit of Bear Co., the engagement partner plans for the manager to review the cash and prepaid expense work once it is finished, a routine review. Revenue from Bear's new long-term contracts is a significant risk, so the partner plans to brief the senior on that area before testing begins, meet with the senior each week while the work is under way, and personally review the revenue working papers in detail.
 
-<MultipleChoice id="q-ughvj7">
+<MultipleChoice id="MCQ-AUD-00179">
 
 Honeycomb & Hollow LLP is planning the audit of Kodiak Corp., a nonissuer, and has assigned a senior to each of four areas. For which area should the audit plan call for the most extensive direction and supervision and the most detailed review?
 
@@ -149,7 +149,7 @@ Two supporting documents keep the plan practical:
 
 The auditor also communicates an overview of the **planned scope and timing** of the audit, including the significant risks identified, to those charged with governance (see [Communication With Management and Governance](../ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance.md)). The overview stays general. Describing the nature and timing of detailed procedures, such as which locations will get surprise inventory counts or which journal entries will be tested, could make those procedures predictable and less effective, especially when some of those charged with governance also manage the entity.
 
-<MultipleChoice id="q-rsnh6p">
+<MultipleChoice id="MCQ-AUD-00180">
 
 Before fieldwork begins, the auditor of Polar Inc., a nonissuer, meets with Polar's audit committee, two of whose members are also executives of the company, to communicate an overview of the planned scope and timing of the audit. Which of the following would the auditor most likely include in that communication?
 
@@ -166,7 +166,7 @@ The auditor communicates an overview of the planned scope and timing of the audi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-dsusy6">
+<MultipleChoice id="MCQ-AUD-00181">
 
 In planning the Year 2 audit of Bear Co., the senior prepares a client assistance request list. Which of the following items belongs on that list?
 
@@ -198,7 +198,7 @@ The partner's responsibilities include:
 
 **Example:** Reviewing the inventory valuation work at Panda Industries, the engagement partner sees that the sample was too small for the assessed risk and directs the team to expand it. The partner, not the senior who chose the sample, is responsible for the evidence being sufficient.
 
-<MultipleChoice id="q-gkwnbr">
+<MultipleChoice id="MCQ-AUD-00182">
 
 On the audit of Grizzly Inc., a nonissuer, the engagement partner assigns a senior to design and perform the procedures on revenue and a manager to review the senior's work. An engagement quality reviewer also evaluates the team's significant judgments before the report is released. Under generally accepted auditing standards, who is responsible for being satisfied that sufficient appropriate evidence supports the conclusions on revenue?
 
@@ -223,7 +223,7 @@ The second is resolving **differences of opinion**. These can arise within the t
 
 **Example:** The team auditing Panda Industries is unsure whether a new supply contract contains a lease. The engagement partner consults the firm's national accounting office, and the partner and the office agree that it does. The partner then makes sure the team audits Panda's lease accounting on that basis. If the engagement quality reviewer later disagreed with that conclusion, the report would wait until the difference was resolved under the firm's policies.
 
-<MultipleChoice id="q-dueg6d">
+<MultipleChoice id="MCQ-AUD-00183">
 
 The audit team for Sloth Security, a nonissuer, cannot agree on whether Sloth controls a new joint venture and so must consolidate it. Following the firm's policy, the engagement partner consults the firm's national accounting office, and the partner and the office agree on a conclusion. Under generally accepted auditing standards, which of the following is the engagement partner responsible for?
 
@@ -240,7 +240,7 @@ Under AU-C 220, as revised by SAS 146, the engagement partner takes responsibili
 
 </MultipleChoice>
 
-<MultipleChoice id="q-z7gqar">
+<MultipleChoice id="MCQ-AUD-00184">
 
 Honeycomb & Hollow LLP's audit of Bear Co., a nonissuer, is subject to an engagement quality review. Near the end of the audit, the engagement quality reviewer disagrees with the team's conclusion that Bear's slow-moving inventory needs no write-down. The engagement partner believes the team's conclusion is right. What should the engagement partner do?
 
@@ -274,7 +274,7 @@ When differences of opinion arise within the team, or between the team and the e
 
 **Example:** Cub Entertainment is a small private company with simple operations, so its audit plan is lean: a small team and a short timeline. Grizzly Inc. is a multinational manufacturer with foreign subsidiaries, complex supply chains, and significant estimates. Its planning is far more extensive, including component auditors and specialists.
 
-<MultipleChoice id="q-fubdfs">
+<MultipleChoice id="MCQ-AUD-00185">
 
 Panda Industries, a nonissuer, engaged Honeycomb & Hollow LLP to audit its financial statements for the year ended December 31, Year 2. Another firm audited Panda's Year 1 statements. Panda operates from a single location, has no subsidiaries, and is not in a regulated industry. Which planning consideration arises mainly because this is Honeycomb's first audit of Panda?
 
@@ -307,7 +307,7 @@ Locations that, alone or combined with others, present no reasonable possibility
 
 **Example:** Grizzly Industries, an issuer, has 30 sales branches. Each records less than 2% of revenue, all of them use one centralized billing system, and Grizzly's internal auditors visit each branch every year. The auditor tests the central system and does not visit the branches. One branch, however, recorded an unusually large sale in the last week of the year, so the auditor performs procedures on that sale despite the branch's size.
 
-<MultipleChoice id="q-23qqa3">
+<MultipleChoice id="MCQ-AUD-00186">
 
 Honeycomb & Hollow LLP audits Polar Inc., an issuer, which operates 20 warehouses. No warehouse holds more than 2% of Polar's inventory, and all of them record transactions in one centralized system that Honeycomb tests at headquarters. Which warehouse should Honeycomb most likely select for additional procedures?
 
@@ -346,7 +346,7 @@ After the report is released, the auditor has a limited time to assemble the fin
 
 The PCAOB's 14-day period came with **AS 1000**, which replaced the former 45-day period for audits of fiscal years beginning on or after December 15, 2024 (one year later for firms that issued audit reports for 100 or fewer issuers in 2024). Older study materials may still show 45 days. After the completion date, nothing may be deleted or discarded before the end of the retention period. The [Engagement Documentation](../ethics-professional-responsibilities-and-general-principles/engagement-documentation.md) chapter covers these rules in depth.
 
-<MultipleChoice id="q-ubnk2r">
+<MultipleChoice id="MCQ-AUD-00187">
 
 Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer, for the year ended December 31, Year 1. Its auditor's report is dated March 1, Year 2, and Honeycomb grants Bear permission to use the report on March 15, Year 2, the report release date. What is the latest date by which Honeycomb must assemble the final audit file?
 
@@ -363,7 +363,7 @@ For a nonissuer, AU-C 230 sets the documentation completion date no later than 6
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ev5t2r">
+<MultipleChoice id="MCQ-AUD-00188">
 
 Honeycomb & Hollow LLP audits Kodiak Corp., a recurring client, and is organizing its documentation for the Year 2 audit. Which of the following would Honeycomb most likely keep in the permanent file rather than the current file?
 
@@ -416,7 +416,7 @@ Questions often ask you to match a procedure to the assertion it addresses. Conf
 
 :::
 
-<MultipleChoice id="q-svjzrw">
+<MultipleChoice id="MCQ-AUD-00189">
 
 The auditor of Grizzly Inc. selects a sample of entries recorded in the sales journal during the year and examines the customer order, shipping document, and sales invoice for each. Which assertion does this procedure primarily address?
 
@@ -433,7 +433,7 @@ The direction of the test decides the assertion. Vouching starts from an entry i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-x2crv4">
+<MultipleChoice id="MCQ-AUD-00190">
 
 During Year 2, Polar Inc. sold a group of its customer accounts to a finance company without recourse. At December 31, Year 2, the auditor reads the sale agreements and compares the accounts sold with Polar's year-end receivables listing to see whether any of them are still included. Which assertion does this procedure primarily address?
 
@@ -463,7 +463,7 @@ The completeness assertion deserves particular care, because an omitted disclosu
 
 **Example:** Kodiak Corp.'s notes include a table of debt maturities for the next five years. The auditor recomputes the table from the loan agreements, which tests accuracy. Reading the board's minutes, it finds a large purchase commitment, signed in November, that the notes do not mention: a completeness problem. And the note on Kodiak's loan covenants is correct but so technical that a reader cannot tell whether Kodiak complies with them, a presentation problem.
 
-<MultipleChoice id="q-92d85g">
+<MultipleChoice id="MCQ-AUD-00191">
 
 Near the end of the audit of Sloth Security, a nonissuer, the auditor reads the minutes of board meetings, the responses to its inquiries of Sloth's lawyers, and Sloth's significant contracts, looking for guarantees and commitments that the notes to the financial statements do not mention. Which assertion about disclosures does this procedure primarily address?
 
@@ -498,7 +498,7 @@ Under SAS 145, each assertion covers the related disclosures. Completeness means
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-7ay9ss">
+<MultipleChoice id="MCQ-AUD-00192">
 
 Midway through year-end fieldwork on the audit of Polar Inc., a nonissuer, the senior compares actual hours with the time budget. The receivables work is 40% over budget because many confirmation replies show balances that differ from Polar's records. What should the engagement team do?
 
@@ -515,7 +515,7 @@ The time budget is built from last year's actual hours and adjusted for changes,
 
 </MultipleChoice>
 
-<MultipleChoice id="q-dhsfre">
+<MultipleChoice id="MCQ-AUD-00193">
 
 Reviewing the planned staffing for the audit of Panda Industries, a nonissuer, the engagement partner finds that the senior assigned to inventory, Panda's highest-risk area, has never audited a manufacturer, and that the time budget leaves too few hours for the inventory work. Which of the engagement partner's responsibilities does this situation most directly involve?
 
@@ -532,7 +532,7 @@ Under AU-C 220, as revised by SAS 146, the engagement partner makes sure the tea
 
 </MultipleChoice>
 
-<MultipleChoice id="q-42fdcb">
+<MultipleChoice id="MCQ-AUD-00194">
 
 In updating last year's audit plan for Kodiak Corp., a nonissuer, the auditor notes four changes since last year. Which change would most likely lead the auditor to add IT audit work to this year's plan?
 
@@ -549,7 +549,7 @@ The auditor starts from the prior-year plan but updates it for what has changed:
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pu7mqb">
+<MultipleChoice id="MCQ-AUD-00195">
 
 Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, for the year ended December 31, Year 1. Its auditor's report is dated February 20, Year 2, and Honeycomb grants Grizzly permission to use the report on February 27, Year 2. Until what date must Honeycomb retain the audit documentation?
 
@@ -566,7 +566,7 @@ For an issuer, PCAOB standards require the auditor to retain audit documentation
 
 </MultipleChoice>
 
-<MultipleChoice id="q-98qxvj">
+<MultipleChoice id="MCQ-AUD-00196">
 
 The auditor of Cub Entertainment, a nonissuer, selects the sales recorded in the last five days of Year 2 and the first five days of Year 3 and compares the date each was recorded with the date on its shipping document. Which assertion does this procedure primarily address?
 

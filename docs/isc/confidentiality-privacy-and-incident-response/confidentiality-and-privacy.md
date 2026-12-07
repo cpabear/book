@@ -32,7 +32,7 @@ With asymmetric encryption, the direction matters. To send someone a confidentia
 
 :::
 
-<MultipleChoice id="q-sy942p">
+<MultipleChoice id="MCQ-ISC-00537">
 
 Bear Co. wants to email a confidential price list to Polar Inc. so that only Polar can read it. Each company has its own public and private key pair, and each has the other's public key. Which key should Bear use to encrypt the price list?
 
@@ -49,7 +49,7 @@ In asymmetric encryption, what one key of a pair encrypts, only the other key of
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xvwzyq">
+<MultipleChoice id="MCQ-ISC-00538">
 
 Polar Inc. receives a purchase order by email that Bear Co. has digitally signed. Polar wants to confirm that the order came from Bear and was not changed after Bear signed it. Each company has its own public and private key pair, and each has the other's public key. Which key does Polar use to verify the signature?
 
@@ -77,7 +77,7 @@ A digital signature runs in the opposite direction from encryption for confident
 | **SHA-256** (part of SHA-2) | 256 bits | Current standard |
 | **SHA-3** | 224 to 512 bits | Newer standard, built on a different design |
 
-<MultipleChoice id="q-7bpjy7">
+<MultipleChoice id="MCQ-ISC-00539">
 
 Polar Inc. stores each customer's bank account number so that it can send refunds to that account later. It wants the stored numbers to be unreadable to anyone who steals a copy of the customer database. Which method should Polar apply to the account numbers it stores?
 
@@ -102,7 +102,7 @@ A plain hash is not enough, though. The same password always produces the same h
 
 **Example:** Two **Polar Inc.** employees happen to choose the same password. Stored as plain SHA-256 hashes, their entries are identical, and cracking one cracks both. With a different random salt for each employee, the two stored hashes have nothing in common.
 
-<MultipleChoice id="q-wwdmh5">
+<MultipleChoice id="MCQ-ISC-00540">
 
 Bear Co.'s customer portal has 80,000 accounts and stores each password as an unsalted SHA-256 hash. Bear's security team is concerned that an attacker who copied the password table could use precomputed tables of the hashes of common passwords to recover thousands of passwords at once. Which change best addresses this concern?
 
@@ -123,7 +123,7 @@ Systems store password hashes so that they can check a password without keeping 
 
 Asymmetric encryption only works if you can trust that a public key really belongs to the person or website it claims to. **Public key infrastructure (PKI)** provides that trust through **digital certificates**, electronic documents that bind a public key to an identity. A **certificate authority (CA)** verifies the identity and signs the certificate, sometimes relying on a **registration authority (RA)** to do the verification. Certificates that are compromised or no longer valid are revoked and listed on a **certificate revocation list (CRL)**.
 
-<MultipleChoice id="q-q5e9w4">
+<MultipleChoice id="MCQ-ISC-00541">
 
 An attacker steals the private key for Bear Co.'s customer website. The site's digital certificate, which a certificate authority issued and signed, does not expire for another 14 months. Bear creates a new key pair at once. What else must happen to keep the attacker from passing off a fake site as Bear's?
 
@@ -149,7 +149,7 @@ PKI lets others trust that a public key belongs to Bear because a certificate au
 
 **Transport Layer Security (TLS)** replaced the older, insecure SSL protocol. It uses asymmetric cryptography to authenticate the server and agree on a session key, then symmetric encryption for the data itself, and it also protects the data's integrity in transit.
 
-<MultipleChoice id="q-63w5jq">
+<MultipleChoice id="MCQ-ISC-00542">
 
 Bear Co. sends payroll files to its payroll provider through a web portal protected by TLS 1.3. The provider keeps the files on its file servers for seven years. In Bear's vendor review, the provider says that because its portal uses TLS, the stored files are encrypted too. How should Bear's reviewer respond?
 
@@ -174,7 +174,7 @@ Key management also depends on **separation of duties**. The administrators who 
 
 **Example:** **Bear Co.** encrypts its customer database. Its database administrators manage the servers, but the keys sit in an HSM that only two members of the security team can administer, and only together. Bear rotates the keys every year and keeps a backup of each key in a second HSM at its recovery site.
 
-<MultipleChoice id="q-qh2vrw">
+<MultipleChoice id="MCQ-ISC-00543">
 
 Kingfisher Industries encrypts its payroll database with AES-256. Dana, one of its database administrators, manages the database servers and also generates, stores, and rotates the encryption keys, which she keeps in a key management system that only she can administer. The keys are rotated every year and backed up at Kingfisher's recovery site. Which weakness does this arrangement show?
 
@@ -191,7 +191,7 @@ Key management covers generating, distributing, storing, rotating, backing up, a
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hreqrv">
+<MultipleChoice id="MCQ-ISC-00544">
 
 Polar Inc. encrypts its customer database under a key held in a hardware security module. Its policy rotates keys every two years, and the current key was created eight months ago. Polar then learns that a contractor who helped install the module may have copied the key before his contract ended. His access to Polar's systems was removed on his last day. What should Polar do about the key?
 
@@ -222,7 +222,7 @@ Keys are rotated on a schedule so that each key protects a limited amount of dat
 
 Privacy depends on confidentiality, since personal data that leaks has obviously been mishandled. But privacy goes further. It also covers notice, consent, limits on use, and individuals' rights to see and correct their data, none of which encryption addresses. And much confidential information, such as a proprietary formula, has nothing to do with privacy at all.
 
-<MultipleChoice id="q-p9d3qm">
+<MultipleChoice id="MCQ-ISC-00545">
 
 Bear Co.'s checkout page tells customers that their email addresses will be used only to send order confirmations. Bear's marketing team later uses the stored addresses to email customers promotions for a partner's products. The addresses never leave Bear's encrypted customer database, and only authorized marketing staff can query it. Which of the following best describes the situation?
 
@@ -266,7 +266,7 @@ Each stage of the development life cycle has its own job:
 
 **Example:** **Polar Inc.** is building a new payroll application. Developers and testers never see real employee Social Security numbers: the security team supplies test data in which every number has been replaced with a token, so the application's logic can be tested without exposing actual values.
 
-<MultipleChoice id="q-xd7wz6">
+<MultipleChoice id="MCQ-ISC-00546">
 
 Kingfisher Industries wants to give university researchers data about its customers' purchases. Its privacy officer requires that no one, including Kingfisher itself, be able to link the shared records back to individual customers. Which method should Kingfisher apply to the data before sharing it?
 
@@ -283,7 +283,7 @@ The methods differ in whether the data can be traced back to a person. Encryptio
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rxdtx4">
+<MultipleChoice id="MCQ-ISC-00547">
 
 Kingfisher Industries' call center agents need to see the last four digits of a customer's card number to confirm the customer's identity, but they should never see the full number. Kingfisher's billing system reads the same customer database and must still read the full stored number to charge each card every month. Which method should Kingfisher apply to the card numbers on the agents' screens?
 
@@ -310,7 +310,7 @@ Encryption does not give the same result. An encrypted card number is still card
 
 **Example:** **Polar Inc.** sends each customer's card number from its checkout page straight to a tokenization service run by its payment processor, which keeps the number in its vault and returns a token. Polar's order system, customer service screens, and sales reports store only tokens, and none of them can retrieve a card number. Once they are segmented from the checkout systems, they fall outside Polar's PCI DSS scope.
 
-<MultipleChoice id="q-nrtae4">
+<MultipleChoice id="MCQ-ISC-00548">
 
 Bear Co.'s online store sends each card number to a tokenization service, which keeps the number in its vault and returns a random token. Bear's order system, its customer service screens, and its sales analytics warehouse store only tokens. Bear's dispute application can submit a token to the vault and receive the full card number, which Bear needs to answer chargebacks. Each of these systems is segmented from the others. Which of these systems remains within the scope of PCI DSS?
 
@@ -345,7 +345,7 @@ DLP tools work in three steps. They **inspect content** for patterns such as car
 
 DLP is only as good as its rules. It can protect only the kinds of data it has been configured to recognize, so its rules must track the organization's data classification scheme and be updated as new kinds of sensitive data appear.
 
-<MultipleChoice id="q-mqrnaf">
+<MultipleChoice id="MCQ-ISC-00549">
 
 Kingfisher Industries' network DLP blocks outbound email and web uploads that contain customer account numbers. A review finds that sales staff often copy customer lists to USB drives from their company laptops while working at home, off the corporate network, and nothing records it. Which addition best addresses this gap?
 
@@ -370,7 +370,7 @@ Organizations close these gaps in several ways. **TLS inspection** at a web prox
 
 **Example:** **Illini Security**'s network DLP blocks email containing Social Security numbers. An employee uploads a spreadsheet of customer Social Security numbers to a personal file-sharing site over HTTPS, and no alert fires, because the upload was encrypted. Turning on TLS inspection at the web proxy, with the usual exemptions, lets the DLP tool see such uploads.
 
-<MultipleChoice id="q-py7e77">
+<MultipleChoice id="MCQ-ISC-00550">
 
 Kingfisher Industries' DLP rules block outbound email that contains customer account numbers, and its mail gateway inspects every outbound message and attachment. An employee puts a customer list in a password-protected ZIP archive and emails it to a personal address. The email leaves without an alert. Which change best closes this gap?
 
@@ -407,7 +407,7 @@ Industry studies put the average total cost of a breach in the millions of dolla
 
 Encryption also changes what a breach costs, because notification duties generally attach to data an outsider can read. HIPAA requires notice only for unsecured health information, the GDPR does not require telling individuals about a breach of data that was unintelligible to anyone without the key, and most state laws exempt encrypted personal information unless the key was taken too. If a stolen laptop's drive was encrypted and its key kept elsewhere, the organization still investigates and documents the loss, but it may owe no notices, and it avoids the notification, credit monitoring, and call center costs that grow with every person affected. [Incident Response](./incident-response.md#encrypted-data-and-the-duty-to-notify) sets out the rules.
 
-<MultipleChoice id="q-68839p">
+<MultipleChoice id="MCQ-ISC-00551">
 
 Polar Inc. is estimating the cost of two possible incidents. In each, a sales laptop holding the names, addresses, and Social Security numbers of 20,000 customers is stolen from a car. In the first, the laptop's drive is unencrypted. In the second, the drive uses full-disk encryption, and the key is held only in Polar's key management system, apart from the laptop. Which cost is the second incident most likely to avoid?
 
@@ -424,7 +424,7 @@ Breach costs fall into direct, regulatory and legal, operational, reputational, 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ubnc8v">
+<MultipleChoice id="MCQ-ISC-00552">
 
 Kingfisher Industries, which is subject to the GDPR, had worldwide annual turnover of €300 million in its preceding financial year, €100 million of it from customers in the European Union. A supervisory authority is considering a fine at the GDPR's highest level for infringing the regulation's basic principles for processing personal data. What is the most the authority can fine Kingfisher?
 
@@ -459,7 +459,7 @@ $$\text{Value of a control} = \text{ALE before} - \text{ALE after} - \text{Annua
 
 The inputs are estimates, often rough ones, and a control can lower the SLE as well as the ARO, as encryption does when it removes notification costs. The method's value is that it states the cost of a control and the risk it removes in the same units.
 
-<MultipleChoice id="q-4una2u">
+<MultipleChoice id="MCQ-ISC-00553">
 
 Kingfisher Industries values its payment records database at \$6,000,000. It estimates that a breach of the database would destroy 30% of that value, and it expects such a breach once every four years. Kingfisher's cyber insurance policy has a \$5,000,000 limit. What is Kingfisher's annualized loss expectancy for a breach of the database?
 
@@ -476,7 +476,7 @@ Annualized loss expectancy is the single loss expectancy times the annualized ra
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vg5m33">
+<MultipleChoice id="MCQ-ISC-00554">
 
 Polar Inc. estimates that a breach of its customer database would cost \$800,000, and it expects one breach every four years. A program of database encryption and endpoint DLP would cost \$90,000 a year and would cut the expected rate of breaches by 80%. The database holds records for 40,000 customers. Measured with annualized loss expectancy, what is the program's annual value to Polar?
 
@@ -520,7 +520,7 @@ A **retention schedule** sets how long each class of data is kept: long enough t
 
 Deletion deserves care, because ordinary deletion usually leaves the data recoverable. NIST's guidance on media sanitization (SP 800-88, revised in 2025) describes three levels: **clear** (overwriting data so ordinary tools cannot recover it), **purge** (techniques such as cryptographic erase or degaussing that defeat even laboratory recovery), and **destroy** (shredding, disintegrating, or incinerating the media). **Crypto-shredding**, destroying the encryption keys for data that was always stored encrypted, makes the data unreadable without touching the media. **Degaussing** erases magnetic media with a strong magnetic field; it does nothing to solid-state drives or flash memory, which store data electronically. Overwriting is also unreliable on solid-state drives, which spread data across spare memory blocks that ordinary overwriting cannot reach. Crypto-shredding is often the only practical method in the cloud, where the customer cannot reach the provider's drives and copies of its data may sit in replicas and backups; it works only if the data was encrypted from the start and the keys were kept apart from it. Whatever the method, the organization should document the destruction.
 
-<MultipleChoice id="q-tmtxx7">
+<MultipleChoice id="MCQ-ISC-00555">
 
 Polar Inc. keeps a client's data in a cloud database that encrypts everything it stores, using keys that Polar alone controls. When the contract ends, Polar must make the client's data unrecoverable. The data sits on the cloud provider's solid-state drives, which Polar cannot physically reach and which also hold other customers' data, and copies exist in the provider's backups. Which method should Polar use?
 
@@ -537,7 +537,7 @@ NIST's media sanitization guidance describes clearing, purging, and destroying m
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fthsvn">
+<MultipleChoice id="MCQ-ISC-00556">
 
 Bear Co. is designing controls over how it collects, processes, stores, transmits, and deletes confidential and personal data. Its systems hold customer records, employee files, marketing materials, and unreleased financial statements, and Bear has not yet decided how sensitive each kind of data is. Which step should Bear take first?
 
@@ -562,7 +562,7 @@ Legal counsel issues the hold, describing the matter, the records it covers, and
 
 **Example:** **Bear Co.**'s schedule calls for deleting client files 90 days after an engagement ends. When a former client sues Bear, its general counsel places a hold on that client's files. The deletion job skips them, and every other client's files are deleted on schedule.
 
-<MultipleChoice id="q-t93a4f">
+<MultipleChoice id="MCQ-ISC-00557">
 
 Polar Inc.'s retention schedule calls for deleting each client's files 90 days after the engagement ends, and an automated job runs the deletions every month. Grizzly Inc., whose engagement ended five months ago, has threatened to sue Polar, and Polar's general counsel has placed a legal hold on Grizzly's files. Polar also holds the files of 40 other clients whose engagements ended more than 90 days ago. What should the next deletion job do?
 
@@ -607,7 +607,7 @@ In a SOC 2® engagement that includes these categories, the service auditor eval
 
 The controls over classification, retention, and disposal described above are the ones a service auditor maps to these criteria. As in every SOC 2® category, a finding is either a **design deficiency** (**Bear Co.** has no requirement at all to encrypt confidential client data at rest) or an **operating deviation** (Bear Co. requires encryption, but an administrator turned it off for three months during a system migration). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and the [confidentiality and privacy case](../soc-engagements/soc-2-control-cases.md#case-4-confidentiality-and-privacy) in SOC 2® Control Cases tests the deletion of customer data under C1.2 and P4.3.
 
-<MultipleChoice id="q-sdf8jk">
+<MultipleChoice id="MCQ-ISC-00558">
 
 Bear Co.'s SOC 2® examination includes the confidentiality category. Bear's policy sets a retention period for each type of confidential client data, and the data is encrypted and protected throughout that period. But Bear has no procedure to identify or dispose of client data once its retention period ends, and files from engagements that closed years ago remain on its servers. Which confidentiality criterion does this finding relate to, and how should the finding be classified, respectively?
 
@@ -624,7 +624,7 @@ The confidentiality category has two criteria: C1.1, identifying and maintaining
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vfsqrh">
+<MultipleChoice id="MCQ-ISC-00559">
 
 Polar Inc.'s SOC 2® examination includes the privacy category. Polar's privacy notice clearly describes how it collects and uses personal information, and its commitments include telling customers within 30 days when their personal information is breached. After an intrusion exposed the records of 8,000 customers, Polar notified its regulator on time but never notified the customers. To which group of privacy criteria does this finding relate?
 
@@ -657,7 +657,7 @@ The blueprint asks you to walk through an organization's procedures relevant to 
 
 **Example:** **Illini Entertainment**'s policy requires access to customer personal data to be removed within 24 hours of an employee's termination. In a walkthrough, the auditor finds that two terminated employees kept access for 15 days. The policy is suitably designed but was not followed, so this is an **operating deviation**.
 
-<MultipleChoice id="q-6ttn39">
+<MultipleChoice id="MCQ-ISC-00560">
 
 Kingfisher Industries' privacy policy requires every employee with access to customer personal data to complete privacy training each year. In a walkthrough, the auditor learns that the training system assigns the course only to customer service staff. All 140 customer service employees completed it, but 35 finance and IT employees who can also reach customer data were never assigned the course. How should the auditor classify this finding?
 
@@ -686,7 +686,7 @@ A walkthrough traces one request from start to finish and compares each step wit
 
 **Example:** **Kingfisher Industries**, which is subject to the GDPR, receives an erasure request on March 3. The walkthrough shows the request logged that day, the requester's identity confirmed through her account, her data deleted from the customer database and the email platform, the catalog vendor told to delete her address, and a reply sent on March 24, within the one-month limit.
 
-<MultipleChoice id="q-b3vn6n">
+<MultipleChoice id="MCQ-ISC-00561">
 
 Illini Entertainment is a controller subject to the GDPR, and its policy adopts the GDPR's rules for requests from data subjects. In a walkthrough, an auditor traces a request to erase a customer's data, which she was entitled to have erased. The file shows these steps:
 
@@ -731,11 +731,11 @@ A walkthrough compares each observed step with the requirement. Illini logged th
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-brxm46 */} **Bear Co.** stores customer payment data in a cloud database encrypted with AES-256 and sends it to its payment processor over TLS 1.3. A new developer proposes adding MD5 hashes to check that files are not altered in transfer. Should the security team approve?
+1. {/* #PRB-ISC-00062 */} **Bear Co.** stores customer payment data in a cloud database encrypted with AES-256 and sends it to its payment processor over TLS 1.3. A new developer proposes adding MD5 hashes to check that files are not altered in transfer. Should the security team approve?
 
-2. {/* #q-b2b7ds */} In a SOC 2® engagement at **Polar Inc.**, the auditor tests confidentiality controls. Polar Inc.'s retention policy requires client files to be securely deleted 90 days after an engagement ends, and a scheduled deletion procedure exists. The auditor finds client files from engagements that ended eight months ago still on the file server. Is this a design deficiency or an operating deviation?
+2. {/* #PRB-ISC-00063 */} In a SOC 2® engagement at **Polar Inc.**, the auditor tests confidentiality controls. Polar Inc.'s retention policy requires client files to be securely deleted 90 days after an engagement ends, and a scheduled deletion procedure exists. The auditor finds client files from engagements that ended eight months ago still on the file server. Is this a design deficiency or an operating deviation?
 
-3. {/* #q-3dws7q */} **Illini Security** installs a DLP tool with rules that block outbound email containing credit card numbers, but it creates no rules for Social Security numbers, health records, or source code. Six months later an employee emails 1,000 patient health records to an outside address and no alert fires. What went wrong, and what should the team have done?
+3. {/* #PRB-ISC-00064 */} **Illini Security** installs a DLP tool with rules that block outbound email containing credit card numbers, but it creates no rules for Social Security numbers, health records, or source code. Six months later an employee emails 1,000 patient health records to an outside address and no alert fires. What went wrong, and what should the team have done?
 
 :::tip[Answers]
 
@@ -753,7 +753,7 @@ A walkthrough compares each observed step with the requirement. Illini logged th
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-nh76wz">
+<MultipleChoice id="MCQ-ISC-00562">
 
 Every night, Bear Co. sends Polar Inc. a 40-gigabyte file of transaction data over the internet. Each company has its own public and private key pair, and each has the other's public key. Bear wants the file encrypted quickly and readable only by Polar. Which approach should Bear use?
 
@@ -770,7 +770,7 @@ Symmetric encryption is fast but needs a safe way to share its key; asymmetric e
 
 </MultipleChoice>
 
-<MultipleChoice id="q-kp6sn8">
+<MultipleChoice id="MCQ-ISC-00563">
 
 When a customer's browser connects to Bear Co.'s website over TLS, Bear's server presents its public key so that the two can agree on a session key. What lets the browser trust that the public key really belongs to Bear?
 
@@ -787,7 +787,7 @@ TLS uses asymmetric cryptography to authenticate the server and agree on a sessi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-cr4v3m">
+<MultipleChoice id="MCQ-ISC-00564">
 
 Kingfisher Industries replaces customers' names and email addresses with random customer codes before giving purchase data to its analysts. The table that links each code to a customer is kept in a separate system that the analysts cannot reach. The data covers three years of purchases by 200,000 customers. How should Kingfisher treat the analysts' data under its privacy commitments?
 
@@ -804,7 +804,7 @@ Pseudonymization replaces identifiers with artificial ones and keeps the link ba
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nuhu4y">
+<MultipleChoice id="MCQ-ISC-00565">
 
 Bear Co.'s DLP tool lets an email with a spreadsheet of 300 employees' Social Security numbers go to Bear's payroll provider, but it blocks the same spreadsheet when an employee addresses it to a personal webmail account. Both emails are sent from the same laptop on the same day. Which DLP step accounts for the different treatment?
 
@@ -821,7 +821,7 @@ DLP works in three steps. It inspects content for patterns such as Social Securi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-dnegc3">
+<MultipleChoice id="MCQ-ISC-00566">
 
 Polar Inc. expects two of its sales laptops, each holding customer data, to be stolen each year. The drives are unencrypted, and each theft costs \$400,000: \$300,000 to notify customers and pay for credit monitoring, and \$100,000 to investigate and replace the laptop. Polar's counsel advises that if every drive used full-disk encryption, with the keys kept in Polar's key management system, a theft would require no notices. Measured with annualized loss expectancy, by how much would encryption reduce Polar's expected annual loss from stolen laptops?
 
@@ -838,7 +838,7 @@ Before encryption, the single loss expectancy is \$400,000 and the annualized ra
 
 </MultipleChoice>
 
-<MultipleChoice id="q-5y8q63">
+<MultipleChoice id="MCQ-ISC-00567">
 
 Kingfisher Industries is disposing of 300 laptops with solid-state drives and 60 magnetic backup tapes, all of which it owns and none of which will be reused. The data on them was never encrypted. Kingfisher wants a single sanitization method that leaves the data unrecoverable on every item, even with laboratory techniques. Which method should it use?
 
@@ -855,7 +855,7 @@ NIST's media sanitization guidance describes three levels: clear, purge, and des
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fzjvca">
+<MultipleChoice id="MCQ-ISC-00568">
 
 Bear Co. keeps each client's data in a cloud database, encrypted under a separate key for each client that Bear holds in its key management system. When a contract ends, Bear crypto-shreds the client's data by deleting that client's key from the system. A review finds that the system also copies every key to a backup hardware security module at Bear's recovery site, and that deletions are not passed on to the backup. Has Bear made former clients' data unrecoverable?
 
@@ -872,7 +872,7 @@ Crypto-shredding makes data unrecoverable by destroying the keys that decrypt it
 
 </MultipleChoice>
 
-<MultipleChoice id="q-j23nrj">
+<MultipleChoice id="MCQ-ISC-00569">
 
 Bear Co.'s privacy notice says that it collects customers' names, addresses, and payment details to fill their orders. Its new checkout page also requires every customer to enter a date of birth and an employer's name, which Bear never uses and has no plan to use. The extra data is encrypted and kept only as long as the order records. Bear's SOC 2® examination includes the privacy category. Which group of privacy criteria does the checkout page most directly fail to meet?
 
@@ -889,7 +889,7 @@ Controls over personal data start at collection: an entity collects only the dat
 
 </MultipleChoice>
 
-<MultipleChoice id="q-r3dvf7">
+<MultipleChoice id="MCQ-ISC-00570">
 
 In a walkthrough of Kingfisher Industries' procedure for privacy complaints, an auditor finds that complaints sent through the website's privacy form are logged in a ticket system, as the policy requires. The form was added in Year 1. None of the 25 complaints logged in Year 2 was assigned to anyone, investigated, or answered, because the procedure names no one to handle them. Which group of privacy criteria does this finding most directly relate to?
 

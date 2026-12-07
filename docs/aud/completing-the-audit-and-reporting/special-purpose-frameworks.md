@@ -22,7 +22,7 @@ A **special-purpose framework** is a financial reporting framework other than GA
 
 The cash, tax, regulatory, and other bases were long called **other comprehensive bases of accounting (OCBOA)**, a term you may still see in older materials. AU-C 800 uses "special-purpose framework" for all five.
 
-<MultipleChoice id="q-jac96z">
+<MultipleChoice id="MCQ-AUD-01111">
 
 Kodiak Partners, a nonissuer, has agreed to sell its business to Polar Inc. The purchase agreement requires Kodiak to prepare a closing statement of net assets that values inventory at standard costs fixed in the agreement and leaves out goodwill and deferred taxes, and Honeycomb & Hollow LLP will audit the statement. No regulator oversees Kodiak's industry. Which special-purpose framework does the closing statement follow?
 
@@ -47,7 +47,7 @@ Under the pure cash basis, there are no receivables, payables, accruals, or defe
 
 A modification has to be one with substantial support in practice, and it has to stay modest. If the entity starts recording revenue when earned, receivables, payables, and allowances, it is no longer using a modified cash basis at all: it has moved to the accrual basis, and its statements would have to be judged against GAAP.
 
-<MultipleChoice id="q-n9fmbf">
+<MultipleChoice id="MCQ-AUD-01112">
 
 Panda Industries, a nonissuer, prepares its financial statements on a modified cash basis and engages Honeycomb & Hollow LLP to audit them. Its owners and its bank receive the statements, and its revenue is collected within 30 days of billing. Which of the following modifications of the cash basis would most likely be acceptable?
 
@@ -76,7 +76,7 @@ Under the tax basis, the statements follow the rules used on the entity's income
 
 **Example:** Ursa Security, a privately held security company, prepares tax-basis statements because its owners and its bank are mainly interested in taxable income. Depreciation is \$450,000 under MACRS, compared with \$280,000 under the straight-line method Ursa Security would use under GAAP. A note describes the tax basis and its main differences from GAAP.
 
-<MultipleChoice id="q-gmpjrf">
+<MultipleChoice id="MCQ-AUD-01113">
 
 Ursa Security, a nonissuer, prepares its financial statements on the income tax basis of accounting, and Note 1 describes the basis and its main differences from GAAP. While auditing the statements, Honeycomb & Hollow LLP notes the accounting practices below. Which of them is a departure from the income tax basis?
 
@@ -99,7 +99,7 @@ A **regulatory basis** follows rules a regulator sets. State insurance regulator
 
 A **contractual basis** follows the financial reporting provisions of an agreement, such as a loan agreement that tells the borrower to compute certain amounts in a specific way. Because the provisions are written for the parties to the contract, the statements are meaningful mainly to them.
 
-<MultipleChoice id="q-usk5bu">
+<MultipleChoice id="MCQ-AUD-01114">
 
 Grizzly Mutual Insurance, a nonissuer, files its financial statements with its state insurance department under the statutory accounting principles the department requires. On October 1, Year 1, Grizzly paid agents \$500,000 of commissions to write new one-year policies. Under GAAP, Grizzly would defer these acquisition costs and amortize them over the policy term. What amount, if any, should Grizzly report as an asset for these commissions in its statutory-basis financial statements at December 31, Year 1?
 
@@ -124,7 +124,7 @@ Going the other way, a framework written by a respected body can still be specia
 
 **Example:** Grizzly Inc. prepares IFRS statements for its foreign lenders, and Cub Entertainment prepares FRF for SMEs statements. Honeycomb & Hollow LLP reports on Grizzly's under AU-C 700, with an opinion that refers to IFRS as issued by the IASB and no Basis of Accounting paragraph. It reports on Cub Entertainment's under AU-C 800, with an opinion that refers to FRF for SMEs and a Basis of Accounting paragraph.
 
-<MultipleChoice id="q-rsbyvu">
+<MultipleChoice id="MCQ-AUD-01115">
 
 Honeycomb & Hollow LLP has been engaged to audit the financial statements of four clients, each prepared under the framework named below and each fairly presented under it. Which client's statements should the firm audit and report on under the auditing standard for special-purpose frameworks?
 
@@ -141,7 +141,7 @@ A special-purpose framework is one of the five bases AU-C 800 lists: cash, tax, 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-z6xyx6">
+<MultipleChoice id="MCQ-AUD-01116">
 
 Polar Inc., a nonissuer owned by a European group, prepares its financial statements in accordance with International Financial Reporting Standards as issued by the International Accounting Standards Board. Its parent and its bank receive the statements. Honeycomb & Hollow LLP finds the statements fairly presented under that framework. Which of the following should the auditor's report include?
 
@@ -172,7 +172,7 @@ The audit is performed under GAAS, as in any audit. In forming the opinion, the 
 
 For a contractual basis, the statements also describe any significant interpretations of the contract on which they are based.
 
-<MultipleChoice id="q-whem47">
+<MultipleChoice id="MCQ-AUD-01117">
 
 Sloth Bear Advisors, a nonissuer, prepares its financial statements on the cash basis. Its draft statements are titled "Balance Sheet" and "Income Statement." Note 1 describes the cash basis and how it differs from GAAP but does not quantify the differences, and the statements report no receivables or payables. Which of the following should the auditor most likely ask management to change?
 
@@ -189,7 +189,7 @@ In an audit under AU-C 800, the auditor evaluates whether the special-purpose fi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zkc864">
+<MultipleChoice id="MCQ-AUD-01118">
 
 Panda Industries, a nonissuer, prepares its financial statements on a modified cash basis that records its \$2,000,000 bank term loan as a liability. Note 1 describes the basis and how it differs from GAAP. The loan carries 7% interest, is repayable in equal installments over five years, and includes financial covenants. In evaluating the statements, what should Honeycomb & Hollow LLP expect them to include for the loan?
 
@@ -221,7 +221,7 @@ The auditor's report on special-purpose financial statements follows the usual f
 
 **Example:** Honey Entertainment prepares its statements on the income tax basis. They are titled "Statement of Assets, Liabilities, and Equity (Income Tax Basis)" and "Statement of Revenues and Expenses (Income Tax Basis)." The opinion says the statements "present fairly, in all material respects, the assets, liabilities, and equity of Honey Entertainment as of December 31, 20X5, and its revenues and expenses for the year then ended in accordance with the income tax basis of accounting described in Note 1." A Basis of Accounting paragraph follows, noting that the income tax basis is a basis other than GAAP.
 
-<MultipleChoice id="q-3yyuw8">
+<MultipleChoice id="MCQ-AUD-01119">
 
 Polar Inc.'s loan agreement with First National Bank requires annual financial statements prepared under the agreement's own accounting provisions. Honeycomb & Hollow LLP audits those statements and finds them fairly presented in accordance with the provisions. Apart from the alert restricting the report's use, which of the following would the auditor's report on these statements include that a report on tax-basis statements would not?
 
@@ -238,7 +238,7 @@ Reports on tax-basis and contractual-basis statements both express the opinion i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-npnf5w">
+<MultipleChoice id="MCQ-AUD-01120">
 
 Ursa Security, a nonissuer, is not required by any regulator or agreement to use a particular framework. Its owners and its bank would accept GAAP financial statements, but management chooses to prepare the statements on the income tax basis. Honeycomb & Hollow LLP audits them and finds them fairly presented on that basis. Which of the following should the description of management's responsibilities in the auditor's report include?
 
@@ -273,7 +273,7 @@ For two of the frameworks, the auditor's report must also include an **alert tha
 
 The auditor is not responsible for controlling who actually receives a restricted-use report. The alert tells readers who the report was written for.
 
-<MultipleChoice id="q-kh5yq5">
+<MultipleChoice id="MCQ-AUD-01121">
 
 Kodiak Partners, a nonissuer, prepares its financial statements on the income tax basis of accounting, describes the basis and how it differs from GAAP in Note 1, and gives the statements to its partners and its bank. Honeycomb & Hollow LLP audits the statements and finds them fairly presented in accordance with the income tax basis. Which of the following should the auditor's report include?
 
@@ -296,7 +296,7 @@ Sometimes statements prepared on a regulatory basis are meant for general use, f
 
 **Example:** Grizzly Mutual Insurance prepares statutory-basis statements solely for filing with its state insurance department. The auditor's report gives an opinion on the statutory basis, includes a Basis of Accounting paragraph, and restricts use to the insurance department and the company's board and management. If Grizzly Mutual instead distributed the same statements to the public as its general-purpose statements, the auditor would give an adverse opinion on GAAP and a separate opinion on the statutory basis.
 
-<MultipleChoice id="q-nmaa3u">
+<MultipleChoice id="MCQ-AUD-01122">
 
 Grizzly Mutual Insurance, a nonissuer, prepares its financial statements under the statutory accounting principles that its state insurance department requires. This year it will file the statements with the department and also distribute them to policyholders and the public as its general-purpose financial statements. The differences between statutory accounting principles and GAAP are material and pervasive, and the statements are fairly presented in accordance with the statutory basis. What should the auditor's report include?
 
@@ -321,7 +321,7 @@ The reason for the adverse opinion goes in a section headed "Matter Giving Rise 
 
 **Example:** Grizzly County prepares its statements on the regulatory basis that state law prescribes, which records receipts and expenditures as cash changes hands, and publishes them as its general-purpose statements. It has never measured what the statements would show under GAAP. Honeycomb & Hollow LLP finds them fairly presented on the regulatory basis. The report gives an adverse opinion on GAAP, explains in the matter section that the effects of the differences, although not reasonably determinable, are presumed to be material and pervasive, and gives an unmodified opinion on the regulatory basis.
 
-<MultipleChoice id="q-a6afzm">
+<MultipleChoice id="MCQ-AUD-01123">
 
 Bear City prepares its financial statements on the regulatory basis that state law prescribes and publishes them as its general-purpose financial statements. The basis reports no capital assets or long-term debt. The city has never measured what its statements would show under GAAP, and doing so would take several months. Honeycomb & Hollow LLP finds the statements fairly presented on the regulatory basis. How should the auditor report on whether the statements follow GAAP?
 
@@ -346,7 +346,7 @@ The opinion is modified for the same reasons as in any audit, under AU-C 705, bu
 
 **Example:** Honey Entertainment's tax-basis statements report depreciation under MACRS and record no deferred taxes, as the income tax basis requires, so the \$150,000 by which its depreciation exceeds the straight-line amount GAAP would use is not a misstatement, and the opinion is unmodified. If the statements had instead reported the straight-line amount while the tax return deducted MACRS depreciation, they would depart from their own framework, and a material but not pervasive departure would lead to a qualified opinion on the income tax basis.
 
-<MultipleChoice id="q-vxbp2e">
+<MultipleChoice id="MCQ-AUD-01124">
 
 Kodiak Partners, a nonissuer, files its partnership tax return on the cash method and prepares its financial statements on the income tax basis, as Note 1 describes. At December 31, Year 2, the statements include \$250,000 of receivables, and the related revenue, for services billed but not yet collected, as GAAP would require. The amount is material but not pervasive, and management declines to remove it. What type of opinion should Honeycomb & Hollow LLP express?
 
@@ -363,7 +363,7 @@ Special-purpose statements are measured against their own framework. Kodiak's ta
 
 </MultipleChoice>
 
-<MultipleChoice id="q-d6g3pn">
+<MultipleChoice id="MCQ-AUD-01125">
 
 Sloth Bear Advisors, a nonissuer, prepares its financial statements on the cash basis, and Note 1 describes the basis and how it differs from GAAP. At year-end, clients owe Sloth Bear \$90,000 of unpaid invoices and Sloth Bear owes vendors \$30,000, amounts that would be material in accrual-basis statements. Neither appears in the statements. Honeycomb & Hollow LLP finds no departures from the cash basis. What opinion should the auditor express?
 
@@ -410,7 +410,7 @@ The auditor's opinion on special-purpose statements is measured against the spec
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-bk28zt">
+<MultipleChoice id="MCQ-AUD-01126">
 
 Sloth Bear Advisors, a nonissuer, prepares cash-basis financial statements. During Year 2, it billed clients \$900,000 for services. Unpaid client invoices totaled \$70,000 at January 1, Year 2, and \$110,000 at December 31, Year 2, and no invoices were written off. Sloth Bear paid \$620,000 of expenses during Year 2. What amount should Sloth Bear report as revenues collected in its statement of revenues collected and expenses paid for Year 2?
 
@@ -427,7 +427,7 @@ The cash basis records revenue when cash is received, so the statement reports c
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hhu793">
+<MultipleChoice id="MCQ-AUD-01127">
 
 Kodiak Partners, a nonissuer, prepares its Year 2 financial statements on the income tax basis, using the accrual method it uses on its partnership tax return. For Year 2 it has the following:
 
@@ -456,7 +456,7 @@ The income tax basis follows the methods the entity uses on its tax return: MACR
 
 </MultipleChoice>
 
-<MultipleChoice id="q-yfph3y">
+<MultipleChoice id="MCQ-AUD-01128">
 
 Honeycomb & Hollow LLP is accepting four engagements to audit special-purpose financial statements. In which engagement should the engagement letter and the auditor's report describe management's responsibility for determining that the framework is acceptable in the circumstances?
 
@@ -473,7 +473,7 @@ Before accepting the engagement, the auditor understands the purpose of the stat
 
 </MultipleChoice>
 
-<MultipleChoice id="q-yy96ug">
+<MultipleChoice id="MCQ-AUD-01129">
 
 Polar Inc.'s loan agreement with First National Bank requires annual financial statements prepared under the agreement's accounting provisions, which define "net earnings" but do not say whether a gain from an insurance recovery belongs in it. Management excluded Polar's \$400,000 insurance recovery gain from net earnings in Year 2. The bank uses net earnings to test a covenant. In evaluating the statements, what should Honeycomb & Hollow LLP expect them to include about this matter?
 
@@ -490,7 +490,7 @@ When statements are prepared on a contractual basis, the auditor obtains an unde
 
 </MultipleChoice>
 
-<MultipleChoice id="q-m8ktkz">
+<MultipleChoice id="MCQ-AUD-01130">
 
 Honeycomb & Hollow LLP audits four sets of financial statements, each fairly presented under the basis described below. Which auditor's report must include an alert restricting its use?
 

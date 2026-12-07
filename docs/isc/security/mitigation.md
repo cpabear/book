@@ -25,7 +25,7 @@ The chapter starts with protecting networks and remote access, then vulnerabilit
 
 **Example:** **Kingfisher Industries** separates its finance systems from the network on its manufacturing floor. When malware infects a machine on the factory network, segmentation keeps it from spreading to the systems that hold financial data.
 
-<MultipleChoice id="q-xua4ex">
+<MultipleChoice id="MCQ-ISC-00466">
 
 Bear Co. is launching a customer ordering website. The web server must accept connections from anyone on the internet, and it reads from a database server that holds customer and order data. Bear wants to limit the damage if an attacker takes control of the web server. Where should Bear place the web server and the database server, respectively?
 
@@ -46,7 +46,7 @@ A DMZ (demilitarized zone) is a separate network segment for services the public
 
 A **virtual private network (VPN)** creates an encrypted tunnel across a public network, usually the internet. A **remote access VPN** connects an individual user, such as an employee working from home, to the organization's network. A **site-to-site VPN** connects two whole networks, such as headquarters and a branch office. VPN security depends on strong encryption protocols (such as IPsec or TLS), multi-factor authentication for every VPN login, prompt removal of departed users, and attention to **split tunneling**, a setting that lets a connected device reach the internet directly instead of through the corporate network, bypassing corporate defenses.
 
-<MultipleChoice id="q-bvvy3s">
+<MultipleChoice id="MCQ-ISC-00467">
 
 Kingfisher Industries' employees who work from home connect to its network through a remote access VPN that uses TLS and requires multi-factor authentication. To save bandwidth, IT configures the VPN so that only traffic bound for corporate systems goes through the encrypted tunnel, while employees' other web browsing goes straight to the internet from their home connections. Which risk does this configuration create?
 
@@ -72,7 +72,7 @@ Wireless signals pass through walls, so wireless networks need extra protection:
 - **Separate guest networks**, which keep visitors off the corporate network.
 - **Hidden network names (SSIDs)** and **MAC address filtering**, which add a little obscurity but are easily defeated (device addresses can be spoofed), so they should never be the main control.
 
-<MultipleChoice id="q-dkdxkt">
+<MultipleChoice id="MCQ-ISC-00468">
 
 Polar Inc.'s office Wi-Fi uses WPA2 with one shared password that has not changed in three years. To tighten security, the network administrator hides the network name (SSID) and turns on MAC address filtering so that only registered devices can connect. A consultant says these steps add little. Which change would most improve the security of Polar's wireless network?
 
@@ -101,7 +101,7 @@ Hidden network names and MAC address filtering add a little obscurity but are ea
 | **Device encryption** | Protects stored data if the device is lost or stolen |
 | **Mobile device management (MDM)** | Enforces security settings on mobile devices and allows remote wipe |
 
-<MultipleChoice id="q-tx9hkv">
+<MultipleChoice id="MCQ-ISC-00469">
 
 Polar Inc.'s sales staff often connect their laptops to public Wi-Fi in hotels and airports. The laptops already run antivirus software and have full-disk encryption. Polar's IT team wants each laptop itself to refuse incoming connections from other devices on the same public network, following rules that IT sets, wherever the laptop is connected. Which endpoint control meets this need?
 
@@ -124,7 +124,7 @@ Endpoint security protects each device on its own, which matters most when the d
 
 **Example:** **Polar Inc.** builds every new server from a hardened image that disables non-essential services, removes default accounts, and applies current patches before the server is connected to the production network.
 
-<MultipleChoice id="q-mdjsxu">
+<MultipleChoice id="MCQ-ISC-00470">
 
 Grizzly Inc. is preparing a new web server for its customer portal. The server arrived from the vendor with file-sharing and remote-desktop services turned on and several network ports open that the portal never uses. Before connecting the server to the production network, Grizzly's IT team considers four steps. Which step is an example of system hardening?
 
@@ -158,7 +158,7 @@ An IDS **detects and alerts**, so it is a detective control. An IPS **detects an
 
 :::
 
-<MultipleChoice id="q-cj3ty5">
+<MultipleChoice id="MCQ-ISC-00471">
 
 Kingfisher Industries is choosing between an intrusion detection system (IDS) and an intrusion prevention system (IPS). It wants a device that sits directly in the path of traffic entering its network and automatically drops traffic matching known attack signatures before the traffic reaches its servers. Kingfisher accepts that the device will sometimes block legitimate traffic. Which device should Kingfisher install, and how is that device primarily classified, respectively?
 
@@ -175,7 +175,7 @@ An IDS is passive: it watches a copy of the traffic and alerts people to investi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-crjdhy">
+<MultipleChoice id="MCQ-ISC-00472">
 
 Kodiak Corp.'s intrusion detection system relies only on signature-based detection, and its vendor updates the signatures daily. Kodiak learns that attackers in its industry are using new (zero-day) techniques for which no signatures exist yet. Kodiak's security team says it can live with more false alarms if that is the price of catching such attacks. Which change best addresses the concern?
 
@@ -208,7 +208,7 @@ Whatever the type, a sound rule set ends by denying anything not explicitly allo
 
 **Example:** **Bear Co.**'s ordering website must accept web traffic from anyone, so its network firewall leaves the web server's port open. An attacker who types database commands into the order form sends ordinary-looking web traffic through that open port, and the network firewall passes it. A WAF, which reads the content of each request, can recognize the attack and block it.
 
-<MultipleChoice id="q-zcgdzz">
+<MultipleChoice id="MCQ-ISC-00473">
 
 Polar Inc.'s customer portal sits behind a stateful inspection firewall that allows web traffic to the portal's server and blocks all other traffic from the internet. A security test shows that an attacker can type database commands into the portal's search box and read other customers' records. Which control would best block this attack?
 
@@ -225,7 +225,7 @@ Network firewalls, whether packet-filtering or stateful, decide by addresses, po
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4qramg">
+<MultipleChoice id="MCQ-ISC-00474">
 
 Kingfisher Industries wants its perimeter firewall to let employees' requests out to the internet and let the replies back in, while refusing any inbound traffic that is not a reply to a connection an employee started. Kingfisher does not need the firewall to examine the content of the traffic, and it wants the simplest type of firewall that meets the need. Which type should it choose?
 
@@ -273,7 +273,7 @@ Two public resources help organizations prioritize. **CVE (Common Vulnerabilitie
 
 Most vulnerabilities are fixed by applying a vendor's patch, so vulnerability management depends on a sound patch management process, described in the [Change Management](../information-systems/change-management.md) chapter. A breach through a vulnerability whose patch had been available for weeks is a classic exam scenario. A good policy sets deadlines by severity, such as applying critical patches within days.
 
-<MultipleChoice id="q-yb9n7d">
+<MultipleChoice id="MCQ-ISC-00475">
 
 Bear Co.'s IT team scans every server in its asset inventory each week, patches critical findings within 7 days, and runs a follow-up scan to confirm each fix. An attacker breached Bear through a critical vulnerability in a file-sharing server that the marketing department set up on its own two years ago and never reported to IT. The server is not in the asset inventory. Which step of Bear's vulnerability management cycle failed?
 
@@ -298,7 +298,7 @@ Each kind has a use. An uncredentialed scan from the internet shows what the org
 
 **Example:** **Kodiak Corp.** ran only uncredentialed scans of its 300 workstations, and the reports were nearly clean. When Kodiak gave the scanner an account and scanned again, the reports listed more than 2,000 missing patches, most of them in desktop applications that probes over the network could not see.
 
-<MultipleChoice id="q-vegxke">
+<MultipleChoice id="MCQ-ISC-00476">
 
 Grizzly Inc. scans its servers and workstations every week from a scanner on its internal network. The scanner has no account on the systems it scans, and its reports show few findings. A penetration tester later finds that most of Grizzly's workstations run a version of a PDF reader with a critical vulnerability, which the weekly scans never reported. Which change would best close this gap in Grizzly's scanning?
 
@@ -343,7 +343,7 @@ graph TD
 
 Defense in depth does not mean repeating the same control. Two firewalls from the same vendor with the same rules add little; a firewall plus encryption plus monitoring adds a great deal, because each fails in a different way.
 
-<MultipleChoice id="q-jtgfag">
+<MultipleChoice id="MCQ-ISC-00477">
 
 Panda Industries protects the database that holds its customers' payment data with a perimeter firewall. If the firewall were misconfigured or bypassed, nothing else would stand between an attacker and the data. The security manager has budget for one more measure and wants the one that best applies defense in depth. Which measure should she choose?
 
@@ -377,7 +377,7 @@ Least privilege and need to know are close cousins. Least privilege limits the *
 
 Allowlisting is the opposite of a **denylist** (blacklist), which blocks known-bad items and lets everything else through. A denylist cannot stop malware it has never seen; an allowlist can, because anything not on the approved list is blocked by default.
 
-<MultipleChoice id="q-5639f4">
+<MultipleChoice id="MCQ-ISC-00478">
 
 Polar Inc.'s antivirus software blocks programs that match its list of known malware, but a new strain of ransomware that no vendor had yet identified recently ran on several of its workstations. Polar wants to make sure that no program can run on a workstation unless IT has approved it in advance. Which approach meets this goal?
 
@@ -394,7 +394,7 @@ The difference between the two list approaches is the default. A denylist allows
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fn7d8t">
+<MultipleChoice id="MCQ-ISC-00479">
 
 Panda Industries has six HR generalists, each assigned to support certain departments. All six have the same rights in the HR system: they can view and update personnel files but cannot approve pay changes. Panda wants each generalist to see only the personnel files of employees in the departments that generalist supports. Which principle does Panda want to apply?
 
@@ -421,7 +421,7 @@ Traditional security drew a hard perimeter and trusted everyone inside it, somet
 
 Zero trust is an approach to architecture, not a product you can buy. If a scenario describes verifying every access request regardless of whether the user is inside or outside the corporate network, the principle is zero trust.
 
-<MultipleChoice id="q-re9nc2">
+<MultipleChoice id="MCQ-ISC-00480">
 
 Grizzly Inc. is redesigning its network on zero trust principles. Its employees work both in its offices and from home, and its IT staff administer the servers. Which of the following practices would the new design include?
 
@@ -453,7 +453,7 @@ A **technology acceptable use policy (AUP)** sets the rules for how employees an
 | **Monitoring** | Notice that the organization may monitor use of its systems |
 | **Consequences** | Discipline for violations |
 
-<MultipleChoice id="q-t8yxtc">
+<MultipleChoice id="MCQ-ISC-00481">
 
 Kodiak Corp. suspected that an employee was sending confidential price lists to a competitor, so its security team reviewed her messages on the company email system. The employee objects that she never agreed to have her email read, and she points out that Kodiak's policy allows limited personal use of email. Kodiak's acceptable use policy applies to all employees and contractors. Which section of the policy should have told her that Kodiak may review her use of its systems?
 
@@ -486,7 +486,7 @@ The blueprint asks specifically about mobile technology and **bring your own dev
 
 Containerization also makes a **selective wipe** possible: when a phone is lost or its owner leaves, the organization erases the work container and leaves the owner's photos, messages, and apps alone. That answers the main privacy objection employees raise to enrolling a personal device.
 
-<MultipleChoice id="q-ehpchj">
+<MultipleChoice id="MCQ-ISC-00482">
 
 Bear Co. lets employees read work email and files on their personal phones. Many employees refuse to enroll their phones in Bear's mobile device management system, because they fear Bear could read their personal messages or erase their family photos when they leave. Bear wants to be able to erase its data from any phone that is lost or whose owner leaves the company. Which policy response best meets both concerns?
 
@@ -519,7 +519,7 @@ The blueprint asks how the COSO frameworks can be used to assess cyber risks and
 
 You will also meet COSO's *Internal Control - Integrated Framework* (2013) on this exam, by way of the Trust Services Criteria: their common criteria restate its 17 principles, grouped under its five components (control environment, risk assessment, control activities, information and communication, and monitoring activities). Those components apply to cybersecurity controls just as they apply to financial reporting controls, and one of the principles specifically calls for general controls over technology. Using COSO lets management and auditors evaluate cyber risk with a structure they already know.
 
-<MultipleChoice id="q-g4echm">
+<MultipleChoice id="MCQ-ISC-00483">
 
 Bear Co. uses COSO's *Managing Cyber Risk in a Digital Age* to assess its cyber risk. While setting its strategy for expanding into online sales, Bear's board decides how much cyber risk the company is willing to accept in pursuing that strategy. Under the enterprise risk management components that the guide applies, which component does this decision fall under?
 
@@ -554,7 +554,7 @@ The choice depends on the risk appetite set under strategy and objective-setting
 
 **Example:** **Kingfisher Industries** assesses the risk that ransomware halts its plants. It reduces the risk with segmentation and offline backups, shares part of the cost with a cyber insurance policy, and accepts the small risk that remains, because it is within the appetite the board has set.
 
-<MultipleChoice id="q-fkj4eb">
+<MultipleChoice id="MCQ-ISC-00484">
 
 Panda Industries has assessed four cyber risks and chosen a response to each. Under COSO's enterprise risk management framework, which of the following actions is an example of sharing a risk?
 
@@ -571,7 +571,7 @@ COSO's framework names five responses: accept, avoid, pursue, reduce, and share.
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xygy87">
+<MultipleChoice id="MCQ-ISC-00485">
 
 Bear Co.'s board learns that moving customer ordering to a new mobile app would increase its exposure to cyber attacks, but is expected to raise sales by 20%. The added risk falls within the cyber risk appetite the board has set, and Bear goes ahead with the app. Under COSO's enterprise risk management framework, which risk response has Bear chosen?
 
@@ -619,7 +619,7 @@ A single control can play more than one role. Anti-malware software **prevents**
 
 **Example:** **Bear Co.** suffers a ransomware attack. Its preventive controls (email filtering and the firewall) fail to stop the phishing email. Its detective controls (EDR and a security information and event management, or SIEM, system) spot the mass encryption within minutes, and its corrective controls (isolating the affected machines and restoring from backups) limit the data loss to less than an hour of transactions.
 
-<MultipleChoice id="q-v5h267">
+<MultipleChoice id="MCQ-ISC-00486">
 
 Bear Co.'s anti-malware software has just flagged ransomware files on three workstations. Before investigating how the malware got in, the security team wants to stop the files from running and spreading to other machines. Which control should the team use, and how is it classified, respectively?
 
@@ -648,7 +648,7 @@ Logs are evidence, so they must be trustworthy:
 - **Protection from change.** Logs should be sent as they are written to a central store that the people whose actions they record cannot alter or delete. An attacker covering their tracks goes for the local logs first, and so would an administrator hiding a misuse of rights.
 - **Retention.** Logs must be kept long enough to investigate an incident that comes to light months later.
 
-<MultipleChoice id="q-mujp34">
+<MultipleChoice id="MCQ-ISC-00487">
 
 Kodiak Corp.'s VPN, file server, and email system each keep their own logs, and an administrator reviews each log separately once a week. Last month an attacker signed in to the VPN with a stolen password after several failed attempts from another country, copied a large share of the file server's contents, and forwarded files to an outside email address. Each step looked routine in its own system's log. Which control would most likely have detected the attack while it was under way?
 
@@ -665,7 +665,7 @@ Log analysis detects only what someone looks for. Reviewing each system's log on
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9n9kyf">
+<MultipleChoice id="MCQ-ISC-00488">
 
 Polar Inc.'s database administrators have full rights on the database server, including the right to change and delete the server's audit logs. Polar's internal auditors note that an administrator who misused those rights could also erase the record of doing so. Which change best addresses this concern?
 
@@ -712,7 +712,7 @@ Biometric systems are judged by their error rates. The **false acceptance rate (
 
 **Example:** **Illini Security** requires a password (something you know) and a fingerprint (something you are) to reach its financial reporting system. A stolen password alone is no longer enough.
 
-<MultipleChoice id="q-ncwhjv">
+<MultipleChoice id="MCQ-ISC-00489">
 
 Kingfisher Industries wants to require multi-factor authentication for access to its treasury system. Which of the following combinations of credentials qualifies?
 
@@ -729,7 +729,7 @@ Multi-factor authentication requires factors from at least two different categor
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gwfc8q">
+<MultipleChoice id="MCQ-ISC-00490">
 
 Bear Co. is choosing a fingerprint reader for its server room. The vendors report each reader's false acceptance rate (FAR) and false rejection rate (FRR) at its factory sensitivity setting, and its crossover error rate (CER):
 
@@ -765,7 +765,7 @@ The rule is one ID per person. Shared accounts are allowed only where a system r
 
 **Example:** Three cashiers at a **Bear Co.** store share one login for the register. When a series of fake refunds turns up, the register's log shows only the shared login, so Bear cannot tell which cashier processed them.
 
-<MultipleChoice id="q-thsr6c">
+<MultipleChoice id="MCQ-ISC-00491">
 
 Grizzly Inc.'s accounts payable system requires a strong password and a code from an authenticator app at sign-in. To save license fees, Grizzly's four AP clerks share one user ID; each knows the password and has the authenticator app on a phone. After a payment to a fictitious vendor is discovered, Grizzly cannot determine which clerk entered it. Which control would have allowed Grizzly to identify the clerk?
 
@@ -790,7 +790,7 @@ Multi-factor authentication defeats a stolen password, but not every second fact
 
 **Example:** **Panda Industries** gives its finance staff FIDO2 security keys. When an employee follows a link to a fake sign-in page and enters her password, her key will not respond to the fake site, so the attacker holds a password and nothing more.
 
-<MultipleChoice id="q-e9ueym">
+<MultipleChoice id="MCQ-ISC-00492">
 
 Kingfisher Industries requires a password and a six-digit code from an authenticator app for employees to sign in to email. An employee recently clicked a link in a phishing email and entered her password and the current code on a convincing fake sign-in page. Within a minute, an attacker was reading her mailbox. Which authentication method would best prevent this kind of attack?
 
@@ -842,7 +842,7 @@ DAC is the most flexible but the least controlled, because each owner can grant 
 
 Choosing a model is only the start. **Identity and access management (IAM)** keeps access right over time: access is **provisioned** only on an approved request, **reviewed** periodically by managers or system owners to confirm it is still needed, changed when people move jobs, and **removed** promptly when they leave. Administrator and other **privileged accounts** get tighter treatment: separate accounts used only for administrative work, MFA, logging of what they do, and access granted only for the time it is needed. These lifecycle steps are the access controls a service auditor most often tests, as the [Security Testing](./security-testing.md) chapter shows.
 
-<MultipleChoice id="q-hp3kqc">
+<MultipleChoice id="MCQ-ISC-00493">
 
 A defense contractor stores design documents in a system that gives each document a classification label (Confidential, Secret, or Top Secret) and each user a clearance. The system grants access only when a user's clearance is at least as high as the document's label, and neither users nor the owners of documents can change labels or give anyone else access. Which authorization model does the system use?
 
@@ -859,7 +859,7 @@ Authorization decides what an authenticated user may access. Under mandatory acc
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9raz6q">
+<MultipleChoice id="MCQ-ISC-00494">
 
 Polar Inc. uses role-based access control in its payroll system, and payroll clerks can change employees' bank details. The clerks work from 8 a.m. to 6 p.m. on weekdays, but the system can be reached at any hour from the corporate network, including over the VPN. Polar is concerned that an attacker who steals a clerk's password could change bank details overnight or on a weekend, when no one is watching. Which control best addresses this concern?
 
@@ -884,7 +884,7 @@ The blueprint's three models are not the only ones; two more often appear in sce
 
 **Example:** **Panda Industries** lets regional sales managers see customer records only for their own region, and only from company-managed laptops. When a manager moves from the East region to the West, she sees the West's records as soon as HR updates her region attribute, with no new role to create.
 
-<MultipleChoice id="q-wg68qn">
+<MultipleChoice id="MCQ-ISC-00495">
 
 Kodiak Corp. configures its expense system so that a user may approve an expense report only if the employee who submitted it is in the user's department, the amount is no more than the user's approval limit, and the request comes from a company-managed device during business hours. Kodiak has 12 departments and five approval limits. Which authorization model does this describe?
 
@@ -921,11 +921,11 @@ Attribute-based access control evaluates each request against a policy that comb
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-jajk9p */} **Kingfisher Industries**' security team proposes that every user, in the office or remote, must authenticate and be authorized for each resource they use, with no trust based on network location. Which principle is this, and how does it differ from the traditional approach?
+1. {/* #PRB-ISC-00056 */} **Kingfisher Industries**' security team proposes that every user, in the office or remote, must authenticate and be authorized for each resource they use, with no trust based on network location. Which principle is this, and how does it differ from the traditional approach?
 
-2. {/* #q-aeac5s */} **Bear Co.** is breached through a known vulnerability with a CVSS score of 9.2. A patch had been available for 45 days but was never applied. The IT director says the intrusion detection system should have prevented the attack. Identify **two** problems.
+2. {/* #PRB-ISC-00057 */} **Bear Co.** is breached through a known vulnerability with a CVSS score of 9.2. A patch had been available for 45 days but was never applied. The IT director says the intrusion detection system should have prevented the attack. Identify **two** problems.
 
-3. {/* #q-9v7dkh */} **Bear Co.** is setting up access to a new ERP system for 200 users in 15 departments, each with defined functions such as accounts payable, accounts receivable, and payroll. Which authorization model fits best, and how should Bear Co. use it to enforce segregation of duties?
+3. {/* #PRB-ISC-00058 */} **Bear Co.** is setting up access to a new ERP system for 200 users in 15 departments, each with defined functions such as accounts payable, accounts receivable, and payroll. Which authorization model fits best, and how should Bear Co. use it to enforce segregation of duties?
 
 :::tip[Answers]
 
@@ -941,7 +941,7 @@ Attribute-based access control evaluates each request against a policy that comb
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-ubrm8k">
+<MultipleChoice id="MCQ-ISC-00496">
 
 Panda Industries runs its order system on 40 virtual machines and containers in a public cloud. It wants each workload to have its own security policy, so that an attacker who takes control of one container cannot reach the others, including those on the same virtual network. Which segmentation technique meets this goal?
 
@@ -958,7 +958,7 @@ Segmentation limits an attacker's lateral movement by dividing a network into zo
 
 </MultipleChoice>
 
-<MultipleChoice id="q-tcp2pd">
+<MultipleChoice id="MCQ-ISC-00497">
 
 Grizzly Inc. is opening a branch office whose 30 employees will use the accounting system at headquarters throughout the day. Grizzly wants all traffic between the branch's network and headquarters' network to cross the internet through an encrypted tunnel, without each employee having to start a connection. Which solution meets this need?
 
@@ -975,7 +975,7 @@ A VPN creates an encrypted tunnel across a public network. A remote access VPN c
 
 </MultipleChoice>
 
-<MultipleChoice id="q-92h53d">
+<MultipleChoice id="MCQ-ISC-00498">
 
 Bear Co.'s patch policy uses CVSS severity ratings and requires critical vulnerabilities to be remediated within 7 days, high within 30 days, and medium within 90 days. A scan reports four new vulnerabilities: one scored 9.0 on the payroll server, one scored 8.9 on the public web server, one scored 7.0 on an internal file server, and one scored 6.9 on a printer. Within how many days must Bear remediate the vulnerabilities scored 9.0 and 7.0, respectively?
 
@@ -992,7 +992,7 @@ CVSS rates severity from 0.0 to 10.0: low is 0.1-3.9, medium 4.0-6.9, high 7.0-8
 
 </MultipleChoice>
 
-<MultipleChoice id="q-23hmyq">
+<MultipleChoice id="MCQ-ISC-00499">
 
 Bear Co. is reviewing four of the controls that protect its financial systems. Which of them is both a technical control and primarily a detective control?
 
@@ -1009,7 +1009,7 @@ Controls can be classified two ways at once. By type, they are physical, technic
 
 </MultipleChoice>
 
-<MultipleChoice id="q-5fzfc3">
+<MultipleChoice id="MCQ-ISC-00500">
 
 Grizzly Inc. installs application allowlisting on all of its workstations. How is allowlisting primarily classified, and what happens when an employee tries to run a program that is not on the approved list, respectively?
 
@@ -1026,7 +1026,7 @@ An allowlist permits only explicitly approved items and denies everything else b
 
 </MultipleChoice>
 
-<MultipleChoice id="q-e4rkjb">
+<MultipleChoice id="MCQ-ISC-00501">
 
 Polar Inc. lets employees read work email and documents on their personal phones. It learns that several employees copy work documents into a free note-taking app that stores its data on the app maker's servers, outside Polar's control. Which BYOD policy response addresses this risk most directly?
 
@@ -1043,7 +1043,7 @@ A BYOD policy matches each risk with a response. Unapproved apps reaching corpor
 
 </MultipleChoice>
 
-<MultipleChoice id="q-cb83mg">
+<MultipleChoice id="MCQ-ISC-00502">
 
 Polar Inc. uses COSO's *Managing Cyber Risk in a Digital Age*. Its risk committee keeps watch for substantial changes in Polar's business and technology. When Polar moves its order processing to a cloud provider, the committee considers whether its approach to cyber risk still works as intended and improves it. Under the enterprise risk management components the guide applies, which component does this activity fall under?
 
@@ -1060,7 +1060,7 @@ The guide applies the five components of COSO's enterprise risk management frame
 
 </MultipleChoice>
 
-<MultipleChoice id="q-6xfr3q">
+<MultipleChoice id="MCQ-ISC-00503">
 
 Panda Industries plans to let employees reach its email, payroll, expense, and file-sharing applications through single sign-on, so they will have one password to remember instead of four. Which control should Panda pair with single sign-on?
 
@@ -1077,7 +1077,7 @@ Single sign-on gives users one authentication for many applications, so they hav
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4trfrc">
+<MultipleChoice id="MCQ-ISC-00504">
 
 In March, Kodiak Corp. moved an accountant from its payroll department to accounts receivable. She was given the role for her new job, but her payroll role was never removed, and in October she can still change employees' bank details. Kodiak's managers review their staff's access each December. Which principle does her access violate, and which identity and access management step failed, respectively?
 
@@ -1094,7 +1094,7 @@ Least privilege gives users only the minimum access their duties require. Identi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-aftqeb">
+<MultipleChoice id="MCQ-ISC-00505">
 
 Kodiak Partners, an architecture firm, keeps its project files on a shared drive. Each architect decides who may open the files he or she creates, and no one reviews those decisions. Several architects have given everyone in the firm access to client contracts that only each project's team needs to see. Which authorization model does Kodiak Partners use, and which principle do these grants violate, respectively?
 

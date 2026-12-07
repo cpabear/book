@@ -33,7 +33,7 @@ Project the **next year** too, at least roughly. Most moves shift income or dedu
 
 The last two lines feed the estimated tax decision in [Year-End Planning for Investments and Retirement](./year-end-planning-for-investments-and-retirement.md#paying-enough-during-the-year).
 
-<MultipleChoice id="q-krabcp">
+<MultipleChoice id="MCQ-TCP-00055">
 
 In December 2026, Lee and Robin, both age 62, project their joint returns for 2026 and 2027. Robin retires at the end of 2026 and needs \$15,000 from a traditional IRA, which Robin can take either in December 2026 or in January 2027. Without the distribution, their taxable income is projected at \$205,000 for 2026 and \$90,000 for 2027, all ordinary income, and they have no investment income. For joint filers, the 24% bracket starts at taxable income of \$211,400 for 2026, and for 2027 the 12% bracket ends at \$104,050, where the 22% bracket begins. By how much would taking the distribution in January 2027 rather than December 2026 reduce their total federal income tax for the two years?
 
@@ -50,7 +50,7 @@ A move between years is worth the difference between the tax it adds in one year
 
 </MultipleChoice>
 
-<MultipleChoice id="q-h6q73m">
+<MultipleChoice id="MCQ-TCP-00056">
 
 On December 5, 2026, Hayden, who files as single, meets with a CPA to project 2026 income. Hayden's salary is \$8,000 a month, paid on the last day of each month, and pay stubs through November show \$88,000 of wages; a \$12,000 bonus will be paid on December 20. Hayden's consulting business shows \$44,000 of profit through November 30, and Hayden expects to collect \$30,000 for December projects and to pay \$6,000 of December expenses. Hayden's mutual fund has announced an estimated capital gain distribution of \$4,000 for December. Hayden's 2025 total income was \$165,000. What total income should the 2026 projection show before adjustments and deductions?
 
@@ -102,7 +102,7 @@ The rules behind these lines are in [Deductions After OBBBA](./health-accounts-d
 >
 > The conversion also takes away \$3,000 of SALT deduction (30% of \$10,000), so taxable income rises by \$13,000 and tax by \$4,550: an effective rate of **45.5%** in the 35% bracket (35% × 1.3). The zone runs from \$505,000 of MAGI to about \$606,333, where the cap bottoms out at \$10,000. Lee should convert in a year when MAGI is outside it.
 
-<MultipleChoice id="q-64s7gd">
+<MultipleChoice id="MCQ-TCP-00057">
 
 In 2026, Casey and Jo file jointly. Their MAGI is \$520,000, all from wages and pensions, and they have no investment income. They itemize, paying \$50,000 of state and local taxes and \$30,000 of mortgage interest, and they are not subject to the AMT. Jo is thinking about converting \$20,000 of a traditional IRA to a Roth IRA in December. For 2026, the SALT cap is \$40,400, reduced by 30% of MAGI above \$505,000, and the 32% bracket for joint filers runs from taxable income of \$403,550 to \$512,450. How much federal income tax would the conversion add?
 
@@ -119,7 +119,7 @@ Before the conversion, the SALT cap is \$40,400 - 30% × \$15,000 = \$35,900, an
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ea27tu">
+<MultipleChoice id="MCQ-TCP-00058">
 
 In 2026, Dana, who files as single and takes the \$16,100 standard deduction, owns a rental house and actively participates in managing it. The rental produces a \$30,000 loss, and Dana has no passive income. Dana's MAGI before the rental loss is projected at \$95,000. Dana's employer offers a \$10,000 bonus payable in December 2026. For 2026, the 22% bracket for single filers runs from taxable income of \$50,400 to \$105,700. How much federal income tax would the bonus add for 2026?
 
@@ -144,7 +144,7 @@ For a retiree who collects Social Security, the bracket rate can understate the 
 
 Tax-exempt interest counts in provisional income, so moving savings into municipal bonds does not take a retiree out of the zone. Income that provisional income leaves out does, such as withdrawals from a Roth IRA, and a Roth conversion made in the years before benefits begin avoids the extra layer altogether. Once 85% of the benefits is taxable, the layer disappears and the next dollar costs only the bracket rate.
 
-<MultipleChoice id="q-hstrjq">
+<MultipleChoice id="MCQ-TCP-00059">
 
 In 2026, Terry, who is 63 and files as single, receives \$24,000 of Social Security benefits, \$28,000 of taxable pension income, and \$2,000 of interest on municipal bonds. Terry takes the standard deduction and is in the 12% bracket, which Terry would not leave. For a single filer, the base amounts for taxing benefits are \$25,000 and \$34,000. Terry is considering a \$5,000 traditional IRA distribution in December. How much federal income tax would the distribution add for 2026?
 
@@ -180,7 +180,7 @@ The **AMT** reverses the usual logic too. State and local taxes and the standard
 
 Timing must also follow the cash method. Income is taxed when actually or [constructively received](../../reg/taxation-of-individuals/gross-income.md#constructive-receipt), so a sole proprietor may wait until January to send an invoice but cannot refuse a check offered in December. A deduction counts when paid, including a check mailed or a credit card charge made by December 31. Property tax is deductible only once assessed, and a December payment of the fourth-quarter state estimate is deductible this year if the client reasonably expects to owe the tax.
 
-<MultipleChoice id="q-rytx9p">
+<MultipleChoice id="MCQ-TCP-00060">
 
 Quinn, a cash-method sole proprietor, finishes \$30,000 of work for customers in December 2026 and has not yet billed it. Quinn expects a higher marginal rate in 2026 than in 2027. Which of the following steps defers the \$30,000 of income to 2027?
 
@@ -197,7 +197,7 @@ A cash-method sole proprietor reports income when it is actually or constructive
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nuvr2j">
+<MultipleChoice id="MCQ-TCP-00061">
 
 In 2026, Kai, who files as single, pays \$3,000 of interest on a loan taken out in 2025 to buy a new car, and the interest qualifies for the car loan interest deduction. Kai's projected 2026 MAGI is \$101,200, including a \$1,500 short-term gain from a sale of stock that Kai plans to make in December. The deduction is reduced by \$200 for each \$1,000, or part of \$1,000, of MAGI over \$100,000. By how much would postponing the sale until January 2027 reduce Kai's 2026 taxable income?
 
@@ -226,7 +226,7 @@ The biggest recent change removed a deadline. Before OBBBA, the individual provi
 
 A few provisions take effect after 2026 and, under the AICPA's six-month rule, are tested later. The new credit of up to \$1,700 for contributions to scholarship granting organizations applies to tax years ending after December 31, 2026, so it should not be eligible for testing before July 1, 2027 (in practice July 12, 2027, after the testing pause). Laws enacted after OBBBA follow the same rule. P.L. 119-108, signed September 11, 2026, lets a taxpayer deduct a **qualified disaster loss** (from a major disaster whose incident period began between December 28, 2019 and December 31, 2026) without itemizing, after a \$500 floor per event and with no 10%-of-AGI floor. It should become eligible for testing on April 1, 2027; see [Casualty and Theft Losses](../../reg/taxation-of-individuals/adjustments-and-deductions.md#casualty-and-theft-losses) in REG.
 
-<MultipleChoice id="q-uspz57">
+<MultipleChoice id="MCQ-TCP-00062">
 
 Taylor, a nurse who earns qualified overtime pay, itemizes every year, pays about \$25,000 of state income and property taxes a year, and has MAGI well below the SALT phase-down threshold. Taylor expects to stay in the same bracket for many years. Which of the following timing moves does a change scheduled in current law favor?
 
@@ -243,7 +243,7 @@ Under current law, the SALT cap rises 1% a year from \$40,000 in 2025 through 20
 
 </MultipleChoice>
 
-<MultipleChoice id="q-q4k9un">
+<MultipleChoice id="MCQ-TCP-00063">
 
 Kim, who files as single and itemizes every year, is in the 24% bracket for 2026. Because of a large bonus, Kim's 2027 taxable income will be far into the 37% bracket, and Kim's 2027 taxable income plus itemized deductions will exceed the start of that bracket by more than Kim's itemized deductions, even with the gift. Kim's other gifts exceed the 0.5% floor in both years, the percentage-of-AGI limits do not bind, and Kim is not subject to the AMT. Kim plans an additional \$10,000 cash gift to a public charity. By how much would making the gift in January 2027 instead of December 2026 reduce Kim's total federal income tax for the two years?
 
@@ -268,7 +268,7 @@ Points are prepaid interest too, deducted over the life of the loan, with one ex
 
 > **Example:** Corey's monthly mortgage payment of \$2,500 is due on the first of the month. On December 20, 2026, Corey pays the January 1, 2027, installment, which includes \$1,800 of interest for December 2026 and \$700 of principal. Corey deducts the \$1,800 in 2026. If Corey also paid the February 1 installment early, its \$1,795 of interest for January 2027 would still be deductible only in 2027.
 
-<MultipleChoice id="q-pvdmru">
+<MultipleChoice id="MCQ-TCP-00064">
 
 Bailey, who itemizes, made each monthly mortgage payment on its due date, the first of the month, from January 1 through December 1, 2026. Those 12 payments included \$21,600 of interest, of which \$1,850 was interest for December 2025. On December 28, 2026, Bailey also paid the installments due January 1 and February 1, 2027. The January installment includes \$1,820 of interest for December 2026, and the February installment includes \$1,815 of interest for January 2027; each also includes \$900 of principal. The loan was used to buy Bailey's home and is well under the debt limit. What amount of mortgage interest may Bailey deduct for 2026?
 
@@ -285,7 +285,7 @@ A cash-method taxpayer deducts interest when it is paid, except that prepaid int
 
 </MultipleChoice>
 
-<MultipleChoice id="q-cfjhcy">
+<MultipleChoice id="MCQ-TCP-00065">
 
 In 2026, Wren, who itemizes, pays points on four loans, each secured by the home it relates to. In each case the points are computed as a percentage of the loan, paying points is an established business practice in the area, and the amount is no more than is generally charged there. Which of the following points may Wren deduct in full for 2026?
 
@@ -310,7 +310,7 @@ The method has limits. It does not apply to a sale at a loss, to inventory, or t
 
 > **Example:** Frankie owns land held as an investment with a basis of \$100,000 and sells it on December 15, 2026, for \$500,000: \$50,000 at closing and \$450,000 on January 15, 2027. The gross profit percentage is \$400,000 ÷ \$500,000 = 80%, so Frankie reports \$40,000 of gain in 2026 and \$360,000 in 2027.
 
-<MultipleChoice id="q-94p67g">
+<MultipleChoice id="MCQ-TCP-00066">
 
 On December 10, 2026, Charlie, who is not a dealer, sells land that Charlie has held as an investment for six years. Charlie's basis in the land is \$240,000, and the price is \$600,000. The buyer pays \$120,000 at closing and the remaining \$480,000 on January 20, 2027. Charlie expects to be in a lower bracket in 2027 and does not elect out of the installment method. How much gain should Charlie report for 2026?
 
@@ -327,7 +327,7 @@ The installment method applies automatically when at least one payment is receiv
 
 </MultipleChoice>
 
-<MultipleChoice id="q-u9nh5b">
+<MultipleChoice id="MCQ-TCP-00067">
 
 On December 18, 2026, Sloane sells 1,000 shares of Polar Inc., which trade on the New York Stock Exchange, to an unrelated friend in a private sale for \$100,000. Sloane bought the shares six years ago for \$40,000. The friend pays \$20,000 at closing and the remaining \$80,000 in March 2027, with adequate interest. How much gain must Sloane report for 2026?
 
@@ -358,7 +358,7 @@ The best property to give, to a DAF or directly, is usually **appreciated long-t
 
 The reverse holds for **loss property**: sell it, deduct the loss, and give the cash, because a gift is deductible only at the property's lower value and the loss disappears. Property held one year or less is deductible only at basis (or value, if lower). The rules for choosing which property to give are in [Charitable Contributions of Noncash Property](./health-accounts-deductions-and-estimated-tax.md#charitable-contributions-of-noncash-property).
 
-<MultipleChoice id="q-ymwkhw">
+<MultipleChoice id="MCQ-TCP-00068">
 
 In 2026, Morgan and Pat file jointly and take the \$32,200 standard deduction. During the year they give \$3,000 in cash to a donor-advised fund, \$1,500 in cash to their church, a public charity, and clothing worth \$400 to a thrift shop run by a public charity. What is the total of their standard deduction and charitable deduction for 2026?
 
@@ -375,7 +375,7 @@ Non-itemizers can deduct up to \$2,000 on a joint return (\$1,000 otherwise) for
 
 </MultipleChoice>
 
-<MultipleChoice id="q-s7yt8a">
+<MultipleChoice id="MCQ-TCP-00069">
 
 In 2026, Blake, who files as single and itemizes, plans to give \$20,000 to a public charity and to sell \$20,000 of stock to raise cash. Blake owns two lots of Grizzly Inc. stock, each worth \$20,000:
 
@@ -407,7 +407,7 @@ Timing follows the cash method. A medical expense charged to a credit card is pa
 
 > **Example:** Darcy and Ridley, who itemize every year, expect AGI of \$100,000 in both 2026 and 2027, so their floor is \$7,500 each year. They have paid \$5,000 of medical costs in 2026, expect \$4,000 in 2027, and need \$6,000 of dental work that can be done in December or January. Done in December, it brings 2026 costs to \$11,000, and \$3,500 is deductible; 2027's \$4,000 stays under the floor. Done in January, 2026 gives nothing and 2027 gives \$10,000 - \$7,500 = \$2,500. December wins by \$1,000 of deduction.
 
-<MultipleChoice id="q-q9u6v5">
+<MultipleChoice id="MCQ-TCP-00070">
 
 In 2026, Emerson, who files as single and itemizes, expects AGI of \$80,000. Through November, Emerson has paid \$4,000 of unreimbursed medical expenses. On December 12, Emerson buys \$5,000 of hearing aids with a credit card and pays the card bill in January 2027. On December 20, Emerson also pays a surgeon \$2,000 in advance for a procedure scheduled for February 2027. None of these costs is reimbursed. What amount may Emerson deduct for medical expenses for 2026?
 
@@ -432,7 +432,7 @@ Stock is the gift most likely to miss the year. Brokers and DAF sponsors post De
 
 > **Example:** On December 29, 2026, Hollis tells a broker to transfer Bear Co. shares worth \$20,000 to a donor-advised fund, and the shares reach the fund's account on January 4, 2027. The gift and its deduction belong to 2027. A \$20,000 check mailed to the fund on December 31 would have counted in 2026.
 
-<MultipleChoice id="q-vwdgkc">
+<MultipleChoice id="MCQ-TCP-00071">
 
 In 2026, Ellery, who itemizes, makes these gifts to public charities:
 
@@ -467,7 +467,7 @@ The rules are strict. The owner must be at least 70½ on the date of the distrib
 
 > **Example:** Jody, who is 75 and single, takes the standard deduction and gives \$5,000 a year to a church. Jody's RMD for 2026 is \$20,000. Taken in cash, the whole RMD is taxable, and the \$5,000 gift earns only the \$1,000 non-itemizer deduction. If the trustee instead sends \$5,000 to the church and Jody takes the other \$15,000, AGI falls by \$5,000 and taxable income by \$4,000, and the RMD is still met.
 
-<MultipleChoice id="q-d3ntys">
+<MultipleChoice id="MCQ-TCP-00072">
 
 Each of the following people owns a traditional IRA, and each amount is within the annual limit. Which of the following is a qualified charitable distribution?
 
@@ -484,7 +484,7 @@ A QCD is a distribution from a traditional IRA, made on or after the date the ow
 
 </MultipleChoice>
 
-<MultipleChoice id="q-67fcpa">
+<MultipleChoice id="MCQ-TCP-00073">
 
 In 2026, Glenn, age 74, and Indy, age 72, file jointly and take the standard deduction, because their itemized deductions would be far smaller. Neither is eligible for Social Security; their other income is a state pension. They give \$12,000 a year in cash to their church, a public charity, and make no other gifts. Glenn's 2026 RMD of \$30,000 has not yet been taken, and with the whole RMD taken in cash their MAGI would be \$120,000. If Glenn instead has the IRA trustee pay \$12,000 to the church in December and takes the other \$18,000 in cash, by how much would their 2026 taxable income fall?
 
@@ -531,7 +531,7 @@ The checklist continues in [Year-End Planning for Investments and Retirement](./
 
 :::
 
-<MultipleChoice id="q-vecxbk">
+<MultipleChoice id="MCQ-TCP-00074">
 
 In 2026, Dakota, who files as single and itemizes, wants to give \$10,000 to a public charity. Dakota owns Polar Inc. shares worth \$10,000, with a basis of \$16,000, held for four years, and has already realized \$20,000 of long-term capital gains this year. Dakota is in the 24% bracket, pays 15% on long-term capital gains, and is not subject to the NIIT. Ignore the 0.5% floor and the percentage-of-AGI limits. How much less 2026 federal income tax will Dakota owe by selling the shares and giving the \$10,000 of cash proceeds than by giving the shares?
 
@@ -564,13 +564,13 @@ A gift of property worth less than its basis is deductible only at its \$10,000 
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-6vvzpr */} In 2026, a married couple filing jointly has MAGI of \$530,000, pays \$48,000 of state and local taxes, and has \$40,000 of other itemized deductions and \$30,000 of investment income. Their taxable income is in the 32% bracket. How much federal tax does \$5,000 of additional interest income add?
+1. {/* #PRB-TCP-00001 */} In 2026, a married couple filing jointly has MAGI of \$530,000, pays \$48,000 of state and local taxes, and has \$40,000 of other itemized deductions and \$30,000 of investment income. Their taxable income is in the 32% bracket. How much federal tax does \$5,000 of additional interest income add?
 
-2. {/* #q-tga8gr */} A married couple has AGI of \$200,000 every year, pays \$14,000 of state and local taxes and \$6,000 of mortgage interest, and gives \$10,000 in cash to public charities each year. Assuming 2026 amounts in both years, compare two-year deductions if they (a) give \$10,000 directly each year or (b) contribute \$20,000 to a donor-advised fund in Year 1 and give nothing directly in Year 2.
+2. {/* #PRB-TCP-00002 */} A married couple has AGI of \$200,000 every year, pays \$14,000 of state and local taxes and \$6,000 of mortgage interest, and gives \$10,000 in cash to public charities each year. Assuming 2026 amounts in both years, compare two-year deductions if they (a) give \$10,000 directly each year or (b) contribute \$20,000 to a donor-advised fund in Year 1 and give nothing directly in Year 2.
 
-3. {/* #q-p7vgwe */} A client in the 24% bracket, who pays 15% on long-term gains plus the 3.8% NIIT, wants to give \$30,000 to a public charity. Three holdings are each worth \$30,000: Stock X (held five years, basis \$5,000), Stock Y (held eight months, basis \$20,000), and Stock Z (held three years, basis \$45,000). What should the client give?
+3. {/* #PRB-TCP-00003 */} A client in the 24% bracket, who pays 15% on long-term gains plus the 3.8% NIIT, wants to give \$30,000 to a public charity. Three holdings are each worth \$30,000: Stock X (held five years, basis \$5,000), Stock Y (held eight months, basis \$20,000), and Stock Z (held three years, basis \$45,000). What should the client give?
 
-4. {/* #q-fngfdr */} A Panda Industries manager in the 24% bracket will be promoted on January 1, 2027, and expects to be in the 32% bracket from then on. Which year-end moves make sense for 2026?
+4. {/* #PRB-TCP-00004 */} A Panda Industries manager in the 24% bracket will be promoted on January 1, 2027, and expects to be in the 32% bracket from then on. Which year-end moves make sense for 2026?
 
 :::tip[Answers]
 
@@ -588,7 +588,7 @@ A gift of property worth less than its basis is deductible only at its \$10,000 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-xm29tu">
+<MultipleChoice id="MCQ-TCP-00075">
 
 In 2026, Lennox and Micah, both age 66, file jointly and take the standard deduction. Their MAGI is \$170,000, all from pensions and IRA distributions, and they have no investment income. Micah is considering converting \$10,000 of a traditional IRA to a Roth IRA in December, and their taxable income would stay in the 22% bracket. Each spouse's \$6,000 senior deduction is reduced by 6% of the couple's MAGI over \$150,000. How much federal income tax would the conversion add?
 
@@ -605,7 +605,7 @@ Before the conversion, each senior deduction is \$6,000 - 6% × \$20,000 = \$4,8
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vynrk3">
+<MultipleChoice id="MCQ-TCP-00076">
 
 Ainsley's spouse died in May 2026. Ainsley has no children or other dependents, has not remarried, and expects about the same income and deductions in 2027 as in 2026. Which year-end move does the change in Ainsley's filing status favor?
 
@@ -622,7 +622,7 @@ A surviving spouse who has not remarried may file jointly for the year of death.
 
 </MultipleChoice>
 
-<MultipleChoice id="q-us33rq">
+<MultipleChoice id="MCQ-TCP-00077">
 
 Iris, who files as single and itemizes, had \$12,000 of state income tax withheld from wages in 2026. Iris also made these payments:
 
@@ -648,7 +648,7 @@ State and local taxes are deductible when paid, within the \$40,400 cap for 2026
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3n654t">
+<MultipleChoice id="MCQ-TCP-00078">
 
 Bellamy, who itemizes, is subject to the AMT in 2026, and each added dollar of 2026 income would be taxed at 28% without taking Bellamy out of the AMT. In 2027, Bellamy expects to owe no AMT and to be in the 32% regular tax bracket. Bellamy's state and local taxes are under the SALT cap in both years. Ignore the 0.5% floor on charitable deductions. Which of the following moves lowers Bellamy's total federal income tax for the two years?
 
@@ -665,7 +665,7 @@ The AMT reverses the usual year-end logic. Bellamy's marginal rate is 28% in 202
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7ncga6">
+<MultipleChoice id="MCQ-TCP-00079">
 
 Arden and Skyler file jointly and expect AGI of \$300,000 in both 2026 and 2027. Their other itemized deductions exceed the standard deduction in both years, and they are in the 24% bracket in both years. They plan to give \$12,000 a year in cash to public charities, and the percentage-of-AGI limits do not bind. How much federal income tax would they save over the two years by giving \$24,000 to a donor-advised fund in December 2026 and nothing in 2027, instead of giving \$12,000 directly in each year?
 
@@ -682,7 +682,7 @@ Starting in 2026, itemized charitable gifts are deductible only above 0.5% of AG
 
 </MultipleChoice>
 
-<MultipleChoice id="q-t2r6vr">
+<MultipleChoice id="MCQ-TCP-00080">
 
 In December 2026, Shiloh, who files as single and itemizes, gives Bear Co. shares worth \$36,000, bought six years ago for \$12,000, to a donor-advised fund. Shiloh's AGI is \$90,000, and Shiloh makes no other gifts. Ignore the 0.5% floor on charitable deductions. What is Shiloh's charitable deduction for 2026?
 
@@ -699,7 +699,7 @@ A gift of appreciated long-term stock to a public charity, including a donor-adv
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wsc3g9">
+<MultipleChoice id="MCQ-TCP-00081">
 
 In 2026, Wynn, age 74, files as single and takes the standard deduction. Wynn receives \$24,000 of Social Security benefits and \$14,000 of taxable pension income and must take a \$20,000 RMD from a traditional IRA. Wynn gives \$5,000 in cash to a church each year and makes no other gifts. For a single filer, the base amounts for taxing benefits are \$25,000 and \$34,000. By how much will Wynn's 2026 taxable income fall if the IRA trustee pays \$5,000 of the RMD directly to the church and Wynn takes the other \$15,000, instead of taking the whole RMD and giving \$5,000 of it?
 

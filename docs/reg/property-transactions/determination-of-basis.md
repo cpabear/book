@@ -21,7 +21,7 @@ When a taxpayer buys property, basis is its **cost**: the purchase price plus th
 
 When a taxpayer buys land and a building together, the cost must be **allocated** between them in proportion to their fair market values, because the building can be depreciated and the land cannot.
 
-<MultipleChoice id="q-b47s9n">
+<MultipleChoice id="MCQ-REG-00264">
 
 Bear Co. buys an office building and its land. It pays the seller \$500,000 in cash and assumes the seller's \$300,000 mortgage on the property. Bear also pays \$20,000 of legal fees, recording fees, and transfer taxes connected with the purchase. At the purchase date, an appraisal values the land at \$200,000 and the building at \$800,000. The seller's adjusted basis in the property was \$350,000. What is Bear's basis in the building?
 
@@ -46,7 +46,7 @@ $$\text{Adjusted Basis} = \text{Cost} + \text{Capital Improvements} - \text{Depr
 
 > **Example:** Bear Co. buys a delivery truck for \$48,000 and pays \$2,000 of sales tax and delivery charges. Its cost basis is \$50,000. Bear Co. elects out of bonus depreciation and depreciates the truck as 5-year MACRS property. After two years it has claimed \$26,000 of depreciation (20% + 32% of \$50,000), so its adjusted basis is \$50,000 - \$26,000 = **\$24,000**.
 
-<MultipleChoice id="q-bb8bsu">
+<MultipleChoice id="MCQ-REG-00265">
 
 In January 2025, Bear Co. bought a machine for \$60,000, paying \$4,000 of sales tax and \$6,000 for delivery and installation. It elected to expense \$20,000 of the cost under Section 179 and elected out of bonus depreciation. It claimed MACRS depreciation of \$7,145 for 2025 and \$12,245 for 2026. During 2026, Bear also paid \$3,000 for routine maintenance on the machine. What is Bear's adjusted basis in the machine at December 31, 2026?
 
@@ -75,7 +75,7 @@ When a taxpayer holds units of the same asset bought at different prices, basis 
 
 > **Example:** Priya buys 2 units of a cryptocurrency in her exchange account for \$30,000, paying a \$150 fee. Her basis is \$30,150, or \$15,075 per unit. If she later receives a third unit as a staking reward when it is worth \$16,000, she includes \$16,000 in income and takes a \$16,000 basis in that unit.
 
-<MultipleChoice id="q-3y4fc9">
+<MultipleChoice id="MCQ-REG-00266">
 
 Priya holds a cryptocurrency in two accounts at different exchanges. In Account A, she holds 1 unit she bought in 2023 for \$12,000. In Account B, she bought 1 unit in February 2026 for \$20,000 plus a \$100 fee, and 1 unit in June 2026 for \$26,000 with no fee. In November 2026, she sells 1 unit from Account B for \$28,000, paying no fee, and does not specifically identify which unit she sold. What is Priya's gain on the sale?
 
@@ -103,7 +103,7 @@ Either way, the holding period of the new shares includes the time the sharehold
 
 > **Example:** Jamie bought 100 shares of Polar Co. common stock for \$6,000, or \$60 a share. Polar declares a 20% stock dividend in common stock, and she receives 20 new shares. Her basis is still \$6,000, now spread over 120 shares, or \$50 a share. If she sells the 20 new shares a month later, her basis in them is \$1,000, and her gain or loss is long-term if she has held the original shares for more than a year.
 
-<MultipleChoice id="q-racxvg">
+<MultipleChoice id="MCQ-REG-00267">
 
 In 2022, Morgan bought 300 shares of Grizzly Inc. common stock for \$36,000. In March 2026, Grizzly distributes a nontaxable stock dividend of 1 share of its preferred stock for every 2 common shares, so Morgan receives 150 preferred shares. On the distribution date, the common stock is worth \$150 a share and the preferred stock \$100 a share. In May 2026, Morgan sells the 150 preferred shares for \$16,500, when the common stock is worth \$160 a share. What is Morgan's gain on the sale?
 
@@ -141,7 +141,7 @@ Two simplifying rules let taxpayers deduct small items:
 
 The limit is a ceiling, not an allowance. An item that costs more than the limit does not qualify at all: the taxpayer cannot deduct the first \$2,500 (or \$5,000) of it and capitalize the rest.
 
-<MultipleChoice id="q-dmfc26">
+<MultipleChoice id="MCQ-REG-00268">
 
 Panda Industries does not have an applicable financial statement. It elects the de minimis safe harbor for the current year and has accounting procedures under which it expenses such items on its books. During the year, it buys 10 printers at \$2,300 each and 4 laptops at \$3,200 each, each priced separately on the invoices. All of the items will last more than 12 months. What amount must Panda capitalize?
 
@@ -172,7 +172,7 @@ $$\text{Basis Increase} = \text{Gift Tax Paid} \times \frac{\text{FMV} - \text{D
 
 The taxable gift is the FMV minus the annual exclusion. For example, a donor gives land with a basis of \$40,000 and an FMV of \$100,000. Assume the taxable gift is \$80,000 and the donor pays \$16,000 of gift tax. The increase is \$16,000 × \$60,000 ÷ \$80,000 = \$12,000, so the donee's basis is \$40,000 + \$12,000 = **\$52,000**.
 
-<MultipleChoice id="q-77yvew">
+<MultipleChoice id="MCQ-REG-00269">
 
 In 2026, Taylor received land as a gift from her father. His adjusted basis in the land was \$60,000, and its fair market value at the date of the gift was \$160,000. After the \$19,000 annual exclusion, the taxable gift was \$141,000, and her father, who had used his entire basic exclusion amount on earlier gifts, paid \$56,400 of gift tax. In 2027, Taylor sells the land to an unrelated buyer for \$150,000. What is Taylor's recognized gain or loss on the sale?
 
@@ -207,7 +207,7 @@ If the FMV at the date of the gift is **less than** the donor's adjusted basis, 
 
 The holding period follows the basis used. When the donor's basis is used, the donor's holding period tacks on. When the FMV at the gift date is used to compute a loss, the holding period starts on the date of the gift.
 
-<MultipleChoice id="q-wuj4vs">
+<MultipleChoice id="MCQ-REG-00270">
 
 Marcus received shares of Polar Co. stock as a gift from his father. His father's adjusted basis in the shares was \$25,000, and their fair market value on the date of the gift was \$18,000. No gift tax was paid. Two years later, Marcus sold the shares to an unrelated buyer for \$14,000. What amount of loss does Marcus recognize on the sale?
 
@@ -230,7 +230,7 @@ Property transferred to a spouse, or to a former spouse as part of a divorce, fo
 
 > **Example:** Ben owns stock with an adjusted basis of \$50,000 and a fair market value of \$35,000. He sells it to his wife for \$35,000. Ben recognizes no loss, and his wife's basis is \$50,000. If she later sells the stock to an unrelated buyer for \$32,000, she recognizes an \$18,000 loss. Had Ben given the stock to his son instead, the son's basis for a loss would be the \$35,000 fair market value.
 
-<MultipleChoice id="q-55pghg">
+<MultipleChoice id="MCQ-REG-00271">
 
 Kim owns land held as an investment with an adjusted basis of \$120,000. Under the terms of her 2026 divorce, she transfers the land to her former husband when it is worth \$90,000. In 2027, he sells the land to an unrelated buyer for \$85,000. What are Kim's recognized loss on the transfer and her former husband's recognized loss on the sale, respectively?
 
@@ -258,7 +258,7 @@ The basis of property acquired from a decedent is generally its **FMV at the dat
 - **Step-up:** if the decedent bought property for \$10,000 and it was worth \$50,000 at death, the heir's basis is \$50,000. The \$40,000 of appreciation is never taxed as income.
 - **Step-down:** if the property was worth only \$8,000 at death, the heir's basis is \$8,000. The \$2,000 decline is never deductible by anyone.
 
-<MultipleChoice id="q-mh3p22">
+<MultipleChoice id="MCQ-REG-00272">
 
 Jordan's mother bought land as an investment for \$400,000. When she died in 2026, the land was worth \$250,000, and the executor did not elect the alternative valuation date. Jordan inherited the land and sold it two months later to an unrelated buyer for \$250,000. How is the \$150,000 decline in the land's value treated for income tax purposes?
 
@@ -281,7 +281,7 @@ The executor may elect the **alternative valuation date** for the estate, but on
 
 > **Example:** An asset is worth \$100,000 at the date of death and \$90,000 six months later, and it is still in the estate. If the executor validly elects the alternative valuation date, the heir's basis is **\$90,000**.
 
-<MultipleChoice id="q-5fgec2">
+<MultipleChoice id="MCQ-REG-00273">
 
 When Jamie's aunt died, she owned stock she had bought for \$40,000. The stock was worth \$100,000 at her death. The executor distributed the stock to Jamie 4 months after the date of death, when it was worth \$92,000. Six months after the date of death, it was worth \$85,000. The executor validly elected the alternative valuation date for the estate. What is Jamie's basis in the stock?
 
@@ -318,7 +318,7 @@ Do not mix up the gift and inheritance rules. A **gift** carries over the donor'
 
 :::
 
-<MultipleChoice id="q-7qsmd9">
+<MultipleChoice id="MCQ-REG-00274">
 
 When Lee died in 2026, his traditional IRA held \$300,000, all from deductible contributions and earnings, so his basis in the IRA was zero. His daughter, the beneficiary, also inherited his home, worth \$450,000 at his death. Lee's estate was large enough to owe estate tax, and the estate tax attributable to the IRA was \$120,000. In 2027, the daughter withdrew the entire IRA balance, which by then was \$310,000. What amount of the withdrawal must the daughter include in gross income for 2027?
 
@@ -343,7 +343,7 @@ When a married couple owns property as **joint tenants with right of survivorshi
 
 **Community property** gets a better result. In the community property states, such as California, Texas, and Arizona, both halves of a couple's community property take a basis equal to the fair market value at the first spouse's death, as long as at least half of the property's value is included in that spouse's estate. If Robin and Sam's land had been community property, Robin's basis would be the full \$600,000.
 
-<MultipleChoice id="q-y8x7ky">
+<MultipleChoice id="MCQ-REG-00275">
 
 In 2016, Chris and his wife, Pat, bought land as an investment for \$300,000 and took title as joint tenants with right of survivorship. Chris provided all of the purchase money. Pat died in 2026, when the land was worth \$500,000, and the executor did not elect the alternative valuation date. They did not live in a community property state. What is Chris's basis in the land after Pat's death?
 
@@ -360,7 +360,7 @@ When spouses own property as joint tenants with right of survivorship, half of i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-w9hkgh">
+<MultipleChoice id="MCQ-REG-00276">
 
 Dana and her husband lived in Texas, a community property state, and owned shares of Kodiak Corp. stock as community property. They had bought the shares for \$80,000. Her husband died in 2026, when the shares were worth \$200,000, and left his half to Dana. The executor did not elect the alternative valuation date; six months after the death, the shares were worth \$190,000. What is Dana's basis in the shares?
 
@@ -389,7 +389,7 @@ $$\text{Basis of Replacement Shares} = \text{Cost of Replacement Shares} + \text
 
 If the taxpayer buys back **fewer** shares than were sold, only the loss on the number of shares bought back is disallowed and added to their basis; the loss on the rest is recognized. The 61-day window also runs across year-end, so a sale in December and a purchase in January can be a wash sale.
 
-<MultipleChoice id="q-bvze58">
+<MultipleChoice id="MCQ-REG-00277">
 
 On December 20, 2026, Sarah sells 100 shares of Polar Co. stock for \$4,000. She had bought them in 2024 for \$7,000. On January 8, 2027, she buys 60 shares of Polar Co. stock for \$2,700. She makes no other trades in Polar stock. What are Sarah's recognized loss for 2026 and her basis in the 60 new shares, respectively?
 
@@ -414,7 +414,7 @@ But the usual cure does not work. The IRS has ruled that a loss disallowed becau
 
 > **Example:** Jordan sells 200 shares of Kodiak Corp. stock in his brokerage account for \$9,000. His basis was \$15,000. Ten days later, his IRA buys 200 Kodiak shares for \$9,200. Jordan's \$6,000 loss is disallowed, and no one ever deducts it. Had he bought the shares in his brokerage account instead, his basis in them would have been \$9,200 + \$6,000 = \$15,200.
 
-<MultipleChoice id="q-mubc6j">
+<MultipleChoice id="MCQ-REG-00278">
 
 On November 3, 2026, Sarah sells 100 shares of Bear Co. stock in her taxable brokerage account for \$6,000. She had bought them in 2023 for \$10,000. On November 20, 2026, her traditional IRA buys 100 shares of Bear Co. stock for \$6,200. Sarah's other capital gains for 2026 total \$15,000. How is Sarah's \$4,000 loss on the November 3 sale treated?
 
@@ -455,7 +455,7 @@ If the sale price falls between the two figures, there is no gain or loss.
 > - If he instead sells for \$200,000, his loss basis is \$250,000 - \$30,000 = \$220,000, and his loss is \$200,000 - \$220,000 = **(\$20,000)**.
 > - A sale for any price between \$220,000 and \$270,000 produces no gain or loss.
 
-<MultipleChoice id="q-9vhr5q">
+<MultipleChoice id="MCQ-REG-00279">
 
 In 2019, Jamie bought a home for \$360,000, of which \$60,000 was for the land. She lived in it until October 1, 2026, when she converted it to a rental. At that date, the home's fair market value was \$310,000, of which \$90,000 was for the land. She made no improvements. Computing depreciation directly rather than from the IRS tables, what is Jamie's 2026 depreciation deduction for the rental?
 
@@ -498,7 +498,7 @@ When the price exceeds the total value of the identifiable assets, each of them 
 
 > **Example:** Polar Co. pays \$900,000 for the assets of a retail business. Their fair market values are cash \$20,000, receivables \$80,000, inventory \$150,000, equipment \$250,000, a customer list \$100,000, and a covenant not to compete \$50,000, a total of \$650,000. Each asset's basis is its fair market value, and goodwill takes the residual: \$900,000 - \$650,000 = **\$250,000**, amortized over 15 years.
 
-<MultipleChoice id="q-6w2958">
+<MultipleChoice id="MCQ-REG-00280">
 
 Bear Co. pays \$1,200,000 for all of the assets of a competing bakery. At the purchase date, the assets' fair market values are:
 
@@ -550,7 +550,7 @@ Costs of issuing or selling stock or partnership interests, such as underwriting
 >
 > The two categories are never combined: each gets its own \$5,000 deduction and its own \$50,000 phase-out.
 
-<MultipleChoice id="q-7drf92">
+<MultipleChoice id="MCQ-REG-00281">
 
 Cub Bakery LLC, a calendar-year taxpayer, began business on September 1, 2026. Before opening, it incurred \$53,600 of start-up costs, such as market research and employee training, and \$3,000 of legal fees to organize the LLC. What is Cub Bakery's total deduction for start-up costs for 2026?
 
@@ -573,7 +573,7 @@ Fees a business pays to obtain a loan, such as points, commitment fees, and lega
 
 > **Example:** Kodiak Partners pays \$6,000 of fees to obtain a 5-year business loan on July 1. It amortizes \$100 a month (\$6,000 ÷ 60 months), deducting \$600 in the first year.
 
-<MultipleChoice id="q-uzsurs">
+<MultipleChoice id="MCQ-REG-00282">
 
 On October 1, 2026, Grizzly Partners, a calendar-year partnership, pays \$9,000 of points and loan fees to obtain a 3-year loan for its business, and it amortizes them as required. On June 30, 2027, Grizzly pays off the loan early with cash from a new partner's contribution. What amount of the loan costs may Grizzly deduct for 2027?
 
@@ -596,7 +596,7 @@ Loan costs are amortized over the term of the loan: \$9,000 ÷ 36 months = \$250
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-4qdtx4">
+<MultipleChoice id="MCQ-REG-00283">
 
 In February 2026, Derek, a web designer, received 2 units of a cryptocurrency in his exchange account as payment for a project, when each unit was worth \$9,000, and he included \$18,000 in income. In March 2026, he bought 1 more unit in the same account for \$8,000 plus a \$100 fee. In October 2026, he sells 1 unit from the account for \$12,500 and does not specifically identify which unit he sold. What is Derek's gain on the sale?
 
@@ -613,7 +613,7 @@ A digital asset received as payment for services is income at its fair market va
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jczyj5">
+<MultipleChoice id="MCQ-REG-00284">
 
 At January 1, 2026, Polar Co.'s adjusted basis in its warehouse, not counting the land, was \$500,000. During 2026, Polar paid \$60,000 to replace the warehouse's entire roof, \$8,000 to repaint its interior walls, and \$2,000 to repair a broken loading dock door. Depreciation on the warehouse for 2026, including the new roof, was \$14,000. What is Polar's adjusted basis in the warehouse at December 31, 2026?
 
@@ -630,7 +630,7 @@ Adjusted basis is cost plus capital improvements minus depreciation and other re
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vzbwn5">
+<MultipleChoice id="MCQ-REG-00285">
 
 In March 2026, Taylor's father bought shares of Panda Industries stock for \$10,000. In August 2026, when the shares were worth \$25,000, he gave them to Taylor, and no gift tax was due. Taylor sells the shares in December 2026 for \$27,000. What are the amount of Taylor's gain and its holding period, respectively?
 
@@ -647,7 +647,7 @@ The shares were worth more than the donor's basis at the date of the gift, so Ta
 
 </MultipleChoice>
 
-<MultipleChoice id="q-avtu4c">
+<MultipleChoice id="MCQ-REG-00286">
 
 On December 1, 2025, Sarah sold 100 shares of Kodiak Corp. stock for \$7,000. She had bought them in January 2024 for \$10,000. On December 15, 2025, she bought 100 shares of Kodiak Corp. stock for \$7,500. On March 10, 2026, she sells those 100 shares for \$9,000. What is Sarah's recognized gain or loss on the March 10, 2026, sale?
 
@@ -664,7 +664,7 @@ Sarah's December 1 sale produced a \$3,000 loss (\$7,000 - \$10,000), and buying
 
 </MultipleChoice>
 
-<MultipleChoice id="q-p3dmvg">
+<MultipleChoice id="MCQ-REG-00287">
 
 In 2018, Alex bought a home; the building portion cost \$300,000. In 2021, he converted it to a rental when the building was worth \$260,000. He claimed \$20,000 of depreciation on the building after the conversion and made no improvements. In 2026, he sells the property, and \$230,000 of the price is for the building. Considering only the building, what is Alex's recognized gain or loss?
 
@@ -681,7 +681,7 @@ When personal-use property is converted to business or rental use, the basis for
 
 </MultipleChoice>
 
-<MultipleChoice id="q-77wqfe">
+<MultipleChoice id="MCQ-REG-00288">
 
 Panda Corp., a calendar-year corporation, begins business on April 1, 2026. Before then, it incurred \$6,800 of legal and state filing fees to incorporate, \$50,000 of start-up costs for market research and employee training, and \$20,000 of commissions paid to a broker for selling its stock. What is Panda's total 2026 deduction for these costs?
 

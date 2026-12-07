@@ -17,7 +17,7 @@ The auditor first performs **risk assessment procedures** to understand the enti
 
 Evidence accumulates throughout the engagement, from planning through the subsequent events review and the representation letter. The auditor also considers evidence from earlier audits and from the firm's acceptance and continuance procedures.
 
-<MultipleChoice id="q-5223uf">
+<MultipleChoice id="MCQ-AUD-00445">
 
 Planning the Year 2 audit of Bear Co., the auditor performs risk assessment procedures on payroll, a material expense: inquiries of the payroll manager, observation of the payroll process, and analytical procedures comparing payroll with headcount. None shows anything unusual, and the auditor assesses the risk of material misstatement for payroll as low. The audit senior proposes no other procedures on payroll, because the risk assessment procedures already produced evidence. Which of the following best evaluates the senior's proposal?
 
@@ -42,7 +42,7 @@ Evidence from prior-year **substantive procedures** rarely helps with this year'
 
 **Example:** In the Year 1 audit of Grizzly Inc., the auditor confirmed a \$900,000 receivable from a major customer and obtained an attorney's opinion on the legal structure of Grizzly's receivables financing arrangement. By the end of Year 2 the customer has paid that balance and owes \$1,100,000 for new sales, so last year's confirmation says nothing about the Year 2 balance. The attorney's opinion may still be relevant if the arrangement has not changed, which the auditor checks by reading the current agreement.
 
-<MultipleChoice id="q-bau8jz">
+<MultipleChoice id="MCQ-AUD-00446">
 
 In the Year 2 audit of Grizzly Inc., the auditor wants to use items from its Year 1 audit documentation as evidence. Grizzly replaced its accounting system in March, Year 2, and the auditor has read Grizzly's current agreements. Which item is most likely to remain relevant audit evidence for Year 2?
 
@@ -75,7 +75,7 @@ The 2027 blueprint asks candidates to determine the sources of information to be
 
 Information produced by the entity deserves special attention because so much evidence starts there. Before using an entity-prepared report, the auditor obtains evidence about its **accuracy and completeness** (for example, by testing the report's logic or agreeing its totals to the general ledger) and evaluates whether it is **precise and detailed enough** for the procedure. AS 1105 contains the same requirement for issuer audits and, for fiscal years beginning on or after December 15, 2025, adds procedures for external information that the company receives and keeps in its own systems. The [Reliability of Data and Information](./reliability-of-data-and-information.md) chapter covers these procedures in depth.
 
-<MultipleChoice id="q-9rdzw5">
+<MultipleChoice id="MCQ-AUD-00447">
 
 Grizzly Inc.'s ERP system produces an aged receivables listing that the auditor plans to use for two procedures: selecting customer balances to confirm and evaluating the allowance for credit losses. Grizzly's controller prepared the report request, and the listing's total is \$4,800,000. Before using the listing, what must the auditor do?
 
@@ -105,7 +105,7 @@ These questions apply the four reliability attributes discussed below (**complet
 
 When the audit team uses its own technology, the auditor remains fully responsible for the evidence, so the team must understand the tool, supervise its use, and review its output like any other work. The 2027 blueprint added information "generated using various technologies including artificial intelligence" to the sources of evidence listed in this task; the 2026 version did not mention it.
 
-<MultipleChoice id="q-28m74p">
+<MultipleChoice id="MCQ-AUD-00448">
 
 The audit team for Polar Inc. uses its firm's AI tool to read all 2,000 of Polar's sales contracts and flag those that give customers a right of return. The tool, built by the firm's technology group, flags 85 contracts. Which of the following describes the audit team's responsibility for the tool's output?
 
@@ -130,7 +130,7 @@ Information is not reliable just because software produced it, and that includes
 
 **Sufficiency** is the quantity of evidence. More evidence is needed when the **assessed risk of material misstatement is higher** and when the **quality of the evidence is lower**. Quantity cannot rescue poor quality, though: a stack of unreliable or irrelevant documents is still unreliable or irrelevant.
 
-<MultipleChoice id="q-38fa9t">
+<MultipleChoice id="MCQ-AUD-00449">
 
 In planning the Year 2 audit of Panda Industries, the auditor considers several changes from the Year 1 audit. Which of the following would most likely require the auditor to obtain more audit evidence about inventory?
 
@@ -155,7 +155,7 @@ Cost has a limit, though. The difficulty, time, or cost involved is **not in its
 
 **Example:** To test interest expense on Polar Inc.'s fixed-rate bank loan, the auditor can recompute a year's interest from the principal, rate, and dates in the loan agreement, or vouch all twelve monthly payments. Both give persuasive evidence, so the auditor may choose the recomputation because it takes less time. If the only procedure that could give sufficient evidence were costly, its cost would not be a reason to skip it.
 
-<MultipleChoice id="q-m73tag">
+<MultipleChoice id="MCQ-AUD-00450">
 
 Kodiak Partners carries \$3,000,000 of construction equipment, about 30% of its total assets, at a remote site. The auditor has assessed the risk that the equipment does not exist as a significant risk, and no outside party can confirm it. Physical inspection, which would cost about \$15,000 in travel, is the only procedure that would provide sufficient appropriate evidence of existence. Kodiak's controller offers the fixed asset register and recent photographs of the equipment instead. What should the auditor do?
 
@@ -192,7 +192,7 @@ Evidence is **reliable** when it can be trusted. SAS 142 directs the auditor to 
 
 The auditor is not expected to be an expert in authenticating documents and is not required to authenticate them. But if conditions suggest a document may not be authentic, or that its terms were modified without disclosure, the auditor must investigate further.
 
-<MultipleChoice id="q-u328kk">
+<MultipleChoice id="MCQ-AUD-00451">
 
 During the year, Kodiak Partners borrowed \$800,000 from a bank on a three-year note. Which of the following would ordinarily provide the most reliable evidence of the note's balance and terms at year-end?
 
@@ -209,7 +209,7 @@ Evidence is generally more reliable when it comes from an independent source out
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ajpu5f">
+<MultipleChoice id="MCQ-AUD-00452">
 
 While auditing Polar Inc.'s lease liabilities, the auditor notices that one page of the lease agreement Polar provided for its main warehouse is in a different font from the rest, and the monthly payment on that page is lower than the amount in Polar's payment records. Polar's controller says the page was retyped from an earlier draft. What should the auditor do?
 
@@ -234,7 +234,7 @@ So the auditor plans its evidence assertion by assertion. For each relevant asse
 
 **Example:** Bear Co.'s auditor confirms 40 customer balances, and every customer agrees with Bear's records. That is strong evidence that the receivables **exist**. But a customer can confirm a balance it has no means of paying, so the confirmations say little about **valuation**. Because several of the confirmed balances are more than 120 days past due, the auditor still examines cash received after year-end and evaluates Bear's allowance for credit losses.
 
-<MultipleChoice id="q-gv4wxx">
+<MultipleChoice id="MCQ-AUD-00453">
 
 During Panda Industries' year-end inventory count, the auditor makes 60 test counts, tracing 30 items from the floor to the count sheets and 30 from the count sheets to the floor, and finds no differences. The auditor has also read Panda's supplier contracts and found no goods held on consignment. Inventory totals \$4,200,000, and several product lines have not sold in more than a year. Which procedure does the auditor most need to add?
 
@@ -257,7 +257,7 @@ The auditor evaluates evidence **whether it corroborates or contradicts** manage
 
 At the end of each area, the auditor concludes whether **sufficient appropriate evidence** has been obtained to meet the objectives of the planned procedures. If it has not, the auditor obtains more. If more cannot be obtained, the result is a scope limitation, which leads to a qualified opinion or a disclaimer.
 
-<MultipleChoice id="q-bwug9f">
+<MultipleChoice id="MCQ-AUD-00454">
 
 During the audit of Panda Industries, management's year-end count sheets support the recorded quantity of one product line. But the auditor's own test counts at the warehouse and the product line's sales records for January suggest that the recorded quantity is overstated. What should the auditor do?
 
@@ -290,7 +290,7 @@ The standards describe seven types of audit procedures. Each can be used as a ri
 | **Analytical procedures** | Evaluates financial information by studying plausible relationships among data | Comparing interest expense with average debt times the average rate |
 | **Inquiry** | Seeks information from knowledgeable people inside or outside the entity | Asking Sloth Security's IT manager how access to the billing system is granted |
 
-<MultipleChoice id="q-8bd9ya">
+<MultipleChoice id="MCQ-AUD-00455">
 
 The auditor of Sloth Security obtains the June bank statement and the general ledger cash account and independently prepares a bank reconciliation. The auditor then compares it with the reconciliation that Sloth's accountant prepared and the controller approved, and finds that the two agree. Which type of audit procedure has the auditor performed?
 
@@ -313,7 +313,7 @@ Inquiry is used throughout the audit, but inquiry alone rarely provides sufficie
 
 **Example:** In a casual conversation, a Grizzly Inc. sales manager mentions that two large customers "can send back anything they don't sell." The controller has said all sales are final. The auditor follows up by asking which customers have such terms, how often goods come back, and who approved the arrangement, then inspects the customer contracts and post-year-end returns. The answers bear directly on whether revenue was recognized too early.
 
-<MultipleChoice id="q-hxw2cg">
+<MultipleChoice id="MCQ-AUD-00456">
 
 During the audit of Kodiak Corp., the CFO tells the auditor that Kodiak's customers have no right to return goods, so no allowance for returns is needed. Return rights would affect how much revenue Kodiak may recognize. Which of the following would best help the auditor evaluate the CFO's answer?
 
@@ -344,7 +344,7 @@ The distinction that matters most is between specific items and sampling. Confir
 
 **Example:** Kodiak Partners recorded six additions to property and equipment during the year, totaling \$4.8 million. The auditor vouches all six to invoices and title documents. For Kodiak's 9,000 customer balances, the auditor confirms the 20 largest and draws a sample from the rest.
 
-<MultipleChoice id="q-4cebt4">
+<MultipleChoice id="MCQ-AUD-00457">
 
 The auditor of Polar Inc. is deciding how to select items for four tests. For which test would examining every item in the population be most appropriate?
 
@@ -361,7 +361,7 @@ The standards describe three means of selecting items: all items, specific items
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hafyar">
+<MultipleChoice id="MCQ-AUD-00458">
 
 Grizzly Inc.'s accounts receivable total \$6,000,000. The auditor confirms every balance over \$50,000, which together total \$4,200,000, and finds misstatements of \$21,000. The other balances total \$1,800,000, and performance materiality is \$150,000. What should the auditor conclude about the balances of \$50,000 or less?
 
@@ -399,7 +399,7 @@ The sample must be drawn from the right population. To test **existence or occur
 
 :::
 
-<MultipleChoice id="q-km7hj3">
+<MultipleChoice id="MCQ-AUD-00459">
 
 The auditor of Bear Co. wants evidence that all goods Bear received in the last two weeks of the year were recorded as purchases and accounts payable. Which procedure would best achieve this objective?
 
@@ -420,7 +420,7 @@ The direction of testing determines the assertion tested. To test completeness, 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-u563ck">
+<MultipleChoice id="MCQ-AUD-00460">
 
 Early in the audit of Bear Co., the auditor compares each month's gross margin by product line with the prior year to identify areas where misstatements could occur. Near year-end, the auditor develops an expectation of Bear's interest expense from its average debt and average interest rate and compares it with the recorded amount. How should the two procedures be described, respectively?
 
@@ -437,7 +437,7 @@ Each type of procedure can serve as a risk assessment procedure, a test of contr
 
 </MultipleChoice>
 
-<MultipleChoice id="q-w4z2en">
+<MultipleChoice id="MCQ-AUD-00461">
 
 Kodiak Corp.'s auditor plans a substantive analytical procedure for revenue that compares each store's monthly sales with an expectation based on the store's floor space. Kodiak's system produces a report of annual revenue for each of its four regions. The auditor has tested the report's logic and agreed its \$96,000,000 total to the general ledger. What is the main problem with using this report for the planned procedure?
 
@@ -454,7 +454,7 @@ Before using information produced by the entity, the auditor obtains evidence ab
 
 </MultipleChoice>
 
-<MultipleChoice id="q-j5t24v">
+<MultipleChoice id="MCQ-AUD-00462">
 
 Bear Co.'s auditor sends a positive confirmation request to a customer that owes Bear \$600,000. The customer's reply comes directly to the auditor and agrees with Bear's records. The auditor then learns from the board minutes that Bear's CEO owns the customer. How should the auditor regard the confirmation?
 
@@ -471,7 +471,7 @@ Reliability depends on the source as well as on how the evidence reached the aud
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hf37xn">
+<MultipleChoice id="MCQ-AUD-00463">
 
 To test the extended cost of Panda Industries' year-end inventory, the auditor uses an audit tool to multiply quantity by unit cost for each of the 12,000 lines in Panda's inventory listing, and agrees the listing's total to the general ledger. How should the auditor's procedure and its selection of items be described, respectively?
 
@@ -488,7 +488,7 @@ Recalculation checks the mathematical accuracy of documents or records, and auto
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nmuend">
+<MultipleChoice id="MCQ-AUD-00464">
 
 Polar Inc.'s sales staff earn bonuses on recorded sales, and the auditor is concerned that Polar recorded fictitious sales in the last two weeks of the year. The audit senior plans to select 40 shipping documents from those two weeks and trace each to the sales journal. The manager suggests doubling the selection to 80. Which of the following best evaluates the plan?
 

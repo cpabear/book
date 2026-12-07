@@ -36,7 +36,7 @@ If objectivity is not adequately supported, competence is lacking, or the functi
 
 **Example:** Bear Co.'s internal audit department reports to the audit committee, has no operating duties, follows documented audit programs, and is led by a Certified Internal Auditor with fifteen years of experience. The external auditor concludes that the function's work can be used.
 
-<MultipleChoice id="q-wsdzhe">
+<MultipleChoice id="MCQ-AUD-00583">
 
 Grizzly Inc., a nonissuer, has an internal audit function staffed by experienced Certified Internal Auditors who follow documented audit programs. The function reports to the CFO, who also sets the internal auditors' pay, and the internal auditors help prepare the monthly account reconciliations. Grizzly's external auditor concludes that the function's organizational status and policies do not adequately support its objectivity. To what extent may the external auditor use the function's work in obtaining audit evidence?
 
@@ -57,7 +57,7 @@ Under AU-C 610, the external auditor may use the internal audit function's work 
 
 Even a strong internal audit function cannot take over the external auditor's judgments. The external auditor makes **all significant judgments** and does more of the work directly when the work involves more judgment, the assessed risk of material misstatement is higher, the function's objectivity is less strongly supported, or its competence is lower. Before using the function's work, the external auditor performs procedures on it, including reperforming some of it, to confirm it is adequate for the audit's purposes. The audit documentation records the evaluation of the function, the work used, and the procedures the external auditor performed on it.
 
-<MultipleChoice id="q-58dn33">
+<MultipleChoice id="MCQ-AUD-00584">
 
 The internal audit function of Bear Co., a nonissuer, meets every condition for the external auditor to use its work, and during the year it performed procedures in each of the areas below. In which area should the external auditor do the most of the work directly, relying least on internal audit's work?
 
@@ -85,7 +85,7 @@ When internal auditors provide **direct assistance**, the external auditor direc
 
 PCAOB standards also permit direct assistance. Under AS 2605, the auditor assesses the competence and objectivity of the internal auditors and supervises, reviews, evaluates, and tests their work.
 
-<MultipleChoice id="q-5hx7y9">
+<MultipleChoice id="MCQ-AUD-00585">
 
 Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained the required written agreements. Which task may Honeycomb assign to them?
 
@@ -110,7 +110,7 @@ Two qualities decide how much of that work the auditor can use: the **competence
 
 **Example:** In the integrated audit of Kodiak Corp., an issuer, the auditor plans to use tests of the controls over routine cash disbursements performed by a consulting firm that Kodiak's audit committee hired. It will not use the tests that Kodiak's inventory supervisor performed on the count controls she runs herself, and it performs most of the testing of the controls over Kodiak's warranty reserve, a judgmental estimate, itself.
 
-<MultipleChoice id="q-xnz7pb">
+<MultipleChoice id="MCQ-AUD-00586">
 
 Honeycomb & Hollow LLP is performing an integrated audit of Grizzly Industries, an issuer. Grizzly's personnel performed four sets of tests of controls during the year, and Honeycomb is considering using each of them. Grizzly's payroll processing is routine, while its revenue estimates are complex and require significant judgment. Which work can Honeycomb use most extensively to reduce its own testing?
 
@@ -145,7 +145,7 @@ Common examples include valuation experts (complex financial instruments, real e
 
 The auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion; readers might take the reference as a qualification or as a division of responsibility. A reference is allowed only in a **modified** report when it helps explain the modification, and the report must then say that the reference does not reduce the auditor's responsibility.
 
-<MultipleChoice id="q-a6swcg">
+<MultipleChoice id="MCQ-AUD-00587">
 
 Polar Inc., a nonissuer, engages an independent actuarial firm to measure its pension obligation, and management records the actuary's amount in its financial statements. Polar's auditor has no actuarial expertise on the engagement team. In using the actuary's report as audit evidence, which of the following must the auditor do?
 
@@ -177,7 +177,7 @@ When the work arrives, the auditor evaluates whether it is adequate for the audi
 
 **Example:** The appraiser that Honeycomb & Hollow LLP engaged for its audit of Grizzly Inc. values one office building using occupancy figures from two years ago, although a major tenant has since left. The findings are inconsistent with the vacancy reports the team examined, so Honeycomb asks the appraiser to update the analysis with current occupancy before it evaluates the result.
 
-<MultipleChoice id="q-jtw2k7">
+<MultipleChoice id="MCQ-AUD-00588">
 
 Honeycomb & Hollow LLP engages Den & Ridge Engineering, an outside firm, as an auditor's specialist to develop an independent estimate of the environmental remediation obligation of Panda Industries, a nonissuer. Panda has already recorded an obligation based on its own engineers' estimate. Which of the following matters should Honeycomb agree on with Den & Ridge, in writing when appropriate?
 
@@ -194,7 +194,7 @@ For an auditor's specialist, AU-C 620 requires the auditor to agree, in writing 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xe5q59">
+<MultipleChoice id="MCQ-AUD-00589">
 
 Honeycomb & Hollow LLP engaged a valuation firm as an auditor's specialist to estimate the fair value of investment properties held by Grizzly Inc., a nonissuer. Honeycomb evaluated the firm's competence, capabilities, and objectivity and found them satisfactory. Reviewing the firm's report, Honeycomb finds that its estimate for one property rests on rental income from a lease that, according to lease documents Honeycomb has examined, was terminated before year-end. What should Honeycomb do next?
 
@@ -221,7 +221,7 @@ IT auditors from the audit firm are **members of the engagement team**. Their wo
 
 **Example:** Sloth Security bills millions of monitoring transactions through an automated system. An IT auditor on the engagement team tests logical access, change management, and the system's automated calculations so the team can decide whether system-generated reports can be relied on as audit evidence.
 
-<MultipleChoice id="q-4jtnje">
+<MultipleChoice id="MCQ-AUD-00590">
 
 Honeycomb & Hollow LLP assigns one of its own IT auditors to its audit of Sloth Security, a nonissuer, to test the IT general controls and automated calculations in Sloth's billing system. How does the engagement team treat the IT auditor's work?
 
@@ -253,7 +253,7 @@ A **group audit** is an audit of financial statements that include the financial
 - **Aggregation risk and component performance materiality.** Misstatements that are small in each component can add up to a material amount for the group. To address that **aggregation risk**, component performance materiality is set **lower than group performance materiality**.
 - **Two-way communication.** The group auditor tells component auditors what work is required and shares matters relevant to their work, such as related parties and events or conditions that may raise substantial doubt about going concern. Component auditors report back their findings, such as misstatements, control deficiencies, and fraud.
 
-<MultipleChoice id="q-7ddz3h">
+<MultipleChoice id="MCQ-AUD-00591">
 
 Cub Entertainment, a nonissuer, has group pretax income of \$18,000,000. Its group engagement partner sets group materiality at \$900,000 and group performance materiality at \$675,000. A component auditor will audit Cub's largest subsidiary, which has pretax income of \$15,000,000, for the group audit. If the subsidiary were audited on its own, the component auditor would use 5% of its pretax income, \$750,000, as materiality. Which amount could the group auditor set as component performance materiality for the subsidiary?
 
@@ -283,7 +283,7 @@ When the group engagement partner is involved in a component auditor's work, the
 
 **Issuer audits** follow PCAOB standards. AS 1201 governs the lead auditor's supervision of other auditors who participate in the audit, and AS 1206 permits **dividing responsibility** by making reference to the audit of another accounting firm. Both apply to audits of fiscal years ending on or after December 15, 2024.
 
-<MultipleChoice id="q-29ssde">
+<MultipleChoice id="MCQ-AUD-00592">
 
 The group financial statements of Panda Industries, a nonissuer, include a subsidiary in Canada. Panda's group engagement partner uses a Canadian firm as a component auditor to perform audit work on the subsidiary for the group audit. The partner evaluates the firm's competence and independence, sends it written instructions, and reviews its key workpapers. How should the auditor's report on Panda's group financial statements refer to the Canadian firm?
 
@@ -300,7 +300,7 @@ Under AU-C 600 as revised by SAS 149, a component auditor performs work on a com
 
 </MultipleChoice>
 
-<MultipleChoice id="q-b2xk4m">
+<MultipleChoice id="MCQ-AUD-00593">
 
 Grizzly Inc., a nonissuer, prepares its group financial statements under U.S. GAAP. One subsidiary's financial statements are audited by Birch & Burrow CPAs, a firm that is not on Grizzly's group engagement team. Grizzly's group engagement partner has evaluated Birch & Burrow's competence and independence and is considering making reference to its audit in the report on the group financial statements. In which situation may the partner make reference?
 
@@ -327,7 +327,7 @@ Concerns about competence depend on how serious they are. Serious concerns also 
 
 **Example:** Cub Entertainment's group audit also includes theater chains in Brazil and Mexico. The group engagement partner learns that the Brazilian component auditor holds shares of Cub, which impairs its independence for the group audit, so the group team plans to perform the work on that subsidiary itself. The Mexican firm is independent and capable but has never audited a cinema business, so the partner sends it more detailed instructions and plans to review more of its working papers.
 
-<MultipleChoice id="q-z9u3y7">
+<MultipleChoice id="MCQ-AUD-00594">
 
 Panda Industries, a nonissuer, has a subsidiary in Mexico. Panda's group engagement partner planned to use a Mexican firm as a component auditor, but learns that the firm holds a direct financial interest in Panda, which impairs its independence under the ethical requirements that apply to the group audit. The firm has audited companies in Panda's industry for many years. What should the group auditor do?
 
@@ -344,7 +344,7 @@ The group engagement partner determines whether each component auditor understan
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ahzpmd">
+<MultipleChoice id="MCQ-AUD-00595">
 
 Bear Co., a nonissuer, has a subsidiary in Canada. Bear's group engagement partner evaluates the Canadian firm that will act as component auditor and finds that it is independent and experienced in auditing but has never audited an entity in the subsidiary's industry. The partner concludes that this concern about the firm's competence is not serious. Which response is most appropriate?
 
@@ -380,7 +380,7 @@ Using a specialist, internal auditor, or component auditor never lets the audito
 
 :::
 
-<MultipleChoice id="q-6y8vk8">
+<MultipleChoice id="MCQ-AUD-00596">
 
 Honeycomb & Hollow LLP audits the financial statements of Panda Industries, a nonissuer. In which of the following situations does Honeycomb's report divide responsibility for the opinion between Honeycomb and another party?
 
@@ -414,7 +414,7 @@ Whatever work the auditor uses, it keeps sole responsibility for the opinion: it
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-4jzuuy">
+<MultipleChoice id="MCQ-AUD-00597">
 
 Honeycomb & Hollow LLP plans to use internal auditors of Polar Inc., a nonissuer, to provide direct assistance in its audit. Honeycomb has evaluated each internal auditor's objectivity and competence and found no significant threats. Before using them, which written agreement must Honeycomb obtain from Polar?
 
@@ -431,7 +431,7 @@ Before using internal auditors to provide direct assistance, AU-C 610 requires t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3hm3k8">
+<MultipleChoice id="MCQ-AUD-00598">
 
 Honeycomb & Hollow LLP is auditing Grizzly Inc., a nonissuer with significant oil and gas properties. Which of the following is an auditor's specialist on this engagement?
 
@@ -448,7 +448,7 @@ A specialist is an individual or organization with expertise in a field other th
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pc4ybg">
+<MultipleChoice id="MCQ-AUD-00599">
 
 Honeycomb & Hollow LLP's audit of Sloth Security, a nonissuer, draws on the work of four parties. Whose work does Honeycomb direct, supervise, and review as it would the work of its own staff?
 
@@ -465,7 +465,7 @@ The auditor treats others' work in three ways. People who work under its directi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2c6bqv">
+<MultipleChoice id="MCQ-AUD-00600">
 
 Cub Entertainment's group engagement partner uses a component auditor, a member of the engagement team, to perform audit work on a subsidiary for the group audit of Cub, a nonissuer. Which of the following should the component auditor communicate to the group auditor?
 
@@ -482,7 +482,7 @@ SAS 149 calls for two-way communication in a group audit. The group auditor tell
 
 </MultipleChoice>
 
-<MultipleChoice id="q-c6rjen">
+<MultipleChoice id="MCQ-AUD-00601">
 
 Grizzly Inc.'s group engagement partner decides to make reference to the audit of Birch & Burrow CPAs, a referred-to auditor that audited one of Grizzly's subsidiaries under GAAS and issued an unrestricted report. All the conditions for making reference are met. Birch & Burrow has given permission to be named, but its report will not be presented with the report on Grizzly's group financial statements. How should the group report refer to the subsidiary's audit?
 

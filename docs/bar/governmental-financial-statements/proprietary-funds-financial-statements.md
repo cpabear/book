@@ -37,7 +37,7 @@ An **internal service fund** is never required. Management chooses to use one wh
 
 Enterprise funds are subject to the **major fund** test. A fund is major if its assets plus deferred outflows, liabilities plus deferred inflows, revenues, or expenses are at least 10 percent of the enterprise fund total for that element **and** at least 5 percent of the combined governmental and enterprise fund total for the same element. A government may also present any fund it considers particularly important as major. Internal service funds are never major funds.
 
-<MultipleChoice id="q-quzbjt">
+<MultipleChoice id="MCQ-BAR-00889">
 
 Bear City is deciding how to account for four activities. Which of the following must Bear City report in an enterprise fund?
 
@@ -54,7 +54,7 @@ An enterprise fund may be used for any activity that charges fees to external us
 
 </MultipleChoice>
 
-<MultipleChoice id="q-565nfj">
+<MultipleChoice id="MCQ-BAR-00890">
 
 Bear City's parking fund is an enterprise fund. For Year 2, the parking fund and Bear City's fund totals are:
 
@@ -93,7 +93,7 @@ For each segment, the notes describe the goods or services it provides and prese
 
 Suppose Bear City's utility fund, a major fund, accounts for both water and sewer service. Water revenue bonds are payable from water fees, and their indenture requires separate accounts for the water system. The water system is a segment, and because it shares a fund with sewer service, the notes present its condensed statements. Management's own decision to track an activity separately does not create a segment; the requirement must come from outside the government.
 
-<MultipleChoice id="q-pupca8">
+<MultipleChoice id="MCQ-BAR-00891">
 
 Bear City reports the following activities in its enterprise funds:
 
@@ -127,7 +127,7 @@ Charges within that limit are interfund services: operating revenue of the inter
 
 Suppose Bear City's risk management fund bills departments \$3,000,000 for Year 2, while the actuarially determined amount plus a reasonable provision for catastrophe losses is \$2,800,000. The fund reports \$2,800,000 of operating revenue and a \$200,000 transfer in among its noncapital subsidies, and the departments' funds report \$200,000 of transfers out.
 
-<MultipleChoice id="q-v6f7vt">
+<MultipleChoice id="MCQ-BAR-00892">
 
 Grizzly County accounts for its workers' compensation self-insurance in an internal service fund. For Year 2, the fund charged other county funds \$1,500,000. An actuarial calculation sets the cost of the program at \$1,250,000, and the county adds a reasonable provision for expected future catastrophe losses of \$100,000. Claims expense for Year 2 was \$1,180,000. What amount should the internal service fund report as operating revenues from its charges to other funds?
 
@@ -180,7 +180,7 @@ Cr. Landfill Closure and Postclosure Care Liability[l] 2,900,000
 
 A landfill reported in a governmental fund works differently: the fund reports only the part of the cost it will pay with current financial resources, and the full liability appears only in the government-wide statements.
 
-<MultipleChoice id="q-d38emu">
+<MultipleChoice id="MCQ-BAR-00893">
 
 Grizzly County's landfill, an enterprise fund, has a total estimated capacity of 5,000,000 cubic yards. By the end of Year 1, 1,000,000 cubic yards had been used, the estimated total current cost of closure and postclosure care was \$20,000,000, and the fund had recognized a liability of \$4,000,000. During Year 2, another 750,000 cubic yards were used, and the county revised the estimated total current cost to \$22,000,000. The present value of that estimate, discounted at the county's borrowing rate, is \$14,000,000. What amount should the landfill fund report as closure and postclosure care expense for Year 2?
 
@@ -241,7 +241,7 @@ It is split into the same three components used government-wide: **net investmen
 
 Net investment in capital assets is the \$18,600,000 of net capital assets less the \$8,000,000 of revenue bonds (\$500,000 current plus \$7,500,000 noncurrent) that financed them.
 
-<MultipleChoice id="q-9hddsd">
+<MultipleChoice id="MCQ-BAR-00894">
 
 At December 31, Year 2, Grizzly County's airport fund, an enterprise fund, reports the following liabilities:
 
@@ -268,7 +268,7 @@ A proprietary fund's statement of net position must be classified, separating cu
 
 </MultipleChoice>
 
-<MultipleChoice id="q-tkzve8">
+<MultipleChoice id="MCQ-BAR-00895">
 
 At December 31, Year 2, Grizzly County's airport fund, an enterprise fund, reports total net position of \$20,000,000. Other information:
 
@@ -311,7 +311,7 @@ Cr. Cash[a] 6,300,000
 
 The \$300,000 is amortized over 12 years, \$25,000 a year. At December 31, Year 2, the fund reports a deferred outflow of \$275,000, and its Year 2 interest expense includes the \$25,000. Because the refunded bonds financed capital assets, the deferred outflow is also part of net investment in capital assets.
 
-<MultipleChoice id="q-h5f4ad">
+<MultipleChoice id="MCQ-BAR-00896">
 
 On January 1, Year 2, Grizzly County's airport fund, an enterprise fund, issued new revenue bonds and placed the proceeds with an escrow agent to defease old revenue bonds. The old bonds had a net carrying amount of \$4,000,000 and 8 years left to maturity, and the amount placed in escrow, the reacquisition price, was \$3,880,000. The new bonds mature in 10 years. How should the airport fund report the \$120,000 difference?
 
@@ -328,7 +328,7 @@ When a refunding defeases debt, a proprietary fund reports the difference betwee
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wxsm2e">
+<MultipleChoice id="MCQ-BAR-00897">
 
 On January 1, Year 2, Bear City's sewer fund, an enterprise fund, refunded revenue bonds with a face amount of \$9,000,000 and an unamortized premium of \$200,000, which had 10 years left to maturity. The fund paid \$9,800,000 from the proceeds of new revenue bonds to an escrow agent to defease the old bonds. The new bonds mature in 20 years, and the fund amortizes deferred amounts on the straight-line method. What amount should the sewer fund report as a deferred outflow of resources from the refunding in its December 31, Year 2, statement of net position?
 
@@ -367,7 +367,7 @@ There is one exception. An item that would normally be nonoperating is operating
 
 **Subsidies** get special attention. A subsidy is (a) resources received from another party or fund that does not get goods or services in return, and that keep the fund's fees lower than they would otherwise be; (b) resources the fund provides to another party or fund that does not provide goods or services in return, and that the fund recovers through its pricing; or (c) **all other transfers**. Subsidies for operations are reported as **noncapital subsidies**, followed by a new required subtotal: **operating income (loss) and noncapital subsidies**. Capital contributions (such as capital grants and developer contributions) and transfers restricted for capital assets are reported with the other nonoperating revenues and expenses.
 
-<MultipleChoice id="q-z899w8">
+<MultipleChoice id="MCQ-BAR-00898">
 
 Bear City's housing loan fund, an enterprise fund, makes low-interest home loans to first-time buyers. For Year 2, it reports:
 
@@ -420,7 +420,7 @@ Older materials show "income before contributions, transfers, and special and ex
 
 :::
 
-<MultipleChoice id="q-acue2q">
+<MultipleChoice id="MCQ-BAR-00899">
 
 Bear City's transit fund, an enterprise fund, reports the following for Year 2:
 
@@ -484,7 +484,7 @@ During 20X5 the water utility transferred \$150,000 to the General Fund (a payme
 
 Two classifications are worth a second look. **Interest expense** on the revenue bonds is nonoperating because it is a financing expense, even though the bonds paid for the utility's core plant. **Connection fees** that only recover the cost of hooking up a new customer are operating revenue; fees that also help pay for system capacity (often called system development or capital recovery fees) are capital contributions.
 
-<MultipleChoice id="q-parep5">
+<MultipleChoice id="MCQ-BAR-00900">
 
 Bear City's airport fund, an enterprise fund, reports the following for Year 2:
 
@@ -513,7 +513,7 @@ Operating income is charges for services less operating expenses, including depr
 
 </MultipleChoice>
 
-<MultipleChoice id="q-g4czdk">
+<MultipleChoice id="MCQ-BAR-00901">
 
 Grizzly County's sewer utility, an enterprise fund, reports the following for Year 2:
 
@@ -562,7 +562,7 @@ The four categories move several items to different places than FASB uses. Most 
 | Purchase of capital assets | Capital and related financing | Investing |
 | Operating grants received | Noncapital financing | Generally operating |
 
-<MultipleChoice id="q-ud9azw">
+<MultipleChoice id="MCQ-BAR-00902">
 
 Bear City's airport fund, an enterprise fund, had the following cash flows in Year 2:
 
@@ -620,7 +620,7 @@ Noncapital financing activities include operating grants received, transfers to 
 
 The ending cash ties to the statement of net position. Significant noncash investing, capital, and financing activities, such as capital assets contributed by developers or acquired through a lease, are disclosed in a separate schedule rather than in the body of the statement.
 
-<MultipleChoice id="q-2945v4">
+<MultipleChoice id="MCQ-BAR-00903">
 
 Grizzly County's transit fund, an enterprise fund, had the following cash flows in Year 2:
 
@@ -651,7 +651,7 @@ GASB's four-category statement puts the cash flows tied to capital assets in cap
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jqqjxf">
+<MultipleChoice id="MCQ-BAR-00904">
 
 During Year 2, a developer contributed water mains with an acquisition value of \$2,000,000 to Bear City's water utility fund, an enterprise fund. No cash changed hands. How should the fund report the contribution in its Year 2 statement of cash flows?
 
@@ -685,7 +685,7 @@ Even though the body uses the direct method, GASB also requires a reconciliation
 
 The direct-method lines come from the same changes. Customers paid \$8,540,000 of revenue less the \$220,000 increase in receivables, or \$8,320,000. Employees were paid \$2,800,000 of personnel cost less the \$40,000 increase in accrued salaries, or \$2,760,000. Suppliers were paid the \$2,960,000 of purchased water, utilities, supplies, and repairs, less the \$30,000 drawn from inventory and the \$40,000 increase in payables, or \$2,890,000.
 
-<MultipleChoice id="q-jpdbxz">
+<MultipleChoice id="MCQ-BAR-00905">
 
 Grizzly County's parking fund, an enterprise fund, reports the following for Year 2:
 
@@ -715,7 +715,7 @@ A proprietary fund reconciles operating income, not the change in net position, 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xwzqfj">
+<MultipleChoice id="MCQ-BAR-00906">
 
 Grizzly County's golf course fund, an enterprise fund, reports the following for Year 2:
 
@@ -751,7 +751,7 @@ The statement includes cash and cash equivalents **whether or not their use is r
 
 Suppose Bear City's water utility holds \$1,800,000 of unrestricted cash, \$400,000 of cash restricted for debt service, a \$300,000 Treasury bill bought with 60 days to maturity, and a \$500,000 certificate of deposit bought with a six-month maturity. Its cash and cash equivalents are \$2,500,000. The certificate of deposit is an investment.
 
-<MultipleChoice id="q-ngdct8">
+<MultipleChoice id="MCQ-BAR-00907">
 
 Grizzly County's airport fund, an enterprise fund, holds the following at December 31, Year 2:
 
@@ -786,7 +786,7 @@ This matches the operating statement. Under GASB 103, interest on the housing lo
 
 Suppose Bear City's housing loan fund lends \$2,000,000 to first-time buyers during Year 2, collects \$700,000 of principal and \$300,000 of interest on its loans, and receives \$50,000 of interest on Treasury bills. Its loan activity is a net operating outflow of \$1,000,000 (\$700,000 + \$300,000 - \$2,000,000), reported along with its payments to employees and suppliers, and the \$50,000 is an investing inflow.
 
-<MultipleChoice id="q-bgwfh4">
+<MultipleChoice id="MCQ-BAR-00908">
 
 Grizzly County's student loan fund, an enterprise fund, makes low-interest loans to county residents attending college. During Year 2 it had the following cash flows:
 
@@ -850,7 +850,7 @@ Dr. Due from General Fund[a] 45,000
 Cr. Charges for Services[r] 45,000
 ```
 
-<MultipleChoice id="q-uekxf7">
+<MultipleChoice id="MCQ-BAR-00909">
 
 On January 1, Year 2, Bear City's water utility fund bought a pump for \$500,000 cash. The pump has a 10-year useful life and no salvage value and is depreciated on the straight-line method. During Year 2, the fund also paid \$200,000 of principal and \$80,000 of interest on its revenue bonds; no interest was accrued at the beginning or end of the year. What total amount of expenses should the water utility fund report for these items in Year 2?
 
@@ -906,7 +906,7 @@ Proprietary funds use the economic resources measurement focus and the accrual b
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-5jeyth">
+<MultipleChoice id="MCQ-BAR-00910">
 
 Bear City's information technology fund, an internal service fund, bills the city's water and electric enterprise funds for most of its services and bills general government departments for the rest. How should Bear City report the information technology fund in its proprietary fund statements and in its government-wide statements, respectively?
 
@@ -923,7 +923,7 @@ In the proprietary fund statements, all internal service funds are combined in o
 
 </MultipleChoice>
 
-<MultipleChoice id="q-n9smma">
+<MultipleChoice id="MCQ-BAR-00911">
 
 At December 31, Year 2, Bear City's electric utility fund, an enterprise fund, reports the following:
 
@@ -952,7 +952,7 @@ Net position equals assets plus deferred outflows of resources, less liabilities
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8b89es">
+<MultipleChoice id="MCQ-BAR-00912">
 
 Bear City's water utility fund, an enterprise fund, reports the following for Year 2:
 
@@ -980,7 +980,7 @@ Operating expenses are everything outside GASB 103's nonoperating categories. Sa
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ybsh6f">
+<MultipleChoice id="MCQ-BAR-00913">
 
 During Year 2, Bear City's transit fund, an enterprise fund, received a \$900,000 state grant in cash. The grant is not restricted to capital purposes, and the state receives no goods or services in return; the grant lets the transit fund keep its fares lower than they would otherwise be. How should the fund report the grant in its statement of revenues, expenses, and changes in fund net position and in its statement of cash flows, respectively?
 
@@ -997,7 +997,7 @@ Under GASB 103, resources received from a party that gets nothing in return, and
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rzxjph">
+<MultipleChoice id="MCQ-BAR-00914">
 
 Grizzly County's water utility fund, an enterprise fund, had the following cash flows in Year 2:
 
@@ -1024,7 +1024,7 @@ Investing activities in a proprietary fund are buying and selling investments an
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ncev53">
+<MultipleChoice id="MCQ-BAR-00915">
 
 Bear City's motor pool, an internal service fund, had the following cash flows in Year 2:
 
@@ -1051,7 +1051,7 @@ Operating activities include cash received from customers and from other funds f
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vkw3ak">
+<MultipleChoice id="MCQ-BAR-00916">
 
 Bear City's convention center fund, an enterprise fund, reports the following for Year 2:
 

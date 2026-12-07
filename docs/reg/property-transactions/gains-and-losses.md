@@ -31,7 +31,7 @@ The **amount realized** is everything the seller receives:
 
 A **realized** gain or loss is usually also **recognized**, meaning it is reported in income now. A few nonrecognition rules defer it, such as those for like-kind exchanges of real property and involuntary conversions.
 
-<MultipleChoice id="q-35f3r8">
+<MultipleChoice id="MCQ-REG-00289">
 
 Polar Co. sells land it held for investment. The buyer pays \$150,000 in cash, transfers equipment with a fair market value of \$40,000 (the buyer's adjusted basis in the equipment is \$25,000), and assumes Polar's \$100,000 mortgage on the land. Polar pays a \$15,000 broker's commission. Polar's adjusted basis in the land is \$180,000. What is Polar's realized gain or loss on the sale?
 
@@ -73,7 +73,7 @@ A **capital asset** is defined by exclusion: every asset a taxpayer holds is a c
 
 Business property used for more than a year (§1231 property) is not a capital asset, but a net §1231 gain for the year is taxed as a long-term capital gain, while a net §1231 loss is fully deductible as an ordinary loss.
 
-<MultipleChoice id="q-s73uvb">
+<MultipleChoice id="MCQ-REG-00290">
 
 Ray owns and runs a furniture store as a sole proprietor. During the current year he sold the following assets, each held for more than one year, at the gains shown:
 
@@ -107,7 +107,7 @@ Two conditions come first. The loan must be a **bona fide debt**, with a real ob
 
 > **Example:** In 2023, Casey lent \$20,000 to a friend under a signed note with interest. In 2026, the friend goes bankrupt and the note becomes worthless. Casey has a \$20,000 short-term capital loss for 2026. If Casey has no other capital gains or losses, she deducts \$3,000 and carries \$17,000 forward.
 
-<MultipleChoice id="q-9w7zu6">
+<MultipleChoice id="MCQ-REG-00291">
 
 In 2024, Riley lent \$15,000 to a former coworker to help her open a bakery. The loan was documented by a signed note with interest, and Riley expected to be repaid. Riley is not in the business of lending money. In 2026, the bakery closes, the coworker files for bankruptcy, and the note becomes wholly worthless. How should Riley treat the \$15,000 loss for 2026?
 
@@ -141,7 +141,7 @@ The holding period begins the **day after** the property is acquired and include
 
 > **Example:** A parent held shares for 3 months before dying, the estate held them for 2 months, and the heir sold them 1 month after receiving them. The heir's gain or loss is **long-term**, even though the combined holding period was only 6 months.
 
-<MultipleChoice id="q-syghwr">
+<MultipleChoice id="MCQ-REG-00292">
 
 In each case below, Jamie sells shares of stock that she holds as an investment. Which sale produces a long-term capital gain or loss?
 
@@ -180,7 +180,7 @@ Buying a digital asset with dollars, simply holding it, and moving it between on
 
 Under current law, the **wash sale rule** applies only to stock and securities. It does not reach digital assets that are not securities, such as bitcoin, so a loss on selling and quickly rebuying such an asset is not disallowed by §1091.
 
-<MultipleChoice id="q-vdv6s8">
+<MultipleChoice id="MCQ-REG-00293">
 
 In March 2025, Derek bought 4 units of a cryptocurrency as an investment for \$16,000, including fees, a basis of \$4,000 per unit. In April 2026, he moved 2 units from his exchange account to his own hardware wallet when each was worth \$6,000. In June 2026, he exchanged 1 unit for another digital asset worth \$7,000, and he used 1 unit to pay a contractor for remodeling his kitchen when the unit was worth \$6,500. He also received a staking reward worth \$500. What amount of capital gain does Derek recognize for 2026?
 
@@ -215,7 +215,7 @@ Higher-income taxpayers may also owe the **3.8% net investment income tax** on c
 
 Gain on **qualified small business stock** held by an individual may be partly or fully excluded under §1202. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4 years, and 100% after 5 years, and the taxable part of a partial exclusion is taxed at up to 28%. Stock acquired after September 27, 2010 and before July 5, 2025 qualifies only if held more than 5 years, and then its gain is fully excluded. Either way, the exclusion is capped per issuing corporation.
 
-<MultipleChoice id="q-jsw74u">
+<MultipleChoice id="MCQ-REG-00294">
 
 In August 2025, Pat paid \$100,000 for stock issued directly to her by a qualified small business corporation. In October 2029, she sells all of the stock for \$500,000. Her gain is well under the per-issuer cap, and her other taxable income for 2029 is \$180,000. What amount of Pat's gain is excluded from gross income under §1202?
 
@@ -259,7 +259,7 @@ Do not apply the \$3,000 loss deduction until all netting is finished, and do no
 
 :::
 
-<MultipleChoice id="q-xz63pr">
+<MultipleChoice id="MCQ-REG-00295">
 
 Priya, an individual, has the following capital gains and losses for the current year:
 
@@ -291,7 +291,7 @@ If losses exceed gains after netting, an individual may deduct up to **\$3,000**
 
 > **Example:** Jamie has \$2,000 of short-term capital gain and \$12,000 of long-term capital loss. Her net capital loss is \$10,000, all long-term. She deducts \$3,000 against ordinary income this year and carries forward a \$7,000 long-term capital loss.
 
-<MultipleChoice id="q-wmfq8m">
+<MultipleChoice id="MCQ-REG-00296">
 
 Alex and Morgan file a joint return for the current year. Their other taxable income is \$140,000, and they have the following capital gains and losses:
 
@@ -325,7 +325,7 @@ The rule is that the \$3,000 deduction comes out of the **net short-term capital
 
 > **Example:** Avery has a net short-term capital loss of \$2,000 and a net long-term capital loss of \$7,000, a net capital loss of \$9,000. The \$3,000 deduction uses all \$2,000 of the short-term loss and \$1,000 of the long-term loss. Avery carries forward a \$6,000 long-term capital loss and no short-term loss.
 
-<MultipleChoice id="q-tudfep">
+<MultipleChoice id="MCQ-REG-00297">
 
 Quinn, who is single, has the following capital gains and losses for the current year and no carryforwards from earlier years:
 
@@ -365,7 +365,7 @@ When stock or a bond held as a capital asset becomes **wholly worthless**, nothi
 
 > **Example:** In 2022, Owen, who is single, paid \$80,000 for newly issued shares of a qualifying small manufacturer. In 2026, the business fails and the shares become worthless. Owen has a \$50,000 ordinary loss and a \$30,000 long-term capital loss.
 
-<MultipleChoice id="q-kzywu8">
+<MultipleChoice id="MCQ-REG-00298">
 
 On March 10, 2025, Elena paid \$12,000 for 1,000 shares of Kodiak Corp. stock on a stock exchange as an investment. On February 15, 2026, Kodiak's assets are sold in bankruptcy, its shareholders receive nothing, and the shares become wholly worthless. How should Elena treat the \$12,000 loss?
 
@@ -382,7 +382,7 @@ Under §165(g), a security that becomes wholly worthless is treated as sold for 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-g4zh8c">
+<MultipleChoice id="MCQ-REG-00299">
 
 In 2022, Leo paid \$150,000 for newly issued common stock of Sun Bear Co., a manufacturer that received \$400,000 in total for its stock and qualifies as a small business corporation under §1244. In 2026, Leo sells all of the stock to an unrelated buyer for \$20,000. Leo and his wife, Maya, file a joint return for 2026 and have no other capital gains or losses. What total amount of loss on the stock may they deduct against their other income for 2026?
 
@@ -413,7 +413,7 @@ $$\text{Partial Exclusion} = \text{Maximum Exclusion} \times \frac{\text{Months 
 
 The exclusion applies only to gains. A loss on selling a personal residence is not deductible, because the home is personal-use property.
 
-<MultipleChoice id="q-mk4nsx">
+<MultipleChoice id="MCQ-REG-00300">
 
 Taylor, who is single, bought a home for \$300,000 and lived in it as her principal residence for 15 months. Her employer then transferred her to an office 400 miles away, and she sold the home for \$500,000, with no selling costs. She has never excluded gain on the sale of another home. What amount of gain must Taylor recognize on the sale?
 
@@ -430,7 +430,7 @@ Taylor's realized gain is \$500,000 - \$300,000 = \$200,000. She owned and used 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gun25t">
+<MultipleChoice id="MCQ-REG-00301">
 
 Dana, who is single, rented a house and lived in it as her principal residence for 10 months. She then bought the house from her landlord for \$300,000 and lived in it for 14 more months. Wanting a larger home, she sold it for \$500,000 and paid \$20,000 of real estate commissions. She has never excluded gain on the sale of another home. What amount of gain must Dana recognize on the sale?
 
@@ -461,7 +461,7 @@ Time after the owner moves out does not count if it falls within the 5 years bef
 
 > **Example:** Hana and Theo, who file jointly, bought a beach house on January 1, 2019, and used it as a vacation home through 2022. They moved in on January 1, 2023, and sold it on December 31, 2026, at a \$400,000 gain. Four of their 8 years of ownership were nonqualified use, so 4/8 × \$400,000 = \$200,000 of the gain is taxed. They exclude the other \$200,000.
 
-<MultipleChoice id="q-qewsvu">
+<MultipleChoice id="MCQ-REG-00302">
 
 Logan, who is single, bought a home in 2020 and has lived in it as his principal residence ever since. From 2021 through 2025, he used a bedroom, 10% of the home's floor space, exclusively and regularly as the office for his consulting business and claimed \$20,000 of depreciation on it. In 2026, he sells the home. His realized gain, computed with a basis reduced by the depreciation, is \$150,000. He has never excluded gain on the sale of another home. What amount of gain must Logan recognize on the sale?
 
@@ -478,7 +478,7 @@ Logan owned the home and used it as his principal residence for more than 2 of t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-66njbf">
+<MultipleChoice id="MCQ-REG-00303">
 
 Robin and Sam, who file jointly, bought a lake house on January 1, 2019, and used it only as a vacation home, never renting it out, through December 31, 2020. On January 1, 2021, they moved in and used it as their principal residence until they sold it on December 31, 2026. Their realized gain is \$400,000, and they never claimed depreciation on the house. What amount of gain must Robin and Sam recognize on the sale?
 
@@ -511,7 +511,7 @@ A **wash sale** occurs when a taxpayer sells stock or securities at a loss and b
 > - Her basis in the new shares is \$4,500 + \$3,000 = **\$7,500**.
 > - Her holding period for the new shares includes the time she held the old ones.
 
-<MultipleChoice id="q-uab6qx">
+<MultipleChoice id="MCQ-REG-00304">
 
 Morgan had the following stock transactions in the current year. Morgan bought the Polar shares he sold on November 10 several years ago.
 
@@ -556,7 +556,7 @@ The buyer takes a cost basis. If the buyer later sells to an unrelated party at 
 
 TCP tests related-party transactions in more depth, including constructive ownership and imputed interest. See [Related Party Transactions](../../tcp/property-transactions/related-party-transactions.md).
 
-<MultipleChoice id="q-cah57x">
+<MultipleChoice id="MCQ-REG-00305">
 
 During the current year, Marcus sells shares of four different stocks at a loss, each at its fair market value. Which of the following sales produces a deductible loss?
 
@@ -573,7 +573,7 @@ Section 267 disallows losses on sales between related parties: family members (s
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rcj8ua">
+<MultipleChoice id="MCQ-REG-00306">
 
 Marcus sells shares of Kodiak Corp. stock to his son Jordan for \$30,000, their fair market value. Marcus's adjusted basis in the shares was \$45,000. Two years later, Jordan sells the shares to an unrelated buyer for \$38,000. What amount of Marcus's loss is lost permanently?
 
@@ -596,7 +596,7 @@ A loss on selling **personal-use property**, such as a personal residence, car, 
 
 > **Example:** Taylor sells a personal boat for \$5,000 that cost \$12,000. The \$7,000 loss is **nondeductible**. If Taylor had sold the boat for \$15,000 instead, the \$3,000 gain would be a **taxable capital gain**.
 
-<MultipleChoice id="q-95cz5x">
+<MultipleChoice id="MCQ-REG-00307">
 
 During the current year, Taylor, who is single, sold three assets, each held for more than one year: her personal car at a \$12,000 loss, a personal-use boat at a \$4,000 gain, and stock held as an investment at a \$9,000 loss. She had no other capital gains or losses and no carryovers from earlier years. What amount of capital loss carryforward does Taylor have to next year?
 
@@ -619,7 +619,7 @@ The car loss is nondeductible because the car is personal-use property, but the 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-95qyvn">
+<MultipleChoice id="MCQ-REG-00308">
 
 Drew bought a rental house for \$200,000 and later added a \$30,000 deck. He has claimed \$45,000 of depreciation on the house. In the current year, he sells it to a buyer who pays \$120,000 in cash and takes the house subject to Drew's \$140,000 mortgage. Drew pays \$15,000 of selling expenses. What is Drew's realized gain or loss on the sale?
 
@@ -636,7 +636,7 @@ The amount realized is the \$120,000 of cash plus the \$140,000 mortgage the buy
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pnfufg">
+<MultipleChoice id="MCQ-REG-00309">
 
 Jesse, who is single, bought bitcoin as an investment in July 2025. In March 2026, he sells all of it at a \$14,000 loss, and 5 days later he buys the same amount of bitcoin back. During 2026, he also sells stock he has held for 3 years at a \$4,000 gain. He has no other capital gains or losses and no carryforwards. What amount of capital loss may Jesse deduct against his ordinary income for 2026?
 
@@ -653,7 +653,7 @@ Bitcoin is a digital asset, not a security, so the wash sale rule does not disal
 
 </MultipleChoice>
 
-<MultipleChoice id="q-6fudk4">
+<MultipleChoice id="MCQ-REG-00310">
 
 Rosa, who is single and in the highest tax bracket, sells four assets during the current year, each at a gain. Which gain is taxed at a maximum rate of 28%?
 
@@ -670,7 +670,7 @@ Long-term capital gains fall into rate groups by kind. Collectibles, such as sta
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xr2ns2">
+<MultipleChoice id="MCQ-REG-00311">
 
 In September 2025, Omar paid \$50,000 for stock issued directly to him by a qualified small business corporation. In November 2028, he sells all of the stock for \$250,000; his gain is well under the per-issuer cap. During 2028, he also sells shares of a public company that he had held for 2 years, at a \$30,000 loss. He has no other capital gains or losses. After netting, what amount of Omar's capital gain is taxed at a maximum rate of 28%?
 
@@ -687,7 +687,7 @@ Omar's gain on the stock is \$250,000 - \$50,000 = \$200,000. He acquired the st
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wx6gt8">
+<MultipleChoice id="MCQ-REG-00312">
 
 Chris bought a house for \$340,000 in 2019 and has lived in it as his principal residence ever since. In 2021, he added a \$60,000 kitchen. In early 2023, he married Kim, who moved in and has lived there since, but the house stayed in Chris's name alone. In late 2026, they sell the house for \$1,000,000 and pay \$40,000 of selling costs. Chris and Kim file a joint return, and neither has ever excluded gain on the sale of another home. What amount of gain must they recognize on the sale?
 
@@ -704,7 +704,7 @@ The amount realized is \$1,000,000 - \$40,000 = \$960,000, and the adjusted basi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-dv2q7h">
+<MultipleChoice id="MCQ-REG-00313">
 
 Grant sells shares of Polar Inc. stock to his daughter, Ivy, for \$25,000, their fair market value. Grant's adjusted basis in the shares was \$40,000. Two years later, Ivy sells all of the shares to an unrelated buyer for \$20,000. Ivy is single and has no other capital gains or losses for the year and no carryforwards. What amount of capital loss may Ivy deduct against ordinary income for the year, and what amount does she carry forward, respectively?
 

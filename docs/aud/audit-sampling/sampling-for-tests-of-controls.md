@@ -24,7 +24,7 @@ The process follows a predictable sequence:
 
 Sampling is not the right tool for every control. An automated control (such as a system edit that rejects a sale over the customer's credit limit) performs the same way every time, so the auditor usually tests one or a few instances and relies on effective IT general controls for the rest. A control that leaves no documentary trail, such as segregation of duties, is tested by observation and inquiry rather than by sampling documents.
 
-<MultipleChoice id="q-a79fys">
+<MultipleChoice id="MCQ-AUD-00619">
 
 The auditor of Grizzly Industries plans to rely on four controls over sales. The auditor has tested Grizzly's IT general controls and found them effective. For which control would the auditor most likely test one or a few instances rather than an attribute sample?
 
@@ -49,7 +49,7 @@ Each attribute may call for a different sample size, because each has its own to
 
 **Example.** The auditor examines 80 of Bear's vouchers. Two lack the controller's approval, and one lacks a receiving report. The approval attribute has a sample deviation rate of 2 ÷ 80 = 2.5%, and the receiving report attribute a rate of 1 ÷ 80 = 1.25%. Each rate leads to its own upper deviation rate, which is compared with that attribute's own tolerable rate.
 
-<MultipleChoice id="q-cw8mwk">
+<MultipleChoice id="MCQ-AUD-00620">
 
 The auditor of Kodiak Corp. examines a sample of 60 disbursement vouchers for two attributes: the controller's approval and an attached receiving report. Two vouchers lack the approval and three lack a receiving report; one of these vouchers lacks both. What is the sample deviation rate for the approval attribute?
 
@@ -66,7 +66,7 @@ Each attribute is evaluated on its own. For the approval attribute, only the vou
 
 </MultipleChoice>
 
-<MultipleChoice id="q-6tj5va">
+<MultipleChoice id="MCQ-AUD-00621">
 
 The auditor of Grizzly Industries will examine one sample of sales invoices for three attributes: credit approval, a matching shipping document, and evidence that a clerk checked the price. At 95% confidence, the sampling table calls for 29 invoices to test credit approval, 59 to test the shipping document, and 93 to test the price check. Grizzly issued 24,000 invoices during the year. What is the smallest sample that lets the auditor evaluate all three attributes as planned?
 
@@ -99,7 +99,7 @@ The **sampling unit** is the individual item the auditor selects and examines. I
 
 A few practical rules follow from the definition of a deviation. If a selected document has been properly voided, the auditor replaces it with another item, because a voided purchase order was never subject to the control. If a selected document cannot be found, the auditor treats it as a **deviation**, because there is no evidence the control was performed.
 
-<MultipleChoice id="q-xyr7wm">
+<MultipleChoice id="MCQ-AUD-00622">
 
 The auditor of Kodiak Partners tests the approval of disbursement vouchers using a random sample of 60 voucher numbers. Two of the selected vouchers were properly voided before they were used, and one selected voucher cannot be located. How should the auditor treat the two voided vouchers and the missing voucher, respectively?
 
@@ -116,7 +116,7 @@ The sample must come from items subject to the control. A properly voided docume
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qjjbxm">
+<MultipleChoice id="MCQ-AUD-00623">
 
 The auditor of Polar Inc. plans to rely on the approval of purchase orders for all of Year 2. During interim fieldwork in October, the auditor tests a random sample of 60 purchase orders drawn from those issued January through September and finds no deviations. What must the auditor do to support reliance on the control for the full year?
 
@@ -141,7 +141,7 @@ The method can differ too. A manual control is tested with an attribute sample d
 
 **Example.** Through April, Bear Co.'s purchasing manager approved each purchase order by signing it. On May 1, Bear moved approvals into its purchasing system, which blocks any order that a manager has not approved electronically. To rely on approval for the whole year, the auditor samples the signed purchase orders from January through April and separately tests the system's approval workflow, together with Bear's IT general controls, for May through December.
 
-<MultipleChoice id="q-62vvzk">
+<MultipleChoice id="MCQ-AUD-00624">
 
 Through June 30, Year 2, a Kodiak Partners supervisor approved each disbursement voucher by signing it. On July 1, Kodiak replaced the signature with an automated approval workflow in its accounting system, which will not release a payment until an authorized manager approves it electronically. The auditor plans to rely on approval of disbursements for all of Year 2 and has found Kodiak's IT general controls effective. How should the auditor obtain evidence about approval?
 
@@ -166,7 +166,7 @@ When substantially different controls operate at different times during the peri
 
 The **tolerable deviation rate** is the highest rate of deviation the auditor can accept and still rely on the control at the planned level. The auditor sets it before selecting the sample, based on how much reliance the auditor plans to place on the control. The more the auditor wants to rely on a control (and the more substantive testing that reliance will replace), the lower the tolerable rate and the larger the sample. If the auditor plans no reliance at all, the control is not tested.
 
-<MultipleChoice id="q-ze94yd">
+<MultipleChoice id="MCQ-AUD-00625">
 
 The auditor of Bear Co. plans to test two controls. It plans to rely heavily on the three-way match performed before payment (Control 1), so that it can greatly reduce its substantive tests of accounts payable. It plans to rely only moderately on the review of monthly sales reports (Control 2). Compared with Control 2, what tolerable deviation rate and sample size should the auditor plan for Control 1, respectively?
 
@@ -196,7 +196,7 @@ Confidence level and the expected deviation rate move in the **same direction** 
 
 To see the size of the effect, consider a sample planned at 95% confidence with no deviations expected. A tolerable rate of 5% requires 59 items. Doubling the tolerable rate to 10% cuts the sample to 29 items. The expected rate pushes the other way: keeping the 5% tolerable rate, an expected rate of 1% raises the sample to 93 items, and an expected rate of 2% raises it to 181. These sizes come from published sampling tables, so you do not need to memorize them; what you need to know is which way each factor moves the sample size.
 
-<MultipleChoice id="q-4g67d8">
+<MultipleChoice id="MCQ-AUD-00626">
 
 The auditor of Bear Co. is planning an attribute sample to test the approval of credit memos. Holding all other factors constant, which of the following changes would reduce the required sample size?
 
@@ -253,7 +253,7 @@ Honey Entertainment requires two approvals on every vendor invoice over \$1,000.
 
 The allowance for sampling risk is the gap between the two rates: 3.7 percentage points in the first row (4.7% - 1%) and 4.2 points in the second (6.2% - 2%). The second row is the classic exam trap. A 2% sample rate looks comfortably below the 6% tolerable rate, but once the allowance for sampling risk is added, the auditor cannot be 95% confident that the true rate is 6% or less. The decision always turns on the **upper** deviation rate, never the sample rate alone.
 
-<MultipleChoice id="q-wf35hw">
+<MultipleChoice id="MCQ-AUD-00627">
 
 The auditor of Bear Co. tests the required approval of credit memos using attribute sampling at 95% confidence, with a tolerable deviation rate of 7% and an expected deviation rate of 1%. The auditor examines 80 credit memos and finds 2 without the required approval. For these results, the statistical table gives an upper deviation rate of 7.7%. What should the auditor conclude?
 
@@ -274,7 +274,7 @@ The sample deviation rate is 2 ÷ 80 = 2.5%. Adding the allowance for sampling r
 
 Numbers are not the whole story. Even when the upper deviation rate is acceptable, the auditor asks whether the deviations were intentional, whether they cluster in one period or with one employee, and whether they suggest management override or fraud. A single deviation that points to fraud calls for investigation far beyond what the deviation rate would suggest.
 
-<MultipleChoice id="q-8wnxjd">
+<MultipleChoice id="MCQ-AUD-00628">
 
 The auditor of Panda Industries tests the approval of vendor payments with a sample of 100 payments, at 95% confidence and a 6% tolerable deviation rate. It finds one deviation: the purchasing manager signed the approver's name on a payment to a vendor whose address is the manager's home. The upper deviation rate for the sample is 4.7%. What should the auditor do?
 
@@ -299,7 +299,7 @@ The logic mirrors statistical sampling, where sample sizes are planned so that f
 
 **Example.** The auditor of Sloth Security plans a nonstatistical sample of 60 shipping documents, with an expected deviation rate of 1% and a tolerable rate of 7%. It finds 2 deviations, a sample rate of 3.3%. That is well below 7%, but it exceeds the 1% expected rate, so the auditor does not rely on the control as planned.
 
-<MultipleChoice id="q-ds9jsz">
+<MultipleChoice id="MCQ-AUD-00629">
 
 The auditor of Polar Inc. uses nonstatistical sampling to test whether the human resources manager approved each payroll change. It planned the sample with an expected deviation rate of 1% and a tolerable deviation rate of 6%, and it examines 50 payroll change forms. Two forms lack the manager's approval. What should the auditor conclude?
 
@@ -335,7 +335,7 @@ An auditor whose initial sample fails may test more items, but the original and 
 
 :::
 
-<MultipleChoice id="q-k742fs">
+<MultipleChoice id="MCQ-AUD-00630">
 
 The auditor of Grizzly Industries tested the review of vendor invoices before payment and found an upper deviation rate of 9.1%, well above the 5% tolerable rate. The auditor has decided to assess control risk higher for the related assertions and to expand its substantive procedures for accounts payable. What else should the auditor do with the deviations found?
 
@@ -360,7 +360,7 @@ When the upper deviation rate exceeds the tolerable rate, the auditor reassesses
 
 The auditor sets the sample size so that, if the deviation rate in the population were at or above the critical rate, the sample would almost certainly contain at least one. If the sample turns up no deviations, the auditor concludes, at the planned confidence level, that the rate is below the critical rate. If even one deviation appears, that conclusion is no longer possible, and the auditor typically stops sampling and investigates the deviation directly.
 
-<MultipleChoice id="q-kps5h5">
+<MultipleChoice id="MCQ-AUD-00631">
 
 The auditor of Polar Inc. is choosing a sampling approach for four procedures. For which procedure is discovery sampling most appropriate?
 
@@ -391,7 +391,7 @@ The lower the critical rate and the higher the confidence, the larger the sample
 
 **Example.** To test whether any of Grizzly Industries' wire transfers lacked authorization, the auditor chooses 95% confidence and a critical rate of 2%, so it examines 149 randomly selected transfers. If unauthorized transfers made up 2% or more of the population, a sample of 149 would contain at least one of them with 95% probability. If the sample contains none, the auditor concludes, with 95% confidence, that the rate is below 2%.
 
-<MultipleChoice id="q-5fmsxg">
+<MultipleChoice id="MCQ-AUD-00632">
 
 The auditor of Panda Industries uses discovery sampling to find out whether any of Year 2's 9,000 vendor payments went to vendors not on Panda's approved list. Management believes that such payments, if there are any, are well under 2% of the total. The auditor sets the critical rate at 3% and will accept a 5% risk of failing to find such a payment if they occur at that rate or above. The table of discovery sample sizes shows:
 
@@ -420,7 +420,7 @@ Discovery sample size depends on the confidence level and the critical rate. A 5
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-25fgwk">
+<MultipleChoice id="MCQ-AUD-00633">
 
 The auditor of Cub Entertainment plans to rely on four controls over cash receipts. For which control would the auditor most likely rely on observation and inquiry rather than an attribute sample of documents?
 
@@ -437,7 +437,7 @@ Attribute sampling suits controls that leave documentary evidence of performance
 
 </MultipleChoice>
 
-<MultipleChoice id="q-x4rvfd">
+<MultipleChoice id="MCQ-AUD-00634">
 
 At Panda Industries, a billing clerk matches each prenumbered shipping document to a sales invoice and initials it, so that every shipment is billed. The auditor plans to rely on this control for Year 2 and to test it with an attribute sample. From which population should the auditor select the sample?
 
@@ -454,7 +454,7 @@ The population for a test of controls is every item subject to the control durin
 
 </MultipleChoice>
 
-<MultipleChoice id="q-sawmus">
+<MultipleChoice id="MCQ-AUD-00635">
 
 The auditor of Honey Entertainment is planning a test of the review of employee expense reports. Last year's test of the same review, which has not changed, found a deviation rate of 6%, and the auditor expects a similar rate this year. The planned reliance calls for a tolerable deviation rate of 5%. What should the auditor do?
 
@@ -471,7 +471,7 @@ Sample size grows as the expected deviation rate approaches the tolerable rate, 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zay7th">
+<MultipleChoice id="MCQ-AUD-00636">
 
 The auditor of Polar Inc. planned to rely on the three-way match performed before each payment, which would have allowed a smaller substantive sample of accounts payable. The test of the control gives an upper deviation rate of 9%, above the 5% tolerable rate. How should the auditor change the planned substantive sample of accounts payable?
 
@@ -488,7 +488,7 @@ Reliance on the three-way match was what allowed a smaller substantive sample. W
 
 </MultipleChoice>
 
-<MultipleChoice id="q-cef8hq">
+<MultipleChoice id="MCQ-AUD-00637">
 
 The auditor of Kodiak Partners uses discovery sampling to test whether any of Year 2's wire transfers lacked authorization. It plans to examine 99 transfers, a sample sized for 95% confidence and a 3% critical rate. The 40th transfer examined lacks authorization and was sent to an account in the name of the assistant treasurer's brother. What should the auditor do?
 

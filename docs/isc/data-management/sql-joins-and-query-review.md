@@ -64,7 +64,7 @@ There are six open invoices, but only five come back. Invoice 5007 points to cus
 
 A join can also **add** rows. An inner join pairs each row with every matching row in the other table, so when the column joined to is not unique on the other side, rows repeat. If Grizzly Inc. had two contacts in a CustomerContacts table, a join from Invoices to that table would return each Grizzly invoice twice, and a total of the result would count \$75,000 of invoices as \$150,000. Before trusting a total built on a join, check that the column joined to is unique in the second table, as a primary key is. When it is not, the result's record count and control total will not agree with the source table, which is one more reason to reconcile them.
 
-<MultipleChoice id="q-hur9wy">
+<MultipleChoice id="MCQ-ISC-00247">
 
 Bear Co.'s CustomerContacts table lists the people to call about each customer's account:
 
@@ -100,7 +100,7 @@ The join changes the population in two directions at once. Invoices 5006 (custom
 
 </MultipleChoice>
 
-<MultipleChoice id="q-y7s8an">
+<MultipleChoice id="MCQ-ISC-00248">
 
 An analyst at Bear Co. joins the sample Invoices and Customers tables with an inner join to list every invoice with its customer's name. The query runs without an error. Which procedure would best show whether the result is missing any invoices?
 
@@ -131,7 +131,7 @@ This is an inner join written another way, and it returns the same seven rows; i
 
 A Cartesian product is easy to spot once you look for it: the row count is the product of the two tables' counts, and every total is a multiple of the true one. Reconciling the record count and control total to the source table catches it at once. The same thing happens when a query joins three tables and connects only two of them: every row of the result is repeated once for each row of the unconnected table.
 
-<MultipleChoice id="q-z7tmrc">
+<MultipleChoice id="MCQ-ISC-00249">
 
 An analyst wants the total of the open invoices billed to Illinois customers in Bear Co.'s sample tables, and writes:
 
@@ -194,7 +194,7 @@ Sun Bear Sporting appears with a count of 0 because the query counts `i.InvoiceI
 
 A condition on the right table needs care. Put it in `WHERE` and it undoes the left join: the rows kept for customers with no match have NULL in every invoice column, so a test such as `i.Status = 'Open'` is unknown for them, and `WHERE` discards them. The query then returns what an inner join would. To keep every customer and match only its open invoices, put the condition in the join itself: `LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID AND i.Status = 'Open'`. A condition in `ON` decides which rows match; a condition in `WHERE` decides which rows survive.
 
-<MultipleChoice id="q-m45bzs">
+<MultipleChoice id="MCQ-ISC-00250">
 
 Using Bear Co.'s sample Customers and Invoices tables, what number does this query return?
 
@@ -217,7 +217,7 @@ The left table decides which rows are guaranteed to appear. Polar Inc. has two i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ybadax">
+<MultipleChoice id="MCQ-ISC-00251">
 
 An analyst wants every Bear Co. customer in the sample tables with its number of open invoices, showing 0 for a customer that has none, and writes:
 
@@ -255,7 +255,7 @@ A **right join** keeps every row of the second table instead of the first; any r
 | `RIGHT JOIN` | All rows from the right table, plus matches | Same as a left join with the tables swapped |
 | `FULL OUTER JOIN` | All rows from both tables | Two-way reconciliations |
 
-<MultipleChoice id="q-tjrcff">
+<MultipleChoice id="MCQ-ISC-00252">
 
 Bear Co.'s treasury reconciles the deposits recorded in its cash receipts journal to the deposits in its bank's file, matching on the deposit reference:
 
@@ -297,7 +297,7 @@ The full outer join returns four rows: the two matched deposits (D-11 and D-12),
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xpgpzz">
+<MultipleChoice id="MCQ-ISC-00253">
 
 An analyst wrote this query against Bear Co.'s sample tables:
 
@@ -334,7 +334,7 @@ WHERE CustomerID IN (SELECT CustomerID FROM Customers WHERE State = 'IL')
 
 `NOT IN` with a subquery carries the NULL trap in its strongest form. A query to find journal entries posted by users who are not on the authorized list, `WHERE PostedBy NOT IN (SELECT UserID FROM AuthorizedUsers)`, returns **no rows at all** if even one UserID in the list is NULL, because every comparison with that NULL is unknown. Adding `WHERE UserID IS NOT NULL` inside the subquery, or rewriting the test as a left join, fixes it.
 
-<MultipleChoice id="q-vzekyb">
+<MultipleChoice id="MCQ-ISC-00254">
 
 Kodiak Corp.'s auditor wants the journal entries posted by users who are not on the authorized list. One AuthorizedUsers row was saved with no UserID, and one entry has no PostedBy recorded:
 
@@ -379,7 +379,7 @@ How many rows does the query return?
 
 </MultipleChoice>
 
-<MultipleChoice id="q-d2vpuc">
+<MultipleChoice id="MCQ-ISC-00255">
 
 To find invoices billed to customers that do not exist, an auditor runs this query against Bear Co.'s sample tables:
 
@@ -418,7 +418,7 @@ The subquery returns \$16,437.50 (\$131,500 ÷ 8), and the outer query keeps the
 
 Two rules keep such a query honest. First, the subquery must return exactly one value. One that can return several rows, such as `(SELECT CreditLimit FROM Customers WHERE State = 'IL')`, makes a comparison like `>` fail with an error; `IN` is the operator for a list. Second, the subquery has its own `WHERE` clause, and the outer query's filters do not reach inside it. The benchmark is whatever the subquery says: the average of the open invoices only, `(SELECT AVG(Amount) FROM Invoices WHERE Status = 'Open')`, is \$18,333.33 (\$110,000 ÷ 6), and against that benchmark invoice 5003 no longer qualifies. Read the inner query as carefully as the outer one, because it decides what every row is measured against.
 
-<MultipleChoice id="q-knm796">
+<MultipleChoice id="MCQ-ISC-00256">
 
 Polar Inc.'s Expenses table holds six claims: Sales claims of \$300, \$850, \$650, and \$1,400, and Finance claims of \$1,500 and \$700. An auditor runs:
 
@@ -459,7 +459,7 @@ For Sun Bear Sporting the subquery finds no invoice, so `NOT EXISTS` is true and
 
 Two properties make `EXISTS` useful in audit queries. It never repeats an outer row: Grizzly Inc. passes the test once whether it has one matching invoice or ten, where a join would return it once per match. And `NOT EXISTS` is the safe replacement for `NOT IN`. Its answer is always true or false, never unknown, so a NULL in the subquery's table can only fail to match and cannot empty the result. Rewritten as `FROM JournalEntries AS j WHERE NOT EXISTS (SELECT 1 FROM AuthorizedUsers AS a WHERE a.UserID = j.PostedBy)`, the test for unauthorized posting described above returns every entry whose user is not on the list, even when the list holds a NULL, and it also returns any entry with no user recorded, since no row of the list can match a NULL.
 
-<MultipleChoice id="q-7rkf39">
+<MultipleChoice id="MCQ-ISC-00257">
 
 Using Bear Co.'s sample tables, what number does this query return?
 
@@ -497,7 +497,7 @@ The two queries must return the same number of columns, with compatible data typ
 
 The completeness trap is the difference between the two forms. **`UNION ALL`** keeps every row from both queries. Plain **`UNION`** removes duplicate rows from the combined result, as `DISTINCT` does, comparing every selected column. That is harmless when each row carries a unique identifier, but it drops real transactions when the selected columns do not identify them. Suppose Bear Co.'s two divisions each paid Den Builders \$15,000 in the same month, and an analyst stacks the two payment files selecting only VendorID and Amount: `UNION` returns one row for the two payments, and a total built on it is \$15,000 short. For a population, use `UNION ALL`, and reconcile the combined record count to the sum of the two sources' counts.
 
-<MultipleChoice id="q-hxz6tn">
+<MultipleChoice id="MCQ-ISC-00258">
 
 Kodiak Corp.'s two divisions record vendor payments in separate tables:
 
@@ -538,7 +538,7 @@ The six payments form four different rows: 302 for \$15,000, 301 for \$8,200, 30
 
 </MultipleChoice>
 
-<MultipleChoice id="q-s6wjyf">
+<MultipleChoice id="MCQ-ISC-00259">
 
 Bear Co.'s analyst combines current and archived invoices. InvoiceID and Amount are both numeric columns.
 
@@ -625,7 +625,7 @@ WHERE LENGTH(REPLACE(TaxID, '-', '')) <> 9
 
 It returns Salmon Logistics (4455) and Cub Consulting (NULL). Without the `OR TaxID IS NULL` line, Cub Consulting would slip through: the length of a NULL is NULL, and NULL is not known to differ from 9.
 
-<MultipleChoice id="q-2jsecy">
+<MultipleChoice id="MCQ-ISC-00260">
 
 Bear Co.'s Payments table holds these payments to vendor 305. The invoice number on payment 9203 was keyed with a space at the end.
 
@@ -660,7 +660,7 @@ What number does the query return?
 
 </MultipleChoice>
 
-<MultipleChoice id="q-v99y8p">
+<MultipleChoice id="MCQ-ISC-00261">
 
 Kodiak Corp.'s auditor tests its vendor master file for malformed taxpayer identification numbers, which should have nine digits, with or without a dash after the second digit. Fjord Tools' number was keyed with a space in place of the dash.
 
@@ -705,7 +705,7 @@ WHERE UPPER(Description) LIKE '%REVERS%'
 
 Searching for the stem REVERS rather than a whole word catches "Reversal", "reversing", and "REVERSED" alike. Each part of the pattern trades completeness against noise. Leaving off the leading `%` (`'REVERS%'`) finds only descriptions that **begin** with the word, so "Accrual reversal" is missed. Leaving out `UPPER` makes the search depend on how each person typed the word, wherever the database compares text with case sensitivity, and changing the text to one case while writing the pattern in the other matches nothing at all. A stem that is too short, such as `'%ADJ%'`, also sweeps in unrelated words. And no keyword search finds an entry whose description is blank, NULL, or uninformative, so keyword tests supplement, rather than replace, tests based on amounts, accounts, users, and timing.
 
-<MultipleChoice id="q-w7s4ef">
+<MultipleChoice id="MCQ-ISC-00262">
 
 Kodiak Corp.'s database compares text with case sensitivity. Its JournalEntries table includes these descriptions:
 
@@ -771,7 +771,7 @@ CREATE TABLE Invoices (
 
 Access is granted and removed the same way: `GRANT SELECT ON Invoices TO audit_team` lets the audit team read invoices without changing them, and `REVOKE UPDATE ON Customers FROM sales_clerk` removes a clerk's ability to change customer records. Finally, an application that builds SQL statements by pasting in whatever a user types is open to **SQL injection**, an attack covered in [Threats and Attacks](../security/threats-and-attacks.md#cyber-attack-techniques).
 
-<MultipleChoice id="q-esbrgu">
+<MultipleChoice id="MCQ-ISC-00263">
 
 Bear Co.'s database administrator runs this statement:
 
@@ -794,7 +794,7 @@ SQL commands fall into four groups: data query (`SELECT`), data manipulation (`I
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qeqj83">
+<MultipleChoice id="MCQ-ISC-00264">
 
 Bear Co.'s database administrator meant to raise Grizzly Inc.'s credit limit and ran this statement against the sample Customers table, leaving out the `WHERE` clause:
 
@@ -832,7 +832,7 @@ Until `COMMIT`, the changes are provisional, and other users normally do not see
 
 Two control points follow. A rollback is the easiest recovery from a mistaken statement, such as an `UPDATE` with no `WHERE` clause, but only before `COMMIT`. Once a change is committed, it can be undone only by another change, or by restoring from a backup and replaying the database log. And many query tools run in **autocommit** mode by default, committing each statement the moment it runs, so an administrator who expects to roll back may find nothing left to roll back. Running direct data changes inside an explicit transaction, and checking how many rows each statement changed before committing, is a simple safeguard.
 
-<MultipleChoice id="q-4tpjv3">
+<MultipleChoice id="MCQ-ISC-00265">
 
 Bear Co.'s database administrator runs these statements against the sample Customers table:
 
@@ -876,7 +876,7 @@ A data set is **relevant** if it is the population the procedure needs: the righ
 
 The three examples below apply the checklist.
 
-<MultipleChoice id="q-55p5y2">
+<MultipleChoice id="MCQ-ISC-00266">
 
 An auditor needs every invoice in Bear Co.'s sample Invoices table that is dated in December and has not been paid. The auditor runs:
 
@@ -915,7 +915,7 @@ WHERE AccountCode LIKE '4%'
 
 Bear Co.'s system stores debits as positive amounts and credits as negative amounts. Revenue is recorded with credits, so `Amount > 0` keeps only the **debits** to revenue (returns, reversals, and corrections) and drops the entries that record revenue itself. The data set is badly incomplete, and that condition should be removed. Two more checks are worth making. `LIKE '4%'` is relevant only if every revenue account, and nothing but revenue accounts, begins with 4, which the chart of accounts will confirm. And if PostDate stores a time, `BETWEEN ... '2026-12-31'` misses the postings made on December 31 after midnight, which are the ones a cutoff test most needs; `PostDate < '2027-01-01'` avoids the problem. Finally, the total of the corrected result should agree with the activity in the revenue accounts in the general ledger.
 
-<MultipleChoice id="q-rc98sk">
+<MultipleChoice id="MCQ-ISC-00267">
 
 Bear Co.'s system stores debits as positive amounts and credits as negative amounts. Account codes have four digits, and every revenue account code, and no other code, begins with 4. An auditor wants only the journal entry lines that record revenue, that is, the credits to revenue accounts. Which `WHERE` clause returns them?
 
@@ -974,7 +974,7 @@ HAVING COUNT(*) > 1
 
 Even the improved query has limits worth stating in the workpapers: it misses a duplicate keyed as "H1001" without the dash, or paid to a second vendor record for the same supplier. A fuller test would also look for the same vendor and amount paid within a few days under any invoice number.
 
-<MultipleChoice id="q-3b97gk">
+<MultipleChoice id="MCQ-ISC-00268">
 
 In the duplicate payments example, an analyst adds PaymentDate to the improved query so that the result shows when each duplicate was paid:
 
@@ -1024,7 +1024,7 @@ The condition `p1.PaymentID < p2.PaymentID` does two jobs. It stops each payment
 
 The self-join finds payment 9006 without any string cleaning, because it ignores the invoice number altogether. The price is noise: a vendor billed the same monthly fee produces a pair every month, so auditors usually add a condition on the payment dates to keep only the pairs paid close together. Count pairs with care, too. Three payments with the same vendor and amount make three pairs, (A, B), (A, C), and (B, C), not two.
 
-<MultipleChoice id="q-56bvbq">
+<MultipleChoice id="MCQ-ISC-00269">
 
 Panda Industries' Payments table holds these rows:
 
@@ -1082,7 +1082,7 @@ HAVING SUM(i.Amount) > c.CreditLimit
 
 The result is accurate as far as it goes: Grizzly Inc. owes \$75,000 against a \$60,000 limit. Treating disputed invoices as unpaid is relevant, and `HAVING` is the right place to compare a total with the limit. But the checklist finds two gaps in completeness. The inner join drops invoice 5007, a \$4,000 receivable from a customer with no master record, and therefore no credit limit at all. And a customer whose CreditLimit is NULL, like Sun Bear Sporting, could never be reported, because a total compared with NULL is never true. A complete exception report would add the orphaned invoices (a left join from Invoices) and the customers with no limit on file (`CreditLimit IS NULL`), the two groups the credit control most needs to see.
 
-<MultipleChoice id="q-kppxyx">
+<MultipleChoice id="MCQ-ISC-00270">
 
 To close the gaps found in the credit limit example, the credit manager rewrites the query:
 
@@ -1110,7 +1110,7 @@ Starting from Invoices with a left join keeps every open or disputed invoice, in
 
 </MultipleChoice>
 
-<MultipleChoice id="q-dj83ja">
+<MultipleChoice id="MCQ-ISC-00271">
 
 In the credit limit example, suppose Bear Co. bills Sun Bear Sporting (customer 105), whose credit limit is NULL, an open invoice of \$80,000, and the credit manager reruns the original query, with its inner join and `HAVING SUM(i.Amount) > c.CreditLimit`. Which customers does the result list?
 
@@ -1144,7 +1144,7 @@ Every database product speaks a slightly different version of SQL. Exam question
 
 The first row deserves a warning. `LIMIT`, `FETCH FIRST`, and `TOP` keep only the first rows of the result, which makes them the one case where sorting affects which rows a data set holds: without `ORDER BY`, the database may return whichever rows it reads first. A query for the ten largest payments needs `ORDER BY Amount DESC` as well as the limit.
 
-<MultipleChoice id="q-u5cba4">
+<MultipleChoice id="MCQ-ISC-00272">
 
 An analyst wants the ten largest payments in Kodiak Corp.'s Payments table, which holds 4,800 rows, and writes:
 
@@ -1190,7 +1190,7 @@ A limit keeps the first rows of the result, and only `ORDER BY` decides which ro
 
 Question 1 uses the Vendors table from the string functions section and the Payments table from the duplicate payments example.
 
-1. {/* #q-rssmpv */} Compare these two queries. How many rows does each return, and which one belongs in a report of total payments by vendor?
+1. {/* #PRB-ISC-00029 */} Compare these two queries. How many rows does each return, and which one belongs in a report of total payments by vendor?
 
    ```sql
    SELECT v.VendorName, SUM(p.Amount) AS TotalPaid
@@ -1201,7 +1201,7 @@ Question 1 uses the Vendors table from the string functions section and the Paym
 
    The second query is identical except that it uses `INNER JOIN`.
 
-2. {/* #q-6hha4y */} To find terminated employees who were still paid, an analyst writes:
+2. {/* #PRB-ISC-00030 */} To find terminated employees who were still paid, an analyst writes:
 
    ```sql
    SELECT p.CheckNumber, p.EmployeeID, p.Amount
@@ -1212,7 +1212,7 @@ Question 1 uses the Vendors table from the string functions section and the Paym
 
    What kind of improper payment can this query never find, and how would you find it?
 
-3. {/* #q-avxq44 */} A developer at **Panda Industries** runs `DELETE FROM Invoices WHERE Status = 'Paid'` directly in the production database to "clean up old records." What control weaknesses does this reveal?
+3. {/* #PRB-ISC-00031 */} A developer at **Panda Industries** runs `DELETE FROM Invoices WHERE Status = 'Paid'` directly in the production database to "clean up old records." What control weaknesses does this reveal?
 
 :::tip[Answers]
 
@@ -1228,7 +1228,7 @@ Question 1 uses the Vendors table from the string functions section and the Paym
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-gvmyjf">
+<MultipleChoice id="MCQ-ISC-00273">
 
 Polar Inc. checks that every shipment was billed and every bill was shipped:
 
@@ -1270,7 +1270,7 @@ The full outer join keeps every row from both tables: O-1 and O-2 matched, shipm
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rfsgfz">
+<MultipleChoice id="MCQ-ISC-00274">
 
 Grizzly Inc.'s ApprovedVendors table lists vendors 301 and 302, and one row was saved with a NULL VendorID. Its Payments table holds six payments, to vendors 301, 302, 301, 302, 303, and 301. An auditor runs:
 
@@ -1295,7 +1295,7 @@ What number does the query return?
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pvzuhv">
+<MultipleChoice id="MCQ-ISC-00275">
 
 Using the Vendors and Employees tables from the string functions section, an auditor lists the vendors whose address matches no employee:
 
@@ -1322,7 +1322,7 @@ The left join keeps all four vendors. After `UPPER` and `TRIM`, Den Builders' ad
 
 </MultipleChoice>
 
-<MultipleChoice id="q-budnyr">
+<MultipleChoice id="MCQ-ISC-00276">
 
 In the duplicate payments example, an analyst builds a matching key for each payment:
 
@@ -1346,7 +1346,7 @@ Functions are applied from the inside out. `TRIM('h-1001 ')` gives `'h-1001'`, `
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2meh25">
+<MultipleChoice id="MCQ-ISC-00277">
 
 Bear Co.'s credit manager runs this statement against the sample Customers table to bring every low limit up to a new floor:
 
@@ -1369,7 +1369,7 @@ What does `SELECT SUM(CreditLimit) FROM Customers` return afterward?
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qt7ssk">
+<MultipleChoice id="MCQ-ISC-00278">
 
 Bear Co. rebuilds its Invoices table with the `CREATE TABLE` statement shown in this chapter, which declares InvoiceID the primary key, makes CustomerID a foreign key to Customers, requires an amount greater than zero, and allows only the statuses Open, Paid, and Disputed. It loads the seven sample invoices that pass these rules, then tries to add four more, each with a date. Which new invoice does the database accept?
 
@@ -1386,7 +1386,7 @@ The constraints enforce the three integrity rules in the database itself. `PRIMA
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vsvpjm">
+<MultipleChoice id="MCQ-ISC-00279">
 
 Bear Co.'s internal auditors need to run the queries in this chapter against the Invoices table but must not be able to change any invoice. Which statement gives them that access?
 
@@ -1403,7 +1403,7 @@ Bear Co.'s internal auditors need to run the queries in this chapter against the
 
 </MultipleChoice>
 
-<MultipleChoice id="q-87y5nb">
+<MultipleChoice id="MCQ-ISC-00280">
 
 An auditor needs every invoice in Bear Co.'s sample tables billed to a customer in Illinois, whatever its status, and runs:
 
@@ -1429,7 +1429,7 @@ Start from the objective: every Illinois invoice, of any status. Polar Inc. and 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3348r8">
+<MultipleChoice id="MCQ-ISC-00281">
 
 An analyst converts a query written for one database so that it will run on another. Which change alters the rows the query returns, not just its dialect?
 

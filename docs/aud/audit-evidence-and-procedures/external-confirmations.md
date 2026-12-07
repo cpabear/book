@@ -22,7 +22,7 @@ When the auditor relies on an exception, the reason is documented. The AICPA sta
 
 **SAS 150**, issued in July 2026, amends AU-C 505 and AU-C 330. Among other changes, it adds a requirement to confirm cash held by third parties, sets new conditions for negative confirmations, and recognizes direct access to information held by a knowledgeable external source. It is effective for periods ending on or after December 15, 2028, so under the AICPA's policy for new pronouncements it would not be eligible for testing before January 1, 2029. Until then, the exam tests the current AICPA rules described here.
 
-<MultipleChoice id="q-whahmw">
+<MultipleChoice id="MCQ-AUD-00562">
 
 The auditor of Bear Co., a nonissuer, is deciding whether to confirm Bear's accounts receivable, which are material to the financial statements. Under current AICPA standards, in which of the following situations may the auditor omit confirmation of the receivables?
 
@@ -50,7 +50,7 @@ The PCAOB replaced AS 2310 with a new standard for audits of fiscal years ending
 
 If the auditor responds to a significant risk involving cash or receivables without confirming or using direct access, the auditor must communicate that response to the audit committee.
 
-<MultipleChoice id="q-9dnxc7">
+<MultipleChoice id="MCQ-AUD-00563">
 
 Polar Inc. is an issuer with a December 31, Year 2, year-end. It holds cash at two banks and invests its excess cash in a money market account with a broker. The auditor has assessed the risk of material misstatement of cash as low. Under PCAOB auditing standards, which procedure would meet the auditor's requirement for these balances?
 
@@ -78,7 +78,7 @@ A **positive confirmation** asks the confirming party to respond **in every case
 - A **blank (open) form** gives no amount and asks the respondent to fill in the balance. It is **more reliable**, because the respondent cannot simply sign next to the auditor's number, but it usually gets **fewer responses** because it takes more effort.
 - A **formatted (closed) form** shows the recorded balance and asks the respondent to agree or describe any difference. It gets more responses, but a busy respondent may sign without checking.
 
-<MultipleChoice id="q-rz25r7">
+<MultipleChoice id="MCQ-AUD-00564">
 
 Kodiak Corp.'s auditor is choosing between two forms of positive confirmation for Kodiak's receivables. A blank form asks each customer to fill in the balance it owes; a formatted form shows Kodiak's recorded balance and asks the customer to agree or explain any difference. Compared with the formatted form, how does the blank form affect the reliability of each response and the expected response rate, respectively?
 
@@ -103,7 +103,7 @@ For these customers the auditor can ask instead about the **individual invoices*
 
 **Example:** Bear Co. sells to Grizzly County, which pays suppliers invoice by invoice through a voucher system. Bear's \$240,000 receivable from the county consists of four invoices. Rather than asking the county to confirm the \$240,000 total, the auditor lists the four invoices on the request and asks the county to confirm that each was open at December 31.
 
-<MultipleChoice id="q-gcbkru">
+<MultipleChoice id="MCQ-AUD-00565">
 
 Polar Inc.'s auditor sends positive requests asking customers to confirm their year-end balances. Several of Polar's largest customers, which owe \$1,800,000 in total, have replied in past years that their payment systems track open invoices individually and cannot report a total balance owed to one supplier. How should the auditor most likely design the requests to those customers?
 
@@ -140,7 +140,7 @@ Under PCAOB standards, negative confirmations are never enough on their own.
 | **Best for** | High-risk, material balances | Most balances | Large populations of small, low-risk balances |
 | **Nonresponses** | Follow up; alternative procedures | Follow up; alternative procedures | No individual follow-up, but the overall lack of exceptions is less persuasive |
 
-<MultipleChoice id="q-mhw4vv">
+<MultipleChoice id="MCQ-AUD-00566">
 
 Polar Inc. is an issuer with 4,000 customer accounts, each under \$3,000 and similar in nature. Polar's auditor assessed the risk of material misstatement of receivables as low, tested the billing and cash receipts controls and found them operating effectively, expects very few exceptions, and knows of no reason customers would ignore a request. How may the auditor use negative confirmations for these accounts?
 
@@ -174,7 +174,7 @@ Letters to the entity's lawyers about litigation are a related form of external 
 
 **Example:** Bear Co., a nonissuer, has three banks and 365 customers. The auditor sends positive confirmations to all three banks, positive confirmations to the 25 largest customers (78% of receivables), and negative confirmations to the other 340 customers, whose balances are all under \$5,000. The negative requests are acceptable as the only substantive procedure for those small balances because all four conditions are met: the auditor assessed the risk as low and tested controls over billing and cash receipts, the balances are small and similar, few exceptions are expected, and nothing suggests customers would ignore the requests. If Bear Co. were an issuer, the negative requests would have to be combined with other substantive procedures.
 
-<MultipleChoice id="q-7xqwyd">
+<MultipleChoice id="MCQ-AUD-00567">
 
 The auditor of Panda Industries is concerned that Panda understated its accounts payable at year-end to improve its current ratio before a loan renewal. The auditor decides to send confirmation requests to vendors. Which vendors should the auditor select?
 
@@ -199,7 +199,7 @@ Who receives the request matters as much as what it asks. Responses are more rel
 
 **Example:** In the last week of the year, Grizzly Inc. recorded \$2.5 million of sales to two distributors, double their usual orders. The auditor sends each distributor's purchasing director a request that states the contract terms and asks the director to confirm them and to state whether any other agreement allows returns, price reductions, or delayed payment.
 
-<MultipleChoice id="q-678g4z">
+<MultipleChoice id="MCQ-AUD-00568">
 
 Kodiak Corp. recorded \$3,000,000 of sales to a new distributor in the last two weeks of the year, about four times the distributor's usual monthly orders. Kodiak's sales director earns a bonus tied to annual revenue. The auditor has already received a positive confirmation from the distributor's accounts payable department agreeing that it owed Kodiak \$3,000,000 at year-end. Which additional procedure would best address the risk that the sales should not have been recognized?
 
@@ -216,7 +216,7 @@ A balance confirmation shows that the distributor agrees it owes the amount, but
 
 </MultipleChoice>
 
-<MultipleChoice id="q-97uctr">
+<MultipleChoice id="MCQ-AUD-00569">
 
 Bear Co.'s auditor wants to confirm the terms of a bill-and-hold arrangement under which a major customer asked Bear to store \$800,000 of finished goods until the customer's new warehouse opens. To whom at the customer should the auditor most appropriately address the confirmation request?
 
@@ -245,7 +245,7 @@ The value of a confirmation depends on management having no opportunity to inter
 
 A client who insists on mailing the requests, or a response that arrives at the client's office, undermines the evidence.
 
-<MultipleChoice id="q-cwrw9q">
+<MultipleChoice id="MCQ-AUD-00570">
 
 While preparing confirmation requests for Grizzly Inc.'s receivables, the auditor notices that Grizzly's customer list gives a post office box in the same city as Grizzly's headquarters as the address of a large new customer, whose balance is \$260,000. Grizzly's controller offers to mail all the requests to save the auditor time. Which action is most appropriate?
 
@@ -266,7 +266,7 @@ The value of a confirmation depends on the auditor controlling the process from 
 
 Most bank confirmations, and many receivable confirmations, now go through **secure electronic platforms** operated by **intermediaries**. These are fast, leave a complete audit trail, and reduce the risk of interception. They do not remove the auditor's responsibility. The auditor evaluates the intermediary's controls over the process (often using its SOC report), how it authenticates respondents, and whether it has any relationship with the entity that could compromise the responses.
 
-<MultipleChoice id="q-6993tq">
+<MultipleChoice id="MCQ-AUD-00571">
 
 Bear Co.'s auditor sends its bank confirmation requests through a secure electronic platform operated by an intermediary, which forwards each request to the bank and returns the bank's response to the auditor. The platform keeps a complete record of every request and response. Which of the following is the auditor's responsibility for these confirmations?
 
@@ -301,7 +301,7 @@ If the refusal is **unreasonable**, or alternative procedures cannot provide suf
 
 **Example:** Grizzly Inc.'s management refuses to let the auditor confirm balances with its five largest customers, saying the customers would take their business elsewhere if they received audit confirmations. The auditor finds the explanation unreasonable, because confirmations are routine business practice, and tells the audit committee. Alternative procedures (subsequent cash receipts, shipping documents, contracts) do not provide enough evidence for these material balances, so the auditor issues a qualified opinion because of the scope limitation.
 
-<MultipleChoice id="q-3evk3e">
+<MultipleChoice id="MCQ-AUD-00572">
 
 The auditor of Grizzly Inc., a nonissuer, selects a \$350,000 receivable from Kodiak Corp. for confirmation. Grizzly's management asks the auditor not to send the request, explaining that Grizzly is suing Kodiak over the invoices that make up the balance and that Grizzly's lawyers have asked that all contact with Kodiak go through counsel. What should the auditor do?
 
@@ -326,7 +326,7 @@ When management refuses to let the auditor confirm a balance, AU-C 505 requires 
 
 Before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly. A response from an unexpected email address, a reply routed through the client, or signs of alteration call for follow-up, such as contacting the confirming party directly. An **oral** response is not an external confirmation. Restrictive language or a disclaimer in a response may also limit how much the auditor can rely on it.
 
-<MultipleChoice id="q-7ns84a">
+<MultipleChoice id="MCQ-AUD-00573">
 
 Panda Industries' auditor emails a positive confirmation request to a customer's accounts payable department, at an address the auditor took from the customer's website. A reply agreeing with Panda's recorded balance of \$85,000 arrives a day later from a free webmail account whose name resembles the customer's, not from the customer's own domain. What should the auditor do next?
 
@@ -351,7 +351,7 @@ When restrictive language raises doubt, the auditor may ask the respondent to cl
 
 **Example:** Polar Inc.'s bank confirms a \$2,000,000 loan balance and adds, "This information is provided as a courtesy and without liability." The auditor can rely on the reply. A second bank confirms a deposit balance but adds, "This response may not include all accounts or obligations." That wording undercuts the completeness of the reply, so the auditor asks the bank to clarify and reads Polar's loan agreements and board minutes for borrowings that might be missing.
 
-<MultipleChoice id="q-t48r7z">
+<MultipleChoice id="MCQ-AUD-00574">
 
 Grizzly Inc.'s auditor receives four bank confirmation replies, each agreeing with Grizzly's records. Each bank has added a different statement to its reply. Which statement would most likely require the auditor to perform further procedures before relying on the reply?
 
@@ -381,7 +381,7 @@ An **exception** is a response that differs from the entity's records. Not every
 
 **Example:** Bear Co.'s auditor sends positive confirmations to 30 customers. Twenty-five agree without exception. Three report payments mailed before year-end that arrived in January, which the auditor verifies in the January cash receipts records. One customer disputes a \$12,000 invoice for goods it returned as defective in November; receiving records show the return arrived but was never recorded, so the auditor proposes a \$12,000 reduction of receivables. The last customer reports owing nothing on a recorded \$45,000 balance, and investigation shows that a sales manager recorded a fictitious sale. That finding triggers expanded fraud procedures.
 
-<MultipleChoice id="q-92bbzt">
+<MultipleChoice id="MCQ-AUD-00575">
 
 Polar Inc.'s auditor sends positive confirmations of December 31, Year 1, receivable balances to 20 customers. Sixteen agree with Polar's records. The other four report the differences below, which the auditor has investigated:
 
@@ -417,7 +417,7 @@ When a positive confirmation is not returned, the auditor sends a second request
 
 One exception matters. If the auditor has decided that a response to a positive confirmation is **necessary** to obtain sufficient evidence (for example, to confirm the terms of a large, unusual sale), alternative procedures will not provide that evidence. Without the response, the auditor must consider the effect on the audit and the opinion.
 
-<MultipleChoice id="q-6ubbz7">
+<MultipleChoice id="MCQ-AUD-00576">
 
 Grizzly Inc.'s auditor sent a positive confirmation request to a customer whose \$48,000 balance at December 31, Year 1, is made up of three invoices. After a second request, the customer still has not replied, and the auditor had not judged a response necessary. Which alternative procedure would provide the best evidence that the receivable existed at year-end?
 
@@ -442,7 +442,7 @@ The auditor first finds out why the request failed. It obtains a correct address
 
 **Example:** Two of Kodiak Corp.'s confirmation requests come back marked "addressee unknown." The auditor finds one customer's new address on its website, resends the request, and receives an agreeing reply. For the other, a \$95,000 balance from a sale in late December, the auditor finds no public record of the business and no payment since year-end. The auditor treats the balance as a possible fictitious sale and expands its procedures.
 
-<MultipleChoice id="q-dt67kw">
+<MultipleChoice id="MCQ-AUD-00577">
 
 Panda Industries' auditor mails positive confirmation requests to 40 customers. The post office returns three of them as undeliverable. All three customers were added to Panda's customer list in December, and their balances total \$310,000. Which response is most appropriate?
 
@@ -496,7 +496,7 @@ A response that confirms only part of the information, such as some invoices but
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-w3kn2k">
+<MultipleChoice id="MCQ-AUD-00578">
 
 Polar Inc. is an issuer whose accounts receivable are material. Most of its customers are government agencies whose policies forbid answering confirmation requests, and no direct access to their records is available. The assessed risk of material misstatement for receivables is moderate, and no significant risk was identified. Under PCAOB auditing standards, which approach meets the auditor's requirement for these receivables?
 
@@ -513,7 +513,7 @@ AS 2310 requires the auditor of an issuer to confirm receivables or obtain the e
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ddbhvf">
+<MultipleChoice id="MCQ-AUD-00579">
 
 To test the completeness of Bear Co.'s accounts payable, the auditor will send confirmation requests to Bear's major suppliers, including several whose recorded balances are zero. Which form of request is most appropriate?
 
@@ -530,7 +530,7 @@ For payables the risk is understatement, so confirmations test completeness, and
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bmr6ev">
+<MultipleChoice id="MCQ-AUD-00580">
 
 Grizzly Inc.'s auditor plans to send its bank and customer confirmation requests through an electronic confirmation platform operated by an intermediary. In evaluating the platform, the auditor learns four facts about it. Which fact would most concern the auditor about the reliability of the responses?
 
@@ -547,7 +547,7 @@ Electronic platforms do not remove the auditor's responsibility for confirmation
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zm76y5">
+<MultipleChoice id="MCQ-AUD-00581">
 
 Bear Co.'s management asks the auditor not to confirm the \$1,200,000 balance owed by Bear's largest customer, saying a request would annoy the customer during contract talks. The auditor concludes that the reason is unreasonable, because confirmation requests are routine. Alternative procedures show that the customer paid the full balance in January, and the payment matches the year-end invoices. What should the auditor do?
 
@@ -564,7 +564,7 @@ When management refuses to let the auditor send a confirmation request, AU-C 505
 
 </MultipleChoice>
 
-<MultipleChoice id="q-75ruza">
+<MultipleChoice id="MCQ-AUD-00582">
 
 Kodiak Corp.'s customer replies to a positive confirmation of its \$95,000 balance, which consists of five invoices. The customer confirms three invoices totaling \$60,000 and leaves the other two, totaling \$35,000, blank. What should the auditor do about the \$35,000?
 

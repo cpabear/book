@@ -27,7 +27,7 @@ The IRS uses several methods to choose returns for examination:
 
 Information matching catches only income that a payer reports, and OBBBA cut the number of forms. A business files Form 1099-NEC or 1099-MISC only for payments to a payee of at least \$2,000 in 2026 (up from \$600, and indexed for inflation after 2026; \$2,100 in 2027), and a payment platform files Form 1099-K only for a payee with more than \$20,000 of payments and more than 200 transactions. Income below those thresholds is still taxable, so the taxpayer's own records must capture it.
 
-<MultipleChoice id="q-smnxpm">
+<MultipleChoice id="MCQ-REG-00047">
 
 Ava, a freelance graphic designer, received three payments for her work in 2026. Bear Co. paid her \$1,800 and did not issue a Form 1099-NEC, because the payment was under the \$2,000 reporting threshold. Polar Co. paid her \$6,000 and issued a Form 1099-NEC. Clients paid her \$900 through a payment app, which did not issue a Form 1099-K, because she was under its reporting threshold. What amount of gross income from these payments must Ava report on her 2026 return?
 
@@ -54,7 +54,7 @@ Information matching catches only income that a payer reports, and the reporting
 
 > **Example:** Panda Industries, a mid-size manufacturer, reported unusually high cost of goods sold relative to revenue. Its DIF score flagged the return, and a revenue agent was assigned to conduct a **field audit** at Panda's offices.
 
-<MultipleChoice id="q-a4ha8h">
+<MultipleChoice id="MCQ-REG-00048">
 
 Which of the following statements about the types of IRS audits is correct?
 
@@ -75,7 +75,7 @@ The IRS conducts three types of audits. A correspondence audit is handled entire
 
 Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. OBBBA expanded this authority: a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, the child tax credit, or the education credits is treated as a math error. A 2025 law, P.L. 119-39, also requires each math error notice to explain the error in plain language and state the abatement deadline. It applies to notices sent after November 25, 2026, so it becomes eligible for testing in the third quarter of 2027.
 
-<MultipleChoice id="q-7wxfrv">
+<MultipleChoice id="MCQ-REG-00049">
 
 Priya claims the child tax credit for her son but enters his Social Security number incorrectly on her return. The IRS treats the error as a math error, assesses \$2,200 of additional tax directly, and sends Priya a math error notice. Priya can show that her son qualifies for the credit. How can Priya contest the assessment without first paying the tax?
 
@@ -118,7 +118,7 @@ An **Appeals conference** is an informal meeting with an Appeals Officer. The In
 
 The **90-day letter**, or **statutory notice of deficiency**, is legally required before the IRS can assess additional income tax. The taxpayer has **90 days** (150 days if the notice is addressed to a taxpayer outside the United States) to file a petition with the U.S. Tax Court. If no petition is filed, the deficiency is assessed and the IRS may begin collection. The IRS cannot extend this period. A taxpayer who lets it pass can still litigate, but only by paying the tax and suing for a refund in a district court or the Court of Federal Claims.
 
-<MultipleChoice id="q-waszhf">
+<MultipleChoice id="MCQ-REG-00050">
 
 Kodiak Corp., which is located in the United States, received a 30-day letter proposing \$70,000 of additional income tax and did not respond. The IRS then mailed Kodiak a statutory notice of deficiency, and Kodiak let 90 days pass without filing a petition. Kodiak still believes the deficiency is wrong. Which of the following is now true?
 
@@ -157,7 +157,7 @@ The **Tax Court** is the only forum where the taxpayer does **not** have to pay 
 
 :::
 
-<MultipleChoice id="q-gr22gx">
+<MultipleChoice id="MCQ-REG-00051">
 
 Panda Industries receives a statutory notice of deficiency proposing \$80,000 of additional income tax for the current year. Panda believes the IRS is wrong and wants a jury to decide the dispute. In which forum can Panda have its case heard by a jury?
 
@@ -180,7 +180,7 @@ Appeals from the Tax Court and the district courts go to the **U.S. Court of App
 
 > **Example:** Priya, a sole proprietor, receives a notice of deficiency for \$45,000. She disagrees but cannot afford to pay first. Her best option is to petition the **Tax Court** within 90 days.
 
-<MultipleChoice id="q-dbhr9y">
+<MultipleChoice id="MCQ-REG-00052">
 
 Grizzly Inc., whose principal office is in a state within the Ninth Circuit, paid a disputed income tax deficiency, sued for a refund in the U.S. Court of Federal Claims, and lost. To which court may Grizzly appeal the decision?
 
@@ -218,7 +218,7 @@ A **refund claim** must be filed within **3 years** of the date the return was f
 
 When a federally declared disaster strikes, the IRS may **postpone** filing and payment deadlines for affected taxpayers by up to one year. Under a 2025 law (P.L. 119-29), it may now do the same, at a governor's request, for a qualifying disaster declared by a state.
 
-<MultipleChoice id="q-qz6eux">
+<MultipleChoice id="MCQ-REG-00053">
 
 Polar Co., a calendar-year C corporation, filed its 2026 income tax return on March 10, 2027, before the April 15, 2027, due date. The return reported gross income of \$800,000 but left out another \$240,000 of gross income. The omission was not fraudulent, and Polar did not agree to extend the assessment period. By what date must the IRS assess any additional tax for 2026?
 
@@ -235,7 +235,7 @@ The general assessment period is 3 years after the later of the due date or the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-q8gy84">
+<MultipleChoice id="MCQ-REG-00054">
 
 Polar Co., a calendar-year C corporation, obtained an extension and filed its 2026 income tax return on September 15, 2027. After an IRS examination, Polar paid \$30,000 of additional 2026 tax on March 1, 2029. Polar now believes it did not owe the additional tax. What is the last day on which Polar can file a claim for refund of the \$30,000?
 
@@ -262,7 +262,7 @@ Second, an amount the return leaves out of gross income does not count as omitte
 
 > **Example:** Panda Industries reports sales of \$2,000,000, cost of goods sold of \$1,400,000, and interest income of \$40,000. For this test, its gross income stated in the return is \$2,000,000 + \$40,000 = \$2,040,000, and 25% of that is \$510,000. Panda left out \$300,000 of sales, so the general 3-year period applies. Measured against gross profit plus interest, \$640,000, the same omission would be about 47%, but that is the wrong base.
 
-<MultipleChoice id="q-n6m5ed">
+<MultipleChoice id="MCQ-REG-00055">
 
 Kodiak Corp., a calendar-year retailer, filed its 2026 income tax return on its due date, April 15, 2027. The return reported sales of \$1,600,000, cost of goods sold of \$1,100,000, and no other income. Kodiak left out another \$360,000 of sales, but not fraudulently, and it did not agree to extend the assessment period. How long after April 15, 2027, does the IRS have to assess additional tax for 2026?
 
@@ -279,7 +279,7 @@ The 6-year period applies when a return omits more than 25% of the gross income 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zds5dq">
+<MultipleChoice id="MCQ-REG-00056">
 
 Bear Co., a calendar-year corporation, filed its 2026 income tax return on its due date, April 15, 2027, reporting gross income of \$400,000. During 2026, Bear also received a \$150,000 payment to settle a lawsuit. It left the payment out of gross income but described the settlement and its amount in a statement attached to the return, explaining why it believed the payment was not taxable. The IRS later concludes that the payment is taxable. Bear did not act fraudulently and did not agree to extend the assessment period. Which of the following is correct?
 
@@ -319,7 +319,7 @@ A taxpayer discloses an uncertain position on **Form 8275**, or on **Form 8275-R
 
 Some disclosure is required whatever the position's strength. A taxpayer who participates in a **reportable transaction**, such as a listed transaction the IRS has identified as a tax avoidance scheme, must disclose it on **Form 8886**, and failing to do so draws a separate penalty under §6707A.
 
-<MultipleChoice id="q-5aypwx">
+<MultipleChoice id="MCQ-REG-00057">
 
 Grizzly Inc. is preparing its current-year return and plans to disclose several positions on Form 8275, hoping to avoid the substantial understatement penalty if the IRS later disallows them. Disclosure can protect which of the following positions?
 
@@ -349,7 +349,7 @@ The taxpayer bears the burden of proving the income, deductions, and credits on 
 
 > **Example:** Kodiak Partners deducts \$9,000 of client travel. Its employees kept hotel bills and airline receipts but no record of whom they met or why. Because §274(d) requires the business purpose to be documented, the substantiation is not sufficient, and the deduction can be disallowed even though the trips really happened.
 
-<MultipleChoice id="q-eq85rt">
+<MultipleChoice id="MCQ-REG-00058">
 
 Taylor, a sole proprietor, has the records described below for four items she wants to deduct for the current year. She has no other evidence for any of them. Which item is adequately substantiated?
 
@@ -378,7 +378,7 @@ Two related rules also favor taxpayers. If the IRS reconstructs an individual's 
 
 > **Example:** The IRS disallows \$40,000 of wages that Kodiak Partners, with a net worth of \$3 million, deducted for its office staff, claiming the wages were never paid. Kodiak kept its payroll records and canceled checks, answered every IRS request during the examination, and offers the records in the Tax Court. The burden of proving that the wages were not paid shifts to the IRS.
 
-<MultipleChoice id="q-5zgt8y">
+<MultipleChoice id="MCQ-REG-00059">
 
 Grizzly Inc., a corporation with a net worth of \$5 million, is litigating a deficiency in the Tax Court over whether it actually paid \$90,000 of consulting fees it deducted. Grizzly introduces credible evidence that it paid the fees, and it kept all the records the Code requires. During the examination, however, it refused the IRS's reasonable request to interview its controller. Which of the following is correct about the burden of proof on whether the fees were paid?
 
@@ -399,7 +399,7 @@ Under §7491, the burden of proof on a factual issue shifts to the IRS only if t
 
 A taxpayer can avoid the accuracy-related penalty by showing **reasonable cause** for the underpayment **and** that the taxpayer acted in **good faith**. The defense does **not** save a taxpayer from the fraud penalty in practice, because fraud is the opposite of good faith. The IRS looks at the taxpayer's efforts to find the correct tax, the complexity of the issue, and whether the taxpayer reasonably relied on advice from a competent tax professional.
 
-<MultipleChoice id="q-7rnpzx">
+<MultipleChoice id="MCQ-REG-00060">
 
 Each of the following taxpayers has an underpayment of income tax that the IRS has determined. Which of them is most likely to avoid a penalty by showing reasonable cause and good faith?
 
@@ -431,7 +431,7 @@ When both penalties apply in the same month, the failure-to-file penalty is redu
 
 > **Example:** Bear Co. files its return 3 months late without paying the \$100,000 tax due. The failure-to-pay penalty is 0.5% × 3 × \$100,000 = \$1,500. The failure-to-file penalty is (5% - 0.5%) × 3 × \$100,000 = \$13,500. The total is **\$15,000**, not \$16,500.
 
-<MultipleChoice id="q-agynnd">
+<MultipleChoice id="MCQ-REG-00061">
 
 Priya, a calendar-year individual, did not request an extension and filed her current-year return 3 months and 10 days after its due date. The return showed total tax of \$50,000, of which \$10,000 had been withheld from her wages, and she paid the \$40,000 balance when she filed. Her late filing was not due to reasonable cause. What is the total of Priya's failure-to-file and failure-to-pay penalties?
 
@@ -461,7 +461,7 @@ A corporation with an automatic extension gets a similar presumption if the tax 
 
 > **Example:** Ava's return shows \$40,000 of tax. She had \$37,000 withheld, extends her return, and files it with the \$3,000 balance on August 1. She paid 92.5% by April 15, so no failure-to-pay penalty applies, but she owes interest on \$3,000 from April 15 to August 1.
 
-<MultipleChoice id="q-scecs9">
+<MultipleChoice id="MCQ-REG-00062">
 
 Morgan, a calendar-year individual, obtained an automatic extension to file her current-year return. The return shows total tax of \$50,000. Her employer withheld \$42,000, and she made no other payments by April 15. She filed the return and paid the \$8,000 balance on July 10, before the extended due date. What is Morgan's failure-to-pay penalty?
 
@@ -491,7 +491,7 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 
 Once an understatement is substantial, the 20% penalty applies to the whole underpayment it causes, not just to the part above the threshold. Items that have substantial authority, or that were adequately disclosed and have a reasonable basis, are left out of the understatement first.
 
-<MultipleChoice id="q-ueyasj">
+<MultipleChoice id="MCQ-REG-00063">
 
 Taylor, a single taxpayer who claims the qualified business income (QBI) deduction, filed her current-year return showing tax of \$54,000. An IRS examination later determined that her correct tax was \$60,000. Her adjusted gross income was \$310,000. No part of the understatement was disclosed, had substantial authority, or came from a tax shelter, and Taylor was not negligent. What amount, if any, is Taylor's accuracy-related penalty under §6662?
 
@@ -517,7 +517,7 @@ The understatement is \$60,000 - \$54,000 = \$6,000. For an individual, it is su
 
 The civil fraud penalty and the accuracy-related penalty cannot apply to the same part of an underpayment. Once fraud is established for an amount, §6663 replaces §6662 for that amount. If the IRS proves that any part of an underpayment is due to fraud, the **entire** underpayment is treated as due to fraud, except any part the taxpayer proves, by a preponderance of the evidence, is not. The accuracy-related penalty can still apply to that remaining part.
 
-<MultipleChoice id="q-afm8j5">
+<MultipleChoice id="MCQ-REG-00064">
 
 The IRS determines that Derek underpaid his current-year income tax by \$100,000. It proves by clear and convincing evidence that \$60,000 of the underpayment is due to fraud. Derek proves by a preponderance of the evidence that the other \$40,000 is not due to fraud, but that part resulted from his negligence. What is the total of Derek's civil fraud and accuracy-related penalties?
 
@@ -543,7 +543,7 @@ Once the IRS proves fraud by clear and convincing evidence, the whole underpayme
 | **Frivolous return (§6702)** | **\$5,000** for a return or submission based on a frivolous position or meant to delay tax administration |
 | **Disallowed credits after reckless or fraudulent claims** | A taxpayer whose earned income credit, child tax credit, or American Opportunity credit is denied for reckless or intentional disregard of the rules may not claim it for **2 years**; for fraud, the ban is **10 years** |
 
-<MultipleChoice id="q-36wy4f">
+<MultipleChoice id="MCQ-REG-00065">
 
 Polar Co. files an amended income tax return claiming a refund of \$80,000. The IRS allows \$30,000 of the claim and disallows the rest. Polar cannot show reasonable cause for the disallowed part, and the IRS does not assert an accuracy-related or fraud penalty against Polar. What is Polar's penalty under §6676 for an excessive refund claim?
 
@@ -570,7 +570,7 @@ Interest is not a penalty. It compensates the government for money it was owed a
 
 > **Example:** Polar Co. files its calendar-year 2026 return on March 1, 2027, claiming a \$12,000 refund of overpaid estimated tax. The 45 days run from April 15, 2027, the later of the due date and the filing date, so a refund issued by May 30, 2027, carries no interest.
 
-<MultipleChoice id="q-wsk4ud">
+<MultipleChoice id="MCQ-REG-00066">
 
 Casey obtained an automatic extension for her current-year return and filed it on October 1, paying a \$5,000 balance due. She had paid 95% of her tax by April 15 through withholding and an estimated payment. Which of the following is correct about the \$5,000 balance?
 
@@ -587,7 +587,7 @@ Interest on an underpayment runs from the original due date of the return, witho
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gk7kmy">
+<MultipleChoice id="MCQ-REG-00067">
 
 Grizzly Inc., a calendar-year corporation, obtained an extension and filed its 2026 income tax return on September 15, 2027. The return claims a \$20,000 refund of overpaid estimated tax. The IRS issues the refund on October 25, 2027. Which of the following is correct about interest on the refund?
 
@@ -620,7 +620,7 @@ How courts treat Treasury regulations changed in 2024. In ***Loper Bright Enterp
 
 For the **substantial authority** test, the regulations list what counts: the Code and other statutes; proposed, temporary, and final regulations; revenue rulings and revenue procedures; tax treaties and Treasury's explanations of them; court cases; congressional committee reports and the Joint Committee on Taxation's General Explanation (the "Blue Book"); private letter rulings and technical advice memoranda; and IRS notices, announcements, and press releases. Conclusions in treatises, journal articles, legal opinions, and opinions of other tax professionals are **not** authority, no matter how well reasoned.
 
-<MultipleChoice id="q-xmtn5s">
+<MultipleChoice id="MCQ-REG-00068">
 
 Bear Co. wants to know whether an undisclosed position on its current-year return has substantial authority. Which of the following may Bear take into account as authority in making that judgment?
 
@@ -651,7 +651,7 @@ The IRS also says how it will respond when it loses. After an adverse decision, 
 
 > **Example:** Kodiak Partners finds two Tax Court decisions supporting its position: a regular opinion and a summary opinion in a small tax case. Only the regular opinion is precedent for Kodiak's case, and Kodiak should check whether the IRS has announced acquiescence or nonacquiescence in it.
 
-<MultipleChoice id="q-679jmv">
+<MultipleChoice id="MCQ-REG-00069">
 
 While researching a position for Polar Co., its CPA finds four court decisions that support the position. Which of them may **not** be treated as precedent for Polar's case?
 
@@ -695,7 +695,7 @@ The FBAR is frequently tested. Remember two points: the threshold is based on th
 
 :::
 
-<MultipleChoice id="q-js7vck">
+<MultipleChoice id="MCQ-REG-00070">
 
 Derek, a U.S. citizen, has two savings accounts at banks in Canada. During the current year, the highest balance in one account was \$7,000 and in the other \$6,000. At December 31, the balances were \$3,000 and \$4,000. Which of the following statements about Derek's FBAR obligation is correct?
 
@@ -723,7 +723,7 @@ A person who must file also keeps records of each account, including its name, n
 
 > **Example:** Taylor is the controller of Bear Co., a privately held U.S. corporation, and can sign checks on Bear's bank account in Mexico, whose balance peaked at \$45,000. She owns no Bear stock. Bear must file an FBAR because it owns the account, and Taylor must file one too because of her signature authority.
 
-<MultipleChoice id="q-6xbdmz">
+<MultipleChoice id="MCQ-REG-00071">
 
 Each of the following U.S. citizens has a connection to a foreign financial account whose value exceeded \$10,000 during the current year, and none has any other foreign account. Which of them must file an FBAR?
 
@@ -744,7 +744,7 @@ A U.S. person counts every foreign financial account in which the person has a f
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-t9j77f">
+<MultipleChoice id="MCQ-REG-00072">
 
 After an examination, Polar Co. receives a 30-day letter proposing \$120,000 of additional income tax, and it asks for a conference with the IRS Independent Office of Appeals. Which of the following is correct?
 
@@ -761,7 +761,7 @@ The 30-day letter tells the taxpayer about the proposed changes and the right to
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nujvqc">
+<MultipleChoice id="MCQ-REG-00073">
 
 Taylor receives a statutory notice of deficiency for \$35,000 of current-year income tax. Within 90 days she petitions the U.S. Tax Court and elects the small tax case procedure. The Tax Court decides against her. Which of the following is correct?
 
@@ -778,7 +778,7 @@ A taxpayer with a dispute of \$50,000 or less for a year may elect the Tax Court
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8uf9k2">
+<MultipleChoice id="MCQ-REG-00074">
 
 Bear Co. filed a fraudulent 2019 income tax return that understated its tax by \$40,000, all of it due to fraud. In 2027, the IRS discovers the fraud and can prove it by clear and convincing evidence. What is the total of the tax and the civil fraud penalty that the IRS may now assess for 2019?
 
@@ -795,7 +795,7 @@ The assessment period has no limit when a return is fraudulent, so the passing o
 
 </MultipleChoice>
 
-<MultipleChoice id="q-v4nfbw">
+<MultipleChoice id="MCQ-REG-00075">
 
 Casey, a single taxpayer who does not claim the qualified business income deduction, reported tax of \$80,000 on her current-year return. An IRS examination determines that her correct tax is \$100,000. Of the \$20,000 understatement, \$6,000 comes from a position that had substantial authority, and the rest from positions that had neither substantial authority nor disclosure. None of the understatement involves a tax shelter, and Casey was not negligent. What is her accuracy-related penalty under §6662?
 
@@ -812,7 +812,7 @@ Items with substantial authority, and adequately disclosed items with a reasonab
 
 </MultipleChoice>
 
-<MultipleChoice id="q-b32x5j">
+<MultipleChoice id="MCQ-REG-00076">
 
 Lee donated a painting to an art museum, a qualified charity, and wants to deduct its \$8,000 fair value on her current-year return. She has the museum's contemporaneous written acknowledgment of the gift and an auction catalog listing similar paintings at \$7,000 to \$9,000, but no other evidence. Which of the following is correct about her substantiation?
 
@@ -829,7 +829,7 @@ Charitable contributions of \$250 or more need a contemporaneous written acknowl
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3fwdxr">
+<MultipleChoice id="MCQ-REG-00077">
 
 Derek earned \$70,000 of wages as an employee in the current year. He files a return reporting no wages and attaches Form 8275 explaining his view that wages are not income, a position the IRS has identified as frivolous. Which of the following is correct?
 
@@ -846,7 +846,7 @@ A frivolous position sits below the bottom rung of the ladder of return position
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8s3etu">
+<MultipleChoice id="MCQ-REG-00078">
 
 Grizzly Inc. is litigating a deficiency that turns on a final Treasury regulation interpreting an ambiguous provision of the Internal Revenue Code. Congress did not expressly authorize Treasury to define the term at issue. How should the court decide what the provision means?
 
@@ -863,7 +863,7 @@ In *Loper Bright Enterprises v. Raimondo* (2024), the Supreme Court overruled th
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hvxuwg">
+<MultipleChoice id="MCQ-REG-00079">
 
 Alex, a U.S. citizen, non-willfully failed to file an FBAR for the current year. The report would have listed five foreign bank accounts, each with a maximum value of \$30,000 during the year. Ignoring inflation adjustments, what is the maximum non-willful FBAR penalty Alex faces for the year?
 

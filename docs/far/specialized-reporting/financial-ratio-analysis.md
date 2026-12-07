@@ -38,7 +38,7 @@ Bear Co. has \$1.60 of current assets for every \$1.00 of current liabilities.
 
 A transaction that changes current assets and current liabilities by the same amount leaves **working capital** (current assets minus current liabilities) unchanged, but it does move the ratio. Paying a current liability with cash raises a current ratio that is above 1.0 and lowers one that is below 1.0; borrowing short-term cash does the reverse. If Bear Co. pays \$60,000 of its accounts payable, its current ratio rises to \$420,000 ÷ \$240,000 = 1.75, while its working capital stays at \$180,000.
 
-<MultipleChoice id="q-rh647j">
+<MultipleChoice id="MCQ-FAR-00846">
 
 Panda Industries has current assets of \$750,000 and current liabilities of \$500,000. It then pays \$100,000 of accounts payable in cash. What is the effect of the payment on Panda's current ratio and its working capital, respectively?
 
@@ -73,7 +73,7 @@ $$
 
 Polar Co.'s quick ratio of 0.75 suggests potential short-term liquidity pressure.
 
-<MultipleChoice id="q-2xn796">
+<MultipleChoice id="MCQ-FAR-00847">
 
 Grizzly Inc. reported the following at December 31, Year 2:
 
@@ -121,7 +121,7 @@ $$
 
 Grizzly Inc. generates \$0.90 of operating cash for every \$1.00 of current liabilities. The ratio is a useful complement to the current ratio because it relies on cash actually generated, not on current assets that may include slow-moving inventory.
 
-<MultipleChoice id="q-3ghcgd">
+<MultipleChoice id="MCQ-FAR-00848">
 
 Sloth Security reported the following for Year 2:
 
@@ -166,7 +166,7 @@ $$
 
 Polar Co. could pay 35% of its current liabilities from cash and securities on hand, compared with 75% once receivables are counted. The gap shows how much Polar's liquidity depends on collecting from its customers.
 
-<MultipleChoice id="q-6473y7">
+<MultipleChoice id="MCQ-FAR-00849">
 
 Bear Co. reported the following at December 31, Year 2:
 
@@ -233,7 +233,7 @@ $$
 \frac{365}{12.0} \approx 30.4 \text{ days}
 $$
 
-<MultipleChoice id="q-2sj9v5">
+<MultipleChoice id="MCQ-FAR-00850">
 
 Grizzly Inc. reported net sales of \$2,400,000 for Year 2, of which \$1,825,000 were on credit. Its net accounts receivable were \$140,000 at January 1, Year 2, and \$160,000 at December 31, Year 2. Using a 365-day year, what were Grizzly's days sales outstanding for Year 2?
 
@@ -314,7 +314,7 @@ $$
 90.0 + 30.0 - 47.5 = 72.5 \text{ days}
 $$
 
-<MultipleChoice id="q-hxe3db">
+<MultipleChoice id="MCQ-FAR-00851">
 
 Kodiak Partners reported the following for Year 2:
 
@@ -371,7 +371,7 @@ $$
 
 Fixed asset turnover is especially useful for capital-intensive industries such as manufacturing and utilities. A low ratio may indicate over-investment in plant assets or underused capacity.
 
-<MultipleChoice id="q-jjev9d">
+<MultipleChoice id="MCQ-FAR-00852">
 
 Panda Industries reported net sales of \$3,900,000 for Year 2, and its average total assets for the year were \$2,600,000. Its property, plant, and equipment were:
 
@@ -418,7 +418,7 @@ $$
 
 On a FIFO basis, Grizzly turns its inventory 4.4 times a year, not 6.0. Its faster LIFO turnover comes from its cost flow assumption, not from better inventory management.
 
-<MultipleChoice id="q-j7sprm">
+<MultipleChoice id="MCQ-FAR-00853">
 
 Bear Co. and Polar Co. are identical in every way except that Bear uses LIFO and Polar uses FIFO. Prices have risen steadily, and neither company's inventory quantities have declined. Ignoring income taxes, how do Bear's current ratio and inventory turnover compare with Polar's, respectively?
 
@@ -435,7 +435,7 @@ With rising prices and stable or growing quantities, LIFO puts the newest, highe
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7brdgs">
+<MultipleChoice id="MCQ-FAR-00854">
 
 Kodiak Corp. uses LIFO. Its records for Year 2 show:
 
@@ -481,7 +481,7 @@ $$
 \frac{\$600{,}000}{\$1{,}000{,}000} = 0.60
 $$
 
-<MultipleChoice id="q-rxadee">
+<MultipleChoice id="MCQ-FAR-00855">
 
 At December 31, Year 2, Cub Entertainment reported current liabilities of \$180,000, long-term notes payable of \$420,000, and total stockholders' equity of \$900,000. What was Cub's debt-to-assets ratio at December 31, Year 2?
 
@@ -514,7 +514,7 @@ $$
 \frac{\$600{,}000}{\$400{,}000} = 1.50
 $$
 
-<MultipleChoice id="q-vdp5ht">
+<MultipleChoice id="MCQ-FAR-00856">
 
 At December 31, Year 2, Cub Entertainment had total assets of \$2,000,000 and total liabilities of \$1,200,000. On that date it issued common stock for \$200,000 in cash and used the cash to retire \$200,000 of long-term notes payable. What was Cub's debt-to-equity ratio immediately after the two transactions?
 
@@ -565,7 +565,7 @@ $$
 
 Lenders often write ratios like TIE, debt-to-equity, and the current ratio into loan agreements as covenants. The [Long-Term Liabilities and Bonds](../liabilities/long-term-liabilities-and-bonds.md) chapter shows a covenant compliance check.
 
-<MultipleChoice id="q-r437u2">
+<MultipleChoice id="MCQ-FAR-00857">
 
 Sloth Security reported the following for Year 1:
 
@@ -611,7 +611,7 @@ $$
 \frac{\$1{,}200{,}000 - \$720{,}000}{\$1{,}200{,}000} = \frac{\$480{,}000}{\$1{,}200{,}000} = 40\%
 $$
 
-<MultipleChoice id="q-wmegmf">
+<MultipleChoice id="MCQ-FAR-00858">
 
 Kodiak Partners reported the following for Year 2:
 
@@ -666,7 +666,7 @@ $$
 \frac{\$90{,}000}{\$600{,}000} = 15\%
 $$
 
-<MultipleChoice id="q-86w8wq">
+<MultipleChoice id="MCQ-FAR-00859">
 
 Polar Co. reported net income of \$108,000 for Year 2, after interest expense of \$20,000. Its total assets were \$560,000 at January 1, Year 2, and \$640,000 at December 31, Year 2, and its average total equity for Year 2 was \$360,000. What was Polar's return on assets for Year 2?
 
@@ -731,7 +731,7 @@ $$
 
 Grizzly's ROE is \$500,000 ÷ \$2,600,000 = 19.2%. The return to common stockholders is higher, because the preferred stockholders receive a fixed 10% (\$20,000 on \$200,000) while the common stockholders keep everything Grizzly earns above that.
 
-<MultipleChoice id="q-7njk3b">
+<MultipleChoice id="MCQ-FAR-00860">
 
 Polar Co. reported net income of \$340,000 for Year 2. During Year 2 it declared and paid \$40,000 of dividends on its preferred stock and \$100,000 of dividends on its common stock. Its stockholders' equity was:
 
@@ -780,7 +780,7 @@ The three levers are profitability (margin), asset efficiency (turnover), and le
 
 The result matches the direct ROE calculation above (\$90,000 ÷ \$300,000 = 30%). Now suppose Polar borrowed to buy back some of its shares. Ignoring the added interest, its margin and turnover would not change, but lower equity would raise the equity multiplier and therefore ROE. DuPont analysis shows that the higher ROE came from leverage, not from better operations.
 
-<MultipleChoice id="q-74wfv6">
+<MultipleChoice id="MCQ-FAR-00861">
 
 For Year 2, Kodiak Corp. had a net profit margin of 8% and a total asset turnover of 1.5 times. Its average total liabilities were 1.5 times its average total equity. What was Kodiak's return on equity for Year 2?
 
@@ -797,7 +797,7 @@ Because assets equal liabilities plus equity, assets are 2.5 times equity when l
 
 </MultipleChoice>
 
-<MultipleChoice id="q-a9g8nd">
+<MultipleChoice id="MCQ-FAR-00862">
 
 Polar Co. reported the following:
 
@@ -841,7 +841,7 @@ Equivalently, EBITDA = EBIT + depreciation and amortization.
 
 **Example (Sloth Security):** EBIT \$250,000; depreciation and amortization \$40,000. EBITDA = \$250,000 + \$40,000 = **\$290,000**.
 
-<MultipleChoice id="q-qagamf">
+<MultipleChoice id="MCQ-FAR-00863">
 
 Grizzly Inc. reported the following for Year 2:
 
@@ -887,7 +887,7 @@ $$
 
 Sloth would need three years of EBITDA to repay its debt, ignoring interest, taxes, and capital spending.
 
-<MultipleChoice id="q-9q5csm">
+<MultipleChoice id="MCQ-FAR-00864">
 
 Kodiak Corp. reported the following at December 31, Year 2, and for the year then ended:
 
@@ -939,7 +939,7 @@ $$
 
 Asset turnover is often listed as a performance metric as well; it is covered with the activity ratios above.
 
-<MultipleChoice id="q-75ccy5">
+<MultipleChoice id="MCQ-FAR-00865">
 
 Grizzly Inc. reported net income of \$650,000 for Year 2. It declared and paid \$50,000 of dividends on its nonconvertible preferred stock and \$1.20 per share of dividends on its 200,000 shares of common stock, which were outstanding all year. Its common stock closed the year at \$45 per share. What was Grizzly's dividend payout ratio for Year 2?
 
@@ -974,7 +974,7 @@ $$
 
 This agrees with the other two ratios: a 30% payout ratio divided by a P/E of 15.0 is 2.0%.
 
-<MultipleChoice id="q-8kpjsw">
+<MultipleChoice id="MCQ-FAR-00866">
 
 Panda Industries reported net income of \$900,000 for Year 2. It had 300,000 shares of common stock outstanding all year and no preferred stock, and it paid common dividends of \$0.80 per share. Panda's stock traded as low as \$32 during Year 2 and closed the year at \$40. What was Panda's dividend yield for Year 2, based on the year-end price?
 
@@ -999,7 +999,7 @@ The classification still matters for the income statement, and so for EBITDA. A 
 
 **Example (Panda Industries):** Panda has total assets of \$1,000,000 and total liabilities of \$600,000, a debt-to-assets ratio of 0.60. It leases offices for five years at \$50,000 a year, and the right-of-use asset and lease liability are each \$200,000. After the lease, the ratio is \$800,000 ÷ \$1,200,000 = 0.67. If the lease is an operating lease, its \$50,000 annual lease cost reduces Panda's EBITDA by \$50,000; if it is a finance lease, its amortization of \$40,000 a year and its interest leave EBITDA unchanged.
 
-<MultipleChoice id="q-azyfq6">
+<MultipleChoice id="MCQ-FAR-00867">
 
 Before recording a new lease, Cub Entertainment had total assets of \$3,000,000, total liabilities of \$1,800,000, and current liabilities of \$600,000. On December 31, Year 2, Cub leased a warehouse for ten years under an operating lease, with payments due at the end of each year, and recorded a right-of-use asset and a lease liability of \$600,000 each; \$60,000 of the liability is due within a year. What was Cub's debt-to-assets ratio at December 31, Year 2, after recording the lease?
 
@@ -1016,7 +1016,7 @@ An operating lease longer than 12 months is recorded on the balance sheet, so to
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8vaxk2">
+<MultipleChoice id="MCQ-FAR-00868">
 
 On January 1, Year 1, Grizzly Inc. leased equipment for five years, with payments of \$100,000 due at the end of each year. The right-of-use asset and lease liability were \$400,000 at commencement. If the lease is a finance lease, Grizzly will record Year 1 amortization of \$80,000 and interest of \$32,000. If it is an operating lease, Grizzly will record a Year 1 lease cost of \$100,000. Grizzly's EBITDA before any lease costs is \$1,000,000. By how much would Grizzly's Year 1 EBITDA be higher if the lease were classified as a finance lease rather than an operating lease?
 
@@ -1144,7 +1144,7 @@ The DuPont ROE matches the direct ROE calculation, which makes it a useful self-
 
 :::
 
-<MultipleChoice id="q-uxkd9f">
+<MultipleChoice id="MCQ-FAR-00869">
 
 At December 31, Year 2, Bear Co. had a current ratio of 1.8 and a quick ratio of 0.9. Which of the following transactions would increase Bear's quick ratio without changing its current ratio?
 
@@ -1186,7 +1186,7 @@ Panda Industries compared its quarterly budget with actual results:
 
 COGS came in \$20,000 below plan, a favorable variance. The \$25,000 revenue shortfall and the \$10,000 operating expense overrun more than offset it, producing a \$15,000 unfavorable variance in operating income.
 
-<MultipleChoice id="q-pxzd22">
+<MultipleChoice id="MCQ-FAR-00870">
 
 Bear Co. prepared the following budget for Year 2 and reported the following actual results:
 
@@ -1215,7 +1215,7 @@ Budgeted operating income is \$800,000 - \$480,000 - \$200,000 = \$120,000, and 
 
 "Favorable" describes the effect on income, not whether the result is good. Panda's favorable COGS variance may simply reflect lower sales volume rather than better cost control, and advertising spending well below plan is a favorable cost variance that could signal underinvestment. Variances are also only as good as the budget behind them: an unrealistic budget produces misleading variances, a single period does not reveal trends, and netting favorable against unfavorable variances can hide problems. A variance tells you where to look; it does not explain why results differed from plan.
 
-<MultipleChoice id="q-zxpxmx">
+<MultipleChoice id="MCQ-FAR-00871">
 
 Bear Co. budgeted \$100,000 of advertising expense for Year 2 and spent \$60,000. Its sales revenue for Year 2 was 15% below budget. Which of the following statements about the advertising variance is most appropriate?
 
@@ -1236,7 +1236,7 @@ A cost variance is favorable when actual cost is below budget, because it makes 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-epzvns">
+<MultipleChoice id="MCQ-FAR-00872">
 
 Kodiak Corp. is deciding whether to sell goods to Cub Entertainment on 30-day credit. Most of Cub's current assets are inventory that has been selling slowly. Which ratio would best show whether Cub can pay Kodiak within 30 days?
 
@@ -1253,7 +1253,7 @@ A supplier deciding on short-term credit cares about liquidity: whether the cust
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xpw5cq">
+<MultipleChoice id="MCQ-FAR-00873">
 
 At December 31, Year 2, Grizzly Inc. had a current ratio of 2.5, a quick ratio of 1.5, and current liabilities of \$200,000. Its current assets consisted of cash, marketable securities, net accounts receivable, inventory, and \$20,000 of prepaid expenses. What was Grizzly's inventory at December 31, Year 2?
 
@@ -1270,7 +1270,7 @@ Current assets are 2.5 × \$200,000 = \$500,000, and quick assets (cash, marketa
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pq7fs3">
+<MultipleChoice id="MCQ-FAR-00874">
 
 Polar Co. is looking for ways to shorten its cash conversion cycle. Other things equal, which of the following would shorten it?
 
@@ -1287,7 +1287,7 @@ The cash conversion cycle is days in inventory plus days sales outstanding minus
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bnepmj">
+<MultipleChoice id="MCQ-FAR-00875">
 
 Kodiak Partners reported net sales of \$1,500,000 and a gross profit margin of 40% for Year 2. Its inventory was \$160,000 at January 1, Year 2, and \$200,000 at December 31, Year 2. What was Kodiak's inventory turnover for Year 2?
 
@@ -1304,7 +1304,7 @@ A 40% gross profit margin means cost of goods sold is 60% of sales: \$1,500,000 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-688ws9">
+<MultipleChoice id="MCQ-FAR-00876">
 
 Panda Industries reported net sales of \$2,000,000 and a net profit margin of 9% for Year 2. Its income tax rate was 20%, and its interest expense was \$75,000. What was Panda's times interest earned ratio for Year 2?
 
@@ -1321,7 +1321,7 @@ Net income is 9% × \$2,000,000 = \$180,000. With a 20% tax rate, income before 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-antkcz">
+<MultipleChoice id="MCQ-FAR-00877">
 
 On December 31, Year 2, Polar Co. borrowed \$200,000 on a five-year note and immediately used the cash to buy back \$200,000 of its own common stock. What is the effect of the two transactions on Polar's return on assets and return on equity for Year 2, respectively?
 
@@ -1338,7 +1338,7 @@ The note brings in \$200,000 of cash and the buyback pays it out, so total asset
 
 </MultipleChoice>
 
-<MultipleChoice id="q-cr529m">
+<MultipleChoice id="MCQ-FAR-00878">
 
 Grizzly Inc. reported net income of \$860,000 for Year 2 and declared \$60,000 of dividends on its nonconvertible preferred stock. It had 180,000 shares of common stock outstanding on January 1, Year 2, and issued 40,000 more on July 1, Year 2. In December, Year 2, it paid common dividends of \$0.80 per share on all 220,000 shares. Its common stock closed the year at \$52 per share. What was Grizzly's price-to-earnings ratio for Year 2?
 
@@ -1355,7 +1355,7 @@ The weighted average number of common shares is 180,000 + 40,000 × 6/12 = 200,0
 
 </MultipleChoice>
 
-<MultipleChoice id="q-95m3mn">
+<MultipleChoice id="MCQ-FAR-00879">
 
 Bear Co. prepared the following budget for Year 2 and reported the following actual results:
 

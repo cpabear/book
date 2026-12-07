@@ -31,7 +31,7 @@ flowchart TB
 
 The cost of the goods finished during a period is the **cost of goods manufactured**: beginning work in process, plus the direct materials, direct labor, and overhead added during the period, minus ending work in process. The methods in this chapter and in [Activity-Based, Absorption, and Variable Costing](./activity-based-and-variable-costing.md) differ in how they get costs into Work in Process (by job or by department), how they spread overhead, and whether fixed overhead enters the inventory accounts at all.
 
-<MultipleChoice id="q-2skxqw">
+<MultipleChoice id="MCQ-BAR-00075">
 
 Panda Industries reported the following for Year 2. All of the materials it used in production were direct materials.
 
@@ -63,7 +63,7 @@ Direct materials used are beginning raw materials plus purchases minus ending ra
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gudswq">
+<MultipleChoice id="MCQ-BAR-00076">
 
 Kodiak Corp. builds custom trailers. Its manufacturing costs for March, Year 2, were:
 
@@ -97,7 +97,7 @@ Not every dollar paid to the people who build the products is direct labor. When
 
 Suppose a Bear Co. furniture maker paid \$20 an hour works 50 hours in a week, 10 of them overtime at time and a half, and spends 2 of the 50 hours waiting for a late delivery of walnut. Her pay is (50 × \$20) + (10 × \$10) = \$1,100. Direct labor is the 48 hours spent on jobs at the regular rate, \$960. Manufacturing overhead gets the other \$140: the \$100 premium and \$40 for the 2 idle hours. Had the overtime been worked to finish one customer's rush order, the \$100 premium would have gone to that order's job instead.
 
-<MultipleChoice id="q-c6bjtv">
+<MultipleChoice id="MCQ-BAR-00077">
 
 Grizzly Inc. builds custom cabinets and pays its cabinetmakers \$24 an hour, with time and a half for overtime. In one week its crew was paid for 500 hours, 60 of them overtime. Twenty of the 500 hours were idle time while the crew waited for a saw to be repaired. The overtime was needed to work through Grizzly's general backlog, not to rush any particular order. Grizzly applies overhead to jobs at \$15 per direct labor hour. What amount of the crew's pay for the week should Grizzly charge to manufacturing overhead?
 
@@ -122,7 +122,7 @@ Job order costing tracks costs to **individual jobs, batches, or contracts**. It
 
 Direct materials and direct labor are traced to each job from materials requisitions and time records. Manufacturing overhead cannot be traced, so it is **applied** to jobs at a rate. This combination of actual direct costs and applied overhead is called **normal costing**. A standard costing system goes one step further and charges standard amounts for all three, as [Variance Analysis](./variance-analysis.md#standard-costs) explains.
 
-<MultipleChoice id="q-h6vwxg">
+<MultipleChoice id="MCQ-BAR-00078">
 
 Grizzly Inc. builds custom cabinets and uses a normal costing system. Which of the following does Grizzly charge to each job?
 
@@ -159,7 +159,7 @@ Every job is charged \$15 of overhead for each direct labor hour it actually use
 
 Some companies use direct labor **cost** as the base, which makes the rate a percentage. Had Bear Co. estimated its direct labor cost at \$800,000 (40,000 hours at \$20), the rate would be \$600,000 ÷ \$800,000 = 75% of direct labor cost, and a job with \$2,400 of direct labor would be charged \$1,800 of overhead. Whatever the base, the rate is applied to the job's actual use of that same base: hours for an hourly rate, labor dollars for a percentage of labor cost.
 
-<MultipleChoice id="q-hawdjr">
+<MultipleChoice id="MCQ-BAR-00079">
 
 Panda Industries builds custom store fixtures. Its factory heating bills peak in the winter, and its production volume rises and falls with orders from month to month. Panda applies overhead to jobs with a predetermined annual rate based on direct labor hours, rather than a rate computed each month from that month's actual overhead and hours. Which of the following is the main advantage of Panda's approach?
 
@@ -193,7 +193,7 @@ In March, Bear Co. built 20 conference tables for a hotel chain as Job 301. Bear
 
 The \$550 per table is the basis for the job's gross margin and for bidding on similar work. Notice that the \$1,800 of overhead is an estimate, \$15 for every hour worked, and not the overhead the job actually caused.
 
-<MultipleChoice id="q-twgwcf">
+<MultipleChoice id="MCQ-BAR-00080">
 
 Sun Bear Co. builds custom display cases and applies manufacturing overhead on machine hours. At the start of Year 2, it estimated overhead of \$720,000, 48,000 machine hours, and 30,000 direct labor hours. Job 52, an order for 30 display cases, used \$3,000 of direct materials and 150 direct labor hours at \$18 an hour, and it ran 90 machine hours. Actual overhead for Year 2 turned out to be \$750,000. What is the cost of one display case in Job 52?
 
@@ -278,7 +278,7 @@ The job cost sheets show where the year's \$1,815,000 of manufacturing costs end
 
 The cost of goods manufactured is the \$1,815,000 of costs added, minus the \$200,000 still in process at year-end, or \$1,615,000. Cost of goods sold is that amount minus the \$300,000 of finished jobs not yet delivered, or \$1,315,000.
 
-<MultipleChoice id="q-t3rtu2">
+<MultipleChoice id="MCQ-BAR-00081">
 
 Cub Co. builds custom boats and applies manufacturing overhead at 150% of direct labor cost. At December 31, Year 2, its job cost sheets show the following:
 
@@ -303,7 +303,7 @@ Work in process is supported by the cost sheets of the jobs still unfinished, Jo
 
 </MultipleChoice>
 
-<MultipleChoice id="q-chzbeg">
+<MultipleChoice id="MCQ-BAR-00082">
 
 Sun Bear Co. uses job order costing and applies overhead at \$20 per direct labor hour. During Year 2, it requisitioned \$310,000 of materials, of which \$25,000 were indirect materials. Factory employees earned \$520,000: \$440,000 for 22,000 direct labor hours and \$80,000 of indirect labor. Other actual overhead, including factory depreciation and utilities, was \$360,000. What total amount should Sun Bear debit to Work in Process for Year 2?
 
@@ -362,7 +362,7 @@ Closing **underapplied** overhead to cost of goods sold **increases** cost of go
 
 :::
 
-<MultipleChoice id="q-wv6shs">
+<MultipleChoice id="MCQ-BAR-00083">
 
 Kodiak Corp. builds custom trailers and applies manufacturing overhead to jobs using machine hours. At the start of Year 2, it estimated overhead of \$504,000 and 36,000 machine hours. During Year 2, its jobs used 34,000 machine hours, and actual overhead was \$487,000. Before any adjustment for overhead, cost of goods sold was \$1,250,000. Kodiak closes over- or underapplied overhead to cost of goods sold. What amount should Kodiak report as cost of goods sold for Year 2?
 
@@ -387,7 +387,7 @@ Cost of goods sold becomes \$1,261,000. Closing underapplied overhead increases 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-y2p94b">
+<MultipleChoice id="MCQ-BAR-00084">
 
 Panda Industries applies overhead to jobs at a predetermined rate. For Year 2, it applied \$600,000 of overhead and incurred \$570,000. Before any adjustment for the overhead balance, its year-end accounts showed:
 
@@ -437,7 +437,7 @@ Machining also expects 10,000 direct labor hours, so a plantwide rate on direct 
 
 The two approaches give about the same job costs when every job uses the departments in about the same proportions. When jobs differ in how they use the departments, and the departments' rates differ, departmental rates cost the jobs more accurately. Activity-based costing, in [Activity-Based, Absorption, and Variable Costing](./activity-based-and-variable-costing.md#activity-based-costing-abc), takes the same idea further.
 
-<MultipleChoice id="q-x8fqyh">
+<MultipleChoice id="MCQ-BAR-00085">
 
 Panda Industries builds custom store fixtures in two departments and applies overhead with departmental rates. For Year 2 it estimated:
 
@@ -476,7 +476,7 @@ Kodiak Corp.'s plant has two service departments. Maintenance costs \$100,000 an
 
 Under the step-down method, Maintenance sends \$20,000 (1,000 of its 5,000 hours) to Personnel, \$60,000 to Machining, and \$20,000 to Assembly. Personnel then allocates \$80,000, its own \$60,000 plus the \$20,000 it received, to Machining and Assembly alone, 20/50 and 30/50, or \$32,000 and \$48,000. Either way, all \$160,000 reaches the two production departments; the methods differ only in how it is split.
 
-<MultipleChoice id="q-te89v6">
+<MultipleChoice id="MCQ-BAR-00086">
 
 Sun Bear Co. builds custom display cases in two production departments, Fabrication and Finishing, supported by two service departments, Maintenance and Information Technology (IT). It allocates service department costs with the direct method. For Year 2, Maintenance's costs of \$120,000 are allocated on maintenance hours: 500 for IT, 2,700 for Fabrication, and 1,800 for Finishing. IT's costs of \$80,000 are allocated on help desk tickets: 40 from Maintenance, 60 from Fabrication, and 100 from Finishing. What total service department cost should Sun Bear allocate to Fabrication?
 
@@ -493,7 +493,7 @@ The direct method allocates each service department's costs to the production de
 
 </MultipleChoice>
 
-<MultipleChoice id="q-5hemmf">
+<MultipleChoice id="MCQ-BAR-00087">
 
 Cub Co. builds custom boats in two production departments, Hull and Rigging, supported by two service departments, Personnel and Maintenance. It uses the step-down method and allocates Personnel first. Personnel's costs of \$40,000 are allocated on employees: 20 in Maintenance, 30 in Hull, and 50 in Rigging. Maintenance's own costs of \$152,000 are allocated on maintenance hours: 1,000 for Personnel, 3,000 for Hull, and 2,000 for Rigging. What total service department cost should Cub allocate to the Hull Department?
 
@@ -518,7 +518,7 @@ Process costing accumulates costs by **department or process** instead of by job
 
 The difficulty is that at the end of a period some units are only partly finished. Process costing handles them with **equivalent units of production (EUP)**: the number of whole units that the work done would have completed. Four hundred units that are 25% converted represent 100 equivalent units of conversion. Because materials and conversion are often added at different points, equivalent units are counted separately for each. A common pattern, used below, is that materials are added at the start of the process, so every unit in process has all of its materials, while conversion costs are added evenly, so a unit that is 25% complete has a quarter of its conversion cost.
 
-<MultipleChoice id="q-myrave">
+<MultipleChoice id="MCQ-BAR-00088">
 
 Cub Co. opened a new Tinting Department on March 1, Year 2, so the department had no beginning work in process. It adds all materials at the start of the process and conversion costs evenly. During March, it started 12,000 units and completed and transferred out 10,000. The 2,000 units still in process on March 31 were 30% complete as to conversion. How many equivalent units of conversion did the department produce in March?
 
@@ -552,7 +552,7 @@ The two methods differ only in how they treat **beginning work in process**:
 | **Weighted average** | Its costs and the work already done on it are blended with the current period's | A blend of last period's and this period's costs |
 | **FIFO** | Its costs are kept separate; only the work to finish it counts this period | This period's costs only |
 
-<MultipleChoice id="q-ekyytu">
+<MultipleChoice id="MCQ-BAR-00089">
 
 Polar Inc.'s Freezing Department had gallons in process at both the start and the end of July, and it prepares a production cost report each month. Which of the following is true of the weighted average method but not of the FIFO method?
 
@@ -588,7 +588,7 @@ Both methods follow the same five steps and differ only in beginning work in pro
 
 **Step 1, physical flow.** The department had 21,000 gallons to account for (3,000 on hand plus 18,000 started). It transferred out 17,000, made up of the 3,000 beginning gallons it finished and 14,000 gallons it both started and completed in June, and it holds 4,000 in ending WIP. That is 21,000 gallons accounted for.
 
-<MultipleChoice id="q-7t7qt9">
+<MultipleChoice id="MCQ-BAR-00090">
 
 Grizzly Industries' Assembly Department had 2,500 units in process on September 1, Year 2, that were 60% complete as to conversion. It started 22,000 units in September, and on September 30 it had 3,500 units in process that were 20% complete. How many units did the department both start and complete in September?
 
@@ -633,7 +633,7 @@ The total cost per equivalent unit is \$14.80, and costs are assigned at that ra
 | **Ending WIP** | **\$29,500** |
 | **Costs accounted for** | **\$281,100** |
 
-<MultipleChoice id="q-4xg954">
+<MultipleChoice id="MCQ-BAR-00091">
 
 Grizzly Industries' Molding Department adds materials when units are 60% converted and adds conversion costs evenly. It uses the weighted average method. On May 1, Year 2, it had 2,000 units in process that were 70% converted, carrying \$9,000 of materials cost and \$8,400 of conversion cost. It started 18,000 units in May and added \$66,000 of materials cost and \$127,600 of conversion cost. On May 31, it had 5,000 units in process that were 40% converted. What cost should the department assign to its May 31 work in process?
 
@@ -650,7 +650,7 @@ The department completed 2,000 + 18,000 - 5,000 = 15,000 units. Under the weight
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pmfpzv">
+<MultipleChoice id="MCQ-BAR-00092">
 
 Grizzly Industries' Coating Department uses the weighted average method. It adds materials at the start of the process and conversion costs evenly. On August 1, Year 2, it had 4,000 gallons in process that were 50% converted, carrying \$12,000 of conversion cost. In August it started 20,000 gallons and added \$144,000 of conversion cost, and on August 31 it had 8,000 gallons in process that were 50% converted. What was the department's conversion cost per equivalent unit for August?
 
@@ -710,7 +710,7 @@ Cr. Work in Process (Mixing)[a] 251,100
 
 In the Freezing Department, the \$251,100 is **transferred-in cost**, treated like a material added at the start of that department's process.
 
-<MultipleChoice id="q-c9wgzx">
+<MultipleChoice id="MCQ-BAR-00093">
 
 Moon Bear Outdoors' Molding Department adds all materials at the start of the process and conversion costs evenly, and it uses the FIFO method. On June 1, Year 2, it had 4,000 units in process that were 30% converted, carrying \$27,200 of costs from May. It started 16,000 units in June, and on June 30 it had 2,000 units in process that were 50% converted. June's costs per equivalent unit were \$5.00 for materials and \$7.50 for conversion. What cost should the department transfer out for the units it completed in June?
 
@@ -727,7 +727,7 @@ The department completed 4,000 + 16,000 - 2,000 = 18,000 units: the 4,000 beginn
 
 </MultipleChoice>
 
-<MultipleChoice id="q-uwh4dx">
+<MultipleChoice id="MCQ-BAR-00094">
 
 Polar Inc.'s Freezing Department receives ice cream mix from the Mixing Department and adds its own conversion costs evenly. Freezing uses the FIFO method, and its July costs per equivalent unit were \$15.00 for transferred-in cost and \$6.00 for conversion. On July 31, it had 5,000 gallons in process that were 60% complete as to conversion. How many equivalent units of transferred-in cost and of conversion, respectively, are in Freezing's July 31 work in process?
 
@@ -758,7 +758,7 @@ FIFO equivalent units equal weighted average equivalent units minus the work alr
 
 :::
 
-<MultipleChoice id="q-g3hr85">
+<MultipleChoice id="MCQ-BAR-00095">
 
 Cub Co.'s Mixing Department makes paint. It adds all materials at the start of the process and conversion costs evenly. On July 1, Year 2, it had 5,000 gallons in process that were 60% complete as to conversion. It started 30,000 gallons in July, and on July 31 it had 8,000 gallons in process that were 25% complete as to conversion. Conversion costs added in July were \$520,000. Under the FIFO method, what are the department's equivalent units of conversion for July?
 
@@ -775,7 +775,7 @@ The department completed 5,000 + 30,000 - 8,000 = 27,000 gallons: the 5,000 begi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hc6hjr">
+<MultipleChoice id="MCQ-BAR-00096">
 
 Under which of the following conditions are the weighted average and FIFO methods most likely to assign materially different costs to the units a process costing department transfers out?
 
@@ -814,7 +814,7 @@ Dr. Loss from Abnormal Spoilage[lo] 12,400
 Cr. Work in Process (Freezing)[a] 400,000
 ```
 
-<MultipleChoice id="q-ajg4xv">
+<MultipleChoice id="MCQ-BAR-00097">
 
 Grizzly Industries' Finishing Department inspects units at the end of its process and uses the weighted average method. Normal spoilage is 2.5% of the good units that pass inspection. In March, Year 2, 26,000 units reached inspection: 25,000 passed and 1,000 were spoiled. On March 31, another 3,000 units were in process, 40% complete. The department's cost per equivalent unit for March was \$12.00. What amount should Grizzly report as a loss from abnormal spoilage for March?
 
@@ -831,7 +831,7 @@ Normal spoilage is 2.5% × 25,000 good units = 625 units, so abnormal spoilage i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gyfkkb">
+<MultipleChoice id="MCQ-BAR-00098">
 
 Panda Industries' Assembly Department, the last step in its process, inspects units at the end of the process. Normal spoilage is 5% of the good units that pass inspection. In October, Year 2, 12,000 units passed inspection and 800 were spoiled. The department's cost per equivalent unit for October was \$15.00, and its October 31 work in process held \$21,000 of cost. What cost should the department transfer to Finished Goods for October?
 
@@ -858,7 +858,7 @@ A **by-product** has a small sales value compared with the main products. Under 
 
 Joint costs are sunk by the time the products split off, so they play no part in deciding whether to sell a product at split-off or process it further. Process it further only if the added revenue exceeds the separable costs.
 
-<MultipleChoice id="q-9mgpvh">
+<MultipleChoice id="MCQ-BAR-00099">
 
 Panda Industries makes two joint products, Alpha and Beta, in one process. In Year 2 the joint process cost \$250,000 and yielded 4,000 pounds of Alpha and 6,000 pounds of Beta, neither of which can be sold at the split-off point. Panda processed Alpha further at a cost of \$80,000 and sold it for \$320,000, and processed Beta further at a cost of \$20,000 and sold it for \$180,000. Its selling and administrative expenses were \$45,000. Panda allocates joint costs by the net realizable value method and had no inventories at the start or end of the year. What gross profit should Panda report on Alpha for Year 2?
 
@@ -875,7 +875,7 @@ The NRVs are \$320,000 - \$80,000 = \$240,000 for Alpha and \$180,000 - \$20,000
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qx6eb7">
+<MultipleChoice id="MCQ-BAR-00100">
 
 Sun Bear Co.'s joint process cost \$120,000 in June, Year 2, and yielded two main products and a by-product. Product M, 7,000 pounds, had a sales value at split-off of \$100,000, and Product N, 3,000 pounds, had a sales value at split-off of \$60,000. The by-product, a residue, will sell for \$8,000 after \$2,000 of selling and delivery costs. Sun Bear records its by-product in inventory when it is produced and allocates the rest of the joint cost by relative sales value at split-off. How much joint cost should Sun Bear allocate to Product M for June?
 
@@ -911,15 +911,15 @@ Under the production method, the by-product goes into inventory at its NRV, \$8,
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-u7hmwy */} **Sun Bear Co.** applies overhead on machine hours. For the year it estimated \$900,000 of overhead and 60,000 machine hours. It actually used 58,000 machine hours and incurred \$880,000 of overhead. What is the predetermined overhead rate, how much overhead was applied, and was overhead over- or underapplied?
+1. {/* #PRB-BAR-00001 */} **Sun Bear Co.** applies overhead on machine hours. For the year it estimated \$900,000 of overhead and 60,000 machine hours. It actually used 58,000 machine hours and incurred \$880,000 of overhead. What is the predetermined overhead rate, how much overhead was applied, and was overhead over- or underapplied?
 
-2. {/* #q-txac8a */} Continuing question 1, Sun Bear Co. considers the balance material. Of the year's applied overhead, 20% is in ending Work in Process, 30% in ending Finished Goods, and 50% in Cost of Goods Sold. Give the entry to dispose of the balance.
+2. {/* #PRB-BAR-00002 */} Continuing question 1, Sun Bear Co. considers the balance material. Of the year's applied overhead, 20% is in ending Work in Process, 30% in ending Finished Goods, and 50% in Cost of Goods Sold. Give the entry to dispose of the balance.
 
-3. {/* #q-vzpku7 */} **Panda Industries'** Blending Department adds materials at the start of the process and conversion costs evenly. It began the month with 2,000 units that were 30% complete, started 10,000 units, and ended with 1,500 units that were 60% complete. Compute equivalent units for materials and conversion under the weighted average and FIFO methods.
+3. {/* #PRB-BAR-00003 */} **Panda Industries'** Blending Department adds materials at the start of the process and conversion costs evenly. It began the month with 2,000 units that were 30% complete, started 10,000 units, and ended with 1,500 units that were 60% complete. Compute equivalent units for materials and conversion under the weighted average and FIFO methods.
 
-4. {/* #q-zfp6ht */} Continuing question 3, the Blending Department added \$54,000 of conversion costs during the month. Under FIFO, what is the conversion cost per equivalent unit, and how much conversion cost is assigned to ending work in process?
+4. {/* #PRB-BAR-00004 */} Continuing question 3, the Blending Department added \$54,000 of conversion costs during the month. Under FIFO, what is the conversion cost per equivalent unit, and how much conversion cost is assigned to ending work in process?
 
-5. {/* #q-aj2e7g */} Would each of these businesses use job order or process costing? (a) A regional CPA firm's audit engagements. (b) A soft drink bottler. (c) A shipyard building three ferries. (d) A paint manufacturer.
+5. {/* #PRB-BAR-00005 */} Would each of these businesses use job order or process costing? (a) A regional CPA firm's audit engagements. (b) A soft drink bottler. (c) A shipyard building three ferries. (d) A paint manufacturer.
 
 :::tip[Answers]
 
@@ -939,7 +939,7 @@ Under the production method, the by-product goes into inventory at its NRV, \$8,
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-a8p56x">
+<MultipleChoice id="MCQ-BAR-00101">
 
 Kodiak Corp. builds custom trailers and applies manufacturing overhead to jobs at \$25 per direct labor hour. Its records for Year 2 show:
 
@@ -969,7 +969,7 @@ Applied overhead is 10,000 hours × \$25 = \$250,000. Cost of goods manufactured
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2f6cbw">
+<MultipleChoice id="MCQ-BAR-00102">
 
 Panda Industries applies manufacturing overhead with a predetermined rate per direct labor hour, set at the start of the year from its estimates of overhead and direct labor hours. Which of the following, by itself, would cause Panda's overhead to be overapplied at year-end?
 
@@ -986,7 +986,7 @@ Applied overhead is the predetermined rate times actual hours, so it rises and f
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qbrktj">
+<MultipleChoice id="MCQ-BAR-00103">
 
 Grizzly Inc. builds custom cabinets in two production departments, Machining and Assembly, supported by two service departments, Maintenance and Personnel. It allocates service department costs with the direct method and then computes a rate for each production department. For Year 2, Maintenance's \$120,000 of cost is allocated on maintenance hours: 2,000 for Personnel, 4,000 for Machining, and 2,000 for Assembly. Personnel's \$50,000 is allocated on employees: 10 in Maintenance, 20 in Machining, and 30 in Assembly. Assembly's own estimated overhead is \$300,000, and it applies overhead on 20,000 estimated direct labor hours. Job 75 used 80 machine hours in Machining and 120 direct labor hours in Assembly. How much Assembly Department overhead should Grizzly apply to Job 75?
 
@@ -1003,7 +1003,7 @@ Under the direct method, Maintenance's cost is allocated on the 6,000 hours work
 
 </MultipleChoice>
 
-<MultipleChoice id="q-6guwdy">
+<MultipleChoice id="MCQ-BAR-00104">
 
 Sun Bear Co.'s Pressing Department adds all materials at the start of the process and conversion costs evenly, and it uses the weighted average method. On April 1, Year 2, it had 2,000 units in process, 50% converted, carrying \$8,800 of materials cost and \$4,400 of conversion cost. In April it started 20,000 units and added \$101,200 of materials cost and \$166,600 of conversion cost. On April 30, 4,000 units were in process, 25% converted. What cost should the department transfer out for April?
 
@@ -1020,7 +1020,7 @@ The department completed 2,000 + 20,000 - 4,000 = 18,000 units. Weighted average
 
 </MultipleChoice>
 
-<MultipleChoice id="q-peba2q">
+<MultipleChoice id="MCQ-BAR-00105">
 
 Grizzly Industries' Plating Department adds conversion costs evenly. On June 1, Year 2, it had 10,000 units in process that were 30% complete as to conversion, and on June 30 it had 8,000 units in process that were 60% complete. Its equivalent units of conversion for June under the weighted average method were 52,000. How many equivalent units of conversion did the department produce in June under the FIFO method?
 
@@ -1037,7 +1037,7 @@ Weighted average counts all the work in the units completed and in ending work i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-dwx8tu">
+<MultipleChoice id="MCQ-BAR-00106">
 
 Cub Co.'s Tinting Department uses the weighted average method, adds conversion costs evenly, and inspects units at the end of the process. In May, Year 2, 9,000 units passed inspection and 500 were spoiled. Normal spoilage is 4% of the good units. On May 31, 1,000 units were in process, 40% complete as to conversion. How many equivalent units of conversion did the department have for May?
 

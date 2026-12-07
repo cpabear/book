@@ -36,7 +36,7 @@ When asked to classify a threat agent, answer two questions: is the actor **inte
 
 **Example:** **Bear Co.** discovers that a former contractor kept working VPN credentials after the engagement ended and used them to view financial data. Most security frameworks treat this as an **internal (insider) threat**, because the person's access came from an authorized relationship with Bear Co. The root cause is a failure to revoke access when the engagement ended.
 
-<MultipleChoice id="q-8adhs6">
+<MultipleChoice id="MCQ-ISC-00427">
 
 A database administrator who works for the contractor that maintains Bear Co.'s ERP system uses the VPN access Bear gave the contractor to copy Bear's customer list, which he plans to sell to a criminal group. How should this threat agent be classified: internal or external, and nation-state sponsored or not, respectively?
 
@@ -53,7 +53,7 @@ Classify a threat agent by answering two questions. Internal threats come from p
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7jpp97">
+<MultipleChoice id="MCQ-ISC-00428">
 
 A security researcher with no connection to Polar Inc. probes Polar's customer portal without asking Polar's permission and finds that it is open to SQL injection. She copies no data, asks for no payment, and promotes no cause. She emails Polar's security team a description of the flaw so that it can be fixed. How is this researcher best described?
 
@@ -78,7 +78,7 @@ The reverse case is the **recruited insider**. Criminal groups, competitors, and
 
 **Example:** An attacker phishes the password of a **Grizzly Inc.** accounts payable clerk, signs in to the vendor master file as the clerk, and changes a vendor's bank account number. The change log shows the clerk's user ID, but the threat agent is external. Multi-factor authentication would have kept the stolen password from opening the account on its own.
 
-<MultipleChoice id="q-w7ge53">
+<MultipleChoice id="MCQ-ISC-00429">
 
 An attacker buys a list of passwords leaked in a breach at an online retailer. One belongs to Kodiak Corp.'s payroll manager, who used the same password for Kodiak's payroll system, which requires only a password to sign in. The attacker signs in to the payroll system as the payroll manager and changes the direct deposit accounts of 12 employees. Kodiak's activity log shows every change under the payroll manager's user ID. How should the person who changed the accounts be classified?
 
@@ -115,7 +115,7 @@ Physical attacks exploit the physical environment rather than software:
 
 The defenses are physical and procedural: badge readers, guards, and mantraps (an entry with two interlocking doors that admits one person at a time) against tailgating; cross-cut shredding of paper and wiping or destroying old drives before disposal against dumpster diving; privacy screens and clean-desk rules against shoulder surfing; and device encryption against theft.
 
-<MultipleChoice id="q-8zqb7d">
+<MultipleChoice id="MCQ-ISC-00430">
 
 Over several weeks, a person working for a competitor takes printed vendor price lists, draft contracts, and an old laptop hard drive from the recycling bins behind Grizzly Inc.'s office. Which type of attack is this, and which control would best prevent it, respectively?
 
@@ -136,7 +136,7 @@ Dumpster diving exploits what an organization throws away: printed reports, cont
 
 A **distributed denial of service (DDoS)** attack floods a server, application, or network with traffic from many sources at once, so legitimate users cannot reach it. The traffic usually comes from a **botnet**, a network of compromised computers and devices controlled by the attacker. A DDoS attack targets **availability** rather than stealing data, though attackers sometimes use one as a distraction while they attempt something else.
 
-<MultipleChoice id="q-cmwcg3">
+<MultipleChoice id="MCQ-ISC-00431">
 
 On the busiest shopping day of the year, Panda Industries' online store is unreachable for six hours. Its servers receive millions of requests a minute from tens of thousands of home routers and cameras around the world, all infected with the same malware. No data is changed or taken. Which type of attack is this, and which security objective does it primarily target, respectively?
 
@@ -167,7 +167,7 @@ A distributed denial of service attack floods a server, application, or network 
 | **Rootkit** | Hides deep in the operating system to give the attacker persistent, hidden access | Installed after an initial compromise |
 | **Keylogger** | Records keystrokes to capture passwords and card numbers | Through a Trojan or physical access |
 
-<MultipleChoice id="q-zhd5yn">
+<MultipleChoice id="MCQ-ISC-00432">
 
 Over two hours one night, malware spreads from one of Polar Inc.'s file servers to 140 others. No employee opened an attachment, clicked a link, or installed a program; the malware copied itself from server to server by exploiting an unpatched flaw in a file-sharing service. Which type of malware is this?
 
@@ -190,7 +190,7 @@ Two more kinds of malware are built to avoid notice. A **logic bomb** is malicio
 
 **Fileless malware** writes no program file to disk. It runs in memory and works through tools already built into the operating system, such as PowerShell and other scripting tools that administrators use every day, so antivirus software that scans files for known signatures finds nothing to flag. Restarting the computer clears it from memory, which is why attackers often add a scheduled task or a registry setting that starts it again. The defenses watch behavior rather than files: endpoint detection and response (EDR) tools that flag unusual use of scripting tools, limits on who may run those tools, and logging of the commands they run.
 
-<MultipleChoice id="q-phzarh">
+<MultipleChoice id="MCQ-ISC-00433">
 
 A programmer at Bear Co. who expects to be laid off adds code to the payroll program that will erase the employee master file if his own employee number is ever marked as terminated. He moves the changed program into production himself, and the code sits unnoticed for eight months. When Bear terminates him, the code runs and the file is erased. Which type of malware is this, and which control would most likely have prevented it, respectively?
 
@@ -207,7 +207,7 @@ A logic bomb is malicious code hidden in a legitimate program that stays dormant
 
 </MultipleChoice>
 
-<MultipleChoice id="q-574kkb">
+<MultipleChoice id="MCQ-ISC-00434">
 
 An attacker who stole a Polar Inc. administrator's password uses PowerShell, a scripting tool built into the server's operating system, to load code directly into the memory of a file server and send copies of files to an outside address. Nothing is written to the server's disk, and the nightly antivirus scan of the server's files reports no threats. Which control would most likely detect this activity?
 
@@ -242,7 +242,7 @@ Fileless malware runs in memory and uses tools already on the system, such as Po
 
 Social engineering is one of the most common ways attackers get in, and technical controls cannot fully stop it because it targets people. **Security awareness training**, together with procedures such as calling a vendor back at a known number before changing its bank details, is the key control.
 
-<MultipleChoice id="q-q8acfh">
+<MultipleChoice id="MCQ-ISC-00435">
 
 A payroll clerk at Kingfisher Industries gets a telephone call from a man who says he works in the fraud department of Kingfisher's bank. He says a fraudulent transfer is under way and asks the clerk to read him the company's online banking password so that he can stop it. The caller does not work for the bank. Which type of social engineering attack is this?
 
@@ -259,7 +259,7 @@ Social engineering attacks are told apart mainly by their medium and their targe
 
 </MultipleChoice>
 
-<MultipleChoice id="q-w3vqcf">
+<MultipleChoice id="MCQ-ISC-00436">
 
 One morning, several USB drives labeled "Executive Bonuses - Confidential" are found in the parking lot of Grizzly Inc.'s headquarters. An accounts payable clerk picks one up and plugs it into her office computer to see what is on it. The drive installs malware that gives an outside attacker remote access to her computer. No one contacted the clerk beforehand. Which type of social engineering attack is this?
 
@@ -284,7 +284,7 @@ A **watering hole attack** is named for a predator that waits where its prey com
 
 **Example:** Attackers who want into **Bear Co.**'s accounting department compromise the support forum of the accounting software Bear uses. Bear's accountants visit the forum every week. Those whose browsers had the latest security updates are unharmed; one whose browser was months out of date is infected. That is a watering hole attack.
 
-<MultipleChoice id="q-u4t2up">
+<MultipleChoice id="MCQ-ISC-00437">
 
 Several Kodiak Corp. employees type the correct address of Kodiak's bank into their web browsers and land on a page that looks exactly like the bank's sign-in page, which collects their passwords. None of them received an email or text message about the bank. Kodiak's IT staff find that the records on the DNS server Kodiak's computers use had been changed to send the bank's address to a server the attacker controls. The employees' computers run up-to-date antivirus software. Which attack is this?
 
@@ -301,7 +301,7 @@ Pharming redirects users who type a correct address to a fake site by corrupting
 
 </MultipleChoice>
 
-<MultipleChoice id="q-kqqgnd">
+<MultipleChoice id="MCQ-ISC-00438">
 
 Several engineers at Panda Industries find malware on their laptops. Investigators trace the infections to the website of a trade association for packaging engineers, which the engineers visit weekly for industry news. Attackers had altered the site to exploit a flaw in the engineers' web browser for which the browser's maker had released a fix three months earlier. Panda's laptops encrypt their hard drives, and none of the engineers clicked a link in an email. Which control would most likely have prevented the infections?
 
@@ -326,7 +326,7 @@ This is a watering hole attack: the attackers compromised a legitimate site that
 
 The usual sign of a SIM swap is a phone that suddenly loses mobile service while it is still in the owner's hand. The defense is to send login codes through an authenticator app or a hardware security key, which are not tied to the phone number, rather than by text message, and to ask the carrier to require a PIN before moving the number.
 
-<MultipleChoice id="q-vfzefh">
+<MultipleChoice id="MCQ-ISC-00439">
 
 Bear Co.'s controller receives the login codes for Bear's online banking by text message. Her password was exposed earlier in a data breach at an unrelated website. One afternoon, her phone, which never leaves her possession, suddenly loses its mobile service. Within the hour, someone signs in to Bear's bank account with her password and a login code sent by text to her phone number, and initiates a wire. Which attack most likely let the attacker receive the login code?
 
@@ -353,7 +353,7 @@ Because spraying stays under the limit for any one account, its defenses work ac
 
 **Example:** **Grizzly Inc.** locks an account after five failed attempts within 30 minutes. An attacker who tries 1,000 common passwords against the controller's account is stopped after five guesses, when the account locks. An attacker who instead tries the same 10 common passwords against each of Grizzly's 2,000 accounts, one password per round with an hour between rounds, makes 20,000 guesses without locking a single account.
 
-<MultipleChoice id="q-kd3r5s">
+<MultipleChoice id="MCQ-ISC-00440">
 
 Bear Co.'s security team reviews the overnight sign-in logs for its email system, which locks an account after five failed attempts. The logs show one failed attempt on each of 1,800 accounts, all with the same password and all within 20 minutes from a small group of internet addresses, followed two hours later by a second round using a different password. No account was locked, and two of the sign-ins succeeded. Which attack does this pattern show?
 
@@ -370,7 +370,7 @@ Password spraying turns the usual guessing attack sideways: one password against
 
 </MultipleChoice>
 
-<MultipleChoice id="q-th9rfj">
+<MultipleChoice id="MCQ-ISC-00441">
 
 After a password spraying attack, Kodiak Corp. finds that 6 of its 2,400 employees had passwords such as "Password1!" and "Welcome123!". Kodiak locks an account after five failed attempts and requires passwords of at least 10 characters that include a number and a symbol. Its older inventory system cannot support multi-factor authentication. Which additional control would best reduce the risk that the next spraying attack against the inventory system succeeds?
 
@@ -408,7 +408,7 @@ The blueprint lists specific **techniques** used to carry out cyber-attacks:
 
 Buffer overflows, SQL injection, and cross-site scripting all exploit software that trusts its input. **Input validation** and secure coding practices (such as parameterized database queries) prevent them. Other techniques need different defenses: timestamps and one-time tokens defeat replay attacks, and careful design of check-then-act logic prevents race conditions.
 
-<MultipleChoice id="q-6dsxem">
+<MultipleChoice id="MCQ-ISC-00442">
 
 An attacker on Polar Inc.'s network records a user's encrypted login message as it crosses the network. Later, without ever decrypting the message or learning the password, the attacker sends the same message to the server, which accepts it and logs the attacker in as the user. Which technique did the attacker use, and which control would best defend against it, respectively?
 
@@ -425,7 +425,7 @@ In a replay attack, the attacker captures valid authentication data or a valid m
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xvnesd">
+<MultipleChoice id="MCQ-ISC-00443">
 
 Polar Inc.'s customer portal lets customers post comments in a product forum. An attacker posts a comment with a hidden script. Each customer who later opens the forum page runs the script in his or her own browser, and the script sends that customer's session token to the attacker, who uses it to act as the customer. Which technique did the attacker use to plant the script?
 
@@ -450,7 +450,7 @@ A race condition is easiest to see in a worked case. Many programs check somethi
 
 The weakness is in the program's logic, not in its input. Every order was well formed, so input validation finds nothing wrong. The fix is to make the check and the update one indivisible step, for example by locking the card's record so that a second order must wait until the first has finished, or by having the database deduct the amount in a single operation only if the balance still covers it. A reconciliation of gift card sales against card balances can detect the loss afterward, but only the locking prevents it. The same flaw can give away access rather than money, as when a program checks a user's rights to a file and the attacker swaps the file before the program opens it.
 
-<MultipleChoice id="q-b39k2z">
+<MultipleChoice id="MCQ-ISC-00444">
 
 Kodiak Corp.'s expense system gives each employee a \$2,000 monthly travel allowance and limits any single claim to \$1,000. For each claim, the system reads the employee's remaining allowance, confirms that the claim fits, and then records the claim and the new balance. An employee with \$500 of allowance left opens four browser windows and submits a \$500 claim from each at the same instant. All four claims are approved, and the remaining allowance shows \$0. Which technique did the employee exploit, and which control would best prevent it, respectively?
 
@@ -486,7 +486,7 @@ You may also see the **Lockheed Martin Cyber Kill Chain**, an older model that d
 
 Both models carry the same lesson: the earlier in the chain the defender detects and breaks the attack, the less damage it does. Reconnaissance is hard to detect, but an alert at the gaining-access or privilege-escalation stage can stop an attacker before any data leaves the building.
 
-<MultipleChoice id="q-daq8ub">
+<MultipleChoice id="MCQ-ISC-00445">
 
 An attacker gets into Panda Industries' network with a phished employee's password and then exploits an unpatched flaw to obtain administrator rights. Next, the attacker creates a new administrator account with an ordinary-looking name and installs a hidden remote-access program. When Panda's help desk resets the phished employee's password the next day, the attacker can still get in. Which stage of a cyber-attack do the new account and the hidden program represent?
 
@@ -503,7 +503,7 @@ The blueprint's stages are reconnaissance, gaining access, escalation of privile
 
 </MultipleChoice>
 
-<MultipleChoice id="q-j9ajra">
+<MultipleChoice id="MCQ-ISC-00446">
 
 An attacker targeting Panda Industries spends two weeks studying Panda's website, press releases, and employees' social media profiles, and learns that Panda's purchasing staff use an older version of a spreadsheet program. The attacker then builds a spreadsheet, made to look like a supplier's price list, containing code that exploits a flaw in that version. The attacker has not yet sent the file to anyone at Panda. Under the Lockheed Martin Cyber Kill Chain, which step has the attacker most recently completed?
 
@@ -528,7 +528,7 @@ The controls take the logs out of the attacker's reach. Each system sends its lo
 
 **Example:** An attacker gains administrator rights on **Bear Co.**'s file server, copies the payroll folder, and then clears the server's security log. Because the server had sent each entry to Bear's SIEM within seconds of writing it, the security team still has the record of the sign-in, the copy, and the clearing of the log itself, and the clearing sets off an alert.
 
-<MultipleChoice id="q-5hb3yw">
+<MultipleChoice id="MCQ-ISC-00447">
 
 An attacker who obtained administrator rights on Grizzly Inc.'s ERP server copied customer records and then deleted the server's activity logs for the past month. The logs were kept only on the server, which Grizzly's ERP administrators manage, for 12 months, and the IT manager reviewed them monthly. Investigators now cannot tell which records were taken. Which control would best have preserved the evidence?
 
@@ -565,7 +565,7 @@ Cloud computing brings risks that are absent or smaller on premises:
 
 **Example:** **Illini Security** moves an application to the public cloud and leaves the storage bucket holding customer records readable by anyone on the internet. That is a **misconfiguration**, and it is the customer's responsibility under the shared responsibility model, not the provider's.
 
-<MultipleChoice id="q-q8gdty">
+<MultipleChoice id="MCQ-ISC-00448">
 
 Grizzly Inc. runs its order system on virtual servers it rents from a public cloud provider (infrastructure as a service). Grizzly's IT staff assumed the provider backed up the data on those servers, but the provider's contract makes backing up customer data the customer's job. When an administrator accidentally deleted the order database, no backup existed. Which cloud risk does this illustrate?
 
@@ -600,7 +600,7 @@ The 2016 Mirai botnet showed the danger: it took over large numbers of cameras a
 
 Because many IoT devices cannot protect themselves, the main controls sit around them: change default credentials before a device goes into service, apply firmware updates when they exist, and put the devices on their own network segment, allowed to reach only the systems they need.
 
-<MultipleChoice id="q-kcbsyt">
+<MultipleChoice id="MCQ-ISC-00449">
 
 Kingfisher Industries installs 600 wireless temperature sensors on its factory floor. The sensors send readings to a monitoring server. They have too little memory and processing power to run security software or encrypt their traffic, and their manufacturer seldom releases firmware updates. Which control would best keep a compromised sensor from being used to attack Kingfisher's corporate systems?
 
@@ -633,7 +633,7 @@ Mobile devices carry corporate data outside the organization's physical perimete
 
 **Example:** A **Kingfisher Industries** employee reads company email on a personal phone over a coffee shop's public Wi-Fi without using a VPN. An attacker on the same network intercepts the traffic and captures the employee's email password: a **man-in-the-middle attack** made possible by unsecured Wi-Fi on an unmanaged device.
 
-<MultipleChoice id="q-6dzv2m">
+<MultipleChoice id="MCQ-ISC-00450">
 
 Kodiak Corp. issues company-owned smartphones to its sales staff and installs updates on them automatically. A sales manager uses a tool downloaded from the internet to remove the phone manufacturer's restrictions so that he can install a game that is not offered in the official app store. The phone holds Kodiak's customer contact list and signs in to Kodiak's email. Which mobile risk has the sales manager created?
 
@@ -658,7 +658,7 @@ A Wi-Fi password does not stop an evil twin when the attacker knows it, as with 
 
 **Example:** At an airport, a **Grizzly Inc.** accountant's laptop joins an evil twin named like the airport's free Wi-Fi. Grizzly's MDM requires an always-on VPN, so everything the laptop sends is encrypted before it leaves the laptop, and the attacker captures only scrambled traffic.
 
-<MultipleChoice id="q-mugtbh">
+<MultipleChoice id="MCQ-ISC-00451">
 
 An attacker parked outside Polar Inc.'s headquarters sets up a wireless access point that broadcasts the same name as Polar's office Wi-Fi network and uses that network's password, which the attacker got from a former employee. The office network uses a single password shared by all 300 employees. Several laptops inside connect to the attacker's stronger signal, and the attacker captures their traffic. Polar's laptops have encrypted hard drives. Which change would best keep company laptops from connecting to such an access point?
 
@@ -695,7 +695,7 @@ Artificial intelligence is the clearest recent change. Attackers use generative 
 
 **Example:** A treasury clerk at **Panda Industries** joins a video call with what appear to be the CFO and two colleagues and is told to wire \$2,000,000 to a new supplier that day. All three were AI-generated deepfakes. Training alone may not catch a convincing fake, so the control that works is procedural: any new payee or urgent wire needs a second approver and a call-back to a phone number already on file.
 
-<MultipleChoice id="q-c8hh6u">
+<MultipleChoice id="MCQ-ISC-00452">
 
 Bear Co.'s team uses STRIDE to model threats to a new payment approval system. It notes that a manager could approve a fraudulent payment and later deny having done so, because the system keeps no record of who approved each payment. In which STRIDE category does this threat belong?
 
@@ -712,7 +712,7 @@ STRIDE sorts threats by the security property they defeat. A repudiation threat 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-up6d3k">
+<MultipleChoice id="MCQ-ISC-00453">
 
 Bear Co.'s accounts payable team uses an AI assistant that reads incoming vendor emails and drafts payment records for a clerk to review. An attacker sends an email that looks like a routine invoice question but contains text in white font, invisible to a human reader, instructing the assistant to replace a vendor's bank account number in its next draft with one the attacker controls. Which AI-related threat does this illustrate?
 
@@ -758,7 +758,7 @@ At the Application level, the blueprint asks you to determine the specific threa
 
 Always fit the analysis to the organization. A hospital's top threats (ransomware that halts patient care, theft of health records) differ from a bank's (wire fraud, account takeover) and from a manufacturer's (theft of designs, sabotage of production systems).
 
-<MultipleChoice id="q-z3ccgf">
+<MultipleChoice id="MCQ-ISC-00454">
 
 Panda Industries installs a routine update to its network monitoring software, downloaded from the vendor's official website and digitally signed by the vendor. Months later, Panda learns that attackers had broken into the vendor's development systems and inserted a backdoor into the update before it was signed. The backdoor gave the attackers access to Panda's network. Which threat does this illustrate?
 
@@ -775,7 +775,7 @@ Every connection to an outside party is a path in, including the software and ha
 
 </MultipleChoice>
 
-<MultipleChoice id="q-batzdk">
+<MultipleChoice id="MCQ-ISC-00455">
 
 Illini Entertainment's ticketing website lets customers sign in with an email address and a password. Over one weekend, the site receives 400,000 sign-in attempts from thousands of different internet addresses, using email and password pairs that were leaked in breaches at other companies. Hundreds of customer accounts are taken over because their owners reused the same passwords. The site already sits behind a web application firewall and requires passwords of at least 12 characters. Which additional control would best address this threat?
 
@@ -810,11 +810,11 @@ Trying passwords leaked elsewhere in bulk against a login page is credential stu
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-acxck6 */} **Bear Co.**, a manufacturer, finds that an attacker has been inside its network for six months, quietly copying files about a proprietary production process. The attacker uses custom malware that no public threat database recognizes and appears to be well funded. How should this threat agent be classified?
+1. {/* #PRB-ISC-00053 */} **Bear Co.**, a manufacturer, finds that an attacker has been inside its network for six months, quietly copying files about a proprietary production process. The attacker uses custom malware that no public threat database recognizes and appears to be well funded. How should this threat agent be classified?
 
-2. {/* #q-a6dngv */} **Polar Inc.** learns that a storage bucket used by its cloud HR application, which holds employee Social Security numbers, can be read by anyone who has the URL, with no login required. What cloud risk is this, and who is responsible for fixing it?
+2. {/* #PRB-ISC-00054 */} **Polar Inc.** learns that a storage bucket used by its cloud HR application, which holds employee Social Security numbers, can be read by anyone who has the URL, with no login required. What cloud risk is this, and who is responsible for fixing it?
 
-3. {/* #q-3we3v7 */} **Kingfisher Industries** runs a smart building with 2,000 IoT sensors and cameras whose factory-default passwords were never changed. An audit finds several devices sending traffic to unknown external IP addresses. What IoT risk has materialized, and what attack stage does the traffic suggest?
+3. {/* #PRB-ISC-00055 */} **Kingfisher Industries** runs a smart building with 2,000 IoT sensors and cameras whose factory-default passwords were never changed. An audit finds several devices sending traffic to unknown external IP addresses. What IoT risk has materialized, and what attack stage does the traffic suggest?
 
 :::tip[Answers]
 
@@ -830,7 +830,7 @@ Trying passwords leaked elsewhere in bulk against a login page is credential stu
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-3myu5c">
+<MultipleChoice id="MCQ-ISC-00456">
 
 A ransomware gang that is not backed by any government pays a help desk technician at Bear Co. \$20,000 to run the gang's malware on Bear's servers with his administrator account. The technician has worked at Bear for six years and passed a background check when he was hired. Should the gang and the technician be classified as internal or external threat agents, respectively?
 
@@ -847,7 +847,7 @@ A recruited insider puts two threat agents to work. The classification follows e
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ezec8g">
+<MultipleChoice id="MCQ-ISC-00457">
 
 A group that opposes Polar Inc.'s plan to open a mine near a national park announces online that it will shut down Polar's website until Polar cancels the project. That evening, Polar's website is overwhelmed by traffic from thousands of compromised computers, which the group rented from a criminal service. The group demands no money and takes no data. Which type of threat actor is the group, and which type of attack did it use, respectively?
 
@@ -864,7 +864,7 @@ Threat actors are told apart mainly by motivation. Hacktivists attack for ideolo
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ezssez">
+<MultipleChoice id="MCQ-ISC-00458">
 
 Ransomware encrypts the file servers of Panda Industries. Panda restores all of its files within a day from offline backups that the malware could not reach, and refuses to pay. A week later, the gang posts 200 of Panda's customer records online and threatens to publish all 40,000 unless Panda pays \$500,000. Which statement best describes what Panda's offline backups accomplished?
 
@@ -881,7 +881,7 @@ Many ransomware groups now steal data before encrypting it and threaten to publi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7v42a3">
+<MultipleChoice id="MCQ-ISC-00459">
 
 An attacker takes over the email account of one of Kingfisher Industries' suppliers. From that real account, the attacker emails Kingfisher's accounts payable clerk, quotes an actual open invoice for \$48,000, and asks that this and future payments go to a new bank account. Which attack is this, and which step would best keep Kingfisher from paying the attacker, respectively?
 
@@ -898,7 +898,7 @@ Business email compromise impersonates an executive or vendor, often from a real
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2e44vd">
+<MultipleChoice id="MCQ-ISC-00460">
 
 A Kodiak Corp. customer is signed in to Kodiak's customer portal in one browser tab and opens a page on an unrelated website in another. Hidden code on that page makes the customer's browser send a request to Kodiak's portal that changes the customer's shipping address. The portal accepts the request because it arrives with the customer's valid session cookie. The attacker never learns the customer's password or session token. Which attack is this?
 
@@ -915,7 +915,7 @@ Cross-site request forgery rides on a session the user already has. The hidden c
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qmj536">
+<MultipleChoice id="MCQ-ISC-00461">
 
 A Grizzly Inc. engineer who plans to leave and start a rival company writes a small program that hides design files in the timing between the ordinary network messages his workstation sends all day. Grizzly's data loss prevention tool, which inspects email attachments and file uploads, finds nothing, and the files reach a server the engineer controls. Which technique did the engineer use to move the files out?
 
@@ -932,7 +932,7 @@ A covert channel hides information in something that is not meant to carry it, s
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qhghn6">
+<MultipleChoice id="MCQ-ISC-00462">
 
 An attacker who got into one workstation at Bear Co. through a phishing email uses it to scan Bear's network and then uses a password captured on the workstation to sign in to the payroll database server. The server sits on the same network as every workstation in the company. Which stage of a cyber-attack is the attacker in, and which control would best limit the damage at that stage, respectively?
 
@@ -949,7 +949,7 @@ The phishing email was gaining access; scanning and moving to the payroll server
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wmhj8a">
+<MultipleChoice id="MCQ-ISC-00463">
 
 An attacker sends a phishing email to Polar Inc.'s cloud administrator and captures her password for the cloud provider's management console. Signing in as the administrator, the attacker deletes Polar's virtual servers and their stored copies. Polar's servers run in one of the provider's data centers in another country. Which cloud risk does this illustrate, and is the attacker an internal or external threat agent, respectively?
 
@@ -966,7 +966,7 @@ Account hijacking is the cloud risk of stolen administrator credentials, which c
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xrqh5a">
+<MultipleChoice id="MCQ-ISC-00464">
 
 A Kodiak Corp. sales representative leaves her company smartphone in a taxi. The phone holds customer price lists she downloaded and is signed in to Kodiak's email. Kodiak's office network is divided into segments, and all of its laptops use an always-on VPN. Which control would best protect the data on the phone?
 
@@ -983,7 +983,7 @@ Loss or theft is one of the main mobile risks: a lost phone can expose stored da
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bghg28">
+<MultipleChoice id="MCQ-ISC-00465">
 
 Polar Inc. is designing a new expense system. In a threat modeling session, its team finds that an employee who types the address of the system's administration page into a browser can open the page and create new user accounts, although the employee was never granted administrator rights. Every action is logged under the employee's own user ID. Using STRIDE, in which category does this threat belong?
 

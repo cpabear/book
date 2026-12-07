@@ -29,7 +29,7 @@ function isAnswer(child: ReactNode): child is ReactElement<AnswerProps> {
 }
 
 export interface PracticeQuestionProps {
-  /** The question's fixed ID, such as "q-9wd3mt" (see "Question IDs" in
+  /** The question's fixed ID, such as "PRB-BAR-00004" (see "Question IDs" in
    *  AGENTS.md). */
   id?: string;
   /** Its number in the chapter's list. */
@@ -50,15 +50,9 @@ export default function PracticeQuestion({
     <div id={id} className={styles.question}>
       <div className={styles.label}>
         <span className={styles.number}>Question {number}</span>
-        {id ? (
-          <a
-            className={styles.idLink}
-            href={`#${id}`}
-            title="Link to this question"
-          >
-            {id}
-          </a>
-        ) : null}
+        {/* Plain text, not a link: a link to the question would go nowhere
+            new. */}
+        {id ? <span className={styles.idText}>{id}</span> : null}
       </div>
       <div className={styles.text}>{question}</div>
       {answer ? (

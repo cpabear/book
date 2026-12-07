@@ -19,7 +19,7 @@ The BAR blueprint asks you to calculate nonexchange revenue, with journal entrie
 | **Government-mandated nonexchange transactions** | One government requires another to carry out a program and provides the money for it | A state that requires counties to run a program and funds it |
 | **Voluntary nonexchange transactions** | Resources given by agreement, with no legal mandate | Most federal and state grants a government applies for, entitlements, private donations |
 
-<MultipleChoice id="q-rfpwz7">
+<MultipleChoice id="MCQ-BAR-01179">
 
 Bear City is sorting its Year 2 nonexchange revenues into the four classes of nonexchange transactions so that it can apply the right recognition rule to each. Which of the following is an imposed nonexchange revenue?
 
@@ -61,7 +61,7 @@ For the last two classes, the key is the **eligibility requirements**:
 
 The **provider** of a government-mandated or voluntary transaction, such as a state that gives grants to its cities, applies the same eligibility requirements from the other side. It recognizes an expense (and a liability, if it has not yet paid) when all eligibility requirements are met, which is the same point at which the recipient recognizes revenue.
 
-<MultipleChoice id="q-9n4eq7">
+<MultipleChoice id="MCQ-BAR-01180">
 
 During fiscal Year 2, a private foundation promised Bear City \$1,000,000 toward a new public library. The foundation will pay the full amount only after the city has raised \$500,000 from other donors. By the end of fiscal Year 2, the city had raised \$300,000 of that amount. How should Bear City report the foundation's promise in its government-wide financial statements at the end of fiscal Year 2?
 
@@ -94,7 +94,7 @@ An advance on a cost-reimbursement grant is a **liability**, not a deferred infl
 
 :::
 
-<MultipleChoice id="q-baarrg">
+<MultipleChoice id="MCQ-BAR-01181">
 
 During its fiscal Year 2, a state made the following payments to Bear City. Bear City meets the required recipient characteristics for each.
 
@@ -135,7 +135,7 @@ Each government sets and discloses its availability period. For **property taxes
 
 A receivable that meets the accrual criteria but will not be collected within the availability period is recorded in the fund with an offsetting **deferred inflow of resources (unavailable revenue)**. The revenue is recognized in the fund in the later period when the resources become available. Government-wide, it is revenue now.
 
-<MultipleChoice id="q-vmtay8">
+<MultipleChoice id="MCQ-BAR-01182">
 
 Grizzly County's fiscal year ends December 31. Its availability periods are 60 days after year-end for property taxes and one year after year-end for reimbursement grants. For Year 2:
 
@@ -183,7 +183,7 @@ Dr. Sales Tax Receivable[a] 300,000
 Cr. Deferred Inflows of Resources (Unavailable Revenue)[di] 300,000
 ```
 
-<MultipleChoice id="q-sg6bzv">
+<MultipleChoice id="MCQ-BAR-01183">
 
 Bear City imposes a sales tax, uses a 60-day availability period for sales taxes, and has a December 31 year-end. For Year 2:
 
@@ -213,7 +213,7 @@ Sales tax is derived tax revenue. On the accrual basis, it belongs to the period
 
 Often the state imposes the sales tax and shares part of it with its cities. To the state, the tax is derived tax revenue. To a city receiving a share, it is a government-mandated or voluntary nonexchange transaction, but **GASB 36** makes the timing match the state's: the city recognizes its share in the period the underlying sales occur, estimating the amount if the state has not yet reported it. In the city's governmental funds, the share must also be available. So if Panda City, whose fiscal year ends December 31, is owed a \$90,000 share of December sales taxes and the state remits it in February, within the city's 60-day availability period, the city reports the \$90,000 as revenue of the year just ended on both bases.
 
-<MultipleChoice id="q-pneznt">
+<MultipleChoice id="MCQ-BAR-01184">
 
 Panda City's fiscal year ends December 31, and its availability period for shared revenues is 60 days. The state imposes a sales tax and remits part of it to the city. During Year 2, the state remitted \$1,900,000 to Panda City: \$300,000 for sales made in November and December, Year 1, which Panda had accrued as Year 1 revenue, and \$1,600,000 for sales made in January through October, Year 2. At year-end, the state had not yet reported the city's share of November and December, Year 2, sales. Panda estimated it at \$340,000, and the state remitted that amount on January 25 and February 25, Year 3. What amount should Panda City report as shared sales tax revenue in its Year 2 general fund statement of revenues, expenditures, and changes in fund balance?
 
@@ -236,7 +236,7 @@ An income tax is also a derived tax revenue: it is imposed on exchanges between 
 
 For example, Bear City levies a 1% tax on income earned in the city. On Year 2 income, employers withhold and remit \$4,800,000 during Year 2 and another \$400,000 in January, Year 3, taxpayers pay \$300,000 more with their returns in April, Year 3, and the city expects to refund \$250,000 of overwithholding. Year 2 income tax revenue on the accrual basis is \$4,800,000 + \$400,000 + \$300,000 - \$250,000 = \$5,250,000. In the General Fund the revenue must also be available. With a 60-day availability period, the April payments are a deferred inflow of resources at year-end, and fund revenue is \$4,950,000.
 
-<MultipleChoice id="q-f5xx4a">
+<MultipleChoice id="MCQ-BAR-01185">
 
 Panda City levies a tax on wages and business income earned in the city. Its fiscal year ends December 31, and its availability period for income taxes is 60 days. The city reports the following:
 
@@ -276,7 +276,7 @@ Property taxes are the most heavily tested nonexchange revenue. The rule has two
 | Collected before the year for which levied | Deferred inflow | Deferred inflow |
 | Estimated uncollectible | Allowance; revenue is reported net | Allowance; revenue is reported net |
 
-<MultipleChoice id="q-pg53nn">
+<MultipleChoice id="MCQ-BAR-01186">
 
 Bear City's fiscal year ends December 31. On November 1, Year 1, it levied \$5,000,000 of property taxes to finance its Year 2 operations and estimated that 2% would be uncollectible. Taxpayers paid \$600,000 of the levy by December 31, Year 1, and \$3,900,000 during Year 2. Bear City expects to collect \$200,000 of the rest within 60 days after December 31, Year 2, and another \$200,000 later in Year 3. What amount should Bear City report as property tax revenue from this levy in its government-wide statement of activities for Year 2?
 
@@ -350,7 +350,7 @@ Cr. Property Tax Revenue[r] 100,000
 
 A shortcut for the modified accrual amount: levy, less estimated uncollectible, less the amount collected after the availability period. Here, \$10,000,000 - \$200,000 - \$100,000 = \$9,700,000.
 
-<MultipleChoice id="q-3fyc5r">
+<MultipleChoice id="MCQ-BAR-01187">
 
 Grizzly County's fiscal year ends June 30. For fiscal Year 2, it levied \$6,000,000 of property taxes and estimated that 2% would be uncollectible. Of the fiscal Year 2 levy, the county collected \$5,400,000 during fiscal Year 2 and \$240,000 from July 1 through August 29, Year 2 (within 60 days after year-end), and it expects to collect the remaining \$240,000 later in fiscal Year 3. In June, Year 2, it also received \$90,000 of taxes levied for fiscal Year 3. What amount should Grizzly report as property tax revenue in its general fund for fiscal Year 2?
 
@@ -371,7 +371,7 @@ Property tax revenue belongs to the period for which the tax is levied, net of e
 
 Fines are imposed nonexchange revenues. They are recognized when the government has an **enforceable legal claim** (for example, when a court imposes the fine), net of estimated uncollectible amounts. In the governmental funds, they must also be available.
 
-<MultipleChoice id="q-wbddkr">
+<MultipleChoice id="MCQ-BAR-01188">
 
 Bear City's municipal court imposed \$800,000 of fines during Year 2, and the city estimates that 25% of them will never be collected. Of the collectible fines, the city collected \$450,000 during Year 2 and expects to collect \$90,000 within its 60-day availability period after year-end and \$60,000 later in Year 3. At year-end, trials of other defendants were still under way, and the city expects the court to impose about \$70,000 of fines on them in Year 3. What amount should Bear City report as fines revenue in its government-wide statement of activities for Year 2?
 
@@ -403,7 +403,7 @@ Cr. Deferred Inflows of Resources[di] 7,920,000
 
 Taxes collected in November and December reduce the receivable but not the deferred inflow, which stays at \$7,920,000 at year-end. In Year 2 the deferred inflow becomes revenue (in the governmental funds, subject to the availability test). Had the lien date been January 1, Year 2, the city would have had no receivable at the end of Year 1; only cash collected early would appear, as a deferred inflow.
 
-<MultipleChoice id="q-8733f9">
+<MultipleChoice id="MCQ-BAR-01189">
 
 Grizzly County's fiscal year ends December 31. On October 1, Year 1, it levied \$6,000,000 of property taxes to finance its Year 2 operations. Under state law, the county's lien on the taxed property attaches on December 1, Year 1. The county expects 2% of the levy to be uncollectible. Taxpayers paid \$900,000 of the levy in December, Year 1. What amount should Grizzly report as deferred inflows of resources for this levy in its December 31, Year 1, government-wide statement of net position?
 
@@ -455,7 +455,7 @@ Dr. Cash[a] 700,000
 Cr. Intergovernmental Receivable[a] 700,000
 ```
 
-<MultipleChoice id="q-jmz2np">
+<MultipleChoice id="MCQ-BAR-01190">
 
 Kodiak County was awarded a \$2,000,000 federal grant that reimburses allowable costs of a housing program. The county meets the required recipient characteristics, and the grant has no time requirement. In fiscal Year 1, the federal government advanced \$500,000, and the county incurred no allowable costs. In fiscal Year 2, the county incurred \$1,200,000 of allowable costs, applied the advance against them, and billed the federal government for the other \$700,000. It received \$450,000 of the billing within its 90-day availability period for grants and expects the remaining \$250,000 five months after year-end. What amount should Kodiak report as grant revenue in its fiscal Year 2 special revenue fund statement of revenues, expenditures, and changes in fund balance?
 
@@ -482,7 +482,7 @@ Dr. Cash[a] 300,000
 Cr. Deferred Inflows of Resources[di] 300,000
 ```
 
-<MultipleChoice id="q-895rk6">
+<MultipleChoice id="MCQ-BAR-01191">
 
 Kodiak County meets the required recipient characteristics of each of the following grants. During fiscal Year 2:
 
@@ -515,7 +515,7 @@ A **pass-through grant** is one a government receives and then passes to, or spe
 
 **On-behalf payments** go around the government instead. A state may pay health insurance premiums or salary supplements directly to third parties for the employees of a county or school district. The employer government recognizes revenue for these payments, equal to the amounts the third parties received and the amounts receivable at year-end for the current year. If it is not legally responsible for the payments, it recognizes an equal amount of expenditures (or expenses), so its fund balance does not change, but its statements show the full cost of its workforce. Contributions another government makes to a pension or OPEB plan for a government's employees follow the pension and OPEB standards instead.
 
-<MultipleChoice id="q-j682gw">
+<MultipleChoice id="MCQ-BAR-01192">
 
 During fiscal Year 2, Grizzly County received the following from the state and federal governments. All eligibility requirements were met, and the county paid out the grants for other organizations in full during the year.
 
@@ -540,7 +540,7 @@ A pass-through grant is revenue of the government that receives it, and its paym
 
 </MultipleChoice>
 
-<MultipleChoice id="q-j8uhg4">
+<MultipleChoice id="MCQ-BAR-01193">
 
 Kodiak County School District's fiscal year ends June 30. During fiscal Year 2, the state paid \$900,000 of health insurance premiums directly to an insurer for the district's teachers, and the \$100,000 premium for June, Year 2, was due to the insurer at year-end and paid by the state in July. The district is not legally responsible for these premiums. The district itself paid \$300,000 of premiums for its administrative staff. What amount should the district recognize as revenue for the state's payments in its fiscal Year 2 government-wide statement of activities?
 
@@ -565,7 +565,7 @@ Two kinds of gifts from private donors need a closer look.
 
 **Donated capital assets.** A developer that gives a city land for a park makes a voluntary nonexchange transaction. In the government-wide statements, the city records the land at its **acquisition value**, the price it would pay on the date of the gift to acquire an asset with equivalent service potential, and recognizes the same amount as revenue (a capital contribution) when it receives the land, assuming all eligibility requirements are met. The governmental funds report nothing: the land is not a current financial resource, so the gift produces no fund revenue. A government that receives \$1,200,000 of donated land therefore reports \$1,200,000 of revenue in its government-wide statement of activities and none in its general fund.
 
-<MultipleChoice id="q-fb44jn">
+<MultipleChoice id="MCQ-BAR-01194">
 
 During fiscal Year 2, Bear City received the following cash gifts from private donors. Except as noted, all eligibility requirements were met.
 
@@ -591,7 +591,7 @@ Gifts are voluntary nonexchange transactions, recognized when all eligibility re
 
 </MultipleChoice>
 
-<MultipleChoice id="q-n5fwqe">
+<MultipleChoice id="MCQ-BAR-01195">
 
 During Year 2, a developer donated land for a park to Grizzly County. The developer had paid \$700,000 for the land years earlier. On the date of the gift, the county would have had to pay \$1,100,000 to acquire equivalent land, and the land could have been sold for \$1,050,000. The county paid \$20,000 of recording fees from its general fund. What amounts should Grizzly report as revenue from the donation in its Year 2 government-wide statement of activities and in its Year 2 general fund statement of revenues, expenditures, and changes in fund balance, respectively?
 
@@ -638,7 +638,7 @@ To solve any nonexchange problem, work in three steps: classify the transaction,
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-32tte8">
+<MultipleChoice id="MCQ-BAR-01196">
 
 Bear City levies a 5% tax on hotel room rentals in the city. Hotels collect the tax from their guests and remit it to the city by the 20th of the following month. In its government-wide statements, how should Bear City classify the tax and when should it recognize the revenue, respectively?
 
@@ -655,7 +655,7 @@ GASB 33 classifies a tax by what it is imposed on. A hotel occupancy tax, like a
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2cq7dy">
+<MultipleChoice id="MCQ-BAR-01197">
 
 Grizzly County receives money from the state under programs that state law requires it to carry out, and from private donors and the federal government under grants it applies for. GASB lists four kinds of eligibility requirements for government-mandated and voluntary nonexchange transactions. Which kind can apply to Grizzly's voluntary nonexchange transactions but never to its government-mandated ones?
 
@@ -672,7 +672,7 @@ Recipients of government-mandated and voluntary nonexchange transactions recogni
 
 </MultipleChoice>
 
-<MultipleChoice id="q-sunsnw">
+<MultipleChoice id="MCQ-BAR-01198">
 
 Bear City's fiscal year ends December 31. During Year 2, it received the following cash before it could recognize the related revenue:
 
@@ -698,7 +698,7 @@ What cash received early becomes depends on why the revenue cannot yet be recogn
 
 </MultipleChoice>
 
-<MultipleChoice id="q-n899u3">
+<MultipleChoice id="MCQ-BAR-01199">
 
 Grizzly County imposes a sales tax, has a December 31 year-end, and uses a 60-day availability period for sales taxes. For Year 2:
 
@@ -724,7 +724,7 @@ Sales tax is derived tax revenue, recognized when the underlying sales occur, ne
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pksrc9">
+<MultipleChoice id="MCQ-BAR-01200">
 
 Kodiak County's fiscal year ends December 31, and its availability period is 60 days after year-end for both property taxes and fines. For Year 2, the county levied \$5,000,000 of property taxes and estimated that 2% would be uncollectible. It collected \$4,500,000 of the levy during Year 2 and expects to collect \$200,000 within 60 days after year-end and the remaining \$200,000 later in Year 3.
 
@@ -745,7 +745,7 @@ Property taxes and fines are both imposed nonexchange revenues, recognized net o
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3x8qqq">
+<MultipleChoice id="MCQ-BAR-01201">
 
 Grizzly County met all other recognition criteria for each of the following during fiscal Year 2. Which of them should it report as revenue in its fiscal Year 2 general fund statement of revenues, expenditures, and changes in fund balance?
 

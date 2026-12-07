@@ -11,6 +11,7 @@ import type { LoadContext, Plugin } from "@docusaurus/types";
 import {
   QUESTION_ID,
   findQuestions,
+  isQuestionRef,
   type QuestionKind,
 } from "./question-ids";
 
@@ -38,14 +39,15 @@ import {
 //   `/ref/far-inventory#lower-of-cost-and-net-realizable-value` always reaches
 //   the page's current URL. Browsers keep the `#section` through a redirect.
 //
-// Every practice question has a fixed ID too, such as q-4k7p2x (see
+// Every practice question has a fixed ID too, such as MCQ-REG-00425 (see
 // plugins/question-ids.ts). This plugin checks that each has one, unique
 // across the book, and lists them in refs.json with the page and section
-// they sit in. A question's permanent link is `/ref/q-4k7p2x`: one dynamic
-// rule in `_redirects` sends it to the /question page, which looks the ID up
-// in a small JSON file (`/questions/<first letter>.json`, written here) and
-// moves on to the question's page and anchor. There are too many questions
-// for one static redirect each.
+// they sit in. A question's permanent link is `/ref/MCQ-REG-00425`: a
+// dynamic rule in `_redirects` for each kind sends it to the /question page,
+// which looks the ID up in a small JSON file (`/questions/mcq-reg-00.json`
+// for IDs MCQ-REG-00000 to 00999, written here) and moves on to the
+// question's page and anchor. There are too many questions for one static
+// redirect each.
 //
 // Retired IDs (a page or section that was removed, merged, or split) map to
 // their replacement in `retired-refs.json` at the repository root.
@@ -246,9 +248,9 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
       );
       continue;
     }
-    if (uid.startsWith("q-")) {
+    if (/^(mcq|prb|ex)-/.test(uid)) {
       errors.push(
-        `${relative}: uid "${uid}" starts with "q-", which is kept for question IDs.`,
+        `${relative}: uid "${uid}" starts like a question ID (mcq-, prb-, or ex-), which /ref/ links keep for questions.`,
       );
       continue;
     }
@@ -306,7 +308,7 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
       }
       if (!QUESTION_ID.test(question.id)) {
         errors.push(
-          `${where}: "${question.id}" is not a question ID (q- and six of ${"23456789abcdefghjkmnpqrstuvwxyz"}).`,
+          `${where}: "${question.id}" is not a question ID (MCQ, PRB, or EX, the exam section, and five digits, such as MCQ-REG-00425).`,
         );
         continue;
       }
@@ -344,7 +346,7 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
 
   const retired = readRetired(siteDir, errors);
   const isLive = (ref: string) => {
-    if (ref.startsWith("q-")) return Boolean(questions[ref]);
+    if (isQuestionRef(ref)) return Boolean(questions[ref]);
     const [uid, section, extra] = ref.split("#");
     if (extra !== undefined || !pages[uid]) return false;
     return section === undefined || Boolean(pages[uid].sections[section]);
@@ -382,20 +384,26 @@ function redirects(refs: Refs): string {
     lines.push(`/ref/${uid} ${page.url} 302`);
   }
   for (const [from, to] of Object.entries(refs.retired)) {
-    if (from.includes("#") || from.startsWith("q-")) continue;
+    if (from.includes("#") || isQuestionRef(from)) continue;
     const target = refs.pages[to.split("#")[0]];
     if (target) lines.push(`/ref/${from} ${target.url} 302`);
   }
+  // A question's link goes to /question, which looks the ID up. Each kind
+  // has a rule in capitals and one in lowercase, for IDs typed by hand.
   lines.push(
-    "# /ref/q-<id> goes to /question, which looks the ID up in /questions/.",
-    "/ref/q-* /question?id=q-:splat 302",
+    "# /ref/<question ID> goes to /question, which looks the ID up in /questions/.",
   );
+  for (const kind of ["MCQ", "PRB", "EX"]) {
+    for (const prefix of [kind, kind.toLowerCase()]) {
+      lines.push(`/ref/${prefix}-* /question?id=${prefix}-:splat 302`);
+    }
+  }
   return `${lines.join("\n")}\n`;
 }
 
 /** Where a question or other reference is now: its page URL and anchor. */
 function urlOf(refs: Refs, ref: string): string | null {
-  if (ref.startsWith("q-")) {
+  if (isQuestionRef(ref)) {
     const question = refs.questions[ref];
     const page = question && refs.pages[question.page];
     return page ? `${page.url}#${ref}` : null;
@@ -406,19 +414,22 @@ function urlOf(refs: Refs, ref: string): string | null {
   return section ? `${page.url}#${section}` : page.url;
 }
 
-/** The lookup files for /question: one per first letter after "q-", each
- *  mapping an ID (retired ones too) to its URL. About 200 IDs a file. */
+/** The lookup files for /question: one per kind, exam section, and
+ *  thousand, named for the ID without its last three digits
+ *  (`mcq-reg-00.json` holds MCQ-REG-00000 to MCQ-REG-00999), each mapping an
+ *  ID (retired ones too) to its URL. src/pages/question.tsx names the file
+ *  the same way. */
 function questionIndex(refs: Refs): Map<string, Record<string, string>> {
   const shards = new Map<string, Record<string, string>>();
   const add = (id: string, url: string | null) => {
     if (!url) return;
-    const key = id.charAt(2);
+    const key = id.slice(0, -3).toLowerCase();
     if (!shards.has(key)) shards.set(key, {});
     shards.get(key)![id] = url;
   };
   for (const id of Object.keys(refs.questions)) add(id, urlOf(refs, id));
   for (const [from, to] of Object.entries(refs.retired)) {
-    if (from.startsWith("q-")) add(from, urlOf(refs, to));
+    if (isQuestionRef(from)) add(from, urlOf(refs, to));
   }
   return shards;
 }

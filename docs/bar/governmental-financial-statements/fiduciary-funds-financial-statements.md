@@ -21,7 +21,7 @@ GASB Statement No. 84, *Fiduciary Activities*, sets the test for when an activit
 
 If the government uses the assets for its own programs, or is deeply involved in deciding how they are used, the activity is not fiduciary. It belongs in a governmental or proprietary fund instead.
 
-<MultipleChoice id="q-uy3nwn">
+<MultipleChoice id="MCQ-BAR-00917">
 
 Bear City deposits \$5,000,000 in a separate bank account to pay future retiree health benefits for its own employees. The account is not held in a trust: the city council can redirect the money to other uses by resolution, and the money is not protected from the city's creditors. How should Bear City report the account?
 
@@ -55,7 +55,7 @@ Older materials often give a scholarship fund as the classic private-purpose tru
 
 Custodial funds replaced the old **agency funds** when GASB 84 took effect (fiscal years beginning after December 15, 2019). The change in name came with a change in reporting. Agency funds reported only assets and offsetting liabilities, with no net position and no operating statement. Custodial funds report net position and a statement of changes in fiduciary net position, like the trust funds.
 
-<MultipleChoice id="q-yjwy25">
+<MultipleChoice id="MCQ-BAR-00918">
 
 Grizzly County's treasurer invests cash for the county and for several independent school districts in a single investment pool. The pool is administered through a trust agreement that dedicates each participant's share to that participant and protects it from the county's creditors. In which fund should Grizzly County report the school districts' share of the pool?
 
@@ -72,7 +72,7 @@ The county controls the pooled assets, and the school districts' share is held f
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rbustt">
+<MultipleChoice id="MCQ-BAR-00919">
 
 Bear City receives \$2,000,000 of gifts from residents to establish a scholarship fund. The donors require the city to keep the gifts invested permanently and to spend only the earnings, on scholarships for graduates of local high schools. City staff choose the recipients each year. In which fund should Bear City report the resources?
 
@@ -101,7 +101,7 @@ Fiduciary funds are **never** included in the government-wide financial statemen
 
 :::
 
-<MultipleChoice id="q-u3rpuj">
+<MultipleChoice id="MCQ-BAR-00920">
 
 Grizzly County reports a pension trust fund for its employees' retirement plan and a custodial fund for the property taxes it collects for school districts. Which basis of accounting do these funds use, and how are their balances reported in the county's government-wide statement of net position, respectively?
 
@@ -141,7 +141,7 @@ The statements use their own vocabulary. Inflows are **additions**, not revenues
 
 The statement of changes ends with the net increase (decrease) in fiduciary net position, then adds it to beginning net position to reach ending net position. Ending net position must equal net position on the statement of fiduciary net position.
 
-<MultipleChoice id="q-7z9w6x">
+<MultipleChoice id="MCQ-BAR-00921">
 
 The Bear City Employees' Retirement System is a legally separate defined benefit pension plan administered through a qualifying trust. It is a fiduciary component unit of Bear City. How should Bear City report the retirement system in its basic financial statements?
 
@@ -201,7 +201,7 @@ To prepare the statements, sort the accounts: the asset and liability accounts g
 | **Total liabilities** | **\$550,000** |
 | **Net position restricted for pensions** | **\$51,100,000** |
 
-<MultipleChoice id="q-7cgc2a">
+<MultipleChoice id="MCQ-BAR-00922">
 
 Grizzly County administers its retiree health (OPEB) plan through a qualifying trust and reports it in an OPEB trust fund. At June 30, Year 2, the fund reports:
 
@@ -250,7 +250,7 @@ Net position is assets less liabilities. Assets are \$450,000 + \$18,600,000 + \
 
 The two statements tie: \$44,900,000 + \$6,200,000 = \$51,100,000, which equals total assets of \$51,650,000 less total liabilities of \$550,000. Checking that tie is the fastest way to catch an error on an exam simulation.
 
-<MultipleChoice id="q-nvxau3">
+<MultipleChoice id="MCQ-BAR-00923">
 
 Grizzly County's employees' pension trust fund reports the following for its fiscal year ended June 30, Year 2:
 
@@ -295,7 +295,7 @@ For example, Grizzly County's pension trust fund reports these investment result
 
 The \$3,200,000 is the amount reported among additions. The fund also paid \$200,000 of staff and actuarial costs, which are reported among deductions as administrative expense. Reporting the \$300,000 of fees as a deduction instead would leave the net increase in fiduciary net position unchanged, but it would overstate both total additions and total deductions by \$300,000.
 
-<MultipleChoice id="q-48says">
+<MultipleChoice id="MCQ-BAR-00924">
 
 Bear City's police and fire pension trust fund reports the following for its fiscal year ended June 30, Year 2:
 
@@ -355,7 +355,7 @@ Dr. Administrative Expenses[ded] 300,000
     Cr. Accounts Payable[l] 120,000
 ```
 
-<MultipleChoice id="q-zuaanj">
+<MultipleChoice id="MCQ-BAR-00925">
 
 Bear City's pension trust fund pays retirees their June benefits on the third business day of July. At June 30, Year 2, the end of the fund's fiscal year, it owed retirees \$250,000 of June benefits. What entry should the pension trust fund record at June 30, Year 2?
 
@@ -387,7 +387,7 @@ Under GASB Statement No. 67, a single-employer or cost-sharing plan reports the 
 
 A single-employer plan also presents 10-year schedules as RSI: changes in the net pension liability; its components and related ratios, including the net pension liability as a percentage of covered payroll; actual contributions compared with actuarially determined contributions, when those are calculated; and the annual money-weighted rate of return on plan investments, net of investment expense. The net pension liability itself is reported by Bear City as employer, in its government-wide statements.
 
-<MultipleChoice id="q-kdca3n">
+<MultipleChoice id="MCQ-BAR-00926">
 
 Grizzly County is the only employer in its employees' defined benefit pension plan, which it reports in a pension trust fund. At June 30, Year 2, the plan reports investments at fair value of \$72,000,000 (cost, \$66,000,000), other assets of \$4,500,000, and liabilities of \$1,500,000. The actuary measures the total pension liability at \$90,000,000, and covered payroll for the year was \$30,000,000. What amount should the plan disclose as the net pension liability in its notes?
 
@@ -404,7 +404,7 @@ Fiduciary net position is assets less liabilities: \$72,000,000 + \$4,500,000 - 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-apd2ck">
+<MultipleChoice id="MCQ-BAR-00927">
 
 Bear City's single-employer defined benefit pension plan is reported in a pension trust fund. Which of the following does the plan present as required supplementary information?
 
@@ -441,7 +441,7 @@ At year-end the fund holds \$500,000. How it is reported depends on whether the 
 
 Custodial funds that normally hold resources for three months or less may report their additions and deductions in total, as one line each, rather than in detail.
 
-<MultipleChoice id="q-vfmfr3">
+<MultipleChoice id="MCQ-BAR-00928">
 
 Grizzly County collects property taxes for two independent school districts and reports the activity in a custodial fund that held nothing at the start of the year. During the year it collected \$9,000,000 and remitted \$8,200,000. Of the \$800,000 it held at year-end, the districts had already requested \$500,000, which was due to them. The other \$300,000 will be released when each district files a disbursement request, which neither has done. What amount, if any, should the custodial fund report as net position restricted for other governments at year-end?
 
@@ -468,7 +468,7 @@ When the government is not obligated in any manner, it acts only as an agent for
 
 For example, Bear City issues \$2,000,000 of special assessment bonds to pave streets in a new subdivision, and city law prohibits it from paying the bonds if owners default. The city reports no liability for the bonds, collects the assessments and pays the bondholders through a custodial fund, and reports the \$2,000,000 in a capital projects fund as a contribution from property owners.
 
-<MultipleChoice id="q-ufaq5e">
+<MultipleChoice id="MCQ-BAR-00929">
 
 Grizzly County issues \$3,000,000 of special assessment bonds to build sidewalks in a residential district. The bonds are payable only from assessments levied on the benefited property owners, which are due over 10 years with 5% interest. The county is not legally liable for the bonds and has given no indication that it will pay them if owners default. What amount of special assessment debt should the county report as a liability in its government-wide statements, and in which fund should it report the collection of the assessments and the payments to bondholders, respectively?
 
@@ -497,7 +497,7 @@ Under GASB Statement No. 6, a government that is not obligated in any manner for
 | Pass-through grants in which the government has administrative or direct financial involvement | Governmental fund, usually a special revenue fund |
 | Resources held in trust for the government's own programs | Special revenue fund, or a permanent fund if only the earnings may be spent |
 
-<MultipleChoice id="q-n755rr">
+<MultipleChoice id="MCQ-BAR-00930">
 
 Grizzly County's accountant has listed these resources as candidates for the county's fiduciary fund statements at year-end:
 
@@ -537,7 +537,7 @@ If the city has either kind of involvement, the grant is its own: it recognizes 
 
 For example, Bear City receives a \$1,000,000 state grant for the Bear Valley Library District, an independent government that the state has already selected. The city must forward the money within 30 days, does not monitor how the district spends it, and is not liable if the state later disallows any costs. The city is a cash conduit, so it reports \$1,000,000 of additions and \$1,000,000 of deductions in a custodial fund. Had the city chosen the district from several applicants, or been liable to the state for disallowed costs, it would report \$1,000,000 of grant revenue and \$1,000,000 of expenditures in a special revenue fund.
 
-<MultipleChoice id="q-fht5m8">
+<MultipleChoice id="MCQ-BAR-00931">
 
 Bear City receives a \$1,500,000 federal grant to pass to the Bear Valley Transit District, an independent government that the federal agency selected. The city does not monitor the district, has no matching requirement, and has no discretion over the money, but the grant agreement makes the city liable to the federal agency for any costs it later disallows. How should Bear City report the grant?
 
@@ -554,7 +554,7 @@ Under GASB Statement No. 24, a pass-through grant is reported as revenue and exp
 
 </MultipleChoice>
 
-<MultipleChoice id="q-svnw8e">
+<MultipleChoice id="MCQ-BAR-00932">
 
 During the year, Grizzly County received the following resources that it passed on to others:
 
@@ -598,7 +598,7 @@ Taxes collected for other governments are a typical custodial activity. A pass-t
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-3fc7gc">
+<MultipleChoice id="MCQ-BAR-00933">
 
 Bear City's employees participate in a cost-sharing multiple-employer defined benefit pension plan that the state retirement system administers through a qualifying trust. Bear City pays its required contributions each month, but it does not hold the plan's assets and has no ability to direct how they are used. The city's proportionate share of the plan's fiduciary net position is \$85,000,000. How, if at all, should Bear City report the plan's assets in its own fiduciary fund statements?
 
@@ -615,7 +615,7 @@ GASB 84's first test is control: the government must hold the assets or be able 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bqys7c">
+<MultipleChoice id="MCQ-BAR-00934">
 
 Grizzly County once reported the sales taxes it collects for the towns within the county in an agency fund. Under current GASB standards, it reports the activity in a custodial fund. Which of the following describes a change in how the activity is reported?
 
@@ -632,7 +632,7 @@ GASB 84 replaced agency funds with custodial funds and changed their reporting. 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gctg9k">
+<MultipleChoice id="MCQ-BAR-00935">
 
 Bear City's OPEB trust fund reports the following for its fiscal year ended June 30, Year 2:
 
@@ -658,7 +658,7 @@ The two statements tie: beginning net position plus the net increase equals endi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7r3pcc">
+<MultipleChoice id="MCQ-BAR-00936">
 
 During the fiscal year ended June 30, Year 2, the fair value of the investments held by Bear City's pension trust fund fell by \$900,000. The fund sold no investments during the year, and it received \$1,100,000 of interest and dividends in cash. What entry should the fund record for the decline in fair value?
 
@@ -682,7 +682,7 @@ With the \$1,100,000 of interest and dividends, net investment income for the ye
 
 </MultipleChoice>
 
-<MultipleChoice id="q-sgsuh9">
+<MultipleChoice id="MCQ-BAR-00937">
 
 Bear County's custodial fund reports the sales taxes it collects for the towns within the county. The county normally remits each month's collections to the towns within 15 days of receiving them. How may the county present the fund's additions and deductions in its statement of changes in fiduciary net position?
 
@@ -699,7 +699,7 @@ Since GASB 84, custodial funds present a statement of changes in fiduciary net p
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8bxrg6">
+<MultipleChoice id="MCQ-BAR-00938">
 
 Bear City's general fund pays the city's required employer contributions of \$3,000,000 for the year to the city's employees' pension trust fund. How should the general fund and the pension trust fund report the payment, respectively?
 

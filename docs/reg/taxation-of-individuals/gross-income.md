@@ -20,7 +20,7 @@ An individual generally must file a return when gross income reaches the standar
 
 A taxpayer below the threshold should still file to recover withheld tax or to claim a refundable credit.
 
-<MultipleChoice id="q-5tj6jj">
+<MultipleChoice id="MCQ-REG-00387">
 
 For 2026, the standard deduction is \$16,100 for a single filer and \$24,150 for a head of household. None of the following taxpayers is 65 or older, blind, or a dependent of another taxpayer. Which of them must file a 2026 federal income tax return?
 
@@ -49,7 +49,7 @@ The deductions for qualified tips and qualified overtime that apply for 2025 thr
 
 > **Example:** Polar Co. pays its controller a \$120,000 salary and also pays for a \$5,000 country club membership that the controller uses for personal recreation. The controller's gross income is \$125,000.
 
-<MultipleChoice id="q-ft2fk9">
+<MultipleChoice id="MCQ-REG-00388">
 
 In 2026, Panda Industries pays Lina, its sales director, a salary of \$90,000 and a year-end bonus of 0.5 bitcoin, worth \$30,000 on the day she receives it. Panda also pays \$4,000 of dues for Lina's personal country club membership. In March 2027, Lina sells the bitcoin for \$33,000. What amount should Lina include in gross income for 2026 from her employment with Panda?
 
@@ -83,7 +83,7 @@ A fringe benefit is taxable compensation unless a specific section excludes it. 
 
 OBBBA also permanently ended two exclusions. Bicycle commuting reimbursements are now taxable, and so are moving expense reimbursements, except for members of the Armed Forces and certain intelligence-community employees.
 
-<MultipleChoice id="q-q4ru7b">
+<MultipleChoice id="MCQ-REG-00389">
 
 In 2026, Polar Co. pays its sales manager, Iris, a salary of \$95,000. Polar also provides the following benefits:
 
@@ -117,7 +117,7 @@ The employer includes this amount in box 1 of Form W-2 (and shows it in box 12 w
 
 > **Example:** Polar Co. provides Ezra, age 47, with \$200,000 of group-term life coverage all year. The Table I rate for ages 45 to 49 is \$0.15 per \$1,000 per month. Ezra includes 150 × \$0.15 × 12 = **\$270**, whatever Polar pays for the policy. If Ezra paid \$100 toward the coverage through after-tax payroll deductions, he would include \$170.
 
-<MultipleChoice id="q-t4h4e7">
+<MultipleChoice id="MCQ-REG-00390">
 
 Panda Industries provides Mara, age 52, with \$150,000 of group-term life insurance coverage for all of 2026. Panda pays \$900 of premiums for the coverage, and Mara pays \$60 toward it through after-tax payroll deductions. Under the uniform premium table (Table I), the monthly cost for an employee aged 50 to 54 is \$0.23 per \$1,000 of coverage. What amount should Mara include in gross income for 2026 for this coverage?
 
@@ -142,7 +142,7 @@ A **no-additional-cost service** is a separate exclusion with no dollar limit: a
 
 > **Example:** Grizzly Inc., a furniture retailer, earns a 30% gross profit percentage. It sells an employee a sofa priced at \$2,000 for \$1,200, an \$800 discount. The excluded discount is limited to 30% × \$2,000 = \$600, so the employee includes \$200 in wages.
 
-<MultipleChoice id="q-2wjq4g">
+<MultipleChoice id="MCQ-REG-00391">
 
 Kodiak Outfitters sells outdoor gear and also runs guided canoe trips, and its employee, Rina, works in both lines of business. Kodiak's gross profit percentage on gear is 35%. In 2026, Kodiak sells Rina a tent priced to customers at \$1,000 for \$500, and a private guided trip priced to customers at \$2,000 for \$1,400. What amount of these discounts should Rina include in gross income for 2026?
 
@@ -171,7 +171,7 @@ A **guaranteed payment** is a partnership's payment to a partner for services or
 
 Interest on bank accounts, certificates of deposit, corporate bonds, and U.S. Treasury obligations is taxable. Interest on **state and local (municipal) bonds** is excluded under §103, although interest on private activity bonds can be an AMT preference. Treasury interest runs the other way at the state level: it is taxable federally but exempt from state income tax.
 
-<MultipleChoice id="q-ukc66b">
+<MultipleChoice id="MCQ-REG-00392">
 
 In 2026, Omar receives the following interest:
 
@@ -204,7 +204,7 @@ Bond interest accrues every day but is paid only on fixed dates, usually twice a
 
 > **Example:** On April 1, Pilar buys a \$100,000 corporate bond at par. It pays 6% interest, \$3,000 each June 30 and December 31. She pays the seller \$100,000 plus \$1,500 of interest accrued since January 1. She receives \$6,000 of interest during the year but reports only \$6,000 - \$1,500 = **\$4,500**, and her basis in the bond is \$100,000. The seller reports the \$1,500 as interest income.
 
-<MultipleChoice id="q-xc3d88">
+<MultipleChoice id="MCQ-REG-00393">
 
 On April 1, 2026, Quinn buys a \$60,000 Polar Co. bond at par. The bond pays 6% interest, \$1,800 each June 30 and December 31. Quinn pays the seller \$60,000 for the bond plus \$900 of interest accrued since January 1, and he receives both 2026 interest payments. At December 31, 2026, the bond's market value is \$61,500. What amount of interest income should Quinn report for 2026, and what is his basis in the bond, respectively?
 
@@ -225,7 +225,7 @@ When a bond is bought between interest dates, the interest accrued before the pu
 
 **Qualified dividends** are taxed at the long-term capital gain rates of 0%, 15%, or 20%. To qualify, the dividend must come from a U.S. corporation (or a qualifying foreign corporation), and the shareholder must have held the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. Other dividends are taxed at ordinary rates. Some payments called "dividends" are not dividends at all: the "dividends" a credit union, a cooperative bank, or a savings and loan association credits on a deposit or share account are interest, taxed at ordinary rates.
 
-<MultipleChoice id="q-4dj4e5">
+<MultipleChoice id="MCQ-REG-00394">
 
 In 2026, Rosa receives the following amounts:
 
@@ -259,7 +259,7 @@ Gross rental income includes more than the monthly checks. **Advance rent** is i
 
 > **Example:** Kodiak Inc.'s sole shareholder owns a duplex that produces \$18,000 of rent and \$22,000 of deductible expenses, a \$4,000 loss. Because the owner actively participates and has modified AGI under \$100,000, the loss can offset nonpassive income under the \$25,000 rental allowance described in [Loss Limitations](./loss-limitations.md).
 
-<MultipleChoice id="q-aw9prq">
+<MultipleChoice id="MCQ-REG-00395">
 
 Nadia owns a house that she rents for \$2,000 a month. Her first tenant moved out on June 30, 2026, and Nadia kept \$1,000 of his security deposit to cover damage that cost her \$900 to repair. The new tenant moved in on July 1, paying a \$3,000 security deposit that Nadia must return at the end of the lease. In August, the new tenant paid Nadia's \$600 property tax bill and deducted it from that month's rent. Nadia received the rest of the rent for every month of 2026, and on December 28, 2026, she also received \$2,000 of rent for January 2027. What amount of gross rental income should Nadia report for 2026?
 
@@ -296,7 +296,7 @@ An MFS filer who lived with his or her spouse at any time during the year has a 
 
 > **Example:** Hector, who is single, has \$22,000 of pension and interest income, \$2,000 of tax-exempt interest, and \$14,000 of Social Security benefits. His provisional income is \$22,000 + \$2,000 + \$7,000 = \$31,000, between \$25,000 and \$34,000. The taxable amount is the lesser of \$7,000 (50% of the benefits) or 50% × (\$31,000 - \$25,000) = \$3,000, so **\$3,000**. If his pension and interest were \$40,000 instead, provisional income would be \$49,000. Then 85% × (\$49,000 - \$34,000) = \$12,750, plus the smaller of \$7,000 or \$4,500, gives \$17,250. That is more than 85% of his benefits (\$11,900), so **\$11,900** would be taxable.
 
-<MultipleChoice id="q-wwzdqc">
+<MultipleChoice id="MCQ-REG-00396">
 
 In 2026, Rita, who is single and 68, receives \$12,000 of Social Security benefits. Her other income is \$20,000 of taxable pension and interest income, and she also receives \$3,000 of interest on municipal bonds. She has no adjustments to income. What amount of Rita's Social Security benefits is taxable for 2026?
 
@@ -313,7 +313,7 @@ Provisional income is AGI before the benefits (\$20,000), plus tax-exempt intere
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2kam9b">
+<MultipleChoice id="MCQ-REG-00397">
 
 In 2026, Gail, who is 62 and retired, receives the following distributions. She has never made a nondeductible contribution to a traditional IRA.
 
@@ -347,7 +347,7 @@ The ratio stays fixed, with an adjustment at each end. Once the annuitant has re
 
 > **Example:** Lou, 70, pays \$96,000 for an annuity that pays \$800 a month for life, starting in January. His life expectancy under the IRS tables is 16 years, so the expected return is \$800 × 12 × 16 = \$153,600, and the exclusion ratio is \$96,000 / \$153,600 = 62.5%. Of each year's \$9,600, \$6,000 is excluded and \$3,600 is taxable. After 16 years, when all \$96,000 has been recovered, the full \$9,600 is taxable each year.
 
-<MultipleChoice id="q-mj9ajj">
+<MultipleChoice id="MCQ-REG-00398">
 
 In January 2026, Rhea, age 68, pays \$84,000 for a commercial annuity that pays her \$500 a month for life, starting February 1, 2026. Her life expectancy under the IRS tables is 17.5 years. She receives 11 payments in 2026. What amount of the annuity payments should Rhea include in gross income for 2026?
 
@@ -364,7 +364,7 @@ The exclusion ratio is the investment divided by the expected return: \$84,000 /
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3f6cxp">
+<MultipleChoice id="MCQ-REG-00399">
 
 In 2020, Sol paid \$52,000 for a life annuity with no refund feature that pays \$8,000 each December. His exclusion ratio is 62.5%, so \$5,000 of each payment has been excluded. Sol received six payments, in 2020 through 2025, and died in March 2026 before the next payment. What amount, if any, is deductible on Sol's final return because of the annuity?
 
@@ -395,7 +395,7 @@ A distribution before age 59½ from a traditional IRA or an employer plan such a
 
 > **Example:** Wren, 50, takes \$12,000 from her traditional IRA and \$8,000 from her 401(k) to pay her son's college tuition. Both amounts are ordinary income. The IRA withdrawal escapes the 10% tax under the education exception, but the 401(k) withdrawal does not, so her additional tax is 10% × \$8,000 = \$800.
 
-<MultipleChoice id="q-f4e7hn">
+<MultipleChoice id="MCQ-REG-00400">
 
 In 2026, Kim, age 56, receives the following distributions. She has never made a nondeductible or after-tax contribution to any of the accounts, and she rolls over none of the amounts.
 
@@ -440,7 +440,7 @@ All three distributions are ordinary income, but the 10% additional tax applies 
 
 > **Example:** Ivan owes \$200,000 on a business loan, and the lender accepts \$150,000 in full settlement, canceling \$50,000. Just before the discharge, Ivan has assets of \$500,000 and liabilities of \$600,000, so he is insolvent by \$100,000. Because his insolvency exceeds the \$50,000 discharged, he excludes the entire \$50,000.
 
-<MultipleChoice id="q-jd8ndp">
+<MultipleChoice id="MCQ-REG-00401">
 
 In 2026, Kodiak Bank agrees to settle Rosa's \$200,000 business loan for \$120,000, canceling \$80,000. Immediately before the cancellation, Rosa's assets have a fair market value of \$450,000, and her liabilities, including the full loan, total \$500,000. Rosa is not in bankruptcy, and the loan is not qualified farm debt or qualified real property business debt. What amount of the canceled debt must Rosa include in gross income for 2026?
 
@@ -457,7 +457,7 @@ Canceled debt is gross income unless an exclusion applies. A discharge in a Titl
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gtvgvc">
+<MultipleChoice id="MCQ-REG-00402">
 
 In 2026, Tara receives the following:
 
@@ -498,7 +498,7 @@ The 2027 REG blueprint names digital assets in its capital gain task. The IRS tr
 
 > **Example:** In June 2025, Marcus buys 10 units of a digital asset for \$5,000 plus a \$50 fee, a basis of \$5,050. In August 2026 he exchanges all 10 units for a different token worth \$8,000. He has a **long-term capital gain of \$2,950** (\$8,000 - \$5,050), and his basis in the new token is \$8,000. In September 2026 he receives staking rewards worth \$300; he reports **\$300 of ordinary income** and takes a \$300 basis in those units.
 
-<MultipleChoice id="q-tsp9n5">
+<MultipleChoice id="MCQ-REG-00403">
 
 During 2026, Marcus has the following digital asset transactions:
 
@@ -537,7 +537,7 @@ Gains from selling stocks, bonds, digital assets, and other investments are incl
 
 See [Determination of Basis](../property-transactions/determination-of-basis.md) and [Gains and Losses](../property-transactions/gains-and-losses.md) for the full basis rules and the netting of gains and losses.
 
-<MultipleChoice id="q-ma4yj6">
+<MultipleChoice id="MCQ-REG-00404">
 
 On November 1, 2025, Theo's uncle gave him stock that the uncle had bought in 2018 for \$12,000. The stock was worth \$9,000 on the date of the gift, and no gift tax was paid. On May 20, 2026, Theo sold the stock for \$7,000. What is Theo's loss on the sale, and what is its holding period, respectively?
 
@@ -571,7 +571,7 @@ A gift recipient generally takes the donor's basis and holding period. The excep
 
 For **529 plans**, OBBBA broadened what counts as a qualified expense. Since July 4, 2025, K-12 expenses beyond tuition (curriculum and books, tutoring, standardized test fees, and educational therapies for students with disabilities) and recognized postsecondary credential programs qualify. Starting in 2026, the annual limit on K-12 distributions rises from \$10,000 to \$20,000.
 
-<MultipleChoice id="q-8r6w2x">
+<MultipleChoice id="MCQ-REG-00405">
 
 In 2026, Mia, a full-time degree candidate at Polar University, receives a scholarship that pays her tuition of \$18,000, \$1,000 for books required for her courses, and \$9,000 for room and board. She is not required to perform any services for it. Mia is also the beneficiary of her late father's life insurance policy, which had a \$100,000 death benefit. She chose to receive it in five annual installments of \$22,000, and she received the first one in 2026. What amount should Mia include in gross income for 2026?
 
@@ -588,7 +588,7 @@ A scholarship is excluded under §117 only to the extent it pays tuition, requir
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8j3ejr">
+<MultipleChoice id="MCQ-REG-00406">
 
 In 2021, Bruno, an investor, paid Sid, an unrelated individual, \$30,000 for an existing \$200,000 policy on Sid's life. Sid had paid \$20,000 of premiums before the sale, and Bruno paid another \$12,000 of premiums after buying the policy. Sid died in 2026, and Bruno received the \$200,000 death benefit in a lump sum. What amount should Bruno include in gross income for 2026?
 
@@ -615,7 +615,7 @@ An **employee achievement award** (§74(c)) is excluded if it is tangible person
 
 > **Example:** At a dinner honoring her 20 years with Polar Co., Juno receives a \$350 watch. Polar has no qualified plan. In December she also receives a \$50 gift card and a holiday ham. The watch is an excluded achievement award and the ham is a de minimis fringe, but the gift card is a cash equivalent, so Juno includes \$50.
 
-<MultipleChoice id="q-2nhaen">
+<MultipleChoice id="MCQ-REG-00407">
 
 In December 2026, Grizzly Inc. gives each of its employees "holiday gifts" of \$500 in cash, a \$75 grocery store gift card, and a \$40 ham. Ty, a Grizzly employee, receives all three. Ty's aunt also gives him \$2,000 in cash for the holidays. What amount should Ty include in gross income for 2026 from these items?
 
@@ -632,7 +632,7 @@ Section 102(c) denies the gift exclusion for transfers from an employer to an em
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ev4qbv">
+<MultipleChoice id="MCQ-REG-00408">
 
 Kodiak Corp. has no qualified plan for employee achievement awards. In 2026, it presents the following awards at a ceremony for its employees. None of the four employees has received an award from Kodiak in an earlier year. Which employee may exclude the entire award from gross income?
 
@@ -663,7 +663,7 @@ A year-end bonus check that is available for pickup on December 30 is taxable th
 
 :::
 
-<MultipleChoice id="q-7j2czp">
+<MultipleChoice id="MCQ-REG-00409">
 
 Dana is a cash-method taxpayer who works as a salaried designer and also does freelance design work. In 2026 she receives the following:
 
@@ -696,7 +696,7 @@ Income is taxed to the person who **earns** it. In *Lucas v. Earl* (1930), the S
 
 > **Example:** Salmon Entertainment's lead performer directs that \$50,000 of her concert fees be paid directly to her brother. She still includes the \$50,000 in her own gross income.
 
-<MultipleChoice id="q-ehtjkx">
+<MultipleChoice id="MCQ-REG-00410">
 
 Mona, a self-employed consultant, wants some of her income to be taxed to her son, age 30, who is in a lower tax bracket. Which of the following steps shifts income to her son for federal income tax purposes?
 
@@ -717,7 +717,7 @@ Income is taxed to the person who earns it, or to the owner of the property that
 
 In the community property states (Arizona, California, Idaho, Louisiana, Nevada, New Mexico, Texas, Washington, and Wisconsin), income earned during the marriage generally belongs half to each spouse. Spouses who file separately each report half of the community income.
 
-<MultipleChoice id="q-nbp3ce">
+<MultipleChoice id="MCQ-REG-00411">
 
 Ray and Dina are married and live all year in Texas, a community property state. For 2026, Ray earns a salary of \$90,000 and Dina a salary of \$30,000, and they have no other income. They file separate returns. What amount of salary should Dina report on her 2026 return?
 
@@ -745,7 +745,7 @@ Under §111, recovering an amount that was deducted in an earlier year is income
 
 The SALT cap adds one more step. Tax paid above the cap was never deducted, so the part of a refund that merely reverses that excess is not income. Suppose a taxpayer paid \$45,000 of state and local taxes last year but could deduct only the \$40,400 cap. Of a \$6,000 refund, the first \$4,600 reverses tax that was never deducted, so at most \$1,400 is taxable, and then only to the extent it passes the lesser-of test above.
 
-<MultipleChoice id="q-u42en9">
+<MultipleChoice id="MCQ-REG-00412">
 
 In 2027, Mark, who files single, receives a \$1,200 refund of state income tax withheld from his wages in 2026. On his 2026 return he itemized deductions of \$17,000, including \$9,000 of state and local taxes, when his standard deduction would have been \$16,100. What amount of the refund must Mark include in gross income for 2027?
 
@@ -762,7 +762,7 @@ Under the tax benefit rule, a recovery is income only to the extent the earlier 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ep6ydf">
+<MultipleChoice id="MCQ-REG-00413">
 
 In 2027, Nora, who files single, receives a \$5,000 refund of 2026 state income tax. For 2026, she paid \$43,000 of state and local taxes, but her deduction was limited to the \$40,400 SALT cap, which did not phase down at her income. Her 2026 itemized deductions totaled \$62,000, and her standard deduction would have been \$16,100. What amount of the refund must Nora include in gross income for 2027?
 
@@ -787,7 +787,7 @@ When a taxpayer dies, a **final Form 1040** covers the period from January 1 thr
 
 > **Example:** Walt, a cash-method taxpayer, dies on June 30. Before his death he received \$60,000 of salary and \$1,000 of interest. In July his employer pays his final \$5,000 paycheck to his estate. Walt's final return reports \$61,000. The \$5,000 is IRD, taxable to the estate.
 
-<MultipleChoice id="q-3c2g87">
+<MultipleChoice id="MCQ-REG-00414">
 
 Ruth, a cash-method taxpayer who was single, died on September 30, 2026. Before her death, she received \$90,000 of salary and \$2,000 of dividends. On October 15, her employer paid her estate her final paycheck, \$6,000 for work she did in September. On December 31, her bank credited the estate with \$500 of interest on a certificate of deposit, all of which had accrued before her death. Her son received \$100,000 from a policy on her life. What amount of income should be reported on Ruth's final Form 1040?
 
@@ -814,7 +814,7 @@ Owners of S corporations, partnerships, and LLCs taxed as partnerships report th
 
 See [Pass-Through Entity Reporting](./pass-through-entity-reporting.md) for how Schedule K-1 items flow to Form 1040.
 
-<MultipleChoice id="q-7xn5n4">
+<MultipleChoice id="MCQ-REG-00415">
 
 Ada has a 30% interest in the profits, losses, and capital of Kodiak Partners. For 2026, the partnership earns \$200,000 of ordinary business income, \$20,000 of long-term capital gain, and \$10,000 of interest on municipal bonds. It distributes \$40,000 of cash to Ada during the year. What amounts of ordinary income and long-term capital gain from Kodiak should Ada report for 2026, respectively?
 
@@ -857,7 +857,7 @@ An owner of a partnership reports her share of the entity's income whether or no
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-m4dvcd">
+<MultipleChoice id="MCQ-REG-00416">
 
 For 2026, the standard deduction for a single filer is \$16,100. None of the following taxpayers is 65 or older, blind, self-employed, or a dependent of another taxpayer, and each reports all tips to his or her employer. Which of them must file a 2026 federal income tax return?
 
@@ -874,7 +874,7 @@ The filing threshold is measured with gross income, so excluded items do not cou
 
 </MultipleChoice>
 
-<MultipleChoice id="q-yhbkh2">
+<MultipleChoice id="MCQ-REG-00417">
 
 In 2026, Kodiak Corp. pays Pia a salary of \$70,000 and provides the following benefits:
 
@@ -900,7 +900,7 @@ An educational assistance program may exclude up to \$5,250 a year, and employer
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8vh592">
+<MultipleChoice id="MCQ-REG-00418">
 
 Ilsa is a 20% partner in Grizzly Partners. For 2026, the partnership pays her a guaranteed payment of \$50,000 for her services and reports \$100,000 of ordinary business income after deducting all guaranteed payments. It also distributes \$25,000 of cash to Ilsa. What amount of ordinary income from Grizzly should Ilsa report for 2026?
 
@@ -917,7 +917,7 @@ A guaranteed payment is ordinary income to the partner who receives it, and the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mcsm6w">
+<MultipleChoice id="MCQ-REG-00419">
 
 In 2026, Otto, who is single and 70, receives \$24,000 of Social Security benefits, \$26,000 of taxable pension income, and \$2,000 of interest on municipal bonds. His son also gives him a \$5,000 cash gift. Otto has no other income and no adjustments to income. What amount of Otto's Social Security benefits is taxable for 2026?
 
@@ -934,7 +934,7 @@ Provisional income is AGI before the benefits (\$26,000), plus tax-exempt intere
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wjbuq6">
+<MultipleChoice id="MCQ-REG-00420">
 
 Uma was injured in a car accident in 2025. Her 2025 medical expenses were \$11,000, all from the accident, and her AGI was \$80,000, so she deducted \$5,000 of medical expenses after the 7.5% floor. Her 2025 itemized deductions exceeded her standard deduction by more than \$20,000. In 2026, Uma settles her lawsuit and receives \$80,000 of compensatory damages for her injuries, which include reimbursement of the \$11,000 of medical expenses, and \$15,000 of punitive damages. What amount should Uma include in gross income for 2026 from the settlement?
 
@@ -951,7 +951,7 @@ Compensatory damages for a personal physical injury are excluded under §104(a)(
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nqbam5">
+<MultipleChoice id="MCQ-REG-00421">
 
 In 2026, each of the following taxpayers has a debt canceled. None of them is in bankruptcy or insolvent, and none of the debts is qualified farm debt or qualified real property business debt. Whose canceled debt is excluded from gross income?
 
@@ -968,7 +968,7 @@ Canceled debt is gross income unless a specific exclusion applies. Bankruptcy an
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mkg8gt">
+<MultipleChoice id="MCQ-REG-00422">
 
 In 2025, Ines's aunt gave her units of a digital asset that the aunt had bought in 2021 for \$4,000. The units were worth \$9,000 on the date of the gift, and no gift tax was paid. In August 2026, Ines exchanges all of the units for a different token worth \$10,000. In 2026 she also receives new tokens in a hard-fork airdrop, worth \$700 when she gains control of them. What amounts of ordinary income and capital gain should Ines report for 2026, respectively?
 
@@ -985,7 +985,7 @@ Because the units were worth more than the aunt's basis when she gave them, Ines
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jnxta4">
+<MultipleChoice id="MCQ-REG-00423">
 
 Lars's mother, a cash-method taxpayer, died in March 2026. From her estate, Lars inherited stock that she had bought for \$10,000 and that was worth \$40,000 at her death. He sold the stock in May 2026 for \$43,000. Lars also withdrew \$20,000 from a traditional IRA he inherited from her, to which she had made only deductible contributions, and he received \$100,000 as the beneficiary of a policy on her life. What amounts should Lars include in gross income for 2026 as ordinary income and as long-term capital gain, respectively?
 

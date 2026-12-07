@@ -14,7 +14,7 @@ Fraud is what separates a misstatement that someone intended from one that happe
 
 Fraud is harder to detect than error because it is concealed, sometimes through forged documents or collusion among several people. Fraud by management is harder to detect than fraud by employees, because management can override controls and direct others. That is why even a well-planned audit carries a higher risk of missing a material fraud than a material error, and why the standards require a specific, skeptical approach.
 
-<MultipleChoice id="q-ba2ewa">
+<MultipleChoice id="MCQ-AUD-00256">
 
 Why is an auditor less likely to detect a material misstatement caused by fraud committed by management than one caused by fraud committed by employees?
 
@@ -53,7 +53,7 @@ Fraud is harder to detect than error because it is concealed, sometimes through 
 
 Fraudulent financial reporting usually involves management and misstates the statements directly, typically by overstating revenue or assets or understating liabilities and expenses. Misappropriation is usually committed by employees and is often immaterial, though it can be material when amounts are large or the concealment distorts the records.
 
-<MultipleChoice id="q-umavek">
+<MultipleChoice id="MCQ-AUD-00257">
 
 In planning the audit of Panda Industries, the auditor considers four ways a fraud could occur. Which of them is misappropriation of assets?
 
@@ -86,7 +86,7 @@ The **fraud triangle** describes three conditions that are generally present whe
 
 Internal controls act mainly on **opportunity**. Strong controls reduce it, but they cannot remove pressure or rationalization, and management can override controls. That is why management override is treated as a fraud risk in every audit.
 
-<MultipleChoice id="q-kmbwm8">
+<MultipleChoice id="MCQ-AUD-00258">
 
 In planning the audit of Grizzly Inc., the auditor considers four fraud risk factors. Which of them indicates an opportunity to commit fraudulent financial reporting?
 
@@ -128,7 +128,7 @@ As part of risk assessment, the auditor:
 
 The auditor identifies the risks of material misstatement due to fraud at the financial statement level and the assertion level. Assessed fraud risks are treated as **significant risks**, so the auditor must evaluate the design and implementation of the entity's related controls.
 
-<MultipleChoice id="q-8xgy29">
+<MultipleChoice id="MCQ-AUD-00259">
 
 The auditor of Kodiak Corp., a nonissuer, identifies a risk of material misstatement due to fraud: Kodiak's sales manager could record fictitious sales near year-end to meet a bonus target. The auditor plans a substantive approach for revenue and does not plan to rely on Kodiak's controls. What must the auditor do about Kodiak's controls that address this risk?
 
@@ -152,7 +152,7 @@ Responses work at two levels:
 - **Overall responses**: assigning more experienced staff and closer supervision, evaluating whether management's choice of accounting policies (especially for subjective measurements and complex transactions) suggests fraudulent reporting, and building **unpredictability** into the audit (testing accounts or locations not normally tested, changing the timing, using different sampling methods)
 - **Assertion-level responses**: changing the nature, timing, and extent of procedures, for example confirming contract terms with customers in addition to balances, or counting inventory at year-end at locations chosen without notice
 
-<MultipleChoice id="q-9g8mwu">
+<MultipleChoice id="MCQ-AUD-00260">
 
 Panda Industries has twelve warehouses. In prior audits, the auditor observed inventory counts at the same four largest warehouses each year, always with several weeks' notice. In response to an assessed risk of fraud, the auditor wants to build an element of unpredictability into this year's audit. Which of the following responses would best achieve that?
 
@@ -177,7 +177,7 @@ The response should fit the scheme the auditor is worried about. A risk that a c
 
 **Example:** The auditor of Sloth Security assesses a risk that someone in purchasing has set up a fictitious vendor. It matches the addresses and bank accounts in the vendor master file against the employee master file and finds a vendor whose remittance address is an accounts payable clerk's home.
 
-<MultipleChoice id="q-jhchey">
+<MultipleChoice id="MCQ-AUD-00261">
 
 The auditor of Polar Inc., a nonissuer, assesses a risk that a payroll clerk, who can add employees to the payroll system, has added fictitious employees and diverted their pay to accounts he controls. Which procedure best responds to this risk?
 
@@ -198,7 +198,7 @@ Responses to a misappropriation risk aim at the assets at risk and the records u
 
 The auditor considers whether analytical procedures performed near the end of the audit indicate a previously unrecognized fraud risk. When a misstatement is found, the auditor considers whether it may be **intentional**. If it may be, the auditor evaluates the implications, especially for management's integrity and the reliability of its representations, because a fraud is unlikely to be an isolated event. If a fraud or suspected fraud raises doubts about whether the auditor can continue the audit (for example, because management will not take appropriate action), the auditor considers its legal and professional responsibilities, including whether to withdraw from the engagement.
 
-<MultipleChoice id="q-7wpx52">
+<MultipleChoice id="MCQ-AUD-00262">
 
 Near the end of the audit of Bear Co., a nonissuer, the auditor finds that Bear's controller recorded the same \$15,000 accrual reversal twice, overstating income. Overall materiality is \$400,000. Asked about it, the controller first denies making the second entry, then admits recording it to reach a bonus threshold. What should the auditor do?
 
@@ -219,7 +219,7 @@ When the auditor finds a misstatement, it considers whether the misstatement may
 
 If the auditor has identified fraud, or has information indicating that fraud may exist, the auditor brings it to the attention of the **appropriate level of management** on a timely basis. Fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement is communicated to **those charged with governance**. Reporting outside the entity is ordinarily prevented by confidentiality, unless a legal or regulatory requirement, a subpoena, a successor auditor's inquiries, or government audit requirements call for it.
 
-<MultipleChoice id="q-8gy567">
+<MultipleChoice id="MCQ-AUD-00263">
 
 During the audit of Polar Inc., a nonissuer, the auditor discovers that a warehouse clerk stole inventory costing \$3,000 and altered the perpetual records to hide it. The clerk has no significant role in Polar's internal control, and overall materiality is \$400,000. Which of the following is the auditor required to do?
 
@@ -254,7 +254,7 @@ Under AU-C 240, when the auditor identifies fraud or has information indicating 
 
 **Example:** At Bear Co., the CEO personally approves all journal entries over \$10,000 with no one reviewing his approvals, and several large nonroutine entries were recorded in the last week of the year. The concentration of authority and the unusual year-end entries raise the assessed risk of fraudulent financial reporting.
 
-<MultipleChoice id="q-jmaqm3">
+<MultipleChoice id="MCQ-AUD-00264">
 
 In planning the audit of Polar Inc., the auditor notes the four conditions below. Which of them most likely indicates a risk of misappropriation of assets?
 
@@ -281,7 +281,7 @@ The second is **weak control over those assets**: inadequate segregation of duti
 
 **Example:** Grizzly Inc. stores steel beams in an open yard at its main plant. At a remote plant that its manager seldom visits, it keeps boxes of programmable controllers, each worth \$2,000 and small enough to fit in a backpack, in an unlocked supply room. The auditor assesses a higher risk of misappropriation for the controllers than for the beams, because both the asset and the controls over it invite theft.
 
-<MultipleChoice id="q-kxyram">
+<MultipleChoice id="MCQ-AUD-00265">
 
 In planning the audit of Panda Industries, the auditor considers which of Panda's assets are most susceptible to misappropriation. Each of the four is material to Panda's balance sheet. Which is most susceptible?
 
@@ -298,7 +298,7 @@ Assets are more susceptible to misappropriation when they are easy to take and e
 
 </MultipleChoice>
 
-<MultipleChoice id="q-efy95x">
+<MultipleChoice id="MCQ-AUD-00266">
 
 In planning the audit of Bear Co., the auditor identifies the four conditions below. Which one most directly gives someone an opportunity to misappropriate Bear's assets?
 
@@ -332,7 +332,7 @@ The presumption is **rebuttable**, but only when the auditor concludes it does n
 
 **Example:** Cub Entertainment earns revenue from film licensing, theatrical distribution, and merchandise, each with different recognition patterns. The auditor identifies fraud risks in the timing of licensing revenue and in year-end merchandise cutoff. The responses include reading license agreements to check when control passes, testing merchandise sales on either side of year-end, and comparing revenue by stream with industry trends.
 
-<MultipleChoice id="q-7zdpd3">
+<MultipleChoice id="MCQ-AUD-00267">
 
 Bear Co. earns all of its revenue from one type of transaction: monthly rent under simple, fixed-price leases of storage units, with no variable payments. After considering the facts, the auditor concludes that the presumed risk of fraud in revenue recognition does not apply to Bear. What must the auditor do?
 
@@ -357,7 +357,7 @@ Revenue and receivables move together in the same way. Fictitious or premature s
 
 **Example:** Polar Inc.'s revenue rose 5%, from \$40,000,000 to \$42,000,000, while its year-end receivables rose from \$4,000,000 to \$7,000,000. Days sales outstanding rose from \$4,000,000 ÷ \$40,000,000 × 365 = 36.5 days to \$7,000,000 ÷ \$42,000,000 × 365 = 60.8 days, although Polar's credit terms and customers did not change. The auditor treats the change as a possible sign of fictitious or premature sales and responds, for example by confirming balances and terms with customers and testing sales recorded near year-end.
 
-<MultipleChoice id="q-p2xndx">
+<MultipleChoice id="MCQ-AUD-00268">
 
 Panda Industries makes a single product at one plant, which can produce at most 500,000 units a year, and it does not buy finished goods from others. For Year 2 it recorded revenue of \$66,000,000 at an average selling price of \$120 per unit. Finished goods inventory was 20,000 units at the start of Year 2 and 30,000 units at the end. Panda's gross margin is 35%. By what amount does Panda's recorded revenue exceed the most it could have earned from units it was able to produce and sell?
 
@@ -374,7 +374,7 @@ Comparing the sales volume implied by recorded revenue with production capacity 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fc3e3w">
+<MultipleChoice id="MCQ-AUD-00269">
 
 The auditor of Kodiak Corp., a nonissuer, performs a trend analysis of revenue and sales returns by month. Sales in December, the last month of the year, were 60% higher than in any other month, and returns of December shipments recorded in January were five times Kodiak's normal monthly returns. Kodiak's business is not seasonal. Which of the following does this pattern most likely indicate?
 
@@ -409,7 +409,7 @@ Revenue recognition is a **rebuttable** presumption; management override is **no
 
 :::
 
-<MultipleChoice id="q-4sa3cy">
+<MultipleChoice id="MCQ-AUD-00270">
 
 In responding to the risk of management override at Grizzly Inc., the auditor reviews the journal entries recorded during the year to select entries for testing. Which of the following entries would the auditor most likely select?
 
@@ -450,7 +450,7 @@ The AICPA's Auditing Standards Board has approved **SAS 151**, *The Auditor's Re
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-vdtdef">
+<MultipleChoice id="MCQ-AUD-00271">
 
 Which of the following misstatements in the financial statements of Kodiak Corp. results from error rather than fraud?
 
@@ -467,7 +467,7 @@ Fraud is an intentional act involving deception that results in a misstatement; 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ebjp8x">
+<MultipleChoice id="MCQ-AUD-00272">
 
 At the planning meeting for the audit of Polar Inc., a nonissuer, the engagement partner leads the team's discussion of fraud risks. A senior who has worked on the engagement for eight years says that Polar's CFO has always been honest and cooperative, so the team need not discuss how management could commit fraudulent financial reporting. How should the partner respond?
 
@@ -484,7 +484,7 @@ The engagement partner and key team members discuss how and where the statements
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2yf8qj">
+<MultipleChoice id="MCQ-AUD-00273">
 
 The auditor of Cub Entertainment, a nonissuer, has identified risks of material misstatement due to fraud. Which of the following is an overall response to those risks rather than an assertion-level response?
 
@@ -501,7 +501,7 @@ AU-C 240 responses work at two levels. Overall responses affect the whole audit:
 
 </MultipleChoice>
 
-<MultipleChoice id="q-v566cp">
+<MultipleChoice id="MCQ-AUD-00274">
 
 During the audit of Grizzly Inc., a nonissuer with an audit committee, the auditor discovers that Grizzly's sales manager, a member of management, has charged \$9,000 of personal travel to the company over the year. Overall materiality is \$350,000, and Grizzly's controls over expense reports otherwise appear effective. To whom must the auditor communicate the matter?
 
@@ -518,7 +518,7 @@ When the auditor identifies fraud, it communicates the matter on a timely basis 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gp2dvd">
+<MultipleChoice id="MCQ-AUD-00275">
 
 Honeycomb & Hollow LLP has assessed the risk of material misstatement in the accounting estimates of Bear Co., a nonissuer, as low, and it plans to rely on Bear's controls over them. Which procedure must Honeycomb still perform, regardless of that assessment?
 

@@ -27,7 +27,7 @@ Unmodified titles such as "balance sheet," "income statement," and "statement of
 | Income tax basis | Statement of assets, liabilities, and equity (income tax basis) | Statement of revenues and expenses (income tax basis) |
 | Regulatory basis (for example, an insurance company) | Statement of admitted assets, liabilities, and surplus (statutory basis) | Statement of income (statutory basis) |
 
-<MultipleChoice id="q-s72nku">
+<MultipleChoice id="MCQ-FAR-00800">
 
 Kodiak Partners prepares its annual financial statements on the modified cash basis for its partners and its bank. Which of the following must the financial statements include?
 
@@ -60,7 +60,7 @@ The **modified cash basis** fixes the worst of those distortions. It starts with
 
 Entities do not all choose the same modifications. The framework is more flexible than GAAP, but each entity must apply its choices consistently and describe them in the notes.
 
-<MultipleChoice id="q-cemjmg">
+<MultipleChoice id="MCQ-FAR-00801">
 
 Grizzly Inc. prepares its financial statements on the modified cash basis. Which of the following modifications to the cash basis has substantial support?
 
@@ -109,7 +109,7 @@ Kodiak Partners, a consulting firm, prepares modified cash basis statements. It 
 
 Under the pure cash basis, the \$30,000 equipment purchase would have been an expense, and the loan would not appear at all. The modifications make the statements more useful without requiring full accrual accounting.
 
-<MultipleChoice id="q-bvnuw2">
+<MultipleChoice id="MCQ-FAR-00802">
 
 Bear Co. prepares modified cash basis financial statements. Under its policies, it capitalizes equipment and depreciates it on the straight-line basis, records borrowings as liabilities, and does not accrue wages or interest. In Year 2:
 
@@ -173,7 +173,7 @@ $$
 
 On the accrual basis, Kodiak would also accrue interest on the note. If the note carries 6% interest, six months of interest (\$50,000 × 6% × 6/12 = \$1,500) would be added to expenses, with a matching interest payable.
 
-<MultipleChoice id="q-8mfpjh">
+<MultipleChoice id="MCQ-FAR-00803">
 
 Polar Co. keeps its books on the cash basis. In Year 2 it collected \$480,000 from clients for consulting services and paid \$310,000 for salaries and rent. Its balances were:
 
@@ -197,7 +197,7 @@ Accrual revenue = cash collected + ending receivables - beginning receivables + 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wtwrsb">
+<MultipleChoice id="MCQ-FAR-00804">
 
 Panda Industries keeps its books on the cash basis. In Year 2 it paid \$420,000 for operating expenses. Its balances were:
 
@@ -236,7 +236,7 @@ $$
 
 Panda Industries paid suppliers \$100,000 during a year in which its accounts payable to suppliers rose from \$10,000 to \$14,000 and its inventory fell from \$30,000 to \$25,000. Its purchases were \$100,000 + \$14,000 - \$10,000 = \$104,000, and its cost of goods sold was \$30,000 + \$104,000 - \$25,000 = \$109,000. Both changes push cost of goods sold above the cash paid: Panda bought goods it has not yet paid for, and it sold goods it had bought in an earlier year.
 
-<MultipleChoice id="q-9928vc">
+<MultipleChoice id="MCQ-FAR-00805">
 
 Grizzly Inc., a retailer, keeps its books on the cash basis. In Year 2 it paid \$600,000 to suppliers for merchandise and \$210,000 for salaries and rent. Its balances were:
 
@@ -272,7 +272,7 @@ The unearned revenue adjustment still applies when there is one. Suppose Polar C
 
 The write-offs are not the accrual-basis credit loss expense. That expense is the amount needed to bring the allowance for credit losses to its required ending balance, which equals the write-offs plus any increase in the allowance, or less any decrease.
 
-<MultipleChoice id="q-thkm5w">
+<MultipleChoice id="MCQ-FAR-00806">
 
 Kodiak Partners keeps its books on the cash basis. In Year 2 it collected \$520,000 from clients and wrote off \$9,000 of client accounts it could not collect. Its balances were:
 
@@ -311,7 +311,7 @@ Kodiak Partners shows how it works. Its modified cash basis statement reported a
 
 Equity converts with ending balances, not changes, because accrual equity carries every past adjustment forward. Add the year-end receivables and prepaids to modified cash basis equity, and subtract the year-end accrued liabilities and unearned revenue. Kodiak's accrual-basis partners' capital is \$104,000 + \$25,000 + \$2,000 - \$5,000 - \$6,000 - \$1,500 = \$118,500. As a check, its beginning accrual capital was \$20,000 + \$15,000 + \$3,000 - \$8,000 - \$4,000 = \$26,000, and \$26,000 + \$92,500 = \$118,500.
 
-<MultipleChoice id="q-5zpa7j">
+<MultipleChoice id="MCQ-FAR-00807">
 
 Grizzly Inc. keeps its books on the cash basis and reported cash-basis net income of \$150,000 for Year 2. It bought no equipment in Year 2, and its depreciation on the accrual basis would be \$12,000. Its balances were:
 
@@ -337,7 +337,7 @@ Apply each change once to cash-basis net income: \$150,000 + \$12,000 increase i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-u3ftdx">
+<MultipleChoice id="MCQ-FAR-00808">
 
 Bear Co. prepares modified cash basis financial statements. Its statement of assets, liabilities, and equity (modified cash basis) at December 31, Year 2, reports total equity of \$410,000. Its records show these year-end balances, which its modified cash basis does not record:
 
@@ -390,7 +390,7 @@ Panda Industries files its tax return on the accrual method and prepares income 
 
 The income statement equivalent would be titled "Statement of Revenues and Expenses (Income Tax Basis)," and the notes would describe the income tax basis and how it differs from GAAP.
 
-<MultipleChoice id="q-hzz3aj">
+<MultipleChoice id="MCQ-FAR-00809">
 
 Polar Co. files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. Its GAAP pretax income for Year 2 would be \$400,000, which reflects the following items:
 
@@ -416,7 +416,7 @@ Income tax basis statements use the methods of the tax return, so depreciation i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wsuya3">
+<MultipleChoice id="MCQ-FAR-00810">
 
 Grizzly Inc., a C corporation, files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. Its Year 2 return shows income tax of \$63,000, and Grizzly made estimated tax payments of \$55,000 during Year 2. Under GAAP, Grizzly would also report \$9,000 of deferred tax expense, because its tax depreciation exceeds its book depreciation. What amount should Grizzly report as income tax expense in its Year 2 statement of revenues and expenses (income tax basis)?
 
@@ -441,7 +441,7 @@ Two more differences come from the tax rules on timing, and they run in opposite
 
 Suppose Polar Co., which files on the accrual method, collects \$36,000 in December, Year 2, from a tenant for rent covering January through June, Year 3, and at year-end GAAP would accrue a \$50,000 probable loss on a lawsuit that Polar settles and pays for that amount in Year 3. Starting from GAAP pretax income of \$400,000, Polar's income tax basis amount for Year 2 is \$400,000 + \$36,000 + \$50,000 = \$486,000. In Year 3 the differences reverse: income tax basis income will be \$86,000 lower than GAAP income, because GAAP earns the rent and the tax basis deducts the settlement.
 
-<MultipleChoice id="q-7jj22x">
+<MultipleChoice id="MCQ-FAR-00811">
 
 Panda Industries files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. Its GAAP pretax income for Year 2 would be \$300,000. That amount includes \$15,000 of rent revenue from a tenant who paid \$60,000 on October 1, Year 2, for one year's rent of warehouse space beginning that day. It also includes \$20,000 of interest on municipal bonds, which is exempt from tax. What amount should Panda report as the excess of revenues over expenses before income taxes in its Year 2 statement of revenues and expenses (income tax basis)?
 
@@ -458,7 +458,7 @@ Income tax basis statements use the methods of the tax return, and advance rent 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-b4bmps">
+<MultipleChoice id="MCQ-FAR-00812">
 
 Grizzly Inc. files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. In December, Year 2, it concluded that it would probably lose a lawsuit filed by a former customer and estimated the loss at \$80,000. It settled the claim and paid \$75,000 in March, Year 3. What amounts should Grizzly report as a loss from the lawsuit in its Year 2 and Year 3 statements of revenues and expenses (income tax basis), respectively?
 
@@ -479,7 +479,7 @@ Income tax basis statements follow the tax return, and tax law deducts a lawsuit
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-hvya6x">
+<MultipleChoice id="MCQ-FAR-00813">
 
 Polar Co. prepares its financial statements on the cash basis. Which title is appropriate for the statement that takes the place of its income statement?
 
@@ -496,7 +496,7 @@ Special purpose framework statements must use titles that distinguish them from 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-m7khe2">
+<MultipleChoice id="MCQ-FAR-00814">
 
 Bear Co. prepares modified cash basis financial statements. Under its policies, it capitalizes and depreciates equipment, records inventory as an asset, records bank loans as liabilities, and accrues income taxes. It does not record receivables, payables to suppliers, or prepaid expenses. At December 31, Year 2, its records show:
 
@@ -526,7 +526,7 @@ A modified cash basis statement reports cash plus the accrual items the entity h
 
 </MultipleChoice>
 
-<MultipleChoice id="q-z9m74f">
+<MultipleChoice id="MCQ-FAR-00815">
 
 Grizzly Inc., a retailer, keeps its books on the cash basis. In Year 2 it collected \$900,000 from customers and paid \$560,000 to suppliers for merchandise. Its balances were:
 
@@ -551,7 +551,7 @@ Sales are \$900,000 + \$95,000 - \$70,000 = \$925,000. Purchases are \$560,000 +
 
 </MultipleChoice>
 
-<MultipleChoice id="q-c692kj">
+<MultipleChoice id="MCQ-FAR-00816">
 
 Panda Industries files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. During Year 2 it wrote off \$25,000 of customer accounts as uncollectible. Under GAAP, its allowance for credit losses would have risen from \$10,000 to \$16,000 during the year, and its credit loss expense would have been \$31,000. What amount should Panda report as credit loss expense in its Year 2 statement of revenues and expenses (income tax basis)?
 
@@ -568,7 +568,7 @@ Income tax basis statements use the methods of the tax return. Tax law uses the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4nqqvs">
+<MultipleChoice id="MCQ-FAR-00817">
 
 Kodiak Corp., a consulting firm, files its federal income tax return on the cash method and prepares its financial statements on the income tax basis. In Year 2 it collected \$400,000 from clients, including \$30,000 for work done in Year 1, and at year-end clients owed it \$45,000 for work done in Year 2. It paid \$250,000 for salaries and rent. On January 2, it bought a computer system for \$60,000; its tax depreciation on the system for Year 2 is \$12,000, and GAAP depreciation would be \$10,000. What amount should Kodiak report as the excess of revenues over expenses before income taxes in its Year 2 statement of revenues and expenses (income tax basis)?
 

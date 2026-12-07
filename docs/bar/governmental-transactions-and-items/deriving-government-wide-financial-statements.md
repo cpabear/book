@@ -23,7 +23,7 @@ The two sets of statements answer different questions. Governmental funds report
 | Revenues | Recognized when measurable and available | Recognized when earned (or when eligibility requirements are met) |
 | Compensated absences, pensions, OPEB, claims | Expenditure only for amounts that have matured | Full liability and expense |
 
-<MultipleChoice id="q-4td2ed">
+<MultipleChoice id="MCQ-BAR-01043">
 
 Which of the following Year 2 items reduces the fund balance of Bear City's governmental funds but has no effect on the net position of its governmental activities?
 
@@ -56,7 +56,7 @@ Every adjustment falls into one of four groups.
 
 The worksheet also eliminates amounts due between governmental funds and transfers between them, because both sides sit inside governmental activities (see [Interfund Activity and Transfers](interfund-activity-and-transfers.md)). Each elimination removes equal amounts on both sides, so it changes the line items but not total net position, and it never appears as a line in the reconciliations below.
 
-<MultipleChoice id="q-pkx9vm">
+<MultipleChoice id="MCQ-BAR-01044">
 
 Polar County's governmental funds report a net change in fund balances of \$2,000,000 for Year 2. That amount includes \$120,000 of proceeds, reported as an other financing source, from selling equipment used in governmental activities. The equipment had cost \$500,000 and had accumulated depreciation of \$320,000 when it was sold. Capital outlay expenditures for Year 2 were \$700,000, and depreciation expense was \$400,000. There are no other reconciling items. What amount should Polar report as the change in net position of governmental activities for Year 2?
 
@@ -90,7 +90,7 @@ Cr. Capital Grants and Contributions[r] 900,000
 
 The city adds \$900,000 when it reconciles its net change in fund balances to its change in net position.
 
-<MultipleChoice id="q-3gawq5">
+<MultipleChoice id="MCQ-BAR-01045">
 
 Polar County's governmental funds report a net change in fund balances of \$1,200,000 for Year 2. Capital outlay expenditures were \$500,000, and depreciation expense was \$300,000. In December, a developer deeded the county a tract of land for a park, at no cost to the county. The developer had paid \$250,000 for the land, and its acquisition value when the county accepted it was \$400,000. There are no other reconciling items. What amount should Polar report as the change in net position of governmental activities for Year 2?
 
@@ -117,7 +117,7 @@ A governmental fund reports the face amount as an other financing source, a **pr
 
 For example, Bear City issues \$5,000,000 of bonds at 102, paying \$60,000 of underwriting fees and \$20,000 for bond insurance. Fund balance rises by \$5,100,000 - \$80,000 = \$5,020,000. Government-wide, cash rises by \$5,020,000 and the insurance becomes a \$20,000 asset, while the bonds add \$5,100,000 of debt, so net position falls by the \$60,000 of fees. The reconciling items are -\$5,000,000 of proceeds, -\$100,000 of premium, and +\$20,000 of insurance.
 
-<MultipleChoice id="q-hh8gq3">
+<MultipleChoice id="MCQ-BAR-01046">
 
 On January 1, Year 2, Kodiak County issued \$4,000,000 of 10-year general obligation bonds at 105. Interest is paid each December 31, and the county amortizes the premium by the straight-line method, which does not differ materially from the effective interest method. Kodiak's governmental funds report a net change in fund balances of \$5,000,000 for Year 2, which includes the bond proceeds and the year's interest expenditures. There are no other reconciling items. What amount should Kodiak report as the change in net position of governmental activities for Year 2?
 
@@ -134,7 +134,7 @@ The funds reported both the \$4,000,000 face amount and the \$200,000 premium (\
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jndrq7">
+<MultipleChoice id="MCQ-BAR-01047">
 
 On June 30, Year 2, the last day of its fiscal year, Bear City issued \$2,000,000 of general obligation bonds at par. The city paid \$40,000 of underwriting and legal fees and \$15,000 for an insurance policy that guarantees the bonds' debt service over their 20-year life. Its governmental funds report a net change in fund balances of \$2,600,000 for the year, which includes the bond proceeds and the \$55,000 of issuance costs. There are no other reconciling items. What amount should Bear report as the change in net position of governmental activities for the year ended June 30, Year 2?
 
@@ -180,7 +180,7 @@ The logic is simple: items that make fund balance **smaller** than net position 
 
 Check the math: fund balances of \$12,400,000, plus \$57,190,000 of additions, less \$43,590,000 of subtractions, equals \$26,000,000.
 
-<MultipleChoice id="q-b4pmma">
+<MultipleChoice id="MCQ-BAR-01048">
 
 Polar County reports total governmental fund balances of \$8,500,000 at June 30, Year 2. Additional information about its governmental activities at that date:
 
@@ -209,7 +209,7 @@ Start with total fund balances. Add what the funds leave out that raises net pos
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ggc92e">
+<MultipleChoice id="MCQ-BAR-01049">
 
 Kodiak County reports total governmental fund balances of \$6,500,000 at June 30, Year 2. Additional information about its governmental activities at that date:
 
@@ -249,7 +249,7 @@ Deferred inflows that arise because a **time requirement** has not been met are 
 
 For example, at June 30 Kodiak County's general fund reports \$300,000 of deferred inflows for current-year taxes it does not expect to collect within the availability period, and \$500,000 for next year's taxes collected in advance. The reconciliation adds the \$300,000. The \$500,000 stays a deferred inflow in the statement of net position, so it is not a reconciling item.
 
-<MultipleChoice id="q-mchzwj">
+<MultipleChoice id="MCQ-BAR-01050">
 
 Polar County reports total governmental fund balances of \$5,000,000 at June 30, Year 2. Its general fund balance sheet at that date reports two deferred inflows of resources: \$400,000 for property taxes levied for the fiscal year ended June 30, Year 2, that the county does not expect to collect within 60 days, and \$650,000 for property taxes levied for the fiscal year beginning July 1, Year 2, that taxpayers paid in advance. Governmental activities also have capital assets costing \$32,000,000, with accumulated depreciation of \$12,000,000, and general obligation bonds payable of \$9,000,000. There are no other reconciling items. What amount should Polar report as net position of governmental activities in its June 30, Year 2, government-wide statement of net position?
 
@@ -300,7 +300,7 @@ Ask one question of every item: did it increase fund balance or net position mor
 
 :::
 
-<MultipleChoice id="q-qr3pwe">
+<MultipleChoice id="MCQ-BAR-01051">
 
 Kodiak County's governmental funds report a net change in fund balances of \$3,200,000 for Year 2. Other information about its governmental activities for Year 2:
 
@@ -327,7 +327,7 @@ Each reconciling item corrects something the funds treated differently from the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7jq9mm">
+<MultipleChoice id="MCQ-BAR-01052">
 
 Bear City's governmental funds report a net change in fund balances of \$1,500,000 for Year 2. During the year, the compensated absences liability of its governmental activities decreased by \$90,000, because employees used, and were paid for, more leave than they earned. Property taxes receivable that the funds report with an offsetting deferred inflow, because they are earned but not yet available, decreased by \$120,000 as older taxes were collected. The General Fund also transferred \$200,000 to the debt service fund. There are no other reconciling items. What amount should Bear report as the change in net position of governmental activities for Year 2?
 
@@ -358,7 +358,7 @@ Contributions made after the measurement date do not change this. Government-wid
 
 For example, Bear City's general fund contributes \$1,200,000 to its pension plan, and pension expense under GASB 68 is \$1,500,000. The reconciliation subtracts \$300,000. Had pension expense been \$1,000,000, it would add \$200,000.
 
-<MultipleChoice id="q-992tbj">
+<MultipleChoice id="MCQ-BAR-01053">
 
 Kodiak County's governmental funds report a net change in fund balances of \$2,400,000 for Year 2. The general fund's pension expenditures equal its required contributions of \$900,000, all paid during the year. After strong returns on plan investments, pension expense for the government-wide statements is \$650,000 for Year 2. Kodiak's net pension liability at year-end is \$6,000,000. There are no other reconciling items. What amount should Kodiak report as the change in net position of governmental activities for Year 2?
 
@@ -449,7 +449,7 @@ Cr. Compensated Absences Payable[l] 180,000
 
 The pension adjustment (\$620,000) and the internal service fund adjustment (\$150,000) are posted the same way, using the changes in the net pension liability, the related deferrals, and the internal service fund's balances.
 
-<MultipleChoice id="q-m29sbt">
+<MultipleChoice id="MCQ-BAR-01054">
 
 Bear City's debt service fund reported Year 2 expenditures of \$1,500,000 for bond principal and \$900,000 for interest that came due during the year. In its conversion worksheet, the city finds that interest accrued but not yet due was \$40,000 higher at the end of Year 2 than at the beginning, and that \$60,000 of the discount on its bonds should be amortized for the year. What amount should Bear report as interest expense on long-term debt in its Year 2 government-wide statement of activities?
 
@@ -478,7 +478,7 @@ Internal service funds are proprietary funds, but because they mainly serve gove
 
 After these steps, the expenses in the statement of activities reflect what the services actually cost: the internal service fund's own salaries, depreciation, and supplies, charged to the functions that used them.
 
-<MultipleChoice id="q-6tb6vr">
+<MultipleChoice id="MCQ-BAR-01055">
 
 Grizzly County's fleet fund, an internal service fund, serves only governmental departments. In Year 2 it billed the public safety function \$600,000 and the public works function \$400,000, and its own costs of providing those services were \$900,000. Before any internal service fund adjustments, public works expenses, including the \$400,000 billed by the fleet fund, total \$5,000,000. What amount should Grizzly report as public works expenses in its Year 2 government-wide statement of activities?
 
@@ -501,7 +501,7 @@ Government-wide, the fleet fund's internal billings are eliminated and its profi
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-74sq93">
+<MultipleChoice id="MCQ-BAR-01056">
 
 On July 1, Year 2, Bear City's general fund bought a street sweeper for \$300,000 in cash. The sweeper has a 10-year useful life and no salvage value, and the city depreciates it by the straight-line method from the date of purchase. The city's fiscal year ends December 31. By what amounts does the purchase reduce the general fund's fund balance and the net position of governmental activities for Year 2, respectively?
 
@@ -518,7 +518,7 @@ Governmental funds measure current financial resources, so spending \$300,000 of
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rdv4x5">
+<MultipleChoice id="MCQ-BAR-01057">
 
 In December, Year 2, Bear City settled a lawsuit for \$500,000, payable \$100,000 on December 31, Year 2, and \$400,000 on March 1, Year 3. The December 31 installment had not been paid at year-end. The city's attorney believes it is reasonably possible, but not probable, that the city will lose a second lawsuit seeking \$250,000. In its reconciliation of total governmental fund balances to net position of governmental activities at December 31, Year 2, what amount should Bear City subtract for these lawsuits?
 
@@ -535,7 +535,7 @@ The reconciliation subtracts liabilities that the governmental funds leave out. 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bkkwtt">
+<MultipleChoice id="MCQ-BAR-01058">
 
 Grizzly County reports total governmental fund balances of \$4,000,000 at December 31, Year 2. Additional information about its governmental activities at that date:
 
@@ -563,7 +563,7 @@ Add capital assets net of accumulated depreciation (\$17,000,000). Subtract the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rtxem6">
+<MultipleChoice id="MCQ-BAR-01059">
 
 Grizzly County's governmental funds report a net change in fund balances of \$2,500,000 for Year 2. Other information about its governmental activities for Year 2:
 
@@ -591,7 +591,7 @@ The demolition removes a building with a book value of \$900,000 - \$600,000 = \
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7nwukn">
+<MultipleChoice id="MCQ-BAR-01060">
 
 Bear City's fleet fund, an internal service fund, serves only governmental departments. In Year 2 it billed the public safety function \$300,000 and the public works function \$300,000, and its own costs of providing those services were \$640,000. Public safety's expenditures in the governmental funds for Year 2 were \$8,000,000, including the \$300,000 billed by the fleet fund and \$700,000 of capital outlay for police vehicles. Depreciation on public safety's capital assets for Year 2 was \$450,000. There are no other adjustments. What amount should Bear report as public safety expenses in its Year 2 government-wide statement of activities?
 

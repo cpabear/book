@@ -21,7 +21,7 @@ A basis schedule is a roll-forward: a beginning balance, increases, decreases, a
 
 Two shortcuts never substitute for this work. Item L of a partner's K-1 is a tax-basis capital account, which leaves out the partner's share of liabilities, so it is a cross-check, not a basis figure. And a schedule forced to agree with something by plugging a line is still wrong.
 
-<MultipleChoice id="q-dvkxes">
+<MultipleChoice id="MCQ-TCP-00391">
 
 Kim owns all of the stock of Cub Inc., an S corporation. A reviewer is tying each line of Kim's draft 2026 Form 7203 to its source. Which line must be supported by a document other than Kim's Schedule K-1 from Cub?
 
@@ -38,7 +38,7 @@ The K-1 supports the items Cub passes through: income, losses, deductions, tax-e
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4bcwze">
+<MultipleChoice id="MCQ-TCP-00392">
 
 Sam owns all of the stock of Grizzly Inc., an S corporation with no accumulated E&P. At the start of 2026, his stock basis is \$5,000 and his debt basis is \$20,000, the full face amount of a note Grizzly owes him. For 2026, Grizzly reports \$3,000 of tax-exempt interest and a \$10,000 ordinary business loss, and it distributes \$12,000 of cash to Sam. The staff's draft applies the loss before the distribution and reports a \$12,000 capital gain. What amount of capital gain should Sam recognize on the distribution?
 
@@ -63,7 +63,7 @@ Three explanations are legitimate. First, a partner who bought or inherited the 
 
 > **Example:** Kim's item L shows ending capital of \$12,000, and item K1 shows \$18,000 of liabilities, but her draft basis schedule ends at \$36,000. She has been a partner since the partnership was formed, and none of her losses or distributions has ever exceeded her basis. Her basis should be \$30,000, so the reviewer traces the \$6,000 difference to a line on the schedule.
 
-<MultipleChoice id="q-amha3b">
+<MultipleChoice id="MCQ-TCP-00393">
 
 On January 1, 2026, Kim buys Sam's entire interest in Kodiak Partners for \$70,000 of cash. On that date, Sam's tax-basis capital account is \$40,000 and his share of Kodiak's liabilities is \$20,000. Kodiak has no §754 election in effect. Kim's 2026 Schedule K-1 shows \$10,000 of ordinary business income, \$5,000 of cash distributions, ending capital in item L of \$45,000, and an ending share of liabilities in item K1 of \$20,000. What is Kim's outside basis at December 31, 2026?
 
@@ -99,7 +99,7 @@ A nondividend distribution in excess of stock basis is capital gain. Losses and 
 
 Two property rules come up in almost every review. Property [contributed](./s-corporations.md#contributions-of-noncash-property) under §351 adds its adjusted basis minus any liabilities the corporation assumes; if the liabilities exceed the basis, the excess is §357(c) gain to the shareholder, and the new stock takes a zero basis rather than a negative one. A [distribution](./s-corporations.md#distributions-of-noncash-property) of appreciated property produces corporate gain under §311(b) that passes through first, and then the distribution reduces basis at the property's **FMV**.
 
-<MultipleChoice id="q-eeymnj">
+<MultipleChoice id="MCQ-TCP-00394">
 
 Alex owns all of the stock of Polar Inc., an S corporation with no accumulated E&P. His stock basis at the start of 2026 is \$10,000. He has made no loans to Polar, but he has personally guaranteed a \$10,000 bank loan to it, on which he has paid nothing. Alex's 2026 Schedule K-1 shows the following:
 
@@ -126,7 +126,7 @@ Alex's stock basis is \$10,000 + \$5,000 of interest + \$1,000 of tax-exempt int
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wwddz3">
+<MultipleChoice id="MCQ-TCP-00395">
 
 Dana owns all of the stock of Polar Inc., an S corporation with no accumulated E&P. Her stock basis at the start of 2026 is \$30,000, and she has no debt basis. For 2026, Polar reports \$10,000 of interest income, \$6,000 of nondeductible expenses, and a \$32,000 ordinary business loss, and it distributes \$15,000 of cash to Dana. Dana has elected to reduce her stock basis by losses and deductions before nondeductible expenses, and the election is in effect for 2026. What amount of the ordinary loss can Dana deduct for 2026, and what amount of nondeductible expenses carries over to 2027, respectively?
 
@@ -149,7 +149,7 @@ Form 7203 shows one stock basis, but the regulations keep basis share by share, 
 
 > **Example:** Sam owns 100 shares of Grizzly Inc. that he bought for \$2,000 and 100 shares he bought later for \$18,000. Grizzly allocates him a \$10,000 loss, \$5,000 to each block. The first block absorbs \$2,000, and its \$3,000 excess reduces the second block, which ends at \$18,000 - \$5,000 - \$3,000 = \$10,000. Sam deducts the whole loss, because his total basis was \$20,000. If he sells the second block for \$12,000 the next year, his gain is \$2,000, not the \$1,000 loss that a schedule leaving the second block at \$13,000 would show.
 
-<MultipleChoice id="q-zxm3ss">
+<MultipleChoice id="MCQ-TCP-00396">
 
 Kim owns 200 shares of Polar Inc., an S corporation: 100 shares she bought in 2019 for \$6,000 and 100 shares she bought in 2024 for \$44,000. She has no debt basis. For 2026, Polar allocates her a \$20,000 ordinary business loss and has no other items, and Kim materially participates in its business. On January 2, 2027, she sells the 100 shares bought in 2024 to an unrelated buyer for \$36,000, and Polar has no items of income or loss for 2027. What gain should Kim recognize on the sale?
 
@@ -172,7 +172,7 @@ Only a loan the shareholder makes directly to the corporation creates debt basis
 
 > **Example:** Alex lent Polar Inc. \$40,000 on a written note. Losses in earlier years used up his stock basis and reduced his debt basis to \$10,000. In 2026 Polar earns \$50,000 of ordinary income and distributes \$20,000. The net increase is \$30,000 (\$50,000 - \$20,000), and it all goes to debt basis, restoring it to \$40,000; stock basis ends where it began, at zero (\$50,000 - \$20,000 - \$30,000). Now change the facts: Polar has no income in 2026 and repays \$20,000 of the note. Alex's \$10,000 of debt basis is one-quarter of the \$40,000 balance, so one-quarter of the repayment (\$5,000) is tax-free and **\$15,000 is capital gain**. His debt basis falls to \$5,000 on the remaining \$20,000 balance.
 
-<MultipleChoice id="q-s7mkz4">
+<MultipleChoice id="MCQ-TCP-00397">
 
 In 2024, Jordan lent Bear Co., his wholly owned S corporation, \$50,000 on a written note. Losses in earlier years reduced his stock basis to zero and his debt basis to \$20,000 at the start of 2026. For 2026, Bear Co. has \$24,000 of ordinary business income and no other items, and it distributes \$9,000 of cash to Jordan. On December 31, 2026, Bear Co. repays \$30,000 of the note's principal. What amount of gain should Jordan recognize on the repayment?
 
@@ -189,7 +189,7 @@ The net increase for 2026 is the \$24,000 of income less the \$9,000 distributio
 
 </MultipleChoice>
 
-<MultipleChoice id="q-u2zgc7">
+<MultipleChoice id="MCQ-TCP-00398">
 
 Pat owns all of the stock of Panda Industries, an S corporation, and lent it \$60,000 on a written note in 2023. Her 2025 Form 7203 ends with stock basis of \$0, debt basis of \$18,000, and a \$6,000 ordinary loss carried forward because her basis could not absorb it. For 2026, Panda reports \$30,000 of ordinary business income and no other items, distributes \$5,000 of cash to Pat, and repays none of the note. The staff's draft starts 2026 debt basis at \$60,000. What should Pat's debt basis be at December 31, 2026?
 
@@ -214,7 +214,7 @@ Because the rule looks at who is owed, two arrangements that put the same money 
 
 > **Example:** Sam owns all of the stock of Grizzly Inc., an S corporation, and of Kodiak Leasing Inc., a C corporation. If Kodiak Leasing lends Grizzly \$40,000, Sam's debt basis does not change. If Kodiak Leasing instead lends Sam \$40,000 on his own note and Sam lends it to Grizzly on Grizzly's note, Sam has \$40,000 of debt basis, and the reviewer ties it to both notes and to the bank records showing that the money passed through Sam.
 
-<MultipleChoice id="q-r33d63">
+<MultipleChoice id="MCQ-TCP-00399">
 
 Jordan owns all of the stock of Bear Co., an S corporation, and all of the stock of Polar Inc., a C corporation. Bear Co. needs \$50,000 for new equipment, and Jordan has no debt basis in Bear Co. Which of the following arrangements gives Jordan \$50,000 of debt basis in Bear Co.?
 
@@ -241,7 +241,7 @@ Beginning with 2025 returns, box 19 of the partner's K-1 codes distributions sep
 
 Applying the adjustments at year-end matters for two kinds of cash. An advance or draw against a partner's share of the year's income is treated as a distribution on the last day of the partnership's year (Reg. §1.731-1(a)(1)(ii)), so it is tested against basis after the year's income, not on the day the cash went out. A contribution followed by a distribution needs a different look. When a partner contributes property and the partnership distributes money or other property to that partner within two years, the transfers are presumed to be a **disguised sale** of the property to the partnership unless the facts clearly show otherwise (§707(a)(2)(B); Reg. §1.707-3(c)). The partner is then treated as selling the fraction of the property that the cash bears to the property's FMV, recognizes gain on that part, and contributes only the rest.
 
-<MultipleChoice id="q-fg9vwm">
+<MultipleChoice id="MCQ-TCP-00400">
 
 Kim is a partner in Kodiak Partners, a calendar-year partnership. Her outside basis at January 1, 2026, is \$12,000. In June 2026 she withdraws \$30,000 of cash as an advance against her share of the year's income. Her 2026 Schedule K-1 shows \$15,000 of ordinary business income, \$1,000 of tax-exempt interest, and a \$6,000 short-term capital loss, and her share of Kodiak's liabilities does not change during the year. What amount of gain must Kim recognize under §731 for 2026?
 
@@ -258,7 +258,7 @@ A draw against the year's income is treated as a distribution made on December 3
 
 </MultipleChoice>
 
-<MultipleChoice id="q-aygt6z">
+<MultipleChoice id="MCQ-TCP-00401">
 
 In March 2026, Pat contributes land (FMV \$100,000, adjusted basis \$40,000) to Kodiak Partners for a 30% interest. In November 2026, Kodiak distributes \$60,000 of cash to Pat. Kodiak has no liabilities, and Pat's share of its 2026 ordinary income is \$30,000. Nothing in the facts rebuts the presumption that applies to transfers within two years. What amount of gain does Pat recognize because of these transfers?
 
@@ -283,7 +283,7 @@ A liquidating distribution ends the interest, so it must use up the partner's ba
 
 > **Example:** Dana's outside basis is \$40,000 when Kodiak Partners liquidates her interest by distributing \$4,000 of cash, inventory with a basis to Kodiak of \$6,000, and land with a basis to Kodiak of \$15,000; §751(b) does not apply. The cash leaves \$36,000, the inventory takes \$6,000, and the land takes the remaining \$30,000, twice Kodiak's basis. Had the same property come out in a nonliquidating distribution, the land would have taken Kodiak's \$15,000, and Dana would have kept \$15,000 of outside basis for her continuing interest.
 
-<MultipleChoice id="q-qqbckr">
+<MultipleChoice id="MCQ-TCP-00402">
 
 Kim's outside basis in Kodiak Partners is \$25,000 immediately before a nonliquidating distribution of \$5,000 of cash, inventory (Kodiak's basis \$12,000, FMV \$15,000), and a parcel of land Kodiak holds as an investment (Kodiak's basis \$18,000, FMV \$20,000). Section 751(b) does not apply, and the distribution is not part of a disguised sale. What is Kim's basis in the land?
 
@@ -300,7 +300,7 @@ Kim's \$25,000 of outside basis goes first to the \$5,000 of cash, leaving \$20,
 
 </MultipleChoice>
 
-<MultipleChoice id="q-s9g7ve">
+<MultipleChoice id="MCQ-TCP-00403">
 
 Pat's outside basis in Kodiak Partners is \$60,000, which includes her \$20,000 share of Kodiak's liabilities. Kodiak liquidates her interest by distributing \$10,000 of cash and a parcel of land it has held for six years (Kodiak's basis \$15,000, FMV \$40,000), and Pat is relieved of her share of the liabilities. Kodiak holds no receivables or inventory. What is Pat's basis in the land?
 
@@ -325,7 +325,7 @@ The basis of an inherited interest is therefore its FMV at death, plus the succe
 
 > **Example:** Dana inherits her father's interest in Kodiak Partners, worth \$80,000 at his death. His share of Kodiak's liabilities, which passes to Dana, is \$30,000, and \$5,000 of the interest's value comes from Kodiak's uncollected fees. Dana's outside basis is \$80,000 + \$30,000 - \$5,000 = \$105,000, whatever her father's basis was.
 
-<MultipleChoice id="q-jyxktt">
+<MultipleChoice id="MCQ-TCP-00404">
 
 Alex's mother, a partner in Kodiak Partners, dies on June 30, 2026, and leaves her interest to Alex. The interest is worth \$100,000 at her death, and her outside basis was \$45,000. Her share of Kodiak's liabilities, which becomes Alex's, is \$20,000. Kodiak uses the cash method, and \$10,000 of the interest's value comes from its uncollected receivables, which are income in respect of a decedent. Kodiak has no §754 election in effect. What is Alex's outside basis in the interest immediately after he receives it?
 
@@ -346,7 +346,7 @@ Alex's basis starts at the interest's \$100,000 value at his mother's death. Tha
 
 **Recourse** debt goes to the partner who bears the economic risk of loss, which in a limited partnership is usually the general partner. **Nonrecourse** debt is shared under a three-tier rule (Reg. §1.752-3) whose last tier is usually profit shares; exam problems give you the shares. A **loan from a partner** on which no other partner is personally liable is allocated entirely to the lender (Reg. §1.752-2(c)(1)). When a partner contributes mortgaged property, the partnership's assumption of the debt is a deemed cash distribution of the whole debt, and the partner's share of it as a partnership liability is a deemed contribution; only the net relief reduces basis (see [Partnerships](./partnerships.md#partnership-liabilities-and-partner-loans)). Shares also move when the kind of debt changes: refinancing recourse debt with nonrecourse debt shifts shares among partners even though the total debt stays the same. In an LLC, no member is personally liable for its debts under state law, so its debts are nonrecourse unless a member takes on the risk. A member who personally guarantees an LLC loan, with no right to be repaid by the other members, bears its economic risk of loss, and the loan is allocated to that member alone. That is the reverse of the S corporation rule, under which a guarantee adds nothing to basis until the shareholder pays.
 
-<MultipleChoice id="q-4ftvv2">
+<MultipleChoice id="MCQ-TCP-00405">
 
 Kodiak Partners LP has two partners who share profits and losses equally: Sam, the general partner, and Pat, a limited partner. The partnership agreement shares excess nonrecourse liabilities the same way. At the start of 2026, Kodiak's only debt is a \$60,000 recourse bank loan, and Sam alone bears the economic risk of loss on it. During 2026, Kodiak refinances that loan with a \$60,000 nonrecourse loan secured by its building, borrows \$20,000 from Pat on a note on which no other partner is liable, and takes out a new \$40,000 nonrecourse mortgage. What is Sam's share of Kodiak's liabilities at December 31, 2026?
 
@@ -363,7 +363,7 @@ At year-end, Kodiak owes \$120,000, but only the two nonrecourse loans are share
 
 </MultipleChoice>
 
-<MultipleChoice id="q-82hye5">
+<MultipleChoice id="MCQ-TCP-00406">
 
 Sam and Pat are equal members of Cub Ventures LLC, which is taxed as a partnership, and neither is liable for the LLC's debts under state law. At December 31, 2026, the LLC owes \$80,000 on a bank line of credit that Sam alone has personally guaranteed, with no right to reimbursement from Pat, and \$60,000 on a nonrecourse mortgage on its warehouse. The members share profits and excess nonrecourse liabilities equally. What is Sam's share of the LLC's liabilities at December 31, 2026?
 
@@ -386,7 +386,7 @@ When partners share profits and losses in the same ratio, it hardly matters whic
 
 > **Example:** Sam and Pat form a general partnership with \$7,000 and \$3,000 of cash. They share losses 70/30 and profits 50/50, and each must restore a deficit capital account. The partnership borrows \$50,000 on a recourse note and buys equipment for \$60,000. If the equipment became worthless, the \$60,000 loss would leave Sam with a \$35,000 deficit (\$7,000 - \$42,000) and Pat with a \$15,000 deficit (\$3,000 - \$18,000), which they would have to contribute to pay the lender. Sam's share of the note is \$35,000 and Pat's is \$15,000, the 70/30 loss ratio, not half each.
 
-<MultipleChoice id="q-xxh68w">
+<MultipleChoice id="MCQ-TCP-00407">
 
 Kim and Dana are the partners of Kodiak Partners, a general partnership. They share profits equally and losses 70% to Kim and 30% to Dana, their capital accounts are in the same 70:30 proportion, and each must restore any deficit in her capital account. At December 31, 2026, Kodiak owes \$100,000 on a recourse bank loan and \$60,000 on a nonrecourse mortgage on its building, which has a basis of \$90,000. Neither partner has guaranteed either loan. What is Kim's share of Kodiak's liabilities at December 31, 2026?
 
@@ -411,7 +411,7 @@ A reviewer who sees a partner's loan disappear from item K1 should therefore loo
 
 > **Example:** Kim lent Kodiak Partners \$20,000, and her outside basis is \$25,000, including the loan. When Kodiak repays the loan, the \$20,000 decrease in her share of liabilities reduces her basis to \$5,000. If her basis had been \$12,000, she would have recognized an \$8,000 gain.
 
-<MultipleChoice id="q-h267ju">
+<MultipleChoice id="MCQ-TCP-00408">
 
 Sarah is a limited partner in Grizzly Partners LP. At the start of 2027, her outside basis is \$10,000, which includes the \$30,000 she lent Grizzly on a note on which no other partner is liable. On December 31, 2027, Grizzly repays the loan in full, along with \$2,400 of interest for the year. Sarah's share of Grizzly's 2027 ordinary business income is \$6,000, she receives no distributions, and her share of Grizzly's other liabilities does not change. What amount of gain must Sarah recognize under §731 for 2027?
 
@@ -441,7 +441,7 @@ A loss passes through the limits in order, and each limit sees only what cleared
 
 Basis and the amount at risk fall by the loss that cleared them, even when a later limit suspends it. For §461(l), wages are not business income, the limit applies after §469, and the excess joins the next year's net operating loss carryforward. OBBBA made the limit permanent and reset the base year for its indexing; the 2027 threshold is \$264,000 (\$528,000 joint).
 
-<MultipleChoice id="q-cyj5jj">
+<MultipleChoice id="MCQ-TCP-00409">
 
 Marcus is single and owns all of the stock of Cub Entertainment, an S corporation in which he materially participates. For 2027, his Schedule K-1 shows a \$400,000 ordinary business loss, all of which clears the basis, at-risk, and passive activity limits. He also has \$100,000 of wages from Cub Entertainment and \$30,000 of net income from a consulting business he runs as a sole proprietor. The excess business loss threshold for a single taxpayer is \$256,000 for 2026 and \$264,000 for 2027. What is Marcus's excess business loss for 2027?
 
@@ -458,7 +458,7 @@ The excess business loss limit applies after the basis, at-risk, and passive lim
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zkd4xc">
+<MultipleChoice id="MCQ-TCP-00410">
 
 In January 2026, Taylor buys 30% of the stock of Cub Entertainment, an S corporation, from another shareholder for \$40,000: \$10,000 of cash and a \$30,000 note on which Taylor is not personally liable, secured only by the shares. Taylor does no work for Cub. Cub allocates a \$25,000 ordinary business loss to Taylor for 2026, and his only other passive activity produces \$4,000 of net income. What amounts of Cub's loss are suspended under the at-risk rules and under the passive activity rules, respectively?
 
@@ -483,7 +483,7 @@ If the amount at risk is less than zero at the end of a year, the owner includes
 
 > **Example:** Taylor's amount at risk in an equipment-leasing partnership is \$5,000, and his outside basis is \$40,000, including his share of nonrecourse seller financing. He deducted \$25,000 of losses from the partnership in earlier years. This year the partnership has no income or loss and distributes \$12,000 to him. His basis falls to \$28,000, so the distribution is tax-free under §731, but his amount at risk falls \$7,000 below zero. Taylor includes \$7,000 in income, his amount at risk returns to zero, and he carries a \$7,000 deduction to next year.
 
-<MultipleChoice id="q-pnhb6c">
+<MultipleChoice id="MCQ-TCP-00411">
 
 Pat is a limited partner in Panda Warehouses LP. At the start of 2026, his amount at risk is \$6,000 and his outside basis is \$46,000, which includes a \$40,000 share of a nonrecourse note Panda gave the seller of one warehouse. Losses from Panda that Pat deducted in earlier years total \$30,000, and none has been recaptured. For 2026, Pat's share of Panda's net rental income is \$4,000, and Panda distributes \$25,000 of cash to him. What amount must Pat include in gross income under the at-risk recapture rule for 2026?
 
@@ -500,7 +500,7 @@ Pat's outside basis is \$46,000 + \$4,000 - \$25,000 = \$25,000, so the distribu
 
 </MultipleChoice>
 
-<MultipleChoice id="q-z4haze">
+<MultipleChoice id="MCQ-TCP-00412">
 
 At the end of 2026, Pat's amount at risk in Panda Warehouses LP fell \$15,000 below zero, and he included \$15,000 in gross income under the at-risk recapture rule. In 2027, Pat contributes \$10,000 of cash to Panda, and his share of Panda's net rental loss is \$8,000. His outside basis at the start of 2027 is \$25,000, and his share of Panda's liabilities does not change during the year. What amount of Pat's 2027 losses and deductions from Panda clears the at-risk limit?
 
@@ -523,7 +523,7 @@ A suspended loss does not expire, but it comes back only under the rule that sto
 
 A sale treats these carryforwards very differently. A loss suspended under §1366(d) is personal to the shareholder and can be used only while the shareholder holds stock in that corporation whose basis can be restored. It does not pass to a buyer, so it is lost when the shareholder sells all of the stock; the only exception is a transfer to a spouse, or to a former spouse incident to a divorce, who inherits it. Losses that cleared basis and stopped at the passive limit are freed by the same sale.
 
-<MultipleChoice id="q-s3akkv">
+<MultipleChoice id="MCQ-TCP-00413">
 
 Sam owns 40% of the stock of Grizzly Inc., an S corporation in which he does not materially participate. He enters 2027 with a stock basis of zero, \$8,000 of Grizzly losses suspended under the basis limit (§1366(d)), and \$12,000 of Grizzly losses that cleared the basis and at-risk limits but are suspended under the passive activity rules. On January 2, 2027, he sells all of his Grizzly stock to an unrelated buyer for \$5,000, and Grizzly has no items of income or loss for 2027. What amount of the carried-forward losses does Sam lose permanently?
 
@@ -540,7 +540,7 @@ Each carryforward follows its own limit. Losses suspended under §469 are releas
 
 </MultipleChoice>
 
-<MultipleChoice id="q-k86h66">
+<MultipleChoice id="MCQ-TCP-00414">
 
 At the start of 2027, Pat's outside basis in Kodiak Partners is zero, and she carries forward a \$24,000 ordinary loss suspended under §704(d). Her 2027 Schedule K-1 shows \$10,000 of ordinary business income, \$1,000 of tax-exempt interest, and \$4,000 of cash distributions, and item K1 shows her share of Kodiak's liabilities rising from \$30,000 to \$38,000. Kodiak allocates her no loss for 2027. What amount of the suspended loss can Pat deduct in 2027?
 
@@ -565,7 +565,7 @@ Passive losses that cleared the basis and at-risk limits are not simply lost, bu
 
 > **Example:** Kim dies holding Cub Inc. stock with a basis of \$2,000 and an FMV of \$10,000, and \$20,000 of passive losses from Cub are suspended. The step-up is \$8,000, so \$12,000 of the losses is deductible on her final return. Had she given the stock to her son instead, his basis would have been \$22,000 (\$2,000 + \$20,000), though for figuring a loss it could not exceed the stock's \$10,000 FMV at the time of the gift.
 
-<MultipleChoice id="q-wzvgg8">
+<MultipleChoice id="MCQ-TCP-00415">
 
 Jordan owns 30% of the stock of Bear Co., an S corporation in which he does not materially participate. At the start of 2027, his stock basis is zero, and he carries forward \$5,000 of Bear Co. losses suspended under the basis limit (§1366(d)) and \$18,000 of Bear Co. losses that cleared the basis and at-risk limits but are suspended under the passive activity rules. On January 2, 2027, when the stock is worth \$40,000, Jordan gives all of it to his daughter. Bear Co. has no items of income or loss for 2027. What is the daughter's basis in the stock?
 
@@ -582,7 +582,7 @@ On a gift of an interest in a passive activity, the suspended passive losses are
 
 </MultipleChoice>
 
-<MultipleChoice id="q-muns4e">
+<MultipleChoice id="MCQ-TCP-00416">
 
 Alex owns 25% of the stock of Polar Inc., an S corporation in which he does not materially participate. At his death on March 1, 2027, his stock basis is zero, and he carries forward \$9,000 of Polar losses suspended under the basis limit (§1366(d)) and \$14,000 of Polar losses that cleared the basis and at-risk limits but are suspended under the passive activity rules. The stock is worth \$11,000 at his death and passes to his son. Polar has no items of income or loss for 2027 before his death. What amount of the carried-forward losses is deductible on Alex's final return?
 
@@ -605,7 +605,7 @@ At death, suspended passive losses are deductible on the final return only to th
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-srugaf">
+<MultipleChoice id="MCQ-TCP-00417">
 
 Kim owns all of the stock of Cub Inc., an S corporation with no accumulated E&P. At the start of 2026, her stock basis is \$20,000 and her debt basis is \$10,000, the full face amount of a note Cub owes her. During 2026, Cub distributes land to Kim that has an FMV of \$40,000 and a basis to Cub of \$25,000, and it recognizes the gain on the distribution. Cub's only other items for 2026 are \$2,000 of nondeductible expenses and a \$30,000 ordinary business loss, and Kim has not elected to reduce her basis by losses before nondeductible expenses. What amount of the ordinary loss can Kim deduct under the basis limitation, and what gain does she recognize because the distribution exceeds her stock basis, respectively?
 
@@ -622,7 +622,7 @@ Cub recognizes a \$15,000 gain under §311(b) (\$40,000 - \$25,000), which passe
 
 </MultipleChoice>
 
-<MultipleChoice id="q-w2zbpb">
+<MultipleChoice id="MCQ-TCP-00418">
 
 Sam owns all of the stock of Grizzly Inc., an S corporation with no accumulated E&P, and lent it \$25,000 on a written note in 2023. Losses in earlier years reduced his stock basis to zero and his debt basis to \$10,000, and he has no losses carried forward. For 2026, Grizzly reports \$12,000 of ordinary business income and no other items, distributes \$15,000 of cash to Sam, and repays none of the note. What gain does Sam recognize on the distribution, and what is his debt basis at December 31, 2026, respectively?
 
@@ -639,7 +639,7 @@ A reduction in debt basis is restored only by a net increase: the amount by whic
 
 </MultipleChoice>
 
-<MultipleChoice id="q-v3butn">
+<MultipleChoice id="MCQ-TCP-00419">
 
 Kim's outside basis in Kodiak Partners is \$5,000 when she contributes land with an adjusted basis of \$12,000 and an FMV of \$60,000, subject to a \$40,000 recourse mortgage that Kodiak assumes. After the contribution, Kim's share of the mortgage as a partnership liability is \$20,000, and her share of Kodiak's other liabilities does not change. The mortgage was placed on the land several years ago, and the contribution is not part of a disguised sale. What gain does Kim recognize on the contribution?
 
@@ -656,7 +656,7 @@ When Kodiak assumes the mortgage, Kim is relieved of \$40,000 of debt, a deemed 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jkjcj7">
+<MultipleChoice id="MCQ-TCP-00420">
 
 Kodiak Partners LP has two partners: Sam, the general partner, and Pat, a limited partner with a 40% share of profits and losses. Excess nonrecourse liabilities are shared by profit shares. At December 31, 2026, Kodiak owes \$100,000 on a recourse bank loan, on which Sam alone bears the economic risk of loss, and \$50,000 on a nonrecourse mortgage on its office building. Not counting her share of liabilities, Pat's outside basis before the year's loss is \$10,000. Kodiak's 2026 ordinary business loss is \$200,000, and Pat's 40% share is \$80,000. What amount of Pat's share of the loss is allowed under the basis limitation?
 
@@ -673,7 +673,7 @@ Pat's outside basis includes her share of Kodiak's liabilities. The recourse loa
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mzfjwj">
+<MultipleChoice id="MCQ-TCP-00421">
 
 Kim and Alex are married and file a joint return for 2026. Kim owns all of the stock of Cub Inc., an S corporation in which she materially participates, and her Schedule K-1 shows a \$700,000 ordinary business loss. Her stock and debt basis before the loss total \$600,000, all of it at risk. Alex has \$200,000 of wages and \$50,000 of net income from a consulting business he runs as a sole proprietor. The excess business loss threshold for 2026 is \$256,000 (\$512,000 on a joint return). What is the couple's excess business loss for 2026?
 
@@ -690,7 +690,7 @@ The loss passes the basis limit first: \$600,000 is allowed and \$100,000 is sus
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wsywcd">
+<MultipleChoice id="MCQ-TCP-00422">
 
 Taylor owns 30% of the stock of Cub Entertainment, an S corporation with no accumulated E&P in which he does not materially participate, and he has no other passive activities. His stock basis was \$18,000 at the start of 2026, and Cub allocated him an \$18,000 ordinary loss for 2026, all of which cleared the basis and at-risk limits and was suspended under the passive activity rules. For 2027, Cub allocates him \$4,000 of ordinary business income and \$1,000 of tax-exempt interest, and it distributes \$3,000 of cash to him. What amount of the suspended passive loss can Taylor deduct in 2027, and what is his stock basis at December 31, 2027, respectively?
 
@@ -707,7 +707,7 @@ Taylor's 2026 loss cleared the basis limit, so his stock basis fell to zero at t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-egk58h">
+<MultipleChoice id="MCQ-TCP-00423">
 
 Kim owns all of the stock of Cub Inc., an S corporation, and has no debt basis. Her 2025 Form 7203 ends with stock basis of zero and carries forward \$12,000 of losses suspended under the basis limit: a \$9,000 ordinary business loss and a \$3,000 net capital loss. For 2026, Cub reports \$6,000 of ordinary business income and no other items, and it makes no distributions. What amounts of the carried-forward ordinary loss and capital loss clear the basis limit in 2026, respectively?
 
@@ -724,7 +724,7 @@ Losses suspended under §1366(d) are treated as incurred in 2026, so they go thr
 
 </MultipleChoice>
 
-<MultipleChoice id="q-x54z8b">
+<MultipleChoice id="MCQ-TCP-00424">
 
 Jordan owns all 100 shares of Bear Co., an S corporation. At the end of 2026, his stock basis is zero, he has no debt basis, and he carries forward \$12,000 of ordinary losses suspended under the basis limit. On December 31, 2026, incident to their divorce, Jordan transfers all of his shares to his former wife, Sarah, who materially participates in Bear Co.'s business. For 2027, Bear Co. allocates \$10,000 of ordinary business income to Sarah and makes no distributions. What amount of the suspended loss can Sarah deduct in 2027?
 
@@ -741,7 +741,7 @@ A loss suspended under §1366(d) is personal to the shareholder, with one except
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4fqcwk">
+<MultipleChoice id="MCQ-TCP-00425">
 
 Marcus owns 20% of the stock of Cub Entertainment, an S corporation in which he does not materially participate, and Cub is his only passive activity. He carries forward \$30,000 of Cub losses that cleared the basis and at-risk limits but are suspended under the passive activity rules. He is considering four transactions; in each, any price would equal his basis in the shares transferred, so the transaction itself would produce no gain. Which transaction would allow Marcus to deduct all of the suspended passive losses in the year it occurs?
 

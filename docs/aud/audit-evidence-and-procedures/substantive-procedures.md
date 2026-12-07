@@ -17,7 +17,7 @@ Two further requirements apply in every audit:
 - **The financial statement closing process.** The auditor agrees or reconciles the financial statements, including the disclosures, to the underlying accounting records, and examines material journal entries and other adjustments made in preparing the statements.
 - **Significant risks.** The auditor performs substantive procedures that respond specifically to each significant risk. If the response to a significant risk consists only of substantive procedures, it must include **tests of details**; substantive analytical procedures alone are not enough. PCAOB AS 2301 goes further: the response to every significant risk includes tests of details, even when the auditor also tests controls.
 
-<MultipleChoice id="q-a4yv9x">
+<MultipleChoice id="MCQ-AUD-00508">
 
 Grizzly Inc. is an issuer. Its auditor identified a significant risk of material misstatement related to the existence of inventory held at third-party warehouses. The auditor tested Grizzly's controls over that inventory and found them operating effectively. Which substantive procedures do PCAOB standards require for this risk?
 
@@ -34,7 +34,7 @@ Both sets of standards require substantive procedures that respond specifically 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-y336ax">
+<MultipleChoice id="MCQ-AUD-00509">
 
 The auditor of Bear Co., a nonissuer, assessed the risk of material misstatement as low for every relevant assertion, and tests of controls showed that Bear's controls operated effectively throughout the year. The auditor identified no significant risks. Which of the following must the auditor still do?
 
@@ -71,7 +71,7 @@ Tests of details are the natural choice when the risk is high, when an account c
 
 Technology has blurred the lines between procedures. An auditor can now analyze every transaction in an account and flag items for follow-up, which looks partly like an analytical procedure and partly like a test of details. **PCAOB amendments to AS 1105 and AS 2301**, effective for fiscal years beginning on or after December 15, 2025, address this. They clarify what makes a procedure a test of details, require the auditor to investigate the items such a test identifies for follow-up and determine whether they indicate misstatements or control deficiencies, and provide that when one procedure is designed to serve more than one purpose (for example, both risk assessment and a test of details), the auditor must achieve the objective of each purpose. They also close a gap: when the auditor tests only the items an analysis flagged, the auditor must consider whether the **items not selected** could still contain a material misstatement and, if so, perform substantive procedures on them.
 
-<MultipleChoice id="q-wctt36">
+<MultipleChoice id="MCQ-AUD-00510">
 
 In the audit of Polar Inc., an issuer, the auditor uses a data analytic as a test of details: it compares each of Polar's 60,000 sales transactions for the year with shipping records and customer contracts and flags 85 transactions for follow-up. The auditor examines the 85 and finds each properly supported. Under PCAOB auditing standards, what else must the auditor do?
 
@@ -94,7 +94,7 @@ An **exception** in a test of details is a difference between what was recorded 
 
 **Example:** The auditor vouches recorded sales of \$500,000 at Polar Inc., drawn from a population of \$5,000,000, and finds two invoices billed above the contract price, overstating sales by \$4,000. The projected misstatement is \$4,000 ÷ \$500,000 = 0.8%, times \$5,000,000 = \$40,000. Investigating the cause, the auditor learns that a price reduction for one customer was never entered in the price file. Because the error is systematic, the auditor asks Polar to identify every sale to that customer after the price change, so the full amount can be measured rather than estimated, and evaluates the failure to update the price file as a possible control deficiency.
 
-<MultipleChoice id="q-asv6fg">
+<MultipleChoice id="MCQ-AUD-00511">
 
 The auditor confirms a sample of Bear Co.'s accounts receivable with a recorded amount of \$400,000, drawn from a population of \$3,200,000 at December 31, Year 2. The replies reveal three differences: two pricing errors that overstate the sample by a total of \$4,000, and a \$6,000 payment that a customer mailed on December 30, Year 2, which Bear received and recorded on January 3, Year 3. Using the ratio approach, what is the projected misstatement of the population?
 
@@ -119,7 +119,7 @@ An anomaly is left out when the auditor projects the sample's misstatements to t
 
 **Example:** The auditor vouches \$600,000 of Bear Co.'s recorded sales, drawn from \$6,000,000 for the year, and finds two misstatements. One is a \$3,000 pricing error. The other is a \$9,000 duplicate invoice created on March 14, when a power failure interrupted the billing run and a clerk restarted it. The auditor examines every invoice from the March 14 run and the billing system's logs for the year, finds no other duplicates, and treats the \$9,000 as an anomaly. The projected misstatement is \$3,000 ÷ \$600,000 = 0.5%, times \$6,000,000 = \$30,000. Adding the uncorrected \$9,000 anomaly gives \$39,000.
 
-<MultipleChoice id="q-d5s35f">
+<MultipleChoice id="MCQ-AUD-00512">
 
 Using the ratio approach, the auditor vouches a sample of Polar Inc.'s recorded purchases totaling \$500,000, drawn from a population of \$4,000,000. Two misstatements turn up: a \$2,500 overstatement from a vendor's pricing error, and a \$6,000 overstatement from a duplicate posting caused by a one-day interface failure in May. Additional procedures, including a review of every posting from that day and of the interface logs for the year, give the auditor a high degree of certainty that the duplicate posting is not representative of the population. Neither misstatement has been corrected. What is the auditor's best estimate of misstatement in the population?
 
@@ -144,7 +144,7 @@ The reverse does not hold. Finding **no** misstatements in substantive testing i
 
 **Example:** The auditor confirms Grizzly Inc.'s receivables and finds a \$70,000 sale recorded twice, an error Grizzly's monthly review of billing exceptions should have caught. The auditor proposes the adjustment and also concludes that the review did not operate effectively, assesses control risk for billing higher, and evaluates the deficiency. At Polar Inc., by contrast, the auditor's tests of details of payroll find no misstatements, but the auditor did not test payroll controls, so it draws no conclusion about them.
 
-<MultipleChoice id="q-3sm36v">
+<MultipleChoice id="MCQ-AUD-00513">
 
 Kodiak Partners' auditor planned to rely on a control under which the controller reviews and approves every journal entry over \$25,000, and tests of the control found evidence of approval on all 40 entries sampled. Substantive testing of accrued liabilities then finds a \$180,000 accrual recorded twice, through two entries that the controller approved. Performance materiality is \$100,000. What should the auditor conclude about the control?
 
@@ -161,7 +161,7 @@ When evaluating the operating effectiveness of controls it relies on, the audito
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fkjmaz">
+<MultipleChoice id="MCQ-AUD-00514">
 
 Panda Industries' auditor took a substantive approach to inventory and did not test inventory controls. Extensive tests of details of inventory found no misstatements. The staff accountant concludes that Panda's inventory controls must therefore be operating effectively. Which of the following best evaluates the conclusion?
 
@@ -186,7 +186,7 @@ Substantive results bear on controls in one direction only. A misstatement that 
 
 Substantive analytical procedures work best when the relationships among the data are plausible and predictable, the data used to build the expectation are reliable, and the expectation is precise enough to detect a material misstatement. The [Analytical Procedures](./analytical-procedures.md) chapter walks through the full process.
 
-<MultipleChoice id="q-fxex73">
+<MultipleChoice id="MCQ-AUD-00515">
 
 To develop an expectation of Sloth Security's payroll expense for Year 2, the auditor gathers the following data, which it has tested and found reliable. Sloth had 138 employees on January 1, Year 2, and 162 on December 31, Year 2, with hiring spread evenly over the year. Average annual pay per employee was \$50,000 in Year 1, and every employee received a 4% raise effective January 1, Year 2. Recorded payroll expense for Year 2 is \$7,950,000. What is the auditor's expectation of Sloth's Year 2 payroll expense?
 
@@ -229,7 +229,7 @@ The auditor tailors substantive procedures to the **assessed risk of material mi
 | **Internal controls** | Effective over the remaining period | Weak or untested |
 | **Nature of the account** | Predictable, stable balances | Volatile or judgmental balances |
 
-<MultipleChoice id="q-ask5mv">
+<MultipleChoice id="MCQ-AUD-00516">
 
 The auditor of Polar Inc., a nonissuer with a December 31 year-end, confirms accounts receivable as of October 31, Year 2, because the assessed risk of material misstatement for receivables is low. The confirmations reveal no exceptions. What must the auditor do to extend this work to the December 31, Year 2, balance?
 
@@ -246,7 +246,7 @@ Testing at an interim date is acceptable when the assessed risk is low, as it is
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ndruvt">
+<MultipleChoice id="MCQ-AUD-00517">
 
 The auditor of Panda Industries raises its assessed risk of material misstatement for the existence of accounts receivable after learning that Panda's sales staff earn bonuses on recorded sales. The original plan was to ask Panda's credit manager about large balances and to compare days sales outstanding with the prior year. Which change to the plan would best increase the persuasiveness of the evidence?
 
@@ -271,7 +271,7 @@ The usual result is more persuasive work for the remaining period and less relia
 
 **Example:** The auditor confirms Bear Co.'s receivables at September 30 because the assessed risk is low, planning only analytical procedures for October through December. The confirmations reveal \$45,000 of credit memos for returned goods that were never recorded, a problem the auditor had not expected. The auditor raises its assessment of the risk for receivables, examines credit memos and returns for the remaining period, and confirms a further sample of balances at December 31.
 
-<MultipleChoice id="q-6455rp">
+<MultipleChoice id="MCQ-AUD-00518">
 
 Grizzly Inc.'s auditor assessed the risk of material misstatement for accounts payable as low and tested payables at October 31, Year 2, planning to cover November and December with analytical procedures only. The interim tests found \$120,000 of unrecorded invoices, far more than the auditor expected. Performance materiality is \$200,000. What should the auditor do?
 
@@ -308,7 +308,7 @@ When a question asks which substantive procedure is "most appropriate," identify
 
 :::
 
-<MultipleChoice id="q-sdrnfy">
+<MultipleChoice id="MCQ-AUD-00519">
 
 The auditor of Kodiak Partners is concerned that Kodiak understated its accounts payable at December 31, Year 1, to stay within a loan covenant. Kodiak's recorded payables total \$2,400,000, owed to 180 vendors. Which substantive procedure most directly addresses the auditor's concern?
 
@@ -329,7 +329,7 @@ Start with the assertion at risk. A concern that payables are understated is a c
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-5k72y9">
+<MultipleChoice id="MCQ-AUD-00520">
 
 Bear Co. is a nonissuer. Its auditor has identified a significant risk that Bear recorded revenue on bill-and-hold sales before the criteria for recognizing it were met. The auditor has decided not to test controls over these sales. Which substantive approach meets the requirements of AICPA standards?
 
@@ -346,7 +346,7 @@ Both sets of standards require substantive procedures that respond specifically 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-kc6u5c">
+<MultipleChoice id="MCQ-AUD-00521">
 
 In vouching a sample of Kodiak Corp.'s sales, the auditor finds four invoices for one product line billed with a 20% discount instead of the approved 10%. The auditor learns that since a pricing update on August 1, Kodiak's billing system has applied the 20% discount to every sale of that product line. Which response is most appropriate?
 
@@ -363,7 +363,7 @@ For each exception, the auditor determines its cause, whether it is a misstateme
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mjatc8">
+<MultipleChoice id="MCQ-AUD-00522">
 
 Polar Inc.'s auditor is planning substantive procedures for four accounts. For which account would substantive analytical procedures performed at an interim date, with procedures covering the rest of the year, be most appropriate?
 
@@ -380,7 +380,7 @@ Substantive analytical procedures work best when relationships among the data ar
 
 </MultipleChoice>
 
-<MultipleChoice id="q-eab63u">
+<MultipleChoice id="MCQ-AUD-00523">
 
 Grizzly Inc.'s auditor is concerned that Grizzly's receivables include balances that customers will not pay, because two large customers are in financial difficulty and Grizzly's allowance for credit losses did not increase. Which procedure most directly addresses this concern?
 

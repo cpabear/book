@@ -27,7 +27,7 @@ Only a few R&D-related items ever appear on the balance sheet:
 
 Activities unique to the extractive industries (such as oil and gas exploration) are outside ASC 730.
 
-<MultipleChoice id="q-p6fpx9">
+<MultipleChoice id="MCQ-BAR-00573">
 
 Panda Industries incurs each of the following costs in Year 1. Which one should Panda capitalize rather than charge to research and development expense as incurred?
 
@@ -65,7 +65,7 @@ graph TD
 
 The same test applies to materials and supplies (consumed materials are expensed) and to intangibles purchased from others, such as a patent or license bought for use in R&D.
 
-<MultipleChoice id="q-2hbehr">
+<MultipleChoice id="MCQ-BAR-00574">
 
 At the start of Year 1, Kodiak Corp. acquired the following for its research department:
 
@@ -99,7 +99,7 @@ R&D expense also includes:
 - **Contract services**, meaning the cost of work that outside parties (contract labs, universities) perform for the entity's own R&D.
 - A **reasonable allocation of indirect costs** clearly related to R&D. General and administrative costs that are not clearly related to R&D are excluded.
 
-<MultipleChoice id="q-da4n75">
+<MultipleChoice id="MCQ-BAR-00575">
 
 Grizzly Inc. incurred the following costs in Year 1 on a project to develop a new water filter:
 
@@ -149,7 +149,7 @@ Cr. Prepaid Research and Development[a] 60,000
 
 Bear's balance sheet shows \$180,000 of prepaid research and development at December 31, Year 1. The rule changes only the timing: all of the advance becomes expense, either as the tests are run or when Bear stops expecting them.
 
-<MultipleChoice id="q-qjsdg8">
+<MultipleChoice id="MCQ-BAR-00576">
 
 On September 1, Year 1, Kodiak Corp. paid a contract research organization a nonrefundable \$450,000 advance to run laboratory tests for one of Kodiak's own research projects over the next 18 months. The organization had performed \$150,000 of the tests by December 31, Year 1, and expects to finish the rest by February 28, Year 3. Kodiak also paid \$500,000 of salaries to its own research staff in Year 1. What amount should Kodiak report as prepaid research and development in its December 31, Year 1, balance sheet?
 
@@ -166,7 +166,7 @@ Under ASC 730-20, a nonrefundable advance payment for goods or services to be us
 
 </MultipleChoice>
 
-<MultipleChoice id="q-p66sqq">
+<MultipleChoice id="MCQ-BAR-00577">
 
 In Year 1, Polar Inc. paid a contract research organization a nonrefundable \$400,000 advance for clinical trial services on one of its drug projects. The organization performed \$120,000 of the services in Year 1 and \$100,000 more in Year 2 before Polar halted the project on June 30, Year 2. Polar does not expect the remaining services to be performed and cannot recover any of the advance. What amount of expense related to the advance should Polar recognize for Year 2?
 
@@ -203,7 +203,7 @@ Many activities around a new product look like R&D but are part of commercial pr
 
 Engineering follow-through and adaptation for a customer are common distractors. If the work applies a known process to production or tailors an existing product for one customer, it is not R&D. The opposite trap is a prototype or a pilot plant: both come before commercial production, so their costs are R&D.
 
-<MultipleChoice id="q-mpzemz">
+<MultipleChoice id="MCQ-BAR-00578">
 
 Polar Inc. incurred the following costs in Year 2:
 
@@ -231,7 +231,7 @@ ASC 730 covers the search for new knowledge and the work of turning it into a de
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jet3pt">
+<MultipleChoice id="MCQ-BAR-00579">
 
 Kodiak Corp. manufactures industrial pumps. Which of the following Year 2 activities should Kodiak classify as research and development?
 
@@ -287,7 +287,7 @@ Cr. Accumulated Depreciation (Equipment)[ca] 60,000
 
 The two pieces of equipment show why the alternative future use test matters: the single-use equipment adds \$250,000 to R&D expense this year, while the multi-use equipment adds only \$60,000.
 
-<MultipleChoice id="q-f46xzq">
+<MultipleChoice id="MCQ-BAR-00580">
 
 Panda Industries incurred the following costs in Year 2 while developing a new line of cookware:
 
@@ -326,7 +326,7 @@ A related case is an **R&D funding arrangement** (ASC 730-20), in which outside 
 - If the company is **obligated to repay** the funds regardless of the outcome, the funding is in substance a **borrowing**. The company records a liability for the amount it must repay, and it still charges its R&D costs to **R&D expense** as incurred.
 - If the company **does not have to repay** unless the project succeeds (the funders bear the risk), the company is in substance performing R&D **for others**, and it accounts for its obligation as a contract to perform services.
 
-<MultipleChoice id="q-nf6w9n">
+<MultipleChoice id="MCQ-BAR-00581">
 
 In Year 2, Grizzly Inc. worked on its own new-product research and also performed a research project for Bear Co. under a contract. Bear owns the results and pays Grizzly a fixed fee of \$300,000. Grizzly's Year 2 costs were:
 
@@ -379,7 +379,7 @@ Cr. Cash[a] 145,000
 Cr. Accumulated Depreciation (Equipment)[ca] 10,000
 ```
 
-<MultipleChoice id="q-7qtap7">
+<MultipleChoice id="MCQ-BAR-00582">
 
 Polar Inc. worked on three research projects in Year 2. Investors provided money for two of them:
 
@@ -422,7 +422,7 @@ Dr. Cash[a] 500,000
 Cr. Obligation Under R&D Funding Arrangement[l] 500,000
 ```
 
-<MultipleChoice id="q-t92spv">
+<MultipleChoice id="MCQ-BAR-00583">
 
 Kodiak Corp. had essentially completed the development of a new filtration process when, on July 1, Year 1, it entered into an arrangement under which unrelated investors provided \$800,000. The written agreement requires Kodiak to repay the investors only if the process is commercially successful, and no evidence rebuts the presumption that Kodiak will repay. During Year 1, Kodiak spent \$100,000 finishing the process and \$400,000 on its other research projects. What amounts should Kodiak report as research and development expense for Year 1 and as a liability for the funding at December 31, Year 1, respectively?
 
@@ -459,7 +459,7 @@ IPR&D acquired in a **business combination** is capitalized even if it has no al
 
 :::
 
-<MultipleChoice id="q-nh93pr">
+<MultipleChoice id="MCQ-BAR-00584">
 
 On January 1, Year 1, Grizzly Inc. acquired Kodiak Biotech in a business combination and recognized \$600,000 for Kodiak's in-process research and development project. The project was completed on January 1, Year 2, and the resulting technology has a 5-year useful life. Also on January 1, Year 1, in an asset acquisition, Grizzly paid \$200,000 for an unfinished research compound that it can use in several of its other research programs; it estimates the compound's useful life at 4 years. Grizzly uses the straight-line method with no residual values, and neither asset is impaired. What total carrying amount should Grizzly report for these two assets in its December 31, Year 2, balance sheet?
 
@@ -518,7 +518,7 @@ Dr. Research and Development Expense[x] 1,200,000
 Cr. Cash[a] 1,200,000
 ```
 
-<MultipleChoice id="q-9cfsaz">
+<MultipleChoice id="MCQ-BAR-00585">
 
 During Year 1, Bear Co. acquired all of Kodiak Biotech in a business combination. The acquisition-date fair value of Kodiak's in-process research and development project, which has no alternative future use, was \$900,000. In a separate transaction that was not a business combination, Bear paid an unrelated company \$400,000 for the rights to an unfinished drug compound that also has no alternative future use. On January 1, Year 1, Bear bought laboratory equipment for \$250,000 that it will use on this and future research projects; the equipment has a 5-year life and no residual value. What amount should Bear report as research and development expense for Year 1 from these transactions?
 
@@ -551,7 +551,7 @@ Dr. Impairment Loss (IPR&D)[lo] 300,000
 Cr. In-Process R&D[a] 300,000
 ```
 
-<MultipleChoice id="q-z89853">
+<MultipleChoice id="MCQ-BAR-00586">
 
 In Year 1, Grizzly Inc. acquired a medical device company in a business combination and recognized \$1,000,000 for an in-process research and development project. During Year 2, Grizzly spent \$250,000 to continue the project. At December 31, Year 2, after a competitor launched a similar device, Grizzly estimated the project's fair value at \$600,000 and its undiscounted expected future cash flows at \$1,400,000. Grizzly will continue the project. What impairment loss should Grizzly recognize on the project for Year 2?
 
@@ -568,7 +568,7 @@ In-process R&D acquired in a business combination is an indefinite-lived intangi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9n6m5e">
+<MultipleChoice id="MCQ-BAR-00587">
 
 On January 1, Year 1, Panda Industries acquired a biotech company in a business combination and recognized \$750,000 for an in-process research and development project with no alternative future use. During Year 1, Panda spent \$200,000 to complete the project, and on December 31, Year 1, the project was completed. The resulting technology has a 5-year useful life with no residual value. What amount should Panda report as the carrying amount of the technology in its December 31, Year 1, balance sheet?
 
@@ -598,7 +598,7 @@ Dr. Research and Development Expense[x] 1,500,000
 Cr. Cash[a] 3,000,000
 ```
 
-<MultipleChoice id="q-7mcms5">
+<MultipleChoice id="MCQ-BAR-00588">
 
 Kodiak Corp. paid \$2,880,000 in cash and \$120,000 of legal and appraisal fees to buy a group of assets from a biotech company. The group is not a business. The acquisition-date fair values of the assets were:
 
@@ -641,7 +641,7 @@ Total R&D expense is shown on the face of the income statement or disclosed in t
 | Prototypes, pilot plants, tools involving new technology? | R&D expense |
 | Quality control, engineering follow-through, patent legal fees? | Not R&D |
 
-<MultipleChoice id="q-zfp3zs">
+<MultipleChoice id="MCQ-BAR-00589">
 
 At December 31, Year 2, Polar Inc. holds laboratory equipment that it uses in several research projects. It also holds an in-process research and development project that it acquired in a business combination and that is still under way. How should Polar report the equipment and the project in its balance sheet, respectively?
 
@@ -662,7 +662,7 @@ Few R&D items reach the balance sheet. Equipment with an alternative future use 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-fsf3ca">
+<MultipleChoice id="MCQ-BAR-00590">
 
 Grizzly Inc. incurred the following costs in Year 1:
 
@@ -689,7 +689,7 @@ R&D costs are expensed as incurred, and only a few related costs reach the balan
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9kxw74">
+<MultipleChoice id="MCQ-BAR-00591">
 
 Polar Inc. explores for and produces oil and gas, and its laboratory develops new battery technology. Polar incurred the following costs in Year 2:
 
@@ -716,7 +716,7 @@ ASC 730 excludes activities unique to the extractive industries, so the explorat
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ak8h28">
+<MultipleChoice id="MCQ-BAR-00592">
 
 Panda Industries' engineering department paid salaries of \$800,000 in Year 2. Its engineers spent 50% of their time designing and testing preproduction prototypes of a new product line, 30% on engineering follow-through in an early phase of commercial production of an existing product, and 20% on routine quality control testing of products in commercial production. Depreciation on the department's building was \$100,000, which Panda reasonably allocates on the basis of the engineers' time. Materials consumed in building the prototypes cost \$60,000. What amount should Panda report as research and development expense for Year 2?
 
@@ -733,7 +733,7 @@ Only the prototype work is R&D. Its share of salaries is \$800,000 × 50% = \$40
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3978he">
+<MultipleChoice id="MCQ-BAR-00593">
 
 Bear Co. incurred the following research costs in Year 2:
 
@@ -758,7 +758,7 @@ Who owns the results decides the treatment. Research that others perform for Bea
 
 </MultipleChoice>
 
-<MultipleChoice id="q-p8aycw">
+<MultipleChoice id="MCQ-BAR-00594">
 
 On January 1, Year 1, Kodiak Corp. acquired a drug developer in a business combination and recognized two in-process research and development projects: Project North at \$900,000 and Project South at \$400,000. During Year 2, Kodiak spent \$150,000 to complete Project North, which was completed on July 1, Year 2; the resulting technology has a 5-year useful life with no residual value. Kodiak abandoned Project South in Year 2. What total carrying amount should Kodiak report for the two projects in its December 31, Year 2, balance sheet?
 
@@ -775,7 +775,7 @@ In-process R&D acquired in a business combination is an indefinite-lived intangi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qgqxx2">
+<MultipleChoice id="MCQ-BAR-00595">
 
 Panda Industries charges all of its research and development costs to expense as incurred. Which of the following must Panda disclose in its financial statements for each period for which it presents an income statement?
 

@@ -1,38 +1,59 @@
 // Question IDs: every practice question in the book has a fixed ID, such as
-// q-4k7p2x, so a link, an errata report, or the test bank can point to one
-// question and keep working when the question moves to another section,
-// chapter, or exam section, or its wording changes. Like page uids, an ID
-// never changes once published and is never reused, and nothing reads
-// meaning from it.
+// MCQ-REG-00425, so a link, an errata report, or the test bank can point to
+// one question and keep working when the question moves to another section,
+// chapter, or exam section, or its wording changes. An ID is the question's
+// kind, the exam section it was written for, and a five-digit number, the
+// next one free for that kind and section. Like a page uid, it never changes
+// once published, even if the question moves to another exam section, and it
+// is never reused.
 //
 // Three kinds of question carry one, each written where its kind lives:
 //
-//   <MultipleChoice id="q-4k7p2x">                 a multiple-choice question
+//   <MultipleChoice id="MCQ-REG-00425">            a multiple-choice question
 //
-//   1. {/* #q-9wd3mt */} A component has ...       an open-ended practice
-//   **1.** {/* #q-9wd3mt */} A component has ...   question, in a chapter's
+//   1. {/* #PRB-BAR-00004 */} A component has ...  an open-ended practice
+//   **1.** {/* #PRB-BAR-00004 */} A component ...  question, in a chapter's
 //                                                  "Practice Questions" section
 //
 //   ## Exercise 1: Logan {/* #exercise-1-logan */}
 //
-//   {/* #q-h62kx8 */}                              a review exercise: on its
+//   {/* #EX-REG-00001 */}                          a review exercise: on its
 //                                                  own line under the heading
 //
 // `npm run write-question-ids` gives every question without one a new ID
-// (scripts/write-question-ids.ts). plugins/book-refs.ts fails the build when a
-// question has no ID or repeats one, lists every question in refs.json, and
-// adds the /ref/q-... permanent links. plugins/remark-question-ids.ts turns
+// (scripts/write-question-ids.mjs). plugins/book-refs.ts fails the build when
+// a question has no ID or repeats one, lists every question in refs.json, and
+// adds the /ref/MCQ-... permanent links. plugins/remark-question-ids.ts turns
 // the comments into anchors on the page.
 //
 // This module only reads source text, so the build, the write script, and the
 // question lint share one definition of where questions are.
 
-/** Lowercase letters and digits that cannot be misread (no 0, 1, i, l, o). */
-export const ID_ALPHABET = "23456789abcdefghjkmnpqrstuvwxyz";
-export const ID_LENGTH = 6;
-export const QUESTION_ID = new RegExp(`^q-[${ID_ALPHABET}]{${ID_LENGTH}}$`);
-
 export type QuestionKind = "multiple-choice" | "problem" | "exercise";
+
+/** The first part of an ID, for each kind of question. */
+export const KIND_PREFIX: Record<QuestionKind, string> = {
+  "multiple-choice": "MCQ",
+  problem: "PRB",
+  exercise: "EX",
+};
+
+/** The exam sections, as they appear in an ID and as docs/ folders. */
+export const SECTIONS = ["FAR", "AUD", "REG", "BAR", "ISC", "TCP"];
+
+export const ID_DIGITS = 5;
+export const QUESTION_ID = /^(MCQ|PRB|EX)-(FAR|AUD|REG|BAR|ISC|TCP)-\d{5}$/;
+
+/** A reference that names a question rather than a page or section. */
+export function isQuestionRef(ref: string): boolean {
+  return /^(MCQ|PRB|EX)-/.test(ref);
+}
+
+/** The exam section of a chapter, from its path under docs/ ("far/..."). */
+export function sectionOf(docsPath: string): string | null {
+  const first = docsPath.split(/[\\/]/)[0].toUpperCase();
+  return SECTIONS.includes(first) ? first : null;
+}
 
 export type FoundQuestion = {
   kind: QuestionKind;
@@ -44,17 +65,17 @@ export type FoundQuestion = {
   end: number;
 };
 
-/** `{/* #q-... *\/}` with nothing else, as written for problems and
+/** `{/* #PRB-... *\/}` with nothing else, as written for problems and
  *  exercises. Matches malformed IDs too, so the checks can name them. */
-export const MARKER = /\{\/\*\s*#(q-[^\s*]*)\s*\*\/\}/;
-const MARKER_LINE = /^\s*\{\/\*\s*#(q-[^\s*]*)\s*\*\/\}\s*$/;
+export const MARKER = /\{\/\*\s*#([A-Za-z]+-[^\s*]*)\s*\*\/\}/;
+const MARKER_LINE = /^\s*\{\/\*\s*#([A-Za-z]+-[^\s*]*)\s*\*\/\}\s*$/;
 const MCQ_OPEN = /^\s*<MultipleChoice\b([^>]*)>\s*$/;
 const MCQ_CLOSE = /^\s*<\/MultipleChoice>\s*$/;
 const ID_ATTRIBUTE = /\bid=["']([^"']*)["']/;
 const PRACTICE_HEADING = /^##\s+Practice (Questions|Problems)\b/;
 const EXERCISE_HEADING = /^##\s+Exercise\b/;
 const PROBLEM_ITEM =
-  /^(?:\d+\.|\*\*\d+\.\*\*)\s+(?:\{\/\*\s*#(q-[^\s*]*)\s*\*\/\}\s*)?/;
+  /^(?:\d+\.|\*\*\d+\.\*\*)\s+(?:\{\/\*\s*#([A-Za-z]+-[^\s*]*)\s*\*\/\}\s*)?/;
 
 /**
  * Finds every question in a chapter's lines (front matter included or not).
@@ -163,21 +184,25 @@ export function findQuestions(lines: string[]): FoundQuestion[] {
   return found;
 }
 
-/** A new random ID that is not in `taken`. */
+/** The next ID for a kind of question in an exam section: one more than the
+ *  highest number of that kind and section in `taken` (IDs in use and
+ *  retired), so a number is never handed out twice, even after its question
+ *  is removed. */
 export function newQuestionId(
+  kind: QuestionKind,
+  section: string,
   taken: Set<string>,
-  randomInt: (max: number) => number,
 ): string {
-  for (;;) {
-    let id = "q-";
-    for (let i = 0; i < ID_LENGTH; i++) {
-      id += ID_ALPHABET[randomInt(ID_ALPHABET.length)];
-    }
-    if (!taken.has(id)) {
-      taken.add(id);
-      return id;
+  const prefix = `${KIND_PREFIX[kind]}-${section}-`;
+  let highest = 0;
+  for (const id of taken) {
+    if (id.startsWith(prefix)) {
+      highest = Math.max(highest, Number(id.slice(prefix.length)) || 0);
     }
   }
+  const id = prefix + String(highest + 1).padStart(ID_DIGITS, "0");
+  taken.add(id);
+  return id;
 }
 
 /** The source line with `id` written in, for a question that has none. */

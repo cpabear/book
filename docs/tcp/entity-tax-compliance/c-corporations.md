@@ -23,7 +23,7 @@ A net capital loss never adds to an NOL; it follows the separate capital loss ru
 
 > **Example:** In 2026, Bear Co. has \$400,000 of gross income from operations, \$100,000 of dividends from a 30%-owned domestic corporation, and \$560,000 of operating expenses. Before the DRD, Bear Co. has a \$60,000 loss (\$500,000 - \$560,000). The 65% DRD adds \$65,000 of deductions, and because it increases an NOL, the taxable income limit does not cut it back. Bear Co.'s 2026 NOL is **\$125,000**.
 
-<MultipleChoice id="q-rej2vz">
+<MultipleChoice id="MCQ-TCP-00218">
 
 In 2026, Polar Inc. has \$300,000 of gross income from operations, \$80,000 of dividends from a domestic corporation in which it owns 25% of the stock, \$400,000 of operating expenses, and \$10,000 of cash contributions to public charities. What is Polar's net operating loss for 2026?
 
@@ -54,7 +54,7 @@ NOLs from tax years beginning before 2018 follow the old rules: a 2-year carryba
 
 > **Example:** Sloth Security carries a \$500,000 NOL from 2025 into 2026, when its taxable income before the NOL deduction is \$400,000. The deduction is limited to 80% × \$400,000 = **\$320,000**. Sloth Security pays tax on \$80,000 (\$16,800 at 21%) and carries the remaining \$180,000 forward to 2027.
 
-<MultipleChoice id="q-a5yt4v">
+<MultipleChoice id="MCQ-TCP-00219">
 
 Sloth Security, a calendar-year corporation, carries two NOLs into 2026: \$100,000 from 2017 and \$600,000 from 2022. Its 2026 taxable income before any NOL deduction is \$500,000. What is Sloth Security's 2026 taxable income?
 
@@ -81,7 +81,7 @@ The IRS publishes the long-term tax-exempt rate monthly, and an exam question wi
 
 > **Example:** Polar Inc. has a \$3,000,000 NOL. At the end of 2026, an investor buys 60% of its stock, an ownership change. Polar's stock is worth \$4,000,000 immediately before the change, and the long-term tax-exempt rate is 3.5%. The annual §382 limitation is \$4,000,000 × 3.5% = **\$140,000**. In 2027, Polar earns \$500,000 before the NOL deduction. The 80% limit would allow \$400,000, but §382 caps the pre-change NOL at **\$140,000**, so Polar's taxable income is \$360,000.
 
-<MultipleChoice id="q-6k5d57">
+<MultipleChoice id="MCQ-TCP-00220">
 
 Panda Industries has a \$2,000,000 NOL from 2023. At the close of December 31, 2026, an investor buys 70% of its stock, an ownership change. Panda's stock is worth \$5,000,000 immediately before the change, the long-term tax-exempt rate is 3.4%, and Panda continues its business. Its taxable income before any NOL deduction is \$100,000 in 2027 and \$600,000 in 2028. What is Panda's NOL deduction for 2028?
 
@@ -98,7 +98,7 @@ The annual §382 limitation is \$5,000,000 × 3.4% = \$170,000. In 2027, the 80%
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2bfm9k">
+<MultipleChoice id="MCQ-TCP-00221">
 
 Panda Industries, a calendar-year corporation with one class of stock, has a \$2,000,000 NOL carryforward. Its stock is worth \$4,000,000, and the long-term tax-exempt rate is 3.5%. None of the buyers described below owned Panda stock before the purchases shown or is related to any other shareholder. Which of the following results in an ownership change under §382 on May 1, 2026?
 
@@ -132,7 +132,7 @@ The loss goes to the earliest year first. A carryback cannot create or increase 
 
 > **Example:** In 2026, Panda Industries has \$200,000 of ordinary income and a \$50,000 net capital loss. None of the loss reduces 2026 income. Panda carries it back to 2023 first, where it had \$20,000 of net capital gain, and claims a refund of \$4,200 (21% × \$20,000). It had no capital gains in 2024 or 2025, so the remaining \$30,000 carries forward as a short-term capital loss to 2027 through 2031.
 
-<MultipleChoice id="q-pm8us3">
+<MultipleChoice id="MCQ-TCP-00222">
 
 In 2026, Grizzly Inc. has \$500,000 of ordinary taxable income and a \$70,000 net capital loss. Its net capital gains in earlier years were \$15,000 in 2023, \$0 in 2024, and \$25,000 in 2025, and it has no other capital loss carryovers. What amount of the 2026 capital loss carries forward to 2027?
 
@@ -149,7 +149,7 @@ None of the \$70,000 loss offsets Grizzly's ordinary income. It carries back to 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-j2ubd8">
+<MultipleChoice id="MCQ-TCP-00223">
 
 Grizzly Inc., a calendar-year corporation, had no capital gains from 2018 through 2025. It carries two unused net capital losses into 2026: \$25,000 from 2021 and \$30,000 from 2023. In 2026, Grizzly has \$400,000 of ordinary taxable income and a \$20,000 net long-term capital gain before applying the carryovers. What amount of capital loss carries forward to 2027?
 
@@ -188,7 +188,7 @@ If the shareholder also receives **boot** (cash or other property), gain is reco
 
 **Services.** Services are not property. A person who receives stock for services has ordinary income equal to the stock's FMV, and stock issued for services does not count toward control. So if a person who contributes only services ends up with more than 20% of the stock, the property transferors are left without control: §351 does not apply to anyone, and they recognize their entire realized gains or losses.
 
-<MultipleChoice id="q-dj37jr">
+<MultipleChoice id="MCQ-TCP-00224">
 
 Casey transfers land to Grizzly Inc. in exchange for all of its stock, worth \$40,000, and \$10,000 in cash. The land has an adjusted basis of \$50,000 and a fair market value of \$120,000, and Grizzly assumes the \$70,000 mortgage on it for a valid business purpose. What is Grizzly's basis in the land?
 
@@ -205,7 +205,7 @@ Casey realizes \$70,000 of gain (\$40,000 of stock + \$10,000 of cash + \$70,000
 
 </MultipleChoice>
 
-<MultipleChoice id="q-t6nfa2">
+<MultipleChoice id="MCQ-TCP-00225">
 
 Alex and Blake form Grizzly Inc. Alex transfers land with an adjusted basis of \$60,000 and an FMV of \$140,000 for 70 shares of Grizzly stock. Blake receives the other 30 shares, worth \$60,000, for services he performed in organizing the business, and contributes no property. What amounts of gain to Alex and ordinary income to Blake result from the exchange, respectively?
 
@@ -230,7 +230,7 @@ Other shareholders can bring the exchange within §351 by transferring property 
 
 > **Example:** Dana owns 60 of Bear Co.'s 100 shares, and Jordan owns the other 40, worth \$400,000. Dana transfers land (FMV \$200,000, adjusted basis \$50,000) for 20 new shares. Alone, she owns 80 of 120 shares, or 66.7%, so §351 does not apply, and she recognizes her \$150,000 gain. If Jordan transfers equipment worth \$50,000 for 5 new shares in the same transaction, his property is worth more than 10% of his stock, he counts as a transferor, and together they own all 125 shares. Neither recognizes gain.
 
-<MultipleChoice id="q-z9zpjq">
+<MultipleChoice id="MCQ-TCP-00226">
 
 Polar Inc. has 100 shares of a single class of stock outstanding, worth \$10,000 a share. Morgan owns 60 shares, and Riley owns the other 40. Morgan plans to transfer land (FMV \$200,000, adjusted basis \$80,000) to Polar for 20 new shares, and Riley is willing to transfer something to Polar so that Morgan's exchange qualifies under §351. Which of the following transfers by Riley would let Morgan defer the gain on the land?
 
@@ -255,7 +255,7 @@ The corporation's basis follows the same asset-by-asset path: each asset takes t
 
 > **Example:** Jordan transfers land (FMV \$120,000, adjusted basis \$40,000) and a truck (FMV \$30,000, adjusted basis \$45,000) to Grizzly Inc. for stock worth \$135,000 and \$15,000 of cash, and he has control afterward. The land is 80% of the \$150,000 total FMV, so \$12,000 of the cash is allocated to it and \$3,000 to the truck. Jordan recognizes \$12,000 of gain on the land, less than its \$80,000 realized gain, and nothing on the truck, which has a \$15,000 realized loss. Netting the two assets would have taxed all \$15,000 of cash. Grizzly's basis is \$52,000 in the land and \$45,000 in the truck, and Jordan's stock basis is \$85,000 - \$15,000 + \$12,000 = **\$82,000**.
 
-<MultipleChoice id="q-cfnmyx">
+<MultipleChoice id="MCQ-TCP-00227">
 
 Casey transfers three assets to Panda Industries in exchange for Panda stock worth \$240,000 and \$60,000 of cash. Afterward, Casey owns 85% of Panda's only class of stock. The assets are:
 
@@ -280,7 +280,7 @@ Casey has control, so §351 applies, and gain is recognized only to the extent o
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bbfpau">
+<MultipleChoice id="MCQ-TCP-00228">
 
 Dana transfers land (FMV \$240,000, adjusted basis \$100,000) and equipment (FMV \$60,000, adjusted basis \$90,000) to Grizzly Inc. in exchange for Grizzly stock worth \$270,000 and \$30,000 of cash. Afterward, Dana owns 90% of Grizzly's only class of stock. She has held both assets for more than 5 years. What are Grizzly's basis in the land and its basis in the equipment, respectively?
 
@@ -342,7 +342,7 @@ Because OBBBA made 100% bonus depreciation permanent for property acquired after
 
 > **Example:** Panda Industries distributes land (FMV \$80,000, adjusted basis \$30,000, subject to a \$10,000 mortgage that the shareholder assumes) to its shareholder, Alex. Panda recognizes a **\$50,000** gain, which increases its E&P, and its E&P then decreases by \$70,000 for the distribution. Alex receives a distribution of \$80,000 - \$10,000 = **\$70,000**, a dividend to the extent of Panda's E&P. Alex's basis in the land is **\$80,000**.
 
-<MultipleChoice id="q-4fynfw">
+<MultipleChoice id="MCQ-TCP-00229">
 
 Bear Co.'s 2026 taxable income is \$400,000, after a \$26,000 dividends-received deduction and \$90,000 of bonus depreciation on equipment whose straight-line (ADS) depreciation would be \$30,000. Bear Co. also earned \$12,000 of tax-exempt interest, paid a \$3,000 fine, deducted \$4,000 for business meals that cost \$8,000, and owes \$84,000 of federal income tax. What is Bear Co.'s current E&P for 2026?
 
@@ -359,7 +359,7 @@ Current E&P starts with taxable income and moves it toward what Bear Co. could a
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xvkrft">
+<MultipleChoice id="MCQ-TCP-00230">
 
 Bear Co., a calendar-year corporation, has \$20,000 of accumulated E&P on January 1, 2026, and \$60,000 of current E&P for 2026. Dana owns all of its stock until July 1, 2026, when she sells all of it to Jordan. Bear Co. distributes \$100,000 to Dana on March 31 and \$100,000 to Jordan on September 30. What amounts of dividend income do Dana and Jordan have, respectively?
 
@@ -390,7 +390,7 @@ A corporation does not have to declare a dividend to pay one. When it transfers 
 
 > **Example:** Grizzly Inc. pays its sole shareholder, Morgan, \$36,000 of rent for a warehouse whose fair rental value is \$24,000, and it pays \$5,000 for Morgan's family vacation, which it deducts as travel. Grizzly has ample E&P. Morgan has \$24,000 of rental income and a **\$17,000** constructive dividend: the \$12,000 of excess rent and the \$5,000 vacation. Grizzly deducts only the \$24,000 of fair rent.
 
-<MultipleChoice id="q-rdt4gu">
+<MultipleChoice id="MCQ-TCP-00231">
 
 Riley owns all of the stock of Polar Inc. and works for it full time. In 2026, Polar pays Riley a \$150,000 salary, which is reasonable for her services. It also sells her a car with an FMV of \$40,000 for \$25,000, lets her family use a lake cabin it owns rent-free for vacations (fair rental value \$9,000; Polar's depreciation on the cabin for the year, \$6,000), and pays \$8,000 of her personal credit card bills, which it deducts as travel. Polar has ample E&P. What is the amount of Riley's constructive dividends for 2026?
 
@@ -415,7 +415,7 @@ The limit is in the last step. A distribution reduces E&P only to the extent of 
 
 > **Example:** Sloth Security starts 2026 with \$30,000 of accumulated E&P, has \$50,000 of current E&P, and distributes \$120,000 to its sole shareholder. The dividend is \$80,000, and the other \$40,000 is a return of capital or capital gain. Sloth Security starts 2027 with accumulated E&P of \$30,000 + \$50,000 - \$80,000 = **\$0**, not a \$40,000 deficit. If it earns \$25,000 of current E&P in 2027 and distributes nothing, it starts 2028 with \$25,000 of accumulated E&P, enough to make that much of a later distribution a dividend.
 
-<MultipleChoice id="q-388vfj">
+<MultipleChoice id="MCQ-TCP-00232">
 
 Panda Industries, a calendar-year corporation, had \$50,000 of accumulated E&P on January 1, 2024. Its current E&P was \$30,000 in 2024, \$40,000 in 2025, and \$5,000 in 2026. It distributed \$110,000 to its sole shareholder, Alex, in 2024, nothing in 2025, and \$60,000 on December 31, 2026. Alex's stock basis was \$100,000 on January 1, 2024. What amount of the 2026 distribution is a dividend?
 
@@ -448,7 +448,7 @@ Losses are limited in two situations. No loss is allowed on a distribution to a 
 
 **Liquidating a subsidiary (§332).** When a parent corporation owns at least 80% of a subsidiary's voting power and value, the liquidation is tax-free to both. The parent recognizes no gain or loss on its stock, the subsidiary recognizes none on the distributions to the parent (§337), and the parent takes a **carryover basis** in the assets along with the subsidiary's tax attributes, such as its NOLs and E&P.
 
-<MultipleChoice id="q-jj27dn">
+<MultipleChoice id="MCQ-TCP-00233">
 
 Panda Industries adopts a plan of complete liquidation and distributes all of its assets to its two shareholders, who are not related to each other. Dana, who owns 60% of the stock, receives \$120,000 of cash and equipment (FMV \$60,000, adjusted basis \$100,000) that she contributed to Panda in a §351 transfer three years ago, when its value exceeded its basis. Jordan, who owns 40%, receives land (FMV \$100,000, adjusted basis \$30,000) and marketable securities that Panda bought years ago (FMV \$20,000, adjusted basis \$35,000). What net gain does Panda recognize on the distributions?
 
@@ -465,7 +465,7 @@ In a complete liquidation, Panda recognizes gain and loss as if it sold each ass
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ayus4p">
+<MultipleChoice id="MCQ-TCP-00234">
 
 Bear Co. has owned all of the stock of Cub Inc. for years, and its basis in the Cub stock is \$700,000. Cub adopts a plan of complete liquidation and distributes all of its assets, with an FMV of \$900,000 and an adjusted basis of \$500,000, to Bear Co. Cub has no liabilities and a \$50,000 NOL carryforward. What gain does Bear Co. recognize on the liquidation, and what is its total basis in the assets it receives, respectively?
 
@@ -492,7 +492,7 @@ For the shareholder, a liability assumed or taken subject to is part of the pric
 
 > **Example:** Polar Inc. liquidates. After paying its taxes, it distributes \$50,000 of cash and a building (FMV \$400,000, adjusted basis \$150,000, subject to a \$100,000 mortgage that the shareholder assumes) to its sole shareholder, Casey, whose stock basis is \$120,000. Polar recognizes a \$250,000 gain on the building. Casey's amount realized is \$50,000 + \$400,000 - \$100,000 = \$350,000, so she recognizes a **\$230,000** capital gain, and her basis in the building is **\$400,000**. If the mortgage had been \$450,000, more than the building's value, Polar's gain would have been \$450,000 - \$150,000 = \$300,000.
 
-<MultipleChoice id="q-garyje">
+<MultipleChoice id="MCQ-TCP-00235">
 
 Grizzly Inc. adopts a plan of complete liquidation. After paying all of its taxes, it distributes \$60,000 of cash and land (FMV \$300,000, adjusted basis \$100,000) to its sole shareholder, Sam, who assumes the \$120,000 mortgage on the land. Sam has held his Grizzly stock for 8 years, and his basis in it is \$90,000. What gain does Sam recognize, and what is his basis in the land, respectively?
 
@@ -519,7 +519,7 @@ A loan between a corporation and its shareholder is respected only if it looks l
 
 **Debt or equity?** When a shareholder lends to the corporation, the IRS may treat the "loan" as a capital contribution. Interest payments then become nondeductible dividends, and repayments become distributions. Facts that support real debt include a written note with a fixed maturity date, a reasonable stated interest rate, a repayment schedule that is followed, terms an outside lender would accept, and a debt-to-equity ratio that is not excessive (a corporation with very little equity is called **thinly capitalized**).
 
-<MultipleChoice id="q-fcwjff">
+<MultipleChoice id="MCQ-TCP-00236">
 
 Bear Co. lends \$250,000 to Dana, who owns 40% of its stock and is not an employee, on an interest-free demand loan. Dana uses the money for personal living expenses. The forgone interest for 2026, computed at the applicable federal rate, is \$10,000, and Bear Co. has ample E&P. By what amounts does the loan increase Bear Co.'s taxable income and Dana's taxable income for 2026, respectively?
 
@@ -536,7 +536,7 @@ Under §7872, the \$10,000 of forgone interest is treated as transferred from Be
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pgtut5">
+<MultipleChoice id="MCQ-TCP-00237">
 
 Dana, the sole shareholder of Bear Co., advances \$300,000 to the corporation and calls it a loan. Bear Co. deducts the payments it makes to her as interest, and it has ample E&P. Which of the following facts most supports treating the advance as debt rather than as a contribution to capital?
 
@@ -563,7 +563,7 @@ Stock that becomes worthless also produces a capital loss, treated as a sale on 
 
 > **Example:** Dana owns all of Bear Co.'s stock (basis \$80,000, held 6 years) and lent it \$100,000 under a written loan agreement. Her \$30,000 salary from Bear Co. is small beside her investment, so her dominant motive for the loan was protecting the investment. In 2026, Bear Co. fails, and both the loan and the stock become worthless. Ignoring §1244, Dana has a **\$100,000 short-term capital loss** on the loan and an **\$80,000 long-term capital loss** on the stock.
 
-<MultipleChoice id="q-2n9z42">
+<MultipleChoice id="MCQ-TCP-00238">
 
 Casey, who is single, owns all of the stock of Grizzly Inc., which she received at its formation 8 years ago, and works full time for an unrelated employer. Three years ago, she lent Grizzly \$60,000 under a written loan agreement with a fixed maturity date and a market interest rate, and Grizzly made every payment on time until 2026, when it became insolvent. In 2026, both the loan and the stock become wholly worthless. How should Casey treat the worthless loan on her 2026 return?
 
@@ -606,7 +606,7 @@ The **source** of income decides which country has the first claim to tax it. A 
 | **Inventory the seller produces** | Where the **production** takes place |
 | **Other personal property** | Generally the **residence** of the seller |
 
-<MultipleChoice id="q-75zdjd">
+<MultipleChoice id="MCQ-TCP-00239">
 
 Bear Co., a U.S. corporation, earns the following items during the year. Which of them is foreign-source income?
 
@@ -623,7 +623,7 @@ The source rules look at a different fact for each kind of income: where service
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9xzjy6">
+<MultipleChoice id="MCQ-TCP-00240">
 
 Bear Co., a U.S. corporation, has the following gross profit from inventory sales in 2026:
 
@@ -662,7 +662,7 @@ The branch profits tax approximates the dividend withholding tax a U.S. subsidia
 
 Under most treaties, a foreign corporation's business profits are taxable in the United States only if they are attributable to a **permanent establishment (PE)**. A PE is a fixed place of business through which the enterprise carries on business, such as an office, branch, factory, or workshop. A construction site that lasts longer than a period set by the treaty, or a dependent agent who habitually concludes contracts in the corporation's name, also creates one. Activities that are only preparatory or auxiliary, such as storing goods, displaying them, or purchasing, generally do not.
 
-<MultipleChoice id="q-aps3t2">
+<MultipleChoice id="MCQ-TCP-00241">
 
 Kodiak AG, a foreign corporation resident in a country that has no income tax treaty with the United States, operates a U.S. branch. In 2026, the branch has \$500,000 of taxable income effectively connected with its U.S. trade or business. Its effectively connected E&P for the year, after U.S. income tax, is \$395,000, and its U.S. net equity increases by \$195,000 because it reinvests part of its earnings in new U.S. equipment. Kodiak AG also receives \$100,000 of dividends from a U.S. corporation, unconnected with the branch. What is Kodiak AG's total U.S. tax for 2026?
 
@@ -691,7 +691,7 @@ The 30% tax on FDAP income is broad, but it has gaps that matter to a foreign co
 
 > **Example:** Sun Bear SA, a foreign corporation with no U.S. business, sells U.S. land it held for investment to Bear Co. for \$2,000,000. Its basis in the land is \$1,500,000. Bear Co. withholds 15% × \$2,000,000 = \$300,000. Sun Bear SA owes 21% × \$500,000 = \$105,000 on its U.S. return and recovers the other \$195,000 as a refund.
 
-<MultipleChoice id="q-wbu7jx">
+<MultipleChoice id="MCQ-TCP-00242">
 
 Moon Bear Ltd., a foreign corporation resident in a country that has no income tax treaty with the United States, has no U.S. trade or business. It owns 5% of the voting stock of Bear Co., a U.S. corporation. In 2026, it has the following U.S.-source items:
 
@@ -718,7 +718,7 @@ The 30% tax reaches the dividends and the royalties: the dividends come from a U
 
 </MultipleChoice>
 
-<MultipleChoice id="q-32txh2">
+<MultipleChoice id="MCQ-TCP-00243">
 
 Panda Ltd., a foreign corporation with no U.S. trade or business, sells land in Texas that it has held for investment for 10 years to Polar Inc., a U.S. corporation, for \$1,500,000. Panda Ltd.'s basis in the land is \$900,000, and it has not obtained a withholding certificate from the IRS. What amount must Polar withhold from its payment to Panda Ltd.?
 
@@ -751,7 +751,7 @@ A U.S. corporation can operate abroad through a **branch** (an unincorporated of
 
 The §245A deduction has conditions. The recipient must be a domestic C corporation that owns at least 10% of the foreign corporation's vote or value, whether or not the foreign corporation is a CFC, and it must hold the stock for **more than 365 days** during the 731-day period that begins 365 days before the ex-dividend date. The deduction covers only the foreign-source portion of the dividend. A foreign-source dividend from a foreign corporation that fails these tests gets no DRD at all: the 50% and 65% DRDs apply to dividends from domestic corporations, not to a foreign corporation's foreign earnings.
 
-<MultipleChoice id="q-f7xdf7">
+<MultipleChoice id="MCQ-TCP-00244">
 
 In 2026, Bear Co., a domestic C corporation, receives three dividends, each paid entirely out of the payer's earnings from operations outside the United States. Polar SA, a foreign corporation (not a CFC) in which Bear Co. has owned 40% of the stock for six years, pays it \$300,000. Grizzly AG, a foreign corporation, pays it \$50,000 on stock representing 30% of Grizzly AG that Bear Co. bought two months before the dividend and sold one month after it. Panda Ltd., a foreign corporation in which Bear Co. has owned 5% of the stock for many years, pays it \$20,000. What is Bear Co.'s dividends-received deduction for these dividends?
 
@@ -768,7 +768,7 @@ Section 245A allows a 100% DRD for the foreign-source portion of a dividend that
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nv7jkr">
+<MultipleChoice id="MCQ-TCP-00245">
 
 In 2026, Bear Co., a U.S. corporation, has \$800,000 of taxable income from its U.S. operations. It also begins operating in Country Y, where the new operation has a \$200,000 loss for the year and pays no foreign tax. Bear Co. has no other foreign operations. What is Bear Co.'s 2026 U.S. taxable income if the Country Y operation is a branch, and if it is instead a foreign subsidiary that Bear Co. wholly owns, respectively?
 
@@ -796,7 +796,7 @@ A **controlled foreign corporation (CFC)** is a foreign corporation in which **U
 
 OBBBA also renamed the related deduction for export income. A domestic C corporation that sells property or services to foreign customers deducts 33.34% of its **foreign-derived deduction eligible income (FDDEI)**, formerly called foreign-derived intangible income (FDII), for an effective rate of about 14%.
 
-<MultipleChoice id="q-m8nzqj">
+<MultipleChoice id="MCQ-TCP-00246">
 
 Each of the foreign corporations below has one class of stock. The shareholders named are U.S. persons who are not related to one another, and the rest of each corporation's stock is owned by foreign persons. Which of these corporations is a controlled foreign corporation?
 
@@ -813,7 +813,7 @@ A foreign corporation is a CFC when U.S. shareholders together own more than 50%
 
 </MultipleChoice>
 
-<MultipleChoice id="q-7t7nkc">
+<MultipleChoice id="MCQ-TCP-00247">
 
 Bear Co., a domestic C corporation, owns 60% of the only class of stock of Bear GmbH, a CFC; foreign persons own the rest. In 2026, Bear GmbH earns \$200,000 of interest income that is Subpart F income and \$800,000 of tested income. It pays no foreign income tax and distributes nothing. By what amount do Bear GmbH's earnings increase Bear Co.'s 2026 taxable income?
 
@@ -847,7 +847,7 @@ The limitation is computed separately for each category (basket) of income, such
 >
 > Bear Co. paid \$120,000 of foreign tax, so it credits \$94,500 and carries the other \$25,500 back 1 year or forward 10. Its net U.S. tax of \$115,500 equals 21% of its U.S.-source income, which is the limitation working as intended.
 
-<MultipleChoice id="q-7j73rt">
+<MultipleChoice id="MCQ-TCP-00248">
 
 Bear Co. has \$2,000,000 of worldwide taxable income and \$420,000 of U.S. tax before credits. Its foreign-source taxable income is \$600,000 in the general category, on which it paid \$180,000 of foreign income tax, and \$100,000 in the passive category, on which it paid \$10,000. Bear Co. has no foreign tax credit carryovers. What is Bear Co.'s foreign tax credit for the year?
 
@@ -864,7 +864,7 @@ Compute the limitation separately for each category. General: \$420,000 × \$600
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9dfnqt">
+<MultipleChoice id="MCQ-TCP-00249">
 
 Grizzly Inc., a U.S. corporation, has the following results for 2026, all in the general category:
 
@@ -898,7 +898,7 @@ One more rule ties back to §245A. No credit and no deduction is allowed for for
 
 > **Example:** Bear Co.'s branch in Country X pays \$100,000 of Country X income tax and \$40,000 of value-added tax that it cannot recover. Bear Co. deducts the \$40,000 of VAT in computing its taxable income and claims a credit for the \$100,000 of income tax, subject to the limitation. Deducting the income tax instead would save only 21% × \$100,000 = \$21,000 of U.S. tax.
 
-<MultipleChoice id="q-qcbp59">
+<MultipleChoice id="MCQ-TCP-00250">
 
 Grizzly Inc., a U.S. corporation, operates a branch in Country Y. Before any deduction for foreign taxes, its 2026 worldwide taxable income is \$1,030,000, including \$330,000 of foreign-source general category income from the branch. The branch paid Country Y \$60,000 of income tax and \$30,000 of value-added tax that it could not recover. Grizzly chooses to credit foreign income taxes and has no foreign tax credit carryovers. What is Grizzly's 2026 U.S. income tax after the foreign tax credit?
 
@@ -915,7 +915,7 @@ The VAT is not an income tax, so it is deductible, not creditable: taxable incom
 
 </MultipleChoice>
 
-<MultipleChoice id="q-eyx6yn">
+<MultipleChoice id="MCQ-TCP-00251">
 
 In 2026, Bear Co., a domestic C corporation, receives a \$500,000 dividend from Polar SA, a foreign corporation in which it has owned 40% of the stock for six years. The dividend is paid entirely out of Polar SA's earnings from operations outside the United States, so it qualifies for the 100% §245A deduction. Polar SA's country withholds a 10% tax, \$50,000, from the dividend. How does Bear Co. treat the \$50,000 of withholding tax on its U.S. return?
 
@@ -957,7 +957,7 @@ Bear Co. includes the \$500,000 dividend in gross income and deducts all of it u
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-z25gre">
+<MultipleChoice id="MCQ-TCP-00252">
 
 In 2026, Panda Industries has \$600,000 of gross income from operations, \$50,000 of dividends from a domestic corporation in which it owns 25% of the stock, \$700,000 of operating expenses, and a \$20,000 net capital loss from selling investment securities. It also has a \$50,000 NOL carryforward from 2024. What is Panda's NOL for 2026?
 
@@ -974,7 +974,7 @@ Compute the loss year by itself. Gross income is \$650,000 and expenses are \$70
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xy2usz">
+<MultipleChoice id="MCQ-TCP-00253">
 
 Polar Inc. has a \$1,200,000 NOL carryforward from 2024. At the close of December 31, 2026, an investor buys 80% of its stock, an ownership change. Polar's stock is worth \$3,000,000 immediately before the change, and the long-term tax-exempt rate is 3.5%. In March 2027, the new owners shut down Polar's historic business, stop using its assets, and start an unrelated consulting business. Polar's 2027 taxable income before any NOL deduction is \$400,000. What is Polar's NOL deduction for 2027?
 
@@ -991,7 +991,7 @@ The investor's 80-point increase within the testing period is an ownership chang
 
 </MultipleChoice>
 
-<MultipleChoice id="q-r675hk">
+<MultipleChoice id="MCQ-TCP-00254">
 
 Grizzly Inc., a calendar-year corporation, has \$300,000 of ordinary taxable income and a \$50,000 net capital loss in 2026. In 2023, it had a \$40,000 net capital gain and a \$25,000 loss from operations, so its 2023 taxable income was \$15,000. It had no capital gains in 2024 or 2025 and has no other capital loss carryovers. What amount of the 2026 capital loss carries forward to 2027?
 
@@ -1008,7 +1008,7 @@ None of the loss offsets Grizzly's 2026 ordinary income. It carries back to 2023
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4nhvj2">
+<MultipleChoice id="MCQ-TCP-00255">
 
 Jordan transfers land (adjusted basis \$100,000, FMV \$130,000) and equipment (adjusted basis \$90,000, FMV \$40,000) to Panda Industries for 90% of its only class of stock and receives nothing else. Jordan and Panda make no election under §362(e)(2)(C). What are Jordan's basis in his Panda stock and Panda's total basis in the two assets, respectively?
 
@@ -1025,7 +1025,7 @@ Jordan owns 90% afterward, so §351 applies, and he recognizes neither the land'
 
 </MultipleChoice>
 
-<MultipleChoice id="q-tahejt">
+<MultipleChoice id="MCQ-TCP-00256">
 
 Bear Co., a calendar-year corporation, has \$50,000 of accumulated E&P on January 1, 2026, and a \$40,000 current E&P deficit for 2026. The deficit arises evenly over the year, so half of it has arisen by June 30. On June 30, Bear Co. distributes \$45,000 to its sole shareholder, Dana, whose stock basis is \$100,000. What amount of the distribution is a dividend?
 
@@ -1042,7 +1042,7 @@ When current E&P is a deficit and accumulated E&P is positive, the two are nette
 
 </MultipleChoice>
 
-<MultipleChoice id="q-5bkt6t">
+<MultipleChoice id="MCQ-TCP-00257">
 
 Grizzly Inc., a calendar-year corporation, has no accumulated E&P on January 1, 2026. On December 31, 2026, it distributes land (FMV \$200,000, adjusted basis \$120,000) to its sole shareholder, Morgan, its only distribution of the year. Apart from the distribution and the gain on it, Grizzly's current E&P for 2026 is \$60,000. Grizzly pays federal income tax at 21% on the gain. What amount of the distribution is a dividend to Morgan?
 
@@ -1059,7 +1059,7 @@ Grizzly recognizes gain on the land as if it sold it: \$200,000 - \$120,000 = \$
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ju98va">
+<MultipleChoice id="MCQ-TCP-00258">
 
 Sloth Security adopts a plan of complete liquidation in 2026 and distributes all of its assets to its sole shareholder, Alex, an individual. The assets are marketable securities held as an investment (FMV \$250,000, adjusted basis \$150,000) and inventory (FMV \$80,000, adjusted basis \$50,000). Sloth Security has a \$120,000 capital loss carryforward from 2023 and no other income or deductions for 2026. Alex's stock basis is \$100,000. What is Sloth Security's taxable income for 2026?
 
@@ -1076,7 +1076,7 @@ In a liquidation, Sloth Security recognizes gain as if it sold each asset at FMV
 
 </MultipleChoice>
 
-<MultipleChoice id="q-86ayrm">
+<MultipleChoice id="MCQ-TCP-00259">
 
 Polar Inc. has treated a \$200,000 advance from its sole shareholder, Riley, as a loan. In 2026, Polar pays Riley \$16,000 labeled interest and \$50,000 labeled principal. On audit, the IRS treats the advance as a contribution to capital, and Polar agrees. Polar's current and accumulated E&P for 2026, after the adjustment, total \$40,000, and Riley's stock basis, including the advance, is \$230,000. What amounts of dividend income and tax-free return of capital does Riley have for 2026, respectively?
 
@@ -1093,7 +1093,7 @@ Treating the advance as equity turns every payment on it into a distribution on 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-6nq78y">
+<MultipleChoice id="MCQ-TCP-00260">
 
 Grizzly AG, a foreign corporation, sells industrial equipment to U.S. customers. Its country of residence has an income tax treaty with the United States under which Grizzly AG's business profits are taxable in the United States only if they are attributable to a permanent establishment there. Which of the following would create a permanent establishment for Grizzly AG?
 
@@ -1110,7 +1110,7 @@ A permanent establishment is a fixed place of business through which the enterpr
 
 </MultipleChoice>
 
-<MultipleChoice id="q-5p37eb">
+<MultipleChoice id="MCQ-TCP-00261">
 
 Bear Co., a domestic C corporation, is starting an operation in Country Z that will earn \$500,000 of taxable income a year, none of it Subpart F income, and will pay no Country Z income tax. Bear Co. will run the operation either as a branch or as a wholly owned Country Z corporation, a CFC, that distributes nothing. What U.S. income tax will Bear Co. pay each year on the operation's earnings if it is a branch and if it is a CFC, respectively?
 
@@ -1127,7 +1127,7 @@ A foreign branch is part of Bear Co., so its \$500,000 goes on Bear Co.'s return
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xu97e3">
+<MultipleChoice id="MCQ-TCP-00262">
 
 Bear Co., a U.S. corporation, has \$2,000,000 of worldwide taxable income for 2026, all in the general category, after allocating and apportioning its expenses. That amount includes \$500,000 from engineering services its employees performed in Canada for a U.S. customer, \$100,000 of royalties from a Mexican company for a patent used only in the United States, and \$1,400,000 from its U.S. operations. Bear Co. paid \$140,000 of Canadian income tax on the services income and no other foreign tax. Its U.S. tax before credits is \$420,000. What is Bear Co.'s foreign tax credit for 2026?
 

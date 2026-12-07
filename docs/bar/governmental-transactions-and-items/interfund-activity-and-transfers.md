@@ -23,7 +23,7 @@ GASB 34 sorts interfund activity into two groups. **Reciprocal** activity is the
 
 Two classifications trip candidates up. A loan that will not be repaid within a reasonable time is not really a loan: the part not expected to be repaid is reported as a **transfer**. And a **reimbursement** is about correcting which fund bears a cost that one fund paid on another's behalf, while a **transfer** is a deliberate shift of resources, usually authorized in the budget, such as the General Fund's annual subsidy to a transit system or its payment to the debt service fund.
 
-<MultipleChoice id="q-bwzbh2">
+<MultipleChoice id="MCQ-BAR-01159">
 
 During Year 2, Bear City's water utility, an enterprise fund, had the following inflows:
 
@@ -73,7 +73,7 @@ Cr. Due to General Fund[l] 200,000
 
 When the loan is repaid, both entries reverse. A long-term interfund loan is called an **advance** (advance to or from other funds). In the lending governmental fund, the advance is a long-term receivable, so an equal amount of fund balance is nonspendable unless the repayments are already restricted, committed, or assigned.
 
-<MultipleChoice id="q-6dx53z">
+<MultipleChoice id="MCQ-BAR-01160">
 
 At December 31, Year 2, Bear City's general fund reports the following receivables from other funds:
 
@@ -112,7 +112,7 @@ Cr. Advance From General Fund[l] 600,000
 
 The bond proceeds raise the fund's fund balance by \$2,000,000. The advance raises it by nothing.
 
-<MultipleChoice id="q-axs7rn">
+<MultipleChoice id="MCQ-BAR-01161">
 
 During Year 2, Bear City's fire station capital projects fund received the following:
 
@@ -156,7 +156,7 @@ Dr. Expenditures[xp] 50,000
 Cr. Due to Water Utility Fund[l] 50,000
 ```
 
-<MultipleChoice id="q-vfdp6r">
+<MultipleChoice id="MCQ-BAR-01162">
 
 During Year 2, Bear City's General Fund had the following transactions with other funds:
 
@@ -205,7 +205,7 @@ Cr. Payment in Lieu of Taxes Revenue[r] 120,000
 
 The name does not decide the treatment. A payment with no reasonable relationship to the services received is a transfer, whatever the ordinance calls it.
 
-<MultipleChoice id="q-35qcup">
+<MultipleChoice id="MCQ-BAR-01163">
 
 During Year 2, Bear City's general fund received the following payments from two enterprise funds:
 
@@ -250,7 +250,7 @@ Cr. Transfer In from General Fund[ofs] 500,000
 
 In governmental funds, transfers in are **other financing sources** and transfers out are **other financing uses**, reported after revenues and expenditures. In a proprietary fund, under **GASB 103**, transfers are **noncapital subsidies** (or, if restricted for capital assets, other nonoperating revenues), as explained in [Proprietary Funds Financial Statements](../governmental-financial-statements/proprietary-funds-financial-statements.md).
 
-<MultipleChoice id="q-m3w3n7">
+<MultipleChoice id="MCQ-BAR-01164">
 
 During Year 2, Bear City's transit system, an enterprise fund, collected \$2,000,000 of fares from riders and \$40,000 from the General Fund for employee bus passes at standard fares. It also received two transfers from the General Fund: a \$300,000 operating subsidy and \$500,000 restricted to buying new buses. What amounts should the transit fund report as noncapital subsidies and as other nonoperating revenues, respectively, in its Year 2 statement of revenues, expenses, and changes in fund net position?
 
@@ -287,7 +287,7 @@ Cr. Cash[a] 30,000
 
 No transfer accounts are used. After the reimbursement, the expenditure appears only in the fund that should bear it.
 
-<MultipleChoice id="q-wn55kv">
+<MultipleChoice id="MCQ-BAR-01165">
 
 During Year 2, Bear City's general fund had the following transactions with other funds:
 
@@ -334,7 +334,7 @@ On the **governmental funds statement of revenues, expenditures, and changes in 
 = Net change in fund balances                 X,XXX
 ```
 
-<MultipleChoice id="q-r5nx9m">
+<MultipleChoice id="MCQ-BAR-01166">
 
 Bear City's General Fund reports the following for Year 2:
 
@@ -372,7 +372,7 @@ The face of the statements shows only totals, so GASB 38 requires the notes to e
 
 A transfer from a capital projects fund to the General Fund to cover an operating deficit is the classic transfer that needs its own description: a capital projects fund exists to acquire or build capital assets, not to pay for operations.
 
-<MultipleChoice id="q-tnfq3n">
+<MultipleChoice id="MCQ-BAR-01167">
 
 Bear City finished building its new library in Year 2. The capital projects fund that built it then sent its remaining \$90,000 of cash to the debt service fund that pays the library bonds, with no repayment required, and the capital projects fund was closed. How should the debt service fund report the \$90,000 in its Year 2 statement of revenues, expenditures, and changes in fund balances?
 
@@ -389,7 +389,7 @@ GASB 34 replaced the old split between operating transfers and residual equity t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fyarv4">
+<MultipleChoice id="MCQ-BAR-01168">
 
 At December 31, Year 2, Bear City's general fund reports the following receivables from other funds:
 
@@ -437,7 +437,7 @@ Ask two questions. First: is it an interfund service at external prices between 
 
 :::
 
-<MultipleChoice id="q-zrh8d3">
+<MultipleChoice id="MCQ-BAR-01169">
 
 At December 31, Year 2, Bear City's fund balance sheets show the following interfund amounts. The water utility is an enterprise fund, and the internal service fund serves mainly governmental departments.
 
@@ -463,7 +463,7 @@ Interfund receivables and payables between funds in the same column are eliminat
 
 </MultipleChoice>
 
-<MultipleChoice id="q-udfs7e">
+<MultipleChoice id="MCQ-BAR-01170">
 
 Bear City's water utility is an enterprise fund, and its motor pool is an internal service fund that serves mainly governmental departments. Which of the following interfund activities is reported as both a revenue and an expense in the city's government-wide statement of activities?
 
@@ -488,7 +488,7 @@ Moving the fund to the other column changes how its interfund activity is treate
 
 For example, the General Fund lends \$200,000 to a utility garage fund that mainly serves enterprise funds. In the government-wide statement of net position, the loan is an internal balance: \$200,000 for governmental activities and (\$200,000) for business-type activities. Had the garage mainly served governmental departments, the same loan would be eliminated within governmental activities.
 
-<MultipleChoice id="q-fu6cjs">
+<MultipleChoice id="MCQ-BAR-01171">
 
 Bear City's fleet fund, an internal service fund, maintains vehicles almost entirely for the city's water, sewer, and electric utilities, which are enterprise funds. At December 31, Year 2, the city's funds report the following interfund receivables:
 
@@ -619,7 +619,7 @@ The due to and due from amounts from transactions 1 and 2 become internal balanc
 
 Both internal balances and transfers net to zero in the total column, so neither changes the net position of the primary government as a whole. They only move resources between the two columns.
 
-<MultipleChoice id="q-2vyg65">
+<MultipleChoice id="MCQ-BAR-01172">
 
 During Year 2, Bear City recorded the following interfund transfers. The water utility and the transit system are enterprise funds, and the motor pool is an internal service fund that serves mainly governmental departments.
 
@@ -661,7 +661,7 @@ Only transfers that cross between governmental and business-type activities appe
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-252y5t">
+<MultipleChoice id="MCQ-BAR-01173">
 
 During Year 2, Bear City's general fund paid a \$12,000 insurance premium for the city's parking garage, which is accounted for in the parking fund, an enterprise fund. The general fund recorded the payment as an expenditure, and later in Year 2 the parking fund repaid it. What should the general fund and the parking fund report for the \$12,000 in their Year 2 operating statements, respectively?
 
@@ -678,7 +678,7 @@ A reimbursement repays the fund that paid for an expenditure or expense belongin
 
 </MultipleChoice>
 
-<MultipleChoice id="q-atcbc9">
+<MultipleChoice id="MCQ-BAR-01174">
 
 During Year 2, Bear City's motor pool, an internal service fund that serves mainly governmental departments, had the following inflows:
 
@@ -704,7 +704,7 @@ Interfund services provided and used are revenue to the seller, whichever fund b
 
 </MultipleChoice>
 
-<MultipleChoice id="q-cxkdah">
+<MultipleChoice id="MCQ-BAR-01175">
 
 Bear City's general fund reports the following for Year 2:
 
@@ -731,7 +731,7 @@ Revenues are \$9,000,000 + \$200,000 = \$9,200,000, because the payment in lieu 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jpzy8m">
+<MultipleChoice id="MCQ-BAR-01176">
 
 Each of the following Year 2 interfund transfers of Bear City is significant in amount. Which of them must Bear City describe individually, with its amount, in the notes to its Year 2 financial statements?
 
@@ -748,7 +748,7 @@ GASB 38 requires the notes to present transfers by fund, to describe the princip
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nqbdyg">
+<MultipleChoice id="MCQ-BAR-01177">
 
 On January 1, Year 2, Bear City's general fund lent \$300,000 to the transit fund, an enterprise fund. At December 31, Year 2, the city council determined that \$100,000 of the loan will never be repaid; the other \$200,000 is due in Year 3. What amounts should Bear City report for governmental activities as internal balances in its December 31, Year 2, statement of net position and on the transfers line of its Year 2 statement of activities, respectively?
 
@@ -765,7 +765,7 @@ The part of an interfund loan that is not expected to be repaid within a reasona
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ne5hmr">
+<MultipleChoice id="MCQ-BAR-01178">
 
 During Year 2, Bear City's general fund transferred \$400,000 to the transit fund, an enterprise fund, as an operating subsidy, and \$250,000 to the debt service fund for bond payments. What is the effect of these two transfers on the Year 2 change in net position of governmental activities and of the total primary government, respectively, in the government-wide statement of activities?
 

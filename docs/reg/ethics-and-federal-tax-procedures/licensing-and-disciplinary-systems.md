@@ -26,7 +26,7 @@ The boards work together through the **National Association of State Boards of A
 
 The key contrast is with the **AICPA**. The AICPA is a voluntary professional association, and its Code of Professional Conduct binds only its members. A state board's authority comes from statute and reaches every licensee in the state, whether or not that person belongs to the AICPA.
 
-<MultipleChoice id="q-h295au">
+<MultipleChoice id="MCQ-REG-00030">
 
 Kai is a CPA licensed in State X who has never joined the AICPA. The State X board of accountancy adopts a rule requiring every licensee to complete 4 hours of ethics CPE in each reporting period. State X's accountancy law is based on the Uniform Accountancy Act. Kai argues that the new rule does not apply to him. Which of the following is correct?
 
@@ -61,7 +61,7 @@ Each board also sets the **credit window** for the exam, the period in which all
 
 Many states let candidates **sit for the exam** before they meet the full education requirement for licensure, for example once they hold a bachelor's degree. Sitting for the exam and being licensed are separate steps.
 
-<MultipleChoice id="q-p2d2q5">
+<MultipleChoice id="MCQ-REG-00031">
 
 Morgan earned a bachelor's degree with an accounting concentration, totaling 120 semester hours, and has passed all four sections of the CPA Exam within her board's credit window. She has completed one year of supervised experience. Her state has adopted the newer licensure pathway alongside the traditional one. Morgan does not plan to take any more courses. What must she still do to qualify for a license?
 
@@ -89,7 +89,7 @@ To keep a license active, a CPA must complete **CPE**. Requirements vary by boar
 
 A CPA who does not meet the CPE requirement can face nonrenewal or suspension of the license.
 
-<MultipleChoice id="q-qh5d9m">
+<MultipleChoice id="MCQ-REG-00032">
 
 Casey is a CPA licensed in State X. She prepares tax returns and performs no attest work. Her board requires 80 hours of CPE every two years, including an ethics component and, for CPAs who perform attest work, a minimum number of hours in accounting and auditing. At the end of the period, Casey has completed 80 hours of tax courses from sponsors registered with NASBA and no ethics course. Which of the following is correct about whether Casey has met her board's CPE requirement?
 
@@ -117,7 +117,7 @@ The board also makes **peer review** a condition of renewing the permit of a fir
 
 > **Example:** Grizzly CPAs has ten owners with equal interests: seven licensed CPAs and three tax specialists who are not CPAs but work in the firm full-time. It meets the ownership rules. Because it performs audits, its peer review every three years is a system review.
 
-<MultipleChoice id="q-zsjspd">
+<MultipleChoice id="MCQ-REG-00033">
 
 Four firms with offices in State X apply for permits from the State X board of accountancy, whose law follows the UAA. Each firm has ten owners with equal financial interests and voting rights, and every owner described as a CPA holds a license in good standing. Which firm meets the ownership requirements for a permit?
 
@@ -134,7 +134,7 @@ Under the UAA, a simple majority of a firm's ownership, in both financial intere
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2y3bjw">
+<MultipleChoice id="MCQ-REG-00034">
 
 Kodiak CPAs holds a permit from its state board and performs reviews and compilations of financial statements for small businesses. It also prepares tax returns, but it performs no audits or examinations. The board requires peer review under the AICPA's program as a condition of renewing the permit. Which peer review must Kodiak undergo?
 
@@ -159,7 +159,7 @@ The UAA also reserves **attest and compilation services** for licensees: only a 
 
 A board can enforce these limits even against people it never licensed, for example by asking a court for an injunction, and in many states unlicensed use of the title is also a crime.
 
-<MultipleChoice id="q-xdwks9">
+<MultipleChoice id="MCQ-REG-00035">
 
 Jordan passed all four sections of the CPA Exam last year and is completing the experience her state requires for a license. Meanwhile, she runs a tax return preparation business on the side and holds a PTIN. Under an accountancy law based on the UAA, which of the following may Jordan do now?
 
@@ -176,7 +176,7 @@ Accountancy laws reserve the CPA title for licensees and for CPAs practicing und
 
 </MultipleChoice>
 
-<MultipleChoice id="q-r3dv5d">
+<MultipleChoice id="MCQ-REG-00036">
 
 Taylor is a bookkeeper who has never held a CPA license. Panda Industries asks her to take on four projects for pay. Under an accountancy law based on the UAA, which of them may Taylor perform?
 
@@ -208,7 +208,7 @@ A board may discipline a CPA for conduct that includes:
 - **Conviction of a felony**, or of a crime involving dishonesty or fraud
 - **Discipline by another authority**, such as another state board, the SEC, the PCAOB, or the IRS
 
-<MultipleChoice id="q-ft4ge8">
+<MultipleChoice id="MCQ-REG-00037">
 
 Derek is a CPA licensed in State X. The IRS Office of Professional Responsibility disbars him from practice before the IRS for misappropriating a client's tax payment. Derek argues that the State X board of accountancy cannot discipline him, because the misconduct involved federal tax practice rather than State X law. Which of the following is correct?
 
@@ -243,7 +243,7 @@ Discipline usually begins with a **complaint** from a client, another CPA, a gov
 
 Only the board that issued a license can suspend or revoke it. The AICPA can expel a member, but expulsion does not affect the license, although it may lead the board to open its own investigation.
 
-<MultipleChoice id="q-pv4m72">
+<MultipleChoice id="MCQ-REG-00038">
 
 Jamie is a CPA licensed only in State X and a member of the AICPA. After an investigation, the AICPA expels Jamie from membership for violating its Code of Professional Conduct. Which of the following is correct about Jamie's CPA license?
 
@@ -268,7 +268,7 @@ A CPA license is granted under state law by a board of accountancy, and only tha
 
 The privilege comes with a condition: by practicing in a state, the CPA **consents to the jurisdiction** of that state's board. The CPA therefore answers to both the home state board and the board of any state where the CPA practices. A firm that performs attest work for clients based in a state generally needs a permit from that state as well.
 
-<MultipleChoice id="q-xbbnpg">
+<MultipleChoice id="MCQ-REG-00039">
 
 Priya holds a CPA license in good standing in State A. Using the mobility practice privilege, she prepares tax returns for a client located in State B without getting a State B license. The client later complains that her work was grossly negligent. Which board or boards may discipline Priya?
 
@@ -295,7 +295,7 @@ Once licensed in the new state, the CPA may keep the old license or let it lapse
 
 > **Example:** A tax manager licensed in State A moves to State B to run Polar Inc.'s tax department. Her principal place of business is now in State B, so she applies to the State B board for a license by reciprocity. Once she has it, mobility lets her keep advising a few clients in State A.
 
-<MultipleChoice id="q-rzf6dt">
+<MultipleChoice id="MCQ-REG-00040">
 
 Avery has held a CPA license in good standing in State A for six years. She accepts a position at the State B office of a CPA firm and moves there, making that office her principal place of business. Both states' accountancy laws follow the UAA. What must Avery do to keep practicing as a CPA in State B?
 
@@ -324,7 +324,7 @@ The practice privilege lets a CPA serve clients in other states without a second
 | **PCAOB** | Firms registered to audit public companies | Auditing standards for public company audits, inspections, sanctions |
 | **IRS Office of Professional Responsibility** | Anyone who practices before the IRS | Circular 230 sanctions, from censure to disbarment |
 
-<MultipleChoice id="q-emjxtk">
+<MultipleChoice id="MCQ-REG-00041">
 
 Priya is a CPA licensed in State A who is not a member of the AICPA. She represents clients before the IRS, and during a client's examination she knowingly gave a revenue agent false information. Which of the following correctly pairs a regulator with a sanction it may impose on Priya for this conduct?
 
@@ -360,7 +360,7 @@ Each regulator has its own reach. State boards license and discipline every CPA 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-y8vnm7">
+<MultipleChoice id="MCQ-REG-00042">
 
 Which of the following is a function of a state board of accountancy rather than of the AICPA?
 
@@ -377,7 +377,7 @@ A state board of accountancy is a government agency that grants and renews indiv
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rj6z5e">
+<MultipleChoice id="MCQ-REG-00043">
 
 Leah passed her first section of the CPA Exam in March and is planning when to take the other three. She asks how long she has to pass all four sections. Which of the following is correct?
 
@@ -394,7 +394,7 @@ The credit window, the period in which a candidate must pass all four sections o
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mwzugs">
+<MultipleChoice id="MCQ-REG-00044">
 
 Ellis is a CPA licensed in State X. He is convicted of a felony for preparing false financial statements for a lender, a matter unrelated to any client of his firm. After notice and a hearing, the State X board lets Ellis keep his license on the condition that another CPA review all his work for two years. Which sanction has the board imposed, and could the board have acted on the conviction alone, respectively?
 
@@ -411,7 +411,7 @@ Among the grounds for discipline is conviction of a felony or of a crime involvi
 
 </MultipleChoice>
 
-<MultipleChoice id="q-rb2c9y">
+<MultipleChoice id="MCQ-REG-00045">
 
 After an investigation, notice, and a hearing, the State X board of accountancy suspends Riley's CPA license for one year. Riley believes the board's decision was wrong. Where can she generally seek review of the board's final decision?
 
@@ -428,7 +428,7 @@ Discipline begins with a complaint and an investigation. If the board finds grou
 
 </MultipleChoice>
 
-<MultipleChoice id="q-xmfzz2">
+<MultipleChoice id="MCQ-REG-00046">
 
 The State X board of accountancy revokes Rowan's CPA license after finding that he committed fraud in an audit. Rowan holds no license in any other state, and State X's accountancy law follows the UAA. He wants to keep working for small businesses in State X. Which of the following may Rowan do?
 

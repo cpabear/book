@@ -38,7 +38,7 @@ The simplest sensitivity table moves each assumption 10% in each direction:
 
 Volume and savings per cooler tie for first because the labor benefit is their product: a 10% miss on either cuts the \$300,000 benefit by \$30,000. Each 1,000 coolers is worth \$85,293 of NPV (1,000 × \$30 × 0.75 × 3.79079). The NPV is **highly sensitive** to both: a 10% miss on either wipes out more than three-quarters of it.
 
-<MultipleChoice id="q-xzbu65">
+<MultipleChoice id="MCQ-BAR-00236">
 
 Cub Entertainment is evaluating a \$600,000 system of ticket kiosks with a five-year life and no salvage value. Each ticket sold through the kiosks saves \$6 of cash cost before tax, and Cub expects to sell 30,000 tickets a year that way. Straight-line depreciation of \$120,000 a year saves \$30,000 of tax at Cub's 25% rate. At Cub's 10% required return, with a five-year annuity factor of 3.790787, the base-case NPV is \$25,480. Holding every other assumption at its base value, what is the NPV if ticket volume is 10% below the base case?
 
@@ -69,7 +69,7 @@ Equal percentage changes treat every assumption as equally uncertain, and they a
 
 Read the table from the top. Volume's swing is three times the next one, and **volume is the only assumption whose plausible range crosses zero**. Any other assumption could land at its worst value and the project would still have a positive NPV. Management should check the volume forecast first, then the labor savings, and spend little effort on the service contract.
 
-<MultipleChoice id="q-smx24s">
+<MultipleChoice id="MCQ-BAR-00237">
 
 Grizzly Inc.'s analyst prepared this sensitivity analysis for a proposed product line with a base-case net present value of \$80,000. The selling price is set by a three-year contract with Grizzly's largest customer, so its plausible range is narrow.
 
@@ -115,7 +115,7 @@ $$
 
 The flip value for the discount rate is the project's IRR. The table turns an abstract NPV into a question management can judge: how confident are we that Bear Co. will sell at least 8,701 coolers a year for five years? Notice that 8,701 is well above the 7,000-cooler [indifference point](./planning-techniques.md#comparing-cost-structures-the-indifference-point). At 7,000 coolers, automation only gets its \$600,000 back over five years; at 8,701, it also earns the 10% the money could earn elsewhere.
 
-<MultipleChoice id="q-3aguyf">
+<MultipleChoice id="MCQ-BAR-00238">
 
 Grizzly Inc. is considering a \$400,000 machine with a five-year life and no salvage value, depreciated straight-line. The machine would save \$25 of direct labor per unit and add \$50,000 a year of cash fixed costs for a service contract. Grizzly budgets 8,000 units a year, its income tax rate is 25%, and it requires a 10% return. The present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. At approximately what annual volume would the machine's net present value be zero?
 
@@ -140,7 +140,7 @@ Volume could fall about 18% from the budgeted 8,000 units before the machine sto
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mrynhs">
+<MultipleChoice id="MCQ-BAR-00239">
 
 Sun Bear Co. has been quoted \$300,000 for a machine with a five-year life and no salvage value, which it would depreciate straight-line. The machine would save \$100,000 a year of cash operating costs before tax. Sun Bear's income tax rate is 25%, its required return is 10%, and the present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. Sun Bear is negotiating the price. What is the highest price, approximately, at which the machine's NPV would still be zero or more?
 
@@ -182,7 +182,7 @@ Three readings stand out. The decision does not survive the worst case. Automati
 
 The worst case also shows why accounting profit is the wrong test for an investment. Both plants earn \$52,500, so automating adds nothing to operating income. The \$120,000 a year it adds to cash flow is just the depreciation coming back, which returns the \$600,000 over five years with nothing earned on it, a negative NPV at 10%.
 
-<MultipleChoice id="q-pu2q4z">
+<MultipleChoice id="MCQ-BAR-00240">
 
 Kodiak Partners is evaluating a machine that would cut \$12 of direct labor from every unit of both of its products, a backpack and a tent. The backpack has the lower contribution margin. Kodiak's worst-case scenario for a recession makes four changes to the base case: total unit sales fall 20%, the sales mix shifts toward the backpack, softer wages cut the labor saving to \$10 a unit, and Kodiak's required return rises by one percentage point. Which of these changes would lower the scenario's operating income but leave the machine's NPV unchanged?
 
@@ -209,7 +209,7 @@ $$
 
 For Bear Co., the expected NPV is 0.25 × (-\$145,106) + 0.50 × \$110,773 + 0.25 × \$304,103 = -\$36,276 + \$55,386 + \$76,026 = **\$95,136**. On average, automation creates value. But the average hides a one-in-four chance of an NPV of about -\$145,000, and whether Bear Co. can accept that is a judgment the numbers inform but do not make. The probabilities are estimates too, so an expected value is only as good as the judgment behind them.
 
-<MultipleChoice id="q-whkphj">
+<MultipleChoice id="MCQ-BAR-00241">
 
 Panda Industries is evaluating a \$300,000 investment with a five-year life. Its analyst prepared three scenarios for the annual after-tax cash flow:
 
@@ -234,7 +234,7 @@ The scenario NPVs are -\$148,369 for the worst case, \$41,171 for the base case,
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mgx9sm">
+<MultipleChoice id="MCQ-BAR-00242">
 
 Sun Bear Co. estimates the NPV of a new product line at -\$120,000 in a worst case (30% probability), \$60,000 in a base case (50%), and \$230,000 in a best case (20%). The expected NPV is \$40,000. Which conclusion is best supported?
 
@@ -267,7 +267,7 @@ $$
 
 **Example (Bear Co.):** Automation's three NPVs differ from the expected \$95,136 by -\$240,242 in the worst case, \$15,637 in the base case, and \$208,967 in the best case. Squaring those differences, weighting them 25%, 50%, and 25%, adding, and taking the square root gives a standard deviation of about \$159,600, so the CV is \$159,600 ÷ \$95,136 = 1.68. A smaller project with an expected NPV of \$40,000 and a standard deviation of \$50,000 swings less in dollars, and it also carries less risk per dollar, with a CV of 1.25.
 
-<MultipleChoice id="q-nc4vs4">
+<MultipleChoice id="MCQ-BAR-00243">
 
 Grizzly Inc. estimates the NPV of a new store at -\$200,000 (25% probability), \$100,000 (50%), or \$200,000 (25%), for an expected NPV of \$50,000. Grizzly's required return is 12%. What is the standard deviation of the store's NPV?
 
@@ -284,7 +284,7 @@ The differences from the expected NPV of \$50,000 are -\$250,000, \$50,000, and 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-35328w">
+<MultipleChoice id="MCQ-BAR-00244">
 
 Panda Industries is choosing between two projects. The North project has an expected NPV of \$200,000 and a standard deviation of \$160,000. The South project has an expected NPV of \$80,000 and a standard deviation of \$96,000. Which project carries less risk for each dollar of expected NPV, and what is that project's coefficient of variation, respectively?
 
@@ -309,7 +309,7 @@ Trees make it easy to put a price on information. Information is valuable when i
 
 **Example (Bear Co.):** Bear is deciding whether to launch a new cooler line. There is a 40% chance the line succeeds, with an NPV of \$500,000, and a 60% chance it fails, with an NPV of -\$200,000. Launching has an expected NPV of 0.40 × \$500,000 + 0.60 × (-\$200,000) = \$80,000, better than the \$0 of not launching, so Bear would launch. A market test that revealed the outcome for certain would let Bear launch only if the line will succeed, for an expected NPV of 0.40 × \$500,000 = \$200,000. The EVPI is \$200,000 - \$80,000 = \$120,000, which equals the expected loss the test lets Bear avoid, 0.60 × \$200,000. If such a test costs \$30,000, buying it leaves Bear with an expected NPV of \$170,000, well above the \$80,000 of launching blind.
 
-<MultipleChoice id="q-8pyf5w">
+<MultipleChoice id="MCQ-BAR-00245">
 
 Kodiak Partners is deciding whether to launch a new product. It estimates a 30% chance of an NPV of \$600,000 and a 70% chance of an NPV of -\$150,000. For \$40,000, Kodiak can run a market test that will tell it for certain which outcome will occur, and it would then launch only if the test shows success. What is Kodiak's expected NPV if it buys the test?
 
@@ -326,7 +326,7 @@ Without the test, launching has an expected NPV of 0.30 × \$600,000 + 0.70 × (
 
 </MultipleChoice>
 
-<MultipleChoice id="q-r44zj8">
+<MultipleChoice id="MCQ-BAR-00246">
 
 Grizzly Inc. is deciding whether to build a plant. It estimates a 40% chance that demand will be strong, giving the plant an NPV of \$800,000, and a 60% chance that demand will be weak, giving an NPV of -\$300,000. A consulting firm offers a study that would tell Grizzly for certain which level of demand will occur before it decides. What is the most Grizzly should pay for the study?
 
@@ -354,7 +354,7 @@ Without the study, building has an expected NPV of 0.40 × \$800,000 + 0.60 × (
 
 The two work best together. Sensitivity analysis tells Bear Co. that volume drives the decision, and the scenarios show what volume looks like alongside everything that moves with it in a recession.
 
-<MultipleChoice id="q-dc6bd7">
+<MultipleChoice id="MCQ-BAR-00247">
 
 Polar Inc.'s analyst tested a project's NPV by moving each assumption 10% up and down while holding the others at their base values. Polar's CFO points out that in a recession, unit sales, selling prices, and wage rates would all fall at the same time. Which technique addresses the CFO's concern, and what is that technique's main weakness, respectively?
 
@@ -379,7 +379,7 @@ Suppose Bear Co. runs 10,000 trials and 1,700 of them produce a negative NPV. Th
 
 Simulation does not remove judgment. The distributions and the links between inputs are estimates, so a model built on poor inputs produces a precise-looking but unreliable answer. And like an expected value, the result informs the decision rather than making it: management still has to decide whether a 17% chance of losing value is acceptable.
 
-<MultipleChoice id="q-pyqs25">
+<MultipleChoice id="MCQ-BAR-00248">
 
 Polar Inc.'s analyst has prepared base, best, and worst cases for a project's NPV, each built around a coherent story. The CFO asks the analyst to run a Monte Carlo simulation as well, with a probability distribution for each uncertain input. What will the simulation add to the analysis?
 
@@ -402,7 +402,7 @@ Scenario analysis shows a few coherent stories. Monte Carlo simulation draws eac
 
 Predictive analytics uses historical data and statistical or machine-learning models to predict an outcome that is not yet known. It follows **descriptive** analytics (what happened) and **diagnostic** analytics (why), and it comes before **prescriptive** analytics (what to do about it). The two models you will meet most often are **regression**, which predicts a number such as next year's unit sales, and **classification**, which predicts a category such as whether a dealer will leave. Simple regression (intercept, slope, correlation, and $R^2$) is introduced in [Budgeting, Forecasting, and Projection](./budgeting-forecasting-and-projection.md#forecasting-techniques). This section reads a full regression output and uses it to test the assumption the sensitivity analysis flagged: Bear Co.'s volume.
 
-<MultipleChoice id="q-scnj2e">
+<MultipleChoice id="MCQ-BAR-00249">
 
 Moon Bear Outdoors wants to predict, for each of its 500 dealers, whether the dealer will stop carrying its products next year, so that its sales team can visit those most at risk. Which tool fits that question best?
 
@@ -451,7 +451,7 @@ Read it in this order:
 
 Dropping rep experience leaves R Square almost unchanged (0.874) and raises adjusted R Square to 0.865, so the simpler model is the better one.
 
-<MultipleChoice id="q-cwjfha">
+<MultipleChoice id="MCQ-BAR-00250">
 
 Sun Bear Co. regressed the monthly shipping cost of its 36 warehouses on three possible drivers. The output shows:
 
@@ -484,7 +484,7 @@ Read each coefficient with its p-value. Orders shipped (p = 0.000) and package w
 
 </MultipleChoice>
 
-<MultipleChoice id="q-5wrqy5">
+<MultipleChoice id="MCQ-BAR-00251">
 
 Grizzly Inc. regressed the monthly maintenance cost of its plants on four possible drivers. Part of the output:
 
@@ -521,7 +521,7 @@ $$
 
 The model supports 9,673 coolers, about 3% below the sales team's 10,000 but above the 8,701-cooler flip point. The same equation predicts a single territory: one with 12 dealers, \$15,000 of advertising, and a rep with 5 years' experience should sell 57.13 + 235.68 + 75.90 - 2.85 = 366 coolers, with a rough 95% range of 327 to 404 (two standard errors either side).
 
-<MultipleChoice id="q-f2z6mr">
+<MultipleChoice id="MCQ-BAR-00252">
 
 Polar Inc. fitted the following regression to the unit sales of its 40 sales territories, which have 5 to 20 dealers and \$10,000 to \$40,000 of advertising each:
 
@@ -542,7 +542,7 @@ The prediction is 80 + (18 × 12) + (4.5 × 20) = 80 + 216 + 90 = 386 units; adv
 
 </MultipleChoice>
 
-<MultipleChoice id="q-q93u7w">
+<MultipleChoice id="MCQ-BAR-00253">
 
 Sun Bear Co. regressed the Year 1 unit sales of its 25 sales territories on two drivers:
 
@@ -571,7 +571,7 @@ A regression with an intercept reproduces the total of the data it was fitted on
 
 **Overfitting.** Adding a variable always raises R Square, even when the variable is noise, because the model bends to fit the quirks of the sample. A model with many variables and few observations can match the past closely and predict the future badly. The defenses are to prefer the simpler model when adjusted R Square supports it, drop variables that are not significant, and test the model on data it was not fitted on (a holdout sample) before relying on it.
 
-<MultipleChoice id="q-6kx8y6">
+<MultipleChoice id="MCQ-BAR-00254">
 
 Moon Bear Outdoors fitted two regression models to 24 months of sales data. Model 1 uses two drivers, both statistically significant. Model 2 adds six more drivers, none of them significant at the 5% level.
 
@@ -595,7 +595,7 @@ Adding a variable always raises R Square, because the model bends to fit the qui
 
 </MultipleChoice>
 
-<MultipleChoice id="q-y43mzw">
+<MultipleChoice id="MCQ-BAR-00255">
 
 Kodiak Partners regressed the unit sales of its 40 territories on their advertising budgets and found a coefficient of 6.0 units per \$1,000 of advertising, with a p-value of 0.001. Budgets ranged from \$20,000 to \$90,000 a territory. Kodiak sets each territory's advertising budget at 3% of that territory's sales in the prior year. A manager proposes adding \$5,000 of advertising in each of 10 territories, all of which would stay within the range of the data, and expects 300 more units. Which response is best supported?
 
@@ -620,7 +620,7 @@ The symptoms are distinctive. R Square is high and the model as a whole fits wel
 
 Multicollinearity does not ruin the model for every use. Its predictions remain reasonable as long as the drivers keep moving together as they did in the data. What cannot be trusted is any one coefficient, such as the effect of raising advertising alone. The usual remedies are to drop one of the correlated drivers, to combine them into a single measure, or to gather data in which they move independently.
 
-<MultipleChoice id="q-2dnk32">
+<MultipleChoice id="MCQ-BAR-00256">
 
 Panda Industries regressed the monthly sales of its 36 stores on two drivers: each store's television advertising budget and its online advertising budget. Panda sets each store's online budget at about half of its television budget. The model's R Square is 0.91, but the t statistics of the two advertising coefficients are only 1.1 and 0.9, and the online coefficient is negative. What is the most likely explanation for these results?
 
@@ -649,7 +649,7 @@ A classification model predicts a category. Bear Co.'s sales team uses one to sc
 
 **Accuracy**, the share of all predictions that were right, is (27 + 246) ÷ 300 = 91%. **Precision**, the share of flagged dealers that actually left, is 27 ÷ 45 = 60%. **Recall**, the share of departing dealers that the model caught, is 27 ÷ 36 = 75%. Accuracy alone flatters the model: because most dealers stay, a rule that predicts nobody will ever leave is right 264 ÷ 300 = 88% of the time and catches no one. Precision and recall show what the model is worth. If the sales team visits the 45 flagged dealers, 60% of the visits go to dealers who really are at risk, and the visits reach three of every four dealers who would otherwise leave.
 
-<MultipleChoice id="q-shkgrs">
+<MultipleChoice id="MCQ-BAR-00257">
 
 Moon Bear Outdoors tested a model that flags dealers likely to stop carrying its products. Of its 500 dealers, the model flagged 60, and 36 of the flagged dealers left. In all, 48 dealers left. What is the model's precision?
 
@@ -666,7 +666,7 @@ Of the 60 flagged dealers, 36 left and 24 stayed; of the 440 not flagged, 12 lef
 
 </MultipleChoice>
 
-<MultipleChoice id="q-q7k3jq">
+<MultipleChoice id="MCQ-BAR-00258">
 
 Cub Entertainment is choosing between two models that flag corporate customers likely to default on their accounts. About 5% of customers default. Missing a customer who later defaults costs Cub about \$40,000 on average, while reviewing a flagged customer who would have paid costs about \$300. Which measure should Cub weigh most heavily in choosing a model?
 
@@ -695,7 +695,7 @@ $$
 
 **Example (Bear Co.):** Suppose a sales visit costs \$1,000 and keeps a dealer who would otherwise leave, and each lost dealer costs Bear \$20,000 of contribution margin. At the current cutoff, the model flags 45 dealers and misses 9 who leave, for a total cost of 45 × \$1,000 + 9 × \$20,000 = \$225,000. At a lower cutoff, it flags 70 dealers and catches 33 of the 36 who would leave, missing only 3, for a total cost of 70 × \$1,000 + 3 × \$20,000 = \$130,000. Precision falls from 60% to 47% (33 ÷ 70), but recall rises from 75% to 92% (33 ÷ 36): the 25 extra visits cost \$25,000 and save 6 dealers worth \$120,000. When a miss costs far more than a false alarm, a lower cutoff pays.
 
-<MultipleChoice id="q-gj252z">
+<MultipleChoice id="MCQ-BAR-00259">
 
 Sun Bear Co. uses a classification model to flag customers likely to pay late, so that its staff can call them before their invoices are due. To reach more of the late payers, Sun Bear lowers the score at which the model flags a customer. Compared with the old cutoff, what will most likely happen to the model's precision and recall, respectively?
 
@@ -712,7 +712,7 @@ Lowering the cutoff flags more customers. Recall, the share of actual late payer
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vuwdmg">
+<MultipleChoice id="MCQ-BAR-00260">
 
 Polar Inc. tested two fraud-detection models on last year's 2,000 vendor invoices, 40 of which were fraudulent. Model A flagged 60 invoices, 30 of which were fraudulent. Model B flagged 140 invoices, 38 of which were fraudulent. Investigating a flagged invoice costs \$250 and stops any fraud it finds, while each fraudulent invoice that is not flagged costs Polar \$4,000. Model A has the higher accuracy. If last year's results are typical, what is the total yearly cost of investigations and missed fraud under the model Polar should choose?
 
@@ -759,7 +759,7 @@ Bear Co.'s controller must recommend whether to automate. She has every result a
 
 **5. What should management conclude?** Automate, with the per-cooler service contract, provided the volume check confirms sales comfortably above the flip point. The expected NPV is positive (\$95,136 even with the fixed contract), every assumption other than volume can land at its worst value without reversing the decision, and the intangible factors would have to cost about \$39,000 a year before tax to outweigh the base-case NPV. The recommendation should also state the downside plainly: in a recession, automation would leave Bear Co. worse off than doing nothing, and the board must decide whether it can accept that one-in-four risk.
 
-<MultipleChoice id="q-j77aaf">
+<MultipleChoice id="MCQ-BAR-00261">
 
 Grizzly Inc. sells one product with a contribution margin of \$50 a unit. Its fixed costs of \$500,000 a year include a \$100,000 service contract. The vendor offers to price the contract at \$5 a unit instead, which costs the same as the fixed price at Grizzly's budgeted volume of 20,000 units. If Grizzly accepts the per-unit price, what will its breakeven volume be?
 
@@ -804,13 +804,13 @@ Pricing the contract per unit turns a fixed cost into a variable one. Fixed cost
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-ju54sz */} **Panda Industries** is evaluating a \$190,000 machine that would produce after-tax cash flows of \$50,000 a year for six years. Its required return is 8%, and the six-year annuity factor is 4.6229. Compute the NPV and the annual cash flow at which the decision flips.
+1. {/* #PRB-BAR-00020 */} **Panda Industries** is evaluating a \$190,000 machine that would produce after-tax cash flows of \$50,000 a year for six years. Its required return is 8%, and the six-year annuity factor is 4.6229. Compute the NPV and the annual cash flow at which the decision flips.
 
-2. {/* #q-cdsqyk */} **Kodiak Partners** estimates the NPV of a new product line at -\$80,000 in a worst case (30% probability), \$60,000 in a base case (50%), and \$150,000 in a best case (20%). Compute the expected NPV. What else should management consider, and what would a sensitivity analysis add?
+2. {/* #PRB-BAR-00021 */} **Kodiak Partners** estimates the NPV of a new product line at -\$80,000 in a worst case (30% probability), \$60,000 in a base case (50%), and \$150,000 in a best case (20%). Compute the expected NPV. What else should management consider, and what would a sensitivity analysis add?
 
-3. {/* #q-rzatx6 */} Using Bear Co.'s regression output: (a) Predict sales for a territory with 8 dealers, \$10,000 of advertising, and a rep with 10 years' experience. (b) Should rep experience stay in the model? (c) A manager wants to use the model for a new territory with 25 dealers. How do you respond?
+3. {/* #PRB-BAR-00022 */} Using Bear Co.'s regression output: (a) Predict sales for a territory with 8 dealers, \$10,000 of advertising, and a rep with 10 years' experience. (b) Should rep experience stay in the model? (c) A manager wants to use the model for a new territory with 25 dealers. How do you respond?
 
-4. {/* #q-5hatfk */} **Polar Inc.** uses a model to flag customers likely to default. Of 400 customers, the model flagged 50. Twenty of the flagged customers defaulted, and 10 customers who were not flagged also defaulted. Compute accuracy, precision, and recall, and compare the model's accuracy with a rule that predicts no one will default.
+4. {/* #PRB-BAR-00023 */} **Polar Inc.** uses a model to flag customers likely to default. Of 400 customers, the model flagged 50. Twenty of the flagged customers defaulted, and 10 customers who were not flagged also defaulted. Compute accuracy, precision, and recall, and compare the model's accuracy with a rule that predicts no one will default.
 
 :::tip[Answers]
 
@@ -830,7 +830,7 @@ Pricing the contract per unit turns a fixed cost into a variable one. Fixed cost
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-hqs2dt">
+<MultipleChoice id="MCQ-BAR-00262">
 
 Kodiak Partners' budget shows sales of \$2,000,000, variable costs of \$1,200,000, and fixed costs of \$600,000. Its analyst tests the budget one assumption at a time. Holding everything else at budget, by what percentage would operating income fall if the selling price were 10% lower, and by what percentage would it fall if unit volume were 10% lower, respectively?
 
@@ -847,7 +847,7 @@ Budgeted operating income is \$2,000,000 - \$1,200,000 - \$600,000 = \$200,000. 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vuzkfk">
+<MultipleChoice id="MCQ-BAR-00263">
 
 Panda Industries sells two lamps. The Basic has a contribution margin of \$20 a lamp and the Deluxe \$60. Panda's base case is 10,000 lamps in a 50/50 mix, with fixed costs of \$250,000, for operating income of \$150,000. Its worst-case scenario for a recession has total unit sales falling 20% and the mix shifting to 75% Basic and 25% Deluxe, with prices, variable cost per lamp, and fixed costs unchanged. What is Panda's operating income in the worst case?
 
@@ -864,7 +864,7 @@ A scenario changes several assumptions together. Fewer lamps and a mix weighted 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-enb6dr">
+<MultipleChoice id="MCQ-BAR-00264">
 
 Cub Entertainment's ticket sales for the third quarter fell 12% below the same quarter last year. An analyst breaks the decline down by venue, event type, and sales channel, and finds that most of it came from one venue that was closed for repairs. Which type of analytics has the analyst performed?
 
@@ -881,7 +881,7 @@ Analytics runs from descriptive (what happened) to diagnostic (why it happened),
 
 </MultipleChoice>
 
-<MultipleChoice id="q-msegj4">
+<MultipleChoice id="MCQ-BAR-00265">
 
 Moon Bear Outdoors regressed the annual unit sales of its 40 sales territories, which have 5 to 18 dealers and \$10,000 to \$50,000 of advertising each, on two drivers:
 
@@ -902,7 +902,7 @@ The intercept is the predicted value when every driver is zero: a territory with
 
 </MultipleChoice>
 
-<MultipleChoice id="q-98ehmx">
+<MultipleChoice id="MCQ-BAR-00266">
 
 Polar Inc. is considering a \$400,000 machine with a five-year life and no salvage value, depreciated straight-line, that would save \$16 of direct labor on every unit Polar sells. Polar's analyst regressed last year's unit sales of its territories on two drivers: Units = 60 + 25 × Dealers + 4 × Advertising (in thousands of dollars). Both drivers are significant. Last year the territories sold 8,000 units in total. Next year Polar plans to add 20 dealers and \$50,000 of advertising, spread so that every territory stays within the range of the data, with nothing else changing. The sales team forecasts 10,000 units. Polar's income tax rate is 25%, its required return is 10%, and the present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. Using the regression forecast for each of the five years, what is the machine's NPV?
 
@@ -919,7 +919,7 @@ A regression with an intercept reproduces the total of the data it was fitted on
 
 </MultipleChoice>
 
-<MultipleChoice id="q-b3xsv6">
+<MultipleChoice id="MCQ-BAR-00267">
 
 Cub Entertainment receives about 1,000 refund requests a month, and about 25 of them are fraudulent, averaging \$400 each. A classification model would flag 30 requests a month for review, 20 of them fraudulent, for an accuracy of 98.5%. Reviewing a flagged request costs \$50 and stops any fraud it finds, and running the model costs \$3,000 a month. Today Cub pays every refund without review. What is the model's net monthly benefit?
 
@@ -936,7 +936,7 @@ Only the costs and benefits that change with the decision count. Without the mod
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ry8ybq">
+<MultipleChoice id="MCQ-BAR-00268">
 
 Kodiak Partners is considering a \$500,000 machine with a five-year life and no salvage value, depreciated straight-line. The machine would save \$40 of direct labor per unit. It needs a service contract, which the vendor will price at either \$80,000 a year or \$8 per unit; Kodiak plans to take the per-unit price. Kodiak budgets 7,000 units a year, its income tax rate is 25%, and it requires a 10% return. The present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. At approximately what annual volume would the machine's NPV be zero?
 

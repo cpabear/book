@@ -55,10 +55,12 @@ interface Option {
 
 export interface MultipleChoiceProps {
   children?: ReactNode;
-  /** The question's fixed ID, such as "q-4k7p2x" (see "Question IDs" in
+  /** The question's fixed ID, such as "MCQ-REG-00425" (see "Question IDs" in
    *  AGENTS.md). It becomes the card's anchor and shows in its header. */
   id?: string;
-  /** Label shown in the top-left badge. Defaults to "Practice question". */
+  /** Label shown in the top-left badge, such as "Practice Question 3" or
+   *  "Review Question 1". plugins/remark-multiple-choice.ts numbers each
+   *  question on the page and passes it; defaults to "Practice Question". */
   badge?: string;
 }
 
@@ -101,7 +103,7 @@ function computeVerdict(
 export default function MultipleChoice({
   children,
   id,
-  badge = "Practice question",
+  badge = "Practice Question",
 }: MultipleChoiceProps): React.JSX.Element {
   const stem = partsOf(children, "stem")[0]?.props.children;
   const options = readOptions(children);
@@ -142,33 +144,32 @@ export default function MultipleChoice({
         className={styles.card}
         aria-label="Multiple choice question"
       >
-        {/* Once the reader answers, "Try again" appears here, at the top
-            right, so it can be reached without scrolling past the
-            explanations. */}
+        {/* The label on the left and the question's ID on the right, joined
+            by a line in the link color that fades toward the ID. Once the
+            reader answers, "Try again" appears just before the ID, so it can
+            be reached without scrolling past the explanations. */}
         <header className={styles.header}>
           <span className={styles.badge}>
             <ScrollText aria-hidden />
             {badge}
           </span>
-          {id ? (
-            <a
-              className={styles.idLink}
-              href={`#${id}`}
-              title="Link to this question"
-            >
-              {id}
-            </a>
-          ) : null}
-          {submitted ? (
-            <button
-              type="button"
-              className={styles.headerRetryBtn}
-              onClick={retry}
-            >
-              <RotateCcw aria-hidden />
-              Try again
-            </button>
-          ) : null}
+          <span className={styles.headerRule} aria-hidden="true" />
+          <span className={styles.headerEnd}>
+            {submitted ? (
+              <button
+                type="button"
+                className={styles.headerRetryBtn}
+                onClick={retry}
+                title="Try again"
+              >
+                <RotateCcw aria-hidden />
+                <span className={styles.retryText}>Try again</span>
+              </button>
+            ) : null}
+            {/* Plain text, not a link: a link to the question would go
+                nowhere new. */}
+            {id ? <span className={styles.idText}>{id}</span> : null}
+          </span>
         </header>
 
         {stem ? (

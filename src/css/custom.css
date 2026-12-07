@@ -284,7 +284,7 @@ h6 {
 /* Question anchors (plugins/remark-question-ids.ts): a link to an open-ended
    question or an exercise stops below the sticky navbar, as heading links
    do. */
-.markdown [id^="q-"] {
+.markdown :is([id^="MCQ-"], [id^="PRB-"], [id^="EX-"]) {
   scroll-margin-top: calc(var(--ifm-navbar-height) + 0.5rem);
 }
 

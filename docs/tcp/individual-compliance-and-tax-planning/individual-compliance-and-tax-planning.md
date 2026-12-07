@@ -35,7 +35,7 @@ The catch is the AMT. The **bargain element** at exercise (FMV minus exercise pr
 > - **Qualifying sale:** Riley sells 18 months after exercise for \$70 per share. The \$50,000 gain ((\$70 - \$20) × 1,000) is long-term capital gain. For AMT, Riley's basis is \$50,000, so AMT gain is only \$20,000, a \$30,000 negative adjustment in the year of sale.
 > - **Disqualifying sale instead:** Riley sells later in the year of exercise for \$70 per share. The \$30,000 bargain element is ordinary compensation income, and the remaining \$20,000 is short-term capital gain. Because the sale is in the same year as the exercise, there is no AMT adjustment.
 
-<MultipleChoice id="q-e782mv">
+<MultipleChoice id="MCQ-TCP-00001">
 
 On March 1, 2025, Polar Inc. grants its employee Riley incentive stock options to buy 1,000 shares at \$20 per share, the stock's value that day. Riley exercises the options on January 15, 2026, when the stock trades at \$50, and sells all 1,000 shares on February 1, 2027, for \$70 per share. What amount of ordinary income does Riley report for 2027?
 
@@ -52,7 +52,7 @@ An ISO sale is a qualifying disposition only if the shares are held more than 2 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bznm8x">
+<MultipleChoice id="MCQ-TCP-00002">
 
 On March 1, 2026, Grizzly Inc. grants its employee Kim incentive stock options to buy 1,000 shares at \$20 per share, the stock's value that day. Kim exercises the options on June 1, 2026, when the stock trades at \$50, and sells all 1,000 shares on November 15, 2026, for \$40 per share. Kim has no other stock transactions in 2026. What is Kim's 2026 AMT adjustment from the options, and what amount of ordinary income does Kim report, respectively?
 
@@ -79,7 +79,7 @@ An option gets the treatment above only if it meets every requirement of §422; 
 
 > **Example:** Polar Inc. grants Riley options on 6,000 shares at \$25 per share, the stock's value that day, and all of them first become exercisable in 2027. The stock they cover is worth \$150,000 at grant, so the options on 4,000 shares (\$100,000) are ISOs and the options on the other 2,000 shares are nonqualified. If Riley exercises all of them when the stock trades at \$40, Riley reports \$30,000 of wages (2,000 × \$15) and has a \$60,000 AMT adjustment (4,000 × \$15).
 
-<MultipleChoice id="q-qt8sbc">
+<MultipleChoice id="MCQ-TCP-00003">
 
 On January 15, 2025, Kodiak Corp. grants its employee Emery options to buy 8,000 shares at \$20 per share, the stock's value that day. Kodiak designates all of them as incentive stock options, its plan meets the other requirements of §422, and all of the options first become exercisable on January 15, 2026. Emery exercises all of them on March 1, 2026, when the stock trades at \$32, and still holds the shares at year end. Emery has no other options from Kodiak. What amount of compensation income does Emery report for 2026, and what is Emery's AMT adjustment from the exercise, respectively?
 
@@ -96,7 +96,7 @@ The stock covered by the options that first become exercisable in 2026 is worth 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bvyjnb">
+<MultipleChoice id="MCQ-TCP-00004">
 
 In 2025, Grizzly Inc. grants its employee Reese incentive stock options to buy 1,000 shares at \$20 per share, the stock's value that day. Reese resigns on March 31, 2027, to join another company, and exercises the options on September 1, 2027, when the stock trades at \$50. Reese is not disabled and still holds the shares at the end of 2027. How should Reese treat the \$30,000 bargain element for 2027?
 
@@ -119,7 +119,7 @@ Any option that does not meet the ISO rules is a **nonqualified stock option**. 
 
 If Riley's options above had been NQSOs, Riley would report \$30,000 of wages at exercise. A later sale at \$70 per share would produce \$20,000 of capital gain, long-term if Riley held the shares more than 1 year after exercise.
 
-<MultipleChoice id="q-2nyhf7">
+<MultipleChoice id="MCQ-TCP-00005">
 
 Kodiak Corp. grants its employee Casey nonqualified stock options, which have no readily ascertainable value, to buy 1,000 shares at \$15 per share, the stock's value on the grant date. Casey exercises the options in 2026, when the stock trades at \$45 per share, and sells the shares 14 months later for \$40 per share. What total amount of compensation income does Casey report, and what compensation deduction does Kodiak take, respectively?
 
@@ -136,7 +136,7 @@ With no readily ascertainable value at grant, a nonqualified option produces not
 
 </MultipleChoice>
 
-<MultipleChoice id="q-u3gqzt">
+<MultipleChoice id="MCQ-TCP-00006">
 
 In March 2024, Panda Industries grants its employee Emery nonqualified stock options, which have no readily ascertainable value, to buy 1,000 shares at \$10 per share. Emery exercises the options on May 1, 2026, when the stock trades at \$25 per share, and sells all 1,000 shares on January 4, 2027, for \$32 per share. What gain does Emery report on the sale in 2027?
 
@@ -173,7 +173,7 @@ With or without the election, the employee's basis in the shares is the amount p
 >
 > Total income is the same either way. The election converts \$35,000 of ordinary income into long-term capital gain. The price is paying tax on \$5,000 at grant, with no deduction if Casey later forfeits the shares.
 
-<MultipleChoice id="q-42esmm">
+<MultipleChoice id="MCQ-TCP-00007">
 
 On March 1, 2026, Grizzly Inc. transfers 2,000 restricted shares to its employee Jamie, who pays \$1 per share. The shares are worth \$8 each that day and vest on March 1, 2028, if Jamie is still employed. Jamie files a timely §83(b) election. The shares are worth \$25 each when they vest, and Jamie sells all of them on June 1, 2029, for \$30 per share. What amount of long-term capital gain does Jamie report on the sale?
 
@@ -190,7 +190,7 @@ The §83(b) election makes Jamie report ordinary income at grant equal to the sh
 
 </MultipleChoice>
 
-<MultipleChoice id="q-cu477d">
+<MultipleChoice id="MCQ-TCP-00008">
 
 On April 1, 2026, Polar Inc. transfers 1,000 restricted shares to its employee Casey, who pays \$2 per share. The shares are worth \$12 each that day and vest on April 1, 2029, if Casey is still employed. Casey files a timely §83(b) election. In 2027, Casey resigns before the shares vest and forfeits them, and Polar returns nothing. What amount of loss can Casey deduct for 2027?
 
@@ -219,7 +219,7 @@ An **employee stock purchase plan** under §423 lets nearly all employees buy co
 > - **Qualifying sale:** Casey sells on March 1, 2028, for \$40 per share. Ordinary income is the lesser of the \$23,000 gain or the \$3,000 grant-date discount, so \$3,000. Basis becomes \$20,000, and the other \$20,000 is long-term capital gain.
 > - **Disqualifying sale:** Casey sells on December 1, 2026, for \$40 per share. Ordinary income is the \$13,000 discount at purchase ((\$30 - \$17) × 1,000), and the other \$10,000 is short-term capital gain.
 
-<MultipleChoice id="q-mnaeuw">
+<MultipleChoice id="MCQ-TCP-00009">
 
 Grizzly Inc.'s employee stock purchase plan meets the requirements of §423 and sets the price at 85% of the lower of the stock's value on the first day of the offering period and its value on the purchase date. The offering period begins on July 1, 2025, when the stock trades at \$50, and on December 31, 2025, when it trades at \$40, Jamie buys 1,000 shares for \$34 per share. Jamie sells all 1,000 shares on August 1, 2027, for \$45 per share. What amount of ordinary income does Jamie report for 2027?
 
@@ -236,7 +236,7 @@ Jamie held the shares more than 2 years after the July 1, 2025, grant date and m
 
 </MultipleChoice>
 
-<MultipleChoice id="q-74qz37">
+<MultipleChoice id="MCQ-TCP-00010">
 
 Under Panda Industries' §423 employee stock purchase plan, Harper buys 1,000 shares on June 30, 2026, for \$34 per share, 85% of the stock's \$40 value on January 1, 2026, the first day of the offering period. The stock trades at \$50 on the purchase date. Harper sells all 1,000 shares on October 1, 2026, for \$44 per share. What amounts of ordinary income and capital gain (loss) does Harper report for 2026, respectively?
 
@@ -275,7 +275,7 @@ The AMT is a second tax computation that runs alongside the regular one. It star
 
 OBBBA made the larger TCJA exemption permanent but made it disappear faster at high incomes. Starting in 2026, the exemption is reduced by 50 cents (previously 25 cents) for each dollar of AMTI above the phase-out threshold, and the threshold was reset to \$500,000 (\$1,000,000 for joint filers) for 2026, indexed starting in 2027 (\$515,950 and \$1,031,900 for 2027). The exemption amounts are indexed (for 2026, \$90,100 single and \$140,200 joint; for 2027, \$93,000 and \$144,700). The faster phase-out means a large ISO exercise is more likely to trigger AMT than it was in 2025.
 
-<MultipleChoice id="q-7edvk3">
+<MultipleChoice id="MCQ-TCP-00011">
 
 In 2026, Morgan, who files as single and takes the \$16,100 standard deduction, has regular taxable income of \$180,000 and regular income tax of \$35,800. During the year, Morgan exercises incentive stock options with a \$90,000 bargain element and still holds the shares at year end, and Morgan receives \$10,000 of tax-exempt interest on private activity bonds issued in 2020. Morgan has no capital gains or qualified dividends. For 2026, the AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000, and all of Morgan's AMT base is taxed at 26%. What is Morgan's AMT for 2026?
 
@@ -292,7 +292,7 @@ AMTI starts with regular taxable income of \$180,000 and adds back the \$16,100 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ghvphv">
+<MultipleChoice id="MCQ-TCP-00012">
 
 In 2026, Robin, who files as single and takes the \$16,100 standard deduction, has regular taxable income of \$283,900 and regular income tax of \$68,100. During the year, Robin exercises incentive stock options with a \$100,000 bargain element and still holds the shares at year end. Robin has no other AMT adjustments or preferences and no capital gains or qualified dividends. For 2026, the AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000, and the tentative minimum tax is 26% of the first \$244,500 of the AMT base (AMTI less the exemption) plus 28% of the rest. What is Robin's AMT for 2026?
 
@@ -328,7 +328,7 @@ The ISO bargain element is the most commonly tested AMT adjustment. When a quest
 
 :::
 
-<MultipleChoice id="q-jsddxz">
+<MultipleChoice id="MCQ-TCP-00013">
 
 Morgan, who files as single, exercises incentive stock options in 2026 and still holds the shares at year end. The bargain element at exercise is \$100,000. Morgan's 2026 regular taxable income is \$420,000, after \$55,000 of itemized deductions made up of \$40,000 of state and local taxes and \$15,000 of charitable contributions, and Morgan has no other AMT adjustments or preferences. For 2026, the AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000. What is Morgan's AMT exemption for 2026?
 
@@ -345,7 +345,7 @@ AMTI starts with regular taxable income of \$420,000, adds back the \$40,000 of 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fp4smh">
+<MultipleChoice id="MCQ-TCP-00014">
 
 A taxpayer who files as single computes alternative minimum taxable income for 2026. Which of the following items is a negative adjustment in that computation?
 
@@ -370,7 +370,7 @@ The credit carries forward indefinitely, with no carryback. In a later year it r
 
 > **Example:** Riley pays \$12,000 of AMT for 2026, all of it caused by an ISO exercise, so the whole \$12,000 becomes a credit. In 2027, Riley's regular tax is \$46,000 and tentative minimum tax is \$41,000. Riley uses \$5,000 of the credit, pays \$41,000, and carries the other \$7,000 to 2028.
 
-<MultipleChoice id="q-9hef92">
+<MultipleChoice id="MCQ-TCP-00015">
 
 Kim paid \$9,000 of AMT for 2026, all of it caused by exercising incentive stock options, and had no earlier minimum tax credit. For 2027, Kim's regular income tax is \$52,000, her tentative minimum tax is \$48,500, and she has no other credits. Kim still holds the ISO shares at the end of 2027. What amount of minimum tax credit does Kim carry forward to 2028?
 
@@ -387,7 +387,7 @@ All of Kim's 2026 AMT came from the ISO exercise, a deferral item, so all \$9,00
 
 </MultipleChoice>
 
-<MultipleChoice id="q-r77yjp">
+<MultipleChoice id="MCQ-TCP-00016">
 
 Alex owes AMT for 2026. Which of the following items, to the extent it causes the AMT, creates a minimum tax credit that Alex can use in later years?
 
@@ -425,7 +425,7 @@ The child normally reports the kiddie tax on the child's own return (Form 8615).
 
 Because the kiddie tax reaches only current income, gifts to children work better when the property produces little current income: growth stock that will not be sold until the child is older, or tax-exempt bonds. Accounts that defer income, such as a 529 plan or a Trump account (see [Personal Financial Planning](/tcp/personal-financial-planning)), avoid the kiddie tax while the money stays in the account.
 
-<MultipleChoice id="q-x8g9kt">
+<MultipleChoice id="MCQ-TCP-00017">
 
 In 2027, Dana's 15-year-old child has \$6,000 of taxable interest from bonds the child's grandparents gave the child, and no other income. Dana's marginal rate is 35%, and the child's own rate is 10%. For 2027, the child's standard deduction is \$1,400, and the kiddie tax reaches unearned income above \$2,800. What is the child's 2027 income tax?
 
@@ -442,7 +442,7 @@ The child's \$6,000 of interest splits into three layers: \$1,400 offset by the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4nsgpw">
+<MultipleChoice id="MCQ-TCP-00018">
 
 Each of the following children has \$6,000 of interest income in 2026, no other unearned income, and two living parents. Ages are at the end of 2026. Which child is subject to the kiddie tax for 2026?
 
@@ -475,7 +475,7 @@ For interest income, the tax usually comes out the same as on the child's return
 
 > **Example:** If Dana makes the election for the child in the example above, Dana adds \$5,000 - \$2,700 = \$2,300 to Dana's own income, taxed at 32% (\$736), plus \$135 of tax on the middle layer. The total, \$871, is the same as on the child's return, but Dana's AGI rises by \$2,300.
 
-<MultipleChoice id="q-m4snwh">
+<MultipleChoice id="MCQ-TCP-00019">
 
 In 2026, Dana's 12-year-old child has \$9,000 of taxable interest from corporate bonds and no other income, and no tax was withheld or paid for the child. Dana, whose marginal rate is 32%, elects to report the child's interest on Dana's own return. For 2026, the kiddie tax base amount is \$1,350. By how much does the election increase Dana's federal income tax?
 
@@ -508,7 +508,7 @@ When a lender charges less than market interest, the borrower receives something
 
 Small loans are exempt, and gift loans of \$100,000 or less get relief tied to the borrower's investment income. Those exceptions, term loans, and seller-financed sales are covered in [Related Party Transactions](/tcp/property-transactions/related-party-transactions).
 
-<MultipleChoice id="q-sb8jr6">
+<MultipleChoice id="MCQ-TCP-00020">
 
 On January 1, 2026, Bear Co. lends \$200,000 to Alex, its sole shareholder, interest-free and payable on demand. Alex uses the money to buy a boat for personal use. The loan is outstanding all year, the applicable federal rate is 4%, and Bear Co. has ample earnings and profits. By how much does the loan increase Bear Co.'s taxable income and Alex's AGI for 2026, respectively?
 
@@ -525,7 +525,7 @@ Section 7872 treats Bear Co. as paying Alex the \$8,000 of forgone interest (4% 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qyn24b">
+<MultipleChoice id="MCQ-TCP-00021">
 
 On January 1, 2026, Dana lends her son \$250,000, payable on demand, at 1% interest, and the son pays her \$2,500 of interest for 2026. The loan is outstanding all year, the applicable federal rate is 4%, and the son's net investment income for 2026 is \$800. Dana makes no other loans or gifts to her son. What amount of interest income should Dana report for 2026?
 
@@ -559,7 +559,7 @@ Two rules surprise people. First, the exclusion does not remove income from the 
 
 > **Example:** Kodiak Partners sends Avery, a U.S. citizen, to work in Germany for all of 2026 at a salary of \$150,000. Avery meets the physical presence test and elects the exclusion (\$132,900 for 2026). Only \$17,100 of salary is taxable, but it is taxed at the rates that apply to income between \$132,900 and \$150,000, not at the 10% and 12% rates. When the foreign country's tax rate is higher than the U.S. rate, the foreign tax credit alone often eliminates U.S. tax on the salary, so the exclusion adds little.
 
-<MultipleChoice id="q-twtmt7">
+<MultipleChoice id="MCQ-TCP-00022">
 
 Avery, a U.S. citizen, lives in Country X for all of 2027 and works there as a self-employed consultant, earning \$160,000 of net self-employment income. Avery also earns \$4,000 of interest from a Country X bank. The United States has no social security (totalization) agreement with Country X. Avery meets the physical presence test and elects the foreign earned income exclusion, which is \$137,300 for 2027. Which of the following statements about Avery's 2027 U.S. taxes is correct?
 
@@ -576,7 +576,7 @@ The foreign earned income exclusion removes up to \$137,300 of Avery's consultin
 
 </MultipleChoice>
 
-<MultipleChoice id="q-s979nk">
+<MultipleChoice id="MCQ-TCP-00023">
 
 Parker, a U.S. citizen, moves to Country Y in 2026 to work for Kodiak Partners and establishes a tax home there. Parker meets the physical presence test for a 12-month period that includes 146 days of 2026. During those 146 days, Parker earns \$80,000 of salary for work in Country Y; earlier in 2026, Parker earned \$90,000 for work in the United States. Parker elects the foreign earned income exclusion, which is \$132,900 for 2026. What amount of 2026 income can Parker exclude?
 
@@ -604,7 +604,7 @@ Because the limit applies to the expenses before the base amount comes off, the 
 
 > **Example:** Continuing the example above, Avery pays \$30,000 of rent and utilities in Germany for 2026. The housing exclusion is \$30,000 - \$21,264 = \$8,736. Avery excludes \$132,900 + \$8,736 = \$141,636 of the \$150,000 salary, leaving \$8,364 taxable at the rates for income above \$141,636.
 
-<MultipleChoice id="q-6dshy4">
+<MultipleChoice id="MCQ-TCP-00024">
 
 Drew, a U.S. citizen employed by Kodiak Partners, lives and works in Country Y for all of 2026, meets the bona fide residence test, and earns a salary of \$200,000. Drew pays \$45,000 of reasonable rent and utilities for an apartment in a city for which the IRS has not raised the housing limit. For 2026, the maximum foreign earned income exclusion is \$132,900. Drew elects both the foreign earned income exclusion and the housing exclusion. What total amount can Drew exclude from 2026 gross income?
 
@@ -639,7 +639,7 @@ For 2026, the base amount is 16% × \$132,900 = \$21,264, and housing expenses c
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-dggs44">
+<MultipleChoice id="MCQ-TCP-00025">
 
 In 2026, Dana's 17-year-old child, whom Dana claims as a dependent, has \$2,500 of interest income and no other income. Dana's marginal rate is 32%, and the child's own rate is 10%. For 2026, the kiddie tax base amount is \$1,350. What is the child's 2026 income tax?
 
@@ -656,7 +656,7 @@ The first \$1,350 of the child's unearned income is offset by the dependent's st
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3xe8re">
+<MultipleChoice id="MCQ-TCP-00026">
 
 On January 1, 2026, Grizzly Inc. lends its employee Quinn \$150,000, interest-free and payable on demand, and Quinn uses the money to buy corporate bonds. The loan is outstanding all year, and the applicable federal rate is 4%. The bonds pay Quinn \$7,000 of interest for 2026, Quinn has no other investment income or investment expenses, and Quinn itemizes deductions. By how much do the amounts imputed under §7872 increase Quinn's AGI and taxable income, respectively?
 

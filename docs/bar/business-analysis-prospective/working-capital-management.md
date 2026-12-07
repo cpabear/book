@@ -46,7 +46,7 @@ Panda sells \$100,000 a day, and its cost of goods sold runs \$70,000 a day. Tho
 
 A single transaction can move these measures in different directions. Paying a current liability with cash lowers current assets and current liabilities by the same amount, so working capital does not change, but a ratio above 1.0 rises and a ratio below 1.0 falls. If Panda used \$1,000,000 of cash to pay suppliers, its current ratio would rise to 2.20 (\$11,000,000 ÷ \$5,000,000) while its quick ratio fell to 0.94 (\$4,700,000 ÷ \$5,000,000). Buying inventory with cash leaves working capital and the current ratio unchanged but lowers the quick ratio, because inventory is not a quick asset.
 
-<MultipleChoice id="q-qkrszz">
+<MultipleChoice id="MCQ-BAR-00356">
 
 Sun Bear Sporting has current assets of \$3,000,000: cash of \$400,000, accounts receivable of \$800,000, and inventory of \$1,800,000. Its current liabilities are \$1,500,000, all accounts payable. If Sun Bear uses \$300,000 of cash to pay suppliers, what is the effect on its current ratio and its quick ratio, respectively?
 
@@ -63,7 +63,7 @@ Before the payment, the current ratio is \$3,000,000 ÷ \$1,500,000 = 2.00 and t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bnyb7m">
+<MultipleChoice id="MCQ-BAR-00357">
 
 Polar Inc. reports the following at December 31, Year 2:
 
@@ -111,7 +111,7 @@ The **matching (hedging) principle** says to finance each asset with money of si
 | **Matching (hedging)** | Moderate | Short-term debt, repaid after each peak | Long-term funds |
 | **Aggressive** | Lean | Short-term debt | Partly short-term debt, rolled over |
 
-<MultipleChoice id="q-j7txkv">
+<MultipleChoice id="MCQ-BAR-00358">
 
 Grizzly Inc.'s current assets at the end of each quarter, which rise and fall with a seasonal build-up of inventory and receivables, were:
 
@@ -137,7 +137,7 @@ Under matching, the fixed assets (\$9,000,000) and the permanent current assets 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-d3ufqm">
+<MultipleChoice id="MCQ-BAR-00359">
 
 Sun Bear Sporting's CFO describes the company's policy for investing in current assets as relaxed. Which of the following practices is part of a relaxed investment policy?
 
@@ -190,7 +190,7 @@ Using annual averages, the three strategies produce these results:
 
 The conservative plan pays \$800,000 of interest on \$10,000,000 of long-term debt and earns \$80,000 on an average \$2,000,000 of Treasury bills, for a net cost of \$720,000. The matching plan pays \$480,000 on long-term debt and \$120,000 on short-term debt. The aggressive plan pays \$80,000 and \$300,000.
 
-<MultipleChoice id="q-ush9xs">
+<MultipleChoice id="MCQ-BAR-00360">
 
 Polar Inc.'s seasonal current assets are \$0 in the first quarter, \$1,000,000 in the second, \$3,000,000 in the third, and \$2,000,000 in the fourth, an average of \$1,500,000. Under a conservative strategy, Polar would finance the full \$3,000,000 peak with long-term debt at 7% all year and hold any unused funds in Treasury bills earning 4%. Short-term bank borrowing costs 5%. Using quarterly averages, what is the annual net interest cost of financing Polar's seasonal needs under the conservative strategy?
 
@@ -207,7 +207,7 @@ The conservative strategy pays 7% on \$3,000,000 all year, \$210,000. The unused
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8cjg2j">
+<MultipleChoice id="MCQ-BAR-00361">
 
 Polar Inc. follows an aggressive working capital strategy. On average over the year, its current assets are \$8,000,000, its accounts payable and accrued liabilities are \$2,500,000, and its long-term debt is \$4,000,000. Its short-term bank borrowing, which finances its seasonal needs and part of its permanent current assets, ranges from \$2,000,000 at the seasonal low to \$5,000,000 at the peak and averages \$3,500,000. Using annual averages, what is Polar's current ratio?
 
@@ -243,7 +243,7 @@ Rankings are predictable: the aggressive strategy has the highest expected retur
 
 :::
 
-<MultipleChoice id="q-twbsc8">
+<MultipleChoice id="MCQ-BAR-00362">
 
 Sun Bear Sporting follows a matching strategy: long-term debt and equity finance its fixed assets and its \$6,000,000 of permanent current assets, and a bank line finances its seasonal inventory. Its long-term debt costs 8%, and short-term notes cost 6%. The CFO proposes to repay \$2,000,000 of long-term debt with the proceeds of 90-day notes that Sun Bear would roll over each quarter. What effect would the proposal most likely have on Sun Bear's current ratio and its expected return on equity, respectively?
 
@@ -260,7 +260,7 @@ Financing part of the permanent current assets with short-term debt moves Sun Be
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ffpmcu">
+<MultipleChoice id="MCQ-BAR-00363">
 
 Grizzly Inc. follows an aggressive working capital strategy. Its short-term bank borrowing, at a rate that resets with the market, averages \$6,000,000 over the year, from \$2,000,000 at the seasonal low to \$10,000,000 at the peak. Its \$5,000,000 of long-term debt carries a fixed rate of 8%. Grizzly's income tax rate is 25%. If short-term rates rise by 2 percentage points for the whole year, by how much will Grizzly's net income fall?
 
@@ -306,7 +306,7 @@ graph LR
 
 Panda's own cash is out from day 40, when it pays the supplier, to day 135, when the customer pays: 95 days. Across the business, that is \$8,000,000 tied up in receivables and inventory, net of payables (\$4,500,000 + \$6,300,000 - \$2,800,000).
 
-<MultipleChoice id="q-kp22y6">
+<MultipleChoice id="MCQ-BAR-00364">
 
 Kodiak Partners reports annual sales of \$29,200,000, all on credit, and cost of goods sold of \$21,900,000. Its average balances are accounts receivable of \$3,200,000, inventory of \$4,800,000, and accounts payable of \$2,100,000. Using a 365-day year, what is Kodiak's cash conversion cycle?
 
@@ -323,7 +323,7 @@ Sales per day are \$29,200,000 ÷ 365 = \$80,000, and cost of goods sold per day
 
 </MultipleChoice>
 
-<MultipleChoice id="q-39megk">
+<MultipleChoice id="MCQ-BAR-00365">
 
 Sun Bear Sporting's days inventory outstanding is 70, its days sales outstanding is 40, and its days payables outstanding is 30. Which of the following changes, made alone, would lengthen Sun Bear's cash conversion cycle?
 
@@ -357,7 +357,7 @@ The cycle falls from 95 days to 34 (34 + 60 - 60), a cut of 61 days, and release
 
 Each lever has a price. Collecting faster usually means offering a cash discount, holding less inventory means more frequent orders and more stockouts, and paying later can cost discounts and supplier goodwill. [Managing Receivables, Inventory, and Payables](./managing-receivables-inventory-and-payables.md) prices each lever, and its [integrated case](./managing-receivables-inventory-and-payables.md#integrated-case-funding-pandas-new-product-line) decides which are worth it.
 
-<MultipleChoice id="q-b8n8gj">
+<MultipleChoice id="MCQ-BAR-00366">
 
 Grizzly Inc. has annual sales of \$54,750,000, all on credit, and cost of goods sold of \$32,850,000. Its days sales outstanding is 50, its days inventory outstanding is 70, and its days payables outstanding is 30. Management plans to collect receivables in 42 days, cut inventory to 60 days, and negotiate supplier terms that let it pay in 40 days. Grizzly's bank line costs 7%. Using a 365-day year, how much cash would these changes free?
 
@@ -383,7 +383,7 @@ At Grizzly's 7% borrowing rate, the freed cash would save \$210,000 a year of in
 
 </MultipleChoice>
 
-<MultipleChoice id="q-egz4z8">
+<MultipleChoice id="MCQ-BAR-00367">
 
 Kodiak Partners has annual sales of \$21,900,000, all on credit, and cost of goods sold of \$14,600,000. It plans to collect receivables 6 days faster and to hold 12 fewer days of inventory, but its main supplier will require payment 5 days sooner than now. Kodiak borrows on a bank line at 8%. Using a 365-day year, by how much will these changes reduce Kodiak's annual interest cost?
 
@@ -426,7 +426,7 @@ Growth ties up another \$1,600,000, even though suppliers fund \$560,000 more of
 
 A few businesses run a negative cycle, because they collect from customers before they pay suppliers. A retailer that is paid by card within 2 days, holds 20 days of inventory, and pays suppliers in 45 days has a cycle of 20 + 2 - 45 = -23 days. Its payables exceed its receivables and inventory combined, so suppliers finance its operations and then some, and growth releases cash instead of using it.
 
-<MultipleChoice id="q-qq5mv2">
+<MultipleChoice id="MCQ-BAR-00368">
 
 Sun Bear Sporting has annual sales of \$18,250,000, all on credit, and cost of goods sold of \$10,950,000. Its days sales outstanding is 40, its days inventory outstanding is 60, and its days payables outstanding is 30. Sun Bear expects sales and cost of goods sold to grow 20% next year, with the same days figures. Its bank line costs 7%. Using a 365-day year, by how much will Sun Bear's investment in receivables and inventory, net of payables, increase?
 
@@ -443,7 +443,7 @@ Sales per day rise from \$50,000 to \$60,000, and cost of goods sold per day fro
 
 </MultipleChoice>
 
-<MultipleChoice id="q-x9djwn">
+<MultipleChoice id="MCQ-BAR-00369">
 
 Kodiak Partners sells outdoor gear online. Its customers pay by card, and the card processor deposits the money 2 days after each sale. Kodiak holds 25 days of inventory and pays its suppliers in 60 days. Its annual sales are \$36,500,000, and its cost of goods sold is \$21,900,000. Kodiak expects sales and cost of goods sold to grow 10% next year, with the same days figures. Using a 365-day year, what effect will the growth have on Kodiak's cash, through its receivables, inventory, and payables?
 
@@ -480,7 +480,7 @@ Panda receives \$100,000 a day, as about 50 checks averaging \$2,000, and it tak
 
 A lockbox pays when days saved × daily receipts × the interest rate exceeds its cost. Here the break-even is about 1.9 days, so the bank's estimate has some room for error.
 
-<MultipleChoice id="q-q9hngq">
+<MultipleChoice id="MCQ-BAR-00370">
 
 Grizzly Inc. receives about 100 customer checks a day, 365 days a year, totaling \$150,000 a day. Its bank offers a lockbox system that would cut collection float by 3 days, for a fee of \$0.20 a check plus \$5,000 a year. Grizzly can earn 5% a year on cash it frees. What is the net annual benefit of the lockbox?
 
@@ -497,7 +497,7 @@ The lockbox frees 3 days × \$150,000 = \$450,000, worth \$450,000 × 5% = \$22,
 
 </MultipleChoice>
 
-<MultipleChoice id="q-38xawr">
+<MultipleChoice id="MCQ-BAR-00371">
 
 Sun Bear Sporting receives about \$60,000 a day in customer checks. Each check now spends 4 days in the mail, 1 day in Sun Bear's office before it is deposited, and 1.5 days clearing at the bank. A lockbox near Sun Bear's customers would cut mail time to 1.5 days, and because the bank would deposit the checks at once, it would remove the day in Sun Bear's office. Clearing would still take 1.5 days. How much cash would the lockbox free?
 
@@ -526,7 +526,7 @@ Suppose Panda writes checks of \$80,000 a day that take 4 days to clear, and dep
 
 A company with steady positive net float can keep a smaller book balance than it otherwise could, because its checks take longer to clear than its deposits take to become available. Moving checks between accounts at two banks to create balances that do not exist is **check kiting**, a form of bank fraud. Faster electronic clearing has shrunk both kinds of float, so there is less to manage than there once was.
 
-<MultipleChoice id="q-4s7rws">
+<MultipleChoice id="MCQ-BAR-00372">
 
 Grizzly Inc. writes checks averaging \$150,000 a day, which take 5 days to clear its bank. It deposits customer checks averaging \$180,000 a day, which it records when deposited and which its bank makes available 3 days later. Before Grizzly receives them, its customers' checks spend 4 days in the mail. Grizzly's book balance is \$400,000. What available balance does Grizzly's bank show?
 
@@ -549,7 +549,7 @@ Net float is disbursement float minus collection float, and it equals the availa
 
 A **zero-balance account (ZBA)** works on the payment side. Panda's payroll and divisional disbursement accounts are kept at zero; each day the bank moves exactly enough from the master account to cover the checks presented. No idle balances sit in the many accounts, yet each purpose keeps its own records.
 
-<MultipleChoice id="q-2rumtz">
+<MultipleChoice id="MCQ-BAR-00373">
 
 Kodiak Partners keeps five disbursement accounts at its main bank, one for payroll and one for each division, and each holds an average of \$60,000 to cover checks as they are presented. The bank offers to keep all five at a zero balance and, each day, move just enough from Kodiak's master account to cover the checks presented, for a fee of \$3,000 a year. Kodiak earns 4% on its invested cash. What is this arrangement called, and what is its net annual benefit to Kodiak, respectively?
 
@@ -566,7 +566,7 @@ In a zero-balance account system, payroll and divisional accounts hold nothing u
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fztjs5">
+<MultipleChoice id="MCQ-BAR-00374">
 
 Polar Inc. deposits its collections at five regional banks, and each account ends the day with about \$120,000 of idle balances. Its main bank offers concentration banking: daily automated transfers would sweep the regional accounts into one central account, leaving \$100,000 in total in the five accounts. The transfers would cost \$7,500 a year. Polar would invest the cash freed in Treasury bills at 4%. Its bank line, on which nothing is drawn, costs 7%. What is the net annual benefit of concentration banking to Polar?
 
@@ -587,7 +587,7 @@ The five accounts now hold 5 × \$120,000 = \$600,000. Concentration banking let
 
 Cash beyond the amount needed for operations should earn a return in **Treasury bills, commercial paper, money market funds, or negotiable certificates of deposit**. These are chosen for safety and liquidity first and yield second, because the money must be there when needed. If Panda keeps \$400,000 for daily needs and invests the other \$800,000 of its \$1,200,000 at 4%, it earns \$32,000 a year. The costs are the fees for buying and selling and the small risk of having to sell at a loss; the more often securities must be sold to pay bills, the smaller the gain. The conservative strategy above shows the other side of this trade-off: its Treasury bills earn 4% on money borrowed at 8%.
 
-<MultipleChoice id="q-m62amb">
+<MultipleChoice id="MCQ-BAR-00375">
 
 Sun Bear Sporting has \$600,000 of cash beyond what it needs for daily operations. It expects to spend the money on seasonal inventory in four months. Which of the following is the most appropriate investment for the cash until then?
 
@@ -614,7 +614,7 @@ $$
 
 Suppose Panda could invest its \$800,000 of surplus cash in commercial paper yielding 4.4% or in a tax-exempt money market fund that holds municipal securities and yields 3.0%. At Panda's 25% tax rate, the commercial paper yields 4.4% × (1 - 0.25) = 3.3% after tax, or \$26,400 a year, against \$24,000 from the fund. Comparing the other way gives the same answer: the fund's taxable-equivalent yield is 3.0% ÷ 0.75 = 4.0%, below the 4.4% on commercial paper. The fund would come out ahead only if Panda's tax rate were above about 31.8% (1 - 3.0 ÷ 4.4). Compare instruments of similar safety and maturity, because a higher yield is often pay for more risk, and safety and liquidity come first.
 
-<MultipleChoice id="q-xxg8jg">
+<MultipleChoice id="MCQ-BAR-00376">
 
 Polar Inc. has \$2,000,000 of surplus cash to invest for one year. It can buy commercial paper yielding 4.4%, whose interest is fully taxable, or municipal notes of similar risk and maturity yielding 3.5%, whose interest is exempt from federal income tax. Polar's income tax rate is 25%, and its bank line, on which nothing is drawn, costs 7%. How much after-tax income will Polar earn on the better of the two investments?
 
@@ -653,7 +653,7 @@ The commercial paper's after-tax yield is 4.4% × (1 - 25%) = 3.3%, or \$66,000,
 - **Calling a high current ratio "good."** Excess current assets cost money; ask what the cushion costs and what risk it removes.
 - **Assuming short-term debt is always cheaper.** It usually is, but not when the yield curve is inverted, and it always carries refinancing risk.
 
-<MultipleChoice id="q-bu6276">
+<MultipleChoice id="MCQ-BAR-00377">
 
 Kodiak Partners finances its permanent current assets with long-term debt, following the matching strategy. The yield curve is inverted: 90-day notes cost 7.5%, and five-year debt costs 6%. Kodiak's CFO proposes to repay \$2,000,000 of long-term debt with 90-day notes that Kodiak would roll over each quarter. What effect would the proposal most likely have on Kodiak's interest cost and its refinancing risk, respectively?
 
@@ -674,13 +674,13 @@ Financing permanent current assets with short-term debt moves Kodiak from the ma
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-z2kdr2 */} **Sun Bear Sporting** has sales of \$7,300,000 (all on credit), COGS of \$5,110,000, receivables of \$800,000, inventory of \$1,120,000, and payables of \$420,000. Compute its cash conversion cycle. How much cash would it free by cutting inventory by 20 days? By collecting 10 days faster?
+1. {/* #PRB-BAR-00024 */} **Sun Bear Sporting** has sales of \$7,300,000 (all on credit), COGS of \$5,110,000, receivables of \$800,000, inventory of \$1,120,000, and payables of \$420,000. Compute its cash conversion cycle. How much cash would it free by cutting inventory by 20 days? By collecting 10 days faster?
 
-2. {/* #q-vhbp9q */} **Cub Entertainment** receives \$50,000 a day by check. A lockbox would cut collection float by 3 days and cost \$6,000 a year, and Cub can earn 5% on freed cash. Should it use the lockbox? What float reduction would just break even?
+2. {/* #PRB-BAR-00025 */} **Cub Entertainment** receives \$50,000 a day by check. A lockbox would cut collection float by 3 days and cost \$6,000 a year, and Cub can earn 5% on freed cash. Should it use the lockbox? What float reduction would just break even?
 
-3. {/* #q-rn4em2 */} Name the cash management technique for each: (a) customers mail payments to a post office box near them that the bank empties several times a day; (b) balances at regional banks are swept daily into one central account; (c) the payroll account holds nothing until checks are presented, when the bank funds it from the master account.
+3. {/* #PRB-BAR-00026 */} Name the cash management technique for each: (a) customers mail payments to a post office box near them that the bank empties several times a day; (b) balances at regional banks are swept daily into one central account; (c) the payroll account holds nothing until checks are presented, when the bank funds it from the master account.
 
-4. {/* #q-baqezj */} **Polar Inc.** finances all of its seasonal inventory and \$2,000,000 of its permanent current assets with 90-day notes that it rolls over, and it holds very little cash. Which working capital strategy is this? What happens to Polar if short-term rates rise sharply, or if its bank tightens lending, and what change would reduce the risk?
+4. {/* #PRB-BAR-00027 */} **Polar Inc.** finances all of its seasonal inventory and \$2,000,000 of its permanent current assets with 90-day notes that it rolls over, and it holds very little cash. Which working capital strategy is this? What happens to Polar if short-term rates rise sharply, or if its bank tightens lending, and what change would reduce the risk?
 
 :::tip[Answers]
 
@@ -700,7 +700,7 @@ Financing permanent current assets with short-term debt moves Kodiak from the ma
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-yj6wte">
+<MultipleChoice id="MCQ-BAR-00378">
 
 Kodiak Partners has cash of \$500,000, accounts receivable of \$1,000,000, inventory of \$2,500,000, and current liabilities of \$2,000,000, all accounts payable. It also has \$3,000,000 of long-term debt. Kodiak buys \$400,000 of inventory on credit. What is the effect of the purchase on Kodiak's working capital and its quick ratio, respectively?
 
@@ -717,7 +717,7 @@ Before the purchase, working capital is \$4,000,000 - \$2,000,000 = \$2,000,000,
 
 </MultipleChoice>
 
-<MultipleChoice id="q-5q22kk">
+<MultipleChoice id="MCQ-BAR-00379">
 
 Polar Inc. pays 7.5% on its long-term debt and 5.5% on short-term bank notes. It plans two changes. First, it will use \$1,500,000 of cash that it holds beyond its operating needs, in an account that pays no interest, to repay long-term debt. Second, it will refinance another \$2,000,000 of long-term debt with short-term notes that it will roll over as they mature. Polar's income tax rate is 25%, and its current ratio is 1.8. By how much will the two changes increase Polar's annual net income?
 
@@ -734,7 +734,7 @@ Both changes move Polar toward the aggressive strategy. Using idle cash to repay
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hav9ke">
+<MultipleChoice id="MCQ-BAR-00380">
 
 Grizzly Inc. follows the matching strategy. Its CFO proposes to move toward an aggressive strategy by holding less safety stock and financing part of its permanent current assets with 90-day notes that it would roll over. Which of the following conditions would most support the proposal?
 
@@ -751,7 +751,7 @@ The aggressive strategy earns more because lean current assets and short-term de
 
 </MultipleChoice>
 
-<MultipleChoice id="q-tzzkyt">
+<MultipleChoice id="MCQ-BAR-00381">
 
 Grizzly Inc.'s cash conversion cycle is 70 days, its days sales outstanding is 40, and its days payables outstanding is 35. Its annual sales are \$25,550,000, all on credit, and its cost of goods sold is \$18,250,000. Its bank line costs 7%. Using a 365-day year, what is Grizzly's average inventory?
 
@@ -768,7 +768,7 @@ Rearranging CCC = DIO + DSO - DPO gives DIO = CCC - DSO + DPO = 70 - 40 + 35 = 6
 
 </MultipleChoice>
 
-<MultipleChoice id="q-an6vgq">
+<MultipleChoice id="MCQ-BAR-00382">
 
 Grizzly Inc. receives \$120,000 a day in customer checks. Its bank offers a lockbox system that would cut collection float by 2.5 days, for fees of \$9,000 a year. Grizzly has \$2,500,000 drawn on its bank line at 7.5% and would use the cash freed to pay the line down. Treasury bills yield 4%. What is the net annual benefit of the lockbox?
 
@@ -785,7 +785,7 @@ Cutting float by 2.5 days frees \$300,000 once. Its yearly value depends on its 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-b47hqa">
+<MultipleChoice id="MCQ-BAR-00383">
 
 Polar Inc. has \$1,500,000 of cash and needs to keep \$500,000 on hand for daily operations. It will keep the rest invested in Treasury bills yielding 4.5% a year, buying and selling bills 30 times over the year as they mature and as its needs change, at a cost of \$200 a transaction. Polar's bank line, on which nothing is drawn, costs 7%. What is the net annual benefit of investing the excess cash?
 

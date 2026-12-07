@@ -17,7 +17,7 @@ The statement of financial position (ASC 958-210, as amended by ASU 2016-14) giv
 
 Liquidity shows up in two places. The statement or its notes show how near each asset is to cash and each liability to payment: most NFPs sequence assets and liabilities in that order, and some classify them as current and noncurrent instead. Cash and other assets that donors have limited to long-term purposes, such as an endowment gift, are kept apart from cash available for current use. Then every NFP discloses, in the notes (ASC 958-210-50), qualitative information on how it manages its liquid resources and quantitative information on the financial assets available to meet cash needs for general expenditures within one year of the balance sheet date.
 
-<MultipleChoice id="q-a8tk3s">
+<MultipleChoice id="MCQ-FAR-00749">
 
 Polar University is a nongovernmental, not-for-profit entity. Which of the following must Polar report on the face of its statement of financial position, rather than in the notes?
 
@@ -97,7 +97,7 @@ Dr. Contributions with donor restrictions[r] 41,296
     Cr. Discount on pledges receivable[ca] 26,296
 ```
 
-<MultipleChoice id="q-bsz6he">
+<MultipleChoice id="MCQ-FAR-00750">
 
 On December 31, Year 1, Kodiak Corp. made an unconditional promise to give Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, \$240,000 for a new visitor center, payable in three installments of \$80,000 each on December 31 of Years 2, 3, and 4. Grizzly expects to collect 95% of each installment and discounts pledges at 6%. Present value factors at 6% for three periods are:
 
@@ -136,7 +136,7 @@ Dr. Pledges receivable[a] 20,000
 
 The revenue is with donor restrictions even though the donor named no purpose: the cash arrives in a later period, so the pledge carries an implied time restriction until Bruin collects it. Panda's pledge to Grizzly is collected over three years, so it is measured at present value, as entry 1 shows.
 
-<MultipleChoice id="q-jgv3yu">
+<MultipleChoice id="MCQ-FAR-00751">
 
 At December 31, Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity, holds two unconditional pledges made in Year 1. Polar Co. pledged \$60,000 for general operations, payable March 31, Year 2, and Bruin expects to collect 95% of it. Kodiak Corp. pledged \$100,000 for a new reading center, payable December 31, Year 3, and Bruin expects to collect all of it. Bruin discounts pledges at 5% and measures pledges due within one year at net realizable value. Present value factors at 5% are:
 
@@ -169,7 +169,7 @@ Dr. Investments[a] 60,000
     Cr. Investment return[g] 60,000
 ```
 
-<MultipleChoice id="q-dcft5s">
+<MultipleChoice id="MCQ-FAR-00752">
 
 In Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity, bought debt and equity securities with resources that no donor had restricted. It intends to hold the debt securities to maturity. At December 31, Year 1:
 
@@ -202,7 +202,7 @@ Dr. Land[a] 180,000
     Cr. Contributions of nonfinancial assets[r] 180,000
 ```
 
-<MultipleChoice id="q-tjnzv4">
+<MultipleChoice id="MCQ-FAR-00753">
 
 In Year 1, a rancher gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, a parcel of land with no conditions and no restrictions on its use or sale. Bruin's board plans to build a reading center on it. The rancher bought the land for \$60,000 many years ago, the county assesses it at \$150,000 for property taxes, and an independent appraiser values it at \$180,000. What amount should Bruin report as contribution revenue from the gift, and in which class of net assets, respectively?
 
@@ -233,7 +233,7 @@ Dr. Contributions without donor restrictions[r] 60,000
     Cr. Refundable advance[l] 60,000
 ```
 
-<MultipleChoice id="q-bgsu9w">
+<MultipleChoice id="MCQ-FAR-00754">
 
 In Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity, received two promises. Kodiak Corp. unconditionally promised \$50,000 for Bruin's literacy program, payable in March, Year 2, and Bruin expects to collect it in full. Panda Industries promised \$90,000 for general operations, payable only if Bruin opens a second reading center by June 30, Year 2, and any amount advanced must be returned if Bruin does not. Panda advanced \$30,000 in November, Year 1. At December 31, Year 1, the center was on schedule to open in May.
 
@@ -274,7 +274,7 @@ Dr. Grants receivable[a] 60,000
 
 Meeting the condition settles the timing of the revenue, not its class. Once a promise is unconditional, its class follows the same rules as any other gift. Kodiak's grant is for general operations, so it is without donor restrictions. Had Kodiak limited the grant to a new rehabilitation clinic, the \$120,000 would be contributions with donor restrictions in 2027, released as Grizzly spent it on the clinic. And an unpaid balance that the donor will pay in a later year carries an implied time restriction until it is collected, like any other pledge.
 
-<MultipleChoice id="q-gt9bjv">
+<MultipleChoice id="MCQ-FAR-00755">
 
 In Year 1, Polar Co. promised Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$150,000 for general operations, payable only if Bruin's literacy program earns national accreditation by September 30, Year 2. Any amount advanced must be returned if it does not. Polar advanced \$50,000 in December, Year 1. Bruin earned the accreditation on April 20, Year 2, and Polar paid the remaining \$100,000 on January 15, Year 3. What amount should Bruin report as contribution revenue from Polar's promise for Year 2?
 
@@ -291,7 +291,7 @@ A conditional promise is recognized in full when its barrier is overcome. Until 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-e5p84e">
+<MultipleChoice id="MCQ-FAR-00756">
 
 In Year 1, the Ursa Family Trust promised Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, \$80,000 to open a rehabilitation clinic for injured cubs, payable only if Grizzly obtains a state license for the clinic, and releasing the trust from its promise if Grizzly does not. Grizzly obtained the license in March, Year 2, received the \$80,000 in April, and spent \$30,000 of it on the clinic's supplies and staff training by December 31, Year 2. What amount should Grizzly report as contribution revenue with donor restrictions from the promise for Year 2?
 
@@ -317,7 +317,7 @@ Dr. Membership dues[r] 36,000
     Cr. Dues received in advance[l] 36,000
 ```
 
-<MultipleChoice id="q-gmpcn8">
+<MultipleChoice id="MCQ-FAR-00757">
 
 On October 1, Year 1, 400 people joined Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, each paying \$150 for a 12-month membership. Members receive free admission, a magazine, and gift shop discounts worth about what they pay. What amounts should Grizzly report as membership dues revenue for Year 1 and as dues received in advance at December 31, Year 1, respectively?
 
@@ -349,7 +349,7 @@ Dr. Cash[a] 20,000
 
 By December 31, Year 1, half of the membership year has passed, so \$2,000 of the advance has become membership dues revenue, and the other \$2,000 is still a contract liability.
 
-<MultipleChoice id="q-sqfuhb">
+<MultipleChoice id="MCQ-FAR-00758">
 
 On October 1, Year 1, 200 people joined the art museum of Polar University, a nongovernmental, not-for-profit entity, as patron members, each paying \$400 for a 12-month membership. A patron membership provides free admission, a members' magazine, and shop discounts with a fair value of about \$100 a year. What amount should Polar report as revenue from the patron memberships, including any contribution revenue, in its Year 1 statement of activities?
 
@@ -382,7 +382,7 @@ Dr. Cash restricted for endowment[a] 200,000
 
 Once the money is invested, its return will also stay in net assets with donor restrictions until the board appropriates it for spending, as state law allows.
 
-<MultipleChoice id="q-nadakx">
+<MultipleChoice id="MCQ-FAR-00759">
 
 On January 2, Year 1, a donor gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$500,000 to be held as a permanent endowment, with the investment return to be spent only on scholarships. During Year 1, the endowment earned \$15,000 of dividends and \$25,000 of net appreciation. The board appropriated \$20,000 of the return for spending, and Bruin awarded \$20,000 of scholarships from it in Year 1. The board also set aside \$100,000 of unrestricted cash as a quasi-endowment. What amount should Bruin report as net assets with donor restrictions for the endowment gift at December 31, Year 1?
 
@@ -399,7 +399,7 @@ The gift is a contribution with donor restrictions that must be held in perpetui
 
 </MultipleChoice>
 
-<MultipleChoice id="q-w5ava4">
+<MultipleChoice id="MCQ-FAR-00760">
 
 On December 28, Year 1, a donor gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$200,000 in cash to establish a permanent endowment. At December 31, Year 1, the cash was still in Bruin's checking account awaiting investment, along with \$350,000 of cash available for Bruin's operations. How should Bruin present the \$200,000 in its December 31, Year 1, statement of financial position?
 
@@ -422,7 +422,7 @@ Not every endowment is permanent. In a **term endowment**, the donor requires th
 
 When the term ends, the restriction on the principal expires. The principal is released to net assets without donor restrictions, unless the donor named a purpose for it, in which case it stays restricted until it is spent for that purpose. Suppose a donor gives Bruin Community Foundation \$100,000 on January 1, Year 1, to be invested for five years, after which Bruin may use it for any purpose. Bruin reports a \$100,000 contribution with donor restrictions in Year 1 and releases the \$100,000 on January 1, Year 6, when the five years are up.
 
-<MultipleChoice id="q-ewp9sg">
+<MultipleChoice id="MCQ-FAR-00761">
 
 In December, Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity, received three gifts:
 
@@ -456,7 +456,7 @@ Dr. Net assets with donor restrictions[e] 50,000
     Cr. Net assets without donor restrictions[e] 50,000
 ```
 
-<MultipleChoice id="q-fphf9m">
+<MultipleChoice id="MCQ-FAR-00762">
 
 At January 1, Year 2, Bruin Community Foundation, a nongovernmental, not-for-profit entity, held two gifts received in Year 1 in net assets with donor restrictions: \$80,000 restricted to buying a van for its mobile library and \$30,000 restricted to its summer reading program. In Year 2, Bruin spent \$15,000 on the summer program. On October 1, Year 2, it bought a van for \$90,000 and placed it in service. The van has a five-year useful life, and the donor did not say how long it must be used. What amount should Bruin report as net assets released from restrictions in Year 2?
 
@@ -479,7 +479,7 @@ The placed-in-service rule applies only when the donor is silent about how long 
 
 Suppose the donor of the X-ray gift had required Grizzly to use the unit in its rescue program for its whole ten-year useful life. Grizzly would release \$5,000 a year, a tenth of the \$50,000 gift, starting with the few months the unit was in service in 2026. Entry 7 would release only those months' share instead of all \$50,000, and most of the gift would still be in net assets with donor restrictions at December 31, 2026.
 
-<MultipleChoice id="q-erwbp2">
+<MultipleChoice id="MCQ-FAR-00763">
 
 On January 2, Year 1, Kodiak Corp. gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, a delivery van with a fair value of \$90,000. Kodiak required Bruin to use the van in its mobile library program for the van's full six-year useful life. Bruin depreciates the van on the straight-line basis with no salvage value. What amount should Bruin report as net assets with donor restrictions for the van at December 31, Year 2?
 
@@ -507,7 +507,7 @@ Dr. Net assets with donor restrictions[e] 150,000
 
 After the nine entries, the trial balance still balances, now at \$5,029,000 on each side.
 
-<MultipleChoice id="q-qpzgx5">
+<MultipleChoice id="MCQ-FAR-00764">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, had no net assets with donor restrictions at January 1, Year 1. During Year 1:
 
@@ -555,7 +555,7 @@ Before building the statement, find each class's ending balance. A statement bui
 
 The total column is a useful check. Only adjustments that change an asset or a liability can change total net assets; the last three only move resources between classes, so their totals are zero. Closing the adjusted trial balance gives the same answer from the other direction: \$2,210,000 + \$1,198,000 of revenue and gains - \$1,280,000 of expenses = \$2,128,000 without donor restrictions, and \$20,000 + \$498,704 = \$518,704 with donor restrictions.
 
-<MultipleChoice id="q-assjpp">
+<MultipleChoice id="MCQ-FAR-00765">
 
 A bookkeeper for Bruin Community Foundation, a nongovernmental, not-for-profit entity, made four errors in Year 1. Correcting which error changes Bruin's total net assets?
 
@@ -572,7 +572,7 @@ Total net assets equal total assets minus total liabilities, so only a correctio
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3yk23c">
+<MultipleChoice id="MCQ-FAR-00766">
 
 Before correcting its errors, Bruin Community Foundation, a nongovernmental, not-for-profit entity, computed net assets without donor restrictions of \$800,000 at December 31, Year 1. A review found four errors:
 
@@ -643,7 +643,7 @@ The notes describe the donor restrictions behind the \$518,704:
 | Perpetual endowment for animal care | 200,000 |
 | **Total** | **\$518,704** |
 
-<MultipleChoice id="q-vgbdat">
+<MultipleChoice id="MCQ-FAR-00767">
 
 On December 31, Year 1, Panda Industries made an unconditional promise to give Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$150,000 for its literacy program, payable \$50,000 on each December 31 of Years 2, 3, and 4. Bruin expects to collect the full amount and discounts pledges at 5%. The present value factors at 5% are 0.9524, 0.9070, and 0.8638 for one, two, and three years. Bruin classifies its assets as current and noncurrent. What amount should Bruin report as the current portion of pledges receivable in its December 31, Year 1, statement of financial position?
 
@@ -682,7 +682,7 @@ The quantitative part of the note starts with **financial assets**, not total as
 
 The qualitative part explains the policy behind the numbers. Grizzly aims to keep financial assets available equal to at least six months of expenses, about \$640,000 (half of \$1,280,000), and it invests any excess in liquid securities. The note also says that the board could release its \$150,000 land reserve by a vote if Grizzly needed the money, which is why that amount is labeled a designation, not a restriction.
 
-<MultipleChoice id="q-5wt586">
+<MultipleChoice id="MCQ-FAR-00768">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, reports the following assets at December 31, Year 1:
 
@@ -717,7 +717,7 @@ An NFP's ability to meet its cash needs does not rest on its financial assets al
 
 Suppose Grizzly also had an unused \$250,000 line of credit with its bank. Its financial assets available for general expenditures within one year would still be \$1,194,000. The qualitative part of the note would add that the line is available to meet unexpected needs, beside its explanation that the board could release the \$150,000 land reserve.
 
-<MultipleChoice id="q-z8wk7x">
+<MultipleChoice id="MCQ-FAR-00769">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, reports the following at December 31, Year 1:
 
@@ -767,7 +767,7 @@ Dr. Discount on pledges receivable[ca] 12,935
     Cr. Contributions with donor restrictions[r] 12,935
 ```
 
-<MultipleChoice id="q-5thfmm">
+<MultipleChoice id="MCQ-FAR-00770">
 
 On December 31, Year 1, Polar Co. made an unconditional promise to give Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, \$100,000 on each December 31 of Years 2, 3, and 4 for Grizzly's education program. Grizzly expects to collect the full \$300,000 and recorded the pledge at its present value at 6%, \$267,301 (\$100,000 × 2.673012). What amount should Grizzly recognize in Year 2 for accretion of the discount, and how should it report the accretion, respectively?
 
@@ -794,7 +794,7 @@ Dr. Discount on pledges receivable[ca] 16,038
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-y2a4rc">
+<MultipleChoice id="MCQ-FAR-00771">
 
 At December 31, Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity, reports total assets of \$3,200,000 and total liabilities of \$700,000. Its net assets with donor restrictions are \$900,000, including a \$600,000 permanent endowment. The board has designated \$250,000 of investments without donor restrictions as a reserve for building repairs. What amount should Bruin report as total net assets without donor restrictions?
 
@@ -811,7 +811,7 @@ The statement reports total assets, total liabilities, and total net assets, spl
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3qndu7">
+<MultipleChoice id="MCQ-FAR-00772">
 
 On December 31, Year 1, Kodiak Corp. made an unconditional promise to give Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$300,000 for its literacy program, payable \$100,000 on each December 31 of Years 2, 3, and 4. Bruin expects to collect the full amount and measured the pledge at its present value at 5%. Kodiak paid the Year 2 installment on time. Present value factors at 5% are:
 
@@ -836,7 +836,7 @@ Bruin recorded the pledge at \$100,000 × (0.952381 + 0.907029 + 0.863838) = \$2
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ees376">
+<MultipleChoice id="MCQ-FAR-00773">
 
 In Year 1, a local dealer gave Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, a pickup truck with a fair value of \$35,000 and no donor restrictions. Grizzly also received \$400,000 of cash gifts with no donor restrictions. How should Grizzly present the gift of the truck in its Year 1 statement of activities?
 
@@ -853,7 +853,7 @@ A contributed nonfinancial asset is recognized at its fair value on the date of 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wt577g">
+<MultipleChoice id="MCQ-FAR-00774">
 
 At December 31, Year 1, the records of Bruin Community Foundation, a nongovernmental, not-for-profit entity, show the following:
 
@@ -880,7 +880,7 @@ Only amounts Bruin owes are liabilities: accounts payable, the conditional grant
 
 </MultipleChoice>
 
-<MultipleChoice id="q-k2uuka">
+<MultipleChoice id="MCQ-FAR-00775">
 
 During Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity, received three gifts. None of the donors said how long an asset must be used.
 
@@ -905,7 +905,7 @@ A purpose restriction on a gift for buying a long-lived asset expires when the a
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ab95ys">
+<MultipleChoice id="MCQ-FAR-00776">
 
 A bookkeeper for Bruin Community Foundation, a nongovernmental, not-for-profit entity, credited a \$50,000 cash gift that the donor restricted to the summer reading program to contributions without donor restrictions. Bruin spent \$20,000 of the gift on the program in Year 1 and recorded the program expense, but no release of restriction was recorded. What is the effect of correcting the records on Bruin's net assets without donor restrictions and on its total net assets at December 31, Year 1, respectively?
 
@@ -922,7 +922,7 @@ Two entries correct the records. Moving the gift to contributions with donor res
 
 </MultipleChoice>
 
-<MultipleChoice id="q-f98drx">
+<MultipleChoice id="MCQ-FAR-00777">
 
 Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, reports the following at December 31, Year 1:
 

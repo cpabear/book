@@ -25,7 +25,7 @@ When a partner contributes cash or property in exchange for a partnership intere
 
 The rule covers contributions of **property**, not services. A partner who receives a capital interest in exchange for services, rather than for cash or property, recognizes **ordinary income** equal to the fair market value of the interest when it is fully vested, as if the partnership had paid the partner in cash. (A profits interest, a share only of future profits, is generally not taxed when received.)
 
-<MultipleChoice id="q-hzyqmj">
+<MultipleChoice id="MCQ-REG-00692">
 
 Jamie, Pat, Sarah, and Jordan form Kodiak Partners, a general partnership. Jamie contributes land with an adjusted basis of \$30,000 and a fair market value of \$80,000. Pat contributes equipment with an adjusted basis of \$60,000 and a fair market value of \$100,000, subject to a \$20,000 loan that the partnership assumes. Sarah contributes \$80,000 of cash. Each of the three receives a 30% interest in capital and profits. Jordan contributes no cash or property; for agreeing to manage the business, he receives a fully vested 10% interest in capital and profits, worth \$24,000. Which partner recognizes income or gain on the formation of the partnership?
 
@@ -53,7 +53,7 @@ A partner's **outside basis** (tax basis in the partnership interest) starts wit
 
 > **Example:** Jordan contributes equipment with an adjusted basis of \$60,000 and a fair market value of \$90,000 to Grizzly Partners for a one-third interest. The equipment is subject to a \$30,000 loan that the partnership assumes, and the partnership has no other debt. Jordan's basis starts at the \$60,000 basis of the equipment, falls by the \$30,000 of debt he is relieved of, and rises by his one-third share of the partnership's new \$30,000 liability, \$10,000: \$60,000 - \$30,000 + \$10,000 = **\$40,000**. The net decrease in his debt, \$20,000, is a deemed cash distribution. Because it does not exceed his basis, he recognizes no gain; if it did, the excess would be gain.
 
-<MultipleChoice id="q-ayvv6u">
+<MultipleChoice id="MCQ-REG-00693">
 
 Morgan contributes a building to Polar Partners, a general partnership, for a 25% interest in capital and profits. The building has an adjusted basis of \$20,000 and a fair market value of \$100,000, and it is subject to a \$60,000 mortgage that the partnership assumes. Polar Partners has no other liabilities, and Morgan's share of its liabilities is 25%. What are Morgan's basis in his partnership interest and the gain he recognizes on the contribution, respectively?
 
@@ -76,7 +76,7 @@ The partnership's **inside basis** in contributed property is the partner's **ca
 
 These basis rules matter because outside basis decides how much loss a partner can deduct, whether a distribution is taxable, and the gain or loss when the partner sells the interest.
 
-<MultipleChoice id="q-fdd7qv">
+<MultipleChoice id="MCQ-REG-00694">
 
 Sarah contributes land to Grizzly Partners, a general partnership, for a 25% interest in capital and profits. The land has an adjusted basis of \$30,000 and a fair market value of \$50,000, and it is subject to a \$20,000 mortgage that the partnership assumes. Grizzly Partners has no other liabilities, and Sarah's share of its liabilities is 25%. Immediately after the contribution, what are Grizzly's basis in the land and Sarah's basis in her partnership interest, respectively?
 
@@ -107,7 +107,7 @@ Form 1065 is due by the **15th day of the 3rd month** after the end of the partn
 
 :::
 
-<MultipleChoice id="q-jnyga8">
+<MultipleChoice id="MCQ-REG-00695">
 
 Cub Partners, a general partnership, has a fiscal tax year that ends on October 31. It files no extension for its tax year ending October 31, 2026. By what date must Cub file its Form 1065 for that year?
 
@@ -147,7 +147,7 @@ Form 1065 is due by the 15th day of the 3rd month after the end of the partnersh
 
 When you review a draft Form 1065, check that nothing with its own partner-level limit or rate (capital gains and losses, charitable contributions, portfolio income, §179 expense) has been netted into ordinary business income, that nondeductible items have not been deducted, and that guaranteed payments are both deducted on page 1 and reported on the receiving partner's K-1. Distributions to partners are never deducted. To practice finding these errors in a draft return and its diagnostic messages, see the [Review Exercise: Forms 1120-S and 1065](./reviewing-forms-1120-s-and-1065.md).
 
-<MultipleChoice id="q-55527m">
+<MultipleChoice id="MCQ-REG-00696">
 
 Polar Partners, a calendar-year general partnership, reports the following for 2026:
 
@@ -192,7 +192,7 @@ These are the items most often deducted by mistake on a draft Form 1065, so look
 
 > **Example:** Polar Partners spends \$8,000 on business meals with clients and \$3,000 on hockey tickets for clients, and it pays a \$2,000 fine to the state for an environmental violation. It deducts \$4,000 of the meals in computing ordinary business income. The other \$4,000 of meals, the \$3,000 of tickets, and the \$2,000 fine, \$9,000 in all, are nondeductible expenses that reduce the partners' bases.
 
-<MultipleChoice id="q-288xz8">
+<MultipleChoice id="MCQ-REG-00697">
 
 Bruin Partners, a calendar-year general partnership, reports the following for 2026:
 
@@ -227,7 +227,7 @@ When a partnership sells equipment it has used in its business for more than a y
 
 > **Example:** Grizzly Partners sells equipment for \$56,000. It cost \$50,000, and Grizzly has deducted \$30,000 of depreciation, so its adjusted basis is \$20,000 and the gain is \$36,000. The first \$30,000 of gain, equal to the depreciation, is §1245 recapture and is included in ordinary business income. The other \$6,000, the excess of the price over the original cost, is §1231 gain, separately stated on Schedule K and split between Jamie and Sarah on their K-1s.
 
-<MultipleChoice id="q-xpsw8z">
+<MultipleChoice id="MCQ-REG-00698">
 
 Black Bear Partners, a calendar-year general partnership, has \$90,000 of ordinary business income for 2026 before considering the sale of a machine it had used in its business for four years. The machine cost \$40,000, Black Bear had deducted \$25,000 of depreciation on it, and Black Bear sold it in 2026 for \$44,000. Black Bear also earned \$3,000 of interest on a business savings account. What amount should Black Bear report as ordinary business income on its 2026 Form 1065?
 
@@ -265,7 +265,7 @@ Guaranteed payments are compensation: deductible by the partnership and income t
 
 :::
 
-<MultipleChoice id="q-kcubkc">
+<MultipleChoice id="MCQ-REG-00699">
 
 Kodiak Partners, a general partnership, pays Jordan a \$70,000 guaranteed payment for managing the business in 2026. Before deducting that payment, Kodiak's 2026 ordinary business income is \$50,000. Jordan has a 40% share of every item other than the guaranteed payment, works full time in the business, and has enough basis and amount at risk to absorb any loss. What net amount of ordinary income from Kodiak does Jordan report for 2026?
 
@@ -290,7 +290,7 @@ The partner usually gets the income tax back through the **self-employed health 
 
 > **Example:** Grizzly Partners pays \$12,000 of health insurance premiums for Jamie for her services, on top of her \$60,000 guaranteed payment. Grizzly deducts both, and Jamie's K-1 shows \$72,000 of guaranteed payments, all of it gross income and self-employment income to her. She has no other coverage available, so she also deducts the \$12,000 in computing AGI, which offsets the \$12,000 of premiums included in her income.
 
-<MultipleChoice id="q-zh5s6f">
+<MultipleChoice id="MCQ-REG-00700">
 
 Sarah is a general partner in Grizzly Partners and has no other health coverage available. For 2026, Grizzly pays her a \$40,000 guaranteed payment for managing the business and also pays \$9,000 of premiums for her health insurance, in return for her services and without regard to its income. After deducting both, Grizzly's ordinary business income is \$180,000, and Sarah's share is 50%. Her earned income from Grizzly is far more than \$9,000. What amount should Sarah include in gross income from Grizzly, and what amount may she deduct for the health insurance in computing AGI, respectively?
 
@@ -307,7 +307,7 @@ Grizzly deducts the premiums as a guaranteed payment, so Sarah's gross income fr
 
 </MultipleChoice>
 
-<MultipleChoice id="q-gep89j">
+<MultipleChoice id="MCQ-REG-00701">
 
 Jordan is a general partner in Kodiak Partners. In 2026, Kodiak pays \$8,000 of premiums for Jordan's health insurance in return for his services, without regard to its income. Jordan's spouse works for Bear Co., which offers a subsidized family health plan that Jordan could have joined for all of 2026 but declined. Which of the following describes how Jordan treats the \$8,000 on his 2026 return?
 
@@ -338,7 +338,7 @@ A partnership may **deduct up to \$5,000** of organizational expenditures in the
 
 > **Example:** Grizzly Partners incurs \$3,500 of organizational costs and \$52,000 of start-up costs. It deducts all \$3,500 of organizational costs. For start-up costs, the \$5,000 deduction is reduced by \$2,000 (\$52,000 - \$50,000), so it deducts \$3,000 and amortizes the remaining \$49,000 over 180 months.
 
-<MultipleChoice id="q-k7d69p">
+<MultipleChoice id="MCQ-REG-00702">
 
 Panda Partners, a calendar-year general partnership, began business on July 1, 2026. Before then it paid \$5,000 of legal fees to draft its partnership agreement and \$3,000 of accounting fees to set up its books. It also paid \$48,000 of commissions and fees to sell partnership interests to investors. It had no start-up costs. What is Panda's 2026 deduction for these costs?
 
@@ -365,7 +365,7 @@ For partners with taxable income above the threshold, the deduction can be limit
 
 > **Example:** Jamie's share of Grizzly Partners' qualified business income is \$100,000 (her \$60,000 guaranteed payment is not QBI), and her taxable income is below the threshold. Her QBI deduction is 20% × \$100,000 = **\$20,000** (assuming 20% of her taxable income is at least that much), claimed on her own return.
 
-<MultipleChoice id="q-frn6bz">
+<MultipleChoice id="MCQ-REG-00703">
 
 Sarah, who is single, is a general partner in Grizzly Partners, which is not a specified service trade or business. Her 2026 Schedule K-1 shows a \$90,000 share of ordinary business income, a \$40,000 guaranteed payment for services, and a \$10,000 share of long-term capital gain. Her taxable income before the QBI deduction is \$150,000, which includes the \$10,000 gain and is below the threshold at which the W-2 wage and property limits apply. Disregard the reduction of QBI for the deduction for one-half of self-employment tax. What is Sarah's QBI deduction?
 
@@ -413,7 +413,7 @@ A partner's share of **partnership liabilities**, recourse and nonrecourse, is p
 
 If the partnership later repays \$40,000 of the loan, Sarah's share of liabilities falls by \$20,000. That decrease is a deemed cash distribution that reduces her basis to \$85,000.
 
-<MultipleChoice id="q-3bs4xt">
+<MultipleChoice id="MCQ-REG-00704">
 
 At January 1, 2026, Jamie's outside basis in Grizzly Partners is \$40,000, which includes her \$10,000 share of partnership liabilities. Her 2026 Schedule K-1 shows the following:
 
@@ -446,7 +446,7 @@ A guaranteed payment paid in cash leaves the receiving partner's outside basis w
 
 > **Example:** At the start of the year, Jamie's outside basis in Grizzly Partners is \$50,000. Grizzly pays her a \$60,000 guaranteed payment, and her 50% share of ordinary business income, after deducting that payment, is \$100,000. She also withdraws \$40,000 of cash as a distribution. Her ending basis is \$50,000 + \$100,000 - \$40,000 = **\$110,000**. The \$60,000 guaranteed payment is ordinary income to her, but it is neither added to nor subtracted from her basis.
 
-<MultipleChoice id="q-fd384a">
+<MultipleChoice id="MCQ-REG-00705">
 
 At January 1, 2026, Lee's outside basis in Sun Bear Partners, in which he is the general partner, is \$45,000. For 2026, Sun Bear pays Lee a \$30,000 guaranteed payment in cash for managing the business. His Schedule K-1 shows a \$60,000 share of ordinary business income (after deducting all guaranteed payments), a \$12,000 share of long-term capital gain, and \$50,000 of cash distributions. His share of partnership liabilities did not change. What is Lee's outside basis at December 31, 2026?
 
@@ -481,7 +481,7 @@ Order matters within the year. Outside basis is first increased by the year's in
 
 A loss that passes the basis test must then clear the at-risk limit (§465), the passive activity limit (§469), and the excess business loss limit (§461(l)), in that order. See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 
-<MultipleChoice id="q-efkdv2">
+<MultipleChoice id="MCQ-REG-00706">
 
 At January 1, 2026, Jamie's outside basis in Grizzly Partners, a general partnership, is \$12,000. For 2026, her Schedule K-1 shows a \$30,000 share of ordinary loss and \$5,000 of cash distributions, and her share of partnership liabilities rose by \$8,000 during the year. Before the at-risk, passive activity, and excess business loss limits, what amount of the ordinary loss may Jamie deduct for 2026?
 
@@ -506,7 +506,7 @@ A general partner's distributive share of ordinary business income is **self-emp
 
 In the Grizzly Partners example, Jamie's self-employment income is her \$100,000 share of ordinary business income plus her \$60,000 guaranteed payment, or \$160,000, and Sarah's is her \$100,000 share. Their shares of the capital gain are not self-employment income.
 
-<MultipleChoice id="q-r6924t">
+<MultipleChoice id="MCQ-REG-00707">
 
 Sun Bear Partners is a limited partnership. Lee, its general partner, has a 60% share of every item and receives a \$30,000 guaranteed payment for managing the business. Dana, a limited partner, has a 40% share of every item and receives a \$10,000 guaranteed payment for keeping the books. For 2026, Sun Bear has \$100,000 of ordinary business income after deducting the guaranteed payments and a \$20,000 long-term capital gain. What are Lee's and Dana's 2026 self-employment income from Sun Bear, respectively?
 
@@ -535,7 +535,7 @@ Losses count, too. A general partner's share of an ordinary business loss reduce
 
 > **Example:** Jordan, a general partner in Kodiak Partners, receives a \$70,000 guaranteed payment for services, and his share of Kodiak's ordinary business loss after deducting that payment is \$8,000. His K-1 also shows a \$5,000 share of net rental real estate income and a \$1,000 share of interest. His self-employment income is \$70,000 - \$8,000 = **\$62,000**, and his net earnings from self-employment are \$62,000 × 92.35% = \$57,257. The rent and interest are taxed to him but bear no self-employment tax.
 
-<MultipleChoice id="q-9p4et5">
+<MultipleChoice id="MCQ-REG-00708">
 
 Sarah is a general partner in Polar Partners and works full time in its business. Polar is not a real estate dealer. Her 2026 Schedule K-1 shows the following:
 
@@ -562,7 +562,7 @@ A general partner's self-employment income is the share of ordinary business inc
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wb8h58">
+<MultipleChoice id="MCQ-REG-00709">
 
 In 2026, Taylor runs a consulting business as a sole proprietor, with \$30,000 of net profit. Taylor is also a general partner in Panda Partners and materially participates in its business. Taylor's 2026 K-1 from Panda shows a \$12,000 share of ordinary business loss and a \$4,000 share of long-term capital gain, and Taylor received no guaranteed payments. Taylor has enough basis and amount at risk to deduct the loss. What are Taylor's 2026 net earnings from self-employment?
 
@@ -593,7 +593,7 @@ A domestic LLC with two or more members is taxed as a partnership by default. It
 
 A current distribution is generally tax free. The partner recognizes gain only if **cash** distributed, including a deemed cash distribution from a decrease in the partner's share of liabilities, exceeds outside basis. Distributed property generally takes the partnership's basis, limited to the partner's remaining outside basis, and reduces outside basis by that amount.
 
-<MultipleChoice id="q-g93k7t">
+<MultipleChoice id="MCQ-REG-00710">
 
 Sarah's outside basis in Grizzly Partners is \$20,000 just before a current distribution of \$26,000 of cash and land with a partnership basis of \$18,000 and a fair market value of \$30,000. The partnership has no liabilities, unrealized receivables, or inventory. What gain does Sarah recognize, and what is her basis in the land, respectively?
 
@@ -614,7 +614,7 @@ A current distribution reduces outside basis by cash first. Sarah's \$26,000 of 
 
 A liquidating distribution ends the partner's interest. The partner's remaining outside basis is allocated to the assets received. A loss can be recognized only when the partner receives nothing but cash, unrealized receivables, and inventory, and the total is less than outside basis.
 
-<MultipleChoice id="q-frgs8n">
+<MultipleChoice id="MCQ-REG-00711">
 
 Kodiak Partners liquidates. In complete liquidation of his interest, Jordan receives \$10,000 of cash and inventory with a partnership basis of \$15,000 and a fair market value of \$18,000. His outside basis just before the distribution is \$50,000, and the partnership has no liabilities. What amount of loss, if any, does Jordan recognize?
 
@@ -663,7 +663,7 @@ A general partnership combines pass-through taxation with management flexibility
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-cpx8hp">
+<MultipleChoice id="MCQ-REG-00712">
 
 Panda Partners, a general partnership, owes \$45,000 to a bank. Dana joins the partnership by contributing land with an adjusted basis of \$40,000 and a fair market value of \$80,000, subject to a \$30,000 mortgage that Panda assumes. After the contribution, Dana has a one-third interest in capital and profits, and her share of all of Panda's liabilities is one-third. What is Dana's basis in her partnership interest immediately after the contribution?
 
@@ -680,7 +680,7 @@ After the contribution, Panda's liabilities are the \$45,000 bank loan plus the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-nnth6d">
+<MultipleChoice id="MCQ-REG-00713">
 
 Cub Partners, a general partnership, has a fiscal tax year that ends on October 31. Casey, a partner who files on a calendar-year basis, receives a guaranteed payment for services of \$4,000 a month, raised to \$5,000 a month beginning May 1, 2026. Each payment is made at the end of the month it covers. What amount of guaranteed payments must Casey include in gross income on Casey's 2026 return?
 
@@ -697,7 +697,7 @@ A guaranteed payment is included in the partner's tax year in which the partners
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ar3zb2">
+<MultipleChoice id="MCQ-REG-00714">
 
 Kodiak Partners, a calendar-year general partnership, began business on April 1, 2026. Before then it incurred \$4,000 of organizational costs and \$53,000 of start-up costs, and it paid \$12,000 of commissions to a broker for selling partnership interests. What is Kodiak's total 2026 deduction for these costs?
 
@@ -714,7 +714,7 @@ The \$4,000 of organizational costs is under the \$5,000 limit, so all of it is 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-sfdzu5">
+<MultipleChoice id="MCQ-REG-00715">
 
 Honey Partners, a calendar-year general partnership that is not a specified service trade or business, reports the following for 2026:
 
@@ -743,7 +743,7 @@ Ordinary business income is \$400,000 - \$150,000 - \$80,000 - \$40,000 - \$30,0
 
 </MultipleChoice>
 
-<MultipleChoice id="q-w9txdb">
+<MultipleChoice id="MCQ-REG-00716">
 
 At December 31, 2026, Jamie's outside basis in Grizzly Partners, a general partnership, was \$0, and \$15,000 of her 2026 ordinary loss had been suspended because it exceeded her basis. For 2027, her Schedule K-1 shows a \$9,000 share of ordinary business income, a \$1,000 share of tax-exempt interest, and a \$2,000 cash distribution, and her share of Grizzly's liabilities increased by \$8,000 during the year. What is Jamie's outside basis at December 31, 2027?
 
@@ -760,7 +760,7 @@ A loss suspended for lack of basis carries forward and is treated as a loss of t
 
 </MultipleChoice>
 
-<MultipleChoice id="q-ghqxm2">
+<MultipleChoice id="MCQ-REG-00717">
 
 Sarah's outside basis in Grizzly Partners is \$30,000 just before a current (nonliquidating) distribution of \$8,000 of cash and equipment with a partnership basis of \$15,000 and a fair market value of \$20,000. Grizzly has no liabilities, unrealized receivables, or inventory. What are Sarah's basis in the equipment and her outside basis after the distribution, respectively?
 
@@ -777,7 +777,7 @@ A current distribution reduces outside basis by the cash first: \$30,000 - \$8,0
 
 </MultipleChoice>
 
-<MultipleChoice id="q-yzh55f">
+<MultipleChoice id="MCQ-REG-00718">
 
 At January 1, 2026, Morgan's outside basis in Polar Partners, a general partnership, is \$12,000, which includes his \$9,000 share of a \$36,000 bank loan. During 2026, Polar repays the entire loan, and Morgan's Schedule K-1 shows a \$4,000 share of ordinary business income and a \$10,000 cash distribution. Polar has no other liabilities. What gain, if any, does Morgan recognize for 2026?
 

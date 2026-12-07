@@ -16,7 +16,7 @@ This chapter follows one running case, the purchase-to-pay process at **Polar In
 
 **Polar Inc.** runs its accounting in an ERP system. **Purchasing** sets up vendors in the vendor master file and issues purchase orders (POs), and **Receiving** records a receipt against the PO when goods arrive. **Accounts payable (AP)** records each vendor invoice and performs the **three-way match**, comparing the invoice with the PO and the receipt so that Polar pays only for goods it ordered and received, at the agreed price. AP handles about 1,500 invoices a month (18,000 a year), worth about \$7.8 million a month, and clerk time costs \$40 an hour. The next section draws one small piece of this process three ways: recording a vendor invoice and matching it before payment.
 
-<MultipleChoice id="q-ursx4d">
+<MultipleChoice id="MCQ-ISC-00282">
 
 Polar Inc.'s ERP system receives a vendor invoice for 500 cartons at \$4.00 each, which agrees with the purchase order's quantity and price. Receiving recorded 450 cartons against the purchase order. Polar's policy sends any difference over 2% back to the buyer. Under the three-way match, what should happen to the invoice?
 
@@ -33,7 +33,7 @@ The three-way match compares the invoice with the purchase order (what Polar ord
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hg54b2">
+<MultipleChoice id="MCQ-ISC-00283">
 
 Polar Inc.'s ERP system performs a three-way match on every vendor invoice before the invoice can be paid. Which of the following errors is the three-way match designed to catch?
 
@@ -90,7 +90,7 @@ flowchart TB
 
 The clerk keys each invoice (manual input), and the ERP system compares it with the PO and receipt data in its database (a process). Matched invoices go to the open payables file; mismatches print on an exception report, which the buyer resolves by hand before the invoice is matched again. Connector A continues on the cash disbursements flowchart. Every manual step is a chance for error and delay, and every arrow pointing back up the page is rework.
 
-<MultipleChoice id="q-3xcqgv">
+<MultipleChoice id="MCQ-ISC-00284">
 
 A document flowchart of Panda Industries' payroll process shows the approved time cards flowing into an inverted triangle marked with the letter D. What does this symbol show?
 
@@ -107,7 +107,7 @@ Each flowchart symbol has one meaning: a document has a wavy bottom, a manual in
 
 </MultipleChoice>
 
-<MultipleChoice id="q-m7hmz5">
+<MultipleChoice id="MCQ-ISC-00285">
 
 Kodiak Corp.'s receiving clerk counts each delivery by hand and then types the quantities into the receiving screen of the ERP system, which updates the purchase order. In a flowchart of the receiving process, which symbol should represent the clerk's typing of the quantities?
 
@@ -158,7 +158,7 @@ flowchart LR
 
 Every data flow starts or ends at a process, so data never moves directly between two entities, two data stores, or an entity and a data store. A process with inputs but no output is a **black hole**, and one with outputs but no inputs is a **miracle**; either is an error in the diagram or a sign of a pointless step. Because a DFD shows no sequence or decisions, it cannot show whether the match comes before payment or whether anyone approves anything. Use a flowchart or BPMN diagram for control questions, and a DFD to see what data each process uses and where it is kept.
 
-<MultipleChoice id="q-7yj2my">
+<MultipleChoice id="MCQ-ISC-00286">
 
 Grizzly Inc.'s context diagram for payroll shows one process, numbered 0, receiving time data from employees and sending paychecks to employees and a quarterly tax return to the IRS. Its level 0 diagram opens that process into four processes and two data stores, but no data flow to the IRS appears anywhere on it. Which rule does the level 0 diagram break?
 
@@ -175,7 +175,7 @@ A context diagram shows the whole process as one process and marks the system bo
 
 </MultipleChoice>
 
-<MultipleChoice id="q-efu72h">
+<MultipleChoice id="MCQ-ISC-00287">
 
 A draft level 0 data flow diagram of Polar Inc.'s accounts payable process shows an arrow labeled "Invoice" running from the external entity Vendor straight into the data store D2 Open payables, with no process between them. What should the reviewer conclude?
 
@@ -200,7 +200,7 @@ Each has its use. A physical DFD records the current implementation, workarounds
 
 **Example:** a physical DFD of Polar Inc.'s invoice recording would show the AP clerk receiving each invoice as an emailed PDF and keying it into the ERP system, and, if the clerk also logged each invoice in a spreadsheet, as the case in [Reconciling and Improving Processes](./reconciling-and-improving-processes.md#the-walkthrough-notes) finds, that spreadsheet too. The logical DFD shows only "1 Record invoice" writing invoice data to "D2 Open payables." The spreadsheet has no place in the logical design, because it performs no business function of its own, which is a clue that it can go.
 
-<MultipleChoice id="q-yvrn2r">
+<MultipleChoice id="MCQ-ISC-00288">
 
 Polar Inc.'s analyst is turning the current physical DFD of accounts payable into a logical DFD. On the physical DFD, one process is labeled "AP clerk keys invoice into ERP." How should that process be labeled on the logical DFD?
 
@@ -217,7 +217,7 @@ A logical DFD shows what a process does; a physical DFD shows how, and by whom, 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-vsnj24">
+<MultipleChoice id="MCQ-ISC-00289">
 
 Kodiak Corp. plans to replace its billing system. The project team wants a model of what billing must accomplish, free of the current clerks, paper forms, and software, so that the new design is not limited by today's way of working. Which model should the team start from?
 
@@ -277,7 +277,7 @@ flowchart LR
 
 The vendor is its own pool, so its invoice arrives by a message flow that triggers the start event, and sequence flows carry the work between lanes to the end event. Lanes are what make BPMN useful to an auditor: each activity sits in the lane of the role that performs it, so who does what, and whether one role does too much, is visible at a glance. Because Mermaid has no BPMN, this diagram is an approximation: the pool and lanes are boxes Mermaid arranges as it likes rather than parallel bands, the message flow is dotted without its starting circle, and the gateway's question sits inside the diamond instead of beside an X.
 
-<MultipleChoice id="q-pd2qux">
+<MultipleChoice id="MCQ-ISC-00290">
 
 Bear Co. is drawing its order-to-cash process in BPMN. Bear Co. is one pool, with lanes for sales, the warehouse, and billing, and each customer is drawn as a separate pool. How should the diagram show a customer's purchase order arriving at Bear's sales lane?
 
@@ -294,7 +294,7 @@ In BPMN, a pool is a participant and a lane is a role within it. Within a pool, 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-x9yw94">
+<MultipleChoice id="MCQ-ISC-00291">
 
 Cub Supply Inc.'s BPMN diagram of cash receipts has three lanes. The mailroom lane holds "Open mail." The accounts receivable clerk's lane holds "List checks received," "Post payments to customer accounts," and "Prepare and take the bank deposit." The controller's lane holds "Reconcile the bank account." Which change best addresses the risk the diagram reveals?
 
@@ -325,7 +325,7 @@ The difference matters when reading a model. Activities after a parallel split r
 
 **Example:** after "Receive order," Bear Co.'s order process splits at a parallel gateway into "Check credit" (4 hours) and "Check inventory" (3 hours), and a second parallel gateway merges the two paths before "Release order." Every order gets both checks, it is released only after both are done, and the checks together take 4 hours rather than 7. Drawn with exclusive gateways, the same diagram would mean that each order gets one check or the other.
 
-<MultipleChoice id="q-yzk6ez">
+<MultipleChoice id="MCQ-ISC-00292">
 
 Panda Industries' BPMN diagram of vendor setup shows, after "Receive vendor request," a gateway marked O with three outgoing paths: "Foreign vendor" leads to "Review tax forms," "Bank account supplied" leads to "Call back to verify bank account," and "Expected annual spend over \$100,000" leads to "Obtain credit report." A second gateway marked O merges the paths before "Activate vendor." A domestic vendor supplies its bank account and expects annual spend of \$250,000. Which activities does Panda perform, and when can it activate the vendor?
 
@@ -342,7 +342,7 @@ An inclusive gateway, marked O, takes every outgoing path whose condition is tru
 
 </MultipleChoice>
 
-<MultipleChoice id="q-74u2cm">
+<MultipleChoice id="MCQ-ISC-00293">
 
 Grizzly Inc.'s BPMN diagram of order handling shows "Enter order" (1 hour), then a parallel gateway that splits into "Check credit" (5 hours) and "Check inventory" (2 hours), a second parallel gateway that merges the two paths, and then "Pick and release order" (3 hours). Each time is the average elapsed time of the activity. Grizzly receives about 400 orders a week. Ignoring any other waits, how long does one order take from the start of "Enter order" to the end of "Pick and release order"?
 
@@ -367,7 +367,7 @@ An event can also sit on the edge of an activity. A **boundary timer event** fir
 
 For a reviewer, timer events are where waiting shows on a BPMN diagram, and boundary timers show how a process deals with work that stalls. **Example:** Polar Inc. could attach a non-interrupting timer reading "3 days" to the AP manager's "Approve invoice" activity, with a flow to "Notify controller." An approval still pending after three days would then be reported to the controller, while the manager could still approve it, an answer to the approvals that stall while the manager travels in the case in [Reconciling and Improving Processes](./reconciling-and-improving-processes.md#the-walkthrough-notes).
 
-<MultipleChoice id="q-yx6qu3">
+<MultipleChoice id="MCQ-ISC-00294">
 
 Bear Co.'s BPMN diagram of purchase requisitions shows a circle with a clock inside and a dashed double border, labeled "2 days," on the edge of the activity "Department head approves requisition." A sequence flow leads from it to "Notify purchasing manager." What does this show?
 
@@ -396,7 +396,7 @@ A boundary event sits on the edge of an activity and fires while the activity is
 
 A review often uses more than one model, each for the question it answers best. A DFD at level 0 or below shows every data store each process reads and writes, which makes it the starting point for planning tests of who can reach the data; the context diagram above it, with the whole process as one process, is too coarse to show any stores. A document flowchart traces each copy of a form from the department that prepares it to every department that receives it, down to the file where it ends. A flowchart or BPMN diagram then shows where the approvals and checks fall in the sequence, and a narrative fills in what no diagram shows, such as how an exception is resolved.
 
-<MultipleChoice id="q-za8ug8">
+<MultipleChoice id="MCQ-ISC-00295">
 
 Polar Inc.'s IT auditor is planning tests of who can read and change payroll data. She first needs a model that shows each payroll process, the data stores it reads from and writes to, and the external entities that send or receive data. Which model should she start from?
 
@@ -413,7 +413,7 @@ A data flow diagram shows what data each process reads and writes and where that
 
 </MultipleChoice>
 
-<MultipleChoice id="q-g2vp8y">
+<MultipleChoice id="MCQ-ISC-00296">
 
 Bear Co.'s auditor wants to see what happens to each copy of the three-part receiving report: who prepares it, which departments receive a copy, and where each copy is filed and in what order. Which model shows this best?
 
@@ -451,7 +451,7 @@ To investigate a model, ask of each step whether it adds value, whether it is co
 
 The checklist already raises two questions about the diagrams above. The flowchart's loop from the buyer back to the match is rework: if 225 of the 1,500 invoices a month (15%) fail the first match, someone should ask why (out-of-date PO prices? partial shipments?) instead of simply staffing the exception queue. And the DFD shows that recording an invoice reads the vendor master file, so whoever can change that file can change whom Polar pays. No diagram shows who that is. The walkthrough must find out, judged against [segregation of duties](../../aud/internal-control/coso-framework.md#segregation-of-duties): authorization, recording, and custody kept apart.
 
-<MultipleChoice id="q-zwyawc">
+<MultipleChoice id="MCQ-ISC-00297">
 
 Kodiak Corp.'s flowchart of its billing process shows the warehouse system recording each shipment and printing a packing slip. A billing clerk then keys the customer, items, and quantities from the packing slip into the ERP system to create the invoice, and a supervisor reviews a sample of the invoices each week for keying errors. Which change addresses the root cause of the keying errors?
 
@@ -468,7 +468,7 @@ On a flowchart, manual re-keying shows as a manual input of data that already ex
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zaxub5">
+<MultipleChoice id="MCQ-ISC-00298">
 
 Grizzly Inc.'s flowchart of its weekly vendor payment run shows every approved invoice flowing to one treasury analyst, who builds the payment file and uploads it to the bank portal, where the treasurer approves the batch. No other person or path appears. When the analyst was out sick for a week, vendors were paid late and Grizzly lost early-payment discounts. Which improvement does the model point to?
 
@@ -493,7 +493,7 @@ Each class calls for a different response. Non-value-adding steps are the ones t
 
 **Example:** in Polar Inc.'s documented process, typing invoice data that already exists in the vendor's PDF is non-value-adding (the invoice must be recorded, but not typed again); the three-way match, the manager's approval, and the monthly reconciliation are business value-adding; and paying the vendor is value-adding. That sorting points to the improved process in [Reconciling and Improving Processes](./reconciling-and-improving-processes.md#the-improved-process): capture the invoice data instead of typing it, automate the match, and keep the approval in the system.
 
-<MultipleChoice id="q-csq2e9">
+<MultipleChoice id="MCQ-ISC-00299">
 
 Panda Industries' flowchart of its employee expense reimbursement process includes the four steps below. Which step is business value-adding?
 
@@ -516,7 +516,7 @@ Two measures put numbers on the waiting and the bottlenecks a diagram shows. **C
 
 **Capacity** is how many items a step can handle in a period. The step with the lowest capacity is the **bottleneck**, and the process as a whole can handle no more than its bottleneck. If invoices are captured at 120 an hour, matched at 90 an hour, and approved at 60 an hour, the process can handle 60 an hour, however fast the other steps run. Adding staff anywhere else adds nothing to the output; it only lengthens the queue in front of the bottleneck. And once the bottleneck is relieved, the next slowest step becomes the limit: an extra approver who raises approval to 90 an hour raises the process to 90, not beyond, because matching, also at 90, now limits it.
 
-<MultipleChoice id="q-2ha9ja">
+<MultipleChoice id="MCQ-ISC-00300">
 
 Grizzly Inc. timed a sample of vendor invoices through its approval process. On average, an invoice took 5 working days of 8 hours (40 working hours) from receipt to approval for payment. A clerk spent 18 minutes keying and matching it, and the approver spent 6 minutes reviewing it. Grizzly's clerks are paid \$40 an hour. What is the process's cycle time efficiency?
 
@@ -533,7 +533,7 @@ Cycle time efficiency is touch time divided by cycle time. Touch time is the wor
 
 </MultipleChoice>
 
-<MultipleChoice id="q-bjtqb7">
+<MultipleChoice id="MCQ-ISC-00301">
 
 Kodiak Corp.'s invoice process has three steps in sequence, each staffed by its own team. Capture has 4 clerks, each handling 30 invoices an hour; matching has 3 clerks, each handling 25 an hour; and approval has 2 approvers, each handling 45 an hour. In peak season, 85 invoices arrive an hour. Kodiak adds one clerk to matching. After the change, how many invoices an hour can the process handle?
 
@@ -566,11 +566,11 @@ A process can handle no more than its bottleneck, the step with the lowest capac
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-yk48vv */} **Bear Co.**'s level 0 payroll DFD shows "2 Calculate pay" reading from "D1 Employee master" and "D2 Approved timesheets" and writing to "D3 Payroll register." Can it show whether supervisors approve timesheets before pay is calculated?
+1. {/* #PRB-ISC-00032 */} **Bear Co.**'s level 0 payroll DFD shows "2 Calculate pay" reading from "D1 Employee master" and "D2 Approved timesheets" and writing to "D3 Payroll register." Can it show whether supervisors approve timesheets before pay is calculated?
 
-2. {/* #q-frymuw */} **Grizzly Inc.**'s level 0 sales DFD shows a process "4 Prepare commission report" that reads two data stores but has no outgoing flow. What is wrong, and what might it mean for the process?
+2. {/* #PRB-ISC-00033 */} **Grizzly Inc.**'s level 0 sales DFD shows a process "4 Prepare commission report" that reads two data stores but has no outgoing flow. What is wrong, and what might it mean for the process?
 
-3. {/* #q-mxftkj */} **Panda Industries**' BPMN diagram for payroll has one lane, for the payroll clerk, holding "Add new employee," "Enter hours," "Calculate pay," and "Release direct deposits." What does it reveal, and what should change?
+3. {/* #PRB-ISC-00034 */} **Panda Industries**' BPMN diagram for payroll has one lane, for the payroll clerk, holding "Add new employee," "Enter hours," "Calculate pay," and "Release direct deposits." What does it reveal, and what should change?
 
 :::tip[Answers]
 
@@ -588,7 +588,7 @@ A process can handle no more than its bottleneck, the step with the lowest capac
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-geu52d">
+<MultipleChoice id="MCQ-ISC-00302">
 
 Bear Co.'s flowchart of sales order processing ends at the bottom of the page with a symbol shaped like home plate, marked B. The billing flowchart, filed behind it, begins with the same symbol, also marked B. What does the symbol show?
 
@@ -605,7 +605,7 @@ Connectors keep a flowchart readable without long lines across it. An on-page co
 
 </MultipleChoice>
 
-<MultipleChoice id="q-y68seb">
+<MultipleChoice id="MCQ-ISC-00303">
 
 Polar Inc.'s flowchart of invoice processing shows a cylinder labeled "Vendor master" feeding the step where the clerk keys each invoice. An analyst is now drawing a level 0 data flow diagram of the same process. How should the vendor master appear on the DFD?
 
@@ -622,7 +622,7 @@ The two notations draw the same thing differently. A flowchart shows a database 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3vnsy8">
+<MultipleChoice id="MCQ-ISC-00304">
 
 Kodiak Corp.'s level 0 data flow diagram of cash disbursements shows the process "3 Print payment register" sending a payment register to the treasurer, an external entity. No data flow enters process 3 from any process, data store, or entity. What is wrong with the diagram?
 
@@ -639,7 +639,7 @@ A DFD process transforms inputs into outputs, so it needs both. A process with i
 
 </MultipleChoice>
 
-<MultipleChoice id="q-jakf4a">
+<MultipleChoice id="MCQ-ISC-00305">
 
 Grizzly Inc. is drawing its order-to-cash process in BPMN. Grizzly's ERP system performs the credit check on each order automatically, and Grizzly's customers and its bank also take part in the process. How should the diagram show the ERP system?
 
@@ -656,7 +656,7 @@ In BPMN, a pool is a participant and a lane is a role or system within it. Grizz
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9f2gyb">
+<MultipleChoice id="MCQ-ISC-00306">
 
 Bear Co.'s auditor wants a one-page model that shows every flow of data between Bear's payroll process and the parties outside it (employees, Bear's bank, and the tax authorities), without any of the internal steps. Which model fits best?
 
@@ -673,7 +673,7 @@ Each model answers its own question. What crosses the boundary between a process
 
 </MultipleChoice>
 
-<MultipleChoice id="q-tdv5mh">
+<MultipleChoice id="MCQ-ISC-00307">
 
 Kodiak Corp.'s flowchart of accounts payable shows an arrow from "Buyer resolves exception" back up to "ERP matches invoice." Of the 2,000 invoices Kodiak receives each month, 20% fail the first match, nearly all because purchase order prices are out of date. Each failure takes 15 minutes of a buyer's time and 6 minutes of a clerk's time, and both cost \$40 an hour. What does the loop cost Kodiak a year?
 

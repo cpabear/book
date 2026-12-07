@@ -16,7 +16,7 @@ This chapter works three exercises for tax year 2026: an S corporation sharehold
 
 ## Exercise 1: Sun Bear Outfitters Inc. (Stock and Debt Basis) {/* #exercise-1-sun-bear-outfitters-inc-stock-and-debt-basis */}
 
-{/* #q-t7f52e */}
+{/* #EX-TCP-00001 */}
 
 Sun Bear Outfitters Inc. is a calendar-year S corporation that sells and rents camping gear. It has been an S corporation since it was formed, so it has no accumulated E&P. Dana owns all of its stock and works in the business full time.
 
@@ -116,7 +116,7 @@ In Part II, debt basis starts at \$30,000 (line 21), no net increase restores it
 
 The draft overstated Dana's deductions by \$45,000 and her capital gains by \$9,000 (\$42,000 against \$33,000). The \$31,500 ordinary loss still has to clear the at-risk and passive limits; Dana's stock and loan were funded with her own money and she works in the business full time, so it does. Two carryforwards go to 2027: \$45,000 of suspended losses and a note with zero basis. Until a net increase restores that basis, **every dollar Sun Bear repays on the note is capital gain**, which is worth a note in the file.
 
-<MultipleChoice id="q-c59m4z">
+<MultipleChoice id="MCQ-TCP-00426">
 
 Sarah owns all of the stock of Grizzly Inc., an S corporation, and her stock basis is \$10,000. During the year she contributes land she has held as an investment (adjusted basis \$20,000, FMV \$90,000) for additional shares, and Grizzly assumes the land's \$35,000 mortgage. The mortgage was placed on the land five years ago, not in anticipation of the transfer. What amount of gain does Sarah recognize on the contribution, and what is her stock basis immediately afterward, respectively?
 
@@ -133,7 +133,7 @@ Sarah controls Grizzly, so the contribution falls under §351, but the \$35,000 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-sxxaeh">
+<MultipleChoice id="MCQ-TCP-00427">
 
 Jordan owns all of the stock of Bear Co., an S corporation. After the year's income items, distributions, and nondeductible expenses, his stock basis is \$12,000, and his debt basis is \$8,000, the reduced basis of a \$20,000 note Bear Co. owes him. His Schedule K-1 also shows the following loss and deduction items:
 
@@ -164,7 +164,7 @@ The corrected schedule settles one more figure that Dana's file needs: her basis
 
 A partner who receives the same property gets the opposite treatment on both counts. Jamie, in Exercise 2, takes the stock at Grizzly's basis, limited to his remaining outside basis (here zero), and his holding period includes Grizzly's (§735(b)). The difference follows from how each entity is taxed on the distribution. An S corporation recognizes its built-in gain under §311(b), and the shareholder is taxed on it through the K-1, so the property comes out with a fresh FMV basis and a fresh holding period. A partnership recognizes nothing, so the built-in gain stays in the property, and the partner takes over the partnership's basis and holding period along with it.
 
-<MultipleChoice id="q-zdb7mx">
+<MultipleChoice id="MCQ-TCP-00428">
 
 On November 1, 2026, Polar Inc., an S corporation, distributes publicly traded stock to Alex, its only shareholder. Polar bought the stock in 2020 for \$15,000, and it is worth \$40,000 on the date of the distribution. Alex's stock basis in Polar is large enough that the distribution is tax-free. On April 1, 2027, Alex sells the stock for \$43,000. What gain does Alex recognize on the sale?
 
@@ -185,7 +185,7 @@ Polar recognizes a \$25,000 gain under §311(b) when it distributes the stock, a
 
 ## Exercise 2: Grizzly Partners LP (Partner Basis) {/* #exercise-2-grizzly-partners-lp-partner-basis */}
 
-{/* #q-c7w5eg */}
+{/* #EX-TCP-00002 */}
 
 Grizzly Partners LP is a calendar-year limited partnership that owns and runs an indoor climbing gym. Jamie, the only general partner, manages it; Sarah is the limited partner. They share profits and losses 50/50, and the agreement shares excess nonrecourse liabilities the same way.
 
@@ -286,7 +286,7 @@ The preparer made no entry for the refinancing because Grizzly's total debt did 
 
 Jamie reports a \$10,000 gain in the same year that he cannot deduct a \$24,000 loss. That is the order working as designed: distributions claim basis before losses do, so when basis runs short, the excess distribution is taxed and the loss waits. The \$12,000 of basis the stock did not take is not necessarily lost; if Grizzly has a §754 election in effect, it increases the basis of its remaining property under §734(b).
 
-<MultipleChoice id="q-hcb2wt">
+<MultipleChoice id="MCQ-TCP-00429">
 
 Dana is a general partner in Kodiak Partners. Her outside basis at the start of 2026 is \$30,000, which includes her \$20,000 share of Kodiak's liabilities. Her 2026 Schedule K-1 shows the following:
 
@@ -313,7 +313,7 @@ Dana's basis before distributions is \$30,000 + \$10,000 of ordinary income + \$
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zdfa4b">
+<MultipleChoice id="MCQ-TCP-00430">
 
 Kim is a partner in Kodiak Partners. Her outside basis is \$20,000 immediately before a nonliquidating distribution of \$14,000 of cash and stock in a privately held company that is not a marketable security (Kodiak's basis \$9,000, FMV \$15,000). Kodiak bought the stock several years ago, and the distribution is not part of a disguised sale. Two years later, Kim sells the stock for \$16,000. What gain does Kim recognize on the sale?
 
@@ -336,7 +336,7 @@ Exercise 2 leaves one loose end: the \$12,000 of basis the distributed stock los
 
 In Exercise 2, if Grizzly has a §754 election, its adjustment is Jamie's \$10,000 of §731 gain plus the \$12,000 by which Grizzly's basis in the stock exceeds Jamie's zero basis, or \$22,000, added to the basis of the gym building and Grizzly's other capital gain property. The adjustment belongs to the partnership as a whole, so it benefits Sarah as well as Jamie, unlike a §743(b) adjustment, which belongs only to the partner who bought or inherited an interest.
 
-<MultipleChoice id="q-kq3tjj">
+<MultipleChoice id="MCQ-TCP-00431">
 
 Kim's outside basis in Kodiak Partners is \$24,000 immediately before a nonliquidating distribution of \$30,000 of cash and a parcel of land Kodiak holds as an investment (Kodiak's basis \$15,000, FMV \$25,000). Kodiak has a §754 election in effect, and the distribution is not part of a disguised sale. By what amount does Kodiak increase the basis of its remaining property under §734(b)?
 
@@ -357,7 +357,7 @@ The \$30,000 of cash exceeds Kim's \$24,000 outside basis by \$6,000, which is g
 
 ## Exercise 3: Riley's Loss Limitations {/* #exercise-3-rileys-loss-limitations */}
 
-{/* #q-y7cjrb */}
+{/* #EX-TCP-00003 */}
 
 Riley is single. For 2026 he received W-2 wages of \$180,000, \$15,000 of interest and dividends, and a \$120,000 long-term capital gain on a stock sale. He has two pass-through losses and no suspended losses from earlier years.
 
@@ -433,7 +433,7 @@ The five amounts add back to the \$430,000 of K-1 losses. The draft overstated R
 
 Panda's ending amount at risk is **zero**, not \$40,000. The amount at risk falls by the whole \$60,000 that cleared the at-risk limit, even though the passive rules suspended \$35,000 of it; otherwise the same dollars could clear the at-risk limit again next year. Riley's basis in Panda and in Black Bear's stock and debt also ends at zero.
 
-<MultipleChoice id="q-ruvbxx">
+<MultipleChoice id="MCQ-TCP-00432">
 
 Pat is a limited partner in Panda Warehouses LP, which owns and leases warehouses, and he does no work for it. His 2026 Schedule K-1 shows a \$50,000 net rental real estate loss. His outside basis before the loss is \$45,000, which includes a \$10,000 share of a bank mortgage on the warehouses (qualified nonrecourse financing) and a \$15,000 share of a nonrecourse note Panda gave the seller of one warehouse. Pat's only other passive activity is a rental house that produced \$12,000 of net income, and he also has \$20,000 of dividends. What amount of Panda's loss is suspended under the passive activity rules for 2026?
 
@@ -450,7 +450,7 @@ The loss passes through the limits in order. Basis lets \$45,000 through and sus
 
 </MultipleChoice>
 
-<MultipleChoice id="q-hqxudd">
+<MultipleChoice id="MCQ-TCP-00433">
 
 Riley, who is single, had an excess business loss of \$44,000 for 2026 under §461(l), and he has no other net operating loss. For 2027, his taxable income computed without any net operating loss deduction and without the QBI deduction is \$50,000. What amount of net operating loss can Riley deduct in 2027?
 
@@ -485,7 +485,7 @@ Simulations hand you a completed schedule with planted errors. The usual ones ar
 
 :::
 
-<MultipleChoice id="q-ys2b3t">
+<MultipleChoice id="MCQ-TCP-00434">
 
 Alex owns all of the stock of Polar Inc., an S corporation. A reviewer is checking that Alex's 2026 return picks up every gain from his investment in Polar. Which of the following gains must Alex report even though it does not appear on his Schedule K-1 from Polar?
 
@@ -502,7 +502,7 @@ Gains that Polar realizes on its own property pass through on the K-1, whatever 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-t5ecge">
+<MultipleChoice id="MCQ-TCP-00435">
 
 Jordan is a limited partner in Panda Warehouses LP, which owns and leases warehouses, and he does no work for it. At the start of 2026, his amount at risk is \$50,000 and his outside basis is \$65,000, which includes a \$15,000 share of a nonrecourse note Panda gave the seller of one warehouse. His 2026 Schedule K-1 shows a \$30,000 net rental real estate loss and no other items, and his share of Panda's liabilities does not change. His only other passive activity produces \$12,000 of net income. What amount at risk should Jordan's Form 6198 carry forward to 2027?
 
@@ -536,7 +536,7 @@ The loss clears basis (\$65,000) and the amount at risk (\$50,000) in full, then
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-j734st">
+<MultipleChoice id="MCQ-TCP-00436">
 
 Dana owns all of the stock of Sun Bear Outfitters Inc., an S corporation, and has elected to reduce her basis by losses and deductions before nondeductible expenses. For 2026, her stock basis before distributions is \$63,000, after all of the year's income items. Sun Bear distributes \$55,000 to her and reports \$3,000 of nondeductible expenses, a \$72,000 ordinary business loss, and \$8,000 of cash charitable contributions. Dana's debt basis is \$30,000, and no net increase restores it. What amount of the ordinary business loss is allowed under the basis limitation for 2026?
 
@@ -553,7 +553,7 @@ Distributions still come before losses: \$63,000 - \$55,000 leaves \$8,000 of st
 
 </MultipleChoice>
 
-<MultipleChoice id="q-b2ds6k">
+<MultipleChoice id="MCQ-TCP-00437">
 
 Dana owns all of the stock of Sun Bear Outfitters Inc., an S corporation with no accumulated E&P. She enters 2027 with stock basis of zero, debt basis of zero on a \$50,000 written note Sun Bear owes her, and \$45,000 of losses suspended under the basis limit. For 2027, Sun Bear reports \$60,000 of ordinary business income and no other items, distributes \$10,000 of cash to Dana, and on December 31, 2027, repays \$25,000 of the note's principal. What gain does Dana recognize on the repayment?
 
@@ -570,7 +570,7 @@ The net increase is the year's income less all of its decreases, including the d
 
 </MultipleChoice>
 
-<MultipleChoice id="q-pt75q2">
+<MultipleChoice id="MCQ-TCP-00438">
 
 Grizzly Partners LP has two partners who share profits, losses, and excess nonrecourse liabilities 50/50: Jamie, the general partner, and Sarah, a limited partner. At the start of 2026, Grizzly owes \$80,000 on a recourse line of credit, on which Jamie alone bears the economic risk of loss, and \$100,000 on a nonrecourse mortgage. During 2026, Grizzly pays off the line of credit with a new \$80,000 nonrecourse loan; Jamie contributes a lot subject to a \$20,000 nonrecourse mortgage, which is then shared 50/50 like Grizzly's other nonrecourse debt; and Sarah lends Grizzly \$30,000 on a note on which no other partner is liable. By what amount does Sarah's share of Grizzly's liabilities increase during 2026?
 
@@ -587,7 +587,7 @@ Sarah's share starts at \$50,000, half of the building mortgage; the recourse li
 
 </MultipleChoice>
 
-<MultipleChoice id="q-tmxeub">
+<MultipleChoice id="MCQ-TCP-00439">
 
 A reviewer is checking how four draft basis schedules value land that moved between owners and their pass-through entities during 2026. None of the land is subject to a liability, and none of the transfers is part of a disguised sale or a liquidation. Which entry is correct?
 
@@ -604,7 +604,7 @@ Contributions to either kind of entity come in at the property's adjusted basis,
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fs239n">
+<MultipleChoice id="MCQ-TCP-00440">
 
 Riley, who is single, is a limited partner in Panda Warehouses LP, which owns and leases warehouses, and he does no work for it. He enters 2027 with an outside basis of zero and three carryforwards from Panda: \$10,000 suspended under §704(d), \$20,000 suspended under the at-risk rules, and \$35,000 suspended under the passive activity rules. Early in 2027, Panda replaces a nonrecourse note it gave the seller of one warehouse with a bank mortgage that is qualified nonrecourse financing; Riley's \$20,000 share of the debt does not change. Panda has no income or loss for 2027. Riley's rental house produces \$25,000 of net rental income, and he also has \$180,000 of wages and \$15,000 of interest and dividends. What amount of Panda's losses remains suspended under the passive activity rules at the end of 2027?
 

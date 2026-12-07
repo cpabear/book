@@ -41,7 +41,7 @@ What makes a rollforward evidence rather than arithmetic is where each part come
 
 Two cautions. First, a journal total is not always a rollforward line. The cash receipts journal includes cash sales, loan proceeds, and proceeds from selling assets along with collections from customers, and only the collections reduce receivables. Second, solving for a missing amount, such as cash collected as the figure that makes the column foot, is a way to answer an exam question when a fact is withheld. It is not a review procedure. A rollforward that solves for one of its lines agrees with the ledger by construction, so it proves nothing about that line.
 
-<MultipleChoice id="q-sxua53">
+<MultipleChoice id="MCQ-FAR-00902">
 
 Grizzly Inc.'s accounts payable were \$60,000 at January 1, Year 2. For Year 2, the purchases journal shows \$400,000 of purchases on account, and the debit memo register shows \$5,000 of goods returned to vendors. The cash disbursements journal totals \$450,000: \$380,000 paid to vendors on account, \$50,000 of payroll, and \$20,000 paid to a dealer for equipment bought for cash. What balance of accounts payable at December 31, Year 2, do these sources support?
 
@@ -58,7 +58,7 @@ Each rollforward line comes from its own source, and a journal total is split in
 
 </MultipleChoice>
 
-<MultipleChoice id="q-zj6pvs">
+<MultipleChoice id="MCQ-FAR-00903">
 
 Kodiak Partners buys all of its inventory on account. Its records for Year 2 show:
 
@@ -92,7 +92,7 @@ Cub Co.'s receivables subledger totals \$50,000, and its general ledger shows \$
 
 Agreement is not proof. If a transaction is missing from both records, or both put it in the wrong period, the two agree and are both wrong. That is why each reconciliation is paired with evidence from outside the books: the bank statement, the physical count, vendor statements, shipping and receiving records around year-end, and, for payables, a search for unrecorded liabilities.
 
-<MultipleChoice id="q-nawndr">
+<MultipleChoice id="MCQ-FAR-00904">
 
 At December 31, Year 2, Panda Industries' receivables control account shows \$87,600, and its customer subledger totals \$84,900. A review traces the difference to three items:
 
@@ -117,7 +117,7 @@ Correct each half for its own errors. The ledger is wrong on the payment and the
 
 </MultipleChoice>
 
-<MultipleChoice id="q-agjr4u">
+<MultipleChoice id="MCQ-FAR-00905">
 
 Cub Co. reconciles its receivables subledger to the general ledger control account each month. Which of the following errors would leave the two records in agreement?
 
@@ -148,7 +148,7 @@ Once a reconciling item is traced to its source, it falls into one of four kinds
 
 One refinement matters for fixed assets and other accounts where the ledger takes amounts from the subledger. If depreciation is computed in the fixed asset register and posted to the ledger, an error in the register's cost flows into the ledger's depreciation. Correct the subledger first, then check what the ledger took from it.
 
-<MultipleChoice id="q-93as6s">
+<MultipleChoice id="MCQ-FAR-00906">
 
 During its December 31, Year 2, reconciliations, Polar Co. traces four differences to their sources. Which of them requires an entry in Polar's general ledger?
 
@@ -165,7 +165,7 @@ Classify each difference before deciding on a response. Errors in the general le
 
 </MultipleChoice>
 
-<MultipleChoice id="q-w7pjkk">
+<MultipleChoice id="MCQ-FAR-00907">
 
 Grizzly Inc.'s fixed asset register computes depreciation each month, and the total is posted to the general ledger. A machine placed in service on July 1, Year 2, cost \$120,000, including \$30,000 of installation. The ledger recorded the full \$120,000, but the register recorded only the \$90,000 invoice price. Grizzly uses straight-line depreciation over 10 years with no salvage value, starting in the month an asset is placed in service, and its materiality for the financial statements is \$40,000. When Grizzly corrects the register at December 31, Year 2, what amount, if any, should it add to Year 2 depreciation expense in its general ledger?
 
@@ -194,7 +194,7 @@ An unexplained difference is not an answer; it is work not yet done. A few clues
 
 Never book a plug. Charging the residual to miscellaneous expense makes this month agree and buries the cause, and a small net difference can hide larger errors that offset each other. Many companies allow a truly small residual to be written off after investigation, with a supervisor's approval and under a set threshold. Judge it on more than size, though. An unexplained difference in cash may be a theft. One that recurs or grows means a process is failing every period. Either one signals a control deficiency to report, not just an amount to clear.
 
-<MultipleChoice id="q-y5snn8">
+<MultipleChoice id="MCQ-FAR-00908">
 
 Bear Co.'s December 31, Year 2, bank reconciliation leaves the adjusted balance per books \$360 higher than the adjusted balance per bank. Which of the following errors, if it were the only one, would explain the difference?
 
@@ -211,7 +211,7 @@ Work out what each error does to each side. Only the transposed check makes the 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-8h8pt3">
+<MultipleChoice id="MCQ-FAR-00909">
 
 After investigation, Polar Co. still cannot explain the following differences in its year-end reconciliations. Polar's policy lets a supervisor approve writing off an unexplained difference of less than \$500. Which difference is the best candidate for a write-off under the policy?
 
@@ -245,7 +245,7 @@ The reconciling items move between the columns in a predictable way. A deposit i
 
 Polar Co.'s November 30 reconciliation listed deposits in transit of \$4,000. Its December cash receipts journal totals \$75,000. The December bank statement shows deposits of \$73,500, which include the \$4,000 from November and a \$2,500 note that the bank collected for Polar and Polar has not yet recorded. Polar's own deposits credited in December are \$71,000 (\$73,500 - \$2,500), so deposits in transit at December 31 are \$8,000 (\$4,000 + \$75,000 - \$71,000). That \$8,000 should appear among the first deposits on the January statement. A deposit in transit that does not, or one carried from month to month, is a warning sign: an inflated deposit in transit is a common way to hide a cash shortage.
 
-<MultipleChoice id="q-vzssut">
+<MultipleChoice id="MCQ-FAR-00910">
 
 Panda Industries' November 30, Year 2, bank reconciliation listed deposits in transit of \$5,000. Panda's December cash receipts journal totals \$90,000. The December bank statement shows total deposits of \$88,000, which include the \$5,000 in transit at November 30 and a \$1,200 deposit of another bank customer that the bank credited to Panda's account in error. The statement also shows a \$40 service charge and a \$700 customer check returned for insufficient funds. What amount should Panda list as deposits in transit at December 31, Year 2?
 
@@ -262,7 +262,7 @@ Roll the list forward: beginning deposits in transit, plus receipts per books, l
 
 </MultipleChoice>
 
-<MultipleChoice id="q-wfcyqx">
+<MultipleChoice id="MCQ-FAR-00911">
 
 Polar Co. prepares a proof of cash for December, Year 2. Its November 30 reconciliation listed \$4,000 of deposits in transit and \$6,200 of outstanding checks. In the proof of cash, the beginning balance and receipts columns reconcile, but the disbursements and ending balance columns each show a \$450 difference between the bank and the books. Which of the following errors, if it were the only one, would explain this pattern?
 
@@ -287,7 +287,7 @@ The reconciliation works like any other with two halves. Most differences are it
 
 Bear Co.'s ledger shows a \$75,000 receivable from its subsidiary, Polar Co., at December 31, and Polar's shows a \$68,000 payable to Bear. Polar mailed a \$7,000 payment on December 30, and it reached Bear on January 3. The \$7,000 is recorded as cash in transit at December 31 (debit cash, credit the receivable from Polar), which leaves both balances at \$68,000, and the \$68,000 is eliminated.
 
-<MultipleChoice id="q-g4tjme">
+<MultipleChoice id="MCQ-FAR-00912">
 
 At December 31, Year 2, Grizzly Inc.'s general ledger shows a \$120,000 receivable from Cub Co., its 80%-owned subsidiary, and Cub's ledger shows a \$96,000 payable to Grizzly. Two items explain the difference: \$15,000 of cash that Cub mailed to Grizzly on December 30, which Grizzly received on January 4, Year 3, and \$9,000 of goods that Grizzly shipped to Cub FOB shipping point on December 29, which Cub received and recorded on January 3, Year 3. What amount of intercompany receivable and payable should be eliminated in preparing the consolidated balance sheet at December 31, Year 2?
 
@@ -308,7 +308,7 @@ Bring both records to the same cutoff before eliminating. Grizzly records the ca
 
 ## Exercise 1: Bear Co. (Bank Reconciliation) {/* #exercise-1-bear-co-bank-reconciliation */}
 
-{/* #q-k9hx5g */}
+{/* #EX-FAR-00002 */}
 
 Bear Co. reconciles its operating account at the end of every month. Which side each reconciling item belongs on, and why only book-side items are recorded, is taught in [Bank Reconciliations](../assets/cash-and-receivables.md#bank-reconciliations); this exercise applies those rules to a draft that does not balance.
 
@@ -364,7 +364,7 @@ Before reading on, decide what the \$2,980 is made of.
 
 **What the draft got right.** The \$6,400 deposit is a deposit in transit; the December statement shows it credited on December 1, so it is a timing difference with no entry. The service charge, the interest, and the NSF check are book-side items that Bear learned about from the statement, and all three need entries.
 
-<MultipleChoice id="q-gh9h2k">
+<MultipleChoice id="MCQ-FAR-00913">
 
 Bear Co.'s November 30, Year 2, bank reconciliation listed outstanding checks of \$9,600, but that list included a \$1,200 check that had cleared the bank in November. Bear's checks written in December total \$64,000. The December bank statement shows total charges of \$63,395: checks paid of \$61,500, a \$45 service charge, and a \$1,850 customer check returned for insufficient funds. The checks paid include every check that was in fact outstanding at November 30, and a \$700 check of another bank customer that the bank charged to Bear's account in error. What amount should Bear list as outstanding checks at December 31, Year 2?
 
@@ -381,7 +381,7 @@ Roll the list forward: outstanding checks at the start of the month, plus checks
 
 </MultipleChoice>
 
-<MultipleChoice id="q-mkeeqk">
+<MultipleChoice id="MCQ-FAR-00914">
 
 Bear Co.'s check 3112 paid a \$1,870 invoice from Sloth Security that Bear had recorded in accounts payable. The check cleared the bank at \$1,870, its correct amount, but Bear recorded it in its cash disbursements journal as \$1,780. Bear's November 30, Year 2, bank reconciliation also lists \$9,600 of outstanding checks. Which entry corrects Bear's books?
 
@@ -428,7 +428,7 @@ Dr. Accounts payable[l] 540
 
 The ledger now shows \$50,000, the adjusted cash balance. The debit to receivables must post to Panda's account in the subledger too, or next month's receivables reconciliation will be off by \$1,850. Had the staff entry been booked instead, cash would have been understated by \$1,900, the cleared check still on the outstanding list and the bank error, and December's reconciliation would not have balanced when the bank reversed the \$700.
 
-<MultipleChoice id="q-gsrnap">
+<MultipleChoice id="MCQ-FAR-00915">
 
 Panda Industries' bank statement shows a balance of \$41,200 at December 31, Year 1, and its general ledger shows \$38,950. Panda has recorded none of the bank's charges or collections. The reconciliation turns up the following:
 
@@ -465,7 +465,7 @@ Dr. Bank service charge expense[x] 35
 
 </MultipleChoice>
 
-<MultipleChoice id="q-3znhn6">
+<MultipleChoice id="MCQ-FAR-00916">
 
 Grizzly Inc.'s December 31, Year 2, bank reconciliation identifies the following items. Grizzly has recorded none of the bank's charges or credits.
 
@@ -520,7 +520,7 @@ Dr. Cash[a] 800
 
 Both sides of the reconciliation rise by \$800: the check leaves the outstanding list, and the books take the cash back.
 
-<MultipleChoice id="q-j94s6t">
+<MultipleChoice id="MCQ-FAR-00917">
 
 Polar Co.'s bank statement shows a balance of \$84,600 at December 31, Year 2. Polar's checks written in December that the bank had not paid by year-end total \$12,300. They include a \$4,000 check to an equipment dealer that the bank certified at Polar's request on December 28; the dealer had not deposited it by December 31. Deposits in transit total \$5,200. The statement also shows a \$40 service charge that Polar has not recorded. What amount should Polar report as cash in its December 31, Year 2, balance sheet?
 
@@ -537,7 +537,7 @@ As far as the bank balance is concerned, a certified check is paid on the day it
 
 </MultipleChoice>
 
-<MultipleChoice id="q-n2y9zn">
+<MultipleChoice id="MCQ-FAR-00918">
 
 Bear Co.'s list of outstanding checks at December 31, Year 2, includes check 1874 for \$2,600, written in February, Year 1, to pay a supplier's invoice for office supplies that Bear had recorded in accounts payable. The supplier has closed, and Bear cannot find its owners. Under the unclaimed property law of Bear's state, an unclaimed payment must be remitted to the state after three years. Bear voids the check on December 31, Year 2. Which entry should Bear record?
 
@@ -562,7 +562,7 @@ Trouble starts when the two sides are recorded in different periods. If the rece
 
 On December 30, Bear transfers \$15,000 from its operating account to its payroll account by check and records both sides that day. The payroll bank credits the deposit on January 2, and the operating bank pays the check on January 3. At December 31, the \$15,000 is an outstanding check in the operating account's reconciliation and a deposit in transit in the payroll account's, and Bear's total cash is unaffected.
 
-<MultipleChoice id="q-caz7f6">
+<MultipleChoice id="MCQ-FAR-00919">
 
 Grizzly Inc. keeps accounts at First Bear Bank and Cub Savings. On December 30, Year 2, it wrote a \$25,000 check on its First Bear account and deposited it in its Cub Savings account, recording both sides that day. Cub Savings credited the deposit on December 31, and First Bear Bank paid the check on January 4, Year 3. First Bear's December 31 statement shows a balance of \$140,000. Grizzly's other checks drawn on First Bear that had not cleared by year-end total \$18,000, and a \$6,000 deposit to the First Bear account is in transit. What is the adjusted cash balance of Grizzly's First Bear account at December 31, Year 2?
 
@@ -583,7 +583,7 @@ Each side of a transfer appears in the reconciliation of its own account. Grizzl
 
 ## Exercise 2: Polar Co. (Trade Receivables) {/* #exercise-2-polar-co-trade-receivables */}
 
-{/* #q-79swye */}
+{/* #EX-FAR-00003 */}
 
 Polar Co. sells outdoor equipment to retailers on 30-day terms. It began 2026 with the year-end balances from the [allowance example in Cash and Receivables](../assets/cash-and-receivables.md#recording-the-allowance-write-offs-and-recoveries): gross receivables of \$200,000 and an allowance for credit losses of \$6,000, both agreed to the audited 2025 financial statements. The allowance is measured under the [CECL model](../assets/cash-and-receivables.md#the-allowance-for-credit-losses-cecl) with an aging schedule.
 
@@ -635,7 +635,7 @@ For the allowance, the staff applied Polar's loss rates to the aged trial balanc
 
 The staff proposed credit loss expense of \$8,800, enough to turn the \$1,000 debit balance into a \$7,800 credit balance.
 
-<MultipleChoice id="q-jqgx8m">
+<MultipleChoice id="MCQ-FAR-00920">
 
 Polar Co.'s receivables control account shows \$318,000 at December 31, Year 2, and its aged trial balance totals \$311,000. The staff ran the aged trial balance on January 4, Year 3, without entering an as-of date, so it reflects \$7,000 of customer payments received and applied that day. No other differences exist, and Polar computes its allowance for credit losses from the aging. Which response is appropriate?
 
@@ -652,7 +652,7 @@ This is a report-date difference: the ledger is as of December 31, and the aging
 
 </MultipleChoice>
 
-<MultipleChoice id="q-2zzaep">
+<MultipleChoice id="MCQ-FAR-00921">
 
 During its year-end receivables reconciliation, Polar Co. finds a \$600 manual entry in the receivables control account, posted by the sales manager, that debits accounts receivable and credits sales revenue. It is labeled "pricing correction" for a customer. No invoice was issued, the customer's subledger account shows no such charge, and the credit department confirms that the customer was billed at the contract price. Polar's materiality for the financial statements is \$40,000. Which response is appropriate?
 
@@ -691,7 +691,7 @@ The amount is small, but the entry shows that someone outside accounting could p
 
 **The allowance used the wrong population.** The required allowance must be computed on the corrected aging as of December 31: the January 4 receipts restored to the 1-30 day bucket, the duplicate invoice removed from the 31-90 day bucket, and the Black Bear Sports invoice added to current balances.
 
-<MultipleChoice id="q-z9ehpj">
+<MultipleChoice id="MCQ-FAR-00922">
 
 Polar Co.'s allowance for credit losses had a credit balance of \$14,000 at January 1, Year 2, and \$18,000 at December 31, Year 2, after the year-end adjustment. Polar's Year 2 income statement reports credit loss expense of \$21,000. During Year 2, Polar reinstated and collected \$1,500 of accounts it had written off in Year 1. Gross receivables rose from \$300,000 to \$350,000 during the year. What amount of accounts did Polar write off during Year 2?
 
@@ -708,7 +708,7 @@ The allowance rolls forward like any account: beginning balance + credit loss ex
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4evfc5">
+<MultipleChoice id="MCQ-FAR-00923">
 
 On December 31, Year 2, Polar Co. shipped goods to a customer FOB shipping point. The invoice price was \$10,000, and the goods cost \$6,000. Polar uses a perpetual inventory system and relieves inventory when it records an invoice. It invoiced the customer and recorded the sale on January 4, Year 3, and made no other entry for the shipment. If the error is not corrected, what is its effect on Polar's Year 2 gross profit and on its December 31, Year 2, inventory, respectively?
 
@@ -784,7 +784,7 @@ Dr. Credit loss expense[x] 9,100
 
 Polar reports receivables of \$227,000 less an allowance of \$8,100, or \$218,900 net. The staff's proposals would have charged \$18,400 to credit loss expense (\$8,800 plus the \$9,600 write-off), left the \$600 unsupported revenue in place, and missed the December 31 sale.
 
-<MultipleChoice id="q-98t5a7">
+<MultipleChoice id="MCQ-FAR-00924">
 
 Polar Co.'s allowance for credit losses had a credit balance of \$9,000 at January 1, Year 2. During Year 2, Polar wrote off \$12,000 of accounts, and it reinstated and collected a \$2,000 account that it had written off in Year 1. At December 31, Year 2, the staff's aging, as run, calls for an allowance of \$12,500. A review finds that the aging lists a \$5,000 invoice more than 90 days past due twice; Polar's expected loss rate for that bucket is 30%. What amount should Polar report as credit loss expense for Year 2?
 
@@ -807,7 +807,7 @@ Dr. Credit loss expense[x] 12,000
 
 </MultipleChoice>
 
-<MultipleChoice id="q-a7emng">
+<MultipleChoice id="MCQ-FAR-00925">
 
 Before its year-end adjustments, Panda Industries' receivables control account shows \$412,000 at December 31, Year 2, and its allowance for credit losses has a credit balance of \$3,000. The receivables reconciliation and the cutoff review find three errors:
 
@@ -842,7 +842,7 @@ Receivables that are only pledged as collateral for a loan stay in the rollforwa
 
 Bear Co. begins the year with \$100,000 of receivables, makes \$600,000 of credit sales, writes off \$5,000, and ends with \$110,000. During the year it converted a \$15,000 account into a note and sold \$40,000 of receivables to a factor, receiving \$37,600. Collections from customers are \$530,000 (\$100,000 + \$600,000 - \$5,000 - \$15,000 - \$40,000 - \$110,000), not the \$585,000 that a rollforward without the two lines would show.
 
-<MultipleChoice id="q-d59gaf">
+<MultipleChoice id="MCQ-FAR-00926">
 
 Kodiak Partners' trade accounts receivable were \$240,000 at January 1, Year 2, and \$265,000 at December 31, Year 2. During Year 2, Kodiak made credit sales of \$1,300,000 and cash sales of \$45,000, issued \$18,000 of credit memos, and wrote off \$9,000 of accounts. On October 1, Year 2, a customer signed an 8%, six-month note for its \$30,000 past-due balance, and Kodiak recorded the note. What amount did Kodiak collect from customers on account during Year 2?
 
@@ -865,7 +865,7 @@ Dr. Notes receivable[a] 30,000
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4jnfar">
+<MultipleChoice id="MCQ-FAR-00927">
 
 Panda Industries' trade accounts receivable were \$200,000 at January 1, Year 2. During Year 2, Panda made credit sales of \$1,100,000, collected \$950,000 from customers on account, and wrote off \$10,000 of accounts. In November, Panda factored \$60,000 of receivables without recourse in a transfer that qualifies as a sale; the factor charged a 3% fee, held back 10% for returns, and paid Panda \$52,200. In December, Panda pledged \$80,000 of its other receivables as collateral for a \$50,000 bank loan. What amount should Panda report as trade accounts receivable, before the allowance for credit losses, at December 31, Year 2?
 
@@ -903,7 +903,7 @@ Dr. Loss on sale of receivables[lo] 1,800
 - **Downstream effects.** The allowance is recomputed on the corrected aging.
 - **Follow-through.** Timing items clear next period; stale items (old outstanding checks, unapplied cash) are investigated; control findings are reported.
 
-<MultipleChoice id="q-apym8p">
+<MultipleChoice id="MCQ-FAR-00928">
 
 Polar Co. shipped goods to a customer FOB shipping point on December 31, Year 2, but recorded the sale in neither its receivables subledger nor its general ledger until it issued the invoice on January 5, Year 3. Which of the following procedures would most likely detect the error?
 
@@ -943,7 +943,7 @@ The third trap is forgetting that a reconciliation cannot find what is in neithe
 | Cash | Entries only for book-side items: bank charges, NSF checks, interest, bank collections, book errors |
 | Receivables | Use collections on account, not total receipts; include recoveries; compute the allowance on the corrected aging |
 
-<MultipleChoice id="q-asd9m6">
+<MultipleChoice id="MCQ-FAR-00929">
 
 Polar Co.'s staff prepared a rollforward of trade receivables for Year 2. The beginning balance agrees with the audited Year 1 financial statements, and credit sales, credit memos, and write-offs come from the sales journal, the credit memo register, and the approved write-off list. The staff entered collections on account as the amount that made the rollforward end at the general ledger balance of \$227,000. The cash receipts journal totals \$950,000. What does the rollforward's agreement with the ledger show about the ledger balance and the collections figure?
 
@@ -964,13 +964,13 @@ Each rollforward line comes from its own source. Polar should take collections o
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #q-rd5n9m */} Sloth Security's June 30 bank statement shows \$30,000. Deposits in transit are \$4,000 and outstanding checks \$6,500. The statement also shows a \$2,000 note receivable collected by the bank for Sloth, a \$30 service charge, and a \$900 customer check returned NSF, none of which Sloth has recorded. What is the adjusted cash balance, and what was the balance per books before adjustment?
+1. {/* #PRB-FAR-00007 */} Sloth Security's June 30 bank statement shows \$30,000. Deposits in transit are \$4,000 and outstanding checks \$6,500. The statement also shows a \$2,000 note receivable collected by the bank for Sloth, a \$30 service charge, and a \$900 customer check returned NSF, none of which Sloth has recorded. What is the adjusted cash balance, and what was the balance per books before adjustment?
 
-2. {/* #q-kafnqb */} Bruin Co.'s draft bank reconciliation shows an adjusted book balance \$1,260 higher than the adjusted bank balance. The draft subtracts a \$630 deposit in transit from the balance per bank. What is the likely cause of the difference, and what is wrong with recording the \$1,260 as miscellaneous expense?
+2. {/* #PRB-FAR-00008 */} Bruin Co.'s draft bank reconciliation shows an adjusted book balance \$1,260 higher than the adjusted bank balance. The draft subtracts a \$630 deposit in transit from the balance per bank. What is the likely cause of the difference, and what is wrong with recording the \$1,260 as miscellaneous expense?
 
-3. {/* #q-n5ztqt */} Panda Industries begins the year with receivables of \$80,000. During the year, credit sales are \$500,000, credit memos \$6,000, and write-offs \$3,000. The cash receipts journal totals \$540,000, including cash sales and \$470,000 of collections on account. The collections include \$500 from a customer whose account was written off last year and reinstated. What ending balance does the rollforward support? The ledger shows \$104,000; what should the reviewer do?
+3. {/* #PRB-FAR-00009 */} Panda Industries begins the year with receivables of \$80,000. During the year, credit sales are \$500,000, credit memos \$6,000, and write-offs \$3,000. The cash receipts journal totals \$540,000, including cash sales and \$470,000 of collections on account. The collections include \$500 from a customer whose account was written off last year and reinstated. What ending balance does the rollforward support? The ledger shows \$104,000; what should the reviewer do?
 
-4. {/* #q-6uaztf */} Grizzly Inc.'s receivables reconciliation has shown an unexplained difference every month this year, growing from \$200 in January to \$4,800 in June, always with the ledger higher than the subledger. Materiality for the financial statements is \$50,000. The staff suggests writing the \$4,800 off. What should the controller do?
+4. {/* #PRB-FAR-00010 */} Grizzly Inc.'s receivables reconciliation has shown an unexplained difference every month this year, growing from \$200 in January to \$4,800 in June, always with the ledger higher than the subledger. Materiality for the financial statements is \$50,000. The staff suggests writing the \$4,800 off. What should the controller do?
 
 :::tip[Answers]
 
@@ -988,7 +988,7 @@ Each rollforward line comes from its own source. Polar should take collections o
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="q-ey324h">
+<MultipleChoice id="MCQ-FAR-00930">
 
 At December 31, Year 2, Polar Co.'s receivables control account exceeds its customer subledger by \$1,700. Which of the following errors, if it were the only one, would explain the difference?
 
@@ -1005,7 +1005,7 @@ Work out what each error does to each record. Posting an \$850 credit memo as a 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9qm2kt">
+<MultipleChoice id="MCQ-FAR-00931">
 
 At December 31, Year 2, Bear Co.'s ledger shows a \$50,000 receivable from Polar Co., its wholly owned subsidiary, and Polar's ledger shows a \$44,000 payable to Bear. The difference is a \$6,000 management fee for December services, which Bear billed on December 31 and Polar received on January 5, Year 3. What should be done before the consolidated balance sheet is prepared?
 
@@ -1022,7 +1022,7 @@ Intercompany balances must agree before they are eliminated, and the company tha
 
 </MultipleChoice>
 
-<MultipleChoice id="q-4kpm22">
+<MultipleChoice id="MCQ-FAR-00932">
 
 Grizzly Inc.'s draft bank reconciliation at December 31, Year 2, shows:
 
@@ -1055,7 +1055,7 @@ Dr. Cash[a] 5,500
 
 </MultipleChoice>
 
-<MultipleChoice id="q-9hz56n">
+<MultipleChoice id="MCQ-FAR-00933">
 
 Bear Co.'s November, Year 2, bank reconciliation identified a \$1,850 customer check from Panda Industries returned for insufficient funds. Bear recorded the book-side entry in its general ledger, debiting accounts receivable and crediting cash, but the charge was never entered in Panda's account in the customer subledger. At December 31, Year 2, Bear's receivables control account exceeds the subledger by \$1,850, and Panda still owes the amount. Which response is appropriate?
 
@@ -1072,7 +1072,7 @@ A returned NSF check puts the receivable back, and the entry has to reach both r
 
 </MultipleChoice>
 
-<MultipleChoice id="q-qarpt5">
+<MultipleChoice id="MCQ-FAR-00934">
 
 In Year 2, Polar Co. collected \$1,400 from Sloth Bear Sports, whose account it had written off in Year 1. Polar recorded the collection by debiting cash and crediting accounts receivable, without reinstating the account, so Sloth Bear's account in the subledger shows a \$1,400 credit balance. At year-end, Polar adjusts its allowance for credit losses to the balance required by its aging of customers' debit balances, which the error does not affect. If the error is not corrected, what is its effect on Polar's December 31, Year 2, gross accounts receivable and on its Year 2 credit loss expense, respectively?
 

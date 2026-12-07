@@ -4,13 +4,13 @@
 // card. The other two kinds write it as an MDX comment, which would render
 // nothing; this plugin turns each into an anchor:
 //
-// - `1. {/* #q-9wd3mt */} A component has ...`: the comment is removed and
-//   the list item gets id="q-9wd3mt".
-// - `**1.** {/* #q-9wd3mt */} A component has ...` (a numbered paragraph):
-//   the paragraph gets the ID.
-// - `{/* #q-h62kx8 */}` on its own line under an exercise heading: replaced
-//   with an empty <span id="q-h62kx8"> placed just before the heading, so a
-//   link to the exercise shows its heading.
+// - `1. {/* #PRB-BAR-00004 */} A component has ...`: the comment is removed
+//   and the list item gets id="PRB-BAR-00004".
+// - `**1.** {/* #PRB-BAR-00004 */} A component has ...` (a numbered
+//   paragraph): the paragraph gets the ID.
+// - `{/* #EX-REG-00001 */}` on its own line under an exercise heading:
+//   replaced with an empty <span id="EX-REG-00001"> placed just before the
+//   heading, so a link to the exercise shows its heading.
 
 type Node = {
   type: string;
@@ -21,7 +21,7 @@ type Node = {
   data?: Record<string, unknown>;
 };
 
-const COMMENT = /^\s*\/\*\s*#(q-[a-z0-9]+)\s*\*\/\s*$/;
+const COMMENT = /^\s*\/\*\s*#((?:MCQ|PRB|EX)-[A-Z]+-\d+)\s*\*\/\s*$/;
 
 function commentId(node: Node | undefined): string | null {
   if (!node) return null;
