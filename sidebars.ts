@@ -33,6 +33,7 @@ const sidebars: SidebarsConfig = {
         "far/financial-statement-presentation/statement-of-cash-flows",
         "far/financial-statement-presentation/statement-of-changes-in-stockholders-equity",
         "far/financial-statement-presentation/notes-to-financial-statements",
+        "far/financial-statement-presentation/sample-financial-statements",
       ],
     },
     {

@@ -35,7 +35,9 @@ function updateAll(tables: HTMLTableElement[]): void {
 function setUp(): void {
   observer?.disconnect();
   const tables = Array.from(
-    document.querySelectorAll<HTMLTableElement>(".markdown table"),
+    // Financial statements (src/components/FinancialStatement) are always
+    // centered, so they are left out.
+    document.querySelectorAll<HTMLTableElement>(".markdown table:not([data-statement])"),
   );
   if (tables.length === 0) return;
   updateAll(tables);
