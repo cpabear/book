@@ -75,6 +75,10 @@
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme="dark"] {
+  /* Body text: nearer white than Infima's #e3e3e3. The logo, the favicon,
+     --land-ink, and the AuditReport ink use the same value. */
+  --ifm-color-content: #f0f0f0;
+
   --ifm-color-primary: #00cff7;
   --ifm-color-primary-dark: #00bade;
   --ifm-color-primary-darker: #00b0d2;
@@ -898,7 +902,7 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   --land-bg: #1b1b1d;
   --land-surface: #242526;
   --land-surface-2: #2c2d30;
-  --land-ink: #e3e3e3;
+  --land-ink: #f0f0f0;
   --land-ink-2: #b4b9c1;
   --land-ink-3: #8d949e;
   --land-line: #3a3c40;

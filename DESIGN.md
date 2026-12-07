@@ -41,7 +41,7 @@ Light mode is the page on white; dark mode is the page on `#1b1b1d`. Outside the
 | Role | Light | Dark | Variable |
 |---|---|---|---|
 | Page background | `#ffffff` | `#1b1b1d` | Infima defaults |
-| Body text, logo, and favicon | `#1c1e21` | `#e3e3e3` | Infima defaults |
+| Body text, logo, and favicon | `#1c1e21` | `#f0f0f0` | Infima's default in light mode; `--ifm-color-content` in dark mode |
 | Links (ice cyan) | `#007a92` | `#00cff7` | `--ifm-color-primary` |
 | Navbar rule (1px, under the navbar) | `#ebedf0` | `#2c2d30` | `--cpab-navbar-border` |
 | Highlight (lemon) | `#fef925` | `#f1eb00` | `--cpab-highlight` |
@@ -115,7 +115,7 @@ The home page and the 2027 blueprint guide read every color from `--land-*` toke
 | `--land-bg` | `#f5f6f7` | `#1b1b1d` |
 | `--land-surface` | `#ffffff` | `#242526` |
 | `--land-surface-2` | `#ebedf0` | `#2c2d30` |
-| `--land-ink` | `#1c1e21` | `#e3e3e3` |
+| `--land-ink` | `#1c1e21` | `#f0f0f0` |
 | `--land-ink-2` | `#444950` | `#b4b9c1` |
 | `--land-ink-3` | `#606770` | `#8d949e` |
 | `--land-line` | `#dadde1` | `#3a3c40` |
@@ -136,11 +136,11 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 
 | Rule | Minimum | Current |
 |---|---|---|
-| Body text on the page | 4.5:1 | 16.7:1 light, 13.4:1 dark |
+| Body text on the page | 4.5:1 | 16.7:1 light, 15.1:1 dark |
 | Navbar rule on the page (kept faint on purpose) | None | 1.17:1 light, 1.25:1 dark |
 | Links on the page | 4.5:1 light, 7:1 dark | 5.0:1 light, 9.2:1 dark |
 | Admonition titles on their own fill | 4.5:1 | 4.59 to 4.66:1 light, 6.5 to 7.1:1 dark |
-| Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 12.8:1 or more dark |
+| Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 14.4:1 or more dark |
 | Right and wrong text on their fills | 4.5:1 | 4.6:1 light, 6.5:1 dark |
 | White text on the right and wrong solids | 4.5:1 | 4.8:1 |
 | Section colors on the page and on their 10% tint | 4.5:1 | 4.9:1 or more light, 5.7:1 or more dark |
@@ -169,7 +169,7 @@ A few rules of use go with the numbers:
 
 ### The running bear
 
-The logo is a running bear, facing right. On the website it is drawn in the body text color: `static/img/cpabear-logo-040.svg` (`#1c1e21`) in light mode and `cpabear-logo-040-dark.svg` (`#e3e3e3`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md).
+The logo is a running bear, facing right. On the website it is drawn in the body text color: `static/img/cpabear-logo-040.svg` (`#1c1e21`) in light mode and `cpabear-logo-040-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md).
 
 ### Wordmark
 
