@@ -24,7 +24,7 @@ Beyond supporting the opinion, documentation helps the team plan and supervise t
 
 <MultipleChoice id="q-zv3hbb">
 
-The engagement partner on the audit of Panda Industries, a nonissuer, reviews the workpapers for Panda's warranty reserve. The senior who did the work explains that the file is brief because everyone on the team knows what was done and can explain it if asked. Under AU-C 230, the documentation must be sufficient to enable whom to understand the procedures performed, the evidence obtained, and the significant judgments made?
+The engagement partner on the audit of Panda Industries, a nonissuer, reviews the workpapers for Panda's warranty reserve. The senior who did the work explains that the file is brief because everyone on the team knows what was done and can explain it if asked. Under generally accepted auditing standards, the documentation must be sufficient to enable whom to understand the procedures performed, the evidence obtained, and the significant judgments made?
 
 - [o] An experienced auditor with no prior connection to the audit
   > The test is whether an experienced auditor, having no previous connection with the engagement, could understand the nature, timing, and extent of the procedures, their results and the evidence obtained, and the significant findings, conclusions, and judgments.
@@ -81,7 +81,7 @@ The auditor also documents discussions of significant findings or issues with ma
 
 <MultipleChoice id="q-566g6m">
 
-To test sales cutoff for Bear Co., a nonissuer, a staff accountant selects 25 sales haphazardly from those recorded in the last five days of Year 1 and the first five days of Year 2 and compares each with its shipping document. Which of the following entries in the workpaper best meets AU-C 230's requirement to record the identifying characteristics of the specific items tested?
+To test sales cutoff for Bear Co., a nonissuer, a staff accountant selects 25 sales haphazardly from those recorded in the last five days of Year 1 and the first five days of Year 2 and compares each with its shipping document. Which of the following entries in the workpaper best meets the requirement to record the identifying characteristics of the specific items tested?
 
 - A statement that 25 sales near year-end were tested with no exceptions
   > A count and a conclusion do not let another auditor find the items. The file must identify the specific sales tested.
@@ -306,7 +306,7 @@ AU-C 230 and AS 1215 share the experienced auditor test and most of the content 
 
 <MultipleChoice id="q-nt8j88">
 
-During a PCAOB inspection of Honeycomb & Hollow LLP's audit of Grizzly Industries, an issuer, the inspector finds no documentation that the team tested the operating effectiveness of controls over payroll, as the audit plan called for. The senior assigned to the work says she remembers performing the tests and finding no exceptions. Under AS 1215, which of the following is accurate?
+During a PCAOB inspection of Honeycomb & Hollow LLP's audit of Grizzly Industries, an issuer, the inspector finds no documentation that the team tested the operating effectiveness of controls over payroll, as the audit plan called for. The senior assigned to the work says she remembers performing the tests and finding no exceptions. Under PCAOB auditing standards, which of the following is accurate?
 
 - [o] The firm must prove the tests were done with persuasive other evidence
   > If the documentation does not show that a procedure was performed, AS 1215 requires the auditor to demonstrate with persuasive other evidence that it was.
@@ -357,7 +357,7 @@ Documentation is the main support for the auditor's report. It also helps the te
 
 <MultipleChoice id="q-bgrrsp">
 
-A staff accountant's workpaper for the payroll test at Panda Industries, a nonissuer, lists the employee number and pay date of each of the 25 paychecks tested, shows the staff accountant's initials and the date she finished the test, and states her conclusion that payroll expense is not materially misstated. The senior reviewed the workpaper but left no record of the review. What must be added to meet AU-C 230?
+A staff accountant's workpaper for the payroll test at Panda Industries, a nonissuer, lists the employee number and pay date of each of the 25 paychecks tested, shows the staff accountant's initials and the date she finished the test, and states her conclusion that payroll expense is not materially misstated. The senior reviewed the workpaper but left no record of the review. What must be added to meet the documentation requirements of generally accepted auditing standards?
 
 - The number of hours the staff accountant spent on the test
   > Time spent may be tracked for billing or budgets, but AU-C 230 does not require it in the workpaper.

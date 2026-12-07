@@ -70,7 +70,7 @@ In practice, that means drawing on more than one source, inside and outside the 
 
 <MultipleChoice id="q-gczvq3">
 
-Honeycomb & Hollow LLP is planning the audit of Polar Inc., a nonissuer. The senior proposes to base the risk assessment on interviews with Polar's CFO and controller, who explain that the business is unchanged from last year. Polar's revenue grew 4%, in line with its industry. Which change to the plan best meets the AU-C 315 requirement that risk assessment procedures not be biased?
+Honeycomb & Hollow LLP is planning the audit of Polar Inc., a nonissuer. The senior proposes to base the risk assessment on interviews with Polar's CFO and controller, who explain that the business is unchanged from last year. Polar's revenue grew 4%, in line with its industry. Which change to the plan best meets the requirement that risk assessment procedures not be biased toward corroborating evidence?
 
 - [o] Add sources such as sales staff, industry data, and trade reports
   > Drawing on several sources inside and outside the entity, including people outside the accounting function, keeps the procedures from leaning toward evidence that corroborates management's account.
@@ -269,7 +269,7 @@ The second concerns people. Personnel must demonstrate a commitment to quality t
 
 <MultipleChoice id="q-m3un9b">
 
-Honeycomb & Hollow LLP sets each audit budget at the prior year's hours less 5%, without regard to changes in a client's risks. The firm's inspections find that several teams cut procedures to stay within budget. The firm's realization rate rose last year. Under SQMS No. 1, which change best addresses the problem?
+Honeycomb & Hollow LLP sets each audit budget at the prior year's hours less 5%, without regard to changes in a client's risks. The firm's inspections find that several teams cut procedures to stay within budget. The firm's realization rate rose last year. Under the AICPA's quality management standards, which change best addresses the problem?
 
 - Remind teams that budgets are targets and quality comes first
   > A reminder leaves the budgeting method, and the pressure it creates, in place. The firm's resources, including its financial resources, must be planned consistently with its commitment to quality.
@@ -286,10 +286,10 @@ Fee pressure and tight budgets can encourage cutting procedures, and SQMS No. 1 
 
 <MultipleChoice id="q-2dh9fv">
 
-Honeycomb & Hollow LLP pays its partners under a formula based only on each partner's billings and client retention. The firm's leadership wants the formula to support its commitment to quality. Under SQMS No. 1, which change is most appropriate?
+Honeycomb & Hollow LLP pays its partners under a formula based only on each partner's billings and client retention. The firm's leadership wants the formula to support its commitment to quality. Under the AICPA's quality management standards, which change is most appropriate?
 
-- Leave pay unchanged, since SQMS No. 1 does not address compensation
-  > SQMS No. 1 does address it: personnel are held accountable or recognized through timely evaluations, compensation, promotion, and other incentives.
+- Leave pay unchanged, since the quality standards do not address pay
+  > SQMS No. 1, the AICPA's quality management standard, does address it: personnel are held accountable or recognized through timely evaluations, compensation, promotion, and other incentives.
 - Pay staff bonuses for finishing engagements under budget
   > A bonus for finishing under budget adds another incentive to cut procedures. It works against quality, not for it.
 - [o] Include quality, such as inspection results, in evaluations and pay

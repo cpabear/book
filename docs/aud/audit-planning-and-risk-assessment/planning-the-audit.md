@@ -200,7 +200,7 @@ The partner's responsibilities include:
 
 <MultipleChoice id="q-gkwnbr">
 
-On the audit of Grizzly Inc., a nonissuer, the engagement partner assigns a senior to design and perform the procedures on revenue and a manager to review the senior's work. An engagement quality reviewer also evaluates the team's significant judgments before the report is released. Under AU-C 220, as revised by SAS 146, who is responsible for being satisfied that sufficient appropriate evidence supports the conclusions on revenue?
+On the audit of Grizzly Inc., a nonissuer, the engagement partner assigns a senior to design and perform the procedures on revenue and a manager to review the senior's work. An engagement quality reviewer also evaluates the team's significant judgments before the report is released. Under generally accepted auditing standards, who is responsible for being satisfied that sufficient appropriate evidence supports the conclusions on revenue?
 
 - The senior, who designed and performed the procedures
   > Performing the work does not transfer responsibility for it. The senior is directed, supervised, and reviewed by others on the team.
@@ -225,7 +225,7 @@ The second is resolving **differences of opinion**. These can arise within the t
 
 <MultipleChoice id="q-dueg6d">
 
-The audit team for Sloth Security, a nonissuer, cannot agree on whether Sloth controls a new joint venture and so must consolidate it. Following the firm's policy, the engagement partner consults the firm's national accounting office, and the partner and the office agree on a conclusion. Under AU-C 220, as revised by SAS 146, which of the following is the engagement partner responsible for?
+The audit team for Sloth Security, a nonissuer, cannot agree on whether Sloth controls a new joint venture and so must consolidate it. Following the firm's policy, the engagement partner consults the firm's national accounting office, and the partner and the office agree on a conclusion. Under generally accepted auditing standards, which of the following is the engagement partner responsible for?
 
 - [o] Determining that the conclusion agreed with the national office is implemented
   > The engagement partner determines that the conclusions agreed with the party consulted are carried out on the engagement, here in the audit of Sloth's accounting for the joint venture.
@@ -253,7 +253,7 @@ Honeycomb & Hollow LLP's audit of Bear Co., a nonissuer, is subject to an engage
 - Date the report and describe the disagreement in an emphasis-of-matter paragraph
   > An emphasis-of-matter paragraph draws attention to a matter properly presented or disclosed in the statements. It is not a way to report an unresolved disagreement within the firm.
 
-When differences of opinion arise within the team, or between the team and the engagement quality reviewer or those consulted, the team follows the firm's policies for dealing with and resolving them. The engagement partner takes responsibility for their resolution, determines that the conclusions are documented and implemented, and does not date the auditor's report until they are resolved. Where an engagement quality review is required, the report also cannot be dated until the review is complete.
+When differences of opinion arise within the team, or between the team and the engagement quality reviewer or those consulted, the team follows the firm's policies for dealing with and resolving them. The engagement partner takes responsibility for their resolution, determines that the conclusions are documented and implemented, and does not date the auditor's report until they are resolved. An engagement quality review adds a separate restriction: the partner may not release the report until the review is complete, and a disagreement with the reviewer keeps the review from being completed.
 
 </MultipleChoice>
 

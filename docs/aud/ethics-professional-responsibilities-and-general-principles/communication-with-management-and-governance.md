@@ -97,7 +97,7 @@ The requirement covers significant changes, not routine adjustments such as movi
 
 <MultipleChoice id="q-5rq9ag">
 
-Honeycomb & Hollow LLP audits Grizzly Industries, an issuer. At the planning meeting, the engagement partner told the audit committee that the firm planned to rely on Grizzly's controls over inventory and had identified no significant risk related to inventory. In November, tests of controls show that the inventory controls at Grizzly's largest warehouse did not operate for most of the year, and the firm decides to perform substantially more substantive testing of inventory at year-end. Grizzly's CFO agrees with the new approach. What does AS 1301 require the firm to do about the change?
+Honeycomb & Hollow LLP audits Grizzly Industries, an issuer. At the planning meeting, the engagement partner told the audit committee that the firm planned to rely on Grizzly's controls over inventory and had identified no significant risk related to inventory. In November, tests of controls show that the inventory controls at Grizzly's largest warehouse did not operate for most of the year, and the firm decides to perform substantially more substantive testing of inventory at year-end. Grizzly's CFO agrees with the new approach. Under PCAOB auditing standards, what must the firm do about the change?
 
 - Nothing further, because the CFO agreed to the new approach
   > Management's agreement does not replace the communication. AS 1301 requires the auditor to tell the audit committee, which oversees the audit, about significant changes to the planned strategy.

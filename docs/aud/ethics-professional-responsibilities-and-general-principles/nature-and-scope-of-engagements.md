@@ -30,14 +30,14 @@ One review is an exception to that last point. When the firm that audits a nonis
 
 Honeycomb & Hollow LLP audited the Year 1 financial statements of Panda Industries, a nonissuer, and has been engaged to audit its Year 2 statements. Panda's bank also asks the firm to review Panda's financial information for the quarter ended March 31, Year 2, which Panda prepares under the same framework as its annual statements. Which standards govern the review?
 
-- SSARSs (AR-C 90), issued by the ARSC
-  > AR-C 90 governs reviews of a nonissuer's financial statements by an accountant who is not engaged to audit them. When the entity's auditor reviews its interim information, AU-C 930 applies instead.
-- [o] SASs (AU-C 930), issued by the ASB
+- SSARSs, issued by the ARSC
+  > The SSARSs' review standard, AR-C 90, governs reviews of a nonissuer's financial statements by an accountant who is not engaged to audit them. When the entity's auditor reviews its interim information, AU-C 930 applies instead.
+- [o] SASs, issued by the ASB
   > A review of interim financial information by the auditor of the entity's annual financial statements, prepared under the same framework, is performed under AU-C 930, which is part of GAAS.
-- SSAEs (AT-C 210), issued by the ASB
-  > AT-C 210 covers attestation reviews of subject matter other than historical financial statements, such as compliance with a contract. Interim financial information is historical financial information.
-- PCAOB standards (AS 4105)
-  > AS 4105 governs reviews of an issuer's interim financial information. Panda is a nonissuer.
+- SSAEs, issued by the ASB
+  > The SSAEs' review standard, AT-C 210, covers attestation reviews of subject matter other than historical financial statements, such as compliance with a contract. Interim financial information is historical financial information.
+- PCAOB auditing standards, issued by the PCAOB
+  > The PCAOB's AS 4105 governs reviews of an issuer's interim financial information. Panda is a nonissuer.
 
 The standard depends on the kind of entity and on who performs the review. When the firm that audits a nonissuer's annual financial statements reviews its interim financial information, prepared under the same framework, the review follows AU-C 930, a SAS issued by the Auditing Standards Board. An accountant who is not the entity's auditor reviews its financial statements under the SSARSs (AR-C 90). The PCAOB's AS 4105 applies only to issuers.
 
@@ -287,8 +287,8 @@ The administrator of the Polar Inc. 401(k) plan, which is subject to ERISA, enga
   > In an ERISA section 103(a)(3)(C) audit, the certified investment information is excluded from audit procedures, but AU-C 703 still requires the auditor to perform specified procedures on it.
 - The auditor performs no procedures, relying on the certification
   > The election does not remove the auditor's work on the certified information entirely. AU-C 703 still requires specified procedures on it.
-- The auditor reports on it under AU-C 935 as a compliance audit
-  > AU-C 935 governs compliance audits required by law, regulation, or the terms of an award. ERISA plan audits follow AU-C 703, and the election changes only the procedures on the certified investment information.
+- The auditor reports on it in a separate compliance audit report
+  > A compliance audit (AU-C 935) is a different engagement, performed when a law, regulation, or the terms of an award require an opinion on compliance. ERISA plan audits follow AU-C 703, and the election changes only the procedures on the certified investment information.
 
 Audits of employee benefit plans subject to ERISA follow AU-C 703. When plan management elects an ERISA section 103(a)(3)(C) audit, the auditor may exclude from audit procedures the investment information certified by a qualified bank or insurance company, but still performs specified procedures on that information. The size of the investments does not change the rule.
 

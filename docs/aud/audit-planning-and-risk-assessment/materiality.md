@@ -414,7 +414,7 @@ When users would be influenced by smaller misstatements of particular items, the
 
 <MultipleChoice id="q-f8nk2h">
 
-Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, under PCAOB standards. After setting materiality for the financial statements as a whole, it sets a lower amount for each account and disclosure, which it uses to design its procedures and which leaves room for misstatements it does not detect. What does AS 2105 call this amount?
+Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, under PCAOB standards. After setting materiality for the financial statements as a whole, it sets a lower amount for each account and disclosure, which it uses to design its procedures and which leaves room for misstatements it does not detect. What do PCAOB auditing standards call this amount?
 
 - Performance materiality
   > This is the AICPA term for the amount set below overall materiality to design procedures. AS 2105 does not use it.

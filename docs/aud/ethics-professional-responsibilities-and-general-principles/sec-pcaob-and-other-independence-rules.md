@@ -165,7 +165,7 @@ SOX Section 201 and the SEC's rules prohibit nine categories of nonaudit service
 
 <MultipleChoice id="q-e2hk6d">
 
-Bear Co. is an issuer. Its audit committee preapproved tax compliance services from Bear's auditor, Honeycomb & Hollow LLP, after the communications that PCAOB Rule 3524 requires. The partner who leads Bear's audit receives an annual bonus based partly on the tax fees she brings in from Bear. Which of the following is accurate?
+Bear Co. is an issuer. Its audit committee preapproved tax compliance services from Bear's auditor, Honeycomb & Hollow LLP, after the written description and discussion that PCAOB rules require. The partner who leads Bear's audit receives an annual bonus based partly on the tax fees she brings in from Bear. Which of the following is accurate?
 
 - [o] The firm is not independent, because of how the partner is paid
   > The firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client.
@@ -326,15 +326,15 @@ Grizzly Industries is an issuer, and its audit committee would preapprove any se
 - Planning a listed transaction that the IRS has identified as tax avoidance
   > Under Rule 3522, a firm that markets, plans, or opines in favor of a listed transaction or another aggressive tax position transaction for its audit client is not independent, whatever the audit committee approves.
 - Preparing Grizzly's research credit claim for a fee based on the tax saved
-  > A contingent fee from an audit client impairs independence under the SEC's rules. Preapproval cannot cure it.
+  > A fee based on the tax saved is a contingent fee, and the PCAOB's and SEC's rules bar contingent fees from an audit client. Preapproval cannot cure it.
 
-Tax services are not among the services SOX prohibits, so the auditor of an issuer may provide them with audit committee preapproval, within the PCAOB's limits: no confidential or aggressive tax position transactions (Rule 3522), and no tax services to people in financial reporting oversight roles or their immediate family (Rule 3523), except people who are in such a role only because they serve on the board. The SEC's ban on contingent fees from audit clients also applies. Of the four services, only the director's personal return is allowed.
+Tax services are not among the services SOX prohibits, so the auditor of an issuer may provide them with audit committee preapproval, within the PCAOB's limits: no confidential or aggressive tax position transactions (Rule 3522), and no tax services to people in financial reporting oversight roles or their immediate family (Rule 3523), except people who are in such a role only because they serve on the board. The PCAOB's and SEC's bans on contingent fees from audit clients also apply, so a research credit fee based on the tax saved impairs independence. Of the four services, only the director's personal return is allowed.
 
 </MultipleChoice>
 
 <MultipleChoice id="q-vqxut2">
 
-Honeycomb & Hollow LLP initially recommended to Grizzly Industries, an issuer audit client, a restructuring transaction that has a significant purpose of tax avoidance. The transaction is neither a listed transaction nor a confidential transaction, and the firm concludes that the proposed tax treatment is at least more likely than not to be allowed. Grizzly's audit committee will preapprove the service after the communications that PCAOB Rule 3524 requires. May the firm plan the transaction without impairing its independence?
+Honeycomb & Hollow LLP initially recommended to Grizzly Industries, an issuer audit client, a restructuring transaction that has a significant purpose of tax avoidance. The transaction is neither a listed transaction nor a confidential transaction, and the firm concludes that the proposed tax treatment is at least more likely than not to be allowed. Grizzly's audit committee will preapprove the service after the written description and discussion that PCAOB rules require. May the firm plan the transaction without impairing its independence?
 
 - No, because the firm initially recommended the transaction
   > Being recommended by the firm is only part of the definition. A transaction the firm recommended with a significant purpose of tax avoidance is not an aggressive tax position transaction if its proposed treatment is at least more likely than not to be allowed.
@@ -364,7 +364,7 @@ Rule 3523 has one more exception besides the one for directors: a person whose o
 
 <MultipleChoice id="q-2n3vpr">
 
-Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. On April 1, Kodiak hires a longtime individual tax client of the firm as its controller; before that date, she held no role at Kodiak. Under PCAOB Rule 3523, which engagement to prepare her personal tax return may the firm perform without impairing its independence?
+Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. On April 1, Kodiak hires a longtime individual tax client of the firm as its controller; before that date, she held no role at Kodiak. Under the PCAOB's rules on tax services, which engagement to prepare her personal tax return may the firm perform without impairing its independence?
 
 - An engagement signed and begun in May and completed in August
   > The engagement was not in process before April 1, so the exception does not apply. Once she is controller, the firm may not start new tax work for her.
@@ -469,7 +469,7 @@ In January, Year 3, Honeycomb & Hollow LLP is engaged to audit the Year 2 financ
 - [o] The engagement partner owned Ursa Security stock until June, Year 2
   > The DOL rules reach the plan sponsor and apply during the period covered by the financial statements. A direct financial interest in Ursa Security during Year 2 impairs independence even though the partner sold before the engagement began.
 
-The DOL's independence rules for ERISA plan audits are stricter than the AICPA Code: they apply during the engagement, at the date of the opinion, and during the period covered by the financial statements; they reach the plan sponsor as well as the plan; and they prohibit maintaining the plan's financial records. A member of the firm with a direct financial interest in the plan or the sponsor during any of those periods impairs independence. Other professional services to the sponsor, actuarial services, and a fully disassociated former employee are expressly allowed.
+The DOL's independence rules for ERISA plan audits are stricter than the AICPA Code: they apply during the engagement, at the date of the opinion, and during the period covered by the financial statements; they reach the plan sponsor as well as the plan; and they prohibit maintaining the plan's financial records. A member of the firm with a direct financial interest in the plan or the sponsor during any of those periods impairs independence. Other professional services to the sponsor, actuarial services, and a fully disassociated former employee are expressly allowed. The exception for a new auditor's prompt sale of sponsor stock does not help, because it covers only publicly traded securities, and a nonissuer's stock is not publicly traded.
 
 </MultipleChoice>
 
@@ -602,7 +602,7 @@ The SEC's rule lists specific relationships and services that impair independenc
 
 <MultipleChoice id="q-z9ztfm">
 
-Honeycomb & Hollow LLP is about to accept an initial engagement to audit Kodiak Partners, an issuer. Under PCAOB Rule 3526, what must the firm do before accepting the engagement?
+Honeycomb & Hollow LLP is about to accept an initial engagement to audit Kodiak Partners, an issuer. Under PCAOB rules, what must the firm do about its independence before accepting the engagement?
 
 - [o] Describe relevant relationships to the audit committee in writing and discuss them
   > Before accepting an initial engagement, Rule 3526 requires the firm to describe in writing to the audit committee all relationships that may reasonably be thought to bear on independence, discuss their potential effects, and document the discussion.
@@ -636,7 +636,7 @@ This question combines covered persons with the employment cooling-off period. P
 
 <MultipleChoice id="q-zy4ff2">
 
-Kodiak Partners' audit committee is considering whether to preapprove tax compliance services from its auditor, Honeycomb & Hollow LLP. Under PCAOB Rule 3524, which of the following must the firm do before the committee preapproves the services?
+Kodiak Partners' audit committee is considering whether to preapprove tax compliance services from its auditor, Honeycomb & Hollow LLP. Under PCAOB rules, which of the following must the firm do before the committee preapproves the services?
 
 - Show that tax fees will not exceed 5% of the total fees for the year
   > The 5% figure is the de minimis exception for services that were not recognized as nonaudit services at the start. It is not a cap on tax fees.
