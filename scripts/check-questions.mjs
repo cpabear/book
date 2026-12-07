@@ -26,6 +26,7 @@ import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 import multipleChoice from "../plugins/remark-multiple-choice.ts";
 import questionIds from "../plugins/remark-question-ids.ts";
+import practiceAnswers from "../plugins/remark-practice-answers.ts";
 import { QUESTION_ID } from "../plugins/question-ids.ts";
 
 // The MDX compiler and remark plugins Docusaurus uses, resolved from its MDX
@@ -86,7 +87,7 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
 
   try {
     await compile(source, {
-      remarkPlugins: [frontmatter, gfm, comment, directive, math, multipleChoice, questionIds],
+      remarkPlugins: [frontmatter, gfm, comment, directive, math, multipleChoice, questionIds, practiceAnswers],
       format: "mdx",
     });
   } catch (error) {

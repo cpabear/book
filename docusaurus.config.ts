@@ -6,6 +6,7 @@ import rehypeKatex from "rehype-katex";
 import bookRefs from "./plugins/book-refs";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
+import remarkPracticeAnswers from "./plugins/remark-practice-answers";
 import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
@@ -85,8 +86,15 @@ const config: Config = {
           // editUrl: "https://github.com/cpabear/book/",
           // remarkMultipleChoice turns <MultipleChoice> questions into the parts
           // their component reads, and checks them; remarkQuestionIds turns
-          // the ID comments on open-ended questions and exercises into anchors
-          remarkPlugins: [remarkMath, remarkMultipleChoice, remarkQuestionIds],
+          // the ID comments on open-ended questions and exercises into anchors;
+          // remarkPracticeAnswers moves each open-ended question's answer
+          // under it, as a <PracticeQuestion>
+          remarkPlugins: [
+            remarkMath,
+            remarkMultipleChoice,
+            remarkQuestionIds,
+            remarkPracticeAnswers,
+          ],
           rehypePlugins: [rehypeKatex],
         },
         blog: false,
