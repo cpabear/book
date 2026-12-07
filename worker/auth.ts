@@ -1,8 +1,10 @@
 import { betterAuth, type BetterAuthOptions } from "better-auth";
+import { admin } from "better-auth/plugins";
 import { waitUntil } from "cloudflare:workers";
 import type { Provider } from "../src/components/AskAI/protocol";
 import type { Env } from "./env";
 import { hostPatterns } from "./http";
+import { adminEmails, DEFAULT_PLAN, type Member } from "./plans";
 
 // Sign-in with better-auth, stored in D1. Readers sign in with Google or
 // GitHub; the panel (src/components/AskAI) calls better-auth's routes under
@@ -50,6 +52,32 @@ function createAuth(env: Env) {
     baseURL: { allowedHosts: hostPatterns(env), protocol: "auto" },
     basePath: "/api/auth",
     socialProviders,
+    user: {
+      additionalFields: {
+        // The membership plan (worker/plans.ts). Readers cannot set it.
+        plan: {
+          type: "string",
+          required: false,
+          defaultValue: DEFAULT_PLAN,
+          input: false,
+        },
+      },
+    },
+    // Roles ("user" or "admin") and bans, with endpoints under
+    // /api/auth/admin/ that only admins may call.
+    plugins: [admin({ defaultRole: "user", adminRoles: ["admin"] })],
+    databaseHooks: {
+      session: {
+        create: {
+          // Make a reader listed in ADMIN_EMAILS an admin when they sign in,
+          // once their email is verified. Taking an address off the list
+          // does not demote anyone: change their role instead.
+          before: async (session) => {
+            await promoteListedAdmin(env, session.userId);
+          },
+        },
+      },
+    },
     session: {
       // Keep sessions for 30 days, and refresh them once a day of use.
       expiresIn: 60 * 60 * 24 * 30,
@@ -82,7 +110,19 @@ export function getAuth(env: Env): Auth {
   return auth;
 }
 
-export type SessionUser = { id: string; name: string; email: string; image: string | null };
+async function promoteListedAdmin(env: Env, userId: string): Promise<void> {
+  const emails = adminEmails(env);
+  if (emails.length === 0) return;
+  await env.DB.prepare(
+    `update "user" set "role" = 'admin'
+     where "id" = ?1 and "role" <> 'admin' and "emailVerified" = 1
+       and lower("email") in (select value from json_each(?2))`,
+  )
+    .bind(userId, JSON.stringify(emails))
+    .run();
+}
+
+export type SessionUser = Member & { name: string; image: string | null };
 
 /** The signed-in reader, or null. */
 export async function currentUser(
@@ -94,6 +134,14 @@ export async function currentUser(
     headers: request.headers,
   });
   if (!session) return null;
-  const { id, name, email, image } = session.user;
-  return { id, name, email, image: image ?? null };
+  const { id, name, email, emailVerified, image, role, plan } = session.user;
+  return {
+    id,
+    name,
+    email,
+    emailVerified,
+    image: image ?? null,
+    role: role ?? null,
+    plan: plan ?? null,
+  };
 }

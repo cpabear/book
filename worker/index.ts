@@ -4,7 +4,8 @@ import { handleChat, isAvailable } from "./chat";
 import type { Env } from "./env";
 import { handleFeedback } from "./feedback";
 import { apiError, json, onOwnHost } from "./http";
-import { dailyLimit, readUsage } from "./usage";
+import { isAdmin, planOf, questionLimit } from "./plans";
+import { readUsage } from "./usage";
 
 // The book's Worker. Static assets serve every page; wrangler.jsonc sends
 // only /api/* here (run_worker_first), for Ask AI:
@@ -23,11 +24,17 @@ async function handleStatus(request: Request, env: Env): Promise<Response> {
   const status: Status = {
     available,
     providers: available ? configuredProviders(env) : [],
-    limit: dailyLimit(env),
+    limit: questionLimit(null, env) ?? 0,
     user: user
-      ? { name: user.name, email: user.email, image: user.image }
+      ? {
+          name: user.name,
+          email: user.email,
+          image: user.image,
+          plan: planOf(user),
+          admin: isAdmin(user, env),
+        }
       : null,
-    usage: user ? await readUsage(env, user.id) : null,
+    usage: user ? await readUsage(env, user.id, questionLimit(user, env)) : null,
   };
   return json(status);
 }

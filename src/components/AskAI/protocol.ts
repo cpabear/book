@@ -81,8 +81,9 @@ export type FeedbackRequest = {
 /* Responses */
 
 export type Usage = {
-  /** Questions a reader may ask each day (UTC). */
-  limit: number;
+  /** Questions a reader may ask each day (UTC), or null for no limit
+   *  (admins). */
+  limit: number | null;
   used: number;
   /** When the count starts over: the next midnight UTC, as an ISO time. */
   resetsAt: string;
@@ -92,9 +93,17 @@ export type Status = {
   /** False until the site's API key and sign-in are set up. */
   available: boolean;
   providers: Provider[];
-  /** Questions a reader may ask each day. */
+  /** Questions a reader on the free plan may ask each day. */
   limit: number;
-  user: { name: string; email: string; image: string | null } | null;
+  user: {
+    name: string;
+    email: string;
+    image: string | null;
+    /** The membership plan, such as "free" (worker/plans.ts). */
+    plan: string;
+    /** Admins have no daily limit. */
+    admin: boolean;
+  } | null;
   usage: Usage | null;
 };
 

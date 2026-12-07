@@ -1,10 +1,11 @@
-/* The ways into Ask AI: the navbar button, the "Ask AI" button on practice
-   questions, and the button by selected text. */
+/* The ways into Ask AI: the launcher at the bottom right of every page, the
+   "Ask AI" button on practice questions, and the button by selected text. */
 
 /* The launcher: a pill fixed at the bottom right of every page, lined up
-   with Docusaurus's back-to-top button above it, in the text color with the page color for its label, so it reads in both modes without
-   a border. A soft shadow lifts it off the text it floats over. On phones it
-   shows its icon alone. */
+   with Docusaurus's back-to-top button above it. It is set in the text color
+   with the page color for its label, so it reads in both modes without a
+   border, and a soft shadow lifts it off the text it floats over. On phones
+   it shows its icon alone. */
 .launcher {
   position: fixed;
   right: 1.3rem;

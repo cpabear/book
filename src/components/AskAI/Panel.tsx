@@ -687,7 +687,9 @@ function Composer({
 }): React.JSX.Element {
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const usage = state.status?.usage ?? null;
-  const left = usage ? Math.max(0, usage.limit - usage.used) : null;
+  // Null when signed out or with no daily limit (admins).
+  const left =
+    usage && usage.limit !== null ? Math.max(0, usage.limit - usage.used) : null;
 
   useEffect(() => {
     if (!phone && state.open) inputRef.current?.focus();
@@ -776,7 +778,7 @@ function Composer({
             ? "Answers can be wrong. Check them against the chapter."
             : left === 0
               ? `No questions left today. More at ${resetTime(usage!.resetsAt)}.`
-              : `${left} of ${usage!.limit} questions left today. Answers can be wrong.`}
+              : `${left} of ${usage!.limit ?? 0} questions left today. Answers can be wrong.`}
         </span>
         <button type="button" className={styles.textButton} onClick={() => void signOut()}>
           Sign out

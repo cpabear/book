@@ -6,7 +6,7 @@ export interface Env {
 
   /** The Claude model that answers, such as "claude-haiku-5-5". */
   AI_MODEL: string;
-  /** Questions each reader may ask per day (UTC). */
+  /** Questions a reader on the free plan may ask per day (UTC). */
   AI_DAILY_LIMIT: string;
   /** Comma-separated hosts that sign-in accepts as the site's own address,
    *  such as "book.cpabear.com" or "*.workers.dev". */
@@ -21,6 +21,9 @@ export interface Env {
   GOOGLE_CLIENT_SECRET?: string;
   GITHUB_CLIENT_ID?: string;
   GITHUB_CLIENT_SECRET?: string;
+  /** Comma-separated emails of the book's admins, who have no daily limit.
+   *  A secret rather than a var, so the addresses stay out of the repo. */
+  ADMIN_EMAILS?: string;
 
   /** For local testing only: another address for the Claude API, such as a
    *  mock server. Leave it unset in production. */

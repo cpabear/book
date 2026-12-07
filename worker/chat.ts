@@ -27,6 +27,7 @@ import {
 import type { Env } from "./env";
 import { apiError, fromOwnSite, onOwnHost, readJson } from "./http";
 import { SYSTEM_PROMPT } from "./prompts";
+import { questionLimit } from "./plans";
 import { refundQuestion, takeQuestion } from "./usage";
 
 // POST /api/ask-ai/chat: one question from a signed-in reader, answered by
@@ -327,7 +328,7 @@ export async function handleChat(
     );
   }
 
-  const taken = await takeQuestion(env, user.id);
+  const taken = await takeQuestion(env, user.id, questionLimit(user, env));
   if (!taken.allowed) {
     return apiError(
       429,
