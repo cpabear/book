@@ -89,7 +89,7 @@ An internal auditor's data request to Grizzly Inc. asks for "every tuple in the 
 - Each table linked to Vendors that lacks a TaxID field
   > The relation named is Vendors itself. Tables linked to it are other relations, and the request says nothing about them.
 - Each TaxID value that appears on more than one vendor
-  > That would be a test for duplicate TINs, which groups the rows by TaxID. NULL means missing, not repeated.
+  > That would be a test for duplicate tax IDs, which groups the rows by TaxID. NULL means missing, not repeated.
 
 The formal terms and the everyday ones name the same things: a relation is a table, a tuple is a record or row, and an attribute is a field or column. The auditor wants every Vendors record with no taxpayer identification number on file, a useful list, because a vendor without a TIN has skipped a step in vendor approval and cannot be matched to tax records. The query behind the request is `SELECT * FROM Vendors WHERE TaxID IS NULL`.
 
@@ -291,7 +291,7 @@ Bear Co.'s Invoices table has InvoiceID as its primary key and CustomerID as a f
 - Refuse an invoice number that is already in use
   > The primary key on InvoiceID already does that. The proposed constraint is on CustomerID.
 - Refuse to delete a customer that has invoices
-  > That is the foreign key's `RESTRICT` delete rule, a referential action. `UNIQUE` has no effect on deletes from Customers.
+  > That is a delete rule set on the foreign key itself (`RESTRICT`, which refuses to delete a parent record that child records still point to). `UNIQUE` has no effect on deletes from Customers.
 - [o] Refuse a second invoice for the same customer
   > A `UNIQUE` field may hold each customer's ID only once, so every customer could have only one invoice. The one-to-many relationship would become one-to-one.
 
@@ -304,7 +304,7 @@ A foreign key need not be unique, and in Invoices it must not be: one customer h
 Bear Co.'s InvoiceLines table has the composite primary key (InvoiceID, ProductID). Which statement about the InvoiceID field in InvoiceLines is correct?
 
 - It cannot be a foreign key, because it is part of the primary key
-  > A field can be part of a key and a foreign key at once. CustomerTax's CustomerID is even a whole primary key and a foreign key.
+  > A field can be part of a key and a foreign key at once. In a one-to-one design, a foreign key can even be a table's whole primary key.
 - [o] It is part of the primary key and a foreign key to Invoices
   > The pair (InvoiceID, ProductID) identifies each line, and InvoiceID on its own links each line to its invoice, so it does both jobs.
 - It is the whole primary key, so it is unique in InvoiceLines
@@ -458,7 +458,7 @@ Panda Industries is designing a database to track time charged to projects. Each
 - Add a ProjectID foreign key to the Employees table
   > A single foreign key in Employees lets each employee belong to only one project. That is a one-to-many relationship, not many-to-many.
 - Add Project1, Project2, and Project3 fields to the Employees table
-  > Numbered columns are a repeating group, which breaks first normal form. An employee on a fourth project has nowhere to go, and there is no place for the hours.
+  > Numbered columns are a repeating group, which breaks first normal form, the rule that a table holds no repeating fields. An employee on a fourth project has nowhere to go, and there is no place for the hours.
 - [o] Add a table whose key is the pair EmployeeID and ProjectID
   > This junction table turns the many-to-many relationship into two one-to-many relationships. Its composite key identifies each pairing, and it holds the facts about the pairing, such as the hours.
 - Add an EmployeeID foreign key to the Projects table

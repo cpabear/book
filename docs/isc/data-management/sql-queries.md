@@ -230,7 +230,7 @@ What total does the query return?
 - \$24,000
   > This is the total the analyst wanted, invoices 5003 and 5008. It applies the status test to both customers, as if the two customer conditions were in parentheses.
 - \$33,500
-  > This applies the status test only to customer 101 and keeps every invoice of customer 103, reading the condition from left to right. SQL evaluates `AND` first, so the status test binds to customer 103.
+  > This attaches the status test to the wrong customer: customer 101's open invoice (\$18,000) plus both of customer 103's invoices (\$9,500 + \$6,000). `AND` is evaluated first and joins only the conditions next to it, `CustomerID = 103` and the status test, so the status test applies to customer 103 and every invoice of customer 101 is kept.
 - [o] \$36,000
   > `AND` is evaluated before `OR`, so the condition means customer 101 with any status, or customer 103 with a status of Open: \$12,000 + \$18,000 + \$6,000.
 - \$45,500
@@ -372,7 +372,7 @@ Which customers does the query return?
 - Polar Inc. and Grizzly Inc.
   > These are the customers with limits over \$40,000, the result without `NOT`.
 - No customers, because one credit limit is NULL
-  > A NULL in a `NOT IN` list can empty a whole result, but here the NULL affects only its own row. The other four customers are tested normally.
+  > This assumes one unknown value spoils the whole query. `WHERE` tests each row on its own, so the NULL affects only Sun Bear Sporting's row, and the other four customers are tested normally.
 
 A comparison with NULL is unknown, and `NOT` does not change that: not unknown is still unknown. So the query returns Panda Industries and Kodiak Partners and silently leaves out Sun Bear Sporting, the customer with no limit at all, which a credit review most needs to see. Adding `OR CreditLimit IS NULL` brings it in. Whenever a filtered field can be empty, write the test for the empty rows explicitly.
 
@@ -402,7 +402,7 @@ WHERE Status <> 'Paid'
 What total does the query return?
 
 - \$0
-  > This assumes a NULL anywhere in the column empties the result, as a NULL in a `NOT IN` list does. Here each row is compared with 'Paid' on its own, so the NULLs affect only their own rows.
+  > This assumes a NULL anywhere in the column empties the whole result. `WHERE` compares each row with 'Paid' on its own, so the NULLs affect only their own rows.
 - \$5,000
   > This keeps only the open orders, as if `<> 'Paid'` meant `= 'Open'`. Disputed order 804 has not been paid either, so it is included.
 - [o] \$5,800
