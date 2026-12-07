@@ -164,8 +164,8 @@ Panda Industries is designing an employee stock purchase plan that it wants to b
 
 - A 5% discount from the market price on the purchase date
   > A discount of 5% or less from the market price automatically meets the condition on terms, so it does not make the plan compensatory.
-- [o] A purchase price set from the lower of two share prices
-  > Setting the price from the lower of the share price at the start or the end of the offering period is a look-back, an option feature, so the plan is compensatory even with no discount.
+- [o] A look-back to the share price when the offering begins
+  > A look-back sets the price from the lower of the share price at the start and at the end of the offering period. That is an option feature, so the plan is compensatory even with no discount.
 - A right to withdraw before the purchase for a full refund
   > Letting employees cancel before the purchase date and get a refund is one of the features a noncompensatory plan may have.
 - Payment for the shares through payroll withholding
@@ -724,16 +724,16 @@ Being in scope settles only which Topic applies. An in-scope award must still be
 
 Kodiak Partners LLC grants two awards in Year 1. A manager receives Class B units that give her an equity interest in Kodiak and a share of its distributions; they vest after 4 years of service, and Kodiak can never be required to settle them in cash. A sales director receives phantom units that pay cash each year equal to 1% of Kodiak's prior-year net income and share in no sale proceeds. How should Kodiak account for the Class B units and the phantom units, respectively?
 
-- [o] Topic 718 equity award; ASC 710 profit-sharing arrangement
-  > The Class B units are equity issued for service, settled only in units. The phantom units pay on an operating metric, not on the price of equity, so they fall under ASC 710.
-- Topic 718 equity award; Topic 718 liability award
-  > This treats the phantom units as cash-settled share-based awards. Their payout is based on net income, not on the price of Kodiak's equity, and they can never be settled in equity, so they are outside Topic 718.
-- ASC 710 profit-sharing arrangement; Topic 718 liability award
-  > This reverses the two awards. The Class B units give an equity interest, which puts them in Topic 718, and the phantom units pay on net income, which keeps them out.
-- ASC 710 profit-sharing arrangement; ASC 710 profit-sharing arrangement
+- [o] Share-based equity award; profit-sharing arrangement
+  > The Class B units are equity issued for service and settled only in units, so they are an equity-classified share-based payment (Topic 718). The phantom units pay on an operating metric, not on the price of equity, so they are a profit-sharing arrangement (ASC 710).
+- Share-based equity award; share-based liability award
+  > This treats the phantom units as cash-settled share-based awards. Their payout is based on net income, not on the price of Kodiak's equity, and they can never be settled in equity, so they are outside the share-based payment rules of Topic 718.
+- Profit-sharing arrangement; share-based liability award
+  > This reverses the two awards. The Class B units give an equity interest, which makes them a share-based payment, and the phantom units pay on net income, which makes them profit sharing.
+- Profit-sharing arrangement; profit-sharing arrangement
   > This treats the Class B units as profit sharing because they share in profits. An award that gives the holder an equity interest is a share-based payment under Topic 718, whatever it is called.
 
-An award is in Topic 718 if the holder receives an equity interest, or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. The Class B units give an equity interest and are settled only in units, so they are an equity-classified award, measured at grant-date fair value and recognized over the 4 years of service. The phantom units pay a share of net income, an operating metric, and can never be settled in equity, so they are a profit-sharing arrangement under ASC 710.
+An award is in Topic 718 if the holder receives an equity interest, or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. The Class B units give an equity interest and are settled only in units, so they are an equity-classified award, measured at grant-date fair value and recognized over the 4 years of service. The phantom units pay a share of net income, an operating metric, and can never be settled in equity, so they are a profit-sharing arrangement under ASC 710, the general compensation guidance, and Kodiak accrues the payout as it is earned.
 
 </MultipleChoice>
 
@@ -883,14 +883,14 @@ Total grant-date cost is 12,000 × \$5 = \$60,000, of which \$30,000 was recogni
 
 Kodiak Partners LLC grants a manager phantom units. If Kodiak is sold, each phantom unit pays the manager cash equal to the fair value of one of Kodiak's equity units at the sale date. The phantom units share in no annual profits and can never be settled in equity units. How should Kodiak account for the phantom units?
 
-- An ASC 710 profit-sharing plan, accrued as the payout is earned
-  > ASC 710 applies when the payout is based on an operating metric, such as net income, and can never be settled in equity. These units pay the fair value of Kodiak's equity, so they are share-based payments.
-- A Topic 718 equity award, measured once at grant-date fair value
+- A profit-sharing arrangement, accrued as the payout is earned
+  > Profit-sharing treatment (ASC 710) applies when the payout is based on an operating metric, such as net income, and can never be settled in equity. These units pay the fair value of Kodiak's equity, so they are share-based payments.
+- A share-based equity award, measured once at grant-date fair value
   > The units can never be settled in equity units; Kodiak must pay cash. An award settled in cash is a liability, not an equity award.
-- A Topic 718 liability award, measured once at grant-date fair value
+- A share-based liability award, measured once at grant-date fair value
   > Measuring an award once, at the grant date, is the rule for equity-classified awards. A liability award is remeasured at each reporting date until it is settled.
-- [o] A Topic 718 liability award, remeasured at each reporting date
-  > The cash payout is based on the price of Kodiak's equity, which puts the units in Topic 718, and cash settlement makes them a liability, remeasured at each reporting date until settled.
+- [o] A share-based liability award, remeasured at each reporting date
+  > The cash payout is based on the price of Kodiak's equity, which makes the units a share-based payment under Topic 718, and cash settlement makes them a liability, remeasured at each reporting date until settled.
 
 An award is in Topic 718 if the holder receives an equity interest or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. These phantom units pay cash equal to the fair value of Kodiak's equity units, so they are share-based payments, and because they are settled in cash, they are liability-classified. A liability award is remeasured at fair value at each reporting date until it is settled.
 

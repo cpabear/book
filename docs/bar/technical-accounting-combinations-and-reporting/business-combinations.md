@@ -176,7 +176,7 @@ An intangible asset is recognized apart from goodwill if it arises from contract
 
 <MultipleChoice id="q-t3qcev">
 
-On July 1, Year 1, Bear Co. acquires all of the shares of Polar Inc. in a business combination. Polar sells annual software support contracts. Its remaining performance obligations under them total \$250,000, of which customers have paid \$100,000 in advance; the rest has not yet been billed. Polar applies ASC 606 correctly and reports a contract liability of \$100,000, the same amount Bear would have recognized had it originated the contracts. The fair value of the support Polar still owes for the advance payments, based on the cost to provide it plus a normal profit margin, is \$60,000. What amount should Bear recognize as a contract liability for the support contracts on July 1, Year 1?
+On July 1, Year 1, Bear Co. acquires all of the shares of Polar Inc. in a business combination. Polar sells annual software support contracts. Its remaining performance obligations under them total \$250,000, of which customers have paid \$100,000 in advance; the rest has not yet been billed. Polar accounts for the contracts under U.S. GAAP, using the same policies Bear uses, and reports a contract liability of \$100,000 for the advance payments. The fair value of the support Polar still owes for the advance payments, based on the cost to provide it plus a normal profit margin, is \$60,000. What amount should Bear recognize as a contract liability for the support contracts on July 1, Year 1?
 
 - \$0
   > This assumes nothing is owed because Polar, not Bear, received the cash. Bear has taken on Polar's obligation to provide the support that customers have already paid for, so it recognizes the contract liability.
@@ -976,7 +976,7 @@ Because the set is not a business, Polar accounts for an asset acquisition. Its 
 On January 1, Year 1, Kodiak Corp., a private company, pays \$3,000,000 in cash for all of the shares of Cub Entertainment. The identifiable net assets Cub has recorded have a fair value of \$2,200,000. Kodiak also identifies three intangible assets Cub never recorded: customer relationships that cannot be sold or licensed separately, with a fair value of \$300,000; a noncompete agreement, with a fair value of \$100,000; and a patent, with a fair value of \$200,000. Kodiak has elected the private company alternatives to subsume certain intangibles into goodwill and to amortize goodwill over 10 years, and goodwill is not impaired. What carrying amount of goodwill should Kodiak report in its December 31, Year 1, balance sheet?
 
 - \$180,000
-  > This recognizes the customer relationships and the noncompete agreement apart from goodwill, as a public business entity must. Under the private company alternative, both are subsumed into goodwill.
+  > This recognizes the customer relationships and the noncompete agreement apart from goodwill, as a public business entity must, which leaves goodwill of \$200,000 and \$20,000 of amortization. Under the private company alternative, both are subsumed into goodwill.
 - [o] \$540,000
   > Goodwill of \$600,000 (\$3,000,000 less the \$2,200,000 of recorded net assets and the \$200,000 patent), less a year of amortization at \$60,000.
 - \$600,000

@@ -16,7 +16,7 @@ ASC 350-40 applies when software is developed or obtained **solely to meet the e
 
 <MultipleChoice id="q-gkz9hv">
 
-Grizzly Inc. incurred costs on four software projects during Year 2. Which of these projects should Grizzly account for under ASC 350-40 as internal-use software?
+Grizzly Inc. incurred costs on four software projects during Year 2. Which of these projects should Grizzly account for under the guidance for internal-use software?
 
 - Coding a scheduling product to sell to dental offices
   > Software developed to be sold, leased, or otherwise marketed follows ASC 985-20, which treats costs as research and development until technological feasibility.
@@ -139,7 +139,7 @@ Grizzly Inc. is building a payroll system for its own use and has no plan to mar
 | Fees paid to consultants for coding interfaces | 220,000 |
 | Software bought to convert data from the old system | 30,000 |
 | Employee time spent cleansing and converting the old data | 45,000 |
-| Interest capitalized under ASC 835-20 | 12,000 |
+| Interest cost capitalized under the capitalized interest rules | 12,000 |
 | Reengineering the payroll department's business processes | 60,000 |
 | Training payroll staff | 20,000 |
 
