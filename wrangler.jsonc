@@ -1,21 +1,67 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  // The static Docusaurus build, served by Cloudflare Workers.
+  // The static Docusaurus build, served by Cloudflare Workers, plus a small
+  // API for Ask AI (worker/index.ts): sign-in, chat, and feedback.
   // Workers Builds runs `npm run build`, then `npx wrangler deploy` for pushes
   // to main (production) and `npx wrangler preview` for every other branch.
   "name": "cpabear-book",
   "compatibility_date": "2026-10-19",
+  "main": "./worker/index.ts",
   "assets": {
     "directory": "./build",
+    "binding": "ASSETS",
     // Unknown URLs get Docusaurus's 404.html with a 404 status.
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    // Only the API runs Worker code. Pages, redirects, and search files are
+    // served straight from the static assets.
+    "run_worker_first": ["/api/*"]
   },
   // Production is served only at book.cpabear.com. This requires the
   // cpabear.com zone to be active on Cloudflare.
   "routes": [{ "pattern": "book.cpabear.com", "custom_domain": true }],
   "workers_dev": false,
+  // Sign-in accounts, chat messages, ratings, and daily question counts.
+  // Apply migrations/ with `npx wrangler d1 migrations apply cpabear-book`.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cpabear-book",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    // The Claude model that answers Ask AI questions.
+    "AI_MODEL": "claude-haiku-5-5",
+    // Questions each signed-in reader may ask per day (UTC).
+    "AI_DAILY_LIMIT": "10",
+    // Hosts that sign-in accepts as the site's own address.
+    "AUTH_HOSTS": "book.cpabear.com"
+  },
+  // Secrets are set with `npx wrangler secret put <NAME>`, and for local
+  // development in .dev.vars: ANTHROPIC_API_KEY, BETTER_AUTH_SECRET,
+  // GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GITHUB_CLIENT_ID, and
+  // GITHUB_CLIENT_SECRET (see "Ask AI" in AGENTS.md). They are not listed as
+  // required, so the book still deploys without them; Ask AI then says it is
+  // not available.
   // Pull request previews get their own workers.dev URLs, which Cloudflare
-  // marks noindex.
+  // marks noindex. Previews do not inherit the settings above, so they get
+  // their own database, kept apart from production's. Their secrets are set
+  // with `npx wrangler preview secret put <NAME>`.
   "preview_urls": true,
-  "previews": {}
+  "previews": {
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "cpabear-book-preview",
+        "database_id": "00000000-0000-0000-0000-000000000000",
+        "migrations_dir": "migrations"
+      }
+    ],
+    "vars": {
+      "AI_MODEL": "claude-haiku-5-5",
+      "AI_DAILY_LIMIT": "10",
+      "AUTH_HOSTS": "*.workers.dev"
+    }
+  }
 }

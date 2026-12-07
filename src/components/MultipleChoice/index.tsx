@@ -1,6 +1,7 @@
 import React, {
   Children,
   isValidElement,
+  useEffect,
   useId,
   useRef,
   useState,
@@ -8,6 +9,8 @@ import React, {
   type ReactNode,
 } from "react";
 import { Check, RotateCcw, ScrollText, X } from "lucide-react";
+import AskAIButton from "@site/src/components/AskAI/AskAIButton";
+import { reportAnswer } from "@site/src/components/AskAI/store";
 import styles from "./styles.module.css";
 
 /**
@@ -114,6 +117,14 @@ export default function MultipleChoice({
   const groupName = useId();
   const cardRef = useRef<HTMLElement>(null);
 
+  // Ask AI tells the model whether the reader has answered, and offers a
+  // hint before an answer and "Why is my answer wrong?" after a wrong one.
+  const pickedCorrect =
+    submitted && selected !== null ? options[selected]?.correct ?? null : null;
+  useEffect(() => {
+    if (id) reportAnswer(id, submitted ? selected : null, pickedCorrect);
+  }, [id, submitted, selected, pickedCorrect]);
+
   const select = (index: number) => {
     // Picking a choice locks the card and reveals feedback; no Submit step.
     if (submitted) return;
@@ -155,6 +166,14 @@ export default function MultipleChoice({
           </span>
           <span className={styles.headerRule} aria-hidden="true" />
           <span className={styles.headerEnd}>
+            {/* Ask AI works before the reader answers too: it can explain
+                every choice or give a hint. */}
+            {id ? (
+              <AskAIButton
+                compact
+                question={{ id, label: badge, kind: "multiple-choice" }}
+              />
+            ) : null}
             {submitted ? (
               <button
                 type="button"

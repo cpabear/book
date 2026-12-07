@@ -5,6 +5,7 @@ import React, {
   type ReactNode,
 } from "react";
 import { ChevronDown } from "lucide-react";
+import AskAIButton from "@site/src/components/AskAI/AskAIButton";
 import styles from "./styles.module.css";
 
 /**
@@ -53,6 +54,12 @@ export default function PracticeQuestion({
         {/* Plain text, not a link: a link to the question would go nowhere
             new. */}
         {id ? <span className={styles.idText}>{id}</span> : null}
+        {id ? (
+          <AskAIButton
+            className={styles.askAi}
+            question={{ id, label: `Question ${number}`, kind: "problem" }}
+          />
+        ) : null}
       </div>
       <div className={styles.text}>{question}</div>
       {answer ? (

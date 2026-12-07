@@ -13,8 +13,8 @@ import { Moon, Settings, Sun, X } from "lucide-react";
 import styles from "./styles.module.css";
 
 // Reader settings: a gear button in the navbar that opens the reader's text
-// size, light or dark mode, and whether practice questions show in chapters.
-// On desktop they open in a small panel under the button; on phones, in a
+// size, light or dark mode, whether practice questions show in chapters, and
+// whether Ask AI's buttons show. On desktop they open in a small panel under the button; on phones, in a
 // bottom sheet (Base UI's Drawer) that swipes down to close.
 //
 // Text size is a slider with thirteen stops, 5% apart, from 90% to 150%. The
@@ -25,18 +25,16 @@ import styles from "./styles.module.css";
 // Hiding questions sets data-questions="hidden" on <html>, which
 // src/css/custom.css uses to hide every question card, the Review Questions
 // heading and its opening sentence, and that heading's table of contents
-// entry.
+// entry. Turning Ask AI off sets data-ask-ai="off", which hides every
+// element marked data-ask-ai-control.
 //
-// A script in docusaurus.config.ts applies both saved choices before the page
+// A script in docusaurus.config.ts applies the saved choices before the page
 // paints, so keep the storage keys, the stops, and the legacy mapping in sync
 // with it.
 
 export const TEXT_SIZE_KEY = "cpabear-text-size";
-export const QUESTIONS_KEY = "cpabear-questions";
 const TEXT_SIZE_EVENT = "cpabear-text-size-change";
-const QUESTIONS_EVENT = "cpabear-questions-change";
 const SCALE_PROPERTY = "--cpab-text-scale";
-const QUESTIONS_ATTRIBUTE = "data-questions";
 
 // Docusaurus's phone breakpoint: below it the navbar collapses into a drawer
 const PHONE_QUERY = "(max-width: 996px)";
@@ -116,53 +114,69 @@ function percent(index: number): string {
   return `${Math.round(STOPS[index] * 100)}%`;
 }
 
-/* Practice questions */
+/* Switches: practice questions and Ask AI */
 
-function readQuestionsShown(): boolean {
-  return (
-    document.documentElement.getAttribute(QUESTIONS_ATTRIBUTE) !== "hidden"
-  );
+/** A setting that is on by default. Off, it stores `off` under `key` and
+ *  sets `attribute` to `off` on <html>, which src/css/custom.css reads. */
+type Flag = { key: string; attribute: string; off: string; event: string };
+
+export const QUESTIONS_FLAG: Flag = {
+  key: "cpabear-questions",
+  attribute: "data-questions",
+  off: "hidden",
+  event: "cpabear-questions-change",
+};
+
+/** Ask AI's buttons: in the navbar, on practice questions, and by
+ *  selected text. src/components/AskAI closes its panel when this goes off. */
+export const ASK_AI_FLAG: Flag = {
+  key: "cpabear-ask-ai",
+  attribute: "data-ask-ai",
+  off: "off",
+  event: "cpabear-ask-ai-change",
+};
+
+export function isFlagOn(flag: Flag): boolean {
+  return document.documentElement.getAttribute(flag.attribute) !== flag.off;
 }
 
-function applyQuestionsShown(shown: boolean): void {
+function applyFlag(flag: Flag, on: boolean): void {
   const root = document.documentElement;
-  if (shown) {
-    root.removeAttribute(QUESTIONS_ATTRIBUTE);
+  if (on) {
+    root.removeAttribute(flag.attribute);
   } else {
-    root.setAttribute(QUESTIONS_ATTRIBUTE, "hidden");
+    root.setAttribute(flag.attribute, flag.off);
   }
   try {
-    if (shown) {
-      localStorage.removeItem(QUESTIONS_KEY);
+    if (on) {
+      localStorage.removeItem(flag.key);
     } else {
-      localStorage.setItem(QUESTIONS_KEY, "hidden");
+      localStorage.setItem(flag.key, flag.off);
     }
   } catch {
     // As for text size: the choice still applies for this page view.
   }
-  window.dispatchEvent(new CustomEvent(QUESTIONS_EVENT));
+  window.dispatchEvent(new CustomEvent(flag.event));
 }
 
-function useQuestionsShown(): [boolean, (shown: boolean) => void] {
-  const [shown, setShown] = useState(true);
+function useFlag(flag: Flag): [boolean, (on: boolean) => void] {
+  const [on, setOn] = useState(true);
 
   useEffect(() => {
-    const sync = () => setShown(readQuestionsShown());
+    const sync = () => setOn(isFlagOn(flag));
     const syncFromStorage = (event: StorageEvent) => {
-      if (event.key === QUESTIONS_KEY) {
-        applyQuestionsShown(event.newValue !== "hidden");
-      }
+      if (event.key === flag.key) applyFlag(flag, event.newValue !== flag.off);
     };
     sync();
-    window.addEventListener(QUESTIONS_EVENT, sync);
+    window.addEventListener(flag.event, sync);
     window.addEventListener("storage", syncFromStorage);
     return () => {
-      window.removeEventListener(QUESTIONS_EVENT, sync);
+      window.removeEventListener(flag.event, sync);
       window.removeEventListener("storage", syncFromStorage);
     };
-  }, []);
+  }, [flag]);
 
-  return [shown, applyQuestionsShown];
+  return [on, (value: boolean) => applyFlag(flag, value)];
 }
 
 /* The panel */
@@ -267,8 +281,18 @@ function ColorModeSetting(): React.JSX.Element {
   );
 }
 
-function QuestionsSetting(): React.JSX.Element {
-  const [shown, setShown] = useQuestionsShown();
+/** A label and a switch on one row, and under them a description of what
+ *  turning the switch off does (the switch itself shows the state). */
+function SwitchSetting({
+  flag,
+  label,
+  description,
+}: {
+  flag: Flag;
+  label: string;
+  description: string;
+}): React.JSX.Element {
+  const [on, setOn] = useFlag(flag);
   const labelId = useId();
   const hintId = useId();
 
@@ -276,25 +300,22 @@ function QuestionsSetting(): React.JSX.Element {
     <div className={styles.section}>
       <div className={styles.switchRow}>
         <span id={labelId} className={styles.label}>
-          Practice questions
+          {label}
         </span>
         <button
           type="button"
           role="switch"
           className={styles.switch}
-          aria-checked={shown}
+          aria-checked={on}
           aria-labelledby={labelId}
           aria-describedby={hintId}
-          onClick={() => setShown(!shown)}
+          onClick={() => setOn(!on)}
         >
           <span className={styles.switchThumb} />
         </button>
       </div>
-      {/* The switch shows the state, so the description says what it does:
-          it hides multiple-choice questions only. */}
       <span id={hintId} className={styles.hint}>
-        Turn off to hide multiple-choice questions, including review
-        questions. Open-ended questions and exercises stay.
+        {description}
       </span>
     </div>
   );
@@ -305,7 +326,16 @@ function SettingsList(): React.JSX.Element {
     <>
       <TextSizeSetting />
       <ColorModeSetting />
-      <QuestionsSetting />
+      <SwitchSetting
+        flag={QUESTIONS_FLAG}
+        label="Practice questions"
+        description="Turn off to hide multiple-choice questions, including review questions. Open-ended questions and exercises stay."
+      />
+      <SwitchSetting
+        flag={ASK_AI_FLAG}
+        label="Ask AI"
+        description="Turn off to hide the Ask AI buttons in the navbar, on practice questions, and by text you select."
+      />
     </>
   );
 }

@@ -17,6 +17,9 @@
 
 # Misc
 .DS_Store
+# The Worker's local secrets (wrangler dev)
+.dev.vars
+.dev.vars.*
 .env.local
 .env.development.local
 .env.test.local
