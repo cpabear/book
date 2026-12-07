@@ -280,7 +280,7 @@ Three habits guide the choice. Prefer a control that addresses the risk directly
 
 <MultipleChoice id="q-whfqh2">
 
-In its integrated audit of Polar Inc., an issuer, the auditor's risk and control matrix shows three controls over the occurrence of purchases: an automated three-way match on every invoice, the AP supervisor's weekly review of payments over \$100,000, and a monthly comparison of purchases by department with budget. The auditor concludes that the match, supported by effective general IT controls, sufficiently addresses the risk by itself. Under AS 2201, which controls must the auditor test for this assertion?
+In its integrated audit of Polar Inc., an issuer, the auditor's risk and control matrix shows three controls over the occurrence of purchases: an automated three-way match on every invoice, the AP supervisor's weekly review of payments over \$100,000, and a monthly comparison of purchases by department with budget. The auditor concludes that the match, supported by effective general IT controls, sufficiently addresses the risk by itself. Under PCAOB auditing standards, which controls must the auditor test for this assertion?
 
 - All three, because each is mapped to the assertion in the matrix
   > AS 2201 does not require testing every control related to an assertion. Controls that are redundant to the one the conclusion rests on need not be tested.

@@ -45,7 +45,7 @@ The point is to pool what the team knows. The partner and the more experienced m
 
 <MultipleChoice id="q-sj4gyn">
 
-Before fieldwork on the audit of Grizzly Inc., a nonissuer, the engagement partner, the manager, the senior, and the firm's IT specialist hold the engagement team discussion that AU-C 315 requires. Two staff auditors who will test cash and payables join the engagement the following week. Which of the following is required regarding the discussion?
+Before fieldwork on the audit of Grizzly Inc., a nonissuer, the engagement partner, the manager, the senior, and the firm's IT specialist hold the required engagement team discussion. Two staff auditors who will test cash and payables join the engagement the following week. Which of the following is required regarding the discussion?
 
 - The staff auditors must attend a separate discussion before they begin
   > Not every team member has to take part. The engagement partner decides which matters to pass on to members who were not involved.
@@ -168,8 +168,8 @@ In the last week of Year 2, Grizzly Inc. signed a single sales contract worth se
   > Likelihood and magnitude are considered together, and both do not have to be high. A misstatement that is fairly unlikely but would be very large can be assessed near the top of the spectrum.
 - Near the upper end only if the likelihood is high
   > Both do not have to be high. A fairly unlikely misstatement can still sit near the top when its potential magnitude is very large.
-- Only after control risk for revenue is assessed
-  > Inherent risk is assessed before considering any related controls, and SAS 145 requires control risk to be assessed separately.
+- Near the middle, after allowing for revenue controls
+  > This lets the controls pull the assessment down. Inherent risk is assessed before considering any related controls, and SAS 145 requires control risk to be assessed separately.
 
 SAS 145 has the auditor assess inherent risk on a spectrum, from lower to higher, by considering the likelihood of a misstatement and its potential magnitude together. A risk that is both quite likely and potentially large sits near the top, but so can one that is fairly unlikely and would be very large if it occurred, as with a single contract worth several times materiality. Inherent risk is assessed before considering controls; control risk is a separate assessment.
 

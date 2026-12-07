@@ -418,7 +418,7 @@ In responding to the risk of management override at Grizzly Inc., the auditor re
 - The biweekly payroll entries interfaced from the payroll system, net of withholdings
   > Interfaced routine entries are processed by the system in the normal course of business. Payroll fraud is a misappropriation risk addressed elsewhere, not a sign of an override entry.
 - [o] A \$750,000 post-closing entry by the CFO to a seldom-used account, unexplained
-  > The entry has several fraud characteristics: it was made after closing, it is in round numbers, it uses a seldom-used account, it was made by someone who does not normally make entries, and it has no explanation.
+  > The entry has several fraud characteristics: it was made after closing, it is in round numbers, it uses a seldom-used account, and it has no explanation. It was also recorded by the CFO rather than by the staff who normally post entries, another sign the auditor looks for.
 - The monthly utility accrual prepared by a staff accountant and reversed the next month
   > A recurring accrual prepared by the person who normally makes it, and reversed on schedule, is a routine entry with little sign of manipulation.
 

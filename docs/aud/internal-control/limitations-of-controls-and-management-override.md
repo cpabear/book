@@ -569,7 +569,7 @@ Limitations in internal control raise the risk of material misstatement at two l
 
 <MultipleChoice id="q-r97ksy">
 
-In testing the appropriateness of journal entries and other adjustments for Bear Co., a nonissuer, which of the following does AU-C 240 require the auditor to do?
+In testing the appropriateness of journal entries and other adjustments for Bear Co., a nonissuer, which of the following is the auditor required to do?
 
 - Test every manual entry above performance materiality
   > AU-C 240 sets no dollar threshold and does not require testing every entry above any amount. The auditor chooses selection criteria based on the characteristics of fraudulent entries.

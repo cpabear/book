@@ -50,7 +50,7 @@ Even a well-run audit may not detect material noncompliance, for reasons the sta
 
 <MultipleChoice id="q-4rruyu">
 
-During the audit of Polar Inc., a nonissuer, the auditor learns of four matters involving Polar or people connected with it. Which of them is noncompliance by Polar as AU-C 250 defines the term?
+During the audit of Polar Inc., a nonissuer, the auditor learns of four matters involving Polar or people connected with it. Which of them is noncompliance with laws and regulations by Polar, as the auditing standards define the term?
 
 - The sales director's failure to report her own gambling winnings for income tax
   > A director's personal tax return has nothing to do with Polar's business. Personal misconduct unrelated to the entity's business is not noncompliance by the entity.
@@ -105,7 +105,7 @@ For **other laws**, the specified procedures are to **inquire** of management an
 
 <MultipleChoice id="q-hj4gj8">
 
-Panda Industries, a nonissuer, operates chemical plants that are subject to environmental regulations. The regulations do not determine any amounts in Panda's financial statements, but violations could lead to large fines. Besides inquiring of management and those charged with governance about compliance, which of the following procedures does AU-C 250 require the auditor to perform to help identify noncompliance with these regulations?
+Panda Industries, a nonissuer, operates chemical plants that are subject to environmental regulations. The regulations do not determine any amounts in Panda's financial statements, but violations could lead to large fines. Besides inquiring of management and those charged with governance about compliance, which of the following procedures is the auditor required to perform to help identify noncompliance with these regulations?
 
 - Confirm with each regulator that no violations have occurred
   > No such confirmation is required. For laws without a direct effect, the auditor's responsibility is limited to specified procedures and staying alert during the audit.
@@ -373,7 +373,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-qa4t59">
 
-During the audit of Kodiak Corp., a nonissuer, the auditor asks management for written representations about laws and regulations. Which representation does AU-C 250 call for?
+During the audit of Kodiak Corp., a nonissuer, the auditor asks management for written representations about laws and regulations. Which representation is the auditor required to request?
 
 - [o] That it has disclosed all known or suspected noncompliance to the auditor
   > AU-C 250 has the auditor request a written representation that all known or suspected noncompliance whose effects should be considered in preparing the statements has been disclosed to the auditor.
@@ -390,7 +390,7 @@ Among its procedures for laws and regulations, the auditor obtains written repre
 
 <MultipleChoice id="q-aw6tyr">
 
-Grizzly Inc., a nonissuer, asks Honeycomb & Hollow LLP to replace its auditor. As SAS 147 requires, before accepting the engagement Honeycomb asks the predecessor auditor about any identified or suspected fraud and noncompliance with laws and regulations at Grizzly. What must happen before the predecessor answers?
+Grizzly Inc., a nonissuer, asks Honeycomb & Hollow LLP to replace its auditor. As the auditing standards require, before accepting the engagement Honeycomb asks the predecessor auditor about any identified or suspected fraud and noncompliance with laws and regulations at Grizzly. What must happen before the predecessor answers?
 
 - Honeycomb must first accept the engagement and sign the engagement letter
   > SAS 147 requires the inquiries before the successor accepts the engagement, so that what it learns can affect the decision to accept.

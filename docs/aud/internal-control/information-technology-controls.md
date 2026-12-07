@@ -546,8 +546,8 @@ Bear Co. uses an AI tool to estimate the allowance for credit losses on its smal
   > Backups let Bear recover the tool if it is lost. They do not test whether its outputs are accurate.
 - Limiting access to the tool and its training data to two data scientists
   > Restricting access reduces the risk of unauthorized changes, but a model used exactly as intended can still produce wrong estimates.
-- [o] Reviewing the estimates against actual losses before they are recorded
-  > Outputs that are hard to explain can be wrong while looking authoritative. Management review of the outputs before they are recorded, informed by how the tool's past estimates compared with actual losses, addresses that risk directly.
+- [o] Reviewing the estimates against loss history before they are recorded
+  > Outputs that are hard to explain can be wrong while looking authoritative. Management review of the outputs before they are recorded, comparing them with Bear's actual loss experience and with how the tool's past estimates turned out, addresses that risk directly.
 
 For the auditor, an AI tool is another IT application with some distinctive risks: outputs that depend on the quality of the data, models that can be retrained outside change management, outputs that are hard to explain or simply wrong, and bias learned from the data. The controls follow the general IT control pattern of access, change management, and monitoring of performance, plus management review of the tool's outputs before they are recorded. Comparing the tool's past estimates with actual losses is the most direct check on its accuracy.
 

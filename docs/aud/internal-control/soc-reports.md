@@ -60,15 +60,15 @@ The degree of interaction is the extent to which a user entity can, and chooses 
 
 <MultipleChoice id="q-p78m89">
 
-Grizzly Inc. writes checks and makes deposits through a checking account at its bank. Grizzly records every transaction in its own cash records and reconciles the account each month. The bank has no SOC 1 report. How does AU-C 402 affect the auditor's work on Grizzly's cash?
+Grizzly Inc., a nonissuer, writes checks and makes deposits through a checking account at its bank. Grizzly records every transaction in its own cash records and reconciles the account each month. The bank has no SOC 1 report. How do the auditing requirements for an entity that uses a service organization affect the auditor's work on Grizzly's cash?
 
-- [o] It does not apply, so the auditor uses its usual cash procedures
-  > AU-C 402 does not apply to services limited to processing transactions the entity specifically authorizes, in its own account at a financial institution, such as a bank clearing the entity's checks.
-- It applies, and the missing report limits the scope of the audit
+- [o] They do not apply, so the auditor uses its usual cash procedures
+  > AU-C 402, the standard on audits of entities that use a service organization, does not apply to services limited to processing transactions the entity specifically authorizes, in its own account at a financial institution, such as a bank clearing the entity's checks.
+- They apply, and the missing report limits the scope of the audit
   > A missing SOC 1 report could limit the scope only if the services were within AU-C 402 and no other evidence were available. Neither is true here.
-- It applies, so the auditor must test the bank's controls at the bank
+- They apply, so the auditor must test the bank's controls at the bank
   > The bank is not acting as a service organization for the audit. Grizzly authorizes each transaction and keeps its own records.
-- It applies, so the auditor needs a SOC 1 report on the bank's processing
+- They apply, so the auditor needs a SOC 1 report on the bank's processing
   > A bank processing an entity's authorized checking account transactions is outside AU-C 402, so no SOC 1 report is needed.
 
 AU-C 402 covers service organizations whose services are part of the user entity's information system relevant to financial reporting. It does not apply to services limited to processing transactions that the entity specifically authorizes, in the entity's own account at a financial institution, such as a bank's processing of checking account transactions or a broker's processing of the trades the entity orders. Grizzly authorizes every transaction and keeps its own records, so its auditor uses ordinary procedures, such as a bank confirmation and a review of the reconciliations.
@@ -201,7 +201,7 @@ A Type 2 report supports reliance only on controls that operated effectively. Wh
 
 <MultipleChoice id="q-gt3d8x">
 
-Panda Industries' auditor plans to use the SOC 1 Type 2 report of Panda's payroll processor as audit evidence. Under AU-C 402, about which of the following must Panda's auditor be satisfied before using the report?
+Panda Industries is a nonissuer. Its auditor plans to use the SOC 1 Type 2 report of Panda's payroll processor as audit evidence. About which of the following must Panda's auditor be satisfied before using the report?
 
 - [o] The service auditor's competence and independence from the processor
   > The user auditor must be satisfied with the service auditor's professional competence and independence from the service organization, and with the adequacy of the standards under which the report was issued.

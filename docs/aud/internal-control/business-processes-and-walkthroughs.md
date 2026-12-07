@@ -25,7 +25,7 @@ The controls inside these flows are what the blueprint calls **transaction-level
 
 <MultipleChoice id="q-mztkq3">
 
-Under AU-C 315, as revised by SAS 145, which of the following is an information-processing control at Grizzly Inc.?
+In the audit of Grizzly Inc., a nonissuer, which of the following is an information-processing control?
 
 - The CEO's quarterly message to all employees on the code of conduct
   > This is part of the control environment, an entity-level control that makes process controls more reliable but does not act on the data of individual transactions.
@@ -42,7 +42,7 @@ SAS 145 calls the transaction-level controls inside a business process informati
 
 <MultipleChoice id="q-mfja5x">
 
-Bear Co.'s ERP rejects any sales order without a valid customer number, and a clerk compares each day's shipping documents with the invoices the ERP created. Under AU-C 315, as revised by SAS 145, both are information-processing controls, which directly address risks to the integrity of information. What does the integrity of information mean in that definition?
+Bear Co. is a nonissuer. Its ERP rejects any sales order without a valid customer number, and a clerk compares each day's shipping documents with the invoices the ERP created. In the auditing standards' terms, both are information-processing controls, which directly address risks to the integrity of information. What does the integrity of information mean in that definition?
 
 - Its confidentiality, integrity, and availability
   > These are the objectives of information security (the CIA triad). They describe whether systems and data are protected, not the qualities of financial data that information-processing controls address.
@@ -153,7 +153,7 @@ One process is significant in every audit: **financial close and reporting**, wh
 
 <MultipleChoice id="q-r4n5k3">
 
-The auditor of Ursa Security, a nonissuer, plans a substantive approach for every account and does not plan to test the operating effectiveness of any control. Under AU-C 315, which of the following controls must the auditor nonetheless identify and evaluate for design and implementation?
+The auditor of Ursa Security, a nonissuer, plans a substantive approach for every account and does not plan to test the operating effectiveness of any control. Which of the following controls must the auditor nonetheless identify and evaluate for design and implementation?
 
 - [o] Controls over journal entries, including nonstandard entries
   > AU-C 315 always includes controls over journal entries among the controls the auditor identifies, because management override usually works through entries made outside the normal flow.
@@ -170,7 +170,7 @@ Under AU-C 315, the auditor identifies the controls that address risks of materi
 
 <MultipleChoice id="q-as3rck">
 
-Polar Inc. is an issuer, and its auditor is performing an integrated audit. Polar's controller prepares the consolidated financial statements from the general ledger in a set of spreadsheets and records several topside consolidating entries each quarter. Under AS 2201, what must the auditor evaluate about Polar's period-end financial reporting process?
+Polar Inc. is an issuer, and its auditor is performing an integrated audit. Polar's controller prepares the consolidated financial statements from the general ledger in a set of spreadsheets and records several topside consolidating entries each quarter. Under PCAOB auditing standards, what must the auditor evaluate about Polar's period-end financial reporting process?
 
 - The controls over the standard entries that post automatically from the subledgers
   > Routine postings from the subledgers belong to the transaction processes. The period-end evaluation reaches the topside and consolidating entries, which are made outside the normal flow and are where override is most likely.
@@ -212,7 +212,7 @@ AU-C 540 requires the auditor to understand how management makes its estimates, 
 
 <MultipleChoice id="q-p67dq5">
 
-Panda Industries estimates its allowance for credit losses by sorting receivables into aging categories, applying a historical loss rate to each category in a spreadsheet, and adjusting the rates for management's forecast of economic conditions. In understanding this process under AU-C 540, which of the following is an assumption?
+Panda Industries estimates its allowance for credit losses by sorting receivables into aging categories, applying a historical loss rate to each category in a spreadsheet, and adjusting the rates for management's forecast of economic conditions. In understanding how management makes this estimate, which of the following should the auditor treat as an assumption?
 
 - The receivables balances in each aging category
   > The balances are data: facts the method works on, drawn from the receivables records.
@@ -312,7 +312,7 @@ A **walkthrough** follows a transaction from origination through the entity's pr
 
 <MultipleChoice id="q-w9fy3n">
 
-Polar Inc. is an issuer, and its auditor is performing an integrated audit. Polar's internal audit department has prepared detailed walkthroughs of each significant process. How may the auditor meet AS 2201's requirement to understand the flow of transactions and identify the points at which a material misstatement could arise?
+Polar Inc. is an issuer, and its auditor is performing an integrated audit. Polar's internal audit department has prepared detailed walkthroughs of each significant process. Under PCAOB auditing standards, how may the auditor meet the requirement to understand the flow of transactions and identify the points at which a material misstatement could arise?
 
 - By relying on internal audit's walkthroughs after evaluating its competence and objectivity
   > AS 2201 lets the auditor use the work of others in some tests of controls, but it requires the auditor to achieve these objectives personally or by supervising those who provide direct assistance.
@@ -329,7 +329,7 @@ In an integrated audit, AS 2201 paragraph .34 requires the auditor to understand
 
 <MultipleChoice id="q-zumwrq">
 
-Panda Industries is a nonissuer. Its auditor has identified the controls in Panda's revenue process that address risks of material misstatement at the assertion level, and plans a fully substantive approach with no reliance on any of them. Which of the following is correct about the auditor's work on those controls under AU-C 315?
+Panda Industries is a nonissuer. Its auditor has identified the controls in Panda's revenue process that address risks of material misstatement at the assertion level, and plans a fully substantive approach with no reliance on any of them. Which of the following is correct about the auditor's work on those controls?
 
 - A walkthrough of each significant process is required in every audit
   > AU-C 315 does not require a walkthrough. A walkthrough is the usual way to go beyond inquiry, but other procedures, such as inspecting evidence that a control was performed, can serve.
@@ -418,7 +418,7 @@ A walkthrough confirms the auditor's understanding and supports conclusions on d
 
 <MultipleChoice id="q-wsje2z">
 
-In a walkthrough at Kodiak Corp., a nonissuer, the auditor inspects the ERP's configuration and watches the system reject a sales order entered below the approved price. The auditor wants these procedures to serve also as the test of the control's operating effectiveness for the year, and they meet the requirements of a test of controls. Under AU-C 315, what else must be true?
+In a walkthrough at Kodiak Corp., a nonissuer, the auditor inspects the ERP's configuration and watches the system reject a sales order entered below the approved price. The auditor wants these procedures to serve also as the test of the control's operating effectiveness for the year, and they meet the requirements of a test of controls. What else must be true for them to serve as that test?
 
 - [o] General IT controls provide for its consistent operation
   > Under AU-C 315, design and implementation procedures on an automated control can serve as a test of operating effectiveness only if general IT controls, such as those over program changes and access, keep it operating the same way all period.
