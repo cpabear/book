@@ -551,7 +551,7 @@ The measurement focus decides which resources a statement reports. The General F
 
 <MultipleChoice id="q-4yan2v">
 
-The state shares a motor fuel tax with Bear City, and state law requires the city to spend its share on road maintenance. During its fiscal year ended December 31, Year 1, the city received \$1,100,000 for fuel sold from January through November. On January 20, Year 2, it received \$100,000 for fuel sold in December, Year 1. Bear City treats revenues other than property taxes as available if they are collected within 60 days after year-end. In which fund, and in what amount, should Bear City report motor fuel tax revenue for Year 1?
+The state shares a motor fuel tax with Bear City, and state law requires the city to spend its share on road maintenance. During its fiscal year ended December 31, Year 1, the city received \$1,100,000 for fuel sold from January through November. On January 20, Year 2, it received \$100,000 for fuel sold in December, Year 1. Bear City treats revenues other than property taxes as available if they are collected within 60 days after year-end. In which fund and in what amount should Bear City report motor fuel tax revenue for Year 1, respectively?
 
 - Capital projects fund; \$1,200,000
   > A capital projects fund reports resources for acquiring or building capital assets. Maintaining existing roads is an operating purpose.
@@ -602,7 +602,7 @@ Internal service funds are proprietary funds, but because they mainly serve the 
 
 <MultipleChoice id="q-wrs9z7">
 
-Grizzly County runs an investment pool for its own funds and for four school districts, which are separate governments outside the county's reporting entity. The pool is held in a trust that meets GASB's criteria for a fiduciary trust. At December 31, Year 1, the pool's net position was \$50,000,000, of which \$18,000,000 belonged to the school districts. In which fund, and in what amount, should Grizzly County report the pool's net position held for the school districts?
+Grizzly County runs an investment pool for its own funds and for four school districts, which are separate governments outside the county's reporting entity. The pool is held in a trust that meets GASB's criteria for a fiduciary trust. At December 31, Year 1, the pool's net position was \$50,000,000, of which \$18,000,000 belonged to the school districts. In which fund and in what amount should Grizzly County report the pool's net position held for the school districts, respectively?
 
 - Custodial fund; \$18,000,000
   > A custodial fund reports resources held for others outside a qualifying trust. The external portion of an investment pool held in a trust has a fund type of its own.

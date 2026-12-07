@@ -456,7 +456,7 @@ Dr. Loss on disposal of equipment[lo] 6,000
 Grizzly Inc.'s fixed asset register computes depreciation, which Grizzly posts to its general ledger. At December 31, Year 2, after recording Year 2 depreciation, a machine had a cost of \$128,000, accumulated depreciation of \$64,000, and 4 years of remaining useful life with no salvage value. Its undiscounted future cash flows were \$50,000 and its fair value was \$40,000, so Grizzly recorded an impairment loss in the ledger. The register was not updated. What amount should Grizzly report as depreciation on the machine for Year 3?
 
 - \$5,000
-  > This spreads the new carrying amount over the machine's original 8-year life. After an impairment, the written-down amount is depreciated over the remaining useful life of 4 years.
+  > This spreads the new carrying amount over the machine's original 8-year life (\$40,000 ÷ 8): half its cost has been depreciated, so 4 years have passed and 4 remain. After an impairment, the written-down amount is depreciated over the remaining useful life of 4 years.
 - [o] \$10,000
   > The impairment writes the machine down to its \$40,000 fair value, which becomes its new cost basis, depreciated over the 4 remaining years.
 - \$12,500
@@ -689,7 +689,7 @@ Kodiak Partners' equipment rollforward for Year 2 shows:
 The additions include a \$90,000 machine acquired on September 1, Year 2, by signing a three-year note payable to the seller, with the first payment due September 1, Year 3. Kodiak paid cash for the other additions when it bought them. The equipment disposed of was sold for \$12,000 cash, at a \$3,000 gain. What amount should Kodiak report as cash paid to purchase equipment in the investing section of its Year 2 statement of cash flows?
 
 - \$120,000
-  > This starts from the \$210,000 net increase in the cost balance. The disposal reduced the balance without any purchase, so cash paid starts from the \$260,000 of additions.
+  > This starts from the \$210,000 net increase in the cost balance (\$1,010,000 - \$800,000) and subtracts the \$90,000 machine. The disposal reduced the balance without any purchase, so cash paid starts from the \$260,000 of additions.
 - \$158,000
   > This nets the \$12,000 of proceeds from the sale against the purchases. Proceeds and purchases are reported separately in investing activities.
 - [o] \$170,000
