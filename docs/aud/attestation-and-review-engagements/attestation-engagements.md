@@ -25,7 +25,7 @@ The **responsible party** is the party responsible for the subject matter, usual
 
 **Example:** Bear Co. engages a CPA to examine its cybersecurity risk management program. The subject matter is management's description of the program and the effectiveness of its controls. The criteria are the description criteria and trust services criteria the AICPA publishes for cybersecurity examinations. Because those criteria are suitable and publicly available, the engagement can proceed.
 
-<MultipleChoice>
+<MultipleChoice id="q-e6myfr">
 
 Bear Co. pays royalties to Grizzly Inc. under a license agreement. Bear engages a CPA to examine its schedule of royalties payable to Grizzly for Year 2, measured against the royalty terms of the agreement, and Bear's management provides a written assertion about the schedule. The agreement is confidential, so its terms are available only to Bear and Grizzly. The CPA concludes that the terms are relevant, objective, measurable, and complete. How does the limited availability of the criteria affect the engagement?
 
@@ -42,7 +42,7 @@ Suitable criteria are relevant, objective, measurable, and complete, and they mu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dr3edj">
 
 Panda Industries asks a CPA to examine its statement that its three plants met an energy-use target for Year 2. The criteria were written by an outside engineering firm with no stake in the results, are published on Panda's website, and spell out exactly how to measure each kilowatt-hour so that different measurers reach the same totals. But they count electricity only and leave out natural gas, which supplies 40% of the energy the plants use. Which characteristic of suitable criteria do the criteria lack?
 
@@ -71,7 +71,7 @@ Suitable criteria are relevant, objective, measurable, and complete. These crite
 
 The assurance ladder mirrors the one for financial statements: an examination is like an audit, a review is like a review of financial statements, and an AUP engagement gives only findings.
 
-<MultipleChoice>
+<MultipleChoice id="q-nwcvek">
 
 Polar Inc. engages a CPA who is independent of it to report on its statement of greenhouse gas emissions for Year 2, measured against suitable, publicly available criteria. Polar's management provides a written assertion about the statement, and Polar's lenders want the highest level of assurance available under the SSAEs. Which of the following should the CPA's report contain?
 
@@ -103,7 +103,7 @@ When the subject matter is **materially misstated**, the practitioner expresses 
 
 **Example:** Kodiak Partners, a service organization, engages a CPA firm to examine its description of its system and the design and operating effectiveness of its controls, measured against the AICPA's trust services criteria. This is a SOC 2 engagement, an assertion-based examination, and the firm issues an opinion. A SOC 1 engagement, which covers controls relevant to user entities' financial reporting, is also an examination, performed under AT-C 320; the [SOC Reports](../internal-control/soc-reports.md) chapter compares the two.
 
-<MultipleChoice>
+<MultipleChoice id="q-r9nkeb">
 
 Grizzly Inc. engages a CPA to examine its schedule of water usage for Year 2, measured against criteria described in the notes to the schedule. Management provides a written assertion that the schedule is presented in accordance with the criteria. The CPA finds that usage at one of Grizzly's six plants is understated by an amount that is material but not pervasive, and management will not revise the schedule. How should the CPA report?
 
@@ -120,7 +120,7 @@ In an assertion-based examination under AT-C 205, the practitioner may usually r
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a9tvde">
 
 Kodiak Partners engages a CPA to measure its Year 2 greenhouse gas emissions against a published emissions protocol and to express an opinion on the results. The protocol is suitable and publicly available. Kodiak's management accepts responsibility for its emissions but has not measured them itself and will not provide a written assertion about them. Which engagement may the CPA perform?
 
@@ -151,7 +151,7 @@ The SSAEs do **not** permit a review of **prospective financial information**, *
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-pghhe2">
 
 Panda Industries wants a CPA who is independent of it to provide limited assurance, at less cost than an examination, on one of several subject matters. Panda's historical financial statements are audited each year. On which of the following may the CPA perform a review engagement under the SSAEs?
 
@@ -190,7 +190,7 @@ The AUP report includes:
 
 **Example:** Panda Industries is applying for a loan. The bank wants to know whether Panda's receivables aging schedule foots and whether selected customer balances agree to invoices. Panda engages a CPA to perform exactly those procedures. The CPA reports the procedures and the findings (for example, "The schedule footed without exception; two of 25 balances differed from the invoices by a total of \$3,400"). The CPA does not say whether the receivables are fairly stated.
 
-<MultipleChoice>
+<MultipleChoice id="q-fxj8nb">
 
 A bank engages a CPA to perform agreed-upon procedures on the accounts receivable of Panda Industries, which has applied for a loan. Midway through the engagement, the bank asks the CPA to add a procedure: compare the invoice dates of 20 selected receivables with the aging categories in Panda's aged trial balance. The CPA helped the bank word the new procedure. Which of the following must the CPA obtain before issuing the report?
 
@@ -207,7 +207,7 @@ AT-C 215, as revised by SSAE 19, makes the engaging party (the bank) responsible
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-78sbsy">
 
 Kodiak Bank engages a CPA to perform agreed-upon procedures on the accounts receivable records of Panda Industries, which has applied to Kodiak Bank for a loan. Panda's management is responsible for the records. Which of the following would impair the CPA's independence for this engagement?
 
@@ -230,7 +230,7 @@ Because users draw their own conclusions in an AUP engagement, the practitioner 
 
 **Example:** Kodiak Bank engages a CPA to compare 30 of Panda Industries' customer balances with the related invoices and agrees that differences under \$100 need not be reported. The CPA finds five differences: \$40, \$60, \$95, \$180, and \$2,300. The report describes the \$100 limit and lists the two differences above it, \$180 and \$2,300. Without the agreed limit, the report would list all five, including the \$195 of small differences.
 
-<MultipleChoice>
+<MultipleChoice id="q-6hsw5w">
 
 Kodiak Bank engages a CPA to perform agreed-upon procedures on the accounts receivable of Panda Industries, which has applied for a \$4,000,000 loan. One procedure compares 40 customer balances with the related invoices. Kodiak Bank and the CPA agree in the engagement letter that differences of less than \$250 will not be reported. The CPA finds seven differences: four under \$250 that total \$410, and three of \$900, \$1,600, and \$5,200. Which of the following should the CPA's report include?
 
@@ -262,7 +262,7 @@ A practitioner may **examine**, **compile**, or perform **agreed-upon procedures
 
 **Example:** Grizzly Inc. prepares a three-year forecast assuming 8% annual revenue growth under current market conditions and asks its CPA to examine it. The CPA evaluates whether the assumptions are reasonable and the presentation follows AICPA guidelines, then issues an examination opinion. The report also warns that actual results will usually differ from the forecast.
 
-<MultipleChoice>
+<MultipleChoice id="q-hst26u">
 
 Grizzly Inc. prepares financial statements for the next three years based on the hypothetical assumption that it builds a second plant, and it engages its CPA to examine them. Grizzly's historical statements are audited, and the CPA finds the assumptions reasonable. To which of the following may Grizzly appropriately give the statements and the CPA's examination report?
 
@@ -287,7 +287,7 @@ The compilation report has the usual AR-C 80 elements, including the statement t
 
 **Example:** Kodiak Corp. asks its CPA to compile a forecast of its next two years' results. Kodiak's draft lists projected sales and expenses but no assumptions, so the CPA asks Kodiak to add the summary of significant assumptions (unit sales growth of 4%, a 2% price increase, and stable labor costs) before issuing any report. Once Kodiak adds it, the CPA's report states that the forecasted results may not be achieved and that the CPA assumes no responsibility to update the report.
 
-<MultipleChoice>
+<MultipleChoice id="q-ab92mc">
 
 Polar Inc., a nonissuer, engages its CPA to compile a financial forecast of its results for the next two years, which Polar will give to its suppliers. The forecast includes a summary of significant assumptions, and the CPA is independent of Polar. Which of the following statements must the CPA's compilation report include?
 
@@ -304,7 +304,7 @@ Since SSARS 23, a compilation of prospective financial information is an SSARS e
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-839p2v">
 
 Bear Co., a nonissuer, engages its CPA to compile a financial projection of its results for the next two years if it acquires a competitor, an acquisition Bear's board has not yet approved. Bear will use the projection in negotiating a loan with Kodiak Bank. Bear's draft includes a summary of significant assumptions, but management refuses to identify the acquisition as a hypothetical assumption or to describe the limitations on the projection's usefulness. What should the CPA do?
 
@@ -329,7 +329,7 @@ A compilation of prospective financial information is an SSARS engagement under 
 
 **Example:** Cub Entertainment acquires a smaller media company and prepares pro forma statements showing combined operations as if the acquisition had occurred at the beginning of the year. Because Cub's historical statements were reviewed, not audited, the CPA can review the pro forma information but cannot examine it.
 
-<MultipleChoice>
+<MultipleChoice id="q-93mnyz">
 
 Bear Co. acquires Polar Inc., a significant business, and prepares pro forma financial information showing combined results for Year 2 as if the acquisition had occurred on January 1, Year 2. Bear's Year 2 financial statements were audited; Polar's were reviewed but not audited. Bear asks its CPA for the highest level of assurance available on the pro forma information. What may the CPA provide?
 
@@ -358,7 +358,7 @@ A review gives a negative-form conclusion on the same three matters. The report 
 
 **Example:** Grizzly Inc. acquires a smaller company and presents a pro forma income statement as if the acquisition had occurred at the start of the year. Management assumes, among other things, that the \$1,000,000 loan used to pay for the acquisition would have carried 6% interest for the full year. The practitioner considers whether that assumption is a reasonable basis, checks that the adjustment adds \$60,000 of interest expense, and checks that the pro forma column adds the adjustment to the historical amounts correctly. The opinion does not say whether Grizzly's historical statements are fairly presented; the audit report on them does that.
 
-<MultipleChoice>
+<MultipleChoice id="q-hkuxdm">
 
 Bear Co. sold its furniture division and engages Honeycomb & Hollow LLP to examine pro forma financial information showing Bear's Year 2 income as if the sale had occurred on January 1, Year 2. Bear's Year 2 statements were audited. Management assumes that the division's \$2,000,000 of revenue and \$1,500,000 of expenses are removed and that the sale proceeds repaid a loan that carried \$100,000 of interest expense. The practitioner finds these assumptions reasonable, and the adjustments column reflects them correctly. Historical income before taxes was \$3,000,000, but the pro forma column shows \$2,400,000. Which part of the practitioner's opinion does this affect?
 
@@ -387,7 +387,7 @@ Under **AT-C 315**, a practitioner may **examine** an entity's compliance with s
 
 Some attestation engagements involve more than one firm. **SSAE 23** aligned the attestation standards with the quality management standards and replaced the old term "other practitioner" with two terms. A **participating practitioner** performs work on the engagement as a member of the engagement team, under the engagement partner's direction and supervision. A **referred-to practitioner** reports on part of the subject matter and is not on the engagement team; the practitioner's report may refer to that work. SSAE 23 applies to engagements beginning on or after December 15, 2025.
 
-<MultipleChoice>
+<MultipleChoice id="q-nt7hy7">
 
 Bear Co. engages Honeycomb & Hollow LLP to examine its statement of greenhouse gas emissions for Year 2. Two other firms help. Thicket & Den LLP lends staff who test emissions data at Bear's plants under the direction and supervision of Honeycomb & Hollow's engagement partner. Birch & Burrow CPAs examines the emissions of Bear's foreign subsidiary, issues its own report on that part, and is not on Honeycomb & Hollow's engagement team; Honeycomb & Hollow plans to refer to that report. Under SSAE 23, how should Honeycomb & Hollow describe Thicket & Den and Birch & Burrow, respectively?
 
@@ -422,7 +422,7 @@ SSAE 23 replaced the old term "other practitioner" with two terms. A participati
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-3dj7vz">
 
 Kodiak Partners processes payroll for hundreds of employers. The auditors of those employers need a report on the design and operating effectiveness of Kodiak's controls that are relevant to their clients' financial reporting, and they want an opinion, not just findings. Kodiak's management will provide a written assertion. Which engagement should Kodiak request?
 
@@ -439,7 +439,7 @@ Controls at a service organization that matter to user entities' financial repor
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-y6b7ru">
 
 Grizzly Inc. engages a CPA to examine its schedule of royalties receivable from eight licensees for Year 2, measured against the terms of the license agreements, and Grizzly's management provides a written assertion. One licensee will not let the CPA see the sales records on which its royalties are based, and no other procedures can provide the evidence. How should the CPA report if the possible effects of this limitation are material but not pervasive, and if they are material and pervasive, respectively?
 
@@ -456,7 +456,7 @@ An examination follows the same logic as an audit. A material misstatement that 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ufsy3m">
 
 Polar Inc. engages a CPA who is independent of it to review its statement of greenhouse gas emissions for Year 2 under AT-C 210, measured against a published emissions protocol. Polar's lenders accept limited assurance, and the review finds no problems. Which of the following statements should the CPA's review report include?
 
@@ -473,7 +473,7 @@ A review under AT-C 210 gives limited assurance, mainly through inquiry and anal
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jdbr85">
 
 Kodiak Bank engages a CPA to perform agreed-upon procedures on the inventory records of Panda Industries, which has applied for a loan. Panda's other lenders would also like to read the report. The CPA sees no need to restrict the report's use, and Kodiak Bank has acknowledged that the procedures are appropriate for its purpose. Which of the following is true of the CPA's report?
 
@@ -490,7 +490,7 @@ Under AT-C 215, as revised by SSAE 19, an agreed-upon procedures report includes
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ewc7aq">
 
 Panda Industries engages a CPA who is independent of it to examine its financial forecast for the next two years, which it plans to include in a public offering document. The forecast assumes 6% annual sales growth under current market conditions, and its presentation follows the AICPA guidelines. Which of the following statements belongs in the CPA's examination report?
 
@@ -507,7 +507,7 @@ An examination of prospective financial information under AT-C 305 ends in an op
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-epz6tw">
 
 Kodiak Bank requires Panda Industries to provide a CPA's report on Panda's compliance with the covenants in its loan agreement for Year 2. Panda approaches a CPA who serves on Panda's board of directors. Kodiak Bank would accept an examination, a review, or agreed-upon procedures, and offers to engage the CPA itself if that helps. What should the CPA do?
 

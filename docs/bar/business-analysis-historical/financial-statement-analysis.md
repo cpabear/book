@@ -36,7 +36,7 @@ $$
 
 Bear Co.'s revenue grew each year, but the rate of growth slowed from 15% to 10%. The numbers alone cannot say why. An analyst would look for a cause, such as market saturation, pricing pressure, or a deliberate change in strategy.
 
-<MultipleChoice>
+<MultipleChoice id="q-9vn2f9">
 
 Grizzly Inc. reported the following:
 
@@ -72,7 +72,7 @@ With 20X1 as the base, Bear Co.'s revenue indexes are 100.0, 115.0 (\$920,000 ÷
 
 Two cautions. First, a change in an index is measured in points of the base year, not as a percentage of the prior year. Bear Co.'s revenue index rose 11.5 points from 20X2 to 20X3, but revenue grew 10.0% that year (\$92,000 ÷ \$920,000). Only a change from the base year reads directly as a percentage. Second, a base year with a zero or negative amount, such as a net loss, makes the indexes meaningless, so the base year should be a typical one with a positive amount.
 
-<MultipleChoice>
+<MultipleChoice id="q-v9vb37">
 
 Panda Industries reported the following:
 
@@ -117,7 +117,7 @@ $$
 
 Because every line is a percentage, common-size statements let you compare companies of different sizes, or compare a company with its industry average. If a competitor spends 30% of revenue on operating expenses, Bear Co.'s 24% suggests tighter cost control, or perhaps underinvestment in selling and administration.
 
-<MultipleChoice>
+<MultipleChoice id="q-9t5f8r">
 
 Polar Inc. reported net revenue of \$800,000 and cost of goods sold of \$480,000 for Year 1. In Year 2, net revenue increased 25%, cost of goods sold increased 20%, and operating expenses increased 10%. What was Polar's gross margin percentage for Year 2?
 
@@ -174,7 +174,7 @@ A current ratio above 1.0 does **not** guarantee that the entity can pay its bil
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-x6k8re">
 
 At December 31, Year 2, Panda Industries reported the following:
 
@@ -233,7 +233,7 @@ $$
 \text{ROE} = \frac{101{,}200}{520{,}000} = 19.5\%
 $$
 
-<MultipleChoice>
+<MultipleChoice id="q-nemj93">
 
 Cub Entertainment reported net income of \$180,000 on net revenue of \$1,500,000 for Year 2. Its total assets were \$1,100,000 at the start of Year 2 and \$1,300,000 at the end, and its stockholders' equity was \$700,000 at the start and \$800,000 at the end. What was Cub's return on equity for Year 2?
 
@@ -278,7 +278,7 @@ $$
 
 Grizzly earns four dollars of operating income for every dollar of interest. That is a comfortable cushion, but lenders often write a minimum coverage ratio into loan covenants, so the analyst should compare 4.0x with any covenant in the debt agreement.
 
-<MultipleChoice>
+<MultipleChoice id="q-5u37xm">
 
 Grizzly Inc. reported the following for Year 2: net income of \$300,000, income tax expense of \$100,000, interest expense of \$80,000, depreciation expense of \$60,000, and principal repayments on long-term debt of \$150,000. What was Grizzly's times interest earned ratio for Year 2?
 
@@ -331,7 +331,7 @@ $$
 
 Cub collects its receivables in about a month and holds inventory for about two and a half months. Whether that is good depends on its credit terms and its industry, which is why ratios are most useful when compared with a benchmark.
 
-<MultipleChoice>
+<MultipleChoice id="q-2gr8fz">
 
 Cub Entertainment's Year 2 sales were \$1,200,000, of which \$240,000 were cash sales, and its cost of sales was \$720,000. Its net accounts receivable were \$100,000 at the start of Year 2 and \$140,000 at the end. Using a 365-day year, what were Cub's days sales outstanding for Year 2?
 
@@ -348,7 +348,7 @@ Receivables turnover is net credit sales divided by average net receivables: (\$
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-n6ph2s">
 
 Polar Inc. reported Year 2 net sales of \$2,190,000 and cost of goods sold of \$1,460,000. Its inventory was \$170,000 at January 1, Year 2, and \$230,000 at December 31, Year 2. Using a 365-day year, what were Polar's days in inventory for Year 2?
 
@@ -382,7 +382,7 @@ Grizzly Inc. uses LIFO. Its inventory was \$460,000 at the start of 20X3 and \$5
 
 On a FIFO basis Grizzly turns its inventory 4.0 times, not 5.0. Comparing its reported 5.0 with a FIFO competitor's turnover would credit Grizzly with an efficiency that comes only from its accounting method.
 
-<MultipleChoice>
+<MultipleChoice id="q-sp2v62">
 
 Kodiak Partners uses LIFO. For Year 2 it reported sales of \$5,000,000, cost of goods sold of \$3,800,000, and operating expenses of \$700,000. Its notes disclose a LIFO reserve of \$250,000 at the start of Year 2 and \$350,000 at the end. What would Kodiak's gross margin percentage for Year 2 have been on a FIFO basis?
 
@@ -399,7 +399,7 @@ FIFO cost of goods sold is LIFO cost of goods sold less the increase in the LIFO
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3spdhx">
 
 Polar Inc. uses LIFO, and a competitor that is identical in every other way uses FIFO. Prices of their inventory have risen steadily for several years, and both companies' inventory quantities have been stable. Ignore income taxes. Compared with the competitor's, how will Polar's inventory turnover and current ratio compare, respectively?
 
@@ -440,7 +440,7 @@ graph LR
 
 Revenue and average assets cancel out when the three terms are multiplied, leaving net income over average equity. The equity multiplier is the leverage term: the more of the assets financed with debt, the higher it is. When a question gives the debt-to-equity ratio instead, convert it. Assets equal liabilities plus equity, so the equity multiplier is 1 + debt-to-equity: a company with a debt-to-equity ratio of 0.8 has an equity multiplier of 1.8.
 
-<MultipleChoice>
+<MultipleChoice id="q-c8be5b">
 
 Bear Co. reported the following:
 
@@ -493,7 +493,7 @@ $$
 
 Kodiak Partners' ROE rose from 19.2% to 22.0%. The improvement came from higher profitability (margin up from 8% to 10%), which more than offset a small decline in asset efficiency (turnover down from 1.20x to 1.10x). Leverage did not change, so the higher ROE does not reflect added financial risk.
 
-<MultipleChoice>
+<MultipleChoice id="q-k96raa">
 
 For Year 2, Polar Inc. reported a net profit margin of 6%, an operating margin of 10%, and a total asset turnover of 1.5 times, based on average total assets. Its average total liabilities were 1.5 times its average stockholders' equity. What was Polar's return on average stockholders' equity for Year 2?
 
@@ -510,7 +510,7 @@ The three-component DuPont model multiplies net profit margin, asset turnover, a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-drpc2t">
 
 For Year 2, Kodiak Partners reported revenue of \$2,000,000, earnings before interest and taxes of \$300,000, interest expense of \$60,000, and income tax expense of \$60,000. Its average total assets were \$1,600,000 and its average equity \$800,000. In the five-component DuPont model, what was Kodiak's interest burden for Year 2?
 
@@ -541,7 +541,7 @@ Polar Inc.'s Frozen Desserts division earns operating income of \$600,000 on sal
 
 **Residual income** measures the same performance in dollars: operating income minus a minimum required return on average operating assets. If Polar requires 12%, the division's residual income is \$600,000 - (12% × \$3,000,000) = \$240,000. A project that earns more than 12% raises residual income even when it earns less than the division's 20%, and so lowers its ROI. [Economic Value Added](../business-analysis-prospective/investment-alternatives.md#economic-value-added-eva) applies the same idea with after-tax operating profit and the cost of capital.
 
-<MultipleChoice>
+<MultipleChoice id="q-9b5hqs">
 
 Grizzly Inc.'s Eastern division had Year 2 sales of \$8,000,000, operating income of \$800,000, and average operating assets of \$5,000,000. Grizzly also charges the division \$200,000 of interest on corporate debt. For Year 3, the division plans to cut its average operating assets to \$4,000,000 by reducing inventory and selling idle equipment, with no change in sales or operating income. What return on investment, based on operating income and average operating assets, will the division earn in Year 3?
 
@@ -558,7 +558,7 @@ ROI is operating margin times asset turnover. The margin is \$800,000 ÷ \$8,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4sa5fw">
 
 Kodiak Partners' Western division has an operating margin of 8% and an asset turnover of 2.0 times, measured on average operating assets of \$3,000,000. Its sales grew 5% from the prior year. Kodiak requires each division to earn at least 10% on its average operating assets. What is the Western division's residual income?
 
@@ -601,7 +601,7 @@ Sloth Security beat its operating income budget by \$12,000. Revenue came in \$2
 
 A good variance explanation always gives both the direction of the change and a plausible cause. "Revenue went up" is not an explanation; "revenue went up because of a new client" is. Focus on variances that are **material** in both dollar and percentage terms. A \$500 variance on a \$2,000,000 line item rarely deserves a paragraph.
 
-<MultipleChoice>
+<MultipleChoice id="q-73hwnj">
 
 Polar Inc. investigates any budget variance that exceeds both 5% of the budgeted amount and \$20,000. Its Year 2 results were:
 
@@ -663,7 +663,7 @@ A transaction that changes current assets and current liabilities by the **same 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-pgpppn">
 
 Bear Co. has current assets of \$400,000, of which \$240,000 is cash, short-term investments, and net receivables, and current liabilities of \$200,000. Bear then buys \$50,000 of inventory on account. What is the effect of the purchase on Bear's current ratio and quick ratio, respectively?
 
@@ -680,7 +680,7 @@ Before the purchase, the current ratio is \$400,000 ÷ \$200,000 = 2.0 and the q
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2q79ad">
 
 Bear Co. issued bonds at a discount and amortizes the discount to interest expense using the effective interest method. Bear prepares its statement of cash flows using the indirect method. How should Bear report the year's discount amortization in its statement of cash flows?
 
@@ -710,7 +710,7 @@ Step 4 of the routine matters because some events change no amount in the statem
 
 Bear Co.'s year ends December 31. On February 10, before its statements are issued, a flood destroys a warehouse holding \$300,000 of inventory. The flood came after year-end, so the December 31 balance sheet still shows the warehouse and the inventory, and Bear discloses the nature of the event and an estimate of the loss. An analyst who computes Bear's current ratio from that balance sheet should read the note: unless insurance covers the loss, \$300,000 of those current assets no longer exists.
 
-<MultipleChoice>
+<MultipleChoice id="q-stk242">
 
 Polar Inc.'s financial statements for the year ended December 31, Year 2, will be issued in March, Year 3. Which of the following should Polar disclose in the notes to its Year 2 statements without recognizing it in them?
 
@@ -757,7 +757,7 @@ Analytic tools produce three broad kinds of output:
 
 Analytics supports judgment; it does not replace it. A trend chart may show that revenue spikes every December. The analyst still has to decide whether that is normal seasonality, channel stuffing (pushing extra goods to distributors before year-end), or a one-time event. Likewise, a scatter plot showing that sales rise with advertising spending shows a correlation, not proof that one causes the other. The statistics that measure how strong a relationship is (the correlation coefficient and $R^2$) are explained with regression in [Budgeting, Forecasting, and Projection](../business-analysis-prospective/budgeting-forecasting-and-projection.md).
 
-<MultipleChoice>
+<MultipleChoice id="q-w9neqt">
 
 Polar Inc.'s analyst plots monthly advertising spending against monthly sales for the last 36 months. The scatter plot shows that months with more advertising tended to have higher sales. Which of the following conclusions does the plot support?
 
@@ -782,7 +782,7 @@ Completeness is tested against something outside the extract. The analyst agrees
 
 Bear Co.'s analyst extracts all of its 20X3 sales invoices from the billing system to analyze sales by customer. The extract totals \$9,850,000, but the sales account in the general ledger shows \$9,910,000. Before going further, the analyst traces the \$60,000 difference: a gap in the invoice numbers shows that the extract stopped a day early and missed the invoices of December 31. Analyzed as it was, the extract would have understated sales to every customer billed that day.
 
-<MultipleChoice>
+<MultipleChoice id="q-w3gn5m">
 
 Polar Inc.'s analyst extracts all of Polar's Year 2 sales invoices from its billing system to analyze sales by region. Which of the following procedures best tests whether the extract is complete?
 
@@ -819,7 +819,7 @@ Completeness is tested against a source outside the extract: a control total, a 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-hb9qub">
 
 Panda Industries' common-size balance sheet at December 31, Year 2, shows current assets equal to 40% of total assets, current liabilities equal to 20%, and total liabilities equal to 60%. What were Panda's current ratio and debt-to-equity ratio at that date, respectively?
 
@@ -836,7 +836,7 @@ Every line of a common-size balance sheet is a percentage of the same base, tota
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ynn2pa">
 
 Cub Entertainment's days sales outstanding rose from 30 days in Year 1 to 42 days in Year 2, while its credit sales were about the same in both years. Which of the following most likely explains the increase?
 
@@ -853,7 +853,7 @@ Days sales outstanding is 365 divided by receivables turnover, and turnover is n
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-fccezh">
 
 Grizzly Inc. had total liabilities of \$600,000 and total stockholders' equity of \$400,000. It then declared and paid a cash dividend of \$50,000. What is Grizzly's debt-to-equity ratio after the dividend?
 
@@ -870,7 +870,7 @@ Declaring the dividend debits retained earnings and credits dividends payable; p
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jeekpg">
 
 Bear Co. used \$200,000 of cash to buy back shares of its own common stock, which it holds as treasury stock. Its net income, revenue, and total liabilities did not change. What is the effect of the repurchase on Bear's return on average equity and its debt-to-equity ratio, respectively?
 
@@ -887,7 +887,7 @@ Treasury stock is a reduction of stockholders' equity, so the repurchase lowers 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-y3uvkt">
 
 Sloth Security prepared the following budget for Year 2 and reported these results:
 
@@ -912,7 +912,7 @@ Each variance is favorable if it raises income and unfavorable if it lowers it: 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ma3g6m">
 
 Cub Entertainment has current assets of \$160,000 and current liabilities of \$200,000. It then pays \$40,000 of accounts payable in cash. What is the effect of the payment on Cub's current ratio and working capital, respectively?
 
@@ -929,7 +929,7 @@ Before the payment, the current ratio is \$160,000 ÷ \$200,000 = 0.80 and worki
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kzsvj8">
 
 Grizzly Inc.'s analyst is combining sales data from two subsidiaries. One subsidiary's system records the date 03/04 as March 4, and the other's records it as April 3. Which attribute of the data must the analyst reconcile before combining the two files?
 

@@ -36,7 +36,7 @@ These limits differ in how strictly they apply. The ban on campaign activity is 
 
 Every §501(c)(3) organization is either a **public charity** or a **private foundation**. Private foundation status is the default; an organization must show that it qualifies as a public charity to avoid it.
 
-<MultipleChoice>
+<MultipleChoice id="q-c2ndm3">
 
 Bruin Community Foundation is a §501(c)(3) public charity. Which of the following activities would most likely cause it to lose its tax-exempt status?
 
@@ -59,7 +59,7 @@ A **public charity** either receives broad support from the public or government
 
 Compared with a private foundation, a public charity is **not** subject to the excise tax on net investment income, the minimum distribution requirement, or the strict self-dealing rules, and its donors get **higher deduction limits**.
 
-<MultipleChoice>
+<MultipleChoice id="q-mm4ywb">
 
 Each of the following organizations is exempt under §501(c)(3). Which one is most likely a private foundation rather than a public charity?
 
@@ -84,7 +84,7 @@ Because the gift is complete when it is made, the donor deducts it in that year,
 
 > **Example:** In December 2026, Marcus, whose AGI is \$400,000, gives \$100,000 of cash to a donor-advised fund at Bruin Community Foundation. At his advice, the fund makes \$20,000 of grants in 2027 and the rest in later years. Marcus deducts the gift in 2026, within the 60% limit for cash given to a public charity: \$100,000 less the 0.5%-of-AGI floor of \$2,000, or \$98,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-e8zzbh">
 
 In December 2026, Sarah, whose AGI is \$150,000, contributes \$50,000 of cash to a donor-advised fund held by Bruin Community Foundation, a public charity. At her advice, the fund grants \$10,000 to a food bank in December 2026 and \$40,000 to Ursa University in 2027. Sarah itemizes her deductions and makes no other gifts in 2026. What is Sarah's charitable contribution deduction for 2026?
 
@@ -118,7 +118,7 @@ Donors to a private nonoperating foundation face **lower deduction limits**: gen
 
 > **Example:** Marcus gives \$500,000 of cash to the Bear Family Foundation, a private foundation he created to make grants to local schools, in a year when his AGI is \$1,000,000. Under the AGI limits alone, his deduction is limited to 30% of AGI, or \$300,000, and the \$200,000 excess carries forward 5 years. Had he given the same cash to Ursa University, a public charity, the 60% limit (\$600,000) would have let him deduct all \$500,000 that year. Starting in 2026, each result is also reduced by the floor on itemized charitable deductions, 0.5% of AGI or \$5,000 here: Marcus would deduct \$295,000 and carry forward \$205,000 from the foundation gift (the floor amount carries forward because the 30% limit was exceeded), or deduct \$495,000 from the university gift and lose the \$5,000. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#charitable-contributions).
 
-<MultipleChoice>
+<MultipleChoice id="q-4fubtf">
 
 Which of the following requirements applies to a private foundation but not to a public charity?
 
@@ -135,7 +135,7 @@ Every §501(c)(3) organization must stay out of political campaigns, is taxed on
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-heggu9">
 
 The Bear Family Foundation, a private nonoperating foundation, reports the following for 2026:
 
@@ -170,7 +170,7 @@ The label matters most to donors. Gifts to a private operating foundation are de
 
 > **Example:** Marcus gives land he has held for ten years, with a basis of \$40,000 and a fair market value of \$100,000, to the Kodiak Wildlife Museum, a private operating foundation that runs a museum open to the public. Before the 0.5%-of-AGI floor, he may deduct the land's \$100,000 value, subject to the 30% limit. Had he given the land to the Bear Family Foundation, a nonoperating foundation, his deduction would be limited to the \$40,000 basis.
 
-<MultipleChoice>
+<MultipleChoice id="q-eaz2tc">
 
 Each of the following §501(c)(3) organizations is funded and controlled by one family. Which one is most likely a private operating foundation?
 
@@ -187,7 +187,7 @@ Every private foundation is funded and controlled by a small group, so its fundi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-59pgnn">
 
 In 2026, Sarah, whose AGI is \$500,000, gives shares of a closely held corporation to the Kodiak Wildlife Museum, a private operating foundation. She has held the shares for six years. Her basis in them is \$30,000, and their fair market value is \$120,000; they are not publicly traded. Sarah itemizes and makes no other gifts in 2026. What is Sarah's charitable contribution deduction for 2026?
 
@@ -211,7 +211,7 @@ Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA, P.L. 119-2
 - **Excess compensation (§4960).** An exempt organization pays a 21% excise tax on compensation above \$1,000,000 paid to a covered employee. A covered employee now includes **any** current employee, and any former employee who was employed in a year after 2016, rather than only the five highest paid.
 - **College endowments (§4968).** Private colleges with at least 3,000 tuition-paying students (up from 500; more than half of them in the U.S.) and an endowment of at least \$500,000 per student pay a tiered tax on net investment income: 1.4%, 4%, or 8%, rising with endowment per student.
 
-<MultipleChoice>
+<MultipleChoice id="q-ar99fj">
 
 Each of the following is a private college. Unless stated otherwise, more than half of its tuition-paying students are in the United States. Which college is subject to the §4968 excise tax on net investment income for 2026?
 
@@ -252,7 +252,7 @@ Contributions to §501(c)(4), (5), (6), and (7) organizations are generally **no
 
 > **Example:** Polar Co. pays \$15,000 of annual dues to the National Association of Widget Manufacturers, a §501(c)(6) business league. The dues are not a charitable contribution, but they are deductible as an **ordinary and necessary business expense**, except for any part the association spends on lobbying.
 
-<MultipleChoice>
+<MultipleChoice id="q-7fsq29">
 
 Grizzly Inc. pays \$20,000 of annual dues to a state manufacturers' association, a §501(c)(6) business league. The association tells its members that 25% of their dues pays for lobbying. Grizzly also contributes \$5,000 to a §527 political action committee that supports candidates for state office. What total amount may Grizzly deduct for these two payments?
 
@@ -282,7 +282,7 @@ Two limits catch candidates. The organization must be domestic: a gift made dire
 
 > **Example:** Derek gives \$5,000 to Bear City for a new wing of its public library and \$1,000 to the local lodge of a fraternal society for its scholarship fund. Both gifts are deductible. A \$1,000 payment to the same lodge for its members' annual dinner would not be.
 
-<MultipleChoice>
+<MultipleChoice id="q-hzhz69">
 
 Sarah itemizes her deductions for 2026. Which of the following payments is deductible as a charitable contribution?
 
@@ -311,7 +311,7 @@ A **§527 political organization** is a party, committee, fund, or similar group
 
 > **Example:** Derek contributes \$10,000 to the Ursa Political Action Committee, a §527 organization supporting candidates for local office. Derek cannot deduct the contribution. The PAC pays no tax on the \$10,000, but if it earns \$2,500 of interest on its bank account, that interest is taxable.
 
-<MultipleChoice>
+<MultipleChoice id="q-9w3ebb">
 
 The Ursa Political Action Committee is a §527 political organization that supports candidates for local office. During the current year, it receives the following:
 
@@ -344,7 +344,7 @@ A §501(c)(3) organization may not intervene in political campaigns at all, but 
 
 > **Example:** The Bear Valley Civic League, a §501(c)(4) organization whose primary activity is promoting social welfare, spends \$40,000 on advertisements supporting a candidate for mayor. Its net investment income for the year is \$25,000. It includes \$25,000, the lesser of the two amounts, in income taxed at 21%, and it keeps its exemption.
 
-<MultipleChoice>
+<MultipleChoice id="q-gn89nz">
 
 During the current year, the Ursa Valley Taxpayers Association, a §501(c)(4) social welfare organization, receives \$200,000 of membership dues and has \$50,000 of net investment income. It spends \$30,000 on advertisements supporting a candidate for governor and \$15,000 on lobbying the legislature for a state tax bill. Promoting social welfare remains its primary activity. What amount must the association include in income subject to the §527(f) tax?
 
@@ -380,7 +380,7 @@ The most tested distinction is **donor deductibility**. Only contributions to §
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-55cm7n">
 
 Sarah itemizes her deductions. During the current year, she makes each of the following payments to an organization that is exempt from federal income tax. Which payment is deductible as a charitable contribution?
 
@@ -401,7 +401,7 @@ Exempt status and donor deductibility are separate questions. Contributions are 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-8k54yz">
 
 Which of the following organizations most likely qualifies for exemption under §501(c)(3)?
 
@@ -418,7 +418,7 @@ A §501(c)(3) organization must be organized and operated exclusively for a list
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4mmwnq">
 
 Bruin Food Pantry, a §501(c)(3) public charity, normally has gross receipts of about \$30,000 a year, small enough to file the Form 990-N e-postcard. The Cub Family Foundation, a §501(c)(3) private foundation, also has gross receipts of about \$30,000 a year. Neither organization has unrelated business income. Which annual information returns must Bruin and Cub file, respectively?
 
@@ -435,7 +435,7 @@ Public charities file an annual information return whose form depends on their s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-z5np3p">
 
 Marcus founded the Bear Family Foundation, a private nonoperating foundation, and is its largest contributor. Which of the following transactions is an act of self-dealing?
 
@@ -452,7 +452,7 @@ Self-dealing is a transaction between a private foundation and a disqualified pe
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-z248ee">
 
 Polar University, a private university exempt under §501(c)(3), pays the following compensation for 2026 to its seven highest-paid employees. None of the pay is for medical services.
 
@@ -481,7 +481,7 @@ Starting in 2026, every employee is a covered employee for §4960, so the 21% ta
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7ybtfz">
 
 Each of the following organizations earns \$5,000 of interest on its bank account during the current year. None of them carries on an unrelated business, and none except the political action committee spends money on political campaigns. Which organization owes federal income tax on the interest?
 

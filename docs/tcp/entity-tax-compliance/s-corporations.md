@@ -14,7 +14,7 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) made no
 
 REG covers the requirements in depth; TCP assumes you know them. A corporation can elect and keep S status only if it is a **domestic** corporation with no more than **100 shareholders** (family members can count as one), only **eligible shareholders** (individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations, but not partnerships, corporations, or nonresident aliens), and **one class of stock** (differences in voting rights alone are allowed). An S corporation generally must use a calendar year unless it has a business purpose for a fiscal year or makes a §444 election.
 
-<MultipleChoice>
+<MultipleChoice id="q-92uxre">
 
 Polar Inc. has been an S corporation since it was formed, and its 60 shareholders are all individuals who are U.S. citizens. Which of the following events during 2026 terminates its S election?
 
@@ -39,7 +39,7 @@ The year's items are split between the two short years pro rata by days, unless 
 
 > **Example:** Grizzly Inc., a calendar-year S corporation, earns \$365,000 for 2026 and loses its election on April 1, the 91st day of the year. Under the default rule, the 90-day S short year gets \$90,000 and the 275-day C short year gets \$275,000. If Grizzly actually earned only \$60,000 through March 31, closing the books would move \$30,000 of income into the C short year, and if half of Grizzly's stock had been sold during 2026, the closing would be required.
 
-<MultipleChoice>
+<MultipleChoice id="q-qvqvgu">
 
 Cub Inc., a calendar-year S corporation, has 1,000 shares outstanding. On July 20, 2026, the 201st day of the year, Kim sells all 600 of her shares to Grizzly Inc., a C corporation, which ends Cub's S election that day. Cub's ordinary business income for 2026 is \$730,000, of which \$500,000 was earned through July 19. Cub's shareholders make no election about allocating the year's income. What amount of ordinary business income should Cub report on its Form 1120-S for the S short year?
 
@@ -85,7 +85,7 @@ One deduction has its own measure. When the corporation gives property to charit
 > | Less: charitable contribution (a separately stated deduction) | (\$5,000) |
 > | **Ending stock basis** | **\$82,000** |
 
-<MultipleChoice>
+<MultipleChoice id="q-ygmm4a">
 
 Jordan owns all of the stock of Bear Co., an S corporation with no accumulated E&P, and his stock basis at the start of 2026 is \$40,000. For 2026, Bear Co. reports \$30,000 of ordinary business income and \$2,000 of tax-exempt interest, pays a \$1,000 penalty that is not deductible, and distributes \$25,000 of cash to Jordan. It also gives land to a public charity; the land's FMV is \$15,000, and Bear Co.'s adjusted basis in it is \$6,000. What is Jordan's stock basis at December 31, 2026?
 
@@ -102,7 +102,7 @@ The year's income items come first: \$40,000 + \$30,000 + \$2,000 = \$72,000. Th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jaept3">
 
 Sam owns all of the stock of Panda Industries, an S corporation that has never been a C corporation, and he works full time in its business. His stock basis at the start of 2026 is \$20,000, and he has made no loans to Panda. For 2026, Panda reports a \$30,000 ordinary business loss and \$4,000 of tax-exempt interest, and in June it distributes \$15,000 of cash to Sam. What amount of the ordinary loss can Sam deduct for 2026 under the basis limitation?
 
@@ -133,7 +133,7 @@ The corporation's assumption of a liability on the property is treated as money 
 
 > **Example:** Jordan contributes equipment (FMV \$80,000, adjusted basis \$50,000, subject to a \$20,000 liability that the corporation assumes) to Bear Co., an S corporation he controls. Jordan recognizes no gain because the liability does not exceed his basis. His added stock basis is \$50,000 - \$20,000 = **\$30,000**, and Bear Co.'s basis in the equipment is **\$50,000**. If the liability had been \$65,000, Jordan would recognize \$15,000 of gain (\$65,000 - \$50,000) and add zero to his stock basis (\$50,000 - \$65,000 + \$15,000), and Bear Co.'s basis in the equipment would be \$50,000 + \$15,000 = **\$65,000**.
 
-<MultipleChoice>
+<MultipleChoice id="q-a9wgfk">
 
 Pat contributes land she has held as an investment (adjusted basis \$30,000, FMV \$100,000) to Kodiak Corp., an S corporation, in exchange for newly issued shares that give her 25% of Kodiak's outstanding stock. No other shareholder transfers property to Kodiak as part of the same plan. What amount of gain does Pat recognize, and what is her basis in the new shares, respectively?
 
@@ -150,7 +150,7 @@ Section 351 applies only if the transferors of property control at least 80% of 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-j5ybjm">
 
 Jordan owns all of the stock of Bear Co., an S corporation, and his stock basis is \$40,000. He contributes a warehouse he has owned for 10 years (adjusted basis \$90,000, FMV \$200,000) to Bear Co. in exchange for 100 more shares, and Bear Co. assumes the \$120,000 mortgage on the warehouse. What gain does Jordan recognize, and by what amount does the contribution increase his stock basis, respectively?
 
@@ -183,7 +183,7 @@ Here S corporations differ sharply from partnerships. A partner's basis includes
 
 Losses reduce stock basis first. Once stock basis reaches zero, further losses reduce debt basis. Losses beyond both are suspended until basis is restored. (Deductible losses must then also clear the at-risk and passive activity limits.)
 
-<MultipleChoice>
+<MultipleChoice id="q-vjwczp">
 
 Kim owns all of the stock of Cub Inc., an S corporation. At the start of 2026, her stock basis is \$15,000, and she holds a \$10,000 note for a loan she made directly to Cub in 2025. Kim has also personally guaranteed a \$60,000 bank loan to Cub. During 2026 Cub misses payments, and Kim pays the bank \$25,000 under her guarantee. Cub reports a \$70,000 ordinary business loss for 2026 and no other items. What amount of the loss can Kim deduct for 2026 under the basis limitation?
 
@@ -212,7 +212,7 @@ A guarantee is not an economic outlay. Candidates often add a guaranteed bank lo
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-dmjp8p">
 
 In 2024, Dana advanced \$20,000 to Bear Co., her wholly owned S corporation, without a note or any other written instrument; it is her only loan to Bear Co. Losses in 2025 reduced her stock basis to zero and her debt basis to \$8,000. In 2026, Bear Co. has no income, loss, or distributions, and it repays \$10,000 of the advance. What income does Dana report on the repayment?
 
@@ -229,7 +229,7 @@ Debt basis is \$8,000 on a \$20,000 balance, so each dollar repaid carries 40 ce
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-uwjz5k">
 
 Dana owns all of the stock of Bear Co., an S corporation. In 2024 she lent Bear Co. \$25,000, evidenced by a note that pays 6% interest. Losses in 2025 reduced her stock basis to zero and her debt basis to \$5,000. For 2026, Bear Co. has \$12,000 of ordinary business income and no other items or distributions, and in December it repays the \$25,000 of principal in full. What gain does Dana recognize on the repayment of the principal?
 
@@ -267,7 +267,7 @@ Two details decide the numbers. AAA, like stock basis, is increased by the year'
 
 > **Example:** Bear Co. was a C corporation before its S election and still has \$20,000 of AE&P. At the start of the year, its AAA is \$5,000 and Jordan, its only shareholder, has a stock basis of \$15,000. Bear Co. earns \$25,000 of ordinary income and distributes \$65,000 to Jordan. The income raises AAA to \$30,000 and stock basis to \$40,000. The first \$30,000 comes from AAA, tax-free, and reduces basis to \$10,000. The next \$20,000 is a dividend from AE&P and leaves basis alone. The last \$15,000 returns the remaining \$10,000 of basis tax-free, and the other **\$5,000 is capital gain**.
 
-<MultipleChoice>
+<MultipleChoice id="q-bk4cjf">
 
 Grizzly Inc. was a C corporation for several years before it elected S status, and it still has \$30,000 of accumulated E&P from those years. At the start of 2026, its AAA is \$10,000 and its sole shareholder, Sam, has a stock basis of \$25,000. For 2026, Grizzly reports \$40,000 of ordinary business income and no other items, and in December it distributes \$105,000 of cash to Sam. Grizzly makes no election to change the order of distributions. What amounts should Sam report as dividend income and as capital gain from the distribution, respectively?
 
@@ -292,7 +292,7 @@ As a result, a distribution that stock basis covers in full can still be partly 
 
 > **Example:** Cub Inc. has AE&P of \$10,000 and starts the year with AAA of \$5,000. It earns \$20,000 of ordinary income and \$4,000 of tax-exempt interest, and Kim, its only shareholder, contributes \$30,000. AAA rises only to \$25,000, though Kim's stock basis rises by \$54,000. A \$40,000 distribution therefore takes \$25,000 from AAA and \$10,000 from AE&P as a dividend, and only the last \$5,000 is a tax-free return of basis.
 
-<MultipleChoice>
+<MultipleChoice id="q-a4pukp">
 
 Panda Industries was a C corporation before it elected S status, and it still has \$30,000 of accumulated E&P. At the start of 2026, its AAA is \$20,000, and Dana, its only shareholder, has a stock basis of \$50,000. For 2026, Panda reports \$40,000 of ordinary business income and \$6,000 of tax-exempt interest, and in December it distributes \$75,000 of cash to Dana. Panda makes no election to change the order of distributions. What amount of the distribution is a dividend, and what is Dana's stock basis at December 31, 2026, respectively?
 
@@ -309,7 +309,7 @@ The ordinary income raises AAA from \$20,000 to \$60,000; the tax-exempt interes
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-rdmbm4">
 
 Bear Co. was a C corporation before it elected S status, and it still has \$25,000 of accumulated E&P. At the start of 2026, its AAA is \$10,000, and Jordan, its only shareholder, has a stock basis of \$15,000. In March 2026, Jordan contributes \$40,000 of cash to Bear Co. to fund an expansion. For 2026, Bear Co. reports \$20,000 of ordinary business income and no other items, and in December it distributes \$60,000 of cash to Jordan. Bear Co. makes no election to change the order of distributions. What amount of the distribution is a dividend, and what is Jordan's stock basis at December 31, 2026, respectively?
 
@@ -332,7 +332,7 @@ An S corporation that distributes appreciated property recognizes **gain** as if
 
 > **Example:** Bear Co., an S corporation owned entirely by Jordan, distributes equipment (FMV \$45,000, adjusted basis \$20,000). Jordan's stock basis before the distribution is \$30,000. Bear Co. recognizes a \$25,000 gain (ordinary §1245 recapture, because the drop in basis came from depreciation), which passes through and raises Jordan's basis to \$55,000. The \$45,000 distribution then reduces it to **\$10,000**. Jordan's basis in the equipment is **\$45,000**.
 
-<MultipleChoice>
+<MultipleChoice id="q-aevexu">
 
 Polar Inc., an S corporation that has never been a C corporation, is owned entirely by Alex. Polar distributes to Alex land it has held as an investment for six years (FMV \$70,000, adjusted basis \$40,000). Polar has no other items for the year, and Alex's stock basis before the distribution is \$60,000. What are Alex's basis in the land and his stock basis immediately after the distribution, respectively?
 
@@ -349,7 +349,7 @@ Polar recognizes gain as if it sold the land for its \$70,000 FMV (§311(b)), a 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4z8bxn">
 
 Bear Co., an S corporation that has never been a C corporation, is owned entirely by Jordan, whose stock basis is \$70,000. Bear Co. distributes to Jordan a parcel of land it has held as an investment for three years, which has fallen in value (FMV \$30,000, adjusted basis \$50,000). Bear Co. has no other items for the year. What are Jordan's stock basis immediately after the distribution and his basis in the land, respectively?
 
@@ -372,7 +372,7 @@ In a complete liquidation, the S corporation recognizes gain and loss on its ass
 
 > **Example:** Polar Inc., an S corporation owned entirely by Alex, liquidates by distributing land (FMV \$300,000, basis \$120,000). Alex's stock basis is \$100,000. Polar's \$180,000 gain passes through and raises Alex's basis to \$280,000. Alex then receives land worth \$300,000 and recognizes a **\$20,000 capital gain**. In total Alex is taxed on \$200,000, which is exactly the land's value minus his original basis. There is one level of tax, not two.
 
-<MultipleChoice>
+<MultipleChoice id="q-uv27r7">
 
 Bear Co., an S corporation since it was formed, is owned entirely by Jordan, whose stock basis is \$250,000. In 2026 Bear Co. liquidates, distributing to Jordan \$30,000 of cash and land it has held as an investment for eight years (FMV \$200,000, adjusted basis \$120,000). Bear Co. has no liabilities and no other assets or items for the year. What amounts of gain passed through from Bear Co. and of capital loss on his stock should Jordan report, respectively?
 
@@ -395,7 +395,7 @@ Property distributed in a liquidation often comes with a mortgage, and the liabi
 
 > **Example:** Grizzly Inc., an S corporation owned entirely by Sam, liquidates by distributing a building (FMV \$500,000, basis \$200,000) that Sam takes subject to a \$150,000 mortgage, along with \$20,000 of cash. Sam's stock basis is \$100,000. Grizzly's \$300,000 gain passes through and raises his basis to \$400,000. His amount realized is \$500,000 + \$20,000 - \$150,000 = \$370,000, so he recognizes a \$30,000 capital loss, and his basis in the building is \$500,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-qyxhbj">
 
 Kodiak Corp., an S corporation since it was formed, is owned entirely by Pat, whose stock basis is \$40,000. In 2026 Kodiak liquidates, distributing to Pat \$10,000 of cash and land it has held as an investment for five years (FMV \$150,000, adjusted basis \$90,000), which Pat takes subject to a \$50,000 mortgage. Kodiak has no other assets, liabilities, or items for the year. What gain does Pat recognize on her stock?
 
@@ -420,7 +420,7 @@ When a shareholder sells stock during the year, the corporation's items are allo
 
 > **Example:** Cub Entertainment, an S corporation with \$365,000 of ordinary income for the year, has one shareholder, Marcus. Marcus sells all of his stock to Pat on July 1, the 182nd day of the year. Under the per-day method, Marcus is allocated 182/365 × \$365,000 = **\$182,000**, and Pat is allocated 183/365 × \$365,000 = **\$183,000**.
 
-<MultipleChoice>
+<MultipleChoice id="q-fvtaxv">
 
 Kodiak Corp., a calendar-year S corporation, has 1,000 shares outstanding: Dana owns 500 and Sam owns 500. On April 10, 2026, the 100th day of the year, Sam sells all of his shares to Pat. Kodiak's ordinary business income for 2026 is \$730,000, of which \$150,000 was earned through April 10. Kodiak and its shareholders do not elect to close the books. What amount of Kodiak's 2026 ordinary business income is allocated to Sam?
 
@@ -445,7 +445,7 @@ The buyer starts with cost. The items allocated to the buyer's shares for the da
 
 > **Example:** Cub Inc. earns \$730,000 for the year. On the 73rd day, Pat, who owns 50 of Cub's 100 shares with a basis of \$30,000, sells all of them for \$120,000. Her shares earn \$1,000 a day, so Pat is allocated \$73,000, her basis rises to \$103,000, and she recognizes a \$17,000 gain. The buyer's \$120,000 cost rises by \$292,000 for the remaining 292 days, to \$412,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-vqk3nf">
 
 Cub Entertainment, a calendar-year S corporation with no accumulated E&P, has 1,000 shares outstanding. Marcus owns 400 of them, with a stock basis of \$90,000 at the start of 2026. On February 15, 2026, Cub distributes \$20 a share, \$8,000 to Marcus. On March 1, 2026, the 60th day of the year, Marcus sells all of his shares to Taylor for \$180,000. Cub's ordinary business income for 2026 is \$365,000, and no one elects to close the books. What gain does Marcus recognize on the sale?
 
@@ -462,7 +462,7 @@ Cub earns \$1,000 a day, and Marcus's 400 shares carry 40% of it, or \$400 a day
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-e2hq9t">
 
 Polar Inc., a calendar-year S corporation, has 1,000 shares outstanding. On August 9, 2026, the 221st day of the year, Kim buys 250 shares from another shareholder for \$400,000. Polar's ordinary business income for 2026 is \$1,460,000, it makes no distributions after August 9, and no one elects to close the books. What is Kim's stock basis at December 31, 2026?
 
@@ -485,7 +485,7 @@ Polar earns \$4,000 a day (\$1,460,000 / 365), and 250 of its 1,000 shares carry
 
 The blueprint also asks you to review a shareholder's stock and debt basis schedules (Form 7203) against the K-1 and the documents behind them: loan notes, contribution records, and the statement of property distributed. Most errors break one of the rules above, such as losses taken before distributions, a guaranteed bank loan counted as debt basis, a property distribution at the corporation's basis instead of FMV, or a beginning debt basis that ignores last year's reduction. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) works through a full review, with the corrected Form 7203.
 
-<MultipleChoice>
+<MultipleChoice id="q-4erazr">
 
 Grizzly Inc. was a C corporation before it elected S status and still has accumulated E&P. During 2026 it earned tax-exempt interest and distributed land and cash to Sam, its sole shareholder, and part of the cash was a dividend out of AE&P. Sam lent Grizzly money in 2024, earlier losses reduced the loan's basis, and Grizzly had a net increase for 2026. A reviewer is checking the staff's draft 2026 Form 7203 for Sam. Which entry in the draft is an error?
 
@@ -513,7 +513,7 @@ Form 7203 belongs to the shareholder, not the corporation. Form 1120-S reports e
 
 In other years the form is not attached, but the shareholder still has to track basis, because each year's form starts from the last one's ending balances. That is why a reviewer asks for every earlier Form 7203, not just last year's, when a schedule has gaps. The form follows the order taught above: Part I for stock basis, Part II for debt basis, with a column for each loan, and Part III for the split of each loss and deduction item between the amount allowed and the amount carried forward.
 
-<MultipleChoice>
+<MultipleChoice id="q-49n5h3">
 
 Four individuals each own stock in a different S corporation, none of which has accumulated E&P. During 2026, none of them disposed of stock, received a distribution, or had a loss or deduction from the corporation, except as described. Which shareholder must attach Form 7203 to a 2026 return?
 
@@ -551,7 +551,7 @@ Form 7203 must be attached when the shareholder claims a loss (including one car
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-6kczc4">
 
 Polar Inc., a calendar-year S corporation, has 40 shareholders, all of them U.S. citizens. On October 1, 2026, the 274th day of the year, a shareholder sells her 10% of Polar's stock to a nonresident alien. Polar's ordinary business income for 2026 is \$365,000, of which \$300,000 was earned through September 30. Polar and its shareholders make no election about allocating the year's income. What amount of ordinary business income should Polar report on its Form 1120-S for the S short year?
 
@@ -568,7 +568,7 @@ Polar's election ends on October 1, when a nonresident alien, an ineligible shar
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-86wjp6">
 
 Alex owns 90% of the stock of Polar Inc., an S corporation. During 2026, he contributes land he has held as an investment (adjusted basis \$40,000, FMV \$100,000) to Polar in exchange for additional Polar stock worth \$90,000 and \$10,000 of cash, and afterward he owns 95% of Polar's stock. What gain does Alex recognize, and what is his basis in the new shares, respectively?
 
@@ -585,7 +585,7 @@ Alex controls at least 80% of Polar immediately after the exchange, so §351 app
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ksu8nh">
 
 Kim owns all of the stock of Cub Inc., an S corporation with no accumulated E&P. At the start of 2026, her stock basis is \$10,000, and her debt basis is \$8,000 from a note Cub owes her. In March 2026, she contributes equipment (adjusted basis \$20,000, FMV \$35,000) to Cub, which assumes the \$5,000 loan secured by it. For 2026, Cub reports a \$4,000 long-term capital gain, a \$1,000 penalty that is not deductible, and a \$50,000 ordinary business loss, and it distributes \$6,000 of cash to Kim. What amount of the ordinary loss can Kim deduct under the basis limitation?
 
@@ -602,7 +602,7 @@ The contribution qualifies under §351 and adds \$20,000 - \$5,000 = \$15,000 to
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zxx5w6">
 
 Dana owns all of the stock of Bear Co., an S corporation with no accumulated E&P, and lent it \$20,000 on a written note in 2024. Losses in 2025 reduced her stock basis to zero and her debt basis to \$12,000, and she has no losses carried forward. For 2026, Bear Co. reports \$30,000 of ordinary business income and no other items, distributes \$10,000 of cash to Dana, and repays none of the note. What is Dana's stock basis at December 31, 2026?
 
@@ -619,7 +619,7 @@ The net increase is the year's \$30,000 of income less the \$10,000 distribution
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-6u5x2n">
 
 Grizzly Inc. was a C corporation before it elected S status, and it still has \$40,000 of accumulated E&P. At the start of 2026, its AAA is \$10,000, and Sam, its only shareholder, has a stock basis of \$60,000. During 2026, Grizzly distributes to Sam land it has held as an investment for several years (FMV \$50,000, adjusted basis \$30,000) and has no other items. Grizzly makes no election to change the order of distributions. What amount of dividend income does Sam report, and what is his basis in the land, respectively?
 
@@ -636,7 +636,7 @@ Grizzly recognizes a \$20,000 gain under §311(b) on distributing the land, whic
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-uvdhnj">
 
 Panda Industries, an S corporation since it was formed, is owned entirely by Sam, whose stock basis is \$40,000. Eight years ago, Panda bought a parcel of land for cash to hold as an investment, and the land has fallen in value (FMV \$30,000, adjusted basis \$50,000). In 2026, Panda liquidates, distributing the land and \$20,000 of cash to Sam. Panda has no liabilities and no other assets or items for the year. What loss passes through to Sam from Panda, and what gain does Sam recognize on his stock, respectively?
 
@@ -653,7 +653,7 @@ In a complete liquidation, an S corporation recognizes gain and loss as if it so
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kssqyf">
 
 Bear Co., a calendar-year S corporation with no accumulated E&P, has 1,000 shares outstanding. Taylor owns 400 of them, with a stock basis of \$100,000 at the start of 2026. On February 15, 2026, Bear Co. distributes \$30 a share, \$12,000 to Taylor. On April 30, 2026, the 120th day of the year, Taylor sells all of his shares to Jamie for \$250,000. Bear Co.'s ordinary business income for 2026 is \$730,000, of which \$100,000 was earned through April 30, and Bear Co., Taylor, and Jamie elect to close the books as of the sale date. What gain does Taylor recognize on the sale?
 

@@ -21,7 +21,7 @@ A corporation with both total receipts and total assets under \$250,000 does not
 
 The test uses total assets on the **last day** of the tax year, as shown on Schedule L. A corporation below the threshold may file Schedule M-3 voluntarily, but filing it one year does not require it the next.
 
-<MultipleChoice>
+<MultipleChoice id="q-tun7d7">
 
 Kodiak Inc., a calendar-year C corporation, had total assets of \$10.6 million on January 1, 2026, and \$9.4 million on December 31, 2026. Its total receipts for 2026 were \$14 million, and it filed Schedule M-3 with its 2025 return. Which reconciliation must Kodiak file with its 2026 Form 1120, and why?
 
@@ -62,7 +62,7 @@ The **dividends-received deduction** is also a permanent difference. Because it 
 
 > **Example:** Bear Co. reports \$500,000 of book income after taxes. Its books include \$10,000 of municipal bond interest and \$20,000 of federal income tax expense. On Schedule M-1, Bear Co. subtracts the \$10,000 of tax-exempt interest and adds back the \$20,000 of federal income tax, a net increase of \$10,000, for taxable income of \$510,000 (before any other adjustments).
 
-<MultipleChoice>
+<MultipleChoice id="q-3cesrv">
 
 Bear Co., a calendar-year C corporation, is preparing its 2026 Schedule M-1, which starts with net income per books. Which of the following is a permanent difference that Bear adds to net income per books?
 
@@ -79,7 +79,7 @@ A permanent difference is an item the books count and the return never will, or 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zr9td4">
 
 Panda Industries is a publicly held, calendar-year C corporation. Its 2026 books include the following expenses:
 
@@ -116,7 +116,7 @@ A **nonqualified stock option** (NQSO) gives the corporation a deduction in the 
 
 > **Example:** In 2026, Polar Co. records \$60,000 of stock option expense: \$40,000 for nonqualified options and \$20,000 for incentive stock options, none yet exercised. Polar adds back all \$60,000 on Schedule M-1. The \$20,000 is permanent. The \$40,000 is temporary: Polar will deduct the spread when the nonqualified options are exercised.
 
-<MultipleChoice>
+<MultipleChoice id="q-4fh6ya">
 
 In 2026, Bear Co., a calendar-year C corporation, records \$90,000 of stock option expense on its books: \$50,000 for nonqualified stock options and \$40,000 for incentive stock options. No options were exercised during the year, and Bear expects its employees to meet the holding periods for the incentive stock options. What amount of the stock option expense is a permanent difference?
 
@@ -133,7 +133,7 @@ Bear adds back the whole \$90,000 on its 2026 Schedule M-1, because none of the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qr75f7">
 
 Kodiak Inc., a calendar-year C corporation, granted nonqualified stock options to its officers in January 2024. The options vested over three years, and Kodiak's books recorded \$40,000 of stock option expense in each of 2024, 2025, and 2026. In December 2026, the officers exercised all of the options when the shares were worth \$200,000 more than the exercise price, and Kodiak reported the \$200,000 as wages on their Forms W-2. What net Schedule M-1 adjustment should Kodiak make for the options in 2026?
 
@@ -181,7 +181,7 @@ When tax depreciation runs **ahead** of book depreciation, taxable income is low
 
 **Advance payments** for goods and services have their own timing rule (§451(c)). An accrual-method corporation either includes the whole payment in income when it is received or, under the **deferral method**, includes in the year of receipt the part its financial statements recognize that year and **all** the rest in the next tax year, even if the books spread it over a longer period. Advance rent never qualifies for the deferral; it is taxed when received.
 
-<MultipleChoice>
+<MultipleChoice id="q-kat52s">
 
 On October 1, 2026, Bear Co., an accrual-method, calendar-year C corporation, receives \$24,000 for a two-year support contract that begins that day. Bear's audited financial statements recognize the revenue ratably as the services are provided. For tax purposes, Bear uses the deferral method for advance payments. What amounts of the \$24,000 must Bear include in taxable income for 2026 and 2027, respectively?
 
@@ -198,7 +198,7 @@ Under the deferral method of §451(c), the year-of-receipt inclusion is the amou
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-6zctyr">
 
 Polar Co., an accrual-method, calendar-year C corporation with audited financial statements, uses the deferral method for advance payments. On November 1, 2026, it receives \$36,000 of rent from a tenant for November 2026 through October 2027. On December 1, 2026, it receives \$12,000 for a one-year support contract that begins that day, which its financial statements recognize ratably. What amount of these receipts must Polar include in taxable income for 2026?
 
@@ -221,7 +221,7 @@ Under GAAP, stock that a corporation holds as an investment, without significant
 
 > **Example:** In 2026, Bear Co. buys stock for \$100,000, and at year end the stock is worth \$130,000. Bear's book income includes a \$30,000 unrealized gain, which it subtracts on its 2026 Schedule M-1. In 2027, Bear sells the stock for \$125,000. The books record a \$5,000 loss from the \$130,000 carrying amount, but the return reports a \$25,000 capital gain from the \$100,000 cost, so Bear adds \$30,000 on its 2027 Schedule M-1, reversing the 2026 subtraction.
 
-<MultipleChoice>
+<MultipleChoice id="q-2qfadg">
 
 In 2025, Polar Co., a calendar-year C corporation, bought shares of a public company for \$80,000 as an investment. Its books carry the shares at fair value, and Polar recorded a \$15,000 unrealized gain in 2025 book income when the shares were worth \$95,000 at year end. In June 2026, Polar sells the shares for \$110,000. What Schedule M-1 adjustment should Polar make for the shares in 2026?
 
@@ -246,7 +246,7 @@ The dividends then qualify for the dividends-received deduction, a permanent dif
 
 > **Example:** Bear Co. owns 30% of Polar Inc., a domestic corporation. Polar earns \$200,000 in 2026 and pays \$50,000 of dividends. Bear's books include \$60,000 of equity income (30% × \$200,000), and the \$15,000 of dividends Bear receives reduces its investment account. On Schedule M-1, Bear subtracts \$60,000 and adds \$15,000. It then deducts 65% × \$15,000 = \$9,750 as a dividends-received deduction.
 
-<MultipleChoice>
+<MultipleChoice id="q-cf48xv">
 
 Grizzly Inc., a calendar-year C corporation, owns 25% of Salmon Entertainment, a domestic corporation, and accounts for the investment by the equity method. Grizzly's 2026 income before federal income tax is \$500,000, which includes \$80,000 of equity in Salmon's earnings. During 2026, Salmon paid Grizzly \$20,000 of dividends, which Grizzly recorded as a reduction of its investment. Grizzly has no other book-tax differences and no NOL carryforward. What is Grizzly's 2026 taxable income?
 
@@ -269,7 +269,7 @@ Goodwill bought with a business is recovered on very different schedules for boo
 
 > **Example:** On January 2, 2026, Bear Co. buys the assets of a competitor, including \$900,000 of goodwill. For tax, Bear amortizes \$900,000 ÷ 15 = \$60,000 a year, and because its books record no amortization, it subtracts \$60,000 on its 2026 Schedule M-1. If Bear's books later record a \$200,000 impairment loss, Bear adds the \$200,000 back that year while continuing to subtract the \$60,000 of tax amortization.
 
-<MultipleChoice>
+<MultipleChoice id="q-2b86ez">
 
 Grizzly Inc., a publicly traded, calendar-year C corporation, bought the assets of a regional distributor on July 1, 2025, and recorded \$1,800,000 of goodwill. Grizzly's books recorded no amortization or impairment of the goodwill in 2025 or 2026. What amount should Grizzly subtract on its 2026 Schedule M-1 for the goodwill?
 
@@ -286,7 +286,7 @@ Goodwill acquired in an asset purchase is amortized for tax over 180 months from
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-prh9wa">
 
 Panda Industries, a publicly traded, calendar-year C corporation, acquired \$1,500,000 of goodwill in an asset purchase in January 2024 and amortizes it for tax at \$100,000 a year. In 2026, its books record a \$400,000 impairment loss on the goodwill. What net Schedule M-1 adjustment should Panda make for the goodwill in 2026?
 
@@ -319,7 +319,7 @@ $$\text{Taxable Income} = \text{Book Income} + \text{Additions} - \text{Subtract
 | **Subtract** | Income on the books **not taxable** | Tax-exempt interest, life insurance proceeds |
 | **Subtract** | Deductions on the return **not on the books** | Tax depreciation in excess of book depreciation |
 
-<MultipleChoice>
+<MultipleChoice id="q-57dtmk">
 
 Panda Industries, a calendar-year C corporation, reports net income per books of \$300,000 for 2027, after deducting \$70,000 of federal income tax expense and \$15,000 of state income tax expense. Its books also include the following:
 
@@ -375,7 +375,7 @@ Schedule M-1 starts with net income per books **after** federal income tax, so f
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-b9gsn6">
 
 Kodiak Inc., a calendar-year C corporation, reports the following for 2026:
 
@@ -423,7 +423,7 @@ Column (a) + Column (b) + Column (c) = Column (d).
 
 Expenses are entered in Part III as positive amounts, so a difference that makes the tax deduction **smaller** than the book expense is a negative amount in column (b) or (c). A nondeductible fine, for example, appears in column (a) and again, as a negative amount, in column (c), leaving \$0 in column (d).
 
-<MultipleChoice>
+<MultipleChoice id="q-waxz49">
 
 Polar Co. files Schedule M-3 with its 2026 Form 1120. Under the allowance method, its income statement reports \$90,000 of bad debt expense for 2026. During the year, Polar wrote off \$70,000 of specific customer accounts as worthless. On the bad debt expense line of Schedule M-3, Part III, what amounts should Polar report in column (b) and column (d), respectively?
 
@@ -440,7 +440,7 @@ Column (a) holds the book expense of \$90,000, and column (d) the tax deduction,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mzvjbp">
 
 Grizzly Inc. files Schedule M-3 with its 2026 Form 1120. Its income statement reports \$48,000 of expense for business meals with customers, all paid during the year. On the meals line of Schedule M-3, Part III, what amounts should Grizzly report in column (c) and column (d), respectively?
 
@@ -481,7 +481,7 @@ When you review an adjusted trial balance, certain accounts should prompt you to
 
 > **Example:** Salmon Entertainment's allowance for doubtful accounts was \$40,000 at the start of the year and \$50,000 at year end, and it wrote off \$12,000 of specific accounts during the year. Book bad debt expense is \$50,000 - \$40,000 + \$12,000 = \$22,000. The tax deduction is only the \$12,000 written off. Salmon adds back \$10,000 on Schedule M-1, a **temporary** difference that reverses when the remaining accounts are written off.
 
-<MultipleChoice>
+<MultipleChoice id="q-gqry5y">
 
 While reviewing Grizzly Inc.'s 2026 adjusted trial balance, a preparer finds that the warranty liability was \$30,000 on January 1 and \$45,000 on December 31, and that Grizzly paid \$25,000 of warranty claims during the year. Grizzly's Schedule M-1 starts with net income per books. What adjustment should the preparer make on Schedule M-1 for warranties, and what kind of book-tax difference is it, respectively?
 
@@ -510,7 +510,7 @@ Book warranty expense is the change in the liability plus the claims paid: \$45,
 
 > **Example:** Honey Security's Schedule M-1 starts with after-tax book income of \$200,000. A preparer who forgets to add back the \$50,000 of federal income tax expense understates taxable income by \$50,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-hbk6ws">
 
 Grizzly Inc., a calendar-year C corporation, reports income before federal income tax of \$500,000 on its 2026 income statement. Its federal income tax expense is \$98,000, so net income is \$402,000. Its books also include the following:
 
@@ -559,7 +559,7 @@ Check the starting point first. Grizzly's \$500,000 is before federal income tax
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-tpxyag">
 
 Which of the following items on Polar Co.'s 2026 books gives rise to a deferred tax liability?
 
@@ -576,7 +576,7 @@ A deferred tax liability comes from a temporary difference that makes taxable in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zerycp">
 
 Cub Corp., a calendar-year C corporation, began business on July 1, 2026. Its books expensed the \$41,000 of start-up costs it incurred in 2026 before opening. Cub does not elect to forgo the first-year deduction for start-up costs. What amount should Cub add back on its 2026 Schedule M-1 for the start-up costs?
 
@@ -593,7 +593,7 @@ The books expensed all \$41,000 in 2026. For tax, Cub deducts \$5,000 in the yea
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7m4shx">
 
 Kodiak Inc., a calendar-year C corporation, reports 2026 net income per books of \$395,000. Its books show income tax expense of \$120,000: \$84,000 of current federal income tax, \$21,000 of deferred federal income tax, and \$15,000 of current state income tax. Its only other book-tax difference is \$100,000 of tax depreciation in excess of book depreciation. What is Kodiak's 2026 taxable income?
 
@@ -610,7 +610,7 @@ Schedule M-1 starts with net income per books, which is after all income tax exp
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-pfbvr8">
 
 Bear Co., a calendar-year C corporation, reports 2026 income before federal income tax of \$750,000. Its books include the following:
 
@@ -636,7 +636,7 @@ The starting point is already before federal income tax, so there is no tax expe
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-npw8aw">
 
 Polar Co. files Schedule M-3 with its 2026 Form 1120. Its income statement reports \$40,000 of warranty expense for 2026, and during the year Polar paid \$55,000 of warranty claims, reducing its warranty liability. On the warranty expense line of Schedule M-3, Part III, what amounts should Polar report in column (b) and column (d), respectively?
 
@@ -653,7 +653,7 @@ Column (a) holds the \$40,000 book expense, and column (d) holds the \$55,000 de
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-y95ak3">
 
 While reviewing Grizzly Inc.'s 2026 adjusted trial balance, a preparer notes three accounts. The allowance for doubtful accounts rose from \$20,000 to \$35,000, and \$10,000 of specific accounts were written off during the year. Unearned rent rose from \$0 to \$12,000 for rent collected in December for January 2027. An investment in the stock of a public company, carried at fair value, produced an \$8,000 unrealized gain in 2026 book income. What net amount should the preparer add to net income per books on Schedule M-1 for these items?
 

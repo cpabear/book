@@ -24,7 +24,7 @@ A budget is only as good as its data. Organizations hold **structured data** (ge
 
 The old rule "garbage in, garbage out" applies. A budget built on duplicate transactions, miscoded accounts, or stale prices produces misleading targets and unreliable variance analysis later.
 
-<MultipleChoice>
+<MultipleChoice id="q-ddxehw">
 
 Before building its Year 2 sales budget, Panda Industries' analyst exports 36 months of sales orders from its ERP system. She then checks every order line against the company's business rules, flags the lines that show a negative quantity or a ship date earlier than the order date, and sends them to the sales team to resolve. Which data transformation step is she performing?
 
@@ -55,7 +55,7 @@ Budgets fall into three broad types:
 | **Financial budget** | Cash budget, budgeted balance sheet, and budgeted statement of cash flows |
 | **Capital budget** | Long-term investments in plant, equipment, and other capital assets |
 
-<MultipleChoice>
+<MultipleChoice id="q-rvggr7">
 
 Bear Co. is preparing its budgets for Year 2. Which of the following belongs to Bear's financial budget?
 
@@ -113,7 +113,7 @@ $$
 
 The **manufacturing overhead** and **selling and administrative** budgets separate fixed and variable costs, so that a flexible budget can be prepared later. All of these feed the **cash budget**, which projects cash receipts and payments month by month and shows whether the entity will need to borrow. It is the main tool for short-term cash management.
 
-<MultipleChoice>
+<MultipleChoice id="q-atb4b6">
 
 Cub Co. budgets sales of 20,000 units for the first quarter of Year 2. It expects to have 3,000 finished units on hand at the start of the quarter and wants 4,500 at the end. Each unit takes 0.5 direct labor hour, and the wage rate is \$24 an hour. Cub applies variable manufacturing overhead at \$6 per direct labor hour. What amount should Cub budget for direct labor cost in the first quarter?
 
@@ -167,7 +167,7 @@ Bear Co. is preparing a cash budget for the second quarter (April through June) 
 
 Bear Co. stays above its \$20,000 minimum every month, so it does not need to borrow. The growing balance suggests it will have excess cash by June to invest short term or use to repay debt. Notice two details that exam questions like to test: the 5% of sales that is never collected never appears as a receipt, and depreciation is excluded because it is not a cash payment.
 
-<MultipleChoice>
+<MultipleChoice id="q-sb44b8">
 
 Panda Industries budgets sales of 12,000 units at \$45 each for the third quarter of Year 2. It expects to have 2,000 finished units on hand at the start of the quarter and wants 3,000 at the end. Each unit uses 4 pounds of material costing \$2.50 a pound. Panda expects to have 9,000 pounds of material on hand at the start of the quarter and wants 10,000 pounds at the end. What amount should Panda budget for purchases of material in the third quarter?
 
@@ -184,7 +184,7 @@ The production budget comes first: 12,000 units to sell + 3,000 desired ending f
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tm3bp4">
 
 Kodiak Partners sells only on credit. It collects 50% of each month's sales in the month of sale, 30% in the following month, and 18% in the second month after the sale; the remaining 2% is never collected. Budgeted sales are \$300,000 for March, \$360,000 for April, \$400,000 for May, and \$420,000 for June. What amount should Kodiak budget for cash collections in May?
 
@@ -209,7 +209,7 @@ Interest follows the loan agreement. A common arrangement is that interest accru
 
 **Example (Cub Co.):** Cub Co. starts October with \$22,000, expects to collect \$150,000, and plans to pay out \$181,000. Its cash balance before financing is \$22,000 + \$150,000 - \$181,000 = -\$9,000. Cub wants at least \$20,000 on hand and borrows in multiples of \$5,000, so it needs \$29,000 and borrows \$30,000, ending October with \$21,000. If the loan, taken on October 1 at 12% a year, is repaid with its interest on December 31, December's financing section shows a repayment of \$30,000 and interest of \$30,000 × 12% × 3/12 = \$900.
 
-<MultipleChoice>
+<MultipleChoice id="q-4qjbyc">
 
 Panda Industries is preparing its cash budget for September. It expects to begin the month with \$35,000 of cash, to collect \$410,000 from customers, and to pay \$440,000 for purchases and operating costs. It will also pay \$40,000 in cash for new equipment. September's income statement will include \$18,000 of depreciation. Panda keeps a minimum cash balance of \$30,000 and borrows from its bank in multiples of \$10,000 at the start of a month. How much should Panda budget to borrow in September?
 
@@ -226,7 +226,7 @@ Cash before financing is beginning cash plus collections less every cash payment
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vkkmsd">
 
 Polar Inc. borrowed \$60,000 from its bank on March 1 at an annual interest rate of 12%. The loan agreement requires Polar to pay all of the interest when it repays the principal. Polar's June cash budget shows a cash balance before financing of \$140,000, and Polar plans to repay the loan in full, with its interest, on June 30. Polar keeps a minimum cash balance of \$25,000. What ending cash balance should Polar budget for June?
 
@@ -266,7 +266,7 @@ When a question describes a budget that "adjusts for the actual number of units 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-a252jj">
 
 Cub Co.'s static budget for March, based on making 8,000 units, included these manufacturing costs:
 
@@ -294,7 +294,7 @@ A flexible budget keeps the budgeted cost behavior and applies it to the actual 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-uhz63v">
 
 Bear Co.'s new chief financial officer believes that department managers have built slack into their budgets for years by starting from the prior year's amounts and adding a percentage. For Year 2, she wants each manager to justify every expense, including those that have been in the budget for years, as if it were a new request. Which budgeting approach is she proposing?
 
@@ -347,7 +347,7 @@ $Y$ is the predicted value, $a$ is the intercept (the fixed component), $b$ is t
 
 Two cautions apply to any regression forecast. A strong correlation shows that two things move together, not that one causes the other. And the formula is reliable only within the range of the data (the relevant range): Panda's model says little about a month with 12,000 machine hours. [Planning Techniques](./planning-techniques.md#reading-regression-output) reads a full multiple regression output, with standard errors and p-values, the way an exam exhibit presents it.
 
-<MultipleChoice>
+<MultipleChoice id="q-vqgwen">
 
 Kodiak Partners regressed its monthly shipping cost on the number of orders shipped, using 24 months in which orders ranged from 2,000 to 5,000 a month. The output shows an intercept of \$6,000, a coefficient of \$4.20 on orders shipped, and an $R^2$ of 0.64. Which of the following conclusions does the output support?
 
@@ -364,7 +364,7 @@ The cost formula is Shipping Cost = \$6,000 + \$4.20 × Orders, so a month with 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-m2zuv7">
 
 Kodiak Partners forecasts monthly sales with exponential smoothing, using a smoothing constant of 0.4. Its forecast for March was \$250,000, and actual sales for March were \$280,000. Actual sales were \$240,000 in January and \$260,000 in February. What is Kodiak's sales forecast for April?
 
@@ -389,7 +389,7 @@ The index works in two directions. To **seasonalize** an annual forecast, divide
 
 **Example (Polar Inc.):** Polar Inc. forecasts Year 2 sales of \$8,000,000, an average of \$2,000,000 a quarter. Its seasonal indexes are 1.30 for the first quarter, 0.70 for the second, 0.60 for the third, and 1.40 for the fourth. The fourth-quarter forecast is \$2,000,000 × 1.40 = \$2,800,000. If first-quarter sales come in at \$2,470,000, well above the average quarter, deseasonalized sales are \$2,470,000 ÷ 1.30 = \$1,900,000, an annual rate of \$7,600,000. Sales are running 5% behind the forecast even though the quarter looks strong.
 
-<MultipleChoice>
+<MultipleChoice id="q-gs2jcr">
 
 Bear Co.'s sales were \$4,000,000 in Year 1, and its trend analysis supports growth of 20% in Year 2. Bear's sales are seasonal, with these quarterly indexes:
 
@@ -415,7 +415,7 @@ Start with the annual forecast: \$4,000,000 × 1.20 = \$4,800,000. An average qu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-d883mn">
 
 Kodiak Partners budgeted annual sales of \$7,000,000 for Year 2. Its seasonal index for the fourth quarter is 1.25, and its actual fourth-quarter sales were \$2,000,000. After removing the seasonal effect, at what annual rate were Kodiak's sales running in the fourth quarter?
 
@@ -449,7 +449,7 @@ The learning effect applies to costs driven by labor time, such as direct labor 
 
 The table gives cumulative totals, so the hours for any added batches are a difference. After 2 batches, the next 2 take 2,560 - 1,600 = 960 hours, not 2 × 640 = 1,280. At \$40 an hour, the labor budget for those 2 batches is \$38,400.
 
-<MultipleChoice>
+<MultipleChoice id="q-4yq7gf">
 
 Panda Industries has made 2 batches of a new pump, and the first batch took 500 direct labor hours. Panda's production follows an 80% learning curve under the cumulative average-time model. A customer orders 2 more batches. Direct labor costs \$30 an hour, and direct materials cost \$6,000 a batch. What amount should Panda budget for direct labor on the 2 new batches?
 
@@ -487,7 +487,7 @@ $$
 
 **Example (Bear Co.):** Bear Co. had sales of \$4,000,000 this year and projects \$5,000,000 next year. It is at full capacity, its assets have run at 60% of sales, and its accounts payable and accruals at 15%. It expects a 5% net profit margin and pays out 40% of net income as dividends. Assets must grow by 60% × \$1,000,000 = \$600,000. Payables and accruals supply 15% × \$1,000,000 = \$150,000, and retained earnings supply \$5,000,000 × 5% × 60% = \$150,000. Bear Co. must raise the remaining \$300,000 by borrowing or issuing stock, and the projected balance sheet and cash flows should show which. A company with spare capacity does not need to grow its fixed assets, so its financing need is smaller.
 
-<MultipleChoice>
+<MultipleChoice id="q-8gawcr">
 
 Polar Inc. had sales of \$5,000,000 in Year 1 and projects sales 20% higher in Year 2. Its current assets have run at 30% of sales, and its accounts payable and accrued liabilities at 10% of sales. Its fixed assets of \$2,000,000 have enough spare capacity to support the higher sales without new investment. Polar expects a net profit margin of 4% in Year 2 and pays out 40% of net income as dividends. Using the percentage-of-sales method, what external financing will Polar need for Year 2?
 
@@ -518,7 +518,7 @@ The point that catches candidates is the driver for inventory. Inventory is carr
 
 **Example (Bear Co.):** Bear Co. projects sales of \$7,300,000 next year, all on credit, and a gross margin of 40%, so cost of goods sold is \$4,380,000. It expects to collect in 30 days and to turn its inventory 6 times a year. Using a 365-day year, projected receivables are \$7,300,000 ÷ 365 × 30 = \$600,000, and projected inventory is \$4,380,000 ÷ 6 = \$730,000. If collections slowed to 45 days, receivables would rise to \$900,000, and the extra \$300,000 would have to be financed. That is why these assumptions feed directly into the external financing needed.
 
-<MultipleChoice>
+<MultipleChoice id="q-7q2tkj">
 
 Kodiak Partners projects Year 2 sales of \$5,475,000, all on credit, and a gross margin of 40%. It expects its days sales outstanding to be 40 days and plans to turn its inventory 5 times a year. Using a 365-day year, what amount should Kodiak project for inventory at December 31, Year 2?
 
@@ -560,7 +560,7 @@ Second, compare the projection with outside economic and industry indices:
 
 A projection that departs sharply from the indices needs an explanation. If Kodiak Partners projects 15% revenue growth while its industry is growing 4%, the analyst should look for a supportable reason, such as a new product launch or an acquisition, or revise the assumption downward. A strong historical correlation between a company's sales and an index (for example, housing starts for a building supplier) can also be used to test, or even build, the revenue forecast.
 
-<MultipleChoice>
+<MultipleChoice id="q-2jbwr7">
 
 Kodiak Partners, a building supplier, projects that its revenue will grow 12% in Year 2: 3% from price increases and 9% from selling more units. Economists expect consumer price inflation of 3% and real GDP growth of 2%, and industry revenue, in dollars, is forecast to grow 4%. Kodiak plans no new products, locations, or acquisitions. Which conclusion about the projection is best supported?
 
@@ -577,7 +577,7 @@ Test each part of the projection against the index that answers its question. Th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7yuqf2">
 
 Polar Inc.'s pro forma balance sheet at December 31, Year 2, shows current assets of \$1,200,000, total assets of \$4,800,000, current liabilities of \$600,000, and total liabilities of \$2,700,000. Polar's loan agreement requires a current ratio of at least 1.5 and a debt-to-equity ratio of no more than 1.2. What is Polar's projected debt-to-equity ratio, and does the projection comply with that covenant, respectively?
 
@@ -604,7 +604,7 @@ The tests above judge a forecast before the period begins. Once actual results a
 
 **Example (Kodiak Partners):** Kodiak Partners forecast monthly sales of \$100,000, \$120,000, and \$110,000 for January through March, and actual sales were \$92,000, \$126,000, and \$100,000. The errors are -\$8,000, +\$6,000, and -\$10,000. MAD is (\$8,000 + \$6,000 + \$10,000) ÷ 3 = \$8,000, and the average error is -\$12,000 ÷ 3 = -\$4,000: on average, the forecasts ran \$4,000 too high.
 
-<MultipleChoice>
+<MultipleChoice id="q-vfx858">
 
 Panda Industries' quarterly sales forecasts and actual sales for Year 2 were:
 
@@ -649,7 +649,7 @@ The errors, actual minus forecast, are -\$20,000, -\$30,000, +\$10,000, and -\$2
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-v9bwn5">
 
 Bear Co.'s analyst is gathering data for the Year 2 sales budget. Which of the following sources is unstructured data that must be transformed before it can be used in a budget model?
 
@@ -666,7 +666,7 @@ Structured data sits in defined fields and tables: general ledger balances, ERP 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-pfwn2p">
 
 Polar Inc. budgets sales of 8,000 units in April and 10,000 units in May, at \$40 a unit. Its policy is to end each month with finished goods inventory equal to 25% of the next month's budgeted sales, and its inventory at March 31 met the policy. How many units should Polar budget to produce in April?
 
@@ -683,7 +683,7 @@ The policy sets both inventory levels. Ending inventory for April is 25% of May'
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2jwrxz">
 
 Panda Industries' budgeted sales are \$300,000 for July, \$350,000 for August, and \$400,000 for September. It collects 70% of each month's sales in the month of sale and 28% in the following month; the other 2% is never collected. Each month it buys merchandise equal to 60% of the next month's budgeted sales and pays for it in the month of purchase. Monthly operating expenses are \$70,000, including \$10,000 of depreciation. Panda expects to have \$40,000 of cash on August 1. What ending cash balance should Panda budget for August?
 
@@ -700,7 +700,7 @@ August collections are 70% of August sales (\$245,000) plus 28% of July sales (\
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-p95rhk">
 
 Cub Co. uses a 12-month rolling budget, updated monthly. The budget it prepared at the start of Year 2 covered January through December, Year 2. Once the results for March, Year 2, are in and the budget has been updated, what period should it cover?
 
@@ -717,7 +717,7 @@ A rolling (continuous) budget adds a new period as each period ends, so it alway
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-xe5arw">
 
 Cub Co. regressed its monthly utilities cost on machine hours, using 30 months in which machine hours ranged from 4,000 to 9,000. The output shows an intercept of \$15,000, a coefficient of \$2.40 on machine hours, and an $R^2$ of 0.88. Cub's static budget for June was based on 6,000 machine hours. In June, Cub actually used 8,000 machine hours, and its utilities cost was \$36,500. Using the regression as its cost formula, what is Cub's flexible budget variance for utilities in June?
 
@@ -734,7 +734,7 @@ The regression gives the cost formula Utilities = \$15,000 + \$2.40 × machine h
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3q25gj">
 
 Bear Co. had sales of \$5,000,000 in Year 1 and projects sales of \$6,000,000 for Year 2. Its current assets have run at 30% of sales and its accounts payable and accrued liabilities at 12% of sales. It also owes a \$480,000 note payable to its bank, due within a year and renewed each year, which it plans to keep at that amount, and \$2,000,000 of long-term debt. Using the percentage-of-sales method, what is Bear's projected current ratio at the end of Year 2?
 
@@ -751,7 +751,7 @@ The percentage-of-sales method projects the items that move with sales at their 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jzmnn5">
 
 Kodiak Partners' pro forma income statement for Year 2 shows interest expense of \$420,000 on its \$8,000,000 variable-rate term loan, which carries interest at SOFR plus 2%. SOFR is 5.0% today, and economists expect it to average 4.5% during Year 2. They also expect consumer price inflation of 3%. Assuming the loan balance stays at \$8,000,000 all year, what interest expense should the projection show to be consistent with the expected rate?
 

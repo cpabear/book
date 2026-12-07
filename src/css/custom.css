@@ -281,6 +281,13 @@ h6 {
   display: none;
 }
 
+/* Question anchors (plugins/remark-question-ids.ts): a link to an open-ended
+   question or an exercise stops below the sticky navbar, as heading links
+   do. */
+.markdown [id^="q-"] {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 0.5rem);
+}
+
 /* Controls inside chapters (tabs, buttons) stay in the interface font.
    Headings already use --ifm-heading-font-family. */
 .markdown .tabs,

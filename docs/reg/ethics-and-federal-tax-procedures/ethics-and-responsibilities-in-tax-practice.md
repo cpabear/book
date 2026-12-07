@@ -28,7 +28,7 @@ This chapter starts with Circular 230: who may practice, what duties practitione
 
 Any other paid preparer may prepare returns but may not represent clients before the IRS.
 
-<MultipleChoice>
+<MultipleChoice id="q-2q9rrj">
 
 Derek is an unenrolled tax return preparer who holds an Annual Filing Season Program record of completion for every year involved. For a fee, he prepared and signed Marcus's current-year Form 1040, and the IRS has opened an examination of that return. Which of the following may Derek do for Marcus?
 
@@ -60,7 +60,7 @@ A fiduciary, such as an executor or a trustee, is treated as the taxpayer rather
 
 > **Example:** The IRS proposes adjustments to Polar Co.'s return, and Polar requests an Appeals conference. Polar's controller, a full-time employee who is not a CPA, may represent Polar at the conference. The unenrolled preparer who prepared Polar's return may not, even with an AFSP record of completion, because AFSP representation ends with the examination.
 
-<MultipleChoice>
+<MultipleChoice id="q-33vhth">
 
 The IRS has examined Marcus's current-year Form 1040 and proposed adjustments, and Marcus plans to take the case to the IRS Independent Office of Appeals. Marcus owns all of the stock of Bear Co., a corporation. None of the people below is a CPA, an attorney, or an enrolled agent, and none is suspended or disbarred from practice before the IRS. Under Circular 230, which of them may represent Marcus before Appeals?
 
@@ -93,7 +93,7 @@ A practitioner may generally rely in good faith on information the client provid
 
 > **Example:** Grizzly Inc. gives its CPA a list of deductible business expenses totaling \$500,000. Several items look personal, such as family vacations and clothing. Due diligence requires the CPA to ask about those items rather than accept the client's labels.
 
-<MultipleChoice>
+<MultipleChoice id="q-xee4e8">
 
 While preparing Grizzly Inc.'s current-year return, its CPA learns that Grizzly's prior-year return, prepared by another firm, left out \$40,000 of taxable income. Grizzly has not asked the CPA to do anything about the prior year. Under Circular 230, what must the CPA do?
 
@@ -110,7 +110,7 @@ Under Circular 230 §10.21, a practitioner who knows that a client has not compl
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-s3zprf">
 
 Ava, a CPA, has prepared only individual income tax returns. Bear Co. asks her to prepare its first consolidated corporate return, which involves rules she has never studied. Ava has a full season ahead and wants to accept the engagement. Under Circular 230, may she accept it?
 
@@ -137,7 +137,7 @@ A **conflict of interest** exists when representing one client is directly adver
 
 > **Example:** Polar Co. and Kodiak Inc. are both clients of the same CPA firm. Polar Co. deducts payments to Kodiak Inc. that Kodiak Inc. does not report as income. The firm needs informed, written consent from both clients before it continues to represent them.
 
-<MultipleChoice>
+<MultipleChoice id="q-q2zwj7">
 
 For several years, a CPA has prepared joint returns for Alex and Morgan. They are now divorcing, and the IRS is examining one of their joint returns. Alex asks the CPA to request innocent spouse relief, which would shift the liability to Morgan, and Morgan also wants the CPA's representation in the examination. The CPA reasonably believes she can represent both competently and diligently, and no law prohibits it. Under Circular 230, on what condition may the CPA represent both?
 
@@ -162,7 +162,7 @@ When a practitioner gives **written advice** on a federal tax matter, the advice
 
 AICPA members also follow the AICPA's **Statements on Standards for Tax Services (SSTSs)**, revised effective January 1, 2024. The REG blueprint's reference list names Circular 230 and the Code rather than those statements, so this chapter focuses on the federal rules, but the SSTSs point the same way. A member follows the taxing authority's standards for return positions, which for a federal return are the ones in this chapter, and at a minimum needs a good-faith belief that a position has a realistic possibility of being sustained on its merits (or a reasonable basis, if the position is disclosed). A member who learns of an error in a client's return should promptly tell the client, explain the consequences, and recommend corrective action. The member may not tell the taxing authority without the client's permission unless the law requires it, and should consider withdrawing if the client will not correct the error.
 
-<MultipleChoice>
+<MultipleChoice id="q-z2ekjy">
 
 Polar Co. asks its CPA for written advice on whether it may deduct a \$200,000 payment on its current-year return. The CPA concludes that the deduction has a reasonable basis but not substantial authority, and that disclosing it on Form 8275 would avoid the accuracy-related penalty. The CPA also notes that Polar's returns have not been examined in eight years. Under Circular 230, what must the CPA tell Polar in the advice?
 
@@ -193,7 +193,7 @@ Separately, a practitioner may not charge an **unconscionable** fee for any IRS 
 
 **Advertising and solicitation.** Practitioners may advertise, but not with false, fraudulent, coercive, or misleading statements. They may publish fee information such as hourly rates and fixed fees. An enrolled agent may describe the credential as "enrolled to represent taxpayers before the Internal Revenue Service" but may not use the word "certified" or imply employment by the IRS.
 
-<MultipleChoice>
+<MultipleChoice id="q-c2rhk8">
 
 Bear Co. ends its engagement with its CPA and refuses to pay the \$9,000 fee for this year's return, which the CPA has prepared but not yet delivered. Bear asks the CPA to return the bank statements, Forms 1099, and prior-year returns Bear provided at the start of the engagement. State law does not let a practitioner keep a client's records during a fee dispute. Under Circular 230, what must the CPA do?
 
@@ -210,7 +210,7 @@ Under Circular 230 §10.28, a practitioner must, at the client's request, prompt
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-764w6w">
 
 Bear Co. proposes several fee arrangements to its CPA. Under Circular 230, which of the following fees may the CPA charge?
 
@@ -235,7 +235,7 @@ Solicitation is allowed too, within limits. A practitioner may not make an uninv
 
 > **Example:** Kodiak Tax Group advertised a \$300 fixed fee for preparing a simple Form 1040 in a newspaper that last ran the advertisement on January 31, and it has not published that fee anywhere since. On March 15, more than 30 days later, it may quote a new client \$350 for the same service.
 
-<MultipleChoice>
+<MultipleChoice id="q-r3xnt3">
 
 Polar Tax Services ran a weekly newspaper advertisement from January 5 through February 10 offering to prepare a simple Form 1040 for a fixed fee of \$250. On March 1, Marcus engages Polar to prepare his simple Form 1040. Polar's software costs have risen, and it wants to charge Marcus \$300. Under Circular 230, which of the following is correct?
 
@@ -264,7 +264,7 @@ The duty is one of supervision, so a manager can be disciplined for violations t
 
 > **Example:** The managing partner of Kodiak Tax Group oversees its tax practice but never adopts any compliance procedures. Over two filing seasons, several of the firm's preparers routinely refuse to return clients' records until their fees are paid, in a state whose law gives them no right to keep the records. The managing partner never withheld a client's records herself, but OPR may discipline her if her failure to put procedures in place was willful, reckless, or grossly incompetent.
 
-<MultipleChoice>
+<MultipleChoice id="q-uybhyc">
 
 Ava is the managing partner of Grizzly Tax Advisors and has principal authority for overseeing its tax practice. The firm has written procedures for complying with Circular 230. Ava learns that one of the firm's preparers has, for two filing seasons, charged each client a fee equal to 20% of the refund shown on the original return he prepares. She decides to deal with it after the filing season and takes no action for months. Under Circular 230, which of the following is correct?
 
@@ -294,7 +294,7 @@ The IRS **Office of Professional Responsibility (OPR)** enforces Circular 230. F
 
 Circular 230 §10.51 gives examples of **disreputable conduct**, including a conviction for a federal tax crime or a crime involving dishonesty, giving false or misleading information to the IRS, misappropriating money a client gave the practitioner to pay its taxes, willfully failing to file one's own return, being suspended or disbarred as a CPA or attorney, and giving a false opinion knowingly, recklessly, or through gross incompetence.
 
-<MultipleChoice>
+<MultipleChoice id="q-jxg6q3">
 
 Sarah, a CPA, earned \$30,000 of fees from engagements in which she knowingly gave clients false written opinions on tax shelter positions. After notice and a hearing, the IRS Office of Professional Responsibility finds that her conduct was disreputable and decides to impose a monetary penalty on her under Circular 230. What is the maximum monetary penalty OPR may impose on Sarah?
 
@@ -311,7 +311,7 @@ For incompetence, disreputable conduct, or a willful violation, OPR may censure,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5dvyzw">
 
 Lena is an enrolled agent. Under Circular 230, which of the following is disreputable conduct for which the Office of Professional Responsibility may sanction her?
 
@@ -340,7 +340,7 @@ Under IRC §7701(a)(36), a **tax return preparer** is any person who prepares fo
 - **A substantial portion is enough.** A person who prepares a schedule, or gives advice on an entry, that is a substantial portion of the return is a preparer even without preparing the whole return. For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return (for an individual, adjusted gross income).
 - **Some helpers are excluded.** A person is not a preparer if they provide only typing, data entry, or other mechanical help, prepare a return for their regular employer, or prepare a return as a fiduciary (such as an executor).
 
-<MultipleChoice>
+<MultipleChoice id="q-ynes9u">
 
 Morgan, a tax consultant, is paid to advise on one deduction on a corporate client's income tax return. She does not prepare or sign the return, and that deduction is the only part of it she works on. In which of the following cases does her advice make her a nonsigning tax return preparer?
 
@@ -374,7 +374,7 @@ Several people often work on one return, so the regulations divide preparers int
 >
 > Alex is **not** a preparer, because the work was mechanical. Taylor **is** a preparer, a nonsigning one, because Taylor prepared a substantial portion for pay. Morgan has primary responsibility for the return's overall accuracy and is the **signing preparer**.
 
-<MultipleChoice>
+<MultipleChoice id="q-jd6py6">
 
 Kodiak Inc. pays an outside consultant to compute the depreciation and the passive activity loss limits for the individual return of Kodiak's owner. Those computations are a substantial portion of the return. The consultant sends them to the owner's CPA, who reviews them, has primary responsibility for the overall accuracy of the return, and signs it. How is the consultant classified under the tax return preparer rules?
 
@@ -409,7 +409,7 @@ The penalty is the **greater of \$1,000 or 50%** of the income the preparer deri
 
 > **Example:** Marcus, a CPA, prepares a client's return and claims an aggressive deduction without disclosing it. The position lacks substantial authority, and Marcus should have known that. Marcus earned a \$3,000 fee. His penalty is the greater of \$1,000 or 50% × \$3,000 = \$1,500, so the penalty is **\$1,500**.
 
-<MultipleChoice>
+<MultipleChoice id="q-b9nheg">
 
 Taylor, a CPA, signs Panda Industries' current-year income tax return as its paid preparer and charges a \$6,000 fee. The return claims a deduction for which Taylor reasonably concludes there is a reasonable basis but not substantial authority. Taylor discloses the position on Form 8275, and it is not a tax shelter or a reportable transaction. The IRS later disallows the deduction, producing an understatement of tax. What amount, if any, is Taylor's penalty under §6694(a)?
 
@@ -432,7 +432,7 @@ A more severe penalty applies when the understatement results from a **willful**
 
 > **Example:** Sarah, a preparer, fabricates deductions to cut a client's tax and earns a \$10,000 fee. Her penalty is the greater of \$5,000 or 75% × \$10,000 = \$7,500, so the penalty is **\$7,500**.
 
-<MultipleChoice>
+<MultipleChoice id="q-hmy483">
 
 Alex, a paid preparer, fabricated deductions on a client's current-year return, understating the client's tax by \$24,000, and charged a \$12,000 fee for the return. The IRS first assessed a \$6,000 penalty under §6694(a) for the understatement, which Alex paid. It then determined that the understatement resulted from Alex's willful attempt to understate the tax and assessed the §6694(b) penalty for the same return. After any reduction the Code provides, what amount does Alex owe under §6694(b)?
 
@@ -469,7 +469,7 @@ The dollar amounts are indexed for inflation. For returns filed in 2027 (mostly 
 
 A preparer must never endorse or cash a client's refund check, even to deposit it into a client trust account. The refund should go directly to the client, for example by direct deposit to the client's own account.
 
-<MultipleChoice>
+<MultipleChoice id="q-mkp4bm">
 
 Jamie, a paid preparer, filed 300 returns during the 2027 filing season. She did not sign 4 of the client returns she prepared for a fee, and she endorsed 2 clients' refund checks and deposited them into her firm's bank account. She also prepared her brother's return without charge and did not sign it. For returns filed in 2027, the §6695 penalty is \$65 for each failure to sign, up to \$33,000 a year, and \$665 for each refund check endorsed. What is Jamie's total §6695 penalty?
 
@@ -499,7 +499,7 @@ The penalty applies **separately to each credit and to head of household status*
 
 > **Example:** A preparer completes no Form 8867 for a client whose return claims the earned income credit and the American Opportunity credit, with single filing status. Two penalties apply, one for each credit.
 
-<MultipleChoice>
+<MultipleChoice id="q-qhmvqj">
 
 Jamie, a paid preparer, prepares Ava's current-year return for a \$450 fee. The return uses head of household filing status and claims the earned income credit, the child tax credit, and the child and dependent care credit. Jamie does not complete Form 8867 or keep any record of how she computed the credits. Assume the §6695(g) penalty is \$665 per failure. What is Jamie's total §6695(g) penalty for Ava's return?
 
@@ -516,7 +516,7 @@ The §6695(g) due diligence rules cover the earned income credit, the child tax 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-65g3hm">
 
 Morgan, a paid preparer, is preparing the current-year return of Lee, a 22-year-old client. Lee wants to claim the earned income credit for two boys, ages 10 and 11, whom Lee describes as Lee's sons. Under the §6695(g) due diligence rules, what must Morgan do?
 
@@ -540,7 +540,7 @@ The knowledge requirement of the §6695(g) due diligence rules lets a preparer r
 
 > **Example:** Derek, a preparer, shares a client's income information with a mortgage broker without the client's written consent. Derek faces a \$250 civil penalty under §6713 and possible criminal prosecution under §7216.
 
-<MultipleChoice>
+<MultipleChoice id="q-6j7shf">
 
 Lee is the salaried bookkeeper of Polar Co., a corporation, and prepares Polar's income tax return as part of her job. At the owner's direction, she adds a schedule of fictitious expenses to the return, knowing that it will understate Polar's income tax for the year. What is the maximum penalty Lee faces under §6701 for aiding and abetting the understatement?
 
@@ -567,7 +567,7 @@ The penalties above cost a preparer money but do not stop the preparer from work
 
 > **Example:** Derek advertises that every client is guaranteed a refund and, for three filing seasons, inflates clients' deductions to deliver on the promise. The government may ask a district court to bar him from preparing returns, and it may also prosecute him under §7206(2) for each false return.
 
-<MultipleChoice>
+<MultipleChoice id="q-ys4gt7">
 
 Kai, an unenrolled preparer who is not a CPA, has for four filing seasons prepared returns claiming credits his clients do not qualify for, and the IRS has assessed §6694 penalties against him for several of them. He keeps preparing returns for pay. Which of the following can bar Kai from preparing returns for others?
 
@@ -584,7 +584,7 @@ Section 7407 lets the United States, at the IRS's request, sue a tax return prep
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-rtmdjb">
 
 Casey, a paid preparer, willfully adds fictitious charitable deductions to the returns of several clients, who do not know about them, so that the clients' refunds look larger. Under §7206(2), which of the following describes Casey's criminal exposure for each false return?
 
@@ -622,7 +622,7 @@ Section 7206(2) makes it a felony to willfully aid or assist in, or advise on, t
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-6e6tdh">
 
 During an examination of Bear Co.'s current-year return, a revenue agent makes a proper and lawful request to Bear's CPA for the sales journals Bear gave the CPA to prepare the return. Bear would prefer that the CPA wait until the IRS issues a summons. The CPA has no reason to think the journals are privileged. Under Circular 230, what must the CPA do?
 
@@ -639,7 +639,7 @@ Circular 230 requires a practitioner, on a proper and lawful request by the IRS,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-sqecn3">
 
 Grizzly Inc. participates in a transaction that is a tax shelter. Its CPA, the signing preparer of Grizzly's current-year return, concludes that the position Grizzly takes on the transaction has substantial authority but is not more likely than not to be sustained, and she discloses it on Form 8275. Her fee for the return is \$1,600. The IRS disallows the position, producing an understatement of tax, and the CPA cannot show reasonable cause and good faith. What is the CPA's penalty under §6694(a)?
 
@@ -656,7 +656,7 @@ For a tax shelter or reportable transaction, a position is unreasonable unless t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-yz3ekv">
 
 Kodiak Inc. ends its engagement with its CPA after she files Kodiak's current-year return, and it asks her to return everything it gave her. She promptly returns Kodiak's bank statements, invoices, and prior-year returns. Which of the following must the CPA still keep to avoid a penalty under §6695?
 
@@ -673,7 +673,7 @@ Two different rules apply. Under Circular 230, a practitioner must promptly retu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5kh8sy">
 
 Priya, an enrolled agent, willfully understated a client's tax on a current-year return she prepared for an \$8,000 fee, and the IRS assessed a \$6,000 penalty against her under §6694(b). After notice and a hearing, the Office of Professional Responsibility finds that the same conduct was disreputable. Under Circular 230, which of the following may OPR impose?
 
@@ -690,7 +690,7 @@ For disreputable conduct, OPR may censure, suspend, or disbar a practitioner, an
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a68wnu">
 
 Polar Co. pays an outside consultant \$4,000 to advise on a single \$150,000 deduction on its current-year return, which shows \$600,000 of gross income. The consultant neither prepares nor signs the return. The deduction lacks substantial authority and is not disclosed, and the consultant knew or should have known that. The IRS disallows the deduction, which had reduced Polar's tax by \$31,500. What is the consultant's penalty under §6694(a)?
 
@@ -707,7 +707,7 @@ A paid adviser who neither prepares nor signs a return is a nonsigning preparer 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-bgtnex">
 
 Derek, a paid preparer, recklessly disregarded the regulations in claiming a deduction on a client's current-year return, causing an understatement of tax. His fee for the return was \$4,000, and the IRS has not assessed a §6694(a) penalty for the return. What is Derek's penalty under §6694(b)?
 
@@ -724,7 +724,7 @@ Section 6694(b) applies when an understatement results from a willful attempt to
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a8h3pv">
 
 Without her clients' written consent, Taylor, a paid preparer, sold the names, incomes, and refund amounts from 60 of her clients' current-year returns to a marketing firm during the year, making one disclosure for each client. What is the maximum civil penalty Taylor faces under §6713 for the year?
 

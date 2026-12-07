@@ -20,7 +20,7 @@ A **classified** balance sheet separates assets and liabilities into **current**
 
 The dividing line is **one year from the balance sheet date or the operating cycle, whichever is longer**. The **operating cycle** is the time it takes to turn cash into inventory, inventory into receivables, and receivables back into cash. For most companies it is shorter than a year, so the one-year test applies. A company with a long cycle, such as a winery aging its product, uses the longer cycle.
 
-<MultipleChoice>
+<MultipleChoice id="q-njn7gz">
 
 Kodiak Corp. distills whiskey and ages it in barrels for four years before selling it, so its operating cycle is about four and a half years. At December 31, Year 2, Kodiak holds whiskey inventory that it expects to sell over the next four years. How should Kodiak classify this inventory in its December 31, Year 2, balance sheet?
 
@@ -69,7 +69,7 @@ Bear Co.'s current assets section looks like this:
 
 Cash that is restricted for a long-term purpose is **not** a current asset. A **sinking fund** set aside to retire bonds in five years is a noncurrent investment, even though it holds cash.
 
-<MultipleChoice>
+<MultipleChoice id="q-jkc95r">
 
 At December 31, Year 2, Bear Co. held the following:
 
@@ -104,7 +104,7 @@ The one-year (or operating cycle) test has a few refinements for receivables and
 
 On December 31, Year 2, Bear Co. pays \$36,000 for a three-year insurance policy that starts on January 1, Year 3, and lends \$50,000 to its chief financial officer, repayable in Year 5. Bear also sells furniture on 24-month installment terms, its normal practice, and holds \$80,000 of such receivables, \$35,000 of which are due after Year 3. Bear reports \$12,000 of prepaid insurance and all \$80,000 of the installment receivables as current assets, and the other \$24,000 of prepaid insurance and the \$50,000 loan to the officer as noncurrent assets.
 
-<MultipleChoice>
+<MultipleChoice id="q-chvk87">
 
 Grizzly Inc., whose operating cycle is shorter than one year, reports the following assets at December 31, Year 2:
 
@@ -131,7 +131,7 @@ Current assets are \$90,000 + \$210,000 + \$160,000 + \$15,000 = \$475,000. The 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qydmed">
 
 On January 1, Year 2, Panda Industries paid \$90,000 in advance for three years' rent on a warehouse, covering Year 2 through Year 4. On October 1, Year 2, it paid \$24,000 for a one-year insurance policy that runs through September 30, Year 3. Panda's operating cycle is shorter than one year. What amount, if any, should Panda report as prepaid expenses within current assets in its December 31, Year 2, balance sheet?
 
@@ -165,7 +165,7 @@ Of the \$90,000 rent prepayment, \$30,000 expired in Year 2, \$30,000 covers Yea
 
 **Other noncurrent assets** include deferred tax assets (which are always classified as noncurrent), long-term prepayments, and operating lease right-of-use assets.
 
-<MultipleChoice>
+<MultipleChoice id="q-82xx6f">
 
 Panda Industries' records show the following balances at December 31, Year 2:
 
@@ -195,7 +195,7 @@ Current assets are those expected to be converted to cash, sold, or consumed wit
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qp7zjx">
 
 Bear Co., a public business entity, owns each of the following assets at December 31, Year 2. Which of them should Bear report net of accumulated amortization in its balance sheet?
 
@@ -239,7 +239,7 @@ Two classification rules for debt come up often.
 
 **Debt covenant violations.** Long-term debt becomes **current** if the borrower has violated a covenant at the balance sheet date and the violation makes the debt callable by the lender. It stays noncurrent only if the lender waives the right to demand repayment for more than one year from the balance sheet date, or if the agreement gives a grace period and it is probable that the violation will be cured within it.
 
-<MultipleChoice>
+<MultipleChoice id="q-t3dqnz">
 
 At December 31, Year 2, Polar Co. owed \$2,000,000 on a note payable due in Year 6. On that date Polar was in violation of a debt covenant, which made the note callable by the lender. On February 10, Year 3, before Polar issued its financial statements, the lender waived its right to demand repayment because of the violation until April 1, Year 4. The loan agreement has no grace period. How should Polar classify the note in its December 31, Year 2, balance sheet, and how would it classify the note if the waiver had run only until October 1, Year 3, respectively?
 
@@ -256,7 +256,7 @@ Debt that is callable at the balance sheet date because of a covenant violation 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-85k47c">
 
 At December 31, Year 2, Grizzly Inc.'s records include the following liabilities:
 
@@ -298,7 +298,7 @@ Some long-term debt agreements contain a **subjective acceleration clause**, whi
 
 A covenant violation, covered above, is different: there an objective breach has already given the lender the right to demand repayment.
 
-<MultipleChoice>
+<MultipleChoice id="q-ns2ajf">
 
 At December 31, Year 2, Kodiak Corp. owes First Bank \$400,000 on a note payable on demand. First Bank has never demanded payment on Kodiak's notes, and Kodiak expects to repay this one in Year 5. Kodiak also owes Second Bank \$900,000 on a note due in Year 8, whose agreement lets the bank demand repayment if, in the bank's judgment, Kodiak's financial condition deteriorates materially. Kodiak is consistently profitable and has ample cash, and Second Bank has never accelerated a loan with a similar clause. How should Kodiak classify the First Bank note and the Second Bank note in its December 31, Year 2, balance sheet, respectively?
 
@@ -315,7 +315,7 @@ Obligations that are due on demand are current liabilities even if the lender is
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ukaamw">
 
 At December 31, Year 2, Grizzly Inc. reports accounts payable of \$200,000 and accrued interest payable of \$15,000. It also owes \$300,000 on a note payable to First Bank in three annual installments of \$100,000, the first due on December 31, Year 3. The note agreement lets the bank demand immediate repayment if, in the bank's judgment, Grizzly's financial condition deteriorates. Grizzly has reported large losses for three years and is struggling to pay its suppliers. Grizzly also has \$500,000 of bonds payable due in Year 9, whose indenture has no acceleration clause. What amount should Grizzly report as total current liabilities in its December 31, Year 2, balance sheet?
 
@@ -345,7 +345,7 @@ Noncurrent liabilities are obligations not due within the next year (or operatin
 
 The portion of long-term debt or a lease liability that is due within the next year is reclassified to current liabilities.
 
-<MultipleChoice>
+<MultipleChoice id="q-6e7hvd">
 
 At December 31, Year 2, Bear Co.'s records include the following liabilities:
 
@@ -379,7 +379,7 @@ The current portion of long-term debt is current because it will be paid with cu
 
 Kodiak Corp. has \$600,000 of bonds payable due on June 30, Year 3. At December 31, Year 2, its bond sinking fund, reported with investments and funds, holds \$600,000 set aside to retire them, so Kodiak reports the bonds as a noncurrent liability. If the fund held only \$450,000 and Kodiak planned to pay the other \$150,000 from its general cash, the \$150,000 would be a current liability and the \$450,000 would stay noncurrent.
 
-<MultipleChoice>
+<MultipleChoice id="q-3tgd9g">
 
 At December 31, Year 2, Panda Industries' records include the following liabilities:
 
@@ -433,7 +433,7 @@ Stockholders' equity is the residual interest in assets after deducting liabilit
 
 Treasury stock is subtracted, not added, and the number of shares authorized, issued, and outstanding is disclosed for each class of stock.
 
-<MultipleChoice>
+<MultipleChoice id="q-6jsnm5">
 
 Grizzly Inc.'s consolidated trial balance at December 31, Year 2, includes the following balances:
 
@@ -475,7 +475,7 @@ $$
 
 Bear Co. has current assets of \$548,000 and current liabilities of \$310,000. Its working capital is \$238,000 (\$548,000 - \$310,000), and its current ratio is about 1.77 (\$548,000 ÷ \$310,000). A current ratio above 1.0 means current assets exceed current liabilities. The financial ratio analysis chapter covers the other liquidity ratios.
 
-<MultipleChoice>
+<MultipleChoice id="q-qgfm59">
 
 At December 31, Year 2, before its year-end transactions, Polar Co. had current assets of \$240,000 and current liabilities of \$300,000. On December 31, Polar paid \$60,000 of its accounts payable in cash. What was the effect of the payment on Polar's working capital and on its current ratio, respectively?
 
@@ -506,7 +506,7 @@ When a simulation asks you to agree a balance sheet to a trial balance and suppo
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-4kggp9">
 
 At December 31, Year 2, Polar Co. had the following bank balances. Polar has a legal right to offset accounts held at the same bank.
 
@@ -544,7 +544,7 @@ The bank overdraft rule above applies this test: accounts at the same bank may b
 
 Panda Industries sells goods to Polar Co. and also buys services from it. At year-end, Polar owes Panda \$70,000 and Panda owes Polar \$30,000. Their contract gives each the legally enforceable right to settle the two balances net, and Panda intends to do so, so Panda may report a single net receivable of \$40,000. Without the contract right, or if Panda planned to collect and pay separately, it would report a \$70,000 receivable and a \$30,000 payable.
 
-<MultipleChoice>
+<MultipleChoice id="q-s63z9k">
 
 At December 31, Year 2, Grizzly Inc. has the following balances with other companies, all due within 60 days. Grizzly offsets assets and liabilities whenever GAAP permits it to.
 
@@ -632,7 +632,7 @@ If the bonds were instead due in eight months, they would move to current liabil
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-mmnyav">
 
 Which of the following entities is most likely to present an unclassified balance sheet, listing its assets and liabilities in order of liquidity?
 
@@ -649,7 +649,7 @@ Most commercial and industrial companies present a classified balance sheet, sep
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mbt4mf">
 
 At December 31, Year 2, Bear Co.'s records include the following assets:
 
@@ -678,7 +678,7 @@ Investments and funds are \$300,000 + \$200,000 + \$80,000 + \$15,000 = \$595,00
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3wqj2n">
 
 At December 31, Year 2, Polar Co.'s records include the following balances:
 
@@ -706,7 +706,7 @@ Current liabilities are accounts payable (\$100,000), the Second Bank overdraft 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-y95x72">
 
 On December 20, Year 2, Grizzly Inc.'s board declared a cash dividend of \$50,000, payable on January 15, Year 3, and a 5% stock dividend, distributable on January 20, Year 3. Grizzly's current ratio before the declarations was 1.6. What effect did the declaration of the cash dividend and the declaration of the stock dividend have on Grizzly's working capital at December 31, Year 2, respectively?
 
@@ -723,7 +723,7 @@ Working capital is current assets minus current liabilities. Declaring the cash 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8vq3fe">
 
 Kodiak Corp., whose operating cycle is shorter than one year, reports the following at December 31, Year 2:
 
@@ -753,7 +753,7 @@ Current assets are \$50,000 + \$200,000 + \$150,000 + \$12,000 = \$412,000; inst
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dkpyzd">
 
 Bear Co. presents a classified balance sheet in report format. Which of the following is Bear most likely to show parenthetically on the face of the balance sheet rather than only in the notes?
 

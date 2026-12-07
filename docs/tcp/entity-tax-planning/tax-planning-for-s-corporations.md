@@ -36,7 +36,7 @@ A C corporation that elects S status could otherwise sell its appreciated assets
 >
 > On June 15, 2026, within the recognition period (2023 through 2027), Bear Co. sells the land for \$450,000, a \$200,000 gain with no change in basis since conversion. The recognized built-in gain is the lesser of the \$200,000 gain or the land's \$150,000 built-in gain: **\$150,000**. Assuming taxable income does not limit it, the BIG tax is 21% × \$150,000 = **\$31,500**. The other \$50,000 is post-conversion appreciation and is not subject to the tax. The shareholders report the full \$200,000 gain and a \$31,500 loss for the BIG tax.
 
-<MultipleChoice>
+<MultipleChoice id="q-j9ktk2">
 
 Bear Co. converted from a C corporation to an S corporation on January 1, 2024, with net unrealized built-in gain of \$200,000. In 2025, it recognized \$50,000 of built-in gain on a sale of equipment. In 2026, it sells land it held at conversion for \$350,000; the land's basis is \$200,000, and its FMV at conversion was \$320,000. Also in 2026, it sells a machine it bought in 2025 at a \$20,000 loss. Bear's 2026 taxable income, computed as if it were a C corporation, is \$400,000, and it has no carryforwards from its C corporation years. What is Bear's built-in gains tax for 2026?
 
@@ -73,7 +73,7 @@ The built-in gain on any one sale is limited to that asset's built-in gain at co
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-c69nyv">
 
 Kodiak Corp., a calendar-year C corporation, elected S corporation status effective January 1, 2024. On that date, it had a \$40,000 net operating loss carryforward from its C corporation years and held these assets:
 
@@ -98,7 +98,7 @@ The sale falls within the recognition period, which runs from January 1, 2024, t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mvb2ej">
 
 Bear Co. converted from a C corporation to an S corporation on January 1, 2022, so its recognition period runs through December 31, 2026. On December 1, 2026, it sells land it held at conversion, when the land's FMV was \$400,000 and its basis was \$100,000, to an unrelated buyer for \$400,000. The buyer pays \$100,000 at closing and \$300,000, plus adequate interest, in 2027, and Bear reports the gain under the installment method. Bear's NUBIG and its taxable income each year are more than enough to absorb the gain, and it has no carryforwards from its C corporation years. What is Bear's built-in gains tax for 2027?
 
@@ -123,7 +123,7 @@ The same rule reaches income and deductions that belong to C years but are repor
 
 > **Example:** Kodiak Corp., a cash-method consulting firm, became an S corporation on January 1, 2026, with NUBIG of \$300,000. That day it had \$90,000 of uncollected receivables and owed \$25,000 of expenses it had incurred in 2025. In 2026, it collects the receivables, pays the expenses, and sells land it held at conversion (basis \$100,000, FMV then \$70,000) for \$60,000. The land's \$40,000 loss counts only up to its \$30,000 built-in loss, so net recognized built-in gain is \$90,000 - \$25,000 - \$30,000 = **\$35,000**. If taxable income does not limit it, the BIG tax is 21% × \$35,000 = **\$7,350**.
 
-<MultipleChoice>
+<MultipleChoice id="q-93dkpf">
 
 Polar Inc. converted from a C corporation to an S corporation on January 1, 2024, with net unrealized built-in gain of \$250,000, and it recognized no built-in gain or loss in 2024 or 2025. In 2026, it sells two parcels of land that it held at conversion:
 
@@ -147,7 +147,7 @@ Both sales fall within the recognition period (2024 through 2028). Land A's \$16
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gehe94">
 
 Grizzly Inc., a cash-method engineering firm, converted from a C corporation to an S corporation on January 1, 2026, with net unrealized built-in gain of \$150,000. On that date it had \$120,000 of receivables for work done in 2025 and owed \$30,000 of rent for 2025 that it had not paid. In 2026, Grizzly collects all of the receivables, pays the rent, and collects \$200,000 for work done in 2026. It disposes of no other assets it held at conversion. Its 2026 taxable income, computed as if it were a C corporation, is \$250,000, and it has no carryforwards from its C corporation years. What is Grizzly's built-in gains tax for 2026?
 
@@ -178,7 +178,7 @@ A cash-method corporation has not yet taxed its receivables when it converts, so
 
 The passive income rule applies only to a corporation with **accumulated E&P** from C years. Before it ends the election, it costs money: in each year passive investment income exceeds 25% of gross receipts, the corporation pays a 21% tax on its excess net passive income (§1375).
 
-<MultipleChoice>
+<MultipleChoice id="q-tkwwxy">
 
 Grizzly Inc., a calendar-year S corporation, has 1,000 shares of stock outstanding: Alex owns 400 shares, Dana owns 200, and Sam owns 400. On March 10, 2027, Grizzly files a revocation of its S election, with the consent of Alex and Dana. Sam does not consent. The revocation does not specify an effective date. On what date, if any, does Grizzly's S election terminate?
 
@@ -201,7 +201,7 @@ When an election ends partway through a year, the year splits into an **S short 
 
 An **inadvertent termination**, such as stock passing to an ineligible trust without anyone noticing, can be forgiven under §1362(f) if the corporation and its shareholders fix the problem promptly once it is discovered and the IRS agrees the termination was inadvertent.
 
-<MultipleChoice>
+<MultipleChoice id="q-z44yxf">
 
 Grizzly Inc., a calendar-year S corporation, loses its election on May 1, 2027, when a shareholder sells shares to a nonresident alien. Grizzly's ordinary income for all of 2027 is \$730,000, of which \$400,000 was earned before May 1. The S short year (January 1 through April 30) has 120 days, and the C short year (May 1 through December 31) has 245 days. Grizzly's shareholders do not elect to close the books on the termination date. What is Grizzly's federal income tax for its C short year?
 
@@ -229,7 +229,7 @@ Without the shareholders' election, Grizzly allocates its 2027 income between th
 
 Until a corporation's accumulated E&P is gone, it helps to know what the §1375 tax costs. Passive investment income means gross receipts from royalties, most rents, dividends, interest, and annuities. Net passive income is that income less the expenses directly connected with producing it. The tax is 21% of **excess net passive income**, the share of net passive income that matches the share of passive investment income above 25% of gross receipts: net passive income × (passive investment income - 25% of gross receipts) ÷ passive investment income. Excess net passive income cannot exceed the corporation's taxable income computed as if it were a C corporation. The tax applies in every year the 25% test is failed, not only after three years, and it reduces the passive income that passes through to the shareholders.
 
-<MultipleChoice>
+<MultipleChoice id="q-5d7cda">
 
 Panda Industries, an S corporation, has \$50,000 of accumulated E&P from its years as a C corporation. In 2026, its gross receipts are \$400,000, including \$160,000 of interest and dividends. Expenses directly connected with producing the interest and dividends are \$20,000. Its taxable income, computed as if it were a C corporation, is \$150,000. 2026 is the first year Panda's passive investment income has exceeded 25% of its gross receipts. What is Panda's excess net passive income tax for 2026?
 
@@ -256,7 +256,7 @@ Second, selling capital assets does little to raise gross receipts. Gross receip
 
 > **Example:** Kodiak Corp., an S corporation with AE&P, has \$300,000 of rents from an equipment rental business run by its own staff, \$90,000 of interest, and a \$40,000 gain on investment land it sold for \$500,000. Gross receipts are \$300,000 + \$90,000 + \$40,000 = \$430,000, and 25% of that is \$107,500. Passive investment income is the \$90,000 of interest, so Kodiak passes the test. If the rents were passive, passive investment income would be \$390,000, far above the limit.
 
-<MultipleChoice>
+<MultipleChoice id="q-te6qvn">
 
 Panda Industries, an S corporation, has accumulated E&P from its years as a C corporation. Its 2026 gross receipts are:
 
@@ -282,7 +282,7 @@ Panda's gross receipts are \$400,000, and 25% of that is \$100,000. The equipmen
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5xh8s6">
 
 Grizzly Inc., an S corporation with accumulated E&P from its C corporation years, has \$260,000 of gross receipts from selling its products in 2026 and \$100,000 of interest and dividends. To keep its passive investment income at or below 25% of gross receipts, it sells investment land, a capital asset, in December 2026 for \$400,000. Its basis in the land is \$380,000, and it has no other capital gains or losses. By what amount, if any, does Grizzly's passive investment income for 2026 exceed 25% of its gross receipts?
 
@@ -315,7 +315,7 @@ A contribution of property to an S corporation follows §351, exactly as for a C
 
 The first row is the important difference from a partnership. A partnership allocates built-in gain on contributed property back to the contributing partner under §704(c). An S corporation has no such rule: every item passes through in proportion to stock ownership. If one shareholder contributes appreciated property and the corporation sells it, all shareholders share the gain, so the owners should account for the built-in gain when they set the number of shares issued, or use a sale instead of a contribution.
 
-<MultipleChoice>
+<MultipleChoice id="q-vefqdj">
 
 Alex and Dana form Polar Inc., which elects S corporation status from its first day. Alex contributes land (FMV \$100,000, adjusted basis \$40,000) for 50 shares, and Dana contributes \$100,000 of cash for 50 shares. Two years later, Polar sells the land to an unrelated buyer for \$120,000. What amount of the gain on the sale does Alex report?
 
@@ -332,7 +332,7 @@ Alex and Dana together own all of Polar's stock after the transfers, so §351 ap
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wkpne4">
 
 Dana and Sam form Cub Inc., which elects S corporation status from its first day. Dana contributes land (FMV \$200,000, adjusted basis \$120,000) subject to a \$50,000 mortgage, which Cub assumes, for 50 shares. Sam contributes \$150,000 of cash for the other 50 shares. Dana took out the mortgage six years ago to buy the land. What is Dana's basis in her Cub stock?
 
@@ -357,7 +357,7 @@ The other shareholders can bring the exchange under §351 by contributing proper
 
 > **Example:** Sam owns 30 of Kodiak Corp.'s 100 shares, and Riley owns the other 70. Sam contributes land (FMV \$60,000, basis \$20,000) for 20 new shares, and Riley contributes nothing. Sam ends with 50 of 120 shares, so §351 does not apply. Sam recognizes a \$40,000 gain, his new shares take a \$60,000 basis, and Kodiak's basis in the land is \$60,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-69mauw">
 
 Dana owns 40 of the 100 outstanding shares of Grizzly Inc., an S corporation, and Kim owns the other 60. In 2026, Dana contributes land she has held for investment (FMV \$90,000, adjusted basis \$50,000) to Grizzly for 30 newly issued shares. Kim transfers nothing to Grizzly. The land is not subject to a liability. What amount of gain does Dana recognize, and what is Grizzly's basis in the land, respectively?
 
@@ -378,7 +378,7 @@ Section 351 applies to a contribution after formation only if the transferors ow
 
 A distribution of property is taxed as if the S corporation sold it. Gain on appreciated property is recognized and passes through to the shareholders. A loss on property worth less than its basis is never recognized, and the shareholder takes an FMV basis, so the loss disappears. [S Corporations](../entity-tax-compliance/s-corporations.md#distributions-of-noncash-property) shows how the gain and the distribution adjust stock basis. Two planning points follow. Sell loss property and distribute the cash, so the shareholders get the deduction. And within the recognition period, distributing an asset that had built-in gain at conversion triggers the BIG tax just as selling it would.
 
-<MultipleChoice>
+<MultipleChoice id="q-9s4jfg">
 
 Polar Inc., which has been an S corporation since it was formed, distributes land (FMV \$90,000, adjusted basis \$30,000) and equipment (FMV \$20,000, adjusted basis \$50,000) to its sole shareholder, Jordan. Jordan's stock basis before the distribution is \$100,000, and Polar has no other income, loss, or distributions for the year. What is Jordan's stock basis after the distribution?
 
@@ -395,7 +395,7 @@ Polar is treated as selling the land for its \$90,000 FMV, so it recognizes \$60
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-audcg8">
 
 Panda Industries converted from a C corporation to an S corporation on January 1, 2024, with NUBIG of \$150,000, and it has recognized no built-in gain or loss since. In 2026, it distributes two parcels of land that it held at conversion to its shareholders:
 
@@ -440,7 +440,7 @@ When an S corporation with AE&P has passive investment income near or above 25% 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-vvyzsf">
 
 Polar Inc., an S corporation that was a C corporation until 2019, has one shareholder, Jordan, whose stock basis is \$400,000. At the end of 2027, before distributions, Polar's accumulated adjustments account (AAA) is \$150,000 and its accumulated earnings and profits (AE&P) are \$60,000. Polar distributes \$180,000 of cash to Jordan in 2027 and, with Jordan's consent, makes the §1368(e)(3) election to distribute AE&P first. What amount of dividend income does Jordan report for 2027?
 
@@ -465,7 +465,7 @@ The rule matches the stock basis order, in which distributions reduce basis befo
 
 > **Example:** Grizzly Inc., an S corporation with AE&P of \$40,000, starts the year with AAA of \$50,000. For the year, it has \$10,000 of interest income and a \$70,000 ordinary loss, a \$60,000 net negative adjustment, and it distributes \$50,000 to its sole shareholder, Kim, whose stock basis is \$120,000. AAA for the distribution is \$50,000, so all of it comes from AAA, tax-free. AAA then ends the year at \$50,000 - \$50,000 - \$60,000 = (\$60,000), and Kim's basis is \$120,000 + \$10,000 - \$50,000 - \$70,000 = \$10,000. Without the rule, AAA would have been negative, and \$40,000 of the distribution would have been a dividend.
 
-<MultipleChoice>
+<MultipleChoice id="q-k53t7h">
 
 Panda Industries, an S corporation, has \$30,000 of accumulated E&P from its C corporation years. On January 1, 2026, its AAA is \$45,000, and its sole shareholder, Sam, has a stock basis of \$100,000. For 2026, Panda has a \$20,000 long-term capital gain and an \$80,000 ordinary loss, and in December it distributes \$60,000 of cash to Sam. Panda makes no election to change the order of distributions. What amount of the distribution is dividend income to Sam?
 
@@ -490,7 +490,7 @@ Each shareholder reports dividend income for the deemed distribution. The divide
 
 > **Example:** Polar Inc., an S corporation, has \$50,000 of AE&P and no cash to spare. Its two equal shareholders, Alex and Dana, consent to a deemed dividend of the full \$50,000. Each reports a \$25,000 dividend and adds \$25,000 to stock basis. Polar's AE&P is gone, and no cash has left the business.
 
-<MultipleChoice>
+<MultipleChoice id="q-6arzcw">
 
 Kodiak Corp., an S corporation, has two equal shareholders, Morgan and Riley. At the end of 2026, Kodiak has AAA of \$90,000 and accumulated E&P of \$60,000 from its C corporation years, and it has made no distributions during the year. After the year's income and deductions, Morgan's stock basis is \$70,000. With the consent of both shareholders, Kodiak elects to make a deemed dividend of all of its accumulated E&P for 2026. What is Morgan's stock basis at the end of 2026, after the deemed dividend?
 
@@ -521,7 +521,7 @@ A shareholder can deduct S corporation losses only up to stock basis plus **debt
 
 A back-to-back loan must have substance: the shareholder must be personally liable to the bank, and the corporation must owe the shareholder. Having the bank lend to the corporation with the shareholder's guarantee does not create debt basis, however the paperwork describes it.
 
-<MultipleChoice>
+<MultipleChoice id="q-73aw7q">
 
 For 2026, Polar Inc., an S corporation, allocates a \$120,000 ordinary loss to its sole shareholder, Jordan. At the start of 2026, Jordan's stock basis is \$25,000, and he has no debt basis. During 2026, Jordan borrows \$40,000 from his bank on his own note and lends it to Polar in exchange for Polar's note to him. Polar also borrows \$60,000 from another bank, and Jordan guarantees that loan. Polar has repaid nothing on either loan, and Jordan has paid nothing under the guarantee. Before the at-risk and passive activity rules, what amount of the loss can Jordan deduct for 2026?
 
@@ -544,7 +544,7 @@ If losses have reduced debt basis, repaying the loan produces gain. A full repay
 
 > **Example:** Dana lent \$50,000 to Panda Industries, an S corporation, and losses have reduced her debt basis to \$15,000. If Panda repays the full loan now, Dana recognizes a **\$35,000 gain** (\$50,000 - \$15,000), capital if the loan is evidenced by a note. If Panda first allocates \$35,000 of net income to her, that income restores her debt basis to \$50,000, and the repayment is then tax-free.
 
-<MultipleChoice>
+<MultipleChoice id="q-bhgwk6">
 
 In 2024, Jordan lent \$60,000 to Polar Inc., an S corporation he owns entirely, in exchange for a written note. Polar's losses in 2024 through 2026 reduced Jordan's stock basis to zero and his debt basis to \$24,000. For 2027, Polar allocates \$10,000 of ordinary income to Jordan and makes no distributions, and during 2027 it repays \$30,000 of the note's principal. What amount of gain does Jordan recognize on the 2027 repayment?
 
@@ -569,7 +569,7 @@ The QBI deduction pulls the other way, but only partly. Wages paid to a sharehol
 
 > **Example:** Jordan owns all of Polar Inc., an S corporation, and works in it full time. Polar earns \$200,000 before paying him, and comparable businesses would pay \$80,000 for his work. If Polar pays him an \$80,000 salary, the salary bears \$12,240 of FICA (15.3% × \$80,000, half paid by Polar, which deducts its share), and the rest of the income passes through free of payroll and self-employment tax. If Polar pays no salary and distributes everything, the IRS can treat \$80,000 of the distributions as wages and assess the payroll taxes, plus penalties and interest. As a sole proprietor, Jordan would owe self-employment tax on the business's net earnings, not just on a salary.
 
-<MultipleChoice>
+<MultipleChoice id="q-fps7a8">
 
 Jordan owns all of Polar Inc., an S corporation, and works in it full time. In 2026, Polar earns \$200,000 before paying Jordan, pays him an \$80,000 salary that is reasonable for his work, and pays the 7.65% employer share of FICA on it. Polar has no other items. Jordan's taxable income is below the threshold at which the W-2 wage limit begins to apply, and 20% of his taxable income exceeds 20% of his qualified business income. What is Jordan's 2026 qualified business income (QBI) deduction?
 
@@ -586,7 +586,7 @@ Polar's ordinary business income is \$200,000 - \$80,000 - \$6,120 = \$113,880, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gdujuf">
 
 Kim owns all of Grizzly Inc., an S corporation that runs a machine shop, which is not a specified service business, and she works in it full time. In 2026, Grizzly earns \$250,000 before paying Kim. It pays her a reasonable \$60,000 salary, its only W-2 wages, plus \$4,590 of employer FICA, and it has no other items. Its qualified property has an unadjusted basis immediately after acquisition (UBIA) of \$800,000. Kim's taxable income is above the range in which the W-2 wage limit phases in, so her deduction cannot exceed the greater of 50% of W-2 wages or 25% of W-2 wages plus 2.5% of UBIA. Twenty percent of her taxable income is more than 20% of her QBI. What is Kim's 2026 QBI deduction?
 
@@ -611,7 +611,7 @@ An advance without those features is not a loan at all. It is a distribution whe
 
 > **Example:** Jordan withdraws \$70,000 from Polar Inc., an S corporation with AAA of \$30,000 and AE&P of \$50,000. Polar's books call it a loan, but there is no note, no interest, and no due date, and Jordan repays nothing. Treated as a distribution, \$30,000 comes from AAA, tax-free because his stock basis is ample, and the other \$40,000 is a dividend. A written note at a market rate of interest, with payments actually made on schedule, would have kept it a loan.
 
-<MultipleChoice>
+<MultipleChoice id="q-4j32hc">
 
 Early in 2026, Alex, the sole shareholder of Bear Co., an S corporation, withdraws \$80,000, which Bear records in its books as a loan to him. There is no note, no interest, no due date, and no collateral, and Alex has repaid nothing and has no plan to. Bear has \$25,000 of accumulated E&P from its C corporation years. At the end of 2026, before distributions, its AAA is \$40,000, and Alex's stock basis is \$150,000. Bear makes no other distributions and no election to change the order of distributions. What amount of dividend income should Alex report for 2026?
 
@@ -642,7 +642,7 @@ After an S election ends, the former shareholders get a limited window, the **po
 
 Because the window is short, plan the AAA distributions and any contributions needed to free suspended losses as soon as the election ends.
 
-<MultipleChoice>
+<MultipleChoice id="q-rt4wrd">
 
 Jordan, the sole shareholder of Polar Inc., revoked its S election effective January 1, 2027. Polar's last S year was 2026, and its 2026 Form 1120-S was filed on March 15, 2027, without an extension. At the end of 2026, Jordan's stock basis was zero, he had no debt basis, and he had \$50,000 of suspended losses. On September 1, 2027, Jordan contributes \$20,000 of cash to Polar, and on November 1, 2027, he lends Polar \$25,000. What amount of the suspended losses can Jordan deduct?
 
@@ -694,7 +694,7 @@ The transition period runs until the later of 1 year after the last day of the l
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-u6mr8k">
 
 Kodiak Corp. converted from a C corporation to an S corporation on January 1, 2024. In 2026, it sells land it held at conversion for \$500,000. The land's adjusted basis is \$200,000, and its FMV at conversion was \$380,000. Kodiak's net unrealized built-in gain and its 2026 taxable income are large enough that neither limits the tax, and it has no carryforwards from its C corporation years. Riley owns all of Kodiak's stock. After taking the built-in gains tax into account, what net amount of gain from the sale does Riley report for 2026?
 
@@ -711,7 +711,7 @@ The land's gain is \$500,000 - \$200,000 = \$300,000, and its recognized built-i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-n4b7rv">
 
 Polar Inc. converted from a C corporation to an S corporation on January 1, 2023, with net unrealized built-in gain of \$400,000, and it has recognized no built-in gain or loss since. In 2026, it sells investment land it held at conversion for a \$190,000 capital gain, of which \$150,000 is built-in gain. From its C corporation years, Polar has a \$30,000 capital loss carryforward and a \$5,000 general business credit carryforward. Its 2026 taxable income, computed as if it were a C corporation, is \$300,000. What is Polar's built-in gains tax for 2026?
 
@@ -728,7 +728,7 @@ The sale is within the recognition period (2023 through 2027), and only the \$15
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hbmrdp">
 
 Panda Industries, a calendar-year S corporation, had accumulated E&P from its C corporation years at the end of 2023 and 2024, and its passive investment income exceeded 25% of its gross receipts in both years. In 2025, with the consent of its shareholders, it elected to distribute AE&P first and paid out all of its AE&P, so it had none at the end of 2025. Its passive investment income exceeded 25% of gross receipts again in 2025 and in 2026. On what date, if any, does Panda's S election terminate because of its passive investment income?
 
@@ -745,7 +745,7 @@ Excess passive investment income ends an election only if the corporation has AE
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7pp223">
 
 Kim and Riley form Panda Industries, which elects S corporation status from its first day. Kim contributes land she has held for investment (FMV \$300,000, adjusted basis \$80,000), subject to a \$120,000 mortgage that Panda assumes, for 50 shares. Riley contributes \$180,000 of cash for the other 50 shares. Kim took out the mortgage several years ago to improve the land. What amount of gain does Kim recognize, and what is her basis in her Panda stock, respectively?
 
@@ -762,7 +762,7 @@ Kim and Riley together own 100% of Panda after the transfers, so §351 applies. 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ba5c39">
 
 Bear Co. converted from a C corporation to an S corporation on January 1, 2024, and it has no accumulated E&P and no carryforwards from its C corporation years. In 2026, it distributes land it held at conversion to its sole shareholder, Jordan, whose stock basis before the distribution is \$300,000. The land's FMV is \$200,000 when distributed and was \$150,000 at conversion, and its adjusted basis is \$50,000. Bear's net unrealized built-in gain and 2026 taxable income are large enough that neither limits the tax, and Bear has no other items for 2026. What is Jordan's stock basis at the end of 2026?
 
@@ -779,7 +779,7 @@ Bear is treated as selling the land for its \$200,000 FMV, a \$150,000 gain. Wit
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qgz2m6">
 
 Grizzly Inc., an S corporation, has \$30,000 of accumulated E&P from its C corporation years. At the end of 2026, before distributions, its AAA is \$80,000, and its sole shareholder, Sam, has a stock basis of \$100,000. Grizzly distributes \$60,000 of cash to Sam in 2026 and, with his consent, makes the §1368(e)(3) election to distribute AE&P first. What are Sam's stock basis and Grizzly's AAA after the distribution, respectively?
 
@@ -796,7 +796,7 @@ The election makes the distribution come first from AE&P: \$30,000 is a dividend
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mrs76k">
 
 At the start of 2026, Kim owns all of the stock of Panda Industries, an S corporation, with a stock basis of \$30,000. She also holds Panda's \$50,000 note for a loan she made in 2025, in which she has a full \$50,000 of debt basis. Panda has a \$60,000 ordinary loss for 2026, which Kim deducts. For 2027, Panda has no income, loss, or distributions, and it repays the full \$50,000 note. What amount of gain does Kim recognize on the repayment?
 
@@ -813,7 +813,7 @@ The \$60,000 loss reduces Kim's stock basis from \$30,000 to zero and then her d
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-74k7vj">
 
 Jordan owns all of Polar Inc., an S corporation, and works in it full time as its chief executive. For 2026, Polar pays him no salary and distributes \$150,000 to him. On examination, the IRS determines that \$60,000 is reasonable compensation for his services and treats that much of the distributions as wages. The \$60,000 is below the Social Security wage base. What total FICA tax, the employer and employee shares combined, applies to the amount treated as wages?
 
@@ -830,7 +830,7 @@ The IRS can treat distributions to an owner-employee as wages to the extent his 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-efa9xd">
 
 Riley is the sole shareholder of Grizzly Inc., whose S election ended by revocation effective January 1, 2027. Grizzly's last S corporation return, for 2026, was filed on March 15, 2027, without an extension. At the end of 2026, Grizzly's AAA was \$70,000, Riley's stock basis was \$90,000, and Grizzly had accumulated E&P from its years before the S election. Grizzly distributes \$50,000 of cash to Riley in June 2027 and \$40,000 of cash in March 2028, and its E&P is more than enough to cover both. What amounts of dividend income does Riley report for 2027 and 2028, respectively?
 

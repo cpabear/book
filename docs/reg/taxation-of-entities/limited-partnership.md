@@ -27,7 +27,7 @@ As with any partnership, contributing cash or property is generally tax free, an
 
 Every partner's outside basis includes a share of partnership liabilities, but the two kinds of debt are shared differently. **Recourse** debt is allocated to the partners who bear the economic risk of loss, which usually means the general partners, because limited partners are not personally liable. **Nonrecourse** debt, which no partner is personally liable for, is generally shared by all partners, including limited partners, in proportion to their profit shares.
 
-<MultipleChoice>
+<MultipleChoice id="q-6dbhpv">
 
 Kodiak Partners LP has one general partner, Bear Co., with a 10% interest in profits and losses, and one limited partner, Pat, with a 90% interest. Kodiak owes \$100,000 on a recourse bank loan, which Pat has not guaranteed, and \$200,000 on a nonrecourse mortgage on its building. Kodiak shares nonrecourse liabilities in proportion to profit shares. What amount, if any, of Kodiak's liabilities is included in Pat's outside basis?
 
@@ -52,7 +52,7 @@ The exception matters for limited partnerships, because so many of them hold rea
 
 > **Example:** Pat contributed \$50,000 of cash to Kodiak Partners LP and has a \$180,000 share of its nonrecourse mortgage, so Pat's basis is \$230,000. If the mortgage is a bank loan secured by Kodiak's building, it is qualified nonrecourse financing, and Pat's amount at risk is also \$230,000. If it were a note to the seller of the building, Pat would have only \$50,000 at risk, and losses beyond that would be suspended until Pat's amount at risk grew.
 
-<MultipleChoice>
+<MultipleChoice id="q-2u66dd">
 
 Dana is a limited partner in Sun Bear Partners LP, which owns and rents out an apartment building. Dana contributed \$40,000 of cash for a 25% interest, and Sun Bear has had no income or loss yet. Its liabilities are as follows:
 
@@ -83,7 +83,7 @@ A limited partner's share of losses is generally **passive**, because a limited 
 
 > **Example:** Kodiak Partners LP allocates a \$20,000 ordinary loss to Pat, a limited partner who does not work in the business. Pat has enough basis and amount at risk to absorb it, but the loss is passive. If Pat has no passive income, the \$20,000 is suspended and carries forward.
 
-<MultipleChoice>
+<MultipleChoice id="q-c7fd8x">
 
 Kodiak Partners LP is not a personal service activity, and none of its four limited partners took part in its business before 2026. In 2026 each of them worked in the business. Which limited partner materially participated in Kodiak's business in 2026, so that the share of its loss is not passive?
 
@@ -106,7 +106,7 @@ A limited partner's K-1 often shows more than an ordinary loss. Interest, divide
 
 > **Example:** Kodiak Partners LP allocates Pat a \$20,000 ordinary loss and \$6,000 of interest income from the bonds it holds. Pat has no other passive income. Pat reports the \$6,000 of interest as income and may deduct none of the loss, so the whole \$20,000 is suspended. Netting the two would have let Pat deduct \$6,000 of passive loss against portfolio income.
 
-<MultipleChoice>
+<MultipleChoice id="q-pb55uv">
 
 Pat is a limited partner in Kodiak Partners LP and does not work in its business. Pat's 2026 Schedule K-1 shows a \$15,000 share of ordinary business loss, a \$4,000 share of interest income, and a \$3,000 share of qualified dividends. Pat also has \$5,000 of net income from a rental house, which is passive income, and \$110,000 of wages. Pat has enough basis and amount at risk in Kodiak. What amount of Pat's share of the Kodiak loss is suspended under the passive activity rules for 2026?
 
@@ -131,7 +131,7 @@ A limited partner cannot use the allowance. The Code treats no interest as a lim
 
 > **Example:** Sun Bear Partners LP owns an apartment building and allocates a \$12,000 rental loss to Dana, a limited partner whose modified AGI is \$80,000 and who has no passive income. Had Dana owned a 20% interest in the building directly and approved its tenants, she could have deducted all \$12,000 against her wages. As a limited partner, she deducts nothing, and the loss is suspended.
 
-<MultipleChoice>
+<MultipleChoice id="q-zrun2v">
 
 Sun Bear Partners LP owns and rents out an apartment building. Dana, a limited partner with a 25% interest, reviews the applications of prospective tenants each month, and her share of Sun Bear's 2026 rental loss is \$9,000. Her modified AGI is \$85,000, all from wages, she has no passive income, and she has enough basis and amount at risk. Which of the following describes Dana's \$9,000 share of the loss for 2026?
 
@@ -154,7 +154,7 @@ A limited partner's distributive share of ordinary business income is generally 
 
 The exception is for a partner who is a limited partner in substance, not just in name. The Tax Court and the Fifth Circuit have both held that a partner with state-law limited liability who plays a significant role in running the business is not a "limited partner" for this purpose, so that partner's distributive share can be self-employment income. On the exam, treat a limited partner as a passive investor unless the facts say otherwise.
 
-<MultipleChoice>
+<MultipleChoice id="q-qggqwc">
 
 Pat is a limited partner in Kodiak Partners LP and takes no part in managing it. Pat's 2026 Schedule K-1 shows a \$30,000 share of ordinary business income, a \$10,000 guaranteed payment for consulting services Pat actually performed for the partnership, and a \$4,000 share of long-term capital gain. What amount, if any, of Pat's income from Kodiak Partners is self-employment income?
 
@@ -200,7 +200,7 @@ A limited partnership splits ownership into managers and passive capital. On the
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-h8jqrp">
 
 Jordan contributes land with an adjusted basis of \$30,000 and a fair market value of \$70,000 to Sun Bear Partners LP for a 20% interest as a limited partner. The land is not subject to any debt. Sun Bear owes \$100,000 on a nonrecourse mortgage on its building and \$50,000 on a recourse bank loan for which only its general partner is liable, and it shares nonrecourse liabilities in proportion to profit shares. What is Jordan's outside basis immediately after the contribution?
 
@@ -217,7 +217,7 @@ The contribution is tax free, and Jordan's basis starts with the land's \$30,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4faa22">
 
 Lee was the general partner of Sun Bear Partners LP from 2016 through 2023 and worked full time in its business, which is not a personal service activity. On January 1, 2024, Lee became a limited partner instead, and since then he has worked about 120 hours a year in the business, less than another individual. Which of the following describes Lee's 2026 share of Sun Bear's ordinary loss?
 
@@ -234,7 +234,7 @@ A limited partner materially participates only by working more than 500 hours in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-rt8hwf">
 
 Pat is a limited partner in Kodiak Partners LP and does no work for it. Pat's 2026 Schedule K-1 from Kodiak shows a \$25,000 share of ordinary business income and a \$7,000 share of interest income. Pat is also a limited partner in Sun Bear Partners LP, does no work for it, and is allocated a \$40,000 ordinary loss from it. Pat has no other passive activities, \$95,000 of wages, and enough basis and amount at risk in both partnerships. What are Pat's 2026 self-employment income from Kodiak and the amount of the Sun Bear loss Pat may deduct, respectively?
 
@@ -251,7 +251,7 @@ Pat does not materially participate in either partnership, so both are passive a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5temnh">
 
 Morgan is a limited partner in Polar Partners LP. At January 1, 2026, his outside basis is \$28,000, reflecting losses he deducted in earlier years and his \$50,000 share of Polar's nonrecourse mortgage. During 2026, Polar pays down the mortgage, and Morgan's share of it falls to \$20,000. His 2026 Schedule K-1 shows a \$5,000 share of ordinary business income and a \$10,000 cash distribution. Polar has no other liabilities. What gain, if any, does Morgan recognize for 2026?
 

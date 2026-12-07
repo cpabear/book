@@ -31,7 +31,7 @@ Work every message the same way:
 
 On Form 1040, the order of the fixes matters. AGI drives the medical and charitable floors, the SALT cap phase-down, the IRA and Schedule 1-A phase-outs, and the overall limit for the 37% bracket, so fix gross income and the adjustments first and then review every deduction that depends on AGI. And never make a message go away without fixing its cause, by overriding a computed line, deleting an information return, or suppressing the message: an income item left off the return is still on the IRS's copy of the Form 1099.
 
-<MultipleChoice>
+<MultipleChoice id="q-gyyr3k">
 
 While reviewing a 2026 joint return, a reviewer finds that a Form 1099-INT reporting \$12,000 of taxable bank interest was never entered. Before the correction, the couple's AGI is about \$150,000. Neither spouse has self-employment income. They itemize deductions, including medical expenses, real property taxes well below the SALT cap, and home mortgage interest. After entering the interest, which deduction should the reviewer recompute?
 
@@ -48,7 +48,7 @@ A change to gross income flows through AGI to every deduction that depends on it
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mxvhr9">
 
 Ivan and Ella itemize deductions on their 2026 joint return, and their AGI is \$120,000. They paid \$6,000 of unreimbursed medical expenses during the year. The software displays a diagnostic: "Medical expenses were entered, but Schedule A, line 4 is zero." What should the reviewer do?
 
@@ -73,7 +73,7 @@ Many messages come from a mismatch between the return and an information return.
 - **The income belongs to someone else.** A taxpayer who receives income as a **nominee**, such as interest on a joint account funded by a relative, reports the full amount from the form on Schedule B, subtracts the other person's share on a separate line labeled "Nominee Distribution," and gives the real owner a Form 1099 (unless the owner is the taxpayer's spouse). The return then agrees with the IRS's copy of the form and shows why only part of it is taxed.
 - **There is no form.** Income is taxable whether or not anyone reports it: cash tips, payments below a reporting threshold, digital assets received for services or as staking rewards, and hobby sales. A missing Form 1099 is never a reason to leave income off.
 
-<MultipleChoice>
+<MultipleChoice id="q-hekyj7">
 
 Gus and his sister own a joint savings account at Kodiak Bank. Gus's 2026 Form 1099-INT, issued under his Social Security number, reports \$2,400 of interest on the account, but \$1,800 of it was earned on money his sister deposited. The draft return reports all \$2,400 as taxable interest. How should the reviewer have Gus report the interest?
 
@@ -90,7 +90,7 @@ Income from property is taxed to the owner of the property, so Gus owes tax only
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tts5zn">
 
 Nico's draft 2026 return reports only the \$52,000 of wages on his Form W-2. His records show that he also received \$1,800 of cash tips that he did not report to his employer, \$250 of staking rewards on a digital asset, for which no information return was issued, and a \$3,000 birthday gift from his grandmother. What should Nico's gross income be?
 
@@ -113,7 +113,7 @@ A Form 1099-INT can report a cost along with the income. When a depositor cashes
 
 > **Example:** Kodiak Bank's Form 1099-INT for Ines shows \$1,500 of interest in box 1 and a \$400 early withdrawal penalty in box 2. She reports \$1,500 on Schedule B and deducts \$400 on Schedule 1. Her AGI includes \$1,100 from the account either way, but only this way does the return match the form.
 
-<MultipleChoice>
+<MultipleChoice id="q-2tt99f">
 
 Early in 2026, Pat cashed in a five-year certificate of deposit at Kodiak Bank. The bank's Form 1099-INT reports \$900 of interest in box 1 and a \$1,200 early withdrawal penalty in box 2. Pat takes the standard deduction. The draft return reports neither amount, because the penalty exceeds the interest. How should the reviewer correct the return?
 
@@ -159,7 +159,7 @@ Form 1040 totals income on line 9, subtracts the adjustments from Schedule 1 (li
 
 The One Big Beautiful Bill Act (OBBBA) shows up on several forms. **Schedule 1-A, Additional Deductions**, has a part for each temporary deduction (qualified tips, qualified overtime, car loan interest, and the enhanced deduction for seniors), each with its own MAGI phase-out. On **Schedule A**, line 5e applies the 2026 SALT cap and its phase-down, line 13 takes charitable gifts after the 0.5%-of-AGI floor, and line 18 tests for the overall limit in the 37% bracket. And the 2026 Form 1040 adds line 12f for the non-itemizer charitable deduction and swaps the Schedule 1-A and QBI lines (13a and 13b) from their 2025 order, so read line descriptions rather than memorizing numbers.
 
-<MultipleChoice>
+<MultipleChoice id="q-pzy5mh">
 
 A taxpayer received each of the following in 2026. Which of them is excluded from gross income but must still be reported on Form 1040?
 
@@ -176,7 +176,7 @@ All four items are excluded from gross income. Only tax-exempt interest is still
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jzw8k8">
 
 Which of the following deductions reduces taxable income but not AGI on a 2026 Form 1040?
 
@@ -203,7 +203,7 @@ Two more information returns feed the income lines. **Form 1099-R** reports dist
 
 **Form SSA-1099** reports Social Security benefits in box 5. The taxable part comes from the provisional income computation in [Gross Income](./gross-income.md#retirement-income-and-social-security), and because provisional income includes tax-exempt interest, an error on line 2a can change taxable benefits too.
 
-<MultipleChoice>
+<MultipleChoice id="q-6kt8g8">
 
 In June 2026, Ana, age 52, leaves her job at Polar Inc. and takes a distribution of her \$50,000 balance in its 401(k) plan. The plan withholds 20% for federal income tax and pays her \$40,000, and her Form 1099-R shows code 1 in box 7. In July, she deposits the \$40,000 in a traditional IRA. She has no basis in the plan. What amount of the distribution must Ana include in gross income, and what is her 10% additional tax on early distributions, respectively?
 
@@ -220,7 +220,7 @@ A distribution paid to the participant rather than rolled over directly is subje
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-g7ahzv">
 
 Olga, who is 70 and files single, has \$20,000 of taxable pension income, \$2,000 of taxable interest, and \$16,000 of Social Security benefits for 2026, and no adjustments to income. A Form 1099-INT also reports \$5,000 of municipal bond interest in box 8, which the draft return left off line 2a. The draft reports \$2,500 of taxable Social Security benefits. After the reviewer enters the municipal bond interest, what is the taxable amount of Olga's Social Security benefits?
 
@@ -245,7 +245,7 @@ A transfer qualifies only if it meets every condition. It must come from an IRA,
 
 > **Example:** Ruth, age 78, must take a \$20,000 required minimum distribution from her IRA in 2026. She has the custodian send \$5,000 directly to her church and the rest to her. Her Form 1099-R reports a \$20,000 distribution. She reports \$20,000 as the gross distribution and \$15,000 as the taxable amount, and she does not deduct the \$5,000 on Schedule A.
 
-<MultipleChoice>
+<MultipleChoice id="q-bwbgbs">
 
 Vera, age 74, itemizes deductions. Her 2026 required minimum distribution from her traditional IRA, which holds no basis, is \$18,000. She has the custodian send \$7,000 of it directly to Polar University, a public charity, and pay her the other \$11,000. Her Form 1099-R reports an \$18,000 distribution, all of it taxable in box 2a. The draft return reports \$18,000 of taxable IRA distributions and deducts the \$7,000 as a charitable contribution on Schedule A. What should the return report as the taxable IRA distribution and as the charitable deduction for the \$7,000, respectively?
 
@@ -262,7 +262,7 @@ Vera is over 70½, and the \$7,000 went directly from her IRA to a public charit
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-z3jjnx">
 
 Which of the following 2026 transfers is a qualified charitable distribution?
 
@@ -297,7 +297,7 @@ Form 1099-R shows the employee's total after-tax contributions in box 9b. The pa
 
 > **Example:** Roy retires from Polar Inc. at 62 and receives his first \$2,000 monthly pension payment in January 2026. He contributed \$52,000 after tax. His tax-free amount is \$52,000 ÷ 260 = \$200 a month, so of his \$24,000 of 2026 payments, \$2,400 is tax free and \$21,600 is taxable.
 
-<MultipleChoice>
+<MultipleChoice id="q-38kjg3">
 
 Fay retired from Kodiak Corp. at age 67 and received her first \$3,000 monthly pension payment, payable for her life, on April 1, 2026, for nine payments during the year. She had contributed \$63,000 to the plan after tax. Her Form 1099-R reports \$27,000 in box 1, leaves box 2a blank with "taxable amount not determined" checked in box 2b, and shows \$63,000 in box 9b. She also receives \$20,000 of Social Security benefits. The draft return reports \$27,000 as the taxable pension. Using the Simplified Method, what is the taxable amount of Fay's 2026 pension?
 
@@ -324,7 +324,7 @@ If instead the participant leaves the job, or the plan ends, with the loan unpai
 
 A draft that leaves either form off the return because no check arrived understates income.
 
-<MultipleChoice>
+<MultipleChoice id="q-pbsyu6">
 
 Kara, age 45, works for Polar Inc. In 2024 she borrowed \$20,000 from her 401(k) account under a loan that met the legal limits. In 2026, while still employed, she stopped making payments, and when the cure period ended, the plan treated the \$12,000 unpaid balance as a deemed distribution. Her Form 1099-R reports \$12,000 in boxes 1 and 2a, with codes L and 1 in box 7. The draft return leaves the form off because Kara received no cash. What amount must Kara include in gross income, and what is her 10% additional tax, respectively?
 
@@ -341,7 +341,7 @@ When Kara missed her payments and did not catch up by the end of the cure period
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gtyfz3">
 
 Dan, age 50, leaves his job at Kodiak Corp. in March 2026 with \$15,000 unpaid on a loan from his 401(k) account. The plan offsets the loan against his \$60,000 balance and pays the other \$45,000 directly to his IRA, and his Forms 1099-R report the \$45,000 with code G and the \$15,000 with code M. Dan wants to avoid tax on the \$15,000 by depositing that amount of his own savings in his IRA. By when must he make the deposit?
 
@@ -366,7 +366,7 @@ A draft built from the retiree's bank deposits goes wrong in three places. It un
 
 > **Example:** Sol's monthly benefit is \$2,000, so his Form SSA-1099 shows \$24,000 in boxes 3 and 5. Social Security deducted \$200 a month for Medicare premiums, so his bank received only \$21,600. The return uses \$24,000 in the taxable benefits computation, and the \$2,400 of premiums is a medical expense.
 
-<MultipleChoice>
+<MultipleChoice id="q-rsc4bw">
 
 Edna, 68, files single. Her bank statements show \$21,000 of Social Security deposits in 2026, and the draft return uses that amount as her benefits. Her Form SSA-1099 shows \$4,200 of Medicare premiums deducted from her benefits and \$1,800 of voluntary federal income tax withholding in box 6. She repaid no benefits during the year, and she also has \$30,000 of taxable pension income. What amount of net benefits should the return use in figuring the taxable part of Edna's Social Security?
 
@@ -393,7 +393,7 @@ $$
 
 The year's distributions (and any conversions to a Roth IRA) are added back because they left the accounts before year-end. Two review errors are common: copying a box 2a amount that the payer left undetermined or showed as the whole distribution, and computing the ratio with only the account that paid the distribution. Roth IRAs follow a different rule: contributions come out first, tax free.
 
-<MultipleChoice>
+<MultipleChoice id="q-qk22zf">
 
 Tess, age 62, has \$15,000 of basis from nondeductible contributions to her traditional IRA at Kodiak Bank. In 2026 she withdraws \$20,000 from that IRA. At December 31, 2026, the Kodiak Bank IRA is worth \$30,000, and a rollover IRA she holds at Sun Bear Securities, funded entirely with pretax 401(k) money, is worth \$100,000. She made no other distributions or conversions. The draft return reports the full \$20,000 as taxable. What is the taxable amount of Tess's distribution?
 
@@ -410,7 +410,7 @@ All of Tess's traditional IRAs are combined: \$30,000 + \$100,000 at year-end, p
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wbsqxs">
 
 Rae, age 45, opened a Roth IRA in 2015 and has made \$20,000 of regular contributions to it. She has made no conversions and taken no earlier distributions. In 2026, when the account is worth \$32,000, she withdraws \$26,000 to buy a boat. She is not disabled. The draft return reports the whole \$26,000 as taxable. What is the taxable amount of Rae's distribution?
 
@@ -435,7 +435,7 @@ The pro rata ratio is what trips up a "backdoor" Roth, in which a taxpayer whose
 
 > **Example:** Kim, age 45, has no IRAs until she makes a \$7,500 nondeductible contribution to a traditional IRA. By the time she converts it, the account has grown to \$7,600, and she converts all of it. Her ratio is \$7,500 of basis to \$7,600, so \$7,500 of the conversion is tax free and only the \$100 of earnings is taxable, with no additional tax.
 
-<MultipleChoice>
+<MultipleChoice id="q-yny6js">
 
 In 2026, Jon, age 40, made a \$7,500 nondeductible contribution to a new traditional IRA and converted that IRA's \$7,500 balance to a Roth IRA a week later. He also has a rollover IRA, funded entirely with pretax 401(k) money, worth \$142,500 at December 31, 2026. He made no other contributions, distributions, or conversions. His Form 1099-R reports the \$7,500 conversion with code 2. What are the taxable amount of the conversion and Jon's additional tax on it, respectively?
 
@@ -456,7 +456,7 @@ Jon's \$7,500 of basis is spread over all of his traditional IRAs: the year-end 
 
 Line 1a takes box 1 of each Form W-2, and box 1 is already net of the pay that is excluded from income tax: elective deferrals to a 401(k) or 403(b) plan (box 12, code D or E), employer HSA contributions (code W), and pretax health premiums. Boxes 3 and 5, Social Security and Medicare wages, are often higher, because elective deferrals are still subject to payroll taxes. The other box 12 codes need the same care. Code C, the taxable cost of group-term life coverage over \$50,000, is already included in box 1. Code DD, the cost of employer-sponsored health coverage, is reported for information only and is never taxable. A draft that uses box 5, or adds box 12 amounts to box 1, overstates wages.
 
-<MultipleChoice>
+<MultipleChoice id="q-gxejyf">
 
 Quinn's 2026 Form W-2 from Bear Co. shows the following:
 
@@ -492,7 +492,7 @@ The limit on elective deferrals (\$24,500 for 2026, more for catch-up contributi
 
 > **Example:** Dee, age 40, works for Bear Co. from January through June 2026 and for Panda Industries from July through December. Her Forms W-2 show traditional 401(k) deferrals (code D) of \$15,000 and \$13,000, or \$28,000 in all. Her limit is \$24,500, so the \$3,500 excess is added to her 2026 wages. She has the Panda plan return the \$3,500 and its earnings by April 15, 2027, so the excess is not taxed again.
 
-<MultipleChoice>
+<MultipleChoice id="q-dsefmh">
 
 Cal's 2026 Form W-2 from Polar Inc. shows the following:
 
@@ -519,7 +519,7 @@ Box 1 already treats both kinds of deferral correctly: the \$6,000 of traditiona
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wkfb77">
 
 Eli, age 38, worked for Grizzly Inc. from January through May 2026 and for Polar Co. from June through December. His Forms W-2 show box 1 wages of \$50,000 and \$70,000 and traditional 401(k) deferrals (code D) of \$10,000 and \$17,000. The 2026 limit on elective deferrals is \$24,500, and Eli has not asked either plan to return any deferrals. The draft return reports \$120,000 of wages on line 1a. What amount of wages should Eli report for 2026?
 
@@ -540,7 +540,7 @@ The limit on elective deferrals applies to Eli, not to each plan. His deferrals 
 
 Each box of Form 1099-DIV has its own place. Box 1a, total ordinary dividends, goes on line 3b, and box 1b, the qualified part of box 1a, on line 3a; box 1b is part of box 1a, never an addition to it. Box 2a, capital gain distributions from a mutual fund, is long-term capital gain. Box 3, nondividend distributions, is a return of capital: it is not income, but it reduces the basis of the shares, and any amount beyond basis is capital gain. Box 5, section 199A dividends from real estate investment trusts, is part of box 1a and qualifies for the QBI deduction. Box 12, exempt-interest dividends from a municipal bond fund, goes on line 2a with other tax-exempt interest.
 
-<MultipleChoice>
+<MultipleChoice id="q-df83ez">
 
 Pia's 2026 Form 1099-DIV from Sun Bear Securities shows the following:
 
@@ -567,7 +567,7 @@ Box 1a, \$5,000, goes on line 3b, with the \$3,500 from box 1b on line 3a to sho
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-r4yr83">
 
 Ned's 2026 Form 1099-DIV from Sun Bear Securities reports \$2,000 of total ordinary dividends in box 1a, of which \$1,500 is qualified dividends in box 1b, and a \$3,000 nondividend distribution in box 3. Before the distribution, Ned's basis in the shares, which he has held for six years, was \$1,800. The draft return reports \$5,000 of ordinary dividends. What total amount from this form should be included in Ned's gross income?
 
@@ -588,7 +588,7 @@ Box 1a, \$2,000, goes on line 3b, with the \$1,500 from box 1b on line 3a. The \
 
 Form 1099-B reports the proceeds of each sale and, for a covered security (generally stock acquired in 2011 or later), the basis as well. Basis is where reviews find errors. For a noncovered security the broker may leave the basis blank, and a draft that treats the blank as zero taxes the whole proceeds. A broker also may not know the basis rules that apply to the taxpayer: inherited shares take their fair market value at the date of death and are always long-term, and gifted shares generally take the donor's basis and holding period. The taxpayer reports each sale on Form 8949 with the correct basis and, when the broker reported a wrong basis to the IRS, an adjustment (code B) that explains the difference.
 
-<MultipleChoice>
+<MultipleChoice id="q-6ea5db">
 
 Lena inherited 500 shares of Polar Co. stock from her uncle, who died on March 3, 2026, when the shares were worth \$40,000. Her uncle had bought them in 2009 for \$12,000. Lena sold all of the shares on August 20, 2026, for \$43,000. The broker's Form 1099-B reports the \$43,000 of proceeds, marks the shares as a noncovered security, and leaves the basis blank. The draft return reports a \$43,000 short-term capital gain. What gain should Lena report, and what is its holding period, respectively?
 
@@ -605,7 +605,7 @@ Lena's basis is the \$40,000 fair market value at her uncle's death, so her gain
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-bzvxuz">
 
 In June 2026, Bea's mother gave her 400 shares of Grizzly Inc. stock that the mother had bought in 2009 for \$10,000. The shares were worth \$14,000 on the date of the gift, and no gift tax was paid. Bea sold them in August 2026 for \$16,000. The broker's Form 1099-B reports the \$16,000 of proceeds, marks the shares as a noncovered security, and leaves the basis blank, and the draft return reports a \$16,000 short-term gain. What gain should Bea report, and what is its holding period, respectively?
 
@@ -630,7 +630,7 @@ The broker's Form 1099-B does not reflect this. For shares from options granted 
 
 > **Example:** In 2026, Lou exercises an option to buy 500 shares of Grizzly Inc. at \$20 a share when the stock is worth \$50. His Form W-2 includes the \$15,000 bargain element in box 1 and in box 12 with code V. His basis is \$25,000: the \$10,000 he paid plus \$15,000 of income. If he sells the shares four months later for \$27,000, his gain is \$2,000, short-term, even though the Form 1099-B shows a basis of \$10,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-st4kwm">
 
 In 2023, Polar Co. granted Mia an option to buy 1,000 shares of its stock at \$10 a share. Mia exercised the option in January 2026, when the stock was worth \$25 a share, and sold all 1,000 shares in September 2026 for \$28,000. Her 2026 Form W-2 includes \$15,000 in box 1 and in box 12 with code V. The broker's Form 1099-B reports \$28,000 of proceeds and a basis of \$10,000 for the covered shares, and the draft return reports an \$18,000 gain. What gain should Mia report, and what is its holding period, respectively?
 
@@ -655,7 +655,7 @@ Mutual fund shares bought before 2012 are generally noncovered securities, so th
 
 > **Example:** In 2008, Wynn invested \$20,000 in the Polar Growth Fund, and over the years he reinvested \$9,000 of distributions, all taxed when paid and none in the year before the sale. In 2026 he sells all of his shares for \$41,000. His basis is \$29,000, so his long-term gain is \$12,000, not the \$21,000 a draft using his original investment would report.
 
-<MultipleChoice>
+<MultipleChoice id="q-a6aj8q">
 
 In 2010, Hank invested \$30,000 in the Kodiak Value Fund. Until 2020 he reinvested every distribution, \$14,000 in all: \$9,000 of dividends and \$5,000 of capital gain distributions, each taxed in the year paid. Since then he has taken the fund's distributions in cash, \$6,000 in total, and they too were taxed when paid. In November 2026, Hank sells all of his shares for \$62,000. The Form 1099-B reports the proceeds and marks the shares as noncovered, with no basis, and the draft return reports a \$32,000 long-term gain. What long-term capital gain should Hank report?
 
@@ -678,7 +678,7 @@ The closing agent reports the sale of a home on Form 1099-S, which shows the gro
 
 > **Example:** Jo, who files single, sells the home she has lived in for 15 years. The Form 1099-S shows \$600,000 of gross proceeds, and she paid \$36,000 of commissions and closing costs. She bought the home for \$200,000 and spent \$40,000 on a new roof and a deck. Her gain is \$600,000 - \$36,000 - \$240,000 = \$324,000, and after the \$250,000 exclusion, \$74,000 is long-term capital gain.
 
-<MultipleChoice>
+<MultipleChoice id="q-tqek3d">
 
 Ron and Sue file jointly. In 2026 they sell the home they have owned and lived in since 2014. The Form 1099-S reports gross proceeds of \$900,000, and they paid \$50,000 of commissions and closing costs. They bought the home for \$250,000 and later spent \$60,000 to add a kitchen. Neither has excluded gain on another home. The draft return does not report the sale. What amount of taxable gain should Ron and Sue report?
 
@@ -699,7 +699,7 @@ The amount realized is \$900,000 - \$50,000 = \$850,000, and the adjusted basis 
 
 Form 1099-NEC reports fees paid to someone who is not an employee. When the work is a trade or business, carried on regularly for profit, the fees belong on Schedule C with the expenses of earning them, and the net profit is subject to self-employment tax on Schedule SE, half of which is then an adjustment to income. Schedule 1, line 8z is for income that has no line of its own and does not come from a business. A draft that enters business fees there skips the expenses, the self-employment tax, and the deduction for half of it, so the correction usually lowers AGI while it raises the total tax.
 
-<MultipleChoice>
+<MultipleChoice id="q-72225w">
 
 Sky, who files single, earns \$50,000 of wages and receives a 2026 Form 1099-NEC reporting \$30,000 of fees for consulting work she does regularly as a side business. She has \$4,000 of ordinary and necessary expenses for the business. The draft return reports the \$30,000 on Schedule 1, line 8z, as other income, with no Schedule C or Schedule SE. By what amount does Sky's AGI decrease when the reviewer corrects the return?
 
@@ -716,7 +716,7 @@ The fees are business income, so they move to Schedule C, where the \$4,000 of e
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5gkgvf">
 
 Tia teaches high school full time. In 2026, a local business paid her \$1,500 to judge a single art contest and issued her a Form 1099-NEC. She has never done this kind of work before and does not plan to again. The draft return reports the \$1,500 on Schedule C, with self-employment tax on Schedule SE. Where should the fee be reported?
 
@@ -741,7 +741,7 @@ Two situations move the income to Schedule C, where it bears self-employment tax
 
 > **Example:** Ben writes songs for a living. His Forms 1099-MISC report \$30,000 of royalties on his songs and \$6,000 of royalties from a gas well on farmland he inherited. The song royalties go on Schedule C with his songwriting expenses and bear self-employment tax. The gas royalties go on Schedule E and do not.
 
-<MultipleChoice>
+<MultipleChoice id="q-4s9nyj">
 
 Nell writes novels full time. Her 2026 Forms 1099-MISC report \$40,000 of royalties in box 2 from Kodiak Press for her books and \$5,000 of royalties in box 2 from an oil company for a well on land she inherited from her father. She has no expenses for either and no other self-employment income, and she earned \$3,000 of interest during the year. The draft return reports all \$45,000 of royalties on Schedule E, with no self-employment tax. What amount of self-employment tax should Nell's return show?
 
@@ -762,7 +762,7 @@ Royalties on Nell's own novels come from her trade or business as a writer, so t
 
 Form 1099-G reports payments from a government. Box 1, unemployment compensation, is fully taxable on Schedule 1. Box 2, a refund of state or local income tax, is taxable only under the tax benefit rule (see [Gross Income](./gross-income.md#the-tax-benefit-rule)): not at all if the taxpayer took the standard deduction in the year the tax was paid, and only to the extent the earlier deduction reduced tax if he or she itemized. Box 4, federal income tax withheld, is a payment credited against the tax; the amount in box 1 already includes it. So before entering box 2, the reviewer needs last year's return.
 
-<MultipleChoice>
+<MultipleChoice id="q-hk9zr7">
 
 Hal's 2026 Form 1099-G reports \$6,000 of unemployment compensation in box 1, a \$900 refund of 2025 state income tax in box 2, and \$600 of federal income tax withheld in box 4. Hal took the standard deduction on his 2025 return. The draft return includes \$7,500 of income from this form. What amount from this form should be included in Hal's 2026 gross income?
 
@@ -779,7 +779,7 @@ Unemployment compensation is fully taxable, so the \$6,000 in box 1 is income. A
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-djc62p">
 
 Ivy's 2026 Form 1099-G reports \$4,000 of unemployment compensation in box 1 and a \$1,800 refund of 2025 state income tax in box 2. On her 2025 return, Ivy, who files single, itemized deductions of \$17,000, including \$9,000 of state and local taxes, when her standard deduction would have been \$15,750. The draft return includes \$5,800 from this form. What amount from this form should be included in Ivy's 2026 gross income?
 
@@ -800,7 +800,7 @@ Unemployment compensation is fully taxable, so the \$4,000 in box 1 is income. U
 
 Form 1099-SA reports the total distributed from an HSA, without saying what it paid for. On Form 8889, the taxpayer excludes the part used for qualified medical expenses of the account holder, his or her spouse, or dependents. The rest is included in gross income on Schedule 1, and it also bears a **20% additional tax** unless the account holder is 65 or older, disabled, or has died. The reviewer's job is to match the receipts to the distribution.
 
-<MultipleChoice>
+<MultipleChoice id="q-dkkms6">
 
 Rosa, age 50, receives a 2026 Form 1099-SA reporting \$5,000 of distributions from her HSA. She used \$3,200 of it to pay medical bills for herself and her son, who is her dependent, and \$1,800 for a family vacation. She is not disabled. The draft return reports nothing from the form. What amount should Rosa include in gross income, and what is her additional tax on the distribution, respectively?
 
@@ -817,7 +817,7 @@ Form 8889 sorts the \$5,000: \$3,200 paid qualified medical expenses of Rosa and
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-rwcqgk">
 
 Ted, age 67, receives a 2026 Form 1099-SA reporting \$6,000 of distributions from his HSA. He used \$2,500 to pay his wife's dental bills and \$3,500 to replace the roof on their home. He is not disabled. The draft return reports nothing from the form. What amount should Ted include in gross income, and what is his additional tax on the distribution, respectively?
 
@@ -838,7 +838,7 @@ Form 8889 sorts the \$6,000: the \$2,500 that paid qualified medical expenses of
 
 Form W-2G reports gambling winnings above set thresholds, but all gambling winnings are income whether or not a form was issued. Winnings go on Schedule 1 in full. Losses are never netted against them there: they are an itemized deduction on Schedule A, limited to the year's winnings, and starting in 2026 only 90% of losses count (see [Adjustments and Deductions](./adjustments-and-deductions.md#gambling-losses)). A taxpayer who takes the standard deduction gets no deduction for gambling losses at all. A draft that nets losses against winnings understates AGI and can give a taxpayer who does not itemize a deduction the law does not allow.
 
-<MultipleChoice>
+<MultipleChoice id="q-rxe3gy">
 
 Abe and Lin file jointly for 2026. A Form W-2G reports \$12,000 of slot machine winnings, and their records show \$10,000 of gambling losses for the year. Their other itemized deductions total \$18,000, and the 2026 standard deduction for a joint return is \$32,200. The draft return reports \$2,000 of net gambling income on Schedule 1 and takes the standard deduction. What amount of gambling winnings should be included in gross income, and what deduction for gambling losses should the return claim, respectively?
 
@@ -855,7 +855,7 @@ Gambling winnings are gross income in full, so Schedule 1 should show \$12,000. 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-bt98hv">
 
 Cora, who files single, itemizes deductions for 2026. A Form W-2G reports \$8,000 of lottery winnings, and her records show \$12,000 of gambling losses for the year. Her other itemized deductions total \$30,000, and the 2026 standard deduction for a single filer is \$16,100. The draft return deducts \$12,000 of gambling losses on Schedule A. What deduction for gambling losses should the return claim?
 
@@ -875,6 +875,8 @@ Gambling losses are an itemized deduction, and starting in 2026 only 90% of them
 ---
 
 ## Exercise 1: Nina and Owen (Income and Deductions) {/* #exercise-1-nina-and-owen-income-and-deductions */}
+
+{/* #q-scsjbd */}
 
 Nina and Owen are married, file jointly, and are both 45, with no dependents. Owen is the marketing director of Polar Inc. Nina is a partner in Honeycomb & Hollow LLP, a CPA firm. The couple had family coverage under a high-deductible health plan through Polar Inc. all year. A staff accountant prepared their 2026 return from the documents below.
 
@@ -998,7 +1000,7 @@ The corrections pull in opposite directions:
 
 Look at how little the totals moved. The draft included \$206,000 of excluded items (the municipal interest and the life insurance) and left out \$180,000 of taxable items (the punitive damages and the guaranteed payments), so total income was off by only \$26,000. A reviewer who compared total income with last year's would have seen nothing wrong; only tracing each line to its source found the errors. And AGI fell by \$24,142 while taxable income rose by \$6,137, because the SALT phase-down took back more than the AGI corrections gave.
 
-<MultipleChoice>
+<MultipleChoice id="q-jzwwub">
 
 Hugo and Mei file a joint 2026 return and had family coverage under a high-deductible health plan all year. Hugo's Form W-2 shows \$3,000 in box 12 with code W, and the Form 5498-SA for his HSA shows 2026 contributions of \$8,000: the \$3,000 from his employer and \$5,000 that Hugo deposited from the couple's checking account. The 2026 HSA limit for family coverage is \$8,750. The draft return deducts \$8,000 on Form 8889 and Schedule 1. What is the correct HSA deduction?
 
@@ -1015,7 +1017,7 @@ Employer contributions to an HSA, reported in Form W-2, box 12, with code W, are
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kjnx5t">
 
 In 2026, Lia and Max file jointly. Max is an active participant in his employer's 401(k) plan, and Lia is not covered by any employer plan. Lia contributes \$7,500 to a traditional IRA, and the couple's modified AGI for the IRA deduction is \$245,000. For 2026, the deduction phases out between MAGI of \$242,000 and \$252,000 for a contributor who is not an active participant but whose spouse is, and between \$129,000 and \$149,000 for an active participant filing jointly. The draft return deducts nothing and reports the whole contribution as nondeductible on Form 8606. What is Lia's IRA deduction?
 
@@ -1035,6 +1037,8 @@ Because Max is an active participant, Lia's deduction phases out between \$242,0
 ---
 
 ## Exercise 2: Avery (Losses) {/* #exercise-2-avery-losses */}
+
+{/* #q-xdjhpu */}
 
 Avery is single and 40. She works full time as vice president of operations for Kodiak Outfitters Inc., an S corporation in which she owns 40% of the stock, and earned \$120,000 of W-2 wages in 2026. She takes the standard deduction.
 
@@ -1152,7 +1156,7 @@ The corrected return also carries these amounts into 2027, and the reviewer shou
 
 The \$30,000 allowed loss also gives Avery no QBI deduction for 2026 and carries forward to reduce her qualified business income in 2027.
 
-<MultipleChoice>
+<MultipleChoice id="q-d5ss6n">
 
 Dale, who files single, has the following for 2026: a \$4,000 short-term gain from selling stock, a \$5,000 long-term loss from selling stock, and a \$9,000 long-term capital loss carryover from 2025. Dale also sold the car he drove to work and on vacations at a \$6,000 loss. What is Dale's capital loss carryover to 2027?
 
@@ -1169,7 +1173,7 @@ Net each group first. Short-term: a \$4,000 gain. Long-term: the \$5,000 loss pl
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-eytp9w">
 
 Mara owns 30% of Grizzly Inc., an S corporation, and works full time in its business. Her stock basis at January 1, 2026, is \$12,000. She has lent Grizzly \$8,000 under a written note, and she has personally guaranteed Grizzly's \$100,000 loan from Kodiak Bank. For 2026, her Schedule K-1 reports an ordinary business loss of \$60,000 and no other items. The draft return deducts the whole \$60,000 on Schedule E. What amount of the loss may Mara deduct for 2026?
 
@@ -1204,7 +1208,7 @@ For each flagged item, ask two questions: which line is it on, and which line sh
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-vpywr3">
 
 A draft 2026 return for Kim reports the following items on Schedule 1 as other income:
 
@@ -1230,7 +1234,7 @@ Reading the "other income" lines against the source documents sorts these items.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hj6svq">
 
 Ray and Jun file a joint 2026 return with AGI of \$150,000. The draft Schedule A deducts \$39,000: \$14,000 of unreimbursed medical expenses, entered without the AGI floor, \$15,000 of state and local taxes, and \$10,000 of home mortgage interest. The 2026 standard deduction for a joint return is \$32,200. By what amount does the reviewer's correction increase the couple's taxable income?
 
@@ -1255,7 +1259,7 @@ Reviewing Form 1040 means tracing every line to its source: each information ret
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-ykec7c">
 
 In March 2027, while reviewing Bo's 2026 return, a reviewer finds that Kodiak Bank's Form 1099-INT reports \$4,200 of interest on Bo's savings account. The bank's year-end statement shows that the account earned only \$420, and the bank agrees that it keyed the amount wrong, but its corrected form has not arrived, and Bo wants to file by the April 15 due date. How should the reviewer handle the interest?
 
@@ -1272,7 +1276,7 @@ When an information return is wrong, the taxpayer asks the payer for a corrected
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-pr2zah">
 
 Gil, age 74, files single and takes the standard deduction. In 2026 he receives \$20,000 of taxable pension income and \$20,000 of Social Security benefits. His required minimum distribution from his traditional IRA, which holds no basis, is \$10,000, and he has the custodian send \$4,000 of it directly to his church, a public charity, and pay him the rest. He has no tax-exempt interest and no adjustments to income. The draft return reports the full \$10,000 as a taxable IRA distribution. After the reviewer corrects the IRA distribution, what is the taxable amount of Gil's Social Security benefits?
 
@@ -1289,7 +1293,7 @@ The \$4,000 sent directly from Gil's IRA to his church is a qualified charitable
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dcjc54">
 
 Wes, age 70, files single and itemizes deductions. His 2026 Form SSA-1099 shows \$4,200 of Medicare premiums deducted from his benefits, which the draft return left out of both his benefits and his medical expenses. He also paid \$7,000 of other unreimbursed medical expenses. Correcting his Social Security benefits raises his AGI from \$57,000 to \$60,000. The draft Schedule A deducts \$2,725 of medical expenses: \$7,000 less 7.5% of \$57,000. What medical expense deduction should Schedule A show?
 
@@ -1306,7 +1310,7 @@ The \$4,200 of Medicare premiums withheld from Wes's benefits is part of his ben
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ygzdw8">
 
 Tom's 2026 Form W-2 from Grizzly Inc. reports \$100,000 in box 1, which includes \$15,000 also shown in box 12 with code V. The \$15,000 is the bargain element of a nonqualified stock option Tom exercised in February 2026, when he paid \$12,000 for shares worth \$27,000. In October 2026 he sold the shares for \$30,000, and the broker's Form 1099-B reports their basis as \$12,000. The draft return reports wages of \$115,000, adding the code V amount to box 1, and an \$18,000 short-term capital gain. What amounts should Tom report as wages and as short-term capital gain, respectively?
 
@@ -1323,7 +1327,7 @@ Code V identifies the part of box 1 that came from exercising nonqualified stock
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qjkp76">
 
 Mo bought shares of Panda Industries in 2009 for \$10,000. His 2026 Form 1099-DIV reports \$1,500 of ordinary dividends in box 1a and a \$2,000 nondividend distribution in box 3, paid in March. In October 2026 he sold all of the shares for \$15,000, and the broker's Form 1099-B marks them as noncovered and leaves the basis blank. The draft return reports \$3,500 of ordinary dividends and a \$15,000 long-term capital gain. What should Mo report as ordinary dividends and as long-term capital gain, respectively?
 
@@ -1340,7 +1344,7 @@ Box 1a, \$1,500, is the only dividend. Box 3 is a return of capital: it is not i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tcw6w3">
 
 Which of the following belongs on Schedule C, where it is subject to self-employment tax, rather than on Schedule E?
 
@@ -1357,7 +1361,7 @@ Schedule E is for rents and royalties from property the taxpayer holds as an inv
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2sn255">
 
 Rex, age 50, files single, itemizes deductions, and has 2026 AGI of \$60,000. During the year he paid \$12,000 of qualified medical expenses: \$5,000 with distributions from his HSA, reported on Form 1099-SA, and \$7,000 from his checking account. The draft return excludes the \$5,000 on Form 8889 and deducts \$7,500 of medical expenses on Schedule A (\$12,000 less the 7.5% floor). What amount of the HSA distributions should be included in Rex's gross income, and what medical expense deduction should Schedule A show, respectively?
 
@@ -1374,7 +1378,7 @@ An HSA distribution that pays qualified medical expenses is excluded from gross 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a2qk26">
 
 Pam's 2026 source documents include a Form 1099-G reporting \$9,000 of unemployment compensation in box 1 and \$900 of federal income tax withheld in box 4; a Form W-2G reporting \$6,000 of slot machine winnings, against which her records show \$4,000 of gambling losses; and a Form 1099-MISC reporting \$5,000 of punitive damages from a lawsuit over a dog bite, in which she also received \$10,000 of compensatory damages for her injuries. What total amount from these items should be included in Pam's gross income?
 
@@ -1391,7 +1395,7 @@ Unemployment compensation is taxable in full, so the \$9,000 in box 1 is income,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tub86n">
 
 Sage is a general partner in Arctic Freight Partners. Her 2026 Schedule K-1 (Form 1065) reports \$50,000 of ordinary business income in box 1, \$30,000 of guaranteed payments for services in boxes 4a and 4c, and \$40,000 of cash distributions in box 19. The draft return reports only the \$50,000 on Schedule E. What total amount from the K-1 should Sage report as income on Schedule E?
 
@@ -1408,7 +1412,7 @@ A partner is taxed on her distributive share of partnership income and on her gu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ajnaaa">
 
 Ty and Zoe file jointly and itemize deductions. Their draft 2026 return shows AGI of \$500,000 and deducts \$40,400 of state and local taxes, the full 2026 cap, out of \$45,000 they paid, plus \$40,000 of home mortgage interest. The reviewer finds a Form 1099-MISC reporting \$30,000 of punitive damages that the draft left off. Their MAGI equals their AGI. By what amount does the correction increase the couple's taxable income?
 
@@ -1425,7 +1429,7 @@ Punitive damages are taxable, so AGI rises to \$530,000. The 2026 SALT cap of \$
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-39tr59">
 
 Ida, who files single, inherited shares of Polar Co. from her mother, who died in June 2026, when the shares were worth \$50,000. Her mother had bought them for \$8,000. Ida sold the shares in September 2026 for \$44,000. She also had a \$2,000 short-term gain on other stock and a \$1,000 long-term capital loss carryover from 2025. What is Ida's capital loss carryover to 2027?
 
@@ -1442,7 +1446,7 @@ Ida's basis is the \$50,000 fair market value at her mother's death, so the sale
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3udb3e">
 
 After correcting a 2026 return with several losses, a reviewer lists the items that carry into 2027. Which of the following does **not** carry forward to a later year?
 
@@ -1459,7 +1463,7 @@ A loss review is not finished at taxable income. A capital loss above the \$3,00
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3wnfx5">
 
 Each of the following describes how a draft 2026 return handled an item that the software flagged. Which treatment is correct as reported, so that the reviewer clears the message with a note rather than a change?
 

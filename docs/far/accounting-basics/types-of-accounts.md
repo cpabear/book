@@ -33,7 +33,7 @@ A **contra-asset** account has a credit balance, the opposite of an asset, and r
 
 A **contra-liability** account is less common. It has a debit balance and reduces the carrying amount of a related liability. The usual example is **Discount on Bonds Payable**, which arises when a company issues bonds for less than their face value. A discount on a note payable works the same way. A **Premium on Bonds Payable**, which arises when bonds are issued for more than their face value, is not a contra account: it has a credit balance and adds to the liability, so it is sometimes called an adjunct account.
 
-<MultipleChoice>
+<MultipleChoice id="q-by4rzp">
 
 Bear Co.'s adjusted trial balance at December 31, Year 2, includes the following accounts, each with its normal balance:
 
@@ -71,7 +71,7 @@ Liabilities and adjunct accounts have credit balances; contra-liabilities have d
 
 A **contra-equity** account has a debit balance and reduces total equity. **Treasury Stock** (the company's own shares that it has reacquired and not retired) is the corporate example. In a sole proprietorship or partnership, **Owner's Withdrawals** (or Drawings) record cash or other assets an owner takes out for personal use.
 
-<MultipleChoice>
+<MultipleChoice id="q-dfxukh">
 
 During Year 2, Bear Co. paid \$30,000 to reacquire 1,000 shares of its own common stock. It holds the shares in the treasury and plans to reissue them to employees in Year 3. How should Bear report the \$30,000 in its Year 2 financial statements?
 
@@ -106,7 +106,7 @@ $$
 
 During the year, Kodiak Partners' assets rose \$90,000 and its liabilities rose \$30,000, so its equity rose \$60,000. The partners contributed \$20,000 and withdrew \$35,000. Net income was \$60,000 - \$20,000 + \$35,000 = \$75,000: the income had to cover the withdrawals as well as the growth in equity that the contributions did not supply.
 
-<MultipleChoice>
+<MultipleChoice id="q-fnnbwr">
 
 During Year 2, Polar Co.'s total assets increased by \$150,000 and its total liabilities increased by \$40,000. During the year, Polar issued common stock for \$50,000, bought treasury stock for \$15,000, and declared and paid cash dividends of \$25,000. Polar has no other comprehensive income. What was Polar's net income for Year 2?
 
@@ -144,7 +144,7 @@ Dr. Sales Returns and Allowances[cr] 300
 
 If Bear's gross sales for the year are \$500,000, with \$12,000 of returns and allowances and \$6,000 of sales discounts, it reports net sales of \$482,000. Not every cost of making a sale is a contra-revenue account, though. Freight to deliver goods to customers (freight-out) and sales commissions are expenses; they do not reduce the price the customer pays.
 
-<MultipleChoice>
+<MultipleChoice id="q-fjutaf">
 
 Polar Co.'s ledger for Year 2 shows the following balances:
 
@@ -180,7 +180,7 @@ An **expense** is a cost of carrying out those central operations. Examples incl
 
 **Gains** and **losses** are increases and decreases in equity from peripheral or incidental transactions, events outside the company's primary business. The classic example is selling a used asset. If a company sells a delivery van with a book value of \$6,000 for \$8,000, it records a \$2,000 gain. If it sells the same van for \$5,000, it records a \$1,000 loss. Other examples include amounts received or paid to settle a lawsuit and impairment losses (write-downs of assets whose carrying amounts are no longer recoverable).
 
-<MultipleChoice>
+<MultipleChoice id="q-w2a6qc">
 
 Grizzly Inc. buys, sells, and repairs used trucks. Which of the following should Grizzly report as a gain rather than as revenue?
 
@@ -217,7 +217,7 @@ Dr. Available-for-Sale Debt Securities[a] 4,000
 
 When Bear sells the debt securities, the gain accumulated in AOCI is moved into net income as a **reclassification adjustment**, so it is reported in net income once and never counted twice in comprehensive income.
 
-<MultipleChoice>
+<MultipleChoice id="q-7yaydw">
 
 Grizzly Inc.'s records for Year 2 include the following items:
 
@@ -251,7 +251,7 @@ Balance sheet accounts, including contra accounts such as accumulated depreciati
 
 Polar Co. ends the year with revenues of \$300,000, expenses of \$240,000, a \$10,000 loss, and dividends of \$25,000. Closing moves \$50,000 of net income into retained earnings and \$25,000 of dividends out of it, so retained earnings that began the year at \$120,000 end it at \$145,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-unns6t">
 
 Panda Industries' adjusted trial balance at December 31, Year 2, shows retained earnings of \$210,000, unchanged since January 1, Year 2. It also shows sales revenue of \$500,000, sales returns and allowances of \$10,000, cost of goods sold of \$300,000, operating expenses of \$120,000, a gain on the sale of land of \$15,000, dividends of \$30,000, and treasury stock of \$20,000. What amount should Panda report as retained earnings in its post-closing trial balance?
 
@@ -295,7 +295,7 @@ Each account type has a **normal balance**: the side (debit or credit) that incr
 
 This classification is the foundation for the rest of FAR. Once you know the type of every account in an entry, you know how each one increases and decreases and where it appears in the financial statements. That lets you reason through journal entries instead of memorizing them.
 
-<MultipleChoice>
+<MultipleChoice id="q-d46xqe">
 
 Which of the following accounts in Bear Co.'s trial balance is a contra account with a normal debit balance?
 
@@ -316,7 +316,7 @@ A contra account carries the opposite balance of the account it reduces. Contra-
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-22628d">
 
 Grizzly Inc.'s adjusted trial balance at December 31, Year 2, includes the following accounts, each with its normal balance:
 
@@ -346,7 +346,7 @@ Assets are reported net of their contra-assets: \$25,000 + (\$80,000 - \$4,000) 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-56su9r">
 
 Polar Co.'s adjusted trial balance at December 31, Year 2, includes the following accounts, each with its normal balance:
 
@@ -374,7 +374,7 @@ Equity is the credit-balance equity accounts less the contra-equity accounts: co
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gavw66">
 
 Panda Industries manufactures furniture and carries no flood insurance. Which of the following should Panda report as a loss rather than as an expense in its Year 2 income statement?
 
@@ -391,7 +391,7 @@ Expenses are the costs of carrying out an entity's central operations; losses ar
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mdqrzq">
 
 Bear Co.'s unadjusted trial balance at December 31, Year 2, lists the following accounts, each with its normal balance:
 

@@ -23,7 +23,7 @@ A **gift** is any transfer of property, including money, for less than adequate 
 
 A donor must file Form 709 for any year in which gifts to any one donee (other than a U.S. citizen spouse) exceed the annual exclusion, the donor gives any **future interest**, or the donor and spouse elect to split gifts.
 
-<MultipleChoice>
+<MultipleChoice id="q-jxdfau">
 
 In 2026, Morgan sells land worth \$200,000 to her son for \$120,000. She also transfers \$100,000 to a revocable trust for her daughter, and she opens a joint bank account with her nephew, depositing \$50,000 of her own money; during 2026 the nephew withdraws \$15,000 for his own use. Morgan makes no other transfers. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Morgan make in 2026?
 
@@ -40,7 +40,7 @@ A bargain sale is part sale and part gift: the gift to the son is \$200,000 - \$
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dbpkwu">
 
 Each of the following individuals makes only the transfer described during 2026, and none of them elects to split gifts. No trust gives its beneficiary a right to withdraw contributions. The annual exclusion for 2026 is \$19,000. Which of them must file Form 709 for 2026?
 
@@ -65,7 +65,7 @@ The donor's basis plays no part in the value of the gift. It matters only to the
 
 > **Example:** On June 3, 2026, Alex gives his niece 1,000 shares of Kodiak Corp., which he bought for \$30 a share. That day the shares traded between a low of \$48 and a high of \$52 and closed at \$51. The gift is 1,000 × (\$48 + \$52) ÷ 2 = **\$50,000**, and after the \$19,000 annual exclusion, \$31,000 is a taxable gift.
 
-<MultipleChoice>
+<MultipleChoice id="q-2scwcm">
 
 On March 10, 2026, Dana gives her nephew 500 shares of Polar Inc., which trade on a stock exchange. She bought them years ago for \$40 a share. On March 10, the shares trade between a low of \$96 and a high of \$104 and close at \$97; they closed at \$98 the day before. Dana is not married and makes no other gifts to her nephew in 2026. The annual exclusion for 2026 is \$19,000. What amount of taxable gift does Dana make to her nephew?
 
@@ -92,7 +92,7 @@ A transfer between spouses under a **written agreement** settling their marital 
 
 > **Example:** Pat's aunt dies on February 1, 2026, leaving her \$400,000 of stock that would go to Pat's son if Pat did not take it. If Pat delivers a written disclaimer by November 1, 2026, without having accepted any dividends, the stock goes to her son and Pat makes no gift. If she accepts the stock and then gives it to him, she makes a \$400,000 gift, \$381,000 of it taxable after the annual exclusion.
 
-<MultipleChoice>
+<MultipleChoice id="q-krk8ze">
 
 Riley's uncle died on January 10, 2026, leaving Riley a brokerage account. Under the uncle's will, the account passes to Riley's sister if Riley does not accept it. Riley does not want the account and wants it to go to his sister without a gift tax cost to him. Which of the following is a qualified disclaimer?
 
@@ -109,7 +109,7 @@ A qualified disclaimer is an irrevocable, unqualified written refusal delivered 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-npbs6p">
 
 Sam and Kim, both U.S. citizens, sign a written agreement settling their marital and property rights on April 1, 2026, and they divorce on September 1, 2026. As the agreement requires, Sam transfers stock worth \$600,000 to Kim on October 1, 2026. In December 2026, Sam also gives \$100,000 of cash to Casey, whom he plans to marry in 2027. Sam makes no other gifts. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Sam make in 2026?
 
@@ -136,7 +136,7 @@ The **annual exclusion** lets a donor give a set amount to **each** donee every 
 
 The exclusion is available only for gifts of a **present interest**, meaning the donee has an immediate right to use, possess, or enjoy the property. A **future interest**, such as a remainder interest in a trust, gets no annual exclusion. A gift in trust can be made a present interest by giving the beneficiary a temporary right to withdraw each contribution (a "Crummey" power). Contributions to a 529 education savings plan qualify, and a donor can elect to spread a large 529 contribution over 5 years, using 5 years of annual exclusions at once.
 
-<MultipleChoice>
+<MultipleChoice id="q-w23hc2">
 
 In 2026, Dana contributes \$95,000 to a 529 plan for her grandson and elects to treat the contribution as made ratably over 5 years. Also in 2026, she gives the grandson \$10,000 of cash for his birthday and transfers \$50,000 to an irrevocable trust that will accumulate its income for 10 years and then distribute everything to her niece. The niece has no right to withdraw anything before then. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Dana make in 2026?
 
@@ -163,7 +163,7 @@ A trust that accumulates its income for a child and pays out at a later age, wit
 
 > **Example:** In 2026, Lee gives \$19,000 to a custodian for his granddaughter and \$40,000 to a trust that will pay his grandson at age 30, with no withdrawal right. The custodial gift is fully excluded, but the whole \$40,000 trust gift is taxable.
 
-<MultipleChoice>
+<MultipleChoice id="q-4f3p5n">
 
 In 2026, Morgan, who is not married, makes three gifts to her grandchildren, ages 6 and 9:
 
@@ -206,7 +206,7 @@ The tuition and medical exclusions require **direct payment** to the school or p
 
 Contributions to a political organization are also not subject to gift tax.
 
-<MultipleChoice>
+<MultipleChoice id="q-7e37v3">
 
 In 2026, Sam pays these amounts for his grandson: \$40,000 of tuition paid directly to the grandson's university, \$30,000 for room and board also paid directly to the university, and \$30,000 paid directly to a hospital for the grandson's surgery. Sam also writes the grandson a \$25,000 check, which the grandson uses to buy textbooks and a laptop for school. Sam is not married and makes no other gifts. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Sam make in 2026?
 
@@ -236,7 +236,7 @@ Gifts to a spouse who is a **U.S. citizen** qualify for an **unlimited marital d
 | **U.S. citizen** | Unlimited marital deduction |
 | **Not a U.S. citizen** | No marital deduction, but a much larger annual exclusion (\$194,000 for 2026 and \$201,000 for 2027, indexed) |
 
-<MultipleChoice>
+<MultipleChoice id="q-p54mad">
 
 In 2026, Sam gives \$250,000 of cash to his wife, Kim, who is not a U.S. citizen, and \$30,000 of cash to his mother. He makes no other gifts. For 2026, the annual exclusion is \$19,000, and the annual exclusion for gifts to a spouse who is not a U.S. citizen is \$194,000. What amount of taxable gifts does Sam make in 2026?
 
@@ -287,7 +287,7 @@ flowchart TD
 
 The generation-skipping transfer (GST) tax, a separate 40% tax on transfers to grandchildren and more remote descendants, has its own exemption, equal to the basic exclusion amount (\$15,000,000 for 2026 and \$15,480,000 for 2027).
 
-<MultipleChoice>
+<MultipleChoice id="q-2gwhn8">
 
 Pat's husband died in 2025, when the basic exclusion amount was \$13,990,000. His taxable estate and adjusted taxable gifts totaled \$5,990,000, and his executor elected portability on a timely estate tax return. Pat has not remarried and made no taxable gifts before 2026. In 2026, she makes \$25,000,000 of taxable gifts. Her basic exclusion amount for 2026 is \$15,000,000, and the gift tax rate on cumulative transfers above \$1,000,000 is 40%. What amount of gift tax does Pat owe for 2026?
 
@@ -333,7 +333,7 @@ Tuition and medical expenses paid directly are left out from the start, because 
 >
 > Morgan files Form 709 because the gifts to Alex and Pat exceed the annual exclusion. The \$37,000 of taxable gifts uses part of Morgan's unified credit; no gift tax is due.
 
-<MultipleChoice>
+<MultipleChoice id="q-2k9z54">
 
 In 2027, Sam gives \$70,000 in cash to Sam's daughter and \$30,000 in cash to a nephew. Sam also pays \$45,000 of tuition directly to the university Sam's granddaughter attends. Sam's spouse, Pat, a U.S. citizen, makes no gifts, and Sam and Pat elect to split gifts. The annual exclusion for 2027 is \$20,000. What amount of taxable gifts does Sam report for 2027?
 
@@ -370,7 +370,7 @@ When cumulative taxable gifts exceed the basic exclusion amount, gift tax is due
 >
 > The shortcut gives the same answer: the \$1,000,000 by which cumulative gifts exceed the \$15,000,000 exclusion, taxed at 40%.
 
-<MultipleChoice>
+<MultipleChoice id="q-j2vrgm">
 
 Dana made \$12,000,000 of taxable gifts in 2026, when the basic exclusion amount was \$15,000,000, and the unified credit sheltered all of them. In 2027, Dana makes another \$4,000,000 of taxable gifts. The basic exclusion amount for 2027 is \$15,480,000, and the gift tax rate on cumulative transfers above \$1,000,000 is 40%. What amount of gift tax does Dana owe for 2027?
 
@@ -400,7 +400,7 @@ That trade-off drives the planning:
 - If the donor's estate is likely to exceed the exclusion, a gift of appreciating property can save estate tax at 40% on all future growth.
 - If the donor's estate will stay under the basic exclusion amount, there is no estate tax to save, and holding low-basis property until death usually saves more, because the heirs get a stepped-up basis.
 
-<MultipleChoice>
+<MultipleChoice id="q-hfqa3r">
 
 In 2026, Morgan gives her daughter stock with an FMV of \$1,000,000 and an adjusted basis of \$400,000. Morgan used her entire basic exclusion amount on earlier gifts, so after the \$19,000 annual exclusion she pays gift tax of \$392,400 on this gift (40% of \$981,000). What is the daughter's basis in the stock?
 
@@ -417,7 +417,7 @@ The daughter takes Morgan's \$400,000 basis, increased by the gift tax on the ap
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-drmqje">
 
 Taylor, a widow whose estate will stay well below the basic exclusion amount, owns land with an adjusted basis of \$100,000 and an FMV of \$400,000 in 2026. She is deciding whether to give the land to her son now or leave it to him in her will. Either way, she will pay no gift or estate tax. Assume Taylor dies in 2028, when the land is worth \$500,000, and her son sells it for \$500,000 soon after. How much more gain will the son recognize on the sale if Taylor gives him the land in 2026 than if he inherits it?
 
@@ -444,7 +444,7 @@ Giving away loss property usually wastes the loss: neither the donor nor, in mos
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-hfm4ba">
 
 In 2026, Kim's father gives her stock that he bought three years earlier for \$80,000. The stock is worth \$50,000 on the date of the gift, and the father pays no gift tax. In 2027, Kim sells the stock to an unrelated buyer for \$40,000. What amount of loss does Kim recognize on the sale?
 
@@ -467,7 +467,7 @@ To reduce a donor's future estate, give the property with the **highest expected
 
 > **Example:** Lee, the founder of Polar Inc., expects an estate well above the exclusion. He owns two assets, each worth \$500,000 today: Property X, expected to grow to \$2,000,000 over 10 years, and Property Y, expected to stay level. Giving Property X uses the same \$500,000 of exclusion (less the annual exclusion) as giving Property Y, but it keeps \$1,500,000 of growth out of Lee's estate and can save up to 40% × \$1,500,000 = **\$600,000** of estate tax. Before recommending it, compare that saving with the income tax the donee will owe on the built-in gain that a step-up at death would have erased.
 
-<MultipleChoice>
+<MultipleChoice id="q-5t6bxn">
 
 Jordan, the founder of Panda Industries, expects an estate well above the basic exclusion amount and plans to give a child one asset worth \$600,000 this year. Which of the following assets should Jordan give to reduce the future estate the most?
 
@@ -496,7 +496,7 @@ That makes gifts of business interests an efficient way to shrink an estate. The
 
 > **Example:** Lee owns all of Polar Holdings LLC, worth \$5,000,000. In 2026, he gives a 10% interest to each of his two children, and a qualified appraiser values each interest at its \$500,000 pro rata share less a combined 30% discount, or \$350,000. Each gift is \$350,000 - \$19,000 = \$331,000 taxable, \$662,000 in all, compared with \$962,000 without the discount, and Lee keeps control with 80%.
 
-<MultipleChoice>
+<MultipleChoice id="q-7vcbww">
 
 Jordan owns all 1,000 shares of Panda Industries, a closely held corporation worth \$6,000,000. In 2026, he gives 150 shares to each of his three children and keeps the other 550. A qualified appraiser values each 150-share block at its pro rata share of the company's value less a combined 20% discount for lack of control and lack of marketability. Jordan is not married, and the annual exclusion for 2026 is \$19,000. What is the total amount of Jordan's taxable gifts for 2026?
 
@@ -521,7 +521,7 @@ There is a backstop. Gift tax paid on a gift made within **3 years** of the dono
 
 > **Example:** Morgan has used her basic exclusion amount, and her transfers are taxed at 40%. She has \$1,400,000 she wants to pass to her son, beyond what her annual exclusions cover. If she keeps it until death, the estate tax is 40% × \$1,400,000 = \$560,000, and her son receives \$840,000. If she gives him \$1,000,000 now, the gift tax is 40% × \$1,000,000 = \$400,000, which uses the rest of the \$1,400,000, and her son receives \$1,000,000. If she lives 3 more years, the gift saves \$160,000 of transfer tax. If she dies sooner, the \$400,000 of gift tax is added to her estate and taxed at 40%, and the saving is gone.
 
-<MultipleChoice>
+<MultipleChoice id="q-uc34v7">
 
 Dana used all of her basic exclusion amount on gifts in earlier years, and every further transfer she makes is taxed at 40%. She has already given her daughter the full annual exclusion for 2026. Dana sets aside \$700,000 of cash to cover one more gift to her daughter in 2026 and the gift tax on it, which Dana will pay. What is the largest gift Dana can make so that the gift and the gift tax together use exactly \$700,000?
 
@@ -538,7 +538,7 @@ The gift tax is tax-exclusive: it is figured on the gift, and the dollars Dana u
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-rfua39">
 
 On June 1, 2026, Kim, who had already used her annual exclusion for her son and all of her basic exclusion amount, gave him \$2,000,000 of stock and paid \$800,000 of gift tax (40% × \$2,000,000). Kim dies on March 1, 2029. Not counting the gift or the gift tax, her gross estate is \$6,000,000. What is Kim's gross estate?
 
@@ -578,7 +578,7 @@ Kim died on March 1, 2029, less than 3 years after the June 1, 2026, gift, so §
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-anknx5">
 
 In 2026, Pat sells a building worth \$500,000 to her daughter for \$300,000. Pat's husband, Sam, makes no gifts, and the couple, both U.S. citizens, elect to split their gifts for 2026. Neither makes any other gift to the daughter. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Pat report for 2026?
 
@@ -595,7 +595,7 @@ The bargain sale is a gift of \$500,000 - \$300,000 = \$200,000. Gift splitting 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zpfz8d">
 
 In 2026, Lee contributes \$60,000 to an irrevocable trust for his three grandchildren, one of whom is 8 years old. The trust gives each grandchild the right to withdraw one-third of each contribution for 30 days after it is made, and the 8-year-old's guardian may exercise the child's right. Otherwise the trust accumulates its income until the youngest grandchild turns 30. Lee is not married and makes no other gifts to the grandchildren. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Lee make in 2026?
 
@@ -612,7 +612,7 @@ Without the withdrawal rights, the grandchildren could not use the trust propert
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-6wjkuv">
 
 In 2026, Sam transfers \$1,000,000 to an irrevocable trust that must pay all of its income to his wife, Pat, a U.S. citizen, at least annually for her life. At Pat's death, the trust property passes to Sam's children, and no one may direct trust property to anyone other than Pat during her life. The actuarial value of Pat's income interest is \$400,000. Sam does not make the qualified terminable interest property (QTIP) election. The annual exclusion for 2026 is \$19,000. What amount of taxable gifts does Sam make in 2026?
 
@@ -629,7 +629,7 @@ Without the QTIP election, Pat's life income interest is a terminable interest: 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-6y62r5">
 
 Riley made \$9,000,000 of taxable gifts in 2026, all sheltered by his unified credit, and made no other taxable gifts. He dies in 2027 with a taxable estate of \$8,000,000. The basic exclusion amount was \$15,000,000 for 2026 and is \$15,480,000 for 2027, and the rate on cumulative transfers above \$1,000,000 is 40%. Riley was never married. What is Riley's estate tax?
 
@@ -646,7 +646,7 @@ Adjusted taxable gifts of \$9,000,000 are added to the \$8,000,000 taxable estat
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-m324ex">
 
 Morgan's taxable gifts in earlier years used all but \$200,000 of her \$15,000,000 basic exclusion amount. In 2026, she gives \$700,000 of cash to her son and stock worth \$1,000,000 to a public charity. Her income tax deduction for the gift to the charity is limited to \$120,000 this year by the percentage-of-AGI limits. She is not married, and the annual exclusion for 2026 is \$19,000. The gift tax rate on cumulative transfers above \$1,000,000 is 40%. What amount of gift tax does Morgan owe for 2026?
 
@@ -663,7 +663,7 @@ The gift to the charity is fully deductible for gift tax purposes, after its \$1
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-yu5srd">
 
 In 2026, Alex's grandmother gives him 1,000 shares of Polar Inc., which trade on a stock exchange and for which she paid \$70,000. On the date of the gift, the shares trade between a low of \$36 and a high of \$44 and close at \$43. The grandmother pays no gift tax. In 2027, Alex sells all 1,000 shares to an unrelated buyer for \$42,000. What amount of gain or loss does Alex recognize on the sale?
 
@@ -680,7 +680,7 @@ The gift is valued at the mean of the day's high and low prices, (\$36 + \$44) �
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-69g69y">
 
 Lee, whose estate will be taxed at 40%, gives his son stock worth \$500,000 with an adjusted basis of \$100,000 in 2026. Lee has already used his annual exclusion for his son for 2026, and his remaining unified credit covers the gift, so he pays no gift tax. Lee dies in 2030, when the stock is worth \$1,500,000, and his son sells it for \$1,500,000 soon after. Long-term capital gains are taxed at 20%. Compared with leaving the stock to his son at death, how much does the gift save the family in estate tax and income tax combined?
 

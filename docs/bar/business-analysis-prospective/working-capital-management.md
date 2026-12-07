@@ -46,7 +46,7 @@ Panda sells \$100,000 a day, and its cost of goods sold runs \$70,000 a day. Tho
 
 A single transaction can move these measures in different directions. Paying a current liability with cash lowers current assets and current liabilities by the same amount, so working capital does not change, but a ratio above 1.0 rises and a ratio below 1.0 falls. If Panda used \$1,000,000 of cash to pay suppliers, its current ratio would rise to 2.20 (\$11,000,000 ÷ \$5,000,000) while its quick ratio fell to 0.94 (\$4,700,000 ÷ \$5,000,000). Buying inventory with cash leaves working capital and the current ratio unchanged but lowers the quick ratio, because inventory is not a quick asset.
 
-<MultipleChoice>
+<MultipleChoice id="q-qkrszz">
 
 Sun Bear Sporting has current assets of \$3,000,000: cash of \$400,000, accounts receivable of \$800,000, and inventory of \$1,800,000. Its current liabilities are \$1,500,000, all accounts payable. If Sun Bear uses \$300,000 of cash to pay suppliers, what is the effect on its current ratio and its quick ratio, respectively?
 
@@ -63,7 +63,7 @@ Before the payment, the current ratio is \$3,000,000 ÷ \$1,500,000 = 2.00 and t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-bnyb7m">
 
 Polar Inc. reports the following at December 31, Year 2:
 
@@ -111,7 +111,7 @@ The **matching (hedging) principle** says to finance each asset with money of si
 | **Matching (hedging)** | Moderate | Short-term debt, repaid after each peak | Long-term funds |
 | **Aggressive** | Lean | Short-term debt | Partly short-term debt, rolled over |
 
-<MultipleChoice>
+<MultipleChoice id="q-j7txkv">
 
 Grizzly Inc.'s current assets at the end of each quarter, which rise and fall with a seasonal build-up of inventory and receivables, were:
 
@@ -137,7 +137,7 @@ Under matching, the fixed assets (\$9,000,000) and the permanent current assets 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-d3ufqm">
 
 Sun Bear Sporting's CFO describes the company's policy for investing in current assets as relaxed. Which of the following practices is part of a relaxed investment policy?
 
@@ -190,7 +190,7 @@ Using annual averages, the three strategies produce these results:
 
 The conservative plan pays \$800,000 of interest on \$10,000,000 of long-term debt and earns \$80,000 on an average \$2,000,000 of Treasury bills, for a net cost of \$720,000. The matching plan pays \$480,000 on long-term debt and \$120,000 on short-term debt. The aggressive plan pays \$80,000 and \$300,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-ush9xs">
 
 Polar Inc.'s seasonal current assets are \$0 in the first quarter, \$1,000,000 in the second, \$3,000,000 in the third, and \$2,000,000 in the fourth, an average of \$1,500,000. Under a conservative strategy, Polar would finance the full \$3,000,000 peak with long-term debt at 7% all year and hold any unused funds in Treasury bills earning 4%. Short-term bank borrowing costs 5%. Using quarterly averages, what is the annual net interest cost of financing Polar's seasonal needs under the conservative strategy?
 
@@ -207,7 +207,7 @@ The conservative strategy pays 7% on \$3,000,000 all year, \$210,000. The unused
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8cjg2j">
 
 Polar Inc. follows an aggressive working capital strategy. On average over the year, its current assets are \$8,000,000, its accounts payable and accrued liabilities are \$2,500,000, and its long-term debt is \$4,000,000. Its short-term bank borrowing, which finances its seasonal needs and part of its permanent current assets, ranges from \$2,000,000 at the seasonal low to \$5,000,000 at the peak and averages \$3,500,000. Using annual averages, what is Polar's current ratio?
 
@@ -243,7 +243,7 @@ Rankings are predictable: the aggressive strategy has the highest expected retur
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-twbsc8">
 
 Sun Bear Sporting follows a matching strategy: long-term debt and equity finance its fixed assets and its \$6,000,000 of permanent current assets, and a bank line finances its seasonal inventory. Its long-term debt costs 8%, and short-term notes cost 6%. The CFO proposes to repay \$2,000,000 of long-term debt with the proceeds of 90-day notes that Sun Bear would roll over each quarter. What effect would the proposal most likely have on Sun Bear's current ratio and its expected return on equity, respectively?
 
@@ -260,7 +260,7 @@ Financing part of the permanent current assets with short-term debt moves Sun Be
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ffpmcu">
 
 Grizzly Inc. follows an aggressive working capital strategy. Its short-term bank borrowing, at a rate that resets with the market, averages \$6,000,000 over the year, from \$2,000,000 at the seasonal low to \$10,000,000 at the peak. Its \$5,000,000 of long-term debt carries a fixed rate of 8%. Grizzly's income tax rate is 25%. If short-term rates rise by 2 percentage points for the whole year, by how much will Grizzly's net income fall?
 
@@ -306,7 +306,7 @@ graph LR
 
 Panda's own cash is out from day 40, when it pays the supplier, to day 135, when the customer pays: 95 days. Across the business, that is \$8,000,000 tied up in receivables and inventory, net of payables (\$4,500,000 + \$6,300,000 - \$2,800,000).
 
-<MultipleChoice>
+<MultipleChoice id="q-kp22y6">
 
 Kodiak Partners reports annual sales of \$29,200,000, all on credit, and cost of goods sold of \$21,900,000. Its average balances are accounts receivable of \$3,200,000, inventory of \$4,800,000, and accounts payable of \$2,100,000. Using a 365-day year, what is Kodiak's cash conversion cycle?
 
@@ -323,7 +323,7 @@ Sales per day are \$29,200,000 ÷ 365 = \$80,000, and cost of goods sold per day
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-39megk">
 
 Sun Bear Sporting's days inventory outstanding is 70, its days sales outstanding is 40, and its days payables outstanding is 30. Which of the following changes, made alone, would lengthen Sun Bear's cash conversion cycle?
 
@@ -357,7 +357,7 @@ The cycle falls from 95 days to 34 (34 + 60 - 60), a cut of 61 days, and release
 
 Each lever has a price. Collecting faster usually means offering a cash discount, holding less inventory means more frequent orders and more stockouts, and paying later can cost discounts and supplier goodwill. The next four sections price them, and the integrated case at the end decides which are worth it.
 
-<MultipleChoice>
+<MultipleChoice id="q-b8n8gj">
 
 Grizzly Inc. has annual sales of \$54,750,000, all on credit, and cost of goods sold of \$32,850,000. Its days sales outstanding is 50, its days inventory outstanding is 70, and its days payables outstanding is 30. Management plans to collect receivables in 42 days, cut inventory to 60 days, and negotiate supplier terms that let it pay in 40 days. Grizzly's bank line costs 7%. Using a 365-day year, how much cash would these changes free?
 
@@ -383,7 +383,7 @@ At Grizzly's 7% borrowing rate, the freed cash would save \$210,000 a year of in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-egz4z8">
 
 Kodiak Partners has annual sales of \$21,900,000, all on credit, and cost of goods sold of \$14,600,000. It plans to collect receivables 6 days faster and to hold 12 fewer days of inventory, but its main supplier will require payment 5 days sooner than now. Kodiak borrows on a bank line at 8%. Using a 365-day year, by how much will these changes reduce Kodiak's annual interest cost?
 
@@ -426,7 +426,7 @@ Growth ties up another \$1,600,000, even though suppliers fund \$560,000 more of
 
 A few businesses run a negative cycle, because they collect from customers before they pay suppliers. A retailer that is paid by card within 2 days, holds 20 days of inventory, and pays suppliers in 45 days has a cycle of 20 + 2 - 45 = -23 days. Its payables exceed its receivables and inventory combined, so suppliers finance its operations and then some, and growth releases cash instead of using it.
 
-<MultipleChoice>
+<MultipleChoice id="q-qq5mv2">
 
 Sun Bear Sporting has annual sales of \$18,250,000, all on credit, and cost of goods sold of \$10,950,000. Its days sales outstanding is 40, its days inventory outstanding is 60, and its days payables outstanding is 30. Sun Bear expects sales and cost of goods sold to grow 20% next year, with the same days figures. Its bank line costs 7%. Using a 365-day year, by how much will Sun Bear's investment in receivables and inventory, net of payables, increase?
 
@@ -443,7 +443,7 @@ Sales per day rise from \$50,000 to \$60,000, and cost of goods sold per day fro
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-x9djwn">
 
 Kodiak Partners sells outdoor gear online. Its customers pay by card, and the card processor deposits the money 2 days after each sale. Kodiak holds 25 days of inventory and pays its suppliers in 60 days. Its annual sales are \$36,500,000, and its cost of goods sold is \$21,900,000. Kodiak expects sales and cost of goods sold to grow 10% next year, with the same days figures. Using a 365-day year, what effect will the growth have on Kodiak's cash, through its receivables, inventory, and payables?
 
@@ -480,7 +480,7 @@ Panda receives \$100,000 a day, as about 50 checks averaging \$2,000, and it tak
 
 A lockbox pays when days saved × daily receipts × the interest rate exceeds its cost. Here the break-even is about 1.9 days, so the bank's estimate has some room for error.
 
-<MultipleChoice>
+<MultipleChoice id="q-q9hngq">
 
 Grizzly Inc. receives about 100 customer checks a day, 365 days a year, totaling \$150,000 a day. Its bank offers a lockbox system that would cut collection float by 3 days, for a fee of \$0.20 a check plus \$5,000 a year. Grizzly can earn 5% a year on cash it frees. What is the net annual benefit of the lockbox?
 
@@ -497,7 +497,7 @@ The lockbox frees 3 days × \$150,000 = \$450,000, worth \$450,000 × 5% = \$22,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-38xawr">
 
 Sun Bear Sporting receives about \$60,000 a day in customer checks. Each check now spends 4 days in the mail, 1 day in Sun Bear's office before it is deposited, and 1.5 days clearing at the bank. A lockbox near Sun Bear's customers would cut mail time to 1.5 days, and because the bank would deposit the checks at once, it would remove the day in Sun Bear's office. Clearing would still take 1.5 days. How much cash would the lockbox free?
 
@@ -526,7 +526,7 @@ Suppose Panda writes checks of \$80,000 a day that take 4 days to clear, and dep
 
 A company with steady positive net float can keep a smaller book balance than it otherwise could, because its checks take longer to clear than its deposits take to become available. Moving checks between accounts at two banks to create balances that do not exist is **check kiting**, a form of bank fraud. Faster electronic clearing has shrunk both kinds of float, so there is less to manage than there once was.
 
-<MultipleChoice>
+<MultipleChoice id="q-4s7rws">
 
 Grizzly Inc. writes checks averaging \$150,000 a day, which take 5 days to clear its bank. It deposits customer checks averaging \$180,000 a day, which it records when deposited and which its bank makes available 3 days later. Before Grizzly receives them, its customers' checks spend 4 days in the mail. Grizzly's book balance is \$400,000. What available balance does Grizzly's bank show?
 
@@ -549,7 +549,7 @@ Net float is disbursement float minus collection float, and it equals the availa
 
 A **zero-balance account (ZBA)** works on the payment side. Panda's payroll and divisional disbursement accounts are kept at zero; each day the bank moves exactly enough from the master account to cover the checks presented. No idle balances sit in the many accounts, yet each purpose keeps its own records.
 
-<MultipleChoice>
+<MultipleChoice id="q-2rumtz">
 
 Kodiak Partners keeps five disbursement accounts at its main bank, one for payroll and one for each division, and each holds an average of \$60,000 to cover checks as they are presented. The bank offers to keep all five at a zero balance and, each day, move just enough from Kodiak's master account to cover the checks presented, for a fee of \$3,000 a year. Kodiak earns 4% on its invested cash. What is this arrangement called, and what is its net annual benefit to Kodiak, respectively?
 
@@ -566,7 +566,7 @@ In a zero-balance account system, payroll and divisional accounts hold nothing u
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-fztjs5">
 
 Polar Inc. deposits its collections at five regional banks, and each account ends the day with about \$120,000 of idle balances. Its main bank offers concentration banking: daily automated transfers would sweep the regional accounts into one central account, leaving \$100,000 in total in the five accounts. The transfers would cost \$7,500 a year. Polar would invest the cash freed in Treasury bills at 4%. Its bank line, on which nothing is drawn, costs 7%. What is the net annual benefit of concentration banking to Polar?
 
@@ -587,7 +587,7 @@ The five accounts now hold 5 × \$120,000 = \$600,000. Concentration banking let
 
 Cash beyond the amount needed for operations should earn a return in **Treasury bills, commercial paper, money market funds, or negotiable certificates of deposit**. These are chosen for safety and liquidity first and yield second, because the money must be there when needed. If Panda keeps \$400,000 for daily needs and invests the other \$800,000 of its \$1,200,000 at 4%, it earns \$32,000 a year. The costs are the fees for buying and selling and the small risk of having to sell at a loss; the more often securities must be sold to pay bills, the smaller the gain. The conservative strategy above shows the other side of this trade-off: its Treasury bills earn 4% on money borrowed at 8%.
 
-<MultipleChoice>
+<MultipleChoice id="q-m62amb">
 
 Sun Bear Sporting has \$600,000 of cash beyond what it needs for daily operations. It expects to spend the money on seasonal inventory in four months. Which of the following is the most appropriate investment for the cash until then?
 
@@ -614,7 +614,7 @@ $$
 
 Suppose Panda could invest its \$800,000 of surplus cash in commercial paper yielding 4.4% or in a tax-exempt money market fund that holds municipal securities and yields 3.0%. At Panda's 25% tax rate, the commercial paper yields 4.4% × (1 - 0.25) = 3.3% after tax, or \$26,400 a year, against \$24,000 from the fund. Comparing the other way gives the same answer: the fund's taxable-equivalent yield is 3.0% ÷ 0.75 = 4.0%, below the 4.4% on commercial paper. The fund would come out ahead only if Panda's tax rate were above about 31.8% (1 - 3.0 ÷ 4.4). Compare instruments of similar safety and maturity, because a higher yield is often pay for more risk, and safety and liquidity come first.
 
-<MultipleChoice>
+<MultipleChoice id="q-xxg8jg">
 
 Polar Inc. has \$2,000,000 of surplus cash to invest for one year. It can buy commercial paper yielding 4.4%, whose interest is fully taxable, or municipal notes of similar risk and maturity yielding 3.5%, whose interest is exempt from federal income tax. Polar's income tax rate is 25%, and its bank line, on which nothing is drawn, costs 7%. How much after-tax income will Polar earn on the better of the two investments?
 
@@ -637,7 +637,7 @@ The commercial paper's after-tax yield is 4.4% × (1 - 25%) = 3.3%, or \$66,000,
 
 **Credit policy** has four parts: credit standards (who gets credit), credit terms (how long, and whether there is a discount for paying early), credit limits, and collection policy (how hard to pursue late payers). Looser policy raises sales but also raises bad debts, collection costs, and the money tied up in receivables. Tighter policy does the reverse.
 
-<MultipleChoice>
+<MultipleChoice id="q-89cqc2">
 
 Grizzly Inc. decides to sell on credit to customers with weaker credit ratings, whom it previously required to pay cash on delivery. Its terms remain net 30. Which part of its credit policy has Grizzly changed, and what is the most likely effect on its bad debts, respectively?
 
@@ -685,7 +685,7 @@ The supporting figures:
 
 Proposal A grows sales by \$3,650,000 and still loses money: the longer terms apply to every customer, so the carrying cost falls on all the receivables, and the new customers pay slowly and default more often. Counting only the contribution margin and the bad debts (\$292,000) would approve it, which is the classic error. Proposal B adds a little income and frees \$1,100,000 of cash, but its benefit rests on the bad debt estimate: without the \$73,000 saving, it would lose \$58,000. Skipping a 1/10, net 30 discount costs a customer about 18.4% a year (see [The Cost of Skipping a Trade Discount](#the-cost-of-skipping-a-trade-discount)), so customers who can borrow for less have reason to take it, which supports the 40% estimate. Watch for customers who take the discount and pay late anyway; enforcing the terms is part of the policy.
 
-<MultipleChoice>
+<MultipleChoice id="q-9rt2cs">
 
 Polar Inc. has annual credit sales of \$18,250,000 on terms of net 30, and its customers pay in 30 days on average. Bad debts are 1% of sales, variable costs are 75% of sales, and Polar requires a 12% pretax return on its investment in receivables. A proposal to lengthen terms to net 60 and accept riskier customers would raise sales by 10%, raise days sales outstanding to 50, and raise bad debts to 1.5% of all sales. Fixed costs would not change. Using a 365-day year, by how much would the proposal increase Polar's annual pretax income?
 
@@ -711,7 +711,7 @@ The proposal pays, but about half of its added contribution margin goes to bad d
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nwjxfw">
 
 Grizzly Inc. has annual credit sales of \$14,600,000 on terms of net 45, and its days sales outstanding is 50. It is considering terms of 2/10, net 45. It expects customers who make half of its sales to take the discount and pay on day 10, and the rest to keep paying in 50 days. Sales would not change, and bad debts would fall from 1.2% to 0.9% of sales. Grizzly's variable costs are 70% of sales, and it requires a 12% pretax return on its investment in receivables. Using a 365-day year, by how much would the new terms increase (decrease) Grizzly's annual pretax income?
 
@@ -769,7 +769,7 @@ Banks add other terms that raise the effective rate. Each is handled the same wa
 
 The line costs 6.67% against 9.57% for factoring, a difference of about \$117,500 a year on \$4,050,000. Factoring could still be the better choice for a company that cannot get a bank line, or that values handing off credit risk and collections, but on cost alone Panda should use the line.
 
-<MultipleChoice>
+<MultipleChoice id="q-nq9ks7">
 
 Polar Inc. sells \$12,000,000 of receivables a year to a factor without recourse, and its average receivables balance is \$1,500,000. The factor charges a fee of 2% of the receivables it buys, holds back a 10% reserve, and charges 9% interest on the cash it advances. Factoring would let Polar close its credit department, saving \$90,000 a year, and avoid bad debts of \$120,000 a year. What is the effective annual cost of factoring?
 
@@ -794,7 +794,7 @@ The effective annual cost is \$151,500 ÷ \$1,350,000 = 11.22%: annual cost, net
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-aur864">
 
 Kodiak Partners has a \$5,000,000 bank line at 8%, with interest paid at maturity. The bank charges a commitment fee of 0.5% a year on the unused portion of the line and requires a compensating balance of 10% of the amount borrowed. Kodiak keeps an average of \$400,000 in its operating account at this bank to pay its bills, and that balance counts toward the requirement. Kodiak borrows \$3,000,000 for the full year. What is the effective annual cost of the borrowing?
 
@@ -827,7 +827,7 @@ Character is about willingness to pay and capacity about ability. A customer wit
 
 Suppose a sporting goods chain asks Panda for \$200,000 of credit. It has paid other suppliers on time for years (character), and its equity is strong (capital). But its operating cash flow barely covers its loan payments (capacity), and a warm winter has cut sales across its industry (conditions). Panda's credit manager approves a \$50,000 limit, to be reviewed when the chain's cash flow recovers. Loosening standards means accepting customers who are weaker on one or more of the Cs, which is part of why Proposal A's bad debt rate doubled.
 
-<MultipleChoice>
+<MultipleChoice id="q-9fjhr5">
 
 Grizzly Inc.'s credit analyst is reviewing a long-time customer's request for a higher credit limit. The customer has paid Grizzly on time for ten years, its equity is large relative to its debt, and its industry is growing. However, its cash flow from operations has been negative for the last two years, and it has been drawing on its bank line to meet payroll. Which of the five Cs of credit is the analyst's main concern?
 
@@ -860,7 +860,7 @@ Under net 30 terms, everything older than 30 days is past due, here 30% of Panda
 
 DSO computed from a year-end balance can mislead when sales are seasonal, because it divides receivables by the year's average daily sales, while the receivables come from the most recent sales. If a company's customers pay in 30 days and its sales in the last month of the year run at twice its average daily rate, its year-end receivables equal 60 days of average sales, and DSO reads 60 even though no customer pays late. A company whose year ends in its slow season shows the reverse, a DSO that flatters its collections. In a seasonal business, judge collections by comparing receivables with the recent sales that produced them.
 
-<MultipleChoice>
+<MultipleChoice id="q-s3byzp">
 
 Polar Inc. sells on terms of net 30. Its aging schedule at December 31, Year 2, shows:
 
@@ -887,7 +887,7 @@ Under net 30 terms, a receivable is past due once it is more than 30 days old, s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a8e7rk">
 
 Sun Bear Sporting's sales peak at the end of its fiscal year. Its credit sales for the year are \$7,300,000, including \$2,700,000 in the last 90 days of the year and \$1,200,000 in the last 30 days. Its customers pay in 30 days, and none pays late. Using a 365-day year and annual sales, what days sales outstanding will Sun Bear's year-end receivables show?
 
@@ -936,7 +936,7 @@ At the EOQ, ordering cost equals holding cost. The total cost curve is flat near
 
 When a supplier offers a discount for larger orders, the EOQ is no longer the whole answer, because the price now depends on the order size. Compare the price savings with the change in ordering and holding costs. Suppose Panda's tent supplier offers 1% off orders of 4,000 tents or more. The discount saves \$10,000 a year (1% × \$25 × 40,000). The table shows that ordering 4,000 at a time raises ordering and holding costs from \$10,000 to \$12,500, an increase of \$2,500, so the larger orders leave Panda \$7,500 a year ahead. (The lower price also trims the holding cost slightly, because part of it is a percentage of the tent's cost; ignoring that, as here, understates the gain a little.)
 
-<MultipleChoice>
+<MultipleChoice id="q-veeuxm">
 
 Kodiak Partners buys 48,000 units a year of a part that costs \$25 a unit. Each order costs \$75 to place and receive, and holding one unit for a year costs \$5. Kodiak now orders the economic order quantity. Its supplier offers a 1% price discount on orders of 4,000 units or more. Assume demand is steady and the holding cost stays at \$5 a unit. By how much would ordering 4,000 units at a time reduce Kodiak's total annual cost of purchases, ordering, and holding?
 
@@ -960,7 +960,7 @@ Ordering and holding costs rise by \$4,900, but the discount saves \$12,000 on p
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-w3nubm">
 
 Grizzly Inc. uses 36,000 units a year of a part that costs \$40 a unit. Each order costs \$200 to place and receive, and holding a unit in inventory for a year costs 25% of its cost. The supplier delivers in 6 days. If Grizzly orders the economic order quantity, what is its total annual cost of ordering and holding the part?
 
@@ -991,7 +991,7 @@ Panda would place 40 orders a year instead of 20, and its average inventory woul
 
 The same logic runs in reverse for the cost per order. If Panda cut the cost of placing an order from \$250 to \$62.50, a quarter of the old cost, the EOQ would halve to 1,000 tents, and Panda would order twice as often while holding half as much. Lowering the cost per order is what makes the small, frequent deliveries of just-in-time, covered below, economical.
 
-<MultipleChoice>
+<MultipleChoice id="q-v6hddr">
 
 Polar Inc. orders a part in its economic order quantity of 2,000 units, based on annual demand of 50,000 units. A new contract will raise annual demand to 200,000 units. The cost of placing an order and the cost of holding a unit for a year will not change, and the part costs \$12 a unit. What is Polar's new economic order quantity?
 
@@ -1026,7 +1026,7 @@ Panda sells tents on 250 days a year, 160 a day, and the supplier takes 5 days t
 
 With no safety stock, Panda runs 200 short 20% of the time and 400 short 10% of the time, an expected 80 units per order (0.2 × 200 + 0.1 × 400). The best choice is 200 units, for a reorder point of 1,000. Going to 400 would cost \$1,000 more a year to hold and save only \$800 of rush shipping. The rule is marginal: add safety stock until the holding cost of the next block exceeds the stockout cost it saves. If a stockout meant a lost sale rather than a \$2 rush charge, the cost of running short would be several times higher and the full 400 units would pay.
 
-<MultipleChoice>
+<MultipleChoice id="q-6k9pn4">
 
 Kodiak Partners uses 12,000 units a year of a part, evenly over 300 working days, and places 10 orders a year. The supplier's lead time is 6 days. Demand during the lead time is 240 units 60% of the time, 300 units 30% of the time, and 360 units 10% of the time. Holding a unit of safety stock costs \$3 a year, and each unit short costs \$5 in rush shipping. What reorder point minimizes Kodiak's expected annual cost of safety stock and stockouts?
 
@@ -1051,7 +1051,7 @@ With no safety stock, Kodiak runs 60 units short 30% of the time and 120 units s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dqgkw7">
 
 Polar Inc. uses 15,000 units a year of a part, evenly over 250 working days. Its economic order quantity is 1,500 units, the supplier's lead time is 8 working days, and Polar keeps 100 units of safety stock. At what inventory level should Polar place each order?
 
@@ -1085,7 +1085,7 @@ Panda's main suppliers offer to move to frequent small deliveries. Average inven
 
 JIT pays if the estimates hold, and it releases \$2,100,000 of cash. Its main risk is a supplier failure, which can stop sales entirely; that is why the stockout estimate deserves the closest look.
 
-<MultipleChoice>
+<MultipleChoice id="q-sppvky">
 
 Polar Inc. is considering just-in-time deliveries that would cut its average inventory by \$1,500,000. Polar's cost of capital is 8%, and storage, insurance, and shrinkage cost another 6% of average inventory a year. Suppliers would raise prices by 0.4% on Polar's \$20,000,000 of annual purchases, more frequent orders and deliveries would cost \$40,000 a year, and Polar expects \$50,000 a year of added stockout costs. What is the net annual benefit (cost) of the change?
 
@@ -1111,7 +1111,7 @@ Just-in-time pays if the estimates hold, and it frees \$1,500,000 of cash. The m
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-e2qx3u">
 
 Sun Bear Sporting is considering a just-in-time inventory system for the bicycles it sells. Which of the following conditions would most support the change?
 
@@ -1136,7 +1136,7 @@ A items get the tightest control: careful EOQ and safety stock calculations, fre
 
 Dollar usage, not unit price, decides the class. Panda's best-selling tent, at \$25 and 40,000 units a year, has a dollar usage of \$1,000,000, an A item. A premium kayak at \$400 that sells 500 units a year has a dollar usage of \$200,000. The kayak costs sixteen times as much as the tent, but it accounts for a fifth as much of Panda's spending, so the tent deserves the closer control.
 
-<MultipleChoice>
+<MultipleChoice id="q-kcuv4w">
 
 Polar Inc. uses ABC analysis to decide how closely to control its parts inventory. Data for four parts:
 
@@ -1162,7 +1162,7 @@ ABC analysis ranks items by annual dollar usage, units used times unit cost: fra
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-w3pr37">
 
 Panda Industries sells about 200,000 tent stakes a year, which cost it \$0.20 each, and classifies them as C items under ABC analysis. Which control method best suits the stakes?
 
@@ -1191,7 +1191,7 @@ Inventory, like receivables, can secure a loan. Lenders usually advance a smalle
 
 The effective rate is figured as for any loan: annual cost, including fees, divided by the money the borrower can use. Suppose Panda borrows against \$4,500,000 of its inventory under a field warehouse arrangement. The lender advances 70%, or \$3,150,000, at 7%, and the warehouse company charges \$60,000 a year. Interest is \$220,500, so the annual cost is \$280,500 and the effective rate is \$280,500 ÷ \$3,150,000 = 8.90%, well above the bank line's 6.67%. The lender's extra control is what makes such a loan available to a borrower whose credit would not support an unsecured line.
 
-<MultipleChoice>
+<MultipleChoice id="q-6zy8qv">
 
 Kodiak Partners opens a boat dealership and needs financing for the boats on its showroom floor, each identified by its hull serial number. When a boat sells, Kodiak will repay the loan on that boat from the proceeds. Its receivables are small, because most buyers pay cash or arrange their own loans. Which type of financing fits this arrangement?
 
@@ -1208,7 +1208,7 @@ Floor planning, or trust receipt financing, is built for dealers in costly goods
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-w7ex98">
 
 Grizzly Inc. needs a one-year loan. To secure it, Grizzly moves \$2,000,000 of lumber into a public warehouse, which charges a fee of \$45,000 a year. The lender advances 75% of the lumber's value at 8% interest. Grizzly also insures the lumber for \$6,000 a year, as it would with or without the loan. What is the effective annual cost of the loan?
 
@@ -1231,7 +1231,7 @@ The lender advances 75% × \$2,000,000 = \$1,500,000. The annual cost is \$120,0
 
 Accounts payable is **spontaneous financing**: it grows with purchases without any negotiation. It is also free for a time. If a supplier's terms are 2/10, net 30, paying on day 10 costs nothing extra. After that, skipping the discount means paying 2% more in exchange for 20 more days of credit, which is an expensive loan.
 
-<MultipleChoice>
+<MultipleChoice id="q-hjbw3h">
 
 Polar Inc. expects its sales and purchases to rise 20% next year. Which of the following sources of financing will grow with the higher purchases automatically, without any new negotiation?
 
@@ -1268,7 +1268,7 @@ $$
 
 Panda buys \$7,300,000 a year, \$20,000 a day, from its main tent supplier on these terms and now pays on day 30. Taking the discount would save \$146,000 a year (2% × \$7,300,000). To pay on day 10, Panda must pay each day's \$19,600 net amount 20 days sooner, which keeps about \$392,000 more drawn on its bank line (20 × \$19,600). At the line's 6.67% effective rate, that costs \$26,133, so taking the discount adds \$119,867 a year. The rule gives the same answer more quickly: \$146,000 ÷ \$392,000 is the 37.24% cost of skipping the discount, far above the 6.67% cost of borrowing. **Borrow to take the discount whenever the borrowing rate is below the cost of skipping it.**
 
-<MultipleChoice>
+<MultipleChoice id="q-ape9nh">
 
 A new supplier offers Panda Industries terms of 3/10, net 60 on purchases of about \$2,000,000 a year. Panda's bank line has an effective annual cost of 6.67%. Using the simple (not compounded) formula and a 365-day year, what is the annual cost to Panda of skipping the discount and paying on day 60?
 
@@ -1285,7 +1285,7 @@ Simple annual cost = $\frac{0.03}{0.97} \times \frac{365}{60 - 10} = 22.58\%$. B
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8ng24j">
 
 Sun Bear Sporting buys \$7,300,000 of goods a year, evenly, from its main supplier on terms of 2/15, net 45, and now pays on day 45. It could borrow on its bank line, at an effective annual cost of 7%, to pay on day 15 instead. Using a 365-day year, by how much would taking the discount increase Sun Bear's annual pretax income?
 
@@ -1308,7 +1308,7 @@ Taking a discount does not mean paying as soon as the invoice arrives. The disco
 
 Suppose Panda takes its tent supplier's 2/10, net 30 discount but pays on day 4 instead of day 10. Each day's \$19,600 net payment then goes out 6 days sooner, keeping 6 × \$19,600 = \$117,600 more drawn on its bank line. At the line's 6.67% effective rate, that costs \$7,840 a year and buys nothing. Electronic payments make the timing easy to manage, because a company can schedule each payment to arrive on its last day.
 
-<MultipleChoice>
+<MultipleChoice id="q-mv7eb2">
 
 Kodiak Partners buys \$10,950,000 of goods a year, evenly, on terms of 2/10, net 30. It takes the discount but pays each invoice on day 2, as soon as it is approved. Kodiak borrows on its bank line, at 9%, to pay its suppliers, and its income tax rate is 25%. Using a 365-day year, by how much would paying on day 10 instead increase Kodiak's annual pretax income?
 
@@ -1329,7 +1329,7 @@ Kodiak buys \$10,950,000 ÷ 365 = \$30,000 of goods a day and pays the net amoun
 
 **Stretching** means paying after the due date. If Panda skipped the discount and paid on day 60 instead of day 30, the simple cost would fall to 14.90% (15.89% compounded), because the 2% now buys 50 days instead of 20. That is still more than twice the cost of the bank line, and the formula leaves out the real costs of paying late: late fees, loss of the discount privilege, being moved to cash-in-advance terms, lower priority when goods are scarce, higher prices in future quotes, and a weaker trade credit record that raises the cost of other credit. Stretching that becomes policy also raises ethical questions about honoring agreed terms. Lengthening DPO by negotiating longer terms is legitimate; paying late is not a strategy.
 
-<MultipleChoice>
+<MultipleChoice id="q-792huz">
 
 Kodiak Partners buys on terms of 2/10, net 30. It skips the discount and, instead of paying on day 30, stretches its payments to day 70. Its bank line costs 9%. Using the simple (not compounded) formula and a 365-day year, what is Kodiak's annual cost of skipping the discount?
 
@@ -1362,7 +1362,7 @@ Every source of short-term money can be reduced to one number, its effective ann
 
 **Commercial paper**, unsecured short-term notes that usually mature in 270 days or less, is often cheaper than bank borrowing, but it is available only to large companies with strong credit ratings, usually backed by a bank line. Panda does not qualify. The rates also differ in quality: factoring buys credit protection and collection services along with the money, and stretching payables carries costs that the rate does not show.
 
-<MultipleChoice>
+<MultipleChoice id="q-ka2n7z">
 
 Kodiak Partners needs funds for one year and has four choices:
 
@@ -1388,7 +1388,7 @@ Divide each source's annual cost by the money Kodiak can actually use. The bank 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2z9rkb">
 
 Sun Bear Sporting, a mid-size company with no credit rating, notices that commercial paper rates are below the rate on its bank line and asks whether it should issue commercial paper instead. Which of the following statements about commercial paper is correct?
 
@@ -1411,7 +1411,7 @@ Bank borrowing comes in two forms that differ in how firmly the bank is bound. A
 
 Banks often add a **clean-up period** to a seasonal line: the borrower must pay the balance down to zero for 30 to 60 days each year. The requirement shows that the line is financing seasonal needs, which turn back into cash, rather than permanent ones. Under the matching strategy, Panda's seasonal borrowing falls to zero in the first quarter each year, so it can meet a clean-up requirement easily. Under the aggressive plan, with \$3,000,000 owed even at the seasonal low, it could not.
 
-<MultipleChoice>
+<MultipleChoice id="q-d9k5wp">
 
 Polar Inc. wants assurance that its bank will lend it up to \$5,000,000 at any time over the next three years, even if credit markets tighten. It expects to borrow, repay, and borrow again as its needs change. Polar's annual sales are \$60,000,000. Which arrangement meets Polar's need, and what does the bank usually charge on the amount Polar does not borrow, respectively?
 
@@ -1428,7 +1428,7 @@ A line of credit states what the bank expects to lend, but the bank can decline,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-y7u4f9">
 
 Grizzly Inc.'s bank requires it to pay its line of credit down to zero for 30 days each year. Grizzly's borrowing on the line at the end of each quarter is expected to be:
 
@@ -1480,7 +1480,7 @@ The JIT cost is the higher prices (\$127,750), added ordering (\$60,000), and ad
 
 **Recommendation.** Adopt JIT to fund the stove line, since it is the cheapest source and a permanent one. Arrange the term loan as a fallback in case JIT is delayed or suppliers prove unreliable, and keep the bank line for seasonal needs, as the matching strategy intends. Reject stretching and factoring. The cash discount can be judged on its own merits as a credit policy, where it adds a modest \$15,000 a year.
 
-<MultipleChoice>
+<MultipleChoice id="q-3n2bsf">
 
 Grizzly Inc. needs \$1,500,000 of additional working capital, permanently, for a new product line. It is considering four sources:
 
@@ -1506,7 +1506,7 @@ The cost per dollar is 5.5% for the bank line, 6.0% for just-in-time deliveries,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-6ksuu8">
 
 Polar Inc. has current assets of \$8,000,000 and current liabilities of \$5,000,000. A new product line will need \$1,000,000 more of receivables and inventory, permanently. Polar can finance it by drawing on its bank line, which has no compensating balance, or with a five-year term loan, with no principal due within the next year. What would Polar's current ratio be if it used the bank line and if it used the term loan, respectively?
 
@@ -1557,7 +1557,7 @@ Today Polar's current ratio is \$8,000,000 ÷ \$5,000,000 = 1.60. Drawing on the
 - **Calling a high current ratio "good."** Excess current assets cost money; ask what the cushion costs and what risk it removes.
 - **Assuming short-term debt is always cheaper.** It usually is, but not when the yield curve is inverted, and it always carries refinancing risk.
 
-<MultipleChoice>
+<MultipleChoice id="q-bu6276">
 
 Kodiak Partners finances its permanent current assets with long-term debt, following the matching strategy. The yield curve is inverted: 90-day notes cost 7.5%, and five-year debt costs 6%. Kodiak's CFO proposes to repay \$2,000,000 of long-term debt with 90-day notes that Kodiak would roll over each quarter. What effect would the proposal most likely have on Kodiak's interest cost and its refinancing risk, respectively?
 
@@ -1578,23 +1578,23 @@ Financing permanent current assets with short-term debt moves Kodiak from the ma
 
 ## Practice Questions {/* #practice-questions */}
 
-1. **Sun Bear Sporting** has sales of \$7,300,000 (all on credit), COGS of \$5,110,000, receivables of \$800,000, inventory of \$1,120,000, and payables of \$420,000. Compute its cash conversion cycle. How much cash would it free by cutting inventory by 20 days? By collecting 10 days faster?
+1. {/* #q-z2kdr2 */} **Sun Bear Sporting** has sales of \$7,300,000 (all on credit), COGS of \$5,110,000, receivables of \$800,000, inventory of \$1,120,000, and payables of \$420,000. Compute its cash conversion cycle. How much cash would it free by cutting inventory by 20 days? By collecting 10 days faster?
 
-2. A supplier offers **Kodiak Partners** terms of 1/15, net 45. Kodiak can borrow on a bank line at 7% with a 15% compensating balance, and it keeps no other money at that bank. Should it borrow to take the discount?
+2. {/* #q-4m9ny5 */} A supplier offers **Kodiak Partners** terms of 1/15, net 45. Kodiak can borrow on a bank line at 7% with a 15% compensating balance, and it keeps no other money at that bank. Should it borrow to take the discount?
 
-3. **Polar Inc.** needs \$100,000 it can use for one year. Its bank offers a one-year discounted loan at 8% with a 10% compensating balance. What is the effective annual rate, and what face amount must Polar borrow?
+3. {/* #q-au5h57 */} **Polar Inc.** needs \$100,000 it can use for one year. Its bank offers a one-year discounted loan at 8% with a 10% compensating balance. What is the effective annual rate, and what face amount must Polar borrow?
 
-4. **Grizzly Inc.** uses 18,000 units a year of a part, evenly over 360 days. Each order costs \$40, and holding a unit for a year costs \$4. The supplier's lead time is 6 days, and Grizzly keeps 150 units of safety stock. Compute the EOQ, the number of orders a year, and the reorder point.
+4. {/* #q-q7x3fj */} **Grizzly Inc.** uses 18,000 units a year of a part, evenly over 360 days. Each order costs \$40, and holding a unit for a year costs \$4. The supplier's lead time is 6 days, and Grizzly keeps 150 units of safety stock. Compute the EOQ, the number of orders a year, and the reorder point.
 
-5. Grizzly Inc. is considering looser credit standards. Sales would rise by \$600,000, its contribution margin ratio is 25%, bad debts on the new sales would be 4%, and receivables would rise by \$160,000. Grizzly requires a 12% return on its investment in receivables. Should it loosen its standards?
+5. {/* #q-gappu6 */} Grizzly Inc. is considering looser credit standards. Sales would rise by \$600,000, its contribution margin ratio is 25%, bad debts on the new sales would be 4%, and receivables would rise by \$160,000. Grizzly requires a 12% return on its investment in receivables. Should it loosen its standards?
 
-6. **Cub Entertainment** receives \$50,000 a day by check. A lockbox would cut collection float by 3 days and cost \$6,000 a year, and Cub can earn 5% on freed cash. Should it use the lockbox? What float reduction would just break even?
+6. {/* #q-vhbp9q */} **Cub Entertainment** receives \$50,000 a day by check. A lockbox would cut collection float by 3 days and cost \$6,000 a year, and Cub can earn 5% on freed cash. Should it use the lockbox? What float reduction would just break even?
 
-7. Name the cash management technique for each: (a) customers mail payments to a post office box near them that the bank empties several times a day; (b) balances at regional banks are swept daily into one central account; (c) the payroll account holds nothing until checks are presented, when the bank funds it from the master account.
+7. {/* #q-rn4em2 */} Name the cash management technique for each: (a) customers mail payments to a post office box near them that the bank empties several times a day; (b) balances at regional banks are swept daily into one central account; (c) the payroll account holds nothing until checks are presented, when the bank funds it from the master account.
 
-8. **Polar Inc.** finances all of its seasonal inventory and \$2,000,000 of its permanent current assets with 90-day notes that it rolls over, and it holds very little cash. Which working capital strategy is this? What happens to Polar if short-term rates rise sharply, or if its bank tightens lending, and what change would reduce the risk?
+8. {/* #q-baqezj */} **Polar Inc.** finances all of its seasonal inventory and \$2,000,000 of its permanent current assets with 90-day notes that it rolls over, and it holds very little cash. Which working capital strategy is this? What happens to Polar if short-term rates rise sharply, or if its bank tightens lending, and what change would reduce the risk?
 
-9. A new supplier offers Panda Industries terms of 2/10, net 30. Suppose Panda's only available source of funds were factoring at 9.57%. Should it still take the discount?
+9. {/* #q-x6bkdv */} A new supplier offers Panda Industries terms of 2/10, net 30. Suppose Panda's only available source of funds were factoring at 9.57%. Should it still take the discount?
 
 :::tip[Answers]
 
@@ -1624,7 +1624,7 @@ Financing permanent current assets with short-term debt moves Kodiak from the ma
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-yj6wte">
 
 Kodiak Partners has cash of \$500,000, accounts receivable of \$1,000,000, inventory of \$2,500,000, and current liabilities of \$2,000,000, all accounts payable. It also has \$3,000,000 of long-term debt. Kodiak buys \$400,000 of inventory on credit. What is the effect of the purchase on Kodiak's working capital and its quick ratio, respectively?
 
@@ -1641,7 +1641,7 @@ Before the purchase, working capital is \$4,000,000 - \$2,000,000 = \$2,000,000,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5q22kk">
 
 Polar Inc. pays 7.5% on its long-term debt and 5.5% on short-term bank notes. It plans two changes. First, it will use \$1,500,000 of cash that it holds beyond its operating needs, in an account that pays no interest, to repay long-term debt. Second, it will refinance another \$2,000,000 of long-term debt with short-term notes that it will roll over as they mature. Polar's income tax rate is 25%, and its current ratio is 1.8. By how much will the two changes increase Polar's annual net income?
 
@@ -1658,7 +1658,7 @@ Both changes move Polar toward the aggressive strategy. Using idle cash to repay
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hav9ke">
 
 Grizzly Inc. follows the matching strategy. Its CFO proposes to move toward an aggressive strategy by holding less safety stock and financing part of its permanent current assets with 90-day notes that it would roll over. Which of the following conditions would most support the proposal?
 
@@ -1675,7 +1675,7 @@ The aggressive strategy earns more because lean current assets and short-term de
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tzzkyt">
 
 Grizzly Inc.'s cash conversion cycle is 70 days, its days sales outstanding is 40, and its days payables outstanding is 35. Its annual sales are \$25,550,000, all on credit, and its cost of goods sold is \$18,250,000. Its bank line costs 7%. Using a 365-day year, what is Grizzly's average inventory?
 
@@ -1692,7 +1692,7 @@ Rearranging CCC = DIO + DSO - DPO gives DIO = CCC - DSO + DPO = 70 - 40 + 35 = 6
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-an6vgq">
 
 Grizzly Inc. receives \$120,000 a day in customer checks. Its bank offers a lockbox system that would cut collection float by 2.5 days, for fees of \$9,000 a year. Grizzly has \$2,500,000 drawn on its bank line at 7.5% and would use the cash freed to pay the line down. Treasury bills yield 4%. What is the net annual benefit of the lockbox?
 
@@ -1709,7 +1709,7 @@ Cutting float by 2.5 days frees \$300,000 once. Its yearly value depends on its 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-b47hqa">
 
 Polar Inc. has \$1,500,000 of cash and needs to keep \$500,000 on hand for daily operations. It will keep the rest invested in Treasury bills yielding 4.5% a year, buying and selling bills 30 times over the year as they mature and as its needs change, at a cost of \$200 a transaction. Polar's bank line, on which nothing is drawn, costs 7%. What is the net annual benefit of investing the excess cash?
 
@@ -1726,7 +1726,7 @@ Only cash beyond operating needs is invested: \$1,500,000 - \$500,000 = \$1,000,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5q2jer">
 
 Sun Bear Sporting has annual credit sales of \$9,125,000, days sales outstanding of 50, and bad debts of 3% of sales. Its variable costs are 75% of sales, its fixed costs of \$1,200,000 would not change, and it requires a 10% pretax return on its investment in receivables. Sun Bear is considering tighter credit standards. It expects sales to fall 8%, days sales outstanding to fall to 40, and bad debts to fall to 1% of sales. Using a 365-day year, by how much would the change increase (decrease) Sun Bear's annual pretax income?
 
@@ -1752,7 +1752,7 @@ Tighter standards pay here because the lower bad debt rate applies to all of Sun
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-uypw7w">
 
 Polar Inc. sells on terms of net 40, and its customers pay in 45 days on average. Its days inventory outstanding is 55, and its days payables outstanding is 30. Polar plans to offer terms of 2/10, net 40. It expects customers making 60% of its sales to take the discount and pay on day 10 and the rest to keep paying in 45 days, and it expects bad debts to fall from 1.0% to 0.8% of sales. What will Polar's cash conversion cycle be under the new terms?
 
@@ -1769,7 +1769,7 @@ Under the new terms, DSO is a weighted average of the two payment patterns: 0.6 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vumrv2">
 
 Kodiak Partners plans to factor its receivables with recourse. It sells \$14,600,000 of receivables a year, and its average balance is \$1,800,000. The factor charges a fee of 1% of the receivables it buys, holds back a 10% reserve, and charges 10% interest on the cash it advances. Because the factor will handle collections, Kodiak can cut its credit department costs by \$40,000 a year. Kodiak's bad debts are \$100,000 a year. What is the effective annual cost of factoring?
 
@@ -1793,7 +1793,7 @@ The effective annual cost is \$268,000 ÷ \$1,620,000 = 16.54%. With recourse, t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-epy52a">
 
 Grizzly Inc. borrows \$1,000,000 from its bank for one year at 8%, discounted: the bank deducts the interest when it makes the loan. The bank also requires a compensating balance of 10% of the loan. Grizzly already keeps an average of \$40,000 in its account at this bank to pay its bills, and that balance counts toward the requirement. What is the effective annual cost of the loan?
 
@@ -1810,7 +1810,7 @@ The effective rate is annual cost divided by the money Grizzly can actually use.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-uxd4wg">
 
 Sun Bear Sporting has cash of \$1,000,000, accounts receivable of \$3,000,000, inventory of \$6,000,000, accounts payable of \$2,000,000, and short-term bank borrowing of \$3,000,000. A just-in-time arrangement with its suppliers would cut inventory by \$2,000,000, and Sun Bear would use the cash freed to repay bank borrowing. Its suppliers would raise prices by 0.5%. What would Sun Bear's quick ratio be after the change?
 
@@ -1827,7 +1827,7 @@ Before the change, quick assets are \$1,000,000 + \$3,000,000 = \$4,000,000 and 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dv9knt">
 
 Grizzly Inc. buys \$18,250,000 of goods a year, evenly, on terms of net 30 with no discount, and pays on day 30. Its annual sales are \$25,550,000. Grizzly is considering stretching its payments to day 50. It estimates that late fees, higher prices, and lost supplier goodwill would cost 0.8% of purchases a year. Its bank line costs 7%. Using a 365-day year, what is the annual cost of stretching per dollar of financing it provides?
 
@@ -1844,7 +1844,7 @@ Purchases are \$18,250,000 ÷ 365 = \$50,000 a day, so paying on day 50 instead 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-em2kzt">
 
 Polar Inc. has a strong credit rating and keeps \$5,000,000 face amount of 90-day commercial paper outstanding all year, issuing new paper four times as each issue matures. Each issue sells for \$4,940,000, so the discounts total \$240,000 a year. Polar backs the paper with a bank line, which it does not draw on, for a fee of \$15,000 a year. Amounts drawn on the line would cost 6.5%. Using simple rates, what is the effective annual cost of the commercial paper?
 
@@ -1861,7 +1861,7 @@ As with any source, the effective rate is annual cost divided by the money Polar
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mq3q77">
 
 Kodiak Partners needs \$1,200,000 of additional working capital, permanently, for a new product line. One option is a just-in-time arrangement that would cut its average inventory by \$1,250,000. Suppliers would raise prices by 0.3% on Kodiak's \$20,000,000 of annual purchases, more frequent deliveries would cost \$25,000 a year, and added stockouts are expected to cost \$30,000 a year. Storage, insurance, and shrinkage cost 5% of average inventory a year, and Kodiak's cost of capital is 9%. The other option is a five-year term loan at 8%. Measuring the annual cost of the source itself, without the cost of the money tied up, what is just-in-time's cost per dollar of cash provided?
 

@@ -18,7 +18,7 @@ The modern audit is **risk-based**. Instead of testing everything equally, the a
 
 The engagement team also **discusses** how the entity's financial statements could be materially misstated, including through fraud. Risk assessment procedures tell the auditor where to look. They do not, on their own, provide sufficient appropriate evidence for the opinion.
 
-<MultipleChoice>
+<MultipleChoice id="q-m33vpq">
 
 While planning the audit of Sloth Security, the auditor performs several procedures. Which of the following is a risk assessment procedure rather than a further audit procedure?
 
@@ -43,7 +43,7 @@ The point is to pool what the team knows. The partner and the more experienced m
 
 **Example:** Before fieldwork on Kodiak Corp., the engagement partner, the manager, the senior, and the firm's IT specialist meet. The IT specialist explains that Kodiak's new billing system went live in November, and the senior, who will test revenue, plans cutoff work around the conversion date. Two staff auditors join the team the next week, and the partner briefs them on the matters that affect their areas.
 
-<MultipleChoice>
+<MultipleChoice id="q-sj4gyn">
 
 Before fieldwork on the audit of Grizzly Inc., a nonissuer, the engagement partner, the manager, the senior, and the firm's IT specialist hold the engagement team discussion that AU-C 315 requires. Two staff auditors who will test cash and payables join the engagement the following week. Which of the following is required regarding the discussion?
 
@@ -75,7 +75,7 @@ Management prepares the financial statements, so its answers to the auditor's qu
 
 **Example:** Polar Inc.'s CFO tells the auditor that Polar's sales terms did not change during the year. Polar's sales director mentions that, to reach a year-end target, the sales team gave several large distributors the right to return unsold goods through March. Rights of return affect how much revenue Polar can recognize, so the auditor now has a revenue risk that management's answers did not reveal.
 
-<MultipleChoice>
+<MultipleChoice id="q-gfanrx">
 
 In planning the audit of Panda Industries, the auditor wants to learn about pending lawsuits against Panda, Panda's compliance with its environmental permits, and the meaning of the terms of Panda's joint venture agreement with a supplier. Panda's CFO has already answered the auditor's general questions. Which inquiry is most likely to provide this information?
 
@@ -106,7 +106,7 @@ $$\text{RMM} = \text{Inherent Risk} \times \text{Control Risk}$$
 
 **Detection risk** is the risk that the auditor's procedures will fail to detect a misstatement that exists and could be material. The auditor does not control inherent risk or control risk; it **assesses** them. Detection risk is the only component the auditor sets, by choosing the nature, timing, and extent of procedures.
 
-<MultipleChoice>
+<MultipleChoice id="q-em9wew">
 
 In auditing Bear Co.'s inventory, the auditor wants to hold audit risk to 5%. It assesses inherent risk at 50% and control risk at 40%. The inventory balance is \$2,000,000, and performance materiality is \$60,000. Using the audit risk model, what is the planned level of detection risk?
 
@@ -141,7 +141,7 @@ Inherent risk is assessed on a **spectrum**, from lower to higher, by considerin
 
 **Example:** Cub Entertainment produces feature films and must estimate the ultimate revenue from each film to amortize its capitalized costs. The estimate is highly subjective and uncertain, and management's bonuses depend on reported earnings. Three inherent risk factors point the same way, so inherent risk for the film cost asset is near the upper end of the spectrum.
 
-<MultipleChoice>
+<MultipleChoice id="q-5wynga">
 
 During Year 2, Panda Industries acquired a competitor, adopted a newly effective accounting standard, and moved its general ledger to a new cloud-based system. The transactions affected are routine, carry fixed prices, and need little judgment to measure. In assessing inherent risk, which inherent risk factor do these facts most directly raise?
 
@@ -158,7 +158,7 @@ SAS 145's inherent risk factors are complexity, subjectivity, change, uncertaint
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-t94h37">
 
 In the last week of Year 2, Grizzly Inc. signed a single sales contract worth several times materiality. The auditor identifies a risk that the contract's revenue is recorded in the wrong period. Because the contract's terms are standard, the auditor judges a misstatement fairly unlikely, but one would be very large if it occurred. Where on the spectrum of inherent risk may the auditor assess this risk?
 
@@ -183,7 +183,7 @@ SAS 145 has the auditor assess inherent risk on a spectrum, from lower to higher
 
 **Example:** Sloth Security separates its cash disbursement duties: one person prepares payments, another approves them, and a third reconciles the bank account. The auditor tests these controls, finds them operating effectively, and assesses control risk for the disbursement assertions as low.
 
-<MultipleChoice>
+<MultipleChoice id="q-4c778z">
 
 The auditor of Sloth Security performs a walkthrough of the payroll process and concludes that the payroll controls are suitably designed and implemented. Because a substantive approach will be more efficient, the auditor does not plan to test their operating effectiveness. Inherent risk for payroll is assessed as moderate. How should the auditor assess control risk for the payroll assertions?
 
@@ -213,7 +213,7 @@ The auditor's view of the **control environment** shapes the overall response. W
 
 A risk of material misstatement is **identified** when there is a reasonable possibility that a misstatement will occur and, if it does, a reasonable possibility that it will be material. An assertion with an identified risk of material misstatement is a **relevant assertion**, and an account, class of transactions, or disclosure with at least one relevant assertion is **significant**.
 
-<MultipleChoice>
+<MultipleChoice id="q-r9vxcm">
 
 In planning the audit of Kodiak Corp., the auditor identifies the following four risks of material misstatement. Which of them is most likely a risk at the financial statement level, calling for an overall response?
 
@@ -230,7 +230,7 @@ Financial statement level risks are pervasive: they relate to the statements as 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-v9t7bs">
 
 In planning the audit of Panda Industries, the auditor concludes that Panda's control environment is weak: senior management shows little interest in internal control, and the board does not oversee financial reporting. Panda has six warehouses, and the auditor had planned to visit the two largest. Which response to the weak control environment is most appropriate?
 
@@ -258,7 +258,7 @@ More testing does not cure either problem, because the evidence would come from 
 
 **Example:** While planning the audit of Sloth Security, the auditor learns that a server failure destroyed Sloth's accounting records for the first eight months of the year and that no backup exists. The controller has rebuilt monthly totals from bank statements, but no invoices, shipping records, or payroll records survive for those months. Because the gap affects nearly every account, the auditor's first question is not which tests to add but whether enough evidence can be obtained to support an opinion at all.
 
-<MultipleChoice>
+<MultipleChoice id="q-wtfpqz">
 
 During risk assessment procedures for the audit of Kodiak Corp., a nonissuer, the auditor learns that Kodiak's CEO and CFO altered vendor invoices they gave the auditor last year to support fictitious expenses. Both remain in office and control Kodiak's accounting records and the documents the auditor would examine. Kodiak's revenue grew 8% during the year. Which response is most appropriate?
 
@@ -287,7 +287,7 @@ Significant risks carry extra requirements:
 - The auditor performs substantive procedures that respond **specifically** to each one. If the response is substantive procedures only, it must include **tests of details**. In an issuer audit, AS 2301 requires tests of details for every significant risk, even when the auditor also tests controls.
 - If the auditor relies on controls over a significant risk, those controls must be tested in the **current period**.
 
-<MultipleChoice>
+<MultipleChoice id="q-59vfkw">
 
 The auditor of Panda Industries, a nonissuer, identifies a significant risk in the valuation of Panda's Level 3 investments. The auditor plans to respond with substantive procedures only and will not rely on controls over the valuation. Which of the following must the auditor's response include?
 
@@ -304,7 +304,7 @@ A significant risk carries extra requirements: the auditor evaluates the design 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-yfyj85">
 
 The auditor of Bear Co., a nonissuer, has identified the following four risks of material misstatement. Which of them must the auditor treat as a significant risk, wherever its inherent risk falls on the spectrum?
 
@@ -358,7 +358,7 @@ If a question describes higher inherent risk (complex estimates, fraud risk fact
 
 Once procedures are performed, the misstatements found are classified as factual, judgmental, or projected and evaluated against materiality, as described in [Misstatements and Internal Control Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md).
 
-<MultipleChoice>
+<MultipleChoice id="q-d9f5zt">
 
 Last year, the auditor of Bear Co. assessed the risk of material misstatement for the existence of accounts receivable as low and confirmed a small sample of balances at October 31, two months before year-end. This year, Bear adopted a bonus plan based on each sales manager's December sales, and the auditor's walkthrough shows that billing clerks no longer check for a shipping document before issuing an invoice. The auditor raises the assessed risk to high. Which change to the substantive procedures for receivables is most appropriate?
 
@@ -383,7 +383,7 @@ Two findings most often force a revision. Tests of controls may show that a cont
 
 **Example:** The auditor of Bear Co. sets audit risk at 5% and assesses inherent risk for the existence of receivables at 80%. It plans to rely on the billing control that matches each invoice to a signed shipping document and assesses control risk at 25%, so planned detection risk is 5% ÷ (80% × 25%) = 25%. Tests of controls then show that the billing clerks stopped matching invoices in the third quarter. The auditor cannot rely on the control, raises control risk to 100%, and revises detection risk to 5% ÷ (80% × 100%) = 6.25%. It confirms more balances, moves the confirmations to year-end, and adds tests of cash received after year-end.
 
-<MultipleChoice>
+<MultipleChoice id="q-6ta5y5">
 
 The auditor of Panda Industries sets audit risk for the existence of inventory at 4%. It assesses inherent risk at 50% and, planning to rely on Panda's controls over its perpetual inventory records, assesses control risk at 40%. Inventory is \$3,500,000. Tests of controls then show that the controls did not operate effectively for most of the year, and the auditor reassesses control risk at the maximum. What is the revised acceptable level of detection risk?
 
@@ -400,7 +400,7 @@ The planned detection risk was 4% ÷ (50% × 40%) = 20%. When tests of controls 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ym2m29">
 
 The auditor of Grizzly Inc. assessed the risk of material misstatement for the accuracy of payroll expense as low and planned a small substantive sample. The sample turns up several large errors in overtime pay that Grizzly's payroll review did not catch. What should the auditor do?
 
@@ -436,7 +436,7 @@ The assessment of the risks of material misstatement may change as the audit pro
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-5qc7nk">
 
 Bear Co.'s prepaid insurance is material to its balance sheet. The auditor's inquiries and preliminary analytical procedures showed nothing unusual, the auditor identified no risk of material misstatement for prepaid insurance, and the stand-back evaluation confirmed that it is not a significant account. The senior proposes no further procedures for prepaid insurance, citing the risk assessment work as the evidence. What should the auditor do?
 
@@ -453,7 +453,7 @@ Two rules from different parts of the chapter combine here. Risk assessment proc
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-szdqhe">
 
 Which statement about the components of the audit risk model is correct?
 
@@ -470,7 +470,7 @@ Audit risk equals the risk of material misstatement times detection risk. The ri
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kzax5j">
 
 Kodiak Corp. runs a chain of jewelry stores. Each store holds large amounts of cash and small, high-value items that are easy to conceal and resell. Prices are fixed, the merchandise is easy to count, and Kodiak's systems and accounting policies have not changed in years. In assessing inherent risk for the existence of cash and inventory, which inherent risk factor do these facts most directly raise?
 
@@ -487,7 +487,7 @@ The inherent risk factors are complexity, subjectivity, change, uncertainty, and
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-c4ykuz">
 
 In planning the audit of Polar Inc., the auditor considers Polar's patents, a material balance. Because a competitor has launched a rival technology, the auditor concludes that there is a reasonable possibility of a misstatement in the patents' valuation that could be material. It sees only a remote possibility of a material misstatement in their existence or in Polar's rights to them. Which conclusion follows?
 
@@ -504,7 +504,7 @@ A risk of material misstatement is identified when there is a reasonable possibi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gqpyva">
 
 Grizzly Inc. is an issuer. Its auditor has identified a fraud risk that sales recorded in the last two weeks of the year did not occur. The auditor tests Grizzly's controls over shipping and billing, finds them operating effectively, and plans to rely on them. Which substantive procedures must the auditor's response to the risk include?
 

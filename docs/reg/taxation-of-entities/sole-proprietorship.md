@@ -25,7 +25,7 @@ All business income and deductible expenses go on **Schedule C (Profit or Loss F
 
 Gross receipts include sales (less returns and allowances), fees for services, the fair market value of goods or services received in barter, interest on business accounts, and recoveries of amounts deducted in earlier years. All of it is income whether or not a payor issues an information return. For payments made after 2025, the threshold for a business to file Form 1099-NEC or 1099-MISC rose from \$600 to \$2,000 (indexed for inflation after 2026, to \$2,100 for payments made in 2027), and payment platforms file Form 1099-K only when a seller has more than \$20,000 of payments and more than 200 transactions. Fewer forms do not mean less income: a return preparer still reconciles gross receipts to the owner's own records.
 
-<MultipleChoice>
+<MultipleChoice id="q-zcus47">
 
 Sarah operates Polar Co., a consulting business, as a sole proprietorship. Her 2026 records show the following receipts:
 
@@ -66,7 +66,7 @@ Expenses that are **ordinary and necessary** for the business are deductible on 
 | Vehicle expenses | Actual costs or the standard mileage rate |
 | Health insurance for the owner | Not on Schedule C; deducted as an adjustment to income instead |
 
-<MultipleChoice>
+<MultipleChoice id="q-6nkwk5">
 
 Jamie operates Bear Co. as a sole proprietorship. In 2026 she pays the following amounts:
 
@@ -103,7 +103,7 @@ The **regular method** deducts the business percentage (the office's square feet
 
 > **Example:** Jamie's office is 200 of her home's 2,000 square feet. Under the simplified method she deducts 200 × \$5 = \$1,000. Under the regular method she would deduct 10% of her mortgage interest, real estate taxes, utilities, insurance, and depreciation, subject to the income limit.
 
-<MultipleChoice>
+<MultipleChoice id="q-8seusd">
 
 Sarah operates Polar Co., a consulting business, as a sole proprietorship from an office in her home that she uses regularly and exclusively for the business and that is her principal place of business. The office is 400 square feet of her 2,000-square-foot home. For 2026 she pays mortgage interest of \$12,000, real estate taxes of \$6,000, and utilities and insurance of \$4,000 on the home, and Polar Co.'s gross income is far above its expenses. If Sarah uses the simplified method, what home office deduction may she take on Schedule C?
 
@@ -120,7 +120,7 @@ The simplified method allows \$5 per square foot of office space, counting no mo
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nsj26u">
 
 Ana runs a bookkeeping business as a sole proprietorship from a home office that qualifies for the deduction, and she uses the regular method. For 2026, the business's gross income is \$6,000, and its expenses other than the home office are \$3,500. The business share of her home expenses is as follows:
 
@@ -162,7 +162,7 @@ Starting in 2026, meals an employer provides for its own convenience or through 
 
 > **Example:** Jamie operates Bear Co. as a sole proprietorship and spends \$2,400 on business lunches with clients during the year. She deducts \$1,200 (50% × \$2,400) on Schedule C. The other \$1,200 is nondeductible.
 
-<MultipleChoice>
+<MultipleChoice id="q-padqur">
 
 Jamie operates Bear Co. as a sole proprietorship. In 2026 she pays the following, each with a clear business purpose, properly documented, and not lavish:
 
@@ -197,7 +197,7 @@ Travel, gifts, and the use of a car also face strict substantiation rules under 
 
 > **Example:** Jamie sends each of 20 clients a holiday gift basket that costs \$40, plus \$6 to ship it. She deducts \$25 + \$6 = \$31 per client, or \$620.
 
-<MultipleChoice>
+<MultipleChoice id="q-6hmz9q">
 
 Jamie operates Bear Co. as a sole proprietorship. In December 2026 she gives each of 10 clients a gift basket that costs \$60 and ships each basket for \$8. She also gives each of the same 10 clients a \$30 restaurant gift card. Separately, she hands out 300 wall calendars with Bear Co.'s name imprinted on them, which cost \$3 each. What amount may Jamie deduct for these items?
 
@@ -214,7 +214,7 @@ Business gifts are deductible up to \$25 per recipient per year. Each client rec
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3q8j3y">
 
 Sarah operates Polar Co. as a sole proprietorship. Each log entry described below was made when the expense was paid. Which of the following 2026 expenses is adequately substantiated for a deduction?
 
@@ -246,7 +246,7 @@ A business bad debt is an **ordinary deduction** when a specific receivable beco
 
 A **loan** is different from an unpaid bill. When the owner lends cash for a business reason, such as an advance to a supplier, customer, or employee, the cash itself is the basis, so a loan that becomes worthless is a business bad debt under **either** method. A personal loan to a friend or relative that goes bad is a **nonbusiness bad debt**: it is deductible only when it is wholly worthless, and only as a **short-term capital loss** on the owner's Schedule D, never on Schedule C.
 
-<MultipleChoice>
+<MultipleChoice id="q-hdnzva">
 
 Sarah operates Polar Co. as a sole proprietorship and uses the cash method. During 2026, three amounts owed to her become wholly worthless:
 
@@ -285,7 +285,7 @@ For tax years beginning after 2024, **ATI** is again computed before depreciatio
 
 Most sole proprietorships are exempt. A business whose average annual gross receipts for the prior three years do not exceed an indexed threshold (\$32 million for 2026, \$33 million for 2027) is not subject to §163(j).
 
-<MultipleChoice>
+<MultipleChoice id="q-fperkw">
 
 Derek operates Grizzly Freight, a trucking business, as a sole proprietorship. Its average annual gross receipts for the prior three years are \$40 million, above the \$32 million threshold for 2026. For 2026, before deducting any business interest expense, the business has \$300,000 of taxable income, computed after \$200,000 of depreciation and including \$20,000 of business interest income. Its business interest expense is \$250,000. What amount of business interest expense may Derek deduct for 2026?
 
@@ -319,7 +319,7 @@ Some expenses are never deductible on Schedule C:
 | Commuting between home and a regular workplace | Personal expense |
 | Life insurance premiums when the owner or family is the beneficiary | Personal expense |
 
-<MultipleChoice>
+<MultipleChoice id="q-aqj9r6">
 
 Jamie operates Bear Co. as a sole proprietorship. In 2026 she pays the following:
 
@@ -367,7 +367,7 @@ Self-employment tax is one of the biggest differences between a sole proprietors
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-ma4hmy">
 
 Marcus operates Salmon Entertainment as a sole proprietorship. His 2026 Schedule C shows net profit of \$80,000. He also paid \$6,000 of health insurance premiums for himself, which he deducts as an adjustment to income, and he had no wages. The Social Security wage base for 2026 is \$184,500. What amount may Marcus deduct as an adjustment to income for one-half of his self-employment tax?
 
@@ -398,7 +398,7 @@ Below the taxable income threshold at which the specified service trade or busin
 
 > **Example:** Jamie's Schedule C shows net profit of \$100,000. She deducts \$7,065 for half of her SE tax and \$4,935 of self-employed health insurance. Her QBI is \$100,000 - \$7,065 - \$4,935 = \$88,000. If her taxable income before the deduction is \$120,000 with no capital gains, her deduction is the lesser of 20% × \$88,000 = \$17,600 or 20% × \$120,000 = \$24,000, so \$17,600.
 
-<MultipleChoice>
+<MultipleChoice id="q-hdrvfk">
 
 Lee operates Cub Landscaping, a lawn care business, as a sole proprietorship. For 2026, its Schedule C net profit is \$80,000. Lee deducts \$5,652 for half of his self-employment tax, \$6,348 of self-employed health insurance, and an \$8,000 contribution to his SEP plan. He also earns \$3,000 of interest on a personal savings account. Lee and his spouse, who has wages, file jointly, and their taxable income before the QBI deduction is \$75,000, with no net capital gain, which is below the threshold at which the SSTB and W-2 wage limits begin. What is Lee's QBI deduction for 2026?
 
@@ -423,7 +423,7 @@ A Schedule C loss can offset the owner's other income, subject to the at-risk li
 
 If the activity is not engaged in for profit, it is a **hobby** under §183. Hobby income is fully taxable, but hobby expenses are not deductible at all, so a hobby can produce tax on its income with no offsetting deductions. Whether an activity is a business depends on nine factors, and a profit in 3 of the last 5 years creates a presumption of a profit motive; both are covered in [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 
-<MultipleChoice>
+<MultipleChoice id="q-qn3aqe">
 
 Derek is a dentist who also plays guitar in a band. The band is not an activity engaged in for profit. In 2026, Derek receives \$9,000 for performances and pays \$12,000 of band expenses for equipment repairs, travel, and rehearsal space. His AGI is \$150,000, and he itemizes deductions. What amount of the band expenses may Derek deduct for 2026?
 
@@ -446,7 +446,7 @@ Because the band is not engaged in for profit, it is a hobby under §183. Derek 
 
 There is no ownership interest separate from the business assets, so the owner tracks the **basis of each asset**. A sale of the business is treated as a sale of its individual assets, which can produce a mix of ordinary income (for example, on inventory and depreciation recapture), §1231 gain, and capital gain.
 
-<MultipleChoice>
+<MultipleChoice id="q-38mb5j">
 
 In 2026, Marcus sells the assets of Salmon Entertainment, the sole proprietorship he has run for ten years, for \$300,000, allocated among the assets as follows:
 
@@ -471,7 +471,7 @@ The sale is treated as a sale of each asset. Inventory produces \$60,000 - \$45,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-yw4wty">
 
 In 2026, Nora sells the assets of Polar Supply, the sole proprietorship she has run for eight years, for \$240,000, allocated among the assets as follows:
 
@@ -526,7 +526,7 @@ A sole proprietorship is easy to start and easy to report, but it offers no liab
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-45vbhh">
 
 Jamie operates Bear Co., a design studio, as a sole proprietorship and has no wages. Her 2026 records show \$60,000 of fees reported to her on Forms 1099-NEC, \$25,000 of fees from clients that issued no Form 1099, a used car worth \$5,000 that a client gave her in exchange for design work, \$10,000 of proceeds from a business loan, and \$20,000 of deductible business expenses. The Social Security wage base for 2026 is \$184,500. What is Jamie's 2026 self-employment tax?
 
@@ -543,7 +543,7 @@ Jamie's gross income includes every fee, whether or not a Form 1099 was issued, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kv3mfv">
 
 Marcus operates Salmon Entertainment as a sole proprietorship. He uses 250 square feet of his home regularly and exclusively as his principal place of business and uses the simplified method for the home office. In 2026 he also pays the following, all adequately documented:
 
@@ -570,7 +570,7 @@ The simplified method gives 250 × \$5 = \$1,250 for the home office. Client mea
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ugs5pe">
 
 Sarah operates Polar Co. as a sole proprietorship and uses the accrual method. During 2026, the following occur:
 
@@ -593,7 +593,7 @@ Because Sarah uses the accrual method, the \$10,000 receivable was included in i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nngkdn">
 
 Ana operates Panda Cleaning, a cleaning service, as a sole proprietorship. For 2026, its Schedule C net profit is \$100,000, and Ana deducts \$7,065 for half of her self-employment tax; she has no other business-related adjustments. Her taxable income before the QBI deduction is \$80,000, which includes \$30,000 of net long-term capital gain from selling stock and is below the threshold at which the SSTB and W-2 wage limits begin. What is Ana's QBI deduction for 2026?
 
@@ -610,7 +610,7 @@ Ana's QBI is her net profit reduced by the deductible half of her SE tax: \$100,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-cfv4da">
 
 Nora breeds and sells show dogs as a sole proprietorship and materially participates in the activity. Over the five years 2022 through 2026, the activity had net profits in 2022, 2024, and 2025 and net losses in 2023 and 2026, and no other facts show that she lacks a profit motive. In 2026 the activity has \$9,000 of income and \$12,000 of expenses. Nora's other income is \$150,000, and the at-risk and excess business loss limits do not restrict her. What amount of the 2026 expenses may Nora deduct?
 

@@ -27,7 +27,7 @@ The higher these factors, the higher the inherent risk, and the more susceptible
 
 Before responding, the auditor learns how management makes each estimate: the method, the significant assumptions, the data, any specialists used, and the controls over the process. The auditor also performs a **retrospective review**, comparing last year's estimates to how they actually turned out. The point is not to second-guess judgments made with the information available at the time. It is to learn how reliable management's process is and to spot a pattern of bias.
 
-<MultipleChoice>
+<MultipleChoice id="q-exy7je">
 
 Polar Inc. reports the following four accounting estimates at December 31, Year 2. The auditor does not plan to test controls over any of them. Which estimate most likely carries the highest inherent risk?
 
@@ -52,7 +52,7 @@ First, the auditor identifies the controls that address the risk, evaluates thei
 
 **Example.** Polar Inc. values a minority stake in a private company with a discounted cash flow model built on unobservable inputs, and the auditor assesses the valuation as a significant risk. The auditor walks through the chief financial officer's review of the model to evaluate the control's design and confirm that it is in place, but decides not to rely on it. The response is therefore substantive, and it includes tests of details: tracing the projected cash flows to board-approved budgets, comparing the discount rate with rates for comparable companies, and recalculating the model. A comparison of this year's value with last year's would not satisfy the requirement on its own.
 
-<MultipleChoice>
+<MultipleChoice id="q-t4e4y5">
 
 Kodiak Corp. measures its investment in a private company at fair value with a discounted cash flow model built on unobservable inputs, and the auditor assesses the risk of material misstatement of the valuation as a significant risk. Last year's audit tested Kodiak's controls over the valuation and found them effective. This year, the auditor plans to respond with substantive procedures only. Which of the following must that response include?
 
@@ -81,7 +81,7 @@ The auditor's further procedures for an estimate use one or more of three approa
 
 **3. Develop an auditor's point estimate or range.** The auditor builds an independent estimate and compares it to management's amount. A range must include only amounts that the evidence supports and that the auditor has evaluated as reasonable; a range so wide that it would accept almost any answer is not useful. The auditor does not have to build a new model. It can use a different method from management's, or use management's model with assumptions or data that the auditor develops independently, such as a discount rate drawn from market data on comparable companies. Either way, the result is the auditor's own amount, which is then compared with management's.
 
-<MultipleChoice>
+<MultipleChoice id="q-8c7359">
 
 Grizzly Industries measures a Level 3 investment in a private company at fair value, using a discounted cash flow model with a 12% discount rate. The auditor's valuation specialist takes management's model and cash flow projections, replaces the discount rate with a 14% rate she develops from market data on comparable companies, and computes her own value for the investment. The auditor then compares that value with management's amount. Which approach to auditing the estimate does this procedure represent?
 
@@ -98,7 +98,7 @@ Under AU-C 540, as revised by SAS 143, the auditor responds to the risks in an e
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-guxpmd">
 
 Sloth Security estimates its allowance for credit losses with a model that applies historical loss rates, adjusted for its forecast of the regional unemployment rate, to its aged receivables. The auditor is testing how management made the estimate. Which procedure addresses the reasonableness of a significant assumption?
 
@@ -123,7 +123,7 @@ Bear Co. records a warranty reserve of \$500,000. The auditor tests how manageme
 
 If management's estimate lies outside the auditor's range, the misstatement is at least the difference between management's amount and the **nearest end** of the range. Suppose Grizzly Industries records an allowance for credit losses of \$400,000 and the auditor's supported range is \$450,000 to \$520,000. The allowance is understated by at least \$50,000 (\$450,000 minus \$400,000), and that amount goes on the summary of misstatements as a judgmental misstatement.
 
-<MultipleChoice>
+<MultipleChoice id="q-rwpkgb">
 
 Panda Industries records a warranty reserve of \$620,000 at December 31, Year 1. Warranty claims paid during Year 1 were \$450,000. Using Panda's claim history and industry data, the auditor develops a range of reasonable amounts for the reserve from \$520,000 to \$580,000 and has no basis for treating any amount in the range as more likely than another. What amount, if any, should the auditor treat as a misstatement of the warranty reserve?
 
@@ -148,7 +148,7 @@ Two kinds of estimates get little help from this approach. One is an estimate wh
 
 The auditor also asks whether a later event reflects a year-end condition or a new one. Suppose a customer of Bear Co. that owed \$80,000 at year-end, and was paying on time, files for bankruptcy in February after a fire destroys its only plant in January. The fire is a new condition, so it does not show that Bear's allowance was understated at December 31, although Bear may need to disclose the loss as a nonrecognized subsequent event. A customer that had been sliding toward bankruptcy all year would be a different matter: its failure would confirm a condition that existed at year-end.
 
-<MultipleChoice>
+<MultipleChoice id="q-sqeegn">
 
 Panda Industries' auditor will date its report on Panda's Year 1 financial statements in March, Year 2. For which of the following estimates would evidence from events between year-end and the report date most likely be useful?
 
@@ -173,7 +173,7 @@ AU-C 540 tells the auditor what to do. First, the auditor **asks management** to
 
 What the auditor's own work produces decides how any misstatement is measured. If the evidence supports a range, the misstatement runs to the nearest end of the range, as described above. If the evidence supports a **point estimate**, the whole difference between the auditor's point estimate and management's amount is a misstatement. If Bear Co. records a warranty reserve of \$300,000 and the evidence supports the auditor's point estimate of \$340,000, the reserve is understated by \$40,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-du2hg5">
 
 Grizzly Industries records its allowance for credit losses at the amount its model produces. The auditor finds that management did not consider any other outcome, although the auditor's work shows that losses on Grizzly's receivables could vary widely, and the notes say nothing about the uncertainty. Grizzly's receivables are its largest asset. What should the auditor do first?
 
@@ -190,7 +190,7 @@ When the evidence shows that management has not taken appropriate steps to under
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jydexe">
 
 Polar Inc.'s analysis of its slow-moving goods produced possible inventory obsolescence reserves from \$150,000 to \$250,000 at December 31, Year 1, and management recorded \$150,000. Using January sales prices and its own analysis of the aging report, the auditor develops a point estimate of \$210,000, which the evidence supports. The auditor's threshold for clearly trivial misstatements is \$5,000. What amount should the auditor treat as a misstatement of the reserve?
 
@@ -215,7 +215,7 @@ The auditor evaluates all the evidence, not just the evidence that supports mana
 
 Complex estimates often involve specialists. When **management** uses a specialist, such as an actuary for pension obligations or an appraiser for real estate, the auditor evaluates the specialist's competence, capabilities, and objectivity, obtains an understanding of the work, and evaluates whether it is appropriate evidence for the assertion. When the **auditor** needs specialized skill to evaluate the estimate, the auditor may engage an auditor's specialist and remains responsible for the conclusion. The [Using the Work of Others](../audit-evidence-and-procedures/using-the-work-of-others.md) chapter covers both situations.
 
-<MultipleChoice>
+<MultipleChoice id="q-q8ewuj">
 
 Polar Inc. engages an outside actuary to measure its pension benefit obligation, and the auditor plans to use the actuary's report as audit evidence about that obligation. What must the auditor do with respect to the actuary?
 
@@ -251,7 +251,7 @@ Each estimate can look reasonable on its own while the pattern tells a different
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-uhn84g">
 
 The auditor of Panda Industries is evaluating Panda's significant accounting estimates for Year 2. Which of the following is most likely an indicator of possible management bias?
 
@@ -268,7 +268,7 @@ Management bias is a lack of neutrality in preparing information. Indicators inc
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-bwgza5">
 
 The auditor of Panda Industries evaluates three of Panda's Year 2 estimates: the warranty reserve, the inventory obsolescence reserve, and the allowance for credit losses. Each falls within the auditor's range of reasonable amounts, but each sits at the end of its range that increases income. What should the auditor do?
 
@@ -293,7 +293,7 @@ At the end, the auditor decides whether each significant estimate and its relate
 
 Two kinds of estimates get their own chapters. Loss contingencies from litigation, claims, and assessments are covered in [Litigation, Claims, and Assessments](./litigation-claims-and-assessments.md), and the fair value of investments in securities is covered in [Auditing Cash and Investments](./auditing-cash-and-investments.md).
 
-<MultipleChoice>
+<MultipleChoice id="q-nzue3a">
 
 Near the end of the audit of Bear Co., the auditor requests written representations from management about Bear's accounting estimates, including its warranty reserve and its allowance for credit losses. Which of the following does the auditor ask management to represent?
 
@@ -314,7 +314,7 @@ To conclude on estimates, the auditor decides whether each significant estimate 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-2m8tga">
 
 Planning its Year 2 audit of Bear Co., the auditor compares Bear's December 31, Year 1, warranty reserve of \$400,000 with the claims later paid on the products the reserve covered, which totaled \$460,000. Bear's Year 1 statements received an unmodified opinion. What is the main purpose of this comparison?
 
@@ -331,7 +331,7 @@ As part of risk assessment, the auditor performs a retrospective review, compari
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kc8pht">
 
 For three of Grizzly Industries' Year 2 estimates, the auditor develops a range of reasonable amounts, with no amount in a range more likely than another:
 
@@ -356,7 +356,7 @@ When management's amount falls outside the auditor's range, the misstatement is 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-na3st4">
 
 Kodiak Corp.'s impairment test for one of its factories assumes that sales of the factory's products will grow 8% a year, a figure taken from Kodiak's board-approved budget. While reading the minutes of the board's December meeting, the auditor learns that the largest customer for those products has given notice that it will stop buying them next year. Kodiak's other factories are operating at full capacity. What should the auditor do?
 
@@ -373,7 +373,7 @@ The auditor evaluates all the evidence, including evidence that contradicts mana
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-r9cbqz">
 
 Bear Co. measures an investment in a private company at \$4,600,000, using a model with unobservable inputs. The auditor's range of reasonable amounts runs from \$4,500,000 to \$5,100,000, and small changes in Bear's discount rate and growth assumptions move the value a great deal. Bear's notes report the amount but omit the valuation technique and the significant assumptions, which the framework requires Bear to disclose. What should the auditor conclude?
 

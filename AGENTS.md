@@ -94,6 +94,7 @@ book/
 │   ├── pages/
 │   │   ├── index.tsx         # Home page
 │   │   ├── about.tsx         # About page
+│   │   ├── question.tsx      # Finds a question by its ID (/question?id=q-4k7p2x), the target of /ref/q-... links
 │   │   ├── whats-new.md      # What's new: notable changes by month (/whats-new)
 │   │   └── blueprint/2027/   # CPA Exam Blueprints 2027 guide (/blueprint/2027)
 │   └── theme/
@@ -113,12 +114,15 @@ book/
 │       └── SearchBar/        # Pagefind search: a round icon button in the navbar that opens a search window
 ├── i18n/en/code.json         # Overrides for theme labels (sentence-case admonition titles)
 ├── plugins/
-│   ├── book-refs.ts          # Checks page uids and heading IDs; writes refs.json and /ref/ redirects
+│   ├── book-refs.ts          # Checks page uids, heading IDs, and question IDs; writes refs.json and /ref/ redirects
 │   ├── book-version.ts       # The book version: the date of the commit being built
-│   └── remark-multiple-choice.ts # Splits and checks <MultipleChoice> questions at build time
+│   ├── question-ids.ts       # Where questions are in a chapter's source, and the question ID format
+│   ├── remark-multiple-choice.ts # Splits and checks <MultipleChoice> questions at build time
+│   └── remark-question-ids.ts # Turns ID comments on open-ended questions and exercises into anchors
 ├── scripts/
 │   ├── fetch-git-history.mjs # Fetches full git history before a build, for page update dates
-│   └── check-questions.mjs   # Lints practice questions and heading IDs (npm run check-questions)
+│   ├── check-questions.mjs   # Lints practice questions, heading IDs, and question IDs (npm run check-questions)
+│   └── write-question-ids.mjs # Gives every question without an ID a new one (npm run write-question-ids)
 ├── static/                   # Static assets (images, favicons, `_redirects`, `_headers`)
 │   └── img/illustrations/    # Home and blueprint page illustrations (WebP, transparent)
 ├── DESIGN.md                 # Design reference: the Glacier palette, logo and wordmark, typefaces
@@ -140,7 +144,8 @@ All commands are run from the repository root.
 | `npm run start` | Start local dev server at `http://localhost:3030` |
 | `npm run build` | Production build (runs the broken-link, broken-anchor, and stable reference checks) |
 | `npm run typecheck` | Run TypeScript type checking |
-| `npm run check-questions` | Lint practice questions and heading IDs (pass files or folders to check only those) |
+| `npm run check-questions` | Lint practice questions, heading IDs, and question IDs (pass files or folders to check only those) |
+| `npm run write-question-ids` | Give every new practice question an ID (see [Question IDs](#question-ids)) |
 | `npm run clear` | Clear Docusaurus cache |
 | `npm run serve` | Serve the production build locally |
 
@@ -174,6 +179,20 @@ Every chapter and every heading has a fixed ID, so a test bank question (or any 
 - **Build checks.** `plugins/book-refs.ts` fails the build when a chapter has no uid or repeats one, a heading has no ID or repeats one on its page, or `retired-refs.json` retires an ID that still exists or points to one that does not. The dev server prints the same problems as warnings. `onBrokenAnchors: "throw"` also fails the build on a link to a missing heading.
 - **`refs.json`.** Every build writes `/refs.json` with each page's exam section, part, title, current URL, last update date, and a hash of its text; each section's title, level, parent heading, and hash; the book version; and the retired IDs. A section's hash covers its heading, its text and subsections, and any MDX partial it renders, so the test bank can flag questions whose sections changed since they were last checked. `static/_headers` lets other sites fetch the file.
 - **Permanent links.** The build also adds a `/ref/<uid>` redirect for every page to `_redirects`, so `https://book.cpabear.com/ref/far-inventory#lower-of-cost-and-net-realizable-value` always reaches the page's current URL.
+
+### Question IDs
+
+Every practice question has a fixed ID too: `q-` and six lowercase letters and digits, from an alphabet without the easily confused 0, 1, i, l, and o, such as `q-4k7p2x`. Like a page uid, an ID is random, carries no meaning, never changes once published, and is never reused, so a link, an errata report, or the test bank can point to one question and keep working when it moves to another section, chapter, or exam section or its wording changes. There are three kinds, each with its ID written where the question lives (`plugins/question-ids.ts` defines them):
+
+- **Multiple-choice questions** take an `id` prop: `<MultipleChoice id="q-4k7p2x">`. The card uses it as its anchor and shows it, quietly, beside the "Question" badge as a link to itself.
+- **Open-ended practice questions**, the numbered items of a `## Practice Questions` section (outside its `:::tip[Answers]` block), start with an MDX comment: `1. {/* #q-9wd3mt */} A component has ...` (or `**1.** {/* #q-9wd3mt */} ...`). The list item, or the paragraph, gets the ID as its anchor.
+- **Review exercises**, each `## Exercise ...` section of a Review Exercise page, have the comment on its own line under the heading: `{/* #q-h62kx8 */}`. It becomes an empty anchor just before the heading, so a link to the exercise shows its heading.
+
+When you add questions, leave the ID out and run `npm run write-question-ids`: it gives each new question a new ID and leaves existing IDs alone. When you move a question, its ID goes with it. When you edit one, keep its ID, unless the edit makes it a different question (another rule or another answer), which gets a new ID. Never edit an ID by hand or reuse one. When a question is removed, add its ID to `retired-refs.json`, mapped to the question, page, or section that replaces it: `{ "q-4k7p2x": "q-h62kx8" }` or `{ "q-4k7p2x": "far-inventory#subsequent-measurement" }`.
+
+- **Build checks.** `plugins/book-refs.ts` fails the build when a question has no ID, a malformed one, or one used elsewhere in the book, and `npm run check-questions` reports the same for multiple-choice questions. A page uid may not start with `q-`.
+- **`refs.json`** lists every question under `questions`, by ID, with its kind (`multiple-choice`, `problem`, or `exercise`), its page uid, the heading it sits under, and a hash of its text.
+- **Permanent links.** `https://book.cpabear.com/ref/q-4k7p2x` reaches the question wherever it is. There are too many questions for a static redirect each (Cloudflare allows 2,000), so one dynamic rule in `_redirects` sends `/ref/q-*` to `/question?id=q-...` (`src/pages/question.tsx`), which looks the ID up in a small file the build writes for its first letter, `/questions/<letter>.json`, and moves on to the page and anchor. With no ID, the page offers a box to type one into. A link to a question still lands on it when the reader has hidden questions in the reader settings: the targeted card shows.
 
 ### Journal Entry Code Blocks
 
@@ -258,7 +277,7 @@ Base report and letter wording on the current illustrations in the AU-C, AR-C, a
 Chapters can end a section with a practice question for the reader to answer on the spot. The `MultipleChoice` component in `src/components/MultipleChoice` is a copy of the multiple-choice card from Dataslope (github.com/dataslope/dataslope, `app/_components/multipleChoice`), which shares its author with this book. `src/theme/MDXComponents.tsx` registers it for every page, so a chapter uses it without an import. Write the question as the tag's children:
 
 ````md
-<MultipleChoice>
+<MultipleChoice id="q-4k7p2x">
 
 On January 1, Year 1, Bear Co. ... What amount should Bear report as ... in its December 31, Year 1, balance sheet?
 
@@ -276,6 +295,7 @@ The overall explanation: the full solution, worked from the facts in the questio
 </MultipleChoice>
 ````
 
+- **The ID.** Write a new question as `<MultipleChoice>` and run `npm run write-question-ids`, which adds its `id` (see [Question IDs](#question-ids)). Keep the ID when you edit or move a question.
 - **Parts.** Everything before the list of choices is the question (the stem), and it may hold several paragraphs and a table. The list is the choices. Everything after the list is the overall explanation. Leave a blank line after the opening tag and before the closing tag.
 - **The answer.** Mark exactly one choice with `[o]` right after its dash.
 - **An explanation for every choice and for the question.** Every choice gets its own explanation: a `>` line indented two spaces under the choice's `-` line (without the indent, the list ends there). Every question also gets an overall explanation after the choices. This is a firm rule: readers see every explanation after they answer, so each wrong choice must say what mistake leads to it, and the answer must say why it is right.

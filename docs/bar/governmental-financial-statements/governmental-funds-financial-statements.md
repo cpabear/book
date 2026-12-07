@@ -24,7 +24,7 @@ Governmental funds account for activities financed mainly by taxes, grants, and 
 
 The general fund is always reported as a **major fund** and is the only fund every government must have. Permanent funds are easy to confuse with private-purpose trust funds. The difference is the beneficiary: a permanent fund's earnings support the **government's own** programs (for example, an endowment for a city cemetery), while a private-purpose trust benefits individuals or organizations outside the government.
 
-<MultipleChoice>
+<MultipleChoice id="q-nap2tt">
 
 A donor gives Bear City \$1,000,000 in cash. The donor requires the city to invest the gift, keep the principal intact permanently, and spend the investment earnings only on books for the city's public library. In which fund should Bear City report the gift, and how should it classify the \$1,000,000 in fund balance, respectively?
 
@@ -57,7 +57,7 @@ Governmental funds combine a measurement focus and a basis of accounting found n
 
 Under the **current financial resources** focus, the balance sheet reports only assets that will become cash soon and liabilities that will be paid from those resources. Capital assets are not reported, so purchases are expenditures. Long-term debt is not reported, so borrowing shows up as an other financing source. What is left over is **fund balance**, not net position.
 
-<MultipleChoice>
+<MultipleChoice id="q-vttkww">
 
 On July 1, Year 2, Bear City's general fund borrowed \$300,000 from a bank on a three-year note and used the cash to buy police cars with a five-year useful life. The first principal payment of \$100,000 is due July 1, Year 3. What amounts should the general fund report as expenditures and as other financing sources for these transactions in Year 2, respectively?
 
@@ -89,7 +89,7 @@ Amounts that are receivable but not yet available are reported as **deferred inf
 
 For example, Bear City levies \$4,000,000 of property taxes for Year 2 and expects \$80,000 of them to be uncollectible. It collects \$3,500,000 during Year 2 and \$250,000 in the first 60 days of Year 3, and it expects to collect the other \$170,000 it considers collectible later in Year 3. Its general fund reports Year 2 property tax revenue of \$3,750,000, the amount collected during the year or within 60 days after it. That \$170,000 is a receivable offset by a deferred inflow of resources, and it becomes revenue in Year 3, when it becomes available. The government-wide statements, on the full accrual basis, report the whole levy net of the allowance, \$3,920,000, as Year 2 revenue.
 
-<MultipleChoice>
+<MultipleChoice id="q-hvgrq3">
 
 Grizzly County levies property taxes of \$10,000,000 for its fiscal year ended December 31, Year 2, and expects \$200,000 of the levy to be uncollectible. It collects \$8,500,000 during Year 2 and \$700,000 in the first 60 days of Year 3, and it expects to collect the other \$600,000 it considers collectible later in Year 3. What amount should Grizzly County report as property tax revenue for Year 2 in its general fund?
 
@@ -106,7 +106,7 @@ Under modified accrual, revenue must be measurable and available. For property t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ft3rfu">
 
 Grizzly County's road fund, a special revenue fund, receives a state grant that reimburses the county for qualifying road repair costs, up to \$900,000. The county's fiscal year ends December 31, and it treats grant revenue as available if collected within 60 days after year-end. In Year 2, the county incurred \$600,000 of qualifying costs. The state paid \$450,000 of them during Year 2 and \$100,000 within 60 days after year-end, and it is expected to pay the other \$50,000 five months after year-end. What amount should the road fund report as grant revenue for Year 2?
 
@@ -138,7 +138,7 @@ Cr. Deferred Inflows: Property Taxes Levied for Year 3[di] 400,000
 
 In Year 3, the year for which the taxes were levied, the \$400,000 becomes property tax revenue. So at December 31, Year 2, the general fund balance sheet can show two kinds of property tax deferred inflows: Year 2 taxes that are not yet available, and Year 3 taxes received early.
 
-<MultipleChoice>
+<MultipleChoice id="q-cb2z7w">
 
 Grizzly County's fiscal year ends December 31. At December 31, Year 2, its general fund reports the following:
 
@@ -182,7 +182,7 @@ Debt service principal and interest are expenditures when they are **due**, not 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-wddj9z">
 
 Grizzly County's fiscal year ends December 31. For Year 2:
 
@@ -208,7 +208,7 @@ Under modified accrual, long-term obligations become expenditures only as they m
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-47svbq">
 
 Bear City's fiscal year ends December 31, and its policy is to recognize debt service early whenever GASB allows it. In December, Year 2, the general fund transferred cash to the debt service fund for two payments on general obligation bonds:
 
@@ -240,7 +240,7 @@ The rule that borrowing is an other financing source applies to **long-term** de
 
 For example, Bear City's capital projects fund issues \$3,000,000 of bond anticipation notes in October, Year 2. If the city sells long-term bonds in February, Year 3, before issuing its Year 2 statements, and uses the proceeds to repay the notes, the fund reports a \$3,000,000 other financing source for Year 2. If the city has not arranged the refinancing, the fund reports a \$3,000,000 note payable instead.
 
-<MultipleChoice>
+<MultipleChoice id="q-kzxe29">
 
 During Year 2, Bear City's general fund had the following transactions:
 
@@ -267,7 +267,7 @@ In a governmental fund, long-term borrowing is an other financing source because
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-9qzpbp">
 
 In November, Year 2, Grizzly County's capital projects fund issued \$5,000,000 of six-month bond anticipation notes to begin building a courthouse, and it spent \$1,200,000 on construction by December 31. In February, Year 3, before its Year 2 financial statements were issued, the county sold \$5,000,000 of 20-year general obligation bonds and used the proceeds to repay the notes. What amounts should the capital projects fund report as notes payable at December 31, Year 2, and as other financing sources for Year 2, respectively?
 
@@ -330,7 +330,7 @@ GASB 54 classifies fund balance by how tightly its use is constrained:
 | **Assigned** | Intended for a specific purpose by the governing body or an official it has delegated that authority to. In governmental funds other than the general fund, any remaining positive balance that is not restricted or committed is assigned |
 | **Unassigned** | The residual. Only the general fund reports a positive unassigned balance; another governmental fund reports negative unassigned fund balance if it has a deficit |
 
-<MultipleChoice>
+<MultipleChoice id="q-upa6bf">
 
 At December 31, Year 2, Bear City's general fund reports total fund balance of \$5,000,000, which includes the following:
 
@@ -356,7 +356,7 @@ The general fund classifies fund balance from most to least constrained: nonspen
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2dpyx7">
 
 At December 31, Year 2, Bear City's library construction fund, a capital projects fund, reports total fund balance of \$700,000. Of that amount, \$500,000 is unspent bond proceeds that the bond covenants require the city to spend on the library. The other \$200,000 is left from a transfer from the general fund, and neither an outside party nor an ordinance of the city council constrains it. What amounts should the library construction fund report as restricted and assigned fund balance, respectively?
 
@@ -379,7 +379,7 @@ Many governments keep a rainy-day reserve, an amount set aside for emergencies o
 
 For example, Bear City's council passes an ordinance that sets aside \$2,000,000 of general fund balance to be spent only after a natural disaster declared by the governor. That condition is specific and not routine, so the \$2,000,000 is committed. If the ordinance instead let the council draw on the money whenever the budget does not balance, the condition would be routine, and the \$2,000,000 would remain in unassigned fund balance even though an ordinance set it aside.
 
-<MultipleChoice>
+<MultipleChoice id="q-e76wyt">
 
 At December 31, Year 2, Grizzly County's general fund reports total fund balance of \$9,000,000, which includes the following:
 
@@ -431,7 +431,7 @@ GASB 54 has no separate classification for stabilization arrangements. A stabili
 | **Total fund balances** | **5,630,000** | **1,500,000** | **2,700,000** | **660,000** | **10,490,000** |
 | **Total liabilities, deferred inflows, and fund balances** | **\$6,850,000** | **\$1,600,000** | **\$3,500,000** | **\$1,150,000** | **\$13,100,000** |
 
-<MultipleChoice>
+<MultipleChoice id="q-r8w2dg">
 
 At December 31, Year 2, Bear City's general fund has the following:
 
@@ -502,7 +502,7 @@ Bond issuance costs, such as underwriting and legal fees, are debt service expen
 
 **Unusual or infrequent items.** GASB 103 replaced the old special and extraordinary items with one category: transactions and events that are unusual in nature **or** infrequent in occurrence. In the governmental fund operating statement, each such item is reported **after** other financing sources and uses, as the last flow before the net change in fund balances. Its inflows and outflows are shown separately, not netted. For example, flood cleanup costs of \$10,000,000 and the \$2,500,000 state grant received to help pay them would appear as two lines. Debt refundings are never unusual or infrequent items in governmental funds, because they are already reported as other financing sources and uses.
 
-<MultipleChoice>
+<MultipleChoice id="q-6f8saa">
 
 During Year 2, Grizzly County's debt service fund had the following transactions:
 
@@ -565,7 +565,7 @@ The debt service fund's expenditures are the principal and interest it paid, \$1
 
 The ending fund balances tie to the balance sheet. Transfers in and out offset to zero in the total column, and the \$3,000,000 of bond proceeds is an other financing source, never revenue.
 
-<MultipleChoice>
+<MultipleChoice id="q-35nejt">
 
 During Year 2, Grizzly County's capital projects fund for a new jail had the following transactions:
 
@@ -600,7 +600,7 @@ When a government leases equipment or a building as lessee under GASB 87, it get
 
 For example, on January 1, Year 2, Bear City's general fund leases copiers for three years, with payments of \$20,000 due each December 31. At a 5% discount rate, the initial lease liability is \$20,000 × 2.723248 = \$54,465. On January 1, the general fund reports a capital outlay expenditure and an other financing source of \$54,465. On December 31, it reports debt service expenditures of \$2,723 for interest (5% of \$54,465) and \$17,277 for principal. The government-wide statements instead report a lease asset, which is amortized, and a lease liability.
 
-<MultipleChoice>
+<MultipleChoice id="q-qr79uv">
 
 On January 1, Year 2, Grizzly County's general fund leased road equipment for four years, with payments of \$100,000 due each December 31, beginning December 31, Year 2. The equipment has a useful life of 10 years, and the lease has no purchase option. The county's discount rate is 6%, and the present value of an ordinary annuity of \$1 for four periods at 6% is 3.465106. What total amount should the general fund report as expenditures for the lease for Year 2?
 
@@ -617,7 +617,7 @@ The initial lease liability is \$100,000 × 3.465106 = \$346,511. At commencemen
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7mnjdh">
 
 During Year 2, Bear City's general fund signed four leases:
 
@@ -660,7 +660,7 @@ Payments to component units follow a related rule. A **blended** component unit 
 
 For example, during Year 2 Bear City's general fund pays the water utility \$80,000 for water, sends \$300,000 to the debt service fund for bond payments, lends \$100,000 to a capital projects fund that will repay it in Year 3, and is repaid \$20,000 by a special revenue fund for supplies the general fund bought on that fund's behalf. The general fund reports an \$80,000 expenditure, a \$300,000 transfer out, a \$100,000 receivable, and \$20,000 less in supplies expenditures.
 
-<MultipleChoice>
+<MultipleChoice id="q-dcjdap">
 
 Grizzly County's general fund has recorded \$9,000,000 of expenditures for Year 2, including \$40,000 for road salt it bought for the road fund, a special revenue fund. It has not yet recorded the following:
 
@@ -686,7 +686,7 @@ Only two of the items change the general fund's expenditures. The electricity is
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-92wq9m">
 
 During Year 2, Bear City's general fund made the following payments:
 
@@ -718,7 +718,7 @@ A payment to a refunding bond escrow agent is an other financing use when it com
 
 For example, Bear City issues \$4,000,000 of refunding bonds at par and deposits \$4,300,000 with an escrow agent: the \$4,000,000 of proceeds and \$300,000 already in its debt service fund. The debt service fund reports a \$4,000,000 other financing source for the refunding bonds, a \$4,000,000 other financing use for the payment to the escrow agent from the proceeds, and a \$300,000 debt service expenditure for the payment from existing resources. In the government-wide statements, the old bonds are removed and the new bonds are reported as a liability.
 
-<MultipleChoice>
+<MultipleChoice id="q-ja3gcd">
 
 Grizzly County's debt service fund had the following transactions in Year 2:
 
@@ -768,7 +768,7 @@ flowchart TD
 
 Nonmajor funds appear in a **single aggregated column**, usually labeled "Other Governmental Funds" or "Nonmajor Governmental Funds." Detail for each nonmajor fund is presented in **combining statements**, which are supplementary information, not part of the basic financial statements.
 
-<MultipleChoice>
+<MultipleChoice id="q-tnemfh">
 
 Bear City's Library Fund is a special revenue fund. For Year 2, the Library Fund and Bear City's fund totals are:
 
@@ -794,7 +794,7 @@ A governmental fund other than the general fund is major when the same element (
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gm9yr8">
 
 Bear City's governmental funds are the general fund, a major capital projects fund, and nine nonmajor special revenue funds. Where should Bear City present the separate statements of each nonmajor special revenue fund?
 
@@ -845,7 +845,7 @@ Because the two sets of statements measure different things, the governmental fu
 | Accrued interest payable | (450,000) |
 | **Net position of governmental activities** | **\$23,550,000** |
 
-<MultipleChoice>
+<MultipleChoice id="q-tm4hbb">
 
 At December 31, Year 2, Grizzly County's governmental funds report total fund balances of \$6,000,000. Other information about its governmental activities:
 
@@ -888,7 +888,7 @@ The reconciliation starts with fund balances and adds or subtracts what the fund
 
 The chapter on [Deriving Government-Wide Financial Statements](../governmental-transactions-and-items/deriving-government-wide-financial-statements.md) works through these reconciliations step by step.
 
-<MultipleChoice>
+<MultipleChoice id="q-9fmpmf">
 
 Bear City's governmental funds report a net change in fund balances of \$1,000,000 for Year 2. Other information about its governmental activities for Year 2:
 
@@ -1013,7 +1013,7 @@ Dr. Charges for Services[r] 620,000
 
 The check: \$610,000 + \$180,000 + \$3,420,000 = \$4,210,000, and the \$3,420,000 fund balance matches the ending balance on the operating statement. Because inventories are not in spendable form, \$60,000 of fund balance is classified as nonspendable, and the rest of the general fund's balance is unassigned.
 
-<MultipleChoice>
+<MultipleChoice id="q-aahvnt">
 
 Grizzly County's road fund, a special revenue fund, reports the following balances before closing for the year ended September 30, Year 2:
 
@@ -1049,7 +1049,7 @@ Fund balance changes by revenues less expenditures, plus other financing sources
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-e3rrzs">
 
 Bear City levies a 1% local sales tax under a state law that requires the proceeds to be spent only on maintaining city streets. In which fund should Bear City report the tax, and how should it classify the unspent proceeds in fund balance, respectively?
 
@@ -1066,7 +1066,7 @@ Special revenue funds report the proceeds of specific revenue sources that are r
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2wcb4k">
 
 Grizzly County's fiscal year ends December 31, and it treats revenues as available if they are collected within 60 days after year-end. The state collects a local sales tax for the county and remits it the month after the sale. The county's records show:
 
@@ -1092,7 +1092,7 @@ Sales taxes are recognized in the period of the underlying sale. Under modified 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-p4yb2v">
 
 In November, Year 2, Grizzly County agreed to pay \$900,000 to settle a lawsuit against its police department. It paid \$300,000 in December, Year 2, and will pay \$300,000 on June 30 of each of Year 3 and Year 4. The county's fiscal year ends December 31. Ignore the time value of money. What amounts should Grizzly County report for the settlement as expenditures in its general fund and as expenses of governmental activities for Year 2, respectively?
 
@@ -1109,7 +1109,7 @@ Claims and judgments are long-term obligations, so a governmental fund reports t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-j6urhx">
 
 At December 31, Year 2, Bear City's debt service fund reports the following. Bond covenants require the city to use the fund's resources only for principal and interest on its general obligation bonds.
 
@@ -1136,7 +1136,7 @@ The debt service fund's balance sheet reports only current financial resources a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tq5b6m">
 
 Grizzly County's library capital projects fund reports the following for Year 2:
 
@@ -1164,7 +1164,7 @@ The operating statement reports revenues and expenditures first, and only then o
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hf94f9">
 
 In Year 2, a tornado, which is unusual in Grizzly County's region, damaged the county's government center. The general fund paid \$3,000,000 for cleanup and received a \$1,200,000 state disaster grant to help pay for it. How should the general fund report these amounts in its Year 2 statement of revenues, expenditures, and changes in fund balances?
 
@@ -1181,7 +1181,7 @@ GASB 103 replaced special and extraordinary items with a single category: transa
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ymj57c">
 
 Bear City's governmental funds are the general fund; a debt service fund and a park capital projects fund, both of which meet the major fund criteria; a library capital projects fund and three special revenue funds, none of which meets them; and a cemetery permanent fund that does not meet the criteria but that management reports as major because of its importance to readers. How many fund columns, not counting the total column, should Bear City's governmental funds balance sheet present?
 
@@ -1198,7 +1198,7 @@ The governmental fund statements present a column for each major fund and one ag
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-eefffk">
 
 Bear City is preparing the reconciliation of total governmental fund balances to the net position of governmental activities. Which of the following is a reconciling item?
 
@@ -1215,7 +1215,7 @@ The reconciliation adjusts total fund balances for what the current financial re
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2ghcxz">
 
 Bear City's governmental funds report a net change in fund balances of \$2,000,000 for Year 2. During Year 2, the funds also reported:
 

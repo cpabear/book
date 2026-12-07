@@ -38,7 +38,7 @@ This is the heart of the communication. The auditor discusses:
 
 Fraud and internal control deficiencies have their own communication requirements. Fraud involving management or employees with significant roles in internal control, and any other fraud that causes a material misstatement, is communicated to those charged with governance. Significant deficiencies and material weaknesses must be communicated **in writing** (see [Misstatements and Internal Control Deficiencies](./misstatements-and-internal-control-deficiencies.md)).
 
-<MultipleChoice>
+<MultipleChoice id="q-9s9ka3">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer whose board has an audit committee. Which of the following matters should the auditor communicate to the audit committee?
 
@@ -63,7 +63,7 @@ This is a communication, not a misstatement. An acceptable practice, correctly a
 
 **Example.** Kodiak Partners estimates its warranty liability using an industry-average claims rate. The result falls within the auditor's range of reasonable amounts, so the liability is not misstated. But Kodiak now has five years of its own claims history, and its products fail less often than the industry's. The auditor tells the audit committee that the method is acceptable but, in the auditor's view, not the most appropriate for Kodiak, and explains that Kodiak's own history would better reflect its products.
 
-<MultipleChoice>
+<MultipleChoice id="q-knkdsu">
 
 Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. Panda estimates its allowance for credit losses using loss rates drawn from industry data, and the allowance falls within the auditor's range of reasonable amounts. Panda now has several years of its own collection history, which the auditor believes would better reflect Panda's customers, but management prefers to keep the industry rates. Panda's net income exceeded its budget for the year. What should the auditor do about the method?
 
@@ -84,7 +84,7 @@ Under AU-C 260, the auditor's views about the qualitative aspects of the entity'
 
 AS 1301 requires a longer list for issuers. Among other items, the auditor communicates the company's **critical accounting policies and practices** and **critical accounting estimates**, its evaluation of the company's related party transactions and significant unusual transactions, difficult or contentious matters on which the auditor consulted outside the engagement team, and any consultations management had with other accountants. The auditor also provides the audit committee with a **draft of the auditor's report**, including the critical audit matters, and discusses it.
 
-<MultipleChoice>
+<MultipleChoice id="q-axkk7q">
 
 Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Kodiak Partners, a nonissuer. Which of the following must the auditor communicate to Polar's audit committee under AS 1301 but is not required to communicate to Kodiak's audit committee under AU-C 260?
 
@@ -109,7 +109,7 @@ The purpose is to show the committee a discussion it would not otherwise see. Ma
 
 **Example.** During the audit of Polar Inc., an issuer, the engagement team and Polar's CFO discussed whether to measure a newly acquired product line's inventory under first-in, first-out or weighted-average cost. Both are acceptable. Polar chose first-in, first-out, which reports higher income while costs are rising; the team preferred weighted-average cost. The auditor describes both methods and their effects on Polar's statements to the audit committee, and states its preference.
 
-<MultipleChoice>
+<MultipleChoice id="q-kpjkqv">
 
 Honeycomb & Hollow LLP audits Grizzly Industries, an issuer. During the audit, the engagement team and Grizzly's CFO discussed two methods that GAAP permits for a material item. Grizzly adopted the method the CFO favored, although the engagement team would have preferred the other. Both methods are acceptable, the financial statements are fairly presented, and the auditor expects to issue an unqualified opinion. What must the auditor communicate to Grizzly's audit committee about this matter?
 
@@ -146,7 +146,7 @@ The auditor communicates uncorrected misstatements whether or not they are mater
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-guavbj">
 
 Honeycomb & Hollow LLP audits Polar Inc., an issuer. Management corrected some of the misstatements the auditor found during the audit and declined to correct others. Which of the following must the auditor communicate to Polar's audit committee?
 
@@ -179,7 +179,7 @@ The audit committee also pre-approves the audit and any permitted non-audit serv
 
 For **nonissuers**, AU-C 260 contains no comparable requirement for a written independence communication. Auditors of nonissuers may still discuss independence matters with those charged with governance, for example when nonattest services raise threats that the auditor has addressed with safeguards.
 
-<MultipleChoice>
+<MultipleChoice id="q-sqk7v9">
 
 Honeycomb & Hollow LLP has been offered its first engagement to audit Polar Inc., an issuer. The firm provides no nonaudit services to Polar, and one of its managers has a brother who works in Polar's treasury department. Before the firm accepts the engagement, what does PCAOB Rule 3526 require it to do?
 
@@ -204,7 +204,7 @@ Communication runs both ways. Those charged with governance tell the auditor abo
 
 **Example.** In a private session, Cub Entertainment's audit committee chair tells the auditor that several employees have complained about the CFO overriding expense approval controls. The auditor adds this to the fraud risk assessment and expands testing of journal entries and expense reports approved by the CFO.
 
-<MultipleChoice>
+<MultipleChoice id="q-cynehu">
 
 During the audit of Kodiak Partners, a nonissuer, the chair of Kodiak's audit committee cancels every meeting the auditor requests and does not answer the auditor's written questions about the committee's knowledge of actual or suspected fraud. Kodiak's management has answered all of the auditor's inquiries promptly. What should the auditor do?
 
@@ -233,7 +233,7 @@ Finally, the auditor often discusses a matter with **management first**, to clar
 
 **Example.** Sloth Security's sole shareholder is also its president, and the company has no board. The auditor's significant findings, discussed with her in her role as president, need not be repeated to her as the person charged with governance.
 
-<MultipleChoice>
+<MultipleChoice id="q-unstdj">
 
 Honeycomb & Hollow LLP audits Cub Entertainment, a nonissuer whose sole owner is also its chief executive. Cub has no board of directors, and no one else has a governance role. Cub's bank requires audited financial statements each year. At the end of the audit, the engagement partner discusses the auditor's significant findings with the owner in her role as chief executive. What more does AU-C 260 require the auditor to do about these findings?
 
@@ -250,7 +250,7 @@ AU-C 260 recognizes that in some entities everyone charged with governance is al
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-paww36">
 
 Honeycomb & Hollow LLP audits Bear Co., a nonissuer with an audit committee. As a rule, the engagement partner discusses matters with management before raising them with the committee. Which of the following matters would it be most appropriate to raise with the audit committee without first discussing it with management?
 
@@ -280,7 +280,7 @@ Under AICPA standards, significant findings must be communicated **in writing** 
 | Independence (issuers) | Before accepting the engagement, and at least annually |
 | Significant deficiencies and material weaknesses | Nonissuers: no later than **60 days** after the report release date. Issuers: before the report is issued |
 
-<MultipleChoice>
+<MultipleChoice id="q-m3htac">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer. The auditor judges that oral communication would be adequate for every matter that the auditing standards do not specifically require to be communicated in writing. Which of the following must the auditor communicate to Kodiak's audit committee in writing?
 
@@ -303,7 +303,7 @@ Under AU-C 260, the auditor communicates significant findings from the audit in 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-paq43y">
 
 At the planning meeting for the audit of Cub Entertainment, a nonissuer, a member of the audit committee asks whether the audit will tell the committee if Cub's internal control is effective. Cub has not engaged the auditor to report on internal control, and Cub's revenue grew 25% during the year. How should the auditor describe its responsibility for internal control?
 
@@ -320,7 +320,7 @@ When the auditor communicates its responsibilities, it explains that it forms an
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5u8bcn">
 
 In October, during interim fieldwork for the audit of Kodiak Partners, a nonissuer, Kodiak's controller repeatedly fails to provide schedules the team has requested, and the audit falls several weeks behind. The auditor judges this a significant difficulty encountered during the audit. Kodiak expects the auditor's report to be released in March. When should the auditor communicate the difficulty to Kodiak's audit committee?
 
@@ -337,7 +337,7 @@ Significant difficulties encountered during the audit, such as long delays in ge
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-pntvus">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer. Materiality for the financial statements as a whole is \$150,000, and the auditor treats misstatements below \$5,000 as clearly trivial. The auditor found four misstatements, each of which overstates net income:
 
@@ -363,7 +363,7 @@ The auditor accumulates misstatements other than those that are clearly trivial 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hbzvmk">
 
 Honeycomb & Hollow LLP audits Polar Inc., an issuer. The engagement partner plans to communicate four matters to Polar's audit committee before the auditor's report is issued and wants to put in writing only what PCAOB standards and rules require to be written. Which of the following matters must be communicated in writing?
 

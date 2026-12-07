@@ -24,7 +24,7 @@ The framework groups objectives into three categories:
 
 A financial statement auditor cares mainly about the reporting objective, specifically internal control over financial reporting. Some operations and compliance controls matter too, when they affect the financial statements. A control that restricts access to the warehouse is an operations control that also protects the existence of inventory.
 
-<MultipleChoice>
+<MultipleChoice id="q-47v9bw">
 
 Grizzly Industries installs badge readers and security cameras at its warehouse so that inventory cannot be removed without authorization. Under the COSO framework, which category of objectives does this control mainly serve?
 
@@ -53,7 +53,7 @@ Parties outside the entity are a different matter. External auditors, regulators
 
 **Example:** During the audit of Polar Inc., the auditor finds that a \$90,000 sales invoice was recorded twice. Polar corrects the error before issuing its statements. The correction fixes the statements, but Polar's own controls did not catch the duplicate, so the auditor evaluates the control deficiency that the error reveals.
 
-<MultipleChoice>
+<MultipleChoice id="q-ghh3cj">
 
 During its audit of Grizzly Industries, the external auditor finds that a \$75,000 vendor invoice was paid and recorded twice. Grizzly's controller corrects the error before the financial statements are issued and tells the audit committee that Grizzly's internal control worked, because the error was caught in time. Which of the following is correct?
 
@@ -70,7 +70,7 @@ COSO gives each group within the entity a role in internal control: management d
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-csb4ub">
 
 Panda Records has a board of directors with an audit committee and an internal audit department, and an outside CPA firm audits its financial statements. Under the COSO framework, which party is responsible for designing, implementing, and maintaining Panda's internal control?
 
@@ -99,7 +99,7 @@ The five components, in the order COSO presents them, are the control environmen
 
 COSO often draws the framework as a cube. One face shows the three objective categories, another the five components, and the third the entity's organizational structure (entity, division, operating unit, function). The picture makes a simple point: every component applies to every objective at every level of the organization.
 
-<MultipleChoice>
+<MultipleChoice id="q-dv6cc5">
 
 In assessing internal control over financial reporting under the COSO framework, Grizzly Industries' management concludes that all five components and all relevant principles are present and functioning and that the components operate together. Management also finds that two of the points of focus listed under one principle do not fit Grizzly's business, and it has no practices that match them. Which of the following is correct?
 
@@ -116,7 +116,7 @@ The COSO framework has three layers: 5 components, 17 principles, and points of 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-cdhzhr">
 
 Bear Co.'s management is assessing internal control over financial reporting under the COSO framework. Control activities over every significant process are well designed and operating. However, no one evaluates whether those controls continue to function, and after considering the system as a whole, management judges this gap to be a major deficiency in the monitoring activities component. Can management conclude that internal control is effective?
 
@@ -149,7 +149,7 @@ The **control environment** is the set of standards, processes, and structures t
 
 **Example:** At Bear Co., the CEO talks about ethics at every quarterly all-staff meeting and disciplines employees who violate the code of conduct. The audit committee consists entirely of independent directors who meet privately with the auditor. Job descriptions define who can approve what, the company pays for accounting staff to keep their skills current, and performance reviews include control responsibilities. Each of these is evidence of a strong control environment.
 
-<MultipleChoice>
+<MultipleChoice id="q-3s74dn">
 
 Which of the following at Bear Co. is part of the control environment component of internal control?
 
@@ -166,7 +166,7 @@ The control environment is the foundation of internal control, often called the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-fpfyew">
 
 At Panda Records, each manager's annual performance review rates how well the controls in his or her area operated, part of each manager's bonus depends on that rating, and managers who ignore their control duties are disciplined. Which control environment principle does this practice most directly support?
 
@@ -198,7 +198,7 @@ The control environment has five principles: commitment to integrity and ethical
 
 **Example:** Polar Inc. is replacing its billing system. Management identifies the risk that invoices could be lost or duplicated during the conversion (Principle 7), considers whether employees with new system access could create fictitious credit memos (Principle 8), and evaluates how the change affects existing reconciliation controls (Principle 9).
 
-<MultipleChoice>
+<MultipleChoice id="q-9n3g7j">
 
 Panda Records plans to start selling music subscriptions through a new mobile app next year. Before the launch, management meets to analyze how the app's billing could cause revenue to be misstated and whether the company's existing revenue controls will still work once the app is live. Which component of internal control does this activity represent?
 
@@ -232,7 +232,7 @@ The choice links risk assessment to the next component. When management decides 
 
 **Example:** Polar Inc. identifies the risk that a fire at its only warehouse could destroy its inventory. A fire is unlikely, but its impact would be severe. Polar installs sprinklers and alarms (reduce) and buys property insurance for the loss that remains (share). For minor theft of office supplies, it decides that any control would cost more than it would save (accept).
 
-<MultipleChoice>
+<MultipleChoice id="q-w75vzf">
 
 Honey Entertainment's cashiers handle large amounts of cash at its box offices. Management concludes that theft by a cashier is unlikely but would be costly, and it buys a fidelity bond, an insurance policy that reimburses Honey for losses from employee theft. Under the COSO framework, which type of risk response is the fidelity bond?
 
@@ -275,7 +275,7 @@ Control activities can be **preventive** (stopping an error before it is recorde
 
 **Physical** controls protect tangible assets and locations: locks, badge readers, cameras, safes. **Logical access** controls protect systems and data: user authentication, role-based permissions, encryption. Both matter, but because most financial data now lives in systems, weak logical access can undo strong physical security. A locked office does not help if anyone can log into the accounting system from home. The [Information Technology Controls](/aud/internal-control/information-technology-controls) chapter covers IT controls in detail.
 
-<MultipleChoice>
+<MultipleChoice id="q-3kwxrx">
 
 Polar Inc. keeps its accounting servers in a locked room that only IT staff can enter with a badge, and cameras record everyone who goes in. The accounting system itself can be reached from any computer with a user name and a password that the accounting staff share. Which statement best describes Polar's controls?
 
@@ -300,7 +300,7 @@ Physical controls protect tangible assets and locations: locks, badge readers, c
 
 When an entity is too small to separate these duties fully, it relies on **compensating controls**, such as an owner who reviews every bank statement and approves every disbursement.
 
-<MultipleChoice>
+<MultipleChoice id="q-7s44s4">
 
 Which of the following combinations of duties for one employee of Grizzly Industries would give the greatest opportunity to steal cash and conceal the theft?
 
@@ -317,7 +317,7 @@ Segregation of duties separates authorization, recordkeeping, and custody of ass
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-69wmb9">
 
 Honey Entertainment has one bookkeeper, who receives customer checks, deposits them, records cash receipts, and reconciles the bank account. The company is too small to hire a second accounting employee. Which of the following would best compensate for the lack of segregation of duties?
 
@@ -342,7 +342,7 @@ Neither kind is enough alone. Preventive controls keep many errors out of the re
 
 **Example:** Bear Co.'s system will not release a payment to a vendor that is not in the approved vendor master file, a preventive control. Each month, the controller also reviews a report of every change made to the vendor master file and follows up on any change she did not expect, a detective control.
 
-<MultipleChoice>
+<MultipleChoice id="q-erywk2">
 
 Panda Industries uses several controls over cash disbursements. Which of the following is a detective control?
 
@@ -373,7 +373,7 @@ Preventive controls are designed to stop an error or fraud before it occurs or i
 
 **Example:** Honey Entertainment's ERP system captures every ticket sale and produces a daily revenue report that managers use to spot unusual activity (Principle 13). Accounting policies are posted on the company intranet and new staff are trained on them, and employees can report concerns through an anonymous hotline (Principle 14). The company also has procedures for responding to inquiries from regulators and for communicating with its external auditors (Principle 15).
 
-<MultipleChoice>
+<MultipleChoice id="q-mzsg9h">
 
 Which of the following at Bear Co. is part of the information and communication component of internal control?
 
@@ -403,7 +403,7 @@ The information and communication component covers the systems that capture and 
 
 **Example:** At Panda Records, the controller reviews exception reports from the payroll system every pay period, an ongoing evaluation. Once a year, the internal audit department tests key financial controls and reports its findings to the audit committee, a separate evaluation. When internal audit finds that terminated employees kept system access for weeks, it reports the deficiency to the CFO and the audit committee, who assign someone to fix it.
 
-<MultipleChoice>
+<MultipleChoice id="q-yhmbu3">
 
 Each year, Panda Records' internal audit department, which performs none of the controls it reviews, tests selected controls over payroll and reports its findings to the audit committee. How does the COSO framework classify this activity?
 
@@ -428,7 +428,7 @@ Monitoring does not end with a report. Under Principle 17, management tracks whe
 
 **Example:** Panda Records' internal audit department tests the controls over its stable royalty process every three years. In the year Panda moves its payroll to a new system, internal audit tests the payroll controls twice, once just after the conversion and again at year-end, and reports to the audit committee on whether the fixes it recommended were made.
 
-<MultipleChoice>
+<MultipleChoice id="q-9w76m4">
 
 Bear Co.'s internal audit department is planning next year's separate evaluations of controls. Which of the following would most likely lead it to evaluate a process's controls more often and in more depth?
 
@@ -464,7 +464,7 @@ Understanding a control is different from testing whether it worked all year:
 
 For issuers subject to SOX Section 404(b) (accelerated and large accelerated filers), the auditor goes further and tests the operating effectiveness of controls over all relevant assertions in order to give an opinion on internal control over financial reporting. See [Reporting on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
 
-<MultipleChoice>
+<MultipleChoice id="q-222sxn">
 
 Bear Co. is a nonissuer. Its auditor plans to take a substantive approach to every account and does not intend to test the operating effectiveness of any control. Why must the auditor still obtain an understanding of Bear's system of internal control?
 
@@ -501,7 +501,7 @@ The auditor obtains an understanding of internal control on every audit, under b
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-uf7j5k">
 
 Grizzly Industries publishes a voluntary sustainability report each year that includes its greenhouse gas emissions. No law requires the report. Before it is published, Grizzly's sustainability team reconciles the emissions figures to meter readings from each plant. Under the COSO framework, which category of objectives does this reconciliation mainly serve?
 
@@ -518,7 +518,7 @@ COSO groups objectives into three categories: operations, reporting, and complia
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gmfu3z">
 
 Bear Co. pays its sales staff large bonuses for meeting quarterly targets. In identifying and analyzing risks to reliable reporting, management considers whether the bonus plan could lead salespeople to record sales early or to invent them, and how they might do it. Which COSO principle does this most directly reflect?
 
@@ -535,7 +535,7 @@ Risk assessment has four principles: specifying objectives, identifying and anal
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ey5pnv">
 
 Polar Inc.'s IT department limits who can change programs in the accounting system and tests every change before it goes live. Under the COSO framework, selecting and developing general controls over technology such as these is a principle of which component?
 
@@ -552,7 +552,7 @@ The control activities component has three principles: selecting and developing 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ffngre">
 
 At Honey Entertainment, the payroll clerk adds new employees to the payroll master file without anyone's approval, enters each week's hours, and hands out the paychecks. Which change would best reduce the risk that the clerk adds a fictitious employee and keeps that employee's paychecks?
 
@@ -569,7 +569,7 @@ Segregation of duties separates authorization, recordkeeping, and custody. Honey
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-85bhw3">
 
 Kodiak Corp. is a nonissuer. Its auditor plans a substantive approach to every account and does not intend to rely on any control. In understanding Kodiak's control activities, the auditor identifies the controller's review of all nonstandard journal entries as a control that addresses a risk of material misstatement. What must the auditor do with respect to this control?
 

@@ -27,7 +27,7 @@ Every retirement account answers the same three questions: are contributions mad
 
 An exception to the additional tax covers only the amount that meets it. The education exception, for example, applies up to the qualified higher education expenses the owner pays that year for the owner, a spouse, a child, or a grandchild; the rest of an early withdrawal still bears the 10%. None of the exceptions changes the income tax: a distribution of deductible contributions and earnings is ordinary income whatever it pays for.
 
-<MultipleChoice>
+<MultipleChoice id="q-ujjax6">
 
 In 2026, Pat, age 52, withdraws \$40,000 from a traditional IRA funded only with deductible contributions. During 2026, Pat uses \$15,000 of the money to pay qualified higher education expenses for Pat's daughter at Polar University and spends the rest on a car. What amount of the withdrawal is included in Pat's 2026 gross income, and what amount of 10% additional tax is due, respectively?
 
@@ -56,7 +56,7 @@ Pat has no basis in the IRA, so the full \$40,000 is ordinary income. Because Pa
 
 A nonqualified withdrawal is taxed under those ordering rules, not pro rata. Until the owner has withdrawn every dollar of contributions and conversions, nothing is included in income; after that, earnings are ordinary income and, before 59½ and without an exception, also bear the 10% additional tax.
 
-<MultipleChoice>
+<MultipleChoice id="q-d4a6de">
 
 Kim, age 45, opened her first Roth IRA in 2018 and has contributed \$30,000 to it in all, with no conversions or rollovers. In 2026, when the account is worth \$40,000, Kim withdraws \$36,000 to buy a car. What amount of the withdrawal is included in Kim's gross income, and what amount of 10% additional tax is due, respectively?
 
@@ -83,7 +83,7 @@ The amount converted is ordinary income, except the part that returns nondeducti
 
 Converted money then comes out of the Roth IRA after regular contributions and before earnings. Because it was taxed when converted, it is not taxed again. But each conversion starts its own five-year period, beginning January 1 of the year of the conversion, and an owner under 59½ who withdraws converted money within that period owes the 10% additional tax on the part that was taxable at conversion. Without that rule, an owner could convert and withdraw at once to avoid the additional tax on a traditional IRA withdrawal.
 
-<MultipleChoice>
+<MultipleChoice id="q-xudgdr">
 
 Riley, age 50, has two traditional IRAs. One holds \$30,000, made up of \$20,000 of nondeductible contributions and \$10,000 of earnings. The other is a rollover IRA from a former employer's 401(k), all pretax, worth \$70,000 at the end of 2026. In 2026, Riley converts the entire \$30,000 IRA to a Roth IRA and takes no other distributions. What amount of the conversion is included in Riley's gross income for 2026, and what amount of 10% additional tax is due, respectively?
 
@@ -100,7 +100,7 @@ The pro rata rule combines all of Riley's traditional IRAs. The total is the yea
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-38juv4">
 
 Blake, age 45, made his first Roth IRA contribution in 2015 and has contributed \$10,000 in all. In 2024 he converted \$40,000 from a traditional IRA that held no basis, and he included the \$40,000 in his 2024 income. In 2026, when the Roth IRA is worth \$62,000, Blake withdraws \$30,000 to pay off a car loan. What amount of the withdrawal is included in Blake's gross income, and what amount of 10% additional tax is due, respectively?
 
@@ -128,7 +128,7 @@ Roth IRA withdrawals come out in order: regular contributions, then conversions 
 | **RMDs (traditional)** | Begin at the applicable age; an employee who is not a 5% owner can generally wait until retiring from that employer, but only for that employer's plan (IRAs and former employers' plans get no such delay) |
 | **Loans** | A plan may allow loans up to the lesser of \$50,000 or half the vested balance; IRAs cannot make loans |
 
-<MultipleChoice>
+<MultipleChoice id="q-2qz4ae">
 
 Jamie was born in 1951. She left Bear Co. in 2015 and now works full time for Polar Co., where she owns 2% of the stock. At the end of 2025, she has a balance in each of the following accounts. From which account must Jamie take a required minimum distribution for 2026?
 
@@ -145,7 +145,7 @@ Jamie, born in 1951, has an applicable age of 73, which she reached in 2024, so 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-p9jva2">
 
 Morgan's account in Polar Co.'s 401(k) plan has a balance of \$90,000, of which \$20,000 is employer matching contributions that are not yet vested. Morgan also has a \$60,000 traditional IRA. Polar's plan permits loans, and Morgan has never borrowed from it. What is the most Morgan can borrow from the plan?
 
@@ -170,7 +170,7 @@ One exception to the additional tax belongs to employer plans alone. An employee
 
 > **Example:** Kodiak Corp.'s plan pays Robin, age 50, a \$50,000 distribution of her pretax balance and withholds \$10,000. Within 60 days Robin deposits the \$40,000 she received in an IRA but does not replace the \$10,000. The \$10,000 is ordinary income and bears a \$1,000 additional tax, and the \$10,000 withheld counts as a payment of her tax for the year.
 
-<MultipleChoice>
+<MultipleChoice id="q-rhn437">
 
 Casey, age 52, leaves Polar Co. in 2026 and asks its 401(k) plan to pay out his \$100,000 balance, all pretax. The plan withholds \$20,000 and sends Casey \$80,000. Within 60 days, Casey deposits \$90,000 in a traditional IRA, using \$10,000 of his savings to replace part of the withholding. What amount of the distribution is included in Casey's gross income for 2026, and what amount of 10% additional tax is due, respectively?
 
@@ -203,7 +203,7 @@ An **annuity** is a contract, usually with an insurance company, that exchanges 
 
 Buying an annuity inside an IRA or 401(k) rarely makes sense. The account already defers tax, so the annuity adds cost without adding a tax benefit.
 
-<MultipleChoice>
+<MultipleChoice id="q-p3vqer">
 
 In January of the current year, Casey, age 70, pays \$120,000 for a nonqualified annuity that pays \$1,000 a month for life, starting that month. Casey's expected return under the IRS tables is \$200,000. What amount of the 12 payments Casey receives this year is taxable?
 
@@ -220,7 +220,7 @@ Casey's exclusion ratio is the investment in the contract divided by the expecte
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7rau7h">
 
 Several years ago, Taylor paid \$60,000 for a nonqualified deferred annuity, bought outside any retirement plan. The contract is now worth \$100,000 and has not been annuitized. In 2026, Taylor, age 50, withdraws \$30,000 from it. What amount of the withdrawal is included in Taylor's gross income, and what amount of 10% additional tax is due, respectively?
 
@@ -247,7 +247,7 @@ Before annuitization, withdrawals from a nonqualified annuity come out of earnin
 | **Employer cost** | Predictable (the match or contribution percentage) | Variable and potentially large |
 | **Vesting** | Employer contributions may vest over time | Benefits vest under the plan's terms |
 
-<MultipleChoice>
+<MultipleChoice id="q-qfqtj9">
 
 Panda Industries is deciding whether to offer its employees a 401(k) plan with a 5% matching contribution or a traditional pension plan that pays a benefit based on years of service and final pay. Which of the following is a feature of the 401(k) plan rather than the pension plan?
 
@@ -274,7 +274,7 @@ A **SIMPLE IRA** is for employers with 100 or fewer employees. Employees defer s
 
 > **Example:** Grizzly Inc.'s SIMPLE IRA plan uses the 3% match. Lee earns \$50,000 and defers \$4,000, so Grizzly matches \$1,500, 3% of Lee's pay. Had Lee deferred \$1,000, the match would be \$1,000. Under the 2% nonelective option, Grizzly would contribute \$1,000 for Lee however much Lee deferred.
 
-<MultipleChoice>
+<MultipleChoice id="q-r3qzxz">
 
 Bear Co. has 20 employees and sponsors a SIMPLE IRA plan. For 2026 it has chosen the dollar-for-dollar match of deferrals up to 3% of compensation. Pat earns \$70,000 and defers \$6,000. Quinn earns \$40,000 and chooses not to defer. What total amount must Bear contribute for Pat and Quinn for 2026?
 
@@ -291,7 +291,7 @@ Under the matching option, Bear matches each employee's deferrals dollar for dol
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wv584w">
 
 Lee, age 56, began participating in Kodiak Corp.'s SIMPLE IRA plan in September 2025. Lee leaves Kodiak in May 2026 and, in June 2026, withdraws the entire \$12,000 balance of the SIMPLE IRA, which holds no basis, to buy a boat. What amount of additional tax is due on the withdrawal?
 
@@ -327,7 +327,7 @@ The blueprint asks you to prepare a schedule that helps a client choose among pl
 
 A complete schedule adds the other rows a client cares about: each plan's contribution limit, the employer match and vesting schedule, RMD rules, access to money before retirement (loans and early withdrawal exceptions), and investment choices and fees. Non-tax factors often tip the decision. A Roth account has no lifetime RMDs, gives tax diversification when future rates are uncertain, and shelters more money when the client already contributes the maximum, because the limit applies to after-tax dollars.
 
-<MultipleChoice>
+<MultipleChoice id="q-m5hsef">
 
 Riley, a Panda Industries employee, can put \$10,000 of salary into either a traditional 401(k) or a Roth 401(k). Riley's marginal rate is 22% now and is expected to be 32% in retirement. Assume the investments in either account grow to 2.5 times their original amount before withdrawal. What after-tax amount would the traditional 401(k) provide at withdrawal?
 
@@ -361,7 +361,7 @@ The blueprint asks you to understand the risks of common investments and to comp
 | **Liquidity risk** | The investment cannot be sold quickly at a fair price |
 | **Reinvestment risk** | Cash flows must be reinvested at lower rates |
 
-<MultipleChoice>
+<MultipleChoice id="q-juxnbx">
 
 Jordan holds U.S. Treasury notes that mature next year and plans to buy new notes with the proceeds. Jordan will hold the current notes to maturity, so their market value does not matter to Jordan. Jordan's concern is that market interest rates will fall before the notes mature, so the new notes will pay less interest. Which risk is Jordan concerned about?
 
@@ -391,7 +391,7 @@ For equities, the timing of the tax matters as much as the rate. Appreciation is
 
 State tax can change the ranking of bonds. Federal law bars states from taxing interest on U.S. Treasury securities, and most states tax interest on other states' municipal bonds while exempting their own. So a Treasury is taxed at the federal rate alone, an out-of-state municipal bond at the state rate alone, an in-state municipal bond at neither, and a corporate bond at both.
 
-<MultipleChoice>
+<MultipleChoice id="q-ebuagr">
 
 Kai is in the 24% federal bracket and is not subject to the net investment income tax. Kai's state taxes interest income at 6%, including interest on other states' municipal bonds but not on its own. Kai is comparing four bonds with similar maturities. Ignore any federal deduction for state income tax. Which bond gives Kai the highest after-tax yield?
 
@@ -428,7 +428,7 @@ $$\text{Tax-Equivalent Yield} = \frac{\text{Tax-Exempt Yield}}{1 - \text{Margina
 
 High-income investors may also owe the 3.8% net investment income tax on taxable interest, dividends, and gains (MAGI above \$200,000, or \$250,000 for joint filers). It does not apply to tax-exempt interest, so it widens the municipal bond's advantage. If Jordan owes it, the corporate bond's after-tax return falls to 5% × (1 - 0.408) = 2.96%.
 
-<MultipleChoice>
+<MultipleChoice id="q-98bp5c">
 
 Morgan, the CFO of Kodiak Corp., is in the 35% bracket and owes the 3.8% net investment income tax on investment income. Morgan is comparing a municipal bond yielding 4% with a corporate bond yielding 6%. Ignore state income taxes. What is the municipal bond's tax-equivalent yield for Morgan?
 
@@ -464,7 +464,7 @@ The blueprint covers four ways to pay for postsecondary education: qualified tui
 
 Every distribution is part contributions and part earnings, in the same proportion as the whole account. If an account worth \$30,000 holds \$10,000 of earnings, one-third of any distribution is earnings. When a distribution is not used for qualified expenses, only that earnings portion is taxable, and only it can bear the 10% additional tax; the contributions come back tax-free because they were made with after-tax dollars.
 
-<MultipleChoice>
+<MultipleChoice id="q-6cs4bt">
 
 Avery is the beneficiary of a 529 plan worth \$60,000, made up of \$40,000 of contributions and \$20,000 of earnings. In 2027, Avery receives a \$12,000 tax-free scholarship that covers all of Avery's tuition, and the account owner, Avery's parent, withdraws \$12,000 from the plan and does not use it for qualified expenses. What amount of the withdrawal is included in the parent's gross income, and what amount of additional tax is due, respectively?
 
@@ -481,7 +481,7 @@ Each distribution carries the account's mix of contributions and earnings: \$20,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-cu5cg6">
 
 In 2026, Harper withdraws \$26,000 from a 529 plan she owns for her son and uses all of it to pay his tuition at a private high school. Before the withdrawal, the account is worth \$100,000, made up of \$60,000 of contributions and \$40,000 of earnings. Her son receives no scholarships. What amount of the withdrawal is included in Harper's gross income for 2026?
 
@@ -513,7 +513,7 @@ OBBBA created a new savings account for children, the **Trump account** (§530A)
 
 For paying for college, a 529 plan is usually the better tool, because qualified 529 withdrawals are entirely tax-free while Trump account withdrawals are taxable except for basis. A Trump account works more like an early start on retirement savings, with tax deferred for decades.
 
-<MultipleChoice>
+<MultipleChoice id="q-pvdek3">
 
 Robin's daughter, a U.S. citizen born in 2025, has a Trump account. In 2027, the account receives the \$1,000 pilot contribution from the Treasury, a \$2,500 contribution from Robin's employer, Bear Co., under its §128 program, and a \$1,000 contribution from Robin. What is the most that Robin's parents can still contribute to the account for 2027?
 
@@ -546,7 +546,7 @@ A missing SSN or EIN is treated as a math error, so the IRS can deny the credit 
 
 Put precisely, the expenses that support a tax-free 529 distribution are the student's qualified expenses (including room and board for a student enrolled at least half-time) less tax-free scholarships and less the expenses used to figure an education credit. Room and board never counts for the AOTC, so it is usually the first thing to pay from the 529.
 
-<MultipleChoice>
+<MultipleChoice id="q-qrqk5g">
 
 In 2026, Morgan's son is a first-year student enrolled full time at Polar University. His tuition and required fees are \$12,000, and his room and board, within the university's cost-of-attendance allowance, is \$6,000. He receives a \$5,000 tax-free scholarship that must be used for tuition. Morgan's MAGI is well below the AOTC phase-out, and Morgan plans to claim the full \$2,500 American opportunity tax credit for her son and pay the rest of the costs from his 529 plan. What is the largest 529 distribution for 2026 that can be entirely tax-free?
 
@@ -569,7 +569,7 @@ Interest on qualified student loans is deductible above the line, up to \$2,500 
 
 Employers can pay up to \$5,250 a year of an employee's student loan principal or interest tax-free through an educational assistance program (§127). OBBBA made this permanent, with the \$5,250 indexed after 2026 (\$5,400 for 2027). Loans discharged because of the student's death or total and permanent disability are permanently excluded from income. The broader exclusion for other student loan discharges in 2021 through 2025 has expired, so most other forgiven student debt is taxable unless another exclusion applies, such as insolvency or public service loan forgiveness.
 
-<MultipleChoice>
+<MultipleChoice id="q-9xy389">
 
 In 2026, Bear Co. pays \$6,000 of Jordan's student loan principal under its qualified educational assistance program and provides Jordan no other educational assistance. Jordan, who is single and is not anyone's dependent, also pays \$1,800 of interest on the loan. What amount of Bear's payment must Jordan include in gross income for 2026?
 
@@ -596,7 +596,7 @@ For families who can start saving early, a 529 plan usually beats borrowing late
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-tzuq9s">
 
 Dana, a degree candidate at Polar University, receives a \$20,000 scholarship for 2026: \$12,000 for tuition and required fees, \$1,000 for required books, and \$7,000 for room and board. The university also pays Dana a \$5,000 stipend for teaching assistant work that it requires of every student in her program. What amount must Dana include in gross income for 2026?
 
@@ -625,7 +625,7 @@ $$\text{Excluded Interest} = \text{Interest} \times \frac{\text{Qualified Expens
 
 > **Example:** Quinn redeems savings bonds for \$20,000, of which \$8,000 is interest, and pays \$15,000 of her son's tuition the same year. She excludes \$8,000 × \$15,000 ÷ \$20,000 = \$6,000 of the interest and includes the other \$2,000 in income.
 
-<MultipleChoice>
+<MultipleChoice id="q-pamxtv">
 
 In 2026, Alex redeems Series EE savings bonds for \$10,000, of which \$4,000 is interest. Alex bought the bonds at age 30, in Alex's own name. During 2026, Alex pays \$9,000 of tuition and required fees and \$5,000 of room and board for Alex's son, a dependent, at Polar University, and claims the American opportunity tax credit based on \$4,000 of the tuition. Alex's modified AGI is below the phase-out range for the exclusion. What amount of the bond interest is included in Alex's gross income for 2026?
 
@@ -663,7 +663,7 @@ Cash value withdrawals are the reverse of an annuity's: basis comes out first, a
 
 Who owns the policy matters. Transferring a policy to an irrevocable life insurance trust keeps the proceeds out of the insured's estate, provided the insured survives the transfer by three years. Business owners also need to watch their buy-sell agreements. In *Connelly v. United States* (2024), the Supreme Court held that when a corporation owns life insurance to fund the redemption of a deceased shareholder's stock, the proceeds increase the corporation's value for estate tax, and the obligation to redeem the shares does not offset them. A cross-purchase agreement, in which the owners insure each other, keeps the proceeds out of the corporation's value.
 
-<MultipleChoice>
+<MultipleChoice id="q-46sy5x">
 
 Twenty years ago, Lee bought a whole life policy on Lee's own life. The policy is not a modified endowment contract. Lee has paid \$45,000 of premiums and received no dividends, and the policy's cash value is now \$80,000. Lee withdraws \$50,000 of the cash value; the withdrawal is not a policy loan. What amount of the withdrawal is a tax-free return of Lee's investment?
 
@@ -680,7 +680,7 @@ For a life insurance policy that is not a modified endowment contract, a cash wi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-667tck">
 
 Drew dies in 2027, and four policies on Drew's life pay their face amounts:
 
@@ -714,7 +714,7 @@ The rule does not apply to a transfer to the insured, to a partner of the insure
 
 > **Example:** Polar Inc. sells a \$600,000 policy on the life of its shareholder Kai to Lee, Kai's co-shareholder, for its \$50,000 cash value. Lee pays \$30,000 of premiums before Kai dies. Lee excludes \$80,000 of the death benefit and includes \$520,000 in income. Had Polar sold the policy to Kai himself, the transfer would have been exempt, and the death benefit would be tax-free to whoever Kai named.
 
-<MultipleChoice>
+<MultipleChoice id="q-kdf5yz">
 
 Bear Co. owns a \$400,000 policy on the life of Avery, one of its two equal shareholders. In 2026, to fund a new cross-purchase agreement, Bear sells the policy to its other shareholder, Dana, for its \$35,000 cash value. Avery and Dana are not partners in any partnership. Dana pays \$15,000 of premiums before Avery dies in 2027, and Dana then receives the \$400,000 death benefit. What amount must Dana include in gross income?
 
@@ -739,7 +739,7 @@ Bear sold the policy to Dana for value, and a sale to the insured's co-sharehold
 | **Premiums** | Qualified long-term care premiums count as medical expenses, up to age-based limits (indexed), subject to the 7.5% of AGI floor; self-employed individuals can deduct them above the line |
 | **Benefits** | Generally tax-free up to a per diem limit (indexed) or the actual cost of care |
 
-<MultipleChoice>
+<MultipleChoice id="q-4rdc6u">
 
 Lee, age 66, is retired, itemizes deductions, and has AGI of \$60,000 for 2026. During the year, Lee pays \$5,500 of premiums on a qualified long-term care insurance contract and \$2,000 of other unreimbursed medical expenses. Assume the age-based limit on deductible long-term care premiums for Lee's age is \$4,800. What amount can Lee deduct as medical expenses for 2026?
 
@@ -774,7 +774,7 @@ That gives employees a planning choice. Paying the premiums with after-tax dolla
 
 > **Example:** Panda Industries pays 60% of the premiums on its group disability plan, and employees pay 40% with after-tax dollars. Sam becomes disabled and receives \$40,000 of benefits in 2026. Sam includes 60%, or \$24,000, in income, and the other \$16,000 is tax-free.
 
-<MultipleChoice>
+<MultipleChoice id="q-c6btzd">
 
 Morgan is disabled for most of 2026 and receives \$30,000 of benefits under her employer's group disability income policy. Her employer, Panda Industries, pays 75% of the premiums. Morgan pays the other 25% through Panda's cafeteria plan, with pretax salary. What amount of the benefits must Morgan include in gross income for 2026?
 
@@ -813,7 +813,7 @@ Inherited property generally takes a basis equal to its FMV at the date of death
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-tb7bvv">
 
 Kai and Kai's brother bought land for \$200,000 as joint tenants with right of survivorship. Kai paid the entire price. When Kai dies, the land is worth \$800,000, and it passes to the brother without probate. What amount is included in Kai's gross estate?
 
@@ -830,7 +830,7 @@ Joint tenancy with right of survivorship passes Kai's interest to the brother au
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-9vtzbe">
 
 Robin and her husband, Quinn, live in a state that is not a community property state. Years ago they bought land as an investment for \$400,000, each paying half, and took title as joint tenants with right of survivorship. Quinn dies in 2026, when the land is worth \$1,000,000, and it passes to Robin without probate. What is Robin's basis in the land after Quinn's death?
 
@@ -867,7 +867,7 @@ A common planning mistake is failing to update beneficiary designations after ma
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-tu9epq">
 
 Pat, a widow, dies in 2027. Her will leaves all of her property to her two children in equal shares. At her death, Pat owns the following:
 
@@ -904,7 +904,7 @@ Distributions from an inherited IRA never bear the 10% additional tax, whatever 
 
 > **Example:** Lee dies at 70, before his required beginning date, and leaves his traditional IRA in equal shares to his sister, who is 64, and his son, who is 35. His sister, 6 years younger than Lee, is an eligible designated beneficiary and can take her share over her life expectancy. His son must empty his share by the end of the tenth year after Lee's death. Both pay ordinary income tax on what they withdraw, and neither owes the additional tax.
 
-<MultipleChoice>
+<MultipleChoice id="q-bvq22y">
 
 Kim dies in 2026 at age 68, before her required beginning date. Her traditional IRA names four beneficiaries in equal shares, and it is divided into a separate inherited IRA for each of them. None of them is disabled or chronically ill. Which beneficiary may take distributions from his inherited IRA over his own life expectancy?
 
@@ -921,7 +921,7 @@ Most individual beneficiaries must empty an inherited IRA by the end of the tent
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tbgwdh">
 
 Taylor dies in 2026 and leaves his traditional IRA, which holds no basis, to his wife, Jamie, who is 45. In 2027 Jamie needs \$30,000 from the account to pay off a loan. What amount of 10% additional tax is due on the \$30,000 if Jamie first rolls the IRA into her own IRA, and if she instead keeps it as an inherited IRA, respectively?
 
@@ -965,7 +965,7 @@ A surviving spouse can roll an inherited IRA into his or her own IRA or keep it 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-m4fn29">
 
 Sam was born in March 1961. He retired from Bear Co. in 2024 and rolled his 401(k) balance into a traditional IRA, and he also has a Roth IRA. By what date must Sam take his first required minimum distribution from the traditional IRA?
 
@@ -982,7 +982,7 @@ The applicable age is 73 for people born from 1951 through 1959 and 75 for peopl
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vf6et2">
 
 Mia, age 61, made her first Roth IRA contribution in 2023 and has contributed \$18,000 in all, with no conversions or rollovers. In 2026, when the account is worth \$24,000, she withdraws \$20,000. What amount of the withdrawal is included in Mia's gross income, and what amount of 10% additional tax is due, respectively?
 
@@ -999,7 +999,7 @@ Mia's five-year period began January 1, 2023, so it ends December 31, 2027, and 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-c5zq52">
 
 Jordan, a retiree, paid \$90,000 for a nonqualified annuity that pays \$750 a month for life. Jordan's expected return under the IRS tables was \$135,000. Before the current year, Jordan had received 174 monthly payments. What amount of the 12 payments Jordan receives this year is taxable?
 
@@ -1016,7 +1016,7 @@ The exclusion ratio is \$90,000 ÷ \$135,000, or two-thirds, so \$500 of each \$
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-q33x3f">
 
 Quinn, the CFO of Polar Inc., is comparing a stock yielding 4.0%, all in qualified dividends, with a corporate bond yielding 5.5%. Quinn's marginal rate on ordinary income is 32%, qualified dividends are taxed at 15% for Quinn, and Quinn owes the 3.8% net investment income tax. Ignore state taxes and any change in the stock's price. What is the stock's after-tax yield for Quinn?
 
@@ -1033,7 +1033,7 @@ Quinn's qualified dividends bear the 15% rate plus the 3.8% NIIT, a combined 18.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3ddt4u">
 
 In 2026, Avery, who is unmarried, contributes \$100,000 to a 529 plan for her grandson and elects to treat the contribution as made ratably over 5 years. She makes no other gifts to her grandson from 2026 through 2030. The annual exclusion is \$19,000 for 2026. What amount of taxable gift does Avery make to her grandson for 2026?
 
@@ -1050,7 +1050,7 @@ The 5-year election lets a donor treat a 529 contribution as made ratably over 5
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-yt6qrt">
 
 Kai's daughter, a U.S. citizen born in 2025, has a Trump account. By the end of 2043, the account has received the \$1,000 pilot contribution from the Treasury, \$7,500 of contributions from her parents' employers under §128 programs, and \$6,000 of contributions from her parents. In 2044, the year after she turns 18, she withdraws the entire \$40,000 balance. She has no other IRA. What amount of the withdrawal is included in her gross income?
 
@@ -1067,7 +1067,7 @@ A Trump account is a traditional IRA, so a withdrawal is ordinary income except 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-cz4my3">
 
 In 2026, Ari's daughter, age 23, is a full-time graduate student at Polar University and Ari's dependent. Her tuition and required fees are \$14,000, and her room and board, within the university's cost-of-attendance allowance, is \$8,000. She receives no scholarships. Ari's modified AGI is below the phase-out range, and Ari plans to claim the largest lifetime learning credit available and pay the rest of the costs from a 529 plan for her daughter. What is the largest 529 distribution for 2026 that can be entirely tax-free?
 
@@ -1084,7 +1084,7 @@ A graduate student enrolled at least half-time can use a 529 plan for tuition, f
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hgyaec">
 
 Taylor, age 50, owns a life insurance policy on her own life that is a modified endowment contract. She has paid \$60,000 of premiums, and the policy's cash value is \$100,000. In 2026 Taylor takes a \$25,000 policy loan. What amount of the loan is included in Taylor's gross income, and what amount of 10% additional tax is due, respectively?
 
@@ -1101,7 +1101,7 @@ A modified endowment contract is taxed like an annuity: loans and withdrawals ar
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mg5hjt">
 
 Pat, age 58, is an employee who itemizes deductions. In 2026 she pays each of the following premiums herself, with after-tax dollars. Which of them can count toward an itemized deduction?
 
@@ -1118,7 +1118,7 @@ Of the four, only qualified long-term care premiums are deductible, and only as 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-sk8scd">
 
 Ben and his sister, Cara, bought land as tenants in common, each taking a one-half interest. Ben paid \$160,000 of the \$200,000 price. Ben dies in 2027, when the land is worth \$600,000, and his will leaves all of his property to his son. Ignore any discount for a fractional interest. What amount is included in Ben's gross estate, and how does his interest pass, respectively?
 

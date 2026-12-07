@@ -27,7 +27,7 @@ $$
 
 Deferred outflows of resources (a consumption of resources that applies to a future period) increase net position. Deferred inflows of resources (an acquisition of resources that applies to a future period) decrease it. Neither is an asset or a liability.
 
-<MultipleChoice>
+<MultipleChoice id="q-bfdpru">
 
 Polar County reports the following for its governmental activities at December 31, Year 2:
 
@@ -86,7 +86,7 @@ $$
 | Unamortized premiums and discounts on that debt | Debt issued for capital assets the government does not own (for example, county debt that built schools owned by a separate school district) |
 | | The portion attributable to unspent proceeds |
 
-<MultipleChoice>
+<MultipleChoice id="q-2x9px7">
 
 Grizzly County reports the following for its governmental activities at December 31, Year 2:
 
@@ -141,7 +141,7 @@ $$
 
 The \$3,500,000 of debt that was left out goes to restricted net position, where it offsets the \$3,500,000 of restricted cash. The net effect of the unspent proceeds on restricted net position is zero.
 
-<MultipleChoice>
+<MultipleChoice id="q-nm38mq">
 
 Grizzly County reports the following for its governmental activities at December 31, Year 2:
 
@@ -179,7 +179,7 @@ Debt is capital-related because of what the borrowed money paid for, not because
 
 Both cases come down to the same question: what did the money ultimately pay for?
 
-<MultipleChoice>
+<MultipleChoice id="q-tetrbw">
 
 Polar County reports the following for its governmental activities at December 31, Year 2:
 
@@ -205,7 +205,7 @@ Only the portion of a bond issue attributable to acquiring, constructing, or imp
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nu9c5p">
 
 Bear City reports the following for its governmental activities at December 31, Year 2. The city has no other capital-related debt.
 
@@ -258,7 +258,7 @@ Restricted net position is narrower than the combination of restricted, committe
 
 When both restricted and unrestricted resources are available for the same expense, which is used first is a **policy choice**, and the policy is disclosed in the notes. The same is true for fund balance: GASB 54 sets a default order only among committed, assigned, and unassigned amounts, not between restricted and unrestricted ones.
 
-<MultipleChoice>
+<MultipleChoice id="q-ahkx89">
 
 Bear City's governmental activities report the following at December 31, Year 2:
 
@@ -286,7 +286,7 @@ Net position is restricted when external parties (grantors, creditors, or other 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wgfkcj">
 
 Bear City's governmental activities include a cemetery permanent fund. Under the donor's gift, the city must keep the \$2,000,000 principal intact and spend the earnings on cemetery maintenance; \$150,000 of earnings is unspent at December 31, Year 2. The city council has also designated \$500,000 of general resources as an endowment for the library, a designation it can reverse by resolution. What amounts should Bear report as expendable and as nonexpendable restricted net position, respectively, at December 31, Year 2?
 
@@ -309,7 +309,7 @@ The restricted component is not simply the total of the restricted assets. Under
 
 Deferred inflows matter most when restricted cash arrives early. Suppose Bear City receives a \$900,000 state grant in June, Year 2, restricted to library programs and usable only in Year 3. The grantor's purpose restriction makes the cash a restricted asset, but the time requirement is not yet met, so the city reports a \$900,000 deferred inflow of resources rather than revenue. The two offset, and the grant adds nothing to restricted net position, or to total net position, at the end of Year 2. In Year 3 the deferred inflow becomes revenue, and restricted net position rises by \$900,000 until the city spends the money on library programs.
 
-<MultipleChoice>
+<MultipleChoice id="q-ssdcw3">
 
 Bear City's governmental activities report the following at December 31, Year 2:
 
@@ -344,7 +344,7 @@ Enforceability is not settled once and for all. If the government spends any of 
 
 Because these restrictions come from the government itself, the notes disclose the portion of total net position that is restricted by enabling legislation. Restrictions imposed by others, such as grantors, creditors, or the laws of another government like the state, are not part of that amount.
 
-<MultipleChoice>
+<MultipleChoice id="q-9tvaq4">
 
 Bear City's restricted net position at December 31, Year 2, comes from the following sources, none with related liabilities:
 
@@ -371,7 +371,7 @@ GASB 46 requires governments to disclose the portion of total net position restr
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8kvu24">
 
 In Year 1, Bear City's council adopted an ordinance that imposes a 911 fee on telephone lines and legally requires the proceeds to be spent on emergency communications. In Year 2, the city used part of the fee proceeds to repave streets. It then reevaluated the restriction and, after consulting legal counsel, concluded that no citizen, group, or court could compel it to spend the fee as the ordinance directs. The ordinance has not been repealed. How should Bear City report the \$550,000 of unspent fee resources in its December 31, Year 2, statement of net position?
 
@@ -408,7 +408,7 @@ It can be positive or negative. Many governments report a **negative** unrestric
 
 A government can have a negative unrestricted net position and still have healthy fund balances in its governmental funds, because the funds do not report these long-term liabilities. Governments also have taxing power and ongoing revenues to meet obligations over time.
 
-<MultipleChoice>
+<MultipleChoice id="q-g5sfxg">
 
 Bear City's water utility, an enterprise fund, reports the following at December 31, Year 2:
 
@@ -482,7 +482,7 @@ Cr. Cash[a] 1,200,000
 
 The \$1,200,000 moves from restricted net position to net investment in capital assets. Total net position does not change.
 
-<MultipleChoice>
+<MultipleChoice id="q-6fez9t">
 
 In Year 2, Polar County received a \$1,500,000 state grant restricted to bridge repairs, with all eligibility requirements met. By December 31, Year 2, it had spent \$900,000 of the grant on bridge improvements that it capitalized as infrastructure, and the rest of the cash was unspent. No liabilities are payable from the grant, and no depreciation has yet been recorded on the improvements. As a result of these transactions, what amounts should Polar report in restricted net position and in net investment in capital assets, respectively, at December 31, Year 2?
 
@@ -521,7 +521,7 @@ Cr. Cash[a] 500,000
 
 Net investment in capital assets **rises** by \$500,000 (less debt against the assets) and unrestricted net position **falls** by \$500,000 (less cash). Total net position does not change.
 
-<MultipleChoice>
+<MultipleChoice id="q-zucnry">
 
 During Year 2, Grizzly County's governmental activities had the following transactions, among others:
 
@@ -567,7 +567,7 @@ Cr. Gain on Sale of Land[g] 150,000
 
 Total net position rises by the \$150,000 gain. Had the land sold for \$250,000, unrestricted net position would have risen by \$250,000 and total net position would have fallen by the \$50,000 loss, while net investment in capital assets would still fall by the full \$300,000. For a depreciable asset, the amount that leaves net investment in capital assets is its cost less accumulated depreciation.
 
-<MultipleChoice>
+<MultipleChoice id="q-tkb59j">
 
 Polar County's governmental activities sold an office building for \$900,000 in cash during Year 2. The building had cost \$2,000,000, its accumulated depreciation at the date of sale was \$1,400,000, and its fair value had been appraised at \$950,000 a year earlier. No debt related to the building was outstanding, and no restriction applies to the proceeds. As a result of the sale, by what amounts do Polar's net investment in capital assets and its unrestricted net position change, respectively?
 
@@ -592,7 +592,7 @@ Sometimes a government must restate the net position it reported last year. Unde
 
 The restatement appears as an adjustment to beginning net position, displayed for each reporting unit affected (for example, governmental activities, business-type activities, and each major fund). The notes include a **tabular reconciliation** of each beginning balance as previously reported, the adjustments, and the balance as restated.
 
-<MultipleChoice>
+<MultipleChoice id="q-3e7ce7">
 
 Bear City's governmental activities reported net position of \$10,000,000 at December 31, Year 1. In Year 2, the city discovered that its Year 1 depreciation had been understated by \$300,000. It also adopted a new GASB standard whose cumulative effect on prior periods decreases net position by \$500,000. Finally, it lengthened the estimated useful lives of its buildings; had the new lives always been used, prior depreciation would have been \$400,000 lower. Bear City presents financial statements for Year 2 only. What amount should Bear City report as beginning net position of governmental activities for Year 2, as restated?
 
@@ -702,7 +702,7 @@ The deficit in unrestricted net position comes mainly from the \$21,000,000 net 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-srg8x3">
 
 Bear City is computing net investment in capital assets for its governmental activities. Which of the following liabilities is capital-related debt?
 
@@ -719,7 +719,7 @@ Capital-related debt is the debt attributable to acquiring, constructing, or imp
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tsvv5e">
 
 Bear City's governmental funds report the following fund balances at December 31, Year 2. None of the underlying resources is a capital asset, and no liabilities or deferred inflows of resources relate to them.
 
@@ -746,7 +746,7 @@ Restricted net position comes from constraints imposed by external parties or by
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ckn64v">
 
 Polar County reports the following for its governmental activities at December 31, Year 2:
 
@@ -776,7 +776,7 @@ Total net position is \$30,000,000 + \$9,000,000 + \$500,000 + \$1,500,000 - \$1
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-x24seg">
 
 Bear City's general fund reports a large positive unassigned fund balance, but the governmental activities column of the city's government-wide statement of net position shows a deficit in unrestricted net position. Which of the following most likely explains the difference?
 
@@ -793,7 +793,7 @@ Governmental funds use the current financial resources measurement focus, so the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zktzyz">
 
 At January 1, Year 2, net investment in capital assets of Grizzly County's governmental activities was \$20,000,000. During Year 2, the county had the following transactions:
 
@@ -819,7 +819,7 @@ Depreciation lowers net investment in capital assets by \$1,500,000, and paying 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-749rg3">
 
 Bear City's governmental activities reported net position of \$50,000,000 at December 31, Year 1. In Year 2, the Bear City Building Authority, a legally separate organization that had not been part of the city's reporting entity, became a blended component unit; its net position at January 1, Year 2, was \$2,000,000. The city also found that it had left out \$300,000 of grant revenue whose eligibility requirements were met in Year 1. Finally, it revised its estimate of uncollectible fines; with the new estimate, Year 1 revenue would have been \$100,000 lower. What amount should Bear City report as beginning net position of governmental activities for Year 2, as restated and adjusted?
 

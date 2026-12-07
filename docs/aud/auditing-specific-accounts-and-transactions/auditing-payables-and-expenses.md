@@ -24,7 +24,7 @@ The central control is the **three-way match**. Before an invoice is approved fo
 
 **Example.** Bear Co. orders 500 units at \$10 each. The receiving report shows 480 units, but the vendor bills for 500. The accounts payable clerk catches the 20-unit difference, contacts the vendor, and approves payment of \$4,800 for the units actually received.
 
-<MultipleChoice>
+<MultipleChoice id="q-ekhvgw">
 
 Bear Co.'s auditor is evaluating controls in the expenditure cycle. Several of Bear's vendors send a second copy of an invoice when payment is slow, and the auditor is concerned that Bear could pay the same invoice twice. Which control would most likely prevent a duplicate payment?
 
@@ -41,7 +41,7 @@ The risk here is a second payment of a valid invoice. The control that addresses
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-trgzet">
 
 Bear Co.'s production department requisitioned 1,200 units of a part, and purchasing issued a purchase order for 1,000 units at \$8.00 each. The receiving report shows that 950 units arrived in good condition. The vendor's invoice bills 1,000 units at \$8.20 each, and purchasing confirms that \$8.00 is the agreed price. If the accounts payable clerk performs the three-way match properly, what amount should be approved for payment?
 
@@ -81,7 +81,7 @@ Dr. Consulting Expense[x] 150,000
 Cr. Accounts Payable[l] 150,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-9aga9d">
 
 Bear Co.'s December 31, Year 1, accounts payable listing agrees with the general ledger. In its search for unrecorded liabilities, Bear's auditor examines payments made in January, Year 2, together with the related invoices and receiving reports. Except where noted, none of the related invoices appears on the year-end listing. Which payment points to a liability that Bear should have recorded at December 31, Year 1?
 
@@ -115,7 +115,7 @@ A vendor the client buys from every month that shows a zero balance at year-end 
 
 **Example.** Polar Inc. buys raw materials from the same five suppliers every month, but two of them show no balance at December 31. The auditor sends blank confirmation requests to all five. One of the two replies that Polar owes \$62,000 for December shipments, which Polar has not recorded.
 
-<MultipleChoice>
+<MultipleChoice id="q-mh5mu6">
 
 The auditor of Bear Co. suspects that Bear held back vendor invoices at December 31, Year 1, to make its results look better, and plans to confirm accounts payable. Which vendors should the auditor select for confirmation?
 
@@ -140,7 +140,7 @@ Most differences between a vendor statement and the client's records are timing 
 
 **Example.** Panda Industries' records show \$48,000 owed to a supplier at December 31. The supplier's statement shows \$70,000. The difference consists of a \$12,000 check that Panda mailed on December 30 and the supplier recorded on January 4, and a \$10,000 invoice for goods shipped FOB shipping point on December 28 that Panda had not recorded. The payment is a timing difference. The invoice is a liability Panda should have recorded, because it owned the goods once they shipped, so the correct balance is \$58,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-pcencn">
 
 Bear Co.'s accounts payable listing shows \$60,000 owed to Polar Inc., a supplier, at December 31, Year 1. Polar's December statement, which Bear received in early January, shows \$85,000. The auditor finds two differences: Bear mailed a \$15,000 payment to Polar on December 29 that Polar recorded on January 3, and Polar billed Bear \$10,000 on December 30 for goods shipped FOB shipping point on December 28, which Bear received on January 4 and did not record. What amount should Bear report as owed to Polar at December 31, Year 1?
 
@@ -172,7 +172,7 @@ The auditor reconciles the vendor statement to Bear's records and asks which sid
 
 Purchases cutoff works exactly as described in [Auditing Inventory and Cost of Sales](./auditing-inventory-and-cost-of-sales.md): goods received before year-end should be recorded as purchases and payables, and goods received after year-end should not.
 
-<MultipleChoice>
+<MultipleChoice id="q-ybte8k">
 
 While reviewing Grizzly Inc.'s repairs and maintenance expense for Year 1, the auditor finds a \$90,000 charge for a new roof on Grizzly's warehouse that extends the building's useful life by ten years. The charge agrees with the contractor's invoice, which Grizzly recorded in November, when the work was completed, and paid in December. Which assertion does this review of the expense account primarily address?
 
@@ -201,7 +201,7 @@ For accounts payable, the primary concern is **completeness** (understatement); 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-pswwsf">
 
 The auditor of Panda Industries is concerned that an employee in accounts payable has set up a fictitious vendor and is paying it for services Panda never received. The auditor has electronic access to Panda's master files and to all of its disbursement records for the year. Which data analytic test would most likely detect this scheme?
 
@@ -226,7 +226,7 @@ The auditor reviews the listing for debit balances, investigates the larger ones
 
 **Example.** Grizzly Inc.'s payables listing totals \$455,000, the net of \$480,000 of credit balances and \$25,000 of debit balances. Of the debit balances, \$18,000 is a duplicate payment that the vendor has agreed to refund, and \$7,000 is an advance on goods to be delivered in February. Grizzly should report accounts payable of \$480,000 and \$25,000 of current assets: an \$18,000 receivable and a \$7,000 prepayment.
 
-<MultipleChoice>
+<MultipleChoice id="q-kvez5q">
 
 Kodiak Corp.'s accounts payable subsidiary ledger at December 31, Year 1, shows credit balances totaling \$620,000 for 140 vendors and debit balances totaling \$35,000 for 6 other vendors, from duplicate payments and advance payments. The ledger's net total of \$585,000 agrees with the general ledger, and confirmations from two major vendors agreed with Kodiak's records. How should the auditor expect Kodiak to report the \$35,000 of debit balances?
 
@@ -251,7 +251,7 @@ Since the accounting records will not show them, the auditor looks for commitmen
 
 **Example.** On November 1, Bear Co. signed a noncancelable contract to buy 10,000 units of a raw material in March at \$20 a unit. By December 31 the market price had fallen to \$17. Bear recognizes a loss of 10,000 × \$3 = \$30,000 and a liability for the same amount, and it discloses the commitment.
 
-<MultipleChoice>
+<MultipleChoice id="q-ee2yqg">
 
 On October 1, Year 1, Panda Industries signed a noncancelable contract, which it did not hedge, to buy 20,000 units of a component in February, Year 2, at \$15 a unit. The component's market price was \$16 a unit when Panda signed, \$12 a unit at December 31, Year 1, and \$13 a unit on February 20, Year 2, before the auditor's report date. What loss on the purchase commitment should the auditor expect Panda to recognize in Year 1?
 
@@ -268,7 +268,7 @@ A loss on a firm, noncancelable, unhedged commitment to buy inventory is recogni
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-x3qvc9">
 
 The auditor of Polar Inc. wants to learn whether Polar has entered into any significant contracts to buy raw materials in future periods at fixed prices. Which procedure would most likely bring such commitments to the auditor's attention?
 
@@ -289,7 +289,7 @@ Purchase commitments are not recorded until the goods or services are received, 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-dunnw7">
 
 Bear Co.'s accounts payable department files each receiving report until the matching vendor invoice arrives, then performs the three-way match and records the liability. At December 31, Year 1, the file of unmatched receiving reports holds reports dated December 18 through December 31. Why should the auditor examine these receiving reports?
 
@@ -306,7 +306,7 @@ Because Bear records a liability only after the invoice arrives and the three-wa
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-rwesrh">
 
 Bear Co.'s December 31, Year 1, accounts payable listing agrees with the general ledger. In its search for unrecorded liabilities, the auditor examines these payments made in January, Year 2:
 
@@ -333,7 +333,7 @@ The search for unrecorded liabilities asks, for each later payment, when the ser
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-pxrkjb">
 
 In which of the following situations would the auditor of Polar Inc. most likely decide to confirm accounts payable?
 
@@ -350,7 +350,7 @@ Confirming payables is not required, because vendor invoices and statements usua
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-edtts2">
 
 The auditor of Grizzly Inc. wants evidence that the accounts payable recorded at December 31, Year 1, represent goods and services that Grizzly actually received. Which procedure would provide it?
 

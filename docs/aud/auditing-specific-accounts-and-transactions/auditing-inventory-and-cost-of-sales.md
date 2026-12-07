@@ -32,7 +32,7 @@ Not every count happens on the balance sheet date. If the count takes place befo
 
 **Example.** Grizzly Industries manufactures electronic components. At the year-end count, the auditor confirms that shipping and receiving are shut down, observes two-person teams at work, and makes 40 test counts in both directions. The auditor notes a bin of circuit boards for a discontinued product line and later traces all 40 test counts to the final listing. The obsolete boards become a valuation question for later in the audit.
 
-<MultipleChoice>
+<MultipleChoice id="q-rzvn5y">
 
 Kodiak Partners, a nonissuer, engages Honeycomb & Hollow LLP in March, Year 2, to audit its financial statements for the year ended December 31, Year 1. Inventory is material, Kodiak keeps perpetual inventory records, and Kodiak's employees counted the inventory on December 31, Year 1. Because the auditor was engaged after year-end, it could not attend that count. What should the auditor do?
 
@@ -49,7 +49,7 @@ An auditor engaged after year-end cannot attend the year-end count, so attendanc
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-xkgxcf">
 
 During Grizzly Industries' year-end inventory count, the auditor selects bins of components on the warehouse floor, counts them, and agrees each count to the count team's tag for that bin. Grizzly keeps perpetual records and uses prenumbered tags. Which assertion about inventory does this procedure primarily test?
 
@@ -74,7 +74,7 @@ The usual tool is a **rollforward**: inventory at the count, plus purchases rece
 
 **Example.** Kodiak Partners counts its inventory on October 31 at a cost of \$900,000. From November 1 to December 31 it receives purchases of \$400,000 and records sales of \$750,000 at a gross margin of 40%, so its cost of goods sold is \$450,000. The rollforward supports year-end inventory of \$900,000 + \$400,000 - \$450,000 = \$850,000. If Kodiak's perpetual records show \$910,000, the auditor investigates the \$60,000 difference before accepting the year-end balance.
 
-<MultipleChoice>
+<MultipleChoice id="q-ks27yq">
 
 Panda Industries counted its inventory on November 30, Year 1, at a cost of \$800,000. The auditor observed the count and found Panda's controls over receiving, shipping, and its perpetual records effective. In December, Panda received purchases costing \$150,000 and recorded sales of \$300,000 at a gross margin of 40%. Panda's inventory is insured for \$1,000,000. What amount of inventory at December 31, Year 1, does the auditor's rollforward support?
 
@@ -106,7 +106,7 @@ Confirmation is strongest when the third party is independent and reputable. If 
 
 Ownership runs the other way, too. Goods the entity has shipped **out** on consignment still belong to the entity and belong in its inventory. Goods it holds **for** a consignor do not.
 
-<MultipleChoice>
+<MultipleChoice id="q-4vfdps">
 
 Panda Industries, a nonissuer, stores finished goods equal to 35% of its total assets in a warehouse owned by a company that Panda's CEO controls. The warehouse returns a confirmation of the quantities it holds for Panda, and the quantities agree with Panda's records. What should the auditor do next?
 
@@ -123,7 +123,7 @@ When material inventory is held by a third party, the auditor obtains evidence a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5sjxgr">
 
 Bear Co.'s count of the goods in its own warehouse at December 31, Year 1, totals \$500,000 at cost. That total includes \$40,000 of goods that Bear holds on consignment for a supplier. It does not include Bear's own goods held by retailers on consignment, which cost \$60,000 and have a retail selling price of \$90,000. What amount should the auditor expect Bear to report as inventory in its December 31, Year 1, balance sheet?
 
@@ -153,7 +153,7 @@ Obsolete and slow-moving goods are the classic valuation risk. Observation at th
 
 **Example.** Cub Entertainment holds an inventory of DVDs and other physical media. When the auditor asks about obsolescence, management acknowledges that sales of physical media have fallen sharply as customers moved to streaming. The aging report shows that 30% of the titles have not sold in over 18 months. The auditor evaluates management's obsolescence reserve against these facts and proposes a larger write-down to net realizable value.
 
-<MultipleChoice>
+<MultipleChoice id="q-cwbbhv">
 
 Grizzly Industries carries its finished goods at FIFO cost and measures them at the lower of cost and net realizable value. During the count, the auditor noted circuit boards for a discontinued product line. Which procedure would provide the best evidence that the finished goods are not carried above net realizable value?
 
@@ -178,7 +178,7 @@ The auditor compares the year's production with normal capacity, recalculates th
 
 **Example.** Polar Inc.'s fixed production overhead is \$1,200,000 a year, and its normal capacity is 100,000 units, so the rate is \$12 a unit. A three-month strike cut Year 1 production to 75,000 units. Polar assigns \$900,000 (75,000 × \$12) to the units produced and expenses the other \$300,000 as incurred. Had Polar spread the whole \$1,200,000 over 75,000 units, at \$16 a unit, each unit left in ending inventory would have carried \$4 of idle-plant cost.
 
-<MultipleChoice>
+<MultipleChoice id="q-abdeu4">
 
 Grizzly Industries' fixed production overhead was \$2,000,000 for Year 1, and the normal capacity of its plant is 200,000 units. Because a major customer cut its orders sharply, Grizzly produced only 160,000 units, an abnormally low level. Grizzly spread the entire \$2,000,000 over the units it produced, and 40,000 of those units remain in ending inventory. Direct costs are \$30 a unit. By what amount does the fixed overhead in Grizzly's ending inventory exceed the amount GAAP allows?
 
@@ -208,7 +208,7 @@ Cutoff testing makes sure inventory transactions near year-end land in the right
 
 An inventory cutoff error always has a partner: a purchase recorded in the wrong period also misstates payables, and a sale recorded in the wrong period also misstates revenue and receivables. The related procedures appear in [Auditing Payables and Expenses](./auditing-payables-and-expenses.md) and [Auditing Receivables and Revenue](./auditing-receivables-and-revenue.md).
 
-<MultipleChoice>
+<MultipleChoice id="q-ehbayy">
 
 At Bear Co.'s December 31, Year 1, inventory count, the auditor recorded that the last receiving report used before the count was number 3120. In testing purchases cutoff, the auditor examines four receiving reports and the related entries:
 
@@ -240,7 +240,7 @@ Cutoff testing uses the last receiving report recorded at the count to check tha
 
 Because cost of sales equals beginning inventory plus purchases minus ending inventory, much of the evidence for cost of sales comes from the inventory and purchases testing above. The auditor adds **analytical procedures**: comparing gross margin by product line and by month to the prior year, budgets, and industry data, and computing inventory turnover. A gross margin that jumps in the last month of the year can point to overstated ending inventory, since every dollar of overstated inventory is a dollar of understated cost of sales.
 
-<MultipleChoice>
+<MultipleChoice id="q-khd778">
 
 Polar Inc. uses a periodic inventory system. Its gross margin was between 29% and 31% in each of the first 11 months of Year 1 and 41% in December. Polar's selling prices, product mix, and suppliers did not change during the year. Which misstatement does this pattern most likely indicate?
 
@@ -265,7 +265,7 @@ Several procedures can supply it. If another auditor audited the prior year, the
 
 If none of this provides enough evidence, the problem is confined to the statements that report the year's activity. Opening inventory affects this year's results of operations and cash flows, but not the year-end balance sheet, which rests on the year-end count the auditor did observe. So, when the possible effects are material but not pervasive, the auditor can express an unmodified opinion on financial position and a qualified opinion on results of operations and cash flows. If the possible effects are pervasive, the auditor disclaims an opinion on results of operations and cash flows instead, and the opinion on financial position can still be unmodified.
 
-<MultipleChoice>
+<MultipleChoice id="q-w439kp">
 
 Panda Industries engages Honeycomb & Hollow LLP to audit its Year 1 financial statements, the first year the firm has audited Panda. Another firm audited Panda's prior-year statements and observed the count at the end of that year, and Panda has authorized that firm to give Honeycomb & Hollow access to its working papers. Opening inventory is material. Which procedure would provide evidence about Panda's opening inventory?
 
@@ -282,7 +282,7 @@ In a first-year audit, AU-C 510 requires the auditor to obtain evidence that the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ga8ge5">
 
 Polar Inc.'s new auditor cannot obtain sufficient appropriate evidence about Polar's opening inventory for Year 1: the predecessor auditor will not provide access to its working papers, and Polar's prior-year count records were lost. The auditor observed the December 31, Year 1, count and obtained sufficient appropriate evidence about every amount in the year-end balance sheet. The possible effects of the matter are material but not pervasive. Which opinions should the auditor express?
 
@@ -311,7 +311,7 @@ The auditor **observes** the client's count and makes **test counts**; the audit
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-tbkvs8">
 
 Bear Co.'s bank confirmation reports that \$1,200,000 of Bear's finished goods secures its revolving credit facility. Bear's inventory note discloses its FIFO costing method and its major categories of inventory but does not mention the pledge. The auditor has agreed the category amounts to the final inventory listing. What should the auditor do?
 
@@ -332,7 +332,7 @@ The auditor checks that the notes disclose the costing method, the major categor
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-vd956k">
 
 After Polar Inc.'s year-end count, the auditor accounts for all of the prenumbered count tags, including those that were unused or voided, before tracing the test counts to the final inventory listing. What is the main purpose of accounting for the tags?
 
@@ -349,7 +349,7 @@ After the count, the auditor accounts for all prenumbered tags, traces test coun
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5mcjpv">
 
 Panda Industries stores finished goods costing \$1,500,000, a material amount, in an independent and reputable public warehouse. The warehouse confirms the quantities directly to the auditor, and they agree with Panda's records. Panda's loan agreement shows that the warehouse receipts for these goods have been pledged to its bank as collateral. Which additional procedure should the auditor most likely perform?
 
@@ -366,7 +366,7 @@ When material inventory is held in a public warehouse, the auditor confirms it w
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kaug24">
 
 Grizzly Industries uses FIFO. At December 31, Year 1, it holds 2,000 units of a discontinued product that cost \$50 a unit. In January, Year 2, before the auditor's report date, Grizzly sold all 2,000 units for \$48 a unit and paid sales commissions of \$3 a unit. The product's replacement cost at year-end was \$44 a unit, and Grizzly's normal profit margin on it was \$4 a unit. What write-down should the auditor expect Grizzly to record at December 31, Year 1?
 
@@ -383,7 +383,7 @@ Grizzly uses FIFO, so its inventory is measured at the lower of cost and net rea
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-6nx3w6">
 
 On December 30, Year 1, Bear Co. shipped goods that cost \$30,000 to a customer under FOB destination terms, at a price of \$45,000. The goods arrived on January 3, Year 2. Bear recorded the sale and removed the goods from its inventory records on December 30, and the goods were not part of its year-end count. What amount, if any, should the auditor propose adding to Bear's December 31, Year 1, inventory?
 
@@ -400,7 +400,7 @@ Under FOB destination terms, goods remain the seller's inventory until they are 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8mg6ye">
 
 Kodiak Partners' cost of sales for Year 2 was \$3,600,000, and its sales were \$4,800,000. Its inventory was \$500,000 at the beginning of Year 2 and \$700,000 at the end. Inventory turnover was 9.0 times in Year 1, and Kodiak's prices, product mix, and suppliers did not change. What was Kodiak's inventory turnover for Year 2, and which risk does the change most likely point to, respectively?
 

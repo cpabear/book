@@ -26,7 +26,7 @@ When payments arrive, the person opening the mail lists them on the remittance l
 
 The same logic applies to write-offs. Writing off an uncollectible account should be approved by someone independent of both cash receipts and accounts receivable, typically in the treasurer's office. Otherwise an accounts receivable clerk at Polar Inc. could write off a customer's balance, then pocket the customer's payment when it arrives, and no one would notice the missing cash.
 
-<MultipleChoice>
+<MultipleChoice id="q-rhthey">
 
 At Polar Inc., one employee opens the mail containing customer payments and also maintains the accounts receivable subsidiary ledger, including recording write-offs of uncollectible accounts. The auditor is concerned that this employee could keep a customer's payment and conceal the theft by writing off the customer's balance. Which control would best address this risk?
 
@@ -51,7 +51,7 @@ Under AU-C 240 (AICPA) and AS 2401 (PCAOB), the auditor presumes that there are 
 
 The response typically combines several procedures: confirming contract terms (including the absence of side agreements) with customers, testing cutoff, examining credit memos and returns recorded after year-end, and analytical procedures such as revenue by month, gross margin, and days sales outstanding. A spike in revenue in the last week of the year, followed by heavy returns in January, is the pattern to look for.
 
-<MultipleChoice>
+<MultipleChoice id="q-3cpy5s">
 
 Under AU-C 240, the auditor presumes that there are risks of material misstatement due to fraud in revenue recognition. For which of the following entities could the auditor most likely conclude that the presumption is overcome?
 
@@ -83,7 +83,7 @@ The auditor tests each criterion with evidence from outside the sales records. I
 
 **Example.** On December 28, Panda Industries billed Cub Entertainment \$300,000 for display units. Cub's letter asks Panda to hold the units until its new store opens in March. The auditor finds the units finished, crated, tagged for Cub, and stored apart from other stock, and Panda's contract bars it from selling them to anyone else. The arrangement meets all four criteria, so Panda may recognize revenue for the units in December.
 
-<MultipleChoice>
+<MultipleChoice id="q-bbevmp">
 
 In testing Panda Industries' Year 1 revenue, the auditor examines four bill-and-hold sales that Panda recorded in late December. In each case the customer has been billed and the goods remain in Panda's warehouse at year-end. For which arrangement may Panda recognize revenue in Year 1?
 
@@ -115,7 +115,7 @@ Ask where the sample came from. A sample drawn from the **journal or ledger** ca
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-gvsr2q">
 
 In auditing Panda Industries' revenue for Year 1, the auditor selects a sample of bills of lading from the shipping department's file for the year and traces each one to the related sales invoice and to an entry in the sales journal. Which assertion about sales does this procedure most directly test?
 
@@ -140,7 +140,7 @@ Cutoff testing checks that sales near year-end are recorded in the right period.
 
 If Cub Entertainment shipped goods FOB shipping point on January 2 but recorded the sale on December 30, revenue and receivables are overstated at year-end.
 
-<MultipleChoice>
+<MultipleChoice id="q-573v9a">
 
 Panda Industries' fiscal year ends December 31, Year 1, and control of its goods passes to customers according to the shipping terms. In testing sales cutoff, the auditor examines four sales that Panda recorded in December:
 
@@ -174,7 +174,7 @@ Consignment shipments look like sales in the shipping records, so a cutoff test 
 
 **Example.** On December 20, Bear Co. shipped goods priced at \$100,000, with a cost of \$60,000, to a dealer on consignment and recorded a \$100,000 sale. By December 31, the dealer had sold \$30,000 of the goods to its customers. Bear's revenue from the shipment for the year is \$30,000, so the auditor proposes reducing revenue and receivables by \$70,000 and moving the \$42,000 cost of the unsold goods (70% of \$60,000) from cost of goods sold back to inventory.
 
-<MultipleChoice>
+<MultipleChoice id="q-6c9ktj">
 
 Polar Inc.'s fiscal year ends December 31, Year 1. In testing sales cutoff, the auditor examines three December shipments to dealers, each recorded as a sale when shipped:
 
@@ -219,7 +219,7 @@ An auditor who does not confirm must document how the presumption was overcome.
 
 **Issuers (PCAOB).** AS 2310 requires the auditor to confirm receivables or to obtain the evidence by **directly accessing** information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining subsequent cash receipts. When a significant risk involves receivables and the auditor neither confirmed nor used direct access, the auditor must tell the audit committee.
 
-<MultipleChoice>
+<MultipleChoice id="q-pskhh3">
 
 Bear Co., a nonissuer, reports material accounts receivable, and the auditor has assessed the risk of material misstatement for receivables as moderate. Under AU-C 330, which of the following would allow the auditor to overcome the presumption that it will confirm Bear's receivables?
 
@@ -250,7 +250,7 @@ Silence is weak evidence, so negative requests come with limits. Under AICPA sta
 
 Exceptions, nonresponses, and the alternative procedures that replace a missing reply (such as tracing subsequent cash receipts to the bank, or examining the sales invoice and shipping document) are covered in [External Confirmations](../audit-evidence-and-procedures/external-confirmations.md).
 
-<MultipleChoice>
+<MultipleChoice id="q-uu6zt4">
 
 Polar Inc., an issuer, has several thousand small, similar retail receivable balances. The auditor has assessed the risk of material misstatement for these balances as low, has tested the related controls and found them effective, expects very few exceptions, and has no reason to think customers will ignore the requests. The auditor plans to send negative confirmation requests to a sample of these customers. Which of the following is correct?
 
@@ -279,7 +279,7 @@ The allowance is an accounting estimate, so the approaches in [Auditing Accounti
 - Reviewing large past-due accounts with the credit manager and reading the customers' credit files.
 - Comparing last year's allowance to the write-offs that actually followed.
 
-<MultipleChoice>
+<MultipleChoice id="q-v2y5aa">
 
 At December 31, Year 1, Grizzly Industries owes Kodiak Partners \$80,000, and the balance is 120 days past due. Kodiak's management believes the balance is fully collectible and has included no allowance for it. Which procedure would provide the most persuasive evidence that the balance was collectible at year-end?
 
@@ -310,7 +310,7 @@ The auditor agrees the beginning balance to last year's audited statements, vouc
 
 **Example.** Kodiak Partners' allowance was \$50,000 at the start of Year 1. During the year, Kodiak wrote off \$42,000 of accounts and recovered \$5,000 of accounts written off in earlier years. Management's year-end estimate of expected credit losses, which the auditor accepts, is \$60,000. Credit loss expense for Year 1 should be \$60,000 - \$50,000 + \$42,000 - \$5,000 = \$47,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-hsku4q">
 
 Grizzly Industries' allowance for credit losses was \$80,000 at January 1, Year 2. During Year 2, Grizzly wrote off \$65,000 of customer accounts and collected \$9,000 on accounts it had written off in Year 1. Management's estimate of expected credit losses at December 31, Year 2, is \$95,000, and the auditor has concluded that it is reasonable. Gross receivables at that date are \$1,900,000. What credit loss expense should the auditor expect Grizzly to report for Year 2?
 
@@ -333,7 +333,7 @@ The rollforward is beginning allowance plus credit loss expense, less write-offs
 
 The auditor also checks that the notes and the balance sheet tell users what they need to know: receivables that have been **pledged, factored, or sold** (which also bear on the rights assertion), receivables from related parties, concentrations of credit risk, the entity's revenue recognition policies, and the disaggregation of revenue and contract balances required by ASC 606.
 
-<MultipleChoice>
+<MultipleChoice id="q-x484fr">
 
 In December, Year 1, Kodiak Partners sold \$400,000 of its receivables to a factor without recourse and pledged its remaining receivables as collateral for a bank line of credit. The auditor learns of both arrangements from the factoring agreement, the loan agreement, and the bank confirmation. Which assertion about Kodiak's receivables do these findings most directly bear on?
 
@@ -364,7 +364,7 @@ Dr. Accounts Receivable[a] 20,000
 Cr. Amounts Due to Customers[l] 20,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-qsxgs3">
 
 Panda Industries' aged trial balance of customer accounts at December 31, Year 1, lists debit balances of \$800,000 and credit balances of \$20,000 that arose from customer prepayments and overpayments. The general ledger shows accounts receivable of \$780,000, which agrees with the trial balance, and an allowance for credit losses of \$30,000. Panda's draft balance sheet reports accounts receivable, net, of \$750,000. The auditor considers the \$20,000 material. What should the auditor propose?
 
@@ -387,7 +387,7 @@ A credit balance in a customer account is a liability: Panda owes the customer a
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-ht8p7b">
 
 At Kodiak Partners, a mail clerk lists incoming customer checks on a remittance list, sends the checks to the cashier for deposit, sends one copy of the list to accounts receivable for posting, and sends another copy to general accounting. The cashier, who has no access to the accounting records, keeps one check listed on a day's remittance list and deposits the rest. Which control would most likely detect the theft?
 
@@ -404,7 +404,7 @@ The revenue cycle separates handling cash from recording it. The mail clerk's re
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jvytfm">
 
 In planning the audit of Bear Co.'s Year 1 financial statements, the auditor identifies a fraud risk that sales staff, whose bonuses depend on annual sales, recorded fictitious sales in December. Which procedure responds most directly to this risk?
 
@@ -421,7 +421,7 @@ The auditor presumes a risk of fraud in revenue recognition and designs procedur
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ajjd7m">
 
 Kodiak Partners estimates its allowance for credit losses by applying expected loss rates to its aged receivables at December 31, Year 1:
 
@@ -446,7 +446,7 @@ Goods shipped FOB shipping point pass control at shipment, so the \$50,000 sale 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-279u4y">
 
 Grizzly Industries, a nonissuer, has accounts receivable of \$5,000,000. Four distributors owe \$3,200,000 in total, and two of them disputed invoices last year. About 3,000 retail customers owe the rest in small, similar balances. For the retail balances, the auditor has assessed the risk of material misstatement as low, has tested the related controls and found them effective, expects very few exceptions, and has no reason to think customers will ignore requests. Which confirmation plan is most appropriate?
 
@@ -463,7 +463,7 @@ Under AU-C 330, the auditor confirms receivables unless a condition overcomes th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a47vfp">
 
 At December 31, Year 1, 65% of Polar Inc.'s accounts receivable is owed by Cub Entertainment, a distributor that is not a related party of Polar. Cub confirmed its balance without exception and paid it in full in January, Year 2. What should the auditor expect Polar's Year 1 financial statements to include about Cub's balance?
 

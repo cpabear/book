@@ -14,7 +14,7 @@ Companies build software for two very different reasons: to run their own operat
 
 ASC 350-40 applies when software is developed or obtained **solely to meet the entity's internal needs** and there is **no substantive plan** to market it externally. Typical examples are an ERP system, an internal accounting platform, and a company intranet. If a plan to sell the software exists, the project falls under ASC 985-20 instead. Software bought from a vendor, and the implementation costs of a cloud computing arrangement, also follow ASC 350-40; FAR covers both in [Intangible Assets](../../far/assets/intangible-assets.md#cloud-computing-arrangements).
 
-<MultipleChoice>
+<MultipleChoice id="q-gkz9hv">
 
 Grizzly Inc. incurred costs on four software projects during Year 2. Which of these projects should Grizzly account for under ASC 350-40 as internal-use software?
 
@@ -39,7 +39,7 @@ The dividing line comes from the scope of ASC 985-20. Software in a hosting arra
 
 The difference matters because the two models start capitalizing at different points. Suppose Polar Inc. builds an online payroll service that its customers cannot download. Once the preliminary project stage is complete and management commits to funding a project it judges probable of completion, Polar capitalizes its coding and testing costs, including those incurred before the software would have reached technological feasibility. Under ASC 985-20, those early costs would have been research and development expense.
 
-<MultipleChoice>
+<MultipleChoice id="q-yeawt5">
 
 Kodiak Corp. is building an online scheduling service that dental offices will subscribe to and use over the internet. Subscribers cannot take possession of the software. During Year 1, Kodiak incurred these costs:
 
@@ -86,7 +86,7 @@ graph LR
 
 Capitalization **begins** when two things are true: the preliminary project stage is complete, and management with the relevant authority commits to funding the project and believes it is probable the project will be completed and the software will be used as intended. Capitalization **stops** when the software is substantially complete and ready for its intended use, which means all substantial testing is done.
 
-<MultipleChoice>
+<MultipleChoice id="q-vhjqfx">
 
 Bear Co. is developing a logistics system for its own use and has no plan to market it. On April 1, Year 1, management with the relevant authority committed to funding the project and judged its completion probable. Bear's Year 1 costs were:
 
@@ -129,7 +129,7 @@ Several costs are expensed even when they are incurred during the application de
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-nrmfxm">
 
 Grizzly Inc. is building a payroll system for its own use and has no plan to market it. The preliminary project stage, which cost \$25,000, is complete, and management has committed to funding the project, which it considers probable of completion. During the application development stage, Grizzly incurs these costs:
 
@@ -158,7 +158,7 @@ During the application development stage, only external direct costs of material
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-etzez7">
 
 Polar Inc.'s internal-use inventory system has been in service for two years. In Year 3, management approved and committed to funding a new module that lets the system forecast demand, a function it did not have before. During Year 3, Polar incurred these costs on the system:
 
@@ -211,7 +211,7 @@ Dr. Software Development Expense[x] 140,000
 Cr. Cash[a] 820,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-ajwqeu">
 
 Kodiak Corp. hired an outside consulting firm to help it build a custom inventory system for its own use. After the firm recommended a software package, management committed to funding the project and judged its completion probable. In Year 1, Kodiak paid the firm for these services:
 
@@ -250,7 +250,7 @@ Dr. Amortization Expense[x] 136,000
 Cr. Accumulated Amortization (Software)[ca] 136,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-xq3bdm">
 
 Polar Inc. is building a warehouse management system for its own use and has no plan to market it. Before choosing a design, Polar spent \$30,000 evaluating vendors and technologies. After the preliminary project stage ended, and management authorized and committed to funding the project, which it considered probable of completion, Polar incurred these costs:
 
@@ -277,7 +277,7 @@ Only three kinds of cost are capitalized for internal-use software: external dir
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-cyuv4v">
 
 Panda Industries capitalized \$720,000 of costs to develop a reporting system for its own use. On April 1, Year 1, all substantial testing was complete and the system was ready for its intended use. Because a move to new offices was delayed, Panda did not place the system in service until October 1, Year 1. Panda amortizes the system on a straight-line basis over 6 years with no residual value. What amount of amortization should Panda report for Year 1?
 
@@ -302,7 +302,7 @@ The exception is a module that cannot do anything on its own. If a module's func
 
 Suppose Bear Co. capitalizes \$240,000 for an inventory module that is ready on March 1, Year 1, and works on its own, and \$120,000 for a forecasting module that is ready on June 1 but can run only on data from a purchasing module that is ready on September 1. Each is amortized on a straight-line basis over 4 years. The inventory module is amortized from March 1: \$240,000 ÷ 4 × 10/12 = \$50,000 for Year 1. The forecasting module waits for the purchasing module and is amortized from September 1: \$120,000 ÷ 4 × 4/12 = \$10,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-7fmxh7">
 
 Grizzly Inc. is developing a sales system for its own use in two modules, each of which works on its own. It capitalized \$600,000 for the order-entry module, which was ready for its intended use on April 1, Year 1, and \$300,000 for the billing module, which was ready on October 1, Year 1. To avoid disrupting its year-end close, Grizzly plans to place the whole system in service on January 1, Year 2. Grizzly amortizes each module on a straight-line basis over 5 years with no residual value. What amount of amortization should Grizzly report for Year 1?
 
@@ -319,7 +319,7 @@ ASC 350-40 applies the amortization rule module by module: each module is amorti
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gr452t">
 
 Panda Industries is building a production planning system for its own use. Its scheduling module, capitalized at \$240,000, was ready for its intended use on May 1, Year 1, but it can operate only on data from the plant monitoring module, which was ready on September 1, Year 1. Panda will place the whole system in service on January 2, Year 2. Panda amortizes each module on a straight-line basis over 4 years with no residual value. What amount of amortization should Panda report for the scheduling module for Year 1?
 
@@ -365,7 +365,7 @@ ASU 2025-06 (issued September 2025) removes the project stages from ASC 350-40. 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-drtrmy">
 
 At December 31, Year 3, Bear Co. reviews three internal-use software projects. Changes in how Bear uses the two systems in service indicate that their carrying amounts may not be recoverable.
 
@@ -405,7 +405,7 @@ Cr. Software (Internal Use)[a] 140,000
 
 Grizzly keeps amortizing the remaining \$60,000 over the rest of the system's useful life.
 
-<MultipleChoice>
+<MultipleChoice id="q-vmt6td">
 
 Panda Industries finished a logistics system for its own use several years ago and had no plan to market it while developing it. The system's carrying amount was \$600,000 on January 1, Year 3, and Panda recorded \$150,000 of amortization for Year 3. On December 31, Year 3, after recording that amortization, Panda licensed the system to three other companies for \$520,000 in total and paid \$40,000 of sales commissions and reproduction costs. What amount of revenue should Panda recognize from the licenses in Year 3?
 
@@ -448,7 +448,7 @@ graph LR
 
 In practice, many companies reach technological feasibility only at the working-model stage, very close to release, so little is capitalized. On the exam, your job is to place each cost on the correct side of the two milestones.
 
-<MultipleChoice>
+<MultipleChoice id="q-jgj4wc">
 
 Grizzly Inc. is developing an accounting application to sell to small businesses. It uses a detailed program design, which it completed on May 31, Year 1, with all high-risk development issues resolved. It completed a working model on September 30, Year 1, and the product was available for general release on December 1, Year 1. Grizzly's Year 1 costs were:
 
@@ -481,7 +481,7 @@ A company that sells software does not always write every line itself. It may bu
 
 So a price paid to an outsider does not escape the milestone test. Suppose Bear Co. pays \$80,000 for a tax-calculation engine that has been fully designed, coded, and tested against its specifications, to build into a product it sells. Technological feasibility already exists, so the \$80,000 is capitalized with Bear's other software costs and amortized after the product's general release. If Bear had instead paid \$80,000 for a half-finished prototype with no other use, the payment would be research and development expense, just as Bear's own coding of a prototype would be. Costs Bear incurs afterward to finish the product follow the usual rule: expensed until technological feasibility, capitalized from then until general release.
 
-<MultipleChoice>
+<MultipleChoice id="q-xr8pfj">
 
 Grizzly Inc. develops accounting software to sell. During Year 1 it made three purchases:
 
@@ -516,7 +516,7 @@ Three kinds of cost are not capitalized as software:
 - Costs of **duplicating** the software, documentation, and training materials from the product masters, and of **physically packaging** the product, are inventory costs. They become cost of sales when the units are sold.
 - **Maintenance and customer support** after release are expensed.
 
-<MultipleChoice>
+<MultipleChoice id="q-875bxu">
 
 Kodiak Corp. develops a scheduling application to sell to customers. It does not prepare a detailed program design. It completed a working model, tested and confirmed to be consistent with the product design, on March 31, Year 1, and the product was available for general release on September 30, Year 1. Kodiak's Year 1 costs were:
 
@@ -602,7 +602,7 @@ Dr. Amortization Expense[x] 96,000
 Cr. Accumulated Amortization (Software)[ca] 96,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-xr7htw">
 
 Polar Inc. develops software to sell. It capitalized \$900,000 of costs incurred between technological feasibility and the product's general release on January 1, Year 1. At release, Polar estimated an economic life of 4 years and total gross revenue of \$3,000,000. Revenue was \$1,200,000 in Year 1 and \$360,000 in Year 2, and the estimate of total revenue did not change. What amount of amortization should Polar recognize for Year 2?
 
@@ -625,7 +625,7 @@ Estimates of future revenue rarely hold still. A competitor's launch can cut the
 
 Return to Bear Co.'s tax product. At the start of Year 2 its unamortized cost is \$144,000, with three years of economic life left. Suppose Year 2 revenue is \$360,000, as expected, but at the end of Year 2 Bear cuts its estimate of revenue for Years 3 and 4 from \$360,000 to \$240,000. The Year 2 ratio becomes \$360,000 ÷ (\$360,000 + \$240,000) = 60%, so the revenue-based amount is \$144,000 × 60% = \$86,400. That exceeds the straight-line \$48,000, so Year 2 amortization is \$86,400, and \$57,600 remains. A lower revenue estimate speeds up amortization, but it does not by itself mean the asset is impaired; the net realizable value test below still applies at each balance sheet date.
 
-<MultipleChoice>
+<MultipleChoice id="q-r4mdet">
 
 Kodiak Corp. capitalized \$700,000 of costs for a software product that it sells, which became available for general release on January 1, Year 1. At release, Kodiak estimated an economic life of 4 years and total gross revenue of \$2,000,000. Revenue was \$800,000 in Year 1 and \$300,000 in Year 2. At the end of Year 2, after a competitor released a similar product, Kodiak lowered its estimate of revenue for Years 3 and 4 to \$300,000. Kodiak expects future costs of completing and disposing of the product to be \$40,000. What amount of amortization should Kodiak recognize for Year 2?
 
@@ -653,7 +653,7 @@ Dr. Loss on Software Write-Down[lo] 70,000
 Cr. Capitalized Software Costs[a] 70,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-hreh97">
 
 Polar Inc. capitalized \$600,000 of costs for a software product it sells, which became available for general release on January 1, Year 1. At release, Polar estimated an economic life of 5 years and total gross revenue of \$2,000,000. Year 1 revenue was \$500,000. At December 31, Year 1, after a competitor releases a better product, Polar expects only \$400,000 of further revenue, with future costs of \$30,000 to sell and distribute the product and \$70,000 for maintenance and customer support. What amount should Polar report as the carrying amount of the capitalized software costs in its December 31, Year 1, balance sheet?
 
@@ -676,7 +676,7 @@ Year 1 amortization is the greater of the revenue-based amount, \$600,000 × (\$
 
 Capitalized internal-use software is reported with intangible assets or with property and equipment, and its amortization follows the function the software supports (for example, selling and administrative expense). Capitalized software to be sold is usually a separate noncurrent asset, and its amortization is charged to cost of sales or a similar expense. Impairment losses are reported in operating income, and costs incurred before technological feasibility are included in R&D expense.
 
-<MultipleChoice>
+<MultipleChoice id="q-w7upf6">
 
 Bear Co. has capitalized costs for two software products: an expense-reporting system that its administrative staff uses, and a tax preparation product that it sells to customers. In which income statement line should Bear report the amortization of the expense-reporting system and of the tax product, respectively?
 
@@ -711,7 +711,7 @@ The deciding question is always **purpose**. Software built for the company's ow
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-f9wpam">
 
 Polar Inc. is developing a purchasing system for its own use and has no plan to market it. The preliminary project stage ended on March 31, Year 1, and on April 1 management with the relevant authority committed to funding the project, which it judged probable of completion. The system was ready for its intended use on October 1, Year 1. Polar's Year 1 payroll costs included:
 
@@ -738,7 +738,7 @@ Payroll of employees who work directly on internal-use software is capitalized d
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jsgwf2">
 
 Bear Co. capitalized \$900,000 of costs for a customer service system for its own use. The system was ready for its intended use on January 1, Year 1, and Bear amortizes it on a straight-line basis over 6 years with no residual value. At December 31, Year 3, after recording Year 3 amortization, a change in how Bear uses the system indicates that its carrying amount may not be recoverable. The system's expected undiscounted future cash flows are \$390,000, and its fair value is \$300,000. Its remaining useful life is still 3 years. What amount of amortization should Bear recognize for Year 4?
 
@@ -755,7 +755,7 @@ Annual amortization was \$900,000 ÷ 6 = \$150,000, so the carrying amount at De
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gjpu9y">
 
 Panda Industries is developing a video game to sell to consumers. It does not prepare a detailed program design. Which of the following events establishes technological feasibility for the game, so that Panda begins capitalizing its development costs?
 
@@ -772,7 +772,7 @@ Under ASC 985-20, all costs incurred to establish technological feasibility are 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qtad4v">
 
 Panda Industries develops software both for its own use and to sell. In Year 1, it incurred these costs:
 
@@ -800,7 +800,7 @@ The two kinds of software follow different rules. For the internal-use system, d
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-cab93f">
 
 Bear Co. capitalized costs for an inventory system it developed for its own use and for a tax preparation product it developed to sell. When should Bear begin amortizing the inventory system and the tax product, respectively?
 
@@ -817,7 +817,7 @@ Amortization starts when each kind of software's capitalization period ends. Int
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vk7mu6">
 
 Polar Inc. capitalized \$1,000,000 of costs for a software product it sells, which became available for general release on January 1, Year 1. At release, Polar estimated an economic life of 4 years and total gross revenue of \$1,250,000. Year 1 revenue was \$500,000. At December 31, Year 1, after recording Year 1 amortization, a competitor's new product led Polar to cut its estimate of revenue for Years 2 through 4 to \$500,000, with \$140,000 of future costs of completing and disposing of the product, including customer support. Year 2 revenue was \$300,000, and Polar's estimate of \$200,000 of revenue for Years 3 and 4 did not change. What amount of amortization should Polar recognize for Year 2?
 
@@ -834,7 +834,7 @@ Year 1 amortization is the greater of \$1,000,000 × (\$500,000 ÷ \$1,250,000) 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nh7k6k">
 
 Bear Co. sells a tax preparation product and uses an expense-reporting system it developed for its own administrative staff. Its Year 2 software-related costs included:
 

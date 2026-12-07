@@ -58,7 +58,7 @@ EBITDA is **not** a GAAP measure and is **not** a substitute for operating cash 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-5fxsku">
 
 Bear Co. reported net income of \$240,000 and EBITDA of \$390,000 for Year 2. A lender reviewing Bear's results treats EBITDA as a measure of the cash that Bear's operations generate. Which of the following reduces Bear's cash flow from operating activities but does not reduce its EBITDA?
 
@@ -92,7 +92,7 @@ The catch is that management chooses what to exclude. An analyst should read the
 
 The definition matters for judging risk as well as performance. Lenders often write covenants in terms of **debt-to-EBITDA** (leverage) and **EBITDA-to-interest** (coverage). If Bear Co. has \$1,170,000 of debt, its leverage is \$1,170,000 ÷ \$390,000 = 3.0x on EBITDA but only about 2.5x (\$1,170,000 ÷ \$465,000) on Adjusted EBITDA, and its interest coverage is \$390,000 ÷ \$30,000 = 13.0x. Before deciding how close a company is to a covenant limit, check which definition the loan agreement uses.
 
-<MultipleChoice>
+<MultipleChoice id="q-qc722f">
 
 Grizzly Industries' loan agreement limits its ratio of total debt to EBITDA to 3.25. The agreement defines EBITDA as net income plus interest, income taxes, depreciation, and amortization, with no other adjustments. For Year 2, Grizzly reported the following (net income is after all of the expenses listed):
 
@@ -132,7 +132,7 @@ $$
 
 If Bear Co. holds \$195,000 of cash against its \$1,170,000 of debt, its net debt is \$975,000 and its net leverage is \$975,000 ÷ \$390,000 = 2.5x, compared with 3.0x on total debt. The more cash a company holds, the further apart the two ratios are, so when comparing companies, check which one each reports. Net leverage also moves with cash: paying a dividend raises net debt even though nothing new was borrowed.
 
-<MultipleChoice>
+<MultipleChoice id="q-ttxzwt">
 
 Polar Inc.'s credit agreement limits its ratio of net debt to EBITDA to 3.0. The agreement defines net debt as all borrowings, current and noncurrent, less unrestricted cash and cash equivalents, and defines EBITDA as net income plus interest, income taxes, depreciation, and amortization. For Year 2, Polar reported the following:
 
@@ -180,7 +180,7 @@ $$
 
 FCF is a common input to discounted cash flow valuation and to judging whether a dividend can be sustained.
 
-<MultipleChoice>
+<MultipleChoice id="q-6actuw">
 
 Kodiak Partners defines free cash flow as cash flow from operations less capital expenditures. For Year 2, it reported the following:
 
@@ -220,7 +220,7 @@ Both measures try to show sustainable earning power. **Core earnings** remove ga
 | Add: Restructuring charge (after tax) | \$20,000 |
 | **Adjusted Net Income** | **\$155,000** |
 
-<MultipleChoice>
+<MultipleChoice id="q-483xkr">
 
 Panda Industries reported net income of \$600,000 for Year 2, after income tax at 25%. Its pretax income included an \$80,000 gain on the sale of a warehouse, a \$120,000 impairment charge on a plant it closed, and \$50,000 of stock-based compensation expense, which Panda incurs every year. Panda defines adjusted net income as net income excluding nonrecurring gains and losses, net of tax. What adjusted net income should Panda report for Year 2?
 
@@ -251,7 +251,7 @@ Each company defines which stores are comparable, and the definition matters as 
 
 Strictly, same-store sales is not a non-GAAP financial measure under the SEC's definition when the underlying sales are measured under GAAP. That definition leaves out measures calculated only from GAAP amounts and operating data, such as same-store sales and sales per square foot, so the SEC treats them as operating metrics or key performance indicators. Analysts use them alongside the non-GAAP measures above.
 
-<MultipleChoice>
+<MultipleChoice id="q-uw84bs">
 
 Polar Inc. counts a store in same-store sales only if it was open for all of both years being compared. Its sales, in millions of dollars, were:
 
@@ -293,7 +293,7 @@ The SEC does not prohibit non-GAAP measures. It requires transparency, so that i
 
 Earnings releases furnished to the SEC on Form 8-K (Item 2.02) are not filed, but they must still meet the reconciliation, prominence, and purpose requirements. The staff positions in the last two rows come from the SEC staff's Compliance and Disclosure Interpretations (C&DIs) on non-GAAP measures, last revised in December 2022. For the exam, Item 10(e) of Regulation S-K is the rule to know, because Regulation S-K is one of the SEC references listed in the BAR blueprint.
 
-<MultipleChoice>
+<MultipleChoice id="q-g9775y">
 
 Grizzly Industries, a public company, plans to present non-GAAP measures in the MD&A section of its annual report on Form 10-K. For each measure, it will present the most directly comparable GAAP measure, a reconciliation to it, and a statement of why the measure is useful to investors. Which of the following presentations is permitted?
 
@@ -310,7 +310,7 @@ Item 10(e) of Regulation S-K does not ban non-GAAP measures in filings; it sets 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2j7mcr">
 
 Panda Industries, a public company, recorded restructuring charges in Year 1 and again in Year 3. In the MD&A section of its Year 3 annual report on Form 10-K, Panda plans to present adjusted operating income, which excludes the Year 3 restructuring charge, with a reconciliation to GAAP operating income and a statement of why the measure is useful to investors. Under Item 10(e) of Regulation S-K, which of the following is permitted?
 
@@ -337,7 +337,7 @@ The second kind is **individually tailored accounting**: an adjustment that chan
 
 For example, Grizzly Industries reports operating income of \$9 million, including a \$3 million gain on the sale of a warehouse and a \$2 million charge to close a plant, and expects neither to recur. Adjusted operating income of \$11 million, which adds back the charge but keeps the gain, is one-sided. Removing both items gives \$8 million (\$9 million - \$3 million + \$2 million), which treats them alike.
 
-<MultipleChoice>
+<MultipleChoice id="q-9tzc93">
 
 Panda Industries, a public company, reported operating income of \$40 million on revenue of \$310 million for Year 2. Operating income includes a \$6 million gain on the sale of a product line and a \$5 million charge to settle a lawsuit, and Panda does not expect either item to recur. Panda wants to present adjusted operating income that excludes nonrecurring items in its earnings release. What adjusted operating income treats the nonrecurring items consistently?
 
@@ -354,7 +354,7 @@ Excluding nonrecurring items consistently means removing gains as well as charge
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8x36xp">
 
 Bear Co., a public company, sells three-year software subscriptions that customers pay for in full at the start. Under GAAP, Bear recognizes subscription revenue ratably over the three years. Bear is drafting the non-GAAP measures for its earnings release, each with a reconciliation to the most directly comparable GAAP measure. Which of the following measures would the SEC staff most likely view as substituting an individually tailored accounting method for GAAP?
 
@@ -379,7 +379,7 @@ The guidance also covers changes. When a company changes how it calculates or pr
 
 For example, if Polar Inc. starts counting a store in same-store sales after 12 months of operation, instead of once it has been open for all of both years compared, it should disclose the new definition, the reason for it, and its effect on reported growth, and consider recasting the prior year's figure on the new basis.
 
-<MultipleChoice>
+<MultipleChoice id="q-zn68v8">
 
 Sloth Security, a public company, reports the number of monitored homes as a key performance indicator in MD&A in its annual report on Form 10-K. For Year 3, Sloth began counting homes in a free 30-day trial, which it had excluded in Years 1 and 2. The change raised the Year 3 count by 4%. Under the SEC's guidance on metrics in MD&A, what should Sloth consider doing?
 
@@ -413,7 +413,7 @@ Non-financial measures track the customers, employees, and operations that produ
 | **Service** | Ticket Response Time | Average time from a customer inquiry to the first response |
 | **Quality** | Defect Rate | $\text{Defective Units} \div \text{Total Units Produced} \times 100$ |
 
-<MultipleChoice>
+<MultipleChoice id="q-ec749u">
 
 Cub Entertainment asked 800 customers how likely they were, on a scale of 0 to 10, to recommend its streaming service. It counts scores of 9 or 10 as promoters, 7 or 8 as passives, and 0 to 6 as detractors. Of the 800 customers, 360 were promoters, 240 were passives, and 200 were detractors. Cub's customer retention rate for the year was 90%. What is Cub's net promoter score?
 
@@ -465,7 +465,7 @@ $$
 
 Note that 9% turnover in one quarter would be roughly 36% for a full year, which would be high for most industries.
 
-<MultipleChoice>
+<MultipleChoice id="q-ktv5dc">
 
 Sloth Security had 4,000 subscribers at the start of Year 2. During the year it signed 900 new subscribers, and it ended the year with 4,300. Its net promoter score rose from 32 to 41 over the same period. What was Sloth Security's customer retention rate for Year 2?
 
@@ -482,7 +482,7 @@ The retention rate is (ending customers - new customers) ÷ starting customers =
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-echbt9">
 
 Polar Inc.'s distribution center had 180 employees on January 1, Year 2, and 220 on December 31, Year 2. During the year, 30 employees left and 70 were hired. Polar measures turnover against average headcount. What was the distribution center's employee turnover rate for Year 2?
 
@@ -511,7 +511,7 @@ $$
 
 Grizzly Industries made 50,000 units in Q1 with 25,000 labor hours and 100,000 pounds of material. In Q2 a new cutting machine let it make another 50,000 units with only 20,000 hours, but the machine wastes more material, so it used 110,000 pounds. At Q2 prices of \$20 an hour and \$4 a pound, Q1's inputs cost \$500,000 + \$400,000 = \$900,000 and Q2's cost \$400,000 + \$440,000 = \$840,000. Labor productivity rose 25%, from 2.0 to 2.5 units per hour, but TFP rose only about 7%, from 55.6 to 59.5 units per \$1,000 of input. For simplicity, the example counts only labor and material; a full measure would also count the cost of the machine itself.
 
-<MultipleChoice>
+<MultipleChoice id="q-qtj73x">
 
 Panda Industries' assembly plant made 24,000 cabinets in each of Year 1 and Year 2. In Year 1 its employees built the cabinet doors; in Year 2 Panda bought finished doors from a supplier instead. Direct labor hours fell from 12,000 to 9,600, and the plant's defect rate was unchanged. Which conclusion about the plant's productivity is best supported?
 
@@ -528,7 +528,7 @@ Labor productivity is 24,000 ÷ 12,000 = 2.0 cabinets per hour in Year 1 and 24,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-htwfdy">
 
 Moon Bear Outdoors makes camp stoves and measures total factor productivity on two inputs, direct labor and steel. Its results were:
 
@@ -589,7 +589,7 @@ When a question presents a balanced scorecard, look for **conflicting signals** 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-4n45gy">
 
 Panda Industries' balanced scorecard for Year 2 showed the following results:
 
@@ -637,7 +637,7 @@ Tracing the chain shows management which operational levers matter most and wher
 | Compare with peers | Benchmarked EBITDA margins, turnover rates, NPS |
 | Evaluate dividend sustainability | FCF relative to dividend payments |
 
-<MultipleChoice>
+<MultipleChoice id="q-w378y9">
 
 Polar Inc.'s strategy is to win more grocery chain customers by filling their orders faster and more completely than its competitors. It is building a balanced scorecard around that strategy. Which of the following measures belongs in the internal process perspective?
 
@@ -688,7 +688,7 @@ The normalizing step deserves care. Before comparing, make sure **accounting pol
 
 Bear Co. trails the industry on all four measures (pp means percentage points). The measures are probably connected: high turnover means a less experienced workforce, which can explain both the higher defect rate and the weaker retention. Management would likely start with workforce stability before expecting the other measures to improve.
 
-<MultipleChoice>
+<MultipleChoice id="q-euw64x">
 
 Bear Co. is starting a benchmarking program. Which of the following is an example of functional benchmarking?
 
@@ -717,7 +717,7 @@ $$
 
 Suppose Bear Co. owns its stores and reports EBITDA of \$500,000 on revenue of \$2,000,000, a 25% margin. Polar Inc. has the same revenue but rents its stores under operating leases costing \$120,000 a year, and reports EBITDA of \$380,000, a 19% margin. Bear seems to outperform by 6 percentage points. On an EBITDAR basis the two match: Polar's EBITDAR is \$500,000, a 25% margin, and Bear's equals its EBITDA because it pays no rent. The gap was lease accounting, not performance.
 
-<MultipleChoice>
+<MultipleChoice id="q-9ggwgw">
 
 Sun Bear Co. operates restaurants. For Year 2 it reported revenue of \$4,000,000 and net income of \$200,000. Its income statement also included the following:
 
@@ -764,7 +764,7 @@ If GAAP net income is falling while adjusted EBITDA is rising, look closely at t
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-3b6bcx">
 
 Bear Co. and Cub Entertainment each reported EBITDA of \$20 million for Year 2, and their interest expense was similar. Bear, which runs a fleet of delivery trucks, recorded \$12 million of depreciation and spent \$14 million on new trucks and equipment. Cub recorded \$2 million of depreciation and amortization and spent \$1 million on equipment. Which of the following conclusions is best supported?
 
@@ -787,7 +787,7 @@ EBITDA leaves out depreciation and amortization, the cost of using up long-lived
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-mmteqf">
 
 Cub Entertainment reported EBITDA of \$900,000 for Year 2. During the year it paid interest of \$70,000 and income taxes of \$150,000 in cash, equal to its interest and income tax expense, and its working capital other than cash increased by \$60,000, mostly from higher accounts receivable. Cub had no other noncash items. It spent \$250,000 on equipment and paid \$100,000 of dividends. What is Cub's free cash flow for Year 2?
 
@@ -804,7 +804,7 @@ EBITDA is not a measure of cash flow, so start by converting it to cash flow fro
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-x8brep">
 
 Grizzly Industries, a public company, plans to present adjusted EBITDA, with a reconciliation to net income, in four places during Year 2. In which of them is Grizzly subject to Regulation G but not to the requirement to present net income with equal or greater prominence?
 
@@ -821,7 +821,7 @@ Regulation G applies whenever a public company discloses a non-GAAP measure publ
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-9dzngg">
 
 Sloth Security benchmarks ticket response time, the average time from a customer inquiry to the first response, across its three regions. Its results for the first quarter were:
 
@@ -846,7 +846,7 @@ Ticket response time is an average over tickets, so the regional averages are we
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-brr7z4">
 
 Panda Industries' balanced scorecard sets a target, in its learning and growth perspective, of employee turnover of no more than 15% a year. In the first quarter of Year 2, 12 employees left its plant. Headcount was 150 at the start of the quarter and 170 at the end. If turnover continues at the first-quarter rate, which assessment is best supported?
 
@@ -863,7 +863,7 @@ The turnover rate is separations ÷ average headcount: 12 ÷ ((150 + 170) ÷ 2) 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vnxb8d">
 
 Bear Co. reported net income of \$500,000 and cash flow from operations of \$900,000 for Year 2. It spent \$650,000 on capital expenditures to maintain and expand its delivery fleet and paid \$300,000 of dividends. It has reported similar amounts in each of the last three years. Which conclusion about Bear's dividend is best supported?
 
@@ -880,7 +880,7 @@ Dividend sustainability is judged by comparing free cash flow with the dividend.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ee8jtn">
 
 Bear Co. and Panda Industries each had revenue of \$1,000,000 for Year 2, and each uses identical equipment that cost \$600,000. Bear depreciates its equipment straight-line over 5 years and Panda over 10 years, with no salvage value. Bear reported operating income of \$100,000 and Panda \$160,000, and neither has amortization expense. An analyst benchmarking the two wants to compare their operating performance. Which conclusion is best supported?
 
@@ -897,7 +897,7 @@ Benchmarking requires normalizing for accounting policies before comparing. Bear
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-g74azw">
 
 Polar Inc., a public company, reported the following, in thousands of dollars:
 

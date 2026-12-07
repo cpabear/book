@@ -43,7 +43,7 @@ A typical excerpt:
 >
 > _Revenue Recognition:_ Revenue is recognized when control of goods or services transfers to the customer, in an amount that reflects the consideration the Company expects to be entitled to in exchange for those goods or services.
 
-<MultipleChoice>
+<MultipleChoice id="q-8ejh5x">
 
 Bear Co. is drafting the notes to its Year 2 financial statements. Which of the following should Bear include in its summary of significant accounting policies?
 
@@ -83,7 +83,7 @@ The inventory note shows the composition of inventory (raw materials, work in pr
 >
 > During the year, the Company recognized a write-down of \$15,000 to reduce finished goods inventory to net realizable value, recorded in cost of goods sold.
 
-<MultipleChoice>
+<MultipleChoice id="q-n2jajj">
 
 Grizzly Inc. uses the first-in, first-out (FIFO) method. Its draft inventory note at December 31, Year 2, lists the following components, all at cost:
 
@@ -124,7 +124,7 @@ The PP&E note shows balances by major class, accumulated depreciation, depreciat
 >
 > Depreciation expense was \$155,000 for the year ended December 31.
 
-<MultipleChoice>
+<MultipleChoice id="q-bzab8q">
 
 Bear Co.'s draft property, plant, and equipment note at December 31, Year 2, shows the following:
 
@@ -161,7 +161,7 @@ The \$130,000 in the note should also match depreciation expense in the income s
 
 The debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined **maturities of long-term debt for each of the five years** after the balance sheet date (ASC 470). If Polar Inc. owes \$500,000 on a note payable in five equal annual installments, its note shows \$100,000 maturing in each of the next five years, and the balance sheet should show \$100,000 as current. A lessee gives a similar **maturity analysis** of its lease liabilities (ASC 842): the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized.
 
-<MultipleChoice>
+<MultipleChoice id="q-cqzrup">
 
 At December 31, Year 2, Bear Co.'s long-term debt consists of the following:
 
@@ -198,7 +198,7 @@ For assets and liabilities measured at fair value, ASC 820 requires disclosure o
 
 Level 3 measurements carry the most extra disclosure. For recurring Level 3 measurements, entities disclose the changes in the balance during the period (a full rollforward, for public entities), including transfers into and out of Level 3, and quantitative information about the significant unobservable inputs. The fair value measurement chapter covers the hierarchy in depth.
 
-<MultipleChoice>
+<MultipleChoice id="q-csghe3">
 
 Polar Co. measures each of the following at fair value on a recurring basis. Which measurement should Polar classify as Level 2 in its fair value disclosures?
 
@@ -215,7 +215,7 @@ Level 1 inputs are unadjusted quoted prices in active markets for identical item
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hkujt6">
 
 Polar Co., a public business entity, holds investments that it measures at fair value on a recurring basis using significant unobservable inputs (Level 3). Its Level 3 balance and activity for Year 2 were:
 
@@ -259,7 +259,7 @@ The hierarchy table covers items measured at fair value. Many financial instrume
 
 Polar Co., a public business entity, holds held-to-maturity bonds with an amortized cost of \$300,000 and a fair value of \$290,000, based on quoted prices for similar bonds. It also owes bonds payable with a carrying amount of \$1,000,000 and a fair value of \$1,040,000. Its balance sheet reports the investment at \$300,000 and the debt at \$1,000,000. Its notes disclose the two fair values, \$290,000 and \$1,040,000, as Level 2 measurements, separately from the table of items measured at fair value on a recurring basis. A private company holding the same instruments would report the same balance sheet amounts and could leave the fair values out.
 
-<MultipleChoice>
+<MultipleChoice id="q-mjetyc">
 
 At December 31, Year 2, Kodiak Corp., a public business entity, holds corporate bonds that it classifies as held to maturity. The bonds have a face amount of \$500,000, an amortized cost of \$480,000, and a fair value of \$465,000 based on quoted prices for similar bonds. The decline in fair value is due to a rise in market interest rates, and Kodiak expects no credit losses on the bonds. What amounts should Kodiak report for the bonds in its December 31, Year 2, balance sheet and disclose as their fair value in its notes, respectively?
 
@@ -301,7 +301,7 @@ Dr. Loss from litigation[lo]     350,000
 
 [Contingencies and Commitments](../liabilities/contingencies-and-commitments.md) covers the recognition rules in full.
 
-<MultipleChoice>
+<MultipleChoice id="q-yde2rg">
 
 At December 31, Year 2, Panda Industries is a defendant in two lawsuits. In the first, counsel believes a loss is probable and estimates it at \$200,000 to \$500,000, with no amount in the range a better estimate than any other. In the second, counsel believes a \$250,000 loss is reasonably possible but not probable. Panda is also the plaintiff in a suit against a supplier, and counsel believes it is probable that Panda will be awarded \$150,000. What amount should Panda accrue as a liability for loss contingencies at December 31, Year 2?
 
@@ -345,7 +345,7 @@ The research credit and the nondeductible fines exceed \$10,500, so each is desc
 
 ASU 2023-09 also removed two older disclosures: the estimated range of reasonably possible changes in unrecognized tax benefits over the next 12 months, and the cumulative amount of temporary differences for which no deferred tax liability is recognized on investments in subsidiaries and joint ventures. If a practice question shows either one as required, it is testing the old rules.
 
-<MultipleChoice>
+<MultipleChoice id="q-a7rmm5">
 
 Polar Co., a public business entity, reported pretax income from continuing operations of \$3,000,000 for Year 2, income tax expense of \$780,000, and income taxes paid of \$700,000. The federal statutory income tax rate is 21%. In the tabular rate reconciliation that Polar must present, what is the smallest reconciling item outside the eight required categories that Polar must present as a separate line?
 
@@ -362,7 +362,7 @@ Polar's reconciliation starts with tax at the statutory rate, \$630,000 (\$3,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tr98db">
 
 Kodiak Corp. is a private company, not a public business entity, and applies the current income tax disclosure requirements. Which of the following must Kodiak disclose in the income tax note to its Year 2 financial statements?
 
@@ -391,7 +391,7 @@ Public entities report information about their **operating segments** under ASC 
 
 Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. ASC 850 requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
 
-<MultipleChoice>
+<MultipleChoice id="q-a29hv4">
 
 Grizzly Inc. leases its headquarters building from the spouse of its chief executive officer. Grizzly paid \$90,000 of rent in Year 2, about half the market rent for similar space, and owed \$15,000 of rent at December 31, Year 2. Which of the following should Grizzly disclose in the notes to its Year 2 financial statements?
 
@@ -414,7 +414,7 @@ Not every dealing with a related party needs a note. ASC 850 excludes compensati
 
 The rule also reaches past transactions. When the entity and another entity are under common ownership or management control, and that control could make the entity's operating results or financial position significantly different from what they would be if the two were independent, the entity discloses the nature of the control relationship even if no transactions took place between them. If one investor controls both Grizzly Inc. and a competing distributor and could steer business from one to the other, Grizzly discloses the relationship, even in a year with no sales between the two.
 
-<MultipleChoice>
+<MultipleChoice id="q-5khand">
 
 Kodiak Corp. prepares consolidated financial statements that include its wholly owned subsidiary. The investor that controls Kodiak also controls a company that competes with Kodiak, and the investor could shift customers between the two. Kodiak had no transactions with the competitor in Year 2. Which of the following should Kodiak disclose as a related party matter in its Year 2 consolidated financial statements?
 
@@ -441,7 +441,7 @@ Besides disaggregating revenue into categories, which the [revenue recognition](
 
 On January 1, Year 1, Bear Co. signs a four-year contract to service a customer's equipment for \$400,000, a single performance obligation satisfied evenly over time, and collects \$150,000 at signing. At December 31, Year 1, Bear has recognized \$100,000 of revenue and reports a \$50,000 contract liability. Its remaining performance obligation is \$300,000 (\$400,000 - \$100,000), of which \$100,000 is expected to be recognized within one year. The \$300,000 includes the \$50,000 already collected.
 
-<MultipleChoice>
+<MultipleChoice id="q-j5h2d7">
 
 On July 1, Year 1, Panda Industries, a public business entity, signed a three-year contract to maintain a customer's equipment for \$540,000. The maintenance is a single performance obligation satisfied evenly over time. The customer paid \$180,000 at signing and will pay \$180,000 on each of July 1, Year 2, and July 1, Year 3. Panda also has 12-month cleaning contracts with \$60,000 of transaction price still unsatisfied at December 31, Year 1, and it elects the practical expedient for contracts with an original expected duration of one year or less. What amount should Panda disclose as the transaction price allocated to its remaining performance obligations at December 31, Year 1?
 
@@ -458,7 +458,7 @@ Panda recognized \$540,000 × 6/36 = \$90,000 of revenue in Year 1, leaving \$45
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qh8y4e">
 
 Polar Co., a public business entity, sells one-year support plans that customers pay for in advance. Its contract liability for the plans was \$120,000 at January 1, Year 2, all for coverage that ends during Year 2. During Year 2, Polar collected \$300,000 for new and renewed plans, and its contract liability was \$140,000 at December 31, Year 2. No plans were canceled or refunded. What amount should Polar disclose as revenue recognized in Year 2 that was included in the contract liability balance at the beginning of the year?
 
@@ -493,7 +493,7 @@ ASC 275 requires four kinds of disclosure that help readers judge how exposed th
 >
 > Approximately 35% of the Company's revenue for the year ended December 31 was derived from a single customer. As of December 31, the accounts receivable balance due from this customer was \$420,000. The loss of this customer would have a material adverse effect on the Company's operations.
 
-<MultipleChoice>
+<MultipleChoice id="q-wn8tpb">
 
 Kodiak Corp. is preparing the risks and uncertainties disclosures for its Year 2 financial statements. Which of the following situations most likely requires Kodiak to disclose a concentration?
 
@@ -518,7 +518,7 @@ ASC 275 also settles the likelihood test for two common situations. It is always
 
 Panda Industries has 2,000 employees. Union contracts cover 1,200 of them, and the contract covering 500 of those expires eight months after year-end. Panda discloses that 60% of its labor force (1,200 ÷ 2,000) is covered by collective bargaining agreements and that 25% (500 ÷ 2,000) is covered by an agreement expiring within one year.
 
-<MultipleChoice>
+<MultipleChoice id="q-kqgdxq">
 
 At December 31, Year 2, Grizzly Inc. has 2,500 employees, and the share of its workforce in unions makes it vulnerable to a severe near-term impact. Two collective bargaining agreements cover 1,500 of the employees. One, covering 400 employees with annual wages of \$24 million, expires on October 31, Year 3; the other, covering 1,100 employees, expires on December 31, Year 5. What percentage should Grizzly disclose as the share of its labor force covered by a collective bargaining agreement that will expire within one year?
 
@@ -548,7 +548,7 @@ If substantial doubt is raised, management considers its plans, such as selling 
 
 Either way, the statements are still prepared on the going concern basis. The liquidation basis applies only when liquidation is imminent.
 
-<MultipleChoice>
+<MultipleChoice id="q-2f67qn">
 
 Polar Co.'s financial statements for the year ended December 31, Year 1, will be issued on April 10, Year 2. Polar has a \$3,000,000 note payable due on February 28, Year 3, and its forecasts show that it will not have the cash to repay the note. Polar has no other debt due before Year 4. Through what date must Polar's management evaluate whether there is substantial doubt about Polar's ability to continue as a going concern?
 
@@ -565,7 +565,7 @@ The going concern evaluation covers one year after the date the financial statem
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-srbv32">
 
 At December 31, Year 2, Grizzly Inc. cannot repay a \$4,000,000 bank loan due on September 30, Year 3, and its lender has refused to extend it. These conditions raise substantial doubt about Grizzly's ability to continue as a going concern. Grizzly's statements will be issued on March 15, Year 3. Management intends to sell a warehouse to raise the cash, but the board has not approved the sale, and no buyer has been found. What should Grizzly's notes to its Year 2 financial statements include?
 
@@ -595,7 +595,7 @@ Subsequent events occur **after the balance sheet date** but **before the financ
 
 If Grizzly Inc.'s main warehouse burns down on January 25, an estimated \$2,000,000 loss, nothing is adjusted in the December 31 statements, but a note describes the fire and its estimated effect. The subsequent events chapter covers the rules and examples in depth.
 
-<MultipleChoice>
+<MultipleChoice id="q-kh82hk">
 
 Kodiak Corp.'s financial statements for the year ended December 31, Year 1, were issued on March 1, Year 2. At December 31, Year 1, Kodiak had accrued a \$150,000 liability for a lawsuit filed against it in Year 1. In January and February, Year 2:
 
@@ -638,7 +638,7 @@ Gain contingencies are never accrued before realization. Remote loss contingenci
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-eg9gvv">
 
 An accountant is reviewing the draft notes to Bear Co.'s December 31, Year 2, financial statements against the statements themselves. Which of the following is an inconsistency that Bear must correct?
 
@@ -689,7 +689,7 @@ Cub Entertainment has the following situations at its December 31 year-end (fina
 
 </details>
 
-<MultipleChoice>
+<MultipleChoice id="q-cnq37j">
 
 Kodiak Corp.'s financial statements for the year ended December 31, Year 2, will be issued on March 15, Year 3. An unfavorable outcome is probable in a lawsuit filed against Kodiak in Year 2, and counsel estimates the loss at \$100,000 to \$400,000, with \$300,000 the best estimate. On January 20, Year 3, a customer declared bankruptcy because of financial difficulties that began before year-end; its \$60,000 balance was outstanding at December 31, Year 2, and Kodiak had provided no allowance for it.
 
@@ -714,7 +714,7 @@ Kodiak accrues the lawsuit at \$300,000 and discloses its nature, and it recogni
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-fmne66">
 
 Kodiak Corp. leases its stores under operating leases. At December 31, Year 2, it reports operating lease liabilities of \$165,000 and right-of-use assets of \$158,000. Its maturity analysis shows undiscounted lease payments of \$30,000 in each of Years 3 through 7 and \$60,000 in total for the years after Year 7. What amount should Kodiak show in the maturity analysis as the interest that reconciles the undiscounted payments to the lease liabilities?
 
@@ -731,7 +731,7 @@ The maturity analysis shows the undiscounted payments for each of the next five 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tf6udb">
 
 At December 31, Year 2, Bear Co.'s long-term debt consists of a \$600,000 note payable in five equal annual installments of \$120,000, the first due on December 31, Year 3, and a \$400,000 bank loan due in full on June 30, Year 8. At year-end, Bear violated a covenant in the bank loan agreement, which makes the loan callable by the bank on demand. The bank has not waived its right to demand repayment, and the violation does not affect the installment note. What amount of this debt should Bear report as a current liability in its December 31, Year 2, balance sheet?
 
@@ -748,7 +748,7 @@ Debt that is callable at the balance sheet date because of a covenant violation 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qryfss">
 
 Polar Co., a public business entity, holds the following financial assets at December 31, Year 2:
 
@@ -773,7 +773,7 @@ The table of recurring fair value measurements lists the items carried at fair v
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jde7bw">
 
 At December 31, Year 2, Bear Co. faces each of the following matters. In every case, Bear judges the chance of a loss to be remote. Which of the matters must Bear disclose in the notes to its Year 2 financial statements?
 
@@ -790,7 +790,7 @@ Loss contingencies are accrued when probable and reasonably estimable, disclosed
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gkpf3n">
 
 Bear Co., a public business entity, reports pretax income from continuing operations of \$2,000,000 for Year 2, and it paid income taxes of \$400,000 during the year. Its tabular rate reconciliation starts with tax at the 21% federal statutory rate and includes the following reconciling items:
 
@@ -815,7 +815,7 @@ Tax at the statutory rate is \$420,000 (\$2,000,000 × 21%). State and local tax
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-u3wj8a">
 
 Kodiak Corp. is preparing the risks and uncertainties disclosures for its December 31, Year 2, financial statements. Which of the following estimates must Kodiak disclose as a significant estimate?
 
@@ -832,7 +832,7 @@ ASC 275 requires disclosure of an estimate when it is at least reasonably possib
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vs884g">
 
 Panda Industries' financial statements for the year ended December 31, Year 1, will be issued on March 31, Year 2. Panda was in sound financial condition at year-end. On February 15, Year 2, an uninsured fire destroyed Panda's only plant, which had a carrying amount of \$6,000,000. Without the plant, Panda cannot repay \$5,000,000 of bank loans due in December, Year 2, and management has no approved plan to obtain other financing. How should Panda report these matters in its Year 1 financial statements?
 

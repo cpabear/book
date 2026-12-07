@@ -26,7 +26,7 @@ A **business process** is the set of activities that turns an economic event int
 
 The controls inside these flows are what the blueprint calls **transaction-level controls**. SAS 145 calls them **information-processing controls**, also known as transaction controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. Entity-level controls such as the tone at the top work differently, by making process controls more reliable (see [Understanding the Entity and Its Environment](../audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment.md#internal-control-and-the-it-environment)).
 
-<MultipleChoice>
+<MultipleChoice id="q-mztkq3">
 
 Under AU-C 315, as revised by SAS 145, which of the following is an information-processing control at Grizzly Inc.?
 
@@ -43,7 +43,7 @@ SAS 145 calls the transaction-level controls inside a business process informati
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mfja5x">
 
 Bear Co.'s ERP rejects any sales order without a valid customer number, and a clerk compares each day's shipping documents with the invoices the ERP created. Under AU-C 315, as revised by SAS 145, both are information-processing controls, which directly address risks to the integrity of information. What does the integrity of information mean in that definition?
 
@@ -78,7 +78,7 @@ The auditor does not document every process the entity runs. The work starts fro
 
 When part of a process runs at a service organization, such as a payroll provider, the understanding includes the provider's controls and the user entity controls that complement them (see [SOC Reports](./soc-reports.md#complementary-user-entity-controls)).
 
-<MultipleChoice>
+<MultipleChoice id="q-25gvum">
 
 Panda Industries outsources payroll to a service organization that maintains employee pay rates, calculates pay and withholdings, and issues payments. Payroll expense is a significant class of transactions for Panda. What should the auditor's understanding of the payroll process include?
 
@@ -95,7 +95,7 @@ The auditor starts from the significant classes of transactions and asks which p
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jjdptr">
 
 Ursa Security runs many business processes, including order to cash, purchase to pay, payroll, an employee training program, and the scheduling of building maintenance. Its auditor is deciding which processes to understand and document as part of risk assessment. Which approach should the auditor take?
 
@@ -116,7 +116,7 @@ The auditor does not document every process the entity runs. The work starts fro
 
 The blueprint asks for the data flows that **directly or indirectly** affect the financial statements. A direct flow carries data that becomes an amount, such as an invoice posting to revenue. An indirect flow supplies data that other steps rely on: the price master file that sets every invoice price, the credit limits that drive the credit check, the aging used to estimate the allowance, or the sales-by-product report behind the revenue disaggregation note. Indirect flows are easy to miss because no journal entry comes from them, yet a wrong credit limit or a stale price file can misstate thousands of transactions. The auditor also maps the **hand-offs**, where data moves between people or systems (a nightly interface, a file upload, a spreadsheet re-keyed into the ledger), because that is where transactions get lost, duplicated, or changed.
 
-<MultipleChoice>
+<MultipleChoice id="q-ycw8ks">
 
 Grizzly Inc.'s auditor is mapping the data flows in Grizzly's order-to-cash process. Which of the following is an indirect data flow?
 
@@ -133,7 +133,7 @@ A direct data flow carries data that becomes an amount in the financial statemen
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zgju5x">
 
 Kodiak Corp.'s warehouse management system records each shipment. Each evening, a billing clerk exports the day's shipments to a spreadsheet, adds freight charges, and keys the totals into the billing system, which creates the invoices and posts them to the general ledger automatically. The automatic posting has run without error for years. At which point in this flow are shipments most likely to be lost, duplicated, or changed?
 
@@ -154,7 +154,7 @@ The auditor maps the data flows that directly or indirectly affect the statement
 
 One process is significant in every audit: **financial close and reporting**, which covers how transaction totals reach the general ledger, how journal entries are initiated, authorized, recorded, and processed, and how the statements and disclosures are prepared. Under AU-C 315, controls over journal entries are always among the controls the auditor must identify and evaluate, because management override usually works through entries made outside the normal flow (see [Limitations of Controls and Management Override](./limitations-of-controls-and-management-override.md#1-test-the-appropriateness-of-journal-entries-and-other-adjustments)). In an integrated audit, AS 2201 requires the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the IT involved, who participates, and the types of adjusting and consolidating entries.
 
-<MultipleChoice>
+<MultipleChoice id="q-r4n5k3">
 
 The auditor of Ursa Security, a nonissuer, plans a substantive approach for every account and does not plan to test the operating effectiveness of any control. Under AU-C 315, which of the following controls must the auditor nonetheless identify and evaluate for design and implementation?
 
@@ -171,7 +171,7 @@ Under AU-C 315, the auditor identifies the controls that address risks of materi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-as3rck">
 
 Polar Inc. is an issuer, and its auditor is performing an integrated audit. Polar's controller prepares the consolidated financial statements from the general ledger in a set of spreadsheets and records several topside consolidating entries each quarter. Under AS 2201, what must the auditor evaluate about Polar's period-end financial reporting process?
 
@@ -196,7 +196,7 @@ The three inputs map neatly to what could go wrong. The **method** is the measur
 
 **Example:** Sloth Security's allowance spreadsheet applies a loss rate to each aging category. A staff accountant agrees the aging report's total to the receivables control account before using it, the formulas are locked, the CFO approves the loss rates and their adjustment for the economic forecast each quarter, and the controller compares last year's allowance with the write-offs that followed.
 
-<MultipleChoice>
+<MultipleChoice id="q-cqjx92">
 
 Bear Co. estimates its allowance for credit losses in a spreadsheet by applying a loss rate to each aging category of the receivables aging report that its ERP produces at month-end. Which control most directly addresses the risk that the data used in the estimate are incomplete?
 
@@ -213,7 +213,7 @@ AU-C 540 requires the auditor to understand how management makes its estimates, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-p67dq5">
 
 Panda Industries estimates its allowance for credit losses by sorting receivables into aging categories, applying a historical loss rate to each category in a spreadsheet, and adjusting the rates for management's forecast of economic conditions. In understanding this process under AU-C 540, which of the following is an assumption?
 
@@ -261,7 +261,7 @@ flowchart TD
 
 Even this small chart raises the right questions. What happens to goods that arrive without a purchase order? Can the AP clerk who investigates an exception simply override the match? How are goods received but not yet invoiced accrued at month-end? A good flowchart is a list of questions for the walkthrough.
 
-<MultipleChoice>
+<MultipleChoice id="q-j98ss2">
 
 While reviewing the flowchart of Panda Industries' purchasing process before the walkthrough, the auditor notes that the decision "Invoice agrees to PO and receiving report?" has a "Yes" branch leading to the payables subledger but no "No" branch. What should the auditor most likely do next?
 
@@ -278,7 +278,7 @@ A flowchart makes gaps visible: a document that goes nowhere, a decision with no
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zxzgf4">
 
 Grizzly Inc.'s auditor is drawing a flowchart of the payroll process with the standard symbols. In the process, a payroll clerk enters approved time sheets, the system looks up each employee's pay rate in the employee master file, and the payroll manager decides whether to release the payroll run. Which symbol should represent the employee master file?
 
@@ -313,7 +313,7 @@ A **walkthrough** follows a transaction from origination through the entity's pr
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-w9fy3n">
 
 Polar Inc. is an issuer, and its auditor is performing an integrated audit. Polar's internal audit department has prepared detailed walkthroughs of each significant process. How may the auditor meet AS 2201's requirement to understand the flow of transactions and identify the points at which a material misstatement could arise?
 
@@ -330,7 +330,7 @@ In an integrated audit, AS 2201 paragraph .34 requires the auditor to understand
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zumwrq">
 
 Panda Industries is a nonissuer. Its auditor has identified the controls in Panda's revenue process that address risks of material misstatement at the assertion level, and plans a fully substantive approach with no reliance on any of them. Which of the following is correct about the auditor's work on those controls under AU-C 315?
 
@@ -358,7 +358,7 @@ Under AU-C 315, the auditor identifies the controls that address risks of materi
 
 At each point where important processing occurs, the standards direct the auditor to ask personnel what the prescribed procedures and controls require. These **probing questions** turn a walkthrough from a tour into an evaluation of design: "What do you do if the documents do not match?" "What happens when the nightly interface fails?" "Who does this review when you are on vacation?" "Can anyone change this field after approval?" "What other kinds of orders come through here?" The answers show where a necessary control is missing or poorly designed, and they reveal transaction types that one sample transaction cannot show.
 
-<MultipleChoice>
+<MultipleChoice id="q-ykf87q">
 
 Kodiak Corp.'s ERP is set to hold any sales order that would take a customer's balance over its credit limit until the credit manager releases it. During the walkthrough, the credit manager describes this automated control. Which procedure would best corroborate her description?
 
@@ -375,7 +375,7 @@ A walkthrough corroborates inquiry at each control point by inspecting evidence 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-sbgd4e">
 
 Polar Inc.'s auditor is planning a walkthrough of Polar's sales process. Which approach follows the steps of a walkthrough?
 
@@ -402,7 +402,7 @@ A walkthrough can confirm the auditor's understanding of the flow, show what cou
 | Walkthrough required? | No, but usually the practical way to go beyond inquiry | No in a financial statement audit; in an integrated audit the paragraph .34 objectives are required, and walkthroughs are the usual way to meet them |
 | Walkthrough as evidence of operating effectiveness | Only for an automated control, if the procedures meet the requirements of a test of controls and general IT controls provide for its consistent operation | Might be enough for a lower-risk control, depending on the procedures performed and their results |
 
-<MultipleChoice>
+<MultipleChoice id="q-vrcw53">
 
 In a walkthrough, an auditor observes a supervisor perform one month's review of vendor statement reconciliations, a lower-risk manual control, and performs no other procedures on it. Could the walkthrough by itself provide sufficient evidence of the control's operating effectiveness in a nonissuer audit under AICPA standards and in an integrated audit of an issuer under PCAOB standards, respectively?
 
@@ -419,7 +419,7 @@ A walkthrough confirms the auditor's understanding and supports conclusions on d
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wsje2z">
 
 In a walkthrough at Kodiak Corp., a nonissuer, the auditor inspects the ERP's configuration and watches the system reject a sales order entered below the approved price. The auditor wants these procedures to serve also as the test of the control's operating effectiveness for the year, and they meet the requirements of a test of controls. Under AU-C 315, what else must be true?
 
@@ -444,7 +444,7 @@ The changeover is a step of its own. Data moved from the old system to the new o
 
 **Example:** Polar Inc. moved its billing from an old system to a new ERP on July 1. The auditor walks a November sale through the new ERP, updates its understanding of the old system by inquiry and by inspecting a March sale and the evidence of its controls, and inspects the July 1 reconciliation showing that the 4,812 open invoices and \$9,630,000 of receivables in the old system agreed to the new one.
 
-<MultipleChoice>
+<MultipleChoice id="q-d7d2b3">
 
 Kodiak Corp., a nonissuer, replaced its purchasing and payables system on June 1. In October, the auditor walks a current purchase through the new system and concludes that its identified controls are effectively designed and implemented. Purchases are a significant class of transactions for the year ending December 31, and the auditor plans a substantive approach to them. What else should the auditor do about the process?
 
@@ -461,7 +461,7 @@ A walkthrough of a current transaction shows the process as it runs now. When th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4h8ksr">
 
 When Ursa Security moved its receivables to a new ERP, the project team loaded 6,200 open invoices from the old billing system. Which control most directly addresses the risk that invoices were lost or changed in the conversion?
 
@@ -494,7 +494,7 @@ At each step, the auditor asks **what could go wrong** (WCGW) that would misstat
 
 Each WCGW also affects the **data** the entity produces, which is how the blueprint frames the Analysis task. If receipts can go unrecorded, the "received not invoiced" report that Grizzly uses to accrue payables is incomplete, and so is any search for unrecorded liabilities based on it. If anyone can change the vendor master file, every payment drawn from it is less reliable. This is the link to **information produced by the entity**: before the auditor uses a report as evidence, or relies on a control that uses one, it needs evidence that the report is complete and accurate, and the process controls that produce the data are part of that evidence (see [Reliability of Data and Information](../audit-evidence-and-procedures/reliability-of-data-and-information.md#procedures-to-validate-reliability)).
 
-<MultipleChoice>
+<MultipleChoice id="q-9gqw52">
 
 At Grizzly Inc.'s warehouse, dock workers sometimes accept deliveries when the receiving clerk is away. Those deliveries are not entered in the receiving system until the clerk returns, sometimes weeks later. At each month-end, Grizzly accrues goods received but not invoiced from a report of receipts in the receiving system. Which assertion about accounts payable is most directly at risk?
 
@@ -511,7 +511,7 @@ A what-could-go-wrong analysis ties a step in the process to an assertion. Recei
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jvwj36">
 
 At Grizzly Inc., accounts payable clerks choose the general ledger account for each vendor invoice when they enter it, and no one reviews the coding. The auditor finds that a \$90,000 invoice for legal services received, billed, and recorded in November was coded to advertising expense. Which assertion is most directly at risk from this weakness?
 
@@ -536,7 +536,7 @@ The processes in this chapter handle **routine** transactions: thousands of sale
 
 **Example:** Ursa Security's revenue process is automated from order to ledger. This year Ursa also received \$2,000,000 to settle a patent lawsuit. The settlement never passed through the revenue process: the controller drafted the entry from the settlement agreement, and the CFO reviewed the agreement and the entry before it posted. That review is the control the auditor evaluates for the settlement.
 
-<MultipleChoice>
+<MultipleChoice id="q-qpeuv7">
 
 Grizzly Inc. sold a warehouse building this year, its first property sale in a decade, and the controller recorded the sale and the gain with a manual journal entry. Grizzly's routine controls include the ERP's three-way match for purchases, a credit check on sales orders, and a monthly reconciliation of the receivables subledger. Which control would most directly address the risk that the sale is misstated?
 
@@ -573,7 +573,7 @@ An **automated control**, such as the three-way match, works the same way every 
 
 A **manual control**, such as a reconciliation or a review, depends on a person doing it on time, with the competence and authority to act. Many manual controls are **IT-dependent**: the reviewer works from a system report, so the control is only as good as the report. The auditor needs evidence that the report is complete and accurate, for example by testing its logic and parameters and agreeing its totals to the ledger. A manager who carefully reviews an aging report that leaves out a tenth of the customers controls nothing about that tenth.
 
-<MultipleChoice>
+<MultipleChoice id="q-dhgq9b">
 
 Each week, Cub Entertainment's credit manager reviews a system-generated report of every customer whose balance exceeds its credit limit, and she follows up on each customer listed. The auditor plans to rely on this review to reduce substantive testing of the valuation of receivables. Besides testing the credit manager's review itself, what evidence does the auditor most likely need?
 
@@ -590,7 +590,7 @@ Many manual controls are IT-dependent: the person performing them works from a s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-je4tjz">
 
 Which of the following controls in Grizzly Inc.'s purchasing process is a detective control?
 
@@ -620,7 +620,7 @@ Each step answers a what-could-go-wrong. Listing and endorsing checks on arrival
 
 **Example:** At Honey Entertainment, the receptionist opens the mail, lists and endorses each check, and sends the checks to the cashier and the remittance advices to the receivables clerk. Each afternoon the assistant controller compares the list with the bank's deposit record and the day's postings. No one person could take a check and hide it.
 
-<MultipleChoice>
+<MultipleChoice id="q-xqdybt">
 
 At Kodiak Corp., a mailroom employee lists each customer check received and restrictively endorses it. The checks go to the cashier for deposit, and the list goes to the receivables clerk for posting. Each day, the assistant controller, who handles neither cash nor receivables, compares the list with the validated deposit slip. Which misstatement is this comparison most likely to detect?
 
@@ -637,7 +637,7 @@ The cash receipts process relies on segregation of duties: the mailroom lists an
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-z9bvbr">
 
 Polar Inc. has its customers mail their payments to a lockbox at its bank. The bank deposits the checks and sends Polar a daily file of the remittances, which the ERP uses to apply payments to open invoices. Which risk does the lockbox most directly reduce?
 
@@ -669,7 +669,7 @@ Two risks drive most of the design. Pay can go to **people who do not work for t
 
 **Example:** Cub Entertainment's HR system sends hires, rate changes, and terminations to payroll electronically, and payroll staff have read-only access to the master file. Each quarter, an HR analyst compares the payroll register with HR's list of active employees and investigates every name that appears on one but not the other.
 
-<MultipleChoice>
+<MultipleChoice id="q-tjrn4t">
 
 Human resources at Sloth Security recorded an employee's resignation in March, but the notice to the payroll department was lost, and the former employee kept receiving direct deposits through June. Which control would most directly have detected the problem?
 
@@ -686,7 +686,7 @@ Payroll's main risks are paying people who do not work for the entity and paying
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-x2eezp">
 
 Panda Industries' hourly employees record their time in a timekeeping system, and the payroll department calculates pay from the hours recorded and the rates in the employee master file. Which control most directly addresses the risk that employees are paid for hours they did not work?
 
@@ -715,7 +715,7 @@ For a manufacturer, the inventory process follows goods as they move: received i
 
 **Example:** Grizzly Inc.'s ERP lets the storekeeper issue raw materials only against a supervisor's approved requisition that names an open production order. The storekeeper scans each item as it leaves, and the ERP charges the order automatically, so the materials used and the costs recorded come from the same transaction.
 
-<MultipleChoice>
+<MultipleChoice id="q-bysmhv">
 
 At Panda Industries, the storekeeper issues raw materials to the production floor whenever a supervisor phones in a request, and records the day's issues from memory at the end of each shift. Which control would most directly address the risk that materials leave the storeroom without being charged to production?
 
@@ -746,7 +746,7 @@ The last control catches what the others miss. An asset scrapped or stolen witho
 
 **Example:** Honey Entertainment tags each asset when it arrives. Each year, internal audit visits two locations, traces register entries to tagged assets and tagged assets back to the register, and sends every difference to accounting to investigate.
 
-<MultipleChoice>
+<MultipleChoice id="q-x68eev">
 
 Sloth Security's fixed asset register lists 2,400 tagged items. Plant staff sometimes scrap worn-out equipment without telling accounting. Which control most directly addresses the risk that the register includes assets that no longer exist?
 
@@ -771,7 +771,7 @@ A **risk and control matrix (RCM)** pulls the work together. Each row links a WC
 
 Two habits make a matrix useful. Every relevant assertion should have at least one control mapped to it, or a note that none exists, which is itself a finding. And each control should be described as it actually operates, not as the policy manual says. Finding the difference is what the walkthrough is for.
 
-<MultipleChoice>
+<MultipleChoice id="q-9ny7ye">
 
 While completing the risk and control matrix for Kodiak Corp.'s payroll process, the auditor finds that no control addresses the risk that wages earned but unpaid at month-end are not accrued. Accrued payroll is a significant account, and completeness is a relevant assertion. What should the auditor do?
 
@@ -788,7 +788,7 @@ A risk and control matrix links each what-could-go-wrong and its assertion to th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-sayb6r">
 
 Kodiak Corp.'s policy manual says the controller approves every manual journal entry before it posts. In the walkthrough, the auditor learns that the ERP routes only entries over \$50,000 to the controller; smaller entries post without anyone's review. How should the auditor describe this control in the risk and control matrix?
 
@@ -813,7 +813,7 @@ Three habits guide the choice. Prefer a control that addresses the risk directly
 
 **Example:** Grizzly's matrix shows two controls over invoices paid for goods not received: the automated three-way match and a monthly review of purchases by department against budget. The match addresses each invoice directly and precisely; the budget review would catch only large, sustained overbilling. The auditor selects the match as the key control, tests it and the general IT controls behind it, and does not test the budget review.
 
-<MultipleChoice>
+<MultipleChoice id="q-whfqh2">
 
 In its integrated audit of Polar Inc., an issuer, the auditor's risk and control matrix shows three controls over the occurrence of purchases: an automated three-way match on every invoice, the AP supervisor's weekly review of payments over \$100,000, and a monthly comparison of purchases by department with budget. The auditor concludes that the match, supported by effective general IT controls, sufficiently addresses the risk by itself. Under AS 2201, which controls must the auditor test for this assertion?
 
@@ -830,7 +830,7 @@ AS 2201 directs the auditor to test the controls that are important to its concl
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mu73hm">
 
 Honey Entertainment's auditor plans to rely on controls to reduce substantive testing of the accuracy of sales prices. The risk and control matrix maps four controls to that assertion. Which should the auditor select as the key control to test?
 
@@ -862,7 +862,7 @@ When several controls are mapped to the same assertion, the auditor selects the 
 
 Design and implementation come first. As AU-C 315 puts it, there is little point in assessing the implementation of a control that is not designed effectively, and no benefit in testing a control that is not designed or implemented effectively.
 
-<MultipleChoice>
+<MultipleChoice id="q-hqajjs">
 
 In September, the auditor of Panda Industries, a nonissuer, observes the controller review one month's bank reconciliation and concludes that the review is effectively designed and implemented. The auditor performs no other procedures on the review. How may the auditor use this conclusion?
 
@@ -879,7 +879,7 @@ Design and implementation answer whether a control could prevent or detect a mat
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-scsr4d">
 
 Cub Entertainment sells tickets online. Millions of low-value sales each year are initiated, recorded, and processed entirely by its IT systems, with no paper documents. Cub's auditor concludes that substantive procedures alone cannot provide sufficient appropriate evidence about the occurrence and completeness of these sales. What should the auditor do?
 
@@ -914,7 +914,7 @@ A control is effectively designed if, operated as prescribed by people with the 
 
 A "no" to any of these is a **design deficiency**: a necessary control is missing, or an existing control would not meet its objective even if it operated exactly as designed.
 
-<MultipleChoice>
+<MultipleChoice id="q-rw47us">
 
 Kodiak Corp.'s ERP blocks payment of any invoice that does not agree with a purchase order and a receiving report. Purchases of services, about 35% of Kodiak's purchases, have no receiving report, so the ERP is set to skip the match for them and pay them as soon as the AP clerk enters them. In the walkthrough, the auditor saw the match block a mismatched inventory invoice. What should the auditor conclude about the match?
 
@@ -931,7 +931,7 @@ A control is effectively designed only if, operated as prescribed, it can preven
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7cd6mt">
 
 Sloth Security's ERP pays a vendor invoice without further review if the invoice price is within 15% of the purchase order price. Invoices outside that range go to a buyer who is independent of accounts payable, and she investigates and resolves each one within two days. Sloth buys about \$40 million of goods a year, and materiality is \$300,000. On which design question is the match most clearly deficient?
 
@@ -952,7 +952,7 @@ A control is effectively designed if, operated as prescribed, it can prevent, or
 
 A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting the evidence of performance, observing the control, or reperforming it. Watch for the gap between paper and practice. A policy manual or job description shows that a control was designed, not that anyone performs it. Even signatures can mislead, because a reviewer who initials a reconciliation without reading it leaves the same mark as one who reads every line; probing questions about how the work is done expose the difference.
 
-<MultipleChoice>
+<MultipleChoice id="q-643gu5">
 
 Polar Inc., a nonissuer, requires its controller to approve every manual journal entry over \$25,000 in the ERP system before it posts. Polar's policy manual describes the control, and the controller says she reviews the support for each entry before approving it. Which additional procedure would best allow Polar's auditor to conclude that the control has been implemented?
 
@@ -969,7 +969,7 @@ AU-C 315 requires the auditor to determine whether each identified control has b
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hjk5qr">
 
 At Panda Industries, a dock supervisor compares each outgoing load with its bill of lading before the truck is allowed to leave. The comparison leaves no signature or other record. Which procedure would best allow Panda's auditor to determine that the control has been implemented?
 
@@ -992,7 +992,7 @@ AU-C 315 requires the auditor to document its evaluation of design and its deter
 
 > C4. The ERP creates each invoice from a confirmed shipment, at shipped quantities and sales-order prices, dated with the ship date (occurrence, accuracy, cutoff). We inspected the invoicing configuration and agreed invoice INV-301562 to shipment SH-90417 and sales order SO-48213. Effectively designed and implemented. Automated; if the ERP general IT controls are tested and effective, this procedure also supports operating effectiveness for the year.
 
-<MultipleChoice>
+<MultipleChoice id="q-j5qt84">
 
 A senior's workpaper on one of Polar Inc.'s controls reads in full: "Bank reconciliation not prepared or differences not resolved (existence and completeness of cash). The controller reviews and signs the monthly bank reconciliations. Effectively designed and implemented." Which of the following is the workpaper most clearly missing?
 
@@ -1009,7 +1009,7 @@ AU-C 315 requires the auditor to document its evaluation of design and its deter
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-w6yw7u">
 
 Ursa Security is a nonissuer. Its auditor identified 14 controls that address risks of material misstatement at the assertion level: 4 address significant risks, 3 are controls over journal entries, 5 are controls whose operating effectiveness the auditor plans to test, and the other 2 the auditor identified on its own judgment. For how many of these controls must the auditor document its evaluation of design and its determination of implementation?
 
@@ -1038,7 +1038,7 @@ A design gap is a **deficiency in design**. A **deficiency in operation** is a p
 
 In an integrated audit of an issuer, AS 2201 also requires tests of operating effectiveness for controls over all relevant assertions, and a material weakness that exists at year-end leads to an adverse opinion on internal control over financial reporting. A control that management fixes before year-end can support that opinion if it operates long enough to be tested, but the financial statement audit still has to deal with the months when it was missing ([Reporting on Internal Control](../completing-the-audit-and-reporting/reporting-on-internal-control.md#the-top-down-risk-based-approach)).
 
-<MultipleChoice>
+<MultipleChoice id="q-u4vzbe">
 
 During walkthroughs at Sloth Security, the auditor makes the following findings. Which finding is a deficiency in design rather than a deficiency in operation?
 
@@ -1055,7 +1055,7 @@ A deficiency in design exists when a necessary control is missing or an existing
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-cusp38">
 
 In an integrated audit of Polar Inc., an issuer with a December 31 year-end, the auditor finds that a material weakness in controls over revenue existed from January through July. On August 1, management put a properly designed replacement control in place, and the auditor's tests show that it operated effectively from then through December 31, long enough to support a conclusion. What opinion on internal control over financial reporting should the auditor most likely express?
 
@@ -1107,7 +1107,7 @@ flowchart TD
     K --> L(Financial statements<br/>and disclosures)
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-mymu6n">
 
 Under Ursa Security's sales terms, title and control of goods pass to the customer when the goods leave Ursa's warehouse (FOB shipping point). Ursa's ERP creates each invoice from a confirmed shipment record, dates it with the ship date, and posts invoices to the ledger nightly. Which assertion about revenue does dating each invoice with the ship date most directly address?
 
@@ -1124,7 +1124,7 @@ Each feature of an automated invoicing control maps to an assertion. Invoicing o
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-apdt7r">
 
 At Grizzly Inc., customer service clerks enter sales orders. So that customers get answers in one call, the clerks also update customers' credit limits in the ERP when the credit manager emails an instruction, and no one compares the changes with her instructions. Which incompatible functions does the clerks' role combine?
 
@@ -1168,7 +1168,7 @@ Cr. Sales Revenue[r] 34,360
 6. **Cash.** Inspected the lockbox file: Sun Bear paid \$34,360 on November 6, and the ERP matched it to INV-301562 automatically.
 7. **Close and reporting.** Inspected the October receivables reconciliation: no difference; prepared November 4, signed by the controller November 7. Inspected the three October manual entries to revenue; each shows the controller's approval before posting. Traced the revenue account to net sales in the financial statement mapping, and the invoice to the sales-by-product-line report behind the disaggregation note; the report's October total agreed to the general ledger.
 
-<MultipleChoice>
+<MultipleChoice id="q-57jcvz">
 
 Polar Inc.'s ERP is designed to invoice each shipment at the quantity shipped and the price on the sales order. In a walkthrough, the auditor traces a sales order for 150 jackets at \$90 and 80 helmets at \$45. The warehouse shipped all 150 jackets and 60 helmets; the other 20 helmets are backordered. The customer's purchase order listed helmets at \$40, an outdated price that Polar's sales order corrected. If the control works as designed, what amount should the invoice for this shipment show?
 
@@ -1185,7 +1185,7 @@ Reperforming an invoice in a walkthrough shows whether an automated billing cont
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jyhrxs">
 
 Kodiak Corp.'s ERP requires the sales manager's approval for any credit memo over \$1,000; smaller credit memos post as soon as a clerk enters them. From January through September, clerks issued 900 credit memos totaling \$1,000,000. Of these, 810, totaling \$450,000, were \$1,000 or less. Every credit memo over \$1,000 shows the sales manager's approval. Materiality is \$300,000. What should the auditor conclude about the approval control?
 
@@ -1226,7 +1226,7 @@ A control is effectively designed only if, operated as prescribed, it can preven
 
 Before reading on, decide for each control whether it is effectively designed and whether it is placed in operation.
 
-<MultipleChoice>
+<MultipleChoice id="q-4bd8d6">
 
 Honey Entertainment's ERP prices each sales order from a price master file, and customer service clerks cannot change the price on an order. Only the pricing manager can update the price master. Which evidence would the auditor most likely examine to evaluate the design and implementation of this control?
 
@@ -1243,7 +1243,7 @@ The evidence an auditor examines depends on the kind of control. A manual contro
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kwre7p">
 
 Each month at Panda Industries, a staff accountant reconciles the accounts receivable subledger to the general ledger control account, and the controller reviews and signs the reconciliation. Which error would this control most likely detect?
 
@@ -1284,7 +1284,7 @@ A subledger-to-ledger reconciliation compares two records of the same balance, s
 
 **Severity and communication.** The deficiencies are evaluated alone and in combination, since C2 and C3 both affect the valuation of receivables and C3 also undermines C2. The final evaluation waits for the year-end results, but the facts already point well beyond minor deficiencies: C5 has let \$212,450 of revenue go unrecorded and could let a material amount through near year-end, and C3 leaves more than twice materiality in credits unapproved, with an opportunity for fraud. Significant deficiencies and material weaknesses are communicated in writing to those charged with governance ([Communicating Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#communicating-deficiencies)). Were Bear Co. an issuer in an integrated audit, the team would also test operating effectiveness over all relevant assertions, and C2, C3, and C5 would count against the opinion on internal control unless fixed and tested before December 31.
 
-<MultipleChoice>
+<MultipleChoice id="q-wjmnt7">
 
 Cub Entertainment's warehouse system sends each day's shipments to the ERP in a nightly interface, and the ERP invoices them and posts the invoices to the receivables subledger and the general ledger. In March, the interface failed on two nights, and those shipments were never invoiced. Which of the following controls would most likely detect the problem?
 
@@ -1301,7 +1301,7 @@ A completeness risk needs a control that starts from the population that should 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ytr2ev">
 
 At Kodiak Corp., customer service clerks can change customers' billing addresses in the ERP and can issue credit memos of up to \$2,000 without approval, and no one reviews the change log. The auditor plans to confirm accounts receivable at year-end. Which procedure is most important in carrying out the confirmations?
 
@@ -1339,19 +1339,19 @@ When clerks can both change customer records and issue credits, a clerk could gi
 
 ## Practice Questions {/* #practice-questions */}
 
-1. **Panda Industries**' AP supervisor explains in detail how she investigates every invoice the three-way match rejects, and the auditor records her explanation in a narrative. Has the auditor determined that the control is implemented?
+1. {/* #q-b48uq7 */} **Panda Industries**' AP supervisor explains in detail how she investigates every invoice the three-way match rejects, and the auditor records her explanation in a narrative. Has the auditor determined that the control is implemented?
 
-2. **Grizzly Inc.**'s ERP blocks invoices that fail the three-way match, but an AP clerk can release a blocked invoice by entering a reason code, and no one reviews the releases. What could go wrong, which assertions are affected, and what does it mean for the data?
+2. {/* #q-768xak */} **Grizzly Inc.**'s ERP blocks invoices that fail the three-way match, but an AP clerk can release a blocked invoice by entering a reason code, and no one reviews the releases. What could go wrong, which assertions are affected, and what does it mean for the data?
 
-3. **Polar Inc.**'s controller reviews monthly revenue by region against budget and investigates any variance over \$500,000. Materiality is \$300,000. Is this control effectively designed to detect material misstatements of revenue? Why?
+3. {/* #q-emk3w7 */} **Polar Inc.**'s controller reviews monthly revenue by region against budget and investigates any variance over \$500,000. Materiality is \$300,000. Is this control effectively designed to detect material misstatements of revenue? Why?
 
-4. At **Sloth Security**, every change to a vendor's bank account must be approved in the ERP by the AP manager, who cannot make changes herself and approves only after calling the vendor at the phone number on file. The auditor inspected the most recent change, which showed her approval and callback note before the change took effect, and watched a pending change stay inactive until approved. Is the control effectively designed and implemented? What does the conclusion not tell the auditor?
+4. {/* #q-rsbyrz */} At **Sloth Security**, every change to a vendor's bank account must be approved in the ERP by the AP manager, who cannot make changes herself and approves only after calling the vendor at the phone number on file. The auditor inspected the most recent change, which showed her approval and callback note before the change took effect, and watched a pending change stay inactive until approved. Is the control effectively designed and implemented? What does the conclusion not tell the auditor?
 
-5. **Cub Entertainment**'s documented control requires the warehouse manager to compare monthly counts of high-value items with the perpetual records and sign the count sheets. The last three months' sheets are signed. Asked how she does it, the manager says the stock clerk, who also maintains the perpetual records, counts and prepares the sheets, and she signs without checking. Is the control effectively designed and placed in operation?
+5. {/* #q-n7z43h */} **Cub Entertainment**'s documented control requires the warehouse manager to compare monthly counts of high-value items with the perpetual records and sign the count sheets. The last three months' sheets are signed. Asked how she does it, the manager says the stock clerk, who also maintains the perpetual records, counts and prepares the sheets, and she signs without checking. Is the control effectively designed and placed in operation?
 
-6. **Honey Entertainment** is a nonissuer. In the walkthrough, the auditor inspected the ERP's setup and watched the system reject a duplicate invoice the AP clerk entered. The ERP's ITGCs have been tested and are effective for the year. Can the walkthrough serve as the test of operating effectiveness of the duplicate check for the year? Would the answer be the same for the AP supervisor's monthly review of vendor statement reconciliations, also seen in the walkthrough?
+6. {/* #q-kr38tm */} **Honey Entertainment** is a nonissuer. In the walkthrough, the auditor inspected the ERP's setup and watched the system reject a duplicate invoice the AP clerk entered. The ERP's ITGCs have been tested and are effective for the year. Can the walkthrough serve as the test of operating effectiveness of the duplicate check for the year? Would the answer be the same for the AP supervisor's monthly review of vendor statement reconciliations, also seen in the walkthrough?
 
-7. In the Bear Co. case, management reconfigures the credit check on December 1 so that it covers every customer. Can the auditor conclude that C2 is effectively designed and implemented, and rely on it for the valuation of receivables at December 31?
+7. {/* #q-c5mhaw */} In the Bear Co. case, management reconfigures the credit check on December 1 so that it covers every customer. Can the auditor conclude that C2 is effectively designed and implemented, and rely on it for the valuation of receivables at December 31?
 
 :::tip[Answers]
 
@@ -1375,7 +1375,7 @@ When clerks can both change customer records and issue credits, a clerk could gi
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-wkramm">
 
 In Bear Co.'s order-to-cash process, which of the following steps is the authorization stage of a sale?
 
@@ -1392,7 +1392,7 @@ Every business process has the same skeleton. A transaction is initiated (the cu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hwcw5t">
 
 Ursa Security's purchase-to-pay process passes through purchasing, receiving, accounts payable, and treasury, and through three separate IT systems. The auditor wants documentation that shows at a glance where each hand-off between departments and systems occurs. Which form of documentation is best suited?
 
@@ -1409,7 +1409,7 @@ Narratives, flowcharts, and process diagrams each have a use. A narrative suits 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-w8shrc">
 
 Bear Co.'s auditor plans to test the allowance for credit losses by recomputing it from the ERP's year-end receivables aging report and selecting past-due balances from the report for further testing. Before using the report as audit evidence, what should the auditor do?
 
@@ -1426,7 +1426,7 @@ This question combines information produced by the entity with the process behin
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zvhp8c">
 
 In Honey Entertainment's cash receipts process, which combination of duties for a single employee creates the greatest risk that a customer's payment is stolen and concealed?
 
@@ -1443,7 +1443,7 @@ This question combines the cash receipts process with segregation of duties. Sep
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-xqe5hp">
 
 Which of the following controls in Cub Entertainment's payroll process is detective and addresses payments to people who do not work for Cub?
 
@@ -1460,7 +1460,7 @@ This question combines payroll controls with the difference between preventive a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-uvgp3z">
 
 At Kodiak Corp.'s plant, completed units move to the finished goods warehouse on prenumbered move tickets, and each week accounting accounts for the numerical sequence of the tickets and investigates any missing number. Which assertion about finished goods inventory does this control most directly address?
 
@@ -1477,7 +1477,7 @@ This question combines the inventory and production process with what-could-go-w
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-v6qrnb">
 
 Honeycomb & Hollow LLP performs an integrated audit of Polar Inc., an issuer, and a financial statement audit of Panda Industries, a nonissuer. For Panda, the firm plans a fully substantive approach, and substantive procedures alone can provide sufficient evidence for every assertion. For the controls over revenue, what must the firm evaluate or test on the Polar audit and on the Panda audit, respectively?
 
@@ -1494,7 +1494,7 @@ This question combines the standards on walkthroughs, the choice of key controls
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-924p6y">
 
 Each night, Kodiak Corp.'s interface sends the day's shipments from its warehouse system to its ERP for invoicing and writes any rejected shipment to an error log. The billing supervisor, who is independent of shipping, reviews the log and corrects every rejected record, but she does so about three weeks after each month's books are closed, and the corrections are recorded in the following month. On which design question is the control weakest?
 
@@ -1511,7 +1511,7 @@ This question combines hand-offs between systems with the design questions. An i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hkusgw">
 
 Panda Industries' monthly review of slow-moving inventory is properly designed: the reviewer is to compare each item's recent sales with its quantity on hand and propose write-downs. Since a staff change, the review has been performed by a newly hired clerk with no training in inventory valuation. She signs the review each month but cannot judge which items are obsolete. How should the auditor classify the finding?
 
@@ -1528,7 +1528,7 @@ AU-C 265 distinguishes two kinds of deficiency. A deficiency in design exists wh
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-e3dkr3">
 
 In the Bear Co. case, the billing supervisor's review of the shipments-not-invoiced report (C5) has not been performed since August 21. Which year-end procedure most directly addresses the risk that this control was meant to cover?
 

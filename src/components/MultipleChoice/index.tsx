@@ -56,6 +56,9 @@ interface Option {
 
 export interface MultipleChoiceProps {
   children?: ReactNode;
+  /** The question's fixed ID, such as "q-4k7p2x" (see "Question IDs" in
+   *  AGENTS.md). It becomes the card's anchor and shows in its header. */
+  id?: string;
   /** Label shown in the top-left badge. Defaults to "Question". */
   badge?: string;
 }
@@ -98,6 +101,7 @@ function computeVerdict(
 
 export default function MultipleChoice({
   children,
+  id,
   badge = "Question",
 }: MultipleChoiceProps): React.JSX.Element {
   const stem = partsOf(children, "stem")[0]?.props.children;
@@ -140,7 +144,7 @@ export default function MultipleChoice({
   return (
     // Practice questions stay out of the search index, so a search lands on
     // the chapter text that teaches the idea.
-    <div className={styles.cardShell} data-pagefind-ignore="all">
+    <div id={id} className={styles.cardShell} data-pagefind-ignore="all">
       <section
         ref={cardRef}
         className={styles.card}
@@ -154,6 +158,15 @@ export default function MultipleChoice({
             <ScrollText aria-hidden />
             {badge}
           </span>
+          {id ? (
+            <a
+              className={styles.idLink}
+              href={`#${id}`}
+              title="Link to this question"
+            >
+              {id}
+            </a>
+          ) : null}
           {submitted ? (
             <button
               type="button"

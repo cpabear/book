@@ -20,7 +20,7 @@ This chapter follows one running case, the purchase-to-pay process at **Polar In
 
 **Polar Inc.** runs its accounting in an ERP system. **Purchasing** sets up vendors in the vendor master file and issues purchase orders (POs), and **Receiving** records a receipt against the PO when goods arrive. **Accounts payable (AP)** records each vendor invoice and performs the **three-way match**, comparing the invoice with the PO and the receipt so that Polar pays only for goods it ordered and received, at the agreed price. AP handles about 1,500 invoices a month (18,000 a year), worth about \$7.8 million a month, and clerk time costs \$40 an hour. The next section draws one small piece of this process three ways: recording a vendor invoice and matching it before payment.
 
-<MultipleChoice>
+<MultipleChoice id="q-ursx4d">
 
 Polar Inc.'s ERP system receives a vendor invoice for 500 cartons at \$4.00 each, which agrees with the purchase order's quantity and price. Receiving recorded 450 cartons against the purchase order. Polar's policy sends any difference over 2% back to the buyer. Under the three-way match, what should happen to the invoice?
 
@@ -37,7 +37,7 @@ The three-way match compares the invoice with the purchase order (what Polar ord
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hg54b2">
 
 Polar Inc.'s ERP system performs a three-way match on every vendor invoice before the invoice can be paid. Which of the following errors is the three-way match designed to catch?
 
@@ -94,7 +94,7 @@ flowchart TB
 
 The clerk keys each invoice (manual input), and the ERP system compares it with the PO and receipt data in its database (a process). Matched invoices go to the open payables file; mismatches print on an exception report, which the buyer resolves by hand before the invoice is matched again. Connector A continues on the cash disbursements flowchart. Every manual step is a chance for error and delay, and every arrow pointing back up the page is rework.
 
-<MultipleChoice>
+<MultipleChoice id="q-3xcqgv">
 
 A document flowchart of Panda Industries' payroll process shows the approved time cards flowing into an inverted triangle marked with the letter D. What does this symbol show?
 
@@ -111,7 +111,7 @@ Each flowchart symbol has one meaning: a document has a wavy bottom, a manual in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-m7hmz5">
 
 Kodiak Corp.'s receiving clerk counts each delivery by hand and then types the quantities into the receiving screen of the ERP system, which updates the purchase order. In a flowchart of the receiving process, which symbol should represent the clerk's typing of the quantities?
 
@@ -162,7 +162,7 @@ flowchart LR
 
 Every data flow starts or ends at a process, so data never moves directly between two entities, two data stores, or an entity and a data store. A process with inputs but no output is a **black hole**, and one with outputs but no inputs is a **miracle**; either is an error in the diagram or a sign of a pointless step. Because a DFD shows no sequence or decisions, it cannot show whether the match comes before payment or whether anyone approves anything. Use a flowchart or BPMN diagram for control questions, and a DFD to see what data each process uses and where it is kept.
 
-<MultipleChoice>
+<MultipleChoice id="q-7yj2my">
 
 Grizzly Inc.'s context diagram for payroll shows one process, numbered 0, receiving time data from employees and sending paychecks to employees and a quarterly tax return to the IRS. Its level 0 diagram opens that process into four processes and two data stores, but no data flow to the IRS appears anywhere on it. Which rule does the level 0 diagram break?
 
@@ -179,7 +179,7 @@ A context diagram shows the whole process as one process and marks the system bo
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-efu72h">
 
 A draft level 0 data flow diagram of Polar Inc.'s accounts payable process shows an arrow labeled "Invoice" running from the external entity Vendor straight into the data store D2 Open payables, with no process between them. What should the reviewer conclude?
 
@@ -204,7 +204,7 @@ Each has its use. A physical DFD records the current implementation, workarounds
 
 **Example:** a physical DFD of Polar Inc.'s invoice recording would show the AP clerk receiving each invoice as an emailed PDF and keying it into the ERP system, and, if the clerk also logged each invoice in a spreadsheet, as the case below finds, that spreadsheet too. The logical DFD shows only "1 Record invoice" writing invoice data to "D2 Open payables." The spreadsheet has no place in the logical design, because it performs no business function of its own, which is a clue that it can go.
 
-<MultipleChoice>
+<MultipleChoice id="q-yvrn2r">
 
 Polar Inc.'s analyst is turning the current physical DFD of accounts payable into a logical DFD. On the physical DFD, one process is labeled "AP clerk keys invoice into ERP." How should that process be labeled on the logical DFD?
 
@@ -221,7 +221,7 @@ A logical DFD shows what a process does; a physical DFD shows how, and by whom, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vsnj24">
 
 Kodiak Corp. plans to replace its billing system. The project team wants a model of what billing must accomplish, free of the current clerks, paper forms, and software, so that the new design is not limited by today's way of working. Which model should the team start from?
 
@@ -281,7 +281,7 @@ flowchart LR
 
 The vendor is its own pool, so its invoice arrives by a message flow that triggers the start event, and sequence flows carry the work between lanes to the end event. Lanes are what make BPMN useful to an auditor: each activity sits in the lane of the role that performs it, so who does what, and whether one role does too much, is visible at a glance. Because Mermaid has no BPMN, this diagram is an approximation: the pool and lanes are boxes Mermaid arranges as it likes rather than parallel bands, the message flow is dotted without its starting circle, and the gateway's question sits inside the diamond instead of beside an X.
 
-<MultipleChoice>
+<MultipleChoice id="q-pd2qux">
 
 Bear Co. is drawing its order-to-cash process in BPMN. Bear Co. is one pool, with lanes for sales, the warehouse, and billing, and each customer is drawn as a separate pool. How should the diagram show a customer's purchase order arriving at Bear's sales lane?
 
@@ -298,7 +298,7 @@ In BPMN, a pool is a participant and a lane is a role within it. Within a pool, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-x9yw94">
 
 Cub Supply Inc.'s BPMN diagram of cash receipts has three lanes. The mailroom lane holds "Open mail." The accounts receivable clerk's lane holds "List checks received," "Post payments to customer accounts," and "Prepare and take the bank deposit." The controller's lane holds "Reconcile the bank account." Which change best addresses the risk the diagram reveals?
 
@@ -329,7 +329,7 @@ The difference matters when reading a model. Activities after a parallel split r
 
 **Example:** after "Receive order," Bear Co.'s order process splits at a parallel gateway into "Check credit" (4 hours) and "Check inventory" (3 hours), and a second parallel gateway merges the two paths before "Release order." Every order gets both checks, it is released only after both are done, and the checks together take 4 hours rather than 7. Drawn with exclusive gateways, the same diagram would mean that each order gets one check or the other.
 
-<MultipleChoice>
+<MultipleChoice id="q-yzk6ez">
 
 Panda Industries' BPMN diagram of vendor setup shows, after "Receive vendor request," a gateway marked O with three outgoing paths: "Foreign vendor" leads to "Review tax forms," "Bank account supplied" leads to "Call back to verify bank account," and "Expected annual spend over \$100,000" leads to "Obtain credit report." A second gateway marked O merges the paths before "Activate vendor." A domestic vendor supplies its bank account and expects annual spend of \$250,000. Which activities does Panda perform, and when can it activate the vendor?
 
@@ -346,7 +346,7 @@ An inclusive gateway, marked O, takes every outgoing path whose condition is tru
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-74u2cm">
 
 Grizzly Inc.'s BPMN diagram of order handling shows "Enter order" (1 hour), then a parallel gateway that splits into "Check credit" (5 hours) and "Check inventory" (2 hours), a second parallel gateway that merges the two paths, and then "Pick and release order" (3 hours). Each time is the average elapsed time of the activity. Grizzly receives about 400 orders a week. Ignoring any other waits, how long does one order take from the start of "Enter order" to the end of "Pick and release order"?
 
@@ -371,7 +371,7 @@ An event can also sit on the edge of an activity. A **boundary timer event** fir
 
 For a reviewer, timer events are where waiting shows on a BPMN diagram, and boundary timers show how a process deals with work that stalls. **Example:** Polar Inc. could attach a non-interrupting timer reading "3 days" to the AP manager's "Approve invoice" activity, with a flow to "Notify controller." An approval still pending after three days would then be reported to the controller, while the manager could still approve it, an answer to the approvals that stall while the manager travels in the case below.
 
-<MultipleChoice>
+<MultipleChoice id="q-yx6qu3">
 
 Bear Co.'s BPMN diagram of purchase requisitions shows a circle with a clock inside and a dashed double border, labeled "2 days," on the edge of the activity "Department head approves requisition." A sequence flow leads from it to "Notify purchasing manager." What does this show?
 
@@ -400,7 +400,7 @@ A boundary event sits on the edge of an activity and fires while the activity is
 
 A review often uses more than one model, each for the question it answers best. A DFD at level 0 or below shows every data store each process reads and writes, which makes it the starting point for planning tests of who can reach the data; the context diagram above it, with the whole process as one process, is too coarse to show any stores. A document flowchart traces each copy of a form from the department that prepares it to every department that receives it, down to the file where it ends. A flowchart or BPMN diagram then shows where the approvals and checks fall in the sequence, and a narrative fills in what no diagram shows, such as how an exception is resolved.
 
-<MultipleChoice>
+<MultipleChoice id="q-za8ug8">
 
 Polar Inc.'s IT auditor is planning tests of who can read and change payroll data. She first needs a model that shows each payroll process, the data stores it reads from and writes to, and the external entities that send or receive data. Which model should she start from?
 
@@ -417,7 +417,7 @@ A data flow diagram shows what data each process reads and writes and where that
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-g2vp8y">
 
 Bear Co.'s auditor wants to see what happens to each copy of the three-part receiving report: who prepares it, which departments receive a copy, and where each copy is filed and in what order. Which model shows this best?
 
@@ -455,7 +455,7 @@ To investigate a model, ask of each step whether it adds value, whether it is co
 
 The checklist already raises two questions about the diagrams above. The flowchart's loop from the buyer back to the match is rework: if 225 of the 1,500 invoices a month (15%) fail the first match, someone should ask why (out-of-date PO prices? partial shipments?) instead of simply staffing the exception queue. And the DFD shows that recording an invoice reads the vendor master file, so whoever can change that file can change whom Polar pays. No diagram shows who that is. The walkthrough must find out, judged against [segregation of duties](../../aud/internal-control/coso-framework.md#segregation-of-duties): authorization, recording, and custody kept apart.
 
-<MultipleChoice>
+<MultipleChoice id="q-zwyawc">
 
 Kodiak Corp.'s flowchart of its billing process shows the warehouse system recording each shipment and printing a packing slip. A billing clerk then keys the customer, items, and quantities from the packing slip into the ERP system to create the invoice, and a supervisor reviews a sample of the invoices each week for keying errors. Which change addresses the root cause of the keying errors?
 
@@ -472,7 +472,7 @@ On a flowchart, manual re-keying shows as a manual input of data that already ex
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zaxub5">
 
 Grizzly Inc.'s flowchart of its weekly vendor payment run shows every approved invoice flowing to one treasury analyst, who builds the payment file and uploads it to the bank portal, where the treasurer approves the batch. No other person or path appears. When the analyst was out sick for a week, vendors were paid late and Grizzly lost early-payment discounts. Which improvement does the model point to?
 
@@ -497,7 +497,7 @@ Each class calls for a different response. Non-value-adding steps are the ones t
 
 **Example:** in Polar Inc.'s documented process, typing invoice data that already exists in the vendor's PDF is non-value-adding (the invoice must be recorded, but not typed again); the three-way match, the manager's approval, and the monthly reconciliation are business value-adding; and paying the vendor is value-adding. That sorting points to the improved process in the case below: capture the invoice data instead of typing it, automate the match, and keep the approval in the system.
 
-<MultipleChoice>
+<MultipleChoice id="q-csq2e9">
 
 Panda Industries' flowchart of its employee expense reimbursement process includes the four steps below. Which step is business value-adding?
 
@@ -520,7 +520,7 @@ Two measures put numbers on the waiting and the bottlenecks a diagram shows. **C
 
 **Capacity** is how many items a step can handle in a period. The step with the lowest capacity is the **bottleneck**, and the process as a whole can handle no more than its bottleneck. If invoices are captured at 120 an hour, matched at 90 an hour, and approved at 60 an hour, the process can handle 60 an hour, however fast the other steps run. Adding staff anywhere else adds nothing to the output; it only lengthens the queue in front of the bottleneck. And once the bottleneck is relieved, the next slowest step becomes the limit: an extra approver who raises approval to 90 an hour raises the process to 90, not beyond, because matching, also at 90, now limits it.
 
-<MultipleChoice>
+<MultipleChoice id="q-2ha9ja">
 
 Grizzly Inc. timed a sample of vendor invoices through its approval process. On average, an invoice took 5 working days of 8 hours (40 working hours) from receipt to approval for payment. A clerk spent 18 minutes keying and matching it, and the approver spent 6 minutes reviewing it. Grizzly's clerks are paid \$40 an hour. What is the process's cycle time efficiency?
 
@@ -537,7 +537,7 @@ Cycle time efficiency is touch time divided by cycle time. Touch time is the wor
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-bjtqb7">
 
 Kodiak Corp.'s invoice process has three steps in sequence, each staffed by its own team. Capture has 4 clerks, each handling 30 invoices an hour; matching has 3 clerks, each handling 25 an hour; and approval has 2 approvers, each handling 45 an hour. In peak season, 85 invoices arrive an hour. Kodiak adds one clerk to matching. After the change, how many invoices an hour can the process handle?
 
@@ -573,7 +573,7 @@ Inquiry alone is not enough, because people describe a process the way it is sup
 
 Record each difference as a row of a **reconciliation table**: the documented step (with a reference), the observed step and the evidence seen, the difference, its cause (ask; do not guess), the risk it creates, its classification, and a recommendation with an owner. When the table gets too wide, keep cause, risk, and recommendation in notes numbered to match the rows, as the case below does.
 
-<MultipleChoice>
+<MultipleChoice id="q-4d9ne4">
 
 During a walkthrough of Panda Industries' sales process, the billing supervisor explains that the ERP system blocks any order that would take a customer over its credit limit until the credit manager approves it in the system. Which step would best confirm that the process works as she describes?
 
@@ -590,7 +590,7 @@ Inquiry alone is not enough in a walkthrough, because people describe a process 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zj7tur">
 
 Polar Inc.'s internal auditors plan a walkthrough of accounts payable. Invoices under \$10,000 are paid after the ERP's automatic match; invoices of \$10,000 or more also need the AP manager's approval in the ERP; and invoices for services, which have no purchase order, are approved by the requesting department's head by email. Which selection best suits the walkthrough?
 
@@ -622,7 +622,7 @@ A control gap is a deficiency in **design** and a deviation a failure in **opera
 
 **Example:** Polar Inc.'s internal auditors walk through purchasing and find three differences. The flowchart requires a purchasing manager's approval for POs over \$20,000, but a buyer issued a \$24,000 PO on her own authority while the manager was on leave: a **deviation**. Neither the flowchart nor the buyers look for a large purchase split into several POs under \$20,000: a **control gap**, which a monthly report of same-day POs to one vendor would close. And the flowchart shows paper requisitions, but since 2025 requisitions have been approved in ERP workflow, a stronger control: a **documentation update**.
 
-<MultipleChoice>
+<MultipleChoice id="q-gsem2c">
 
 Panda Industries' payroll narrative states that only the human resources department can add employees to the employee master file. During a walkthrough, the IT auditor inspects the system's access listing and finds that the payroll clerk's role can also add employees. The clerk says she has never used that ability, and the year's change log confirms that HR added every new employee. How should the auditor classify this difference?
 
@@ -639,7 +639,7 @@ Two questions sort a difference: does it affect a control, and would the control
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8y2s43">
 
 Bear Co.'s payroll narrative says the payroll supervisor reviews the payroll register before each payroll is released. In a walkthrough, the auditor watches her review it as described. The register she reviews shows only total hours and total pay for each department, not amounts for each employee, so an added employee or a changed pay rate would not stand out. How should the auditor classify this finding?
 
@@ -664,7 +664,7 @@ A control compensates only if it addresses the same risk, is performed by someon
 
 **Example:** Polar Inc.'s AP clerks can change vendor records, a control gap the case below describes. A monthly review, by someone outside AP and Purchasing, of a system report listing every vendor master change, with a call to each vendor whose bank account changed, would compensate: it addresses the risk of redirected payments, it is independent, and it would catch a changed bank account within a month. The gap would still be reported and closed by fixing the clerks' roles, but until then a redirected payment would be far less likely to go unnoticed.
 
-<MultipleChoice>
+<MultipleChoice id="q-qz7wy7">
 
 Kodiak Corp.'s ERP system lets the cash receipts clerk, who posts customer payments, also issue credit memos to customer accounts, so the clerk could keep a customer's check and hide the theft with a credit memo. Until the clerk's role is changed, which existing control would best compensate for this weakness?
 
@@ -681,7 +681,7 @@ A compensating control addresses the same risk as the weakness, is performed by 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tuym7r">
 
 In a walkthrough of Grizzly Inc.'s payroll process, the auditor finds that the payroll clerk's system role can change employees' pay rates, though the narrative says only human resources can. The auditor also finds that each pay period an HR manager reviews a system report of every pay rate change against approved change forms, and tests of that review show it operated throughout the year. How should the auditor treat the finding about the clerk's access?
 
@@ -702,7 +702,7 @@ A compensating control lowers the severity of a weakness without erasing it. The
 
 A walkthrough shows how a process works and whether a control has been implemented. It does not show that the control operated throughout a period: one invoice matched correctly in November says nothing about the other 17,999 that year. That takes testing a sample over the period, or testing an automated control along with the IT general controls that keep it from changing. A walkthrough that finds a deviation, though, already shows the control failed at least once; the next question is how often.
 
-<MultipleChoice>
+<MultipleChoice id="q-5fh9rs">
 
 In a walkthrough of Grizzly Inc.'s purchasing process, the auditor traces one \$32,000 purchase order and finds that the buyer issued it without the purchasing manager's approval, which the narrative requires for orders over \$25,000. The buyer says the manager was traveling that week. What should the auditor conclude from the walkthrough?
 
@@ -719,7 +719,7 @@ A walkthrough shows how a process works and whether a control has been implement
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ztuqpc">
 
 In a walkthrough of Bear Co.'s purchasing process, the auditor traces one \$40,000 purchase order and sees the purchasing manager's approval recorded in the ERP system before the order was issued, as the narrative requires for orders over \$25,000. Bear issued about 600 orders over \$25,000 during the year. What can the auditor conclude from the walkthrough alone?
 
@@ -744,7 +744,7 @@ From those fields the software **discovers** the process as it actually ran: a m
 
 Process mining sees only what the system records. An approval given by email, a spreadsheet kept on the side, or a step done on paper leaves no event, so mining complements the walkthrough rather than replacing it: the walkthrough shows how people work and why, and mining shows how often each path occurs across the whole population.
 
-<MultipleChoice>
+<MultipleChoice id="q-6mf3vr">
 
 Bear Co.'s internal auditors plan to apply process mining to the order-to-cash events recorded in Bear's ERP system. Which fields must every record in the event log contain?
 
@@ -761,7 +761,7 @@ Process mining rebuilds a process from an event log in which each event has at l
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-athce7">
 
 Kodiak Corp.'s internal auditors have completed a walkthrough of purchasing and now apply process mining to a year of purchasing events from the ERP system. Which question can process mining answer that the walkthrough could not?
 
@@ -798,7 +798,7 @@ Once the problems are known, the Application task asks what to change. Consider 
 | Outsource | Due diligence and service levels; a SOC 1® Type 2 report; the [complementary user entity controls](../soc-engagements/planning-and-performing-soc-engagements.md#complementary-user-entity-controls-cuecs) it assumes |
 | Change systems | Project governance, testing, controls over data conversion, review after go-live |
 
-<MultipleChoice>
+<MultipleChoice id="q-jund6p">
 
 Bear Co. plans to outsource payroll processing to a service organization, which will calculate pay, file payroll tax returns, and send direct deposits. Bear's management, and its external auditor, want to rely on the provider's controls over payroll throughout the year. Which report should Bear obtain from the provider?
 
@@ -815,7 +815,7 @@ Outsourcing moves the process but not the responsibility for it. For a process t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3w8hye">
 
 Kodiak Corp. is considering robotic process automation (RPA) for four tasks. For which task is RPA best suited?
 
@@ -849,7 +849,7 @@ Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 inv
 
 Annual cost is clerk hours at \$40 plus the option's fees; the 3-year net benefit is three years of savings less the one-time cost. All three pay back within six months (A in 4.9, B in 5.3, C in 3.6), so payback does not decide. Option B saves the most, and it alone captures each invoice once and keeps the match, the approval, and their evidence in the ERP system. Option A leaves the keying and adds a bot to maintain that does what the ERP can do itself. Option C saves less and makes Polar depend on a provider whose controls it must still monitor. Exam questions rarely turn on arithmetic alone: the best answer usually removes the root cause and keeps the control in the system of record, with the new controls the change requires.
 
-<MultipleChoice>
+<MultipleChoice id="q-cez6dn">
 
 Grizzly Inc.'s accounts payable clerks key and match 12,000 vendor invoices a year, worth about \$9,600,000, at 8 minutes an invoice and \$45 an hour. Grizzly is considering its ERP system's invoice-capture module. With it, clerks would check the captured data at 1 minute an invoice and resolve the 15% of invoices that fail the automatic match at 6 minutes each. The module costs \$30,000 to set up and \$12,000 a year. What is the module's 3-year net benefit?
 
@@ -874,7 +874,7 @@ The annual saving is \$72,000 - \$29,100 = \$42,900, so the 3-year net benefit i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kymfep">
 
 Panda Industries spends \$120,000 a year to process vendor invoices by hand. It is comparing two improvements:
 
@@ -911,7 +911,7 @@ Count a benefit only if it follows from the change and can be estimated reasonab
 
 **Example:** Panda Industries buys \$500,000 a month from vendors whose terms are 2/10, net 30. Approval takes about 15 days, so Panda takes almost no discounts. A workflow change that let it pay 80% of those invoices within 10 days would earn \$500,000 × 12 × 80% × 2% = \$96,000 a year in discounts, a benefit that can outweigh the saving in clerk time and belongs in the comparison beside it.
 
-<MultipleChoice>
+<MultipleChoice id="q-eqpfre">
 
 Grizzly Inc. buys \$600,000 a month from vendors whose terms are 2/10, net 30. Its approval process takes about 18 days, so Grizzly now takes no discounts. An ERP workflow module would let Grizzly pay 75% of those invoices within 10 days and would save 200 clerk hours a year at \$40 an hour. The module costs \$25,000 to set up and \$9,000 a year. What is the module's 3-year net benefit?
 
@@ -941,7 +941,7 @@ Configuring a control in the ERP system raises a design choice: should the syste
 
 Warnings have their place where legitimate exceptions are common and a block would stop good work: a vendor may really send two invoices for the same amount on the same day. But a warning is only as strong as the review of the overrides. Each warning control needs a log of who passed each warning and when, and a regular review of that log by someone independent of the users who passed the warnings. A block needs less follow-up, provided no one can get around it: a block that a user's role can override is in effect a warning without a review. That is what the Polar Inc. case below shows, where the system was meant to block release without approval but the clerks' role allowed an override.
 
-<MultipleChoice>
+<MultipleChoice id="q-43v5qs">
 
 Bear Co. configures its ERP system to compare each new vendor invoice with the invoices already recorded for the same vendor. When an invoice's amount and date match an earlier one, the system shows a warning that the AP clerk can acknowledge before posting the invoice. Bear records about 2,000 invoices a month. Which additional control does this design most need?
 
@@ -1006,7 +1006,7 @@ flowchart TB
     style MGT fill:transparent
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-747p6y">
 
 Under the documented process in Polar Inc.'s narrative, which step is designed to prevent an AP clerk from redirecting a vendor's payments to her own bank account?
 
@@ -1023,7 +1023,7 @@ The risk of redirected payments sits in the vendor master file, where bank accou
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kpzrcz">
 
 Compare Polar Inc.'s narrative with the flowchart in the same file. Which control described in the narrative does not appear on the flowchart at all?
 
@@ -1051,7 +1051,7 @@ The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice
 5. Asked to observe check signing, the controller said Polar stopped writing checks in March 2026 and pays every vendor by ACH. Each Thursday a treasury analyst exports the ERP's payment file to a shared folder and uploads it to the bank portal, where the treasurer approves the batch (the bank requires a second user). The team observed the November 19 run. No one compares the portal's batch total with the ERP payment proposal.
 6. The October reconciliation of the AP subledger to the general ledger was prepared, reviewed, and agreed.
 
-<MultipleChoice>
+<MultipleChoice id="q-yjx2uk">
 
 Compare step 6 of Polar Inc.'s narrative with walkthrough note 5. How should the team classify the change from checks signed by the controller to ACH payments that the treasurer approves in the bank portal?
 
@@ -1068,7 +1068,7 @@ A documented control can disappear for a good reason. Here the process it contro
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ke9sbs">
 
 Compare step 3 of Polar Inc.'s narrative with walkthrough note 1. How should the team classify the clerk's practice of logging each invoice in the shared "AP log" spreadsheet before keying it into the ERP system?
 
@@ -1108,7 +1108,7 @@ Two questions sort a difference: does it affect a control, and would the control
 
 Difference 6 is a reminder to record what agrees as well as what does not.
 
-<MultipleChoice>
+<MultipleChoice id="q-xg5m7p">
 
 Kodiak Corp.'s narrative says the controller approves every manual journal entry over \$50,000 in the ERP system before it posts. In a walkthrough, the team finds that when the controller is traveling she approves large entries by email, and the senior accountant then posts them using an override that his ERP role allows. How should the team classify the emailed approvals and the override, respectively?
 
@@ -1125,7 +1125,7 @@ One difference can be both a deviation and a control gap. The documented approva
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-r5r9ad">
 
 Grizzly Inc.'s AP clerks match only invoices over \$3,000 to the purchase order and receiving record, an informal practice that no one approved. In June, which management says was a typical month, Grizzly recorded 1,400 invoices: 1,000 of \$3,000 or less, totaling \$900,000, and 400 over \$3,000, totaling \$5,100,000. If June is typical, what value of invoices goes unmatched each year?
 
@@ -1184,7 +1184,7 @@ Compare it with the documented flowchart. The manual input symbol is gone, becau
 
 The numbers support the change. The clerks now spend 230 hours a month on this work (75 on the log, 125 on ERP entry, 30 on matching), less than the documented 275 only because 120 hours of matching are skipped. The improved process takes 47.5 hours and matches every invoice. With the module's \$18,000 a year, it costs \$40,800 a year against \$110,400 today, a saving of \$69,600 that repays the \$40,000 setup in about 7 months. [Enterprise and Accounting Information Systems](../information-systems/enterprise-and-accounting-information-systems.md#improving-the-performance-of-an-ais) covers the same kinds of change from the AIS side.
 
-<MultipleChoice>
+<MultipleChoice id="q-vf3dhr">
 
 Polar Inc.'s improved process moves the three-way match from the AP clerk to the ERP system, which matches every invoice automatically within a 2% tolerance and sends the rest to an exception queue. Which new control does this change require?
 
@@ -1201,7 +1201,7 @@ Every improvement needs controls of its own. Configuring the ERP to match invoic
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-swkzwa">
 
 Polar Inc.'s improved flowchart still shows the vendor master file in Purchasing's box, exactly where the documented flowchart put it. How does the improved process deal with the finding that AP clerks could create and change vendor records, including bank accounts?
 
@@ -1239,23 +1239,23 @@ A diagram shows who is supposed to do what; system access decides who can. Polar
 
 ## Practice Questions {/* #practice-questions */}
 
-1. **Bear Co.**'s level 0 payroll DFD shows "2 Calculate pay" reading from "D1 Employee master" and "D2 Approved timesheets" and writing to "D3 Payroll register." Can it show whether supervisors approve timesheets before pay is calculated?
+1. {/* #q-yk48vv */} **Bear Co.**'s level 0 payroll DFD shows "2 Calculate pay" reading from "D1 Employee master" and "D2 Approved timesheets" and writing to "D3 Payroll register." Can it show whether supervisors approve timesheets before pay is calculated?
 
-2. **Grizzly Inc.**'s level 0 sales DFD shows a process "4 Prepare commission report" that reads two data stores but has no outgoing flow. What is wrong, and what might it mean for the process?
+2. {/* #q-frymuw */} **Grizzly Inc.**'s level 0 sales DFD shows a process "4 Prepare commission report" that reads two data stores but has no outgoing flow. What is wrong, and what might it mean for the process?
 
-3. **Panda Industries**' BPMN diagram for payroll has one lane, for the payroll clerk, holding "Add new employee," "Enter hours," "Calculate pay," and "Release direct deposits." What does it reveal, and what should change?
+3. {/* #q-mxftkj */} **Panda Industries**' BPMN diagram for payroll has one lane, for the payroll clerk, holding "Add new employee," "Enter hours," "Calculate pay," and "Release direct deposits." What does it reveal, and what should change?
 
-4. A walkthrough of **Cub Supply Inc.**'s sales process finds four differences from the narrative. Classify each.
+4. {/* #q-9vxqcb */} A walkthrough of **Cub Supply Inc.**'s sales process finds four differences from the narrative. Classify each.
    - (a) The narrative says the credit manager reviews orders over a customer's credit limit before entry; the ERP now blocks them and routes them to her for approval in the system.
    - (b) The narrative says the warehouse compares each order with the packing slip; on two of three days observed, it shipped without comparing.
    - (c) Neither the narrative nor practice compares shipments in the warehouse system with invoices in the ERP.
    - (d) Billing clerks file a printed copy of each invoice that no one retrieves; the ERP keeps an image.
 
-5. After walking one invoice through Polar Inc.'s improved process, the AP manager says the automated match "is now operating effectively." Is that supported?
+5. {/* #q-7uyxhb */} After walking one invoice through Polar Inc.'s improved process, the AP manager says the automated match "is now operating effectively." Is that supported?
 
-6. **Grizzly Inc.** runs an RPA bot that posts approved vendor invoices under the AP supervisor's user ID and password, which can also approve invoices and change vendor records. What is wrong, and what controls should the bot have?
+6. {/* #q-8m3z9a */} **Grizzly Inc.** runs an RPA bot that posts approved vendor invoices under the AP supervisor's user ID and password, which can also approve invoices and change vendor records. What is wrong, and what controls should the bot have?
 
-7. **Kodiak Partners** reviews 2,000 expense reports a month by hand, at 9 minutes each and \$45 an hour. A bot could approve compliant reports and send the other 20% to reviewers, for \$30,000 to build and \$15,000 a year. What are the annual saving, the payback period, and the 3-year net benefit, and what else matters?
+7. {/* #q-mkkt6f */} **Kodiak Partners** reviews 2,000 expense reports a month by hand, at 9 minutes each and \$45 an hour. A bot could approve compliant reports and send the other 20% to reviewers, for \$30,000 to build and \$15,000 a year. What are the annual saving, the payback period, and the 3-year net benefit, and what else matters?
 
 :::tip[Answers]
 
@@ -1281,7 +1281,7 @@ A diagram shows who is supposed to do what; system access decides who can. Polar
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-geu52d">
 
 Bear Co.'s flowchart of sales order processing ends at the bottom of the page with a symbol shaped like home plate, marked B. The billing flowchart, filed behind it, begins with the same symbol, also marked B. What does the symbol show?
 
@@ -1298,7 +1298,7 @@ Connectors keep a flowchart readable without long lines across it. An on-page co
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-y68seb">
 
 Polar Inc.'s flowchart of invoice processing shows a cylinder labeled "Vendor master" feeding the step where the clerk keys each invoice. An analyst is now drawing a level 0 data flow diagram of the same process. How should the vendor master appear on the DFD?
 
@@ -1315,7 +1315,7 @@ The two notations draw the same thing differently. A flowchart shows a database 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3vnsy8">
 
 Kodiak Corp.'s level 0 data flow diagram of cash disbursements shows the process "3 Print payment register" sending a payment register to the treasurer, an external entity. No data flow enters process 3 from any process, data store, or entity. What is wrong with the diagram?
 
@@ -1332,7 +1332,7 @@ A DFD process transforms inputs into outputs, so it needs both. A process with i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jakf4a">
 
 Grizzly Inc. is drawing its order-to-cash process in BPMN. Grizzly's ERP system performs the credit check on each order automatically, and Grizzly's customers and its bank also take part in the process. How should the diagram show the ERP system?
 
@@ -1349,7 +1349,7 @@ In BPMN, a pool is a participant and a lane is a role or system within it. Grizz
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-9f2gyb">
 
 Bear Co.'s auditor wants a one-page model that shows every flow of data between Bear's payroll process and the parties outside it (employees, Bear's bank, and the tax authorities), without any of the internal steps. Which model fits best?
 
@@ -1366,7 +1366,7 @@ Each model answers its own question. What crosses the boundary between a process
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tdv5mh">
 
 Kodiak Corp.'s flowchart of accounts payable shows an arrow from "Buyer resolves exception" back up to "ERP matches invoice." Of the 2,000 invoices Kodiak receives each month, 20% fail the first match, nearly all because purchase order prices are out of date. Each failure takes 15 minutes of a buyer's time and 6 minutes of a clerk's time, and both cost \$40 an hour. What does the loop cost Kodiak a year?
 
@@ -1383,7 +1383,7 @@ An arrow back to an earlier step is rework. 20% of 2,000 is 400 failed matches a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2zkdxj">
 
 During a walkthrough of Panda Industries' payroll process, the reviewer finds that the monthly reconciliation of the payroll clearing account was prepared, reviewed, and approved exactly as the narrative describes. How should the reviewer treat this step in the reconciliation table?
 
@@ -1400,7 +1400,7 @@ A reconciliation compares every documented step, document, person, and tool with
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7n2dz4">
 
 Kodiak Corp.'s accounts payable team prints a 40-page vendor aging report each week and delivers copies to five managers. Asked about it, none of the managers uses the report, and none relies on it for any approval or review. The IT team proposes a software bot that would email the report automatically each week. What should Kodiak do?
 
@@ -1417,7 +1417,7 @@ Improvements are considered roughly in order: eliminate, then configure, automat
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-cckt2f">
 
 Grizzly Inc. is replacing its accounts payable system and will move 3,200 open vendor invoices, totaling \$4.6 million, from the old system to the new one over a weekend. Which control best addresses the risk that invoices are lost or changed in the move?
 
@@ -1434,7 +1434,7 @@ A system change needs project governance, testing, controls over data conversion
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-n6njdn">
 
 Polar Inc. chooses option C from the comparison of improvements, outsourcing invoice entry and matching to a provider at \$4.00 an invoice. Which of the following tasks stays with Polar's own staff?
 
@@ -1451,7 +1451,7 @@ Outsourcing moves the work but not the responsibility. Under option C, the provi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-f9gekj">
 
 Bear Co. is comparing two ways to improve invoice processing. An RPA bot would key each invoice into the ERP system and run the match through its screens. Configuring the ERP system's own invoice-capture module would capture each invoice's data once and match it within the system. Both options have the same 3-year net benefit, and both pay back within six months. Which consideration should decide between them?
 
@@ -1468,7 +1468,7 @@ When the numbers tie, the qualitative questions decide, and the chapter's test i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-m9qvp8">
 
 Polar Inc.'s internal auditors apply process mining to a year of accounts payable events from the ERP system, including its log of vendor master changes. Which of these differences from the walkthrough notes leaves no trace in the ERP system's event log?
 
@@ -1485,7 +1485,7 @@ Process mining sees only what the ERP system records. Three of these differences
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nbz98u">
 
 Polar Inc.'s walkthrough notes say that each Thursday a treasury analyst exports the ERP system's payment file to a shared folder and uploads it to the bank portal, where the treasurer approves the batch. No one compares the batch in the portal with the ERP's payment proposal. Which control best addresses the risk that a payment is added, or an amount changed, after the file leaves the ERP system?
 
@@ -1502,7 +1502,7 @@ Between the ERP export and the bank upload, the payment file sits in a shared fo
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-9ydm6w">
 
 In Polar Inc.'s improved process, the ERP system captures all 1,500 invoices a month, a clerk spends 1 minute checking each invoice's captured data, and the clerk spends 6 minutes on each invoice that fails the automatic match. At an 85% match rate, the work takes 47.5 hours a month. If better purchase order data raised the match rate to 95%, how many clerk hours a month would the process take?
 

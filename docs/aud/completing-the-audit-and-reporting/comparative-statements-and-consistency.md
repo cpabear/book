@@ -23,7 +23,7 @@ Under ASC 250, most changes in principle are applied **retrospectively**: the pr
 
 A change in **accounting estimate**, such as revising an asset's useful life, is not a consistency matter. The one exception is a change in estimate effected by a change in principle, such as a change in depreciation method. ASC 250 accounts for it prospectively, like an estimate, but for the auditor's consistency evaluation it is treated as a **change in accounting principle**.
 
-<MultipleChoice>
+<MultipleChoice id="q-pfkjcb">
 
 In Year 2, Bear Co., a nonissuer, voluntarily changes its method of accounting for inventory from first-in, first-out to weighted-average cost. Its effect is material, and it lowers Year 2 net income. For the auditor to conclude that the change is appropriate, which of the following must be true?
 
@@ -52,7 +52,7 @@ That classification drives the audit consequences. No preferability justificatio
 
 **Example.** Panda Industries, a nonissuer, has always written off uncollectible receivables only when they go bad, the direct write-off method, although its credit losses are material. In Year 2 it adopts an allowance for expected credit losses, as GAAP requires, and restates its Year 1 statements, which are presented with Year 2. The auditor treats the change as the correction of a material misstatement, not as a voluntary change in principle, and adds an emphasis-of-matter paragraph about the restatement.
 
-<MultipleChoice>
+<MultipleChoice id="q-7tabu9">
 
 Until Year 2, Grizzly Industries, a nonissuer, expensed every equipment purchase under \$40,000 per item when it was made. These purchases were material in total, so the practice was not in accordance with GAAP. In Year 2, Grizzly begins capitalizing and depreciating this equipment and restates its Year 1 statements, which are presented with Year 2. The effect is material, and the change increases Grizzly's Year 2 net income. How should the auditor treat the change?
 
@@ -87,7 +87,7 @@ How long the paragraph stays depends on how the change was applied. For a change
 
 The opinion itself is modified only if something is wrong with the change: the new principle is not generally accepted, the method of accounting for the change is inappropriate, management cannot justify a voluntary change as preferable, or the disclosure is inadequate. If the effect is material, those problems lead to a qualified or adverse opinion.
 
-<MultipleChoice>
+<MultipleChoice id="q-g5qwnb">
 
 Kodiak Partners, a nonissuer, presents comparative financial statements for Year 1 and Year 2. Each of the following matters arose in Year 2, has a material effect, and is properly accounted for and disclosed. Which matter requires Kodiak's auditor to include an emphasis-of-matter paragraph in its report on the Year 2 statements?
 
@@ -104,7 +104,7 @@ Under AU-C 708, two kinds of matters affect consistency and require an emphasis-
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-twdf3j">
 
 In Year 2, Panda Industries, a nonissuer, changed its method of accounting for inventory from first-in, first-out to weighted-average cost. The change had a material effect, was properly justified and disclosed, and was applied retrospectively to all periods presented, and the auditor's Year 2 report included an emphasis-of-matter paragraph about it. Panda's Year 3 financial statements present Year 2 and Year 3, both using weighted-average cost. Should the auditor's Year 3 report include an emphasis-of-matter paragraph about the change?
 
@@ -139,7 +139,7 @@ When the same auditor audited both years presented, the current report expresses
 
 If the auditor learns that previously issued statements are materially misstated and management will not correct them, the auditor takes steps to prevent future reliance on the earlier report, as described in [Subsequent Events](./subsequent-events.md).
 
-<MultipleChoice>
+<MultipleChoice id="q-dbgme8">
 
 Honeycomb & Hollow LLP audited the Year 1 financial statements of Grizzly Industries, a nonissuer, and expressed a qualified opinion because it could not obtain sufficient appropriate evidence about the carrying amount of an equity method investment. During the Year 2 audit, the investee's audited Year 1 financial statements become available and support Grizzly's Year 1 carrying amount, so no restatement is needed. Grizzly presents comparative statements for Year 1 and Year 2, and the auditor's updated opinion on Year 1 is unmodified. What should the Year 2 report include about the change?
 
@@ -170,7 +170,7 @@ If the prior-period statements have since been restated, the other-matter paragr
 
 The communication between successor and predecessor **before** the engagement is accepted is a separate matter, covered in [Engagement Acceptance and Terms](../ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms.md).
 
-<MultipleChoice>
+<MultipleChoice id="q-mgjg2v">
 
 Kodiak Partners, a nonissuer, changed auditors for Year 2. Its Year 1 financial statements were audited by another firm, which expressed an unmodified opinion. Kodiak presents comparative statements and asks the predecessor to reissue its report on Year 1 so that it can appear with the successor's report on Year 2. Before reissuing its report, what should the predecessor do?
 
@@ -187,7 +187,7 @@ A predecessor whose report is reissued is still responsible for it, so it checks
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gqn6dm">
 
 Polar Inc., a nonissuer, changed auditors for Year 2. Another firm audited Polar's Year 1 financial statements and expressed an unmodified opinion in a report dated March 3, Year 2. Honeycomb & Hollow LLP audits Polar's Year 2 statements, which are presented with Year 1 comparatively, and the predecessor's report will not be reissued. Neither firm acquired or merged with the other. Which of the following should the successor's report include about Year 1?
 
@@ -210,7 +210,7 @@ Sometimes the successor's work turns up evidence that the statements the predece
 
 If the prior period is restated and the predecessor does not reissue its report, the successor's other-matter paragraph says that the predecessor reported on the statements before the restatement. The successor may also be engaged to audit the restatement adjustments. If it does and is satisfied with them, its report adds a paragraph stating that it audited the adjustments described in the relevant note, that in its opinion they are appropriate and have been properly applied, and that it was not engaged to audit, review, or apply any procedures to the prior-period statements other than with respect to the adjustments, so it does not express an opinion or any other form of assurance on those statements as a whole.
 
-<MultipleChoice>
+<MultipleChoice id="q-r26wtj">
 
 During its first audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP finds evidence that Bear's Year 1 financial statements, which another firm audited, may have overstated inventory by a material amount. Bear's Year 1 statements will be presented with Year 2, and Bear's sales grew 12% in Year 2. What should Honeycomb & Hollow do first about the possible misstatement?
 
@@ -227,7 +227,7 @@ Under AU-C 510, a successor that comes across information suggesting the predece
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vnkazs">
 
 Polar Inc., a nonissuer, restated its Year 1 financial statements to correct a material error that Honeycomb & Hollow LLP found during its first audit of Polar, for Year 2. Another firm audited the Year 1 statements before the restatement and will not reissue its report. Polar engages Honeycomb & Hollow to audit the restatement adjustments as well, and the firm concludes that they are appropriate and have been properly applied. What does Honeycomb & Hollow's report say about Year 1?
 
@@ -248,7 +248,7 @@ When a restated prior period was audited by a predecessor whose report is not re
 
 If the prior-period statements were reviewed or compiled rather than audited, the current audit report includes an **other-matter paragraph** that states the level of service performed in the prior period, the date of that report, any material modifications noted in it, and (for a review) that a review is substantially less in scope than an audit and does not result in an opinion, or (for a compilation) that the accountant did not provide any assurance. The auditor's opinion covers only the current period.
 
-<MultipleChoice>
+<MultipleChoice id="q-paaby8">
 
 Panda Industries, a nonissuer, presents comparative financial statements for Year 1 and Year 2. Honeycomb & Hollow LLP reviewed the Year 1 statements under the SSARSs and issued a review report with no modifications. It has now audited the Year 2 statements, and the review report on Year 1 is not reissued. Which of the following should the other-matter paragraph in the Year 2 audit report state about Year 1?
 
@@ -277,7 +277,7 @@ In the first year a firm audits an entity, the auditor must obtain sufficient ap
 | The auditor cannot obtain sufficient evidence about opening balances | Qualified opinion or disclaimer on the results of operations and cash flows; the ending balance sheet may still receive an unmodified opinion |
 | Opening balances contain a misstatement that materially affects the current period and is not properly corrected | Qualified or adverse opinion, depending on pervasiveness |
 
-<MultipleChoice>
+<MultipleChoice id="q-ew4qry">
 
 Honeycomb & Hollow LLP is auditing Polar Inc., a nonissuer, for the first time, for Year 2. Another firm audited Polar's Year 1 statements, expressed an unmodified opinion, and, with Polar's consent, will give the successor access to its audit documentation. The successor needs evidence that the January 1, Year 2, balances contain no misstatements that materially affect Year 2. Which of the following would most efficiently provide that evidence?
 
@@ -302,7 +302,7 @@ Whether a matter carries forward depends on what has happened since. A departure
 
 **Example.** The predecessor qualified its opinion on Bear Co.'s Year 1 statements because Bear carried its land at appraised value, \$400,000 above cost. In Year 2, Bear still reports the land at appraised value. The departure remains relevant and material to the Year 2 balance sheet, so the successor's opinion on Year 2 is qualified too. Had Bear restated the land to cost, the matter would no longer affect Year 2, and the successor would instead include an emphasis-of-matter paragraph about the correction.
 
-<MultipleChoice>
+<MultipleChoice id="q-m5zd3g">
 
 Another firm audited the Year 1 financial statements of Grizzly Industries, a nonissuer, and expressed a qualified opinion because Grizzly did not record a material liability for environmental cleanup costs that were probable and reasonably estimable. Honeycomb & Hollow LLP is auditing Grizzly's Year 2 statements. Grizzly still has not recorded the liability, whose effect remains material but not pervasive at December 31, Year 2, and its revenue rose 8% during Year 2. What opinion should Honeycomb & Hollow express on the Year 2 statements?
 
@@ -325,7 +325,7 @@ Under AU-C 510, when the predecessor's opinion on the prior period was modified,
 
 U.S. practice usually presents **comparative financial statements**, in which the prior-period statements are complete and the auditor's opinion covers each period presented. Issuers generally present three years of income statements and cash flows and two balance sheets, although smaller reporting companies may present two years. Sometimes, however, prior-period amounts are presented only as **comparative information** within the current statements. In that case the auditor's opinion addresses only the current period, and the auditor evaluates whether the prior-period amounts are appropriately presented and agree with the statements they came from.
 
-<MultipleChoice>
+<MultipleChoice id="q-se9fge">
 
 Panda Industries, a nonissuer, presents its Year 2 financial statements with Year 1 amounts included only as comparative information within the Year 2 statements, rather than as a complete set of Year 1 financial statements. Honeycomb & Hollow LLP audited Panda's statements for both years. What does the auditor's opinion in the Year 2 report address?
 
@@ -348,7 +348,7 @@ U.S. practice usually presents comparative financial statements, complete statem
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-6ynv33">
 
 In Year 2, Kodiak Partners, a nonissuer, changes its inventory method from weighted-average cost to first-in, first-out. The change is applied retrospectively and fully disclosed, and its effect is material but not pervasive. When the auditor asks why first-in, first-out is preferable, management says only that the change will increase reported income and help Kodiak meet a loan covenant. What opinion should the auditor express on Kodiak's Year 2 financial statements?
 
@@ -365,7 +365,7 @@ The auditor's opinion is modified when something is wrong with a change in accou
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4jwf9y">
 
 Grizzly Industries, an issuer, presents balance sheets for two years and statements of income and cash flows for three years. Effective January 1, Year 2, Grizzly changes from the double-declining-balance method to straight-line depreciation. The change is properly justified, accounted for prospectively, disclosed, and material. Grizzly's auditor reports on its financial statements every year. In which years' reports must the auditor include an explanatory paragraph about the change?
 
@@ -382,7 +382,7 @@ A change in depreciation method is a change in estimate effected by a change in 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gh2xy6">
 
 Honeycomb & Hollow LLP audited the Year 1 financial statements of Panda Industries, a nonissuer, and expressed an unmodified opinion. During the Year 2 audit, Panda discovers that its Year 1 revenue was materially overstated and restates the Year 1 statements, which are presented with Year 2. The restatement is properly accounted for and disclosed, and Honeycomb & Hollow concludes that both years are now fairly presented. What should the Year 2 report include about Year 1?
 
@@ -399,7 +399,7 @@ When the same auditor audited both periods presented, its report expresses an op
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-desfrh">
 
 Honeycomb & Hollow LLP is auditing the Year 2 financial statements of Cub Entertainment, a nonissuer, for the first time. Another CPA firm compiled Cub's Year 1 statements, which are presented with Year 2; no one audited or reviewed them. Which procedure would provide the auditor with evidence about Cub's accounts receivable at January 1, Year 2?
 
@@ -416,7 +416,7 @@ In an initial audit, the auditor needs sufficient appropriate evidence that open
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dducdc">
 
 In its first audit of Polar Inc., a nonissuer that presents single-year financial statements, Honeycomb & Hollow LLP finds that Polar's inventory at January 1, Year 2, was overstated by \$300,000, a material amount, because of a pricing error in Year 1. Management writes the \$300,000 off to Year 2 cost of goods sold rather than adjusting opening retained earnings. The effect is material but not pervasive. Ignore income taxes. What opinion should the auditor express on Polar's Year 2 financial statements?
 

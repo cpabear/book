@@ -40,7 +40,7 @@ What makes a rollforward evidence rather than arithmetic is where each part come
 
 Two cautions. First, a journal total is not always a rollforward line. The cash receipts journal includes cash sales, loan proceeds, and proceeds from selling assets along with collections from customers, and only the collections reduce receivables. Second, solving for a missing amount, such as cash collected as the figure that makes the column foot, is a way to answer an exam question when a fact is withheld. It is not a review procedure. A rollforward that solves for one of its lines agrees with the ledger by construction, so it proves nothing about that line.
 
-<MultipleChoice>
+<MultipleChoice id="q-sxua53">
 
 Grizzly Inc.'s accounts payable were \$60,000 at January 1, Year 2. For Year 2, the purchases journal shows \$400,000 of purchases on account, and the debit memo register shows \$5,000 of goods returned to vendors. The cash disbursements journal totals \$450,000: \$380,000 paid to vendors on account, \$50,000 of payroll, and \$20,000 paid to a dealer for equipment bought for cash. What balance of accounts payable at December 31, Year 2, do these sources support?
 
@@ -57,7 +57,7 @@ Each rollforward line comes from its own source, and a journal total is split in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zj6pvs">
 
 Kodiak Partners buys all of its inventory on account. Its records for Year 2 show:
 
@@ -91,7 +91,7 @@ Cub Co.'s receivables subledger totals \$50,000, and its general ledger shows \$
 
 Agreement is not proof. If a transaction is missing from both records, or both put it in the wrong period, the two agree and are both wrong. That is why each reconciliation is paired with evidence from outside the books: the bank statement, the physical count, vendor statements, shipping and receiving records around year-end, and, for payables, a search for unrecorded liabilities.
 
-<MultipleChoice>
+<MultipleChoice id="q-nawndr">
 
 At December 31, Year 2, Panda Industries' receivables control account shows \$87,600, and its customer subledger totals \$84,900. A review traces the difference to three items:
 
@@ -116,7 +116,7 @@ Correct each half for its own errors. The ledger is wrong on the payment and the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-agjr4u">
 
 Cub Co. reconciles its receivables subledger to the general ledger control account each month. Which of the following errors would leave the two records in agreement?
 
@@ -147,7 +147,7 @@ Once a reconciling item is traced to its source, it falls into one of four kinds
 
 One refinement matters for fixed assets and other accounts where the ledger takes amounts from the subledger. If depreciation is computed in the fixed asset register and posted to the ledger, an error in the register's cost flows into the ledger's depreciation. Correct the subledger first, then check what the ledger took from it.
 
-<MultipleChoice>
+<MultipleChoice id="q-93as6s">
 
 During its December 31, Year 2, reconciliations, Polar Co. traces four differences to their sources. Which of them requires an entry in Polar's general ledger?
 
@@ -164,7 +164,7 @@ Classify each difference before deciding on a response. Errors in the general le
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-w7pjkk">
 
 Grizzly Inc.'s fixed asset register computes depreciation each month, and the total is posted to the general ledger. A machine placed in service on July 1, Year 2, cost \$120,000, including \$30,000 of installation. The ledger recorded the full \$120,000, but the register recorded only the \$90,000 invoice price. Grizzly uses straight-line depreciation over 10 years with no salvage value, starting in the month an asset is placed in service, and its materiality for the financial statements is \$40,000. When Grizzly corrects the register at December 31, Year 2, what amount, if any, should it add to Year 2 depreciation expense in its general ledger?
 
@@ -193,7 +193,7 @@ An unexplained difference is not an answer; it is work not yet done. A few clues
 
 Never book a plug. Charging the residual to miscellaneous expense makes this month agree and buries the cause, and a small net difference can hide larger errors that offset each other. Many companies allow a truly small residual to be written off after investigation, with a supervisor's approval and under a set threshold. Judge it on more than size, though. An unexplained difference in cash may be a theft. One that recurs or grows means a process is failing every period. Either one signals a control deficiency to report, not just an amount to clear.
 
-<MultipleChoice>
+<MultipleChoice id="q-y5snn8">
 
 Bear Co.'s December 31, Year 2, bank reconciliation leaves the adjusted balance per books \$360 higher than the adjusted balance per bank. Which of the following errors, if it were the only one, would explain the difference?
 
@@ -210,7 +210,7 @@ Work out what each error does to each side. Only the transposed check makes the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8h8pt3">
 
 After investigation, Polar Co. still cannot explain the following differences in its year-end reconciliations. Polar's policy lets a supervisor approve writing off an unexplained difference of less than \$500. Which difference is the best candidate for a write-off under the policy?
 
@@ -244,7 +244,7 @@ The reconciling items move between the columns in a predictable way. A deposit i
 
 Polar Co.'s November 30 reconciliation listed deposits in transit of \$4,000. Its December cash receipts journal totals \$75,000. The December bank statement shows deposits of \$73,500, which include the \$4,000 from November and a \$2,500 note that the bank collected for Polar and Polar has not yet recorded. Polar's own deposits credited in December are \$71,000 (\$73,500 - \$2,500), so deposits in transit at December 31 are \$8,000 (\$4,000 + \$75,000 - \$71,000). That \$8,000 should appear among the first deposits on the January statement. A deposit in transit that does not, or one carried from month to month, is a warning sign: an inflated deposit in transit is a common way to hide a cash shortage.
 
-<MultipleChoice>
+<MultipleChoice id="q-vzssut">
 
 Panda Industries' November 30, Year 2, bank reconciliation listed deposits in transit of \$5,000. Panda's December cash receipts journal totals \$90,000. The December bank statement shows total deposits of \$88,000, which include the \$5,000 in transit at November 30 and a \$1,200 deposit of another bank customer that the bank credited to Panda's account in error. The statement also shows a \$40 service charge and a \$700 customer check returned for insufficient funds. What amount should Panda list as deposits in transit at December 31, Year 2?
 
@@ -261,7 +261,7 @@ Roll the list forward: beginning deposits in transit, plus receipts per books, l
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wfcyqx">
 
 Polar Co. prepares a proof of cash for December, Year 2. Its November 30 reconciliation listed \$4,000 of deposits in transit and \$6,200 of outstanding checks. In the proof of cash, the beginning balance and receipts columns reconcile, but the disbursements and ending balance columns each show a \$450 difference between the bank and the books. Which of the following errors, if it were the only one, would explain this pattern?
 
@@ -286,7 +286,7 @@ The reconciliation works like any other with two halves. Most differences are it
 
 Bear Co.'s ledger shows a \$75,000 receivable from its subsidiary, Polar Co., at December 31, and Polar's shows a \$68,000 payable to Bear. Polar mailed a \$7,000 payment on December 30, and it reached Bear on January 3. The \$7,000 is recorded as cash in transit at December 31 (debit cash, credit the receivable from Polar), which leaves both balances at \$68,000, and the \$68,000 is eliminated.
 
-<MultipleChoice>
+<MultipleChoice id="q-g4tjme">
 
 At December 31, Year 2, Grizzly Inc.'s general ledger shows a \$120,000 receivable from Cub Co., its 80%-owned subsidiary, and Cub's ledger shows a \$96,000 payable to Grizzly. Two items explain the difference: \$15,000 of cash that Cub mailed to Grizzly on December 30, which Grizzly received on January 4, Year 3, and \$9,000 of goods that Grizzly shipped to Cub FOB shipping point on December 29, which Cub received and recorded on January 3, Year 3. What amount of intercompany receivable and payable should be eliminated in preparing the consolidated balance sheet at December 31, Year 2?
 
@@ -306,6 +306,8 @@ Bring both records to the same cutoff before eliminating. Grizzly records the ca
 ---
 
 ## Exercise 1: Bear Co. (Bank Reconciliation) {/* #exercise-1-bear-co-bank-reconciliation */}
+
+{/* #q-k9hx5g */}
 
 Bear Co. reconciles its operating account at the end of every month. Which side each reconciling item belongs on, and why only book-side items are recorded, is taught in [Bank Reconciliations](../assets/cash-and-receivables.md#bank-reconciliations); this exercise applies those rules to a draft that does not balance.
 
@@ -361,7 +363,7 @@ Before reading on, decide what the \$2,980 is made of.
 
 **What the draft got right.** The \$6,400 deposit is a deposit in transit; the December statement shows it credited on December 1, so it is a timing difference with no entry. The service charge, the interest, and the NSF check are book-side items that Bear learned about from the statement, and all three need entries.
 
-<MultipleChoice>
+<MultipleChoice id="q-gh9h2k">
 
 Bear Co.'s November 30, Year 2, bank reconciliation listed outstanding checks of \$9,600, but that list included a \$1,200 check that had cleared the bank in November. Bear's checks written in December total \$64,000. The December bank statement shows total charges of \$63,395: checks paid of \$61,500, a \$45 service charge, and a \$1,850 customer check returned for insufficient funds. The checks paid include every check that was in fact outstanding at November 30, and a \$700 check of another bank customer that the bank charged to Bear's account in error. What amount should Bear list as outstanding checks at December 31, Year 2?
 
@@ -378,7 +380,7 @@ Roll the list forward: outstanding checks at the start of the month, plus checks
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mkeeqk">
 
 Bear Co.'s check 3112 paid a \$1,870 invoice from Sloth Security that Bear had recorded in accounts payable. The check cleared the bank at \$1,870, its correct amount, but Bear recorded it in its cash disbursements journal as \$1,780. Bear's November 30, Year 2, bank reconciliation also lists \$9,600 of outstanding checks. Which entry corrects Bear's books?
 
@@ -425,7 +427,7 @@ Dr. Accounts payable[l] 540
 
 The ledger now shows \$50,000, the adjusted cash balance. The debit to receivables must post to Panda's account in the subledger too, or next month's receivables reconciliation will be off by \$1,850. Had the staff entry been booked instead, cash would have been understated by \$1,900, the cleared check still on the outstanding list and the bank error, and December's reconciliation would not have balanced when the bank reversed the \$700.
 
-<MultipleChoice>
+<MultipleChoice id="q-gsrnap">
 
 Panda Industries' bank statement shows a balance of \$41,200 at December 31, Year 1, and its general ledger shows \$38,950. Panda has recorded none of the bank's charges or collections. The reconciliation turns up the following:
 
@@ -462,7 +464,7 @@ Dr. Bank service charge expense[x] 35
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3znhn6">
 
 Grizzly Inc.'s December 31, Year 2, bank reconciliation identifies the following items. Grizzly has recorded none of the bank's charges or credits.
 
@@ -517,7 +519,7 @@ Dr. Cash[a] 800
 
 Both sides of the reconciliation rise by \$800: the check leaves the outstanding list, and the books take the cash back.
 
-<MultipleChoice>
+<MultipleChoice id="q-j94s6t">
 
 Polar Co.'s bank statement shows a balance of \$84,600 at December 31, Year 2. Polar's checks written in December that the bank had not paid by year-end total \$12,300. They include a \$4,000 check to an equipment dealer that the bank certified at Polar's request on December 28; the dealer had not deposited it by December 31. Deposits in transit total \$5,200. The statement also shows a \$40 service charge that Polar has not recorded. What amount should Polar report as cash in its December 31, Year 2, balance sheet?
 
@@ -534,7 +536,7 @@ As far as the bank balance is concerned, a certified check is paid on the day it
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-n2y9zn">
 
 Bear Co.'s list of outstanding checks at December 31, Year 2, includes check 1874 for \$2,600, written in February, Year 1, to pay a supplier's invoice for office supplies that Bear had recorded in accounts payable. The supplier has closed, and Bear cannot find its owners. Under the unclaimed property law of Bear's state, an unclaimed payment must be remitted to the state after three years. Bear voids the check on December 31, Year 2. Which entry should Bear record?
 
@@ -559,7 +561,7 @@ Trouble starts when the two sides are recorded in different periods. If the rece
 
 On December 30, Bear transfers \$15,000 from its operating account to its payroll account by check and records both sides that day. The payroll bank credits the deposit on January 2, and the operating bank pays the check on January 3. At December 31, the \$15,000 is an outstanding check in the operating account's reconciliation and a deposit in transit in the payroll account's, and Bear's total cash is unaffected.
 
-<MultipleChoice>
+<MultipleChoice id="q-caz7f6">
 
 Grizzly Inc. keeps accounts at First Bear Bank and Cub Savings. On December 30, Year 2, it wrote a \$25,000 check on its First Bear account and deposited it in its Cub Savings account, recording both sides that day. Cub Savings credited the deposit on December 31, and First Bear Bank paid the check on January 4, Year 3. First Bear's December 31 statement shows a balance of \$140,000. Grizzly's other checks drawn on First Bear that had not cleared by year-end total \$18,000, and a \$6,000 deposit to the First Bear account is in transit. What is the adjusted cash balance of Grizzly's First Bear account at December 31, Year 2?
 
@@ -579,6 +581,8 @@ Each side of a transfer appears in the reconciliation of its own account. Grizzl
 ---
 
 ## Exercise 2: Polar Co. (Trade Receivables) {/* #exercise-2-polar-co-trade-receivables */}
+
+{/* #q-79swye */}
 
 Polar Co. sells outdoor equipment to retailers on 30-day terms. It began 2026 with the year-end balances from the [allowance example in Cash and Receivables](../assets/cash-and-receivables.md#recording-the-allowance-write-offs-and-recoveries): gross receivables of \$200,000 and an allowance for credit losses of \$6,000, both agreed to the audited 2025 financial statements. The allowance is measured under the [CECL model](../assets/cash-and-receivables.md#the-allowance-for-credit-losses-cecl) with an aging schedule.
 
@@ -630,7 +634,7 @@ For the allowance, the staff applied Polar's loss rates to the aged trial balanc
 
 The staff proposed credit loss expense of \$8,800, enough to turn the \$1,000 debit balance into a \$7,800 credit balance.
 
-<MultipleChoice>
+<MultipleChoice id="q-jqgx8m">
 
 Polar Co.'s receivables control account shows \$318,000 at December 31, Year 2, and its aged trial balance totals \$311,000. The staff ran the aged trial balance on January 4, Year 3, without entering an as-of date, so it reflects \$7,000 of customer payments received and applied that day. No other differences exist, and Polar computes its allowance for credit losses from the aging. Which response is appropriate?
 
@@ -647,7 +651,7 @@ This is a report-date difference: the ledger is as of December 31, and the aging
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2zzaep">
 
 During its year-end receivables reconciliation, Polar Co. finds a \$600 manual entry in the receivables control account, posted by the sales manager, that debits accounts receivable and credits sales revenue. It is labeled "pricing correction" for a customer. No invoice was issued, the customer's subledger account shows no such charge, and the credit department confirms that the customer was billed at the contract price. Polar's materiality for the financial statements is \$40,000. Which response is appropriate?
 
@@ -686,7 +690,7 @@ The amount is small, but the entry shows that someone outside accounting could p
 
 **The allowance used the wrong population.** The required allowance must be computed on the corrected aging as of December 31: the January 4 receipts restored to the 1-30 day bucket, the duplicate invoice removed from the 31-90 day bucket, and the Black Bear Sports invoice added to current balances.
 
-<MultipleChoice>
+<MultipleChoice id="q-z9ehpj">
 
 Polar Co.'s allowance for credit losses had a credit balance of \$14,000 at January 1, Year 2, and \$18,000 at December 31, Year 2, after the year-end adjustment. Polar's Year 2 income statement reports credit loss expense of \$21,000. During Year 2, Polar reinstated and collected \$1,500 of accounts it had written off in Year 1. Gross receivables rose from \$300,000 to \$350,000 during the year. What amount of accounts did Polar write off during Year 2?
 
@@ -703,7 +707,7 @@ The allowance rolls forward like any account: beginning balance + credit loss ex
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4evfc5">
 
 On December 31, Year 2, Polar Co. shipped goods to a customer FOB shipping point. The invoice price was \$10,000, and the goods cost \$6,000. Polar uses a perpetual inventory system and relieves inventory when it records an invoice. It invoiced the customer and recorded the sale on January 4, Year 3, and made no other entry for the shipment. If the error is not corrected, what is its effect on Polar's Year 2 gross profit and on its December 31, Year 2, inventory, respectively?
 
@@ -779,7 +783,7 @@ Dr. Credit loss expense[x] 9,100
 
 Polar reports receivables of \$227,000 less an allowance of \$8,100, or \$218,900 net. The staff's proposals would have charged \$18,400 to credit loss expense (\$8,800 plus the \$9,600 write-off), left the \$600 unsupported revenue in place, and missed the December 31 sale.
 
-<MultipleChoice>
+<MultipleChoice id="q-98t5a7">
 
 Polar Co.'s allowance for credit losses had a credit balance of \$9,000 at January 1, Year 2. During Year 2, Polar wrote off \$12,000 of accounts, and it reinstated and collected a \$2,000 account that it had written off in Year 1. At December 31, Year 2, the staff's aging, as run, calls for an allowance of \$12,500. A review finds that the aging lists a \$5,000 invoice more than 90 days past due twice; Polar's expected loss rate for that bucket is 30%. What amount should Polar report as credit loss expense for Year 2?
 
@@ -802,7 +806,7 @@ Dr. Credit loss expense[x] 12,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a7emng">
 
 Before its year-end adjustments, Panda Industries' receivables control account shows \$412,000 at December 31, Year 2, and its allowance for credit losses has a credit balance of \$3,000. The receivables reconciliation and the cutoff review find three errors:
 
@@ -837,7 +841,7 @@ Receivables that are only pledged as collateral for a loan stay in the rollforwa
 
 Bear Co. begins the year with \$100,000 of receivables, makes \$600,000 of credit sales, writes off \$5,000, and ends with \$110,000. During the year it converted a \$15,000 account into a note and sold \$40,000 of receivables to a factor, receiving \$37,600. Collections from customers are \$530,000 (\$100,000 + \$600,000 - \$5,000 - \$15,000 - \$40,000 - \$110,000), not the \$585,000 that a rollforward without the two lines would show.
 
-<MultipleChoice>
+<MultipleChoice id="q-d59gaf">
 
 Kodiak Partners' trade accounts receivable were \$240,000 at January 1, Year 2, and \$265,000 at December 31, Year 2. During Year 2, Kodiak made credit sales of \$1,300,000 and cash sales of \$45,000, issued \$18,000 of credit memos, and wrote off \$9,000 of accounts. On October 1, Year 2, a customer signed an 8%, six-month note for its \$30,000 past-due balance, and Kodiak recorded the note. What amount did Kodiak collect from customers on account during Year 2?
 
@@ -860,7 +864,7 @@ Dr. Notes receivable[a] 30,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4jnfar">
 
 Panda Industries' trade accounts receivable were \$200,000 at January 1, Year 2. During Year 2, Panda made credit sales of \$1,100,000, collected \$950,000 from customers on account, and wrote off \$10,000 of accounts. In November, Panda factored \$60,000 of receivables without recourse in a transfer that qualifies as a sale; the factor charged a 3% fee, held back 10% for returns, and paid Panda \$52,200. In December, Panda pledged \$80,000 of its other receivables as collateral for a \$50,000 bank loan. What amount should Panda report as trade accounts receivable, before the allowance for credit losses, at December 31, Year 2?
 
@@ -888,6 +892,8 @@ Dr. Loss on sale of receivables[lo] 1,800
 ---
 
 ## Exercise 3: Kodiak Partners (Inventory) {/* #exercise-3-kodiak-partners-inventory */}
+
+{/* #q-ecem4d */}
 
 Kodiak Partners distributes camping gear and keeps perpetual inventory records at FIFO cost. On December 31, 2026, its staff counted everything in the warehouse, and the count was priced at the unit costs in the perpetual records. Who owns goods in transit and on consignment is covered in [Ownership of Goods](../assets/inventory.md#ownership-of-goods), and the inventory identity in [Rollforwards and Count Reconciliations](../assets/inventory.md#rollforwards-and-count-reconciliations).
 
@@ -943,7 +949,7 @@ with this rollforward:
 
 **The residual is shrinkage.** The corrected records (\$257,800) exceed the owned goods counted (\$256,000) by \$1,800, 0.7% of inventory. That is the shrinkage, and it should be traced to the item-level count differences before it is written off.
 
-<MultipleChoice>
+<MultipleChoice id="q-sdheuy">
 
 Kodiak Partners compares its December 31, Year 2, physical count with its perpetual records, which agree with its general ledger. Which of the following items requires an entry in Kodiak's general ledger?
 
@@ -960,7 +966,7 @@ Adjusting the count to the goods Kodiak owns and correcting the records are sepa
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-97pq34">
 
 Kodiak Partners' general ledger shows inventory of \$148,500 at December 31, Year 2, and its perpetual records show \$146,000. The difference is a \$2,500 shipment of defective stoves returned to Panda Industries on December 18 under Kodiak's debit memo. The warehouse removed the stoves from the perpetual records, but the debit memo was recorded in neither the general ledger nor the payables subledger. Panda has not yet issued a credit memo. Which of the following should Kodiak do?
 
@@ -1030,7 +1036,7 @@ Dr. Cost of goods sold[x] 1,800
 
 Total cost of goods sold is \$1,420,500. The staff's entry would have overstated it by \$14,500, understated inventory by \$11,000, and left liabilities overstated by a net \$3,500: \$7,000 too much in payables for the return and the lanterns, and \$3,500 too little for the backpacks.
 
-<MultipleChoice>
+<MultipleChoice id="q-5hcfbk">
 
 Kodiak Partners counted its warehouse on December 31, Year 2, and priced the count, as tagged, at \$180,000. The count included \$6,000 of goods Kodiak holds on consignment for a supplier. It did not include \$9,000 of Kodiak's goods out on consignment at a retailer or \$4,000 of goods Kodiak bought FOB shipping point that were in transit at year-end. Kodiak's perpetual records, which agree with the ledger and include the goods in transit, show \$191,300. They are correct except that a \$2,500 return of defective goods to a vendor on December 20 was never recorded. What amount should Kodiak record as inventory shrinkage for Year 2?
 
@@ -1059,7 +1065,7 @@ Dr. Cost of goods sold[x] 1,800
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-p3ptse">
 
 Panda Industries uses a periodic inventory system. For Year 2, its records show correct beginning inventory of \$140,000, purchases of \$860,000, and ending inventory of \$170,000 from a physical count of the goods in its warehouse on December 31, Year 2. A cutoff review finds:
 
@@ -1098,7 +1104,7 @@ Because cost of goods sold is a residual, it absorbs whatever the count does not
 
 Panda Industries begins the year with \$50,000 of inventory and records purchases of \$400,000, freight-in of \$10,000, purchase returns of \$6,000, and purchase discounts of \$4,000, so net purchases are \$400,000 and goods available for sale \$450,000. The count is \$60,000, so cost of goods sold is \$390,000. Net sales were \$600,000, and Panda's gross profit rate is steady at 36%, so the estimate of cost of goods sold is \$384,000 and of ending inventory \$66,000. The \$6,000 gap is the likely shrinkage, and it is already part of the \$390,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-k8x8vv">
 
 Bear Co. uses a periodic inventory system. Its records for Year 2 show:
 
@@ -1127,7 +1133,7 @@ In a periodic system, cost of goods sold is the residual of the identity. Net pu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-w6sfts">
 
 Grizzly Inc. uses a periodic inventory system. For Year 2, its beginning inventory was \$120,000, net purchases were \$680,000, and net sales were \$900,000. Grizzly's gross profit rate has been 25% of net sales for several years, and nothing changed in Year 2. Its December 31, Year 2, physical count, which was well controlled, totals \$118,000. What amount should Grizzly report as cost of goods sold for Year 2, and what amount of inventory shrinkage does the gross profit method suggest, respectively?
 
@@ -1158,7 +1164,7 @@ Dr. Loss on inventory write-down[lo] 3,600
     Cr. Inventory[a] 3,600
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-9588jw">
 
 Kodiak Partners uses FIFO. Its perpetual records agree with its general ledger at \$300,000 on December 31, Year 2, after all recording errors have been corrected. The physical count, priced at the unit costs in the perpetual records and adjusted to the goods Kodiak owns, is \$296,500. The count includes 50 damaged lanterns carried at \$80 each. Kodiak can sell them for \$45 each, with selling costs of \$5 each; their replacement cost is \$60 each. What amounts should Kodiak record as inventory shrinkage and as a write-down of the lanterns, respectively?
 
@@ -1190,6 +1196,8 @@ Dr. Loss on inventory write-down[lo] 2,000
 ---
 
 ## Exercise 4: Grizzly Inc. (Property, Plant, and Equipment) {/* #exercise-4-grizzly-inc-property-plant-and-equipment */}
+
+{/* #q-jcvqcf */}
 
 Grizzly Inc. makes granola and trail mix. Its fixed asset register is the subledger for property, plant, and equipment: it computes depreciation each month, and the total is posted to the general ledger. Grizzly uses straight-line depreciation with no salvage value, from the month an asset is placed in service through the month it is sold or retired, and it records impairment losses in accumulated depreciation, as in the [impairment example in Property, Plant, and Equipment](../assets/property-plant-and-equipment.md#impairment-of-assets-held-for-use). The same chapter's [rollforward](../assets/property-plant-and-equipment.md#rollforwards-and-subledger-reconciliations) ends with the balances Grizzly carries into 2026.
 
@@ -1237,7 +1245,7 @@ The staff built the rollforward from the ledger's activity:
 
 and compared net book value with the register: "Ledger \$829,000, register \$821,000. The \$8,000 difference is under 1% of net PP&E and is immaterial. Update the register to agree with the ledger next year."
 
-<MultipleChoice>
+<MultipleChoice id="q-mxg98a">
 
 Grizzly Inc.'s fixed asset register is the subledger for its equipment, and Grizzly records impairment losses in accumulated depreciation. At December 31, Year 2, the register and the general ledger show the same net book value for equipment, \$412,000, but the ledger's cost and accumulated depreciation are each \$18,000 higher than the register's. Which of the following errors, if it were the only one, would explain the differences?
 
@@ -1260,7 +1268,7 @@ Dr. Accumulated depreciation[ca] 18,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nnz58p">
 
 Grizzly Inc.'s fixed asset register is the subledger for its property, plant, and equipment, and it computes the depreciation that Grizzly posts to its general ledger. At December 31, Year 2, the register's net book value is \$8,000 less than the ledger's, under 1% of net property, plant, and equipment. Grizzly's materiality for the financial statements is \$60,000. What should Grizzly do about the difference?
 
@@ -1293,7 +1301,7 @@ Never force one record to the other's total. Reconcile cost and accumulated depr
 
 **The rest agrees with its sources.** The trucks cost \$120,000 and were depreciated for 10 months, \$20,000 (\$120,000 ÷ 5 × 10/12). Depreciation for the year should be \$64,250: \$13,750 on buildings (\$12,500 plus \$1,250 on the addition) and \$50,500 on equipment (\$15,000, \$2,000, \$13,500, and \$20,000).
 
-<MultipleChoice>
+<MultipleChoice id="q-3t9qqd">
 
 In November, Year 2, Grizzly Inc. scrapped a conveyor and received nothing for it. The conveyor cost \$40,000, and its accumulated depreciation was \$34,000, including depreciation through November that was posted from the fixed asset register. The fixed asset clerk removed the conveyor from the register, but no journal entry was posted to the general ledger. Ignore income taxes. If the error is not corrected, what is its effect on net property, plant, and equipment in Grizzly's December 31, Year 2, ledger and on its Year 2 net income, respectively?
 
@@ -1317,7 +1325,7 @@ Dr. Loss on disposal of equipment[lo] 6,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zkhkuv">
 
 Grizzly Inc.'s fixed asset register computes depreciation, which Grizzly posts to its general ledger. At December 31, Year 2, after recording Year 2 depreciation, a machine had a cost of \$128,000, accumulated depreciation of \$64,000, and 4 years of remaining useful life with no salvage value. Its undiscounted future cash flows were \$50,000 and its fair value was \$40,000, so Grizzly recorded an impairment loss in the ledger. The register was not updated. What amount should Grizzly report as depreciation on the machine for Year 3?
 
@@ -1391,7 +1399,7 @@ Dr. Depreciation expense[x] 250
 
 The staff's plan to update the register to agree with the ledger would have put the scrapped forklift back into the register and forced the other differences onto assets without knowing which ones they belong to. A subledger is corrected item by item from source documents, never forced to a total.
 
-<MultipleChoice>
+<MultipleChoice id="q-wmmv28">
 
 On April 30, Year 2, Grizzly Inc. sold a machine for \$9,000 cash. The machine cost \$48,000, and its accumulated depreciation was \$36,000 at January 1, Year 2. Grizzly depreciates it straight-line at \$6,000 a year, from the month an asset is placed in service through the month it is sold, and depreciation for January through April was posted to the ledger. The disposal entry removed \$36,000 of accumulated depreciation and recorded a \$3,000 loss. What amount, if any, should Grizzly report as a loss on the sale in its Year 2 income statement?
 
@@ -1414,7 +1422,7 @@ Dr. Accumulated depreciation[ca] 2,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3d6mmn">
 
 Grizzly Inc.'s equipment records for Year 2 show:
 
@@ -1446,7 +1454,7 @@ Either error also misstates depreciation, because the register depreciates whate
 
 Grizzly's register shows a \$6,000 addition to equipment on July 1 for routine servicing of its ovens, depreciated over 10 years. Correcting it charges \$6,000 to repairs and maintenance expense and reverses \$300 of depreciation (\$6,000 ÷ 10 × 6/12), a net decrease in income of \$5,700.
 
-<MultipleChoice>
+<MultipleChoice id="q-5z6phs">
 
 Grizzly Inc.'s Year 2 equipment additions in its fixed asset register total \$210,000: a new oven costing \$150,000, placed in service on July 1; packaging equipment costing \$51,000, placed in service on October 1; and \$9,000 paid on April 1 for routine maintenance on the packaging line, recorded as an addition that day. Grizzly depreciates equipment straight-line over 10 years with no salvage value, from the month an asset is placed in service, and posts the register's depreciation to its general ledger. When the maintenance is corrected, by what amount will Grizzly's Year 2 income before income taxes decrease?
 
@@ -1471,7 +1479,7 @@ Dr. Accumulated depreciation[ca] 675
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-cm6yxe">
 
 On March 1, Year 2, Panda Industries placed in service a new mixing machine that it bought for \$108,000. Panda charged the \$12,000 it paid that day to install and test the machine to repairs and maintenance expense, along with \$1,500 for routine servicing of its other machines. Panda depreciates machinery straight-line over 10 years with no salvage value, from the month an asset is placed in service. A review of repairs and maintenance expense finds the error in December, Year 2. By what net amount will the correction increase Panda's Year 2 income before income taxes?
 
@@ -1504,7 +1512,7 @@ A project left in CIP after it is placed in service is easy to miss. The ledger'
 
 Bear Co.'s CIP at December 31 holds \$90,000 for a packing line that began operating on October 1 and has a 10-year life. Bear transfers the \$90,000 to equipment and records \$2,250 of depreciation (\$90,000 ÷ 10 × 3/12).
 
-<MultipleChoice>
+<MultipleChoice id="q-86c9xg">
 
 At December 31, Year 2, Grizzly Inc.'s construction in progress account shows \$360,000: \$240,000 for a production line that began operating on July 1, Year 2, and \$120,000 for a warehouse expansion still under construction. The \$240,000 includes \$8,000 of interest capitalized through June 30. Grizzly paid the line's final invoice on October 5, Year 2. The line has a 10-year life with no salvage value, and Grizzly depreciates from the month an asset is placed in service. What amounts should Grizzly report as construction in progress at December 31, Year 2, and as Year 2 depreciation on the production line, respectively?
 
@@ -1541,7 +1549,7 @@ On the other side, a disposal's investing inflow is its cash proceeds, which equ
 
 Polar Co.'s equipment additions for the year are \$400,000, including a \$100,000 machine bought with a note payable to the seller, and its payables for equipment rose from \$20,000 to \$35,000. Polar paid \$285,000 for equipment (\$400,000 - \$100,000 - \$15,000).
 
-<MultipleChoice>
+<MultipleChoice id="q-d9ftng">
 
 Kodiak Partners' equipment rollforward for Year 2 shows:
 
@@ -1567,7 +1575,7 @@ Start from the additions line and remove what used no cash: \$260,000 - \$90,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5emjek">
 
 Bear Co.'s fixed asset rollforward shows \$540,000 of additions for Year 2, all bought on account from equipment dealers. Bear owed the dealers \$45,000 at January 1, Year 2, and \$70,000 at December 31, Year 2, and it pays them on normal 30-day terms. Year 2 depreciation was \$95,000. What amount should Bear report as cash paid to purchase property, plant, and equipment for Year 2?
 
@@ -1587,6 +1595,8 @@ Cash paid is the additions adjusted for the change in what Bear owes for them: \
 ---
 
 ## Exercise 5: Grizzly Inc. (Payables and Accrued Liabilities) {/* #exercise-5-grizzly-inc-payables-and-accrued-liabilities */}
+
+{/* #q-n23t73 */}
 
 The same close covers Grizzly's payables. Its accounts payable subledger lists each vendor's open invoices, and its accrued liabilities account is supported by a schedule. At year-end Grizzly also accrues goods received but not yet invoiced (GRNI) from its unmatched receiving reports. Reconciling the vendor subledger to the ledger is taught in [Reconciling Payables to the General Ledger](../liabilities/current-liabilities-and-contingencies.md#reconciling-payables-to-the-general-ledger), and the auditor's version of the completeness search in [The Search for Unrecorded Liabilities](../../aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses.md#the-search-for-unrecorded-liabilities).
 
@@ -1630,7 +1640,7 @@ The subledger reconciliation:
 
 The staff accrued GRNI of \$13,700 from the receiving report list and reported that a search of January payments over \$5,000 found no unrecorded liabilities.
 
-<MultipleChoice>
+<MultipleChoice id="q-2usa8y">
 
 Grizzly Inc. enters vendor invoices in its payables system, which posts each one to the vendor's account in the subledger and to the ledger account the clerk codes. At December 31, Year 2, the payables subledger exceeds the accounts payable control account by \$3,000, and the accrued liabilities account shows \$52,000 against a supporting schedule of accrued wages and interest totaling \$49,000. Both differences come from one \$3,000 invoice from Bruin Freight that the clerk coded to accrued liabilities. Which of the following should Grizzly do?
 
@@ -1653,7 +1663,7 @@ Dr. Accrued liabilities[l] 3,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vmcv6n">
 
 Grizzly Inc.'s staff searched for unrecorded liabilities at December 31, Year 2, by reviewing payments over \$5,000 made in January, Year 3, and found none. A reviewer later found an unpaid \$9,500 invoice from Ursa Legal LLP, dated January 14, Year 3, for services rendered in December, Year 2, that had not been accrued. Which of the following procedures would most likely have found it?
 
@@ -1696,7 +1706,7 @@ Dr. Legal fees expense[x] 9,500
 
 **The search for unrecorded liabilities was too narrow.** Searching only January payments over \$5,000 misses invoices that are still unpaid and smaller items. The unpaid invoices on hand include Ursa Legal's \$9,500 bill for December services, an expense of 2026 that must be accrued. The Cub Nut Co. invoice is for almonds shipped January 5, a 2027 purchase, and is correctly left out. With SB-5521, which the vendor statement turned up, unrecorded liabilities total \$17,300.
 
-<MultipleChoice>
+<MultipleChoice id="q-azf9mr">
 
 Grizzly Inc. accrues goods received but not invoiced (GRNI) at year-end from a list of receiving reports with no matched invoice. The list was run on December 30, Year 2, and totals \$13,700. It includes \$3,200 of goods whose invoice was entered in accounts payable on December 31. Goods costing \$2,100 were received on December 31, after the list was run, with no invoice. None of the goods has been paid for. What amount should Grizzly accrue as GRNI at December 31, Year 2?
 
@@ -1713,7 +1723,7 @@ A GRNI list must be run at the same cutoff as the payables balance it supplement
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-c55hek">
 
 In December, Year 2, Grizzly Inc. stopped payment on a \$5,500 check to a supplier that was lost in the mail, voided it in its payables system, and issued a replacement check, which cleared the bank on December 28. The payables subledger shows the void, but the general ledger recorded both checks and not the void. Grizzly's current assets exceed its current liabilities. What is the effect of the error on Grizzly's December 31, Year 2, working capital and accounts payable, respectively?
 
@@ -1787,7 +1797,7 @@ Dr. Legal fees expense[x] 9,500
 
 The staff's version would have left total liabilities understated by only \$5,200 (\$551,100 against \$556,300), a small net figure built from errors of \$2,400 to \$9,500 running in both directions. As with fixed assets, the net is not the test; each item is.
 
-<MultipleChoice>
+<MultipleChoice id="q-3u8r9f">
 
 Bear Co.'s search for unrecorded liabilities at December 31, Year 1, turns up the following items. None was recorded in Year 1 unless its description says so.
 
@@ -1821,7 +1831,7 @@ Dr. Inventory[a] 5,500
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-xmaxjy">
 
 At December 31, Year 2, Grizzly Inc.'s payables subledger shows \$20,500 owed to Panda Industries, and Panda's statement shows \$34,800. A review explains the difference:
 
@@ -1861,7 +1871,7 @@ Dr. Health insurance premiums withheld[l] 24,000
     Cr. Employee benefits expense[x] 24,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-687xyg">
 
 Panda Industries withholds \$3,000 a month from its employees' pay for their share of health insurance premiums and credits a liability account, health insurance premiums withheld. Each month Panda pays the insurer the full \$10,000 premium, which includes its own \$7,000 share, and debits employee benefits expense for \$10,000. The liability account had a zero balance at January 1, Year 2, and Panda paid the December premium on December 28. Gross wages for Year 2 were \$2,400,000. What amount should Panda report as employee benefits expense for health insurance for Year 2?
 
@@ -1884,7 +1894,7 @@ Dr. Health insurance premiums withheld[l] 36,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-c8bb8g">
 
 Kodiak Partners' vacation liability was \$40,000 at January 1, Year 2. During Year 2, Kodiak paid employees \$85,000 for vacation taken, debiting the vacation liability. At December 31, Year 2, its schedule of vacation days earned but not used, priced at employees' current pay rates after a 4% raise in July, totals \$52,000. What amount should Kodiak report as vacation expense for Year 2?
 
@@ -1909,7 +1919,7 @@ An invoice that arrives after the statements have been issued is a different mat
 
 Grizzly accrued \$18,000 for December electricity, estimated from November's bill. The invoice arrives on January 12 for \$19,200, and Grizzly issues its statements on February 20, so it raises the year-end accrual to \$19,200, and the extra \$1,200 is an expense of the year just ended. Had the invoice arrived in March, after the statements were issued, the \$1,200 would be an expense of the new year.
 
-<MultipleChoice>
+<MultipleChoice id="q-mjd3zm">
 
 Bear Co. accrued \$25,000 at December 31, Year 2, for legal services its attorneys performed in December, based on the attorneys' estimate. On February 10, Year 3, Bear received the invoice: \$35,000, of which \$31,000 is for December services and \$4,000 for services in January, Year 3. Bear issued its Year 2 financial statements on March 5, Year 3. What amount should Bear report as accrued legal fees at December 31, Year 2?
 
@@ -1932,7 +1942,7 @@ Dr. Legal fees expense[x] 6,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mrdjrk">
 
 Panda Industries accrued \$40,000 at December 31, Year 2, for freight on its December shipments to customers, estimated from shipping volumes and the carrier's rates, a method that has been reliable for years. Panda issued its Year 2 financial statements on February 20, Year 3. In April, Year 3, the carrier's invoice for the December shipments arrived for \$43,500, including fuel surcharges that the carrier had not announced until then. How should Panda account for the \$3,500 difference?
 
@@ -1962,7 +1972,7 @@ Before issuance, a later invoice adjusts the year-end accrual. After issuance, a
 - **Downstream effects.** The allowance is recomputed on the corrected aging, depreciation after register corrections, and the inventory count for purchases found in payables.
 - **Follow-through.** Timing items clear next period; stale items (old outstanding checks, unapplied cash) are investigated; control findings are reported.
 
-<MultipleChoice>
+<MultipleChoice id="q-apym8p">
 
 Polar Co. shipped goods to a customer FOB shipping point on December 31, Year 2, but recorded the sale in neither its receivables subledger nor its general ledger until it issued the invoice on January 5, Year 3. Which of the following procedures would most likely detect the error?
 
@@ -1979,7 +1989,7 @@ A reconciliation cannot find what is in neither record. Cutoff errors like this 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-g8x8nz">
 
 Grizzly Inc. uses a perpetual inventory system and counted its warehouse on December 31, Year 2. During its year-end payables review, it finds an unrecorded \$7,800 invoice for packaging film that was shipped FOB shipping point on December 29 and arrived January 4, Year 3. Grizzly records the invoice at December 31, debiting inventory and crediting accounts payable. Which other step does the correction require?
 
@@ -2006,7 +2016,7 @@ The third trap is forgetting that a reconciliation cannot find what is in neithe
 
 Cutoff applies to payments, too. A check recorded as written on December 31 but held in the office until January has paid nothing: the company still has the cash and still owes the vendor. Holding checks this way flatters the current ratio of a company whose ratio is above 1, because it shrinks current assets and current liabilities by the same amount. At year-end, the held checks are added back to both cash and accounts payable.
 
-<MultipleChoice>
+<MultipleChoice id="q-twrnq5">
 
 Grizzly Inc.'s draft December 31, Year 2, balance sheet reports current assets of \$360,000 and current liabilities of \$240,000. A review finds that checks totaling \$60,000, payable to suppliers on account, were recorded on December 31 but held in the office and not mailed until January 8, Year 3. What is Grizzly's current ratio at December 31, Year 2, after correcting the error?
 
@@ -2023,7 +2033,7 @@ A check is a payment only when it leaves the company's control. Reversing the en
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qs6wuq">
 
 Grizzly Inc. mailed a \$12,000 check to a supplier, in payment of an invoice on account, on December 30, Year 2, but recorded it in its cash disbursements journal on January 4, Year 3. The check cleared the bank on January 6. What is the effect of the error on Grizzly's December 31, Year 2, cash and accounts payable, respectively?
 
@@ -2064,7 +2074,7 @@ Dr. Accounts payable[l] 12,000
 | PP&E | Reconcile cost and accumulated depreciation separately; register errors can flow into depreciation |
 | Payables and accruals | Agreement does not prove completeness; accrue GRNI and search unpaid invoices for unrecorded liabilities |
 
-<MultipleChoice>
+<MultipleChoice id="q-asd9m6">
 
 Polar Co.'s staff prepared a rollforward of trade receivables for Year 2. The beginning balance agrees with the audited Year 1 financial statements, and credit sales, credit memos, and write-offs come from the sales journal, the credit memo register, and the approved write-off list. The staff entered collections on account as the amount that made the rollforward end at the general ledger balance of \$227,000. The cash receipts journal totals \$950,000. What does the rollforward's agreement with the ledger show about the ledger balance and the collections figure?
 
@@ -2085,21 +2095,21 @@ Each rollforward line comes from its own source. Polar should take collections o
 
 ## Practice Questions {/* #practice-questions */}
 
-1. Sloth Security's June 30 bank statement shows \$30,000. Deposits in transit are \$4,000 and outstanding checks \$6,500. The statement also shows a \$2,000 note receivable collected by the bank for Sloth, a \$30 service charge, and a \$900 customer check returned NSF, none of which Sloth has recorded. What is the adjusted cash balance, and what was the balance per books before adjustment?
+1. {/* #q-rd5n9m */} Sloth Security's June 30 bank statement shows \$30,000. Deposits in transit are \$4,000 and outstanding checks \$6,500. The statement also shows a \$2,000 note receivable collected by the bank for Sloth, a \$30 service charge, and a \$900 customer check returned NSF, none of which Sloth has recorded. What is the adjusted cash balance, and what was the balance per books before adjustment?
 
-2. Bruin Co.'s draft bank reconciliation shows an adjusted book balance \$1,260 higher than the adjusted bank balance. The draft subtracts a \$630 deposit in transit from the balance per bank. What is the likely cause of the difference, and what is wrong with recording the \$1,260 as miscellaneous expense?
+2. {/* #q-kafnqb */} Bruin Co.'s draft bank reconciliation shows an adjusted book balance \$1,260 higher than the adjusted bank balance. The draft subtracts a \$630 deposit in transit from the balance per bank. What is the likely cause of the difference, and what is wrong with recording the \$1,260 as miscellaneous expense?
 
-3. Panda Industries begins the year with receivables of \$80,000. During the year, credit sales are \$500,000, credit memos \$6,000, and write-offs \$3,000. The cash receipts journal totals \$540,000, including cash sales and \$470,000 of collections on account. The collections include \$500 from a customer whose account was written off last year and reinstated. What ending balance does the rollforward support? The ledger shows \$104,000; what should the reviewer do?
+3. {/* #q-n5ztqt */} Panda Industries begins the year with receivables of \$80,000. During the year, credit sales are \$500,000, credit memos \$6,000, and write-offs \$3,000. The cash receipts journal totals \$540,000, including cash sales and \$470,000 of collections on account. The collections include \$500 from a customer whose account was written off last year and reinstated. What ending balance does the rollforward support? The ledger shows \$104,000; what should the reviewer do?
 
-4. Sun Bear Co.'s payables subledger totals \$150,000 and its ledger control account \$151,000. A review finds: (a) a \$2,000 invoice posted to the ledger twice, once by the interface and once by a manual entry; (b) a valid \$1,000 vendor credit memo posted to the ledger by journal entry but never entered in the subledger; and (c) a \$4,000 invoice for goods shipped FOB destination and received January 3, entered in both records with a December 31 date. Which items need a ledger entry, and what is the corrected payables balance?
+4. {/* #q-6erhz6 */} Sun Bear Co.'s payables subledger totals \$150,000 and its ledger control account \$151,000. A review finds: (a) a \$2,000 invoice posted to the ledger twice, once by the interface and once by a manual entry; (b) a valid \$1,000 vendor credit memo posted to the ledger by journal entry but never entered in the subledger; and (c) a \$4,000 invoice for goods shipped FOB destination and received January 3, entered in both records with a December 31 date. Which items need a ledger entry, and what is the corrected payables balance?
 
-5. Black Bear Supply's year-end count, as tagged, is \$100,000. It includes \$3,000 of goods held on consignment for another company. It excludes \$5,000 of goods bought FOB shipping point and in transit at year-end, \$4,000 of goods out on consignment at a retailer, and \$2,000 of goods sold FOB destination and in transit to the customer. What is the correct inventory? If the perpetual records, after correcting every recording error, show \$110,500, how much is shrinkage?
+5. {/* #q-4vuut5 */} Black Bear Supply's year-end count, as tagged, is \$100,000. It includes \$3,000 of goods held on consignment for another company. It excludes \$5,000 of goods bought FOB shipping point and in transit at year-end, \$4,000 of goods out on consignment at a retailer, and \$2,000 of goods sold FOB destination and in transit to the customer. What is the correct inventory? If the perpetual records, after correcting every recording error, show \$110,500, how much is shrinkage?
 
-6. Accumulated depreciation begins the year at \$400,000. Depreciation is \$60,000, and an impairment loss of \$15,000 is recorded in accumulated depreciation. An asset with a cost of \$50,000 and a book value of \$10,000 at the date of sale (after its current-year depreciation) is sold. What is the ending balance of accumulated depreciation?
+6. {/* #q-fh75t7 */} Accumulated depreciation begins the year at \$400,000. Depreciation is \$60,000, and an impairment loss of \$15,000 is recorded in accumulated depreciation. An asset with a cost of \$50,000 and a book value of \$10,000 at the date of sale (after its current-year depreciation) is sold. What is the ending balance of accumulated depreciation?
 
-7. Polar Co.'s search for unrecorded liabilities at December 31 finds: (a) \$8,000 paid January 10 for inventory received December 28, not recorded at year-end; (b) \$6,000 paid January 12 for goods shipped FOB shipping point on January 3; (c) a \$2,500 invoice received January 15 for repairs performed in December; and (d) \$4,000 paid January 8 on an invoice recorded in payables in December. How much should Polar accrue?
+7. {/* #q-5jckx7 */} Polar Co.'s search for unrecorded liabilities at December 31 finds: (a) \$8,000 paid January 10 for inventory received December 28, not recorded at year-end; (b) \$6,000 paid January 12 for goods shipped FOB shipping point on January 3; (c) a \$2,500 invoice received January 15 for repairs performed in December; and (d) \$4,000 paid January 8 on an invoice recorded in payables in December. How much should Polar accrue?
 
-8. Grizzly Inc.'s receivables reconciliation has shown an unexplained difference every month this year, growing from \$200 in January to \$4,800 in June, always with the ledger higher than the subledger. Materiality for the financial statements is \$50,000. The staff suggests writing the \$4,800 off. What should the controller do?
+8. {/* #q-6uaztf */} Grizzly Inc.'s receivables reconciliation has shown an unexplained difference every month this year, growing from \$200 in January to \$4,800 in June, always with the ledger higher than the subledger. Materiality for the financial statements is \$50,000. The staff suggests writing the \$4,800 off. What should the controller do?
 
 :::tip[Answers]
 
@@ -2125,7 +2135,7 @@ Each rollforward line comes from its own source. Polar should take collections o
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-8m65fc">
 
 Kodiak Partners records every purchase on account in its purchases journal, which totals \$742,000 for Year 2: \$700,000 of merchandise, \$12,000 of office supplies, and a \$30,000 delivery van. Merchandise returned to vendors under debit memos totaled \$9,000. Inventory per the perpetual records, which agree with a well-controlled count, was \$95,000 at January 1, Year 2, and \$110,000 at December 31, Year 2. Kodiak recorded no shrinkage or write-downs. What amount should Kodiak report as cost of goods sold for Year 2?
 
@@ -2142,7 +2152,7 @@ A journal total is not always a rollforward line. The purchases journal feeds th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ey324h">
 
 At December 31, Year 2, Polar Co.'s receivables control account exceeds its customer subledger by \$1,700. Which of the following errors, if it were the only one, would explain the difference?
 
@@ -2159,7 +2169,7 @@ Work out what each error does to each record. Posting an \$850 credit memo as a 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-9qm2kt">
 
 At December 31, Year 2, Bear Co.'s ledger shows a \$50,000 receivable from Polar Co., its wholly owned subsidiary, and Polar's ledger shows a \$44,000 payable to Bear. The difference is a \$6,000 management fee for December services, which Bear billed on December 31 and Polar received on January 5, Year 3. What should be done before the consolidated balance sheet is prepared?
 
@@ -2176,7 +2186,7 @@ Intercompany balances must agree before they are eliminated, and the company tha
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4kpm22">
 
 Grizzly Inc.'s draft bank reconciliation at December 31, Year 2, shows:
 
@@ -2209,7 +2219,7 @@ Dr. Cash[a] 5,500
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-525ryz">
 
 On December 30, Year 2, Grizzly Inc. mailed an \$8,000 check to Panda Industries in payment of an invoice on account and recorded it that day. Panda received the check on January 3, Year 3, and it cleared Grizzly's bank on January 6. How should the check appear in Grizzly's December 31, Year 2, bank reconciliation and in its reconciliation of Panda's December 31 statement, respectively?
 
@@ -2226,7 +2236,7 @@ The same payment can be a timing difference in two reconciliations at once. Griz
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-9hz56n">
 
 Bear Co.'s November, Year 2, bank reconciliation identified a \$1,850 customer check from Panda Industries returned for insufficient funds. Bear recorded the book-side entry in its general ledger, debiting accounts receivable and crediting cash, but the charge was never entered in Panda's account in the customer subledger. At December 31, Year 2, Bear's receivables control account exceeds the subledger by \$1,850, and Panda still owes the amount. Which response is appropriate?
 
@@ -2243,7 +2253,7 @@ A returned NSF check puts the receivable back, and the entry has to reach both r
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qarpt5">
 
 In Year 2, Polar Co. collected \$1,400 from Sloth Bear Sports, whose account it had written off in Year 1. Polar recorded the collection by debiting cash and crediting accounts receivable, without reinstating the account, so Sloth Bear's account in the subledger shows a \$1,400 credit balance. At year-end, Polar adjusts its allowance for credit losses to the balance required by its aging of customers' debit balances, which the error does not affect. If the error is not corrected, what is its effect on Polar's December 31, Year 2, gross accounts receivable and on its Year 2 credit loss expense, respectively?
 
@@ -2266,7 +2276,7 @@ Dr. Accounts receivable[a] 1,400
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7jb8t4">
 
 Kodiak Partners relieves inventory in its perpetual records when it records a sales invoice. On December 31, Year 2, it shipped goods costing \$6,000 to a customer FOB shipping point, at a price of \$10,000, and it invoiced and recorded the sale on January 4, Year 3. Its perpetual records, which agree with the ledger, show \$250,000 at December 31, Year 2, and contain no other errors. The physical count that day, \$241,500, includes \$3,000 of goods Kodiak holds on consignment for a supplier and excludes the goods shipped on December 31. What amount should Kodiak record as inventory shrinkage for Year 2?
 
@@ -2297,7 +2307,7 @@ Dr. Cost of goods sold[x] 5,500
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-fuykby">
 
 At December 31, Year 2, Kodiak Partners' perpetual records and general ledger both show inventory of \$200,000, and its physical count, as tagged, is \$190,000. The staff proposed debiting cost of goods sold and crediting inventory for the \$10,000 difference. A review finds that \$6,000 of Kodiak's goods out on consignment at a retailer were not counted, and that \$2,000 of goods received and counted on December 30 were recorded in neither the perpetual records nor the ledger; no invoice has arrived. All other records are correct. By what amount would the staff's entry overstate Kodiak's Year 2 cost of goods sold?
 
@@ -2314,7 +2324,7 @@ Adjust the count to the goods Kodiak owns (\$190,000 + \$6,000 = \$196,000) and 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vdwqrx">
 
 On December 28, Year 2, Grizzly Inc. received a \$48,000 packaging machine from a supplier, with title passing on delivery. The invoice arrived on January 6, Year 3, and Grizzly recorded the machine then. The machine was installed and placed in service on January 15, Year 3. Grizzly depreciates machinery straight-line over 10 years with no salvage value, from the month an asset is placed in service. What amounts should Grizzly add to equipment at December 31, Year 2, and to its Year 2 depreciation expense, respectively?
 
@@ -2337,7 +2347,7 @@ Dr. Equipment[a] 48,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4hu8kb">
 
 In Year 2, Polar Co. paid \$40,000 in cash for routine maintenance of its delivery trucks and recorded it as an addition to equipment, which its fixed asset register depreciated by \$4,000 for the year. Polar prepares its statement of cash flows using the indirect method. If the error is not corrected, what is its effect on Polar's Year 2 net cash provided by operating activities and net cash used in investing activities, respectively?
 
@@ -2354,7 +2364,7 @@ Capitalizing a repair moves its cash payment from operating to investing activit
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vj2bnm">
 
 Grizzly Inc. reports property, plant, and equipment, including construction in progress, net of accumulated depreciation. Its Year 2 records show:
 
@@ -2381,7 +2391,7 @@ With construction in progress included, the total grows by what was spent, not b
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qsqcmx">
 
 Polar Co.'s Year 2 equipment rollforward shows additions of \$300,000, including an \$80,000 machine acquired by signing a note payable to the seller, due in Year 4. Polar paid cash for the other additions when it bought them. During Year 2, Polar sold equipment with a cost of \$60,000 and accumulated depreciation of \$45,000, at a \$5,000 gain. Polar had no other investing activities. What amount should Polar report as net cash used in investing activities for Year 2?
 
@@ -2398,7 +2408,7 @@ Investing activities report the cash actually paid and received. Purchases: \$30
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-awukx8">
 
 While reconciling Sun Bear Packaging's December 31, Year 2, statement to its payables subledger, Grizzly Inc. finds a \$4,800 Sun Bear invoice, dated December 20, that is not in Sun Bear's account. Grizzly received the goods on December 21. What should Grizzly do before it records the invoice?
 
@@ -2415,7 +2425,7 @@ Before calling an invoice unrecorded, search every place it could be. If it was 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-bzdykq">
 
 Panda Industries' December 31, Year 2, bank statement shows a \$14,200 electronic payment to the Internal Revenue Service that day for payroll taxes: \$9,000 of income tax and employee FICA withheld from the December 15 payroll, and \$5,200 of employer FICA on it. Panda recorded both the withholdings and its own taxes as liabilities when it ran that payroll, but it has not recorded the payment. How should Panda treat the payment?
 
@@ -2438,7 +2448,7 @@ Dr. Payroll taxes payable[l] 14,200
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-b575c4">
 
 Grizzly Inc.'s draft December 31, Year 2, balance sheet reports current assets of \$500,000 and current liabilities of \$250,000. Its search for unrecorded liabilities finds two items, neither recorded in Year 2: \$50,000 of inventory received on December 30, which is missing from both the perpetual records and the ledger, and \$25,000 of legal fees for services performed in December, billed in January, Year 3. What is Grizzly's current ratio at December 31, Year 2, after the corrections?
 

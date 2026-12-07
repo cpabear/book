@@ -26,7 +26,7 @@ Watch for answer choices that overstate or understate skepticism. "The auditor s
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-hm3eb2">
 
 To test the valuation of Bear Co.'s inventory, the auditor plans to use an aging report of inventory items produced by Bear's ERP system. Bear's controller says the company has used the report for years without any problems. Which action by the auditor best reflects professional skepticism?
 
@@ -43,7 +43,7 @@ Professional skepticism includes a critical assessment of audit evidence, whethe
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zkfh7z">
 
 Honeycomb & Hollow LLP has audited Panda Industries for eight years and has never found evidence of dishonesty by Panda's management. Panda's revenue and profit margins have been stable, and the team is planning the current-year audit. Which of the following attitudes toward management's representations reflects professional skepticism?
 
@@ -68,7 +68,7 @@ In practice, that means drawing on more than one source, inside and outside the 
 
 **Example:** Grizzly Industries' CFO tells the audit team that a new competitor has had no effect on the business. The team's risk assessment procedures also include reading trade publications and asking Grizzly's sales managers about pricing. Both point to deep price cuts in Grizzly's main market, so the team identifies a risk that some inventory is carried above its net realizable value, a risk the CFO's account alone would have hidden.
 
-<MultipleChoice>
+<MultipleChoice id="q-gczvq3">
 
 Honeycomb & Hollow LLP is planning the audit of Polar Inc., a nonissuer. The senior proposes to base the risk assessment on interviews with Polar's CFO and controller, who explain that the business is unchanged from last year. Polar's revenue grew 4%, in line with its industry. Which change to the plan best meets the AU-C 315 requirement that risk assessment procedures not be biased?
 
@@ -106,7 +106,7 @@ The areas that call for the most judgment are the ones that shape the whole audi
 
 **Example:** Polar Inc. records a large warranty reserve using an internal model. The engagement partner must decide whether to test management's model, engage an auditor's specialist, or develop an independent estimate. The decision depends on the model's complexity, how accurate management's past estimates have been, and how close the reserve is to materiality. Whatever the choice, the reasons go in the workpapers.
 
-<MultipleChoice>
+<MultipleChoice id="q-tghayc">
 
 Grizzly Industries, a nonissuer, estimates its environmental remediation liability with an internal model. After considering the model's complexity, the accuracy of Grizzly's past estimates, and how close the liability is to materiality, the engagement partner decides to develop an independent estimate rather than test management's model. The workpapers show the independent estimate and the team's conclusion but not why the partner chose that approach. Which of the following is accurate?
 
@@ -131,7 +131,7 @@ That test rules out hindsight. An estimate can turn out wrong because of events 
 
 **Example:** Honeycomb & Hollow LLP dated its report on Bear Co.'s Year 1 financial statements February 15, Year 2. The team concluded that Bear's warranty reserve was reasonable, based on Bear's claims history and its engineers' reports. In July, Year 2, a design flaw that no one had detected causes a surge of claims. The firm's inspectors evaluate the team's judgment against the accounting and auditing principles and the facts known up to February 15, not against the July claims.
 
-<MultipleChoice>
+<MultipleChoice id="q-apd3nv">
 
 Honeycomb & Hollow LLP's report on the Year 1 financial statements of Panda Industries, a nonissuer, is dated March 3, Year 2. The team concluded that Panda's allowance for credit losses was reasonable, based on customers' payment histories and current credit reports. In September, Year 2, Panda's largest customer unexpectedly files for bankruptcy after a fire destroys its main plant. The firm's inspectors review the engagement in October. On what basis should they evaluate the team's judgment about the allowance?
 
@@ -161,7 +161,7 @@ Skepticism is the mindset; judgment is the decision-making. One without the othe
 
 **Example:** Just before year-end, Bear Co. completes a large sale of land to a company owned by a board member, at a price that produces a gain well above what the land seems worth. Skepticism prompts the team to question the substance of the transaction. Judgment leads the team to obtain independent evidence of fair value, evaluate the related-party disclosures, and consider whether the sale was arranged to improve reported results.
 
-<MultipleChoice>
+<MultipleChoice id="q-ag3gku">
 
 During the audit of Honey Entertainment, the auditor notices that deferred revenue rose 60% while ticket sales were flat. Which of the following steps in the auditor's response is primarily an exercise of professional judgment rather than professional skepticism?
 
@@ -198,7 +198,7 @@ Biases are systematic errors in thinking that the auditor usually does not notic
 
 Because these biases are unconscious, telling auditors to "be less biased" does not work. Structure does: brainstorming sessions that invite alternative explanations, assigning someone to argue the opposite view, explicit criteria for decisions, consultation on difficult matters, and review by someone outside the team, such as an engagement quality reviewer.
 
-<MultipleChoice>
+<MultipleChoice id="q-uzcybf">
 
 At the planning meeting for the audit of Polar Inc., the senior concluded that Polar's 30% revenue growth came from a new distribution agreement. During fieldwork, 3 of the 40 customer confirmations report balances well below Polar's records. The senior attributes the differences to timing without investigating them and highlights in the workpapers the 37 confirmations that agreed. Which bias does the senior's behavior most likely reflect?
 
@@ -215,7 +215,7 @@ Confirmation bias is the tendency to seek or favor evidence that supports what o
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ketcw9">
 
 Honeycomb & Hollow LLP's internal inspection finds that on several audits, teams evaluating the allowance for credit losses started from the prior year's allowance and adjusted it too little for sharp changes in customers' credit. Which of the following responses would most likely be effective in countering this bias?
 
@@ -236,7 +236,7 @@ Starting from last year's allowance and adjusting too little for new conditions 
 
 The threats described in the [Code of Professional Conduct](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct) erode skepticism as well as independence. A **self-interest threat**, such as heavy fee dependence on Grizzly Industries, makes the team reluctant to raise contentious issues. A **familiarity threat**, such as a long friendship with the CFO, makes management's explanations easier to accept. An **undue influence threat** (other frameworks call it intimidation), such as Ursa Security's CEO hinting that the firm will be replaced, pressures the auditor to back down. A **self-review threat** arises when the firm audits its own earlier work, because people rarely look hard for their own mistakes.
 
-<MultipleChoice>
+<MultipleChoice id="q-etwfu6">
 
 Honeycomb & Hollow LLP audits Kodiak Corp., a nonissuer. Which of the following situations creates a self-review threat?
 
@@ -267,7 +267,7 @@ The second concerns people. Personnel must demonstrate a commitment to quality t
 
 **Example:** Honeycomb & Hollow LLP changes its budgeting so that each engagement's hours reflect the client's assessed risks, not only last year's fee, and adds quality measures, such as inspection results and the handling of difficult matters, to its partner evaluations and pay.
 
-<MultipleChoice>
+<MultipleChoice id="q-m3un9b">
 
 Honeycomb & Hollow LLP sets each audit budget at the prior year's hours less 5%, without regard to changes in a client's risks. The firm's inspections find that several teams cut procedures to stay within budget. The firm's realization rate rose last year. Under SQMS No. 1, which change best addresses the problem?
 
@@ -284,7 +284,7 @@ Fee pressure and tight budgets can encourage cutting procedures, and SQMS No. 1 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2dh9fv">
 
 Honeycomb & Hollow LLP pays its partners under a formula based only on each partner's billings and client retention. The firm's leadership wants the formula to support its commitment to quality. Under SQMS No. 1, which change is most appropriate?
 
@@ -305,7 +305,7 @@ SQMS No. 1 includes a quality objective that personnel demonstrate a commitment 
 
 Under time or cognitive pressure, auditors fall back on mental shortcuts: accepting management's first explanation without corroboration, rolling forward last year's workpapers without asking whether conditions have changed, or assuming this engagement is "just like" another one. The standards push back in a specific way: if the auditor identifies information that is inconsistent with the auditor's final conclusion on a significant matter, the auditor must document how the inconsistency was addressed. That requirement forces the auditor to confront contrary evidence instead of setting it aside.
 
-<MultipleChoice>
+<MultipleChoice id="q-b5r6xs">
 
 Near the end of the audit of Ursa Security, a nonissuer, the team concludes that inventory, a significant account, is not materially misstated. A staff accountant then finds an email from Ursa's warehouse manager describing a large quantity of obsolete product, which is inconsistent with that conclusion. The team investigates and finds that Ursa wrote the product off before year-end, so the conclusion stands. What must the auditor do about the email?
 
@@ -340,7 +340,7 @@ Under time or cognitive pressure, auditors may set aside evidence that does not 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-pppqbu">
 
 A new staff accountant at Honeycomb & Hollow LLP asks how professional skepticism differs from professional judgment. Which of the following is part of the definition of professional skepticism rather than of professional judgment?
 
@@ -357,7 +357,7 @@ Professional skepticism is the attitude: a questioning mind, alertness to condit
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-g2nrwz">
 
 The senior on the audit of Bear Co., a nonissuer, is known for designing efficient, well-documented procedures. When Bear's gross margin rises from 30% to 38% while its industry's margins are flat, the senior accepts the controller's explanation of better purchasing and moves on to planning tests of other accounts. Which of the following best describes the weakness in the senior's approach?
 
@@ -374,7 +374,7 @@ Skepticism and judgment work in a cycle: skepticism identifies the issue, judgme
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vdbp6g">
 
 Shortly after a widely reported ransomware attack shut down a large retailer, the senior planning the audit of Kodiak Partners, a small nonissuer consulting firm, assigns most of the risk assessment hours to IT security and few to revenue. Nothing at Kodiak points to unusual IT risks, and its revenue comes from complex long-term contracts. Which bias does the senior's planning most likely reflect?
 
@@ -391,7 +391,7 @@ Availability bias leads auditors to overweight information that is recent or viv
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-m7yn63">
 
 The senior on the audit of Ursa Security, a nonissuer, has worked on the engagement for six years and vacations each summer with Ursa's controller. This year the senior skips the planned walkthrough of the purchasing process, sure that nothing important has changed. Which bias does skipping the walkthrough most likely reflect, and which threat does the friendship with the controller create, respectively?
 
@@ -408,7 +408,7 @@ Overconfidence bias is overestimating one's own knowledge or accuracy, and long 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zujucf">
 
 The audit of Polar Inc., a nonissuer, is behind schedule, and Polar has asked for the report two weeks early. To save time, the manager proposes rolling forward last year's inventory procedures unchanged, although Polar began selling a perishable product line this year. Which response is appropriate?
 

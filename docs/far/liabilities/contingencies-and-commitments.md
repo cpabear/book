@@ -21,7 +21,7 @@ A **contingency** is an existing condition, situation, or set of circumstances i
 
 Typical loss contingencies are pending or threatened litigation, actual or possible claims and assessments, obligations for product warranties and defects, guarantees of the debts of others, and the threat that a foreign government will expropriate the entity's assets. Not every estimate is a contingency, though. Depreciation uses an estimated useful life, but there is nothing uncertain about the asset wearing out; the estimate only allocates a known cost. Amounts owed for services already received, such as utilities or advertising billed after year-end, are present obligations even when their amounts are estimated, so they are ordinary accrued liabilities. And a general business risk, such as a possible recession, is not a contingency at all, because no condition exists yet (see [What the Notes Disclose](#what-the-notes-disclose)).
 
-<MultipleChoice>
+<MultipleChoice id="q-tez3jm">
 
 Bear Co. is preparing its financial statements for the year ended December 31, Year 1. Which of the following is a loss contingency that Bear must evaluate under ASC 450?
 
@@ -38,7 +38,7 @@ A contingency is an existing condition involving uncertainty about a possible ga
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-e99mhs">
 
 At December 31, Year 1, Polar Co. has each of the following. Which of them is a gain contingency?
 
@@ -69,7 +69,7 @@ The accounting depends on how likely the future event is:
 
 The two columns are deliberately asymmetric. A probable, estimable loss is recorded now, but even a probable gain waits until it is realized, because recording it early could recognize income that never arrives.
 
-<MultipleChoice>
+<MultipleChoice id="q-jefky8">
 
 At December 31, Year 1, Polar Co. is the plaintiff in a patent suit in which counsel considers a judgment of \$400,000 in Polar's favor probable. Polar is also the defendant in an unrelated contract suit in which counsel considers a loss of about \$150,000 reasonably possible but not probable. How should Polar report the gain contingency and the loss contingency, respectively, in its Year 1 financial statements?
 
@@ -86,7 +86,7 @@ The treatment of gains and losses is deliberately asymmetric. A loss is accrued 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hs5uqt">
 
 Under ASC 450, which of the following describes a future event that is reasonably possible?
 
@@ -115,7 +115,7 @@ ASC 450 sorts future events into three categories: probable (likely to occur), r
 
 More likely than not is a lower bar than probable, so an outcome can be more likely than not without being probable. Suppose Bear Co.'s counsel thinks a loss on a lawsuit is somewhat more likely than not but stops short of calling it probable. Bear discloses the suit as a reasonably possible loss and accrues nothing. If Bear reached the same judgment about whether a \$100,000 deferred tax asset will go unrealized, it would record a valuation allowance, because ASC 740 asks only whether that outcome is more likely than not. Same judgment, different standard, different answer.
 
-<MultipleChoice>
+<MultipleChoice id="q-3r487z">
 
 Bear Co. applies several likelihood thresholds in preparing its December 31, Year 1, financial statements. Which of the following does Bear evaluate using a "more likely than not" threshold rather than "probable"?
 
@@ -143,7 +143,7 @@ A loss contingency is **accrued** (recognized as a liability and an expense) whe
 
 If a loss is probable but cannot be reasonably estimated, or if it is only reasonably possible, the contingency is **disclosed** in the notes but not accrued. The disclosure describes the nature of the contingency and gives an estimate of the possible loss or range of loss, or states that an estimate cannot be made.
 
-<MultipleChoice>
+<MultipleChoice id="q-yvesfe">
 
 Kodiak Corp. is the defendant in a suit filed in Year 1 that seeks \$3,000,000 in damages. At December 31, Year 1, counsel advises that an unfavorable outcome is probable but that, because discovery has just begun, the amount of the loss cannot be reasonably estimated. How should Kodiak report the suit in its Year 1 financial statements?
 
@@ -160,7 +160,7 @@ Accrual needs both conditions: the loss is probable, and its amount can be reaso
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ud99kh">
 
 Bear Co. was sued in Year 1 over a contract dispute. At December 31, Year 1, counsel advised that a loss was reasonably possible but not probable and estimated it at \$200,000 to \$600,000. Bear issued its Year 1 financial statements on March 1, Year 2. In September, Year 2, after new evidence emerged, counsel advised that a loss was now probable and named \$400,000 as the best estimate. In April, Year 3, after issuing its Year 2 statements, Bear settled the suit for \$450,000. What amounts should Bear report as litigation loss for Year 1 and for Year 2, respectively?
 
@@ -193,7 +193,7 @@ Kodiak Partners also **discloses** the nature of the lawsuit and the reasonably 
 
 Change the facts and the answer changes. If counsel instead advised that the loss was only **reasonably possible**, Kodiak would record no entry and would disclose the lawsuit and the \$200,000 to \$500,000 range. If counsel considered the loss **remote**, as with a frivolous claim, Kodiak would generally neither record nor disclose anything.
 
-<MultipleChoice>
+<MultipleChoice id="q-n9fsd6">
 
 At December 31, Year 1, Bear Co. is the defendant in two lawsuits, and its insurance covers neither. In the first, which seeks \$1,500,000, counsel advises that a loss is probable and estimates it at \$300,000 to \$900,000, with no amount in that range a better estimate than any other. In the second, counsel advises that a loss is reasonably possible but not probable and estimates it at \$100,000 to \$250,000. What amount should Bear report as an accrued litigation liability in its December 31, Year 1, balance sheet?
 
@@ -216,7 +216,7 @@ Dr. Litigation loss[lo] 300,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-m8pzfr">
 
 At December 31, Year 2, Grizzly Inc. is the defendant in a suit seeking \$1,200,000 for injuries from a Year 2 accident. Counsel advises that a loss is probable, estimates it at \$250,000 to \$700,000, and names \$400,000 as the most likely amount. Counsel expects the case to be resolved in about three years, but the timing is uncertain. The present value of \$1 at 6% for three periods is 0.839619. What amount should Grizzly report as a litigation liability in its December 31, Year 2, balance sheet?
 
@@ -239,7 +239,7 @@ For an accrued loss, the note describes the nature of the accrual and, when need
 
 **General or unspecified business risks** are not contingencies. A possible recession, a tariff increase, or the chance of a future fire creates no present obligation, so it is neither accrued nor disclosed under ASC 450. A board that wants to signal such a risk may **appropriate retained earnings**, but the appropriation stays in equity, and no cost or loss may ever be charged against it.
 
-<MultipleChoice>
+<MultipleChoice id="q-xfqxgy">
 
 Bear Co.'s board is concerned that a recession next year could cut sales, and it wants Bear's December 31, Year 1, financial statements to set aside \$1,000,000 for possible future losses. No loss event has occurred. Which of the following treatments is acceptable under U.S. GAAP?
 
@@ -256,7 +256,7 @@ General or unspecified business risks are not contingencies, so ASC 450 permits 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7pgyew">
 
 At December 31, Year 1, Kodiak Corp. is the defendant in a suit seeking \$900,000. Counsel advises that a loss is probable, estimates it at \$150,000 to \$600,000, and names \$250,000 as the most likely amount. Kodiak accrues \$250,000 and reports it as an estimated litigation liability. What amount should Kodiak disclose as the reasonably possible loss in excess of the amount accrued?
 
@@ -281,7 +281,7 @@ In December, Polar Co. discovers that 400 space heaters it sold in the fall have
 
 Because a lawyer who volunteered a client's unasserted claims could invite them, the auditor's letter to counsel handles them differently: management lists the ones it considers probable of assertion, and the lawyer confirms an understanding instead of listing them. The [sample letter](../../aud/completing-the-audit-and-reporting/sample-audit-letters.mdx#audit-inquiry-letter-to-legal-counsel) in AUD includes one, which is disclosed but not accrued because an unfavorable outcome is only reasonably possible.
 
-<MultipleChoice>
+<MultipleChoice id="q-ty6kps">
 
 In December, Year 1, Polar Co. discovers that a faulty switch in electric kettles it sold during Year 1 can cause burns. No customer has made a claim yet. Counsel advises that claims are probable of being asserted and that, once they are, an unfavorable outcome is reasonably possible but not probable, with losses of \$40,000 to \$120,000. How should Polar report the matter in its December 31, Year 1, financial statements?
 
@@ -298,7 +298,7 @@ An unasserted claim is evaluated in two steps. First, is it probable that a clai
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5xy3kn">
 
 In December, Year 1, Kodiak Corp. discovers that the brakes on 600 e-bikes it sold during Year 1, for \$1,800 each, can fail. Before year-end it had already replaced the brakes on 100 of them, brought in for routine service, at \$150 each and expensed the cost. No customer has made a claim. Counsel expects claims once owners learn of the defect and expects Kodiak to lose them, and Kodiak plans to replace the brakes on every remaining e-bike at \$150 each. What amount should Kodiak accrue for this matter at December 31, Year 1?
 
@@ -327,7 +327,7 @@ An insurance policy, an indemnity from a supplier, or another party's share of a
 
 Suppose Kodiak's policy covers the lawsuit above a \$75,000 deductible and the insurer has accepted the claim. Kodiak reports the \$200,000 liability and a \$125,000 insurance receivable separately, and its net expense is \$75,000. Netting them into a \$75,000 liability would understate both assets and liabilities by \$125,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-gt2k7s">
 
 Kodiak Partners is the defendant in a product liability suit over an accident in Year 1. At December 31, Year 1, counsel advises that a loss is probable and that \$500,000 is the best estimate. Before year-end, Kodiak's insurer accepted coverage of the claim in writing, subject to a \$150,000 deductible and a \$2,000,000 policy limit. What amounts should Kodiak report as a litigation liability and an insurance receivable, respectively, in its December 31, Year 1, balance sheet?
 
@@ -351,7 +351,7 @@ Dr. Insurance receivable[a] 350,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jeqk9x">
 
 At December 31, Year 1, Grizzly Inc. is the defendant in a product liability suit over a Year 1 accident. Counsel advises that a loss is probable and estimates it at \$400,000 to \$1,000,000, with no amount in that range a better estimate than any other. Before year-end, Grizzly's insurer accepted coverage of the claim in writing, with no deductible and a \$2,000,000 policy limit. What amount should Grizzly report as an insurance receivable in its December 31, Year 1, balance sheet?
 
@@ -374,7 +374,7 @@ The likelihood test is applied as of the balance sheet date, but evidence keeps 
 
 In a simulation, the facts usually come from documents such as a letter from the company's lawyer, board minutes, or a contract. Read them for three things: the likelihood of loss, any estimate or range, and when the underlying event happened. What counts is when the event behind the claim occurred, not when the claim was filed or the notice arrived. The [Subsequent Events](../special-topics-and-transactions/subsequent-events.md#type-i-recognized-subsequent-events) chapter covers that timing.
 
-<MultipleChoice>
+<MultipleChoice id="q-74t369">
 
 Cub Entertainment's financial statements for the year ended December 31, Year 1, will be issued on March 10, Year 2. Which of the following should Cub accrue as a liability in its December 31, Year 1, balance sheet?
 
@@ -391,7 +391,7 @@ Information that arrives after year-end but before the statements are issued is 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ubcx6w">
 
 Panda Industries' Year 1 financial statements will be issued on March 15, Year 2. At December 31, Year 1, Panda was the defendant in a suit over a Year 1 injury; counsel advised that a loss was probable and estimated it at \$100,000 to \$300,000, with no amount in the range a better estimate than any other. On February 10, Year 2, Panda settled the suit for \$240,000. Separately, on January 25, Year 2, a fire destroyed an uninsured Panda warehouse with a carrying amount of \$500,000. What total loss should Panda report for these matters in its Year 1 income statement?
 
@@ -423,7 +423,7 @@ Dr. Litigation loss[lo] 60,000
 
 A settlement below the accrual works the same way in reverse: the excess liability is removed with a credit to income (usually by reducing the litigation loss) in the year of settlement.
 
-<MultipleChoice>
+<MultipleChoice id="q-89jucw">
 
 At December 31, Year 1, Polar Co. was the defendant in a suit over a Year 1 accident. Counsel advised that a loss was probable and estimated it at \$300,000 to \$800,000, with no amount in the range a better estimate than any other. Polar issued its Year 1 financial statements on March 1, Year 2. In July, Year 2, Polar settled the suit for \$450,000, which it paid in August, Year 2. What amounts should Polar report as litigation loss for Year 1 and for Year 2, respectively?
 
@@ -440,7 +440,7 @@ At December 31, Year 1, the loss was probable and the range gave no best estimat
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gscy9j">
 
 Polar Co. issued its Year 1 financial statements on March 1, Year 2, with a \$300,000 litigation accrual. In August, Year 2, the suit settled for \$500,000. Which of the following facts would require Polar to restate its Year 1 financial statements rather than report the \$200,000 difference as a Year 2 loss?
 
@@ -473,7 +473,7 @@ Dr. Environmental remediation expense[x] 750,000
 
 A remediation liability is not an [asset retirement obligation](./current-liabilities-and-contingencies.md#asset-retirement-obligations-asc-410-20). An ARO comes from the normal operation of a long-lived asset, such as a legal duty to cap a landfill or remove a platform at the end of its life, and its fair value is added to the asset's cost. A remediation liability comes from improper operation, such as a leak or a spill, so its cost is expensed.
 
-<MultipleChoice>
+<MultipleChoice id="q-syajbc">
 
 In Year 1, the state named Grizzly Inc. and three other companies potentially responsible parties for contamination at a landfill to which all four had sent waste. At December 31, Year 1, the best estimate of the total cleanup cost is \$1,200,000, including post-remediation monitoring that the cleanup plan requires. The parties have agreed that Grizzly's share is 25%. One party, whose share is 20%, is insolvent and will pay nothing, and the paying parties will absorb its share in proportion to their own shares. The payments will be spread over Year 2 to Year 6 on a schedule that is not yet fixed. What amount should Grizzly report as an environmental remediation liability in its December 31, Year 1, balance sheet?
 
@@ -490,7 +490,7 @@ Grizzly's allocable share is 25% × \$1,200,000 = \$300,000. The insolvent party
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kftft5">
 
 At December 31, Year 1, Panda Industries has the four obligations below. Which of them should Panda account for as an environmental remediation liability rather than as an asset retirement obligation?
 
@@ -529,7 +529,7 @@ Each year Bear Co. reduces the liability by \$9,000 (debit guarantee liability, 
 
 **Exceptions to recognition, not to disclosure.** A parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control are disclosed but not recognized. Product warranties are a kind of guarantee too, but they follow the warranty rules below.
 
-<MultipleChoice>
+<MultipleChoice id="q-qruhpn">
 
 On January 1, Year 1, Panda Industries issued each of the following guarantees. In every case, the chance that Panda will have to pay is remote. For which guarantee must Panda recognize a liability at inception for the fair value of its obligation to stand ready to perform?
 
@@ -546,7 +546,7 @@ A guarantor recognizes a liability at inception for the fair value of its obliga
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-emu757">
 
 On April 1, Year 1, Bear Co. guaranteed a \$1,200,000, four-year bank loan of Polar Co., an unrelated supplier, and received an arm's-length fee of \$48,000. Polar pays only interest until the full principal is due at maturity, and it pledged equipment worth \$300,000 to Bear as collateral for any amount Bear might pay. Default is remote, and Bear reduces the guarantee liability on a straight-line basis over the term. What amounts should Bear report as its guarantee liability and disclose as the maximum potential amount of future payments, respectively, at December 31, Year 1?
 
@@ -587,7 +587,7 @@ Dr. Cash[a] 1,000,000
 
 The gain is \$120,000, not \$150,000. From then on, Bear reduces the liability as it is released from risk and discloses the guarantee, including the \$2,000,000 maximum potential amount of future payments, like any other.
 
-<MultipleChoice>
+<MultipleChoice id="q-6rhkst">
 
 On July 1, Year 1, Polar Co. sold a product line with a carrying amount of \$520,000 to Kodiak Corp., an unrelated company, for \$600,000 in cash. To complete the sale, Polar guaranteed the five-year, \$1,500,000 bank loan that Kodiak used to pay for it. Polar charged no separate fee, and it estimates that it would have charged \$25,000 to issue the same guarantee in a standalone, arm's-length transaction. Default is remote, and Polar reduces the guarantee liability on a straight-line basis over the loan's term. What amounts should Polar report as gain on the sale of the product line for Year 1 and as guarantee liability at December 31, Year 1, respectively?
 
@@ -604,7 +604,7 @@ Because the guarantee was part of the sale, \$25,000 of the \$600,000 of proceed
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-umgq3m">
 
 In Year 1, Grizzly Inc. guaranteed a \$500,000 bank loan of Polar Co., an unrelated supplier, for no fee and not as part of any other transaction. Default is remote. Grizzly estimates that it would charge \$12,000 to issue the same guarantee in a standalone, arm's-length transaction. Which entry should Grizzly record when it issues the guarantee?
 
@@ -631,7 +631,7 @@ Gain contingencies are never accrued. A probable or reasonably possible gain may
 
 The gain is recognized only when **realized**, typically when a court judgment is final or a settlement is reached. A jury verdict that the defendant has appealed is still a gain contingency.
 
-<MultipleChoice>
+<MultipleChoice id="q-4ck6nc">
 
 Polar Co. was the plaintiff in three lawsuits during Year 1. Its Year 1 financial statements will be issued on March 5, Year 2.
 
@@ -656,7 +656,7 @@ Gain contingencies are not recognized until realized. Of the three suits, only t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-n88mp3">
 
 Bear Co. was the plaintiff in two lawsuits during Year 1. On December 18, Year 1, Bear signed a final settlement agreement under which a competitor will pay Bear \$150,000 on January 15, Year 2; the competitor is creditworthy. In the other suit, against a supplier, counsel considers a judgment of \$400,000 in Bear's favor probable, and trial is set for May, Year 2. What amount should Bear report as gain from litigation in its Year 1 income statement?
 
@@ -691,7 +691,7 @@ Dr. Insurance receivable[a] 400,000
 
 The claim settles for \$650,000 in February, Year 2, before Panda issues its Year 1 statements. The settlement resolves a gain contingency, so it does not reach back to Year 1: Panda debits the receivable and credits a gain on involuntary conversion for \$250,000 in Year 2.
 
-<MultipleChoice>
+<MultipleChoice id="q-hsn3np">
 
 On December 5, Year 1, a flood destroyed equipment that Grizzly Inc. carried at \$180,000 (cost \$300,000, less accumulated depreciation of \$120,000). Grizzly's policy pays replacement cost less a \$20,000 deductible, and the insurer accepted the claim in writing on December 20, Year 1. Replacement cost is about \$260,000, so Grizzly expects to collect \$240,000. The claim settled for \$240,000 on February 5, Year 2, before Grizzly issued its Year 1 financial statements. What amount should Grizzly report as an insurance receivable in its December 31, Year 1, balance sheet?
 
@@ -708,7 +708,7 @@ Grizzly writes off the equipment's \$180,000 carrying amount when the flood dest
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-drg2uw">
 
 On October 10, Year 1, a fire shut down Kodiak Corp.'s plant for two months. Kodiak's business interruption policy covers profits lost during a shutdown, and Kodiak filed a claim for \$300,000. At December 31, Year 1, the insurer had acknowledged coverage, and counsel considered a recovery of at least \$250,000 probable. On February 10, Year 2, before Kodiak issued its Year 1 financial statements, the claim settled for \$280,000. How should Kodiak report the claim in its Year 1 income statement?
 
@@ -731,7 +731,7 @@ Business interruption insurance for lost profits does not recover a loss that Ko
 
 A **commitment** is a promise to act in the future, such as a contract to buy inventory, a non-cancelable purchase obligation, or a signed construction contract. Because neither party has performed yet, an unexecuted commitment is generally **not recorded**. Significant commitments, such as contracts to acquire plant and equipment, unconditional purchase obligations, and long-term supply contracts, are **disclosed** in the notes. Disclose what remains to be paid, not the original contract price: amounts already paid are on the books.
 
-<MultipleChoice>
+<MultipleChoice id="q-easdxy">
 
 On November 1, Year 1, Bear Co. signed a noncancelable \$4,000,000 contract for a new warehouse to be built in Year 2 and paid a \$600,000 deposit, which it recorded as construction in progress. The contractor had not begun work by December 31, Year 1. What amounts should Bear report as a liability for the contract and disclose as its remaining commitment, respectively, at December 31, Year 1?
 
@@ -758,7 +758,7 @@ Under a **take-or-pay** or **throughput** contract, the buyer must pay for a min
 
 The note gives the nature and term of the obligation, the **fixed and determinable portion** at the balance sheet date in total and for each of the next five years, the nature of any variable components, and the amounts purchased under the obligation in each year for which an income statement is presented.
 
-<MultipleChoice>
+<MultipleChoice id="q-6y6c5k">
 
 On January 1, Year 1, Kodiak Corp. signed a noncancelable take-or-pay contract with Polar Co., which used the contract to obtain financing for a plant built to supply Kodiak. Kodiak must buy at least 10,000 units a year for six years, Year 1 through Year 6, at \$50 a unit, or pay for any shortfall. Kodiak bought 12,000 units at the contract price in each of Year 1 and Year 2 and expects to keep buying 12,000 units a year. The market price of the units is \$56. What total amount should Kodiak disclose as the fixed and determinable portion of the obligation at December 31, Year 2?
 
@@ -775,7 +775,7 @@ The contract is noncancelable, was negotiated as part of the supplier's financin
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7v7scb">
 
 At December 31, Year 1, Grizzly Inc. has four unrecorded take-or-pay contracts with suppliers. Which of them must Grizzly disclose as an unconditional purchase obligation under ASC 440?
 
@@ -798,7 +798,7 @@ There is one important exception to not recording commitments. When the market p
 
 The loss is recognized only to the extent it is not protected. When firm, noncancelable sales contracts will recover the cost of some of the committed goods, those goods have lost no value to the buyer, and only the unprotected quantity is written down.
 
-<MultipleChoice>
+<MultipleChoice id="q-43gh65">
 
 In October, Year 1, Panda Industries signed a noncancelable contract to buy 10,000 units of a raw material at \$20 a unit, for delivery in March, Year 2. At December 31, Year 1, the market price of the material had fallen to \$16 a unit. Panda has a firm, noncancelable contract to sell finished goods that will use 4,000 of the units, at a price that recovers the full \$20 contract cost of the material plus a normal profit. The other 6,000 units are not covered by any sales contract. What amount of loss should Panda recognize on the purchase commitment in its Year 1 income statement?
 
@@ -821,7 +821,7 @@ Dr. Loss on purchase commitment[lo] 24,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ynfh66">
 
 At December 31, Year 1, Kodiak Corp. had two firm, noncancelable commitments to buy raw materials for delivery in Year 2. Neither is covered by firm sales contracts.
 
@@ -853,7 +853,7 @@ Everything is then measured as of the commencement date: the lease term, the lea
 
 On November 1, Year 1, Polar Co. signs a four-year lease of a warehouse, with \$50,000 due at the start of each year beginning on the commencement date, March 1, Year 2. Polar's incremental borrowing rate is 5% when it signs and 6% on March 1. At December 31, Year 1, Polar records nothing and discloses the lease. On March 1, Year 2, it measures the liability at 6%, using the present value factor for an annuity due of four payments, 3.673012: \$50,000 × 3.673012 = \$183,651. The 5% rate in effect at signing plays no part.
 
-<MultipleChoice>
+<MultipleChoice id="q-6x9t4d">
 
 On November 15, Year 1, Bear Co. signed a noncancelable seven-year lease for retail space that the landlord is still finishing. The landlord will make the space available on April 1, Year 2, when the lease term and Bear's \$80,000 annual payments begin. The lease creates significant rights and obligations for Bear. How should Bear report the lease in its December 31, Year 1, financial statements?
 
@@ -870,7 +870,7 @@ A lessee recognizes a right-of-use asset and a lease liability at the commenceme
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vwsycw">
 
 On October 1, Year 1, Kodiak Corp. signed a five-year lease of equipment that the lessor will deliver and make available for use on January 1, Year 2, the commencement date. Kodiak will pay \$100,000 each January 1, beginning January 1, Year 2, and will pay \$4,000 of initial direct costs at commencement. The rate implicit in the lease is not readily determinable. Kodiak's incremental borrowing rate was 6% on October 1, Year 1, and 7% on January 1, Year 2. Present value factors for five periods are:
 
@@ -966,7 +966,7 @@ Dr. Warranty expense[x] 180
 
 The notes describe the company's warranty accounting and reconcile the warranty liability for the period: the beginning balance, accruals for warranties issued, payments, any change in estimates for earlier warranties, and the ending balance.
 
-<MultipleChoice>
+<MultipleChoice id="q-nwm2sz">
 
 Grizzly Inc. sells scooters for \$900 each with a two-year assurance-type warranty. Experience shows that 5% of scooters need warranty repairs, at an average cost of \$120 per claim. Grizzly sold 6,000 scooters in Year 2. Its warranty liability was \$40,000 at January 1, Year 2, and it paid \$45,000 of warranty claims during Year 2 on scooters sold in both years. What amount should Grizzly report as warranty liability in its December 31, Year 2, balance sheet?
 
@@ -992,7 +992,7 @@ The \$900 selling price is not used: the accrual depends on the expected number 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-r9766z">
 
 Grizzly Inc. sold 2,000 scooters during Year 1 for \$900 each, with a one-year assurance-type warranty. It expects warranty repairs to cost \$25 per scooter sold, and it spent \$18,000 on repairs in Year 1. Customers also bought 500 extended warranties for \$180 each; each one covers the second and third years after the sale, beginning when the assurance warranty expires. What amounts should Grizzly report as warranty expense and warranty revenue, respectively, in its Year 1 income statement?
 
@@ -1027,7 +1027,7 @@ Bear Co.'s warranty liability at January 1, Year 2, is \$50,000, all for Year 1 
 
 The ending balance is the \$18,000 still expected on Year 1 sales plus the \$45,000 still expected on Year 2 sales (\$70,000 - \$25,000).
 
-<MultipleChoice>
+<MultipleChoice id="q-3cp4rb">
 
 Polar Co. sells space heaters with a two-year assurance-type warranty. Its warranty liability at January 1, Year 2, was \$60,000, all for Year 1 sales. Polar sold 10,000 heaters for \$150 each in Year 2 and expects 3% of them to need repairs at an average cost of \$100 per claim. During Year 2, Polar paid \$50,000 of claims: \$35,000 on Year 1 sales and \$15,000 on Year 2 sales. At December 31, Year 2, claims data shows that the remaining claims on Year 1 sales will cost \$40,000. What amount should Polar report as warranty expense for Year 2?
 
@@ -1044,7 +1044,7 @@ The accrual for Year 2 sales is 10,000 × 3% × \$100 = \$30,000. After paying \
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-p9pwbp">
 
 Kodiak Corp.'s warranty liability at January 1, Year 2, was \$90,000. During Year 2, Kodiak sold 5,000 e-bikes with assurance-type warranties and accrued \$30,000 of expected claims for them, and it paid \$70,000 of claims. At December 31, Year 2, Kodiak increased its estimate of claims still to come on e-bikes sold before Year 2 by \$12,000. In the tabular reconciliation of its warranty liability for Year 2, what amounts should Kodiak present as accruals for warranties issued during the period and as changes in estimates for preexisting warranties, respectively?
 
@@ -1074,7 +1074,7 @@ Dr. Cash[a] 9,600
     Cr. Unearned service revenue[l] 960
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-ut2zd9">
 
 On January 1, Year 1, Kodiak Corp. sold 200 e-bikes for \$2,700 each. The price includes a one-year assurance-type warranty and a three-year plan of scheduled maintenance that begins on the date of sale. Kodiak sells the e-bike alone, with its assurance warranty, for \$2,550, and the maintenance plan alone for \$450. It expects the assurance warranty to cost \$40 per e-bike. What amount of revenue should Kodiak report for Year 1 from these sales?
 
@@ -1091,7 +1091,7 @@ The standalone selling prices total \$3,000, so the \$2,700 price is allocated \
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ev9r8a">
 
 Grizzly Inc. sells scooters with a three-year warranty that covers defects and also includes free annual tune-ups. Grizzly cannot reasonably account for the defect coverage and the tune-up service separately. How should Grizzly account for the warranty?
 
@@ -1152,7 +1152,7 @@ This cost-accrual approach is the traditional way to account for premiums, and o
 
 When customers must send cash along with their box tops or coupons, such as a fee for shipping, that cash offsets the cost, so the expense and the liability are measured at the **net cost** per premium.
 
-<MultipleChoice>
+<MultipleChoice id="q-xqygj2">
 
 During Year 1, Polar Co. sold 500,000 candy bars, each with a coupon. Customers can send in 10 coupons plus \$1 for a toy that costs Polar \$4. Polar estimates that 30% of the coupons will be redeemed, and it accrues the expected net cost of premiums in the period of sale. During Year 1, customers redeemed 90,000 coupons. What amount should Polar report as estimated liability for premiums in its December 31, Year 1, balance sheet?
 
@@ -1178,7 +1178,7 @@ Premium expense for Year 1 is the full expected net cost, 15,000 × \$3 = \$45,0
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2sym9y">
 
 During Year 1, Panda Industries sold 240,000 cans of soup and offered a mug, which costs Panda \$3, for every 4 labels returned. Panda estimates that 50% of the labels will be redeemed, and it accrues the expected cost of premiums in the period of sale. During Year 1, Panda bought 20,000 mugs and sent 18,000 of them to customers, who returned 72,000 labels. What amounts should Panda report as premiums inventory and as estimated premium liability, respectively, in its December 31, Year 1, balance sheet?
 
@@ -1224,7 +1224,7 @@ Dr. Refund liability[l] 90,000
 
 Bear reports \$2,850,000 of revenue and a \$60,000 refund liability for the 4,000 rebates still expected. A free toy for box tops is different: the company gives goods, so under the cost-accrual approach above, their cost is premium expense.
 
-<MultipleChoice>
+<MultipleChoice id="q-3pjht3">
 
 During Year 1, Bear Co. sold 50,000 food processors for \$60 each. Each came with a \$12 mail-in cash rebate, and Bear expects 30% of buyers to claim it. By December 31, Year 1, Bear had paid 9,000 rebates. What amount should Bear report as net sales revenue for Year 1?
 
@@ -1241,7 +1241,7 @@ A cash rebate is variable consideration. Bear expects to pay 50,000 × 30% = 15,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-s6sxup">
 
 During Year 1, Grizzly Inc. sold 20,000 helmets for \$50 each, each with a \$15 mail-in cash rebate. When it made the sales, Grizzly expected 40% of buyers to claim the rebate. By December 31, Year 1, it had paid 4,000 rebates, and claims data then showed that only 30% of buyers will claim one. What amount should Grizzly report as a refund liability in its December 31, Year 1, balance sheet?
 
@@ -1275,7 +1275,7 @@ graph TD
     G -- No --> H[No entry or disclosure]
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-47uycf">
 
 At December 31, Year 1, Bear Co.'s counsel and management judge the chance of loss on each of the following matters to be remote. Which matter must Bear disclose in the notes to its Year 1 financial statements?
 
@@ -1319,7 +1319,7 @@ Each kind of document tends to reveal certain things:
 
 The auditor's side of this work, including how the letter of audit inquiry is prepared and what lawyers will and will not say in reply, is covered in AUD's [Litigation, Claims, and Assessments](../../aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments.md#the-letter-of-audit-inquiry), and a complete inquiry letter is in [Sample Audit Letters](../../aud/completing-the-audit-and-reporting/sample-audit-letters.mdx#audit-inquiry-letter-to-legal-counsel).
 
-<MultipleChoice>
+<MultipleChoice id="q-n3qcrr">
 
 While reviewing Panda Industries' year-end documents for its December 31, Year 1, financial statements, the controller finds the following:
 
@@ -1345,7 +1345,7 @@ Read each document for the condition, the likelihood, and the amount. The injury
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-v2e2vb">
 
 While reviewing documents for Kodiak Corp.'s December 31, Year 1, financial statements, the controller finds the following about a suit over a Year 1 accident:
 
@@ -1373,6 +1373,8 @@ Read each document for its part. The lawyer's letter makes the loss probable wit
 ---
 
 ## Exercise: Grizzly Inc. {/* #exercise-grizzly-inc */}
+
+{/* #q-7zeqrn */}
 
 Grizzly Inc. is a calendar-year private company that makes e-bikes and scooters. Its 2026 financial statements will be available to be issued on March 12, 2027, and Honeycomb & Hollow LLP is its auditor. A staff accountant drafted the year-end entries for contingencies and commitments and the commitments and contingencies note. You are the controller reviewing them. Pretax income in the draft is \$4,000,000.
 
@@ -1477,7 +1479,7 @@ Dr. Gain on litigation[g] 500,000
     Cr. Litigation receivable[a] 500,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-mu2vnz">
 
 At December 31, Year 1, Polar Co.'s counsel advised that a loss on a product liability suit was probable and estimated it at \$300,000 to \$700,000, with no amount in that range a better estimate than any other. Before year-end, Polar's insurer accepted coverage of the claim in writing above a \$100,000 deductible. Polar's draft financial statements record a litigation loss and a litigation liability of \$100,000, and nothing else, for the suit. Compared with correct accounting, what is the effect of the draft's treatment on Polar's total liabilities and pretax income, respectively?
 
@@ -1538,7 +1540,7 @@ The corrected note:
 
 The tariff paragraph is gone: a general business risk does not belong in this note.
 
-<MultipleChoice>
+<MultipleChoice id="q-bkpcnt">
 
 Kodiak Corp. began selling e-bikes in Year 1. Its Year 1 financial statements will be issued on March 15, Year 2. In reviewing the draft statements, the controller finds three items:
 
@@ -1570,7 +1572,7 @@ Each draft error overstated income. Warranty costs belong in the year of sale, a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2hmu5t">
 
 Bear Co. began selling its products in Year 1. In reviewing the draft December 31, Year 1, balance sheet, the controller finds three items:
 
@@ -1639,17 +1641,17 @@ A possible recession is a general business risk, not a contingency, so the draft
 
 ## Practice Questions {/* #practice-questions */}
 
-1. Bear Co.'s counsel says a loss on a breach-of-contract claim is probable and estimates it at \$150,000 to \$450,000, with no amount in the range more likely than any other. What does Bear Co. record and disclose? What changes if counsel names \$250,000 as the most likely amount?
+1. {/* #q-3jc7y2 */} Bear Co.'s counsel says a loss on a breach-of-contract claim is probable and estimates it at \$150,000 to \$450,000, with no amount in the range more likely than any other. What does Bear Co. record and disclose? What changes if counsel names \$250,000 as the most likely amount?
 
-2. In December, Cub Entertainment learns that one of its rides injured a guest, who has not complained or contacted a lawyer. Counsel thinks a claim is unlikely to be asserted but would probably succeed if it were. Should Cub accrue, disclose, or do neither?
+2. {/* #q-f6gdqh */} In December, Cub Entertainment learns that one of its rides injured a guest, who has not complained or contacted a lawyer. Counsel thinks a claim is unlikely to be asserted but would probably succeed if it were. Should Cub accrue, disclose, or do neither?
 
-3. On November 1, Sloth Security signs a noncancelable contract to buy 10,000 cameras at \$12 each for delivery in February. At December 31, the market price is \$9, and the cameras are not covered by firm sales contracts. Prepare the December 31 entry and the entry at delivery.
+3. {/* #q-5rs6cr */} On November 1, Sloth Security signs a noncancelable contract to buy 10,000 cameras at \$12 each for delivery in February. At December 31, the market price is \$9, and the cameras are not covered by firm sales contracts. Prepare the December 31 entry and the entry at delivery.
 
-4. Panda Industries guarantees a \$5,000,000 bank loan of its wholly owned subsidiary. Default is remote. Does Panda recognize a liability for the guarantee? What does it disclose?
+4. {/* #q-cehzhc */} Panda Industries guarantees a \$5,000,000 bank loan of its wholly owned subsidiary. Default is remote. Does Panda recognize a liability for the guarantee? What does it disclose?
 
-5. Polar Co.'s patent suit against a competitor, in which counsel considered a favorable outcome probable at December 31, settles on February 5 for \$400,000, paid in cash on February 20. Polar's December 31 statements have not yet been issued. How is the settlement reported in them?
+5. {/* #q-txehkz */} Polar Co.'s patent suit against a competitor, in which counsel considered a favorable outcome probable at December 31, settles on February 5 for \$400,000, paid in cash on February 20. Polar's December 31 statements have not yet been issued. How is the settlement reported in them?
 
-6. A lawyer's response letter says: "We are unable to evaluate the likelihood of an unfavorable outcome or to estimate the loss, which could be as much as \$2,000,000." Management proposes to accrue and disclose nothing because counsel did not say a loss is probable. Do you agree?
+6. {/* #q-pyd5mg */} A lawyer's response letter says: "We are unable to evaluate the likelihood of an unfavorable outcome or to estimate the loss, which could be as much as \$2,000,000." Management proposes to accrue and disclose nothing because counsel did not say a loss is probable. Do you agree?
 
 :::tip[Answers]
 
@@ -1671,7 +1673,7 @@ A possible recession is a general business risk, not a contingency, so the draft
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-a58d78">
 
 At December 31, Year 1, Bear Co. is the defendant in a suit brought by a former distributor. Counsel advises that a loss is probable, estimates it at \$300,000 to \$600,000, and names \$400,000 as the most likely amount. Bear has filed a counterclaim against the same distributor, and counsel considers a judgment of \$150,000 in Bear's favor on the counterclaim probable. Neither matter is insured. What amounts should Bear report as a litigation liability and as a receivable for the counterclaim, respectively, in its December 31, Year 1, balance sheet?
 
@@ -1688,7 +1690,7 @@ The loss and the counterclaim are judged separately, and the asymmetry between l
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jzhj6d">
 
 At December 31, Year 1, Kodiak Corp. was the defendant in a suit over a customer's injury at one of its stores in November, Year 1. Counsel advised that a loss was probable but could not yet be estimated. On February 12, Year 2, after depositions, counsel estimated the loss at \$80,000 to \$200,000, with no amount in that range a better estimate than any other. On January 20, Year 2, another customer was injured at a different Kodiak store, and counsel expects a loss of about \$50,000 on that claim. Kodiak issued its Year 1 financial statements on March 5, Year 2. What amount should Kodiak report as an accrued litigation liability in its December 31, Year 1, balance sheet?
 
@@ -1705,7 +1707,7 @@ A loss is accrued in the year-end statements when it was probable at the balance
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dx98n8">
 
 In December, Year 1, Polar Co. discovers that a batch of space heaters it sold during Year 1 has a wiring defect. No customer has made a claim yet. Counsel advises that claims are probable of being asserted once owners notice the defect, that Polar will probably lose them, and that losses will be \$60,000 to \$150,000, with no amount in that range a better estimate than any other. What amounts should Polar accrue and disclose as a reasonably possible loss in excess of the amount accrued, respectively, at December 31, Year 1?
 
@@ -1722,7 +1724,7 @@ An unasserted claim is first tested for whether assertion is probable. Here it i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qmvs3a">
 
 At December 31, Year 1, Grizzly Inc. is the defendant in a product liability suit over a Year 1 accident. Counsel advises that a loss is probable and names \$2,500,000 as the best estimate. Before year-end, Grizzly's insurer accepted coverage of the claim in writing. The policy pays the part of a loss above a \$100,000 deductible, up to a \$2,000,000 policy limit. What amounts should Grizzly report as a litigation liability and as an insurance receivable, respectively, in its December 31, Year 1, balance sheet?
 
@@ -1739,7 +1741,7 @@ Grizzly accrues the probable loss at its \$2,500,000 best estimate. The insurer'
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-h3y5xy">
 
 Grizzly Inc. issued its Year 1 financial statements on March 1, Year 2. They included a \$500,000 litigation liability, counsel's best estimate at December 31, Year 1, of the loss on a suit over a Year 1 accident, and nothing available before March 1 pointed to a different amount. In September, Year 2, Grizzly settled the suit for \$420,000 and paid it. How should Grizzly report the \$80,000 difference?
 
@@ -1756,7 +1758,7 @@ The Year 1 accrual was the best estimate available when the statements were issu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a9yxfh">
 
 In Year 1, the state named Grizzly Inc. a potentially responsible party for contamination at a site Grizzly bought from Polar Co. earlier that year. Grizzly's best estimate of its share of the cleanup is \$600,000, to be paid over several years on a schedule that is not yet fixed. In the purchase agreement, Polar agreed to indemnify Grizzly for 40% of any cleanup costs, and before year-end Polar, which is creditworthy, confirmed in writing that it will pay. The present value of \$1 at 5% for three periods is 0.863838. What amounts should Grizzly report as an environmental remediation liability and as a receivable from Polar, respectively, in its December 31, Year 1, balance sheet?
 
@@ -1773,7 +1775,7 @@ Being named a responsible party for a site it owns makes Grizzly's loss probable
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ctej22">
 
 On July 1, Year 1, Bear Co. issued two guarantees, and default is remote on both. It guaranteed a \$2,000,000 bank loan of its wholly owned subsidiary for no fee; a standalone guarantee of that loan would cost \$15,000. It also guaranteed a \$900,000, three-year bank loan of an unrelated dealer, for an arm's-length fee of \$24,000 received that day, and it reduces that guarantee liability on a straight-line basis over the term. What total amount should Bear report as guarantee liabilities in its December 31, Year 1, balance sheet?
 
@@ -1790,7 +1792,7 @@ The dealer guarantee is in the scope of the recognition rule: Bear records the \
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-y4b7k3">
 
 Panda Industries is the plaintiff in a breach-of-contract suit against a competitor. In December, Year 1, the competitor offered in writing to pay \$200,000 to settle, and Panda rejected the offer. At December 31, Year 1, counsel considers a judgment of about \$500,000 probable at the trial set for June, Year 2. Panda incurred \$40,000 of legal fees on the suit during Year 1. What amount should Panda report as a receivable for the suit in its December 31, Year 1, balance sheet?
 
@@ -1807,7 +1809,7 @@ Gain contingencies are recognized only when realized, typically when a settlemen
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-yuwx73">
 
 On January 1, Year 2, Kodiak Corp. signed a noncancelable contract with Polar Co., which used the contract to obtain financing for a plant built to supply Kodiak. Kodiak must buy at least 5,000 units a year for eight years, Year 2 through Year 9, at a fixed price of \$20 a unit plus an energy surcharge that changes each year with a published index; the surcharge is \$3 a unit in Year 2. Kodiak bought 6,000 units in Year 2. What total amount should Kodiak disclose as the fixed and determinable portion of the obligation at December 31, Year 2?
 
@@ -1824,7 +1826,7 @@ The contract is noncancelable, was negotiated as part of the supplier's financin
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mzjt8d">
 
 Bear Co. began selling appliances in Year 1 with a two-year assurance-type warranty. It estimates warranty costs at 1% of sales in the year of sale and 2% of sales in the following year. Sales were \$600,000 in Year 1 and \$900,000 in Year 2. Bear paid warranty claims of \$5,000 in Year 1 and \$20,000 in Year 2. What amount should Bear report as warranty expense for Year 2?
 
@@ -1841,7 +1843,7 @@ The expected cost of an assurance-type warranty is expensed in the year of the s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-6dse4c">
 
 Grizzly Inc. began operations in Year 1. Its records at December 31, Year 1, show the following:
 
@@ -1876,7 +1878,7 @@ The assurance-type warranty and the premiums are accrued as costs at the sale an
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-38c79x">
 
 During Year 1, Panda Industries sold 100,000 boxes of cereal for \$4 each. Each box carries a \$1 mail-in cash rebate, and Panda expects 20% of buyers to claim it; Panda paid 12,000 rebates during Year 1. Panda also offers a bowl, which costs it \$2, for every 5 box tops returned, expects 50% of box tops to be returned, and accrues the expected cost of premiums in the period of sale. What amounts should Panda report as net sales revenue and as premium expense for Year 1, respectively?
 
@@ -1893,7 +1895,7 @@ A cash rebate is variable consideration: revenue is \$400,000 - (100,000 × 20% 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-rtqd3k">
 
 While reviewing documents for Polar Co.'s December 31, Year 1, financial statements, which will be issued on March 10, Year 2, the controller finds the following:
 

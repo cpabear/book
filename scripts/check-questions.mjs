@@ -6,7 +6,8 @@
 //    plugins/remark-multiple-choice.ts, so syntax errors and broken question
 //    rules (a choice without an explanation, no overall explanation, no
 //    answer or two, cheering openers) show up here as they would in the build.
-// 2. Checks every heading for a fixed ID, unique on its page.
+// 2. Checks every heading for a fixed ID, unique on its page, and every
+//    question for a question ID, unique across the files checked.
 // 3. Lints each question: four choices, amounts in ascending order, the
 //    answer not the longest text choice, no calendar years outside REG and
 //    TCP, no unescaped dollar signs, untagged journal lines, or references to
@@ -24,6 +25,8 @@ import { join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 import multipleChoice from "../plugins/remark-multiple-choice.ts";
+import questionIds from "../plugins/remark-question-ids.ts";
+import { QUESTION_ID } from "../plugins/question-ids.ts";
 
 // The MDX compiler and remark plugins Docusaurus uses, resolved from its MDX
 // loader so they match the build.
@@ -63,6 +66,9 @@ function amount(text) {
   return m[1] || m[2] ? -value : value;
 }
 
+const MCQ_OPEN = /^<MultipleChoice\b[^>]*>$/;
+const seenIds = new Map();
+
 const positions = { A: 0, B: 0, C: 0, D: 0, other: 0 };
 let total = 0;
 let problems = 0;
@@ -80,7 +86,7 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
 
   try {
     await compile(source, {
-      remarkPlugins: [frontmatter, gfm, comment, directive, math, multipleChoice],
+      remarkPlugins: [frontmatter, gfm, comment, directive, math, multipleChoice, questionIds],
       format: "mdx",
     });
   } catch (error) {
@@ -126,7 +132,7 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
   let reviewCount = 0;
   let run = 0;
   for (let i = 0; i < lines.length; i++) {
-    if (lines[i].trim() !== "<MultipleChoice>") continue;
+    if (!MCQ_OPEN.test(lines[i].trim())) continue;
     const start = i;
     let end = i + 1;
     while (end < lines.length && lines[end].trim() !== "</MultipleChoice>") end++;
@@ -134,6 +140,12 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
     count++;
     total++;
     const at = start + 1;
+
+    const id = /\bid="([^"]*)"/.exec(lines[start]);
+    if (!id) report(file, at, "question without an ID: run npm run write-question-ids");
+    else if (!QUESTION_ID.test(id[1])) report(file, at, `"${id[1]}" is not a question ID`);
+    else if (seenIds.has(id[1])) report(file, at, `question ID ${id[1]} is also used at ${seenIds.get(id[1])}`);
+    else seenIds.set(id[1], `${short}:${at}`);
 
     if (lines[start + 1] !== "" || lines[end - 1] !== "")
       report(file, at, "leave a blank line after <MultipleChoice> and before </MultipleChoice>");
@@ -187,7 +199,7 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
     else if (run > 2) report(file, at, "three questions in a row: at most two may close a section");
     let next = end + 1;
     while (next < lines.length && lines[next].trim() === "") next++;
-    if (next < lines.length && !/^#{2,6} /.test(lines[next]) && lines[next].trim() !== "---" && lines[next].trim() !== "<MultipleChoice>")
+    if (next < lines.length && !/^#{2,6} /.test(lines[next]) && lines[next].trim() !== "---" && !MCQ_OPEN.test(lines[next].trim()))
       report(file, at, "question in the middle of a section: put it at the end, before the next heading");
     i = end;
   }

@@ -20,7 +20,7 @@ A company can be strong on one and weak on the other. Suppose Polar Co. has \$90
 
 The chapter on financial ratio analysis turns these ideas into measures, such as the current ratio for liquidity and the debt-to-equity ratio for solvency.
 
-<MultipleChoice>
+<MultipleChoice id="q-6rnp96">
 
 Grizzly Inc.'s December 31, Year 2, balance sheet shows the following:
 
@@ -60,7 +60,7 @@ A complete set of GAAP financial statements includes the five statements below, 
 
 Each statement answers a different kind of exam question. Classification questions (current or noncurrent, asset or expense) usually come back to the balance sheet. Questions about revenues, expenses, gains, and losses belong to the income statement, while other comprehensive income (OCI) for the period belongs to the statement of comprehensive income. The statement of cash flows sorts activity into operating, investing, and financing, and the statement of changes in stockholders' equity tracks stock issuances, dividends, treasury stock, and the rollforward of accumulated other comprehensive income (AOCI), the running total of OCI that sits in equity on the balance sheet.
 
-<MultipleChoice>
+<MultipleChoice id="q-ynp7mv">
 
 During Year 2, Grizzly Inc. issued common stock for cash, bought treasury stock, and declared a cash dividend payable in January, Year 3. It also reported net income and an unrealized loss on available-for-sale (AFS) debt securities. In which of its Year 2 financial statements will a reader find how each of Grizzly's equity accounts changed during the year?
 
@@ -90,7 +90,7 @@ The balance sheet changes immediately: cash goes up, and so does a liability for
 
 A good study habit follows from this. For every transaction you practice, ask two questions: what is the journal entry, and which statements change right now?
 
-<MultipleChoice>
+<MultipleChoice id="q-74cs5t">
 
 On November 1, Year 1, Sloth Security collected \$36,000 in advance for 12 months of security monitoring beginning that day. What amounts should Sloth report for this contract as service revenue in its Year 1 income statement and as an operating cash inflow in its Year 1 statement of cash flows, respectively?
 
@@ -123,7 +123,7 @@ $$\$500{,}000 + \text{Net income} - \$40{,}000 = \$560{,}000$$
 
 Notice that retained earnings fall by the dividends declared, whether or not they have been paid; the payments appear in the statement of cash flows. Simulations use these links both ways: to fill in a missing amount, and to find an error when one statement does not tie to another.
 
-<MultipleChoice>
+<MultipleChoice id="q-284fqz">
 
 Grizzly Inc.'s retained earnings were \$300,000 at January 1, Year 2, and \$375,000 at December 31, Year 2. During Year 2, Grizzly declared cash dividends of \$45,000, issued common stock for \$100,000, and reported other comprehensive income of \$8,000. No other items affected retained earnings. What was Grizzly's net income for Year 2?
 
@@ -148,7 +148,7 @@ Beginning retained earnings plus net income less dividends declared equals endin
 
 **Disclosure is part of reporting.** The notes are part of the financial statements, and some information appears only there. If Polar Co. depends heavily on one customer, or uses the last-in, first-out (LIFO) method for inventory, a reader learns that from the notes rather than from the face of the statements.
 
-<MultipleChoice>
+<MultipleChoice id="q-e7hh7y">
 
 Kodiak Partners began operations on December 1, Year 1. During December it had the following transactions:
 
@@ -187,7 +187,7 @@ Because the first condition requires the same two parties, a receivable from one
 
 For example, Bear Co. sells to Polar Co. and also buys supplies from it. At year-end, Polar owes Bear \$80,000 and Bear owes Polar \$30,000. Their contract gives each company a legally enforceable right to settle net, and Bear intends to do so. Bear may report a single \$50,000 receivable from Polar. Without the intent to settle net, it would report the \$80,000 receivable and the \$30,000 payable separately.
 
-<MultipleChoice>
+<MultipleChoice id="q-2rdege">
 
 At December 31, Year 2, Panda Industries has the following balances with three other companies:
 
@@ -212,7 +212,7 @@ A right of setoff requires that two parties owe each other determinable amounts,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-e3bpzv">
 
 At December 31, Year 2, Grizzly Inc.'s records include the following:
 
@@ -256,7 +256,7 @@ Each item affects equity in a different way:
 
 Comprehensive income for the year is \$192,000 (\$180,000 + \$12,000). The dividend is not part of comprehensive income because it is a transaction with owners.
 
-<MultipleChoice>
+<MultipleChoice id="q-nsgqq3">
 
 Panda Industries reports the following for Year 2:
 
@@ -290,7 +290,7 @@ The conceptual framework, covered in the next chapter, supplies the logic behind
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-6566ka">
 
 Panda Industries bought available-for-sale (AFS) debt securities in Year 1. Because market interest rates rose, their fair value at December 31, Year 2, is \$20,000 below their amortized cost, net of tax. Of that decline, \$8,000, net of tax, occurred during Year 2. Panda has no other items of other comprehensive income. In which of Panda's Year 2 financial statements will a reader find the \$20,000 cumulative decline?
 
@@ -307,7 +307,7 @@ OCI for the period appears in the statement of comprehensive income, and its run
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zt44n9">
 
 On December 20, Year 1, Polar Co.'s board declared a cash dividend of \$30,000, payable on January 15, Year 2, to stockholders of record on January 5, Year 2. Polar's net income for Year 1 was \$210,000. What amounts should Polar report for this dividend as a reduction of retained earnings in its Year 1 statement of changes in stockholders' equity and as a financing cash outflow in its Year 1 statement of cash flows, respectively?
 
@@ -324,7 +324,7 @@ A dividend is a distribution to owners, not an expense, so it does not affect ne
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wvcg6j">
 
 Polar Co. sells 70% of its products to a single retailer under a contract the retailer can cancel on 90 days' notice. Polar's sales and receivables are recorded correctly, and the retailer has always paid on time. Polar's management concludes that losing the retailer would have a severe effect on Polar's business. How should Polar's financial statements inform readers of this dependence?
 
@@ -341,7 +341,7 @@ The notes are an integral part of the financial statements, and some information
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-w7dqv8">
 
 Bear Co.'s total stockholders' equity was \$900,000 at January 1, Year 2. During Year 2, Bear had the following:
 

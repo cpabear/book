@@ -1,7 +1,18 @@
 import { createHash } from "node:crypto";
-import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
+import {
+  appendFileSync,
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  writeFileSync,
+} from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
+import {
+  QUESTION_ID,
+  findQuestions,
+  type QuestionKind,
+} from "./question-ids";
 
 // Stable references for the test bank.
 //
@@ -26,6 +37,15 @@ import type { LoadContext, Plugin } from "@docusaurus/types";
 // - `/ref/<uid>` redirects in `_redirects`, so a link such as
 //   `/ref/far-inventory#lower-of-cost-and-net-realizable-value` always reaches
 //   the page's current URL. Browsers keep the `#section` through a redirect.
+//
+// Every practice question has a fixed ID too, such as q-4k7p2x (see
+// plugins/question-ids.ts). This plugin checks that each has one, unique
+// across the book, and lists them in refs.json with the page and section
+// they sit in. A question's permanent link is `/ref/q-4k7p2x`: one dynamic
+// rule in `_redirects` sends it to the /question page, which looks the ID up
+// in a small JSON file (`/questions/<first letter>.json`, written here) and
+// moves on to the question's page and anchor. There are too many questions
+// for one static redirect each.
 //
 // Retired IDs (a page or section that was removed, merged, or split) map to
 // their replacement in `retired-refs.json` at the repository root.
@@ -71,10 +91,18 @@ export type PageRef = {
   sections: Record<string, SectionRef>;
 };
 
+export type QuestionRef = {
+  kind: QuestionKind;
+  page: string;
+  section: string | null;
+  hash: string;
+};
+
 export type Refs = {
   site: string;
   version: unknown;
   pages: Record<string, PageRef>;
+  questions: Record<string, QuestionRef>;
   retired: Record<string, string>;
 };
 
@@ -202,7 +230,9 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
   const { siteDir, siteConfig } = context;
   const errors: string[] = [];
   const pages: Record<string, PageRef> = {};
+  const questions: Record<string, QuestionRef> = {};
   const uidFiles = new Map<string, string>();
+  const questionPlaces = new Map<string, string>();
   const version = content.loadedVersions[0];
   const parts = partsByDoc(version.sidebars);
 
@@ -213,6 +243,12 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
     if (typeof uid !== "string" || !UID_PATTERN.test(uid)) {
       errors.push(
         `${relative}: add a "uid" to the front matter (lowercase words joined by hyphens, such as far-inventory).`,
+      );
+      continue;
+    }
+    if (uid.startsWith("q-")) {
+      errors.push(
+        `${relative}: uid "${uid}" starts with "q-", which is kept for question IDs.`,
       );
       continue;
     }
@@ -260,6 +296,39 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
       stack.push(heading);
     });
 
+    for (const question of findQuestions(lines)) {
+      const where = `${relative}:${question.line + 1}`;
+      if (question.id === null) {
+        errors.push(
+          `${where}: this ${question.kind} question has no ID. Run npm run write-question-ids.`,
+        );
+        continue;
+      }
+      if (!QUESTION_ID.test(question.id)) {
+        errors.push(
+          `${where}: "${question.id}" is not a question ID (q- and six of ${"23456789abcdefghjkmnpqrstuvwxyz"}).`,
+        );
+        continue;
+      }
+      if (questionPlaces.has(question.id)) {
+        errors.push(
+          `${where}: question ID "${question.id}" is already used at ${questionPlaces.get(question.id)}.`,
+        );
+        continue;
+      }
+      questionPlaces.set(question.id, where);
+      // The section is the closest heading at or above the question.
+      const heading = [...headings]
+        .reverse()
+        .find((h) => h.line <= question.line);
+      questions[question.id] = {
+        kind: question.kind,
+        page: uid,
+        section: heading?.id ?? null,
+        hash: hash(lines.slice(question.line, question.end).join("\n")),
+      };
+    }
+
     pages[uid] = {
       exam: examOf(doc),
       part: parts.get(doc.id) ?? null,
@@ -275,6 +344,7 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
 
   const retired = readRetired(siteDir, errors);
   const isLive = (ref: string) => {
+    if (ref.startsWith("q-")) return Boolean(questions[ref]);
     const [uid, section, extra] = ref.split("#");
     if (extra !== undefined || !pages[uid]) return false;
     return section === undefined || Boolean(pages[uid].sections[section]);
@@ -296,6 +366,7 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
     site: siteConfig.url,
     version: siteConfig.customFields?.bookVersion ?? null,
     pages,
+    questions,
     retired,
   };
   return { refs, errors };
@@ -311,11 +382,45 @@ function redirects(refs: Refs): string {
     lines.push(`/ref/${uid} ${page.url} 302`);
   }
   for (const [from, to] of Object.entries(refs.retired)) {
-    if (from.includes("#")) continue;
+    if (from.includes("#") || from.startsWith("q-")) continue;
     const target = refs.pages[to.split("#")[0]];
     if (target) lines.push(`/ref/${from} ${target.url} 302`);
   }
+  lines.push(
+    "# /ref/q-<id> goes to /question, which looks the ID up in /questions/.",
+    "/ref/q-* /question?id=q-:splat 302",
+  );
   return `${lines.join("\n")}\n`;
+}
+
+/** Where a question or other reference is now: its page URL and anchor. */
+function urlOf(refs: Refs, ref: string): string | null {
+  if (ref.startsWith("q-")) {
+    const question = refs.questions[ref];
+    const page = question && refs.pages[question.page];
+    return page ? `${page.url}#${ref}` : null;
+  }
+  const [uid, section] = ref.split("#");
+  const page = refs.pages[uid];
+  if (!page) return null;
+  return section ? `${page.url}#${section}` : page.url;
+}
+
+/** The lookup files for /question: one per first letter after "q-", each
+ *  mapping an ID (retired ones too) to its URL. About 200 IDs a file. */
+function questionIndex(refs: Refs): Map<string, Record<string, string>> {
+  const shards = new Map<string, Record<string, string>>();
+  const add = (id: string, url: string | null) => {
+    if (!url) return;
+    const key = id.charAt(2);
+    if (!shards.has(key)) shards.set(key, {});
+    shards.get(key)![id] = url;
+  };
+  for (const id of Object.keys(refs.questions)) add(id, urlOf(refs, id));
+  for (const [from, to] of Object.entries(refs.retired)) {
+    if (from.startsWith("q-")) add(from, urlOf(refs, to));
+  }
+  return shards;
 }
 
 export default function bookRefs(context: LoadContext): Plugin {
@@ -346,6 +451,11 @@ export default function bookRefs(context: LoadContext): Plugin {
         `${JSON.stringify(refs, null, 2)}\n`,
       );
       appendFileSync(path.join(outDir, "_redirects"), redirects(refs));
+      const dir = path.join(outDir, "questions");
+      mkdirSync(dir, { recursive: true });
+      for (const [key, shard] of questionIndex(refs)) {
+        writeFileSync(path.join(dir, `${key}.json`), JSON.stringify(shard));
+      }
     },
   };
 }

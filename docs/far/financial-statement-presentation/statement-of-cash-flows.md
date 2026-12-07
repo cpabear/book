@@ -14,7 +14,7 @@ The statement explains the change in **cash, cash equivalents, and restricted ca
 
 Because cash equivalents are already part of "cash," buying a 60-day Treasury bill with cash is not reported as an investing outflow. Buying a six-month certificate of deposit is.
 
-<MultipleChoice>
+<MultipleChoice id="q-8qqzmr">
 
 At December 31, Year 2, Polar Co. held the following:
 
@@ -51,7 +51,7 @@ The statement explains the change in cash, cash equivalents, and restricted cash
 
 Operating is also the default category: a cash flow that is not an investing or financing activity is operating.
 
-<MultipleChoice>
+<MultipleChoice id="q-e4zjc9">
 
 Under U.S. GAAP, which of the following cash flows should Bear Co. report as an operating activity?
 
@@ -76,7 +76,7 @@ Operating activities are the entity's principal revenue-producing activities, an
 
 **Cash flows from financing activities** come from obtaining resources from **owners** and **creditors**, returning resources to owners, and repaying amounts borrowed. Inflows include proceeds from issuing stock, bonds, and notes, and from bank borrowings. Outflows include repurchasing stock (treasury stock), paying dividends, repaying debt principal, and paying the principal portion of finance lease payments. Two details trip people up. Dividends are reported when **paid**, so dividends declared are adjusted for the change in dividends payable. And a finance lease payment is split: the principal portion is financing, while the interest portion is operating, like other interest paid.
 
-<MultipleChoice>
+<MultipleChoice id="q-gn92qv">
 
 Kodiak Corp. had the following transactions related to its debt and equity during Year 2:
 
@@ -134,7 +134,7 @@ The cash side of a journal entry gives the amount, and the other account usually
 
 Not-for-profit entities use the same three sections, with one notable difference: cash contributions that donors restrict for long-term purposes, such as buying a building or adding to an endowment, are financing inflows. The [not-for-profit accounting](../specialized-reporting/not-for-profit-accounting.md) chapter covers their statement of cash flows.
 
-<MultipleChoice>
+<MultipleChoice id="q-4v2za6">
 
 Polar Co. had the following cash transactions during Year 2:
 
@@ -163,7 +163,7 @@ Investing outflows of \$180,000 (\$150,000 + \$30,000) less investing inflows of
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qnj5c8">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, received the following cash contributions during Year 2:
 
@@ -197,7 +197,7 @@ The same logic covers receivables turned into cash before they are due. When an 
 
 During Year 2, Bear Co. collects \$45,000 of principal on a two-year note that a dealer signed for equipment Bear manufactures and sells: operating. It also collects \$20,000 of principal on a loan it made to a supplier: investing. And it sells \$50,000 of trade receivables to a factor without recourse for \$48,000, in a transfer accounted for as a sale: \$48,000 operating.
 
-<MultipleChoice>
+<MultipleChoice id="q-hbbngz">
 
 Panda Industries had the following cash inflows during Year 2:
 
@@ -231,7 +231,7 @@ A distribution is either a return **on** the investment, an operating inflow, or
 
 Suppose Bear's equity in Polar's earnings was \$40,000 in Year 1 and \$20,000 in Year 2, and Bear received distributions of \$30,000 in Year 1 and \$45,000 in Year 2. Under the cumulative earnings approach, the Year 1 distribution is operating. In Year 2, cumulative distributions of \$75,000 exceed cumulative earnings of \$60,000 by \$15,000, so \$15,000 of the Year 2 distribution is investing and the other \$30,000 is operating.
 
-<MultipleChoice>
+<MultipleChoice id="q-5ajb76">
 
 Grizzly Inc. owns 30% of Polar Co. and accounts for the investment using the equity method. For Year 2, Polar reported net income of \$400,000 and paid dividends of \$100,000. Grizzly's net income for Year 2 was \$900,000, including its equity in Polar's earnings, and Grizzly's cumulative equity in Polar's earnings exceeds the cumulative distributions it has received. Grizzly uses the indirect method. What net adjustment to net income should Grizzly make in operating activities for its investment in Polar? (Amounts in parentheses are subtracted.)
 
@@ -248,7 +248,7 @@ Grizzly's equity in Polar's earnings is \$120,000 (\$400,000 × 30%), and the di
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-j69sr5">
 
 On January 1, Year 1, Kodiak Corp. bought 40% of Cub Entertainment and began accounting for the investment using the equity method. Kodiak classifies distributions from investees using the cumulative earnings approach. Its equity in Cub's earnings was \$50,000 for Year 1 and \$10,000 for Year 2, and Cub paid Kodiak distributions of \$35,000 in Year 1 and \$40,000 in Year 2. What amounts of the Year 2 distribution should Kodiak report in operating activities and in investing activities, respectively?
 
@@ -309,7 +309,7 @@ Bear Co. reports net income of \$180,000 for the year, along with the following:
 
 Depreciation is not a source of cash. It is added back only because it was subtracted to arrive at net income without using any cash.
 
-<MultipleChoice>
+<MultipleChoice id="q-46a7se">
 
 Grizzly Inc. reported net income of \$400,000 for Year 2. The following information also relates to Year 2:
 
@@ -355,7 +355,7 @@ The working capital adjustments cover operating assets and liabilities only. Whe
 
 Panda Industries reports net income of \$300,000, depreciation of \$50,000, and a \$70,000 increase in accounts payable for the year. Of the year-end payables, \$40,000 is owed for a machine bought in December and paid for in January. Only the \$30,000 increase in amounts owed to suppliers of inventory and services is an operating adjustment, so net cash provided by operating activities is \$380,000, not \$420,000. The machine produces no investing outflow this year; the \$40,000 paid in January is an investing outflow of the next year.
 
-<MultipleChoice>
+<MultipleChoice id="q-yen5ar">
 
 Kodiak Corp. reported net income of \$250,000 for Year 2, including depreciation expense of \$40,000. Its accounts payable increased from \$80,000 at January 1, Year 2, to \$135,000 at December 31, Year 2. The December 31 balance includes \$35,000 owed for a delivery truck bought on December 20, Year 2, which Kodiak paid for on January 12, Year 3; none of the January 1 balance was owed for equipment. Kodiak's inventory decreased by \$10,000 during Year 2. What amount should Kodiak report as net cash provided by operating activities for Year 2 under the indirect method?
 
@@ -411,7 +411,7 @@ $$
 
 Net cash from operations is the same under both methods. An entity that uses the direct method must also present a **reconciliation** of net income to cash from operations, which is essentially the indirect method, in a separate schedule.
 
-<MultipleChoice>
+<MultipleChoice id="q-8khvzp">
 
 Panda Industries reported the following for Year 2:
 
@@ -438,7 +438,7 @@ Cash paid to suppliers = cost of goods sold + increase in inventory - increase i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-tkftme">
 
 Kodiak Corp. reported the following for Year 2:
 
@@ -501,7 +501,7 @@ Cash received from customers = revenue - increase in accounts receivable + incre
 
 Notice that the \$5,000 loss on the equipment is added back in operating activities while the \$15,000 of proceeds appears in investing. Cash flows are generally reported **gross**: the purchase and the sale of equipment are separate lines, not netted.
 
-<MultipleChoice>
+<MultipleChoice id="q-u9rb98">
 
 During Year 2, Kodiak Corp. bought new delivery trucks for \$90,000 in cash. It also sold old trucks with a carrying amount of \$22,000 for \$16,000 in cash and reported the \$6,000 loss on the sale in net income. Kodiak uses the indirect method. For the sale of the old trucks, what amounts should Kodiak report as an adjustment to net income in operating activities and as an investing inflow, respectively?
 
@@ -526,7 +526,7 @@ The three-month cutoff is the same one that defines cash equivalents. Equipment,
 
 Polar Co. borrows from its bank in 60-day notes, drawing \$900,000 and repaying \$850,000 during the year. It may report a single financing line, "Net borrowings under 60-day notes, \$50,000." If the same borrowings were six-month notes, Polar would report \$900,000 of proceeds and \$850,000 of repayments on separate lines. Net cash from financing activities is the same either way; only the detail differs.
 
-<MultipleChoice>
+<MultipleChoice id="q-qqd9rc">
 
 Grizzly Inc. had each of the following groups of cash receipts and payments during Year 2. Which group may Grizzly report net, as a single line, in its statement of cash flows?
 
@@ -567,7 +567,7 @@ Dividends paid are financing, and interest paid is operating. Gains on sales of 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-khm285">
 
 Grizzly Inc. uses the indirect method. For Year 2, it reported interest expense of \$50,000, after capitalizing \$5,000 of interest on a warehouse it was building. The \$50,000 includes \$4,000 of amortization of the discount on its bonds payable. Interest payable was \$6,000 at January 1, Year 2, and \$9,000 at December 31, Year 2. What amount should Grizzly disclose as cash paid for interest, net of amounts capitalized, for Year 2?
 
@@ -584,7 +584,7 @@ Cash paid for interest, net of amounts capitalized, is \$50,000 - \$4,000 - (\$9
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qe24tk">
 
 Grizzly Inc. had the following transactions during Year 2:
 
@@ -621,7 +621,7 @@ $$
 
 Grizzly Inc. reports income tax expense of \$90,000, made up of \$70,000 of current expense and \$20,000 of deferred expense from a \$20,000 increase in its deferred tax liability. Its income taxes payable rose by \$5,000. Income taxes paid are \$90,000 - \$5,000 - \$20,000 = \$65,000: the \$70,000 of current expense less the \$5,000 still owed at year-end.
 
-<MultipleChoice>
+<MultipleChoice id="q-stcunx">
 
 Polar Co. reported income tax expense of \$150,000 for Year 2, made up of current tax expense of \$125,000 and deferred tax expense of \$25,000; its deferred tax liability increased by \$25,000 during the year. Income taxes payable decreased from \$30,000 at January 1, Year 2, to \$18,000 at December 31, Year 2. Polar paid \$60,000 of interest, net of amounts capitalized. What amount should Polar disclose as income taxes paid for Year 2?
 
@@ -691,7 +691,7 @@ Cub Entertainment provides the following data for the year:
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-42hqgh">
 
 During Year 2, Bear Co. moved \$200,000 from its operating checking account into an account that its construction loan agreement restricts to paying for a new warehouse. Later in Year 2, Bear paid \$150,000 from the restricted account to the contractor building the warehouse. Bear reports restricted cash on a separate line of its balance sheet. What amount should Bear report as an investing outflow for these transactions in its Year 2 statement of cash flows?
 
@@ -708,7 +708,7 @@ The statement explains the change in cash, cash equivalents, and restricted cash
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-aku3k6">
 
 Polar Co. uses the direct method. Its Year 2 cash receipts and payments included the following:
 
@@ -747,7 +747,7 @@ The \$32,000 of finance lease principal and the \$30,000 of dividends paid are f
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-htppaz">
 
 Kodiak Corp. reported net income of \$150,000 for Year 2, after depreciation expense of \$30,000. During Year 2, unearned revenue decreased by \$12,000, the deferred tax liability increased by \$8,000, and prepaid insurance increased by \$4,000. In December, Year 2, Kodiak declared a \$20,000 cash dividend, payable in January, Year 3. What amount should Kodiak report as net cash provided by operating activities for Year 2 under the indirect method?
 
@@ -773,7 +773,7 @@ The deferred items follow the same logic as current assets and liabilities: a gr
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-p2yrv3">
 
 Panda Industries reported operating expenses of \$400,000 for Year 2, including \$60,000 of depreciation. During Year 2, prepaid insurance increased by \$5,000, and accrued wages payable decreased by \$8,000. Panda uses the direct method. What amount should Panda report as cash paid for operating expenses for Year 2?
 
@@ -790,7 +790,7 @@ Cash paid for operating expenses = operating expenses excluding noncash items + 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nw6wej">
 
 Grizzly Inc. had cash and cash equivalents of \$70,000 at January 1, Year 2. The following relates to Year 2:
 
@@ -830,7 +830,7 @@ The building acquired for common stock moved no cash, so it is left out of the s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-sj37up">
 
 Bear Co. uses the indirect method to report its operating activities. Which of the following must Bear disclose separately, because its statement of cash flows does not otherwise show it?
 

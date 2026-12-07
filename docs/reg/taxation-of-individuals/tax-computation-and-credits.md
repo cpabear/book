@@ -26,7 +26,7 @@ Each rate applies only to the income that falls within its bracket. The **margin
 >
 > The marginal rate is 12%, and the average rate is \$5,152 ÷ \$45,000 = 11.4%.
 
-<MultipleChoice>
+<MultipleChoice id="q-6nuvk7">
 
 In 2026, Nate, who files single, has AGI of \$96,100 and takes the \$16,100 standard deduction, so his taxable income is \$80,000, all of it ordinary income. For 2026, a single filer's 10% bracket runs to \$12,400 of taxable income, the 12% bracket to \$50,400, and the 22% bracket to \$105,700. What is Nate's regular income tax for 2026?
 
@@ -58,7 +58,7 @@ The 0%, 15%, and 20% rates are statutory, but the breakpoints are indexed. For 2
 
 > **Example:** In 2026, Rosa, who files single, has \$40,000 of ordinary taxable income and \$20,000 of qualified dividends, for taxable income of \$60,000. The ordinary income is taxed first: \$1,240 + 12% × (\$40,000 - \$12,400) = \$4,552. The dividends sit on top. The first \$9,450 of them fills the rest of the 0% range (up to \$49,450) and is taxed at 0%; the remaining \$10,550 is taxed at 15%, or \$1,582.50. Total tax is **\$6,134.50**.
 
-<MultipleChoice>
+<MultipleChoice id="q-7acnqu">
 
 In 2027, Hal, who files single, has taxable income of \$59,050. It includes \$15,000 of long-term capital gain from selling stock he held for three years; the rest is ordinary income. Hal has no other capital gains or losses and no qualified dividends. For 2027, the 0% rate on net capital gain applies up to taxable income of \$51,050 for a single filer, and the 15% rate applies above that up to \$563,200. What is the tax on Hal's long-term capital gain?
 
@@ -101,7 +101,7 @@ Not everything changes. Home mortgage interest on debt used to buy, build, or im
 
 > **Example:** Taylor, who files single, has 2026 AMTI of \$600,000. The exemption is \$90,100 - 50% × (\$600,000 - \$500,000) = \$40,100, leaving \$559,900 subject to AMT. The TMT is 26% × \$244,500 + 28% × (\$559,900 - \$244,500) = \$63,570 + \$88,312 = \$151,882. If Taylor's regular tax is \$145,000, the AMT is **\$6,882**.
 
-<MultipleChoice>
+<MultipleChoice id="q-nsuv7d">
 
 In 2026, Iris, who files single, has regular taxable income of \$420,000. Her itemized deductions include \$25,000 of state and local taxes and \$20,000 of interest on the mortgage she used to buy her home. During the year she received \$15,000 of interest on private activity bonds and \$5,000 of interest on her city's general obligation bonds. She also exercised incentive stock options with a bargain element of \$60,000 and still holds the shares at year-end. For 2026, the AMT exemption for a single filer is \$90,100, and its phase-out begins at AMTI of \$500,000. What is Iris's AMT exemption for 2026?
 
@@ -128,7 +128,7 @@ So that the same income is not taxed twice, AMT caused by deferral items becomes
 
 > **Example:** In 2026, Mara exercises incentive stock options and pays \$12,000 of AMT, all of it caused by the bargain element. In 2027, her regular tax is \$50,000 and her TMT is \$45,000. She uses \$5,000 of the credit, which brings her tax down to \$45,000, and the other \$7,000 carries forward to 2028.
 
-<MultipleChoice>
+<MultipleChoice id="q-nggzsb">
 
 Which of the following AMT adjustments or preferences can give rise to a minimum tax credit that a taxpayer may use against the regular tax in a later year?
 
@@ -145,7 +145,7 @@ Only AMT caused by deferral items, which reverse in later years, creates a minim
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-fyzpn9">
 
 In 2026, Owen, who files single, paid \$30,000 of AMT. Had his only adjustments and preferences been the add-back of his state and local taxes and his private activity bond interest, he would have owed \$6,000 of AMT; the rest came from the bargain element on incentive stock options that he exercised and still holds. In 2027, Owen's regular tax is \$90,000, his tentative minimum tax is \$80,000, and he has no other credits. What amount of minimum tax credit carries forward to 2028?
 
@@ -185,7 +185,7 @@ Most people receive the premium tax credit in advance, paid to their health insu
 
 Order matters when a taxpayer has both kinds. Nonrefundable credits are subtracted from the tax first, and any part that exceeds the tax is lost (or carried forward, if the credit allows it). Refundable credits are then treated like tax payments, alongside withholding, so whatever exceeds the remaining tax is refunded. A credit that is partly refundable, such as the AOTC, is split first: 40% is refundable and 60% is nonrefundable.
 
-<MultipleChoice>
+<MultipleChoice id="q-fgp9n5">
 
 In 2026, Vic, who is 30 and single, enrolls full time in a degree program for his first year of college and pays \$4,000 of tuition. His AGI is \$25,000, his tax before credits is \$890, and his employer withheld \$1,100 of federal income tax. Vic qualifies for the full American opportunity credit, and he has no other credits. What is Vic's refund for 2026?
 
@@ -214,7 +214,7 @@ The AOTC is 100% of the first \$2,000 of expenses plus 25% of the next \$2,000, 
 
 > **Example:** Jordan and Alex file jointly with MAGI of \$410,000. They have two children under 17 and a dependent 18-year-old in college. Their tentative credit is 2 × \$2,200 + \$500 = \$4,900. MAGI exceeds \$400,000 by \$10,000, so the credit is reduced by 10 × \$50 = \$500. They claim **\$4,400**.
 
-<MultipleChoice>
+<MultipleChoice id="q-fp9ehb">
 
 In 2026, Ken and Lucy file jointly with modified AGI of \$423,500. They have three children, ages 4, 10, and 17 at year-end, who live with them all year, have SSNs valid for employment, and are their dependents. For 2026, the child tax credit is \$2,200 per qualifying child, and the credit for other dependents is \$500. What is the total of Ken and Lucy's child tax credit and credit for other dependents for 2026?
 
@@ -231,7 +231,7 @@ The children ages 4 and 10 are qualifying children for the child tax credit (\$2
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-r2vxcg">
 
 In 2026, Mia files as head of household. Her two children, ages 5 and 8, are her qualifying children for the child tax credit and have SSNs valid for employment. Her only income is \$12,500 of wages, and her tax before credits is \$0. For 2026, the child tax credit is \$2,200 per qualifying child, and the refundable portion is up to \$1,700 per child, limited to 15% of earned income above \$2,500. What amount of the child tax credit is refundable to Mia for 2026?
 
@@ -256,7 +256,7 @@ Starting in 2026, OBBBA raised the credit rate. The rate is **50%** for AGI of \
 
 > **Example:** In 2026, Ellen and Raj file jointly with AGI of \$130,000 and pay \$8,000 for day care for their two young children. Eligible expenses are capped at \$6,000, and their AGI is in the 35% range, so the credit is \$6,000 × 35% = **\$2,100**. If their AGI were \$250,000, the rate would fall to the 20% floor and the credit would be \$1,200.
 
-<MultipleChoice>
+<MultipleChoice id="q-qmns8b">
 
 In 2026, Paula and Ray file jointly with AGI of \$110,000. Both work, and each earns more than \$40,000. They pay \$9,000 for day care for their two children, ages 3 and 6, so that they can work. Ray's employer also provides \$2,000 of dependent care assistance, which is excluded from Ray's income. What is Paula and Ray's child and dependent care credit for 2026?
 
@@ -281,7 +281,7 @@ First, schooling is not care once a child reaches kindergarten. Nursery school a
 
 > **Example:** In 2026, Nora, who files as head of household with AGI of \$50,000, has one child, age 7. While Nora works, she pays her mother, who is not her dependent, \$2,000 for after-school care, and she pays a day camp \$1,200 for the summer. She also pays \$4,000 of private school tuition for first grade. The tuition is not care, so her expenses are \$3,200, capped at \$3,000 for one qualifying individual. At AGI of \$50,000 the rate is 35%, so her credit is \$1,050.
 
-<MultipleChoice>
+<MultipleChoice id="q-4hagnf">
 
 In 2026, Tess, who files as head of household, has AGI and earned income of \$62,000. Her three children, ages 6, 11, and 17, live with her and are her dependents. So that she could work, Tess paid the following:
 
@@ -315,7 +315,7 @@ The deemed income only sets that spouse's earned income limit. The \$3,000 and \
 
 > **Example:** In 2026, Omar earns \$70,000, and his wife, Lena, is a full-time student for eight months and has no income. They file jointly with AGI of \$70,000 and pay \$3,600 of day care for their son, age 4. Lena is treated as earning \$250 × 8 = \$2,000, so eligible expenses are the smallest of \$3,600, the \$3,000 limit, and \$2,000. At a 35% rate, the credit is \$700.
 
-<MultipleChoice>
+<MultipleChoice id="q-h3keky">
 
 In 2026, Ruth and Cal file jointly with AGI of \$96,000, all from Ruth's wages. Cal was a full-time student for ten months of the year and had no income. They paid a day care center \$7,500 to care for their two children, ages 2 and 5, so that Ruth could work and Cal could attend school. What is their child and dependent care credit for 2026?
 
@@ -336,7 +336,7 @@ Eligible expenses are the smallest of the amount paid (\$7,500), the \$6,000 lim
 
 The **earned income credit** is a **refundable** credit for low- and moderate-income workers. Its amount depends on earned income, AGI, filing status, and the number of qualifying children, and every phase-in and phase-out amount is indexed. A taxpayer loses the credit entirely if investment income exceeds an indexed limit. A worker with no qualifying child must be at least 25 and under 65. An MFS filer can claim the credit only if separated from his or her spouse.
 
-<MultipleChoice>
+<MultipleChoice id="q-hsyc8n">
 
 Assume each of the following taxpayers meets the 2026 earned income and AGI limits for the earned income credit and has a valid SSN. Which of them may claim the credit for 2026?
 
@@ -367,7 +367,7 @@ The earned income credit is available to a worker with no qualifying child, but 
 
 The phase-out ranges are fixed by statute. Books and supplies count for the AOTC even if they are not bought from the school. Starting in 2026, both credits require the taxpayer's SSN on the return (and the student's name and SSN, if the student is not the taxpayer or spouse). The AOTC has long required the school's employer identification number as well. A missing number is treated as a math error.
 
-<MultipleChoice>
+<MultipleChoice id="q-wx2xm2">
 
 In 2026, Rhea, a 35-year-old accountant who finished her bachelor's degree 12 years ago, pays \$3,000 of tuition for two evening courses at a community college to improve her job skills. She is not enrolled in a degree program. Rhea files single, her MAGI is \$70,000, and no one else claims her. What amount of education credit may Rhea claim for 2026?
 
@@ -384,7 +384,7 @@ Rhea fails the AOTC twice over: she has already completed four years of postseco
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-z8esd9">
 
 In 2026, Leo and Kim file jointly with modified AGI of \$164,000. Their two children, ages 18 and 20, are their dependents and attend college full time in degree programs, and both are eligible students for the American opportunity credit (AOTC). Each child's tuition is \$4,000, and each also pays \$9,000 for room and board. For 2026, both education credits phase out between MAGI of \$160,000 and \$180,000 on a joint return. What is the largest total education credit the couple may claim for 2026?
 
@@ -409,7 +409,7 @@ Who claims the credit follows its own rule. If a student is claimed as someone e
 
 > **Example:** In 2026, Jo, who files single with MAGI of \$60,000, pays \$9,000 of tuition for a graduate program. Her employer pays \$4,000 of it under an educational assistance program, which she excludes from income, and she pays the rest with a student loan. Her qualified expenses are \$9,000 - \$4,000 = \$5,000, so her lifetime learning credit is 20% × \$5,000 = \$1,000. The tuition paid with the loan counts in 2026, the year it is paid.
 
-<MultipleChoice>
+<MultipleChoice id="q-xfaup7">
 
 In 2026, Eli, age 20, is a full-time sophomore in a degree program and the dependent of his parents, Gail and Ned, who file jointly with MAGI of \$140,000. Eli's tuition and required fees for the year are \$8,000. A scholarship that must be used for tuition and fees pays \$5,000 of them and is excluded from Eli's income. Eli pays \$1,600 from his summer earnings, and his parents pay the remaining \$1,400. His room and board cost \$9,000. What American opportunity credit may Gail and Ned claim for Eli for 2026?
 
@@ -430,7 +430,7 @@ Qualified expenses are the \$8,000 of tuition and required fees less the \$5,000
 
 The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, the full credit is allowed whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The rest is nonrefundable and carries forward up to 5 years. The refundable part comes first: it is paid out whether or not the taxpayer owes tax, and only the nonrefundable part is applied against the tax and carried forward.
 
-<MultipleChoice>
+<MultipleChoice id="q-npjgrn">
 
 In 2026, Sam and Kay, who file jointly, finalize their adoption of a U.S. child whom the state has determined to have special needs. They paid \$4,000 of qualified adoption expenses. For 2026, the maximum adoption credit is \$17,670, of which up to \$5,120 is refundable, and their MAGI is below the phase-out range. Their tax before credits is \$6,000, and they have no other credits. What amount of the adoption credit carries forward to 2027?
 
@@ -455,7 +455,7 @@ For a child who is a U.S. citizen or resident, expenses paid before the year the
 
 > **Example:** Kara and Dean pay \$5,000 of qualified adoption expenses in 2025 and \$7,000 in 2026 to adopt a U.S. child, and the adoption becomes final in 2027. They take the \$5,000 into account in 2026 and the \$7,000 in 2027. Had the child come from another country, all \$12,000 would wait until 2027.
 
-<MultipleChoice>
+<MultipleChoice id="q-y7k66m">
 
 Hana and Joel, who file jointly, are adopting a child who is a U.S. citizen and does not have special needs. They pay qualified adoption expenses of \$3,000 in 2025, \$4,000 in 2026, and \$2,000 in 2027, and the adoption becomes final in 2027. Their MAGI is below the phase-out range in every year. What amount of qualified adoption expenses do they take into account for the credit on their 2027 return?
 
@@ -476,7 +476,7 @@ For a U.S. child, expenses paid before the year the adoption becomes final are t
 
 OBBBA ended the main individual energy credits early. The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025, and the residential clean energy credit (§25D, for solar panels and similar systems) is not available for expenditures made after that date. An expenditure is "made" when installation is complete, so a 2025 payment for a system installed in 2026 gets no credit. The new and previously owned clean vehicle credits (§§30D and 25E) are not available for vehicles acquired after September 30, 2025, and the credit for alternative fuel vehicle refueling property (§30C), which covered home electric vehicle chargers, is not available for property placed in service after June 30, 2026.
 
-<MultipleChoice>
+<MultipleChoice id="q-fym6ku">
 
 Assume each of the following items would otherwise meet every requirement of the individual energy credit that covers it. Which of them produces a credit on its owner's 2026 return?
 
@@ -525,7 +525,7 @@ Credit questions often turn on the phase-out. Confirm the filing status and MAGI
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-9hzm8v">
 
 In 2026, Sid, who files single, has taxable income of \$400,000. It includes three gains from sales during the year, and the rest is ordinary income:
 
@@ -550,7 +550,7 @@ Short-term capital gain is taxed as ordinary income: \$10,000 × 35% = \$3,500. 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dzbfyq">
 
 In 2026, Dale and Gina file jointly. Their regular taxable income is \$300,000, including \$100,000 of qualified dividends, and their regular tax is \$48,424. Their itemized deductions are home mortgage interest and charitable contributions, which are also allowed for the AMT. They exercised incentive stock options with a \$100,000 bargain element and still hold the shares, so their AMTI is \$400,000. For 2026, the AMT exemption for a joint return is \$140,200, and its phase-out begins at AMTI of \$1,000,000. In the TMT, qualified dividends are taxed at 15%, and the rest of AMTI above the exemption is taxed at 26% up to \$244,500 and 28% above that. What is Dale and Gina's AMT for 2026?
 
@@ -567,7 +567,7 @@ AMTI of \$400,000 less the \$140,200 exemption leaves \$259,800. The \$100,000 o
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qz5gn6">
 
 In 2026, Pia's tax before credits is \$0. Each of the following credits would otherwise be available to her. Which of them can produce a refund for 2026?
 
@@ -584,7 +584,7 @@ A credit can produce a refund only if it is refundable. Of these four, only the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ncgy2n">
 
 Each of the following taxpayers has a child who lived with the taxpayer all year and is the taxpayer's dependent, and each taxpayer's MAGI is well below the phase-out threshold. Every SSN mentioned is valid for employment and was issued before the return's due date. Which taxpayer may claim the \$2,200 child tax credit for the child for 2026?
 
@@ -601,7 +601,7 @@ The \$2,200 child tax credit requires a qualifying child under 17 at year-end wh
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-57ecgg">
 
 In 2026, Nell, who files as head of household, has AGI and modified AGI of \$83,000, all from wages. Her son, age 4, lives with her, is her dependent, and has an SSN valid for employment. She pays a day care center \$4,000 to care for him while she works. For 2026, the child tax credit is \$2,200 per qualifying child. What is the total of Nell's child tax credit and child and dependent care credit for 2026?
 
@@ -618,7 +618,7 @@ Nell's son qualifies her for both credits. The child tax credit is \$2,200, with
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-j4ba4m">
 
 In 2026, Gus and Ivy file jointly with MAGI of \$170,000. Both take graduate courses to improve their job skills: Gus pays \$7,000 of tuition and Ivy pays \$6,000. Neither is eligible for the American opportunity credit. For 2026, both education credits phase out between MAGI of \$160,000 and \$180,000 on a joint return. What lifetime learning credit may Gus and Ivy claim for 2026?
 

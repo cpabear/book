@@ -1,0 +1,74 @@
+// Gives every practice question without an ID a new one (see "Question IDs"
+// in AGENTS.md and plugins/question-ids.ts). Run `npm run write-question-ids`
+// after adding questions. It never changes an existing ID, and it never hands
+// out an ID that is in use anywhere in the book or retired in
+// retired-refs.json.
+//
+// Like scripts/check-questions.mjs, it needs a Node.js that runs TypeScript
+// directly (22.18 or later), because it imports the plugin's source.
+import { randomInt } from "node:crypto";
+import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { join, relative, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import {
+  QUESTION_ID,
+  findQuestions,
+  newQuestionId,
+  withId,
+} from "../plugins/question-ids.ts";
+
+const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
+const DOCS = join(ROOT, "docs");
+
+const files = readdirSync(DOCS, { recursive: true })
+  .filter((entry) => /\.mdx?$/.test(entry))
+  .filter((entry) => !entry.split("/").some((part) => part.startsWith("_")))
+  .map((entry) => join(DOCS, entry))
+  .sort();
+
+// Every ID in use or retired, so a new one is never a repeat.
+const taken = new Set();
+const retired = JSON.parse(readFileSync(join(ROOT, "retired-refs.json"), "utf8"));
+for (const id of Object.keys(retired)) if (id.startsWith("q-")) taken.add(id);
+const sources = new Map();
+for (const file of files) {
+  const lines = readFileSync(file, "utf8").split("\n");
+  sources.set(file, lines);
+  for (const question of findQuestions(lines)) {
+    if (question.id) taken.add(question.id);
+  }
+}
+
+let added = 0;
+let malformed = 0;
+for (const [file, lines] of sources) {
+  let changed = false;
+  // Work from the end, so inserting a line for an exercise does not move the
+  // questions still to come.
+  for (const question of findQuestions(lines).reverse()) {
+    if (question.id !== null) {
+      if (!QUESTION_ID.test(question.id)) {
+        malformed++;
+        console.log(
+          `${relative(ROOT, file)}:${question.line + 1}: "${question.id}" is not a question ID; fix it by hand.`,
+        );
+      }
+      continue;
+    }
+    const id = newQuestionId(taken, randomInt);
+    if (question.kind === "exercise") {
+      lines.splice(question.line + 1, 0, "", `{/* #${id} */}`);
+    } else {
+      lines[question.line] = withId(question.kind, lines[question.line], id);
+    }
+    changed = true;
+    added++;
+  }
+  if (changed) writeFileSync(file, lines.join("\n"));
+}
+
+console.log(
+  `Added ${added} question ID${added === 1 ? "" : "s"}.` +
+    (malformed ? ` ${malformed} malformed ID(s) need fixing by hand.` : ""),
+);
+process.exitCode = malformed ? 1 : 0;

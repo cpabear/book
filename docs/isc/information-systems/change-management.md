@@ -24,7 +24,7 @@ Without these, an unauthorized change can slip in malicious code or errors, an u
 
 Change management carries on the discipline of the **system development life cycle (SDLC)**, the sequence of phases through which a new system is planned, analyzed (requirements gathered), designed, developed or acquired, tested, implemented, and then maintained. Once a system is in production, each change to it makes a small trip through the same phases: someone requests and justifies it, it is designed and built, it is tested, it is approved, and it is deployed. In a SOC 2® engagement, these controls are evaluated against common criterion **CC8.1**, under which the entity "authorizes, designs, develops or acquires, configures, documents, tests, approves, and implements changes to infrastructure, data, software, and procedures to meet its objectives."
 
-<MultipleChoice>
+<MultipleChoice id="q-ascw6g">
 
 Bear Co.'s change management policy covers the systems that support financial reporting and requires each change to be requested in a ticket, approved, tested, and documented. Last month a network administrator changed a rule on the firewall that protects the accounting servers, with no ticket. Asked about it, he said that the policy is meant for program code and that a firewall rule is a network setting, not a system change. Which statement about the firewall change is correct?
 
@@ -67,7 +67,7 @@ It also names the documentation that keeps the process accountable:
 
 These records are also the auditor's evidence, and the direction of a test matters. Ticketing records show the changes someone asked for; version control history and the production system's own change logs show the changes that were actually made. Selecting tickets and tracing each one to production shows whether ticketed changes were approved and tested, but it can never find a change that skipped the ticketing system. To find those, start from the system's record of changes and trace each one back to an approved ticket.
 
-<MultipleChoice>
+<MultipleChoice id="q-9dzuds">
 
 An IT auditor at Kodiak Corp. suspects that some changes to the general ledger application reach production without going through Kodiak's ticketing system. Kodiak keeps its source code in a version control system, and the production server logs every change deployed to it. Which procedure would best detect changes that bypassed the ticketing system?
 
@@ -84,7 +84,7 @@ The population a test starts from decides what it can find. Tickets list the cha
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-q2jrj7">
 
 A new release of Panda Industries' billing application introduced an error in its discount calculation. Panda's developers need to see exactly which lines of source code changed between the last two releases and to restore the earlier version of that code. Which tool supports this most directly?
 
@@ -129,7 +129,7 @@ If a scenario says developers have direct access to production, that is a **segr
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-q55sy5">
 
 At Kodiak Corp., every change to the billing system starts with a ticket that records the request, the approvals, and the test results. Programmers write each change in the development environment, and the quality assurance team tests it in staging. After the IT manager approves the change, the programmer who wrote it copies it into production. Which weakness does this process show?
 
@@ -146,7 +146,7 @@ A controlled process separates writing a change from approving it and from movin
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7kttcd">
 
 Polar Inc.'s developers want realistic data for testing changes to its payroll system. The database administrator copies the full production payroll database, including employees' Social Security numbers and bank account numbers, into the staging environment, where testers and several developers have access. Which control should Polar apply?
 
@@ -178,7 +178,7 @@ Before a change reaches production, it is tested at increasing levels of scope:
 
 **Regression testing** reruns earlier tests after a change to confirm that the change did not break something that used to work.
 
-<MultipleChoice>
+<MultipleChoice id="q-qj69ns">
 
 Polar Inc. changes the sales tax calculation in its billing system. Before the change is released, the quality assurance team reruns the full set of billing test cases the system passed last quarter, including invoice numbering, discounts, and credit memos, to confirm that features unrelated to the tax change still work. Which type of testing is this?
 
@@ -195,7 +195,7 @@ Testing moves from unit to integration to system to acceptance testing as its sc
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5bk7nx">
 
 Bear Co.'s developers have rewritten the sales tax module of its billing system and tested the module on its own. Next, the quality assurance team checks whether the module passes each invoice's tax amount correctly to the accounts receivable and general ledger modules. Which type of testing is the quality assurance team performing?
 
@@ -220,7 +220,7 @@ UAT is measured against **acceptance criteria**: the conditions a change must me
 
 **Example:** Grizzly Inc. asks for a change so that its billing system gives a 2% discount only on invoices paid within 10 days. When the request is approved, the billing manager writes the acceptance criteria in the ticket: an invoice paid on day 10 gets the discount, an invoice paid on day 11 does not, and the discount posts to the sales discounts account. After the QA team's system tests pass, the billing staff run those cases in staging, and the billing manager records the acceptance in the ticket.
 
-<MultipleChoice>
+<MultipleChoice id="q-7ghpn5">
 
 Polar Inc.'s policy requires user acceptance testing before any change to its payroll application is promoted to production. For a change to the overtime calculation, the ticket shows that the developer wrote and passed unit tests, the QA team passed integration and system tests in staging, and the IT project manager ran the acceptance tests in staging and signed the acceptance, because the payroll staff were busy with year-end processing. Which weakness does this change show?
 
@@ -252,7 +252,7 @@ When an organization replaces a system, it must decide how to move from the old 
 
 **Example:** **Kingfisher Industries** is replacing its legacy accounting system with a new ERP platform. Because the financial statements depend on it, management runs the two systems in **parallel** for three months, comparing outputs, before retiring the old system.
 
-<MultipleChoice>
+<MultipleChoice id="q-hdfr8b">
 
 Panda Industries is replacing the inventory system at its five plants. It installs the new system, with all of its modules, at one plant, where the old system is shut down, and runs it there for two months. Once the problems found there are fixed, Panda rolls the new system out to the other four plants and retires the old one. Which conversion approach is Panda using?
 
@@ -279,7 +279,7 @@ The work does not end at go-live. A **post-implementation review**, held a few m
 
 **Example:** Bear Co. converts 4,800 open receivable invoices totaling \$2,150,000. The new system shows 4,800 invoices totaling \$2,150,000, but the hash total of customer numbers differs. No invoice was lost and no amount changed, but some invoices now carry the wrong customer number, so Bear cannot sign off on the conversion until they are found and corrected.
 
-<MultipleChoice>
+<MultipleChoice id="q-bgt7ap">
 
 Panda Industries is converting its open accounts payable to a new ERP system. Before go-live, the conversion team compares totals from the old and new systems:
 
@@ -304,7 +304,7 @@ Each total answers a different question. The equal record counts (1,250) rule ou
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-6ma5m4">
 
 Six months after Kodiak Corp.'s new purchasing system went live, a team from internal audit and the purchasing department compares the system's actual costs and benefits with the approved business case, tests whether the approval controls configured in the system operate as designed, and records lessons for Kodiak's next system project. Which activity is the team performing?
 
@@ -337,7 +337,7 @@ Controls over a new system do not stop at go-live. A post-implementation review,
 
 A critical vulnerability that attackers are already exploiting may justify the emergency change process described next, which shortens testing. Even then, the change should be documented and reviewed after deployment.
 
-<MultipleChoice>
+<MultipleChoice id="q-ydphmh">
 
 Grizzly Inc.'s patch procedure requires IT to watch vendor advisories, rank each patch by the severity of the vulnerability and the importance of the systems affected, test it in staging, schedule a deployment window, deploy it to the production servers, and close the ticket. Three weeks after IT deployed a critical security patch to all 40 production servers and closed the ticket, a vulnerability scan shows that the patch failed to install on 6 of them. Which step is missing from Grizzly's procedure?
 
@@ -362,7 +362,7 @@ The accepted response is a documented **exception**. IT records the vulnerabilit
 
 **Example:** Grizzly Inc.'s warehouse scanners run an operating system the vendor no longer supports, and a critical vulnerability has been published for it. Grizzly moves the scanners to a separate network segment that can reach only the inventory server, blocks the vulnerable service at the firewall, and has the operations director approve a six-month exception while it buys new scanners.
 
-<MultipleChoice>
+<MultipleChoice id="q-fxbvn9">
 
 Polar Inc.'s packaging line is run by a control computer whose operating system the vendor no longer supports. A critical vulnerability in that operating system has been published, and the vendor has said it will not release a patch. Replacing the computer and the line's software will take about a year and is in next year's budget. Which response is most appropriate in the meantime?
 
@@ -389,7 +389,7 @@ To test the design, the auditor inspects the emergency change policy for these e
 
 **Example:** At **Panda Industries**, 30 of the year's 120 production changes were logged as emergencies. For 8 of the 30, no one approved the change after the fact, and the emergency account was used for work that had no ticket at all. Its policy contains all of these elements, but it was not followed: these are operating deviations, and the 25% emergency rate suggests the emergency process is being used to skip normal review.
 
-<MultipleChoice>
+<MultipleChoice id="q-mkes7c">
 
 Bear Co.'s emergency change policy lets an on-call manager approve an urgent production fix by phone, gives the developer a temporary, logged emergency account, and requires documented testing and formal approval of each emergency change by the next business day. An IT auditor wants to test whether the policy operated during the year. Which procedure provides the best evidence?
 
@@ -406,7 +406,7 @@ Testing design asks whether the policy, if followed, would control emergency cha
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-fzsvs3">
 
 Grizzly Inc.'s emergency change policy defines what counts as an emergency, names the managers who may approve one by phone, and requires documented testing and formal approval of each emergency change by the next business day. So that urgent fixes are never delayed, every developer keeps permanent update access to the production system. Which change would best correct the policy's design?
 
@@ -431,7 +431,7 @@ A **standard change** is a low-risk change that is made often, follows a documen
 
 Pre-authorization changes the auditor's question. A standard change with no individual approval is not an exception if its type is in the approved catalog and its documented procedure was followed. It is an exception if the change did not qualify, such as a change to the three-way match tolerance logged as "standard" to avoid review. When testing, the auditor inspects the approval of the catalog itself, then checks each sampled standard change against it.
 
-<MultipleChoice>
+<MultipleChoice id="q-6qb5bv">
 
 Kodiak Corp.'s change policy, approved by its IT steering committee, lists three pre-authorized standard changes: adding storage to a virtual server, applying the vendor's daily anti-malware signature updates, and replacing a failed disk in the storage array. A standard change must be logged in a ticket and follow its written procedure, but it needs no approval of its own. An auditor's sample includes 5 changes logged as standard with no individual approval. Four added storage to virtual servers and followed the written procedure. The fifth raised the dollar amount above which the ERP system requires a second approval of a payment. How should the auditor evaluate the 5 changes?
 
@@ -458,7 +458,7 @@ The blueprint asks you to test controls over how these parameters are **selected
 
 **Example:** **Bear Co.**'s ERP system is supposed to block payment of any invoice that differs from its purchase order by more than 2%. The auditor finds the tolerance set at 20%, changed six months ago by an administrator with no change ticket. The control over configuration parameters failed, and every payment since then went through a much weaker match than management intended.
 
-<MultipleChoice>
+<MultipleChoice id="q-tzu7hq">
 
 Polar Inc.'s ERP system blocks payment of any invoice that differs from its purchase order by more than 2%. Management records that tolerance in a baseline configuration, allows only two system administrators to change parameters, and requires an approved change request for every parameter change. Polar's controller wants a control that would detect it if the tolerance were changed without approval. Which control best meets that need?
 
@@ -483,7 +483,7 @@ Sound practice treats each control-relevant setting as a decision. During implem
 
 **Example:** Panda Industries implements a purchased payables application whose default allows two invoices with the same vendor and invoice number. The payables manager decides to block duplicates, the controller approves the decision, the setting is recorded in the baseline, and the team tests it by entering a duplicate invoice in staging, which the system rejects.
 
-<MultipleChoice>
+<MultipleChoice id="q-txdjtp">
 
 Grizzly Inc. is implementing a purchased accounts payable application. To meet the go-live date, the implementation consultant proposes keeping the vendor's default settings, noting that the vendor has tested them with hundreds of customers. Which approach to the application's control-relevant settings is most appropriate?
 
@@ -516,7 +516,7 @@ The blueprint asks you to test the design and implementation of change control p
 | **Segregation of duties** | Is the person who writes a change different from the person who approves and deploys it? |
 | **Access restrictions** | Is the ability to change production limited to authorized people? |
 
-<MultipleChoice>
+<MultipleChoice id="q-6epy9c">
 
 Bear Co.'s change control policy requires the application owner to approve each change to the billing application before it is deployed to production. An IT auditor selects 25 changes made during the year. Every ticket carries the owner's approval, and every change passed its tests in staging. For 6 of the 25, however, the approval is dated two to five days after the change was deployed. None of the 6 was logged as an emergency change. How should the auditor evaluate the 6 changes?
 
@@ -546,7 +546,7 @@ The control objectives do not change, but the controls move into the pipeline:
 
 **Example:** **Illini Security** runs automated unit and integration tests on every commit and deploys automatically when they pass. That design can be acceptable. The deficiency the auditor finds is that developers can merge their own code into the main branch without anyone else's review, so no independent person authorizes any change before it reaches production.
 
-<MultipleChoice>
+<MultipleChoice id="q-defctb">
 
 Kodiak Corp. deploys its billing application through a CI/CD pipeline. A change cannot be merged into the main branch until a developer other than its author approves it, and the pipeline deploys a change to production only if it passes the automated unit, integration, and regression tests. Deployments happen several times a day. The auditor learns that all 30 developers can edit the pipeline's configuration file and that edits to the file need no review. Which risk does this create most directly?
 
@@ -580,7 +580,7 @@ Any difference between the observed procedure and the documented policy is a dev
 
 Know what a walkthrough can and cannot show. Following one change through the process shows that the controls are implemented as documented. It does not show that they operated throughout the period, which takes a sample of changes drawn from across the period, or that no change bypassed the process, which takes a population drawn from the production system's own log of changes (see [Tools and Documentation](#tools-and-documentation)).
 
-<MultipleChoice>
+<MultipleChoice id="q-7stxrh">
 
 An IT auditor at Polar Inc. selects one change to the payroll application from the change tracking system. She follows it from the request through the application owner's approval, testing in staging, deployment by the release manager, and monitoring after deployment. Every step agrees with Polar's documented change control policy. What does this walkthrough allow the auditor to conclude?
 
@@ -607,7 +607,7 @@ The source of the report is the point. A list of changes prepared by the IT admi
 
 **Example:** Kodiak Corp.'s only IT administrator installs and configures every change to its accounting system. Each month the system emails its change log directly to the controller, who ties each entry to a request she approved, asks the administrator about any entry without one, and signs and files the log.
 
-<MultipleChoice>
+<MultipleChoice id="q-byurj9">
 
 Bear Co.'s IT department has two employees, and both write changes to Bear's accounting application and move them into production. Bear cannot hire a third IT employee this year. Which control best compensates for the lack of segregation of duties?
 
@@ -624,7 +624,7 @@ When a small IT staff cannot separate writing changes from moving them into prod
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-b4xawy">
 
 Polar Inc. has one IT administrator, who makes every change to its accounting system. As a compensating control, each month the administrator prepares a spreadsheet listing the changes he made, and the controller checks that each change on the list has an approved request and signs the spreadsheet. An auditor reperforms the controller's review for three months and finds that every listed change was approved. What is the main weakness in this control?
 
@@ -661,11 +661,11 @@ A compensating review is only as good as the population it starts from. The chan
 
 ## Practice Questions {/* #practice-questions */}
 
-1. **Bear Co.** is replacing its payroll system. Because payroll errors would affect every employee, the HR director wants the lowest-risk conversion approach. Which approach should Bear Co. use, and why?
+1. {/* #q-uqhfyd */} **Bear Co.** is replacing its payroll system. Because payroll errors would affect every employee, the HR director wants the lowest-risk conversion approach. Which approach should Bear Co. use, and why?
 
-2. **Bear Co.** deploys its accounting application through a CI/CD pipeline that runs automated unit tests only. A developer's change passed the unit tests but contained a calculation error that was not found until month-end close. No one other than the developer reviewed the change. What change control weaknesses does this show?
+2. {/* #q-hzddj4 */} **Bear Co.** deploys its accounting application through a CI/CD pipeline that runs automated unit tests only. A developer's change passed the unit tests but contained a calculation error that was not found until month-end close. No one other than the developer reviewed the change. What change control weaknesses does this show?
 
-3. During a walkthrough at **Polar Inc.**, you see that the person who developed a change to the inventory module also approved it and deployed it to production. What control deficiency is this?
+3. {/* #q-zukxaj */} During a walkthrough at **Polar Inc.**, you see that the person who developed a change to the inventory module also approved it and deployed it to production. What control deficiency is this?
 
 :::tip[Answers]
 
@@ -681,7 +681,7 @@ A compensating review is only as good as the population it starts from. The chan
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-688dnw">
 
 Grizzly Inc. plans to deploy a change on Saturday night that restructures the customer table in its order processing database. The change has been approved, and it passed its tests in staging. Grizzly's change policy requires every change to be reversible. Which document should Grizzly prepare before the deployment to meet that requirement?
 
@@ -698,7 +698,7 @@ A sound process makes every change authorized, tested, documented, segregated, a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ha2a4s">
 
 Polar Inc.'s QA team ran system tests on a change to its billing application in staging, using masked copies of production data, and every test passed. The release manager then promoted the change to production, where invoices failed to print, because production runs a newer version of the database software than staging does. Which weakness does this show?
 
@@ -715,7 +715,7 @@ Changes move from development to staging to production, and staging is meant to 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3vxwhf">
 
 Kodiak Corp. will replace its payroll system over a holiday weekend: the old system is turned off on Friday, and the new system processes the first payroll on Monday. Compared with a parallel conversion, which risk is greater under Kodiak's approach?
 
@@ -732,7 +732,7 @@ Kodiak is using a direct cutover: the old system is turned off and the new one g
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2cwt5k">
 
 Bear Co. learns that attackers are actively exploiting a critical vulnerability in its web server software, and the vendor has just released a patch. Under Bear's emergency change policy, the on-call manager approves the patch by phone, and IT deploys it to production within hours after a brief test. A scan the next morning confirms that the patch installed on every web server. What does a sound policy still require?
 
@@ -749,7 +749,7 @@ A critical vulnerability that attackers are already exploiting may justify the e
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8pf5tp">
 
 Panda Industries' monitoring tool compares the live settings of its ERP system with the approved baseline configuration each week. This week it reports three differences:
 
@@ -774,7 +774,7 @@ Configuration parameters include match tolerances, approval thresholds, password
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nz3g5w">
 
 A programmer at Grizzly Inc. changed the interest calculation in its loan servicing application. The change passed unit, integration, system, and regression tests, and the business owner signed the acceptance. The programmer had also added a few lines of code that move fractions of a cent from each customer's interest to an account he controls, amounts too small for the tests to flag. Which change control policy is most likely to detect such code before deployment?
 
@@ -791,7 +791,7 @@ Tests confirm that a change does what it is supposed to do. They rarely reveal s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-re235j">
 
 Polar Inc. moves its order management system to continuous deployment: any change that passes the automated tests in the pipeline is released to production automatically, with no manual release step. Polar's auditor wants to confirm that each change is still authorized by someone other than its author before it reaches production. Where should the auditor expect that authorization to occur?
 
@@ -808,7 +808,7 @@ Continuous integration and continuous deployment keep the control objectives but
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-urdrpr">
 
 During a walkthrough at Bear Co., an IT auditor selects an emergency change made on a Sunday to fix an interface that failed during month-end close. The on-call manager approved the fix by phone, the developer deployed it using the temporary, logged emergency account, and the next morning the ticket was completed with the test results and the manager's formal approval. Bear's emergency change policy calls for exactly these steps. How should the auditor evaluate the developer's deployment of the fix?
 

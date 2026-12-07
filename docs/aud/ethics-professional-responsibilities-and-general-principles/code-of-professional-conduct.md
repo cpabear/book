@@ -38,7 +38,7 @@ The Code cites its guidance by section number (ET sec.). In the current numberin
 
 The fee rules turn on the kind of client. The prohibitions on contingent fees and commissions reach clients for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure, during the engagement and the period its financial statements cover. For other clients, a contingent fee is allowed (except for tax returns and refund claims), and a commission is allowed if the member discloses it to the client. Referral fees for recommending a CPA's services are allowed for any client, attest clients included, if the member discloses them.
 
-<MultipleChoice>
+<MultipleChoice id="q-jjwm3s">
 
 Honeycomb & Hollow LLP audits the financial statements of Bear Co. It also prepares the income tax returns of Polar Inc., for which it performs no audit, review, compilation, or examination services. Which of the following fee arrangements is permitted under the AICPA Code of Professional Conduct?
 
@@ -55,7 +55,7 @@ The Contingent Fees Rule prohibits contingent fees for any service to a client f
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-45x4cx">
 
 Polar Inc.'s financial statements depart materially from a GAAP requirement, and a note describes the departure, its approximate effects, and the reason for it. Polar's management asks Honeycomb & Hollow LLP, its auditor, to state in its report that the statements are presented in conformity with GAAP. Under the Accounting Principles Rule of the AICPA Code of Professional Conduct, which of the following reasons for the departure would allow the firm to do so?
 
@@ -87,7 +87,7 @@ The member responds as soon as practicable and, absent extenuating circumstances
 
 **Example:** Panda Records changes accountants and asks the firm that kept its books for its records. The firm holds Panda's original vendor invoices and the general ledger it prepared, and Panda has not paid \$9,000 for the bookkeeping that produced the ledger. The firm must return the invoices within 45 days whether or not Panda pays. It may hold the ledger until the \$9,000 is paid, and its own working papers stay with the firm.
 
-<MultipleChoice>
+<MultipleChoice id="q-3fn5z2">
 
 Honeycomb & Hollow LLP audited Bear Co.'s Year 2 financial statements, and Bear has not paid the \$12,000 audit fee. Bear dismisses the firm and asks for the signed customer contracts and the bank statements it gave the firm during the audit, and for the firm's audit documentation. Under the AICPA Code of Professional Conduct, what must the firm provide?
 
@@ -112,7 +112,7 @@ A **referral fee** is compensation for recommending or referring the **services 
 
 **Example:** Honeycomb & Hollow LLP audits Kodiak Partners and refers Kodiak to another CPA firm that specializes in state sales tax, which pays Honeycomb \$1,500 for the referral. Honeycomb may accept the fee if it discloses it to Kodiak. By contrast, if an insurance broker offered Honeycomb a commission for recommending a policy to Kodiak, Honeycomb could not accept it, disclosed or not, because Kodiak is an audit client.
 
-<MultipleChoice>
+<MultipleChoice id="q-a9v7yr">
 
 Honeycomb & Hollow LLP audits Grizzly Industries, a nonissuer. At Grizzly's request, the firm refers Grizzly to another CPA firm for a cost segregation study, a service Honeycomb does not offer. The other firm will pay Honeycomb \$2,000 for the referral, and Grizzly's study will cost \$40,000. Under the Commissions and Referral Fees Rule, may Honeycomb accept the \$2,000?
 
@@ -141,7 +141,7 @@ The name rule is about not misleading the public. A firm name may include the na
 
 **Example:** Ursa & Cub CPAs is owned by four CPA partners. It adds as a fifth owner, with a 10% interest, a non-CPA information technology specialist who works full time serving the firm's clients. That is permitted, because CPAs keep 90% of the firm and the new owner is actively engaged in its work. Selling the same 10% to a private investor who would not work in the firm would not be permitted.
 
-<MultipleChoice>
+<MultipleChoice id="q-v7yway">
 
 Honeycomb & Hollow LLP is owned entirely by CPA partners, all of whom are AICPA members except one. Hollow, one of the two founding partners, has retired and sold her interest back to the firm. The partners are considering several changes. Which of them is permitted under the Form of Organization and Name Rule?
 
@@ -166,7 +166,7 @@ The principles describe the kind of professional the rules are trying to produce
 
 Independence has two sides, and the exam tests both. **Independence of mind** (sometimes called independence in fact) is the auditor's actual state of mind: free of influences that would compromise judgment. **Independence in appearance** means avoiding circumstances that would lead a reasonable, informed third party to conclude that the auditor's objectivity has been compromised. An auditor who is perfectly objective but owns stock in the client still lacks independence in appearance.
 
-<MultipleChoice>
+<MultipleChoice id="q-3q6sw5">
 
 Honeycomb & Hollow LLP audits Panda Industries, a nonissuer, and is deciding whether to offer Panda a new information technology consulting service. Which principle of the AICPA Code of Professional Conduct specifically calls on members in public practice to consider all of the principles when deciding which services to provide to a client?
 
@@ -198,7 +198,7 @@ The order matters. If a specific rule or interpretation addresses the situation,
 
 **Example:** Bear Co. hires a new CFO, who turns out to be the brother of the engagement partner's spouse. A brother-in-law is neither immediate family nor a close relative as the Code defines those terms (both are explained below), so no specific rule addresses the relationship. The firm applies the framework. The relationship creates a familiarity threat, and because the two families are close and the CFO is responsible for the financial statements, the firm judges the threat significant. It applies a safeguard: a different partner takes over the engagement. With that safeguard, the threat is at an acceptable level and the firm can continue the audit.
 
-<MultipleChoice>
+<MultipleChoice id="q-cf7522">
 
 The wife of the engagement partner on Honeycomb & Hollow LLP's audit of Grizzly Industries, a nonissuer, owns 50 shares of Grizzly Industries stock, which are immaterial to her and to the couple. The firm proposes to keep the partner on the engagement and to have a second partner review all of his work. Under the AICPA Code of Professional Conduct, is the firm's independence impaired?
 
@@ -215,7 +215,7 @@ The conceptual framework fills the gaps between the rules. The first step in any
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ny3wby">
 
 Bear Co., a nonissuer, hires as its controller the first cousin of the senior on Honeycomb & Hollow LLP's audit engagement. The senior and her cousin grew up together and see each other often. The senior has told the engagement partner about the relationship. Under the AICPA Code of Professional Conduct, how should the firm treat the relationship?
 
@@ -250,7 +250,7 @@ The Code names seven categories of threats. Most exam questions in this area des
 
 The same threat can come from very different services. Advocacy, for example, arises whenever the firm takes the client's side in front of others: promoting its shares in an offering, testifying as an expert witness in support of its claims in a lawsuit, or representing it in court. Self-review arises whenever the firm will later audit something its own people produced, whether a depreciation schedule, a valuation, or a system.
 
-<MultipleChoice>
+<MultipleChoice id="q-hr3j6e">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer. Kodiak Partners is suing a former supplier for breach of contract, and it asks a partner in the firm's forensic accounting practice to testify in court, as an expert witness for Kodiak Partners, about the damages it suffered. The firm would bill for the work at its standard hourly rates. Which threat to independence does this service most likely create?
 
@@ -267,7 +267,7 @@ An advocacy threat is the threat that a member will promote an attest client's i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-n23xxk">
 
 Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. Last year, at Panda's request, the firm's valuation group valued the customer relationships Panda acquired in a business combination, and Panda recorded the intangible asset at that value. The asset is material, and this year's audit team will audit it. The valuation fee was a fixed amount and has been paid in full. Which threat to independence does the valuation most likely create?
 
@@ -305,7 +305,7 @@ Independence can also reach beyond the firm. Many firms belong to a **network**,
 
 A revised definition of the **attest engagement team** takes effect for attest engagements beginning on or after December 15, 2026. It states explicitly that internal auditors, the auditor's external specialists, and referred-to auditors and practitioners are not part of the team. Under the AICPA's policy for new pronouncements, the revised definition should become eligible for testing in the second quarter of 2027.
 
-<MultipleChoice>
+<MultipleChoice id="q-4hhsvb">
 
 Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. The lead engagement partner primarily practices in the firm's Denver office. None of the individuals below is on the engagement team or in a position to influence the engagement. Which of them is a covered member with respect to Panda?
 
@@ -322,7 +322,7 @@ Covered members are the people whose relationships with an attest client can imp
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gtr5j3">
 
 Honeycomb & Hollow LLP belongs to a network of firms that share a brand name and common quality management policies. Other firms in the network serve several clients that Honeycomb & Hollow does not. Under the AICPA Code of Professional Conduct, of which of the following clients must Honeycomb & Hollow be independent?
 
@@ -347,7 +347,7 @@ The point candidates miss is what this means for a recurring client. The period 
 
 **Example:** Honeycomb & Hollow LLP has audited Polar Inc. for years. After issuing its report on Polar's Year 1 statements in March, Year 2, the firm signs the Year 2 engagement letter in October. The engagement partner's wife buys Polar stock in June and sells it in September. The relationship never ended, so she held the stock during the period of the professional engagement, and the firm's independence is impaired.
 
-<MultipleChoice>
+<MultipleChoice id="q-5c6m54">
 
 Honeycomb & Hollow LLP has audited Panda Industries, a nonissuer, every year since Year 1, and neither party has ended the relationship. The firm issued its report on Panda's Year 2 financial statements on March 10, Year 3, and signed the engagement letter for the Year 3 audit on September 1, Year 3. The engagement partner's husband bought Panda stock on May 15, Year 3, and sold it at a small gain on August 20, Year 3. The shares and the gain were immaterial to the couple. Is the firm's independence impaired?
 
@@ -372,7 +372,7 @@ A **direct financial interest** in an attest client, such as stock, bonds, or a 
 
 **Loans** between a covered member and an attest client also impair independence, with narrow exceptions for loans from a financial institution client made under its normal lending procedures. Home mortgages and other loans obtained before the lender became an attest client may be kept ("grandfathered") if they stay current under their original terms. A covered member may also obtain certain low-risk loans at any time, such as auto loans collateralized by the vehicle, loans secured by the cash surrender value of an insurance policy or by cash deposits, and credit cards with balances paid down to \$10,000 or less by the payment due date.
 
-<MultipleChoice>
+<MultipleChoice id="q-s5ek9e">
 
 Honeycomb & Hollow LLP audits Cub Savings Bank, a nonissuer. A senior on the engagement team has the loans below from Cub Savings Bank, each made under the bank's normal lending procedures, terms, and requirements and kept current. Which loan impairs the firm's independence?
 
@@ -389,7 +389,7 @@ Loans between a covered member and an attest client generally impair independenc
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jw7run">
 
 A partner on Honeycomb & Hollow LLP's audit of Grizzly Industries, a nonissuer, is left 10 shares of Grizzly stock in his aunt's will. His aunt dies on June 10, Year 2. The partner learns of the bequest on July 1, and the estate transfers the shares to him, giving him the right to sell them, on July 20. The firm expects to date its report on Grizzly's financial statements for the year ended June 30, Year 2, on September 15, Year 2. To keep the firm's independence, what is the latest date by which the partner must dispose of the shares?
 
@@ -418,7 +418,7 @@ When a **former partner or professional employee** joins an attest client in a k
 
 **Example:** A senior manager who worked on the Honey Entertainment audit leaves the firm to become Honey Entertainment's controller. If her retirement balance with the firm will vary with the firm's future profits, the amount is not fixed, and independence is impaired. If the balance is fixed, immaterial, and paid on a set schedule, and she has no further involvement with the firm, independence can be preserved, although the firm should consider modifying the audit plan because she knows the firm's approach.
 
-<MultipleChoice>
+<MultipleChoice id="q-x6w623">
 
 A senior auditor on Honeycomb & Hollow LLP's audit of Bear Co., a nonissuer, has the relatives described below. Apart from his wife, none of them is his dependent, and he knows the facts about each. Which relationship impairs the firm's independence?
 
@@ -435,7 +435,7 @@ The Code treats immediate family (spouse, spousal equivalent, and dependents) al
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4jdmcg">
 
 A senior manager at Honeycomb & Hollow LLP leaves the firm and, two months later, becomes the controller of Honey Entertainment, a nonissuer audit client of the firm. She has no further role in the firm's business and is not in a position to influence it. Which of the following additional facts would impair the firm's independence?
 
@@ -466,7 +466,7 @@ Before performing the service, the firm should document in writing its understan
 
 Some services are addressed by specific interpretations. The **tax services** interpretation was revised (and released in July 2026) to give a principles-based framework for evaluating the self-review and advocacy threats that tax services to attest clients can create. It takes effect January 15, 2027 and, under the AICPA's policy, should become eligible for testing April 1, 2027.
 
-<MultipleChoice>
+<MultipleChoice id="q-kqehq5">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer, and also provides bookkeeping services to it. Kodiak's controller, who has suitable accounting knowledge, oversees the services, reviews the firm's work, and accepts responsibility for the results. Which of the following additional activities by the firm would impair its independence?
 
@@ -491,7 +491,7 @@ Valuations performed for a business combination, such as the fair values of acqu
 
 **Example:** Honey Entertainment acquires a music catalog in a business combination and asks its auditor to value the catalog, which will be material to Honey's balance sheet. That valuation would impair independence. The firm may instead perform the actuarial valuation of Honey's pension liability, provided Honey's management makes the decisions, oversees the work through a qualified individual, and accepts responsibility for the results.
 
-<MultipleChoice>
+<MultipleChoice id="q-bcbwhx">
 
 Honeycomb & Hollow LLP audits Grizzly Industries, a nonissuer, which acquired Polar Inc. during the year. Grizzly's CFO, who has suitable skill and experience, oversees every nonattest service, and the other general requirements for nonattest services are met. Which of the following services by the firm would impair its independence?
 
@@ -518,7 +518,7 @@ Fees can create self-interest threats, and several rules address them.
 
 **Example:** Panda Records' auditor plans to issue its report on the Year 1 financial statements on March 15, Year 2. Panda Records still owes \$85,000 for tax work the firm performed in January, Year 1, more than one year before the report date. Unless Panda Records pays before the report is issued, independence is impaired.
 
-<MultipleChoice>
+<MultipleChoice id="q-ubszq7">
 
 Honeycomb & Hollow LLP expects to date and issue its report on the December 31, Year 2, financial statements of Ursa Security, a nonissuer, on March 10, Year 3. Ursa Security has not paid the following fees:
 
@@ -548,7 +548,7 @@ Independence is impaired if, when the current-year report is issued, fees remain
 
 A covered member who accepts a **gift** from an attest client impairs independence unless the value is **clearly insignificant** to the recipient, meaning trivial and inconsequential. **Entertainment**, such as a dinner or a sporting event attended with client personnel, does not impair independence as long as it is reasonable in the circumstances. The member considers its nature, cost, frequency, and the occasion, and whether client representatives attend.
 
-<MultipleChoice>
+<MultipleChoice id="q-rpe967">
 
 Members of Honeycomb & Hollow LLP's engagement team on the audit of Polar Inc., a nonissuer, receive the following from Polar during the year. Which of them impairs the firm's independence?
 
@@ -575,7 +575,7 @@ Other litigation is weighed more calmly. A dispute that has nothing to do with t
 
 **Example:** Honey Entertainment's CEO, angry that the audit did not uncover an employee's embezzlement, tells the engagement partner that Honey will sue the firm for negligence and has already hired a law firm. The firm concludes that a suit is probable, so its independence is impaired.
 
-<MultipleChoice>
+<MultipleChoice id="q-ya8qzr">
 
 Honeycomb & Hollow LLP audits Polar Inc., a nonissuer. Which of the following would impair the firm's independence with respect to Polar?
 
@@ -606,7 +606,7 @@ Clearly inconsequential matters are excluded. The interpretations do not overrid
 
 The same rule covers **conflicts of interest**, for example advising two clients on opposite sides of a transaction. The member identifies and evaluates the conflict. If the threat is significant, the member discloses it to the affected clients and obtains their consent; if safeguards cannot reduce it to an acceptable level, the member declines or ends the service.
 
-<MultipleChoice>
+<MultipleChoice id="q-fh4cmw">
 
 During the audit of Ursa Security, a nonissuer, a senior on Honeycomb & Hollow LLP's engagement team finds payments to a foreign government official that may violate anti-bribery law. The payments are not clearly inconsequential. Under the NOCLAR interpretations of the AICPA Code of Professional Conduct, what should the member do first?
 
@@ -623,7 +623,7 @@ Under the NOCLAR interpretations, a member in public practice who becomes aware 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8z77bk">
 
 Honeycomb & Hollow LLP's consulting group advises Polar Inc. on its planned purchase of Kodiak Partners. Kodiak, also a client of the firm, asks the firm's transaction group to advise it on the sale. Neither engagement is an attest engagement. The firm judges the conflict of interest significant but concludes that safeguards, including separate teams and information barriers, can reduce the threat to an acceptable level. Under the Integrity and Objectivity Rule, what must the firm do before advising both clients?
 
@@ -651,7 +651,7 @@ The Integrity and Objectivity Rule also binds members in business, such as a com
 
 **Example:** Bear Co.'s assistant controller believes that \$400,000 of obsolete inventory must be written down, and that leaving it on the books would materially misstate Bear's statements. She raises it with the controller, who refuses. She then takes it to the CFO and the audit committee. If they also refuse, she considers documenting the matter, whether to stay at Bear, and whether she has a duty to tell anyone outside the company.
 
-<MultipleChoice>
+<MultipleChoice id="q-qvajwx">
 
 An assistant controller at Kodiak Corp. who is an AICPA member concludes that \$600,000 of slow-moving inventory must be written down this year, and that leaving it unrecorded would materially misstate Kodiak's financial statements. She has explained her concerns to the controller, her supervisor, who refuses to record the write-down until next year. Kodiak's pretax income is \$5,000,000. Under the subordination of judgment interpretation, what should she do next?
 
@@ -668,7 +668,7 @@ The subordination of judgment interpretation sets out a sequence. The member fir
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3azyrt">
 
 A staff accountant at Panda Industries who is an AICPA member prefers the double-declining-balance method for a new class of equipment, because she believes it better matches the equipment's usage. Her supervisor insists on the straight-line method, which is acceptable under GAAP for the equipment and does not materially misrepresent Panda's results. Under the subordination of judgment interpretation, what should the staff accountant do?
 
@@ -700,7 +700,7 @@ The blueprint specifically tests confidentiality when a member uses **automated 
 
 **Example:** A staff accountant wants to paste Polar Inc.'s customer aging report into a free public AI chatbot to summarize it. The chatbot's terms allow the provider to keep and use what users enter. Doing so would disclose confidential client information to a third party without a confidentiality agreement or Polar Inc.'s consent, which violates the rule. The firm's approved AI tool, licensed under a contract that bars the provider from retaining or using client data, can be used instead. Either way, the member remains responsible for checking the tool's output, because due care and supervision apply to work produced with technology just as they do to work produced by people.
 
-<MultipleChoice>
+<MultipleChoice id="q-6vhvgs">
 
 A manager at Honeycomb & Hollow LLP wants to use a cloud-based generative AI tool from a third-party provider to analyze the detailed general ledger of Polar Inc., an audit client. The provider's standard terms allow it to retain and use the data that users enter, and the firm has no separate contract with the provider. Polar has not been told about the tool. Which of the following would allow the manager to use the tool without violating the Confidential Client Information Rule?
 
@@ -717,7 +717,7 @@ Before disclosing confidential client information to a third-party service provi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-pbfxuu">
 
 Honeycomb & Hollow LLP audits Bear Co., a nonissuer. Without Bear's consent, the firm takes each of the following actions. Which of them violates the Confidential Client Information Rule?
 
@@ -766,7 +766,7 @@ For any independence question, work in this order: (1) identify the person and d
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-ebukcx">
 
 A member in public practice faces an unusual relationship with an attest client that an interpretation of the Independence Rule addresses. She concludes that following the interpretation would not serve its purpose in these particular circumstances, and she departs from it. Under the AICPA Code of Professional Conduct, what is required of her?
 
@@ -783,7 +783,7 @@ The Code has three levels of guidance. Principles state the profession's ideals 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-npckze">
 
 Honeycomb & Hollow LLP compiles the financial statements of Cub Supply, a nonissuer, and performs no audit, review, or examination for it. Cub's bank will use the compiled statements, and the firm's compilation report discloses that the firm is not independent of Cub. Cub asks the firm to study its shipping costs for a fee equal to 30% of the savings achieved. Under the Contingent Fees Rule, may the firm accept the arrangement?
 
@@ -800,7 +800,7 @@ The Contingent Fees Rule prohibits contingent fees for clients for whom the firm
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ug3duz">
 
 Honeycomb & Hollow LLP audits Bear Co., a nonissuer. The engagement partner learns that Bear's new CFO was her college roommate and that the two have stayed close friends for 20 years. No rule or interpretation addresses the friendship, so the firm applies the conceptual framework. By what standard should the firm judge whether the resulting familiarity threat is at an acceptable level?
 
@@ -817,7 +817,7 @@ A close friend is neither immediate family nor a close relative, so no specific 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-m4b4ez">
 
 Honeycomb & Hollow LLP audits Grizzly Industries, a nonissuer, and hopes to be hired for a large systems consulting project Grizzly plans next year. During the audit, Grizzly's CFO tells the engagement partner that the firm will not be considered for the project unless the auditor drops its proposed inventory write-down. Which threat to independence does the CFO's statement most directly create?
 
@@ -834,7 +834,7 @@ An undue influence threat is the threat that a member will subordinate his or he
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-g2vzm6">
 
 Honeycomb & Hollow LLP audits Kodiak Corp., a nonissuer, and its lead engagement partner primarily practices in the firm's Denver office. A tax partner in the Denver office does no work for Kodiak and is not in a position to influence the audit. Which of the following impairs the firm's independence?
 
@@ -851,7 +851,7 @@ The Denver tax partner is a covered member because he is a partner in the office
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hvutd2">
 
 A senior on Honeycomb & Hollow LLP's audit of Panda Industries, a nonissuer, receives an offer to become Panda's controller. She has not decided whether to accept and wants to think it over for a few weeks while the audit continues. What does the AICPA Code of Professional Conduct require?
 
@@ -868,7 +868,7 @@ A member of the attest engagement team who is considering employment with an att
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-g5be89">
 
 Honeycomb & Hollow LLP plans to have an outside data analytics provider process the detailed sales records of Bear Co., an audit client. The firm has a contract with the provider requiring it to keep client information confidential, and the firm is reasonably assured that the provider has procedures to do so. Bear has not yet been told about the provider. What else should the firm do before the provider receives Bear's records?
 

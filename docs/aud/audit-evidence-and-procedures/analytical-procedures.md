@@ -40,7 +40,7 @@ Ratio analysis pays off when the auditor knows which way a misstatement would pu
 
 Customers are taking half again as long to pay, or some of the receivables are not real. The auditor plans more work on the existence of receivables, such as confirmations, on the allowance for credit losses, and on the cutoff and occurrence of revenue.
 
-<MultipleChoice>
+<MultipleChoice id="q-x52eth">
 
 The auditor of Grizzly Inc. computes days' sales in receivables during planning. Grizzly's credit sales were \$3,650,000 in Year 1 and \$4,380,000 in Year 2. Its accounts receivable were \$300,000 at December 31, Year 1, and \$600,000 at December 31, Year 2. Its gross margin was 35% in both years. Using year-end receivables and a 365-day year, what is Grizzly's days' sales in receivables for Year 2?
 
@@ -57,7 +57,7 @@ Days' sales in receivables is year-end receivables divided by average daily cred
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-bskvmm">
 
 Bear Co. sells the same product lines to the same customers as last year, and its sales volume was flat. During planning, the auditor finds that Bear's inventory turnover fell from 8 times in Year 1 to 5 times in Year 2. Which of the following misstatements would most likely produce this change?
 
@@ -90,7 +90,7 @@ Analytical procedures are **required** in risk assessment and in the overall rev
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-czs9xb">
 
 Panda Industries' accounts consist mostly of a few large transactions with unpredictable relationships, so its auditor plans to obtain all substantive evidence from tests of details. The audit senior concludes that the audit therefore needs no analytical procedures at all. Which of the following best evaluates the senior's conclusion?
 
@@ -123,7 +123,7 @@ Because the auditor presumes a risk of fraud in revenue recognition, AU-C 240 re
 
 **Example:** Panda Industries' plant can make 100,000 units a year. Panda buys no finished goods, and its inventory was about the same at both year-ends, yet recorded revenue at Panda's average selling price implies 115,000 units sold. The auditor treats the occurrence of revenue as a fraud risk and plans procedures that respond to it, such as examining shipping records for sales near year-end.
 
-<MultipleChoice>
+<MultipleChoice id="q-qydqyb">
 
 Planning the audit of Polar Inc., a nonissuer, the auditor performs analytical procedures relating to revenue. Which of the following results would most likely indicate a risk of material misstatement due to fraud?
 
@@ -152,7 +152,7 @@ The auditor decides whether an analytical procedure suits the assertion and the 
 
 Analytical procedures alone are rarely enough for a **significant risk**. When the auditor responds to a significant risk only with substantive procedures, those procedures must include tests of details, and PCAOB standards require tests of details for every significant risk.
 
-<MultipleChoice>
+<MultipleChoice id="q-nqjhgd">
 
 In the audit of Polar Inc., a nonissuer, the auditor identifies a significant risk that sales are recorded in Year 2 for goods shipped in Year 3. The auditor does not plan to rely on controls over shipping and billing and will respond with substantive procedures only. Polar's monthly sales follow a stable seasonal pattern. Which of the following responses meets AICPA standards?
 
@@ -178,7 +178,7 @@ The expectation is only as good as the data it is built on. The auditor consider
 - The **nature and relevance** of the data (budgets prepared to be achievable, or prepared as stretch goals)
 - The **controls** over preparing the data, and whether the data were themselves audited or tested
 
-<MultipleChoice>
+<MultipleChoice id="q-kv6c7a">
 
 Grizzly Inc. runs a chain of grocery stores whose staff, unlike most of the industry's, is mostly part-time. Its auditor plans a substantive analytical procedure for wages expense and is choosing the data for the expectation. Which source would give the most reliable basis for the expectation?
 
@@ -204,7 +204,7 @@ The auditor forms an independent expectation of the recorded amount. Precision d
 - **Reliability** of the data
 - **Type** of procedure (a reasonableness test or regression is more precise than a simple trend)
 
-<MultipleChoice>
+<MultipleChoice id="q-q3nker">
 
 Kodiak Corp. operates 12 hotels and reports room revenue of \$60,000,000. As a substantive analytical procedure, the auditor wants an expectation of room revenue precise enough to detect a misstatement of \$300,000. The auditor has tested the controls over Kodiak's reservation system, which records occupied room-nights and room rates. Which expectation would most likely be precise enough?
 
@@ -231,7 +231,7 @@ How large a difference the auditor can accept depends on how much the procedure 
 
 **Example:** The auditor of Polar Inc. sets performance materiality at \$100,000 and plans substantive analytical procedures for two expenses. Rent expense comes from a few long-term leases and has a low assessed risk, so the auditor accepts differences up to \$60,000. Sales commissions changed this year under a new bonus plan, and the auditor found deficiencies in the controls over them, so their assessed risk is higher and the auditor sets a threshold of \$20,000. A \$35,000 difference between the expectation and the recorded amount needs no further work for rent, but the auditor investigates it for commissions.
 
-<MultipleChoice>
+<MultipleChoice id="q-qf7xrf">
 
 The auditor of Kodiak Corp., a nonissuer, plans a substantive analytical procedure for payroll expense, which is about \$12,000,000. The auditor has set a threshold of \$50,000 for differences that can be accepted without further investigation. Which of the following would most likely lead the auditor to lower the threshold?
 
@@ -260,7 +260,7 @@ A difference that cannot be explained and corroborated means the procedure has n
 
 For every substantive analytical procedure, AU-C 520 requires the auditor to document the expectation and the factors considered in developing it, the results of the comparison, and any additional procedures performed on significant differences and their results. PCAOB AS 2305 requires the same documentation when a substantive analytical procedure is the principal procedure for a significant assertion.
 
-<MultipleChoice>
+<MultipleChoice id="q-kwrh7c">
 
 Bear Co. pays its sales staff commissions of 5% of sales. In Year 2, Bear doubled its sales force, and sales rose from \$8,000,000 to \$10,000,000. Recorded commission expense was \$400,000 in Year 1 and \$402,000 in Year 2. The auditor will investigate any change from the prior year greater than \$30,000. What should the auditor do?
 
@@ -289,7 +289,7 @@ Sloth Security sells alarm monitoring under monthly contracts. The auditor plans
 
 Notice that management's explanation did not end the work. The auditor corroborated it and then refined the expectation.
 
-<MultipleChoice>
+<MultipleChoice id="q-7fwvbg">
 
 As a substantive analytical procedure, the auditor of Panda Industries develops an expectation of interest expense for Year 2. Panda had \$5,000,000 of 6% notes payable outstanding all year, and on April 1, Year 2, it borrowed another \$2,000,000 on an 8% note. No interest was capitalized. The auditor agreed both notes' principal amounts and rates to confirmations from the lenders. Recorded interest expense is \$436,000, and the auditor will investigate any difference over \$12,000. What is the auditor's expectation of interest expense for Year 2?
 
@@ -314,7 +314,7 @@ Near the end of the audit, the auditor steps back and reads the financial statem
 
 If the review reveals a previously unrecognized risk of material misstatement, for example an unexplained jump in a ratio that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report. The auditor specifically considers whether the results point to a previously unrecognized risk of material misstatement **due to fraud** (AU-C 240), such as revenue that rose sharply in the last month of the year while cash collections did not.
 
-<MultipleChoice>
+<MultipleChoice id="q-awbtd7">
 
 During the overall review near the end of the audit of Grizzly Inc., the auditor notices that December revenue was 30% of the year's revenue, compared with about 10% in each of the prior three years, and that year-end receivables nearly doubled. None of the audit procedures performed addressed December sales. The report is due to the bank in five days. What should the auditor do?
 
@@ -356,7 +356,7 @@ Data analytics software has made analytical procedures far more powerful. Audito
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-6qpuhq">
 
 Bear Co. owns an office building with 50 units leased under one-year leases at fixed monthly rents. As a substantive procedure, the auditor multiplies the units leased each month, taken from lease records the auditor tested, by each lease's monthly rent and compares the total with recorded rental revenue. Bear's tenants pay by the fifth of each month. Which type of analytical procedure is the auditor performing, and is rental revenue the kind of account that generally suits a substantive analytical procedure, respectively?
 
@@ -373,7 +373,7 @@ A reasonableness test builds an independent estimate of an amount from operating
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7pj8vs">
 
 Kodiak Corp., an issuer, recorded several large sales contracts near year-end, and its auditor identifies a significant risk that revenue is overstated. The auditor tested the controls over revenue, found them effective, and will rely on them. For substantive evidence, the auditor plans only an analytical procedure that compares revenue with an expectation built from tested shipping data, by product line and by month. Is the substantive plan acceptable under PCAOB standards?
 
@@ -390,7 +390,7 @@ Analytical procedures are rarely enough by themselves for a significant risk. Un
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-e7n7ua">
 
 As a substantive analytical procedure, the auditor of Grizzly Inc. develops an expectation of wages expense for Year 2. The tested payroll system shows 120 employees from January through June and 130 employees from July through December, and the union contract fixes average pay at \$5,000 per employee per month all year. Recorded wages expense is \$7,640,000. Performance materiality is \$200,000, and the auditor will investigate any difference over \$100,000. What is the auditor's expectation of wages expense, and should the auditor investigate the difference, respectively?
 
@@ -407,7 +407,7 @@ A reasonableness test builds the expectation from tested operating data: (120 ×
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-uuzu5h">
 
 The auditor of Panda Industries, a nonissuer, tests interest expense with a substantive analytical procedure. The difference between the expectation and the recorded amount fell within the auditor's threshold. Under AU-C 520, which of the following must the auditor document for this procedure?
 
@@ -424,7 +424,7 @@ For every substantive analytical procedure, AU-C 520 requires the auditor to doc
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-pcj87e">
 
 The auditor of Sloth Security performed analytical procedures during planning and used substantive analytical procedures to test revenue and payroll. Near the end of the audit, a staff member asks how the analytical procedures performed now differ from those performed in planning. Which of the following is true of the analytical procedures performed near the end of the audit?
 

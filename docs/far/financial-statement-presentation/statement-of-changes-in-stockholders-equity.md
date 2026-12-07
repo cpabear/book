@@ -14,7 +14,7 @@ Under U.S. generally accepted accounting principles (GAAP), when both a balance 
 
 The statement is usually presented in a **columnar format**: each equity component is a column, and each type of transaction is a row. The columns are the components covered in the stockholders' equity chapter: preferred stock, common stock, additional paid-in capital (APIC), retained earnings, AOCI, treasury stock, and, in consolidated statements, noncontrolling interest (NCI).
 
-<MultipleChoice>
+<MultipleChoice id="q-2skn8x">
 
 Bear Co. presents comparative balance sheets, statements of income and comprehensive income, and statements of cash flows, along with a statement of retained earnings. During Year 2, Bear issued common stock, bought treasury stock, and reported other comprehensive income. Which of the following statements about Bear's reporting of changes in equity is correct?
 
@@ -39,7 +39,7 @@ The share and dollar columns can move independently. A stock split changes the n
 
 Bear Co. begins the year with 50,000 shares issued and outstanding. It splits its stock two for one in March (100,000 shares), issues 10,000 shares for cash in June (110,000 shares), and buys 4,000 shares of treasury stock in October. At year-end, 110,000 shares are issued and 106,000 are outstanding, and the share column shows each change on the same row as its dollar amounts.
 
-<MultipleChoice>
+<MultipleChoice id="q-94setn">
 
 At January 1, Year 2, Kodiak Corp. had 80,000 shares of \$1 par common stock issued, of which 5,000 were held in treasury. During Year 2, Kodiak had the following transactions in its common stock:
 
@@ -93,7 +93,7 @@ Most transactions affect one or two columns, and knowing which ones is most of t
 
 Two timing points cause many errors. Retained earnings is reduced when a dividend is **declared**, not when it is paid; payment only affects cash and dividends payable. And a prior period adjustment changes the **beginning** balance of retained earnings, net of tax, rather than flowing through current-period net income. The journal entries for all of these transactions are in the stockholders' equity chapter.
 
-<MultipleChoice>
+<MultipleChoice id="q-4ejx4h">
 
 On June 1, Year 2, when its \$1 par common stock had a market price of \$25 per share, Bear Co. declared and distributed a 5% stock dividend on its 100,000 outstanding shares. What was the effect of the stock dividend on Bear's retained earnings and on its total stockholders' equity, respectively?
 
@@ -116,7 +116,7 @@ Several transactions move amounts between columns without changing total equity,
 
 Grizzly Inc. converts bonds with a face amount of \$200,000 and an unamortized discount of \$6,000 into 8,000 shares of \$1 par common stock. Its common stock column rises by \$8,000 and its APIC column by \$186,000, so total equity increases by \$194,000. If Grizzly instead converted preferred stock carried at \$194,000 into the same shares, the same \$194,000 would move into common stock and APIC, but the preferred stock column would fall by the same amount, leaving total equity unchanged.
 
-<MultipleChoice>
+<MultipleChoice id="q-ra329k">
 
 During Year 2, Bear Co. converted bonds payable with a face amount of \$500,000 and an unamortized discount of \$20,000 into 20,000 shares of its \$1 par common stock, under the bonds' original conversion terms. The market price of the common stock was \$30 per share on the conversion date. Bear also converted 1,000 shares of its \$100 par preferred stock, originally issued at \$110 per share, into 5,000 shares of common stock. By what amount did the two conversions increase Bear's total stockholders' equity?
 
@@ -133,7 +133,7 @@ The bond conversion credits common stock for \$20,000 (20,000 shares × \$1 par)
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mtnssp">
 
 At January 1, Year 2, Polar Co.'s treasury stock column showed a balance of (\$60,000) for 3,000 shares of its \$1 par common stock, which it had originally issued at \$12 per share and bought back at \$20 per share. Polar uses the cost method. During Year 2, Polar retired 2,000 of the treasury shares and later reissued 500 of the remaining treasury shares at \$25 per share. What balance should Polar report in the treasury stock column at December 31, Year 2?
 
@@ -172,7 +172,7 @@ Grizzly Inc. reports the following for the year:
 
 Each column foots to the ending balance on the balance sheet, and the Total column must equal both the sum of the ending balances across the bottom row and the beginning total plus every row. Checking both directions is the fastest way to catch a posting error.
 
-<MultipleChoice>
+<MultipleChoice id="q-av77br">
 
 Kodiak Corp. reported total stockholders' equity of \$1,200,000 at January 1, Year 2. During Year 2, it reported the following:
 
@@ -220,7 +220,7 @@ When an error from a prior year is corrected, the beginning balance is shown as 
 | Less: Stock dividends declared | (100,000) |
 | **Ending retained earnings** | **\$527,500** |
 
-<MultipleChoice>
+<MultipleChoice id="q-zaekeg">
 
 Panda Industries reported retained earnings of \$900,000 at December 31, Year 1. During Year 2, Panda discovered that it had failed to record \$40,000 of depreciation expense in Year 1, a material error; its income tax rate is 25%. For Year 2, Panda reported net income of \$300,000 and other comprehensive income of \$12,000. In December, Year 2, it declared a \$60,000 cash dividend payable on January 15, Year 3. During Year 2, it also distributed a 10% stock dividend, recorded at the new shares' fair value of \$80,000, and carried out a two-for-one stock split. What amount should Panda report as retained earnings in its December 31, Year 2, balance sheet?
 
@@ -253,7 +253,7 @@ Only two kinds of change adjust an opening balance of retained earnings: correct
 
 When the statements are comparative, the adjustment is made to the opening balance of the **earliest period presented**, for the effect on all the periods before it. The effect on each period presented is corrected within that period, by restating its net income, so no second adjustment appears at the start of the later year. Suppose Kodiak Corp. presents Year 2 and Year 3 statements and discovers in Year 3 that it understated depreciation by \$40,000 in Year 1 and by \$20,000 in Year 2; its tax rate is 25%. Its retained earnings column shows a \$30,000 reduction (\$40,000 × 75%) of the January 1, Year 2, balance, and Year 2 net income is restated down by \$15,000. The January 1, Year 3, balance is simply the restated December 31, Year 2, balance. Had Kodiak presented Year 3 alone, its opening adjustment would have been \$45,000, the cumulative effect of both years.
 
-<MultipleChoice>
+<MultipleChoice id="q-m53xbe">
 
 Grizzly Inc. presents comparative financial statements for Year 2 and Year 3. In Year 3, it discovered that it had understated depreciation expense by \$80,000 in Year 1 and by \$40,000 in Year 2, both material errors. Also in Year 3, Grizzly shortened the estimated useful life of a machine, which increased Year 3 depreciation by \$16,000. Its income tax rate is 25%. By what amount should Grizzly reduce the January 1, Year 2, balance in the retained earnings column of its comparative statement of changes in stockholders' equity?
 
@@ -270,7 +270,7 @@ In comparative statements, the cumulative effect of an error on the periods befo
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-j76z2z">
 
 During Year 3, Bear Co. made each of the following changes, all of them material. Which of them should Bear report as an adjustment to the opening balance of retained earnings in its statement of changes in stockholders' equity?
 
@@ -300,7 +300,7 @@ The AOCI column summarizes the period's OCI by type and shows any reclassificati
 | Reclassification to net income (net of tax) | (2,000) |
 | **Ending AOCI** | **\$14,000** |
 
-<MultipleChoice>
+<MultipleChoice id="q-ztn92s">
 
 Polar Co. reported accumulated other comprehensive income (AOCI) of \$50,000 at January 1, Year 2. Its net income for Year 2 was \$210,000, and it had the following other items in Year 2:
 
@@ -337,7 +337,7 @@ The reclassification adjustment removes a gain from AOCI in the year it is reali
 
 In consolidated financial statements, NCI is presented within equity, separately from the parent's equity, in its own column. It increases for the noncontrolling shareholders' share of the subsidiary's net income and OCI, and decreases for dividends paid to them. A subsidiary's NCI that begins the year at \$45,000, is allocated \$12,000 of net income and \$2,000 of OCI, and receives \$5,000 of dividends ends the year at \$54,000. Only the dividends paid to the noncontrolling shareholders reduce NCI; dividends the subsidiary pays to the parent are intercompany transfers and are eliminated in consolidation.
 
-<MultipleChoice>
+<MultipleChoice id="q-65y9yk">
 
 Polar Co. owns 80% of Cub Entertainment. On January 1, Year 2, the noncontrolling interest in Cub was \$60,000. For Year 2, Cub reported net income of \$100,000 and other comprehensive income of \$10,000, and it paid cash dividends of \$30,000. Polar's own net income for Year 2, excluding Cub, was \$400,000. There are no fair value adjustments to amortize and no intercompany sales. What amount should Polar report as noncontrolling interest in its December 31, Year 2, consolidated balance sheet?
 
@@ -415,7 +415,7 @@ The 5,000 new shares bring in \$110,000 (5,000 × \$22): \$5,000 to common stock
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-tws7eu">
 
 At January 1, Year 2, Panda Industries had 105,000 shares of \$1 par common stock issued, of which 5,000 were held in treasury at a cost of \$12 per share, and additional paid-in capital (APIC) of \$300,000. Panda uses the cost method for treasury stock. During Year 2, it had the following transactions:
 
@@ -440,7 +440,7 @@ The issuance adds 10,000 × (\$15 - \$1) = \$140,000 to APIC. The stock dividend
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-t5tvwe">
 
 Kodiak Corp.'s assistant controller prepared the following draft of the retained earnings column of its Year 2 statement of changes in stockholders' equity. During Year 2, Kodiak split its common stock two for one, which doubled its 25,000 shares to 50,000 and reduced the par value from \$2 to \$1 per share. Of the dividends declared, \$12,000 remained unpaid at December 31, Year 2.
 
@@ -468,7 +468,7 @@ Two rows of the draft do not belong in retained earnings. The \$20,000 by which 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-d2cpes">
 
 Bear Co., a U.S. company, owns a subsidiary in Germany whose functional currency is the euro, buys inventory from suppliers that bill it in euros, and holds investments in securities. Which of the following Year 2 items should Bear report in the AOCI column of its consolidated statement of changes in stockholders' equity?
 
@@ -485,7 +485,7 @@ The AOCI column collects only items of other comprehensive income, such as unrea
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ejpfub">
 
 Grizzly Inc. owns 75% of Cub Entertainment. There are no fair value adjustments to amortize and no intercompany transactions other than dividends. Grizzly's consolidated net income for Year 2 was \$600,000, which includes all of Cub's \$160,000 net income. During Year 2, Grizzly declared dividends of \$100,000 on its own common stock, and Cub paid dividends of \$40,000. At January 1, Year 2, consolidated retained earnings were \$1,000,000 and the noncontrolling interest was \$180,000. What amount should Grizzly report as retained earnings in its December 31, Year 2, consolidated balance sheet?
 
@@ -502,7 +502,7 @@ In consolidated statements, the retained earnings column receives only the net i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nj5kny">
 
 Sloth Security's Year 2 statement of changes in stockholders' equity includes the following rows:
 

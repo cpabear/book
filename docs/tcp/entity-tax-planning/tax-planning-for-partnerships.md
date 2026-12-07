@@ -24,7 +24,7 @@ A contribution of appreciated property is tax-free under §721, and the partners
 > | Appreciation after contribution (\$50,000, split 50/50) | \$25,000 | \$25,000 |
 > | **Total gain** | **\$225,000** | **\$25,000** |
 
-<MultipleChoice>
+<MultipleChoice id="q-tvehw4">
 
 Riley contributes land (FMV \$240,000, adjusted basis \$90,000) to Bruin Partners for a one-third interest, and Dana and Sam each contribute \$240,000 of cash for one-third interests. The partnership agreement shares all items equally, and Bruin uses the traditional method under §704(c). Three years later, Bruin sells the land to an unrelated buyer for \$300,000. What amount of the gain on the sale is allocated to Riley?
 
@@ -55,7 +55,7 @@ The built-in gain also affects depreciation. A partnership keeps two sets of num
 
 The ceiling rule also applies when the partnership sells contributed property that has lost value since the contribution. The tax gain is then smaller than the built-in gain, and there is a book loss to share. Under the traditional method, the contributor is allocated only the tax gain that actually exists, and the other partners get no tax loss to match their share of the book loss. The remedial method fixes this with notional items: a tax loss for the noncontributing partners and an equal amount of extra gain for the contributor.
 
-<MultipleChoice>
+<MultipleChoice id="q-5djmua">
 
 Jordan contributes land (FMV \$210,000, adjusted basis \$90,000) to Kodiak Partners for a one-third interest, and Dana and Sam each contribute \$210,000 of cash for one-third interests. Two years later, Kodiak sells the land to an unrelated buyer for \$180,000. Kodiak uses the traditional method under §704(c) and has no other gains or losses that year. What amount of gain on the sale is allocated to Jordan?
 
@@ -86,7 +86,7 @@ A contribution of property worth less than its basis is also tax-free, and the b
 > | **Alex's loss** | **\$45,000** |
 > | **Sam's loss** | **\$5,000** |
 
-<MultipleChoice>
+<MultipleChoice id="q-3vesa6">
 
 Jordan contributes land held for investment (FMV \$120,000, adjusted basis \$150,000) to Kodiak Partners for a 40% interest in capital and profits. The other partners contribute \$180,000 of cash for the remaining 60%. Three years later, Kodiak sells the land to an unrelated buyer for \$100,000. What amount of the loss on the sale is allocated to Jordan?
 
@@ -112,7 +112,7 @@ Kodiak's tax loss is \$100,000 - \$150,000 = \$50,000. Under §704(c)(1)(C), the
 | **Watch liabilities** | If the net debt relief on mortgaged property exceeds the contributor's basis, the excess is taxed now; paying down the debt first avoids that |
 | **Choose the §704(c) method deliberately** | The traditional method can favor the contributor through the ceiling rule; the remedial method protects the other partners |
 
-<MultipleChoice>
+<MultipleChoice id="q-6jsfum">
 
 Jordan contributes a building (FMV \$400,000, adjusted basis \$60,000) subject to a \$100,000 recourse mortgage to Grizzly Partners for a 25% interest in capital and profits. Grizzly assumes the mortgage and has no other liabilities, and Jordan's share of partnership liabilities is 25%. What amount of gain does Jordan recognize on the contribution?
 
@@ -145,7 +145,7 @@ The planning point is for depreciated property. A partner cannot turn a capital 
 
 > **Example:** Sam contributes land he held as an investment (FMV \$80,000, basis \$100,000) to Bruin Partners, which develops lots and sells them to customers. Three years later, Bruin sells the land for \$70,000. Of the \$30,000 loss, the \$20,000 built-in loss goes to Sam alone and is a capital loss under §724. The other \$10,000 arose while Bruin held the land as inventory, so it is an ordinary loss, shared by all the partners.
 
-<MultipleChoice>
+<MultipleChoice id="q-b2678c">
 
 Dana contributes land she has held as an investment (FMV \$150,000, basis \$190,000) to Kodiak Partners, a real estate dealer that holds land for sale to customers, for a 40% interest in capital and profits. The other partners contribute \$225,000 of cash. Two years later, Kodiak sells the land to a customer for \$120,000. What amounts of capital loss and ordinary loss from the sale are allocated to Dana, respectively?
 
@@ -192,7 +192,7 @@ Distinguish a guaranteed payment from a §707(a) payment. A guaranteed payment i
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-snej54">
 
 Pat is a 40% partner in Sun Bear Partners and receives a \$90,000 guaranteed payment for managing the business in 2026. Before the guaranteed payment, Sun Bear has \$50,000 of ordinary income for 2026 and no other items. Pat's outside basis is large enough to absorb any loss. What net amount of ordinary income does Pat report from Sun Bear for 2026?
 
@@ -209,7 +209,7 @@ A guaranteed payment is fixed without regard to partnership income, so Pat repor
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-n58fqd">
 
 Riley is a limited partner in Sun Bear Partners, a limited partnership, and takes no part in managing it. In 2026, Sun Bear pays him a \$30,000 guaranteed payment for a consulting project he completes for the partnership, and his distributive share of Sun Bear's ordinary income, after the deduction for that payment, is \$50,000. Sun Bear also distributes \$20,000 of cash to him. What amount of net earnings from self-employment does Riley have from Sun Bear for 2026, before the 92.35% adjustment?
 
@@ -234,7 +234,7 @@ The split matters beyond labels. The guaranteed payment part is not qualified bu
 
 > **Example:** Pat is entitled to 30% of Sun Bear Partners' ordinary income, computed before guaranteed payments, but not less than \$100,000. In a year with \$400,000 of income, Pat's 30% share is \$120,000, all of it distributive share. In a year with \$200,000 of income, the 30% share is only \$60,000, so \$40,000 is a guaranteed payment. Sun Bear deducts it, leaving \$160,000 of ordinary income, of which \$60,000 is Pat's distributive share and \$100,000 belongs to the other partners. Pat receives the \$100,000 minimum.
 
-<MultipleChoice>
+<MultipleChoice id="q-ck3cam">
 
 Riley is a general partner in Kodiak Partners. The partnership agreement gives her 25% of Kodiak's ordinary income, computed before guaranteed payments, but not less than \$80,000 a year. Riley's outside basis at the start of 2026 is \$50,000, and Kodiak's ordinary income for 2026, before guaranteed payments, is \$240,000. What are Riley's guaranteed payment and her distributive share of Kodiak's ordinary income for 2026, respectively?
 
@@ -266,7 +266,7 @@ The 7-year rule closes an obvious loophole. Without it, a partner could contribu
 
 > **Example:** Go back to Jordan's land, with its \$200,000 built-in gain, before Kodiak Partners sells it. Suppose Jordan contributed it in 2024, and in 2027, when the land is worth \$350,000, Kodiak distributes it to Dana. Because this is within 7 years, Jordan recognizes the **\$200,000** of precontribution gain (but not the later appreciation), even though he receives nothing. His outside basis and Kodiak's basis in the land each increase by \$200,000, so Dana takes the land with a \$300,000 basis (assuming her outside basis is at least that much).
 
-<MultipleChoice>
+<MultipleChoice id="q-5zw5un">
 
 Alex's outside basis in Grizzly Partners is \$40,000. In a nonliquidating distribution, Grizzly distributes to Alex \$15,000 of cash and a parcel of land with an inside basis of \$45,000 and an FMV of \$55,000. Grizzly bought the land years ago, Alex has contributed only cash to Grizzly, and Grizzly has no hot assets. What is Alex's basis in the land?
 
@@ -283,7 +283,7 @@ The \$15,000 of cash is less than Alex's \$40,000 outside basis, so he recognize
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-uqe3pk">
 
 In 2023, Alex contributed land (FMV \$120,000, adjusted basis \$70,000) to Kodiak Partners for a one-third interest. In 2026, when the land is worth \$150,000, Kodiak distributes it to Sam, another partner, in a nonliquidating distribution. Sam's outside basis is \$200,000, and Alex receives nothing in 2026. What amount of gain does Alex recognize in 2026 because of the distribution?
 
@@ -311,7 +311,7 @@ The gain increases the partner's outside basis before the distributed property's
 
 > **Example:** In 2023, Riley contributed land (FMV \$200,000, basis \$80,000) to Kodiak Partners. In 2026, while Kodiak still holds the land, it distributes equipment (FMV \$150,000, inside basis \$110,000) to Riley, whose outside basis is \$90,000. Riley's gain is the lesser of \$60,000 (\$150,000 - \$90,000) or her \$120,000 net precontribution gain, so she recognizes **\$60,000**. Her outside basis rises to \$150,000, the equipment takes Kodiak's \$110,000 basis, and her outside basis falls to \$40,000. Kodiak's basis in the land rises to \$140,000, so \$60,000 of Riley's built-in gain remains.
 
-<MultipleChoice>
+<MultipleChoice id="q-qu6ytd">
 
 In 2022, Sam contributed land he held as an investment (FMV \$180,000, basis \$60,000) to Bruin Partners. In 2026, while Bruin still holds the land, it distributes to Sam \$20,000 of cash and equipment that Bruin bought in 2024 (FMV \$140,000, inside basis \$130,000). Sam's outside basis just before the distribution is \$100,000, and he has made no other contributions. What amount of gain does Sam recognize on the distribution?
 
@@ -328,7 +328,7 @@ The \$20,000 of cash is less than Sam's \$100,000 outside basis, so it produces 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-em5ut7">
 
 In 2022, Alex contributed land (FMV \$100,000, basis \$40,000) to Bruin Partners, which still holds it. Bruin also owns equipment, worth \$90,000, that it bought in 2024. Alex's outside basis is \$40,000. Which of the following distributions in 2026 would cause Alex to recognize gain?
 
@@ -353,7 +353,7 @@ So a partner who receives land the partnership held for years can sell it at onc
 
 > **Example:** Grizzly Partners, a retailer, distributes inventory (inside basis \$30,000, FMV \$45,000) and land it has held for 10 years to Riley, whose outside basis is large enough to take both at Grizzly's basis, and §751(b) does not apply. If Riley sells the inventory 2 years later for \$45,000, her \$15,000 gain is ordinary income, even though she held it as an investment. If she sells the land 3 months after the distribution, her gain is long-term capital gain, because her holding period includes Grizzly's 10 years.
 
-<MultipleChoice>
+<MultipleChoice id="q-n4fd4b">
 
 Kodiak Partners, a cash-method partnership, distributes to Sam accounts receivable (inside basis \$0, FMV \$20,000) and inventory (inside basis \$12,000, FMV \$18,000) in a nonliquidating distribution. Sam's outside basis is \$50,000, and §751(b) does not apply. Sam collects the receivables in full two years later. Six years after the distribution, he sells the inventory, which he has held as an investment, for \$25,000. What total amount of ordinary income does Sam report from the receivables and the inventory?
 
@@ -380,7 +380,7 @@ Sam takes Kodiak's basis in each item: \$0 in the receivables and \$12,000 in th
 
 A working partner usually prefers a guaranteed payment for its certainty, and the other partners benefit from the partnership's deduction. A distribution costs the partnership nothing in deductions but is tax-free to the recipient only to the extent of basis.
 
-<MultipleChoice>
+<MultipleChoice id="q-wvg242">
 
 At the start of 2026, Morgan's outside basis in Kodiak Partners is \$50,000. For 2026, Morgan receives a \$40,000 guaranteed payment for services and \$30,000 of cash draws against her distributive share. Her distributive share of Kodiak's ordinary income, after the partnership deducts all guaranteed payments, is \$60,000, and her share of Kodiak's liabilities increases by \$10,000 during the year. What is Morgan's outside basis at the end of 2026?
 
@@ -436,7 +436,7 @@ A sale of a partnership interest is not automatically all capital gain. Service 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-zqckhu">
 
 Morgan sells her 20% interest in Grizzly Partners to an unrelated buyer for \$150,000 of cash. Grizzly uses the cash method and has no liabilities, and Morgan's outside basis is \$120,000. Morgan's 20% share of Grizzly's assets is:
 
@@ -470,7 +470,7 @@ For an individual, that is an unwelcome mix. The ordinary income is taxed at ful
 
 > **Example:** Riley sells her interest in Sun Bear Partners for \$100,000. Her outside basis is \$150,000, Sun Bear has no liabilities, and her share of its cash-method receivables is worth \$20,000 and has a basis of \$0. Her overall loss is \$50,000, but the receivables give her **\$20,000** of ordinary income, so her capital loss is \$50,000 + \$20,000 = **\$70,000**.
 
-<MultipleChoice>
+<MultipleChoice id="q-6nmv5x">
 
 Jordan sells his 25% interest in Grizzly Partners to an unrelated buyer for \$60,000 of cash. Grizzly has no liabilities, and Jordan's outside basis is \$90,000. If Grizzly sold all of its assets at FMV, Jordan's share of the results would be a \$15,000 gain on equipment, all of it §1245 recapture, and a \$45,000 loss on land held for investment; the rest of his share is cash. What amounts of ordinary income and capital loss does Jordan report on the sale, respectively?
 
@@ -497,7 +497,7 @@ Jordan's overall loss is \$60,000 - \$90,000 = \$30,000. Section 751 looks throu
 | **Do not expect to convert hot asset income** | Collecting receivables or selling inventory before the sale does not help: the seller's share of that ordinary income arrives through the K-1 instead of through §751 |
 | **Compare a sale with a retirement** | A retiring partner whose interest is liquidated by the partnership is taxed under §736 (below), which can produce different character and deductions |
 
-<MultipleChoice>
+<MultipleChoice id="q-mydcmh">
 
 Riley sells her 30% interest in Grizzly Partners to an unrelated buyer for \$170,000 of cash, and the buyer takes over her \$40,000 share of the partnership's liabilities. Riley's outside basis on the date of sale, including her share of the liabilities, is \$110,000. Grizzly uses the cash method. Riley's share of its assets includes accounts receivable with a basis of \$0 and an FMV of \$30,000, and equipment with \$15,000 of potential §1245 recapture. Grizzly's other assets are cash and land held for investment. What amount of capital gain does Riley report on the sale?
 
@@ -522,7 +522,7 @@ A sale, even of a majority interest, therefore changes little at the partnership
 
 > **Example:** On June 30, 2026, Dana sells her 70% interest in Sun Bear Partners, a calendar-year partnership, to Polar Inc. Sun Bear does not terminate. It files one return for 2026, continues depreciating its assets as before, and allocates Dana her share of the income through June 30 and Polar its share of the income for the rest of the year.
 
-<MultipleChoice>
+<MultipleChoice id="q-uhtm6v">
 
 On August 1, 2026, Riley sells her entire 60% interest in Kodiak Partners, a calendar-year partnership, to Bear Co. for cash. No other Kodiak interests are sold within 12 months, Kodiak has no §754 election in effect, and it does not have a substantial built-in loss. Which of the following describes the effect of the sale on Kodiak?
 
@@ -556,7 +556,7 @@ Since the repeal of technical terminations, a partnership ends only when no part
 
 In a liquidating distribution, the order matters. Cash reduces the partner's outside basis first. Unrealized receivables and inventory then take the partnership's basis in them, never more. Any outside basis left goes to other property, such as land or equipment, even if that gives the property a basis above the partnership's. If the partner receives no other property, the leftover basis cannot go anywhere, and the partner recognizes it as a capital loss.
 
-<MultipleChoice>
+<MultipleChoice id="q-aw2d6r">
 
 Kodiak Partners liquidates Alex's entire interest by distributing \$30,000 of cash and inventory with an inside basis of \$20,000 and an FMV of \$25,000. Alex's outside basis just before the distribution is \$80,000, Kodiak has no liabilities, and §751(b) does not apply. What amount of loss does Alex recognize?
 
@@ -585,7 +585,7 @@ Signs of a disguised sale include a short time between contribution and distribu
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-f5z34p">
 
 Sam contributes land (FMV \$500,000, adjusted basis \$200,000) to Grizzly Partners. Eighteen months later, Grizzly distributes \$150,000 of cash to Sam. The distribution is not a guaranteed payment or a normal operating cash flow distribution, and no facts rebut the presumption that applies. Sam's outside basis just before the distribution is \$200,000. What amount of gain does Sam recognize on the transaction?
 
@@ -602,7 +602,7 @@ A contribution and a related distribution within 2 years are presumed to be a di
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-xwbeke">
 
 Dana contributes land (FMV \$400,000, adjusted basis \$160,000) to Bruin Partners. Three years later, Bruin distributes \$120,000 of cash to Dana. The distribution is not a guaranteed payment, and no facts rebut the presumption that applies to its timing. Dana's outside basis just before the distribution is \$160,000, and the land is now worth \$450,000. What amount of gain does Dana recognize on the distribution?
 
@@ -636,7 +636,7 @@ In a partnership where **capital is not a material income-producing factor** (ty
 | **The agreement is silent on goodwill** | Goodwill payments are §736(a): ordinary income to the retiring partner, but they reduce the remaining partners' taxable income |
 | **The negotiation** | The retiring partner prefers §736(b); the continuing partners prefer §736(a) |
 
-<MultipleChoice>
+<MultipleChoice id="q-8cha45">
 
 Sun Bear Partners is a cash-method service partnership in which capital is not a material income-producing factor. Morgan, a general partner, retires in 2026 and receives \$250,000 from the partnership in complete liquidation of her interest: \$100,000 for her share of the partnership's cash, \$60,000 for her share of its unrealized receivables, which have a basis of \$0, and \$90,000 for her share of goodwill. The partnership agreement does not provide for a payment for goodwill. Morgan's outside basis is \$100,000, and the partnership has no liabilities. What amount of ordinary income does Morgan report?
 
@@ -675,7 +675,7 @@ Because Sun Bear is a service partnership and Morgan is a general partner, the p
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-5t5rwm">
 
 Alex contributes land (FMV \$200,000, adjusted basis \$50,000) to Sun Bear Partners for a 50% interest in capital and profits, and Pat contributes \$200,000 of cash for the other 50%. Sun Bear uses the traditional method under §704(c). Two years later, it sells the land to an unrelated buyer for \$260,000. Sun Bear has no liabilities, no other income or loss, and makes no distributions. What is Alex's outside basis after the sale?
 
@@ -692,7 +692,7 @@ Alex's outside basis starts at his \$50,000 basis in the land. Sun Bear's gain i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-j7sh5b">
 
 Riley contributes a warehouse (FMV \$500,000, adjusted basis \$200,000) subject to a \$100,000 mortgage to Bruin Partners for a 40% interest in capital and profits. Bruin assumes the mortgage and has no other liabilities, and Riley's share of partnership liabilities is 40%. What is Riley's outside basis immediately after the contribution?
 
@@ -709,7 +709,7 @@ Riley's outside basis starts with her \$200,000 basis in the warehouse. The \$10
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-bxgthd">
 
 Dana is a general partner in Kodiak Partners, whose business is a qualified trade or business. For 2026, Kodiak pays her a \$60,000 guaranteed payment for services, and her distributive share of Kodiak's ordinary income, after the deduction for guaranteed payments, is \$40,000. Kodiak also distributes \$70,000 of cash to her. Dana's qualified business income deduction is not limited. What are Dana's net earnings from self-employment from Kodiak, before the 92.35% adjustment, and her qualified business income from Kodiak, respectively?
 
@@ -726,7 +726,7 @@ A general partner's net earnings from self-employment include both guaranteed pa
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ujzvsk">
 
 Kodiak Partners has a valid fiscal year ending September 30. Sam, a partner who uses the calendar year, receives a guaranteed payment for services of \$3,000 a month from October 2025 through September 2026 and \$5,000 a month beginning in October 2026, each paid in the month it is earned. What amount of guaranteed payments must Sam include in income for 2026?
 
@@ -743,7 +743,7 @@ A partner reports a guaranteed payment, like the distributive share, in his tax 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vfuf7h">
 
 Pat's outside basis in Sun Bear Partners is \$20,000 on January 1, 2026. For 2026, Sun Bear pays Pat a \$50,000 guaranteed payment for services, and Pat's distributive share of its ordinary income, after the deduction for guaranteed payments, is \$30,000. On December 31, 2026, Sun Bear distributes \$70,000 of cash to Pat. Pat's share of partnership liabilities does not change during the year. What amount of capital gain does Pat recognize on the distribution?
 
@@ -760,7 +760,7 @@ Pat's outside basis increases by her \$30,000 distributive share, to \$50,000, b
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-fmjwd3">
 
 On January 1, 2026, Bear Co. buys Riley's 30% interest in Kodiak Partners for \$300,000 of cash. Kodiak has no liabilities, and its only assets are \$400,000 of cash and land held for investment with a basis of \$200,000 and an FMV of \$600,000. Kodiak has a §754 election in effect. In March 2026, Kodiak sells the land for \$600,000. What net gain from the sale of the land does Bear Co. report?
 
@@ -777,7 +777,7 @@ Kodiak's gain on the land is \$600,000 - \$200,000 = \$400,000, and Bear's 30% s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-d6ht3w">
 
 Kodiak Partners liquidates Pat's entire interest by distributing \$20,000 of cash, inventory with an inside basis of \$15,000 and an FMV of \$18,000, and land with an inside basis of \$30,000 and an FMV of \$50,000. Pat's outside basis just before the distribution is \$100,000, Kodiak has no liabilities, and §751(b) does not apply. What is Pat's basis in the land?
 
@@ -794,7 +794,7 @@ In a liquidating distribution, cash reduces the partner's outside basis first: \
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-x5r6r6">
 
 In March 2023, Sam contributed land (FMV \$400,000, adjusted basis \$150,000) to Grizzly Partners. In June 2026, while Grizzly still holds the land, it distributes to Sam equipment that it bought in 2024 (FMV \$200,000, inside basis \$180,000). Sam's outside basis just before the distribution is \$150,000, and no facts rebut the presumption that applies to the timing of the distribution. What are the gain Sam recognizes and his basis in the equipment, respectively?
 
@@ -811,7 +811,7 @@ The distribution comes more than 2 years after the contribution, so it is presum
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vpue3g">
 
 Alex retires from Grizzly Partners, a manufacturer in which capital is a material income-producing factor, and Grizzly pays him \$300,000 of cash in complete liquidation of his interest: \$180,000 for his share of its land and cash and \$120,000 for his share of its goodwill. The partnership agreement does not provide for a payment for goodwill. Alex's outside basis is \$150,000, and Grizzly has no receivables, no inventory, and no liabilities. What amounts of ordinary income and capital gain does Alex report, respectively?
 

@@ -18,7 +18,7 @@ $$
 
 The auditor agrees the beginning balances to the prior year's audited figures, agrees the ending balances to the general ledger, and then tests the two moving parts. Accumulated depreciation gets the same treatment, with depreciation expense as the addition and the accumulated depreciation on disposed assets as the reduction.
 
-<MultipleChoice>
+<MultipleChoice id="q-9f4a77">
 
 The auditor of Kodiak Partners has agreed the beginning balance of Kodiak's equipment rollforward to the prior year's audited figures and has vouched the year's additions. The rollforward schedule for Year 1 includes the following:
 
@@ -62,7 +62,7 @@ The auditor also checks that each addition was properly capitalized under the en
 
 Physical inspection works in two directions, just as test counts do for inventory. Selecting items from the asset register and finding them on the premises tests **existence**. Selecting assets on the premises and finding them in the register tests **completeness**.
 
-<MultipleChoice>
+<MultipleChoice id="q-w6jmme">
 
 Polar Inc. bought a machine with a list price of \$425,000 for a negotiated price of \$400,000. Polar also paid \$12,000 of freight to deliver the machine, \$18,000 to install and test it, and \$9,000 for a three-year maintenance contract that began when the machine went into service. In vouching this addition, what amount should the auditor expect Polar to have capitalized as the machine's cost?
 
@@ -87,7 +87,7 @@ The test also runs the other way. Equipment the entity uses under a lease does n
 
 **Example.** Panda Industries reports a warehouse it bought during the year for \$2,000,000. Touring the warehouse supports existence. To test rights, the auditor examines the deed, agrees it to the copy recorded with the county, and checks that the property tax bill for the year is addressed to Panda.
 
-<MultipleChoice>
+<MultipleChoice id="q-3jsxbs">
 
 Bear Co. reports land and a headquarters building that it bought several years ago, with a carrying amount of \$4,800,000. During the Year 2 audit, the auditor wants evidence about the rights and obligations assertion for these assets. Which procedure provides the most persuasive evidence that Bear owns them?
 
@@ -121,7 +121,7 @@ Cr. Equipment[a] 120,000
 Cr. Gain on Disposal of Equipment[g] 10,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-9dkacm">
 
 During the audit of Grizzly Industries for Year 1, the auditor learns that the company replaced several production machines during the year. The auditor is concerned that some old machines were scrapped but never removed from the equipment accounts. Which procedure would most likely detect this?
 
@@ -148,7 +148,7 @@ The auditor tests depreciation expense by recalculation for a sample of assets, 
 
 The auditor can also turn the analysis around and build an expectation of the year's expense for a whole asset class. Two adjustments make the expectation precise. Assets that are fully depreciated but still in use stay in the cost balance, yet they no longer generate depreciation, so the auditor removes them from the base. Assets added or disposed of during the year are depreciated only for the part of the year they were in service, under the entity's policy (often by month). The auditor then compares the expectation with the recorded expense and investigates any difference larger than the threshold set for the procedure. A recorded amount well above the expectation can mean, for example, that the client is still depreciating fully depreciated assets or took a full year on assets bought during the year.
 
-<MultipleChoice>
+<MultipleChoice id="q-2w7fqv">
 
 Polar Inc. depreciates its equipment straight-line over 10 years with no salvage value, taking depreciation for the months an asset is in service. To develop an expectation of Year 2 depreciation expense, the auditor gathers the following data:
 
@@ -182,7 +182,7 @@ When the evidence shows that an estimate no longer fits how the assets are actua
 
 **Example.** Grizzly Industries depreciates forklifts over five years with no salvage value, but it keeps them about eight years and records a gain on nearly every sale. A forklift that cost \$40,000 has a carrying amount of \$16,000 after three years. If Grizzly revises the total life to eight years, leaving five, and the salvage value to \$4,000, depreciation becomes (\$16,000 - \$4,000) ÷ 5 = \$2,400 a year, starting with the year of the change.
 
-<MultipleChoice>
+<MultipleChoice id="q-m3nsry">
 
 Kodiak Partners depreciates its delivery trucks straight-line over four years with no salvage value. Over the past three years, it sold 24 trucks, most after five or six years of use, for about 20% of their original cost, and it recorded a gain on 22 of the sales. None of Kodiak's trucks is idle. What does this pattern most likely indicate?
 
@@ -199,7 +199,7 @@ The gain or loss on a sale compares the proceeds with the carrying amount. When 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dv7e2w">
 
 On January 1, Year 1, Kodiak Partners bought a delivery truck for \$60,000 and began depreciating it straight-line over four years with no salvage value. After discussing the auditor's findings, Kodiak revises its estimates effective January 1, Year 3: the truck's total useful life is now six years, and its salvage value is \$12,000. A comparable new truck costs \$66,000 at that date. What depreciation expense should the auditor expect Kodiak to record on this truck for Year 3?
 
@@ -232,7 +232,7 @@ Cr. Repairs and Maintenance Expense[x] 75,000
 
 The auditor would also consider the depreciation on the improvement from the date it was placed in service.
 
-<MultipleChoice>
+<MultipleChoice id="q-e6g5e5">
 
 In auditing Bear Co.'s Year 1 financial statements, the auditor uses data analytics to list every charge to repairs and maintenance expense over \$20,000 and examines the related invoices. Which of the following charges should the auditor propose to reclassify to property, plant, and equipment?
 
@@ -257,7 +257,7 @@ The auditor considers whether **impairment indicators** exist, such as idle plan
 
 Finally, the auditor reviews the notes for the depreciation methods and useful lives used, the balances of each major asset class and accumulated depreciation, assets **pledged as collateral**, impairment losses, and significant commitments to buy assets. Kodiak Partners, for example, has pledged \$3.2 million of buildings under its mortgage. The auditor agrees the pledge to the loan agreement and the bank confirmation and checks that the note discloses it.
 
-<MultipleChoice>
+<MultipleChoice id="q-gp2g4y">
 
 During the audit of Panda Industries' Year 1 financial statements, the auditor notes the following facts about Panda's property, plant, and equipment. Which of them is an impairment indicator that would lead the auditor to evaluate management's impairment test?
 
@@ -282,7 +282,7 @@ The auditor tests both steps. It compares the cash flow forecasts with budgets t
 
 **Example.** Panda Industries' idle production line has a carrying amount of \$900,000. Management forecasts undiscounted cash flows of \$700,000, and an appraiser values the line at \$550,000. The line fails the recoverability test, so the loss is \$900,000 - \$550,000 = \$350,000. Panda recorded \$200,000, the shortfall against the undiscounted cash flows, so the auditor proposes an adjustment of \$150,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-x8x9sz">
 
 Sales of the products made by one of Grizzly Industries' asset groups have fallen sharply, and Grizzly plans to keep using the group. At December 31, Year 2, the auditor gathers the following about the group:
 
@@ -315,7 +315,7 @@ The impairment test for assets held and used has two steps. Recoverability: the 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-dvqatu">
 
 Kodiak Partners' accumulated depreciation on equipment was \$1,200,000 at January 1, Year 2. Depreciation expense recorded for Year 2 was \$300,000, which includes depreciation through the sale date on a machine Kodiak sold on July 1, Year 2. The machine had cost \$100,000, had accumulated depreciation of \$60,000 at January 1, Year 2, and was depreciated \$5,000 more in Year 2 before the sale. Kodiak sold it for \$45,000. What ending balance should the auditor expect in accumulated depreciation on equipment at December 31, Year 2?
 
@@ -332,7 +332,7 @@ The accumulated depreciation rollforward adds the year's depreciation expense an
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-b67ugv">
 
 On January 1, Year 1, Bear Co. paid a contractor \$80,000 to replace the roof of its warehouse. The new roof extends the warehouse's useful life, but Bear charged the cost to repairs and maintenance expense. Bear depreciates building improvements straight-line over 10 years with no salvage value. Bear paid the contractor on February 10, Year 1. Ignore income taxes. By what amount is Bear's Year 1 pretax income understated?
 
@@ -349,7 +349,7 @@ A cost that extends an asset's useful life is a capital expenditure, and scannin
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ngnnp4">
 
 Polar Inc. received and installed a \$90,000 machine on December 28, Year 1, and began using it that day. The vendor's invoice, dated December 27, Year 1, did not reach Polar until January 6, Year 2, and Polar recorded the purchase then. Polar pays its vendors within 30 days. Which of the following describes the misstatement in Polar's December 31, Year 1, balance sheet?
 
@@ -366,7 +366,7 @@ Cutoff for PP&E follows the same idea as for inventory: assets received before y
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-x45eaw">
 
 During the audit of Grizzly Industries' Year 2 financial statements, the auditor examines the deed to Grizzly's main plant, which is recorded in Grizzly's name. A confirmation from Grizzly's bank reports a \$1,500,000 mortgage loan secured by the plant. The plant's carrying amount is \$4,000,000, and Grizzly reports the loan as debt. How should Grizzly report the plant?
 

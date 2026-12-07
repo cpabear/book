@@ -27,7 +27,7 @@ A disposition schedule is usually built from the book fixed-asset system's dispo
 - **Abandonments and scrapping.** Equipment junked during the year produces an ordinary loss of its remaining basis.
 - **Related-party transfers.** Read minutes, leases, and purchase agreements for sales to owners, family members, and commonly controlled entities. These rarely come with a Form 1099 and often carry the largest adjustments.
 
-<MultipleChoice>
+<MultipleChoice id="q-rwzdkj">
 
 In March 2026, Bear Co. traded in a delivery van for a new van priced at \$62,000. The old van cost \$50,000, and its tax depreciation totals \$44,000. The dealer allowed \$21,000 for the old van, and Bear paid \$41,000 in cash. The draft disposition schedule omits the trade-in, and the software recorded the new van at \$47,000, the old van's basis plus the cash paid. What gain should Bear report on the trade-in, and what is its basis in the new van, respectively?
 
@@ -44,7 +44,7 @@ The trade-in is a disposition that belongs on the schedule. Bear sells the old v
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-t3n2nu">
 
 Polar Inc.'s 2026 tax fixed-asset roll-forward shows beginning cost of \$2,400,000, additions of \$350,000, and ending cost of \$2,520,000. The draft disposition schedule lists two sales of assets with a total cost of \$180,000. The reviewer traces the difference to a packaging machine that Polar scrapped in August 2026 for no proceeds, after claiming \$42,000 of tax depreciation on it. What loss should be added to the schedule for the machine?
 
@@ -69,7 +69,7 @@ Most foreclosed property is worth less than the debt it secures, and then the ki
 
 For example, Kodiak Corp.'s parking lot has an adjusted basis of \$300,000 and an FMV of \$350,000 and secures a \$420,000 mortgage. If the lender forecloses on a nonrecourse mortgage, Kodiak's amount realized is \$420,000, for a \$120,000 §1231 gain. If the mortgage is recourse and the lender forgives the \$70,000 left after the foreclosure, Kodiak has a \$50,000 §1231 gain and \$70,000 of ordinary cancellation of debt income. The total is the same, but the character is not.
 
-<MultipleChoice>
+<MultipleChoice id="q-kats32">
 
 In 2026, a lender foreclosed on land that Polar Inc. had used in its business for twelve years. The land's adjusted basis was \$500,000 and its FMV was \$380,000, and it secured a \$560,000 nonrecourse mortgage. The lender's Form 1099-A reports the \$560,000 balance and the \$380,000 value. The draft schedule reports a \$120,000 §1231 loss and no other income from the foreclosure. What gain or loss and what cancellation of debt income should Polar report, respectively?
 
@@ -86,7 +86,7 @@ A foreclosure is a sale of the land to the lender, so it belongs on the schedule
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-uqd9np">
 
 In 2026, Grizzly Inc., a solvent C corporation, transferred land it had used in its business for six years to its lender in a deed in lieu of foreclosure. The land's adjusted basis was \$200,000 and its FMV was \$260,000, and it secured a \$300,000 recourse loan. The lender accepted the deed and canceled the rest of the loan. What §1231 gain and what cancellation of debt income should Grizzly report, respectively?
 
@@ -113,7 +113,7 @@ The **adjusted basis** must come from the tax fixed-asset records, not the books
 
 Basis is reduced by depreciation **allowed or allowable** (§1016(a)(2)), which is why Form 4797 asks for "depreciation allowed or allowable." If the client failed to claim depreciation it was entitled to, basis still drops by the amount it could have claimed. Missed depreciation can often be recovered: when it was missed on two or more consecutive returns, the client can generally claim it with an automatic accounting method change on Form 3115 filed for the year of sale. Finally, real property sold with its land must be split between building and land, using the contract allocation or an appraisal, because they go in different parts of Form 4797.
 
-<MultipleChoice>
+<MultipleChoice id="q-y9gcyn">
 
 In 2026, Kodiak Corp. sold land it had used as a parking lot for ten years (adjusted basis \$140,000) to an unrelated buyer. The closing statement shows a contract price of \$400,000, commissions and closing costs of \$24,000, payoff of Kodiak's \$180,000 mortgage from the proceeds, and \$196,000 of cash to seller. Form 1099-S reports gross proceeds of \$400,000. The draft schedule reports a sales price of \$196,000. What gain should Kodiak report on the sale?
 
@@ -130,7 +130,7 @@ The amount realized starts from the gross contract price, which is what Form 109
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a45nwu">
 
 In 2026, Grizzly Inc. sold a machine to an unrelated buyer for \$90,000. Grizzly bought the machine in 2023 for \$120,000. For its books, Grizzly depreciated it straight-line, \$36,000 through the sale; its tax fixed-asset ledger shows \$96,000 of depreciation, including §179 expensing. The draft schedule reports a gain of \$6,000. What amount of §1245 ordinary income should Grizzly report on the sale?
 
@@ -155,7 +155,7 @@ The convention that applied when the asset was placed in service also sets the a
 
 For example, a machine under the half-year convention whose full-year depreciation for 2026 would be \$8,000 gets \$4,000 for 2026, whether it is sold in February or November. A building with \$12,000 of annual depreciation sold in May gets 4.5 months, or \$4,500, and Logan's building in Exercise 1, sold in July at \$15,000 a year, gets 6.5 months, or \$8,125.
 
-<MultipleChoice>
+<MultipleChoice id="q-2uqzzy">
 
 Kodiak Corp. placed a warehouse in service in 2016. The building cost \$936,000 and is depreciated straight-line over 39 years, \$24,000 a year; the land is recorded separately. Kodiak sold the warehouse and its land to an unrelated buyer on September 18, 2026. The disposal date was never entered in the tax fixed-asset ledger, so the draft claims \$24,000 of depreciation on the building for 2026. What depreciation should Kodiak claim on the building for 2026?
 
@@ -180,7 +180,7 @@ Property that the client inherited or received as a gift arrives on the schedule
 
 A [gift](../../reg/property-transactions/determination-of-basis.md#gifted-property) works the other way. The donee takes the donor's adjusted basis and holding period, and with them the donor's depreciation: the gift itself triggers no recapture, but when the donee sells, recapture counts the depreciation that both of them claimed. (If the property was worth less than the donor's basis at the time of the gift, a loss is measured from that lower value under the [dual basis rule](../../reg/property-transactions/determination-of-basis.md#when-fmv-is-below-the-donors-basis-the-dual-basis-rule).) Ask for the donor's depreciation records, because the donee's own records start at the gift.
 
-<MultipleChoice>
+<MultipleChoice id="q-zwhzvq">
 
 Ellis's mother died on March 1, 2026, owning land she had held as an investment since 1998, with a basis of \$150,000. The land was worth \$600,000 at her death, and no alternate valuation date was elected. The estate distributed the land to Ellis in June, and on October 1, 2026, he sold it to an unrelated buyer for \$640,000, paying \$20,000 of commissions. The draft reports the sale on Form 8949 using his mother's basis, with a holding period that starts in June. What gain should Ellis report, and what is its holding period, respectively?
 
@@ -197,7 +197,7 @@ Property acquired from a decedent takes a basis equal to its FMV at the date of 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8svrns">
 
 In 2024, Jamie's father gave her a skid steer loader he had used in his business. He had bought it for \$60,000 and claimed \$48,000 of depreciation on it, and it was worth \$30,000 at the time of the gift. Jamie used it in her landscaping business and claimed \$7,000 of depreciation before selling it to an unrelated buyer in 2026 for \$25,000. The draft reports \$7,000 of §1245 recapture and \$13,000 of §1231 gain. What amount of §1245 ordinary income should Jamie report?
 
@@ -220,7 +220,7 @@ An asset used partly for business and partly for personal purposes is treated as
 
 Property converted from personal use to business or rental use, such as a former home that the client now rents out, has two bases. For depreciation, and for figuring a loss on a sale, the starting basis is the lesser of the property's FMV or its adjusted basis on the date of conversion. For figuring a gain, the starting basis is the ordinary adjusted basis. Depreciation claimed since the conversion comes off both, and a price between the two results produces neither gain nor loss. The rule keeps a decline in value while the owner used the property personally, a nondeductible personal loss, from turning into a deductible business loss, so a draft that measures a loss from the original cost overstates it. The reviewer needs the value at conversion, usually from an appraisal in the client's file.
 
-<MultipleChoice>
+<MultipleChoice id="q-m5w6pq">
 
 Harper bought a heavy pickup (gross vehicle weight rating over 6,000 pounds) in 2022 for \$50,000 and has used it 80% in her consulting business and 20% for personal purposes every year since. Depreciation on the business part totals \$30,000. In 2026, she sold the truck to an unrelated buyer for \$20,000. The draft reports the sale on one line, with an adjusted basis of \$20,000 and no gain or loss. What gain should Harper report on the business part of the truck, and what loss may she deduct on the personal part, respectively?
 
@@ -237,7 +237,7 @@ A mixed-use asset is two assets. The business part has an amount realized of 80%
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-72t9m4">
 
 Rowan bought a house in 2015 for \$380,000 and lived in it until January 1, 2023, when he converted it to a rental. The house and its land were worth \$300,000 on that date. He claimed \$26,000 of depreciation on the rental before selling the property to an unrelated buyer in 2026 for \$290,000, with no selling expenses. The draft reports a loss measured from his original cost. What gain or loss should Rowan report on the sale?
 
@@ -267,7 +267,7 @@ Character follows the [order of operations](./gains-and-losses-on-asset-disposit
 
 Stock sales have their own checks. A loss on [§1244 stock](./gains-and-losses-on-asset-disposition.md#section-1244-small-business-stock) is ordinary up to \$50,000 a year (\$100,000 on a joint return) only for an original holder of stock issued for money or property by a corporation capitalized at \$1,000,000 or less. A §1202 exclusion depends on the acquisition date and holding period.
 
-<MultipleChoice>
+<MultipleChoice id="q-p7gtzm">
 
 Avery, who is single, sold two business assets to unrelated buyers in 2026, both held more than one year. An office building placed in service in 2015 and depreciated straight-line, with \$120,000 of depreciation, was sold at a gain of \$200,000. A parcel of land used for parking was sold at a loss of \$30,000. Avery's 2023 return reported a net §1231 loss of \$25,000, and he had no other §1231 transactions from 2021 through 2025. What amount of Avery's 2026 gain is unrecaptured §1250 gain, taxed at a maximum rate of 25%?
 
@@ -284,7 +284,7 @@ The building has no §1250 recapture, because it was depreciated straight-line, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-2hw8xz">
 
 Casey and Robin, who file a joint return, owned stock in Sun Bear Bakery Inc., a domestic corporation that ran a bakery and raised \$800,000 in total for its stock. When it was formed in 2021, it issued Casey 2,000 shares worth \$20,000 for organizing the business, which Casey reported as compensation, and 6,000 shares for \$60,000 in cash. In 2023, Robin bought 1,000 shares from another founder for \$10,000. The stock became worthless in 2026, and the draft reports the whole \$90,000 as an ordinary §1244 loss. What amount of the loss is ordinary?
 
@@ -307,7 +307,7 @@ When a sole proprietor sells the business, or any seller transfers a group of as
 
 Character then follows the asset. Inventory produces ordinary income, and so do the receivables of a cash-method business, which have no basis. Equipment brings §1245 recapture, and buildings and land are §1231 property. A payment for the seller's covenant not to compete is ordinary income, because it pays the seller to stay out of the business. Goodwill the seller built is a capital asset, so its gain is capital gain, long-term if the business is more than a year old. Goodwill the seller bought and amortized under §197 is §1231 property instead, with the amortization recaptured as ordinary income under §1245. A draft that reports the whole price less the whole basis as one capital gain gets almost every line wrong.
 
-<MultipleChoice>
+<MultipleChoice id="q-hfjvkt">
 
 Sage started Black Bear Bakery as a sole proprietorship in 2016 and sells all of its assets to an unrelated buyer in 2026 for \$700,000 in cash. The inventory has an FMV of \$40,000 and a basis of \$30,000, and the equipment has an FMV of \$160,000 and an adjusted basis of \$20,000 after \$180,000 of depreciation. The bakery has no other identifiable assets, and its goodwill was built by Sage. The draft reports a single long-term capital gain of \$650,000. What amount of long-term capital gain should Sage report?
 
@@ -324,7 +324,7 @@ A sole proprietorship is sold asset by asset, with the price allocated under the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jyn5ce">
 
 Dakota sells Cinnamon Bear Florists, a sole proprietorship she has run since 2018, to an unrelated buyer in 2026 for \$450,000 in cash. The purchase agreement allocates the price under the residual method: \$20,000 to inventory with a basis of \$15,000; \$90,000 to equipment with an adjusted basis of \$10,000 after \$100,000 of depreciation; \$60,000 to Dakota's five-year covenant not to compete; and the remaining \$280,000 to goodwill she built. The draft reports the covenant payment with the goodwill as long-term capital gain. What amount of ordinary income should Dakota report on the sale?
 
@@ -347,7 +347,7 @@ Tax software raises two kinds of messages. **Validation checks** test whether th
 
 Work every message the same way. Trace it to the source document, apply the rule, correct the input (the sales price, asset type, depreciation, or buyer) and recompute. If the item is right as reported, leave it and write a workpaper note explaining why. Never override a computed amount to clear a message. And expect errors that raise no message, because software cannot read a purchase agreement to see who the buyer is, or know about a §1231 loss on a return prepared in another program.
 
-<MultipleChoice>
+<MultipleChoice id="q-vmv4bq">
 
 Tax software raises the following messages on the draft 2026 Form 4797 of Polar Inc., a C corporation, and the reviewer traces each one to the source documents. Which message should the reviewer clear with a workpaper note rather than by changing an input?
 
@@ -364,7 +364,7 @@ Every message leads back to a source document, and the fix is to the input, neve
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-6rcd6v">
 
 Tax software raises this diagnostic on the draft 2026 return of Bear Co., a C corporation: "Asset 14 placed in service and disposed of in the same tax year; special depreciation allowance claimed." The asset is a delivery truck that Bear bought for \$60,000 in February 2026 and sold to an unrelated buyer for \$52,000 in November 2026. The draft claims \$60,000 of bonus depreciation on the truck and reports a \$52,000 gain on its sale. What gain or loss should Bear report on the truck, and in which part of Form 4797, respectively?
 
@@ -395,7 +395,7 @@ Three errors are common. A percentage recomputed from the gain before recapture 
 
 The installment method is not available at all for a sale of depreciable property to a controlled entity, as [§1239](./related-party-transactions.md#related-persons-under-1239) defines it, unless the seller shows that avoiding tax was not a principal purpose of the sale (§453(g)). All payments are treated as received in the year of sale, so the whole gain is recognized then, and §1239 makes it ordinary income.
 
-<MultipleChoice>
+<MultipleChoice id="q-q3ztqs">
 
 In 2024, Kodiak Corp. sold equipment to an unrelated buyer for \$300,000: \$60,000 at closing and a \$240,000 note, payable \$80,000 a year from 2025 through 2027 with 6% interest, above the applicable federal rate. The equipment cost \$210,000, and Kodiak had claimed \$150,000 of depreciation, all recaptured in 2024. In 2026, Kodiak received \$80,000 of principal and \$9,600 of interest. The draft Form 6252, converted from the prior software, uses a gross profit percentage of 80%. What installment sale gain should Kodiak report for 2026?
 
@@ -412,7 +412,7 @@ The gain on the sale was \$300,000 - (\$210,000 - \$150,000) = \$240,000, and \$
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-k4uaa4">
 
 Dana owns all of the stock of Honey Security Inc. In 2026, Dana sells Honey Security equipment that she had used in her sole proprietorship, which the corporation will depreciate, for \$150,000: \$50,000 at closing and \$50,000 in each of 2027 and 2028, with adequate interest. The equipment cost \$100,000, and Dana had claimed \$70,000 of depreciation. Dana cannot show that avoiding tax was not a principal purpose of the sale. The draft reports \$70,000 of recapture and the gain on the first payment under the installment method. What gain should Dana report for 2026?
 
@@ -435,7 +435,7 @@ When an individual sells a building on the installment method, the gain on each 
 
 For example, a building with \$90,000 of straight-line depreciation is sold at a \$150,000 gain, all of it §1231 gain, and the gain is reported \$50,000 a year for three years. The first year's \$50,000 and the first \$40,000 of the second year's are taxed at up to 25%. The other \$10,000 of the second year's gain and all of the third year's are taxed at the lower rates. Each year, the 25% gain is still limited to that year's net §1231 gain and reduced first by any lookback, as in the year of sale.
 
-<MultipleChoice>
+<MultipleChoice id="q-y7zqen">
 
 Emerson, who is single, sold an office building on leased land to an unrelated buyer in 2025 for \$600,000: \$100,000 at closing, \$200,000 in 2026, and \$300,000 in 2027, with adequate stated interest. The building's adjusted basis was \$300,000, after \$120,000 of straight-line depreciation, and there were no selling expenses. Emerson had no other §1231 transactions in 2025 or 2026 and no §1231 losses in earlier years. What amount of Emerson's 2026 installment gain is unrecaptured §1250 gain?
 
@@ -458,7 +458,7 @@ The installment method defers gain only while the client holds the note. If the 
 
 For example, a note with a \$200,000 unpaid balance and a 70% gross profit percentage has a basis of \$200,000 × 30% = \$60,000. Sold to a bank for \$190,000, it produces a \$130,000 gain, \$10,000 less than the \$140,000 the remaining payments would have brought.
 
-<MultipleChoice>
+<MultipleChoice id="q-hc6a67">
 
 In 2024, Den Builders Inc. sold land it had used as a storage yard for nine years (adjusted basis \$200,000) to an unrelated buyer for \$500,000: \$100,000 at closing and a \$400,000 note payable \$100,000 a year from 2025 through 2028, with adequate stated interest. After collecting the 2025 payment, Den sold the note to a bank in January 2026 for \$285,000. The draft 2026 return reports nothing for the note. What gain or loss should Den report in 2026 on the sale of the note?
 
@@ -485,7 +485,7 @@ Form 8824 is built from the exchange's closing statements, one for the property 
 
 An exchange with a [related party](./nontaxable-disposition-of-assets.md#related-party-exchanges) stays on the return after the year of the exchange: Form 8824 is filed again for each of the next two years, to report whether either party has disposed of the property it received.
 
-<MultipleChoice>
+<MultipleChoice id="q-d4h8vk">
 
 In 2026, Bear Co. exchanges a warehouse it used in its business (adjusted basis \$350,000, FMV \$900,000) for an unrelated party's office building (FMV \$780,000), which Bear will also use in its business. The other party takes the warehouse subject to Bear's \$120,000 mortgage, and Bear pays \$30,000 of commissions and closing costs on the exchange. The draft Form 8824 reports a recognized gain of \$120,000. What gain should Bear recognize on the exchange?
 
@@ -502,7 +502,7 @@ The amount realized is the building's \$780,000 FMV plus the \$120,000 mortgage 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-demkf4">
 
 Grizzly Inc., a calendar-year corporation, transferred a warehouse to a qualified intermediary on November 15, 2026, to begin a deferred like-kind exchange, and it identified a replacement building in writing on December 20, 2026. The closing on the replacement building is set for May 10, 2027. In March 2027, the reviewer finds that the draft 2026 return reports the exchange on Form 8824 with no gain recognized and that Grizzly plans to file it on April 15, 2027, without an extension. If Grizzly extends its 2026 return instead, what is the last day on which it can receive the replacement building and still defer the gain?
 
@@ -525,7 +525,7 @@ Since 2018, only real property qualifies for §1031, and real estate is rarely e
 
 The personal property usually appears on a bill of sale signed at closing or in the purchase agreement, while a Form 8824 prepared from the deed alone treats the whole exchange as real property. For example, if a client gives up land worth \$500,000 and receives a building worth \$470,000 with \$30,000 of furniture, \$30,000 of its realized gain is recognized, and the furniture goes on the depreciation schedule at \$30,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-ygq8rc">
 
 In 2026, Bear Co. exchanges land it has held as an investment for ten years (adjusted basis \$300,000, FMV \$900,000) for an unrelated party's apartment building and its land (FMV \$820,000), together with the building's furniture and appliances (FMV \$80,000), all of which Bear will rent to tenants. No cash or liabilities change hands, and there are no exchange expenses. The draft Form 8824 treats the whole exchange as an exchange of like-kind real property. What gain should Bear recognize, and what is its basis in the apartment building and land, respectively?
 
@@ -548,7 +548,7 @@ A casualty or theft of business property is measured from the insurance file: th
 
 When the insurance exceeds the basis, the result is a gain. On depreciable property, recapture comes first, through Form 4797, Part III, and only the gain above recapture joins the casualty netting. The client can defer the gain under [§1033](./nontaxable-disposition-of-assets.md#involuntary-conversions-irc-1033) by buying similar property within two years after the end of the year the gain is realized, and if the replacement is also §1245 property, the deferral covers the recapture too. Check that the election and the replacement's reduced basis both reached the return.
 
-<MultipleChoice>
+<MultipleChoice id="q-pwzbya">
 
 In 2026, a flood completely destroyed a machine that Grizzly Inc. used in its business. The machine's adjusted basis was \$25,000, its FMV just before the flood was \$18,000, and it had no salvage value. Grizzly's insurer paid \$10,000. The draft Form 4684 reports a casualty loss of \$8,000. What casualty loss should Grizzly report?
 
@@ -565,7 +565,7 @@ For business property that is only damaged, the loss is the lesser of the declin
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-y83tmu">
 
 Sun Bear Outfitters Inc. bought a forklift in 2022 for \$50,000 and claimed 100% bonus depreciation. In May 2026, a fire destroyed it, and the insurer paid \$35,000 in June. In October 2026, Sun Bear bought a new forklift for \$55,000 and elected to defer the gain under §1033. The draft reports the \$35,000 as §1245 recapture, noting that recapture cannot be deferred, and records the new forklift at \$55,000. What gain should Sun Bear recognize in 2026, and what is its basis in the new forklift, respectively?
 
@@ -590,7 +590,7 @@ The condemnation rule also reaches further than §1231 usually does. The condemn
 
 Deferral under §1033 works as it does for a casualty, with two differences for condemned real property held for business or investment: the replacement period runs [three years](./nontaxable-disposition-of-assets.md#replacement-property-requirements) after the close of the first tax year in which gain is realized, and any like-kind real property qualifies as the replacement, not only property similar in use.
 
-<MultipleChoice>
+<MultipleChoice id="q-cndvn9">
 
 Parker, who is single, had two transactions in 2026, both involving property held more than one year. The county condemned investment land she had owned for eight years and paid an award \$30,000 below her basis. She also sold land used in her business to an unrelated buyer at a \$20,000 gain. She had no other capital or §1231 transactions in 2026 and no §1231 losses in 2021 through 2025. The draft reports the condemnation as a capital loss on Form 8949. What net loss from the two transactions may Parker deduct against her other income in 2026?
 
@@ -611,7 +611,7 @@ A condemnation of a capital asset held more than one year in connection with an 
 
 A partnership or S corporation generally computes the recapture on the assets it sells, and that recapture is ordinary income inside the ordinary business income on the owner's Schedule K-1. (Property on which the owners took the §179 deduction is the exception: the entity reports the sale's details, and each owner computes the gain.) Its net §1231 gain or loss is different: it passes through as a separately stated item, because the entity's result is not final. The owner reports it on the owner's own Form 4797, Part I, nets it with the owner's other §1231 gains and losses, and then applies the [lookback](./gains-and-losses-on-asset-disposition.md#the-1231-lookback-rule) to the owner's own five prior years, not the entity's. A §1231 gain from a K-1 entered directly on Schedule D as a long-term capital gain skips both steps. A §1231 loss from a K-1 enters the netting only to the extent the owner's basis, at-risk, and passive activity limits allow it.
 
-<MultipleChoice>
+<MultipleChoice id="q-vphvr4">
 
 Taylor, who is single, received a 2026 Schedule K-1 from Kodiak Partners reporting a net §1231 gain of \$40,000. In 2026, Taylor also sold land used in her own business, held for six years, to an unrelated buyer at a loss of \$10,000. Taylor's 2023 return reported a net §1231 loss of \$15,000, and she had no other §1231 transactions from 2021 through 2025. The draft return reports the \$40,000 as long-term capital gain on Schedule D and the \$10,000 as an ordinary loss. What amount of long-term capital gain should Taylor report from these items?
 
@@ -628,7 +628,7 @@ A partnership's net §1231 gain passes through as a separately stated item, and 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-32wzn8">
 
 Avery owns 50% of the stock of Sun Bear Outfitters Inc., an S corporation in whose business she materially participates. Her 2026 Schedule K-1 reports a net §1231 loss of \$30,000 and no other items, and her stock basis before the loss is \$12,000. She has made no loans to the corporation. In 2026, Avery also sold land used in her own business, held for five years, at a \$20,000 gain. The draft return nets the whole \$30,000 K-1 loss against the land gain and reports a \$10,000 ordinary loss. What amount of the K-1 loss is suspended and carried forward to 2027?
 
@@ -651,7 +651,7 @@ An owner who sells the whole interest in a pass-through entity has a disposition
 
 S corporation stock has no such look-through. It is a capital asset like other stock, so the whole gain on a sale is capital gain, however much recapture or inventory appreciation the corporation holds; that recapture is taxed only when the corporation sells the assets and passes the ordinary income through. A draft that applies §751 to S corporation stock, or misses it on a partnership interest, gets the character wrong.
 
-<MultipleChoice>
+<MultipleChoice id="q-dj9382">
 
 Finley, who is single, sells her 25% interest in Kodiak Partners to an unrelated buyer in 2026 for \$150,000 in cash. She has held the interest for seven years, her outside basis is \$60,000, and Kodiak has no liabilities. Kodiak reports that if it sold all of its assets at FMV, Finley's share of its §1245 recapture would be \$32,000 and her share of the gain on its inventory \$8,000. The draft reports a \$90,000 long-term capital gain. What amount of long-term capital gain should Finley report?
 
@@ -668,7 +668,7 @@ Finley's gain is \$150,000 - \$60,000 = \$90,000. Under §751, the part attribut
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-yvsj8a">
 
 Hayden, who is single, sells all of her stock in Cub Supply Inc., an S corporation, to an unrelated buyer in 2026 for \$300,000. She has held the stock for six years, and her basis is \$120,000. If Cub Supply sold all of its assets at FMV, Hayden's share of its §1245 recapture would be \$70,000 and her share of the gain on its inventory \$10,000. The draft treats \$80,000 of her gain as ordinary income. What amount of long-term capital gain should Hayden report?
 
@@ -709,7 +709,7 @@ Part II totals on line 19. A corporation carries it to Form 1120, line 9; an ind
 
 An individual's unrecaptured §1250 gain is figured on a worksheet in the Schedule D instructions and entered on Schedule D, line 19. The worksheet starts from the lesser of the depreciation (line 24) or the gain (line 26) for each building in Part III, less any §1250 recapture (line 28g), limits the total to the net §1231 gain on line 8, and then subtracts the lookback on line 9.
 
-<MultipleChoice>
+<MultipleChoice id="q-2q2xu9">
 
 Bear Co., a C corporation, had the following dispositions in 2026, all to unrelated buyers. Which one should Bear enter directly in Part II of Form 4797, Ordinary Gains and Losses?
 
@@ -726,7 +726,7 @@ Form 4797 sorts dispositions by holding period and character. Part I takes §123
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wcz6sg">
 
 Cub Inc., a C corporation, had the following dispositions in 2026, all to unrelated buyers:
 
@@ -755,6 +755,8 @@ Line 2 takes §1231 property held more than one year that does not go through Pa
 ---
 
 ## Exercise 1: Logan {/* #exercise-1-logan */}
+
+{/* #q-jp2qxw */}
 
 Logan, who is single, runs Brown Bear Landscaping as a sole proprietorship and owned a small office building that he leased to tenants. A staff accountant prepared his 2026 disposition schedule in tax software the firm adopted this year, converting its client files from another program. You are the reviewer.
 
@@ -834,7 +836,7 @@ In Part III the building shows a gross sales price of \$800,000, cost plus expen
 
 The recapture on line 14 is the truck's \$31,051 plus the skid steer's \$45,000. Logan's \$342,500 net long-term capital gain is \$162,500 taxed at up to 25% and \$180,000 taxed at 0%, 15%, or 20%; the \$20,000 capital loss offsets the lower-rate gain, not the 25% gain. Recognized gain rose by \$401,051 in all: \$340,000 on the building and land (\$310,000 from the mortgage payoff and \$30,000 from allowable depreciation), \$31,051 from the trade-in, and \$30,000 of recapture pulled into 2026 from the installment years.
 
-<MultipleChoice>
+<MultipleChoice id="q-mr2kny">
 
 In 2026, Riley sold a small office building to an unrelated buyer. The part of the price allocated to the building, apart from the land, is \$420,000, and there were no selling expenses. The building cost \$390,000 and is depreciated straight-line, and the depreciation allowable through the sale totals \$80,000. Riley's returns claimed only \$60,000, because none was claimed for 2021 and 2022, when the building stood vacant while listed for rent. Riley had no other §1231 transactions in 2026 and no §1231 losses in earlier years. What amount of the gain on the building is unrecaptured §1250 gain?
 
@@ -851,7 +853,7 @@ Basis is reduced by depreciation allowed or allowable, so the building's adjuste
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-8v6jfw">
 
 Quinn runs a landscaping business as a sole proprietorship. In 2026, Quinn traded in a heavy pickup (gross vehicle weight rating over 6,000 pounds), bought in 2022 for \$55,000 and used only in the business, with an adjusted basis of \$4,000. The new heavy pickup cost \$70,000: a \$30,000 trade-in allowance and \$40,000 in cash. The draft treats the trade as a like-kind exchange and claims 100% bonus depreciation on a basis of \$44,000 for the new truck. When the reviewer corrects the trade-in, what is the change in Quinn's Schedule C net profit and in the ordinary gain on Form 4797, respectively? (Decreases are in parentheses.)
 
@@ -871,6 +873,8 @@ Since 2018, a trade-in of a vehicle is a sale. Quinn sells the old truck for the
 ---
 
 ## Exercise 2: Panda Industries Inc. {/* #exercise-2-panda-industries-inc */}
+
+{/* #q-bp99r6 */}
 
 Panda Industries Inc. is a calendar-year C corporation that makes outdoor furniture. Kai owns 80% of its stock, and unrelated investors own the rest. In 2026 Panda moved into a new plant and sold or lost several assets. A staff accountant built the disposition schedule from the book fixed-asset disposal report and entered every item on Form 4797, Part I.
 
@@ -939,7 +943,7 @@ Basis includes the expense of sale, as Form 4797 does. Line 8 is a \$550,000 net
 
 The recapture on line 14 is the router's \$330,000, the §291 amount of \$72,000, and the forklift's \$28,000. Panda's gains in taxable income rise from \$50,000 to \$540,000, an increase of \$490,000, or \$102,900 of tax at 21%. Only \$438,000 of that is new gain: \$340,000 on the router, \$28,000 on the forklift, and \$70,000 from the land loss that can no longer offset the building's gain. The other \$52,000 comes from character. A corporation pays one rate on all its income, but only capital gains, including a net §1231 gain, can absorb a capital loss carryover. The net §1231 gain fell from \$550,000 to \$448,000, so \$52,000 of the carryover goes unused and carries to 2027 (it expires after 2029).
 
-<MultipleChoice>
+<MultipleChoice id="q-k4cs7d">
 
 Jordan owns 30% of the stock of Grizzly Inc., a C corporation, and Jordan's daughter owns 40%; unrelated investors own the rest. In 2026, Grizzly sells Jordan an office building and its land for their appraised value of \$500,000, and Jordan will lease the building to tenants. The building, on which Grizzly has claimed \$150,000 of straight-line depreciation, sells for \$380,000 against an adjusted basis of \$300,000. The land sells for \$120,000 against a basis of \$160,000. What amounts of ordinary income and deductible loss should Grizzly report on the sale, respectively?
 
@@ -956,7 +960,7 @@ Jordan owns 30% directly and 40% through family attribution from his daughter, 7
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a7pfr8">
 
 Cub Outfitters Inc., a C corporation, has a \$300,000 capital loss carryover from 2024. Its draft 2026 Form 4797 reports all of the year's sales, each to an unrelated buyer, in Part I, for a net §1231 gain of \$330,000: a \$150,000 gain on land, a \$100,000 gain on a machine on which Cub claimed \$140,000 of depreciation, and an \$80,000 gain on a warehouse on which it claimed \$100,000 of straight-line depreciation. Cub held each asset more than one year and had no §1231 losses from 2021 through 2025. After correcting the character of the gains, what capital loss carryover does Cub have to 2027?
 
@@ -992,7 +996,7 @@ Simulations plant a familiar set of errors: a sales price copied from cash to se
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-c6e5e8">
 
 Tax software runs its validation checks and diagnostics on a client's draft Form 4797. Which of the following errors is the software most likely to miss?
 
@@ -1009,7 +1013,7 @@ Software checks forms against each other, against information returns, and again
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-xn9pnu">
 
 Morgan, who is single, sold a rental property that he had held for 12 years and used in his rental business to an unrelated buyer in 2026 for \$900,000. The contract allocates \$250,000 of the price to the land and \$650,000 to the building. The land cost \$150,000, and the building cost \$600,000 and has \$180,000 of straight-line depreciation. The draft return reports the property on one line in Form 4797, Part I, coded as land, with a \$330,000 gain and no unrecaptured §1250 gain. Morgan had no other §1231 transactions in 2026 and none in the prior five years. What amount of unrecaptured §1250 gain should Morgan report?
 
@@ -1046,7 +1050,7 @@ The sale must be split between land and building, using the contract allocation.
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-j4d9te">
 
 In 2026, Grizzly Inc. completed a deferred like-kind exchange: it transferred a warehouse used in its business to a qualified intermediary and received a replacement building within the deadlines, with no boot on either side. The closing agent issued a Form 1099-S reporting \$1,200,000 of gross proceeds for the warehouse. The draft omits the warehouse from the disposition schedule because no gain is recognized, and a validation check flags the Form 1099-S as unmatched. How should the reviewer resolve the message?
 
@@ -1063,7 +1067,7 @@ Completeness is tested from the documents: every Form 1099-S, 1099-B, and 1099-D
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-324cvh">
 
 In 2026, Polar Inc., a C corporation, sold to an unrelated buyer a warehouse it had used in its business for twelve years, which stands on land Polar leases from the city. The buyer paid \$300,000 in cash and assumed Polar's \$400,000 mortgage on the building, and Polar paid \$20,000 of commissions and closing costs. The warehouse cost \$800,000, and Polar has claimed \$250,000 of straight-line depreciation on it. What amount of the gain is ordinary income under §291?
 
@@ -1080,7 +1084,7 @@ The amount realized includes the mortgage the buyer assumed, so the gross sales 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-bxaass">
 
 Cub Inc. bought a machine in 2023 for \$100,000. It elected out of bonus depreciation and elected straight-line MACRS over 5 years with the half-year convention, claiming \$10,000 for 2023 and \$20,000 for each of 2024 and 2025. In March 2026, Cub sold the machine to an unrelated buyer for \$64,000. The draft claims no depreciation for 2026, because the machine was sold early in the year, and reports a \$14,000 gain. What amount of §1245 ordinary income should Cub report on the sale?
 
@@ -1097,7 +1101,7 @@ Property placed in service in an earlier year gets depreciation in the year of s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-b8893t">
 
 Blair's father died in 2024, leaving her a forklift he had used in his business. He had bought it for \$70,000 and claimed \$70,000 of bonus depreciation, and it was worth \$40,000 at his death. Blair used the forklift in her own business and claimed \$8,000 of depreciation on it before selling it to an unrelated buyer in 2026 for \$45,000. What amount of §1245 ordinary income should Blair report on the sale?
 
@@ -1114,7 +1118,7 @@ Inherited property takes a basis equal to its FMV at death, \$40,000, and her fa
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vxn5pc">
 
 Kendall, who is single, has a net §1231 gain of \$50,000 in 2026. Her returns show a net §1231 loss of \$30,000 in 2018, a net §1231 loss of \$20,000 in 2022, and a net §1231 gain of \$8,000 in 2024, all of which was treated as ordinary income under the lookback. She had no §1231 transactions in the other years from 2019 through 2025. What amount of Kendall's 2026 net §1231 gain is long-term capital gain?
 
@@ -1131,7 +1135,7 @@ The lookback reaches the five years before 2026, 2021 through 2025, so the 2018 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-suwbhp">
 
 Reese, who is single, sold two business assets to unrelated buyers in 2026, both held more than one year: an office building on leased land, which had \$120,000 of straight-line depreciation, at a \$90,000 gain, and a machine at a \$50,000 loss. Reese had no other §1231 transactions in 2026 and no net §1231 losses in 2021 through 2025. What amount of Reese's gain is unrecaptured §1250 gain, taxed at a maximum rate of 25%?
 
@@ -1148,7 +1152,7 @@ The building has no §1250 recapture, because it was depreciated straight-line, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-atwf8v">
 
 Jesse, who is single, paid \$80,000 in 2019 for stock issued to him directly by Sun Bear Roasters Inc., a domestic coffee roaster that raised \$500,000 in total for its stock. The stock became worthless in 2026. In 2026, Jesse also sold land used in his business, held for four years, to an unrelated buyer at a \$12,000 gain. He had no other capital or §1231 transactions in 2026, no §1231 losses in 2021 through 2025, and no capital loss carryover into 2026. What capital loss carryover should Jesse have to 2027?
 
@@ -1165,7 +1169,7 @@ The stock qualifies under §1244: Jesse is the original holder, the stock was is
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-kursnm">
 
 In July 2019, Honey Bear Foods Inc., a C corporation, bought the assets of a bakery and allocated \$150,000 of the price to goodwill, which it has amortized under §197 since then. In July 2026, Honey Bear sells all of the bakery's assets to an unrelated buyer for \$900,000, and the purchase agreement allocates \$200,000 of the price to goodwill and the rest to inventory and equipment. Amortization of the goodwill through the sale totals \$70,000. What amounts of ordinary income and §1231 gain should Honey Bear report on the goodwill, respectively?
 
@@ -1182,7 +1186,7 @@ Each asset in the sale of a business takes its own character. Goodwill that Hone
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4j9vkj">
 
 In 2026, Kodiak Corp. sold equipment to an unrelated buyer for \$200,000: \$40,000 at closing and a \$160,000 note payable \$40,000 a year from 2027 through 2030, with adequate stated interest. The equipment cost \$150,000, Kodiak had claimed \$100,000 of depreciation on it, and Kodiak paid \$10,000 of selling expenses. What gain should Kodiak report for 2026?
 
@@ -1199,7 +1203,7 @@ The gain is \$200,000 - (\$50,000 adjusted basis + \$10,000 of selling expenses)
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5w3ehp">
 
 In 2026, Bear Co. exchanges an office building it used in its business (adjusted basis \$300,000, FMV \$800,000) for an unrelated party's warehouse (FMV \$700,000), which Bear will also use in its business. The other party assumes Bear's \$200,000 mortgage on the office building, and Bear pays the other party \$100,000 in cash. There are no exchange expenses. What gain should Bear recognize on the exchange?
 
@@ -1216,7 +1220,7 @@ Bear's realized gain is \$700,000 + \$200,000 of liability relief - \$300,000 of
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-fyf6pn">
 
 Skyler, a sole proprietor, had two events in 2026 involving business property held more than one year. A storm damaged a machine with an adjusted basis of \$30,000: its FMV fell from \$45,000 to \$20,000, and the insurer paid \$4,000. Skyler also sold land used in the business to an unrelated buyer at a \$50,000 gain. Skyler had no other casualty or §1231 transactions in 2026 and no §1231 losses in 2021 through 2025. What ordinary loss and what net §1231 gain should Skyler report, respectively?
 
@@ -1233,7 +1237,7 @@ The machine was only damaged, so its loss is the lesser of the \$25,000 decline 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-t5tzse">
 
 In 2026, the county condemned land that Grizzly Inc., a calendar-year corporation, had used as a parking lot for ten years (adjusted basis \$200,000), and it paid Grizzly an award of \$500,000. In 2027, Grizzly buys an office building for \$450,000 to use in its business and elects to defer the gain under §1033. What gain should Grizzly recognize, and what is its basis in the office building, respectively?
 
@@ -1250,7 +1254,7 @@ The condemnation produces a \$300,000 realized gain, reported on Form 4797 rathe
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-e65uuf">
 
 In 2024, Kodiak Partners bought a machine for \$100,000 and elected to expense all of it under §179. Blake, a 40% partner, deducted his \$40,000 share on his 2024 return. In 2026, Kodiak sold the machine to an unrelated buyer for \$75,000. Blake's 2026 Schedule K-1 reports his share of the sales price, \$30,000, of the machine's cost, \$40,000, and of the §179 deduction, \$40,000, but no gain. The draft return reports nothing for the sale, treating it as included in the K-1's ordinary business income. What gain should Blake report, and what is its character, respectively?
 
@@ -1267,7 +1271,7 @@ When the owners took the §179 deduction on a partnership's property, the partne
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-5r2spp">
 
 Pat, who is single, sold an office building on leased land to an unrelated buyer in 2026 at a \$150,000 gain. Pat had held the building for nine years and claimed \$100,000 of straight-line depreciation on it. Also in 2026, Pat sold stock held as an investment for three years at a \$30,000 loss. Pat had no other capital or §1231 transactions in 2026, no §1231 losses in 2021 through 2025, and no capital loss carryover. What amount of Pat's gain is taxed at a maximum rate of 25%?
 

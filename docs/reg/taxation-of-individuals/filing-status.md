@@ -24,7 +24,7 @@ Marital status is determined on the **last day of the tax year** (December 31 fo
 
 An **interlocutory decree** (a divorce that is not yet final) does not make the taxpayer unmarried. The divorce must be final by December 31.
 
-<MultipleChoice>
+<MultipleChoice id="q-nmuyk9">
 
 Which of the following taxpayers is treated as unmarried for all of 2026 in determining filing status?
 
@@ -55,7 +55,7 @@ Both spouses are **jointly and severally liable** for the tax on a joint return,
 
 > **Example:** Jordan marries Alex on December 30, 2026. Although they were married for only two days, they may file a joint return for all of 2026.
 
-<MultipleChoice>
+<MultipleChoice id="q-7fsz6j">
 
 Hiro is a U.S. citizen. On December 31, 2026, he is married to Yuki, a nonresident alien with no U.S. income, and they do not elect to treat Yuki as a U.S. resident. Hiro pays all the costs of their home, and no one else lives with them. What is Hiro's filing status for 2026?
 
@@ -80,7 +80,7 @@ Remarriage changes the result. A survivor who remarries before the end of the ye
 
 > **Example:** Nell's husband, Abe, dies on April 10, 2026. If Nell is still unmarried on December 31, she may file a 2026 joint return that includes Abe's income through April 10 and her own for the full year. If she instead marries Gus on November 20, 2026, she may file jointly with Gus, and Abe's final 2026 return is married filing separately.
 
-<MultipleChoice>
+<MultipleChoice id="q-ampq75">
 
 Vera's husband, Hugo, died on March 3, 2026, after earning \$40,000 of wages that year. On December 12, 2026, Vera married Ned, and the two of them want to file a joint return for 2026. Hugo's executor is preparing Hugo's final return. Which of the following describes Vera's 2026 return and Hugo's final 2026 return, respectively?
 
@@ -109,7 +109,7 @@ QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the
 
 > **Example:** Maria's spouse died in March 2025. Maria files a joint return for 2025. For 2026 and 2027, she files as a qualifying surviving spouse if she keeps a home for her dependent son and does not remarry. In 2028 she becomes HOH or single.
 
-<MultipleChoice>
+<MultipleChoice id="q-b3uqak">
 
 Ellen's husband died in 2024, and they filed a joint return for that year. Ellen has not remarried. Her son, who is 12 and is her dependent, has lived with her all year in the home she owns, and she pays all the costs of keeping it up. What is Ellen's filing status for 2027?
 
@@ -155,7 +155,7 @@ A qualifying person must be **related** to the taxpayer. A boyfriend or girlfrie
 
 > **Example:** Robin is married but has lived apart from Casey since March 1. Robin keeps up the family home for their daughter all year and pays all of its costs. Because Casey was gone for the last six months of the year, Robin is considered unmarried and files as HOH.
 
-<MultipleChoice>
+<MultipleChoice id="q-grkm8u">
 
 Pat is unmarried and paid more than half the cost of keeping up her own home for all of 2026. Which of the following persons qualifies Pat to file as head of household?
 
@@ -172,7 +172,7 @@ Head of household requires a qualifying person who is related to the taxpayer. A
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wrty2z">
 
 Lena is unmarried and lives in a rented apartment with her son, who is her dependent. In 2026 she pays the following amounts:
 
@@ -217,7 +217,7 @@ Either spouse may choose MFS. It has the narrowest brackets, and it gives up a l
 
 MFS can still make sense when one spouse has large medical expenses (the 7.5%-of-AGI floor is easier to pass on a lower separate AGI) or when a spouse wants to avoid joint liability for the other's tax.
 
-<MultipleChoice>
+<MultipleChoice id="q-3humt7">
 
 Ann and Ben are married and file separate returns for 2026. Ann's AGI is \$40,000; she pays \$9,000 of unreimbursed medical expenses for her own care and has \$14,000 of other itemized deductions, so she itemizes. Ben's AGI is \$100,000, and his itemized deductions total \$6,000. The 2026 standard deduction for a married person filing separately is \$16,100. What are Ann's deductible medical expenses and Ben's standard deduction, respectively?
 
@@ -242,7 +242,7 @@ Going from a joint return to separate returns is far more limited. Once spouses 
 
 > **Example:** Ivo and Jen file separate 2026 returns on April 15, 2027. In 2029 they learn that a joint return would have cost less. They may file a joint 2026 return as late as April 15, 2030. Had they filed jointly on March 1, 2027, they could have switched to separate returns only until April 15, 2027.
 
-<MultipleChoice>
+<MultipleChoice id="q-g9dcz3">
 
 Gil and Hana are married. Each obtained an extension and filed a separate 2026 return on October 15, 2027. Neither spouse has received a notice of deficiency, sued for a refund, or settled the year with the IRS. In 2029 they learn that a joint return would have saved them \$3,000. What is the last day on which they may file a joint 2026 return in place of their separate returns?
 
@@ -287,7 +287,7 @@ The personal exemption deduction is permanently zero under the One Big Beautiful
 
 A person can be a dependent in one of two ways: as a **qualifying child** or as a **qualifying relative**. A few rules apply to both. The dependent generally cannot file a joint return (except one filed only to claim a refund), must be a U.S. citizen, national, or resident (or a resident of Canada or Mexico), and a taxpayer who is someone else's dependent cannot claim dependents of his or her own.
 
-<MultipleChoice>
+<MultipleChoice id="q-v4hmh2">
 
 Apart from the rules that apply to every dependent, each person below meets the tests to be a qualifying child or qualifying relative of the taxpayer named. Which person may be claimed as a dependent for 2026?
 
@@ -318,7 +318,7 @@ When two taxpayers could claim the same child, **tiebreaker rules** decide: a pa
 
 For divorced or separated parents, the **custodial parent** (the one the child lived with for more nights) may release the dependency claim to the noncustodial parent on Form 8332. The noncustodial parent then claims the child tax credit, but the custodial parent **keeps** HOH status, the earned income credit, and the child and dependent care credit.
 
-<MultipleChoice>
+<MultipleChoice id="q-gezug7">
 
 Ken, age 45, is unmarried. For 2026 he provides more than half of the support of each of the following relatives, and none of them provides more than half of his or her own support. Unless stated otherwise, each one's main home is Ken's home. Which of them is Ken's qualifying child?
 
@@ -335,7 +335,7 @@ A qualifying child must pass the close relative, age, residency, and support tes
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ed44vy">
 
 Rosa, her 6-year-old son, Leo, and her father, Hank, live together all of 2026 in Hank's home. Rosa is unmarried and has AGI of \$30,000. Hank has AGI of \$60,000. Leo meets the qualifying child tests for both Rosa and Hank. Which statement about claiming Leo as a dependent is true?
 
@@ -360,7 +360,7 @@ Head of household follows the same idea. A taxpayer whose qualifying person is b
 
 > **Example:** Gia is unmarried and pays all the costs of her home. Her daughter is born on November 2, 2026, spends four days in the hospital, and then comes home with Gia. The daughter lived with Gia for all of her life in 2026, so she is Gia's qualifying child, and Gia may file as head of household for 2026.
 
-<MultipleChoice>
+<MultipleChoice id="q-mqd82v">
 
 Each taxpayer below is unmarried, paid all the costs of keeping up his or her home for 2026, and has no other qualifying person. The person named lived in the taxpayer's home only during the period described, and no one else can claim that person. Which taxpayer may file as head of household for 2026?
 
@@ -388,7 +388,7 @@ A qualifying person generally must live with the taxpayer for more than half the
 
 When no single person provides more than half of a relative's support, a **multiple support agreement** (Form 2120) lets one member of the group claim the relative. The claimant must provide more than 10% of the support, and the group together must provide more than half.
 
-<MultipleChoice>
+<MultipleChoice id="q-jaqcgz">
 
 Four siblings provide all the support of their widowed mother, who lives alone and has no gross income. For 2026 their shares of her support are: Ann 45%, Ben 30%, Carl 18%, and Dee 7%. The mother meets every other test to be a qualifying relative. Which of the following statements about claiming her as a dependent is correct?
 
@@ -413,7 +413,7 @@ Two kinds of income count before expenses. Rental income counts at its **gross r
 
 > **Example:** Joy's aunt receives \$18,000 of Social Security benefits, none of them taxable, \$2,000 of interest on municipal bonds, and \$3,000 of interest on a savings account. Her gross income for the test is only the \$3,000 of savings interest, so she passes, and Joy may claim her if Joy provides more than half of her support and the other tests are met.
 
-<MultipleChoice>
+<MultipleChoice id="q-yjwpvv">
 
 Leah provides more than half of the support of her father, Milo, who lives in his own home. In 2026, Milo receives \$16,000 of Social Security benefits, none of which is taxable, \$2,500 of interest on a savings account, and \$3,000 of interest on bonds issued by his state. He also rents a garage apartment to a tenant for \$4,800 for the year and pays \$4,200 of property taxes, repairs, and depreciation on it. The gross income limit for a qualifying relative is \$5,300 for 2026. What is Milo's gross income for purposes of the qualifying relative test?
 
@@ -438,7 +438,7 @@ Scholarships get special treatment. When the person is the taxpayer's child and 
 
 > **Example:** Hal's mother lives in his home, where her room has a fair rental value of \$6,000 a year. Hal also pays \$3,000 for her food and \$2,000 for her health insurance. She spends \$4,000 of her Social Security benefits on clothing and travel and saves another \$2,000. Her total support is \$6,000 + \$3,000 + \$2,000 + \$4,000 = \$15,000, of which Hal provides \$11,000, more than half.
 
-<MultipleChoice>
+<MultipleChoice id="q-phsw6a">
 
 Dev's father, Sal, lives in Dev's home all of 2026. Sal's room has a fair rental value of \$7,200 a year, and Dev's share of the mortgage interest, property taxes, and utilities for the room is \$5,000. Dev also pays \$3,600 for Sal's food, \$2,400 of premiums for Sal's health insurance, and \$1,000 of premiums on a policy insuring Sal's life. Sal receives \$15,000 of Social Security benefits; he spends \$4,800 of them on clothing, medical care, and recreation and deposits the rest in a savings account. What is Sal's total support for 2026?
 
@@ -455,7 +455,7 @@ Total support is what is actually spent on the person for necessities, with lodg
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-euzc85">
 
 Tom, age 20, is Ada's son and a full-time student. He lives with Ada when school is not in session, and his time at school is a temporary absence. In 2026, Tom receives a \$16,000 scholarship that pays his tuition. He earns \$6,000 from a part-time job and spends \$4,000 of it on his own rent, food, and clothing. Ada pays \$3,000 of his support, and his grandmother pays \$2,000. Is Tom Ada's qualifying child for 2026?
 
@@ -487,7 +487,7 @@ A qualifying child must not provide more than half of his own support. Because T
 | Net investment income tax threshold | \$250,000 MFJ and QSS; \$200,000 single and HOH; \$125,000 MFS |
 | Capital loss deduction | \$3,000 (\$1,500 MFS) |
 
-<MultipleChoice>
+<MultipleChoice id="q-xjpey3">
 
 Dana files as head of household for 2026. Her MAGI is \$260,000, which includes \$25,000 of net investment income. What is Dana's net investment income tax for 2026?
 
@@ -516,7 +516,7 @@ The net investment income tax is 3.8% of the lesser of net investment income or 
 
 > **Scenario 4:** Lee is unmarried with no children. Lee's brother (age 30, earning \$50,000) lives with Lee all year. **Filing status: single**. The brother is too old to be a qualifying child, and his gross income is far above the qualifying relative limit.
 
-<MultipleChoice>
+<MultipleChoice id="q-xuw6u3">
 
 Robin is married to Casey. Casey moved out of the family home on May 10, 2026, and has not returned; they have no divorce or separation decree. Their son, age 10, lived with Robin all year, and Robin paid all the costs of the home. Robin signed Form 8332 releasing the 2026 dependency claim for their son to Casey, who claims the child tax credit. Robin files a separate return. What is Robin's filing status for 2026?
 
@@ -551,7 +551,7 @@ A married taxpayer is considered unmarried for head of household if the taxpayer
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-er9afr">
 
 Jo and Ray have a 10-year-old daughter. Ray moved out of the family home on September 1, 2026, and a court entered a decree of separate maintenance on November 15, 2026. Their daughter lived with Jo all year, Jo paid all the costs of the home, and Jo claims the daughter as a dependent. What is Jo's filing status for 2026?
 
@@ -568,7 +568,7 @@ Marital status is determined on the last day of the year, and a taxpayer legally
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-c8e6rm">
 
 Kim and Lee filed a joint return for 2026. Kim reported all of her own wages correctly, but Lee left out \$30,000 of consulting income that Kim knew he had earned. They divorced in 2027, and the divorce decree makes Lee responsible for any tax due on their joint returns. In 2028, the IRS assesses a \$7,200 deficiency for 2026. Which statement is correct?
 
@@ -585,7 +585,7 @@ Both spouses on a joint return are jointly and severally liable for the entire t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vaytkv">
 
 Ivy's husband died in 2025. For 2026, she has not remarried, her dependent son, age 9, lives with her all year in the home whose costs she pays, and she files as a qualifying surviving spouse. For which of the following does Ivy use the amount for a single filer rather than the amount for a joint return?
 
@@ -602,7 +602,7 @@ A qualifying surviving spouse uses the joint return's brackets and standard dedu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-4crgte">
 
 Tia, age 22, is unmarried. Her brother, Sam, age 23, is a full-time student who lives with Tia all year; their parents have died. Sam's only income is \$4,000 of wages, and Tia provides more than half of his support. For 2026, the gross income limit for a qualifying relative is \$5,300. Which statement about Sam is correct?
 
@@ -619,7 +619,7 @@ Sam is a full-time student under 24, but a qualifying child must also be younger
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-45k9us">
 
 Max and Nia are not married to each other. They and their son, age 7, live together in Nia's home for all of 2026, and each pays part of the household costs. Max's AGI is \$48,000, and Nia's is \$39,000. The son is a qualifying child of both parents, and each claims him on a separate return. Who is entitled to claim the son?
 
@@ -636,7 +636,7 @@ When both parents claim a qualifying child, the child is treated as the qualifyi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qgsbq8">
 
 Lou and Pam are divorced. Their son, age 8, lived with Pam for 250 nights in 2026 and with Lou for the rest of the year. Pam signs Form 8332 releasing her claim to the son for 2026, and Lou attaches it to his return. Both parents work, and Pam pays all the costs of her home and of the son's after-school care. Which of the following may Lou claim for 2026 because of the son?
 

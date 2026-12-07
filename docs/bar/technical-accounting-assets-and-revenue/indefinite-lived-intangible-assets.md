@@ -29,7 +29,7 @@ Three rules apply to every indefinite-lived intangible, goodwill included:
 2. It is tested for impairment **at least annually**, and between annual tests whenever events or changes in circumstances suggest it may be impaired.
 3. An impairment loss, once recognized, is **never reversed**.
 
-<MultipleChoice>
+<MultipleChoice id="q-pny6h3">
 
 On January 1, Year 1, Panda Industries bought the following intangible assets from other companies:
 
@@ -63,7 +63,7 @@ Two rules apply. First, the asset is still recognized and measured at **fair val
 
 Suppose a trade name that Bear acquires and retires has a fair value of \$500,000, and Bear expects its value to fade over 5 years. Bear records the trade name at \$500,000 and amortizes it at \$100,000 a year, rather than carrying it unamortized as it would an active brand with no foreseeable end.
 
-<MultipleChoice>
+<MultipleChoice id="q-37u356">
 
 On January 1, Year 1, Grizzly Inc. acquired 100% of Sun Bear Co., a competitor. Sun Bear's trade name has a fair value of \$800,000, measured on the basis that market participants would keep using it indefinitely. Grizzly plans to stop selling products under the name and to hold the rights so that no competitor can use them. It expects the trade name's fair value to decline over 4 years as the name fades from the market. The registration has 5 years left and can be renewed at little cost. Grizzly amortizes finite-lived intangible assets on a straight-line basis with no residual value. What amount should Grizzly report as the trade name's carrying amount in its December 31, Year 1, balance sheet?
 
@@ -94,7 +94,7 @@ $$
 
 When the acquirer buys 100% in a single transaction, the middle two terms are zero, and goodwill is simply the price paid less the fair value of the identifiable net assets. Business combinations, including partial acquisitions, are covered in depth in [Business Combinations](../technical-accounting-combinations-and-reporting/business-combinations.md).
 
-<MultipleChoice>
+<MultipleChoice id="q-q7b7se">
 
 On July 1, Year 2, Grizzly Inc., a public business entity, paid \$4,000,000 in cash for 100% of Panda Industries. At that date, Panda's identifiable net assets had a carrying amount of \$2,600,000 and a fair value of \$3,100,000. The fair value includes \$250,000 for a customer list that Panda had developed internally and never recorded. An appraiser has also valued the goodwill that Grizzly built up in its own business over the years at \$1,500,000. What amount should Grizzly report as goodwill in its December 31, Year 2, balance sheet, before any impairment testing?
 
@@ -145,7 +145,7 @@ The trade name and the goodwill are both indefinite-lived and will be tested for
 
 If the price paid is **less** than the fair value of the identifiable net assets, the acquirer first rechecks that every asset and liability was identified and measured correctly. Any remaining excess is a **bargain purchase gain** in earnings, not negative goodwill.
 
-<MultipleChoice>
+<MultipleChoice id="q-jgad6f">
 
 Bear Co. has held 25% of the voting stock of Kodiak Corp. for several years and accounts for it by the equity method; the investment's carrying amount is \$800,000. On July 1, Year 2, Bear buys another 60% of Kodiak for \$2,700,000 in cash and obtains control. On that date, the fair value of Bear's original 25% interest is \$1,000,000, the fair value of the 15% noncontrolling interest is \$600,000, and the fair value of Kodiak's identifiable net assets is \$3,600,000. What amount of goodwill should Bear recognize?
 
@@ -173,7 +173,7 @@ Dr. Trademark[a] 760,000
 Cr. Cash[a] 760,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-dtn6bz">
 
 On January 1, Year 1, Kodiak Corp. bought a trade name from an unrelated company for \$400,000 and paid \$15,000 of legal fees to complete the transfer. The registration must be renewed every 10 years, which Kodiak can do at negligible cost, and Kodiak expects to use the trade name indefinitely. During Year 1, Kodiak spent \$60,000 on advertising to promote the trade name. Kodiak's annual impairment test at December 31, Year 1, shows a fair value of \$470,000. What amount should Kodiak report as the trade name's carrying amount in its December 31, Year 1, balance sheet?
 
@@ -212,7 +212,7 @@ An entity must watch for events and circumstances that suggest an asset may be i
 
 An indicator does not mean the asset is impaired. It means the entity has to look harder. And the absence of indicators never excuses the **annual** test.
 
-<MultipleChoice>
+<MultipleChoice id="q-bwvszy">
 
 Panda Industries, a public business entity, has goodwill in one of its reporting units. Throughout Year 2, the unit's revenue and cash flows met plan, its industry was stable, and Panda's share price rose. Panda's annual goodwill impairment test date is October 1. Which of the following does U.S. GAAP require for this goodwill in Year 2?
 
@@ -260,7 +260,7 @@ The indefinite-lived test is **one step**: fair value against carrying amount. D
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-zcucns">
 
 Kodiak Corp. carries a trademark it bought several years ago at its \$1,000,000 cost. The registration must be renewed every 10 years, which Kodiak can do at negligible cost, and Kodiak expects to use the trademark indefinitely. At December 31, Year 1, after a competitor's product launch, the trademark's fair value is \$820,000, and the undiscounted cash flows Kodiak expects from it total \$1,100,000. By December 31, Year 2, the trademark's fair value has recovered to \$950,000. What amounts should Kodiak report as impairment loss for Year 1 and as the trademark's carrying amount at December 31, Year 2, respectively?
 
@@ -303,7 +303,7 @@ $$
 
 This single-step test came from ASU 2017-04, which eliminated the old Step 2 (computing an "implied fair value" of goodwill). Under the current rule, a shortfall larger than goodwill is not pushed onto the unit's other assets; goodwill simply goes to zero. The annual test can be performed at any time of year, as long as it is the same time each year.
 
-<MultipleChoice>
+<MultipleChoice id="q-xjjrtn">
 
 Kodiak Corp., a public business entity, performs its annual goodwill impairment test for a reporting unit and skips the optional qualitative assessment. The unit's carrying amount is \$5,000,000, including \$1,000,000 of goodwill. The unit's fair value is \$4,400,000, and the fair value of its identifiable net assets is \$4,100,000. What amount of goodwill impairment loss should Kodiak recognize?
 
@@ -355,7 +355,7 @@ When the reporting unit's fair value is far below its carrying amount, always co
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-vjtu4w">
 
 Panda Industries skips the optional qualitative assessment in its annual goodwill test. At the test date, its retail reporting unit has identifiable net assets with a carrying amount of \$3,200,000 and goodwill of \$500,000. The unit's fair value is \$3,000,000, and the undiscounted cash flows it is expected to generate total \$3,900,000. Panda has already tested the unit's other assets under their own rules and found none impaired. What total carrying amount should Panda report for the reporting unit's net assets, including goodwill, immediately after the goodwill impairment test?
 
@@ -376,7 +376,7 @@ The unit's carrying amount is \$3,200,000 + \$500,000 = \$3,700,000, and its fai
 
 Bear Co.'s tax advisory reporting unit has identifiable net assets of \$6,000,000 and goodwill of \$2,500,000, a carrying amount of \$8,500,000. Its fair value is \$9,200,000. Fair value exceeds carrying amount, so there is no impairment and no entry.
 
-<MultipleChoice>
+<MultipleChoice id="q-y59sc6">
 
 Bear Co. tests a reporting unit's goodwill and the unit's indefinite-lived trade name for impairment on the same date each year, and it skips the optional qualitative assessment. At this year's test date, the reporting unit's carrying amounts are:
 
@@ -417,7 +417,7 @@ So the market capitalization need not be the only basis for the unit's fair valu
 
 For example, Kodiak Corp. is a single reporting unit with a carrying amount of \$60,000,000. Its 2,000,000 shares trade at \$27, a market capitalization of \$54,000,000. A valuation that includes a control premium measures the unit's fair value at \$63,000,000, above the carrying amount, so there is no impairment, even though the market capitalization is \$6,000,000 short.
 
-<MultipleChoice>
+<MultipleChoice id="q-ukqbe3">
 
 Panda Industries, a public business entity, is a single reporting unit. At its annual goodwill test date, the carrying amount of its net assets is \$46,000,000, including \$8,000,000 of goodwill. Panda's 1,000,000 shares trade at \$40 each. A valuation that reflects the 10% control premium a buyer would pay for the whole company measures the reporting unit's fair value at \$44,000,000. Panda skips the optional qualitative assessment. What amount should Panda report as goodwill immediately after the test?
 
@@ -456,7 +456,7 @@ Cr. Goodwill[a] 100,000
 
 A private company that elects the goodwill alternative may also elect not to recognize certain intangibles separately in a business combination, subsuming them into goodwill instead: customer-related intangibles that cannot be sold or licensed apart from the business, and noncompetition agreements. The link runs one way. A company that makes this intangibles election must also amortize goodwill, but a company that amortizes goodwill need not make the intangibles election.
 
-<MultipleChoice>
+<MultipleChoice id="q-mgjqge">
 
 Grizzly Inc., a private company, elected the accounting alternative for goodwill, with impairment testing at the entity level. On January 1, Year 1, it recognized \$1,200,000 of goodwill in an acquisition, which it amortizes on a straight-line basis over 10 years. On December 31, Year 3, the loss of a major customer is a triggering event. After recording Year 3 amortization, the carrying amount of Grizzly's net assets other than goodwill is \$5,000,000, and the fair value of the entity as a whole is \$5,600,000. What amount of goodwill impairment loss should Grizzly recognize for Year 3?
 
@@ -479,7 +479,7 @@ A private company that elects the alternative chooses a life for goodwill when i
 
 For example, Grizzly Inc. recognizes \$900,000 of goodwill on January 1, Year 1, and amortizes it over 10 years, \$90,000 a year. At the start of Year 4, the acquired business's main product is losing ground faster than expected, and Grizzly shortens the remaining life to 3 years. The carrying amount of \$900,000 - (3 × \$90,000) = \$630,000 is amortized at \$210,000 a year for Years 4 through 6. Had Grizzly instead wanted to extend the remaining life to 9 years, it could not: 3 years already used plus 9 more would exceed the 10-year limit, so 7 years is the most it could use.
 
-<MultipleChoice>
+<MultipleChoice id="q-ccey89">
 
 Polar Inc., a private company, elected the accounting alternative for goodwill. On January 1, Year 1, it recognized \$1,000,000 of goodwill in an acquisition and, having shown that a shorter life was more appropriate, began amortizing it on a straight-line basis over 8 years. On January 1, Year 3, after events that warrant a revision, Polar estimates that the goodwill will benefit the business for 10 more years. Polar has recognized no goodwill impairment. What amount should Polar report as goodwill amortization for Year 3?
 
@@ -521,7 +521,7 @@ Dr. Amortization Expense[x] 48,000
 Cr. Accumulated Amortization (Trademark)[ca] 48,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-q2t79x">
 
 Polar Inc. carries a broadcast license at \$1,200,000 as an indefinite-lived intangible asset. On January 1, Year 4, a new regulation limits the license to 8 more years, with no renewal. On that date, the license's fair value is \$1,040,000. Polar amortizes finite-lived intangible assets on a straight-line basis with no residual value. What amount should Polar report as the carrying amount of the license in its December 31, Year 4, balance sheet?
 
@@ -546,7 +546,7 @@ When an amortized intangible is found to have an indefinite useful life, the ent
 
 For example, Kodiak Corp. bought a broadcast license on January 1, Year 1, for \$800,000. Because renewal was uncertain, Kodiak amortized it over its 4-year term, \$200,000 a year. On January 1, Year 3, the regulator begins renewing such licenses routinely at little cost, and Kodiak plans to keep renewing the license. Its carrying amount is \$400,000 and its fair value is \$700,000. Kodiak recognizes no impairment, stops amortizing, and carries the license at \$400,000, subject to annual impairment tests.
 
-<MultipleChoice>
+<MultipleChoice id="q-ed959d">
 
 Panda Industries bought a broadcast license on January 1, Year 1, for \$1,000,000. Because renewal was uncertain, Panda amortized the license on a straight-line basis over its 5-year term. On January 1, Year 3, the regulator adopted a policy of renewing such licenses routinely at little cost, and Panda plans to keep renewing the license indefinitely. The license's fair value was \$1,100,000 on January 1, Year 3, and \$850,000 at Panda's annual impairment test on December 31, Year 3. What total amount of amortization expense and impairment loss should Panda recognize on the license for Year 3?
 
@@ -584,7 +584,7 @@ Cr. Gain on Disposal[g] 160,000
 
 The \$360,000 of goodwill that remains with the reporting unit is then tested for impairment.
 
-<MultipleChoice>
+<MultipleChoice id="q-swxt7g">
 
 Polar Inc. has a reporting unit with \$900,000 of goodwill. Polar sells a business within the unit for \$1,800,000, equal to its fair value. The business's identifiable net assets have a carrying amount of \$1,300,000. The part of the reporting unit that Polar keeps has a fair value of \$4,200,000 and identifiable net assets with a carrying amount of \$2,700,000. What amount of gain (loss) should Polar recognize on the sale?
 
@@ -611,7 +611,7 @@ The relative fair value allocation has two limits.
 
 For example, Bear Co. bought Cub Diner for \$2,000,000, recognized \$500,000 of goodwill, and assigned it to its restaurant reporting unit, but ran Cub Diner on its own. Eighteen months later, Bear sells it for \$2,100,000, when its identifiable net assets have a carrying amount of \$1,450,000 and it represents 20% of the unit's fair value. Bear includes the full \$500,000 of goodwill, not 20% of the unit's goodwill, and recognizes a gain of \$2,100,000 - \$1,450,000 - \$500,000 = \$150,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-4r9nqz">
 
 Grizzly Inc.'s manufacturing reporting unit has \$800,000 of goodwill and identifiable net assets with a carrying amount of \$6,000,000. During Year 2, Grizzly sold one of the unit's warehouses, which is not a business, for \$1,200,000, its fair value. The warehouse's carrying amount was \$900,000, and its fair value was 10% of the reporting unit's fair value. What amount of gain (loss) should Grizzly recognize on the sale?
 
@@ -628,7 +628,7 @@ Goodwill is included in the carrying amount of what is sold only when it is a bu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-7gc5cj">
 
 On March 1, Year 1, Panda Industries acquired Cub Outfitters for \$3,000,000, recognized \$600,000 of goodwill, and assigned it to its retail reporting unit. Panda ran Cub Outfitters as a stand-alone business and never integrated it into the unit's other operations. On December 1, Year 2, Panda sold Cub Outfitters for \$3,200,000. At that date, Cub Outfitters' identifiable net assets had a carrying amount of \$2,500,000, its fair value was 40% of the retail unit's fair value, and the unit's goodwill totaled \$2,000,000, including the \$600,000 from the Cub Outfitters acquisition. Panda had recognized no goodwill impairment. What amount of gain (loss) should Panda recognize on the sale?
 
@@ -656,7 +656,7 @@ When a business that was never integrated into its reporting unit is sold, the c
 | Other intangible assets | At least one separate line item on the balance sheet; impairment losses within continuing operations |
 | Notes | Changes in goodwill during the year (acquisitions, impairments, disposals) by reportable segment; the facts and amounts of any impairment; and the carrying amounts of indefinite-lived intangibles by major class |
 
-<MultipleChoice>
+<MultipleChoice id="q-ksyq7m">
 
 In Year 3, Grizzly Inc. recognizes a \$2,000,000 goodwill impairment loss in a reporting unit that it will continue to operate; the unit is not part of a discontinued operation. How should Grizzly report the loss?
 
@@ -691,7 +691,7 @@ Goodwill impairment losses are reported as a separate line item in the income st
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-cuu786">
 
 On April 1, Year 2, Kodiak Corp. paid \$2,000,000 in cash for 80% of the voting stock of Cub Mining, whose owners needed to sell quickly. On that date, the fair value of the 20% noncontrolling interest was \$500,000, and the fair value of Cub Mining's identifiable net assets was \$2,800,000. After reassessing whether it had identified and measured all of the assets acquired and liabilities assumed, Kodiak confirmed these amounts. What amount should Kodiak recognize as a gain on the acquisition?
 
@@ -708,7 +708,7 @@ Goodwill is the consideration transferred, plus the fair value of the noncontrol
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dtd2ct">
 
 Polar Inc. carries a broadcast license as an indefinite-lived intangible asset because the regulator has always renewed it at little cost without material changes. Polar's annual impairment test date is December 31. In August, Year 3, the regulator announces that future renewals will require a substantial fee and new service conditions. What should Polar do?
 
@@ -725,7 +725,7 @@ A rise in the cost of renewal is one of the asset-specific indicators that an in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-6u92n4">
 
 Bear Co., a public business entity, skips the optional qualitative assessment in its annual goodwill test. At the test date, its three reporting units show:
 
@@ -750,7 +750,7 @@ A public business entity tests goodwill at the reporting unit level, and each un
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-drzw54">
 
 Grizzly Inc., a private company, elected the accounting alternative for goodwill and amortizes its goodwill over 10 years. In the same business combination that produced the goodwill, it acquired a trade name that it does not amortize because the name has an indefinite useful life. During Year 3, no event or change in circumstances suggested that the goodwill or the trade name might be impaired. Which impairment testing must Grizzly perform for Year 3?
 
@@ -767,7 +767,7 @@ The private company alternative replaces the annual goodwill test with amortizat
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ka7dza">
 
 On January 1, Year 1, Polar Inc., a private company, paid \$3,000,000 for 100% of Cub Holdings. Polar has elected the accounting alternative for goodwill, amortizing goodwill on a straight-line basis over 10 years, and the alternative for identifiable intangible assets acquired in a business combination. The fair value of Cub Holdings' identifiable net assets is \$2,200,000, including these intangible assets:
 
@@ -793,7 +793,7 @@ Without the intangibles election, goodwill would be \$3,000,000 - \$2,200,000 = 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qegr75">
 
 Bear Co.'s distribution reporting unit has \$1,000,000 of goodwill. On June 30, Year 2, Bear sold a business within the unit for \$2,000,000, its fair value. The business had been integrated into the unit, and its identifiable net assets had a carrying amount of \$1,500,000. The part of the unit that Bear kept has a fair value of \$3,000,000 and identifiable net assets with a carrying amount of \$2,700,000. Immediately after the sale, Bear tested the unit's remaining goodwill for impairment. What amounts should Bear report as gain (loss) on the sale and as goodwill impairment loss, respectively?
 
@@ -810,7 +810,7 @@ Goodwill is allocated to the business sold by relative fair values: \$1,000,000 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-jvgrqm">
 
 Bear Co., a public business entity with three reportable segments, acquired two businesses during Year 3 and recognized a goodwill impairment loss in one of its reporting units. Which of the following must Bear disclose in the notes to its Year 3 financial statements?
 

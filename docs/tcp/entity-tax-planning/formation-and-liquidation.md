@@ -27,7 +27,7 @@ The exam may describe an entity and ask what it is, or describe a client and ask
 | **Basis from entity debt** | Not applicable | Only from **direct shareholder loans** | Yes, recourse and nonrecourse debt |
 | **Payroll and self-employment tax** | Salary subject to FICA; dividends are not | Reasonable salary subject to FICA; distributions are not | General partners and active LLC members pay self-employment tax on their distributive share |
 
-<MultipleChoice>
+<MultipleChoice id="q-mjdhg3">
 
 Grizzly Holdings has 40 owners, all individuals who are U.S. citizens, and none of them is personally liable for its debts. It has voting and nonvoting ownership interests with identical rights to distributions and liquidation proceeds. It generally pays no income tax itself, though it can owe tax on built-in gains, and its owners get no basis for the bank loans it takes out. Which kind of entity is Grizzly Holdings?
 
@@ -60,7 +60,7 @@ The heart of the decision is a schedule that compares the total tax on the same 
 
 Above an indexed income threshold, the QBI deduction can be limited by the business's W-2 wages and property and can disappear for a specified service business, so the comparison depends on the client's facts.
 
-<MultipleChoice>
+<MultipleChoice id="q-rshes7">
 
 Pat expects her new business to earn \$300,000 a year before tax. She pays tax at 37% on ordinary income and 23.8% on qualified dividends (including the net investment income tax). As a pass-through, the business would qualify for the full 20% QBI deduction. Ignoring payroll and self-employment taxes, what is the total annual federal income tax on the business's profit if Pat operates it as a C corporation that pays out all of its after-tax profit as dividends?
 
@@ -77,7 +77,7 @@ A C corporation pays 21% on its \$300,000 of profit, or \$63,000, and can pay ou
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wew5jv">
 
 Kim runs a consulting practice, a specified service trade or business, that earns \$500,000 a year before tax. Her taxable income is well above the range in which the QBI deduction phases out for a specified service business. She pays tax at 37% on ordinary income and 23.8% on qualified dividends (including the net investment income tax). Ignoring payroll and self-employment taxes, what is the total annual federal income tax on the practice's profit if Kim operates it as an S corporation?
 
@@ -102,7 +102,7 @@ The catch is that the salary must be reasonable for the work the owner does. If 
 
 > **Example:** Taylor's business earns \$150,000 a year before any pay to her, and \$60,000 is a reasonable salary for her work, both below the wage base. Run through an LLC with no election, the profit bears self-employment tax of 15.3% × 92.35% × \$150,000 = \$21,194. As an S corporation, the business bears payroll tax of 15.3% × \$60,000 = \$9,180, and the rest of the profit passes through free of it.
 
-<MultipleChoice>
+<MultipleChoice id="q-eu8g4u">
 
 Jordan expects his landscaping business to earn \$100,000 a year before any pay to himself, and \$40,000 is a reasonable salary for the work he does. Both amounts are below the Social Security wage base, and his income is below the threshold for the additional Medicare tax. Ignoring income taxes, including the deductions allowed for part of these taxes, how much less payroll and self-employment tax will the business bear each year as an S corporation than as a single-member LLC with no election, rounded to the nearest dollar?
 
@@ -129,7 +129,7 @@ Beyond making the QBI deduction permanent, OBBBA changed three rules that favor 
 | **Section 1202 expanded** | For qualified small business stock acquired after July 4, 2025, a noncorporate shareholder can exclude 50% of the gain after 3 years, 75% after 4, and 100% after 5, and the per-company gain cap and the gross assets limit are higher. Only stock issued by a C corporation qualifies, so founders who expect to sell for a large gain may accept the second tax on dividends to get the exclusion. Stock issued while a corporation is an S corporation never qualifies. An LLC that incorporates later can issue qualifying stock, but only gain that arises after the conversion can be excluded (see [Gains and Losses on Asset Disposition](../property-transactions/gains-and-losses-on-asset-disposition.md#section-1202-qualified-small-business-stock)) |
 | **100% bonus depreciation made permanent** | For property acquired after January 19, 2025, a capital-intensive business can deduct the full cost of most equipment at once. In a partnership or S corporation, the deduction flows to the owners, subject to basis, at-risk, passive activity, and excess business loss limits. In a C corporation, a deduction larger than the year's income becomes an NOL that can offset only 80% of a later year's taxable income |
 
-<MultipleChoice>
+<MultipleChoice id="q-4wuphy">
 
 On September 1, 2025, Pat, an individual, bought newly issued stock of Panda Industries, a C corporation, for \$1,000,000. The stock is qualified small business stock. On March 1, 2030, Pat sells it for \$9,000,000, a gain well under the per-company limit on excludable gain. What amount of the gain can Pat exclude under §1202?
 
@@ -158,7 +158,7 @@ Work through these questions in order. The first one that clearly applies usuall
 | Will most profits be reinvested for years, or does the business plan to go public? | A C corporation's 21% rate and unlimited classes of stock fit best |
 | Do the owners want flexible profit splits or to distribute appreciated property later? | A partnership allows special allocations and has no entity-level gain on distributions |
 
-<MultipleChoice>
+<MultipleChoice id="q-ukpz4w">
 
 Four investors plan to form a business to buy and lease commercial buildings. One investor is a nonresident alien, and another is Kodiak Corp., a C corporation. The business expects tax losses in its first several years, financed largely with nonrecourse mortgage loans. The investors want the losses to pass through to them, want their shares of the mortgage debt to count in their basis, and want none of them to be personally liable for the business's debts. Which form of business best meets these goals?
 
@@ -188,7 +188,7 @@ An election on Form 8832 can take effect up to 75 days before or 12 months after
 
 A change in classification is treated as a transaction, not just a new label. When a disregarded entity elects to be taxed as a corporation, its owner is treated as contributing all of the entity's assets and liabilities to a new corporation for its stock, a §351 exchange in which §357(c) applies if the liabilities exceed the basis of the assets. A partnership that elects corporate status is treated as contributing its assets to a new corporation and distributing the stock to its partners. And a corporation that elects to be taxed as a partnership is treated as liquidating, with both levels of tax.
 
-<MultipleChoice>
+<MultipleChoice id="q-xvrtdv">
 
 Each of the following entities is formed in 2026 to run a business and makes the filing, if any, described. Which one is taxed as a partnership for 2026?
 
@@ -205,7 +205,7 @@ Only an eligible entity can choose its classification, and every domestic LLC is
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-r56sys">
 
 Sam's single-member LLC owns equipment (FMV \$200,000, adjusted basis \$80,000) subject to a \$120,000 bank loan that the LLC took out three years ago to expand the business. The LLC has never filed an election. Effective January 1, 2027, it elects to be taxed as a corporation. What amount of gain does Sam recognize, and what is the corporation's basis in the equipment, respectively?
 
@@ -244,7 +244,7 @@ Exactly 80% is enough. Stock issued for services is not issued for property, so 
 >
 > Change one fact: the land is free of debt, and Bear Co. gives Sam stock worth \$260,000 plus \$40,000 cash. Sam's realized gain is \$200,000, but he recognizes only the **\$40,000** of boot. His stock basis is \$100,000 - \$40,000 + \$40,000 = **\$100,000**, and Bear Co.'s basis in the land is \$100,000 + \$40,000 = **\$140,000**.
 
-<MultipleChoice>
+<MultipleChoice id="q-a9gyc4">
 
 Alex transfers equipment (FMV \$120,000, adjusted basis \$70,000) to newly formed Bear Co. in exchange for 80 of its 100 shares of common stock, worth \$100,000, and \$20,000 of cash. At the same time, Dana receives the other 20 shares, worth \$25,000, solely for services she will perform for Bear Co. What amount of gain does Alex recognize, and what is his basis in his Bear Co. stock, respectively?
 
@@ -261,7 +261,7 @@ Dana receives her shares only for services, so she is not a transferor, but Alex
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-27z7ca">
 
 Riley transfers land (FMV \$500,000, adjusted basis \$300,000) to newly formed Polar Inc. in exchange for all of its stock, and Polar assumes a \$100,000 mortgage on the land. Riley borrowed the \$100,000 against the land a week before the transfer and spent it on a family vacation; the loan had no business purpose. Riley has owned the land for 12 years. What amount of gain does Riley recognize, and what is his basis in his Polar stock, respectively?
 
@@ -286,7 +286,7 @@ An existing shareholder can join the control group by transferring property too,
 
 > **Example:** Kim owns all 100 shares of Cub Inc., worth \$400,000. Alex transfers land (FMV \$300,000, adjusted basis \$100,000) to Cub for 75 new shares, about 43% of the stock outstanding afterward. Alone, Alex lacks control, so he would recognize \$200,000 of gain and take a \$300,000 basis in his shares. If Kim transfers \$40,000 of cash for 10 more shares in the same exchange, her transfer equals 10% of the value of her existing stock, she counts as a transferor, and the two of them own all of Cub's stock. Alex's exchange then qualifies under §351, and his gain is deferred.
 
-<MultipleChoice>
+<MultipleChoice id="q-t3rmws">
 
 Panda Industries has 100 shares of stock outstanding, all owned by Dana and worth \$500,000 in total. In a single exchange, Riley transfers equipment (FMV \$250,000, adjusted basis \$90,000) to Panda for 50 newly issued shares, and Dana transfers \$30,000 of cash for 6 newly issued shares, mainly so that Riley's exchange can qualify under §351. What amount of gain does Riley recognize, and what is his basis in his Panda stock, respectively?
 
@@ -307,7 +307,7 @@ Section 351 requires the transferors to own at least 80% of the stock immediatel
 
 Forming an S corporation is a §351 transaction exactly like forming a C corporation. The S election is a separate step, made on Form 2553 with the consent of every shareholder. To take effect for the current year, it must be filed no later than 2 months and 15 days after the start of that tax year (or at any time during the preceding year); a later election takes effect the following year. The two corporate forms differ only after formation, in how income, distributions, and liquidation are taxed.
 
-<MultipleChoice>
+<MultipleChoice id="q-ajz7wz">
 
 Panda Industries, a calendar-year C corporation formed in 2019, wants to be taxed as an S corporation beginning January 1, 2027. All of its shareholders are U.S. citizens and will consent to the election. Panda's 2026 corporate return is due April 15, 2027, and it plans to extend that return. Without relief for a late election, what is the latest date Panda can file Form 2553 for the election to take effect for 2027?
 
@@ -346,7 +346,7 @@ A contribution of property for a partnership interest is tax-free under **§721*
 >
 > Alex's net liability relief of \$30,000 is less than his \$90,000 basis, so neither partner recognizes gain. Kodiak's basis in the equipment is \$90,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-azfw6t">
 
 Kim joins Bruin Partners, a general partnership, for a 25% interest. She contributes \$10,000 of cash and land (FMV \$200,000, adjusted basis \$40,000) subject to a \$120,000 recourse mortgage, which the partnership assumes. The mortgage was placed on the land five years ago to finance improvements. After the contribution, Kim's share of the mortgage is \$30,000, and Bruin has no other liabilities. What amount of gain does Kim recognize?
 
@@ -394,7 +394,7 @@ Liabilities are the second big difference, and a schedule that runs the same con
 >
 > Pat's cash makes the two of them a control group, so the §351 result for Sam is the same as when he formed Bear Co. alone. Only the partnership lets Sam keep part of the debt in his basis, which is why mortgaged property is usually easier to contribute to a partnership.
 
-<MultipleChoice>
+<MultipleChoice id="q-2bgx99">
 
 Jordan, Sam, and Pat form a business. Jordan contributes a building (FMV \$400,000, adjusted basis \$150,000) subject to a \$210,000 recourse mortgage, which the business assumes; Sam and Pat each contribute \$190,000 of cash; and each owner receives a one-third interest. The mortgage was placed on the building eight years ago to finance improvements. If the business is a partnership, the owners share losses, and the economic risk of loss on the mortgage, equally. What amount of gain does Jordan recognize if the business is formed as a partnership and if it is formed as a corporation, respectively?
 
@@ -411,7 +411,7 @@ Both formations are tax-free except for the mortgage. In the partnership, Jordan
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-xb3k3s">
 
 Alex and Dana form Grizzly Partners, each contributing \$120,000 of cash. At formation, Kim receives a 20% interest in capital and profits for services she will perform, and Riley receives a 10% interest in future profits only, appraised at \$15,000, for managing the business. Riley's interest meets the IRS safe harbor for profits interests. What amount of ordinary income do Kim and Riley recognize on receiving their interests, respectively?
 
@@ -436,7 +436,7 @@ The entities differ on the costs of raising capital. A partnership's **syndicati
 
 > **Example:** Bruin Partners begins business on October 1, 2026. It paid \$23,000 of legal and filing fees to organize and \$12,000 of commissions to sell interests in the partnership. It deducts \$5,000 of the organizational costs for 2026 and amortizes the other \$18,000 at \$100 a month, \$300 for October through December, for a total of \$5,300. The \$12,000 of commissions is never deducted.
 
-<MultipleChoice>
+<MultipleChoice id="q-6gzupd">
 
 Honey Bear Partners, a calendar-year partnership, begins business on July 1, 2026. Before then, it paid \$32,000 of legal and state filing fees to organize the partnership and \$18,000 of brokerage commissions to sell partnership interests to investors. It has no start-up costs, and it claims the largest deduction the law allows. What is Honey Bear's deduction for these costs for 2026?
 
@@ -453,7 +453,7 @@ The \$32,000 of legal and filing fees are organizational costs. They are under \
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-fjs432">
 
 Polar Inc., a calendar-year C corporation, was incorporated and began business on April 1, 2026. Before opening, it paid \$14,000 of legal and state fees to incorporate, \$54,500 of start-up costs for market studies and employee training, and \$9,000 of commissions to sell its stock. It claims the largest deduction the law allows. What is Polar's total deduction for these costs for 2026?
 
@@ -484,7 +484,7 @@ Loss recognition is limited. No loss is allowed on property distributed to a sha
 
 **Subsidiary liquidation (§332).** When a parent corporation owns at least 80% of a subsidiary's vote and value, neither recognizes gain or loss, and the parent takes a carryover basis in the assets and inherits the subsidiary's tax attributes. Only the parent gets this treatment. On property distributed to minority shareholders, the subsidiary recognizes gain (but not loss) as in any liquidation, and the minority shareholders recognize capital gain or loss under §331.
 
-<MultipleChoice>
+<MultipleChoice id="q-5ym43c">
 
 Grizzly Inc., a C corporation with no liabilities, adopts a plan of complete liquidation. Its assets are land (FMV \$600,000, adjusted basis \$200,000) and \$100,000 of cash. Grizzly pays the 21% corporate tax on its gain on the land out of the cash, then distributes the land and the remaining cash to its sole shareholder, Alex, whose stock basis is \$250,000. What amount of gain should Alex recognize on the liquidation?
 
@@ -501,7 +501,7 @@ Grizzly recognizes a \$400,000 gain on distributing the land, as if it sold it a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zsrcaz">
 
 Kodiak Corp. owns 85% of the vote and value of the only class of stock of Cub Inc.; unrelated individuals own the other 15%. Cub, which has no liabilities, adopts a plan of complete liquidation and distributes land A (FMV \$850,000, adjusted basis \$500,000) to Kodiak and land B (FMV \$150,000, adjusted basis \$60,000) to the minority shareholders, in proportion to their stock. What amount of gain does Cub recognize on the liquidation?
 
@@ -526,7 +526,7 @@ An S corporation also recognizes gain and loss on its assets as if it sold them,
 
 The split in character can work against the shareholder. When stock basis is higher than the corporation's basis in its assets, as it often is after the shareholder buys the stock from someone else, the pass-through can bring ordinary income, such as depreciation recapture, while the stock produces a capital loss, which offsets ordinary income only up to \$3,000 a year.
 
-<MultipleChoice>
+<MultipleChoice id="q-djc8wv">
 
 Jordan owns all of the stock of Bruin Inc., which has been an S corporation since its formation, and his stock basis is \$150,000. Bruin's only asset is equipment that cost \$260,000, has an adjusted basis of \$80,000, and is worth \$200,000; Bruin has no liabilities. Bruin liquidates and distributes the equipment to Jordan. Apart from the gain that passes through to him from Bruin, what gain or loss does Jordan recognize on his stock?
 
@@ -551,7 +551,7 @@ The corporation pays the tax, and the tax passes through to the shareholders as 
 
 > **Example:** Sloth Inc. elected S status effective January 1, 2025, when its land had a basis of \$100,000 and a value of \$250,000. In 2027 it liquidates and distributes the land, now worth \$300,000, to its sole shareholder. Sloth recognizes \$200,000 of gain, of which \$150,000 is built-in gain, and pays 21% × \$150,000 = \$31,500 of built-in gains tax from its cash. The shareholder reports the \$200,000 gain and a \$31,500 loss, a net \$168,500.
 
-<MultipleChoice>
+<MultipleChoice id="q-3gbmx6">
 
 Sun Bear Inc., a calendar-year C corporation, elected S status effective January 1, 2024. On that date, its only noncash asset was land with an adjusted basis of \$200,000 and an FMV of \$320,000, and it had no other built-in gain or loss. In 2026, Sun Bear adopts a plan of complete liquidation, pays its built-in gains tax out of its cash, and distributes the land, now worth \$400,000, and its remaining cash to its sole shareholder, Dana. Sun Bear's taxable income, figured as if it were a C corporation, exceeds its built-in gain. What is Sun Bear's built-in gains tax, and what net gain from the land passes through to Dana after the tax, respectively?
 
@@ -576,7 +576,7 @@ A partnership recognizes **no gain or loss** when it distributes property in liq
 
 Unrealized receivables and inventory never take a higher basis than the partnership had in them. That is why a partner who receives only cash and those assets can recognize a loss: whatever outside basis is left after the cash and the partnership's basis in the assets is a capital loss.
 
-<MultipleChoice>
+<MultipleChoice id="q-ae3522">
 
 Cub Partners, which has no liabilities, holds only cash and inventory. In liquidation of Taylor's interest, it distributes to her \$20,000 of cash and inventory with an inside basis of \$15,000 and an FMV of \$25,000, her proportionate share of each. Taylor's outside basis is \$90,000. What amount of loss does Taylor recognize?
 
@@ -593,7 +593,7 @@ Taylor receives only cash and inventory, so the loss rule applies. The cash redu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-rc5bgr">
 
 Riley joined Bruin Partners years ago by contributing only cash. Bruin, which has no liabilities, distributes \$70,000 of cash and land (inside basis \$45,000, FMV \$60,000) to Riley in complete liquidation of his interest. The land is not inventory, and the distribution is Riley's proportionate share of each of Bruin's assets. Riley's outside basis is \$100,000. What is Riley's basis in the land?
 
@@ -632,7 +632,7 @@ Bruin recognizes no gain or loss on the distribution. Riley recognizes no gain, 
 >
 > The S corporation taxes the same \$413,000 of total appreciation once instead of twice. The partnership taxes none of it now; the \$413,000 is deferred in the land's \$87,000 basis until the owner sells it.
 
-<MultipleChoice>
+<MultipleChoice id="q-d8keds">
 
 Kodiak Inc., an S corporation that has never been a C corporation, has no liabilities and holds land (FMV \$400,000, adjusted basis \$150,000) and \$60,000 of cash. Its sole shareholder, Sam, has a stock basis of \$120,000, and every gain Sam reports is taxed at 23.8%. Kodiak has owned the land for eight years. It liquidates and distributes the land and the cash to Sam. What is the total federal income tax on the liquidation?
 
@@ -659,7 +659,7 @@ The liquidations above involve entities with no debts. Liabilities change the ar
 
 > **Example:** Sloth Partners liquidates Riley's interest by distributing \$20,000 of cash and land (inside basis \$30,000, FMV \$50,000), and the remaining partners take over his \$40,000 share of its debts. Riley's outside basis is \$70,000, including that share. The \$40,000 of liability relief and the \$20,000 of cash reduce his basis to \$10,000, which becomes his basis in the land. Had his share of the debts been \$60,000 with the same \$70,000 basis, the \$80,000 of cash and relief would have exceeded his basis, he would have recognized \$10,000 of gain, and the land would have taken a zero basis.
 
-<MultipleChoice>
+<MultipleChoice id="q-53c3gc">
 
 Panda Industries, a C corporation, adopts a plan of complete liquidation. It distributes to its sole shareholder, Kim, \$200,000 of cash and land (FMV \$100,000, adjusted basis \$40,000) that Kim takes subject to a \$130,000 nonrecourse mortgage. Kim's stock basis is \$150,000. What amount of gain does Panda recognize on distributing the land?
 
@@ -676,7 +676,7 @@ A liquidating corporation recognizes gain as if it sold each distributed asset a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-dmewrd">
 
 Moon Bear Partners, which has no unrealized receivables or inventory, distributes to Dana \$40,000 of cash and land (inside basis \$20,000, FMV \$50,000) in complete liquidation of her interest, her proportionate share of each asset. The remaining partners take over her \$50,000 share of the partnership's liabilities. Dana's outside basis is \$80,000, including that share, and she contributed only cash when she joined. What amount of gain does Dana recognize, and what is her basis in the land, respectively?
 
@@ -710,7 +710,7 @@ Dana's relief from her \$50,000 share of the partnership's liabilities is treate
 | Business planning an initial public offering | C corporation | The standard structure for public companies |
 | Founders expecting to sell their stock at a large gain after 3 to 5 years | C corporation | Only C corporation stock can qualify for the §1202 exclusion |
 
-<MultipleChoice>
+<MultipleChoice id="q-v99hsx">
 
 Alex and Dana, both U.S. citizens, plan to form a home renovation business that both of them will work in full time. They expect it to be profitable from its first year, to borrow little, and to pay out most of its profit to them each year. They want limited liability, and they want to keep payroll and self-employment taxes as low as the law allows. Which form of business best fits these facts?
 
@@ -744,7 +744,7 @@ Moving a C corporation's business into a partnership or LLC is the most expensiv
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-42p6ne">
 
 Bear Co., a calendar-year C corporation that uses LIFO, elects S status effective January 1, 2027. At December 31, 2026, its inventory is \$800,000 under LIFO and would be \$1,100,000 under FIFO. Its taxable income for 2026 before any LIFO recapture is \$500,000, and its tax rate is 21%. What amount of the tax attributable to the LIFO recapture must Bear pay by the original due date of its 2026 return?
 
@@ -761,7 +761,7 @@ Under §1363(d), a C corporation that uses LIFO and elects S status includes its
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-a3zyp3">
 
 Grizzly Inc. was an S corporation from its formation until its S election was revoked effective January 1, 2026. Its accumulated adjustments account at December 31, 2025, is \$80,000. On June 30, 2026, Grizzly distributes \$100,000 of cash to its sole shareholder, Sam, whose stock basis is \$120,000. Grizzly's current E&P for 2026 is \$50,000, and it has no other E&P. What amount of the distribution is a dividend?
 
@@ -786,7 +786,7 @@ For an S corporation or a partnership, the choice matters much less. An S corpor
 
 > **Example:** Black Bear Inc., a C corporation, has assets worth \$1,000,000 with a basis of \$400,000, and its sole shareholder's stock basis is \$300,000. Every gain the shareholder reports is taxed at 23.8%. A sale of the stock for \$1,000,000 costs the shareholder 23.8% × \$700,000 = \$166,600. An asset sale costs Black Bear 21% × \$600,000 = \$126,000, and when Black Bear distributes the remaining \$874,000, the shareholder pays 23.8% × \$574,000 = \$136,612, a total of \$262,612.
 
-<MultipleChoice>
+<MultipleChoice id="q-dv7atw">
 
 Bear Co., which has always been a C corporation, has no liabilities and has assets with an FMV of \$2,000,000 and an adjusted basis of \$800,000. Its sole shareholder, Jordan, has a stock basis of \$500,000, and every gain he reports is taxed at 23.8%. A buyer offers \$2,000,000 for either Jordan's stock or Bear Co.'s assets. If Bear Co. sells its assets and then distributes the after-tax proceeds to Jordan in complete liquidation, what is the total federal income tax on the sale and liquidation?
 
@@ -823,7 +823,7 @@ Bear Co. recognizes \$2,000,000 - \$800,000 = \$1,200,000 of gain on the asset s
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-v9ekyb">
 
 Panda Industries, a domestic C corporation whose shareholders include individuals who are U.S. citizens, wants to elect S status. Which of the following facts would prevent the election?
 
@@ -840,7 +840,7 @@ An S corporation may have no more than 100 shareholders, all of them eligible (i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ytp27t">
 
 In 2026, Grizzly Inc., a calendar-year C corporation, buys \$900,000 of equipment and deducts its full cost under 100% bonus depreciation, which leaves Grizzly with a \$500,000 net operating loss for 2026. Its taxable income for 2027 before any NOL deduction is \$400,000. What is Grizzly's federal income tax for 2027 at the 21% rate?
 
@@ -857,7 +857,7 @@ A C corporation cannot pass a loss through to its owners, so the 2026 bonus depr
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-mb39rk">
 
 Kim has run her business as a single-member LLC since 2019. On January 2, 2027, she transfers all of the LLC's assets (FMV \$2,000,000, adjusted basis \$500,000) to newly formed Brown Bear Inc., a C corporation, for all of its stock in a §351 exchange. On July 1, 2031, she sells the stock for \$9,000,000. The stock is qualified small business stock, and the gain is well under the per-company limit. What amount of Kim's gain can she exclude under §1202?
 
@@ -874,7 +874,7 @@ Stock received for property is treated for §1202 as acquired on the date of the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-9jqzf5">
 
 In 2021, Taylor transferred land (FMV \$300,000, adjusted basis \$100,000) to newly formed Polar Inc., a C corporation, for all of its stock. Polar has used the land as a parking lot since then. In 2026, Polar adopts a plan of complete liquidation. It pays the 21% tax on its liquidation gain out of \$63,000 of cash it has accumulated, then distributes the land, now worth \$400,000, to Taylor. What amount of gain do Polar and Taylor recognize on the liquidation, respectively?
 
@@ -891,7 +891,7 @@ The 2021 transfer was tax-free under §351, so Polar took a carryover basis of \
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-9za2b7">
 
 Pat, Kim, and Jordan form Spirit Bear Partners as equal partners. Pat contributes a building (FMV \$330,000, adjusted basis \$180,000) subject to a \$90,000 mortgage, which the partnership assumes, and Kim and Jordan each contribute \$240,000 of cash. The partners share the mortgage equally. What is Pat's outside basis?
 
@@ -908,7 +908,7 @@ Under §721, Pat recognizes no gain unless her net liability relief exceeds the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-hh44re">
 
 Grizzly Inc., a C corporation, is owned 70% by Pat and 30% by Jordan, who are not related. In complete liquidation, it distributes to Pat a building (FMV \$400,000, adjusted basis \$250,000) and land (FMV \$160,000, adjusted basis \$210,000) that Pat contributed to Grizzly in a §351 exchange three years ago, when it was worth more than its basis. It distributes to Jordan equipment (FMV \$180,000, adjusted basis \$200,000) that Grizzly bought six years ago and \$60,000 of cash. What is Grizzly's net recognized gain on the liquidation?
 
@@ -925,7 +925,7 @@ Grizzly recognizes gain and loss as if it sold each asset at FMV: a \$150,000 ga
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-k29d5a">
 
 Jordan and Riley each own half of a business with no liabilities. Its assets are \$300,000 of cash and two identical machines, each with an adjusted basis of \$60,000 and an FMV of \$150,000. In a complete liquidation, each owner receives \$150,000 of cash and one machine. Jordan's basis in his stock or partnership interest is \$120,000. What total gain does Jordan recognize if the business is an S corporation that has never been a C corporation, and if it is a partnership, respectively?
 
@@ -942,7 +942,7 @@ As an S corporation, the business recognizes \$180,000 of gain on distributing t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gv9fu9">
 
 Kodiak Partners, which has no liabilities, distributes to Alex in complete liquidation of his interest \$30,000 of cash, inventory (inside basis \$20,000, FMV \$25,000), and land (inside basis \$40,000, FMV \$60,000), his proportionate share of each asset. Alex contributed only cash when he joined, and his outside basis is \$100,000. What is Alex's basis in the land?
 
@@ -959,7 +959,7 @@ Kodiak recognizes no gain or loss, and Alex recognizes none either: his \$30,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-z2csy2">
 
 Andean Partners decides to incorporate. It transfers all of its assets (FMV \$900,000, adjusted basis \$300,000) and its \$400,000 of liabilities, all incurred in its business, to newly formed Andean Inc. for all of the corporation's stock, then distributes the stock to its partners in liquidation. What amount of gain is recognized on the incorporation?
 
@@ -976,7 +976,7 @@ The partnership is the transferor and owns all of Andean Inc.'s stock immediatel
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-ub9kxk">
 
 Grizzly Inc., a calendar-year C corporation owned by two U.S. citizens, holds land worth far more than its basis. The owners want pass-through treatment for the business and plan to sell the land eventually. Which of the following plans avoids a corporate-level tax on the land's appreciation?
 

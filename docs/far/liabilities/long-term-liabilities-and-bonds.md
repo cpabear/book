@@ -68,7 +68,7 @@ Dr. Discount on notes payable[cl] 10,000
     Cr. Notes payable[l] 60,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-3x2str">
 
 On January 1, Year 1, Bear Co. bought a machine by giving the seller a \$150,000 noninterest-bearing note due December 31, Year 3. The machine's cash price was \$118,000, and the seller's list price was \$125,000. Bear's incremental borrowing rate is 9%, and the present value of \$1 at 9% for three periods is 0.772183. At what amount should Bear record the machine?
 
@@ -115,7 +115,7 @@ Dr. Notes payable[l] 100,000
 
 At December 31, Year 1, Panda reports the \$231,000 balance in two parts: \$110,000, the principal in the Year 2 installment, as a current liability, and \$121,000 as a noncurrent liability.
 
-<MultipleChoice>
+<MultipleChoice id="q-2hn2ky">
 
 On January 1, Year 1, Kodiak Corp. borrowed \$405,800 from its bank at 8% to buy equipment with a 10-year useful life. Kodiak repays the loan in three equal installments of \$157,464, due each December 31 from Year 1 through Year 3. What amount should Kodiak report as interest expense on the loan for Year 2?
 
@@ -141,7 +141,7 @@ The equipment's useful life affects its depreciation, not the interest on the lo
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-vk87fc">
 
 On January 1, Year 1, Grizzly Inc. signed a \$464,100 note payable to its bank at 10% interest. The note is repaid in four equal installments of \$146,410, due each December 31 from Year 1 through Year 4, and Grizzly made the Year 1 payment on time. By December 31, Year 1, the market rate for similar loans had fallen to 8%. What amount of the note should Grizzly report as a current liability in its December 31, Year 1, balance sheet?
 
@@ -180,7 +180,7 @@ The stated rate fixes the cash interest. The **effective (market or yield) rate*
 | Coupon > Market | **Premium** | Above face value |
 | Coupon < Market | **Discount** | Below face value |
 
-<MultipleChoice>
+<MultipleChoice id="q-s7af93">
 
 On January 1, Year 1, Polar Co. issued \$500,000 of 10-year bonds with a stated interest rate of 9%, payable each December 31. On that date, the market rate for bonds of similar risk and maturity was 8%. Did Polar issue the bonds at a premium or at a discount, and what amount of interest will it pay in cash each December 31, respectively?
 
@@ -227,7 +227,7 @@ Dr. Discount on bonds payable[cl]  38,609
     Cr. Bonds payable[l]              500,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-dkhk85">
 
 On January 1, Year 1, Panda Industries issued \$200,000 of five-year, 10% bonds that pay interest each June 30 and December 31. The market rate for similar bonds was 8%. Present value factors are:
 
@@ -272,7 +272,7 @@ Dr. Debt issue costs[cl]       12,000
 
 The bonds' net carrying amount is then \$449,391 (\$461,391 - \$12,000). The effective rate becomes the rate that discounts the bond payments to that amount, about 5.33% per half-year instead of 5%, so first-period interest expense would be about \$23,960 (\$449,391 × 5.332%) rather than the \$23,070 computed below. To keep the numbers simple, the rest of the Grizzly example ignores issue costs.
 
-<MultipleChoice>
+<MultipleChoice id="q-xr5pcu">
 
 On January 1, Year 1, Kodiak Corp. issued \$400,000 of 10-year, 6% bonds that pay interest each June 30 and December 31, when the market rate for similar bonds was 8%. Kodiak paid \$8,000 of underwriting and legal fees to issue the bonds. Present value factors at 4% for 20 periods are:
 
@@ -345,7 +345,7 @@ The carrying value keeps rising until it reaches the \$500,000 face value at mat
 
 The **straight-line method**, which allocates the same amount of discount or premium to each period, is permitted only if the results are **not materially different** from the effective interest method. For Grizzly Inc., straight-line amortization would be \$38,609 ÷ 10 = \$3,861 per period, giving interest expense of \$23,861 every period.
 
-<MultipleChoice>
+<MultipleChoice id="q-g2fcvk">
 
 On January 1, Year 1, Polar Co. issued \$1,000,000 of five-year, 8% bonds for \$924,184, a price that yields 10%. Interest is payable each December 31. Polar amortizes the discount using the effective interest method. What amount should Polar report as interest expense on the bonds for Year 2?
 
@@ -386,7 +386,7 @@ Dr. Cash[a] 1,040,000
     Cr. Additional paid-in capital, warrants[e] 20,800
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-vdyend">
 
 On January 1, Year 1, Polar Co. issued 500 of its \$1,000, 10-year, 7% bonds at 102, for \$510,000. Each bond carried 10 detachable warrants, each allowing the holder to buy one share of Polar's \$1 par common stock for \$30. Just after issuance, the bonds alone traded at 96 and the warrants at \$4 each. What amount should Polar report as the carrying amount of the bonds immediately after issuance?
 
@@ -413,7 +413,7 @@ The bonds start at a \$10,400 discount, which Polar amortizes to interest expens
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wbcu46">
 
 On January 1, Year 1, Kodiak Corp. issued \$800,000 face amount of 10-year bonds at 101, for \$808,000. Each bond carries warrants to buy Kodiak's common stock, which a holder can exercise only by surrendering the bond. An investment banker estimates that the bonds would have sold at 97 without the warrants and that the warrants are worth \$40,000. What amount should Kodiak report as the carrying amount of the bonds immediately after issuance?
 
@@ -452,7 +452,7 @@ Dr. Interest expense[x]         4,000
     Cr. Cash[a]                         6,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-m9xzb3">
 
 On April 1, Year 1, Polar Co. issued 500 of its \$1,000, 6% bonds at 103 plus accrued interest. The bonds are dated January 1, Year 1, mature in 10 years, and pay interest each January 1 and July 1. What amount of cash did Polar receive from the bond issue?
 
@@ -492,7 +492,7 @@ Dr. Interest expense[x]         6,000
 
 If the bonds were issued at a premium or discount, the issuer also records amortization for the three months.
 
-<MultipleChoice>
+<MultipleChoice id="q-5j5m5y">
 
 On March 1, Year 1, Bear Co. issued \$400,000 of 6% bonds at par. The bonds are dated March 1, Year 1, mature in 10 years, and pay interest each March 1 and September 1. Bear's fiscal year ends December 31. What amount should Bear report as interest expense on the bonds for Year 1?
 
@@ -538,7 +538,7 @@ Bear Co. has violated the interest coverage covenant. A violation matters for cl
 1. **Waiver.** Before the financial statements are issued (or available to be issued), the lender waives or loses its right to demand repayment for more than one year from the balance sheet date.
 2. **Grace period.** The agreement gives the borrower a grace period to cure the violation, and it is probable that the borrower will cure it within that period.
 
-<MultipleChoice>
+<MultipleChoice id="q-4jcxwa">
 
 At December 31, Year 1, Bear Co. violated a covenant in its loan agreement, which made its \$2,000,000 long-term note payable callable by the lender on demand. Bear will issue its Year 1 financial statements on March 15, Year 2. Which of the following would allow Bear to continue to report the note as a noncurrent liability at December 31, Year 1?
 
@@ -555,7 +555,7 @@ Debt that is callable at the balance sheet date because of a covenant violation 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-r7yczf">
 
 Kodiak Corp.'s loan agreement requires times interest earned of at least 3.0, defined as earnings before interest and taxes divided by interest expense. For Year 1, Kodiak reported net income of \$180,000 after deducting income tax expense of \$60,000 and interest expense of \$80,000. Kodiak also paid dividends of \$50,000 during Year 1, and its current ratio at December 31, Year 1, was 1.6. What is Kodiak's times interest earned for Year 1 under the agreement?
 
@@ -582,7 +582,7 @@ Borrowers and lenders often renegotiate debt: a lower rate, a longer maturity, a
 
 A **troubled debt restructuring (TDR)** occurs when the creditor, because of the debtor's **financial difficulty**, grants a **concession** it would not otherwise consider. Both elements are required. Signs of financial difficulty include a current or probable default, bankruptcy proceedings, substantial doubt about the debtor's ability to continue as a going concern, and an inability to obtain funds elsewhere at market rates. A concession exists when the debtor's effective borrowing rate on the restructured debt is **lower** than the effective rate on the old debt. The debtor accounts for a TDR under ASC 470-60, and the method depends on how the debt is settled or changed.
 
-<MultipleChoice>
+<MultipleChoice id="q-8pp4jg">
 
 Which of the following is a troubled debt restructuring for the borrower?
 
@@ -615,7 +615,7 @@ Dr. Notes payable[l]          500,000
     Cr. Gain on restructuring[g]      150,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-kzcyk4">
 
 Panda Industries is in financial difficulty and owes its bank a \$600,000 note plus \$60,000 of accrued interest. The bank agrees to accept land in full settlement of the debt. Panda carries the land at \$350,000, and its fair value is \$480,000. What amount should Panda report as a gain on restructuring?
 
@@ -662,7 +662,7 @@ Dr. Interest payable[l]        50,000
 
 Creditors no longer apply separate TDR accounting. ASU 2022-02 eliminated the creditor TDR recognition and measurement guidance for entities that apply the current expected credit loss (CECL) model in ASC 326. A creditor now accounts for the change under the general loan modification guidance and measures credit losses under CECL. The rules above are for the **debtor**.
 
-<MultipleChoice>
+<MultipleChoice id="q-sunfsa">
 
 At December 31, Year 1, Grizzly Inc. owes its bank an \$800,000 note plus \$80,000 of accrued interest. Because Grizzly is in financial difficulty, the bank agrees on that date to forgive the accrued interest, reduce the principal to \$600,000, and lower the interest rate to 6%, payable each December 31, for the remaining three years. The current market rate for similar loans is 10%. What amount should Grizzly report as a gain on restructuring for Year 1?
 
@@ -704,7 +704,7 @@ Dr. Interest payable[l] 40,000
 
 Had the future payments exceeded \$440,000, Bear would have recognized no gain on restructuring, carried the note at \$440,000, and applied a new effective rate prospectively.
 
-<MultipleChoice>
+<MultipleChoice id="q-cnsfa2">
 
 At December 31, Year 2, Kodiak Corp. owes its bank a \$900,000 note plus \$90,000 of accrued interest. Because Kodiak is in financial difficulty, the bank agrees on that date to accept 20,000 shares of Kodiak's \$1 par common stock, with a fair value of \$15 per share, to forgive the accrued interest, and to reduce the remaining principal to \$500,000, due in three years with interest at 4% payable each December 31. The current market rate for similar loans is 9%. What amount should Kodiak report as a gain on restructuring for Year 2?
 
@@ -745,7 +745,7 @@ If the change is not a TDR, ASC 470-50 asks whether the new terms are **substant
 
 For example, if the remaining cash flows on Grizzly Inc.'s note have a present value of \$1,000,000 and the cash flows under the proposed new terms have a present value of \$880,000 (both at the original rate), the 12% difference makes the change an extinguishment.
 
-<MultipleChoice>
+<MultipleChoice id="q-3njc5g">
 
 Grizzly Inc. has a \$1,000,000, 9% note payable that it issued at par and that has four years remaining. Grizzly is not in financial difficulty. On January 1, Year 3, the lender agrees to lower the interest rate to 6.5% for the rest of the term, and no fees are paid. Discounted at the note's original 9% effective rate, the cash flows under the new terms have a present value of \$919,000. At the 7% current market rate, the fair value of the modified note is \$983,000. What amount, if any, should Grizzly recognize as a gain on the change in terms?
 
@@ -787,7 +787,7 @@ Dr. Loss on extinguishment[lo]  4,800
 
 The gain or loss is reported in **income from continuing operations**. The extraordinary item classification no longer exists.
 
-<MultipleChoice>
+<MultipleChoice id="q-s5whaz">
 
 On July 1, Year 3, immediately after paying semiannual interest, Polar Co. called all \$500,000 face amount of its outstanding bonds at 101. On that date, the unamortized discount on the bonds was \$12,000, the unamortized debt issue costs were \$3,000, and the bonds were trading at 99. What amount should Polar report as a loss on extinguishment of debt for Year 3?
 
@@ -839,7 +839,7 @@ Dr. Loss on extinguishment[lo] 3,200
     Cr. Cash[a] 200,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="q-tga5qc">
 
 Bear Co. has \$400,000 of 6% bonds outstanding that pay interest each June 30 and December 31. Bear amortizes the discount on the bonds by the effective interest method at the 8% yield at issuance (4% per half-year), and the carrying amount of the bonds at December 31, Year 2, after the interest payment, was \$380,000. On April 1, Year 3, Bear called all of the bonds at 102 plus accrued interest. What amount should Bear report as a loss on extinguishment of debt for Year 3?
 
@@ -856,7 +856,7 @@ Bear first brings the bonds up to date. Interest expense for January through Mar
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-uysgpv">
 
 Panda Industries has \$1,000,000 face amount of bonds outstanding. On June 30, Year 5, immediately after paying interest and recording amortization, Panda had an unamortized premium of \$30,000 and unamortized debt issue costs of \$10,000 on the bonds. On that date, Panda bought \$300,000 face amount of the bonds on the open market at 99 and retired them. What amount should Panda report as a gain on the repurchase?
 
@@ -890,7 +890,7 @@ An **in-substance defeasance** does neither. The debtor places cash or risk-free
 
 Polar Co. deposits \$530,000 of Treasury securities in an irrevocable trust dedicated to paying its \$500,000 of bonds, whose carrying amount is \$490,000. Polar continues to report bonds payable of \$490,000, reports the securities in the trust as a noncurrent asset, and records no gain or loss.
 
-<MultipleChoice>
+<MultipleChoice id="q-p4uay4">
 
 During Year 3, Bear Co. took each of the following actions involving its \$1,000,000 of outstanding bonds. Which of them extinguished the bonds for financial reporting purposes?
 
@@ -931,7 +931,7 @@ Dr. Induced conversion expense[x]   300,000
 
 ASU 2024-04, eligible for testing since January 1, 2026, clarifies which settlements qualify. A settlement is accounted for as an induced conversion only if the offer gives the holder at least the consideration, in form and amount, issuable under the existing conversion privileges, tested on the date the holder accepts. If the conversion terms were changed within the past year in a modification that was not accounted for as an extinguishment, the comparison uses the terms that existed one year earlier. The guidance also applies to debt with cash conversion features and to debt that is not currently convertible, as long as the conversion feature was substantive both when the debt was issued and when the offer is accepted. A settlement that fails the test is accounted for as a debt extinguishment.
 
-<MultipleChoice>
+<MultipleChoice id="q-4kxqsr">
 
 On July 1, Year 4, immediately after an interest payment, the holders of all \$500,000 face amount of Polar Co.'s convertible bonds converted them under the original terms. Each \$1,000 bond converts into 30 shares of Polar's \$5 par common stock. On that date, the unamortized discount on the bonds was \$12,000, and Polar's stock traded at \$40 per share. What amount should Polar credit to additional paid-in capital for the conversion?
 
@@ -956,7 +956,7 @@ Dr. Bonds payable[l] 500,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-wdjc8s">
 
 Kodiak Corp. had \$2,000,000 face amount of convertible bonds outstanding with a carrying amount of \$1,950,000. Each \$1,000 bond converts into 40 shares of Kodiak's \$1 par common stock. On March 1, Year 2, when the stock traded at \$25 per share, Kodiak offered holders 45 shares per bond for a limited time. On April 1, Year 2, when the stock traded at \$30 per share, all holders accepted the offer. What amount should Kodiak recognize as induced conversion expense?
 
@@ -988,7 +988,7 @@ Dr. Induced conversion expense[x] 300,000
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-a7rgth">
 
 On January 1, Year 1, Bear Co. bought a specialized machine from Grizzly Inc. by giving Grizzly a \$200,000 note due December 31, Year 3, with interest at 2% payable each December 31. The machine has no established cash price, and the note has no market value. Bear's incremental borrowing rate, the rate an independent lender would charge it, is 10%. Present value factors at 10% for three periods are 0.751315 for \$1 and 2.486852 for an ordinary annuity of \$1. What amount should Bear report as interest expense on the note for Year 1?
 
@@ -1012,7 +1012,7 @@ Dr. Interest expense[x] 16,021
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-gjgg3p">
 
 On January 1, Year 1, Grizzly Inc. issued \$400,000 of four-year, 9% bonds that pay interest each June 30 and December 31. The bonds sold for \$413,465, a price that yields 8%, and Grizzly amortizes the premium by the effective interest method. What amount should Grizzly report as interest expense on the bonds for Year 1?
 
@@ -1029,7 +1029,7 @@ With semiannual payments, the market rate is 4% per period and each coupon is \$
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-zdwju6">
 
 On October 1, Year 1, Panda Industries issued \$600,000 of 10-year, 7% bonds dated October 1, Year 1, for \$559,229, a price that yields 8%. Interest is payable each April 1 and October 1, and Panda's fiscal year ends December 31. Panda amortizes the discount by the effective interest method. What amount should Panda report as interest expense on the bonds for Year 1?
 
@@ -1053,7 +1053,7 @@ Dr. Interest expense[x] 11,185
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-3dnnef">
 
 Polar Co.'s loan agreement requires a debt-to-equity ratio of no more than 1.5, with debt defined as total liabilities as reported in Polar's balance sheet. At December 31, Year 2, Polar had current liabilities of \$300,000, a deferred tax liability of \$80,000, and \$1,000,000 face amount of bonds payable with an unamortized discount of \$40,000 and unamortized debt issue costs of \$20,000. Its total equity was \$900,000, and its net income for Year 2 was \$150,000. What is Polar's debt-to-equity ratio under the agreement, rounded to two decimal places?
 
@@ -1070,7 +1070,7 @@ The agreement defines debt as total liabilities in the balance sheet, where the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-nsgyck">
 
 Panda Industries is in financial difficulty and owes its bank a \$750,000 note plus \$50,000 of accrued interest. The bank agrees to accept 40,000 shares of Panda's \$5 par common stock in full settlement of the debt. On the settlement date, the shares have a fair value of \$16 per share; a year earlier, they traded at \$25. What amount should Panda report as a gain on restructuring?
 
@@ -1095,7 +1095,7 @@ Dr. Interest payable[l] 50,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-pxhynz">
 
 Bear Co. has a \$2,000,000, 8% note payable that it issued at par and that has five years remaining. Bear is not in financial difficulty. On January 1, Year 4, Bear and the lender agree to new terms, and Bear pays the lender a \$30,000 fee. Bear also pays its attorneys \$10,000 for their work on the new terms. Discounted at the original 8% effective rate, the cash flows under the new terms, including the fee, have a present value of \$1,750,000. The new note's fair value is \$1,820,000. What amount should Bear recognize as a gain on the change in terms?
 
@@ -1112,7 +1112,7 @@ Because Bear is not in financial difficulty, the 10% test decides between modifi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-qg72jb">
 
 Kodiak Corp. had \$1,000,000 face amount of convertible bonds outstanding with a carrying amount of \$1,020,000. Each \$1,000 bond converts into 25 shares of Kodiak's \$2 par common stock. To induce early conversion, Kodiak offered to pay \$50 in cash for each bond converted within 30 days. Holders of 800 bonds accepted the offer on a day when Kodiak's stock traded at \$45 per share, and the other holders kept their bonds. What amount should Kodiak recognize as induced conversion expense?
 

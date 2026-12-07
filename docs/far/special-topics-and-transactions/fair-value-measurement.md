@@ -20,7 +20,7 @@ Three features of the definition drive almost every exam question.
 
 **It is market-based, not entity-specific.** Fair value uses the assumptions that **market participants** would use in pricing the asset or liability, including assumptions about risk. Market participants are buyers and sellers in the principal (or most advantageous) market who are independent of the entity, knowledgeable, and able and willing to transact. What the entity itself intends to do with the asset does not matter.
 
-<MultipleChoice>
+<MultipleChoice id="q-g457yq">
 
 At December 31, Year 1, Panda Industries holds 500 units of a raw material that it needs to measure at fair value. The following prices per unit apply on that date:
 
@@ -57,7 +57,7 @@ When an entity buys an asset or takes on a liability, the price it pays or recei
 
 When another standard requires or permits an item to be measured at fair value at initial recognition and the transaction price differs from fair value, the difference is recognized in earnings, unless that standard says otherwise. A forced seller's discount, for example, does not lower the fair value of what the buyer bought: fair value is still the price an orderly sale would bring.
 
-<MultipleChoice>
+<MultipleChoice id="q-vqhdyc">
 
 Bear Co. made the following purchases. In which of them is the price Bear paid most likely to equal the fair value of the item bought at initial recognition?
 
@@ -82,7 +82,7 @@ Liabilities are rarely transferred, so a quoted transfer price is seldom availab
 
 Cub Entertainment has \$2,000,000 face amount of bonds outstanding, which it measures at fair value. At year-end the bonds trade actively among investors at 97, so their fair value is \$1,940,000, a Level 1 measurement. That Cub would have to pay 102 to call the bonds early, or the full face amount at maturity, does not change it.
 
-<MultipleChoice>
+<MultipleChoice id="q-8twvwj">
 
 On December 31, Year 2, Polar Co. has \$5,000,000 face amount of bonds payable outstanding, which it measures at fair value under the fair value option. On that date the bonds trade actively among investors at 96. Polar could retire the bonds early by paying the call price of 103, and the bonds' fair value at December 31, Year 1, was \$4,900,000. Polar's credit standing did not change during Year 2. What amount should Polar report as the fair value of the bonds at December 31, Year 2?
 
@@ -123,7 +123,7 @@ $$
 \text{Fair Value} = \$103 - \$1 \text{ (transport)} = \$102
 $$
 
-<MultipleChoice>
+<MultipleChoice id="q-3peetd">
 
 Polar Co. holds 1,000 units of a commodity that trades in two active markets. Market X has the greatest volume and level of activity for the commodity, so it is Polar's principal market. Per unit, the two markets show:
 
@@ -158,7 +158,7 @@ Grizzly Inc. owns land that it uses as a parking lot. As a parking lot, the land
 
 The highest and best use concept does not apply to financial assets or to liabilities.
 
-<MultipleChoice>
+<MultipleChoice id="q-9ecfkb">
 
 Grizzly Inc. owns land with a warehouse that it uses in its business; the property's carrying amount is \$900,000. Market participants would pay \$1,500,000 for the property in its current use. Zoning permits residential development, and market participants would pay \$2,000,000 for the land as a vacant residential site; demolishing the warehouse would cost \$200,000. If zoning permitted office towers, the land would sell for \$2,100,000, but no change in zoning is expected. Grizzly plans to keep using the warehouse. What is the fair value of the property?
 
@@ -187,7 +187,7 @@ The same logic applies to restrictions on sale. A restriction that is a characte
 
 Polar Co. holds 1,000,000 shares of a listed stock that closes at \$45 per share. Polar agreed to a 180-day lock-up when the shares were issued, and its block is large compared with the stock's daily trading volume. Fair value is still 1,000,000 × \$45 = **\$45,000,000**, with no discount for the block size or the lock-up.
 
-<MultipleChoice>
+<MultipleChoice id="q-v6ejuz">
 
 Polar Co. holds 400,000 shares of Kodiak Corp. common stock, which trades actively on a national exchange. Which of the following should Polar reflect in measuring the fair value of its shares?
 
@@ -232,7 +232,7 @@ $$
 
 Grizzly Inc. owns a specialized machine. A new equivalent machine costs \$200,000, and the existing machine has 40% of its useful life remaining, so fair value is approximately \$200,000 × 40% = \$80,000.
 
-<MultipleChoice>
+<MultipleChoice id="q-7urhht">
 
 Grizzly Inc. measures a specialized machine at fair value using the cost approach. Grizzly bought the machine six years ago for \$250,000, and its carrying amount is now \$140,000. A new machine with the same service capacity would cost \$300,000 today. Market participants would deduct \$90,000 for the existing machine's physical deterioration, \$20,000 for functional obsolescence, and \$10,000 for economic obsolescence. What is the fair value of the machine?
 
@@ -259,7 +259,7 @@ $$
 \text{Fair Value} = \$50{,}000 \times \frac{1 - (1.08)^{-5}}{0.08} = \$50{,}000 \times 3.99271 = \$199{,}636
 $$
 
-<MultipleChoice>
+<MultipleChoice id="q-q25waz">
 
 Panda Industries measures the fair value of a license using the income approach. The license is expected to generate cash flows of \$40,000 at the end of each of the next 4 years. Market participants would discount those cash flows at 10%, and Panda's own incremental borrowing rate is 8%. Present value factors for 4 periods are:
 
@@ -289,7 +289,7 @@ The patent example used one set of cash flows, the most likely amounts, discount
 
 Panda Industries expects a contract to pay it \$100,000, \$200,000, or \$400,000 in one year, with probabilities of 20%, 50%, and 30%. The expected cash flow is \$20,000 + \$100,000 + \$120,000 = \$240,000. If market participants would discount expected cash flows like these at 5%, the risk-free rate plus a risk premium, fair value is \$240,000 × 0.952381 = \$228,571. The most likely amount, \$200,000, plays no part in this technique.
 
-<MultipleChoice>
+<MultipleChoice id="q-8rsjjb">
 
 Kodiak Corp. measures the fair value of an investment using the expected present value technique. The investment will pay a single amount in two years, depending on market conditions: \$50,000 (20% probability), \$150,000 (60% probability), or \$300,000 (20% probability). Market participants would discount the expected cash flow at 8%, a rate that includes a risk premium; the risk-free rate is 4%. Present value factors for two periods are:
 
@@ -320,7 +320,7 @@ Techniques are applied consistently from period to period. A change in technique
 
 Grizzly Inc. has valued its investment in a private company's shares with market multiples. In Year 3, reliable forecasts become available, and Grizzly switches to a discounted cash flow model, which gives a fair value \$50,000 lower. The \$50,000 decline is part of Year 3's change in fair value; the Year 1 and Year 2 amounts stand.
 
-<MultipleChoice>
+<MultipleChoice id="q-3zd8q4">
 
 At December 31, Year 2, Polar Co. changed the technique it uses to measure the fair value of its investment in a private company's shares, from market multiples to a discounted cash flow model, because reliable long-term forecasts became available. The new technique gives a fair value \$300,000 lower than the old one would have. How should Polar account for the change?
 
@@ -365,7 +365,7 @@ The level depends on the **inputs**, not on the valuation approach. A DCF model 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="q-e89hb7">
 
 Panda Industries measures the fair value of a customer relationship intangible asset by discounting the cash flows it expects the relationship to generate. The projections rest on Panda's own forecasts of customer retention, which are significant to the measurement. Which valuation approach does Panda use, and in which level of the fair value hierarchy is the measurement classified, respectively?
 
@@ -388,7 +388,7 @@ The approach comes from the technique: converting future amounts to a single pre
 
 Fair value disclosures tell users how much judgment sits behind the numbers. For each class of assets and liabilities measured at fair value, an entity discloses the fair value and its level in the hierarchy. For Level 2 and Level 3 measurements, it describes the valuation techniques and inputs used, and any change in technique. Level 3 measurements get the most disclosure: entities give quantitative information about the significant unobservable inputs, and for recurring Level 3 measurements, public entities also provide a reconciliation of beginning to ending balances (purchases, sales, gains and losses, and transfers into or out of Level 3). For a nonrecurring measurement, such as an impaired asset written down to fair value, the entity also discloses the reason for the measurement.
 
-<MultipleChoice>
+<MultipleChoice id="q-74h9tw">
 
 Kodiak Corp., a public business entity, holds the following assets at fair value. For which of them must Kodiak disclose a reconciliation of the beginning and ending balances, showing purchases, sales, gains and losses, and transfers?
 
@@ -413,7 +413,7 @@ Some measurements that look like fair value are outside ASC 820. Share-based pay
 
 For investments in certain funds without readily determinable fair values, such as hedge funds and private equity funds, an entity may use the fund's **net asset value (NAV) per share** as a practical expedient. Investments measured this way are **not** classified within the fair value hierarchy.
 
-<MultipleChoice>
+<MultipleChoice id="q-nq9ey5">
 
 Kodiak Corp. measures the following investments at fair value at December 31, Year 1. Which measurement should Kodiak classify within Level 2 of the fair value hierarchy?
 
@@ -449,7 +449,7 @@ Dr. Notes payable[l]                      20,000
 
 The fair value of a liability reflects **nonperformance risk**, the risk that the obligation will not be paid, which includes the entity's own credit risk. So for a liability measured under the fair value option, the part of the change in fair value caused by **instrument-specific credit risk** (the entity's own credit standing) is reported in **other comprehensive income (OCI)**, not net income. Without that rule, a company whose credit was deteriorating would report a gain in earnings.
 
-<MultipleChoice>
+<MultipleChoice id="q-yn8aa9">
 
 On January 1, Year 1, Cub Entertainment issued a \$1,000,000 note payable at par and elected the fair value option for it. At December 31, Year 1, the note's fair value was \$940,000. Of the \$60,000 decline, \$25,000 resulted from a deterioration in Cub's own credit standing and the rest from a rise in market interest rates. What amount, if any, should Cub report as a gain on the note in net income for Year 1?
 
@@ -487,7 +487,7 @@ The option cannot be elected whenever the entity likes. It is chosen at specific
 
 Polar Co. buys 25% of Kodiak Corp. and gains significant influence. On that date it may elect the fair value option for the investment instead of the equity method. If it does not, it cannot switch to fair value a year later because Kodiak's shares have risen.
 
-<MultipleChoice>
+<MultipleChoice id="q-kssw49">
 
 Bear Co. is considering the fair value option for each of the following items, which it would elect when it first recognizes the item. For which of them may Bear elect the option?
 
@@ -504,7 +504,7 @@ The fair value option is available for most recognized financial assets and fina
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-snybsz">
 
 On January 1, Year 1, Bear Co. bought 10% of the voting stock of Polar Co. and measured it at fair value through net income. On July 1, Year 3, Bear bought another 20%, which gave it significant influence over Polar. Bear would like to measure its whole 30% interest at fair value instead of by the equity method. Which of the following is correct?
 
@@ -527,7 +527,7 @@ The fair value option is elected item by item at specified events: when an item 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="q-hzp96c">
 
 Grizzly Inc. holds 2,000 units of a commodity that trades in two active markets, East and West. Neither market is Grizzly's principal market. Grizzly bought the units for \$70 each. Per unit, the two markets show:
 
@@ -552,7 +552,7 @@ With no principal market, Grizzly uses the most advantageous market, the one tha
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-pysjqj">
 
 Bear Co. measures each of the following items at fair value. To which of them does the highest and best use concept apply?
 
@@ -569,7 +569,7 @@ Highest and best use is the use by market participants that is physically possib
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-s5fptt">
 
 Which of the following is a valuation technique within the income approach?
 
@@ -586,7 +586,7 @@ The income approach converts future amounts, such as cash flows or earnings, to 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-prf9zr">
 
 Bear Co. holds a five-year loan receivable from Panda Industries and elected the fair value option for it. Bear measures the loan by discounting its contractual cash flows at the Treasury yield curve plus the credit spread observed on Panda's actively traded bonds. The measurement also includes a small adjustment, based on Bear's own estimate, for the loan's lower liquidity; that adjustment is not significant to the measurement. Bear's own borrowing rate is 7%. In which level of the fair value hierarchy should Bear classify the measurement?
 
@@ -603,7 +603,7 @@ Bear uses an income approach technique, and the level comes from its inputs. A m
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-xbnsfh">
 
 Kodiak Corp. made each of the following measurements during Year 2. Which of them is a nonrecurring fair value measurement under ASC 820, for which Kodiak must disclose the reason for the measurement?
 
@@ -620,7 +620,7 @@ ASC 820 applies wherever another standard calls for fair value, with exceptions:
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="q-z234v9">
 
 Grizzly Inc. holds a \$500,000 note receivable from Kodiak Corp. and elected the fair value option for it when it acquired the note. During Year 2, the note's fair value fell from \$500,000 to \$470,000. Of the \$30,000 decline, \$18,000 resulted from a deterioration in Kodiak's credit standing and the rest from a rise in market interest rates. What amount, if any, should Grizzly report as a loss on the note in net income for Year 2?
 

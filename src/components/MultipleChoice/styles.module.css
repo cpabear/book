@@ -56,6 +56,7 @@
   --mc-border-light: var(--ds-gray-100);
   --mc-text: var(--ds-gray-900);
   --mc-text-muted: var(--ds-gray-400);
+  --mc-text-quiet: #6b7280; /* 4.8:1 on white, for small text that must be read */
   --mc-accent: var(--ds-blue-600);
 
   --mc-font-ui: var(--ifm-font-family-base);
@@ -113,9 +114,15 @@
 }
 
 /* Hidden when the reader turns practice questions off in the reader
-   settings panel (src/components/ReaderSettings). */
-:global([data-questions="hidden"]) .cardShell {
+   settings panel (src/components/ReaderSettings), unless a link points to
+   this question (its ID is the URL's #fragment). */
+:global([data-questions="hidden"]) .cardShell:not(:target) {
   display: none;
+}
+
+/* A link to the question lands with the card's top just below the navbar. */
+.cardShell {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
 }
 
 /* Header */
@@ -145,6 +152,23 @@
   width: 1em; /* 13px */
   height: 1em;
   flex-shrink: 0;
+}
+
+/* The question's ID beside the badge: quiet, and a link to the question
+   itself, so a reader can copy it or cite the ID. */
+/* (Doubled class to outrank the chapter's underlined links.) */
+.header .idLink {
+  font-size: 0.8571em; /* 12px */
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--mc-text-quiet);
+  text-decoration: none;
+}
+
+.header .idLink:hover {
+  color: var(--mc-text);
+  text-decoration: underline;
+  text-decoration-color: currentColor;
 }
 
 .headerRetryBtn {
@@ -615,6 +639,7 @@
   --mc-border-light: #232323;
   --mc-text: #e0e0e0;
   --mc-text-muted: #808080;
+  --mc-text-quiet: #8c8c8c; /* 5.6:1 on the dark page */
 }
 
 /* Dark-mode stripe tint (set on the shell, which owns the elevation). */
