@@ -253,10 +253,10 @@ Under the net method, purchases and payables are recorded net of the discount, \
 
 <MultipleChoice id="q-urhqeh">
 
-Bear Co. pays many of its suppliers through a supplier finance program. A bank pays each invoice Bear confirms early, at a discount the supplier bears, and Bear pays the bank the full invoice amount on the original due date, 60 days after purchase. Confirmed invoices of \$400,000 are unpaid at December 31, Year 1. Which of the following does ASC 405-50 require of Bear for this program?
+Bear Co. pays many of its suppliers through a supplier finance program. A bank pays each invoice Bear confirms early, at a discount the supplier bears, and Bear pays the bank the full invoice amount on the original due date, 60 days after purchase. Confirmed invoices of \$400,000 are unpaid at December 31, Year 1. Which of the following does U.S. GAAP require of Bear for this program?
 
 - [o] Disclosing the program's key terms and the \$400,000 outstanding at year-end
-  > ASC 405-50 is a disclosure standard. The buyer discloses the program's key terms, the amount outstanding and where it is presented, and an annual rollforward of that amount.
+  > The guidance on supplier finance programs (ASC 405-50) only adds disclosures. The buyer discloses the program's key terms, the amount outstanding and where it is presented, and an annual rollforward of that amount.
 - Reclassifying the \$400,000 from accounts payable to short-term bank borrowings
   > ASC 405-50 does not change how the buyer presents the obligation. It adds disclosures, including the balance sheet line where the amount appears.
 - Recording the \$400,000 at the discounted amount the bank paid the suppliers
@@ -332,7 +332,7 @@ At December 31, Year 1, Kodiak Corp.'s accounts payable control account shows \$
 - \$300,000
   > This leaves out the goods shipped FOB shipping point. Title passed to Kodiak when the seller shipped them on December 28, so Kodiak owes for them at year-end.
 - \$310,000
-  > This nets the \$10,000 of debit balances against the payables. Vendors that owe Kodiak refunds are not creditors, so their balances are reported as a receivable, not deducted from accounts payable.
+  > This nets the \$10,000 of debit balances against the payables (\$300,000 - \$10,000 + \$20,000). Vendors that owe Kodiak refunds are not creditors, so their balances are reported as a receivable, not deducted from accounts payable.
 - [o] \$320,000
   > The \$300,000 of credit balances plus the \$20,000 of goods shipped FOB shipping point, which Kodiak owned and owed for at year-end.
 - \$335,000
@@ -897,7 +897,7 @@ For many years, Grizzly Inc. has paid employees who lose their jobs in a plant c
 - \$0
   > This waits until employees are notified. That rule applies to one-time benefits under ASC 420; severance under an established practice is accrued when it is probable and reasonably estimable.
 - \$72,000
-  > This spreads the severance over the five months to the closing date, as ASC 420 does for one-time benefits that require service beyond the minimum retention period. Severance under an established practice is accrued in full once it is probable and estimable.
+  > This spreads the severance over the five months to the closing date (\$180,000 × 2/5), as ASC 420 does for one-time benefits that require service beyond the minimum retention period. Severance under an established practice is accrued in full once it is probable and estimable.
 - \$90,000
   > This accrues the one-time bonus instead of the severance, applying each rule to the wrong benefit. The bonus is not a liability until it is communicated, while the severance is accrued now.
 - [o] \$180,000
@@ -1253,7 +1253,7 @@ Vested vacation and vested sick pay meet all four conditions for accrual, so bot
 
 On December 31, Year 1, Panda Industries closed a regional office and stopped using a non-cancelable data service contract for it, which now provides no economic benefit. Three annual payments of \$40,000 remain, due each December 31 from Year 2 through Year 4. Panda also expects to pay \$30,000 in March, Year 2, to move the office's equipment to another site. Panda's credit-adjusted risk-free rate is 7%.
 
-| Present value of \$1 for 3 periods at 7% | Factor |
+| Present value of an annuity of \$1, 3 periods at 7% | Factor |
 |---|---:|
 | Ordinary annuity | 2.624316 |
 | Annuity due | 2.808018 |

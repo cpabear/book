@@ -63,7 +63,7 @@ The contract is noncancelable, was negotiated as part of the supplier's financin
 
 <MultipleChoice id="q-7v7scb">
 
-At December 31, Year 1, Grizzly Inc. has four unrecorded take-or-pay contracts with suppliers. Which of them must Grizzly disclose as an unconditional purchase obligation under ASC 440?
+At December 31, Year 1, Grizzly Inc. has four unrecorded take-or-pay contracts with suppliers. Which of them must Grizzly disclose as an unconditional purchase obligation?
 
 - A noncancelable contract with 8 months left, negotiated so the supplier could finance its plant
   > The remaining term must be more than one year. With 8 months left, the contract falls outside the disclosure requirement for unconditional purchase obligations.
@@ -367,7 +367,7 @@ On January 1, Year 1, Kodiak Corp. sold 200 e-bikes for \$2,700 each. The price 
 - \$459,000
   > This defers all of the maintenance plan's share of the price. One of the plan's three years passed in Year 1, so a third of its share is earned.
 - \$480,000
-  > This deducts the plan's full \$450 standalone price from the \$2,700 price. The discount in the bundle is shared by the e-bike and the plan in proportion to their standalone selling prices.
+  > This gives the plan its full \$450 standalone price and the e-bike the other \$2,250, then earns a third of the plan: 200 × (\$2,250 + \$150). The discount in the bundle is shared by the e-bike and the plan in proportion to their standalone selling prices.
 - [o] \$486,000
   > Each e-bike's \$2,295 share is revenue at the sale, and a third of each plan's \$405 share, \$135, is earned in Year 1: 200 × \$2,430.
 - \$540,000

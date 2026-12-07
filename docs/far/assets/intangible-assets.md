@@ -224,7 +224,7 @@ On January 1, Year 1, Grizzly Inc. bought a patent for \$90,000 and began amorti
 - [o] \$28,000
   > The patent is written down to its \$35,000 fair value at December 31, Year 4, and Year 5 amortization of \$7,000 (\$35,000 ÷ 5) leaves \$28,000.
 - \$36,000
-  > This writes the patent down to its \$45,000 of undiscounted cash flows. Those cash flows only decide whether the patent is impaired; the write-down is to fair value.
+  > This writes the patent down to its \$45,000 of undiscounted cash flows and amortizes \$9,000 (\$45,000 ÷ 5) in Year 5. Those cash flows only decide whether the patent is impaired; the write-down is to fair value.
 - \$48,000
   > This writes the patent back up to its recovered fair value. Under U.S. GAAP, an impairment loss on an intangible held for use is never reversed.
 
@@ -463,11 +463,11 @@ On January 1, Year 1, Kodiak Corp. bought a 10-year franchise for an initial fee
 Kodiak amortizes the franchise on a straight-line basis over its term. What amount should Kodiak report for the franchise, net of accumulated amortization, in its December 31, Year 1, balance sheet?
 
 - \$29,809
-  > This records only the present value of the note (\$33,121) and amortizes it. The \$20,000 paid at signing is part of the franchise's cost too.
+  > This records only the present value of the note (\$33,121) and amortizes it over 10 years: \$33,121 - \$3,312 = \$29,809. The \$20,000 paid at signing is part of the franchise's cost too.
 - [o] \$47,809
   > The franchise costs \$53,121 (\$20,000 + \$10,000 × 3.312127), and a year of amortization over 10 years (\$5,312) leaves \$47,809.
 - \$50,194
-  > This uses the annuity due factor. The first installment is due at the end of the first year, December 31, Year 1, so the installments are an ordinary annuity.
+  > This uses the annuity due factor: \$20,000 + (\$10,000 × 3.577097) = \$55,771, less \$5,577 of amortization. The first installment is due at the end of the first year, December 31, Year 1, so the installments are an ordinary annuity.
 - \$54,000
   > This records the franchise at the \$60,000 total of the payments. A non-interest-bearing note is recorded at its present value; the \$6,879 difference is interest, recognized over the four years of the note.
 

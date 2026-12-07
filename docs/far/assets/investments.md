@@ -232,7 +232,7 @@ On January 1, Year 1, Panda Industries bought \$400,000 face amount of 6% bonds 
 - \$414,184
   > This is amortized cost before the allowance. Held-to-maturity securities are reported net of an allowance for lifetime expected credit losses, recorded through net income.
 - \$416,452
-  > This adds the \$3,134 of amortization to the price, as if the bonds had been bought at a discount. A premium is amortized down toward the \$400,000 face amount.
+  > This adds the \$3,134 of amortization to the price, as if the bonds had been bought at a discount (\$417,318 + \$3,134 - \$4,000). A premium is amortized down toward the \$400,000 face amount.
 
 Held-to-maturity securities are reported at amortized cost less an allowance for lifetime expected credit losses. Year 1 interest income is \$417,318 × 5% = \$20,866, and the cash interest is \$400,000 × 6% = \$24,000, so \$3,134 of premium is amortized and amortized cost is \$414,184. Less the \$4,000 allowance, the bonds are reported at \$410,184. The \$405,000 fair value is not used, because held-to-maturity securities are not remeasured to fair value.
 
@@ -256,9 +256,9 @@ The bond is reported at its \$98,000 fair value. The next year, interest income 
 On January 1, Year 1, Panda Industries bought \$500,000 face amount of 5% bonds that pay interest each December 31 and mature on December 31, Year 5. Panda paid \$478,938, a price that yields 6%, and classified the bonds as available-for-sale. At December 31, Year 1, the bonds' fair value was \$490,000, and Panda expects no credit losses. Panda uses the effective interest method. What amount should Panda report as an unrealized holding gain in other comprehensive income for Year 1?
 
 - \$6,062
-  > This applies the 6% yield to the \$500,000 face amount, giving \$30,000 of interest income and \$5,000 of amortization. The yield is applied to the bonds' carrying amount, \$478,938.
+  > This applies the 6% yield to the \$500,000 face amount, giving \$30,000 of interest income, \$5,000 of amortization, and an amortized cost of \$483,938. The yield is applied to the bonds' carrying amount, \$478,938.
 - \$6,850
-  > This amortizes the \$21,062 discount on a straight-line basis (\$4,212 a year). Panda uses the effective interest method, which amortizes \$3,736 in Year 1.
+  > This amortizes the \$21,062 discount on a straight-line basis (\$4,212 a year), for an amortized cost of \$483,150. Panda uses the effective interest method, which amortizes \$3,736 in Year 1.
 - [o] \$7,326
   > Interest income of \$28,736 less \$25,000 of cash interest amortizes \$3,736 of the discount, so amortized cost is \$482,674, and fair value exceeds it by \$7,326.
 - \$11,062

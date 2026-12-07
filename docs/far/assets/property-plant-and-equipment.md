@@ -440,7 +440,7 @@ On April 1, Year 1, Kodiak Corp. bought a machine for \$120,000. The machine has
 - \$28,800
   > This takes a full year of depreciation in Year 1 (\$48,000). The machine was in service for only nine months of Year 1, so Year 1 depreciation is \$36,000, and Year 2 starts from a higher book value.
 - \$30,240
-  > This subtracts the salvage value before applying the rate. The declining balance rate applies to the full book value; salvage value only sets the floor the book value cannot go below.
+  > This subtracts the salvage value before applying the rate: Year 1 becomes \$32,400 (\$108,000 × 40% × 9/12), and Year 2 becomes (\$108,000 - \$32,400) × 40% = \$30,240. The declining balance rate applies to the full book value; salvage value only sets the floor the book value cannot go below.
 - [o] \$33,600
   > Year 1 depreciation is \$36,000 (\$120,000 × 40% × 9/12), so book value at January 1, Year 2, is \$84,000, and Year 2 depreciation is \$84,000 × 40%.
 
@@ -467,9 +467,9 @@ Kodiak Corp. depreciates its fleet of delivery trucks by the composite method at
 - [o] \$0
   > Under composite depreciation, no gain or loss is recognized when an individual asset is retired. The difference between the truck's cost and the proceeds goes to accumulated depreciation.
 - \$10,000
-  > This computes the truck's own book value from its four-year life and salvage value (\$40,000 - \$18,000 = \$22,000). The group is depreciated as a whole, so no book value is tracked for one truck.
+  > This computes the truck's own book value from its four-year life and salvage value: two years at \$9,000 ((\$40,000 - \$4,000) ÷ 4) leave \$22,000, and \$22,000 - \$12,000 = \$10,000. The group is depreciated as a whole, so no book value is tracked for one truck.
 - \$13,600
-  > This applies the composite rate to the truck alone for two years, giving a book value of \$25,600. Composite depreciation does not track individual book values, so no loss is measured.
+  > This applies the composite rate to the truck alone for two years (\$40,000 × 18% × 2 = \$14,400), giving a book value of \$25,600 and a loss of \$13,600. Composite depreciation does not track individual book values, so no loss is measured.
 - \$28,000
   > This is cost less proceeds, with no allowance for depreciation. Under the composite method, that \$28,000 is debited to accumulated depreciation, not to a loss.
 
@@ -661,7 +661,7 @@ The warehouse was still unsold at December 31, Year 2. What amount should Polar 
 - \$450,000
   > This keeps the September 30 write-down in place. An asset held for sale is remeasured at each reporting date, and an increase in fair value less costs to sell is recognized up to the losses previously recognized.
 - \$480,000
-  > This keeps depreciating the warehouse through December 31 (\$900,000 - \$420,000). Depreciation stops when an asset is classified as held for sale, so the carrying amount on September 30 was \$490,000.
+  > This keeps depreciating the warehouse through December 31, for accumulated depreciation of \$420,000 (\$380,000 + \$40,000) and a carrying amount of \$480,000. Depreciation stops when an asset is classified as held for sale, so the carrying amount on September 30 was \$490,000.
 - [o] \$490,000
   > The warehouse was written down by \$40,000, from \$490,000 to \$450,000, on September 30. The year-end recovery can be recognized only up to that \$40,000 loss.
 - \$500,000
@@ -911,13 +911,13 @@ Under the units-of-production method, the rate is (\$90,000 - \$10,000) ÷ 200,0
 On January 1, Year 2, Grizzly Inc. bought an aircraft for \$10,000,000 and depreciates it by components, using the straight-line method. Of the cost, \$7,000,000 is for the airframe, which has a 20-year useful life and a \$1,000,000 salvage value, and \$3,000,000 is for the engines, which have a five-year useful life and no salvage value. What amount should Grizzly report as depreciation expense on the aircraft for Year 2?
 
 - \$450,000
-  > This depreciates the whole aircraft over the airframe's 20-year life. Under component depreciation, the engines are depreciated separately over their shorter five-year life.
+  > This depreciates the whole aircraft over the airframe's 20-year life: (\$10,000,000 - \$1,000,000) ÷ 20. Under component depreciation, the engines are depreciated separately over their shorter five-year life.
 - [o] \$900,000
   > The airframe's \$6,000,000 depreciable base over 20 years (\$300,000) plus the engines' \$3,000,000 over five years (\$600,000).
 - \$950,000
-  > This ignores the airframe's \$1,000,000 salvage value. Depreciation is based on cost less salvage value, so the airframe's base is \$6,000,000.
+  > This ignores the airframe's \$1,000,000 salvage value (\$7,000,000 ÷ 20 = \$350,000, plus \$600,000 for the engines). Depreciation is based on cost less salvage value, so the airframe's base is \$6,000,000.
 - \$1,800,000
-  > This depreciates the whole aircraft over the engines' five-year life. Under component depreciation, each significant part is depreciated over its own life.
+  > This depreciates the whole aircraft over the engines' five-year life: (\$10,000,000 - \$1,000,000) ÷ 5. Under component depreciation, each significant part is depreciated over its own life.
 
 Component depreciation depreciates each significant part of an asset separately. The airframe's depreciation is (\$7,000,000 - \$1,000,000) ÷ 20 = \$300,000, and the engines' is \$3,000,000 ÷ 5 = \$600,000, for a total of \$900,000.
 
@@ -949,7 +949,7 @@ On September 30, Year 2, Grizzly Inc. classified a machine as held for sale, mee
 - \$20,000
   > This keeps depreciating the machine for October through December (\$10,000), lowering its carrying amount to \$240,000. Depreciation stops when an asset is classified as held for sale.
 - \$25,000
-  > This is the drop in fair value since September 30. The machine was never written up to \$260,000; it stayed at its \$250,000 carrying amount, the lower amount, until year-end.
+  > This is the drop in fair value since September 30 (\$270,000 - \$245,000). The machine was never written up to \$260,000; it stayed at its \$250,000 carrying amount, the lower amount, until year-end.
 - [o] \$30,000
   > The machine stayed at its \$250,000 carrying amount on September 30 and stopped being depreciated. At year-end, fair value less costs to sell is \$220,000, so it is written down by \$30,000.
 

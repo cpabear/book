@@ -242,11 +242,11 @@ What amount did Panda receive for the bonds?
 - \$200,000
   > This treats the bonds as issued at par, which happens only when the coupon rate equals the market rate. Both the face amount and the coupons are discounted at the 8% market rate, and a 10% coupon makes the bonds worth more than face.
 - \$215,971
-  > This uses annual factors (8% for five periods) and a \$20,000 annual coupon. Interest is paid semiannually, so the bonds have 10 periods at 4%, with a \$10,000 coupon each period.
+  > This uses annual factors (8% for five periods) and a \$20,000 annual coupon: \$200,000 × 0.680583 + \$20,000 × 3.992710 = \$215,971. Interest is paid semiannually, so the bonds have 10 periods at 4%, with a \$10,000 coupon each period.
 - [o] \$216,222
   > The face amount is worth \$135,113 (\$200,000 × 0.675564) and the ten \$10,000 coupons \$81,109 (\$10,000 × 8.110896), both discounted at 4% per half-year.
 - \$219,466
-  > This values the coupons with the annuity due factor, as if each were paid at the start of a period. Bond interest is paid at the end of each period, so the ordinary annuity factor applies.
+  > This values the coupons with the annuity due factor, as if each were paid at the start of a period: \$135,113 + \$10,000 × 8.435332 = \$219,466. Bond interest is paid at the end of each period, so the ordinary annuity factor applies.
 
 With semiannual payments, the 8% market rate becomes 4% per period over 10 periods, and each coupon is \$200,000 × 10% ÷ 2 = \$10,000. The issue price is the present value of the face amount plus the present value of the coupons: \$135,113 + \$81,109 = \$216,222. The 10% coupon is above the 8% market rate, so the bonds sell at a premium of \$16,222:
 
@@ -287,11 +287,11 @@ What amount should Kodiak report as the carrying amount of the bonds immediately
 - [o] \$337,639
   > The bonds sell for \$345,639 (\$400,000 × 0.456387 + \$12,000 × 13.590326), and the \$8,000 of issue costs is deducted directly from that carrying amount.
 - \$344,162
-  > This values the coupons with the annuity due factor, as if each were paid at the start of a period. Bond interest is paid at the end of each period, so the ordinary annuity factor applies.
+  > This values the coupons with the annuity due factor, as if each were paid at the start of a period, before deducting the issue costs: \$182,555 + \$169,607 (\$12,000 × 14.133939) - \$8,000 = \$344,162. Bond interest is paid at the end of each period, so the ordinary annuity factor applies.
 - \$345,639
   > This is the issue price before issue costs. Debt issue costs are presented as a direct deduction from the carrying amount of the debt, like a discount, not as a separate asset.
 - \$392,000
-  > This treats the bonds as issued at par. The 6% coupon is below the 8% market rate, so the bonds sell at a discount: both the face amount and the coupons are discounted at the market rate.
+  > This treats the bonds as issued at par and deducts the issue costs (\$400,000 - \$8,000). The 6% coupon is below the 8% market rate, so the bonds sell at a discount: both the face amount and the coupons are discounted at the market rate.
 
 The issue price is the present value of the face amount plus the present value of the 20 semiannual coupons of \$12,000 (\$400,000 × 6% ÷ 2), both at the market rate of 4% per half-year: \$182,555 + \$163,084 = \$345,639. Debt issue costs reduce the carrying amount, so the bonds start at \$345,639 - \$8,000 = \$337,639. The discount and the issue costs are both amortized to interest expense by the effective interest method, at a rate a little above 4% per half-year.
 
@@ -938,11 +938,11 @@ On July 1, Year 4, immediately after an interest payment, the holders of all \$5
 - [o] \$413,000
   > Polar moves the bonds' \$488,000 carrying amount (\$500,000 - \$12,000) into equity: \$75,000 to common stock for the par value of the 15,000 shares and \$413,000 to additional paid-in capital.
 - \$425,000
-  > This moves the \$500,000 face amount into equity and ignores the unamortized discount. The amount transferred is the carrying amount of the bonds.
+  > This moves the \$500,000 face amount into equity and ignores the unamortized discount: \$500,000 - \$75,000 = \$425,000. The amount transferred is the carrying amount of the bonds.
 - \$488,000
   > This credits the whole carrying amount to additional paid-in capital. The \$75,000 par value of the 15,000 shares issued goes to common stock.
 - \$525,000
-  > This measures the shares at their \$600,000 market value, which would require recognizing a loss. A conversion under the original terms is recorded at the bonds' carrying amount, with no gain or loss.
+  > This measures the 15,000 shares at their \$600,000 market value (15,000 × \$40) and credits \$600,000 - \$75,000 = \$525,000, which would require recognizing a loss. A conversion under the original terms is recorded at the bonds' carrying amount, with no gain or loss.
 
 When convertible bonds are converted under their original terms, the issuer removes the bonds' carrying amount, including any unamortized discount or premium, and records the shares at that amount. No gain or loss is recognized, and the stock's market price is not used. Polar issues 500 × 30 = 15,000 shares with a par value of \$75,000, so additional paid-in capital is \$488,000 - \$75,000 = \$413,000.
 
@@ -965,7 +965,7 @@ Kodiak Corp. had \$2,000,000 face amount of convertible bonds outstanding with a
 - [o] \$300,000
   > The holders received 10,000 shares more than the original terms required (2,000 bonds × 5 shares), and those shares were worth \$30 each when the holders accepted.
 - \$700,000
-  > This compares the \$2,700,000 fair value of all 90,000 shares issued with the bonds' face amount. The expense is only the fair value of what was transferred beyond the shares issuable under the original terms.
+  > This compares the \$2,700,000 fair value of all 90,000 shares issued (90,000 × \$30) with the bonds' \$2,000,000 face amount. The expense is only the fair value of what was transferred beyond the shares issuable under the original terms.
 - \$750,000
   > This compares the fair value of all 90,000 shares issued with the bonds' \$1,950,000 carrying amount, as if the conversion were a settlement at a loss. Only the sweetener is expensed.
 
@@ -1038,9 +1038,9 @@ On October 1, Year 1, Panda Industries issued \$600,000 of 10-year, 7% bonds dat
 - [o] \$11,185
   > Three months of interest at the 8% yield on the \$559,229 carrying amount: \$559,229 × 4% × 3/6.
 - \$12,000
-  > This applies the 8% yield to the \$600,000 face amount. The effective interest method applies it to the carrying amount.
+  > This applies the 8% yield to the \$600,000 face amount for three months: \$600,000 × 8% × 3/12 = \$12,000. The effective interest method applies it to the carrying amount.
 - \$22,369
-  > This is a full six months of interest. Only October through December falls in Year 1.
+  > This is a full six months of interest: \$559,229 × 4% = \$22,369. Only October through December falls in Year 1.
 
 The bonds were outstanding for three months of Year 1, half of the first semiannual period. Interest expense is \$559,229 × 4% × 3/6 = \$11,185. Of that, \$10,500 (\$600,000 × 7% × 3/12) is interest payable at year-end, and \$685 amortizes the discount:
 
@@ -1060,11 +1060,11 @@ Polar Co.'s loan agreement requires a debt-to-equity ratio of no more than 1.5, 
 - [o] 1.47
   > Total liabilities are \$1,320,000, with the bonds at their \$940,000 net carrying amount, and \$1,320,000 ÷ \$900,000 = 1.47.
 - 1.49
-  > This deducts the discount but not the debt issue costs. Issue costs are a direct deduction from the carrying amount of the bonds, so the balance sheet reports the bonds at \$940,000.
+  > This deducts the discount but not the debt issue costs, so the bonds are \$960,000 and total liabilities \$1,340,000: \$1,340,000 ÷ \$900,000 = 1.49. Issue costs are a direct deduction from the carrying amount of the bonds, so the balance sheet reports the bonds at \$940,000.
 - 1.51
-  > This adds the debt issue costs to the bonds instead of deducting them. Issue costs reduce the carrying amount, like a discount.
+  > This adds the debt issue costs to the bonds instead of deducting them, so the bonds are \$980,000 and total liabilities \$1,360,000: \$1,360,000 ÷ \$900,000 = 1.51. Issue costs reduce the carrying amount, like a discount.
 - 1.53
-  > This uses the bonds' \$1,000,000 face amount. The balance sheet reports the bonds net of the unamortized discount and issue costs, and the agreement uses balance sheet amounts.
+  > This uses the bonds' \$1,000,000 face amount, so total liabilities are \$1,380,000: \$1,380,000 ÷ \$900,000 = 1.53. The balance sheet reports the bonds net of the unamortized discount and issue costs, and the agreement uses balance sheet amounts.
 
 The agreement defines debt as total liabilities in the balance sheet, where the bonds appear at face value less the unamortized discount and the unamortized debt issue costs: \$1,000,000 - \$40,000 - \$20,000 = \$940,000. Total liabilities are \$300,000 + \$80,000 + \$940,000 = \$1,320,000, and \$1,320,000 ÷ \$900,000 = 1.47, within the 1.5 limit. Measured at face value, the ratio would be 1.53, and Polar would wrongly appear to be in violation. Net income does not enter this ratio.
 

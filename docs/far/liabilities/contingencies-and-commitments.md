@@ -20,7 +20,7 @@ Typical loss contingencies are pending or threatened litigation, actual or possi
 
 <MultipleChoice id="q-tez3jm">
 
-Bear Co. is preparing its financial statements for the year ended December 31, Year 1. Which of the following is a loss contingency that Bear must evaluate under ASC 450?
+Bear Co. is preparing its financial statements for the year ended December 31, Year 1. Which of the following is a loss contingency that Bear must evaluate for accrual or disclosure?
 
 - [o] A foreign government's threat to expropriate Bear's plant there
   > The threat is a condition that exists at year-end, and whether Bear loses the plant depends on a future event, the government's action. That is a loss contingency.
@@ -85,7 +85,7 @@ The treatment of gains and losses is deliberately asymmetric. A loss is accrued 
 
 <MultipleChoice id="q-hs5uqt">
 
-Under ASC 450, which of the following describes a future event that is reasonably possible?
+In accounting for contingencies, which of the following describes a future event that is reasonably possible?
 
 - The chance of the future event occurring is slight
   > This is the definition of remote. A remote loss is generally neither accrued nor disclosed, except for guarantees of the debts of others.
@@ -166,7 +166,7 @@ Bear Co. was sued in Year 1 over a contract dispute. At December 31, Year 1, cou
 - \$0; \$450,000
   > This uses the Year 3 settlement. It came after the Year 2 statements were issued, so Year 2 reports the \$400,000 best estimate, and the extra \$50,000 is a Year 3 loss.
 - \$200,000; \$200,000
-  > This accrues the minimum of the range in Year 1. A loss that is only reasonably possible is disclosed with its range, not accrued, even when a range is available.
+  > This accrues the minimum of the range in Year 1 and the rest of the \$400,000 estimate (\$400,000 - \$200,000) in Year 2. A loss that is only reasonably possible is disclosed with its range, not accrued, even when a range is available.
 - \$400,000; \$0
   > This reaches back to Year 1 with information from September, Year 2. The Year 1 statements were issued before the loss became probable, and their treatment was not an error.
 
