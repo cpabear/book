@@ -100,7 +100,9 @@
 .iconButton:focus-visible,
 .textButton:focus-visible,
 .suggestion:focus-visible,
-.chipButton:focus-visible,
+.reason:focus-visible,
+.feedbackClose:focus-visible,
+.feedbackSend:focus-visible,
 .chipRemove:focus-visible,
 .providerButton:focus-visible,
 .primaryButton:focus-visible,
@@ -446,79 +448,131 @@
   height: 1rem;
 }
 
+/* Thumbs down asks what was wrong, in a few quiet lines under the answer:
+   the reasons as text that fills in the text color once picked, and the
+   comment as one underlined line with Send beside it. Nothing here has the
+   gray fill of the message box, so it never reads as a second one. */
 .feedback {
-  margin-top: 0.35rem;
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+}
+
+.feedbackHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.35rem;
 }
 
 .feedbackPrompt {
-  margin: 0 0 0.45rem;
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
   font-size: 0.8125rem;
-  font-weight: 500;
+}
+
+.feedbackClose {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ifm-color-emphasis-600);
+  cursor: pointer;
+}
+
+.feedbackClose:hover {
+  color: var(--ifm-font-color-base);
+}
+
+.feedbackClose svg {
+  width: 0.95rem;
+  height: 0.95rem;
 }
 
 .reasons {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem;
-  margin-bottom: 0.5rem;
+  gap: 0.15rem 0.25rem;
+  margin: 0 0 0.6rem -0.55rem;
 }
 
-.chipButton {
-  padding: 0.3rem 0.7rem;
+.reason {
+  padding: 0.25rem 0.55rem;
   border: none;
   border-radius: 999px;
-  background: var(--ifm-color-emphasis-100);
+  background: transparent;
   color: var(--ifm-font-color-base);
   font: inherit;
   font-size: 0.8125rem;
   cursor: pointer;
-  transition: background-color var(--ifm-transition-fast);
+  transition:
+    background-color var(--ifm-transition-fast),
+    color var(--ifm-transition-fast);
 }
 
-[data-theme="dark"] .chipButton {
-  background: var(--ifm-color-emphasis-200);
+.reason:hover {
+  background: var(--ifm-color-emphasis-100);
 }
 
-.chipButton:hover {
-  background: var(--ifm-color-emphasis-200);
-}
-
-[data-theme="dark"] .chipButton:hover {
-  background: var(--ifm-color-emphasis-300);
-}
-
-.chipButton[aria-pressed="true"] {
+.reason[aria-pressed="true"] {
   background: var(--ifm-font-color-base);
   color: var(--cpab-page-background);
 }
 
+.commentRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+  transition: border-color var(--ifm-transition-fast);
+}
+
+.commentRow:focus-within {
+  border-bottom-color: var(--ifm-color-primary);
+}
+
 .feedbackComment {
-  display: block;
-  width: 100%;
-  padding: 0.5rem 0.7rem;
+  flex: 1;
+  min-width: 0;
+  padding: 0.35rem 0;
   border: none;
-  border-radius: 10px;
-  background: var(--ifm-color-emphasis-100);
+  background: transparent;
   color: var(--ifm-font-color-base);
   font: inherit;
   font-size: 0.8125rem;
-  resize: vertical;
-}
-
-[data-theme="dark"] .feedbackComment {
-  background: var(--ifm-color-emphasis-200);
 }
 
 .feedbackComment:focus {
-  outline: 1px solid var(--ifm-color-emphasis-400);
+  outline: none;
 }
 
-.feedbackButtons {
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  gap: 0.5rem;
-  margin-top: 0.5rem;
+.feedbackComment::placeholder {
+  color: var(--ifm-color-emphasis-600);
+}
+
+.feedbackSend {
+  flex: none;
+  padding: 0.35rem 0;
+  border: none;
+  background: transparent;
+  color: var(--ifm-color-primary);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.feedbackSend:disabled {
+  color: var(--ifm-color-emphasis-500);
+  cursor: default;
+}
+
+.feedbackSend:hover:not(:disabled) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .textButton {

@@ -531,15 +531,36 @@ function AnswerActions({ message }: { message: AssistantMessage }): React.JSX.El
 function FeedbackForm({ message }: { message: AssistantMessage }): React.JSX.Element {
   const [reason, setReason] = useState<string | null>(null);
   const [comment, setComment] = useState("");
+  const ready = Boolean(reason || comment.trim());
+  const send = () => {
+    if (!ready) return;
+    void rate(message.key, -1, {
+      reason: reason ?? undefined,
+      comment: comment.trim() || undefined,
+    });
+  };
   return (
     <div className={styles.feedback}>
-      <p className={styles.feedbackPrompt}>What was wrong with it?</p>
-      <div className={styles.reasons}>
+      <div className={styles.feedbackHeader}>
+        <p className={styles.feedbackPrompt} id={`feedback-${message.key}`}>
+          What was wrong with it?
+        </p>
+        <button
+          type="button"
+          className={styles.feedbackClose}
+          aria-label="Skip"
+          title="Skip"
+          onClick={() => closeFeedback(message.key)}
+        >
+          <X aria-hidden="true" />
+        </button>
+      </div>
+      <div className={styles.reasons} role="group" aria-labelledby={`feedback-${message.key}`}>
         {FEEDBACK_REASONS.map((item) => (
           <button
             key={item}
             type="button"
-            className={styles.chipButton}
+            className={styles.reason}
             aria-pressed={reason === item}
             onClick={() => setReason(reason === item ? null : item)}
           >
@@ -547,33 +568,23 @@ function FeedbackForm({ message }: { message: AssistantMessage }): React.JSX.Ele
           </button>
         ))}
       </div>
-      <textarea
-        className={styles.feedbackComment}
-        rows={2}
-        maxLength={LIMITS.comment}
-        placeholder="Add a comment (optional)"
-        value={comment}
-        onChange={(event) => setComment(event.target.value)}
-      />
-      <div className={styles.feedbackButtons}>
-        <button
-          type="button"
-          className={styles.textButton}
-          onClick={() => closeFeedback(message.key)}
-        >
-          Skip
-        </button>
-        <button
-          type="button"
-          className={styles.primaryButton}
-          disabled={!reason && !comment.trim()}
-          onClick={() =>
-            void rate(message.key, -1, {
-              reason: reason ?? undefined,
-              comment: comment.trim() || undefined,
-            })
-          }
-        >
+      <div className={styles.commentRow}>
+        <input
+          type="text"
+          className={styles.feedbackComment}
+          maxLength={LIMITS.comment}
+          placeholder="Add a comment (optional)"
+          aria-label="Comment"
+          value={comment}
+          onChange={(event) => setComment(event.target.value)}
+          onKeyDown={(event) => {
+            if (event.key === "Enter") {
+              event.preventDefault();
+              send();
+            }
+          }}
+        />
+        <button type="button" className={styles.feedbackSend} disabled={!ready} onClick={send}>
           Send
         </button>
       </div>
