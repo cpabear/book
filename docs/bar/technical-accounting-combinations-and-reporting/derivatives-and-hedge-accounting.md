@@ -56,7 +56,7 @@ The contract has an underlying (the price of wheat) and a notional amount (50,00
 
 <MultipleChoice id="q-5998dk">
 
-Which of the following must Bear Co. account for as a derivative, measured at fair value, under ASC 815?
+Which of the following must Bear Co. account for as a derivative, measured at fair value?
 
 - [o] A 90-day forward contract to sell euros at a fixed exchange rate
   > A currency forward has an underlying (the exchange rate) and a notional amount, costs nothing at inception, and can be settled net or by delivering a currency that is readily convertible to cash. It has all three characteristics of a derivative.
@@ -67,7 +67,7 @@ Which of the following must Bear Co. account for as a derivative, measured at fa
 - A contract to buy an office building at a fixed price in six months
   > The contract cannot be settled net, and a building is not readily convertible to cash, so it fails the net settlement test.
 
-A contract is a derivative only if it has an underlying and a notional amount (or a payment provision), requires no or little initial net investment, and can be settled net. The forward has all three. The note and the shares require a full initial investment, and the building contract cannot be settled net. Because Bear has not designated the forward as a hedge, every change in its fair value goes to earnings.
+A contract is a derivative only if it has an underlying and a notional amount (or a payment provision), requires no or little initial net investment, and can be settled net. The forward has all three. The note and the shares require a full initial investment, and the building contract cannot be settled net. Unless Bear designates the forward as a hedge, every change in its fair value goes to earnings.
 
 </MultipleChoice>
 
@@ -743,7 +743,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-k26q8f">
 
-Polar Inc. enters into four contracts, none of them traded on an exchange. Each has an underlying and a notional amount or payment provision, requires no initial net investment, and can be settled net in cash. Which contract is excluded from ASC 815 by the scope exception for underlyings specific to one of the parties?
+Polar Inc. enters into four contracts, none of them traded on an exchange. Each has an underlying and a notional amount or payment provision, requires no initial net investment, and can be settled net in cash. Which contract is excluded from derivative accounting by the scope exception for underlyings specific to one of the parties?
 
 - Payment tied to SOFR rising above 5%
   > SOFR is a market interest rate. The scope exception does not cover underlyings based on a market rate, price, or index, so this contract is a derivative.

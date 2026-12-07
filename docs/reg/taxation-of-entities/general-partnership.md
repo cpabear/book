@@ -76,20 +76,20 @@ The partnership's **inside basis** in contributed property is the partner's **ca
 
 These basis rules matter because outside basis decides how much loss a partner can deduct, whether a distribution is taxable, and the gain or loss when the partner sells the interest.
 
-<MultipleChoice id="q-hdhrju">
+<MultipleChoice id="q-fdd7qv">
 
-Sarah contributes land to Grizzly Partners, a general partnership, for a 25% interest in capital and profits. The land has an adjusted basis of \$30,000 and a fair market value of \$50,000, and it is subject to a \$20,000 mortgage that the partnership assumes. Grizzly Partners has no other liabilities, and Sarah's share of its liabilities is 25%. What is Sarah's basis in her partnership interest immediately after the contribution?
+Sarah contributes land to Grizzly Partners, a general partnership, for a 25% interest in capital and profits. The land has an adjusted basis of \$30,000 and a fair market value of \$50,000, and it is subject to a \$20,000 mortgage that the partnership assumes. Grizzly Partners has no other liabilities, and Sarah's share of its liabilities is 25%. Immediately after the contribution, what are Grizzly's basis in the land and Sarah's basis in her partnership interest, respectively?
 
-- \$10,000
-  > This subtracts the whole \$20,000 mortgage but forgets to add back Sarah's 25% share of it, \$5,000, which she still bears as a partner.
-- [o] \$15,000
-  > Her \$30,000 basis in the land, minus the \$20,000 mortgage she is relieved of, plus her \$5,000 share of the partnership's new liability.
-- \$30,000
-  > This ignores the mortgage. When the partnership assumes it, Sarah is relieved of \$20,000 of debt and takes on a \$5,000 share, and the net \$15,000 decrease is a deemed distribution that reduces her basis.
-- \$35,000
-  > This starts from the land's \$50,000 fair market value. A contribution is tax free under §721, so Sarah's basis carries over from the land's \$30,000 adjusted basis.
+- \$15,000; \$15,000
+  > This reduces the land's basis by the net debt Sarah shed, as if the partnership's basis in the land followed her outside basis. Grizzly takes the land at Sarah's \$30,000 adjusted basis; the mortgage affects only her outside basis.
+- [o] \$30,000; \$15,000
+  > Grizzly takes Sarah's \$30,000 carryover basis in the land. Her outside basis is \$30,000 - \$20,000 of debt relief + her \$5,000 share of the partnership's new liability = \$15,000.
+- \$30,000; \$30,000
+  > The land's basis is right, but this ignores the mortgage. Sarah is relieved of \$20,000 of debt and takes on a \$5,000 share, and the net \$15,000 decrease is a deemed cash distribution that reduces her outside basis.
+- \$50,000; \$15,000
+  > This gives the partnership a fair market value basis. Because the contribution is tax free under §721, Grizzly takes the land at Sarah's \$30,000 adjusted basis, which preserves the \$20,000 of built-in gain for later.
 
-Outside basis starts with the adjusted basis of the property contributed, \$30,000. The partnership's assumption of the \$20,000 mortgage is treated as a distribution of cash to Sarah, and her 25% share of the partnership's liability, \$5,000, as a contribution of cash. Her basis is \$30,000 - \$20,000 + \$5,000 = \$15,000. The net deemed distribution of \$15,000 does not exceed her \$30,000 basis, so she recognizes no gain. The partnership's inside basis in the land is \$30,000.
+Because the contribution is tax free under §721, Grizzly's inside basis in the land is Sarah's carryover basis, \$30,000, and her holding period carries over with it. Sarah's outside basis starts with the same \$30,000. The partnership's assumption of the \$20,000 mortgage is treated as a distribution of cash to her, and her 25% share of the partnership's liability, \$5,000, as a contribution of cash: \$30,000 - \$20,000 + \$5,000 = \$15,000. The net deemed distribution of \$15,000 does not exceed her \$30,000 basis, so she recognizes no gain. The mortgage changes her outside basis but not the partnership's basis in the land.
 
 </MultipleChoice>
 

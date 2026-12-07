@@ -906,13 +906,13 @@ What amount should Bear report as its lease liability on January 1, Year 1?
 - \$138,604
   > This leaves out the purchase option. The exercise price of an option the lessee is reasonably certain to exercise is a lease payment.
 - [o] \$150,486
-  > The payments at the CPI level at commencement (\$40,000 × 3.465106 = \$138,604) plus the \$15,000 exercise price discounted four periods (\$15,000 × 0.792094 = \$11,881).
+  > The payments at the CPI level at commencement (\$40,000 × 3.465106 = \$138,604.24) plus the \$15,000 exercise price discounted four periods (\$15,000 × 0.792094 = \$11,881.41), a total of \$150,485.65, or \$150,486 rounded.
 - \$153,604
   > This adds the \$15,000 exercise price without discounting it. Bear pays it at the end of Year 4, so it is included at its present value.
 - \$158,802
   > This uses the annuity due factor for the payments. Bear pays at the end of each year, so the ordinary annuity factor applies.
 
-Lease payments include fixed payments, variable payments that depend on an index or rate (measured at the index level at commencement), and the exercise price of a purchase option the lessee is reasonably certain to exercise. Expected future CPI increases are left out and recognized as they occur. The liability is \$138,604 + \$11,881 = \$150,486, discounted at the incremental borrowing rate because the implicit rate is not readily determinable. Because Bear is reasonably certain to buy the equipment, the lease is a finance lease, and the right-of-use asset is amortized over the equipment's useful life rather than the four-year term.
+Lease payments include fixed payments, variable payments that depend on an index or rate (measured at the index level at commencement), and the exercise price of a purchase option the lessee is reasonably certain to exercise. Expected future CPI increases are left out and recognized as they occur. The liability is \$138,604.24 + \$11,881.41 = \$150,485.65, or \$150,486 rounded, discounted at the incremental borrowing rate because the implicit rate is not readily determinable. Because Bear is reasonably certain to buy the equipment, the lease is a finance lease, and the right-of-use asset is amortized over the equipment's useful life rather than the four-year term.
 
 </MultipleChoice>
 

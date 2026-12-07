@@ -64,10 +64,10 @@ Bear Co. sponsors a defined benefit pension plan, and Polar Inc. sponsors a 401(
   > Both kinds of plan present a statement of net assets available for benefits, along with a statement of changes in net assets available for benefits.
 - The sponsor's net periodic pension cost for the year
   > Net periodic pension cost belongs in the sponsor's own financial statements under ASC 715. The plan's statements report on the plan as a separate entity.
-- [o] The actuarial present value of accumulated plan benefits
-  > A defined benefit plan promises a future benefit, so it reports the actuarial present value of accumulated plan benefits and the factors that changed it during the year.
 - A schedule of each participant's individual account balance
   > Neither plan's statements list individual account balances. In a defined contribution plan, each participant's benefit is simply the account balance, so there is no separate obligation to report.
+- [o] The actuarial present value of accumulated plan benefits
+  > A defined benefit plan promises a future benefit, so it reports the actuarial present value of accumulated plan benefits and the factors that changed it during the year.
 
 Both kinds of plan present a statement of net assets available for benefits and a statement of changes in net assets available for benefits. A defined benefit plan also reports its obligation: the actuarial present value of accumulated plan benefits at the beginning or end of the year, and the significant effects of the factors that changed it, presented as separate statements, combined with the other statements, or in the notes. A defined contribution plan has no such obligation, because each participant is entitled only to the balance in his or her account.
 
@@ -83,7 +83,7 @@ The Kodiak Corp. Pension Plan, a defined benefit plan, presents the actuarial pr
   > With benefit information as of January 1, Year 3, the plan also presents net assets at that date and the changes in net assets for Year 2, so the assets and the obligation are compared at the same date.
 - No other statements, because the beginning of the year is the preferred date
   > The end of the year is the preferred benefit date. A plan that uses the beginning of the year must add the prior year's statement of net assets and statement of changes in net assets.
-- A reconciliation of the funded status the sponsor reports under ASC 715
+- A reconciliation of the funded status the sponsor reports in its own statements
   > The sponsor's funded status under ASC 715 belongs in the sponsor's own financial statements. The plan's statements report on the plan as a separate entity.
 
 A defined benefit plan presents its accumulated plan benefit information as of either the beginning or the end of the plan year, and the end is preferred. If it uses the beginning, it must also present a statement of net assets as of that date and a statement of changes in net assets for the preceding year. Kodiak therefore adds net assets at January 1, Year 3 (the end of Year 2) and the changes in net assets for Year 2, so its net assets and its obligation can be compared at the same date.
@@ -195,7 +195,7 @@ At December 31, Year 2, the Panda Industries Pension Plan, a defined benefit pla
 |---|---:|
 | Contribution for Year 2 approved by Panda's board on December 10, Year 2, and paid February 15, Year 3 | \$400,000 |
 | Participant contributions withheld from December pay, sent to the plan January 5, Year 3 | 60,000 |
-| Excess of Panda's accrued pension cost under ASC 715 over its contributions to date | 250,000 |
+| Excess of Panda's accrued pension cost, in its own financial statements, over its contributions to date | 250,000 |
 | Contribution for Year 3 approved by Panda's board on January 20, Year 3 | 300,000 |
 
 What amount should the plan report as contributions receivable in its December 31, Year 2, statement of net assets available for benefits?
@@ -441,11 +441,11 @@ Based on the plan's own financial statements, what is the plan's funded status a
 - Underfunded by \$2,000,000
   > This uses the projected benefit obligation, which the sponsor uses in its own statements under ASC 715. The plan measures accumulated plan benefits, based on service and pay to date.
 - Underfunded by \$1,500,000
-  > This compares the obligation with net assets at the beginning of the year. The funded status compares the two amounts at the same date.
-- Overfunded by \$3,500,000
-  > This counts only the vested benefits. Accumulated plan benefits also include nonvested benefits.
+  > This compares the obligation with net assets at the beginning of the year: \$21,000,000 - \$22,500,000. The funded status compares the two amounts at the same date.
 - [o] Overfunded by \$1,500,000
   > Net assets of \$24,000,000 exceed accumulated plan benefits of \$22,500,000 (vested benefits of \$20,500,000 plus nonvested benefits of \$2,000,000) at the same date.
+- Overfunded by \$3,500,000
+  > This counts only the vested benefits: \$24,000,000 - \$20,500,000. Accumulated plan benefits also include nonvested benefits.
 
 The actuarial present value of accumulated plan benefits is the total of the three categories: \$11,000,000 + \$9,500,000 + \$2,000,000 = \$22,500,000. Comparing it with net assets available for benefits at the same date, December 31, Year 3, gives the funded status: \$24,000,000 - \$22,500,000, an overfunding of \$1,500,000. The projected benefit obligation belongs to the sponsor's own pension accounting, not to the plan's statements.
 
@@ -676,7 +676,7 @@ The Grizzly Inc. Pension Plan is a defined benefit pension plan. Which of the fo
   > The FASB removed this disclosure. Older materials still list it, but plans no longer identify investments that represent 5% or more of net assets.
 - How forfeited nonvested account balances are used or allocated
   > Forfeited account balances arise in defined contribution plans, which disclose how forfeitures are used. A defined benefit plan has no individual accounts to forfeit.
-- The pension cost and funded status the sponsor reports under ASC 715
+- The pension cost and funded status the sponsor reports in its own statements
   > Pension cost and the funded status on the sponsor's balance sheet belong in the sponsor's own financial statements. The plan reports on itself as a separate entity.
 - [o] The priority order of participants' claims if the plan terminates
   > A defined benefit plan discloses the priority order of participants' claims to plan assets on termination, along with the benefits guaranteed by the PBGC.
@@ -774,7 +774,7 @@ A defined benefit plan's accumulated plan benefit information, and the informati
 
 <MultipleChoice id="q-8h2xtg">
 
-The Grizzly Inc. Pension Plan, a defined benefit plan, reported employer contributions receivable of \$150,000 at December 31, Year 1, and \$200,000 at December 31, Year 2, each for a contribution Grizzly's board approved before year-end. During Year 2, the plan received \$1,000,000 in cash from Grizzly, including the \$150,000 owed at the end of Year 1. Grizzly's net periodic pension cost for Year 2 under ASC 715 was \$1,300,000. What amount should the plan report as employer contributions in its statement of changes in net assets available for benefits for Year 2?
+The Grizzly Inc. Pension Plan, a defined benefit plan, reported employer contributions receivable of \$150,000 at December 31, Year 1, and \$200,000 at December 31, Year 2, each for a contribution Grizzly's board approved before year-end. During Year 2, the plan received \$1,000,000 in cash from Grizzly, including the \$150,000 owed at the end of Year 1. Grizzly's net periodic pension cost for Year 2, in its own financial statements, was \$1,300,000. What amount should the plan report as employer contributions in its statement of changes in net assets available for benefits for Year 2?
 
 - \$850,000
   > This removes the \$150,000 that belonged to Year 1 but leaves out the \$200,000 owed for Year 2. On the accrual basis, a contribution is an addition when it is due, even though the cash arrives later.

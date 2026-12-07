@@ -54,11 +54,11 @@ Kodiak Ventures LP, a venture capital fund, sells stock of a portfolio company i
 - \$0; \$0
   > This waits for a distribution. A partner reports her share of the partnership's items in the year the partnership earns them, whether or not it distributes cash.
 - \$400,000; \$0
-  > This nets the fee against the gain at the fund level, as if both were part of ordinary business income. A venture fund's gain and its investment expenses are separately stated.
+  > This nets the fee against the gain at the fund level, as if both were part of ordinary business income: 5% × (\$10,000,000 - \$2,000,000) = \$400,000. A venture fund's gain and its investment expenses are separately stated, so the fee cannot reduce the gain.
 - [o] \$500,000; \$0
   > Sarah reports 5% of the \$10,000,000 gain as a long-term capital gain. Her \$100,000 share of the fee is an investment expense, which an individual cannot deduct.
 - \$500,000; \$100,000
-  > This deducts Sarah's share of the fee as if it were a business expense. A fund that invests is not in a trade or business, and individuals' investment expenses are not deductible.
+  > This deducts Sarah's share of the fee, 5% × \$2,000,000 = \$100,000, as if it were a business expense. A fund that invests is not in a trade or business, and individuals' investment expenses are not deductible.
 
 The fund is a partnership, so it pays no tax, and Sarah reports 5% of each item in the year the fund earns it, distribution or not. The \$10,000,000 gain keeps its character, so she reports a \$500,000 long-term capital gain. The management fee is a separately stated §212 investment expense; for an individual it would be a miscellaneous itemized deduction, which is permanently eliminated, so her \$100,000 share is not deductible and does not reduce the gain.
 
@@ -74,7 +74,7 @@ The startup that receives venture money is usually a **C corporation**, very oft
 - Accept institutional, foreign, and tax-exempt investors without passing taxable business income through to them
 - Qualify for the **qualified small business stock (QSBS)** exclusion of §1202, if its requirements are met. For stock acquired after July 4, 2025, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) allows a 50% exclusion after 3 years, 75% after 4 years, and 100% after 5 years, and it raised the per-company gain cap to \$15 million and the gross assets test to \$75 million (both indexed for inflation after 2026: \$15.48 million and \$77.39 million for 2027).
 
-Stock acquired before July 5, 2025, keeps the earlier rule: it must be held **more than 5 years** to qualify for any exclusion, and stock acquired after September 27, 2010, then gets a 100% exclusion. Any part of the gain that is not excluded is long-term capital gain taxed at a maximum rate of 28%.
+Stock acquired before July 5, 2025, keeps the earlier rule: it must be held **more than 5 years** to qualify for any exclusion, and stock acquired after September 27, 2010, then gets a 100% exclusion. Gain left in income only because the exclusion is 50% or 75% (stock acquired after July 4, 2025, and held three or four years) is taxed at a maximum rate of 28%. Gain above the per-company cap is ordinary long-term capital gain, taxed at the usual rates of up to 20%.
 
 <MultipleChoice id="q-rrjvmf">
 
@@ -85,7 +85,7 @@ On September 2, 2025, Sarah buys newly issued common stock of Cub Robotics Inc. 
 - [o] \$2,000,000
   > Stock acquired after July 4, 2025, and held at least 4 years qualifies for a 75% exclusion, so 25% of the \$8,000,000 gain, or \$2,000,000, is included.
 - \$4,000,000
-  > This applies the 50% exclusion for stock held at least 3 years. Sarah held the stock for more than 4 years, which raises the exclusion to 75%.
+  > This applies the 50% exclusion for stock held at least 3 years and includes 50% × \$8,000,000 = \$4,000,000. Sarah held the stock for more than 4 years, which raises the exclusion to 75%.
 - \$8,000,000
   > This applies the rule for stock acquired before July 5, 2025, which allows no exclusion unless the stock is held more than 5 years. Sarah bought after July 4, 2025.
 
@@ -129,11 +129,11 @@ Qualified small business stock must be stock of a C corporation, acquired at ori
 In 2015, Sarah paid \$1,200,000 for newly issued common stock of Cub Robotics Inc., a C corporation whose gross assets were \$30 million at the time. The stock is qualified small business stock, and Sarah has never sold any other Cub stock. In 2026 she sells all of it for \$21,200,000. What amount of her gain must Sarah include in gross income?
 
 - \$5,000,000
-  > This applies the \$15 million dollar cap, which covers only stock acquired after July 4, 2025. For Sarah's stock, the dollar cap is \$10 million.
+  > This applies the \$15 million dollar cap, which covers only stock acquired after July 4, 2025: \$20,000,000 - \$15,000,000 = \$5,000,000. For Sarah's stock, the dollar cap is \$10 million.
 - [o] \$8,000,000
   > The cap is the greater of \$10,000,000 or 10 × \$1,200,000 = \$12,000,000, so \$12,000,000 of the \$20,000,000 gain is excluded and \$8,000,000 is included.
 - \$10,000,000
-  > This applies the \$10 million dollar cap alone. The cap is the greater of that amount or 10 times Sarah's basis, which is \$12,000,000.
+  > This applies the \$10 million dollar cap alone: \$20,000,000 - \$10,000,000 = \$10,000,000. The cap is the greater of that amount or 10 times Sarah's basis, which is \$12,000,000.
 - \$20,000,000
   > This denies the exclusion because the gain exceeds the cap. The cap limits how much gain is excluded; gain up to the cap is still excluded.
 
@@ -225,9 +225,9 @@ On March 1, 2022, Derek buys newly issued common stock of Cub Robotics Inc. for 
 - [o] \$0
   > Derek acquired the stock before July 5, 2025, so he must hold it more than 5 years for any exclusion. He held it just over 4 years.
 - \$2,000,000
-  > This applies the 50% exclusion after 3 years, which is available only for stock acquired after July 4, 2025.
+  > This applies the 50% exclusion after 3 years (50% × \$4,000,000 = \$2,000,000), which is available only for stock acquired after July 4, 2025.
 - \$3,000,000
-  > This applies the 75% exclusion after 4 years, which is available only for stock acquired after July 4, 2025.
+  > This applies the 75% exclusion after 4 years (75% × \$4,000,000 = \$3,000,000), which is available only for stock acquired after July 4, 2025.
 - \$4,000,000
   > This gives the full exclusion that stock acquired before July 5, 2025, earns only after more than 5 years.
 
@@ -282,6 +282,6 @@ Ursa University, a private university exempt under Section 501(c)(3), earns the 
 - [o] Its share of the income of an LLC taxed as a partnership that sells robots
   > The LLC's business income passes through to its members, and making robots is unrelated to the university's exempt purpose, so the university's share is unrelated business taxable income.
 
-An exempt organization's investment income (dividends, interest, and gains on investment property) is generally excluded from unrelated business taxable income unless the investment is debt-financed. A partnership's items keep their character when they pass through, so the university's share of Kodiak Ventures' gain on portfolio stock is still an excluded gain. But when a partnership or LLC runs a business, the business income passes through too, and a business unrelated to the university's exempt purpose produces unrelated business taxable income. That is why tax-exempt investors prefer that the companies they back be C corporations, which keep business income at the corporate level.
+Unrelated business taxable income is income from a trade or business that an exempt organization regularly carries on and that is not substantially related to its exempt purpose. An exempt organization's investment income (dividends, interest, and gains on investment property) is generally excluded from it unless the investment is debt-financed. A partnership's items keep their character when they pass through, so the university's share of Kodiak Ventures' gain on portfolio stock is still an excluded gain. But when a partnership or LLC runs a business, the business income passes through too, and a business unrelated to the university's exempt purpose produces unrelated business taxable income. That is why tax-exempt investors prefer that the companies they back be C corporations, which keep business income at the corporate level.
 
 </MultipleChoice>

@@ -381,7 +381,7 @@ What is Grizzly's State B taxable income?
 - \$893,750
   > This apportions all \$3,250,000 of income, including the rent and dividends. Nonbusiness income is allocated to one state, not apportioned.
 - \$900,000
-  > This weights the three factors equally, (20% + 10% + 40%) ÷ 3 = 23.33%. State B double-weights sales, so the sales ratio counts twice and the sum is divided by four.
+  > This weights the three factors equally: (20% + 10% + 40%) ÷ 3 = 23.33%, and 23.33% × \$3,000,000 = \$700,000, plus the \$200,000 of rent. State B double-weights sales, so the sales ratio counts twice and the sum is divided by four.
 - [o] \$1,025,000
   > The apportionment percentage is (20% + 10% + 40% + 40%) ÷ 4 = 27.5%, so State B gets \$825,000 of business income, plus the \$200,000 of rent from property located there.
 

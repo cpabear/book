@@ -52,20 +52,20 @@ A company that is not a smaller reporting company includes in its annual filing 
 
 </MultipleChoice>
 
-<MultipleChoice id="q-fqbprh">
+<MultipleChoice id="q-9wkzdy">
 
-Polar Inc., an SEC registrant, completes a significant acquisition and must file pro forma financial information showing how the acquisition would have affected its historical financial statements. Which article of Regulation S-X sets the requirements for that pro forma information?
+Kodiak Corp., a smaller reporting company, files its annual report on Form 10-K for the fiscal year ended December 31, Year 3. Under Regulation S-X, for how many fiscal year-ends must the filing present balance sheets, and for how many fiscal years must it present statements of cash flows, respectively?
 
-- Article 3
-  > Article 3 sets which financial statements are required and for which periods. Pro forma information has an article of its own.
-- Article 8
-  > Article 8 covers the financial statements of smaller reporting companies, which may present two years of each statement instead of three.
-- Article 10
-  > Article 10 covers interim financial statements, such as those in Form 10-Q.
-- [o] Article 11
-  > Article 11 covers pro forma financial information, which is typically required after a significant acquisition.
+- One; one
+  > This assumes a smaller reporting company presents only the current year. Its relief reduces the income, comprehensive income, cash flow, and equity statements from three years to two; it still presents the prior year for comparison.
+- One; two
+  > This cuts the balance sheets to one year-end as well. Every registrant, including a smaller reporting company, presents balance sheets at the two most recent year-ends; the relief applies only to the other statements.
+- [o] Two; two
+  > Kodiak presents balance sheets at December 31, Year 2 and Year 3, and statements of cash flows for Years 2 and 3, the two years Article 8 allows a smaller reporting company.
+- Two; three
+  > This is the requirement for a registrant that is not a smaller reporting company. A smaller reporting company may present two years of the income, comprehensive income, cash flow, and equity statements instead of three.
 
-Regulation S-X governs the form and content of the financial statements filed with the SEC, and its articles divide the subject. Article 3 sets the statements and periods required, Article 8 gives smaller reporting companies their scaled requirements, Article 10 covers interim statements, and Article 11 covers pro forma financial information, which shows how a transaction such as a significant acquisition would have affected the historical statements.
+Regulation S-X generally requires balance sheets at the end of the two most recent fiscal years and statements of income, comprehensive income, cash flows, and changes in stockholders' equity for each of the three most recent fiscal years. Article 8 lets a smaller reporting company present two years of each of those statements instead of three. Its balance sheet requirement stays at two year-ends, so Kodiak presents balance sheets at December 31, Year 2 and Year 3, and statements of cash flows for Years 2 and 3.
 
 </MultipleChoice>
 
@@ -171,7 +171,7 @@ Do not confuse SEC MD&A with the MD&A that GASB requires state and local governm
 
 <MultipleChoice id="q-r4t59c">
 
-Bear Co., a large accelerated filer, is drafting management's discussion and analysis (MD&A) for its annual report on Form 10-K. Which of the following does Regulation S-K Item 303 require Bear to include in MD&A?
+Bear Co., a large accelerated filer, is drafting management's discussion and analysis (MD&A) for its annual report on Form 10-K. Which of the following does Regulation S-K require Bear to include in MD&A?
 
 - A five-year table of selected financial data
   > Selected financial data was Item 301, which the SEC has eliminated. It was never part of MD&A.
@@ -188,7 +188,7 @@ MD&A (Item 303) presents the company's financial condition and results through t
 
 <MultipleChoice id="q-qr3huu">
 
-Grizzly Inc., an SEC registrant, has material off-balance-sheet arrangements, including guarantees of its suppliers' bank loans. Under Regulation S-K Item 303 as currently in effect, where in its MD&A should Grizzly discuss these arrangements?
+Grizzly Inc., an SEC registrant, has material off-balance-sheet arrangements, including guarantees of its suppliers' bank loans. Under the SEC's current MD&A requirements, where in its MD&A should Grizzly discuss these arrangements?
 
 - In a separate off-balance-sheet section
   > A separate section for off-balance-sheet arrangements was required before the SEC amended Item 303. They are now discussed within liquidity and capital resources.

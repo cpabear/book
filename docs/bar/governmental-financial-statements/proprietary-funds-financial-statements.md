@@ -129,7 +129,7 @@ Suppose Bear City's risk management fund bills departments \$3,000,000 for Year 
 
 <MultipleChoice id="q-v6f7vt">
 
-Grizzly County accounts for its workers' compensation self-insurance in an internal service fund. For Year 2, the fund charged other county funds \$1,500,000. An actuarial calculation sets the cost of the program at \$1,250,000, and the county adds a reasonable provision for expected future catastrophe losses of \$100,000. Claims expense for Year 2 was \$1,180,000. Under GASB 10 and GASB 103, what amount should the internal service fund report as operating revenues from its charges to other funds?
+Grizzly County accounts for its workers' compensation self-insurance in an internal service fund. For Year 2, the fund charged other county funds \$1,500,000. An actuarial calculation sets the cost of the program at \$1,250,000, and the county adds a reasonable provision for expected future catastrophe losses of \$100,000. Claims expense for Year 2 was \$1,180,000. What amount should the internal service fund report as operating revenues from its charges to other funds?
 
 - \$1,180,000
   > This limits revenue to the year's claims expense. The charge may be based on an actuarial method and may include a reasonable provision for catastrophe losses, so it is not capped at the claims actually incurred.
@@ -380,7 +380,7 @@ Bear City's housing loan fund, an enterprise fund, makes low-interest home loans
 | Depreciation of office equipment | 50,000 |
 | Gain on the sale of a vehicle | 20,000 |
 
-Under GASB 103, what amount should the fund report as operating income (loss) for Year 2?
+Under current GASB standards, what amount should the fund report as operating income (loss) for Year 2?
 
 - (\$350,000)
   > This treats the loan interest as nonoperating investment income. Lending is the fund's principal ongoing operation, so interest on its loans is operating revenue.
@@ -433,7 +433,7 @@ Bear City's transit fund, an enterprise fund, reports the following for Year 2:
 | Federal capital grant for new buses | 700,000 |
 | Uninsured flood damage to the bus garage, the first flood in the city's history | 400,000 |
 
-Under GASB 103, what amount should the transit fund report as income (loss) before unusual or infrequent items?
+Under current GASB standards, what amount should the transit fund report as income (loss) before unusual or infrequent items?
 
 - \$100,000
   > This leaves out the capital grant, as the superseded GASB 34 format did by reporting capital contributions after this point. Under GASB 103, capital contributions are other nonoperating revenues.
@@ -498,7 +498,7 @@ Bear City's airport fund, an enterprise fund, reports the following for Year 2:
 | Interest expense on revenue bonds | 450,000 |
 | Federal capital grant for a new runway | 1,000,000 |
 
-Under GASB 103, what amount should the airport fund report as operating income (loss) and noncapital subsidies for Year 2?
+Under current GASB standards, what amount should the airport fund report as operating income (loss) and noncapital subsidies for Year 2?
 
 - \$700,000
   > This is operating income only (\$6,000,000 - \$5,300,000). The required subtotal adds the noncapital subsidies reported right below operating income.
@@ -524,7 +524,7 @@ Grizzly County's sewer utility, an enterprise fund, reports the following for Ye
 | System development fees charged to developers to help pay for treatment plant capacity | 900,000 |
 | Investment income | 120,000 |
 
-Under GASB 103, what amount should the utility report as total operating revenues?
+Under current GASB standards, what amount should the utility report as total operating revenues?
 
 - \$7,000,000
   > This treats the connection fees as capital contributions. Fees that only recover the cost of hooking up a new customer are charges for the utility's services, so they are operating revenue.
@@ -965,7 +965,7 @@ Bear City's water utility fund, an enterprise fund, reports the following for Ye
 | Principal paid on revenue bonds | 500,000 |
 | Transfer out to the General Fund as a payment in lieu of taxes | 250,000 |
 
-Under GASB 103, what amount should the fund report as total operating expenses?
+Under current GASB standards, what amount should the fund report as total operating expenses?
 
 - [o] \$4,600,000
   > Salaries and benefits (\$2,100,000), purchased water (\$1,600,000), and depreciation (\$900,000).

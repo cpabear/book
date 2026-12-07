@@ -73,7 +73,7 @@ Internal service funds are proprietary funds, but in the government-wide stateme
 
 <MultipleChoice id="q-shtykd">
 
-Grizzly County has three discretely presented component units, two of which are major: a library district and a housing authority. Under GASB 103, how may Grizzly County present its major component units in its government-wide statements?
+Grizzly County has three discretely presented component units, two of which are major: a library district and a housing authority. Under current GASB standards, how may Grizzly County present its major component units in its government-wide statements?
 
 - Combined with the governmental activities column
   > Discretely presented component units are legally separate entities reported apart from the primary government. Combining them with governmental activities would treat them as part of it.
@@ -547,7 +547,7 @@ The ending net position ties to the statement of net position. Read the net (exp
 
 <MultipleChoice id="q-9e4d9h">
 
-In Year 2, a tornado, the first in Grizzly County's history, damaged several county buildings. The county incurred \$4,000,000 of cleanup costs and received a \$1,500,000 state disaster grant to help pay them. Under GASB 103, how should Grizzly County report these amounts in its Year 2 government-wide statement of activities?
+In Year 2, a tornado, the first in Grizzly County's history, damaged several county buildings. The county incurred \$4,000,000 of cleanup costs and received a \$1,500,000 state disaster grant to help pay them. Under current GASB standards, how should Grizzly County report these amounts in its Year 2 government-wide statement of activities?
 
 - As an extraordinary item of \$2,500,000, net of the grant, after transfers
   > Extraordinary items no longer exist. GASB 103 replaced them, and special items, with unusual or infrequent items, and it does not allow the grant to be netted against the costs.

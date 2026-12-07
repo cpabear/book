@@ -617,7 +617,7 @@ GASB 84's first test is control: the government must hold the assets or be able 
 
 <MultipleChoice id="q-bqys7c">
 
-Before GASB Statement No. 84 took effect, Grizzly County reported the sales taxes it collects for the towns within the county in an agency fund. It now reports the activity in a custodial fund. Which of the following describes a change in how the activity is reported?
+Grizzly County once reported the sales taxes it collects for the towns within the county in an agency fund. Under current GASB standards, it reports the activity in a custodial fund. Which of the following describes a change in how the activity is reported?
 
 - It now appears in the government-wide statements
   > Fiduciary activities, including custodial funds, are never included in the government-wide statements.

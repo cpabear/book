@@ -189,7 +189,7 @@ Grizzly County's fiscal year ends December 31. For Year 2:
 | Item | Amount |
 |---|--:|
 | Required pension contribution for Year 2: \$700,000 paid during the year, and the rest due to the plan on December 31 and paid January 10, Year 3 | \$800,000 |
-| Pension expense measured under GASB 68 | 1,100,000 |
+| Pension expense reported in the government-wide statements | 1,100,000 |
 | Court judgment against the county entered in November: \$150,000 due December 15, Year 2, and unpaid at year-end, and the rest due in Year 4 | 500,000 |
 | Interest on general obligation bonds accrued from August 1 to December 31 and due February 1, Year 3; no resources have been set aside for it | 125,000 |
 
@@ -202,7 +202,7 @@ What total amount of expenditures should Grizzly County report for these items i
 - \$1,075,000
   > This adds the \$125,000 of accrued bond interest. Interest on general long-term debt is an expenditure when it is due, February 1, Year 3, and the county has not provided resources early to accrue it.
 - \$1,250,000
-  > This uses pension expense of \$1,100,000. In a governmental fund, the pension expenditure is the amount paid or due to the plan, not the expense measured under GASB 68.
+  > This uses pension expense of \$1,100,000. In a governmental fund, the pension expenditure is the amount paid or due to the plan, not the accrual-basis expense the government-wide statements report.
 
 Under modified accrual, long-term obligations become expenditures only as they mature, that is, as amounts become due and payable from current resources. The pension expenditure is the \$800,000 contribution paid or due for the year. Only \$150,000 of the judgment had matured at year-end; the \$350,000 due in Year 4 is a long-term liability reported only government-wide. The bond interest is not due until February 1, Year 3, so it is not a Year 2 expenditure. \$800,000 + \$150,000 = \$950,000.
 

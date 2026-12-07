@@ -75,13 +75,13 @@ Jamie operates Bear Co. as a sole proprietorship. In 2026 she pays the following
 | Office supplies | \$3,000 |
 | Airfare and hotel for a trip to an out-of-town trade show | 2,000 |
 | Her meals on the trade show trip | 400 |
-| Expenses of a home office she uses regularly and exclusively for the business | 1,500 |
+| Expenses of a home office she uses regularly and exclusively as her principal place of business | 1,500 |
 | Health insurance premiums for herself | 6,000 |
 
 What amount may Jamie deduct on Schedule C for these items?
 
 - \$5,200
-  > This leaves out the home office. Space in the home used regularly and exclusively for the business qualifies, so its \$1,500 of expenses is deductible.
+  > This leaves out the home office. Space in the home used regularly and exclusively as the principal place of business qualifies, so its \$1,500 of expenses is deductible.
 - \$6,500
   > This disallows the travel meals entirely. Meals while traveling away from home on business are 50% deductible, so \$200 of the \$400 counts.
 - [o] \$6,700

@@ -150,7 +150,7 @@ $$
 Grizzly Inc., a calendar-year C corporation, has average annual gross receipts of \$90 million for the prior three years; the small business threshold for 2026 is \$32 million. In 2026, Grizzly has \$400,000 of business interest expense. Before deducting any business interest expense, its taxable income is \$710,000, which includes \$10,000 of business interest income and is after \$300,000 of depreciation. Grizzly has no NOL or disallowed interest carryforward. What amount of business interest expense may Grizzly deduct for 2026?
 
 - \$220,000
-  > This computes ATI without adding back depreciation (30% × \$700,000), the rule for 2022 through 2024. For tax years beginning after 2024, ATI is again computed before depreciation, amortization, and depletion.
+  > This computes ATI without adding back depreciation, the rule for 2022 through 2024: \$10,000 + 30% × \$700,000 = \$220,000. For tax years beginning after 2024, ATI is again computed before depreciation, amortization, and depletion.
 - [o] \$310,000
   > ATI is \$710,000 - \$10,000 + \$300,000 = \$1,000,000. The limit is the \$10,000 of business interest income plus 30% × \$1,000,000, or \$310,000.
 - \$313,000
@@ -295,7 +295,7 @@ A corporation that receives dividends from a domestic corporation may deduct par
 In 2026, Bear Co. has gross profit of \$500,000 and operating expenses of \$520,000. It also receives \$200,000 of dividends from Grizzly Inc., a domestic corporation in which Bear owns 40% of the stock, and it pays \$30,000 of dividends to its own shareholders. Bear has no charitable contributions and no NOL carryforward. What is Bear's dividends-received deduction for 2026?
 
 - \$90,000
-  > This uses the 50% rate. Bear owns 40% of Grizzly, which falls in the 20%-to-less-than-80% range, so the rate is 65%.
+  > This uses the 50% rate: 50% × \$200,000 = \$100,000, limited to 50% × \$180,000 = \$90,000. Bear owns 40% of Grizzly, which falls in the 20%-to-less-than-80% range, so the rate is 65%.
 - \$97,500
   > This deducts the \$30,000 of dividends Bear paid, giving a \$150,000 base for the limit. Dividends paid are distributions of earnings, not deductions.
 - [o] \$117,000
