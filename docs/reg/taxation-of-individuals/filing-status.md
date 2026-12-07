@@ -460,9 +460,9 @@ Total support is what is actually spent on the person for necessities, with lodg
 Tom, age 20, is Ada's son and a full-time student. He lives with Ada when school is not in session, and his time at school is a temporary absence. In 2026, Tom receives a \$16,000 scholarship that pays his tuition. He earns \$6,000 from a part-time job and spends \$4,000 of it on his own rent, food, and clothing. Ada pays \$3,000 of his support, and his grandmother pays \$2,000. Is Tom Ada's qualifying child for 2026?
 
 - He is not, because his scholarship is support he provides
-  > The scholarship of a child who is a full-time student is left out of the support computation altogether, so it is not support Tom provides.
+  > Counting the scholarship as Tom's own, he would provide \$16,000 + \$4,000 = \$20,000 of \$25,000, more than half. But the scholarship of a child who is a full-time student is left out of the support computation altogether, so it is not support Tom provides.
 - He is not, because Ada provides less than half of his support
-  > This applies the support test for a qualifying relative. A qualifying child must not provide more than half of his own support; the parent need not provide more than half.
+  > Ada does provide only \$3,000 of \$9,000, but that is the support test for a qualifying relative. A qualifying child must not provide more than half of his own support; the parent need not provide more than half.
 - [o] He is, because the scholarship is left out of his support
   > Without the scholarship, Tom's support is \$9,000, of which he provides only \$4,000, not more than half. He meets the other tests as well.
 - He is not, because his gross income is over \$5,300
@@ -500,7 +500,7 @@ Dana files as head of household for 2026. Her MAGI is \$260,000, which includes 
 - \$2,280
   > This applies 3.8% to the \$60,000 of MAGI above the threshold. The base is the lesser of that excess or net investment income.
 
-The net investment income tax is 3.8% of the lesser of net investment income or MAGI above a threshold set by filing status: \$250,000 for joint filers and qualifying surviving spouses, \$125,000 for married filing separately, and \$200,000 for everyone else, including heads of household. Dana's MAGI is \$60,000 over \$200,000, and her net investment income is \$25,000, so the tax is 3.8% × \$25,000 = \$950.
+The net investment income tax is 3.8% of the lesser of net investment income or MAGI (modified adjusted gross income: for this tax, AGI plus any excluded foreign earned income) above a threshold set by filing status: \$250,000 for joint filers and qualifying surviving spouses, \$125,000 for married filing separately, and \$200,000 for everyone else, including heads of household. Dana's MAGI is \$60,000 over \$200,000, and her net investment income is \$25,000, so the tax is 3.8% × \$25,000 = \$950.
 
 </MultipleChoice>
 

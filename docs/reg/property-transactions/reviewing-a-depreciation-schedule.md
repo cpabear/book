@@ -277,7 +277,7 @@ Which convention applies to the machinery and the computers?
 - The mid-month convention for both assets
   > The mid-month convention is only for residential rental and nonresidential real property. Machinery and computers are personal property, which uses the half-year or mid-quarter convention.
 - The mid-quarter convention for both assets
-  > This result comes from counting the \$60,000 expensed under Section 179 (\$140,000 of \$290,000 is 48%) or the warehouse (86%) in the test. Both are left out.
+  > This result comes from counting the \$60,000 expensed under Section 179 (\$140,000 of \$290,000 is 48%) or the warehouse (\$880,000 of \$1,030,000 is 85%) in the test. Both are left out.
 - The mid-quarter convention for the computers only
   > When the mid-quarter convention applies, it applies to all personal property placed in service during the year, not just the fourth-quarter assets. In any case, the 40% test is not met here.
 - [o] The half-year convention for both assets

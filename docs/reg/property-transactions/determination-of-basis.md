@@ -561,7 +561,7 @@ Cub Bakery LLC, a calendar-year taxpayer, began business on September 1, 2026. B
 - \$4,880
   > This takes 12 months of amortization. Amortization begins with the month the business begins, so 2026 has only 4 months.
 - \$6,080
-  > This takes the full \$5,000 deduction. Start-up costs over \$50,000 reduce the \$5,000 dollar for dollar.
+  > This takes the full \$5,000 deduction, plus \$48,600 ÷ 180 × 4 = \$1,080 of amortization. Start-up costs over \$50,000 reduce the \$5,000 dollar for dollar, here by \$3,600.
 
 Start-up costs total \$53,600, which is \$3,600 over \$50,000, so the immediate deduction falls from \$5,000 to \$1,400. The other \$53,600 - \$1,400 = \$52,200 is amortized over 180 months, or \$290 a month, starting with September: 4 × \$290 = \$1,160. The 2026 deduction is \$1,400 + \$1,160 = \$2,560. The \$3,000 of legal fees are organizational costs, a separate category with its own \$5,000 deduction, so they do not affect this computation.
 

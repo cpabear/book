@@ -530,7 +530,7 @@ Under **Alternative A**, the version most states use, a seller's express or impl
 
 <MultipleChoice id="q-t52qzz">
 
-Ava buys a pressure cooker for her kitchen from Grizzly Inc., an appliance dealer, for \$180. The cooker has a defect that makes it unfit for ordinary use. Grizzly's state has adopted the version of UCC §2-318 that most states use. In which of the following situations can the person described most likely recover from Grizzly for breach of the implied warranty of merchantability?
+Ava buys a pressure cooker for her kitchen from Grizzly Inc., an appliance dealer, for \$180. The cooker has a defect that makes it unfit for ordinary use. Grizzly's state has adopted the version of the UCC rule extending warranties to people other than the buyer that most states use. In which of the following situations can the person described most likely recover from Grizzly for breach of the implied warranty of merchantability?
 
 - Ava's neighbor, burned while walking past the open kitchen window
   > A neighbor outside the home is neither in Ava's family or household nor a guest in her home, so the warranty does not extend to him under the version most states use.

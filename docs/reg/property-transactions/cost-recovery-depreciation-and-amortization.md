@@ -182,7 +182,7 @@ In May 2026, Bear Co., a calendar-year C corporation, buys new office furniture 
 - [o] \$5,000
   > E&P uses ADS: straight-line over 10 years for office furniture, with half a year in 2026: \$100,000 ÷ 10 × 1/2.
 - \$7,143
-  > This uses straight-line over the regular 7-year recovery period. ADS uses its own, longer recovery periods; for office furniture it is 10 years.
+  > This uses straight-line over the regular 7-year recovery period: \$100,000 ÷ 7 × 1/2. ADS uses its own, longer recovery periods; for office furniture it is 10 years.
 - \$10,000
   > This takes a full year of ADS depreciation. Under the half-year convention, the furniture gets half a year in 2026.
 - \$100,000
