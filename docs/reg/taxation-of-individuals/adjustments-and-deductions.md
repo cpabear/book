@@ -94,7 +94,7 @@ Marcus and Jill are married and file separate returns for 2026. Marcus pays \$3,
 - \$3,000
   > This deducts all of the interest. The deduction is capped at \$2,500, and in any case Marcus cannot claim it on a separate return.
 
-The deduction for interest on qualified education loans is limited to \$2,500 and phases out at higher MAGI, but two taxpayers cannot claim it at all: a married taxpayer filing separately and a taxpayer who can be claimed as someone else's dependent. Marcus files separately, so his deduction is \$0. On a joint return with Jill he could deduct up to \$2,500, subject to the phase-out based on their joint MAGI.
+The deduction for interest on qualified education loans is limited to \$2,500 and phases out at higher MAGI (modified AGI, adjusted gross income with certain excluded foreign income added back), but two taxpayers cannot claim it at all: a married taxpayer filing separately and a taxpayer who can be claimed as someone else's dependent. Marcus files separately, so his deduction is \$0. On a joint return with Jill he could deduct up to \$2,500, subject to the phase-out based on their joint MAGI.
 
 </MultipleChoice>
 
@@ -1028,7 +1028,7 @@ In 2026, Paige, who files single, has taxable income of \$400,000 before the QBI
 - \$60,000
   > This is 20% of QBI without the W-2 wage and property limit. Above the phase-in range, that limit applies in full.
 
-Twenty percent of QBI is \$60,000. Because Paige's taxable income is above the phase-in range, the W-2 wage and property limit applies in full: the greater of 50% × \$80,000 = \$40,000 or (25% × \$80,000) + (2.5% × \$400,000) = \$20,000 + \$10,000 = \$30,000, so \$40,000. Engineering is not an SSTB, so the business still qualifies. The deduction is \$40,000, well under 20% of taxable income (\$80,000).
+Twenty percent of QBI is \$60,000. Because Paige's taxable income is above the phase-in range, the W-2 wage and property limit applies in full. UBIA, the unadjusted basis immediately after acquisition, is generally the original cost of the business's depreciable property. The limit is the greater of 50% × \$80,000 = \$40,000 or (25% × \$80,000) + (2.5% × \$400,000) = \$20,000 + \$10,000 = \$30,000, so \$40,000. Engineering is not an SSTB, so the business still qualifies. The deduction is \$40,000, well under 20% of taxable income (\$80,000).
 
 </MultipleChoice>
 

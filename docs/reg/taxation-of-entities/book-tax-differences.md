@@ -434,7 +434,7 @@ Polar Co. files Schedule M-3 with its 2026 Form 1120. Under the allowance method
 - \$0; \$90,000
   > This deducts the book expense. For tax, a bad debt is deductible only when a specific account is written off, so the allowance method's estimate is not deductible.
 - \$20,000; \$110,000
-  > This gets the direction backward. The tax deduction is smaller than the book expense, so the difference reduces the amount in column (d).
+  > This gets the direction backward: \$90,000 + \$20,000 = \$110,000. The tax deduction is smaller than the book expense, so the difference is negative and reduces the amount in column (d).
 
 Column (a) holds the book expense of \$90,000, and column (d) the tax deduction, which under the direct write-off method is the \$70,000 written off. The \$20,000 difference is temporary, because the rest of the allowance becomes deductible when those accounts are written off, so it goes in column (b) as a negative amount: \$90,000 - \$20,000 + \$0 = \$70,000. A corporation filing Schedule M-1 would add the same \$20,000 back to book income.
 
@@ -641,7 +641,7 @@ The starting point is already before federal income tax, so there is no tax expe
 Polar Co. files Schedule M-3 with its 2026 Form 1120. Its income statement reports \$40,000 of warranty expense for 2026, and during the year Polar paid \$55,000 of warranty claims, reducing its warranty liability. On the warranty expense line of Schedule M-3, Part III, what amounts should Polar report in column (b) and column (d), respectively?
 
 - (\$15,000); \$25,000
-  > This gets the direction backward. The tax deduction is larger than the book expense, so the difference increases the amount in column (d).
+  > This gets the direction backward: \$40,000 - \$15,000 = \$25,000. The tax deduction is larger than the book expense, so the difference is positive and increases the amount in column (d).
 - \$0; \$40,000
   > This deducts the book accrual. For tax, warranty costs are deductible when paid, so column (d) is the \$55,000 paid.
 - \$0; \$55,000

@@ -103,7 +103,7 @@ Not everything changes. Home mortgage interest on debt used to buy, build, or im
 
 <MultipleChoice id="q-nsuv7d">
 
-In 2026, Iris, who files single, has regular taxable income of \$420,000. Her itemized deductions include \$25,000 of state and local taxes and \$20,000 of interest on the mortgage she used to buy her home. During the year she received \$15,000 of interest on private activity bonds and \$5,000 of interest on her city's general obligation bonds. She also exercised incentive stock options with a bargain element of \$60,000 and still holds the shares at year-end. For 2026, the AMT exemption for a single filer is \$90,100, and its phase-out begins at AMTI of \$500,000. What is Iris's AMT exemption for 2026?
+In 2026, Iris, who files single, has regular taxable income of \$420,000. Her itemized deductions include \$25,000 of state and local taxes and \$20,000 of interest on the mortgage she used to buy her home. During the year she received \$15,000 of interest on private activity bonds and \$5,000 of interest on her city's general obligation bonds. She also exercised incentive stock options with a bargain element of \$60,000 and still holds the shares at year-end. For 2026, the AMT exemption for a single filer is \$90,100, and its phase-out begins at alternative minimum taxable income (AMTI) of \$500,000. What is Iris's AMT exemption for 2026?
 
 - \$70,100
   > This also adds back the mortgage interest. Interest on debt used to buy the home remains deductible for the AMT, so it is not an adjustment.
@@ -552,7 +552,7 @@ Short-term capital gain is taxed as ordinary income: \$10,000 × 35% = \$3,500. 
 
 <MultipleChoice id="q-dzbfyq">
 
-In 2026, Dale and Gina file jointly. Their regular taxable income is \$300,000, including \$100,000 of qualified dividends, and their regular tax is \$48,424. Their itemized deductions are home mortgage interest and charitable contributions, which are also allowed for the AMT. They exercised incentive stock options with a \$100,000 bargain element and still hold the shares, so their AMTI is \$400,000. For 2026, the AMT exemption for a joint return is \$140,200, and its phase-out begins at AMTI of \$1,000,000. In the TMT, qualified dividends are taxed at 15%, and the rest of AMTI above the exemption is taxed at 26% up to \$244,500 and 28% above that. What is Dale and Gina's AMT for 2026?
+In 2026, Dale and Gina file jointly. Their regular taxable income is \$300,000, including \$100,000 of qualified dividends, and their regular tax is \$48,424. Their itemized deductions are home mortgage interest and charitable contributions, which are also allowed for the AMT. They exercised incentive stock options with a \$100,000 bargain element and still hold the shares, so their alternative minimum taxable income (AMTI) is \$400,000. For 2026, the AMT exemption for a joint return is \$140,200, and its phase-out begins at AMTI of \$1,000,000. In the tentative minimum tax (TMT), qualified dividends are taxed at 15%, and the rest of AMTI above the exemption is taxed at 26% up to \$244,500 and 28% above that. What is Dale and Gina's AMT for 2026?
 
 - [o] \$8,124
   > The TMT is 26% × \$159,800 + 15% × \$100,000 = \$56,548, and the AMT is its excess over the \$48,424 regular tax.

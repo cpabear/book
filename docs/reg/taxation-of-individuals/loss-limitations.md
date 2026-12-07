@@ -188,7 +188,7 @@ The tests apply to a trade or business. A **rental activity** is passive however
 
 For which of the following individuals is the activity described a nonpassive activity for 2026?
 
-- [o] Cora, who works 150 hours in a catering business where no other person works over 120 hours
+- [o] Cora, who works 150 hours in a catering business where no one else works over 120 hours
   > Cora works more than 100 hours, and no other individual works more than she does, so she materially participates under the third test.
 - Ann, who spends 90 hours reviewing reports from a store run by a full-time manager
   > Ann works fewer than 100 hours, and the manager participates far more than she does, so she meets none of the material participation tests.
@@ -212,7 +212,7 @@ An individual who owns at least 10% of a rental real estate activity and **activ
 In 2026, Carla owns a rental house outright and actively participates in managing it: she approves tenants, sets the rent, and arranges repairs. The house produces a \$28,000 net loss. Carla files single, her modified AGI is \$112,000, and she has no passive income. What amount of the rental loss may Carla deduct in 2026?
 
 - \$0
-  > Rental losses are passive, but an owner who actively participates may deduct up to \$25,000 of them against nonpassive income, an allowance that Carla's MAGI reduces to \$19,000.
+  > This suspends the whole loss because Carla has no passive income. An owner who actively participates in rental real estate may deduct up to \$25,000 of rental losses against nonpassive income, an allowance that her MAGI reduces to \$19,000.
 - \$9,000
   > This is the part of the loss that is suspended (\$28,000 - \$19,000), not the part Carla may deduct.
 - [o] \$19,000
