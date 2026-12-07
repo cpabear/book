@@ -120,7 +120,7 @@ Grizzly Inc. engages Honeycomb & Hollow LLP for a SOC for Cybersecurity examinat
 
 - The NIST Cybersecurity Framework that management selected
   > The framework management selected is the control criteria, used to evaluate whether the controls were effective to achieve Grizzly's cybersecurity objectives. The description is measured by a different set of criteria.
-- The SOC 2® description criteria in DC section 200
+- The SOC 2® description criteria for a service organization's system
   > DC section 200 governs the description of a service organization's system in a SOC 2® report. A cybersecurity risk management program has description criteria of its own.
 - The common criteria of the Trust Services Criteria
   > The common criteria are control criteria. They could have measured Grizzly's controls had management chosen them, but they do not measure a description.

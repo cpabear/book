@@ -49,7 +49,7 @@ The description is written by service organization management, not the service a
 
 <MultipleChoice id="q-9wj3ed">
 
-Bear Co. is preparing two descriptions of its payroll system for the same period: one for a SOC 1® Type 2 examination and one for a SOC 2® Type 2 examination covering security. Which disclosure must the SOC 2® description include that the minimum SOC 1® criteria in AT-C section 320 do not require?
+Bear Co. is preparing two descriptions of its payroll system for the same period: one for a SOC 1® Type 2 examination and one for a SOC 2® Type 2 examination covering security. Which disclosure must the SOC 2® description include that the minimum criteria the attestation standards set for a SOC 1® description do not require?
 
 - The complementary user entity controls the system's design assumes
   > Both kinds of description list CUECs: AT-C 320 includes them with the control objectives and controls, and the SOC 2® description criteria in DC6.
@@ -141,7 +141,7 @@ In evaluating fair presentation, AT-C 320.25 points the service auditor to four 
 
 <MultipleChoice id="q-xesrkg">
 
-In a SOC 1® examination, AT-C section 320 directs the service auditor to evaluate several matters in deciding whether management's description is fairly presented. Which of those matters has no counterpart in a SOC 2® examination?
+In a SOC 1® examination, the attestation standards direct the service auditor to evaluate several matters in deciding whether management's description is fairly presented. Which of those matters has no counterpart in a SOC 2® examination?
 
 - Whether the controls stated in the description were implemented
   > A SOC 2® description must also present only controls actually implemented. A description that presents a control nobody performs is not presented in accordance with the description criteria.
@@ -183,7 +183,7 @@ Item 4 reaches beyond transactions altogether. Some amounts in user entities' fi
 
 <MultipleChoice id="q-48ehv3">
 
-Bear Co. is preparing a SOC 1® Type 2 description of its payroll system for 640 employers. The draft explains how employers upload hours through the client portal, how the payroll application calculates pay, and how payroll registers are posted to the portal. About 3% of uploads fail the application's edit checks each pay period, but the draft does not say what happens to them. Which element of the minimum criteria in AT-C section 320 does the draft fail to address?
+Bear Co. is preparing a SOC 1® Type 2 description of its payroll system for 640 employers. The draft explains how employers upload hours through the client portal, how the payroll application calculates pay, and how payroll registers are posted to the portal. About 3% of uploads fail the application's edit checks each pay period, but the draft does not say what happens to them. Which element of the minimum criteria the attestation standards set for a SOC 1® description does the draft fail to address?
 
 - [o] The correction of transactions as necessary
   > Item 2 asks how transactions are initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports for user entities. The rejected uploads, and how they are investigated and resubmitted, are the part the draft skips.
@@ -200,7 +200,7 @@ AT-C 320.15 asks the description to present the procedures by which services are
 
 <MultipleChoice id="q-7jrz5p">
 
-Panda Industries provides custody and fund accounting services to investment funds and is preparing a SOC 1® Type 2 description. Which of the following should the description present as an event or condition other than a transaction, under item 4 of the minimum criteria in AT-C section 320?
+Panda Industries provides custody and fund accounting services to investment funds and is preparing a SOC 1® Type 2 description. Which of the following should the description present as an event or condition other than a transaction?
 
 - A fund's purchase of 10,000 shares through a broker
   > A purchase is a transaction the fund initiates. The description follows it under item 2, from the trade instruction to the fund's records.
@@ -225,7 +225,7 @@ SOC 1® and SOC 2® meet the test in different ways. The SOC 2® description cri
 
 <MultipleChoice id="q-4f824q">
 
-Kodiak Corp. services mortgage loans for community banks and is preparing for a SOC 1® Type 2 examination. Its system calculates the daily interest accrual on every loan, and the banks record that interest in their financial statements. Management's draft assertion states criteria for the description that include every element of AT-C 320.15 except how the system captures significant events and conditions other than transactions, because "interest accrues automatically." How should the service auditor view the criteria?
+Kodiak Corp. services mortgage loans for community banks and is preparing for a SOC 1® Type 2 examination. Its system calculates the daily interest accrual on every loan, and the banks record that interest in their financial statements. Management's draft assertion states criteria for the description that include every element the attestation standards require in a SOC 1® description except how the system captures significant events and conditions other than transactions, because "interest accrues automatically." How should the service auditor view the criteria?
 
 - As suitable, since management selects the criteria in a SOC 1® engagement
   > Management does select the criteria, but AT-C 320 sets a minimum. Criteria that leave out an applicable element are not suitable, whoever chose them.
@@ -246,7 +246,7 @@ Bear Co.'s SOC 1® Type 2 report on its payroll system will be read by its user 
 
 - [o] Management states them in its assertion, which is part of the report
   > In SOC 1®, management selects the criteria and states them in its written assertion, which the report includes. The opinion refers to the criteria described there.
-- The AICPA publishes them in DC section 200 for every service organization
+- The AICPA publishes them for every service organization to use
   > DC section 200 contains the description criteria for SOC 2® descriptions. SOC 1® criteria are management's own, built on the minimum in AT-C 320.
 - The service auditor sends them to user auditors who request them
   > Readers do not have to ask. Management states the criteria in its assertion, so everyone who reads the report has them.
@@ -547,7 +547,7 @@ Kodiak Corp. runs its claims processing application on virtual servers rented fr
 - [o] Configuring the firewall rules for Kodiak's virtual network
   > Under IaaS, the customer is responsible for what it builds on the provider's infrastructure, including its virtual network and firewall rules. Kodiak performs this control in the provider's console, and it is Kodiak's own.
 - Protecting the provider's facilities against fire and power loss
-  > Environmental protection of the data centers is the provider's responsibility, presented as a CSOC, just as Polar's description does for Kingfisher.
+  > Environmental protection of the data centers is on the provider's side of the line under IaaS, so Kodiak presents it as a CSOC under DC7.
 
 Under infrastructure as a service, the provider secures its facilities, hardware, network, and virtualization layer, and the customer secures what it builds on them: operating systems, virtual networks and firewall rules, storage settings, keys it manages, and access. Kodiak's firewall rules are therefore its own control, described under DC5 and tested by the service auditor. The provider's physical security, environmental protection, and hypervisor patching are presented under DC7 as CSOCs, because the provider is carved out. The size of the cloud bill does not affect the answer.
 

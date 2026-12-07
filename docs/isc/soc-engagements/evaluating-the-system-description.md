@@ -100,7 +100,7 @@ DC9 requires a Type 2 description to give the relevant details of significant ch
 
 <MultipleChoice id="q-seqnrp">
 
-Polar Inc.'s draft SOC 2® Type 2 description, which covers security, omits each of the following. Which omission would the service auditor most likely judge not material?
+Polar Inc.'s draft SOC 2® Type 2 description, which covers security, omits each of the following. Which omission would the service auditor most likely judge immaterial?
 
 - The CSOCs for a carved-out vendor that runs Polar's customer support
   > When a carved-out vendor performs an important function, users need the CSOCs to know what Polar assumes the vendor does. Omitting them is material.

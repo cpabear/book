@@ -584,8 +584,8 @@ Kingfisher Industries receives two reports on the cloud ERP application it uses 
   > A SOC 1® report measures controls against control objectives that service organization management specifies, relevant to user entities' financial reporting. A SOC 2® report measures them against the Trust Services Criteria.
 - The Trust Services Criteria; control objectives specified by management
   > This reverses the two. Management writes its own control objectives in SOC 1®; the AICPA's Trust Services Criteria are the criteria for SOC 2®.
-- Control objectives specified by management; the description criteria in DC section 200
-  > The description criteria are the criteria for the SOC 2® description of the system. The controls themselves are evaluated against the Trust Services Criteria.
+- Control objectives specified by management; the AICPA's description criteria
+  > The description criteria in DC section 200 are the criteria for the SOC 2® description of the system. The controls themselves are evaluated against the Trust Services Criteria.
 - The 17 principles of the COSO framework; the Trust Services Criteria
   > COSO's principles are restated within the SOC 2® common criteria, but a SOC 1® report does not evaluate controls against them. It uses the control objectives that management specifies.
 
@@ -597,14 +597,14 @@ The two kinds of examination differ first in their criteria. A SOC 1® engagemen
 
 Polar Inc. engages Honeycomb & Hollow LLP to perform a SOC 2® Type 2 examination of its cloud accounting platform, covering security and availability. Polar also receives a SOC 1® report on the same platform each year. Under which professional standards does Honeycomb & Hollow perform the SOC 2® examination?
 
-- [o] AT-C sections 105 and 205, with the SOC 2® guide
+- [o] The attestation standards for examinations, with the SOC 2® guide
   > SOC 2® examinations are attestation engagements under the general requirements of AT-C section 105 and the examination requirements of AT-C section 205, applied through the AICPA's SOC 2® guide.
-- AT-C section 320, with AT-C sections 105 and 205
-  > AT-C section 320 governs SOC 1® engagements, which address controls relevant to user entities' financial reporting. It does not apply to a SOC 2® examination.
-- The AU-C sections for audits of financial statements
-  > The AU-C sections govern audits of financial statements. A SOC examination is an attestation engagement on a system and its controls, not an audit.
-- AT-C section 215 for agreed-upon procedures
-  > An agreed-upon procedures engagement reports findings without an opinion. A SOC 2® examination ends in an opinion, so it is performed under the examination standards.
+- The attestation standard for controls relevant to user entities' financial reporting
+  > That standard, AT-C section 320, governs SOC 1® engagements, which address controls relevant to user entities' financial reporting. It does not apply to a SOC 2® examination.
+- The auditing standards for audits of financial statements
+  > The auditing standards in the AU-C sections govern audits of financial statements. A SOC examination is an attestation engagement on a system and its controls, not an audit.
+- The attestation standards for agreed-upon procedures
+  > An agreed-upon procedures engagement, under AT-C section 215, reports findings without an opinion. A SOC 2® examination ends in an opinion, so it is performed under the examination standards.
 
 SOC 1® engagements are performed under AT-C section 320, together with the general requirements of AT-C sections 105 and 205, and the SOC 1® guide. SOC 2® examinations, like SOC 3® and SOC for Cybersecurity examinations, are performed under AT-C sections 105 and 205, with an AICPA guide for each. Polar's SOC 1® report on the same platform does not change the standards that govern its SOC 2® examination.
 

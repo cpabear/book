@@ -85,7 +85,7 @@ Because the sequence check is automated, the service auditor tests it as it woul
 
 <MultipleChoice id="q-qq4fw8">
 
-Kodiak Corp. imports payment files from 12 banks each night (PI1.2). Each bank numbers its files consecutively, and the import job checks each file's number against the last one received from that bank: it holds any file that follows a gap and rejects any number already received. The job also compares each file's record count and dollar total with its trailer record. Which failure would these controls not detect?
+Kodiak Corp. imports payment files from 12 banks each night (PI1.2). Each bank numbers its files consecutively, and the import job checks each file's number against the last one received from that bank: it holds any file that follows a gap and rejects any number already received. The job also compares each file's record count and dollar total with its trailer record. Which failure would these controls **not** detect?
 
 - A second copy of a file already loaded from a bank
   > The sequence check rejects any file number already received, so a duplicate is caught as it arrives.
