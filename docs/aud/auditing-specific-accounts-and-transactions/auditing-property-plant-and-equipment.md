@@ -166,7 +166,7 @@ There were no disposals. What amount should the auditor expect Polar's Year 2 de
 - [o] \$560,000
   > Depreciation on the equipment held all year is (\$5,400,000 - \$400,000) ÷ 10 = \$500,000, and the July 1 purchase adds \$1,200,000 ÷ 10 × 6/12 = \$60,000.
 - \$600,000
-  > This depreciates the whole \$5,400,000 beginning balance (\$540,000), including \$400,000 of equipment that is already fully depreciated and generates no more expense.
+  > This depreciates the whole \$5,400,000 beginning balance (\$540,000) and adds the \$60,000 for the July 1 purchase. It includes \$400,000 of equipment that is already fully depreciated and generates no more expense.
 - \$620,000
   > This takes a full year of depreciation on the July 1 purchase (\$120,000) instead of six months.
 

@@ -49,7 +49,7 @@ Under AU-C 700, the auditor's report for a nonissuer has a title that includes t
 
 <MultipleChoice id="q-fs2uhf">
 
-Bear Co., a nonissuer, receives an unmodified opinion under AU-C 700. In which section of the auditor's report does the auditor state that it considers internal control relevant to the audit in order to design appropriate procedures, but not to express an opinion on the effectiveness of Bear's internal control?
+Bear Co., a nonissuer, receives an unmodified opinion. In which section of the auditor's report does the auditor state that it considers internal control relevant to the audit in order to design appropriate procedures, but not to express an opinion on the effectiveness of Bear's internal control?
 
 - Opinion
   > The Opinion section identifies the entity, the statements, and the periods, and states the opinion under the named framework. It does not describe the audit work.

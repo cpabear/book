@@ -195,7 +195,7 @@ When the evidence shows that management has not taken appropriate steps to under
 Polar Inc.'s analysis of its slow-moving goods produced possible inventory obsolescence reserves from \$150,000 to \$250,000 at December 31, Year 1, and management recorded \$150,000. Using January sales prices and its own analysis of the aging report, the auditor develops a point estimate of \$210,000, which the evidence supports. The auditor's threshold for clearly trivial misstatements is \$5,000. What amount should the auditor treat as a misstatement of the reserve?
 
 - \$0
-  > Management's own range is not audit evidence, and an amount at its low end is not supported for that reason. The auditor compares management's amount with the auditor's point estimate.
+  > This accepts \$150,000 because it lies within management's own range. Management's range is not audit evidence; the auditor compares management's amount with the auditor's point estimate, which the evidence supports.
 - \$50,000
   > This measures from the \$200,000 midpoint of management's range. The comparison is with the auditor's point estimate, \$210,000, which the evidence supports.
 - [o] \$60,000

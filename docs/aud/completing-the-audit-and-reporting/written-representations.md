@@ -405,7 +405,7 @@ The representation about related parties is one of the specific matters the audi
 
 <MultipleChoice id="q-hhh2gz">
 
-Honeycomb & Hollow LLP is engaged to review the financial statements of Panda Records, a nonissuer, for the year ended December 31, Year 1, under the SSARSs. Panda's management finished preparing the statements on January 15, Year 2. The accountant completed its procedures and dated its review report February 20, Year 2, and Panda sent the reviewed statements to its bank on March 1, Year 2. As of what date should management's representation letter be dated?
+Honeycomb & Hollow LLP is engaged to review the financial statements of Panda Industries, a nonissuer, for the year ended December 31, Year 1, under the SSARSs. Panda's management finished preparing the statements on January 15, Year 2. The accountant completed its procedures and dated its review report February 20, Year 2, and Panda sent the reviewed statements to its bank on March 1, Year 2. As of what date should management's representation letter be dated?
 
 - December 31, Year 1
   > This is the balance sheet date. Like an auditor's letter, the review representation letter covers the period through the date of the report on the statements.

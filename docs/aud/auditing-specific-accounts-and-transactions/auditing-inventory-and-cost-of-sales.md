@@ -284,18 +284,18 @@ In a first-year audit, AU-C 510 requires the auditor to obtain evidence that the
 
 <MultipleChoice id="q-ga8ge5">
 
-Polar Inc.'s new auditor cannot obtain sufficient appropriate evidence about Polar's opening inventory for Year 1: the predecessor auditor will not provide access to its working papers, and Polar's prior-year count records were lost. The auditor observed the December 31, Year 1, count and obtained sufficient appropriate evidence about every amount in the year-end balance sheet. The possible effects of the matter are material but not pervasive. Which opinions should the auditor express?
+Polar Inc.'s new auditor cannot obtain sufficient appropriate evidence about Polar's opening inventory for Year 1: the predecessor auditor will not provide access to its working papers, and Polar's prior-year count records were lost. The auditor observed the December 31, Year 1, count and obtained sufficient appropriate evidence about every amount in the year-end balance sheet. The possible effects of the matter are material but not pervasive. What opinions should the auditor express on financial position and on results of operations and cash flows, respectively?
 
-- [o] Unmodified on financial position; qualified on operations and cash flows
+- [o] Unmodified; qualified
   > Opening inventory affects only this year's cost of sales and net income. The year-end balance sheet is supported, so only the results of operations and cash flows carry the qualification.
-- Qualified on financial position; unmodified on operations and cash flows
+- Qualified; unmodified
   > This reverses the effect. The year-end balance sheet rests on the year-end count the auditor observed; the unsupported opening balance flows into this year's cost of sales.
-- Qualified on all of the statements, including the balance sheet
-  > The scope limitation affects only the statements that report the year's activity. The auditor has sufficient evidence for the year-end balance sheet, so its opinion on financial position is unmodified.
-- Adverse on operations and cash flows; unmodified on financial position
-  > An adverse opinion is for statements the auditor has found to be materially and pervasively misstated. Here the auditor lacks evidence, which calls for a qualified opinion or a disclaimer.
+- Qualified; qualified
+  > This qualifies the balance sheet too. The scope limitation affects only the statements that report the year's activity, and the auditor has sufficient evidence for the year-end balance sheet, so its opinion on financial position is unmodified.
+- Unmodified; adverse
+  > An adverse opinion is for statements the auditor has found to be materially and pervasively misstated. Here the auditor lacks evidence, which calls for a qualified opinion when the possible effects are material but not pervasive.
 
-When the auditor cannot obtain sufficient appropriate evidence about opening inventory, the possible misstatement affects the current year's income statement and statement of cash flows, but not the year-end balance sheet, which the auditor audited in full. Because the possible effects are material but not pervasive, the auditor expresses a qualified opinion on the results of operations and cash flows and an unmodified opinion on financial position. If the possible effects were pervasive, the auditor would disclaim an opinion on the results of operations and cash flows instead.
+When the auditor cannot obtain sufficient appropriate evidence about opening inventory, the possible misstatement affects the current year's income statement and statement of cash flows, but not the year-end balance sheet, which the auditor audited in full. Because the possible effects are material but not pervasive (confined to particular items rather than affecting the statements as a whole), the auditor expresses a qualified opinion on the results of operations and cash flows and an unmodified opinion on financial position. If the possible effects were pervasive, the auditor would disclaim an opinion on the results of operations and cash flows instead.
 
 </MultipleChoice>
 

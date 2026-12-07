@@ -74,7 +74,7 @@ AU-C 570 looks to the period the financial reporting framework requires. If the 
 
 <MultipleChoice id="q-xy58g2">
 
-Grizzly Industries, an issuer, has a December 31, Year 1, year-end. The auditor's report is dated February 28, Year 2, and the financial statements are issued on March 10, Year 2. In evaluating whether there is substantial doubt about Grizzly's ability to continue as a going concern, through what date, at most, does the auditor's look-ahead period under PCAOB AS 2415 extend?
+Grizzly Industries, an issuer, has a December 31, Year 1, year-end. The auditor's report is dated February 28, Year 2, and the financial statements are issued on March 10, Year 2. In evaluating whether there is substantial doubt about Grizzly's ability to continue as a going concern, through what date, at most, does the auditor's look-ahead period under PCAOB auditing standards extend?
 
 - February 28, Year 2
   > This is the report date, when the auditor stops gathering evidence. The look-ahead period reaches up to a year into the future, well past the report date.

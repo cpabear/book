@@ -69,7 +69,7 @@ What total amount should Bear accrue for these matters in its December 31, Year 
 - \$650,000
   > This also accrues the patent claim. Its assertion is probable, but a loss is only reasonably possible, so it is disclosed, not accrued.
 - \$1,150,000
-  > This accrues the environmental fine because a loss would be probable if it were asserted. Assertion is remote, so the fine is neither accrued nor disclosed.
+  > This also accrues the \$900,000 environmental fine because a loss would be probable if it were asserted. Assertion is remote, so the fine is neither accrued nor disclosed.
 
 For an unasserted claim, the first question is whether assertion is probable. The environmental fine fails that test, so it is neither accrued nor disclosed. The other two pass it and are evaluated like any loss contingency: the warranty claim's loss is probable and estimated at \$250,000, so it is accrued, and the patent claim's loss is reasonably possible, so it is disclosed with its \$400,000 estimate but not accrued.
 
@@ -154,7 +154,7 @@ The **letter of audit inquiry** (often called the attorney letter or legal lette
 
 <MultipleChoice id="q-dnkqug">
 
-Bear Co., a nonissuer, consulted an outside law firm during Year 1 about a pending lawsuit, and Bear's auditor plans to obtain a letter of audit inquiry from the firm. Under AU-C 501, who should prepare the letter, and to whom should the lawyer send the response, respectively?
+Bear Co., a nonissuer, consulted an outside law firm during Year 1 about a pending lawsuit, and Bear's auditor plans to obtain a letter of audit inquiry from the firm. Who should prepare the letter, and to whom should the lawyer send the response, respectively?
 
 - The auditor; the auditor
   > The response does go to the auditor, but management prepares the letter, because the attorney-client relationship belongs to the client.
@@ -323,7 +323,7 @@ Cub Entertainment, a nonissuer, is the defendant in a lawsuit that could result 
   > An emphasis-of-matter paragraph points to a matter that is properly presented and supported by evidence. It cannot make up for evidence the auditor was not allowed to obtain.
 - A qualified opinion because of a scope limitation imposed by management
   > A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. Damages that could exceed Cub's total equity are pervasive.
-- [o] A disclaimer of opinion
+- [o] A disclaimer of opinion because of the scope limitation
   > Management's refusal is a scope limitation it imposed, and the possible effects are material and pervasive. An auditor that does not withdraw disclaims an opinion.
 
 The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, and management's written representations cannot take its place. When management will not let the auditor communicate with its lawyer, the limitation is imposed by management, and AU-C 501 requires the auditor to modify the opinion if alternative procedures cannot supply the evidence. With possible effects that are material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws. If the possible effects were material but not pervasive, the opinion would be qualified.
@@ -462,15 +462,15 @@ When the auditor learns that the entity has changed law firms or that its lawyer
 
 Grizzly Industries is an issuer and not an emerging growth company. Its litigation reserve is material, and evaluating management's estimate of it involved especially subjective auditor judgment, which the auditor discussed with the audit committee. Grizzly's accounting for and disclosure of the litigation are appropriate, and the auditor obtained sufficient appropriate evidence. How does the litigation affect the auditor's report?
 
-- A qualified opinion, because the reserve depends on estimates
+- A qualified opinion, because the reserve rests on subjective estimates
   > Subjective judgment is not a misstatement or a lack of evidence. The accounting and disclosure are appropriate and supported, so the opinion is not modified.
-- [o] An unqualified opinion that describes the reserve as a CAM
-  > The reserve was communicated to the audit committee, is material, and involved especially subjective judgment, so it is a critical audit matter, reported in the CAM section of an unqualified report.
-- An unqualified opinion with an emphasis paragraph in its place
-  > An emphasis paragraph is optional and cannot replace a required CAM. A matter that meets the CAM definition is communicated in the CAM section.
-- A disclaimer, because the outcome cannot be predicted
+- [o] An unqualified opinion with a critical audit matter on the reserve
+  > The reserve was communicated to the audit committee, is material, and involved especially subjective judgment, so it is a critical audit matter, reported in the critical audit matters section of an unqualified report.
+- An unqualified opinion with an emphasis paragraph on the reserve
+  > An emphasis paragraph is optional and does not take the place of a required critical audit matter. A matter that meets the definition is communicated in the critical audit matters section.
+- A disclaimer of opinion, because the outcome cannot be predicted
   > An uncertain outcome is not a scope limitation. The auditor obtained sufficient appropriate evidence, so there is no basis for a disclaimer.
 
-For an issuer that is not an emerging growth company, the report must communicate critical audit matters: matters communicated to the audit committee that relate to material accounts or disclosures and involved especially challenging, subjective, or complex auditor judgment. A large, judgmental litigation reserve is a common CAM. Because the reserve is properly accounted for and disclosed and the auditor has the evidence it needs, the opinion is unqualified; the CAM section identifies the reserve, describes why it was a CAM and how it was addressed, and refers to the litigation note.
+For an issuer that is not an emerging growth company, the report must communicate critical audit matters (CAMs): matters communicated to the audit committee that relate to material accounts or disclosures and involved especially challenging, subjective, or complex auditor judgment. A large, judgmental litigation reserve is a common CAM. Because the reserve is properly accounted for and disclosed and the auditor has the evidence it needs, the opinion is unqualified; the CAM section identifies the reserve, describes why it was a CAM and how it was addressed, and refers to the litigation note.
 
 </MultipleChoice>

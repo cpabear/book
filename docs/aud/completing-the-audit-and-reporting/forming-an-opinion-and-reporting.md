@@ -319,7 +319,7 @@ A group auditor can either involve another firm in the group audit, directing an
 
 <MultipleChoice id="q-a85uca">
 
-Honeycomb & Hollow LLP audits the group financial statements of Bear Co., a nonissuer, under SAS 149. Group performance materiality is \$400,000. The group auditor will involve the auditors of Bear's subsidiary, Sloth Security, in the group audit, directing and reviewing their work, and sets component performance materiality for Sloth at \$150,000. Why does the group auditor set component performance materiality below group performance materiality?
+Honeycomb & Hollow LLP audits the group financial statements of Bear Co., a nonissuer. Group performance materiality is \$400,000. The group auditor will involve the auditors of Bear's subsidiary, Sloth Security, in the group audit, directing and reviewing their work, and sets component performance materiality for Sloth at \$150,000. Why does the group auditor set component performance materiality below group performance materiality?
 
 - Sloth's auditors are outside the engagement team, so their work is less reliable
   > Under SAS 149, a component auditor that the group auditor involves in the group audit is a member of the engagement team, directed and reviewed like the firm's own staff.
@@ -426,7 +426,7 @@ In forming the opinion, the auditor evaluates whether uncorrected misstatements 
 
 <MultipleChoice id="q-82jek7">
 
-Honeycomb & Hollow LLP audits the group financial statements of Cub Entertainment, a nonissuer, under AU-C 600 as revised by SAS 149. Cub has 12 subsidiaries. The two largest hold 40% and 18% of group assets, and the other ten are much smaller. How does the group auditor decide where audit work on the components is needed?
+Honeycomb & Hollow LLP audits the group financial statements of Cub Entertainment, a nonissuer, under the AICPA's current standard for group audits. Cub has 12 subsidiaries. The two largest hold 40% and 18% of group assets, and the other ten are much smaller. How does the group auditor decide where audit work on the components is needed?
 
 - By auditing the complete financial statements of every subsidiary
   > The standard does not call for a full audit of every component. The group auditor decides where work is needed to respond to the assessed risks for the group statements.
@@ -437,7 +437,7 @@ Honeycomb & Hollow LLP audits the group financial statements of Cub Entertainmen
 - By letting each component auditor decide what work its component needs
   > The group engagement partner is responsible for the group audit and directs, supervises, and reviews the component auditors' work. Component auditors do not set the scope of the group audit.
 
-SAS 149 replaced the earlier approach, which classified components as significant by size or risk, with a risk-based approach. The group auditor identifies and assesses the risks of material misstatement of the group financial statements and decides where audit work is needed to respond to them, setting component performance materiality below group performance materiality to address aggregation risk. The sizes of Cub's two largest subsidiaries matter only as they bear on those risks. The group engagement partner, not the component auditors, is responsible for the scope of the group audit.
+SAS 149, the AICPA's revised standard for group audits, replaced the earlier approach, which classified components as significant by size or risk, with a risk-based approach. The group auditor identifies and assesses the risks of material misstatement of the group financial statements and decides where audit work is needed to respond to them, setting component performance materiality below group performance materiality to address aggregation risk. The sizes of Cub's two largest subsidiaries matter only as they bear on those risks. The group engagement partner, not the component auditors, is responsible for the scope of the group audit.
 
 </MultipleChoice>
 
