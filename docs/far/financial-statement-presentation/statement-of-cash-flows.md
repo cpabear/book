@@ -499,7 +499,7 @@ Cash received from customers = revenue - increase in accounts receivable + incre
 | Cash and cash equivalents, beginning of year | 84,000 |
 | **Cash and cash equivalents, end of year** | **\$180,000** |
 
-Notice that the \$5,000 loss on the equipment is added back in operating activities while the \$15,000 of proceeds appears in investing. Cash flows are generally reported **gross**: the purchase and the sale of equipment are separate lines, not netted.
+Notice that the \$5,000 loss on the equipment is added back in operating activities while the \$15,000 of proceeds appears in investing. Cash flows are generally reported **gross**: the purchase and the sale of equipment are separate lines, not netted. For a complete statement with two years side by side and its supplemental disclosures, see Bear Co.'s [statements of cash flows](./sample-financial-statements.md#statements-of-cash-flows) in the Sample Financial Statements chapter.
 
 <MultipleChoice id="MCQ-FAR-00120">
 

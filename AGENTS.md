@@ -54,6 +54,17 @@ CPA Bear Book is an open-source, Docusaurus-based textbook for CPA exam candidat
 | ISC | Information Systems and Controls |
 | TCP | Tax Compliance and Planning |
 
+## Development Status
+
+The book is in development and has not launched. No one outside this repository depends on its URLs, anchors, or IDs yet, so change whatever makes the book better, and do not spend effort keeping old links working:
+
+- **Change anything.** Move, rename, merge, split, or delete pages, sections, and questions as the work needs, and edit any chapter, including to add links between chapters. A change that touches many chapters is fine, even though it moves their "Last updated" dates.
+- **No redirects.** When a page moves or is renamed, do not add a rule to `static/_redirects`.
+- **No retired IDs.** When a page, section, or question goes away, do not add its ID to `retired-refs.json`. When a page, section, or question changes enough that its old ID no longer fits, give it a new one. If an existing entry in `retired-refs.json` gets in the way (the build fails because its target is gone), update or delete the entry.
+- **Fix links inside the book.** The build still fails on a broken internal link or anchor, so when you move or rename something, update the links that point to it.
+
+The mechanics stay in place, because the build checks them: every page needs a `uid`, every heading an ID, and every question an ID, each unique. Keep an ID when nothing about its page, section, or question changed; `npm run write-heading-ids` and `npm run write-question-ids` leave existing IDs alone and add the missing ones. The rules below that promise permanence (IDs that never change or are never reused, retiring IDs in `retired-refs.json`, and 301 redirects for moved pages) describe how the book will work after launch. Until then, this section takes precedence over them.
+
 ## Tech Stack
 
 - **Framework:** [Docusaurus v3](https://docusaurus.io/) (React, TypeScript, MDX)
@@ -168,7 +179,7 @@ All content lives under `docs/`. Each section has its own subdirectory mirroring
 
 ### Stable References
 
-Every chapter and every heading has a fixed ID, so a test bank question (or any other link) can point to a page or a section and keep working when the page moves to another part, its file is renamed, or its wording changes. A reference is `uid` for a page or `uid#heading-id` for a section, such as `far-inventory#lower-of-cost-and-net-realizable-value`.
+Every chapter and every heading has a fixed ID, so a test bank question (or any other link) can point to a page or a section and keep working when the page moves to another part, its file is renamed, or its wording changes. While the book is in development, IDs may change and nothing needs to be retired (see [Development Status](#development-status)). A reference is `uid` for a page or `uid#heading-id` for a section, such as `far-inventory#lower-of-cost-and-net-realizable-value`.
 
 - **Page uid.** Each chapter's front matter has a `uid`. A new page takes its exam section and file name (`aud-going-concern`); a section's index page is the section alone (`far`). A uid is lowercase words joined by hyphens and unique across the book. Once published it never changes, even if the file, title, part, or exam section does, and it is never reused. Nothing reads meaning from it: `far-inventory` stays `far-inventory` even if the chapter moves to BAR.
 - **Heading IDs.** Every heading from `##` down ends with its ID, written as an MDX comment because the `future.v4` flag turns off the older `{#id}` syntax:
@@ -185,7 +196,7 @@ Every chapter and every heading has a fixed ID, so a test bank question (or any 
 
 ### Question IDs
 
-Every practice question has a fixed ID too: its kind, the exam section it was written for, and a five-digit number, such as `MCQ-REG-00425`. The kinds are `MCQ` (multiple choice), `PRB` (an open-ended practice question), and `EX` (a review exercise), and each kind and section counts up from `00001`: the first multiple-choice question in FAR is `MCQ-FAR-00001`. The existing questions were numbered in book order, and a new question takes the next free number, so the numbers say nothing about where a question sits; the label on the page ("Practice Question 3") does that. Like a page uid, an ID never changes once published and is never reused, so a link, an errata report, or the test bank can point to one question and keep working when it moves to another section or chapter or its wording changes. That holds even when it moves to another exam section: `MCQ-FAR-00123` moved to a BAR chapter keeps its ID, as `far-inventory` would. Each kind has its ID written where the question lives (`plugins/question-ids.ts` defines them):
+Every practice question has a fixed ID too: its kind, the exam section it was written for, and a five-digit number, such as `MCQ-REG-00425`. (While the book is in development, a removed question needs no entry in `retired-refs.json`; see [Development Status](#development-status).) The kinds are `MCQ` (multiple choice), `PRB` (an open-ended practice question), and `EX` (a review exercise), and each kind and section counts up from `00001`: the first multiple-choice question in FAR is `MCQ-FAR-00001`. The existing questions were numbered in book order, and a new question takes the next free number, so the numbers say nothing about where a question sits; the label on the page ("Practice Question 3") does that. Like a page uid, an ID never changes once published and is never reused, so a link, an errata report, or the test bank can point to one question and keep working when it moves to another section or chapter or its wording changes. That holds even when it moves to another exam section: `MCQ-FAR-00123` moved to a BAR chapter keeps its ID, as `far-inventory` would. Each kind has its ID written where the question lives (`plugins/question-ids.ts` defines them):
 
 - **Multiple-choice questions** take an `id` prop: `<MultipleChoice id="MCQ-REG-00425">`. The question uses it as its anchor and shows it, quietly, at the right of its label line.
 - **Open-ended practice questions**, the numbered items of a `## Practice Questions` section (outside its `:::tip[Answers]` block), start with an MDX comment: `1. {/* #PRB-BAR-00004 */} A component has ...` (or `**1.** {/* #PRB-BAR-00004 */} ...`). The question gets the ID as its anchor and shows it beside its "Question 1" label. Write the answers, in the same order, as a numbered list in one `:::tip[Answers]` block after the questions; the build moves each answer under its question (see the open-ended practice questions design rule) and fails when the questions and answers do not pair up.
@@ -414,7 +425,7 @@ Sidebars are defined in `sidebars.ts` and exported as `farSidebar`, `audSidebar`
 The book has one version, and it is a date: the date of the commit being built (`plugins/book-version.ts`). On `main` that is the latest merge, because GitHub stamps the merge, squash, or rebase commit with the time it lands, so every production deploy carries a new version with nothing to bump by hand. Workers Builds passes the commit as `WORKERS_CI_COMMIT_SHA`; local builds use `HEAD`. Dates are in UTC.
 
 - **Footer.** Every page's footer reads "Updated December 5, 2026 (e03d9e5)": the date links to What's new and the short SHA to the commit on GitHub. A small GitHub mark follows it, dimmed until hovered: the repository link lives in the footer rather than the navbar because most readers do not need it (`githubLink` in `docusaurus.config.ts`, styled in `custom.css`). The same version (date, label, and full SHA) is in `customFields.bookVersion` and in `refs.json`.
-- **Page dates.** Each chapter shows "Last updated on ..." above the Previous and Next links, from the last commit that touched its file (`showLastUpdateTime`). This needs full git history, so `npm run build` first runs `scripts/fetch-git-history.mjs`, which fetches the rest of a shallow clone. If that fails, the build still succeeds, but the dates are left off rather than shown wrong. A commit that touches every chapter, such as a bulk find-and-replace, moves every page's date, so keep sweeping mechanical changes rare. The dev server shows placeholder dates.
+- **Page dates.** Each chapter shows "Last updated on ..." above the Previous and Next links, from the last commit that touched its file (`showLastUpdateTime`). This needs full git history, so `npm run build` first runs `scripts/fetch-git-history.mjs`, which fetches the rest of a shallow clone. If that fails, the build still succeeds, but the dates are left off rather than shown wrong. A commit that touches every chapter, such as a bulk find-and-replace, moves every page's date, so after launch keep sweeping mechanical changes rare. Until then they are fine (see [Development Status](#development-status)). The dev server shows placeholder dates.
 - **What's new.** `src/pages/whats-new.md` lists the changes readers should know about, grouped by month, newest first: new chapters, rewritten sections, corrected rules, and new features. Add an entry in the same pull request as the change. Skip typo and wording fixes.
 - **Announcement bar.** For a change every reader should see, update the announcement bar in `docusaurus.config.ts` and give it a new `id`. Docusaurus remembers who closed the bar by its `id`, so a new one shows it again to those readers.
 
@@ -427,7 +438,7 @@ The site is hosted on Cloudflare Workers as static assets and deployed by Worker
 
 The build and deploy commands live in the Cloudflare dashboard (Worker **Settings** > **Builds**), and the Worker settings live in `wrangler.jsonc`. Keep the Worker `name` in `wrangler.jsonc` in sync with the dashboard, or builds fail. Pull requests also run the `test-deploy.yml` GitHub Actions build check. To reproduce Cloudflare's routing locally (trailing-slash redirects, 404 handling), run `npm run build && npx wrangler dev`.
 
-When a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirects` format) so old links keep working. For example, `/blueprint/2026` redirects to `/blueprint/2027`. The build appends the `/ref/<uid>` redirects to the copy in `build/` (see [Stable References](#stable-references)), so do not add those by hand.
+After launch, when a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirects` format) so old links keep working. While the book is in development, moved pages need no redirect (see [Development Status](#development-status)). For example, `/blueprint/2026` redirects to `/blueprint/2027`. The build appends the `/ref/<uid>` redirects to the copy in `build/` (see [Stable References](#stable-references)), so do not add those by hand.
 
 ## TypeScript
 

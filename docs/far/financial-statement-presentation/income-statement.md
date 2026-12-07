@@ -103,7 +103,7 @@ A **multiple-step** statement separates operating from nonoperating activities a
 
 Net income is the same under both formats; only the subtotals differ. (With no discontinued operations, income from continuing operations is net income.) The multiple-step format is tested more often, so know its order: sales, cost of goods sold, gross profit, operating expenses, operating income, other revenues, gains, expenses, and losses, income tax expense, income from continuing operations, discontinued operations (net of tax), and net income.
 
-Not every gain or loss is nonoperating, though. A gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal (ASC 360-10-45-4 and 45-5). The usual other revenues, gains, expenses, and losses are interest, dividends, and gains and losses on investments.
+Not every gain or loss is nonoperating, though. A gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal (ASC 360-10-45-4 and 45-5). The usual other revenues, gains, expenses, and losses are interest, dividends, and gains and losses on investments. Bear Co.'s [income statements](./sample-financial-statements.md#income-statements) in the Sample Financial Statements chapter show a complete multiple-step statement for two years, with the gain on a sale of equipment in operating income and earnings per share at the bottom.
 
 <MultipleChoice id="MCQ-FAR-00046">
 

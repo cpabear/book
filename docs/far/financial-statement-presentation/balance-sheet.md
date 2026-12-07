@@ -16,7 +16,7 @@ Lenders and investors read the balance sheet mainly to judge liquidity and solve
 
 ## Classified and Unclassified Balance Sheets {/* #classified-and-unclassified-balance-sheets */}
 
-A **classified** balance sheet separates assets and liabilities into **current** and **noncurrent** groups. Most commercial and industrial companies use it, and it is the format the exam tests almost exclusively. An **unclassified** balance sheet lists assets and liabilities without that split, usually in order of liquidity. Banks and other financial institutions often use it, because for them the current/noncurrent line is less meaningful.
+A **classified** balance sheet separates assets and liabilities into **current** and **noncurrent** groups. Most commercial and industrial companies use it, and it is the format the exam tests almost exclusively. An **unclassified** balance sheet lists assets and liabilities without that split, usually in order of liquidity. Banks and other financial institutions often use it, because for them the current/noncurrent line is less meaningful. The Sample Financial Statements chapter shows [both kinds](./sample-financial-statements.md#how-industries-differ): Bear Co., Apple, Costco, and Con Edison classify their balance sheets, and JPMorgan Chase does not.
 
 The dividing line is **one year from the balance sheet date or the operating cycle, whichever is longer**. The **operating cycle** is the time it takes to turn cash into inventory, inventory into receivables, and receivables back into cash. For most companies it is shorter than a year, so the one-year test applies. A company with a long cycle, such as a winery aging its product, uses the longer cycle.
 
@@ -498,7 +498,7 @@ Working capital is \$240,000 - \$300,000 = -\$60,000 before the payment and \$18
 
 In the **account format**, assets appear on the left and liabilities and equity on the right, mirroring the accounting equation. In the **report format**, the most common in practice, assets come first, followed by liabilities and then equity, from top to bottom.
 
-Some details are shown **parenthetically** on the face of the balance sheet, such as the allowance for credit losses, accumulated depreciation, the par value of stock, and the number of shares authorized, issued, and outstanding. Much more appears in the notes: accounting policies (for inventory, depreciation, and revenue), contingencies and guarantees, debt and lease maturities, fair value information, related party transactions, and subsequent events. The notes chapter covers these.
+Some details are shown **parenthetically** on the face of the balance sheet, such as the allowance for credit losses, accumulated depreciation, the par value of stock, and the number of shares authorized, issued, and outstanding. Much more appears in the notes: accounting policies (for inventory, depreciation, and revenue), contingencies and guarantees, debt and lease maturities, fair value information, related party transactions, and subsequent events. The notes chapter covers these. Bear Co.'s [balance sheets](./sample-financial-statements.md#balance-sheets) in the Sample Financial Statements chapter show several of these in their captions.
 
 :::tip[Errors to look for]
 

@@ -365,6 +365,8 @@ The statement ties to every other statement, which is what makes it useful for f
 - Ending balances must equal the equity section of the balance sheet.
 - Cash transactions with owners, such as stock issued for cash, dividends paid, and treasury stock purchases, appear as financing activities in the statement of cash flows. Dividends declared but not yet paid appear here but not in the cash flow statement.
 
+[How the Statements Tie Together](./sample-financial-statements.md#how-the-statements-tie-together), in the Sample Financial Statements chapter, traces each of these ties through a complete two-year set of statements for Bear Co.
+
 :::warning[Common exam traps]
 
 Large stock dividends are recorded at par value, not market value. A stock split changes no dollar amounts. OCI goes to the AOCI column, never to retained earnings, and the AOCI column cannot be left out of the statement.

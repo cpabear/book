@@ -632,6 +632,8 @@ Because the notes and the statements describe the same facts, they must agree, a
 - **Look for omissions.** A probable, estimable loss that is disclosed but not accrued, a missing use-of-estimates statement, or a known concentration that is not disclosed are all errors to correct.
 - **Check classification language.** A note that describes debt as callable because of a covenant violation is inconsistent with a balance sheet that shows the debt as noncurrent, unless a qualifying waiver is also described.
 
+Bear Co.'s [selected notes](./sample-financial-statements.md#selected-notes), in the Sample Financial Statements chapter, sit beside a complete set of statements, so you can practice these ties on them.
+
 :::warning[Common exam traps]
 
 Gain contingencies are never accrued before realization. Remote loss contingencies generally need no disclosure, except guarantees. The use-of-estimates disclosure is required in every set of GAAP statements. And a subsequent event is recognized only if the underlying condition existed at the balance sheet date.
