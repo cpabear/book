@@ -75,7 +75,8 @@ The mechanics stay in place, because the build checks them: every page needs a `
 - **Math rendering:** KaTeX via `remark-math` + `rehype-katex`
 - **Diagrams:** Mermaid via `@docusaurus/theme-mermaid`, pinned to Mermaid 11 with an npm `overrides` entry in `package.json` (Mermaid 12 left diagrams blank after switching color modes)
 - **Icons:** `lucide-react`
-- **UI primitives:** [Base UI](https://base-ui.com/) (`@base-ui/react`), unstyled, for the reader settings bottom sheet on phones (`Drawer`)
+- **UI primitives:** [Base UI](https://base-ui.com/) (`@base-ui/react`), unstyled, for the bottom sheets on phones (`Drawer`): reader settings and Ask AI
+- **Ask AI:** a Worker (`worker/`) in front of the static assets for `/api/*`, with the Claude API (`@anthropic-ai/sdk`), [better-auth](https://www.better-auth.com/) for sign-in, D1 for accounts and chat records, and [Resend](https://resend.com/) for sign-in email (see [Ask AI](#ask-ai))
 
 ## Repository Structure
 
@@ -93,12 +94,14 @@ book/
 │   └── tcp/                  # Tax Compliance and Planning pages
 ├── src/
 │   ├── components/
+│   │   ├── AskAI/            # Ask AI: the panel and phone sheet, its buttons, the store, and the suggested questions
 │   │   ├── AuditReport/      # Sample reports and letters styled as signed documents on letterhead
+│   │   ├── Auth/             # The sign-in pages' form, shared by /sign-in, /sign-up, /forgot-password, /reset-password
 │   │   ├── FinancialStatement/ # Financial statements from `statement` fences, set as they are printed
 │   │   ├── JournalEntry/     # Journal entries from `journal` fences, with account type labels
 │   │   ├── MultipleChoice/   # In-chapter multiple-choice practice questions
 │   │   ├── PracticeQuestion/ # Open-ended practice questions, each with a Show answer toggle
-│   │   └── ReaderSettings/   # Gear button and panel in the navbar: text size, light or dark mode, hide questions
+│   │   └── ReaderSettings/   # Gear button and panel in the navbar: text size, light or dark mode, hide questions, hide Ask AI
 │   ├── clientModules/
 │   │   ├── tableLayout.ts    # Centers wide chapter tables and indents narrow ones
 │   │   └── sidebarScroll.ts  # Scrolls the sidebar to the current page's link
@@ -108,6 +111,7 @@ book/
 │   │   ├── index.tsx         # Home page
 │   │   ├── about.tsx         # About page
 │   │   ├── question.tsx      # Finds a question by its ID (/question?id=MCQ-REG-00425), the target of /ref/MCQ-... links
+│   │   ├── sign-in.tsx       # Sign-in pages (with sign-up.tsx, forgot-password.tsx, reset-password.tsx), from src/components/Auth
 │   │   ├── whats-new.md      # What's new: notable changes by month (/whats-new)
 │   │   └── blueprint/2027/   # CPA Exam Blueprints 2027 guide (/blueprint/2027)
 │   └── theme/
@@ -118,6 +122,7 @@ book/
 │       ├── AnnouncementBar/CloseButton/ # Lucide X for closing the announcement bar
 │       ├── Mermaid/          # Swizzled Mermaid: serial rendering and click-to-enlarge viewer
 │       ├── MDXComponents.tsx # Makes <MultipleChoice> and <PracticeQuestion> available on every page without an import
+│       ├── Root.tsx          # Mounts Ask AI once for the whole site
 │       ├── DocBreadcrumbs/   # Library icon home crumb plus the exam section crumb (FAR, AUD, ...)
 │       ├── Navbar/Content/   # Gives the exam section links their own centered column in the navbar
 │       ├── Navbar/ColorModeToggle/ # Renders nothing: light and dark are in ReaderSettings, GitHub is in the footer
@@ -126,7 +131,9 @@ book/
 │       ├── TOC/              # Desktop table of contents: "On this page" heading, no left rule
 │       └── SearchBar/        # Pagefind search: a round icon button in the navbar that opens a search window
 ├── i18n/en/code.json         # Overrides for theme labels (sentence-case admonition titles)
+├── migrations/               # D1 migrations for Ask AI: sign-in tables, chat records, feedback, usage
 ├── plugins/
+│   ├── ask-ai-context.ts     # Writes each chapter's text and each question's parts for Ask AI (build/ask-ai-context/)
 │   ├── book-refs.ts          # Checks page uids, heading IDs, and question IDs; writes refs.json and /ref/ redirects
 │   ├── book-version.ts       # The book version: the date of the commit being built
 │   ├── question-ids.ts       # Where questions are in a chapter's source, and the question ID format
@@ -144,7 +151,8 @@ book/
 ├── sidebars.ts               # Sidebar structure for all six exam sections
 ├── retired-refs.json         # Retired page and heading IDs, each mapped to its replacement (empty during development)
 ├── tsconfig.json             # TypeScript configuration
-├── wrangler.jsonc            # Cloudflare Workers config (production domain, previews)
+├── worker/                   # The Worker for /api/*: sign-in, the Ask AI chat, feedback, roles and plans, email
+├── wrangler.jsonc            # Cloudflare Workers config (production domain, previews, D1, Ask AI settings)
 └── package.json
 ```
 
@@ -162,6 +170,8 @@ All commands are run from the repository root.
 | `npm run write-question-ids` | Give every new practice question an ID (see [Question IDs](#question-ids)) |
 | `npm run clear` | Clear Docusaurus cache |
 | `npm run serve` | Serve the production build locally |
+| `npx wrangler dev --port 8787 --local-upstream localhost:8787` | Run the Ask AI API locally beside `npm run start` (see [Ask AI](#ask-ai)) |
+| `npx wrangler d1 migrations apply cpabear-book --local` | Create or update the local D1 database |
 
 **Validate changes with:** `npm run build && npm run typecheck`
 
@@ -411,10 +421,24 @@ These rules apply to every page and component, including the home page, the blue
 - **Section breaks.** A `---` in a chapter renders as three small centered dots in the text color, with 3.5rem of space above and below. Set in `custom.css`.
 - **Heading sizes.** Chapter headings keep Infima's desktop sizes (h2 2rem, h3 1.5rem), except h4, which is 1.1875rem (19px) rather than Infima's 1rem, so it stays a step above the 17px body text and below h3. All of them scale with the reader's text size. Set in `custom.css`.
 - **Letter spacing.** Body text uses `-0.01em` (`--ifm-letter-spacing-base`) and chapter headings `-0.02em` (`--ifm-letter-spacing-headings`), both in `custom.css`. Display headings on the home and blueprint pages set their own, slightly tighter values for their larger sizes.
-- **Reader settings.** The gear button in the navbar (`src/components/ReaderSettings`) opens a panel with three settings, divided by hairlines: text size, appearance, and practice questions. On desktop the panel hangs from the button, 17rem wide, and Escape or a click outside closes it. On phones (996px and narrower, Docusaurus's breakpoint) the same settings open in a bottom sheet built on Base UI's `Drawer`: it slides up over a dimmed page, has rounded top corners, a grab handle, a "Reader settings" title, and a close button (lucide's X), and closes with a swipe down, a tap on the page, or Escape. The text size slider opts out of horizontal swipes (`data-base-ui-swipe-ignore="x"`), so dragging it does not move the sheet.
+- **Reader settings.** The gear button in the navbar (`src/components/ReaderSettings`) opens a panel with four settings, divided by hairlines: text size, appearance, practice questions, and Ask AI. On desktop the panel hangs from the button, 17rem wide, and Escape or a click outside closes it. On phones (996px and narrower, Docusaurus's breakpoint) the same settings open in a bottom sheet built on Base UI's `Drawer`: it slides up over a dimmed page, has rounded top corners, a grab handle, a "Reader settings" title, and a close button (lucide's X), and closes with a swipe down, a tap on the page, or Escape. The text size slider opts out of horizontal swipes (`data-base-ui-swipe-ignore="x"`), so dragging it does not move the sheet.
   - **Text size** is a slider with thirteen stops, 5% apart, from 90% to 150% (default 100%). The slider has a 3px rail and a plain 11px dot for a handle, in the link color with no ring; a tick sits under each stop, 4px below the handle, with the default stop's tick a little taller and darker; and a small and a large "A" at weight 400 flank the rail (the large one 1rem on desktop). It stores the chosen scale in `localStorage` and sets `--cpab-text-scale` inline on `<html>`. A `headTags` script in `docusaurus.config.ts` applies the saved text size and question setting before the page paints (and maps the earlier Small, Large, and Extra large presets to 90%, 110%, and 130%), so keep the keys, the range, and the legacy mapping in sync between the two. `custom.css` sizes chapter text (`.markdown`) as `--cpab-text-base` (17px on every screen) times `--cpab-text-scale`, and scales content headings the same way. Only chapter content scales; the navbar, sidebar, and table of contents do not. **Components that render inside chapters must size their text in `em`, not `rem`**, so they follow the reader's choice (`JournalEntry` and `AuditReport` do).
   - **Appearance** is two segments, Light and Dark, with sun and moon icons, on a gray track that holds both (`--ifm-color-emphasis-200` in light mode, `--ifm-color-emphasis-100` in dark), with no borders or rings. The current mode's segment is raised: white with a soft shadow in light mode, and `--ifm-color-emphasis-200` in dark mode. The other segment lightens a little on hover. There is no system mode: the page follows the system setting only until the reader picks one (`respectPrefersColorScheme`).
   - **Practice questions** is a switch, on by default. Its description, at the label's size, says what turning it off does and what stays. Turning it off stores `hidden` in `localStorage` and sets `data-questions="hidden"` on `<html>`, which hides every multiple-choice question and each chapter's Review Questions section (its heading, opening sentence, the section break before it, and its table of contents entry). The open-ended practice questions and exercises stay.
+  - **Ask AI** is a switch like it, on by default. Turning it off stores `off` in `localStorage` under `cpabear-ask-ai` and sets `data-ask-ai="off"` on `<html>`, which hides every element marked `data-ask-ai-control` (the launcher, the buttons on practice questions, and the button by selected text) and closes the panel. The `headTags` script applies it before the page paints too.
+- **Ask AI.** Ask AI uses the same clean design as the chapters: no cards or boxed sections. The launcher is a pill in the text color with the page color for its label, fixed at the bottom right (its icon alone on phones), with Docusaurus's back-to-top button stacked above it. On desktop the panel is a column on the right, the width of `--ask-ai-width`, with a 1px rule on its left; while it is open the sidebar and the table of contents are hidden and the chapter is centered in the space left. On phones it is a bottom sheet built on Base UI's `Drawer`. Answers are set in Source Serif 4 like chapter text, with the book's tables, math, journal entries, and statements; the rest is Inter. The only filled shapes are the message box, the reader's own messages, and the selected feedback reason; suggested questions are text in the link color, and ones already asked are gray behind a check. The feedback form under an answer is text, not a second form: reasons fill in the text color once picked, and the comment is one underlined line with Send as a text button. On a practice question, the Ask AI button is a text button in the link color beside "Try again" or the question's label. Set in `src/components/AskAI/panel.module.css` and `buttons.module.css`.
+- **Sign-in pages.** `/sign-in`, `/sign-up`, `/forgot-password`, and `/reset-password` stand alone, with no navbar or footer: the bear above one centered column, 22rem wide, on the page background with no card. Fields and the Google and GitHub buttons sit on a soft gray fill with no border, and the main button is filled in the text color. They carry `noindex`, and search skips them. Set in `src/components/Auth/styles.module.css`.
+
+## Ask AI
+
+Ask AI is a study assistant that answers questions about the book with Claude. Readers open it from the launcher, from a practice question, or by selecting text, and it reads the chapter and section in view, the question, and any passage they add. Chats are not kept between visits on the reader's side, but the server records every message and rating in D1.
+
+- **How it fits together.** `wrangler.jsonc` sends `/api/*` to the Worker in `worker/` and serves everything else from the static build. `worker/index.ts` routes `/api/auth/*` to better-auth (`worker/auth.ts`) and `/api/ask-ai/*` to the status, chat (`worker/chat.ts`), and feedback (`worker/feedback.ts`) handlers. The chat streams its answer as server-sent events. It reads the book's text from `build/ask-ai-context/`, which `plugins/ask-ai-context.ts` writes at build time, so the model sees the same text the reader does. `worker/prompts.ts` holds the system prompt; `src/components/AskAI/presets.ts` holds the suggested questions, which the browser sends by ID. Give a preset a new ID when it starts asking for something else.
+- **Suggested questions.** A chat starts with three presets for its scope (a multiple-choice question, an open-ended question, highlighted text, or the section). "Step by step" is offered only for questions worked with numbers (`isCalculation` in `src/components/AskAI/page.ts`). After each answer, the panel offers the scope's other presets, or the three follow-up questions the model writes after its answer between `<followups>` tags, which the Worker strips from the stream and sends with the `done` event.
+- **Sign-in.** better-auth, with Google, GitHub, and email and password, on the pages under `src/pages` (see the design rule). A password account needs a verified email, sent through Resend (`worker/email.ts`); without `RESEND_API_KEY` the password form is hidden. Attempts are rate limited per address, with counts in D1. The panel sends readers to `/sign-in?next=...` and brings them back with the panel open.
+- **Roles and plans.** Each user has a `role` ("user" or "admin", from better-auth's admin plugin) and a `plan` ("free" for now), columns only the server sets. `worker/plans.ts` sets each plan's daily limit; the free plan's is `AI_DAILY_LIMIT` (10). Admins have no limit. A reader whose verified email is in the `ADMIN_EMAILS` secret is an admin. A paid plan is a new entry in `PLANS`.
+- **Setup.** Create the D1 databases (`npx wrangler d1 create cpabear-book`, and `cpabear-book-preview` for previews), put their IDs in `wrangler.jsonc`, and apply `migrations/` with `npx wrangler d1 migrations apply cpabear-book --remote` (and the preview database). Workers Builds does not apply migrations, so apply each new one before the deploy that needs it. Set the secrets with `npx wrangler secret put <NAME>` (and `npx wrangler preview secret put <NAME>` for previews): `ANTHROPIC_API_KEY`, `BETTER_AUTH_SECRET` (at least 32 random characters), `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`, `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET`, `RESEND_API_KEY`, and `ADMIN_EMAILS`. Register `https://book.cpabear.com/api/auth/callback/google` and `.../github` with each OAuth app, and verify the `EMAIL_FROM` domain in Resend. Ask AI reports itself unavailable until the API key, the auth secret, and a way to sign in are set.
+- **Local development.** Put the secrets in `.dev.vars` (git ignores it), with `AUTH_HOSTS=localhost:3030,localhost:8787` and `EMAIL_LOG=1`, which prints each email's link to the console instead of sending it. Run `npm run build` once, so the Worker has the book's text, then `npx wrangler d1 migrations apply cpabear-book --local`, then `npx wrangler dev --port 8787 --local-upstream localhost:8787` beside `npm run start`. The dev server sends `/api` to port 8787. `ANTHROPIC_BASE_URL` points the Worker at a mock of the Claude API when you do not want real calls.
 
 ## Sidebar Configuration
 
