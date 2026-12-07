@@ -124,9 +124,9 @@ const config: Config = {
         href: "/img/apple-touch-icon.png",
       },
     },
-    // Apply the reader's saved text size before the page paints, so chapter
-    // text does not jump after hydration. Keep the key and values in sync with
-    // src/components/TextSize.
+    // Apply the reader's saved text size and question setting before the
+    // page paints, so chapter text does not jump after hydration. Keep the
+    // keys and values in sync with src/components/ReaderSettings.
     {
       tagName: "script",
       attributes: {},
@@ -136,6 +136,8 @@ const config: Config = {
         "var v={small:0.9,large:1.1,xlarge:1.3}[s]||parseFloat(s);" +
         "if(v>=0.9&&v<=1.5&&v!==1){" +
         "document.documentElement.style.setProperty('--cpab-text-scale',String(v));}" +
+        "if(localStorage.getItem('cpabear-questions')==='hidden'){" +
+        "document.documentElement.setAttribute('data-questions','hidden');}" +
         "}catch(e){}})();",
     },
   ],
@@ -224,11 +226,11 @@ const config: Config = {
           position: "left",
           label: "TCP",
         },
-        // Reader text size control (src/components/TextSize). The color mode
-        // toggle and the GitHub icon button follow it, from
-        // src/theme/Navbar/ColorModeToggle.
+        // Reader settings: text size, light or dark mode, and whether practice
+        // questions show (src/components/ReaderSettings). The GitHub icon
+        // button follows it, from src/theme/Navbar/ColorModeToggle.
         {
-          type: "custom-textSize",
+          type: "custom-readerSettings",
           position: "right",
         },
       ],

@@ -1,0 +1,362 @@
+import React, {
+  useCallback,
+  useEffect,
+  useId,
+  useRef,
+  useState,
+  type CSSProperties,
+} from "react";
+import clsx from "clsx";
+import { useColorMode } from "@docusaurus/theme-common";
+import { Moon, Settings, Sun } from "lucide-react";
+import styles from "./styles.module.css";
+
+// Reader settings: a gear button in the navbar that opens a small panel with
+// the reader's text size, light or dark mode, and whether practice questions
+// show in chapters.
+//
+// Text size is a slider with seven stops from 90% to 150%. The choice is
+// stored in localStorage and applied as the --cpab-text-scale custom property
+// on <html>, which src/css/custom.css uses to size chapter text.
+//
+// Hiding questions sets data-questions="hidden" on <html>, which
+// src/css/custom.css uses to hide every question card, the Review Questions
+// heading and its opening sentence, and that heading's table of contents
+// entry.
+//
+// A script in docusaurus.config.ts applies both saved choices before the page
+// paints, so keep the storage keys, the stops, and the legacy mapping in sync
+// with it.
+
+export const TEXT_SIZE_KEY = "cpabear-text-size";
+export const QUESTIONS_KEY = "cpabear-questions";
+const TEXT_SIZE_EVENT = "cpabear-text-size-change";
+const QUESTIONS_EVENT = "cpabear-questions-change";
+const SCALE_PROPERTY = "--cpab-text-scale";
+const QUESTIONS_ATTRIBUTE = "data-questions";
+
+const STOPS = [0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5];
+const DEFAULT_INDEX = 1;
+
+// Values saved by the earlier four-preset control
+const LEGACY_VALUES: Record<string, number> = {
+  small: 0.9,
+  large: 1.1,
+  xlarge: 1.3,
+};
+
+/* Text size */
+
+function stopIndex(value: string | null): number {
+  if (!value) return DEFAULT_INDEX;
+  const scale = LEGACY_VALUES[value] ?? parseFloat(value);
+  const index = STOPS.findIndex((stop) => Math.abs(stop - scale) < 0.001);
+  return index === -1 ? DEFAULT_INDEX : index;
+}
+
+function readIndex(): number {
+  return stopIndex(
+    document.documentElement.style.getPropertyValue(SCALE_PROPERTY).trim() ||
+      null,
+  );
+}
+
+function applyIndex(index: number): void {
+  const root = document.documentElement;
+  const scale = STOPS[index];
+  if (index === DEFAULT_INDEX) {
+    root.style.removeProperty(SCALE_PROPERTY);
+  } else {
+    root.style.setProperty(SCALE_PROPERTY, String(scale));
+  }
+  try {
+    if (index === DEFAULT_INDEX) {
+      localStorage.removeItem(TEXT_SIZE_KEY);
+    } else {
+      localStorage.setItem(TEXT_SIZE_KEY, String(scale));
+    }
+  } catch {
+    // Storage can be unavailable (private browsing); the size still applies
+    // for this page view.
+  }
+  window.dispatchEvent(new CustomEvent(TEXT_SIZE_EVENT));
+}
+
+function useTextSizeIndex(): [number, (index: number) => void] {
+  // Render the default on the server and first client render, then read the
+  // real value, so hydration matches.
+  const [index, setIndex] = useState(DEFAULT_INDEX);
+
+  useEffect(() => {
+    const sync = () => setIndex(readIndex());
+    const syncFromStorage = (event: StorageEvent) => {
+      if (event.key === TEXT_SIZE_KEY) applyIndex(stopIndex(event.newValue));
+    };
+    sync();
+    window.addEventListener(TEXT_SIZE_EVENT, sync);
+    window.addEventListener("storage", syncFromStorage);
+    return () => {
+      window.removeEventListener(TEXT_SIZE_EVENT, sync);
+      window.removeEventListener("storage", syncFromStorage);
+    };
+  }, []);
+
+  return [index, applyIndex];
+}
+
+function percent(index: number): string {
+  return `${Math.round(STOPS[index] * 100)}%`;
+}
+
+/* Practice questions */
+
+function readQuestionsShown(): boolean {
+  return (
+    document.documentElement.getAttribute(QUESTIONS_ATTRIBUTE) !== "hidden"
+  );
+}
+
+function applyQuestionsShown(shown: boolean): void {
+  const root = document.documentElement;
+  if (shown) {
+    root.removeAttribute(QUESTIONS_ATTRIBUTE);
+  } else {
+    root.setAttribute(QUESTIONS_ATTRIBUTE, "hidden");
+  }
+  try {
+    if (shown) {
+      localStorage.removeItem(QUESTIONS_KEY);
+    } else {
+      localStorage.setItem(QUESTIONS_KEY, "hidden");
+    }
+  } catch {
+    // As for text size: the choice still applies for this page view.
+  }
+  window.dispatchEvent(new CustomEvent(QUESTIONS_EVENT));
+}
+
+function useQuestionsShown(): [boolean, (shown: boolean) => void] {
+  const [shown, setShown] = useState(true);
+
+  useEffect(() => {
+    const sync = () => setShown(readQuestionsShown());
+    const syncFromStorage = (event: StorageEvent) => {
+      if (event.key === QUESTIONS_KEY) {
+        applyQuestionsShown(event.newValue !== "hidden");
+      }
+    };
+    sync();
+    window.addEventListener(QUESTIONS_EVENT, sync);
+    window.addEventListener("storage", syncFromStorage);
+    return () => {
+      window.removeEventListener(QUESTIONS_EVENT, sync);
+      window.removeEventListener("storage", syncFromStorage);
+    };
+  }, []);
+
+  return [shown, applyQuestionsShown];
+}
+
+/* The panel */
+
+function TextSizeSetting(): React.JSX.Element {
+  const [index, setIndex] = useTextSizeIndex();
+  const labelId = useId();
+  const fill = `${(index / (STOPS.length - 1)) * 100}%`;
+
+  return (
+    <div className={styles.section}>
+      <div className={styles.sectionHeader}>
+        <span id={labelId} className={styles.label}>
+          Text size
+        </span>
+        <span className={styles.value} aria-hidden="true">
+          {percent(index)}
+        </span>
+      </div>
+
+      <div className={styles.sliderRow}>
+        <span className={styles.glyphSmall} aria-hidden="true">
+          A
+        </span>
+        <div className={styles.sliderTrack}>
+          <input
+            type="range"
+            className={styles.slider}
+            min={0}
+            max={STOPS.length - 1}
+            step={1}
+            value={index}
+            aria-labelledby={labelId}
+            aria-valuetext={percent(index)}
+            style={{ "--fill": fill } as CSSProperties}
+            onChange={(event) => setIndex(Number(event.target.value))}
+          />
+          <div className={styles.ticks} aria-hidden="true">
+            {STOPS.map((stop, i) => (
+              <span
+                key={stop}
+                className={clsx(
+                  styles.tick,
+                  i === DEFAULT_INDEX && styles.tickDefault,
+                )}
+              />
+            ))}
+          </div>
+        </div>
+        <span className={styles.glyphLarge} aria-hidden="true">
+          A
+        </span>
+      </div>
+
+      <button
+        type="button"
+        className={styles.reset}
+        disabled={index === DEFAULT_INDEX}
+        onClick={() => setIndex(DEFAULT_INDEX)}
+      >
+        Reset to 100%
+      </button>
+    </div>
+  );
+}
+
+function ColorModeSetting(): React.JSX.Element {
+  const { colorMode, setColorMode } = useColorMode();
+  const labelId = useId();
+  const modes = [
+    { value: "light", label: "Light", Icon: Sun },
+    { value: "dark", label: "Dark", Icon: Moon },
+  ] as const;
+
+  // Two states, light and dark. Until the reader picks one, the page follows
+  // the system setting (respectPrefersColorScheme in docusaurus.config.ts).
+  return (
+    <div className={styles.section}>
+      <div className={styles.sectionHeader}>
+        <span id={labelId} className={styles.label}>
+          Appearance
+        </span>
+      </div>
+      <div className={styles.segmented} role="group" aria-labelledby={labelId}>
+        {modes.map(({ value, label, Icon }) => (
+          <button
+            key={value}
+            type="button"
+            className={styles.segment}
+            aria-pressed={colorMode === value}
+            onClick={() => setColorMode(value)}
+          >
+            <Icon aria-hidden="true" />
+            {label}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function QuestionsSetting(): React.JSX.Element {
+  const [shown, setShown] = useQuestionsShown();
+  const labelId = useId();
+  const hintId = useId();
+
+  return (
+    <div className={clsx(styles.section, styles.switchRow)}>
+      <div>
+        <span id={labelId} className={styles.label}>
+          Practice questions
+        </span>
+        <span id={hintId} className={styles.hint}>
+          {shown ? "Shown in chapters" : "Hidden in chapters"}
+        </span>
+      </div>
+      <button
+        type="button"
+        role="switch"
+        className={styles.switch}
+        aria-checked={shown}
+        aria-labelledby={labelId}
+        aria-describedby={hintId}
+        onClick={() => setShown(!shown)}
+      >
+        <span className={styles.switchThumb} />
+      </button>
+    </div>
+  );
+}
+
+function ReaderSettingsButton(): React.JSX.Element {
+  const [open, setOpen] = useState(false);
+  const wrapperRef = useRef<HTMLDivElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
+  const panelId = useId();
+
+  const close = useCallback((returnFocus: boolean) => {
+    setOpen(false);
+    if (returnFocus) buttonRef.current?.focus();
+  }, []);
+
+  useEffect(() => {
+    if (!open) return;
+    // Move focus into the panel so arrow keys work on the slider right away
+    panelRef.current?.querySelector<HTMLElement>("input, button")?.focus();
+    const onPointerDown = (event: PointerEvent) => {
+      if (!wrapperRef.current?.contains(event.target as Node)) close(false);
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") close(true);
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [open, close]);
+
+  return (
+    <div className={styles.wrapper} ref={wrapperRef}>
+      <button
+        ref={buttonRef}
+        type="button"
+        className={clsx("clean-btn", styles.toggle)}
+        aria-label="Reader settings"
+        title="Reader settings"
+        aria-expanded={open}
+        aria-controls={panelId}
+        onClick={() => setOpen((value) => !value)}
+      >
+        <Settings size={20} strokeWidth={1.8} aria-hidden="true" />
+      </button>
+      <div
+        ref={panelRef}
+        id={panelId}
+        className={styles.panel}
+        role="dialog"
+        aria-label="Reader settings"
+        hidden={!open}
+      >
+        <TextSizeSetting />
+        <ColorModeSetting />
+        <QuestionsSetting />
+      </div>
+    </div>
+  );
+}
+
+/**
+ * Navbar item registered as `custom-readerSettings` in
+ * src/theme/NavbarItem/ComponentTypes.tsx. The same button shows in the navbar
+ * on every screen size, next to search on phones, so it is one tap away while
+ * reading. It is left out of the mobile drawer, where it would sit behind
+ * "Back to main menu" on chapter pages.
+ */
+export default function ReaderSettingsNavbarItem({
+  mobile = false,
+}: {
+  mobile?: boolean;
+}): React.JSX.Element | null {
+  return mobile ? null : <ReaderSettingsButton />;
+}

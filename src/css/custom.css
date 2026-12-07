@@ -255,7 +255,7 @@ h6 {
 
 /* Chapter text size. The base is 17px on every screen. Readers can scale it
    from 90% to 150% with the text size slider in the navbar
-   (src/components/TextSize), which sets --cpab-text-scale inline on <html>.
+   (src/components/ReaderSettings), which sets --cpab-text-scale inline on <html>.
    Only chapter content scales: its text, headings, and components sized in
    em. The navbar, sidebar, and table of contents keep their sizes. */
 :root {
@@ -266,6 +266,19 @@ h6 {
 .markdown {
   font-family: var(--cpab-font-body);
   font-size: calc(var(--cpab-text-base) * var(--cpab-text-scale));
+}
+
+/* Readers can hide practice questions from the reader settings panel
+   (src/components/ReaderSettings), which sets data-questions="hidden" on
+   <html>. The question cards hide themselves (MultipleChoice styles); this
+   hides each chapter's Review Questions section, whose heading and opening
+   sentence would otherwise stand alone, the section break before it, and its
+   entry in the table of contents. */
+[data-questions="hidden"] .markdown hr:has(+ h2#review-questions),
+[data-questions="hidden"] .markdown h2#review-questions,
+[data-questions="hidden"] .markdown h2#review-questions + p,
+[data-questions="hidden"] .table-of-contents li:has(> a[href="#review-questions"]) {
+  display: none;
 }
 
 /* Controls inside chapters (tabs, buttons) stay in the interface font.
@@ -438,7 +451,10 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-size: calc(var(--ifm-h3-font-size) * var(--cpab-text-scale));
 }
 
+/* Infima's h4 is 1rem, smaller than the 17px body text; 19px keeps it a step
+   above the text and below the 24px h3. */
 .markdown h4 {
+  --ifm-h4-font-size: 1.1875rem;
   font-size: calc(var(--ifm-h4-font-size) * var(--cpab-text-scale));
 }
 

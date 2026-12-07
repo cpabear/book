@@ -1,6 +1,6 @@
-/* A round button in the navbar (beside the color mode toggle on desktop and
-   beside search on phones) that opens a small panel. On desktop it sits
-   0.25rem from the toggle, the same gap as between the toggle and GitHub. */
+/* A round gear button in the navbar (beside GitHub on desktop and beside
+   search on phones) that opens the reader settings panel. On desktop it sits
+   0.25rem from GitHub, the same gap as between GitHub and search. */
 .wrapper {
   position: relative;
   display: flex;
@@ -48,8 +48,8 @@
   top: calc(100% + 0.5rem);
   right: 0;
   z-index: var(--ifm-z-index-dropdown);
-  width: 16rem;
-  padding: 0.8rem 0.9rem 0.75rem;
+  width: 17rem;
+  padding: 0.35rem 0.9rem;
   border-radius: var(--ifm-global-radius);
   background: var(--ifm-dropdown-background-color);
   box-shadow: var(--ifm-global-shadow-md);
@@ -59,21 +59,54 @@
   display: none;
 }
 
-.panelHeader {
+/* Phones: the panel spans the screen under the navbar, with a small margin,
+   rather than hanging from the button near the right edge. */
+@media (max-width: 996px) {
+  .wrapper {
+    position: static;
+  }
+
+  .panel {
+    top: calc(var(--ifm-navbar-height) + 0.25rem);
+    left: 0.75rem;
+    right: 0.75rem;
+    width: auto;
+  }
+}
+
+/* One section per setting, divided by a hairline */
+.section {
+  padding: 0.75rem 0;
+}
+
+.section + .section {
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.sectionHeader {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   margin-bottom: 0.6rem;
-  font-size: 0.85rem;
 }
 
-.panelLegend {
+.label {
+  display: block;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--ifm-color-emphasis-800);
 }
 
 .value {
+  font-size: 0.85rem;
   font-variant-numeric: tabular-nums;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.hint {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.8rem;
   color: var(--ifm-color-emphasis-700);
 }
 
@@ -208,7 +241,7 @@
 
 .reset {
   display: block;
-  margin: 0.55rem 0 0 auto;
+  margin: 0.4rem 0 0 auto;
   padding: 0.15rem 0;
   border: none;
   background: none;
@@ -228,6 +261,102 @@
 }
 
 .reset:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* Appearance: two segments, Light and Dark. The current mode takes the
+   soft gray of the navbar buttons' hover and the full text color. */
+.segmented {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem;
+  padding: 0.2rem;
+  border-radius: calc(var(--ifm-global-radius) + 0.2rem);
+  background: var(--ifm-color-emphasis-100);
+}
+
+.segment {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.5rem;
+  border: none;
+  border-radius: var(--ifm-global-radius);
+  background: transparent;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ifm-color-emphasis-700);
+  cursor: pointer;
+  transition:
+    background-color var(--ifm-transition-fast),
+    color var(--ifm-transition-fast);
+}
+
+.segment svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.segment:hover {
+  color: var(--ifm-font-color-base);
+}
+
+.segment[aria-pressed="true"] {
+  background: var(--ifm-dropdown-background-color);
+  color: var(--ifm-font-color-base);
+  box-shadow: 0 0 0 1px var(--ifm-color-emphasis-300);
+}
+
+.segment:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+/* Practice questions: a label and a switch on one row */
+.switchRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.switch {
+  position: relative;
+  flex: none;
+  width: 2.25rem;
+  height: 1.25rem;
+  padding: 0;
+  border: none;
+  border-radius: 0.625rem;
+  background: var(--ifm-color-emphasis-400);
+  cursor: pointer;
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.switch[aria-checked="true"] {
+  background: var(--ifm-color-primary);
+}
+
+.switchThumb {
+  position: absolute;
+  top: 0.15rem;
+  left: 0.15rem;
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  transition: transform var(--ifm-transition-fast);
+}
+
+.switch[aria-checked="true"] .switchThumb {
+  transform: translateX(1rem);
+}
+
+.switch:focus-visible {
   outline: 2px solid var(--ifm-color-primary);
   outline-offset: 2px;
 }

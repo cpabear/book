@@ -2,13 +2,13 @@ import React, {
   Children,
   isValidElement,
   useId,
+  useRef,
   useState,
   type ReactElement,
   type ReactNode,
 } from "react";
 import {
   Check,
-  MousePointerClick,
   RotateCcw,
   ScrollText,
   X,
@@ -107,6 +107,7 @@ export default function MultipleChoice({
   const [selected, setSelected] = useState<number | null>(null);
   const [submitted, setSubmitted] = useState(false);
   const groupName = useId();
+  const cardRef = useRef<HTMLElement>(null);
 
   const select = (index: number) => {
     // Picking a choice locks the card and reveals feedback; no Submit step.
@@ -119,6 +120,15 @@ export default function MultipleChoice({
     // Reset; the explanations hide again so the next attempt is not cued.
     setSelected(null);
     setSubmitted(false);
+    // The card shrinks when the explanations close. If its top is now above
+    // the window (the reader clicked the button at the bottom), bring the
+    // question back into view.
+    requestAnimationFrame(() => {
+      const card = cardRef.current;
+      if (card && card.getBoundingClientRect().top < 0) {
+        card.scrollIntoView({ block: "start", behavior: "smooth" });
+      }
+    });
   };
 
   const result: "pass" | "fail" | null = submitted
@@ -131,16 +141,29 @@ export default function MultipleChoice({
     // Practice questions stay out of the search index, so a search lands on
     // the chapter text that teaches the idea.
     <div className={styles.cardShell} data-pagefind-ignore="all">
-      <section className={styles.card} aria-label="Multiple choice question">
+      <section
+        ref={cardRef}
+        className={styles.card}
+        aria-label="Multiple choice question"
+      >
+        {/* Once the reader answers, "Try again" also appears here, at the
+            top right, so it can be reached without scrolling past the
+            explanations. */}
         <header className={styles.header}>
           <span className={styles.badge}>
             <ScrollText aria-hidden />
             {badge}
           </span>
-          <span className={styles.modeLabel}>
-            <MousePointerClick aria-hidden />
-            Select one
-          </span>
+          {submitted ? (
+            <button
+              type="button"
+              className={styles.headerRetryBtn}
+              onClick={retry}
+            >
+              <RotateCcw aria-hidden />
+              Try again
+            </button>
+          ) : null}
         </header>
 
         {stem ? (

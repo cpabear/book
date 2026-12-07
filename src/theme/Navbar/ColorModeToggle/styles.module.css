@@ -1,5 +1,5 @@
-/* The color mode toggle and the GitHub icon button: round 2rem buttons that
-   match the "Aa" text size button (src/components/TextSize). */
+/* The GitHub icon button: a round 2rem button that matches the reader
+   settings button (src/components/ReaderSettings). */
 .group {
   display: flex;
   align-items: center;
@@ -26,17 +26,4 @@
 .button:focus-visible {
   outline: 2px solid var(--ifm-color-primary);
   outline-offset: 2px;
-}
-
-.button:disabled {
-  cursor: not-allowed;
-}
-
-.icon {
-  display: none;
-}
-
-[data-theme="light"] .lightIcon,
-[data-theme="dark"] .darkIcon {
-  display: initial;
 }

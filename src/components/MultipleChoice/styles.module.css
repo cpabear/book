@@ -112,6 +112,12 @@
   pointer-events: none;
 }
 
+/* Hidden when the reader turns practice questions off in the reader
+   settings panel (src/components/ReaderSettings). */
+:global([data-questions="hidden"]) .cardShell {
+  display: none;
+}
+
 /* Header */
 
 .header {
@@ -141,18 +147,38 @@
   flex-shrink: 0;
 }
 
-.modeLabel {
-  font-size: 0.8571em; /* 12px */
-  color: var(--mc-text-muted);
+.headerRetryBtn {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  margin-left: auto;
+  margin: -4px 0 -4px auto; /* keeps the header the same height */
+  padding: 3px 9px;
+  border: 1px solid var(--mc-border);
+  border-radius: 6px;
+  background: var(--mc-bg);
+  color: var(--mc-text);
+  font-family: var(--mc-font-ui);
+  font-size: 0.8571em; /* 12px */
+  font-weight: 500;
+  line-height: 1.5;
+  cursor: pointer;
+  transition:
+    background 0.12s,
+    border-color 0.12s;
 }
 
-.modeLabel svg {
+.headerRetryBtn svg {
   width: 1.0833em; /* 13px */
   height: 1.0833em;
+}
+
+.headerRetryBtn:hover {
+  background: var(--mc-bg-hover);
+  border-color: var(--ds-gray-300);
+}
+
+:global([data-theme="dark"]) .headerRetryBtn:hover {
+  border-color: #3a3a3a;
 }
 
 /* Question body */
