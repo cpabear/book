@@ -46,7 +46,7 @@ Each of the following individuals makes only the transfer described during 2026,
 
 - [o] Pat, who puts \$5,000 in a trust that pays her niece in 10 years
   > The trust gift is a future interest, which gets no annual exclusion, so Pat must file Form 709 however small the gift is.
-- Alex, who gives his nephew stock worth \$18,000 on his birthday
+- Alex, who gives his nephew stock worth \$18,000 for the nephew's birthday
   > This treats any sizable gift as reportable. Stock given outright is a present interest, and \$18,000 is within the \$19,000 annual exclusion, so Alex has no return to file.
 - Dana, who pays \$60,000 of her son's tuition directly to his college
   > This treats the tuition as a gift over the annual exclusion. Tuition paid directly to a school is not a gift at all, so it requires no return.

@@ -984,7 +984,7 @@ The applicable age is 73 for people born from 1951 through 1959 and 75 for peopl
 
 <MultipleChoice id="q-vf6et2">
 
-Mia, age 61, made her first Roth IRA contribution in 2023 and has contributed \$18,000 in all, with no conversions or rollovers. In 2026, when the account is worth \$24,000, she withdraws \$20,000. What amount of the withdrawal is included in Mia's gross income, and what amount of 10% additional tax is due, respectively?
+Mia, age 61, made her first Roth IRA contribution, for 2023, in June 2023 and has contributed \$18,000 in all, with no conversions or rollovers. In 2026, when the account is worth \$24,000, she withdraws \$20,000. What amount of the withdrawal is included in Mia's gross income, and what amount of 10% additional tax is due, respectively?
 
 - \$0; \$0
   > This treats the withdrawal as qualified because Mia is over 59½. A qualified distribution also requires five years since her first Roth IRA contribution, a test she will not meet until 2028.

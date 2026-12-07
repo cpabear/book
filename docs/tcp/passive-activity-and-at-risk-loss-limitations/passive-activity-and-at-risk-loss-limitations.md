@@ -600,10 +600,10 @@ Harper is a limited partner in Kodiak Partners and does not materially participa
   > This counts the nonrecourse debt as at risk, so all \$50,000 that cleared basis would clear the at-risk limit. Nonrecourse debt that is not qualified nonrecourse financing is not at risk.
 - \$15,000; \$12,000
   > This reports the \$15,000 suspended under the basis limit as the at-risk suspension. Of the \$50,000 that cleared basis, \$30,000 is suspended under §465.
-- \$30,000; \$20,000
-  > This ignores Harper's \$8,000 of income from another passive activity, which the passive loss offsets.
 - [o] \$30,000; \$12,000
   > Basis allows \$50,000, the amount at risk allows \$20,000, and the passive rules allow \$8,000 against passive income, so \$30,000 and \$12,000 are suspended.
+- \$30,000; \$20,000
+  > This ignores Harper's \$8,000 of income from another passive activity, which the passive loss offsets.
 
 Work the hurdles in order. The basis limit allows \$50,000 of the \$65,000 loss and suspends \$15,000 under §704(d). The at-risk limit allows \$20,000 of that \$50,000 and suspends \$30,000 under §465. The passive activity rules let the \$20,000 offset the \$8,000 of passive income and suspend \$12,000 under §469. Harper deducts \$8,000. Basis and the amount at risk both end the year at zero, because each falls by the loss that cleared it, even though the passive rules suspended part of that loss.
 

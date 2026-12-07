@@ -190,7 +190,7 @@ In 2026, Jamie, who files as single, earns \$18,000 of overtime pay at one and a
 - \$6,000
   > This leaves out the phase-out. Jamie's MAGI is \$10,000 over the \$150,000 threshold, which reduces the deduction by \$1,000.
 - \$8,000
-  > This treats half of the overtime pay as the premium. At time and a half, the premium is the extra half of the regular rate, which is one-third of the overtime pay.
+  > This treats half of the overtime pay (\$9,000) as the premium and then subtracts the \$1,000 phase-out. At time and a half, the premium is the extra half of the regular rate, which is one-third of the overtime pay.
 - \$11,500
   > This treats all of the overtime pay as qualified, limited to \$12,500 and reduced by the phase-out. Only the premium portion qualifies.
 
@@ -203,7 +203,7 @@ Overtime pay at time and a half is 1.5 times the regular rate, and only the extr
 In 2026, Skyler, who files as single, works as a restaurant server, an occupation on Treasury's list of tipped occupations, and receives \$30,000 of voluntary cash tips, all reported to the employer and shown on Skyler's Form W-2. Skyler's MAGI is \$175,000, and Skyler has a valid Social Security number. The restaurant is not a specified service trade or business. What is Skyler's 2026 deduction for qualified tips?
 
 - \$20,000
-  > This uses the car loan interest phase-out of \$200 for each \$1,000. The tips deduction falls by \$100 for each \$1,000 of MAGI over \$150,000.
+  > This uses the car loan interest phase-out of \$200 for each \$1,000, a \$5,000 reduction (25 × \$200). The tips deduction falls by \$100 for each \$1,000 of MAGI over \$150,000.
 - [o] \$22,500
   > The deduction is capped at \$25,000 and then reduced by \$100 for each \$1,000 of MAGI over \$150,000: 25 × \$100 = \$2,500.
 - \$25,000
@@ -601,9 +601,9 @@ The interest qualifies: the loan was taken out after 2024 to buy a new, U.S.-ass
 In 2026, Lee, a U.S. citizen who files as single and is 67 years old, works in Country Z as an employee and excludes \$30,000 of foreign wages under the foreign earned income exclusion. Lee's AGI, after the exclusion, is \$90,000, and Lee has a valid Social Security number. What is Lee's 2026 senior deduction?
 
 - \$0
-  > This uses the car loan interest phase-out of \$200 for each \$1,000 over the threshold. The senior deduction falls by 6% of MAGI over \$75,000.
+  > This uses the car loan interest phase-out of \$200 for each \$1,000 over the threshold: 45 × \$200 = \$9,000, which wipes out the deduction. The senior deduction falls by 6% of MAGI over \$75,000.
 - \$1,500
-  > This uses the phase-out for tips and overtime, \$100 for each \$1,000 over the threshold. The senior deduction falls by 6% of MAGI over \$75,000.
+  > This uses the phase-out for tips and overtime, \$100 for each \$1,000 over the threshold: 45 × \$100 = \$4,500. The senior deduction falls by 6% of MAGI over \$75,000.
 - [o] \$3,300
   > MAGI adds the \$30,000 of excluded wages back to AGI, for \$120,000, and the \$6,000 deduction falls by 6% × \$45,000 = \$2,700.
 - \$5,100

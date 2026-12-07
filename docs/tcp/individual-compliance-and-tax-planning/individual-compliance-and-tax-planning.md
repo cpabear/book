@@ -288,7 +288,7 @@ In 2026, Morgan, who files as single and takes the \$16,100 standard deduction, 
 - [o] \$17,760
   > AMTI is \$296,100, and the tentative minimum tax is 26% × (\$296,100 - \$90,100) = \$53,560, which exceeds the \$35,800 regular tax by \$17,760.
 
-AMTI starts with regular taxable income of \$180,000 and adds back the \$16,100 standard deduction, the \$90,000 ISO bargain element, and the \$10,000 of private activity bond interest, for \$296,100. That is below \$500,000, so the full \$90,100 exemption applies, leaving an AMT base of \$206,000. The tentative minimum tax is 26% × \$206,000 = \$53,560, and the AMT is the excess over regular tax: \$53,560 - \$35,800 = \$17,760. Because the ISO adjustment is a timing difference, and the add-backs that are not would not have created any AMT on their own, the whole \$17,760 becomes a minimum tax credit Morgan can use in later years.
+AMTI starts with regular taxable income of \$180,000 and adds back the \$16,100 standard deduction, the \$90,000 ISO bargain element, and the \$10,000 of private activity bond interest, for \$296,100. That is below \$500,000, so the full \$90,100 exemption applies, leaving an AMT base of \$206,000. The tentative minimum tax is 26% × \$206,000 = \$53,560, and the AMT is the excess over regular tax: \$53,560 - \$35,800 = \$17,760. The ISO adjustment is a timing difference that reverses when the shares are sold. The other two add-backs never reverse, but on their own they would not have created any AMT (AMTI of \$206,100 gives a tentative minimum tax of \$30,160, below the regular tax), so the whole \$17,760 becomes a minimum tax credit Morgan can use in later years.
 
 </MultipleChoice>
 
@@ -510,14 +510,14 @@ Small loans are exempt, and gift loans of \$100,000 or less get relief tied to t
 
 <MultipleChoice id="q-sb8jr6">
 
-On January 1, 2026, Bear Co. lends \$200,000 to Alex, its sole shareholder, interest-free and payable on demand. Alex uses the money to buy a boat for personal use. The loan is outstanding all year, the applicable federal rate is 4%, and Bear Co. has ample E&P. By how much does the loan increase Bear Co.'s taxable income and Alex's AGI for 2026, respectively?
+On January 1, 2026, Bear Co. lends \$200,000 to Alex, its sole shareholder, interest-free and payable on demand. Alex uses the money to buy a boat for personal use. The loan is outstanding all year, the applicable federal rate is 4%, and Bear Co. has ample earnings and profits. By how much does the loan increase Bear Co.'s taxable income and Alex's AGI for 2026, respectively?
 
 - \$0; \$0
   > This ignores §7872. A \$200,000 interest-free loan fits none of the exceptions, so \$8,000 of forgone interest is imputed.
 - \$0; \$8,000
   > This gives Bear Co. a deduction that offsets the imputed interest, which is the treatment of a loan to an employee. A deemed dividend is not deductible.
 - \$8,000; \$0
-  > This lets Alex deduct the deemed interest against the dividend. Interest on a loan used for a personal purchase is nondeductible personal interest.
+  > This lets Alex deduct the deemed interest against the dividend. Interest on a loan used for a personal purchase is nondeductible personal interest, and even deductible investment interest would be an itemized deduction, which does not reduce AGI.
 - [o] \$8,000; \$8,000
   > Bear Co. has \$8,000 of interest income and no deduction for the deemed dividend, and Alex has an \$8,000 dividend and no deduction for the deemed interest.
 
