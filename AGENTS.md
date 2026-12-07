@@ -60,7 +60,7 @@ The book is in development and has not launched. No one outside this repository 
 
 - **Change anything.** Move, rename, merge, split, or delete pages, sections, and questions as the work needs, and edit any chapter, including to add links between chapters. A change that touches many chapters is fine, even though it moves their "Last updated" dates.
 - **No redirects.** When a page moves or is renamed, do not add a rule to `static/_redirects`.
-- **No retired IDs.** When a page, section, or question goes away, do not add its ID to `retired-refs.json`. When a page, section, or question changes enough that its old ID no longer fits, give it a new one. If an existing entry in `retired-refs.json` gets in the way (the build fails because its target is gone), update or delete the entry.
+- **No retired IDs.** When a page, section, or question goes away, do not add its ID to `retired-refs.json`. When a page, section, or question changes enough that its old ID no longer fits, give it a new one. `retired-refs.json` is an empty object (`{}`) and `static/_redirects` has only comments; keep both files, which the build and the scripts read, for use after launch.
 - **Fix links inside the book.** The build still fails on a broken internal link or anchor, so when you move or rename something, update the links that point to it.
 
 The mechanics stay in place, because the build checks them: every page needs a `uid`, every heading an ID, and every question an ID, each unique. Keep an ID when nothing about its page, section, or question changed; `npm run write-heading-ids` and `npm run write-question-ids` leave existing IDs alone and add the missing ones. The rules below that promise permanence (IDs that never change or are never reused, retiring IDs in `retired-refs.json`, and 301 redirects for moved pages) describe how the book will work after launch. Until then, this section takes precedence over them.
@@ -142,7 +142,7 @@ book/
 ├── DESIGN.md                 # Design reference: the Glacier palette, logo and wordmark, typefaces
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
 ├── sidebars.ts               # Sidebar structure for all six exam sections
-├── retired-refs.json         # Retired page and heading IDs, each mapped to its replacement
+├── retired-refs.json         # Retired page and heading IDs, each mapped to its replacement (empty during development)
 ├── tsconfig.json             # TypeScript configuration
 ├── wrangler.jsonc            # Cloudflare Workers config (production domain, previews)
 └── package.json
@@ -438,7 +438,7 @@ The site is hosted on Cloudflare Workers as static assets and deployed by Worker
 
 The build and deploy commands live in the Cloudflare dashboard (Worker **Settings** > **Builds**), and the Worker settings live in `wrangler.jsonc`. Keep the Worker `name` in `wrangler.jsonc` in sync with the dashboard, or builds fail. Pull requests also run the `test-deploy.yml` GitHub Actions build check. To reproduce Cloudflare's routing locally (trailing-slash redirects, 404 handling), run `npm run build && npx wrangler dev`.
 
-After launch, when a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirects` format) so old links keep working. While the book is in development, moved pages need no redirect (see [Development Status](#development-status)). For example, `/blueprint/2026` redirects to `/blueprint/2027`. The build appends the `/ref/<uid>` redirects to the copy in `build/` (see [Stable References](#stable-references)), so do not add those by hand.
+After launch, when a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirects` format) so old links keep working. While the book is in development, moved pages need no redirect (see [Development Status](#development-status)). A rule reads `/old-page /new-page 301`. The build appends the `/ref/<uid>` redirects to the copy in `build/` (see [Stable References](#stable-references)), so do not add those by hand.
 
 ## TypeScript
 
