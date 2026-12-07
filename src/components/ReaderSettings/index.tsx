@@ -17,9 +17,10 @@ import styles from "./styles.module.css";
 // On desktop they open in a small panel under the button; on phones, in a
 // bottom sheet (Base UI's Drawer) that swipes down to close.
 //
-// Text size is a slider with seven stops from 90% to 150%. The choice is
-// stored in localStorage and applied as the --cpab-text-scale custom property
-// on <html>, which src/css/custom.css uses to size chapter text.
+// Text size is a slider with thirteen stops, 5% apart, from 90% to 150%. The
+// choice is stored in localStorage and applied as the --cpab-text-scale
+// custom property on <html>, which src/css/custom.css uses to size chapter
+// text.
 //
 // Hiding questions sets data-questions="hidden" on <html>, which
 // src/css/custom.css uses to hide every question card, the Review Questions
@@ -40,8 +41,10 @@ const QUESTIONS_ATTRIBUTE = "data-questions";
 // Docusaurus's phone breakpoint: below it the navbar collapses into a drawer
 const PHONE_QUERY = "(max-width: 996px)";
 
-const STOPS = [0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5];
-const DEFAULT_INDEX = 1;
+const STOPS = [
+  0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5,
+];
+const DEFAULT_INDEX = 2;
 
 // Values saved by the earlier four-preset control
 const LEGACY_VALUES: Record<string, number> = {
