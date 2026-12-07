@@ -315,8 +315,8 @@ For incompetence, disreputable conduct, or a willful violation, OPR may censure,
 
 Lena is an enrolled agent. Under Circular 230, which of the following is disreputable conduct for which the Office of Professional Responsibility may sanction her?
 
-- Failing to follow one of the best practices for tax advisors in §10.33
-  > The best practices are aspirations. Failing to follow them does not, by itself, lead to discipline.
+- Failing to follow one of Circular 230's best practices for tax advisors
+  > The best practices in §10.33 are aspirations. Failing to follow them does not, by itself, lead to discipline.
 - [o] Using money a client gave her for its taxes to pay her firm's rent
   > Misappropriating money a client gave the practitioner to pay its taxes is one of Circular 230's examples of disreputable conduct.
 - Advertising the fixed fees she charges for preparing individual returns

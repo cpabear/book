@@ -22,7 +22,7 @@ The engagement letter defines what the CPA promised to do. A client may sue if t
 
 <MultipleChoice id="q-cx3h2a">
 
-Grizzly Inc. engaged a CPA firm, for a \$6,000 fee, to prepare its current-year corporate return and file it by the due date. The firm prepared the return on time but did not file it until two months after the due date. The return correctly showed \$80,000 of tax, and because the return was late, the IRS assessed \$12,000 of penalties. Grizzly sues the firm for breach of contract. What amount of damages can Grizzly most likely recover?
+Grizzly Inc. engaged a CPA firm, for a \$6,000 fee, to prepare its current-year corporate return and file it by the due date. The firm prepared the return on time, and it correctly showed \$80,000 of tax, which Grizzly gave the firm to send with the return. The firm did not file the return or send the payment until three months after the due date, and the IRS assessed \$12,000 of late-filing and late-payment penalties. Grizzly sues the firm for breach of contract. What amount of damages can Grizzly most likely recover?
 
 - \$6,000
   > This refunds the fee. Contract damages put Grizzly where it would have been had the firm performed, and Grizzly would have paid the fee either way. The loss the breach caused is the penalties.
@@ -33,7 +33,7 @@ Grizzly Inc. engaged a CPA firm, for a \$6,000 fee, to prepare its current-year 
 - \$92,000
   > This adds the tax to the penalties. Only the penalties resulted from the breach; the \$80,000 of tax was owed anyway.
 
-To recover for breach of contract, Grizzly must prove the contract, the firm's breach, and resulting damages. The engagement required filing by the due date, and the firm missed it. Damages are the loss the breach caused: the \$12,000 of penalties. The \$80,000 of tax was owed whether or not the firm performed, and Grizzly would have paid the \$6,000 fee in any event, so neither is recoverable.
+To recover for breach of contract, Grizzly must prove the contract, the firm's breach, and resulting damages. The engagement required filing by the due date, and the firm missed it by three months. Damages are the loss the breach caused: the \$12,000 of penalties (a combined 5% a month × 3 months × \$80,000). The \$80,000 of tax was owed whether or not the firm performed, and Grizzly would have paid the \$6,000 fee in any event, so neither is recoverable.
 
 </MultipleChoice>
 

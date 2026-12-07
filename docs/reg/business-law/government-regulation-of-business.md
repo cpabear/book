@@ -43,7 +43,7 @@ In 2026, Ava works for two unrelated employers. Bear Co. pays her wages of \$120
 - \$5,580
   > This treats all of Polar's withholding as excess. Only the tax on her combined wages above the \$184,500 wage base is excess: 6.2% × \$25,500.
 
-Social Security tax applies to an employee's wages up to the wage base, but each unrelated employer must withhold on the wages it pays as though it were the only employer. Ava's employers withheld 6.2% of \$120,000 (\$7,440) and 6.2% of \$90,000 (\$5,580), or \$13,020 in all. The tax on one wage base is 6.2% × \$184,500 = \$11,439, so she claims the \$1,581 difference as a credit. Separately, her combined wages exceed \$200,000, so she owes 0.9% additional Medicare tax on \$10,000 with her return, which neither employer withheld.
+Social Security tax applies to an employee's wages up to the wage base, but each unrelated employer must withhold on the wages it pays as though it were the only employer. Ava's employers withheld 6.2% of \$120,000 (\$7,440) and 6.2% of \$90,000 (\$5,580), or \$13,020 in all. The tax on one wage base is 6.2% × \$184,500 = \$11,439, so she claims the \$1,581 difference as a credit. Separately, if she files as a single taxpayer, her combined wages exceed the \$200,000 threshold, so she owes 0.9% additional Medicare tax on \$10,000 with her return, which neither employer withheld.
 
 </MultipleChoice>
 
@@ -113,7 +113,7 @@ In 2026, Ava runs a consulting business as a sole proprietor, and its net profit
 - [o] \$5,652
   > Her self-employment tax is \$80,000 × 92.35% × 15.3% = \$11,304, and she deducts half of it.
 - \$6,120
-  > This applies the 15.3% rate to the full \$80,000 of profit. The tax applies to only 92.35% of net self-employment earnings.
+  > This applies the 15.3% rate to the full \$80,000 of profit (\$12,240) and deducts half. The tax applies to only 92.35% of net self-employment earnings.
 - \$11,304
   > This is the full self-employment tax. Only half of it, the part that corresponds to an employer's share of FICA, is deductible.
 

@@ -91,7 +91,7 @@ A CPA who does not meet the CPE requirement can face nonrenewal or suspension of
 
 <MultipleChoice id="q-qh5d9m">
 
-Casey is a CPA licensed in State X. She prepares tax returns and performs no attest work. Her board requires 80 hours of CPE every two years, including an ethics component and, for CPAs who perform attest work, a minimum number of hours in accounting and auditing. At the end of the period, Casey has completed 80 hours of tax courses from sponsors registered with NASBA and no ethics course. Which of the following is correct?
+Casey is a CPA licensed in State X. She prepares tax returns and performs no attest work. Her board requires 80 hours of CPE every two years, including an ethics component and, for CPAs who perform attest work, a minimum number of hours in accounting and auditing. At the end of the period, Casey has completed 80 hours of tax courses from sponsors registered with NASBA and no ethics course. Which of the following is correct about whether Casey has met her board's CPE requirement?
 
 - She has met it, because the ethics hours apply only to CPAs doing attest work.
   > The accounting and auditing minimum is the part that applies to CPAs who perform attest work. The ethics component applies to every licensee.

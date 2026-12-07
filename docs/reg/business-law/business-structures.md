@@ -710,7 +710,7 @@ Polar has no preferred stock and can still pay its debts as they come due after 
 - [o] \$60,000
   > After the dividend, assets must at least equal liabilities, so the most Polar could pay was \$800,000 - \$560,000 = \$240,000. The directors are liable for the \$60,000 excess.
 - \$100,000
-  > This limits the dividend to retained earnings, a rule some older statutes used. The RMBCA allows any distribution that passes its two insolvency tests, here up to \$240,000.
+  > This treats the dividend as limited to the \$200,000 of retained earnings, a rule some older statutes used, and charges the directors with the \$300,000 - \$200,000 excess. The RMBCA allows any distribution that passes its two insolvency tests, here up to \$240,000.
 - \$300,000
   > Directors are liable only for the amount by which the distribution exceeded what could lawfully be paid, not for the whole dividend.
 
