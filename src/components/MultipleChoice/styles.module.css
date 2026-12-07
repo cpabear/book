@@ -1,192 +1,369 @@
-/* Multiple-choice question, set open in the text column: no card, border,
-   or fill. A rule in the text color runs above the "Practice question"
-   label, the stem and choices are in the chapter serif at the chapter size,
-   and the choices have no rules between them. After an answer, the picked
-   and right choices take the book's right and wrong colors (custom.css),
-   each choice's explanation shows in Inter under it, and a one-line verdict
-   and the overall explanation follow.
+/* Multiple-choice question, copied from Dataslope's
+   MultipleChoiceQuestion.module.css (github.com/dataslope/dataslope, MIT).
+   The rules are Dataslope's; these things are adapted to the book:
 
-   Sizes are in em, so the question follows the reader's text size; each
-   comment gives the size at the default 17px chapter text. */
+   - The card has no border, offset shadow, or side padding. A 1px rule in
+     the body text color runs along its top, so the question keeps the full
+     text width on phones. "Try again" sits at the top right, and the
+     picked choice's explanation opens with the verdict, so there is no
+     verdict banner or bottom action bar.
+   - Dataslope's brand palette (--ds-*, from its app/brand.css) is defined
+     here on the shell, since the book does not load it.
+   - Its green, red, and blue come from the book's palette (custom.css): the
+     right and wrong colors, and the link color for the badge. The verdict
+     line uses the book's text greens and reds (--cpab-right and
+     --cpab-wrong), which pass 4.5:1 in both modes.
+   - Fonts come from the book (Inter through --ifm-font-family-base), and the
+     question takes the page background in both modes.
+   - Font sizes are in em, so the question follows the reader's text size
+     (the reader settings slider). The card keeps Dataslope's proportions, scaled so the
+     question text is 15.4px beside 17px chapter text (the card itself is
+     about 14.4px); each size below is the original px value divided by its
+     parent's.
+   - The question has more space above and below than Dataslope's, so it
+     stands apart from the chapter text around it. */
 
-.question {
-  margin: 2.1em 0 2.35em;
-  /* A link to the question lands with its rule just below the navbar. */
-  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+.cardShell {
+  --ds-white: #ffffff;
+  --ds-black: #000000;
+  --ds-gray-50: #f9fafb;
+  --ds-gray-100: #f3f4f6;
+  --ds-gray-200: #e5e7eb;
+  --ds-gray-300: #d1d5db;
+  --ds-gray-400: #9ca3af;
+  --ds-gray-700: #374151;
+  --ds-gray-900: #111827;
+  --ds-green: var(--ds-green-500);
+  --ds-green-50: #ddfbe2; /* --cpab-right-fill */
+  --ds-green-100: #c8f6d0;
+  --ds-green-200: #a9ecb6;
+  --ds-green-300: #30c162; /* dark --cpab-right */
+  --ds-green-500: #00843b; /* --cpab-right-solid */
+  --ds-green-600: #00843b;
+  --ds-green-700: #006e30;
+  --ds-red: var(--ds-red-500);
+  --ds-red-50: #ffedeb; /* --cpab-wrong-fill */
+  --ds-red-100: #ffe0db;
+  --ds-red-200: #ffcbc4;
+  --ds-red-300: #ff7f73; /* dark --cpab-wrong */
+  --ds-red-500: #e3121e; /* --cpab-wrong-solid */
+  --ds-red-600: #e3121e;
+  --ds-red-700: #ad0010;
+  --ds-blue-500: var(--ifm-color-primary);
+  --ds-blue-600: var(--ifm-color-primary);
+}
+
+.card {
+  /* Semantic aliases, mirroring Dataslope's challenge card naming. */
+  /* The page background: Infima's is transparent in light mode. */
+  --mc-bg: transparent;
+  --mc-bg-subtle: var(--ds-gray-50);
+  --mc-bg-hover: var(--ds-gray-100);
+  --mc-border: var(--ds-gray-200);
+  --mc-border-light: var(--ds-gray-100);
+  --mc-text: var(--ds-gray-900);
+  --mc-text-muted: var(--ds-gray-400);
+  --mc-text-quiet: #6b7280; /* 4.8:1 on white, for small text that must be read */
+  --mc-accent: var(--ds-blue-600);
+
+  --mc-font-ui: var(--ifm-font-family-base);
+  --mc-font-mono: var(--ifm-font-family-monospace);
+
+  background: var(--mc-bg);
+  border-top: 1px solid var(--ifm-font-color-base);
+  font-family: var(--mc-font-ui);
+  color: var(--mc-text);
+  /* The question text (.bodyMd, 15/14 of the card) is 15.4/17 of the
+     chapter text. */
+  font-size: calc(1em * 15.4 / 17 * 14 / 15);
+  line-height: 1.5;
+  letter-spacing: normal;
+  position: relative;
+}
+
+.cardShell {
+  margin: 2.5em 0 3em;
 }
 
 /* Hidden when the reader turns practice questions off in the reader
    settings panel (src/components/ReaderSettings), unless a link points to
    this question (its ID is the URL's #fragment). */
-:global([data-questions="hidden"]) .question:not(:target) {
+:global([data-questions="hidden"]) .cardShell:not(:target) {
   display: none;
 }
 
-/* Label line: the rule, the label, the ID, and "Try again". */
+/* A link to the question lands with its rule just below the navbar. */
+.cardShell {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+/* Header */
 
 .header {
+  padding: 12px 0 10px;
   display: flex;
   align-items: center;
-  gap: 0.6em;
-  min-height: 2.4em;
-  padding-top: 0.5em;
-  border-top: 1px solid var(--ifm-font-color-base);
-  font-family: var(--ifm-font-family-base);
-  font-size: 0.7941em; /* 13.5px */
-  line-height: 1.4;
-  letter-spacing: 0;
+  gap: 12px;
 }
 
 .badge {
   display: inline-flex;
   align-items: center;
-  gap: 0.45em;
+  gap: 5px;
+  font-size: 0.9286em; /* 13px */
   font-weight: 600;
-  color: var(--ifm-color-primary);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ds-blue-500);
+  flex-shrink: 0;
   white-space: nowrap;
 }
 
+/* The icon sits at the em box of the label rather than under it. */
 .badge svg {
-  width: 1.037em; /* 14px */
-  height: 1.037em;
+  width: 1em; /* 13px */
+  height: 1em;
   flex-shrink: 0;
 }
 
-/* The question's ID: quiet, and a link to the question itself, so a reader
-   can copy it or cite it. (Three classes, to outrank the chapter's
-   underlined links, `.markdown a:not(.hash-link)`.) */
-.question .header .idLink {
+/* The question's ID beside the badge: quiet, and a link to the question
+   itself, so a reader can copy it or cite the ID. */
+/* (Three classes, to outrank the chapter's underlined links,
+   `.markdown a:not(.hash-link)`.) */
+.cardShell .header .idLink {
+  font-size: 0.8571em; /* 12px */
   font-weight: 500;
   font-variant-numeric: tabular-nums;
-  color: var(--ifm-color-gray-700);
+  color: var(--mc-text-quiet);
   text-decoration: none;
 }
 
-.question .header .idLink:hover {
-  color: var(--ifm-font-color-base);
+.cardShell .header .idLink:hover {
+  color: var(--mc-text);
   text-decoration: underline;
+  text-decoration-color: currentColor;
 }
 
-/* A text button with no border; a soft gray on hover. The negative margins
-   line its label up with the right edge and keep the line's height. */
-.retryBtn {
+.headerRetryBtn {
   display: inline-flex;
   align-items: center;
-  gap: 0.4em;
-  margin: -0.3em -0.6em -0.3em auto;
-  padding: 0.3em 0.6em;
+  gap: 5px;
+  /* No border: a text button whose label lines up with the header's right
+     padding. The negative margins keep the header the same height. */
+  margin: -4px -9px -4px auto;
+  padding: 3px 9px;
   border: none;
   border-radius: 6px;
   background: transparent;
-  color: var(--ifm-font-color-base);
-  font: inherit;
+  color: var(--mc-text);
+  font-family: var(--mc-font-ui);
+  font-size: 0.8571em; /* 12px */
   font-weight: 500;
+  line-height: 1.5;
   cursor: pointer;
   transition: background 0.12s;
 }
 
-.retryBtn svg {
-  width: 1.037em; /* 14px */
-  height: 1.037em;
+.headerRetryBtn svg {
+  width: 1.0833em; /* 13px */
+  height: 1.0833em;
 }
 
-.retryBtn:hover {
-  background: var(--ifm-color-emphasis-200);
+.headerRetryBtn:hover {
+  background: var(--mc-bg-hover);
 }
 
-.retryBtn:focus-visible {
-  outline: 2px solid var(--ifm-color-primary);
+.headerRetryBtn:focus-visible {
+  outline: 2px solid var(--ds-blue-500);
   outline-offset: 1px;
 }
 
-/* Stem: chapter text. */
+/* Question body */
 
-.stem {
-  margin: 0.8em 0 0.5em;
+.body {
+  padding: 6px 0 12px;
 }
 
-.stem > :last-child {
+.bodyMd {
+  font-size: 1.0714em; /* 15px */
+  line-height: 1.65;
+  color: var(--mc-text);
+}
+
+.bodyMd p {
+  margin: 0 0 10px;
+}
+
+.bodyMd p:last-child {
   margin-bottom: 0;
+}
+
+.bodyMd strong {
+  color: var(--mc-text);
+  font-weight: 600;
+}
+
+.bodyMd em {
+  font-style: italic;
+}
+
+.bodyMd code {
+  font-family: var(--mc-font-mono);
+  font-size: 0.9em; /* 13.5px */
+  background: var(--ds-gray-100);
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--ds-gray-900);
+}
+
+.bodyMd ul,
+.bodyMd ol {
+  padding-left: 22px;
+  margin: 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bodyMd li + li {
+  margin-top: 0;
+}
+
+.bodyMd a {
+  color: var(--mc-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.bodyMd pre {
+  margin: 8px 0;
+  padding: 12px 14px;
+  background: var(--mc-bg-subtle);
+  border-radius: 5px;
+  font-family: var(--mc-font-mono);
+  font-size: 0.9em; /* 13.5px */
+  overflow-x: auto;
+}
+
+.bodyMd pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: inherit;
 }
 
 /* Choices */
 
 .choiceList {
+  margin: 0;
+  padding: 6px 0 10px;
   display: flex;
   flex-direction: column;
+  gap: 2px;
+}
+
+.choiceItem {
+  margin: 4px 0;
 }
 
 .choice {
   display: flex;
   align-items: flex-start;
-  gap: 0.7em;
-  padding: 0.55em 0;
+  gap: 10px;
+  padding: 12px 12px;
+  border-radius: 6px;
+  background: var(--mc-bg);
   cursor: pointer;
+  transition:
+    background 0.12s,
+    border-color 0.12s,
+    box-shadow 0.12s;
+  position: relative;
+}
+
+.choice:not([data-locked="true"]):hover {
+  background: var(--ds-gray-50);
 }
 
 .choice[data-locked="true"] {
   cursor: default;
 }
 
-/* A native radio input drawn as a quiet ring, so the browser's focus ring
-   still works. 18px, centered on the first line of the choice. */
+/* Post-submit verdicts. */
+.choice[data-verdict="correct-selected"],
+.choice[data-verdict="correct-missed"] {
+  background: var(--ds-green-50);
+  box-shadow: none;
+}
+
+.choice[data-verdict="wrong-selected"] {
+  background: var(--ds-red-50);
+  box-shadow: none;
+}
+
+/* A native radio input restyled as a quiet dot, so the browser's focus ring
+   still works. */
 .choiceInput {
   -webkit-appearance: none;
   appearance: none;
+  font-size: inherit;
+  width: 1em; /* 14px */
+  height: 1em;
   flex-shrink: 0;
-  box-sizing: border-box;
-  width: 1.0588em;
-  height: 1.0588em;
-  margin: 0.3em 0 0;
-  border: 1.5px solid var(--ifm-color-gray-400);
-  border-radius: 50%;
-  background: transparent;
+  margin: 0.2143em 0 0; /* 3px */
   cursor: inherit;
-  transition: border-color 0.12s;
-}
-
-.choice:not([data-locked="true"]):hover .choiceInput {
-  border-color: var(--ifm-font-color-base);
-}
-
-.choiceInput:focus-visible {
-  outline: 2px solid var(--ifm-color-primary);
-  outline-offset: 2px;
-}
-
-/* After an answer, the picked and right choices show a solid mark in place
-   of the ring: a white check on green or a white x on red. */
-.choiceMark {
-  flex-shrink: 0;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 1.0588em;
-  height: 1.0588em;
-  margin-top: 0.3em;
+  background: var(--ds-gray-100);
   border-radius: 50%;
-  color: #ffffff;
+  box-shadow: none;
+  transition:
+    box-shadow 0.12s,
+    background 0.12s;
 }
 
-.choiceMark svg {
-  width: 0.7059em; /* 12px */
-  height: 0.7059em;
+.choiceInput:checked {
+  background: radial-gradient(circle, #fff 30%, var(--ds-gray-900) 31%);
+  box-shadow: none;
 }
 
-.choice[data-verdict="correct-selected"] .choiceMark,
-.choice[data-verdict="correct-missed"] .choiceMark {
-  background: var(--cpab-right-solid);
-}
-
-.choice[data-verdict="wrong-selected"] .choiceMark {
-  background: var(--cpab-wrong-solid);
-}
-
-.choiceContent {
+.choiceLabel {
   flex: 1;
   min-width: 0;
+  color: var(--mc-text);
+  font-size: 1.0357em; /* 14.5px */
+  line-height: 1.55;
 }
 
+.choiceLabel p {
+  margin: 0;
+}
+
+.choiceLabel p + p {
+  margin-top: 8px;
+}
+
+.choiceLabel code {
+  font-family: var(--mc-font-mono);
+  font-size: 0.931em; /* 13.5px */
+  background: var(--ds-gray-100);
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--ds-gray-900);
+}
+
+/* Code blocks inside choice labels (multi-line answers). */
+.choiceLabel pre {
+  margin: 8px 0 0;
+  padding: 12px 14px;
+  background: var(--mc-bg-subtle);
+  border-radius: 5px;
+  font-family: var(--mc-font-mono);
+  font-size: 0.931em; /* 13.5px */
+  overflow-x: auto;
+}
+
+/* No space above a block that opens the label. */
 .choiceLabel > :first-child {
   margin-top: 0;
 }
@@ -195,54 +372,60 @@
   margin-bottom: 0;
 }
 
-.choice[data-verdict="correct-selected"] .choiceLabel,
-.choice[data-verdict="correct-missed"] .choiceLabel {
-  color: var(--cpab-right);
-  font-weight: 600;
+.choiceLabel pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: inherit;
 }
 
-.choice[data-verdict="wrong-selected"] .choiceLabel {
-  color: var(--cpab-wrong);
-  font-weight: 600;
-}
-
-/* Each choice's explanation, in Inter under its choice. */
-.choiceNote {
-  margin-top: 0.2em;
-  font-family: var(--ifm-font-family-base);
-  font-size: 0.8529em; /* 14.5px */
-  line-height: 1.55;
-  letter-spacing: 0;
-  color: var(--ifm-color-gray-800);
-}
-
-.choiceNote > :last-child {
-  margin-bottom: 0;
-}
-
-.choiceNote p {
-  margin-bottom: 0.5em;
-}
-
-/* Verdict: one line in Inter, green or red. */
-
-.verdict {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.5em;
-  margin-top: 0.9em;
-  font-family: var(--ifm-font-family-base);
-  font-size: 0.8824em; /* 15px */
-  font-weight: 600;
-  line-height: 1.5;
-  letter-spacing: 0;
-}
-
-.verdict svg {
+.choiceMark {
   flex-shrink: 0;
-  width: 1.0667em; /* 16px */
-  height: 1.0667em;
-  margin-top: 0.2em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4286em; /* 20px */
+  height: 1.4286em;
+  border-radius: 50%;
+  margin-top: 1px;
+}
+
+.choiceMark svg {
+  width: 0.9286em; /* 13px */
+  height: 0.9286em;
+}
+
+.choice[data-verdict="correct-selected"] .choiceMark,
+.choice[data-verdict="correct-missed"] .choiceMark {
+  background: var(--ds-green-100);
+  color: var(--ds-green-700);
+}
+
+.choice[data-verdict="wrong-selected"] .choiceMark {
+  background: var(--ds-red-100);
+  color: var(--ds-red-700);
+}
+
+.choiceExplanation {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-left: 3px solid var(--mc-border);
+  background: var(--mc-bg-subtle);
+  border-radius: 4px;
+  font-size: 0.9643em; /* 13.5px */
+  line-height: 1.6;
+  color: var(--ds-gray-700);
+}
+
+.choiceExplanation p {
+  margin: 0 0 6px;
+}
+
+/* The verdict on the picked choice's explanation: its first line, in the
+   book's right or wrong color. */
+.verdict {
+  margin: 0 0 4px;
+  font-weight: 600;
 }
 
 .verdict[data-state="pass"] {
@@ -253,29 +436,226 @@
   color: var(--cpab-wrong);
 }
 
-/* Overall explanation: chapter text. */
-
-.overall {
-  margin-top: 0.5em;
-}
-
-.overall > :last-child {
+.choiceExplanation p:last-child {
   margin-bottom: 0;
 }
 
-/* Dark mode: a lighter ring, quiet gray, and explanation text. */
-:global([data-theme="dark"]) .choiceInput {
-  border-color: var(--ifm-color-gray-700);
+/* Inline code inside a neutral (unselected) explanation. The verdict
+   variants below override the colors on green and red rows. */
+.choiceExplanation code {
+  font-family: var(--mc-font-mono);
+  font-size: 0.9259em; /* 12.5px */
+  background: var(--ds-gray-100);
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--ds-gray-700);
 }
 
-:global([data-theme="dark"]) .question .header .idLink {
-  color: var(--ifm-color-gray-600);
+.choice[data-verdict="correct-selected"] .choiceExplanation,
+.choice[data-verdict="correct-missed"] .choiceExplanation {
+  border-left-color: var(--ds-green-500);
+  background: var(--ds-white);
 }
 
-:global([data-theme="dark"]) .question .header .idLink:hover {
-  color: var(--ifm-font-color-base);
+.choice[data-verdict="wrong-selected"] .choiceExplanation {
+  border-left-color: var(--ds-red-600);
+  background: var(--ds-white);
 }
 
-:global([data-theme="dark"]) .choiceNote {
-  color: var(--ifm-color-gray-400);
+/* In light mode, code inside green and red choice rows gets a tinted
+   background so it does not look out of place on the colored surface. */
+.choice[data-verdict="correct-selected"] .choiceLabel code,
+.choice[data-verdict="correct-missed"] .choiceLabel code {
+  background: var(--ds-green-200);
+  color: var(--ds-green-700);
+}
+
+.choice[data-verdict="wrong-selected"] .choiceLabel code {
+  background: var(--ds-red-200);
+  color: var(--ds-red-700);
+}
+
+.choice[data-verdict="correct-selected"] .choiceExplanation code,
+.choice[data-verdict="correct-missed"] .choiceExplanation code {
+  background: var(--ds-green-100);
+  color: var(--ds-green-700);
+}
+
+.choice[data-verdict="wrong-selected"] .choiceExplanation code {
+  background: var(--ds-red-100);
+  color: var(--ds-red-700);
+}
+
+/* The explanation sits inside the choice body, after the label, so it
+   always lines up below a multi-line label. */
+.choiceContent {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Overall explanation */
+
+.overall {
+  padding: 8px 0 0;
+  background: var(--mc-bg);
+}
+
+.overallLabel {
+  font-size: 0.9286em; /* 13px */
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--mc-text-muted);
+  margin-bottom: 8px;
+}
+
+.overallBody {
+  font-size: 1em; /* 14px */
+  line-height: 1.7;
+  color: var(--ds-gray-700);
+}
+
+.overallBody p {
+  margin: 0 0 8px;
+}
+
+.overallBody p:last-child {
+  margin-bottom: 0;
+}
+
+.overallBody code {
+  font-family: var(--mc-font-mono);
+  font-size: 0.9643em; /* 13.5px */
+  background: var(--ds-gray-100);
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--ds-gray-900);
+}
+
+/* Dark mode: re-bind the semantic --mc-* tokens to darker values and leave
+   the structural rules above untouched. */
+:global([data-theme="dark"]) .card {
+  /* The page background, so the card blends with the surrounding page. All
+     surface tokens mix with black so they stay neutral. */
+  --mc-bg: var(--ifm-background-color);
+  --mc-bg-subtle: color-mix(in srgb, var(--ifm-background-color) 85%, #000000);
+  --mc-bg-hover: #222222;
+  --mc-border: #2e2e2e;
+  --mc-border-light: #232323;
+  --mc-text: #e0e0e0;
+  --mc-text-muted: #808080;
+  --mc-text-quiet: #8c8c8c; /* 5.6:1 on the dark page */
+}
+
+:global([data-theme="dark"]) .choice[data-verdict="correct-selected"],
+:global([data-theme="dark"]) .choice[data-verdict="correct-missed"] {
+  background: color-mix(in srgb, var(--ds-green) 15%, transparent);
+}
+
+:global([data-theme="dark"]) .choice[data-verdict="wrong-selected"] {
+  background: color-mix(in srgb, var(--ds-red) 15%, transparent);
+}
+
+:global([data-theme="dark"]) .choiceLabel code,
+:global([data-theme="dark"]) .choiceExplanation code,
+:global([data-theme="dark"]) .bodyMd code,
+:global([data-theme="dark"]) .overallBody code {
+  background: #252525;
+  color: var(--mc-text);
+}
+
+:global([data-theme="dark"]) .bodyMd pre,
+:global([data-theme="dark"]) .choiceLabel pre {
+  background: #1a1a1a;
+}
+
+/* Code inside pre stays transparent, so it does not show the lighter inline
+   code background on top of the pre's. */
+:global([data-theme="dark"]) .bodyMd pre code,
+:global([data-theme="dark"]) .choiceLabel pre code {
+  background: transparent;
+}
+
+/* Unselected radio: no ring, a subtle fill close to the page background. */
+:global([data-theme="dark"]) .choiceInput:not(:checked) {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Explanation boxes in verdict rows use white in light mode; in dark mode
+   they take a translucent tint of the row color. */
+:global([data-theme="dark"])
+  .choice[data-verdict="correct-selected"]
+  .choiceExplanation,
+:global([data-theme="dark"])
+  .choice[data-verdict="correct-missed"]
+  .choiceExplanation {
+  background: color-mix(in srgb, var(--ds-green) 8%, transparent);
+}
+
+:global([data-theme="dark"])
+  .choice[data-verdict="wrong-selected"]
+  .choiceExplanation {
+  background: color-mix(in srgb, var(--ds-red) 8%, transparent);
+}
+
+/* Choice marks: translucent dark tints instead of the light fills. */
+:global([data-theme="dark"]) .choice[data-verdict="correct-selected"] .choiceMark,
+:global([data-theme="dark"]) .choice[data-verdict="correct-missed"] .choiceMark {
+  background: color-mix(in srgb, var(--ds-green) 20%, transparent);
+  color: var(--ds-green-300);
+}
+
+:global([data-theme="dark"]) .choice[data-verdict="wrong-selected"] .choiceMark {
+  background: color-mix(in srgb, var(--ds-red) 20%, transparent);
+  color: var(--ds-red-300);
+}
+
+/* Choice hover in dark mode uses the dark hover token instead of the light
+   gray-50 that the base rule names directly. */
+:global([data-theme="dark"]) .choice:not([data-locked="true"]):hover {
+  background: var(--mc-bg-hover);
+}
+
+/* Explanation text is white in dark mode so it stays legible on every
+   surface: the neutral background of the choices the reader did not pick,
+   and the tinted green and red verdict rows. */
+:global([data-theme="dark"]) .choiceExplanation {
+  color: #ffffff;
+}
+
+/* Neutral checked state for the radio input in dark mode. */
+:global([data-theme="dark"]) .choiceInput:checked {
+  background: radial-gradient(circle, white 30%, #fff6 31%);
+  box-shadow: none;
+}
+
+/* Inline code inside verdict explanations: a tint that blends with the dark
+   green or red surface instead of gray. */
+:global([data-theme="dark"])
+  .choice[data-verdict="correct-selected"]
+  .choiceExplanation
+  code,
+:global([data-theme="dark"])
+  .choice[data-verdict="correct-missed"]
+  .choiceExplanation
+  code {
+  background: color-mix(in srgb, var(--ds-green) 30%, transparent);
+  color: var(--ds-green-200);
+}
+
+:global([data-theme="dark"])
+  .choice[data-verdict="wrong-selected"]
+  .choiceExplanation
+  code {
+  background: color-mix(in srgb, var(--ds-red) 30%, transparent);
+  color: var(--ds-red-200);
+}
+
+/* Overall explanation text is white in dark mode. */
+:global([data-theme="dark"]) .overallBody {
+  color: #ffffff;
 }

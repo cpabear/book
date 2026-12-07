@@ -78,7 +78,7 @@ Each admonition has a title (and icon) color, a faint fill, and a 5px bar on the
 | Right answer | `#007f38`, `#ddfbe2`, `#00843b` | `#30c162`, `#0b2a14` | `--cpab-right*` |
 | Wrong answer | `#db0017`, `#ffedeb`, `#e3121e` | `#ff7f73`, `#391714` | `--cpab-wrong*` |
 
-The text colors mark the picked and right choices and the verdict line of a multiple-choice question, and the solid colors fill the round check and x marks, which carry white icons. The fills are not used by the questions now.
+In a multiple-choice question, the fills tint the right and wrong choice rows, the solid colors draw the bar beside their explanations, and the text colors set the verdict line that opens the picked choice's explanation ("Correct!" or "Not quite, try again"). The `MultipleChoice` stylesheet has its own copies of these values (see below).
 
 #### Exam sections
 
@@ -160,6 +160,7 @@ A few rules of use go with the numbers:
 
 - `docusaurus.config.ts`: the announcement bar (lemon `#fef925` with `#1c1e21` text).
 - `static/img/cpabear-logo-040.svg`, `cpabear-logo-040-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
+- `src/components/MultipleChoice/styles.module.css`: the right and wrong colors in Dataslope's `--ds-*` variables.
 - `src/components/AuditReport/styles.module.css`: the report ink, in the text colors.
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - Mermaid `style` lines in `docs/`: the diagram fills.
