@@ -183,12 +183,13 @@
 
 /* In the sheet, the settings get a little more room for fingers */
 .sheet .label,
-.sheet .value {
+.sheet .value,
+.sheet .hint {
   font-size: 0.9rem;
 }
 
 .sheet .segment {
-  padding: 0.55rem 0.5rem;
+  padding: 0.5rem 0.5rem;
   font-size: 0.9rem;
 }
 
@@ -223,8 +224,9 @@
 
 .hint {
   display: block;
-  margin-top: 0.1rem;
-  font-size: 0.8rem;
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
   color: var(--ifm-color-emphasis-700);
 }
 
@@ -267,7 +269,7 @@
 }
 
 /* The range input. The filled part of the track runs up to the thumb
-   (--fill is set inline). Rail: 3px. Thumb: a plain 13px dot with no ring. */
+   (--fill is set inline). Rail: 3px. Thumb: a plain 11px dot with no ring. */
 .slider {
   display: block;
   width: 100%;
@@ -302,9 +304,9 @@
 }
 
 .slider::-webkit-slider-thumb {
-  width: 13px;
-  height: 13px;
-  margin-top: -5px;
+  width: 11px;
+  height: 11px;
+  margin-top: -4px;
   border: none;
   border-radius: 50%;
   background: var(--ifm-color-primary);
@@ -313,8 +315,8 @@
 }
 
 .slider::-moz-range-thumb {
-  width: 13px;
-  height: 13px;
+  width: 11px;
+  height: 11px;
   border: none;
   border-radius: 50%;
   background: var(--ifm-color-primary);
@@ -336,13 +338,13 @@
 }
 
 /* One tick per stop, centered under each thumb position (the thumb's center
-   travels from 6.5px to the width minus 6.5px), set a little below the thumb.
+   travels from 5.5px to the width minus 5.5px), set a little below the thumb.
    The default stop is taller. */
 .ticks {
   display: flex;
   justify-content: space-between;
   margin-top: 4px;
-  padding: 0 5.5px;
+  padding: 0 4.5px;
 }
 
 .tick {
@@ -383,13 +385,20 @@
   outline-offset: 2px;
 }
 
-/* Appearance: two segments, Light and Dark, with no borders or rings. A
-   segment takes a faint gray on hover, and the current mode the soft gray of
-   the navbar buttons' hover, with the full text color. */
+/* Appearance: two segments, Light and Dark, on a gray track that holds
+   both. The current mode's segment is raised: white with a soft shadow in
+   light mode, and a lighter gray in dark mode. No borders or rings. */
 .segmented {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.25rem;
+  gap: 2px;
+  padding: 3px;
+  border-radius: calc(var(--ifm-global-radius) + 3px);
+  background: var(--ifm-color-emphasis-200);
+}
+
+[data-theme="dark"] .segmented {
+  background: var(--ifm-color-emphasis-100);
 }
 
 .segment {
@@ -397,7 +406,7 @@
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
-  padding: 0.35rem 0.5rem;
+  padding: 0.3rem 0.5rem;
   border: none;
   border-radius: var(--ifm-global-radius);
   background: transparent;
@@ -408,6 +417,7 @@
   cursor: pointer;
   transition:
     background-color var(--ifm-transition-fast),
+    box-shadow var(--ifm-transition-fast),
     color var(--ifm-transition-fast);
 }
 
@@ -417,13 +427,25 @@
 }
 
 .segment:hover {
-  background: var(--ifm-color-emphasis-100);
+  background: rgb(255 255 255 / 50%);
   color: var(--ifm-font-color-base);
 }
 
+[data-theme="dark"] .segment:hover {
+  background: rgb(255 255 255 / 5%);
+}
+
 .segment[aria-pressed="true"] {
-  background: var(--ifm-color-emphasis-200);
+  background: #ffffff;
   color: var(--ifm-font-color-base);
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 10%),
+    0 1px 4px rgb(0 0 0 / 6%);
+}
+
+[data-theme="dark"] .segment[aria-pressed="true"] {
+  background: var(--ifm-color-emphasis-200);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 40%);
 }
 
 .segment:focus-visible {
@@ -431,7 +453,8 @@
   outline-offset: 1px;
 }
 
-/* Practice questions: a label and a switch on one row */
+/* Practice questions: the label and the switch on one row, and the
+   description under them, across the panel */
 .switchRow {
   display: flex;
   align-items: center;

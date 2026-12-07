@@ -273,26 +273,29 @@ function QuestionsSetting(): React.JSX.Element {
   const hintId = useId();
 
   return (
-    <div className={clsx(styles.section, styles.switchRow)}>
-      <div>
+    <div className={styles.section}>
+      <div className={styles.switchRow}>
         <span id={labelId} className={styles.label}>
           Practice questions
         </span>
-        <span id={hintId} className={styles.hint}>
-          {shown ? "Shown in chapters" : "Hidden in chapters"}
-        </span>
+        <button
+          type="button"
+          role="switch"
+          className={styles.switch}
+          aria-checked={shown}
+          aria-labelledby={labelId}
+          aria-describedby={hintId}
+          onClick={() => setShown(!shown)}
+        >
+          <span className={styles.switchThumb} />
+        </button>
       </div>
-      <button
-        type="button"
-        role="switch"
-        className={styles.switch}
-        aria-checked={shown}
-        aria-labelledby={labelId}
-        aria-describedby={hintId}
-        onClick={() => setShown(!shown)}
-      >
-        <span className={styles.switchThumb} />
-      </button>
+      {/* The switch shows the state, so the description says what it does:
+          it hides multiple-choice questions only. */}
+      <span id={hintId} className={styles.hint}>
+        Turn off to hide multiple-choice questions, including review
+        questions. Open-ended questions and exercises stay.
+      </span>
     </div>
   );
 }
