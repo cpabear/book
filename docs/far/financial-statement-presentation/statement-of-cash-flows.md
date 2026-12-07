@@ -29,13 +29,13 @@ At December 31, Year 2, Polar Co. held the following:
 What amount should Polar report as cash, cash equivalents, and restricted cash at the end of Year 2 in its statement of cash flows?
 
 - \$125,000
-  > This leaves out the \$50,000 of restricted cash. Restricted cash may be shown on its own line in the balance sheet, but the statement of cash flows includes it in its beginning and ending totals.
+  > This leaves out the \$50,000 of restricted cash: \$95,000 + \$30,000. Restricted cash may be shown on its own line in the balance sheet, but the statement of cash flows includes it in its beginning and ending totals.
 - [o] \$175,000
   > The checking account (\$95,000), the Treasury bill (\$30,000), whose original maturity of two and a half months makes it a cash equivalent, and the restricted cash (\$50,000).
 - \$195,000
-  > This adds the trading securities. Shares of another company's stock have no maturity date, so they are not cash equivalents, and buying and selling them for trading are operating cash flows.
+  > This adds the trading securities: \$175,000 + \$20,000. Shares of another company's stock have no maturity date, so they are not cash equivalents, and buying and selling them for trading are operating cash flows.
 - \$215,000
-  > This adds the certificate of deposit. Its original maturity is six months, more than three, so it is an investment, and buying it was an investing outflow.
+  > This adds the certificate of deposit: \$175,000 + \$40,000. Its original maturity is six months, more than three, so it is an investment, and buying it was an investing outflow.
 
 The statement explains the change in cash, cash equivalents, and restricted cash together, so its ending total is \$95,000 + \$30,000 + \$50,000 = \$175,000. A cash equivalent must have an original maturity of three months or less when the entity buys it, which the Treasury bill meets and the six-month certificate does not. Polar's balance sheet would show \$125,000 of cash and cash equivalents and \$50,000 of restricted cash, and Polar reconciles those two lines to the \$175,000 in the statement, on its face or in the notes.
 
@@ -92,13 +92,13 @@ Kodiak Corp. had the following transactions related to its debt and equity durin
 Dividends payable was \$15,000 at January 1, Year 2, and \$25,000 at December 31, Year 2. What amount should Kodiak report as net cash provided by financing activities for Year 2?
 
 - \$309,000
-  > This also subtracts the \$20,000 of interest paid on the bonds. Under U.S. GAAP, interest paid is an operating cash flow, even though the bonds themselves are financing.
+  > This also subtracts the \$20,000 of interest paid on the bonds: \$329,000 - \$20,000. Under U.S. GAAP, interest paid is an operating cash flow, even though the bonds themselves are financing.
 - \$319,000
-  > This subtracts the \$80,000 of dividends declared. Only the \$70,000 actually paid is a cash outflow; the \$10,000 increase in dividends payable was declared but not yet paid.
+  > This subtracts the \$80,000 of dividends declared: \$490,000 - \$80,000 - \$40,000 - \$51,000. Only the \$70,000 actually paid is a cash outflow; the \$10,000 increase in dividends payable was declared but not yet paid.
 - [o] \$329,000
   > Bond proceeds of \$490,000, less dividends paid of \$70,000, treasury stock of \$40,000, and finance lease principal of \$51,000.
 - \$339,000
-  > This uses the bonds' \$500,000 face amount. Bonds issued at 98 bring in \$490,000, and the financing inflow is the cash received.
+  > This uses the bonds' \$500,000 face amount: \$500,000 - \$70,000 - \$40,000 - \$51,000. Bonds issued at 98 bring in \$490,000, and the financing inflow is the cash received.
 
 | Kodiak Corp.: Financing Activities | Amount |
 |---|---:|
@@ -151,13 +151,13 @@ Polar Co. had the following cash transactions during Year 2:
 What amount should Polar report as net cash used in investing activities for Year 2?
 
 - \$102,000
-  > This counts the \$3,000 of interest collected as an investing inflow. Under U.S. GAAP, interest received is an operating cash flow, even though collecting the note's principal is investing.
+  > This counts the \$3,000 of interest collected as an investing inflow: \$105,000 - \$3,000. Under U.S. GAAP, interest received is an operating cash flow, even though collecting the note's principal is investing.
 - [o] \$105,000
   > The equipment purchase (\$150,000) and the loan to the supplier (\$30,000) are outflows; the land sale proceeds (\$55,000) and the principal collected (\$20,000) are inflows.
 - \$120,000
-  > This reports only the land's \$40,000 carrying amount in investing. The full \$55,000 of proceeds is the investing inflow; the indirect method removes the \$15,000 gain from net income so it is not counted twice.
+  > This reports only the land's \$40,000 carrying amount in investing: \$180,000 - \$40,000 - \$20,000. The full \$55,000 of proceeds is the investing inflow; the indirect method removes the \$15,000 gain from net income so it is not counted twice.
 - \$130,000
-  > This treats the Treasury bill as an investment. A bill bought with 60 days to maturity is a cash equivalent, so buying it moves cash within cash and cash equivalents and is not a cash flow.
+  > This treats the Treasury bill as an investment: \$105,000 + \$25,000. A bill bought with 60 days to maturity is a cash equivalent, so buying it moves cash within cash and cash equivalents and is not a cash flow.
 
 Investing outflows of \$180,000 (\$150,000 + \$30,000) less investing inflows of \$75,000 (\$55,000 + \$20,000) leave net cash used in investing activities of \$105,000. The interest collected is an operating inflow, the dividends paid are a financing outflow, and the Treasury bill purchase is not reported at all, because the statement explains the change in cash and cash equivalents together.
 
@@ -181,9 +181,9 @@ What amount should Bruin report as financing inflows from these contributions in
 - [o] \$750,000
   > The building gift (\$250,000) and the endowment gift (\$500,000) are restricted by their donors for long-term purposes, so both are financing inflows.
 - \$810,000
-  > This adds the literacy program gift. Its restriction is for a current operating purpose, not a long-term one, so the cash is an operating inflow.
+  > This adds the literacy program gift: \$750,000 + \$60,000. Its restriction is for a current operating purpose, not a long-term one, so the cash is an operating inflow.
 - \$1,210,000
-  > This treats every contribution as financing. Gifts without donor restrictions, like gifts for current programs, are operating inflows.
+  > This treats every contribution as financing: \$400,000 + \$250,000 + \$500,000 + \$60,000. Gifts without donor restrictions, like gifts for current programs, are operating inflows.
 
 Not-for-profit entities use the same three sections as businesses, with one notable difference: cash contributions that donors restrict for long-term purposes, such as acquiring a building or adding to an endowment, are financing inflows. Bruin reports \$250,000 + \$500,000 = \$750,000 in financing. The \$400,000 of unrestricted gifts and the \$60,000 for the current year's program are operating inflows.
 
@@ -211,13 +211,13 @@ Panda Industries had the following cash inflows during Year 2:
 What total amount of these inflows should Panda report in operating activities for Year 2?
 
 - \$95,000
-  > This treats the customer's two-year note as investing because of its term. A note received from a customer in a sale arises from operations, so collecting it is operating whatever its term.
+  > This treats the customer's two-year note as investing because of its term, counting only the \$95,000 from the factor. A note received from a customer in a sale arises from operations, so collecting it is operating whatever its term.
 - [o] \$155,000
   > The \$60,000 collected on the customer's note and the \$95,000 received from the factor are both collections from customers, which are operating inflows.
 - \$195,000
-  > This adds the \$40,000 collected on the supplier loan. Making and collecting loans to others are investing activities.
+  > This adds the \$40,000 collected on the supplier loan: \$155,000 + \$40,000. Making and collecting loans to others are investing activities.
 - \$225,000
-  > This adds the \$70,000 bank loan, as if pledging receivables were a sale. The receivables stay on Panda's books, and the cash is borrowed, a financing inflow.
+  > This adds the \$70,000 bank loan, as if pledging receivables were a sale: \$155,000 + \$70,000. The receivables stay on Panda's books, and the cash is borrowed, a financing inflow.
 
 Operating inflows are the \$60,000 collected on the note from the customer and the \$95,000 of cash received from the factor, \$155,000 in total. The \$5,000 by which the receivables' face amount exceeded the cash is a loss on the sale, not a cash flow. The \$40,000 collected on the supplier loan is an investing inflow, and the \$70,000 borrowed against pledged receivables is a financing inflow.
 
@@ -236,11 +236,11 @@ Suppose Bear's equity in Polar's earnings was \$40,000 in Year 1 and \$20,000 in
 Grizzly Inc. owns 30% of Polar Co. and accounts for the investment using the equity method. For Year 2, Polar reported net income of \$400,000 and paid dividends of \$100,000. Grizzly's net income for Year 2 was \$900,000, including its equity in Polar's earnings, and Grizzly's cumulative equity in Polar's earnings exceeds the cumulative distributions it has received. Grizzly uses the indirect method. What net adjustment to net income should Grizzly make in operating activities for its investment in Polar? (Amounts in parentheses are subtracted.)
 
 - (\$300,000)
-  > This uses all of Polar's net income and dividends. Grizzly's net income includes only its 30% share of Polar's earnings, and it received only 30% of the dividends.
+  > This uses all of Polar's net income and dividends: -\$400,000 + \$100,000. Grizzly's net income includes only its 30% share of Polar's earnings, and it received only 30% of the dividends.
 - (\$150,000)
-  > This subtracts the \$30,000 of dividends received as well as the equity in earnings. The dividends are cash received, so they are added back.
+  > This subtracts the \$30,000 of dividends received as well as the equity in earnings: -\$120,000 - \$30,000. The dividends are cash received, so they are added back.
 - (\$120,000)
-  > This removes the equity in earnings but leaves the dividends out of operating activities. Distributions that are returns on the investment are operating inflows.
+  > This removes the \$120,000 equity in earnings (30% × \$400,000) but leaves the dividends out of operating activities. Distributions that are returns on the investment are operating inflows.
 - [o] (\$90,000)
   > The \$120,000 equity in Polar's earnings is subtracted because it brought in no cash, and the \$30,000 of dividends received, a return on the investment, is added.
 
@@ -326,13 +326,13 @@ Grizzly Inc. reported net income of \$400,000 for Year 2. The following informat
 What amount should Grizzly report as net cash provided by operating activities for Year 2 under the indirect method?
 
 - \$370,000
-  > This subtracts the \$30,000 decrease in inventory. A decrease in a current asset means less cash was tied up in inventory, so it is added to net income.
+  > This subtracts the \$30,000 decrease in inventory: \$430,000 - \$60,000. A decrease in a current asset means less cash was tied up in inventory, so it is added to net income.
 - \$380,000
-  > This subtracts the \$50,000 of dividends paid. Dividends paid are a financing outflow and do not belong in the operating section.
+  > This subtracts the \$50,000 of dividends paid: \$430,000 - \$50,000. Dividends paid are a financing outflow and do not belong in the operating section.
 - [o] \$430,000
   > Net income of \$400,000, plus depreciation of \$70,000, less the \$25,000 gain, less the \$40,000 increase in receivables, plus the \$30,000 decrease in inventory, less the \$15,000 decrease in payables, plus the \$10,000 increase in taxes payable.
 - \$480,000
-  > This adds the \$25,000 gain instead of subtracting it. The gain is part of the sale proceeds, which are reported in investing activities, so it is removed from net income.
+  > This adds the \$25,000 gain instead of subtracting it: \$430,000 + \$50,000. The gain is part of the sale proceeds, which are reported in investing activities, so it is removed from net income.
 
 | Grizzly Inc.: Operating Activities | Amount |
 |---|---:|
@@ -360,13 +360,13 @@ Panda Industries reports net income of \$300,000, depreciation of \$50,000, and 
 Kodiak Corp. reported net income of \$250,000 for Year 2, including depreciation expense of \$40,000. Its accounts payable increased from \$80,000 at January 1, Year 2, to \$135,000 at December 31, Year 2. The December 31 balance includes \$35,000 owed for a delivery truck bought on December 20, Year 2, which Kodiak paid for on January 12, Year 3; none of the January 1 balance was owed for equipment. Kodiak's inventory decreased by \$10,000 during Year 2. What amount should Kodiak report as net cash provided by operating activities for Year 2 under the indirect method?
 
 - \$285,000
-  > This also subtracts the \$35,000 cost of the truck, as if it were paid in Year 2 from operations. The truck was not paid for in Year 2, and when it is paid, the payment is an investing outflow.
+  > This also subtracts the \$35,000 cost of the truck, as if it were paid in Year 2 from operations: \$320,000 - \$35,000. The truck was not paid for in Year 2, and when it is paid, the payment is an investing outflow.
 - \$300,000
-  > This leaves out the change in accounts payable altogether. The \$20,000 increase in amounts owed to operating suppliers is an adjustment; only the \$35,000 owed for the truck is excluded.
+  > This leaves out the change in accounts payable altogether: \$250,000 + \$40,000 + \$10,000. The \$20,000 increase in amounts owed to operating suppliers is an adjustment; only the \$35,000 owed for the truck is excluded.
 - [o] \$320,000
   > Net income of \$250,000, plus \$40,000 of depreciation, the \$20,000 increase in operating payables (\$55,000 - \$35,000), and the \$10,000 decrease in inventory.
 - \$355,000
-  > This adds the whole \$55,000 increase in accounts payable. The \$35,000 owed for the truck relates to an investing activity, not to operations.
+  > This adds the whole \$55,000 increase in accounts payable: \$250,000 + \$40,000 + \$55,000 + \$10,000. The \$35,000 owed for the truck relates to an investing activity, not to operations.
 
 | Kodiak Corp.: Operating Activities | Amount |
 |---|---:|
@@ -426,9 +426,9 @@ Panda Industries reported the following for Year 2:
 What amount should Panda report as cash paid to suppliers for Year 2 under the direct method?
 
 - \$875,000
-  > This subtracts the increase in inventory. Buying more inventory than was sold takes more cash, so the \$40,000 increase is added to cost of goods sold.
+  > This subtracts the increase in inventory: \$900,000 - \$40,000 + \$15,000. Buying more inventory than was sold takes more cash, so the \$40,000 increase is added to cost of goods sold.
 - \$925,000
-  > This subtracts the decrease in accounts payable. Paying suppliers more than the year's purchases reduces payables, so the \$15,000 decrease is added.
+  > This subtracts the decrease in accounts payable: \$900,000 + \$40,000 - \$15,000. Paying suppliers more than the year's purchases reduces payables, so the \$15,000 decrease is added.
 - \$940,000
   > This stops at purchases (\$900,000 + \$40,000) and leaves out the change in accounts payable. Cash paid also includes the \$15,000 by which Panda paid down its payables.
 - [o] \$955,000
@@ -454,11 +454,11 @@ What amount should Kodiak report as cash received from customers for Year 2 unde
 - [o] \$758,000
   > Sales of \$800,000, less the \$30,000 increase in receivables (sales not yet collected) and the \$12,000 decrease in unearned revenue (revenue earned from cash collected in an earlier year).
 - \$770,000
-  > This leaves out the change in unearned revenue. Part of Year 2 revenue was earned from advances collected in earlier years, so less cash came in than the revenue shows.
+  > This leaves out the change in unearned revenue: \$800,000 - \$30,000. Part of Year 2 revenue was earned from advances collected in earlier years, so less cash came in than the revenue shows.
 - \$782,000
-  > This adds the \$12,000 decrease in unearned revenue. A decrease means some revenue was earned from cash collected earlier, so it is subtracted.
+  > This adds the \$12,000 decrease in unearned revenue: \$800,000 - \$30,000 + \$12,000. A decrease means some revenue was earned from cash collected earlier, so it is subtracted.
 - \$818,000
-  > This adds the \$30,000 increase in receivables. Sales that customers have not yet paid for brought in no cash, so the increase is subtracted.
+  > This adds the \$30,000 increase in receivables: \$800,000 + \$30,000 - \$12,000. Sales that customers have not yet paid for brought in no cash, so the increase is subtracted.
 
 Cash received from customers = revenue - increase in accounts receivable + increase in unearned revenue. Unearned revenue decreased, so its change enters as a negative number: \$800,000 - \$30,000 + (-\$12,000) = \$758,000. The increase in inventory belongs in cash paid to suppliers, not here.
 
@@ -574,11 +574,11 @@ Grizzly Inc. uses the indirect method. For Year 2, it reported interest expense 
 - [o] \$43,000
   > Interest expense of \$50,000, less the \$4,000 of discount amortization that used no cash, less the \$3,000 increase in interest payable, which is expense not yet paid.
 - \$46,000
-  > This ignores the \$3,000 increase in interest payable. Part of the year's interest expense was still owed at year-end, so less cash was paid than was expensed.
+  > This ignores the \$3,000 increase in interest payable: \$50,000 - \$4,000. Part of the year's interest expense was still owed at year-end, so less cash was paid than was expensed.
 - \$47,000
-  > This ignores the discount amortization. Amortizing a bond discount increases interest expense without any payment, so the \$4,000 is removed.
+  > This ignores the discount amortization: \$50,000 - \$3,000. Amortizing a bond discount increases interest expense without any payment, so the \$4,000 is removed.
 - \$48,000
-  > This includes the \$5,000 of capitalized interest. The disclosure is net of amounts capitalized; cash paid for capitalized interest is part of the warehouse's cost, an investing outflow.
+  > This includes the \$5,000 of capitalized interest: \$43,000 + \$5,000. The disclosure is net of amounts capitalized; cash paid for capitalized interest is part of the warehouse's cost, an investing outflow.
 
 Cash paid for interest, net of amounts capitalized, is \$50,000 - \$4,000 - (\$9,000 - \$6,000) = \$43,000. Under the indirect method, interest paid is buried in net income, so it is disclosed separately, along with income taxes paid. Start from interest expense, take out noncash amortization, and adjust for the change in interest payable.
 
@@ -599,11 +599,11 @@ Grizzly Inc. had the following transactions during Year 2:
 What total amount should Grizzly disclose as significant noncash investing and financing activities for Year 2?
 
 - \$380,000
-  > This leaves out the building's \$400,000 mortgage note. The part of a purchase that the seller finances moves no cash and is disclosed; only the \$100,000 paid is an investing outflow.
+  > This leaves out the building's \$400,000 mortgage note: \$300,000 + \$80,000. The part of a purchase that the seller finances moves no cash and is disclosed; only the \$100,000 paid is an investing outflow.
 - \$480,000
-  > This leaves out the bond conversion. Converting debt into stock is a significant noncash financing activity, disclosed even though no cash changed hands.
+  > This leaves out the bond conversion: \$80,000 + \$400,000. Converting debt into stock is a significant noncash financing activity, disclosed even though no cash changed hands.
 - \$700,000
-  > This leaves out the finance lease. Acquiring equipment by taking on a lease liability is a noncash investing and financing activity.
+  > This leaves out the finance lease: \$300,000 + \$400,000. Acquiring equipment by taking on a lease liability is a noncash investing and financing activity.
 - [o] \$780,000
   > The bond conversion (\$300,000), the equipment acquired under the finance lease (\$80,000), and the part of the building financed by the mortgage note (\$400,000).
 
@@ -628,11 +628,11 @@ Polar Co. reported income tax expense of \$150,000 for Year 2, made up of curren
 - [o] \$137,000
   > Income tax expense of \$150,000, less the \$25,000 of deferred expense that used no cash, plus the \$12,000 decrease in income taxes payable, which Polar paid down.
 - \$150,000
-  > This reports income tax expense. Part of the expense was deferred and used no cash, and Polar also paid down part of the taxes it owed at the start of the year.
+  > This reports total income tax expense, \$150,000, as the amount paid. Part of the expense was deferred and used no cash, and Polar also paid down part of the taxes it owed at the start of the year.
 - \$162,000
-  > This leaves the deferred tax expense in. The \$25,000 increase in the deferred tax liability is expense that Polar has not paid and will not pay until the temporary differences reverse.
+  > This leaves the deferred tax expense in: \$150,000 + \$12,000. The \$25,000 increase in the deferred tax liability is expense that Polar has not paid and will not pay until the temporary differences reverse.
 - \$187,000
-  > This adds the increase in the deferred tax liability instead of subtracting it. A growing deferred tax liability means expense exceeded the taxes currently due.
+  > This adds the increase in the deferred tax liability instead of subtracting it: \$150,000 + \$12,000 + \$25,000. A growing deferred tax liability means expense exceeded the taxes currently due.
 
 Income taxes paid = \$150,000 - (-\$12,000) - \$25,000 = \$137,000. Put another way, Polar paid its \$125,000 of current tax expense for Year 2 and also reduced its income taxes payable by \$12,000. The \$60,000 of interest paid is a separate disclosure and does not enter the calculation.
 
@@ -725,11 +725,11 @@ Polar Co. uses the direct method. Its Year 2 cash receipts and payments included
 What amount should Polar report as net cash provided by operating activities for Year 2?
 
 - \$772,000
-  > This leaves out the \$50,000 from the crypto assets. Crypto received from customers as payment and sold nearly immediately is in substance a collection from customers, so the proceeds are operating.
+  > This leaves out the \$50,000 from the crypto assets: \$822,000 - \$50,000. Crypto received from customers as payment and sold nearly immediately is in substance a collection from customers, so the proceeds are operating.
 - \$790,000
-  > This subtracts the whole \$40,000 finance lease payment. Only the \$8,000 of interest is operating; the \$32,000 of principal is a financing outflow.
+  > This subtracts the whole \$40,000 finance lease payment: \$822,000 - \$32,000. Only the \$8,000 of interest is operating; the \$32,000 of principal is a financing outflow.
 - \$792,000
-  > This subtracts the \$30,000 of dividends paid. Dividends paid are distributions to owners, a financing outflow.
+  > This subtracts the \$30,000 of dividends paid: \$822,000 - \$30,000. Dividends paid are distributions to owners, a financing outflow.
 - [o] \$822,000
   > Receipts of \$960,000 (\$900,000 + \$50,000 + \$10,000), less operating lease payments of \$60,000, finance lease interest of \$8,000, and income taxes of \$70,000.
 
@@ -752,13 +752,13 @@ The \$32,000 of finance lease principal and the \$30,000 of dividends paid are f
 Kodiak Corp. reported net income of \$150,000 for Year 2, after depreciation expense of \$30,000. During Year 2, unearned revenue decreased by \$12,000, the deferred tax liability increased by \$8,000, and prepaid insurance increased by \$4,000. In December, Year 2, Kodiak declared a \$20,000 cash dividend, payable in January, Year 3. What amount should Kodiak report as net cash provided by operating activities for Year 2 under the indirect method?
 
 - \$152,000
-  > This subtracts the \$20,000 dividend. Dividends are a financing activity, and this one was not even paid in Year 2.
+  > This subtracts the \$20,000 dividend: \$172,000 - \$20,000. Dividends are a financing activity, and this one was not even paid in Year 2.
 - \$156,000
-  > This subtracts the increase in the deferred tax liability. Deferred tax expense reduced net income without using cash, so the increase is added back.
+  > This subtracts the increase in the deferred tax liability: \$150,000 + \$30,000 - \$12,000 - \$8,000 - \$4,000. Deferred tax expense reduced net income without using cash, so the increase is added back.
 - [o] \$172,000
   > Net income of \$150,000, plus \$30,000 of depreciation and the \$8,000 increase in the deferred tax liability, less the \$12,000 decrease in unearned revenue and the \$4,000 increase in prepaid insurance.
 - \$196,000
-  > This adds the decrease in unearned revenue. A decrease means revenue was earned from cash collected in an earlier year, so it is subtracted.
+  > This adds the decrease in unearned revenue: \$150,000 + \$30,000 + \$12,000 + \$8,000 - \$4,000. A decrease means revenue was earned from cash collected in an earlier year, so it is subtracted.
 
 | Kodiak Corp.: Operating Activities | Amount |
 |---|---:|
@@ -778,13 +778,13 @@ The deferred items follow the same logic as current assets and liabilities: a gr
 Panda Industries reported operating expenses of \$400,000 for Year 2, including \$60,000 of depreciation. During Year 2, prepaid insurance increased by \$5,000, and accrued wages payable decreased by \$8,000. Panda uses the direct method. What amount should Panda report as cash paid for operating expenses for Year 2?
 
 - \$343,000
-  > This subtracts the increase in prepaid insurance. Paying for insurance in advance takes more cash than the year's expense, so the increase is added.
+  > This subtracts the increase in prepaid insurance: \$340,000 - \$5,000 + \$8,000. Paying for insurance in advance takes more cash than the year's expense, so the increase is added.
 - [o] \$353,000
   > Operating expenses of \$340,000 excluding depreciation, plus the \$5,000 increase in prepaids and the \$8,000 decrease in accrued wages.
 - \$400,000
   > This reports operating expenses as if all were paid in cash. Depreciation used no cash, and the changes in prepaids and accrued wages also separate the expense from the cash paid.
 - \$413,000
-  > This leaves depreciation in. Depreciation is a noncash expense, so it is removed before adjusting for prepaids and accrued liabilities.
+  > This leaves depreciation in: \$400,000 + \$5,000 + \$8,000. Depreciation is a noncash expense, so it is removed before adjusting for prepaids and accrued liabilities.
 
 Cash paid for operating expenses = operating expenses excluding noncash items + increase in prepaids - increase in accrued liabilities = (\$400,000 - \$60,000) + \$5,000 - (-\$8,000) = \$353,000. Paying down accrued wages took \$8,000 more cash than the year's wage expense, and building up prepaid insurance took \$5,000 more.
 
@@ -811,11 +811,11 @@ What amount should Grizzly report as cash and cash equivalents at December 31, Y
 - [o] \$135,000
   > The \$70,000 beginning balance plus a \$65,000 net increase: operating \$200,000, investing (\$55,000), and financing (\$80,000).
 - \$150,000
-  > This leaves the \$15,000 gain in operating activities. The full \$65,000 of proceeds is reported in investing, so the gain is subtracted from net income to avoid counting it twice.
+  > This leaves the \$15,000 gain in operating activities, so operating cash flows are \$215,000 and the ending balance \$150,000. The full \$65,000 of proceeds is reported in investing, so the gain is subtracted from net income to avoid counting it twice.
 - \$165,000
-  > This adds the \$15,000 gain to net income instead of subtracting it, overstating operating cash flows by \$30,000.
+  > This adds the \$15,000 gain to net income instead of subtracting it, overstating operating cash flows by \$30,000: \$135,000 + \$30,000. The gain is part of the land sale proceeds, which are already in investing, so it is subtracted.
 - \$185,000
-  > This adds the increase in accounts receivable. Sales that customers have not yet paid for brought in no cash, so the increase is subtracted.
+  > This adds the increase in accounts receivable, overstating operating cash flows by \$50,000: \$135,000 + \$50,000. Sales that customers have not yet paid for brought in no cash, so the increase is subtracted.
 
 | Grizzly Inc. | Amount |
 |---|---:|

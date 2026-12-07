@@ -96,13 +96,13 @@ Grizzly Inc. uses the first-in, first-out (FIFO) method. Its draft inventory not
 Finished goods that cost \$50,000 have become partly obsolete. Their net realizable value is \$35,000, and their replacement cost is \$32,000. Grizzly has not recorded a write-down. What amount should Grizzly report as total inventories in its corrected note?
 
 - \$380,000
-  > This writes off the whole cost of the obsolete goods. They can still be sold for a net realizable value of \$35,000, so they are written down to that amount, not to zero.
+  > This writes off the whole cost of the obsolete goods: \$430,000 - \$50,000. They can still be sold for a net realizable value of \$35,000, so they are written down to that amount, not to zero.
 - \$412,000
-  > This writes the goods down to replacement cost, as under the lower of cost or market rule. That rule applies only to inventory measured using LIFO or the retail inventory method.
+  > This writes the goods down to replacement cost, as under the lower of cost or market rule: \$430,000 - (\$50,000 - \$32,000). That rule applies only to inventory measured using LIFO or the retail inventory method.
 - [o] \$415,000
-  > The obsolete finished goods are written down by \$15,000, from their \$50,000 cost to their \$35,000 net realizable value.
+  > The obsolete finished goods are written down by \$15,000, from their \$50,000 cost to their \$35,000 net realizable value: \$430,000 - \$15,000.
 - \$430,000
-  > This reports every component at cost. Inventory measured using FIFO is carried at the lower of cost and net realizable value, so the obsolete goods must be written down.
+  > This reports every component at cost: \$90,000 + \$130,000 + \$210,000. Inventory measured using FIFO is carried at the lower of cost and net realizable value, so the obsolete goods must be written down.
 
 Grizzly writes the obsolete finished goods down by \$15,000 (\$50,000 - \$35,000), so the corrected note shows raw materials of \$90,000, work in process of \$130,000, and finished goods of \$195,000, a total of \$415,000. The note also discloses the \$15,000 write-down to net realizable value.
 
@@ -138,13 +138,13 @@ Bear Co.'s draft property, plant, and equipment note at December 31, Year 2, sho
 Accumulated depreciation was \$420,000 at January 1, Year 2. During Year 2, Bear sold equipment that cost \$80,000, with accumulated depreciation of \$50,000, for \$40,000 in cash. Bear had no other disposals and no impairments. What amount should Bear report in the note as depreciation expense for Year 2?
 
 - \$30,000
-  > This subtracts the \$50,000 removed on the sale. The sale reduced accumulated depreciation, so the year's depreciation had to replace that amount as well as raise the balance by \$80,000.
+  > This subtracts the \$50,000 removed on the sale: \$80,000 - \$50,000. The sale reduced accumulated depreciation, so the year's depreciation had to replace that amount as well as raise the balance by \$80,000.
 - \$80,000
-  > This is the net change in accumulated depreciation. The balance also fell by \$50,000 when the equipment was sold, so depreciation expense is larger than the net change.
+  > This is the net change in accumulated depreciation, \$500,000 - \$420,000. The balance also fell by \$50,000 when the equipment was sold, so depreciation expense is larger than the net change.
 - [o] \$130,000
-  > Accumulated depreciation rose by \$80,000 even after \$50,000 was removed for the equipment sold, so the year's depreciation was \$130,000.
+  > Accumulated depreciation rose by \$80,000 (\$500,000 - \$420,000) even after \$50,000 was removed for the equipment sold, so the year's depreciation was \$80,000 + \$50,000 = \$130,000.
 - \$160,000
-  > This adds back the equipment's \$80,000 cost. Only its accumulated depreciation, \$50,000, was removed from the accumulated depreciation account.
+  > This adds back the equipment's \$80,000 cost: \$80,000 + \$80,000. Only its accumulated depreciation, \$50,000, was removed from the accumulated depreciation account.
 
 | Accumulated depreciation | Amount |
 |---|---:|
@@ -174,13 +174,13 @@ At December 31, Year 2, Bear Co.'s long-term debt consists of the following:
 What total amount of long-term debt maturities should Bear disclose for the five years following December 31, Year 2?
 
 - \$650,000
-  > This leaves out the \$100,000 due in Year 3. The disclosure covers each of the next five years, including the current portion of long-term debt.
+  > This leaves out the \$100,000 due in Year 3: \$750,000 - \$100,000. The disclosure covers each of the next five years, including the current portion of long-term debt.
 - \$740,000
-  > This uses the bonds' carrying amount. Maturities are the principal amounts Bear must repay, so the bonds count at their \$250,000 face amount.
+  > This uses the bonds' \$240,000 carrying amount: \$500,000 + \$240,000. Maturities are the principal amounts Bear must repay, so the bonds count at their \$250,000 face amount.
 - [o] \$750,000
-  > Five installments of \$100,000 fall due in Years 3 through 7, and the bonds' \$250,000 face amount is due in Year 5. The mortgage falls due after the five-year window.
+  > Five installments of \$100,000 fall due in Years 3 through 7, and the bonds' \$250,000 face amount (\$240,000 + \$10,000) is due in Year 5: \$500,000 + \$250,000. The mortgage falls due after the five-year window.
 - \$850,000
-  > This includes all six installments. The sixth is due in Year 8, after the five years following the balance sheet date.
+  > This includes all six installments: \$600,000 + \$250,000. The sixth is due in Year 8, after the five years following the balance sheet date.
 
 Bear discloses maturities of \$100,000 in Year 3, \$100,000 in Year 4, \$350,000 in Year 5, \$100,000 in Year 6, and \$100,000 in Year 7, a total of \$750,000. The \$100,000 due in Year 3 should also match the current portion of long-term debt on the balance sheet, and the remaining \$100,000 installment and the \$400,000 mortgage are due later.
 
@@ -231,13 +231,13 @@ Polar Co., a public business entity, holds investments that it measures at fair 
 What amount should Polar report as the Level 3 balance at December 31, Year 2, in its fair value rollforward?
 
 - \$215,000
-  > This leaves out the unrealized gains. Gains and losses for the period, realized or unrealized, are reconciling items in the rollforward.
+  > This leaves out the unrealized gains: \$230,000 - \$15,000. Gains and losses for the period, realized or unrealized, are reconciling items in the rollforward.
 - [o] \$230,000
-  > The beginning balance plus purchases, transfers in, and gains, less settlements and transfers out.
+  > The beginning balance plus purchases, transfers in, and gains, less settlements and transfers out: \$200,000 + \$60,000 + \$25,000 + \$15,000 - \$30,000 - \$40,000.
 - \$245,000
-  > This leaves out both transfers. Transfers into and out of Level 3 change the Level 3 balance, so the rollforward shows each one.
+  > This leaves out both transfers: \$200,000 + \$60,000 - \$30,000 + \$15,000. Transfers into and out of Level 3 change the Level 3 balance, so the rollforward shows each one.
 - \$260,000
-  > This leaves out the settlements. Investments settled during the year are no longer held, so they reduce the balance.
+  > This leaves out the settlements: \$230,000 + \$30,000. Investments settled during the year are no longer held, so they reduce the balance.
 
 | Level 3 rollforward | Amount |
 |---|---:|
@@ -306,13 +306,13 @@ Dr. Loss from litigation[lo]     350,000
 At December 31, Year 2, Panda Industries is a defendant in two lawsuits. In the first, counsel believes a loss is probable and estimates it at \$200,000 to \$500,000, with no amount in the range a better estimate than any other. In the second, counsel believes a \$250,000 loss is reasonably possible but not probable. Panda is also the plaintiff in a suit against a supplier, and counsel believes it is probable that Panda will be awarded \$150,000. What amount should Panda accrue as a liability for loss contingencies at December 31, Year 2?
 
 - \$50,000
-  > This offsets the expected award against the loss. A gain contingency is not recognized until it is realized, and it never reduces an accrued loss.
+  > This offsets the expected award against the loss: \$200,000 - \$150,000. A gain contingency is not recognized until it is realized, and it never reduces an accrued loss.
 - [o] \$200,000
   > The probable loss is accrued at the minimum of the range because no amount in it is a better estimate. The reasonably possible loss is disclosed, not accrued.
 - \$350,000
-  > This accrues the midpoint of the range, the IFRS approach when every point in a range is equally likely. U.S. GAAP accrues the minimum when no amount in the range is a better estimate.
+  > This accrues the midpoint of the range, (\$200,000 + \$500,000) ÷ 2, the IFRS approach when every point in a range is equally likely. U.S. GAAP accrues the minimum when no amount in the range is a better estimate.
 - \$450,000
-  > This also accrues the reasonably possible loss. A loss that is reasonably possible but not probable is disclosed in the notes, not accrued.
+  > This also accrues the reasonably possible loss: \$200,000 + \$250,000. A loss that is reasonably possible but not probable is disclosed in the notes, not accrued.
 
 A loss contingency is accrued when it is probable and reasonably estimable. When the estimate is a range and no amount within it is better than any other, the minimum is accrued and the range is disclosed: Panda accrues \$200,000 and discloses that the loss could be as much as \$500,000. The second lawsuit is disclosed only, and the probable award is not recognized.
 
@@ -347,16 +347,16 @@ ASU 2023-09 also removed two older disclosures: the estimated range of reasonabl
 
 <MultipleChoice id="q-a7rmm5">
 
-Polar Co., a public business entity, reported pretax income from continuing operations of \$3,000,000 for Year 2, income tax expense of \$780,000, and income taxes paid of \$700,000. The federal statutory income tax rate is 21%. In the tabular rate reconciliation that Polar must present, what is the smallest reconciling item outside the eight required categories that Polar must present as a separate line?
+Polar Co., a public business entity, reported pretax income from continuing operations of \$3,000,000 for Year 2, income tax expense of \$780,000, and income taxes paid of \$700,000. The federal statutory income tax rate is 21%. In the tabular rate reconciliation that Polar must present, what is the smallest amount at which a reconciling item outside the eight required categories must be presented as a separate line?
 
 - [o] \$31,500
   > The threshold is 5% of pretax income from continuing operations multiplied by the statutory rate: 5% × (\$3,000,000 × 21%) = 5% × \$630,000.
 - \$35,000
-  > This applies 5% to income taxes paid. A 5% test on taxes paid decides which individual jurisdictions are broken out in the taxes-paid disclosure, not which reconciling items are separate.
+  > This applies 5% to income taxes paid: 5% × \$700,000. A 5% test on taxes paid decides which individual jurisdictions are broken out in the taxes-paid disclosure, not which reconciling items are separate.
 - \$39,000
-  > This applies 5% to reported income tax expense. The threshold is based on tax at the statutory rate, so it does not depend on the effective rate.
+  > This applies 5% to reported income tax expense: 5% × \$780,000. The threshold is based on tax at the statutory rate, so it does not depend on the effective rate.
 - \$150,000
-  > This applies 5% to pretax income itself. The base is pretax income multiplied by the statutory rate.
+  > This applies 5% to pretax income itself: 5% × \$3,000,000. The base is pretax income multiplied by the statutory rate.
 
 Polar's reconciliation starts with tax at the statutory rate, \$630,000 (\$3,000,000 × 21%), and ends with income tax expense of \$780,000, an effective rate of 26%. The eight categories are always presented. A reconciling item outside them gets its own line, described by its nature, if it is at least \$31,500 (5% × \$630,000); smaller items outside the categories are grouped as other adjustments.
 
@@ -446,11 +446,11 @@ On January 1, Year 1, Bear Co. signs a four-year contract to service a customer'
 On July 1, Year 1, Panda Industries, a public business entity, signed a three-year contract to maintain a customer's equipment for \$540,000. The maintenance is a single performance obligation satisfied evenly over time. The customer paid \$180,000 at signing and will pay \$180,000 on each of July 1, Year 2, and July 1, Year 3. Panda also has 12-month cleaning contracts with \$60,000 of transaction price still unsatisfied at December 31, Year 1, and it elects the practical expedient for contracts with an original expected duration of one year or less. What amount should Panda disclose as the transaction price allocated to its remaining performance obligations at December 31, Year 1?
 
 - \$360,000
-  > This subtracts the \$180,000 collected at signing rather than the revenue recognized. Remaining performance obligations include service the customer has paid for but Panda has not yet performed.
+  > This subtracts the \$180,000 collected at signing rather than the revenue recognized: \$540,000 - \$180,000. Remaining performance obligations include service the customer has paid for but Panda has not yet performed.
 - [o] \$450,000
-  > The \$540,000 contract price less the \$90,000 of revenue recognized for the six months of service performed in Year 1.
+  > The \$540,000 contract price less the \$90,000 of revenue recognized for the six months of service performed in Year 1 (\$540,000 × 6/36).
 - \$510,000
-  > This adds the \$60,000 left on the 12-month cleaning contracts. Panda elected the practical expedient, so performance obligations in contracts with an original expected duration of one year or less are left out.
+  > This adds the \$60,000 left on the 12-month cleaning contracts: \$450,000 + \$60,000. Panda elected the practical expedient, so performance obligations in contracts with an original expected duration of one year or less are left out.
 - \$540,000
   > This is the whole contract price. Six of the 36 months of service were performed in Year 1, and the revenue recognized for them is no longer a remaining obligation.
 
@@ -609,13 +609,13 @@ Kodiak Corp.'s financial statements for the year ended December 31, Year 1, were
 What total amount of additional losses should Kodiak recognize in its Year 1 financial statements because of these events?
 
 - \$60,000
-  > This adjusts for the lawsuit but not for the bankruptcy. The customer's financial difficulties existed at year-end, so the bankruptcy is evidence about the receivable's value at December 31, Year 1.
+  > This adjusts for the lawsuit (\$210,000 - \$150,000) but not for the bankruptcy. The customer's financial difficulties existed at year-end, so the bankruptcy is evidence about the receivable's value at December 31, Year 1.
 - [o] \$140,000
   > The \$60,000 by which the settlement exceeds the accrual and the \$80,000 uncollectible receivable both reflect conditions that existed at December 31, Year 1.
 - \$190,000
-  > This also recognizes the \$50,000 owed by the customer hit by the flood. That customer was sound at year-end, so its inability to pay arose after the balance sheet date; Kodiak discloses it, if material, but does not adjust.
+  > This also recognizes the \$50,000 owed by the customer hit by the flood: \$140,000 + \$50,000. That customer was sound at year-end, so its inability to pay arose after the balance sheet date; Kodiak discloses it, if material, but does not adjust.
 - \$440,000
-  > This also recognizes the \$300,000 fire loss. The fire is a condition that arose after year-end, a nonrecognized subsequent event that is disclosed rather than recorded.
+  > This also recognizes the \$50,000 receivable and the \$300,000 fire loss: \$140,000 + \$50,000 + \$300,000. The fire is a condition that arose after year-end, a nonrecognized subsequent event that is disclosed rather than recorded.
 
 A subsequent event is recognized only if it gives evidence about a condition that existed at the balance sheet date. The lawsuit and the bankrupt customer's difficulties existed at December 31, Year 1, so Kodiak increases its litigation liability by \$60,000 (\$210,000 - \$150,000) and recognizes an \$80,000 credit loss, a total of \$140,000. The flood and the fire happened after year-end; they are disclosed, with an estimate of their effect, but not recognized.
 
@@ -696,11 +696,11 @@ Kodiak Corp.'s financial statements for the year ended December 31, Year 2, will
 On February 1, Year 3, Kodiak acquired a competitor for \$4,000,000. One customer accounts for 40% of Kodiak's revenue. What total amount of losses should Kodiak recognize in its Year 2 financial statements because of these situations?
 
 - \$160,000
-  > This accrues the minimum of the range. The minimum is used only when no amount in the range is a better estimate than any other; here counsel's best estimate is \$300,000.
+  > This accrues the minimum of the range: \$100,000 + \$60,000. The minimum is used only when no amount in the range is a better estimate than any other; here counsel's best estimate is \$300,000.
 - \$300,000
   > This leaves out the bankruptcy. The customer's difficulties began before year-end, so the bankruptcy is evidence about the receivable at December 31, Year 2, a recognized subsequent event.
 - \$310,000
-  > This accrues the \$250,000 midpoint of the range. When an amount within the range is the best estimate, that amount is accrued.
+  > This accrues the \$250,000 midpoint of the range: \$250,000 + \$60,000. When an amount within the range is the best estimate, that amount is accrued.
 - [o] \$360,000
   > The probable loss is accrued at its \$300,000 best estimate, and the \$60,000 uncollectible receivable reflects a condition that existed at year-end.
 
@@ -723,9 +723,9 @@ Kodiak Corp. leases its stores under operating leases. At December 31, Year 2, i
 - \$15,000
   > This compares the liability with only the next five years of payments (\$165,000 - \$150,000). The maturity analysis also includes the \$60,000 due after Year 7.
 - [o] \$45,000
-  > Total undiscounted payments of \$210,000, less the \$165,000 lease liability, is the interest still to be recognized.
+  > Total undiscounted payments of \$210,000 (5 × \$30,000 + \$60,000), less the \$165,000 lease liability, is the interest still to be recognized.
 - \$52,000
-  > This subtracts the \$158,000 right-of-use asset. The maturity analysis reconciles to the lease liabilities, and the asset can differ from the liability, for example because of prepaid rent, lease incentives, or initial direct costs.
+  > This subtracts the \$158,000 right-of-use asset: \$210,000 - \$158,000. The maturity analysis reconciles to the lease liabilities, and the asset can differ from the liability, for example because of prepaid rent, lease incentives, or initial direct costs.
 
 The maturity analysis shows the undiscounted payments for each of the next five years and a total for the years after that: 5 × \$30,000 + \$60,000 = \$210,000. The lease liabilities on the balance sheet are the present value of those payments, \$165,000. The \$45,000 difference is the interest still to be recognized, and the analysis subtracts it to reconcile to the balance sheet.
 
@@ -742,7 +742,7 @@ At December 31, Year 2, Bear Co.'s long-term debt consists of a \$600,000 note p
 - [o] \$520,000
   > The \$120,000 installment due in Year 3, plus the whole \$400,000 bank loan, which the covenant violation made callable at the balance sheet date.
 - \$1,000,000
-  > This classifies all of the debt as current. The violation affects only the bank loan, and four of the five installments on the note are due after Year 3.
+  > This classifies all of the debt as current: \$600,000 + \$400,000. The violation affects only the bank loan, and four of the five installments on the note are due after Year 3.
 
 Debt that is callable at the balance sheet date because of a covenant violation is classified as current unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date. Bear reports \$520,000 as current: the \$120,000 installment due in Year 3 and the \$400,000 bank loan. The debt note describes the violation; a note describing callable debt beside a balance sheet that shows the debt as noncurrent would be an inconsistency to correct.
 
@@ -763,11 +763,11 @@ What total amount should Polar report as Level 2 assets in its table of assets m
 - [o] \$200,000
   > Only the available-for-sale debt securities are both measured at fair value in the balance sheet and valued with Level 2 inputs.
 - \$350,000
-  > This adds the listed equity securities. Their unadjusted quoted prices in an active market are Level 1 inputs, so they appear in the Level 1 column.
+  > This adds the listed equity securities: \$200,000 + \$150,000. Their unadjusted quoted prices in an active market are Level 1 inputs, so they appear in the Level 1 column.
 - \$490,000
-  > This adds the fair value of the held-to-maturity securities. They are carried at amortized cost, so their fair value is disclosed separately, not in the table of recurring fair value measurements.
+  > This adds the fair value of the held-to-maturity securities: \$200,000 + \$290,000. They are carried at amortized cost, so their fair value is disclosed separately, not in the table of recurring fair value measurements.
 - \$500,000
-  > This adds the held-to-maturity securities at amortized cost. They are not measured at fair value, so they do not belong in the table at all.
+  > This adds the held-to-maturity securities at amortized cost: \$200,000 + \$300,000. They are not measured at fair value, so they do not belong in the table at all.
 
 The table of recurring fair value measurements lists the items carried at fair value in the balance sheet, by level. Polar's AFS debt securities, \$200,000, are its only Level 2 item there, and the listed shares, \$150,000, go in Level 1. The held-to-maturity securities stay at their \$300,000 amortized cost; as a public business entity, Polar discloses their \$290,000 fair value, also Level 2, in a separate disclosure for instruments not measured at fair value.
 
@@ -803,11 +803,11 @@ Bear Co., a public business entity, reports pretax income from continuing operat
 What effective tax rate should Bear report?
 
 - 20.0%
-  > This divides income taxes paid by pretax income. The effective rate uses income tax expense; taxes paid are a separate disclosure.
+  > This divides income taxes paid by pretax income: \$400,000 ÷ \$2,000,000. The effective rate uses income tax expense; taxes paid are a separate disclosure.
 - 21.0%
-  > This is the statutory rate, the starting point of the reconciliation. The reconciling items move Bear's rate away from it.
+  > This is the statutory rate, \$420,000 ÷ \$2,000,000, the starting point of the reconciliation. The reconciling items move Bear's rate away from it.
 - 21.5%
-  > This leaves out the nondeductible fines. Because the fines are not deductible, they add \$10,000 to tax expense in the reconciliation.
+  > This leaves out the nondeductible fines: (\$420,000 + \$60,000 - \$50,000) ÷ \$2,000,000. Because the fines are not deductible, they add \$10,000 to tax expense in the reconciliation.
 - [o] 22.0%
   > Income tax expense of \$440,000 (\$420,000 + \$60,000 - \$50,000 + \$10,000) divided by pretax income of \$2,000,000.
 

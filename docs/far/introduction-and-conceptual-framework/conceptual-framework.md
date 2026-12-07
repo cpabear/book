@@ -129,7 +129,7 @@ Information is **relevant** if it can make a difference in a user's decision. It
 
 <MultipleChoice id="q-yudr6w">
 
-Under the FASB's current conceptual framework (Concepts Statement No. 8, Chapter 3), which of the following statements about materiality is correct?
+Under the FASB's current conceptual framework, which of the following statements about materiality is correct?
 
 - It is an enhancing qualitative characteristic, like comparability.
   > The enhancing characteristics are comparability, verifiability, timeliness, and understandability. Materiality is discussed with relevance, a fundamental characteristic.
@@ -267,7 +267,7 @@ These definitions replaced the SFAC No. 6 versions, which described assets and l
 
 <MultipleChoice id="q-9q5nyw">
 
-Under the FASB's current conceptual framework (Concepts Statement No. 8, Chapter 4), which of the following is the definition of an asset?
+Under the FASB's current conceptual framework, which of the following is the definition of an asset?
 
 - Probable future economic benefits obtained or controlled as a result of past events
   > This is the older SFAC No. 6 wording, which Chapter 4 replaced. The current definition drops the word "probable."
@@ -310,13 +310,13 @@ Polar Co. has the following items at December 31, Year 2:
 What total amount should Polar report as liabilities for these items in its December 31, Year 2, balance sheet?
 
 - \$16,000
-  > This leaves out the customer's advance. Polar has not yet performed the services, so it owes the customer either the services or a refund, which is unearned revenue, a liability.
+  > This leaves out the customer's advance, counting only \$6,000 + \$10,000. Polar has not yet performed the services, so it owes the customer either the services or a refund, which is unearned revenue, a liability.
 - [o] \$34,000
   > The accrued interest, the customer's advance, and the declared dividend are each a present obligation to transfer an economic benefit: \$6,000 + \$18,000 + \$10,000.
 - \$64,000
-  > This includes the expected store losses. Future operating losses are not an obligation that exists at the balance sheet date, so they are never accrued.
+  > This includes the expected store losses: \$34,000 + \$30,000. Future operating losses are not an obligation that exists at the balance sheet date, so they are never accrued.
 - \$74,000
-  > This includes the approved roof repairs. No work has been done and Polar can still cancel the plan, so it has no present obligation.
+  > This includes the approved roof repairs: \$34,000 + \$40,000. No work has been done and Polar can still cancel the plan, so it has no present obligation.
 
 A liability is a present obligation of an entity to transfer an economic benefit. The accrued interest (\$6,000), the customer's advance (\$18,000), and the declared dividend (\$10,000) are all obligations that exist at December 31, Year 2, for a total of \$34,000. The approved roof repairs and the expected store losses are future spending that Polar can still avoid, so neither is a liability yet.
 
@@ -365,11 +365,11 @@ Together these elements account for every change in equity. Equity changes eithe
 Kodiak Corp.'s total stockholders' equity was \$800,000 at January 1, Year 2, and \$950,000 at December 31, Year 2. During Year 2, Kodiak issued common stock for \$120,000 in cash, purchased treasury stock for \$30,000, and declared cash dividends of \$40,000, of which \$10,000 was unpaid at year-end. Kodiak's net income for Year 2 was \$85,000. What was Kodiak's comprehensive income for Year 2?
 
 - \$70,000
-  > This does not add back the treasury stock purchase. Paying cash to owners to buy back their shares is a distribution to owners, which reduced equity without being a loss.
+  > This does not add back the treasury stock purchase: \$150,000 - \$120,000 + \$40,000. Paying cash to owners to buy back their shares is a distribution to owners, which reduced equity without being a loss.
 - \$85,000
   > This is net income alone. Comprehensive income also includes other comprehensive income, which here is the \$15,000 of nonowner changes in equity beyond net income.
 - \$90,000
-  > This adds back only the \$30,000 of dividends paid. Equity falls when a dividend is declared, so all \$40,000 declared is a distribution to owners.
+  > This adds back only the \$30,000 of dividends paid: \$150,000 - \$120,000 + \$30,000 + \$30,000. Equity falls when a dividend is declared, so all \$40,000 declared is a distribution to owners.
 - [o] \$100,000
   > The \$150,000 increase in equity, less the \$120,000 invested by owners, plus the \$70,000 distributed to owners through treasury stock (\$30,000) and dividends (\$40,000).
 
@@ -397,7 +397,7 @@ The older SFAC No. 5 list had four criteria, with relevance as a separate one. C
 
 <MultipleChoice id="q-dnpg69">
 
-Under the FASB's current conceptual framework (Concepts Statement No. 8, Chapter 5), which of the following is one of the criteria an item must meet to be recognized in the financial statements?
+Under the FASB's current conceptual framework, which of the following is one of the criteria an item must meet to be recognized in the financial statements?
 
 - It is relevant to the decisions of investors and creditors
   > Relevance was a separate criterion in the older SFAC No. 5 list of four. Chapter 5 drops it as a separate test, because an item that meets the three current criteria is already relevant.
@@ -457,13 +457,13 @@ At December 31, Year 2, Bear Co. holds the following assets:
 What total amount should Bear report for these three assets in its December 31, Year 2, balance sheet?
 
 - \$138,000
-  > This carries inventory at replacement cost. Replacement cost was "market" under the lower of cost or market rule, which now applies only to last-in, first-out (LIFO) and the retail inventory method; FIFO inventory uses net realizable value.
+  > This carries inventory at replacement cost: \$44,000 + \$34,000 + \$60,000. Replacement cost was "market" under the lower of cost or market rule, which now applies only to last-in, first-out (LIFO) and the retail inventory method; FIFO inventory uses net realizable value.
 - [o] \$140,000
   > Inventory at net realizable value (\$46,000), the equity securities at fair value (\$34,000), and the equipment at cost less accumulated depreciation (\$60,000).
 - \$144,000
-  > This carries inventory at its \$50,000 cost. Net realizable value is below cost, so the inventory is written down to \$46,000.
+  > This carries inventory at its \$50,000 cost: \$50,000 + \$34,000 + \$60,000. Net realizable value is below cost, so the inventory is written down to \$46,000.
 - \$150,000
-  > This carries the equipment at its appraised value. Equipment stays at historical cost less accumulated depreciation, an entry price system, and is not written up when its value rises.
+  > This carries the equipment at its appraised value: \$46,000 + \$34,000 + \$70,000. Equipment stays at historical cost less accumulated depreciation, an entry price system, and is not written up when its value rises.
 
 Each asset uses its own measurement attribute: FIFO inventory at the lower of cost and net realizable value, \$46,000; equity securities with readily determinable fair values at fair value, \$34,000 (an exit price system); and equipment at depreciated historical cost, \$100,000 - \$40,000 = \$60,000. The total is \$140,000.
 
@@ -586,13 +586,13 @@ Logan owns Brown Bear Landscaping, a sole proprietorship. His capital account wa
 What amount should Brown Bear Landscaping report as net income for Year 2?
 
 - \$116,000
-  > This treats the apartment rent and the cash withdrawn as business expenses. Both are withdrawals by the owner, which reduce his capital but not net income.
+  > This treats the apartment rent and the cash withdrawn as business expenses: \$165,000 - \$9,000 - \$40,000. Both are withdrawals by the owner, which reduce his capital but not net income.
 - \$156,000
-  > This deducts the apartment rent. The rent is Logan's personal cost, so paying it from the business account is a withdrawal, not a business expense.
+  > This deducts the apartment rent: \$165,000 - \$9,000. The rent is Logan's personal cost, so paying it from the business account is a withdrawal, not a business expense.
 - [o] \$165,000
   > Revenue of \$300,000 less business expenses of \$135,000. Logan's personal costs, withdrawals, and contributed truck are transactions with the owner.
 - \$185,000
-  > This counts the truck as income. An asset the owner contributes is an investment by the owner, which increases his capital but is neither revenue nor a gain.
+  > This counts the truck as income: \$165,000 + \$20,000. An asset the owner contributes is an investment by the owner, which increases his capital but is neither revenue nor a gain.
 
 Under the economic entity assumption, the business is accounted for separately from Logan, even though a sole proprietorship is not a separate legal entity. Net income is revenue less business expenses: \$300,000 - \$135,000 = \$165,000. The apartment rent and the cash withdrawn (\$49,000 in total) are withdrawals that reduce Logan's capital, and the truck is an investment by the owner that increases it. The \$80,000 opening capital balance does not affect net income.
 
@@ -603,13 +603,13 @@ Under the economic entity assumption, the business is accounted for separately f
 Panda Industries owns 100% of the voting stock of Polar Co. During Year 2, Panda lent Polar \$200,000 at 6% interest, and the loan is still outstanding at December 31, Year 2. On that date, Panda's separate balance sheet reports notes receivable of \$500,000, which includes the \$200,000 note from Polar. Polar's separate balance sheet reports notes receivable of \$150,000, all from outside parties, and a \$200,000 note payable to Panda. What amount should Panda report as notes receivable in its December 31, Year 2, consolidated balance sheet?
 
 - \$300,000
-  > This reports only Panda's notes from outside parties. Consolidated statements combine the parent with its subsidiary, so Polar's \$150,000 of notes from outside parties are included too.
+  > This reports only Panda's notes from outside parties: \$500,000 - \$200,000. Consolidated statements combine the parent with its subsidiary, so Polar's \$150,000 of notes from outside parties are included too.
 - [o] \$450,000
   > The two companies' notes receivable, \$500,000 + \$150,000, less the \$200,000 note that one member of the group owes another.
 - \$500,000
   > This is Panda's separate balance. It still includes the \$200,000 note from Polar and leaves out Polar's own notes from outside parties.
 - \$650,000
-  > This adds the two balances without eliminating the intercompany note. A single economic entity cannot have a receivable from itself.
+  > This adds the two balances without eliminating the intercompany note: \$500,000 + \$150,000. A single economic entity cannot have a receivable from itself.
 
 Consolidated statements present Panda and Polar as one economic entity, although they are separate legal entities. The \$200,000 intercompany note is eliminated against Polar's note payable: \$500,000 + \$150,000 - \$200,000 = \$450,000. The 6% interest rate does not affect the answer; the interest income and expense on the loan are eliminated as well.
 
@@ -749,13 +749,13 @@ Polar Co. keeps its books on the cash basis. During Year 2, it paid \$250,000 in
 What amount should Polar report as operating expenses for Year 2 under the accrual basis?
 
 - \$240,000
-  > This subtracts the \$4,000 increase in accrued expenses. Costs incurred in Year 2 but not yet paid are Year 2 expenses, so an increase in accrued expenses is added to cash paid.
+  > This subtracts the \$4,000 increase in accrued expenses: \$250,000 - \$6,000 - \$4,000. Costs incurred in Year 2 but not yet paid are Year 2 expenses, so an increase in accrued expenses is added to cash paid.
 - [o] \$248,000
   > Cash paid of \$250,000, less the \$6,000 increase in prepaid expenses (cash paid for later periods), plus the \$4,000 increase in accrued expenses (Year 2 costs not yet paid).
 - \$252,000
-  > This reverses both adjustments: it adds the increase in prepaid expenses and subtracts the increase in accrued expenses.
+  > This reverses both adjustments: it adds the increase in prepaid expenses and subtracts the increase in accrued expenses, \$250,000 + \$6,000 - \$4,000. Prepayments still unused at year-end are assets, and costs incurred but unpaid are expenses.
 - \$260,000
-  > This adds the \$6,000 increase in prepaid expenses. Cash spent on prepayments that are still unused at year-end is an asset, not a Year 2 expense, so the increase is subtracted.
+  > This adds the \$6,000 increase in prepaid expenses: \$250,000 + \$6,000 + \$4,000. Cash spent on prepayments that are still unused at year-end is an asset, not a Year 2 expense, so the increase is subtracted.
 
 Accrual-basis expense is cash paid, adjusted for the changes in the related prepaid and accrued balances: \$250,000 - (\$18,000 - \$12,000) + (\$9,000 - \$5,000) = \$248,000. The \$410,000 collected from customers relates to revenue, not expenses, and is not used.
 
@@ -775,11 +775,11 @@ What amount should Kodiak report as revenue for Year 2 under the accrual basis?
 - [o] \$473,000
   > Cash collected of \$500,000, less the \$15,000 decrease in receivables (cash for revenue earned in Year 1) and the \$12,000 increase in unearned revenue (cash for services not yet performed).
 - \$497,000
-  > This adds the \$12,000 increase in unearned revenue. Cash collected for services Kodiak has not yet performed is a liability, not revenue, so the increase is subtracted.
+  > This adds the \$12,000 increase in unearned revenue: \$500,000 - \$15,000 + \$12,000. Cash collected for services Kodiak has not yet performed is a liability, not revenue, so the increase is subtracted.
 - \$503,000
-  > This adds the \$15,000 decrease in receivables. Part of the cash collected in Year 2 paid for revenue earned in Year 1, so a decrease in receivables is subtracted.
+  > This adds the \$15,000 decrease in receivables: \$500,000 + \$15,000 - \$12,000. Part of the cash collected in Year 2 paid for revenue earned in Year 1, so a decrease in receivables is subtracted.
 - \$527,000
-  > This reverses both adjustments, adding the decrease in receivables and the increase in unearned revenue.
+  > This reverses both adjustments, adding the decrease in receivables and the increase in unearned revenue: \$500,000 + \$15,000 + \$12,000. Both changes mean some of the Year 2 cash was not Year 2 revenue, so both are subtracted.
 
 Accrual-basis revenue is cash collected plus the increase in accounts receivable plus the decrease in unearned revenue. Here receivables fell by \$15,000 and unearned revenue rose by \$12,000, so both adjustments are subtracted: \$500,000 - \$15,000 - \$12,000 = \$473,000. The \$300,000 paid for operating expenses relates to expenses, not revenue.
 
@@ -871,13 +871,13 @@ During Year 2, Polar Co. had the following:
 By what amount do these items increase Polar's Year 2 pretax income?
 
 - \$3,000
-  > This leaves the equity securities at cost. They are measured under an exit price system, remeasured to fair value at each reporting date, with the \$10,000 increase in net income.
+  > This leaves the equity securities at cost: -\$4,000 + \$7,000. They are measured under an exit price system, remeasured to fair value at each reporting date, with the \$10,000 increase in net income.
 - [o] \$13,000
   > The \$10,000 increase in the securities' fair value, less the \$4,000 inventory write-down, plus the \$7,000 gain on the truck.
 - \$17,000
-  > This leaves out the inventory write-down. An asset should not be reported above what it can recover, so FIFO inventory is written down to net realizable value, and the \$4,000 reduces income.
+  > This leaves out the inventory write-down: \$10,000 + \$7,000. An asset should not be reported above what it can recover, so FIFO inventory is written down to net realizable value, and the \$4,000 reduces income.
 - \$33,000
-  > This writes the land up to its appraised value. Land stays at historical cost, an entry price system, so the \$20,000 increase is not recognized.
+  > This writes the land up to its appraised value: \$13,000 + \$20,000. Land stays at historical cost, an entry price system, so the \$20,000 increase is not recognized.
 
 Each item follows its own measurement attribute. Equity securities with readily determinable fair values are remeasured to fair value, with the change in net income: +\$10,000. FIFO inventory is written down to net realizable value: -\$4,000. The truck sale is a gain, reported net: \$22,000 - \$15,000 = +\$7,000. The land stays at cost, so its appraisal is ignored. The net increase is \$10,000 - \$4,000 + \$7,000 = \$13,000.
 
@@ -899,9 +899,9 @@ What amount, if any, should Grizzly report as a gain on the sale of the land in 
 - [o] \$12,645
   > The note is measured at the present value of its single payment, \$100,000 × 0.826446 = \$82,645 (rounded), and the gain is the excess over the land's \$70,000 carrying amount.
 - \$20,909
-  > This discounts the note for one period. The \$100,000 is due two years after the sale, so the two-period factor applies.
+  > This discounts the note for one period: \$100,000 × 0.909091 = \$90,909, less \$70,000. The \$100,000 is due two years after the sale, so the two-period factor applies.
 - \$30,000
-  > This measures the note at its face amount. A noninterest-bearing note due in two years is worth less than its face; the difference is interest Grizzly will earn over the two years.
+  > This measures the note at its face amount: \$100,000 - \$70,000. A noninterest-bearing note due in two years is worth less than its face; the difference is interest Grizzly will earn over the two years.
 
 When no price is observable for the land or the note, the note is measured at the present value of its future cash flow at the market rate: \$100,000 × 0.826446 = \$82,645 (rounded). The gain is that amount less the land's carrying amount: \$82,645 - \$70,000 = \$12,645. The remaining \$17,355 of the face amount is interest income, earned over Year 2 and Year 3 as the discount is amortized. The annuity factors do not apply, because the note has one payment.
 
@@ -939,11 +939,11 @@ What total amount of expense should Panda recognize for these costs in Year 2?
 - [o] \$22,000
   > Nine months of rent (\$9,000), six months of depreciation (\$5,000), and the trade show booth (\$8,000).
 - \$25,000
-  > This charges a full year of rent, \$12,000. The lease started on April 1, so only nine months, \$9,000, belong to Year 2.
+  > This charges a full year of rent, \$12,000 + \$5,000 + \$8,000. The lease started on April 1, so only nine months, \$9,000, belong to Year 2.
 - \$27,000
-  > This takes a full year of depreciation, \$10,000. The equipment was bought on July 1, so Year 2 has six months, \$5,000.
+  > This takes a full year of depreciation, \$9,000 + \$10,000 + \$8,000. The equipment was bought on July 1, so Year 2 has six months, \$5,000.
 - \$49,000
-  > This expenses all \$36,000 of rent when it is paid. Rent paid for later periods is a prepaid asset, allocated to the months it covers.
+  > This expenses all \$36,000 of rent when it is paid: \$36,000 + \$5,000 + \$8,000. Rent paid for later periods is a prepaid asset, allocated to the months it covers.
 
 Costs that benefit several periods are allocated in a systematic and rational way: rent of \$36,000 × 9/36 = \$9,000, and depreciation of \$50,000 / 5 × 6/12 = \$5,000. The trade show booth has no benefit beyond the September show, so its \$8,000 is expensed immediately. Total expense is \$9,000 + \$5,000 + \$8,000 = \$22,000.
 
@@ -964,11 +964,11 @@ What amount should Sloth report as net income for Year 2 under the accrual basis
 - \$130,000
   > This is cash-basis income, \$420,000 - \$290,000. The accrual basis adjusts both revenue and expenses for the changes in the related balances.
 - \$137,000
-  > This leaves out the \$6,000 decrease in unearned revenue. Cash collected in Year 1 for services performed in Year 2 is Year 2 revenue.
+  > This leaves out the \$6,000 decrease in unearned revenue: (\$420,000 + \$15,000) - \$298,000. Cash collected in Year 1 for services performed in Year 2 is Year 2 revenue.
 - [o] \$143,000
   > Accrual revenue of \$441,000 (\$420,000 + \$15,000 + \$6,000) less accrual expenses of \$298,000 (\$290,000 + \$8,000).
 - \$159,000
-  > This subtracts the \$8,000 increase in accrued expenses. Costs incurred in Year 2 but not yet paid are Year 2 expenses, so the increase is added to cash paid.
+  > This subtracts the \$8,000 increase in accrued expenses: \$441,000 - (\$290,000 - \$8,000). Costs incurred in Year 2 but not yet paid are Year 2 expenses, so the increase is added to cash paid.
 
 Accrual revenue is cash collected plus the increase in accounts receivable plus the decrease in unearned revenue: \$420,000 + \$15,000 + \$6,000 = \$441,000. Accrual expense is cash paid plus the increase in accrued expenses: \$290,000 + \$8,000 = \$298,000. Net income is \$441,000 - \$298,000 = \$143,000. The \$50,000 of dividends is a distribution to owners, not an expense.
 

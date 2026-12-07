@@ -44,11 +44,11 @@ What total amount of revenues and gains should Polar report in its Year 2 income
 - [o] \$817,000
   > Sales revenue and interest revenue, plus the \$7,000 gain on the truck, reported net.
 - \$832,000
-  > This reports the full \$22,000 proceeds from the truck. A sale of equipment is peripheral to Polar's operations, so only the \$7,000 gain is reported.
+  > This reports the full \$22,000 proceeds from the truck: \$800,000 + \$10,000 + \$22,000. A sale of equipment is peripheral to Polar's operations, so only the \$7,000 gain is reported.
 - \$837,000
-  > This includes the customer advances. Polar has not yet delivered the goods, so the cash is unearned revenue, a liability, until it ships them.
+  > This includes the customer advances: \$817,000 + \$20,000. Polar has not yet delivered the goods, so the cash is unearned revenue, a liability, until it ships them.
 - \$917,000
-  > This includes the stock issuance. Issuing stock is an investment by owners, which increases equity but is neither a revenue nor a gain.
+  > This includes the stock issuance: \$817,000 + \$100,000. Issuing stock is an investment by owners, which increases equity but is neither a revenue nor a gain.
 
 Revenues and gains are \$800,000 + \$10,000 + (\$22,000 - \$15,000) = \$817,000. Revenues are reported gross, but gains and losses are reported net, so the truck sale shows only the excess of the proceeds over its carrying amount.
 
@@ -124,13 +124,13 @@ Kodiak Corp. reports the following for Year 2:
 What amount should Kodiak report as operating income in its Year 2 multiple-step income statement?
 
 - \$165,000
-  > This deducts interest expense as an operating expense. Interest is a cost of financing, reported with other expenses below operating income.
+  > This deducts interest expense as an operating expense: \$185,000 - \$20,000. Interest is a cost of financing, reported with other expenses below operating income.
 - \$170,000
-  > This is income before income taxes, which also includes the interest expense, the interest and dividend revenue, and the loss on securities. Operating income comes before those items.
+  > This is income before income taxes, \$185,000 - \$20,000 + \$14,000 - \$9,000, which also includes the interest expense, the interest and dividend revenue, and the loss on securities. Operating income comes before those items.
 - \$176,000
-  > This deducts the loss on the sale of securities. For a company that does not invest as its main business, gains and losses on investments are reported below operating income.
+  > This deducts the loss on the sale of securities: \$185,000 - \$9,000. For a company that does not invest as its main business, gains and losses on investments are reported below operating income.
 - [o] \$185,000
-  > Net sales of \$920,000, less cost of goods sold of \$540,000 and selling, general, and administrative expenses of \$195,000.
+  > Net sales of \$920,000 (\$950,000 - \$30,000), less cost of goods sold of \$540,000 and selling, general, and administrative expenses of \$195,000 (\$110,000 + \$85,000).
 
 | Kodiak Corp. | Year 2 |
 |---|---:|
@@ -166,13 +166,13 @@ Grizzly Inc., a manufacturer, reports the following for Year 2:
 What amount should Grizzly report as operating income in its Year 2 multiple-step income statement?
 
 - \$210,000
-  > This moves the gain on the warehouse below operating income. A gain or loss on the sale of property, plant, and equipment is included in operating income when the statement presents that subtotal.
+  > This moves the gain on the warehouse below operating income: \$235,000 - \$25,000. A gain or loss on the sale of property, plant, and equipment is included in operating income when the statement presents that subtotal.
 - \$213,000
-  > This is income before income taxes, which also includes the interest expense and the dividend revenue. Both are reported below operating income.
+  > This is income before income taxes, \$235,000 - \$30,000 + \$8,000, which also includes the interest expense and the dividend revenue. Both are reported below operating income.
 - [o] \$235,000
-  > Net sales less cost of goods sold, selling, general, and administrative expenses, and the impairment loss, plus the gain on the warehouse.
+  > Net sales less cost of goods sold, selling, general, and administrative expenses, and the impairment loss, plus the gain on the warehouse: \$1,500,000 - \$900,000 - \$350,000 - \$40,000 + \$25,000.
 - \$250,000
-  > This reports both the impairment loss and the gain below operating income. Impairment losses on assets held for use and gains and losses on sales of property, plant, and equipment are operating items.
+  > This reports both the impairment loss and the gain below operating income: \$1,500,000 - \$900,000 - \$350,000. Impairment losses on assets held for use and gains and losses on sales of property, plant, and equipment are operating items.
 
 | Grizzly Inc. | Year 2 |
 |---|---:|
@@ -256,11 +256,11 @@ What amount should Kodiak report as cost of goods sold for Year 2?
 - [o] \$680,000
   > Beginning inventory of \$120,000 plus net purchases of \$700,000, less ending inventory of \$140,000.
 - \$692,000
-  > This leaves the purchase discounts in purchases. Discounts taken reduce the cost of the goods bought, just as purchase returns do.
+  > This leaves the purchase discounts in purchases: \$680,000 + \$12,000. Discounts taken reduce the cost of the goods bought, just as purchase returns do.
 - \$705,000
-  > This adds freight-out. Shipping goods to customers is a selling expense, not part of the cost of inventory.
+  > This adds freight-out: \$680,000 + \$25,000. Shipping goods to customers is a selling expense, not part of the cost of inventory.
 - \$720,000
-  > This reverses the two inventories, adding the ending balance and subtracting the beginning one. Inventory that is still on hand at year-end has not been sold, so it is subtracted.
+  > This reverses the two inventories, adding the ending balance and subtracting the beginning one: \$140,000 + \$700,000 - \$120,000. Inventory that is still on hand at year-end has not been sold, so it is subtracted.
 
 | Kodiak Corp., Year 2 | Amount |
 |---|---:|
@@ -290,13 +290,13 @@ Polar Co. reports the following for Year 2:
 What amount should Polar report as gross profit in its Year 2 multiple-step income statement?
 
 - \$410,000
-  > This also deducts freight-out. Freight-out is a selling expense, reported below gross profit.
+  > This also deducts freight-out: \$440,000 - \$30,000. Freight-out is a selling expense, reported below gross profit.
 - [o] \$440,000
   > Net sales of \$1,140,000, after sales returns and sales discounts, less cost of goods sold of \$700,000.
 - \$460,000
-  > This treats sales discounts as an expense below gross profit. Sales discounts reduce revenue, like sales returns, so they are deducted to arrive at net sales.
+  > This treats sales discounts as an expense below gross profit: \$1,200,000 - \$40,000 - \$700,000. Sales discounts reduce revenue, like sales returns, so they are deducted to arrive at net sales.
 - \$500,000
-  > This starts from gross sales. Gross profit is net sales less cost of goods sold, so sales returns and sales discounts are deducted first.
+  > This starts from gross sales: \$1,200,000 - \$700,000. Gross profit is net sales less cost of goods sold, so sales returns and sales discounts are deducted first.
 
 Net sales are \$1,200,000 - \$40,000 - \$20,000 = \$1,140,000, and gross profit is \$1,140,000 - \$700,000 = \$440,000. The freight-out is a selling expense and the interest revenue is a nonoperating item, so both come below gross profit.
 
@@ -462,13 +462,13 @@ The \$60,000 of head office costs stays in continuing operations. When Bear pres
 On July 1, Year 2, Kodiak Corp.'s software division met the held-for-sale criteria and qualified as a discontinued operation. It was still unsold at December 31, Year 2. For Year 2, the division had revenues of \$1,800,000 and operating expenses, other than depreciation, of \$1,500,000. Depreciation on the division's assets is \$240,000 a year, recognized evenly over the year. The division's fair value less costs to sell exceeded its carrying amount throughout the time it was held for sale. Kodiak's income tax rate is 25%. What amount should Kodiak report as income from operations of the discontinued division, net of tax, for Year 2?
 
 - \$45,000
-  > This deducts a full year's depreciation. Depreciation stops when the division is classified as held for sale, so only the \$120,000 for January through June is recorded.
+  > This deducts a full year's depreciation: (\$1,800,000 - \$1,500,000 - \$240,000) × 75%. Depreciation stops when the division is classified as held for sale, so only the \$120,000 for January through June is recorded.
 - [o] \$135,000
   > Revenues less operating expenses and six months of depreciation give \$180,000 before tax, or \$135,000 after the 25% tax.
 - \$180,000
   > This is the pretax amount. The results of discontinued operations are reported net of tax.
 - \$225,000
-  > This leaves out depreciation entirely. The division was held and used, and depreciated, until it was classified as held for sale on July 1.
+  > This leaves out depreciation entirely: (\$1,800,000 - \$1,500,000) × 75%. The division was held and used, and depreciated, until it was classified as held for sale on July 1.
 
 | Kodiak's software division, Year 2 | Amount |
 |---|---:|
@@ -499,11 +499,11 @@ Grizzly recognized a \$90,000 gain on the sale. Ignore income taxes. What total 
 - \$70,000
   > This is the income from operations alone. The \$90,000 gain on the sale is also part of discontinued operations.
 - \$110,000
-  > This deducts the head office costs. General corporate overhead is not allocated to discontinued operations; it stays in continuing operations.
+  > This deducts the head office costs: \$160,000 - \$50,000. General corporate overhead is not allocated to discontinued operations; it stays in continuing operations.
 - [o] \$160,000
   > The division's \$70,000 of income from operations, after the interest on the note the buyer assumed, plus the \$90,000 gain on the sale.
 - \$190,000
-  > This leaves out the interest. Interest on debt that the buyer assumes is allocated to discontinued operations.
+  > This leaves out the interest: \$800,000 - \$700,000 + \$90,000. Interest on debt that the buyer assumes is allocated to discontinued operations.
 
 Income from operations is \$800,000 - \$700,000 - \$30,000 = \$70,000, and adding the \$90,000 gain gives \$160,000 of income from discontinued operations. The \$50,000 of head office costs is general corporate overhead, which stays in income from continuing operations.
 
@@ -754,11 +754,11 @@ Kodiak's income tax rate is 25% on all items. What amount should Kodiak report a
 - [o] \$187,500
   > Pretax income from continuing operations is \$250,000, after the earthquake loss, and 75% of it remains after tax.
 - \$217,500
-  > This includes the unrealized gain on available-for-sale securities. That gain is other comprehensive income, not part of net income.
+  > This includes the unrealized gain on available-for-sale securities: (\$250,000 + \$40,000) × 75%. That gain is other comprehensive income, not part of net income.
 - \$250,000
   > This is income from continuing operations before income taxes. Income from continuing operations is reported after its \$62,500 of income tax expense.
 - \$262,500
-  > This reports the earthquake loss net of tax below income from continuing operations, like an extraordinary item. Unusual and infrequent items stay in continuing operations, before tax.
+  > This reports the earthquake loss net of tax below income from continuing operations, like an extraordinary item: (\$250,000 + \$100,000) × 75%. Unusual and infrequent items stay in continuing operations, before tax.
 
 Pretax income from continuing operations is \$2,000,000 - \$1,200,000 - \$400,000 - \$50,000 - \$100,000 = \$250,000, and income tax expense on it is \$62,500, leaving \$187,500. The discontinued component's loss is reported below that, net of tax, at \$60,000, so net income is \$127,500. The \$30,000 AFS gain, net of tax, is other comprehensive income.
 
@@ -788,13 +788,13 @@ Bear Co. reports the following for Year 2:
 Bear's single-step income statement shows total revenues and gains, then total expenses and losses, then income before income taxes, followed by income tax expense. What amount should Bear report as total expenses and losses for Year 2?
 
 - [o] \$715,000
-  > Cost of goods sold, selling and administrative expenses, interest expense, and the \$10,000 loss on the equipment.
+  > Cost of goods sold, selling and administrative expenses, interest expense, and the \$10,000 loss on the equipment (\$50,000 carrying amount less \$40,000 proceeds).
 - \$723,000
-  > This adds the unrealized loss on available-for-sale debt securities. That loss is other comprehensive income, not part of net income.
+  > This adds the unrealized loss on available-for-sale debt securities: \$715,000 + \$8,000. That loss is other comprehensive income, not part of net income.
 - \$745,000
-  > This adds the loss from discontinued operations. It is reported separately, net of tax, below income from continuing operations.
+  > This adds the loss from discontinued operations: \$715,000 + \$30,000. It is reported separately, net of tax, below income from continuing operations.
 - \$755,000
-  > This reports the equipment sale gross, with the \$50,000 carrying amount as an expense. A sale of equipment is peripheral, so only the \$10,000 loss is reported.
+  > This reports the equipment sale gross, with the \$50,000 carrying amount as an expense: \$520,000 + \$90,000 + \$70,000 + \$25,000 + \$50,000. A sale of equipment is peripheral, so only the \$10,000 loss is reported.
 
 Total expenses and losses are \$520,000 + \$90,000 + \$70,000 + \$25,000 + \$10,000 = \$715,000, where the loss on the equipment is \$50,000 - \$40,000. Income before income taxes is \$915,000 - \$715,000 = \$200,000. Income tax expense follows that subtotal, the discontinued operations loss comes after income from continuing operations, and the AFS loss is in other comprehensive income.
 
@@ -805,11 +805,11 @@ Total expenses and losses are \$520,000 + \$90,000 + \$70,000 + \$25,000 + \$10,
 Panda Industries' pretax income for Year 2 was \$800,000. That amount includes its toy division's pretax operating loss of \$90,000 for Year 2 and a pretax gain of \$150,000 on the division's sale in December, Year 2. The toy division was a component of Panda, and its sale was a strategic shift with a major effect on Panda's operations. Panda declared dividends of \$100,000 in Year 2, and its income tax rate is 25%. What amount should Panda report as income from continuing operations for Year 2?
 
 - [o] \$555,000
-  > Pretax income without the division's loss and gain is \$740,000, and 75% of it remains after tax.
+  > Pretax income without the division's loss and gain is \$740,000 (\$800,000 + \$90,000 - \$150,000), and 75% of it, \$555,000, remains after tax.
 - \$600,000
-  > This is net income, which leaves the division in continuing operations. The division's results and the gain on its sale are reported in discontinued operations.
+  > This is net income, \$800,000 × 75%, which leaves the division in continuing operations. The division's results and the gain on its sale are reported in discontinued operations.
 - \$667,500
-  > This removes the operating loss but leaves the gain on the sale in continuing operations. The gain on disposing of a discontinued component is part of discontinued operations too.
+  > This removes the operating loss but leaves the gain on the sale in continuing operations: (\$800,000 + \$90,000) × 75%. The gain on disposing of a discontinued component is part of discontinued operations too.
 - \$740,000
   > This is income from continuing operations before income taxes. Income from continuing operations is reported after its income tax expense.
 
@@ -851,13 +851,13 @@ Grizzly Inc., a public business entity, discloses its total selling expenses und
 What amount should Grizzly disclose as total selling expenses for Year 3?
 
 - \$175,000
-  > This leaves out freight-out. The cost of delivering goods to customers is a selling expense; only freight-in is part of the cost of inventory.
+  > This leaves out freight-out: \$200,000 - \$25,000. The cost of delivering goods to customers is a selling expense; only freight-in is part of the cost of inventory.
 - \$185,000
-  > This leaves out depreciation on the delivery trucks. Depreciation belongs to the function that uses the asset, and the expense disaggregation note then shows it as a category within that caption.
+  > This leaves out depreciation on the delivery trucks: \$200,000 - \$15,000. Depreciation belongs to the function that uses the asset, and the expense disaggregation note then shows it as a category within that caption.
 - [o] \$200,000
   > Sales salaries and commissions, advertising, freight-out, and depreciation on the delivery trucks.
 - \$230,000
-  > This adds freight-in. Freight-in is part of the cost of inventory, and it reaches the income statement through cost of goods sold.
+  > This adds freight-in: \$200,000 + \$30,000. Freight-in is part of the cost of inventory, and it reaches the income statement through cost of goods sold.
 
 Selling expenses are \$120,000 + \$40,000 + \$25,000 + \$15,000 = \$200,000. Freight-in is part of cost of goods sold, officers' salaries are administrative expenses, and interest expense is a nonoperating item.
 
