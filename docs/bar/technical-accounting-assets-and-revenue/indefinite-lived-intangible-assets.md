@@ -390,7 +390,7 @@ Bear Co. tests a reporting unit's goodwill and the unit's indefinite-lived trade
 The trade name's fair value is \$500,000, and the reporting unit's fair value is \$4,550,000. What amount, if any, of goodwill impairment loss should Bear recognize?
 
 - \$0
-  > This compares the unit's fair value with its carrying amount excluding goodwill (\$4,400,000 after the trade name is written down). The goodwill test compares fair value with the carrying amount including goodwill.
+  > This compares the unit's fair value with its carrying amount excluding goodwill (\$4,900,000 - \$700,000 = \$4,200,000 after the trade name is written down). The goodwill test compares fair value with the carrying amount including goodwill.
 - [o] \$350,000
   > The trade name is tested first and written down by \$200,000, reducing the unit's carrying amount to \$4,900,000. That exceeds the \$4,550,000 fair value by \$350,000, which is less than the \$700,000 of goodwill.
 - \$550,000
@@ -618,7 +618,7 @@ Grizzly Inc.'s manufacturing reporting unit has \$800,000 of goodwill and identi
 - (\$500,000)
   > This includes all of the unit's goodwill in the carrying amount of the warehouse. Goodwill goes with a disposal only when what is sold is a business, and even then only an allocated share.
 - \$180,000
-  > This allocates goodwill using relative carrying amounts (15% of \$800,000). No goodwill goes with assets that are not a business, and an allocation to a business would use relative fair values.
+  > This allocates goodwill using relative carrying amounts: the warehouse's \$900,000 is 15% of the unit's \$6,000,000, and 15% of \$800,000 is \$120,000. No goodwill goes with assets that are not a business, and an allocation to a business would use relative fair values.
 - \$220,000
   > This allocates 10% of the unit's goodwill (\$80,000), the relative fair value rule for selling a business. The warehouse is not a business, so no goodwill goes with it.
 - [o] \$300,000

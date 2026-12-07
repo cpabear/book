@@ -278,7 +278,7 @@ Grizzly Inc. estimates the NPV of a new store at -\$200,000 (25% probability), \
 - \$158,114
   > This squares the NPVs themselves rather than their differences from the expected NPV of \$50,000. The standard deviation measures spread around the expected value.
 - \$169,967
-  > This gives the three outcomes equal weight, as a simple average would. The base case is twice as likely as either of the others, so the weights must be the probabilities.
+  > This gives each outcome a weight of one-third, both in finding the average (a simple mean of \$33,333 rather than \$50,000) and in weighting the squared differences from it. The base case is twice as likely as either of the others, so the weights must be the probabilities.
 
 The differences from the expected NPV of \$50,000 are -\$250,000, \$50,000, and \$150,000. Working in thousands of dollars, the weighted squares are 0.25 × 62,500 + 0.50 × 2,500 + 0.25 × 22,500 = 15,625 + 1,250 + 5,625 = 22,500, and the square root is 150, so the standard deviation is \$150,000. The required return is already reflected in the NPVs and is not needed. With a CV of \$150,000 ÷ \$50,000 = 3.0, the store is risky for the value it is expected to add.
 
@@ -891,8 +891,8 @@ Both drivers are statistically significant, R Square is 0.85, and the standard e
 
 - [o] It predicts sales for a territory unlike any in the data
   > The intercept is the prediction for a territory with no dealers and no advertising. Every territory in the data has at least 5 dealers, so it has no business meaning on its own.
-- Every territory sells 150 units before dealers or advertising
-  > This reads the intercept as a base level of sales every territory earns. No territory in the data has zero dealers or zero advertising, so the data cannot say what such a territory would sell.
+- It is a base level of sales that every territory earns
+  > This reads the intercept as 150 units every territory sells before dealers or advertising. No territory in the data has zero dealers or zero advertising, so the data cannot say what such a territory would sell.
 - It is the typical size of the model's prediction misses
   > That is the standard error of the estimate, 25 units. The intercept is part of the prediction itself.
 - It shows 150 units of sales that the drivers cannot explain

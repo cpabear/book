@@ -269,9 +269,9 @@ Grizzly Inc. follows an aggressive working capital strategy. Its short-term bank
 - \$120,000
   > This is the increase in interest before tax. Interest is deductible, so net income falls by 75% of it.
 - \$150,000
-  > This applies the increase to the \$10,000,000 borrowed at the seasonal peak. Over the year, Grizzly borrows \$6,000,000 on average.
+  > This applies the increase to the \$10,000,000 borrowed at the seasonal peak: \$10,000,000 × 2% × 75% = \$150,000. Over the year, Grizzly borrows \$6,000,000 on average, so that is the balance the higher rate applies to.
 - \$165,000
-  > This applies the increase to the long-term debt too. Its rate is fixed, so a rise in short-term rates does not change its interest.
+  > This applies the increase to the long-term debt too: (\$6,000,000 + \$5,000,000) × 2% × 75% = \$165,000. The long-term debt's rate is fixed, so a rise in short-term rates does not change its interest.
 
 The rise in rates reaches only debt whose rate resets: the \$6,000,000 of average short-term borrowing. Interest rises by \$6,000,000 × 2% = \$120,000, and net income falls by \$120,000 × (1 - 25%) = \$90,000. This is the interest rate risk of the aggressive strategy: the more of its financing is short term, the more its earnings move with short-term rates. A conservative strategy financed with fixed-rate long-term debt would be unaffected.
 
@@ -722,7 +722,7 @@ Before the purchase, working capital is \$4,000,000 - \$2,000,000 = \$2,000,000,
 Polar Inc. pays 7.5% on its long-term debt and 5.5% on short-term bank notes. It plans two changes. First, it will use \$1,500,000 of cash that it holds beyond its operating needs, in an account that pays no interest, to repay long-term debt. Second, it will refinance another \$2,000,000 of long-term debt with short-term notes that it will roll over as they mature. Polar's income tax rate is 25%, and its current ratio is 1.8. By how much will the two changes increase Polar's annual net income?
 
 - \$30,000
-  > This counts only the refinancing, \$40,000 of interest saved before tax. Repaying \$1,500,000 of debt at 7.5% saves another \$112,500.
+  > This counts only the refinancing: \$2,000,000 × 2% = \$40,000 of interest saved before tax, or \$30,000 after tax. Repaying \$1,500,000 of debt at 7.5% saves another \$112,500 before tax.
 - \$84,375
   > This counts only the repayment, \$112,500 × (1 - 25%). Refinancing \$2,000,000 at 2 percentage points less saves another \$40,000 before tax.
 - [o] \$114,375

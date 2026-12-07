@@ -415,7 +415,7 @@ Sloth Security makes all of its alarm systems in the United States, sells them o
 
 - [o] Economic exposure
   > A weaker yen lets the Japanese competitor cut its dollar prices and still earn as many yen, which threatens Sloth's competitive position and long-run cash flows.
-- No exposure, because all its transactions are in dollars
+- No exchange rate exposure
   > Dealing only in dollars removes transaction exposure, but exchange rates can still change Sloth's competitive position and future sales.
 - Transaction exposure
   > Transaction exposure comes from receivables and payables in a foreign currency. Sloth has none, because it invoices and pays in dollars.

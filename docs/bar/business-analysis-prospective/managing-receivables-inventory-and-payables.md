@@ -350,7 +350,7 @@ Grizzly Inc. uses 36,000 units a year of a part that costs \$40 a unit. Each ord
 - \$18,000
   > This charges holding cost on the full order of 1,200 units. Inventory falls from 1,200 units to zero between orders, so the average held is 600 units.
 - \$24,000
-  > This uses the part's \$40 cost as its annual holding cost. Holding a unit costs 25% of \$40, or \$10 a year.
+  > This uses the part's \$40 cost as its annual holding cost, which makes the EOQ $\sqrt{2 \times 36{,}000 \times 200 \div 40} = 600$ units and the ordering and holding costs \$12,000 each. Holding a unit costs 25% of \$40, or \$10 a year.
 
 The holding cost is 25% × \$40 = \$10 a unit, so EOQ = $\sqrt{2 \times 36{,}000 \times 200 \div 10} = \sqrt{1{,}440{,}000} = 1{,}200$ units. Grizzly orders 36,000 ÷ 1,200 = 30 times a year, for an ordering cost of 30 × \$200 = \$6,000, and its average inventory is 1,200 ÷ 2 = 600 units, for a holding cost of 600 × \$10 = \$6,000. The total is \$12,000. The 6-day delivery time affects the reorder point, not the order size.
 
