@@ -92,7 +92,7 @@ Kodiak recognized no built-in gain or loss in 2024, 2025, or 2026. In March 2027
 - \$21,000
   > This leaves out the NOL carryforward. A net operating loss from C corporation years reduces the net recognized built-in gain that is taxed.
 - \$25,200
-  > This treats the whole \$160,000 gain on the land as built-in gain. The \$30,000 of appreciation after January 1, 2024, is not built-in gain, and the total taxed cannot exceed NUBIG in any case.
+  > This treats the whole \$160,000 gain on the land as built-in gain and subtracts the \$40,000 NOL: 21% × \$120,000. The \$30,000 of appreciation after January 1, 2024, is not built-in gain, and the total taxed cannot exceed NUBIG in any case.
 
 The sale falls within the recognition period, which runs from January 1, 2024, through December 31, 2028. Three limits apply in turn. The land's recognized built-in gain is the lesser of its \$160,000 gain or its \$130,000 built-in gain at conversion. Net recognized built-in gain cannot exceed NUBIG of \$100,000, because the equipment's built-in loss offsets part of the land's built-in gain; the \$250,000 of taxable income does not limit it further. Finally, the \$40,000 C year NOL reduces the gain taxed: (\$100,000 - \$40,000) × 21% = \$12,600. The shareholders report the full \$160,000 gain and a \$12,600 loss for the tax.
 

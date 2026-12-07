@@ -217,9 +217,10 @@ Under §267(c), an individual is treated as owning the stock of a spouse, siblin
 > |---|---|
 > | Priya (direct) | 30% |
 > | Attributed from Kodiak Partners (60% × 40%) | 24% |
-> | **Total** | **54%** |
+> | Her partners' share of Kodiak's stock, under the partner rule (40% × 40%) | 16% |
+> | **Total** | **70%** |
 >
-> Priya and Grizzly Inc. are related parties (54% > 50%).
+> Priya and Grizzly Inc. are related parties (70% > 50%). Because she owns Grizzly stock directly, the partner rule also gives her the stock her partners own indirectly through Kodiak, so she is treated as owning all of Kodiak's 40%. Without the partner rule she would still be related, at 54%.
 
 <MultipleChoice id="q-kupfy9">
 
@@ -268,21 +269,21 @@ Polar Inc. has 1,000 shares of stock outstanding, owned as follows:
 | Alex | 200 |
 | Blake, Alex's brother | 150 |
 | Alex's uncle | 100 |
-| Kodiak Partners, in which Alex has a 40% capital and profits interest | 300 |
+| Cub Inc., in which Alex owns 40% of the stock | 300 |
 | Unrelated individuals | 250 |
 
-None of Alex's partners in Kodiak owns Polar stock directly. Under the §267 constructive ownership rules, what percentage of Polar's stock does Alex own?
+Under the §267 constructive ownership rules, what percentage of Polar's stock does Alex own?
 
 - 32%
   > This leaves out Blake's shares, as the §318 family rules would. Section 267 counts brothers and sisters as family.
 - [o] 47%
-  > Alex owns 20% directly, 15% through his brother, and 12% (40% × 30%) through Kodiak Partners. His uncle's shares are not attributed to him.
+  > Alex owns 20% directly, 15% through his brother, and 12% (40% × 30%) through Cub Inc. His uncle's shares are not attributed to him.
 - 57%
   > This attributes the uncle's 10% to Alex. Aunts, uncles, nieces, nephews, and cousins are not family under §267.
 - 65%
-  > This attributes all of Kodiak's 30% to Alex. Entity attribution is proportionate, so Alex is treated as owning 40% of Kodiak's shares.
+  > This attributes all of Cub's 30% to Alex. Entity attribution is proportionate, so Alex is treated as owning 40% of Cub's shares.
 
-Alex owns 20% directly. Family attribution adds all of his brother's 15%, and entity attribution adds his proportionate share of the partnership's stock, 40% × 30% = 12%, for a total of 47%. The uncle is not a family member under §267. Because 47% is not more than 50%, Alex and Polar are not related parties, and §267 would not disallow a loss on a sale between them.
+Alex owns 20% directly. Family attribution adds all of his brother's 15%, and entity attribution adds his proportionate share of the Polar stock Cub owns, 40% × 30% = 12%, for a total of 47%. Stock owned by a corporation is attributed to its shareholders in proportion to their stock, with no minimum stake. The uncle is not a family member under §267. Because 47% is not more than 50%, Alex and Polar are not related parties, and §267 would not disallow a loss on a sale between them.
 
 </MultipleChoice>
 
@@ -984,9 +985,9 @@ Drew owns 30% of the stock of Polar Inc., an accrual-method, calendar-year C cor
 - \$0; \$20,000
   > This deducts all of the interest once payments begin. Polar deducts each payment in the year Drew includes it in income, so \$8,000 waits until 2028.
 - \$20,000; \$0
-  > This counts only Drew's direct 30%. He is also treated as owning 60% of Kodiak's 40%, for 54% in all, so the matching rule applies.
+  > This counts only Drew's direct 30%. He is also treated as owning 60% of Kodiak's 40%, which alone brings him to 54%, so the matching rule applies.
 
-Drew owns 30% of Polar directly and 60% × 40% = 24% through Kodiak Partners, 54% in all, so he and Polar are related under §267(b). Under the matching rule, an accrual-method payer cannot deduct an amount owed to a related cash-method payee until the payee includes it in income. Drew reports \$12,000 of interest in 2027 and \$8,000 in 2028, so Polar deducts nothing for 2026, \$12,000 for 2027, and \$8,000 for 2028.
+Drew owns 30% of Polar directly and 60% × 40% = 24% through Kodiak Partners, or 54%, so he and Polar are related under §267(b). (Because Drew owns Polar stock himself, the partner rule also gives him the other 16% of Polar that his partners own through Kodiak, but 54% is already more than 50%.) Under the matching rule, an accrual-method payer cannot deduct an amount owed to a related cash-method payee until the payee includes it in income. Drew reports \$12,000 of interest in 2027 and \$8,000 in 2028, so Polar deducts nothing for 2026, \$12,000 for 2027, and \$8,000 for 2028.
 
 </MultipleChoice>
 
@@ -1051,10 +1052,10 @@ Each of the following sales by Ellis is at a gain, and in each the buyer will us
   > Section 1239 applies only to property that is depreciable in the buyer's hands, and land is not.
 - A warehouse sold to a corporation in which he owns 50% of the stock
   > A controlled entity is one in which Ellis owns more than 50% of the stock. At exactly 50%, the corporation is not his controlled entity.
-- [o] A building sold to a trust that pays all of its income to his wife
-  > A taxpayer and a trust in which the taxpayer's spouse is a beneficiary are related under §1239, and the building is depreciable by the trust.
+- [o] A building sold to a trust his late father set up for him
+  > A taxpayer and a trust in which the taxpayer is a beneficiary are related under §1239, and the building is depreciable by the trust.
 
-Section 1239 makes gain ordinary when depreciable property is sold between related persons: a person and a controlled entity (more than 50% owned), two entities controlled by the same person, a taxpayer and a trust in which the taxpayer or the taxpayer's spouse is a beneficiary (other than a remote contingent interest), and an executor and a beneficiary of an estate. The trust qualifies, and the building is depreciable in its hands. A sister is not related under §1239, land is not depreciable, and a 50% interest is not control.
+Section 1239 makes gain ordinary when depreciable property is sold between related persons: a person and a controlled entity (more than 50% owned), two entities controlled by the same person, a taxpayer and a trust in which the taxpayer or the taxpayer's spouse is a beneficiary (other than a remote contingent interest), and an executor and a beneficiary of an estate. Ellis is a beneficiary of his late father's trust, so the two are related, and the building is depreciable in the trust's hands. A sister is not related under §1239, land is not depreciable, and a 50% interest is not control.
 
 </MultipleChoice>
 

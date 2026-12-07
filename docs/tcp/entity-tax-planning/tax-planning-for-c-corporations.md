@@ -509,7 +509,7 @@ A corporation may elect other periods instead (2, 4, 7, and 10 months, or 3, 5, 
 
 <MultipleChoice id="q-j3z75a">
 
-Panda Industries, a calendar-year corporation that is not a large corporation, uses the annualized income installment method with the standard periods for 2026. Its taxable income was \$100,000 for the first 3 months of 2026 and \$250,000 for the first 6 months, and it paid \$21,000 with each of its first two installments. Its 2025 tax was \$240,000. What is the smallest third installment, due September 15, 2026, that avoids an underpayment penalty?
+Panda Industries, a calendar-year corporation that is not a large corporation, uses the annualized income installment method with the standard periods for 2026. Its taxable income was \$100,000 for the first 3 months of 2026 and \$250,000 for the first 6 months, and it paid \$21,000 with each of its first two installments. Its 2025 tax, for a full 12-month year, was \$240,000, and it expects its 2026 tax to be higher. What is the smallest third installment, due September 15, 2026, that avoids an underpayment penalty?
 
 - \$10,500
   > This pays the tax on the income actually earned so far (21% × \$250,000 = \$52,500) less the \$42,000 already paid. The method annualizes that income and requires 75% of the tax on it by the third installment.

@@ -96,18 +96,18 @@ The recapture on line 14 is the truck's \$31,051 plus the skid steer's \$45,000.
 
 <MultipleChoice id="q-mr2kny">
 
-In 2026, Riley sold a small office building to an unrelated buyer. The part of the price allocated to the building, apart from the land, is \$420,000, and there were no selling expenses. The building cost \$390,000 and is depreciated straight-line, and the depreciation allowable through the sale totals \$80,000. Riley's returns claimed only \$60,000, because none was claimed for 2021 and 2022, when the building stood vacant while listed for rent. Riley had no other §1231 transactions in 2026 and no §1231 losses in earlier years. What amount of the gain on the building is unrecaptured §1250 gain?
+In 2026, Riley sold a small office building to an unrelated buyer. The part of the price allocated to the building, apart from the land, is \$420,000, and there were no selling expenses. The building cost \$390,000 and is depreciated straight-line, and the depreciation allowable through the sale totals \$80,000. Riley's returns claimed only \$60,000, because none was claimed for 2021 and 2022, when the building stood vacant while listed for rent, and Riley will deduct the missing \$20,000 by filing Form 3115 with the 2026 return. Riley had no other §1231 transactions in 2026 and no §1231 losses in earlier years. What amount of the gain on the building is unrecaptured §1250 gain?
 
 - \$0
   > This confuses §1250 recapture, which is zero for straight-line depreciation, with unrecaptured §1250 gain, the part of the §1231 gain that reflects depreciation.
 - \$30,000
   > This is the gain above the building's original cost, which is taxed at 0%, 15%, or 20%. The 25% layer is the part of the gain that reflects depreciation.
 - \$60,000
-  > This uses the depreciation Riley claimed. Basis falls by depreciation allowed or allowable, so the gain and the 25% layer both reflect the full \$80,000.
+  > This uses the depreciation Riley claimed on earlier returns. Basis falls by depreciation allowed or allowable, and with the missing \$20,000 deducted on the 2026 return, the gain and the 25% layer both reflect the full \$80,000.
 - [o] \$80,000
   > Basis is reduced by the \$80,000 allowable, so the gain is \$110,000, and the lesser of the gain or the depreciation, \$80,000, is unrecaptured §1250 gain.
 
-Basis is reduced by depreciation allowed or allowable, so the building's adjusted basis is \$390,000 - \$80,000 = \$310,000, not \$330,000, and the gain is \$110,000. With straight-line depreciation there is no §1250 recapture, so all of it is §1231 gain. Unrecaptured §1250 gain is the lesser of the gain or the depreciation, \$80,000, taxed at up to 25%; the other \$30,000 is taxed at 0%, 15%, or 20%. Because the depreciation was missed on two consecutive returns, Riley can generally claim the missing \$20,000 by filing Form 3115 with the 2026 return.
+Basis is reduced by depreciation allowed or allowable, so the building's adjusted basis is \$390,000 - \$80,000 = \$310,000, not \$330,000, and the gain is \$110,000. With straight-line depreciation there is no §1250 recapture, so all of it is §1231 gain. Unrecaptured §1250 gain is the lesser of the gain or the depreciation, \$80,000, taxed at up to 25%; the other \$30,000 is taxed at 0%, 15%, or 20%. Because the depreciation was missed on two consecutive returns, Riley can deduct the missing \$20,000 by filing Form 3115, the application for a change in accounting method, with the 2026 return, so all \$80,000 has been deducted by the time the gain is taxed.
 
 </MultipleChoice>
 

@@ -1005,18 +1005,18 @@ Bear's realized gain is \$450,000 + \$50,000 - \$300,000 = \$200,000. A lease of
 
 <MultipleChoice id="q-t6vq8m">
 
-On February 1, 2026, Morgan exchanges investment land she bought in 2019 for an apartment building, which she will hold for rent, and a pickup truck. On October 1, 2026, Morgan sells both the building and the truck at a gain. At the time of the sales, has Morgan held the building and the truck for more than one year, respectively?
+On February 1, 2026, Morgan exchanges investment land she bought in 2019 for an apartment building, which she will hold for rent, and a pickup truck. On October 1, 2026, Morgan sells both the building and the truck at a gain. When did Morgan's holding periods for the building and for the truck begin, respectively?
 
-- [o] Yes; no
-  > The building is like-kind property, so the land's holding period since 2019 tacks on. The truck is boot and starts a new holding period on February 1, 2026.
-- Yes; yes
-  > This tacks the land's holding period onto the truck too. Boot property received starts a new holding period.
-- No; no
+- In 2019; in 2019
+  > This tacks the land's holding period onto the truck too. The truck is boot, not like-kind property, and boot property received starts a new holding period.
+- [o] In 2019; on February 1, 2026
+  > The building is like-kind property, so the holding period of the land Morgan bought in 2019 tacks on. The truck is boot and starts a new holding period on the day of the exchange.
+- On February 1, 2026; in 2019
+  > This reverses the rules. The like-kind building takes the land's holding period, and the truck, which is boot, starts its own on the day of the exchange.
+- On February 1, 2026; on February 1, 2026
   > This starts a new holding period for both properties, as in a purchase. The like-kind building's holding period includes the time Morgan held the land.
-- No; yes
-  > This reverses the rules. The like-kind building takes the land's holding period, and the truck, which is boot, starts its own.
 
-The holding period of the relinquished property tacks onto the like-kind property received, so Morgan is treated as having held the building since 2019. Boot property received takes a basis equal to its FMV and starts a new holding period, so Morgan has held the truck only since February 1, 2026, or 8 months.
+The holding period of the relinquished property tacks onto the like-kind property received, so Morgan is treated as having held the building since 2019, more than one year before the October 1, 2026, sale. Boot property received takes a basis equal to its FMV and starts a new holding period, so Morgan has held the truck only since February 1, 2026, or 8 months, not more than one year.
 
 </MultipleChoice>
 
