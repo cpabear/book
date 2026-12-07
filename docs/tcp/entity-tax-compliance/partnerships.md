@@ -416,10 +416,10 @@ Sarah's outside basis in Grizzly Partners LP is \$40,000. In a nonliquidating di
   > This assigns the land the right basis but treats the excess cash as tax-free. Cash, including a decrease in liabilities, in excess of outside basis is gain.
 - \$0; \$15,000
   > This leaves out the \$20,000 decrease in Sarah's share of liabilities, which is treated as a cash distribution.
-- \$5,000; \$30,000
-  > This carries over Grizzly's inside basis in the land. A partner's basis in distributed property cannot exceed her outside basis remaining after cash, here zero.
 - [o] \$5,000; \$0
   > The \$25,000 of cash and \$20,000 deemed cash distribution exceed her \$40,000 basis by \$5,000, which is gain, and no basis remains for the land.
+- \$5,000; \$30,000
+  > This carries over Grizzly's inside basis in the land. A partner's basis in distributed property cannot exceed her outside basis remaining after cash, here zero.
 
 The decrease in Sarah's share of Grizzly's liabilities is treated as a distribution of \$20,000 of cash, so she receives \$45,000 of cash in all against a \$40,000 basis. The \$5,000 excess is gain. Cash comes out of basis before property, so her outside basis is zero when the land is distributed, and the land takes the lesser of Grizzly's \$30,000 basis or her remaining \$0. Her basis in the land is \$0.
 
@@ -772,7 +772,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-z6dkhv">
 
-Sarah is a limited partner with a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. Sarah's outside basis on January 1, 2026, is \$50,000. During 2026, Grizzly borrows \$60,000 from a bank on a recourse loan, for which Jamie alone bears the economic risk of loss, and repays a \$50,000 nonrecourse note in full. It distributes \$5,000 of cash to Sarah, and her share of its 2026 ordinary loss is \$60,000. What amount of the loss can Sarah deduct for 2026, before the at-risk and passive activity limits?
+Sarah is a limited partner with a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. Sarah's outside basis on January 1, 2026, is \$50,000. During 2026, Grizzly borrows \$60,000 from a bank on a recourse loan, for which Jamie alone bears the economic risk of loss, and repays in full a \$50,000 nonrecourse note that it owed on January 1. It distributes \$5,000 of cash to Sarah, and her share of its 2026 ordinary loss is \$60,000. What amount of the loss can Sarah deduct for 2026, before the at-risk and passive activity limits?
 
 - [o] \$25,000
   > Sarah's basis falls by her \$20,000 share of the repaid note and the \$5,000 of cash, to \$25,000, and the recourse loan adds nothing for her.

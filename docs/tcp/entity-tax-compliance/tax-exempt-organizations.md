@@ -115,7 +115,7 @@ What percentage of Kodiak's total support is public support under the mechanical
 - [o] 32%
   > Alex's gifts count as public support only up to \$20,000, 2% of the \$1,000,000 of total support, so public support is \$20,000 + \$200,000 + \$100,000 = \$320,000.
 - 40%
-  > This leaves the interest and dividends out of total support. Gross investment income is part of total support, even though it is not public support.
+  > This divides the \$320,000 of public support by \$800,000, leaving the \$200,000 of interest and dividends out of total support. Gross investment income is part of total support, even though it is not public support.
 - 80%
   > This counts all of Alex's \$500,000 as public support. Gifts from any one donor count as public support only up to 2% of total support for the period.
 
@@ -277,7 +277,7 @@ Grizzly Foundation, a §501(c)(3) public charity, pays its executive director, a
 - \$105,000
   > This taxes the board chair at the full 10% of \$300,000, or \$30,000. The tax on organization managers is capped at \$20,000 per transaction.
 - \$160,000
-  > This applies the rates to the director's whole \$560,000 of pay. The taxes apply only to the excess benefit, the \$300,000 above what comparable organizations pay.
+  > This applies the 25% rate to the director's whole \$560,000 of pay (\$140,000) and adds the board chair's capped \$20,000. The taxes apply only to the excess benefit, the \$300,000 above what comparable organizations pay.
 - \$695,000
   > This adds the 200% additional tax of \$600,000. That tax applies only if the excess benefit is not corrected within the taxable period, and it is not an initial tax.
 
@@ -433,7 +433,7 @@ Grizzly Foundation, a §501(c)(3) organization with no debt, leases a building i
 - \$0
   > This treats the furniture and equipment rent as incidental. Rent from personal property is incidental only if it is 10% or less of the total, and here it is 20%.
 - \$20,000
-  > This taxes only the personal property rent above 10% of the total. Once the share exceeds 10%, all of the rent attributable to personal property is unrelated business income.
+  > This taxes only the personal property rent above 10% of the total: \$40,000 - 10% × \$200,000 = \$20,000. Once the share exceeds 10%, all of the rent attributable to personal property is unrelated business income.
 - [o] \$40,000
   > The personal property share is 20%, between 10% and 50%, so the \$40,000 attributable to it is unrelated business income and the building rent stays excluded.
 - \$200,000

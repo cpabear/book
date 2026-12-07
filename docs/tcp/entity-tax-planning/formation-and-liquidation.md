@@ -107,7 +107,7 @@ The catch is that the salary must be reasonable for the work the owner does. If 
 Jordan expects his landscaping business to earn \$100,000 a year before any pay to himself, and \$40,000 is a reasonable salary for the work he does. Both amounts are below the Social Security wage base, and his income is below the threshold for the additional Medicare tax. Ignoring income taxes, including the deductions allowed for part of these taxes, how much less payroll and self-employment tax will the business bear each year as an S corporation than as a single-member LLC with no election, rounded to the nearest dollar?
 
 - [o] \$8,010
-  > Self-employment tax on the whole profit is 15.3% × 92.35% × \$100,000 = \$14,130, and payroll tax on the salary is 15.3% × \$40,000 = \$6,120.
+  > Self-employment tax on the whole profit is 15.3% × 92.35% × \$100,000 = \$14,130, and payroll tax on the salary is 15.3% × \$40,000 = \$6,120, a difference of \$8,010.
 - \$9,180
   > This figures self-employment tax on the full \$100,000. Net earnings from self-employment are only 92.35% of the profit, so the tax is \$14,130, not \$15,300.
 - \$11,070
@@ -870,7 +870,7 @@ Kim has run her business as a single-member LLC since 2019. On January 2, 2027, 
 - \$7,000,000
   > This counts the years Kim ran the business as an LLC, which would give the 100% exclusion. Her holding period for §1202 starts when she receives the stock.
 
-Stock received for property is treated for §1202 as acquired on the date of the exchange, with a basis no lower than the FMV of the property, \$2,000,000. Only the gain above that amount, \$9,000,000 - \$2,000,000 = \$7,000,000, can be excluded; the other \$1,500,000 that built up while the business was an LLC is taxable. Kim held the stock from January 2, 2027, to July 1, 2031, at least 4 years but less than 5, so for stock acquired after July 4, 2025, she excludes 75%: 75% × \$7,000,000 = \$5,250,000.
+Stock received for property is treated for §1202 as acquired on the date of the exchange, with a basis no lower than the FMV of the property, \$2,000,000. Only the gain above that amount, \$9,000,000 - \$2,000,000 = \$7,000,000, can be excluded; the other \$1,500,000 that built up while the business was an LLC is taxable. Kim held the stock from January 2, 2027, to July 1, 2031, at least 4 years but less than 5, so for stock acquired after July 4, 2025, she excludes 75%: 75% × \$7,000,000 = \$5,250,000. The rest of her \$9,000,000 - \$500,000 = \$8,500,000 gain, \$3,250,000, is taxable: the \$1,500,000 of pre-incorporation gain and the other 25% of the post-incorporation gain.
 
 </MultipleChoice>
 

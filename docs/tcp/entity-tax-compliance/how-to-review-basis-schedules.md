@@ -128,7 +128,7 @@ Alex's stock basis is \$10,000 + \$5,000 of interest + \$1,000 of tax-exempt int
 
 <MultipleChoice id="q-wwddz3">
 
-Dana owns all of the stock of Polar Inc., an S corporation with no accumulated E&P. Her stock basis at the start of 2026 is \$30,000, and she has no debt basis. For 2026, Polar reports \$10,000 of interest income, \$6,000 of nondeductible expenses, and a \$32,000 ordinary business loss, and it distributes \$15,000 of cash to Dana. Dana has a Reg. §1.1367-1(g) election in effect. What amount of the ordinary loss can Dana deduct for 2026, and what amount of nondeductible expenses carries over to 2027, respectively?
+Dana owns all of the stock of Polar Inc., an S corporation with no accumulated E&P. Her stock basis at the start of 2026 is \$30,000, and she has no debt basis. For 2026, Polar reports \$10,000 of interest income, \$6,000 of nondeductible expenses, and a \$32,000 ordinary business loss, and it distributes \$15,000 of cash to Dana. Dana has elected to reduce her stock basis by losses and deductions before nondeductible expenses, and the election is in effect for 2026. What amount of the ordinary loss can Dana deduct for 2026, and what amount of nondeductible expenses carries over to 2027, respectively?
 
 - \$15,000; \$6,000
   > This skips the \$10,000 of interest income. Income increases stock basis first, so \$25,000 is left after the distribution.
@@ -139,7 +139,7 @@ Dana owns all of the stock of Polar Inc., an S corporation with no accumulated E
 - [o] \$25,000; \$6,000
   > Basis is \$25,000 after the interest income and the distribution. Under the election the loss uses it all, and the \$6,000 of nondeductible expenses carries over.
 
-Income comes first: \$30,000 + \$10,000 = \$40,000. The \$15,000 distribution reduces basis to \$25,000. The §1.1367-1(g) election puts losses before nondeductible expenses, so Dana deducts \$25,000 of the \$32,000 loss and carries \$7,000 forward. The nondeductible expenses find no basis left, and under the election they carry over and are treated as nondeductible expenses of 2027. The election helps when nondeductible expenses would otherwise use up basis that could support a deduction, and once made, it binds later years.
+Income comes first: \$30,000 + \$10,000 = \$40,000. The \$15,000 distribution reduces basis to \$25,000. The election under Reg. §1.1367-1(g) puts losses before nondeductible expenses, so Dana deducts \$25,000 of the \$32,000 loss and carries \$7,000 forward. The nondeductible expenses find no basis left, and under the election they carry over and are treated as nondeductible expenses of 2027. The election helps when nondeductible expenses would otherwise use up basis that could support a deduction, and once made, it binds later years.
 
 </MultipleChoice>
 
@@ -607,7 +607,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-srugaf">
 
-Kim owns all of the stock of Cub Inc., an S corporation with no accumulated E&P. At the start of 2026, her stock basis is \$20,000 and her debt basis is \$10,000, the full face amount of a note Cub owes her. During 2026, Cub distributes land to Kim that has an FMV of \$40,000 and a basis to Cub of \$25,000, and it recognizes the gain on the distribution. Cub's only other items for 2026 are \$2,000 of nondeductible expenses and a \$30,000 ordinary business loss, and Kim has not made the Reg. §1.1367-1(g) election. What amount of the ordinary loss can Kim deduct under the basis limitation, and what gain does she recognize because the distribution exceeds her stock basis, respectively?
+Kim owns all of the stock of Cub Inc., an S corporation with no accumulated E&P. At the start of 2026, her stock basis is \$20,000 and her debt basis is \$10,000, the full face amount of a note Cub owes her. During 2026, Cub distributes land to Kim that has an FMV of \$40,000 and a basis to Cub of \$25,000, and it recognizes the gain on the distribution. Cub's only other items for 2026 are \$2,000 of nondeductible expenses and a \$30,000 ordinary business loss, and Kim has not elected to reduce her basis by losses before nondeductible expenses. What amount of the ordinary loss can Kim deduct under the basis limitation, and what gain does she recognize because the distribution exceeds her stock basis, respectively?
 
 - [o] \$8,000; \$5,000
   > Cub's \$15,000 gain raises stock basis to \$35,000, the land comes out at its \$40,000 FMV with a \$5,000 excess, and the nondeductible expenses leave \$8,000 of debt basis for the loss.

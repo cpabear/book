@@ -229,7 +229,7 @@ The Bear Co. group's 2026 consolidated return includes three dividends received 
 - \$142,500
   > This also claims a 100% DRD on Cub Supply's dividend. A dividend between members is excluded from income, so there is no DRD to claim.
 
-Dividends between members of the group are excluded from income, so Cub Supply's \$100,000 dividend never enters CTI and gets no DRD. Polar and Panda are outside the group (79% falls short of 80%), so their dividends are included and get the regular DRD: 65% × \$50,000 = \$32,500 for Polar, owned 20% or more, and 50% × \$20,000 = \$10,000 for Panda, owned less than 20%. The limit, measured on CTI, does not apply. The DRD is \$42,500.
+Dividends between members of the group are excluded from income, so Cub Supply's \$100,000 dividend never enters CTI and gets no DRD. Polar and Panda are outside the group (79% falls short of 80%), so their dividends are included and get the regular DRD: 65% × \$50,000 = \$32,500 for Polar, owned 20% or more, and 50% × \$20,000 = \$10,000 for Panda, owned less than 20%. The DRD is \$42,500. The taxable income limit, measured on the group's \$2,000,000 of CTI before the DRD, is far above that, so it does not reduce the deduction.
 
 </MultipleChoice>
 

@@ -491,12 +491,12 @@ Alex owns all of the stock of Polar Inc., an S corporation. A reviewer is checki
 
 - Polar's gain on distributing appreciated land to him
   > Polar recognizes this gain under §311(b), and it passes through on the K-1 like any other corporate gain.
+- [o] Gain on Polar's repayment of his reduced-basis loan
+  > A loan repayment is a transaction between Polar and Alex, not a corporate item, so Alex computes the gain himself from his debt basis.
 - Polar's gain on selling equipment used in its business
   > This is Polar's §1231 gain (and any depreciation recapture), which Polar reports on the K-1.
 - Polar's gain on selling stock it held as an investment
   > This is Polar's capital gain, which passes through on the K-1 as a separately stated item.
-- [o] Gain on Polar's repayment of his reduced-basis loan
-  > A loan repayment is a transaction between Polar and Alex, not a corporate item, so Alex computes the gain himself from his debt basis.
 
 Gains that Polar realizes on its own property pass through on the K-1, whatever their character. Gains that arise from Alex's own dealings with Polar do not: a §357(c) gain when he contributes property subject to liabilities in excess of its basis, capital gain on a distribution in excess of his stock basis, and gain when Polar repays a loan whose debt basis earlier losses have reduced. The K-1 reports the repayment itself (box 16, code E), but the gain comes from Alex's Form 7203.
 
@@ -538,7 +538,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="q-j734st">
 
-Dana owns all of the stock of Sun Bear Outfitters Inc., an S corporation, and has a Reg. §1.1367-1(g) election in effect. For 2026, her stock basis before distributions is \$63,000, after all of the year's income items. Sun Bear distributes \$55,000 to her and reports \$3,000 of nondeductible expenses, a \$72,000 ordinary business loss, and \$8,000 of cash charitable contributions. Dana's debt basis is \$30,000, and no net increase restores it. What amount of the ordinary business loss is allowed under the basis limitation for 2026?
+Dana owns all of the stock of Sun Bear Outfitters Inc., an S corporation, and has elected to reduce her basis by losses and deductions before nondeductible expenses. For 2026, her stock basis before distributions is \$63,000, after all of the year's income items. Sun Bear distributes \$55,000 to her and reports \$3,000 of nondeductible expenses, a \$72,000 ordinary business loss, and \$8,000 of cash charitable contributions. Dana's debt basis is \$30,000, and no net increase restores it. What amount of the ordinary business loss is allowed under the basis limitation for 2026?
 
 - \$7,200
   > This stops at stock basis. Losses and deductions in excess of stock basis reduce debt basis, so \$38,000 of basis is available.
@@ -549,7 +549,7 @@ Dana owns all of the stock of Sun Bear Outfitters Inc., an S corporation, and ha
 - \$38,000
   > This applies all of the basis to the ordinary loss. When basis falls short, it is spread pro rata over the loss and deduction items, including the charitable contributions.
 
-Distributions still come before losses: \$63,000 - \$55,000 leaves \$8,000 of stock basis. The election puts losses and deductions ahead of nondeductible expenses, so the \$80,000 of losses and deductions meets the \$8,000 of stock basis and the full \$30,000 of debt basis, \$38,000 in all, and \$38,000 / \$80,000 = 47.5% of each item is allowed: \$34,200 of the ordinary loss and \$3,800 of the charitable contributions. The \$3,000 of nondeductible expenses finds no basis left and carries over to 2027. Compared with Exercise 1's result, the election moves \$3,000 of basis from the nondeductible expenses to the loss items.
+Distributions still come before losses: \$63,000 - \$55,000 leaves \$8,000 of stock basis. The election (under Reg. §1.1367-1(g)) puts losses and deductions ahead of nondeductible expenses, so the \$80,000 of losses and deductions meets the \$8,000 of stock basis and the full \$30,000 of debt basis, \$38,000 in all, and \$38,000 / \$80,000 = 47.5% of each item is allowed: \$34,200 of the ordinary loss and \$3,800 of the charitable contributions. The \$3,000 of nondeductible expenses finds no basis left and carries over to 2027. Compared with Exercise 1's result, the election moves \$3,000 of basis from the nondeductible expenses to the loss items.
 
 </MultipleChoice>
 

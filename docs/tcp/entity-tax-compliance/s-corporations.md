@@ -135,7 +135,7 @@ The corporation's assumption of a liability on the property is treated as money 
 
 <MultipleChoice id="q-a9wgfk">
 
-Pat contributes land she has held as an investment (adjusted basis \$30,000, FMV \$100,000) to Kodiak Corp., an S corporation, in exchange for newly issued shares that give her 25% of Kodiak's outstanding stock. No other shareholder transfers property to Kodiak as part of the same plan. What amount of gain does Pat recognize, and what is her basis in the new shares, respectively?
+Pat contributes land she has held as an investment (adjusted basis \$30,000, FMV \$100,000) to Kodiak Corp., an S corporation, in exchange for newly issued shares, worth \$100,000, that give her 25% of Kodiak's outstanding stock. No other shareholder transfers property to Kodiak as part of the same plan. What amount of gain does Pat recognize, and what is her basis in the new shares, respectively?
 
 - \$0; \$30,000
   > This applies §351, which requires the transferors to control at least 80% of the corporation immediately afterward. Pat, the only transferor, ends up with 25%.

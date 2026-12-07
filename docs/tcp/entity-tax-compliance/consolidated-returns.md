@@ -103,18 +103,18 @@ The group makes the election by filing a consolidated return by Bear Co.'s due d
 
 <MultipleChoice id="q-exnm8v">
 
-The IRS assesses a \$120,000 deficiency on the Bear Co. group's 2026 consolidated return. Kodiak Realty Inc. was a member of the group for all of 2026, and its items made up 15% of the group's CTI. Under the group's tax-sharing agreement, Kodiak Realty bears 10% of the group's tax. Bear Co., the common parent, has few assets. What is the most the IRS can collect from Kodiak Realty?
+The IRS assesses a \$120,000 deficiency on the Bear Co. group's 2026 consolidated return. Kodiak Realty Inc. was a member of the group for all of 2026, and its items made up 15% of the group's consolidated taxable income. Under the group's tax-sharing agreement, Kodiak Realty bears 10% of the group's tax. Bear Co., the common parent, has few assets. What is the most the IRS can collect from Kodiak Realty?
 
 - \$0
   > This confuses the parent's role as agent with liability. Bear Co. files and deals with the IRS for the group, but every member is liable for the tax.
 - \$12,000
-  > This is Kodiak Realty's share under the tax-sharing agreement. An agreement among members binds them, not the IRS, and cannot reduce a member's liability.
+  > This is Kodiak Realty's share under the tax-sharing agreement, 10% × \$120,000. An agreement among members binds them, not the IRS, and cannot reduce a member's liability.
 - \$18,000
-  > This is Kodiak Realty's share of CTI. Liability is not divided by income; each member is liable for the whole tax.
+  > This is Kodiak Realty's share of the group's income, 15% × \$120,000. Liability is not divided by income; each member is liable for the whole tax.
 - [o] \$120,000
   > Each corporation that was a member during any part of the year is severally liable for the group's entire tax for that year.
 
-Under the consolidated return regulations, every corporation that was a member of the group during any part of the consolidated return year is severally liable for the group's whole tax for that year. The IRS can collect the full \$120,000 from Kodiak Realty, whatever the tax-sharing agreement says and however much of CTI Kodiak Realty produced. The agreement matters only between the members, for example to give Kodiak Realty a claim against Bear Co. for the excess.
+Under the consolidated return regulations, every corporation that was a member of the group during any part of the consolidated return year is severally liable for the group's whole tax for that year. The IRS can collect the full \$120,000 from Kodiak Realty, whatever the tax-sharing agreement says and however much of the group's income Kodiak Realty produced. The agreement matters only between the members, for example to give Kodiak Realty a claim against Bear Co. for the excess.
 
 </MultipleChoice>
 
@@ -291,7 +291,7 @@ The costs are real:
 
 <MultipleChoice id="q-u343qv">
 
-Bear Co. and its wholly owned subsidiary Kodiak Realty Inc. have always filed separate calendar-year returns. Kodiak Realty expects a \$200,000 operating loss for 2026, and in 2026 Bear Co. plans to sell Kodiak Realty land with a basis of \$300,000 and a value of \$250,000. Both corporations give to charity every year. If the two file a consolidated return for 2026, which of the following is true?
+Bear Co. and its wholly owned subsidiary Kodiak Realty Inc. have always filed separate calendar-year returns. Kodiak Realty expects a \$200,000 operating loss for 2026, and in 2026 Bear Co. plans to sell land with a basis of \$300,000 and a value of \$250,000 to Kodiak Realty. Both corporations give to charity every year. If the two file a consolidated return for 2026, which of the following is true?
 
 - [o] Kodiak Realty's 2026 loss offsets Bear Co.'s 2026 income
   > Filing together lets one member's current loss reduce another member's income in the same year, the main benefit of the election.

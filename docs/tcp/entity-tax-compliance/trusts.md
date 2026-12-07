@@ -435,11 +435,11 @@ Under §643(e), a distribution in kind counts at the lesser of the property's ba
 The Kodiak Family Trust, a complex trust, has DNI of \$80,000 for 2026, all of it taxable interest. The trustee distributes \$10,000 of cash to Dana and, to Sam, land with an adjusted basis of \$12,000 and a fair market value of \$30,000, and makes the §643(e)(3) election. What gain does the trust recognize on the land, and what is its distribution deduction, respectively?
 
 - \$0; \$22,000
-  > This is the result without the election: no gain, and the land counts at its \$12,000 basis.
+  > This is the result without the election: no gain, and the land counts at its \$12,000 basis, so the deduction is \$10,000 + \$12,000 = \$22,000.
 - \$0; \$40,000
   > This counts the land at its value without recognizing the gain. With the election, the trust is treated as selling the land to Sam, so it recognizes the \$18,000 gain.
 - \$18,000; \$22,000
-  > This recognizes the gain but still counts the land at its old basis. With the election, the land counts at its \$30,000 value.
+  > This recognizes the gain but still counts the land at its old \$12,000 basis, for a deduction of \$10,000 + \$12,000 = \$22,000. With the election, the land counts at its \$30,000 value.
 - [o] \$18,000; \$40,000
   > The election treats the land as sold to Sam for \$30,000, so the trust recognizes \$18,000 of gain, and the land counts at \$30,000 along with Dana's \$10,000.
 
