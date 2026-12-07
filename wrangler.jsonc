@@ -50,15 +50,16 @@
   // required, so the book still deploys without them; Ask AI then says it is
   // not available.
   // Pull request previews get their own workers.dev URLs, which Cloudflare
-  // marks noindex. Previews do not inherit the settings above, so they get
-  // their own database, kept apart from production's. Their secrets are set
-  // with `npx wrangler preview secret put <NAME>`.
+  // marks noindex. Previews do not inherit bindings or vars, so they are
+  // repeated here. Previews share production's database: accounts, chats,
+  // and daily counts are the same in both. Their secrets are set with
+  // `npx wrangler preview secret put <NAME>`.
   "preview_urls": true,
   "previews": {
     "d1_databases": [
       {
         "binding": "DB",
-        "database_name": "cpabear-book-preview",
+        "database_name": "cpabear-book",
         "database_id": "00000000-0000-0000-0000-000000000000",
         "migrations_dir": "migrations"
       }
