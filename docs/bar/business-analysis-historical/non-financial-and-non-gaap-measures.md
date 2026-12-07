@@ -312,7 +312,7 @@ Item 10(e) of Regulation S-K does not ban non-GAAP measures in filings; it sets 
 
 <MultipleChoice id="q-2j7mcr">
 
-Panda Industries, a public company, recorded restructuring charges in Year 1 and again in Year 3. In the MD&A section of its Year 3 annual report on Form 10-K, Panda plans to present adjusted operating income, which excludes the Year 3 restructuring charge, with a reconciliation to GAAP operating income and a statement of why the measure is useful to investors. Under Item 10(e) of Regulation S-K, which of the following is permitted?
+Panda Industries, a public company, recorded restructuring charges in Year 1 and again in Year 3. In the MD&A section of its Year 3 annual report on Form 10-K, Panda plans to present adjusted operating income, which excludes the Year 3 restructuring charge, with a reconciliation to GAAP operating income and a statement of why the measure is useful to investors. Under the SEC's rules for non-GAAP financial measures in filings, which of the following is permitted?
 
 - [o] Excluding the charge without calling it non-recurring
   > Item 10(e) restricts how such a charge is described, not whether it may be adjusted. Panda may exclude the charge as long as it does not call it non-recurring, infrequent, or unusual and the measure is not otherwise misleading.

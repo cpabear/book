@@ -47,8 +47,8 @@ Sun Bear Co. makes one product, which sells for \$90 and has a variable cost of 
   > This subtracts the \$12 saving from the contribution margin. The saving lowers variable cost, which raises the contribution margin from \$35 to \$47.
 - [o] \$560,000; \$47
   > Fixed costs rise by the \$60,000 contract and \$100,000 of depreciation, and variable cost falls to \$43, so the contribution margin is \$90 - \$43 = \$47.
-- \$900,000; \$47
-  > This charges the machine's whole \$500,000 cost to one year. Its cost is spread over its five-year life as straight-line depreciation of \$100,000 a year.
+- \$960,000; \$47
+  > This charges the machine's whole \$500,000 cost to one year: \$400,000 + \$60,000 + \$500,000. Its cost is spread over its five-year life as straight-line depreciation of \$100,000 a year.
 
 Fixed costs become \$400,000 + \$60,000 + (\$500,000 ÷ 5) = \$560,000, and variable cost falls from \$55 to \$43, so the contribution margin rises from \$35 to \$47. The machine trades variable cost for fixed cost, as Bear Co.'s automated line does: breakeven rises from about 11,429 units (\$400,000 ÷ \$35) to about 11,915 (\$560,000 ÷ \$47). The tax rate does not affect either amount.
 
@@ -419,7 +419,7 @@ Grizzly Inc. budgets Year 2 sales of \$2,400,000, a contribution margin ratio of
 - \$420,000
   > This measures operating leverage as sales ÷ operating income (13.3), which would lift income 133%. The degree of operating leverage uses contribution margin, not sales.
 
-The budgeted contribution margin is 30% × \$2,400,000 = \$720,000, and operating income is \$720,000 - \$540,000 = \$180,000, so the degree of operating leverage is 4.0. A 10% rise in sales raises operating income 4.0 × 10% = 40%, to \$252,000. The direct check agrees: contribution margin of 30% × \$2,640,000 = \$792,000, less \$540,000 of fixed costs, is \$252,000.
+The budgeted contribution margin is 30% × \$2,400,000 = \$720,000, and operating income is \$720,000 - \$540,000 = \$180,000, so the degree of operating leverage (contribution margin divided by operating income) is \$720,000 ÷ \$180,000 = 4.0. A 10% rise in sales raises operating income 4.0 × 10% = 40%, to \$252,000. The direct check agrees: contribution margin of 30% × \$2,640,000 = \$792,000, less \$540,000 of fixed costs, is \$252,000.
 
 </MultipleChoice>
 
@@ -682,7 +682,7 @@ Sun Bear Co. sells two backpacks in a constant mix of three Trail packs for ever
 - \$633,333
   > This uses the simple average of the two contribution margin ratios, (30% + 60%) ÷ 2 = 45%. The ratio must be weighted by the sales mix: the Trail is 60% of sales revenue.
 - \$1,100,000
-  > This uses the simple average contribution margin per pack, (\$30 + \$120) ÷ 2 = \$75. The mix has three Trail packs for each Summit, so the weighted margin is \$52.50 a pack.
+  > This uses the simple average contribution margin per pack, (\$30 + \$120) ÷ 2 = \$75, which puts breakeven at \$840,000 ÷ \$75 = 11,200 packs, or \$1,400,000 of sales at the budgeted mix. The mix has three Trail packs for each Summit, so the weighted margin is \$52.50 a pack.
 - \$2,000,000
   > This is breakeven sales. The margin of safety is how far budgeted sales of \$2,500,000 exceed that amount.
 
