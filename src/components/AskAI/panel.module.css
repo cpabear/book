@@ -201,6 +201,11 @@
   margin: 0 0 0.5rem -0.6rem;
 }
 
+/* Under the latest answer: what to ask next. */
+.followUps {
+  margin-top: -0.25rem;
+}
+
 .suggestion {
   display: block;
   width: 100%;
@@ -225,6 +230,22 @@
 .suggestion:disabled {
   color: var(--ifm-color-emphasis-500);
   cursor: default;
+}
+
+/* One already asked in this chat: gray, after a check, and not clickable. */
+.suggestion[data-used] {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+  color: var(--ifm-color-emphasis-600);
+  font-weight: 400;
+}
+
+.usedIcon {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  margin-top: 0.2em;
 }
 
 /* Messages */

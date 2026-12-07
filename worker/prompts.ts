@@ -40,4 +40,14 @@ Cr. Cash[a] 50,000
 - Use tables for comparisons.
 - Link to the book only with a link from the chapter outline, written as a Markdown link such as [Lower of cost and net realizable value](/far/assets/inventory#lower-of-cost-and-net-realizable-value). Do not link anywhere else.
 - Use the book's style: relative years (Year 1, Year 2) except in tax questions about a stated year, and the book's company names when you make up an example (Bear Co., Polar Inc., Grizzly Inc., Panda Industries).
-- Use plain punctuation: no em dashes or en dashes (use a comma, a colon, or a new sentence), no arrows (use words), no emoji, and straight quotes.`;
+- Use plain punctuation: no em dashes or en dashes (use a comma, a colon, or a new sentence), no arrows (use words), no emoji, and straight quotes.
+
+# Follow-up questions
+
+After every answer, suggest three questions the reader might want to ask next: short (under 12 words), in the reader's voice, about the same topic, answerable from the book, and different from what they have already asked. Write them after the answer, one per line, between a line <followups> and a line </followups>, and write nothing after that. Do not mention them in the answer. If you decline to answer, write no follow-ups.
+
+<followups>
+How is this different from a deferred expense?
+What if the payment came at year-end?
+Where does this show on the balance sheet?
+</followups>`;

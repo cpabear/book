@@ -45,3 +45,30 @@ export function sectionOf(node: Node): string | null {
   }
   return current;
 }
+
+/** A choice or answer that starts with an amount: "$12,000", "($1,200)",
+ *  "12.5%", "1,200 shares". */
+const AMOUNT = /^\s*\(?\s*-?\s*\$?\s*-?\d[\d,]*(?:\.\d+)?/;
+
+/**
+ * Whether a question on the page is worked with numbers, so a step-by-step
+ * solution helps: most of a multiple-choice question's choices are amounts,
+ * or an open-ended question's answer shows dollar amounts or arithmetic.
+ * Questions that test remembering a rule have text choices.
+ */
+export function isCalculation(id: string, kind: "multiple-choice" | "problem"): boolean {
+  const root = document.getElementById(id);
+  if (!root) return false;
+  if (kind === "multiple-choice") {
+    const labels = Array.from(
+      root.querySelectorAll<HTMLInputElement>('[aria-label="Answer choices"] input'),
+    ).map((input) => {
+      const labelId = input.getAttribute("aria-labelledby");
+      return (labelId ? document.getElementById(labelId)?.textContent : "") ?? "";
+    });
+    const amounts = labels.filter((label) => AMOUNT.test(label)).length;
+    return labels.length > 0 && amounts * 2 > labels.length;
+  }
+  const answer = root.querySelector("details")?.textContent ?? "";
+  return /\$\s?\d/.test(answer) || /\d\s*[×÷=]\s*\$?\d/.test(answer);
+}

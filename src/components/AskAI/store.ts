@@ -11,7 +11,7 @@ import {
   type Usage,
 } from "./protocol";
 import { presetById } from "./presets";
-import { currentSection, headingTitle } from "./page";
+import { currentSection, headingTitle, isCalculation } from "./page";
 
 // Ask AI's state, shared by the navbar button, the buttons on practice
 // questions, the highlight button, and the panel. It lives in this module
@@ -29,6 +29,9 @@ export type QuestionAttachment = {
   /** As the page labels it, such as "Practice Question 3" or "Question 2". */
   label: string;
   kind: "multiple-choice" | "problem";
+  /** Whether it is worked with numbers (page.ts), which decides whether a
+   *  step-by-step solution is offered. Set when the panel opens. */
+  calculation?: boolean;
 };
 
 export type QuoteAttachment = {
@@ -44,6 +47,8 @@ export type UserMessage = {
   text: string;
   question: QuestionAttachment | null;
   quotes: QuoteAttachment[];
+  /** The preset this message asked, if it was one. */
+  presetId: string | null;
 };
 
 export type AnswerState =
@@ -65,6 +70,8 @@ export type AssistantMessage = {
   rating: FeedbackRating;
   /** After a thumbs down, whether the reader is picking a reason. */
   feedback: "none" | "asking" | "sent";
+  /** Three questions the model suggests asking next. */
+  followups: string[];
 };
 
 export type Message = UserMessage | AssistantMessage;
@@ -91,6 +98,9 @@ export type AskState = {
   notice: Notice | null;
   /** Bumped to ask the panel to focus the message box. */
   focusRequest: number;
+  /** Presets (by ID) and suggested follow-ups (by text) already asked in
+   *  this chat, which the panel shows as done. */
+  used: string[];
 };
 
 const initial: AskState = {
@@ -106,6 +116,7 @@ const initial: AskState = {
   busy: false,
   notice: null,
   focusRequest: 0,
+  used: [],
 };
 
 let state: AskState = initial;
@@ -196,7 +207,13 @@ export function toggleAskAI(): void {
 export function askAboutQuestion(question: QuestionAttachment): void {
   if (state.question?.id !== question.id) {
     if (state.messages.length > 0 || state.busy) newChat();
-    set({ question, questionSent: false });
+    set({
+      question: {
+        ...question,
+        calculation: question.calculation ?? isCalculation(question.id, question.kind),
+      },
+      questionSent: false,
+    });
   }
   openAskAI();
 }
@@ -246,6 +263,7 @@ export function newChat(): void {
     busy: false,
     notice: null,
     focusRequest: state.focusRequest + 1,
+    used: [],
   });
 }
 
@@ -367,11 +385,20 @@ async function readError(response: Response): Promise<ApiError> {
 }
 
 /** Asks a preset question (by ID) or the reader's own. */
-export async function ask(input: { presetId?: string; text?: string }): Promise<void> {
+/**
+ * Sends a question: a preset by ID, the reader's own text, or a follow-up
+ * the model suggested (`suggested`), which leaves the message box alone.
+ */
+export async function ask(input: {
+  presetId?: string;
+  text?: string;
+  suggested?: boolean;
+}): Promise<void> {
   if (state.busy) return;
   const preset = input.presetId ? presetById(input.presetId) : undefined;
   const text = preset ? preset.label : (input.text ?? "").trim();
   if (!text) return;
+  const keepDraft = Boolean(preset || input.suggested);
 
   const request: ChatRequest = {
     conversationId: state.conversationId,
@@ -386,6 +413,7 @@ export async function ask(input: { presetId?: string; text?: string }): Promise<
     text,
     question: state.questionSent ? null : state.question,
     quotes: state.quotes,
+    presetId: preset?.id ?? null,
   };
   const answerKey = nextKey();
   const answer: AssistantMessage = {
@@ -397,15 +425,19 @@ export async function ask(input: { presetId?: string; text?: string }): Promise<
     error: null,
     rating: 0,
     feedback: "none",
+    followups: [],
   };
   const before = {
     draft: state.draft,
     quotes: state.quotes,
     questionSent: state.questionSent,
+    used: state.used,
   };
+  const usedKey = preset ? preset.id : input.suggested ? text : null;
   set({
     messages: [...state.messages, userMessage, answer],
-    draft: preset ? state.draft : "",
+    used: usedKey && !state.used.includes(usedKey) ? [...state.used, usedKey] : state.used,
+    draft: keepDraft ? state.draft : "",
     quotes: [],
     questionSent: true,
     busy: true,
@@ -419,9 +451,10 @@ export async function ask(input: { presetId?: string; text?: string }): Promise<
       messages: state.messages.filter(
         (message) => message.key !== userMessage.key && message.key !== answerKey,
       ),
-      draft: preset ? state.draft : before.draft,
+      draft: keepDraft ? state.draft : before.draft,
       quotes: before.quotes,
       questionSent: before.questionSent,
+      used: before.used,
       busy: false,
       notice,
     });
@@ -494,6 +527,7 @@ export async function ask(input: { presetId?: string; text?: string }): Promise<
         finished = true;
         updateMessage(answerKey, {
           state: event.stopReason === "refusal" ? "refusal" : "done",
+          followups: event.followups ?? [],
         });
         setUsage(event.usage);
         break;

@@ -135,6 +135,8 @@ export type StreamEvent =
        *  so on. A refused question does not count toward the daily limit. */
       stopReason: string | null;
       usage: Usage;
+      /** Up to three questions the model suggests asking next. */
+      followups?: string[];
     }
   | { type: "error"; message: string; usage: Usage };
 

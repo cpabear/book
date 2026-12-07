@@ -284,6 +284,70 @@ async function buildTurn(
 
 /* The handler */
 
+/* Follow-up questions */
+
+const FOLLOWUPS_OPEN = "<followups>";
+const FOLLOWUPS_CLOSE = "</followups>";
+
+/**
+ * Splits the model's output into the answer, which streams to the reader,
+ * and the follow-up questions it writes after the answer between
+ * <followups> tags (prompts.ts), which go out with the "done" event. Text
+ * that might be the start of the tag is held back until it is clear.
+ */
+class FollowupSplitter {
+  answer = "";
+  private held = "";
+  private tail: string | null = null;
+
+  /** Takes a piece of the model's output; returns the part to show. */
+  push(chunk: string): string {
+    if (this.tail !== null) {
+      this.tail += chunk;
+      return "";
+    }
+    this.held += chunk;
+    const at = this.held.indexOf(FOLLOWUPS_OPEN);
+    if (at !== -1) {
+      const shown = this.held.slice(0, at);
+      this.tail = this.held.slice(at + FOLLOWUPS_OPEN.length);
+      this.held = "";
+      this.answer += shown;
+      return shown;
+    }
+    let keep = 0;
+    for (let k = Math.min(FOLLOWUPS_OPEN.length - 1, this.held.length); k > 0; k--) {
+      if (FOLLOWUPS_OPEN.startsWith(this.held.slice(-k))) {
+        keep = k;
+        break;
+      }
+    }
+    const shown = this.held.slice(0, this.held.length - keep);
+    this.held = this.held.slice(this.held.length - keep);
+    this.answer += shown;
+    return shown;
+  }
+
+  /** At the end: whatever was held back that turned out not to be a tag. */
+  flush(): string {
+    const shown = this.tail === null ? this.held : "";
+    this.held = "";
+    this.answer += shown;
+    return shown;
+  }
+
+  followups(): string[] {
+    if (this.tail === null) return [];
+    const end = this.tail.indexOf(FOLLOWUPS_CLOSE);
+    return (end === -1 ? this.tail : this.tail.slice(0, end))
+      .split("\n")
+      .map((line) => line.replace(/^\s*(?:[-*]|\d+[.)])\s*/, "").trim())
+      .filter((line) => line.length > 3)
+      .slice(0, 3)
+      .map((line) => line.slice(0, 160));
+  }
+}
+
 export async function handleChat(
   request: Request,
   env: Env,
@@ -419,7 +483,7 @@ export async function handleChat(
       messages,
     });
 
-    let text = "";
+    const splitter = new FollowupSplitter();
     let final: Anthropic.Message | null = null;
     let failure: unknown = null;
     try {
@@ -428,18 +492,23 @@ export async function handleChat(
           event.type === "content_block_delta" &&
           event.delta.type === "text_delta"
         ) {
-          text += event.delta.text;
-          await send({ type: "delta", text: event.delta.text });
+          const shown = splitter.push(event.delta.text);
+          if (shown) await send({ type: "delta", text: shown });
           if (!readerConnected) {
             stream.abort();
             break;
           }
         }
       }
+      const rest = splitter.flush();
+      if (rest) await send({ type: "delta", text: rest });
       if (readerConnected) final = await stream.finalMessage();
     } catch (error) {
       if (readerConnected) failure = error;
     }
+    // The answer as the reader saw it, without the follow-ups, is what the
+    // chat keeps and replays.
+    const text = splitter.answer.trimEnd();
 
     const recordAnswer = (
       content: unknown,
@@ -476,8 +545,13 @@ export async function handleChat(
           await refundQuestion(env, user.id, taken.day);
           usage = { ...usage, used: Math.max(0, usage.used - 1) };
         }
-        await recordAnswer(final.content, stopReason, final);
-        await send({ type: "done", stopReason, usage });
+        await recordAnswer([{ type: "text", text }], stopReason, final);
+        await send({
+          type: "done",
+          stopReason,
+          usage,
+          followups: stopReason === "refusal" ? [] : splitter.followups(),
+        });
       } else if (text) {
         // Stopped by the reader, or cut off by an error partway: keep what
         // was written, so a follow-up question sees it.

@@ -25,7 +25,14 @@ import {
   X,
 } from "lucide-react";
 import Answer from "./Answer";
-import { PRESETS, type Preset, type PresetScope } from "./presets";
+import {
+  FIRST_PRESETS,
+  presetById,
+  presetsFor,
+  type Preset,
+  type PresetFacts,
+  type PresetScope,
+} from "./presets";
 import { FEEDBACK_REASONS, LIMITS } from "./protocol";
 import { currentSection, headingTitle } from "./page";
 import {
@@ -289,47 +296,113 @@ function SignIn({ state }: { state: AskState }): React.JSX.Element {
 
 /* Suggested questions */
 
-function suggestions(state: AskState, hasChapter: boolean): Preset[] {
+function factsOf(state: AskState): PresetFacts {
+  const answer = state.question ? answerTo(state.question.id) : null;
+  return {
+    wrong: answer?.correct === false,
+    calculation: state.question?.calculation ?? false,
+  };
+}
+
+/** The presets a new chat starts with: for highlighted text, the attached
+ *  question, or the section the reader is on. */
+function firstPresets(state: AskState, hasChapter: boolean): Preset[] {
   let scope: PresetScope | null = null;
   if (state.quotes.length > 0) scope = "highlight";
-  else if (state.question && (!state.questionSent || state.messages.length === 0)) {
-    scope = state.question.kind;
-  } else if (state.messages.length === 0 && hasChapter) scope = "page";
+  else if (state.question) scope = state.question.kind;
+  else if (hasChapter) scope = "page";
   if (!scope) return [];
-  const answer = state.question ? answerTo(state.question.id) : null;
-  return PRESETS.filter(
-    (preset) =>
-      preset.scope === scope &&
-      (!preset.when ||
-        (preset.when === "unanswered"
-          ? answer?.picked == null
-          : answer?.correct === false)),
+  return presetsFor(scope, factsOf(state)).slice(0, FIRST_PRESETS);
+}
+
+/** A suggested question: a preset, or a follow-up the model wrote. */
+type Suggestion = { key: string; label: string; presetId?: string };
+
+function Suggestions({
+  items,
+  used = [],
+  disabled,
+  label = "Suggested questions",
+}: {
+  items: Suggestion[];
+  used?: string[];
+  disabled: boolean;
+  label?: string;
+}): React.JSX.Element | null {
+  if (items.length === 0) return null;
+  return (
+    <ul className={styles.suggestions} aria-label={label}>
+      {items.map((item) => {
+        const done = used.includes(item.key);
+        return (
+          <li key={item.key}>
+            <button
+              type="button"
+              className={styles.suggestion}
+              disabled={disabled || done}
+              data-used={done ? "" : undefined}
+              title={done ? "Asked" : undefined}
+              onClick={() =>
+                void (item.presetId
+                  ? ask({ presetId: item.presetId })
+                  : ask({ text: item.label, suggested: true }))
+              }
+            >
+              {done ? <Check className={styles.usedIcon} aria-label="Asked:" /> : null}
+              {item.label}
+            </button>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
-function Suggestions({
-  presets,
-  disabled,
-}: {
-  presets: Preset[];
-  disabled: boolean;
-}): React.JSX.Element | null {
-  if (presets.length === 0) return null;
+const asPreset = (preset: Preset): Suggestion => ({
+  key: preset.id,
+  label: preset.label,
+  presetId: preset.id,
+});
+
+/**
+ * What to ask next, under the latest answer. After a preset, the chat's
+ * other presets, with the ones already asked marked as done; after the
+ * reader's own question, or once every preset is asked, the three
+ * follow-ups the model wrote.
+ */
+function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
+  const count = state.messages.length;
+  const answer = state.messages[count - 1];
+  const asked = state.messages[count - 2];
+  if (state.busy || answer?.role !== "assistant" || answer.state !== "done") return null;
+  if (asked?.role !== "user") return null;
+
+  const preset = asked.presetId ? presetById(asked.presetId) : undefined;
+  if (preset) {
+    const presets = presetsFor(preset.scope, factsOf(state));
+    if (presets.some((item) => !state.used.includes(item.id))) {
+      return (
+        <div className={styles.followUps}>
+          <Suggestions
+            items={presets.map(asPreset)}
+            used={state.used}
+            disabled={state.busy}
+            label="Ask next"
+          />
+        </div>
+      );
+    }
+  }
+  if (answer.followups.length === 0) return null;
   return (
-    <ul className={styles.suggestions} aria-label="Suggested questions">
-      {presets.map((preset) => (
-        <li key={preset.id}>
-          <button
-            type="button"
-            className={styles.suggestion}
-            disabled={disabled}
-            onClick={() => void ask({ presetId: preset.id })}
-          >
-            {preset.label}
-          </button>
-        </li>
-      ))}
-    </ul>
+    <div className={styles.followUps}>
+      <Suggestions
+        items={answer.followups.map((text) => ({ key: text, label: text }))}
+        used={state.used}
+        disabled={state.busy}
+        label="Ask next"
+      />
+    </div>
   );
 }
 
@@ -380,8 +453,8 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
   const scrollRef = useRef<HTMLDivElement>(null);
   const stick = useRef(true);
   const reading = useReading();
-  const presets = suggestions(state, reading.hasChapter);
   const count = state.messages.length;
+  const presets = firstPresets(state, reading.hasChapter);
 
   const onScroll = () => {
     const el = scrollRef.current;
@@ -410,7 +483,7 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
               you are on, and any question or passage you add. Select text in a
               chapter to ask about it.
             </p>
-            <Suggestions presets={presets} disabled={state.busy} />
+            <Suggestions items={presets.map(asPreset)} disabled={state.busy} />
           </div>
         ) : (
           <div className={styles.messages}>
@@ -421,6 +494,7 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
                 <AnswerBlock key={message.key} message={message} phone={phone} />
               ),
             )}
+            <FollowUps state={state} />
           </div>
         )}
       </div>
@@ -428,7 +502,7 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
         state={state}
         phone={phone}
         reading={reading.title}
-        presets={count > 0 ? presets : []}
+        presets={count > 0 && state.quotes.length > 0 ? presets : []}
       />
     </>
   );
@@ -716,7 +790,7 @@ function Composer({
           )}
         </div>
       ) : null}
-      <Suggestions presets={presets} disabled={state.busy} />
+      <Suggestions items={presets.map(asPreset)} disabled={state.busy} />
       <Attachments state={state} reading={reading} />
       <div className={styles.inputBox}>
         <textarea
