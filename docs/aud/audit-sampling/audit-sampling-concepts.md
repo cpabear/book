@@ -16,7 +16,7 @@ Not every selection of fewer than all items is sampling. When the auditor tests 
 
 Technology has made this distinction more practical. With audit data analytics, the auditor can run a query over all 40,000 of Bear Co.'s journal entries and flag the 120 that were posted after hours by senior management. Testing those 120 entries is a test of specific items, not sampling, and the analytic itself examined 100% of the population. Sampling remains useful when each item must be examined by hand, for example when the evidence is a signed approval on a paper invoice or a customer's confirmation reply.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00602">
 
 The auditor of Bear Co. performs four procedures on Bear's Year 2 records. Which of them is audit sampling?
 
@@ -46,7 +46,7 @@ The 2027 blueprint frames the choice in two pairs: the sampling method (attribut
 
 Attribute sampling counts how often something happens. Each purchase order either carries the required approval or it does not. Variables sampling measures how much: each receivable is overstated by some number of dollars, or it is not misstated at all. A single sample can serve both purposes (a **dual-purpose test**), such as examining an invoice for approval and for the correct amount, but the auditor evaluates the deviation rate and the dollar misstatements separately.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00603">
 
 The auditor of Grizzly Industries selects a sample of 80 sales invoices and examines each one for two things: evidence that the credit manager approved the sale, and whether the invoice was priced correctly. The sample turns up 3 invoices without approval and \$2,400 of pricing errors. How should the auditor evaluate the results?
 
@@ -75,7 +75,7 @@ A sample can only tell the auditor about the population it was drawn from, so th
 
 The auditor also defines the **sampling unit**, the individual item selected (a customer balance, an invoice, one day's reconciliation, or, in probability-proportional-to-size sampling, a single dollar), and decides what counts as a deviation or a misstatement before testing begins.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00604">
 
 The auditor of Polar Inc. plans a sample to test whether Polar's accounts payable at December 31, Year 1, are complete. From which population should the auditor select the sample?
 
@@ -103,7 +103,7 @@ Some selected items cannot be tested as planned. AU-C 530 gives two rules:
 
 An unanswered confirmation is not, by itself, an item that cannot be tested: the auditor turns to alternative procedures, such as examining cash received after year-end and the documents behind it. Only when no suitable alternative works does the item count as a misstatement. The auditor also considers whether the reason an item could not be tested points to a risk of fraud.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00605">
 
 To test the existence of Kodiak Partners' receivables at December 31, Year 1, the auditor confirms a sample of customer balances. The replies show three differences:
 
@@ -128,7 +128,7 @@ Before testing, the auditor defines a misstatement in light of the procedure's o
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00606">
 
 In a test of details of Sloth Security's receivables, one customer selected for the sample did not reply to two confirmation requests. A flood destroyed Sloth's records of cash received after year-end and its shipping documents for that customer, so the auditor cannot perform any alternative procedure for the balance. How should the auditor treat the balance in evaluating the sample?
 
@@ -159,7 +159,7 @@ Either attribute or variables sampling can be statistical or nonstatistical. Bot
 
 The difference lies in how sampling risk is handled, not in the quality of the evidence. A nonstatistical sample should usually be about as large as a well-designed statistical sample for the same objective. Professional judgment runs through both approaches: the auditor still defines the population, sets the acceptable risk and tolerable error, and decides what the results mean.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00607">
 
 The auditor of Kodiak Partners plans a test of details of accounts receivable. A well-designed statistical sample for the test would contain about 90 items, but the auditor prefers nonstatistical sampling for this engagement. Which sample size is most appropriate for the nonstatistical sample?
 
@@ -186,7 +186,7 @@ Statistical and nonstatistical sampling differ in how sampling risk is handled, 
 | **Haphazard selection** | The auditor picks items without a structured technique but avoids conscious bias | Nonstatistical only |
 | **Block selection** | A contiguous group, such as all December disbursements | Rarely appropriate on its own, because one block seldom represents a full year |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00608">
 
 Sloth Security receives and deposits cash every day of the week. To test the daily review of cash receipts for Year 1, the auditor plans to select every 7th day of the year after a random start between 1 and 7. Sloth's largest and most error-prone receipts arrive on Mondays. What is the main weakness of this selection plan?
 
@@ -216,7 +216,7 @@ Statistical sampling helps the auditor design an efficient sample, measure how m
 
 **Example:** The auditor of Polar Inc. selects 80 receivable balances with a random number generator and finds \$3,200 of overstatements. It projects them to the population and compares the projection with tolerable misstatement using its judgment, without computing an allowance for sampling risk. The selection was random, but the evaluation was not statistical, so the sample is nonstatistical. To make it statistical, the auditor would evaluate the results with a technique that measures sampling risk, such as PPS or classical variables sampling.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00609">
 
 The auditor of Grizzly Industries uses a random number generator to select 70 vendor invoices for a test of details. It projects the misstatements it finds to the population and compares the projection with tolerable misstatement using its judgment, without computing an allowance for sampling risk. How should this sampling approach be described?
 
@@ -241,7 +241,7 @@ Under AU-C 530, statistical sampling has two characteristics: random selection o
 
 **Nonsampling risk** is the risk of a wrong conclusion for any other reason: choosing a procedure that cannot detect the problem (vouching recorded payables will never find an unrecorded one), misreading the evidence, or failing to recognize a deviation. A larger sample does nothing for nonsampling risk. Adequate planning, supervision, and the firm's quality management reduce it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00610">
 
 The auditor of Kodiak Partners tests a sample of 60 cash disbursements for evidence that each was approved before payment. Which of the following is an example of nonsampling risk?
 
@@ -275,7 +275,7 @@ The risks that threaten the opinion are the ones that make things look **better*
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00611">
 
 The auditor of Kodiak Partners tests a sample of purchase orders for the required approval and concludes that the control is operating effectively. In fact, the deviation rate in the population is well above the auditor's tolerable rate. Which sampling risk did the auditor encounter, and does it threaten the audit's effectiveness or its efficiency, respectively?
 
@@ -302,7 +302,7 @@ $$
 
 If the auditor will accept only a 5% risk of incorrect acceptance when testing Bear Co.'s accounts receivable, the auditor is working at a 95% confidence level. Moving to 90% confidence (10% risk) allows a smaller sample, and moving to 99% confidence requires a larger one.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00612">
 
 In testing Bear Co.'s accounts receivable, the auditor will accept a 10% risk of incorrect acceptance and a 25% risk of incorrect rejection. What confidence level is the auditor working at?
 
@@ -332,7 +332,7 @@ In a **test of details**, the acceptable risk of incorrect acceptance depends on
 
 **Example:** For the existence of Bear Co.'s receivables, the auditor assesses the risk of material misstatement as low and also performs a precise substantive analytical procedure on sales and receivables. It might accept a 20% risk of incorrect acceptance (80% confidence) for its confirmation sample. Had the risk been high and the confirmations the only evidence about existence, it would accept only 5% (95% confidence), and the sample would be much larger.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00613">
 
 The auditor of Panda Industries plans confirmation samples to test the existence of receivables at four divisions. The divisions differ only in the assessed risk of material misstatement for existence and in the other substantive procedures the auditor will perform. For which division can the sample carry the highest acceptable risk of incorrect acceptance?
 
@@ -359,7 +359,7 @@ The chapter on tests of controls covers attribute sampling in detail: defining a
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00614">
 
 To test the existence of Grizzly Industries' receivables, the auditor confirms all 12 customer balances over \$200,000 and a random sample of 60 of the remaining 3,000 balances. The 12 large balances make up 45% of the account. How should the auditor use the misstatements found in the confirmations?
 
@@ -376,7 +376,7 @@ Testing every balance over \$200,000 is selecting specific items: any misstateme
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00615">
 
 The auditor of Sloth Security plans to test the existence of receivables by confirming a sample of balances selected from an aged receivables listing that Sloth's accounting staff prepared. The listing shows 2,400 customer balances totaling \$6,200,000. Which step do auditing standards require before the auditor selects the sample?
 
@@ -393,7 +393,7 @@ A sample can describe only the population it is drawn from. When the auditor sam
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00616">
 
 To test whether Panda Industries' cash disbursements for Year 1 were approved before payment, the auditor examines all 400 disbursements made in December, Year 1, the busiest month of the year. Panda made about 4,500 disbursements during the year. What is the main weakness of this selection?
 
@@ -410,7 +410,7 @@ Block selection takes a contiguous group of items, such as all the disbursements
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00617">
 
 To test the completeness of Polar Inc.'s accounts payable, a staff auditor vouches a random sample of 40 balances from Polar's year-end payables listing to vendor invoices and finds no exceptions. The senior on the engagement proposes doubling the sample to 80 balances. What kind of risk does this procedure leave, and would doubling the sample reduce it, respectively?
 
@@ -427,7 +427,7 @@ To test completeness, the auditor samples from a population that would contain t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00618">
 
 In a test of details, the auditor of Bear Co. concludes from a sample that Bear's accounts receivable are materially misstated. In fact, the balance is fairly stated. Which of the following is the most likely consequence?
 

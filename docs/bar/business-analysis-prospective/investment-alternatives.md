@@ -30,7 +30,7 @@ $$
 PV = \frac{10{,}000}{(1.10)^5} = \frac{10{,}000}{1.6105} = \$6{,}209
 $$
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00297">
 
 Bear Co. deposits \$300,000 today in an account that earns 8% interest, compounded annually, to help pay for a plant expansion it plans to start in five years. Factors at 8% are:
 
@@ -70,7 +70,7 @@ $$
 
 An **annuity due** has payments at the **beginning** of each period, so each payment is discounted one period less. To convert, multiply the ordinary annuity PV by $(1 + r)$. Watch for which one a question describes.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00298">
 
 Polar Inc. licenses a patent to another company for five annual payments of \$40,000. The first payment is received today, and the rest at the start of each of the next four years. Polar discounts the payments at 8%. Present value factors for an ordinary annuity of \$1 at 8% are 3.312127 for four periods and 3.992710 for five periods. What is the present value of the license payments?
 
@@ -105,7 +105,7 @@ $$
 
 $PMT_1$ is the payment one period from now, not the one just received, and the result is a value one period before that payment. Both points matter for the **terminal value** of a forecast. If a business's cash flow is \$100,000 in Year 5 and will grow 3% a year after that, then at a 10% discount rate, all of the cash flows from Year 6 on are worth \$100,000 × 1.03 ÷ (0.10 - 0.03) = \$1,471,429 at the end of Year 5. That amount is a Year 5 value, so it is discounted five years to bring it to today, like any other Year 5 cash flow.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00299">
 
 Grizzly Inc. can buy the right to receive \$45,000 at the end of every year, forever. Grizzly plans to hold the right for 20 years and then sell it to another investor who also requires a 9% return. Grizzly's required return is 9%, and the present value of an ordinary annuity of \$1 for 20 periods at 9% is 9.128546. What is the most Grizzly should pay for the right today?
 
@@ -122,7 +122,7 @@ A perpetuity is worth its payment divided by the discount rate: \$45,000 ÷ 0.09
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00300">
 
 Kodiak Partners is valuing a business it may buy. It forecasts the business's free cash flows for Years 1 through 4, which have a present value of \$1,200,000 at Kodiak's 12% required return. It expects the Year 4 cash flow of \$200,000 to grow 4% a year forever after that. Kodiak's after-tax cost of debt is 6%. Present value of \$1 factors at 12% are 0.635518 for four periods and 0.567427 for five periods. What is the value today of the business's cash flows?
 
@@ -165,7 +165,7 @@ NPV uses **incremental after-tax cash flows**, not accounting income. Depreciati
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00301">
 
 Cub Entertainment is considering a \$120,000 sound system with a five-year life. The system would produce after-tax operating cash flows of \$32,000 a year, including the tax saved by depreciation. At the end of Year 5, Cub expects to sell the system for \$10,000. It will be fully depreciated by then, so the whole \$10,000 will be taxed at Cub's 25% rate. Last year Cub spent \$8,000 on an acoustic study for the project. Cub's required return is 10%, and the factors at 10% for five periods are:
 
@@ -199,7 +199,7 @@ $$
 
 **Example (Panda Industries):** A \$100,000 machine with a five-year life and no salvage value would add \$60,000 a year of revenue and \$20,000 of cash operating costs. Straight-line depreciation is \$20,000 a year, and the tax rate is 25%. The annual after-tax cash flow is (\$60,000 - \$20,000) × 0.75 + \$20,000 × 0.25 = \$30,000 + \$5,000 = **\$35,000**. Adding depreciation back to net income gives the same answer: net income is (\$60,000 - \$20,000 - \$20,000) × 0.75 = \$15,000, and \$15,000 + \$20,000 = \$35,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00302">
 
 Kodiak Partners is considering a \$200,000 machine with a four-year life and no salvage value, depreciated straight-line. The machine would add \$150,000 a year of cash revenue and \$70,000 a year of cash operating costs. It also requires \$20,000 of added inventory at the start, which Kodiak will recover at the end of Year 4. Kodiak's income tax rate is 25%, and its required return is 10%. Present value factors at 10% for four periods are:
 
@@ -235,7 +235,7 @@ $$
 
 Both schedules save \$60,000 of tax in total, but the accelerated one is worth \$1,578 more today, and the machine's NPV rises by the same amount.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00303">
 
 Sun Bear Co. is buying a \$400,000 machine with a four-year life and no salvage value. The machine would save \$130,000 a year of cash operating costs before tax. In its financial statements, Sun Bear will depreciate the machine straight-line. On its tax returns, it will deduct \$160,000, \$120,000, \$80,000, and \$40,000 in Years 1 through 4. Sun Bear's income tax rate is 25%, and its required return is 10%. Present value factors at 10% are:
 
@@ -284,7 +284,7 @@ IRR is easy to communicate, but it has weaknesses:
 
 When NPV and IRR rank mutually exclusive projects differently, **follow NPV**. It measures the dollars of value added and assumes reinvestment at the required rate of return, which is more realistic.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00304">
 
 Bear Co. must choose one of two mutually exclusive projects. Both have five-year lives and the same risk, and Bear's required return is 12%. Bear has enough capital for either one.
 
@@ -320,7 +320,7 @@ Choose the alternative with the higher EAA. When the alternatives produce the sa
 
 **Example (Panda Industries):** At 10%, Machine Short has an NPV of \$20,000 over three years, and Machine Long an NPV of \$28,000 over six. Their EAAs are \$20,000 ÷ 2.486852 = \$8,042 and \$28,000 ÷ 4.355261 = \$6,429, so Short is the better choice even though its NPV is lower. To check, buying Short now and again in three years gives \$20,000 + \$20,000 × 0.751315 = \$35,026 of NPV over six years, more than Long's \$28,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00305">
 
 Polar Inc. needs a pump for a process it will run indefinitely, replacing the pump whenever it wears out. Pump X costs \$50,000, lasts three years, and costs \$8,000 a year to operate. Pump Y costs \$80,000, lasts six years, and costs \$6,000 a year to operate. Neither has a salvage value, and both pump the same volume. Polar's required return is 10%. The present value of an ordinary annuity of \$1 at 10% is 2.486852 for three periods and 4.355261 for six periods. Ignore income taxes. What is the equivalent annual cost of the pump Polar should choose?
 
@@ -364,7 +364,7 @@ Payback is simple and highlights how quickly cash comes back, which matters to a
 
 At a 10% discount rate, the present values of Kodiak's four cash flows are \$10,909, \$11,570, \$12,021, and \$6,830. After three years they total \$34,500, so the discounted payback period is 3 + (\$40,000 - \$34,500) ÷ \$6,830 = **3.81 years**, nearly a year longer than simple payback. A project that never pays back in present value terms has a negative NPV.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00306">
 
 Panda Industries is considering a \$60,000 project with a required return of 10%. Its cash flows arrive at the end of each year:
 
@@ -417,7 +417,7 @@ $$
 
 ARR is easy to compute from the accounting records, but it ignores the time value of money and is based on income rather than cash. It should not be the only basis for a decision.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00307">
 
 Grizzly Industries is considering equipment that costs \$90,000, has a four-year life, and has a \$10,000 salvage value. Grizzly uses straight-line depreciation. The equipment would increase annual net cash inflows by \$32,000. Ignore income taxes. Based on the average investment, what is the equipment's accounting rate of return?
 
@@ -456,7 +456,7 @@ Each dollar invested returns about \$1.14 in present value.
 
 Under capital rationing, rank the projects by PI and fund them in that order until the budget runs out. When projects cannot be split, the ranking is only a starting point. If the next project in line does not fit, skip it and look for a smaller one that does, and check whether another combination that fits the budget has a higher total NPV. The goal is the largest total NPV the budget can buy, not the highest ratio.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00308">
 
 Polar Inc. has \$500,000 to invest this year and four independent projects, none of which can be done in part:
 
@@ -502,7 +502,7 @@ $$
 
 A positive EVA means Polar earns more than its investors require. A negative EVA means the company is destroying value, even if its accounting profit is positive. EVA is used mainly to evaluate the performance of existing operations, while NPV is used to choose new projects.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00309">
 
 Bear Co.'s Northern division reports operating income (EBIT) of \$1,200,000 and interest expense of \$200,000. The division has total assets of \$7,000,000 and invested capital (debt plus equity) of \$6,000,000. Bear's income tax rate is 25%, its weighted average cost of capital is 11%, and its cost of equity is 12.5%. What is the division's economic value added?
 
@@ -537,7 +537,7 @@ EVA does not have this problem. A project adds to EVA whenever its NOPAT exceeds
 
 The project lowers ROI but raises EVA by \$30,000 (\$150,000 - 12% × \$1,000,000). It earns more than the capital it uses costs, so Polar is better off with it. A manager judged on ROI would reject it; a manager judged on EVA would accept it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00310">
 
 Kodiak Partners' Eastern division earns NOPAT of \$900,000 on invested capital of \$6,000,000. The division's manager can invest \$2,000,000 in a project that would add \$260,000 a year to NOPAT. Kodiak's weighted average cost of capital is 10%, and its income tax rate is 25%. The manager's bonus depends on the division's return on investment, measured as NOPAT divided by invested capital. If she acts in her own interest, what will the manager do, and why?
 
@@ -574,7 +574,7 @@ When a question asks which method is most appropriate, remember the pattern: **N
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00311">
 
 Which capital budgeting method ignores the time value of money and measures returns with accounting income rather than cash flows?
 
@@ -616,7 +616,7 @@ The numbers are not the whole decision. Management should also ask whether the s
 
 A **system replacement** decision compares the incremental cash flows of the new system (its cost, operating savings, and any sale proceeds from the old system, all after tax) with those of keeping the old one. The book value of the old system is a sunk cost and does not matter, except for the tax effect of selling it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00312">
 
 Polar Inc. makes 20,000 units a year of a part used in its products, at these costs per unit:
 
@@ -642,7 +642,7 @@ Making the part costs Polar \$420,000 a year that it could avoid (20,000 × \$21
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00313">
 
 Panda Industries plans to replace its warehouse system. The new system costs \$180,000 installed. The old system has a book value of \$50,000 and can be sold today for \$30,000, and the loss on the sale is deductible at Panda's 25% income tax rate. Last year Panda paid a consultant \$12,000 to study the replacement. What is the net initial cash outlay for the replacement?
 
@@ -671,7 +671,7 @@ The same logic applies at the end of the project. The terminal cash flow is the 
 
 **Example (Panda Industries):** Panda's new \$180,000 warehouse system will be depreciated straight-line over five years to no salvage value, \$36,000 a year. The old system's \$50,000 book value would have been depreciated over the same five years, \$10,000 a year. The new system saves \$40,000 a year of operating cost, and Panda's tax rate is 25%. Each year's incremental cash flow is \$40,000 × 75% + (\$36,000 - \$10,000) × 25% = \$30,000 + \$6,500 = \$36,500. Counting the new system's full depreciation would overstate it at \$39,000. At the end of Year 5, Panda expects to sell the new system for \$15,000, while the old one would have sold for \$3,000. Both would be fully depreciated, so each sale is fully taxable, and the terminal cash flow is \$15,000 × 75% - \$3,000 × 75% = \$11,250 - \$2,250 = \$9,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00314">
 
 Bear Co. is considering replacing a packing machine. The old machine has a book value of \$60,000, which it would depreciate at \$15,000 a year over its remaining four years, and it could be sold today for \$40,000. The new machine costs \$200,000 and would be depreciated straight-line over four years to no salvage value. The new machine would cut cash operating costs by \$45,000 a year. Bear's income tax rate is 30%. What is the incremental after-tax cash flow from the replacement in each of Years 1 through 4?
 
@@ -688,7 +688,7 @@ The new machine's depreciation is \$200,000 ÷ 4 = \$50,000 a year, \$35,000 mor
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00315">
 
 Sloth Security is deciding whether to replace its servers. If it replaces them, it expects to sell the new servers for \$30,000 at the end of Year 4. If it keeps the old servers instead, it could sell them for \$8,000 at the end of Year 4. Either set would be fully depreciated by then. The new servers would save \$20,000 a year of operating costs, and Sloth's income tax rate is 25%. What is the incremental after-tax cash flow from salvage at the end of Year 4?
 
@@ -728,7 +728,7 @@ A lease-or-buy analysis compares the cost of leasing an asset with the cost of b
 
 Leasing costs about \$3,100 less in present value terms, so Sloth Security should lease, before considering qualitative factors such as maintenance terms and the risk of obsolescence.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00316">
 
 Sloth Security can lease delivery vans for \$50,000 a year for four years, paid at the end of each year, or buy them with a four-year loan at 8%. The lease payments are deductible, and Sloth's income tax rate is 25%. Present value factors for an ordinary annuity of \$1 for four periods are 3.465106 at 6% and 3.312127 at 8%. What is the present value of the after-tax cost of leasing?
 
@@ -762,7 +762,7 @@ The Black-Scholes model estimates the value of a European-style call option (one
 
 Volatility raises the value of both calls and puts. The risk-free rate moves them in opposite directions: a higher rate raises call values and lowers put values. The basic model assumes that stock prices follow a lognormal distribution, that the option can be exercised only at expiration, that volatility and the risk-free rate are constant, and that markets are frictionless. The same inputs drive the fair value of employee stock options, covered in [Stock Compensation](../technical-accounting-assets-and-revenue/stock-compensation.md).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00317">
 
 Grizzly Industries is estimating the value of a European call option on its common stock with the Black-Scholes model. Holding all other inputs constant, which of the following changes would decrease the option's value?
 
@@ -779,7 +779,7 @@ In the Black-Scholes model, a call option is worth more when the stock price, th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00318">
 
 Polar Inc. holds a European call option and a European put option on the same stock, with the same exercise price and expiration date. Holding all other inputs constant, which of the following changes would increase the value of both options?
 
@@ -810,7 +810,7 @@ Only the stock price and the exercise price enter intrinsic value. The other Bla
 
 **Example (Bear Co.):** Bear's stock trades at \$48. A call with an exercise price of \$40 sells for \$11. Its intrinsic value is \$48 - \$40 = \$8, so its time value is \$11 - \$8 = \$3. A put on the same stock with the same \$40 exercise price sells for \$1.50. It is out of the money, because no holder would exercise a right to sell at \$40 a share that trades for \$48, so its intrinsic value is \$0 and the whole \$1.50 is time value.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00319">
 
 Polar Inc.'s common stock trades at \$62 a share. A European put option on the stock, with an exercise price of \$70 and three months until it expires, sells for \$10.50. The stock's annual volatility is 30%. What are the put's intrinsic value and time value, respectively?
 
@@ -861,7 +861,7 @@ Alpha pays back faster because its cash flows come early. Beta's larger later ca
 
 The answer also depends on the assumptions. If Grizzly's required return rose to 14%, Alpha's NPV would turn negative (about -\$1,400) while Beta's would fall to about \$22,500. A higher discount rate shrinks distant cash flows the most, so projects whose cash arrives late, like Beta, are the most sensitive to the rate.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00320">
 
 Kodiak Partners is comparing two mutually exclusive projects, each costing \$300,000. Project Early returns \$420,000 in total, most of it in Years 1 and 2. Project Late returns \$520,000 in total, most of it in Years 4 and 5. At Kodiak's 10% required return, both have positive NPVs, and Late's is slightly higher. If Kodiak's required return rises to 14%, which of the following is most likely?
 
@@ -884,7 +884,7 @@ A cash flow received in year $t$ is divided by $(1 + r)^t$, so raising the rate 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00321">
 
 Panda Industries is considering buying a note that will pay interest of \$20,000 at the end of each year for five years and its \$200,000 face amount at the end of Year 5. Panda requires an 8% return on the note. Ignore income taxes. Factors at 8% are:
 
@@ -908,7 +908,7 @@ The note's value is the present value of both streams at Panda's 8% required ret
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00322">
 
 Grizzly Industries is considering a \$180,000 investment that would return \$50,000 at the end of each year for five years, with no salvage value. Grizzly's required return is 10%. Present value factors for an ordinary annuity of \$1 for five periods are 3.790787 at 10%, 3.604776 at 12%, and 3.433081 at 14%. What are the investment's approximate internal rate of return and its net present value, respectively?
 
@@ -925,7 +925,7 @@ With even cash flows, the IRR is the rate whose annuity factor equals the invest
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00323">
 
 Cub Entertainment is considering a \$120,000 video system with a four-year life and no salvage value, which it would depreciate straight-line. The system would save \$50,000 a year of cash operating costs before tax. Cub's income tax rate is 25%, and its required return is 10%. What is the system's payback period?
 
@@ -942,7 +942,7 @@ Depreciation is \$120,000 ÷ 4 = \$30,000 a year. The annual after-tax cash flow
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00324">
 
 Polar Inc. is evaluating a project that requires \$500,000 today and then produces positive cash inflows for six years. At Polar's 10% required return, the present value of the inflows is \$460,000, so the project's profitability index is 0.92. Its simple payback period is 4.1 years. Which of the following is true of the project?
 
@@ -959,7 +959,7 @@ A profitability index below 1.0 means that the present value of the inflows is l
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00325">
 
 Kodiak Partners' Western division has invested capital of \$5,000,000, financed with \$2,000,000 of debt and \$3,000,000 of equity. Kodiak's weighted average cost of capital is 10%, and its income tax rate is 25%. Kodiak wants the division to earn economic value added of \$150,000 next year. What operating income (EBIT) must the division earn to meet the target?
 
@@ -976,7 +976,7 @@ EVA = NOPAT - (WACC × invested capital), so the NOPAT needed is \$150,000 + \$5
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00326">
 
 Sun Bear Co. is considering replacing a machine. The new machine costs \$100,000 and would be depreciated straight-line over four years to no salvage value. The old machine has a book value of \$20,000, which it would depreciate at \$5,000 a year over its remaining four years, and it can be sold today for \$12,000; the loss on the sale is deductible. Neither machine would have any salvage value at the end of Year 4. The new machine would save \$30,000 a year of cash operating costs. Sun Bear's income tax rate is 25%, its required return is 10%, and the present value of an ordinary annuity of \$1 for four periods at 10% is 3.169865. What is the net present value of the replacement?
 
@@ -993,7 +993,7 @@ The initial outlay is the new machine's cost less the after-tax proceeds from th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00327">
 
 Kodiak Partners needs equipment that costs \$200,000, has a four-year life, and has no salvage value. If it buys the equipment, it will borrow the full price with a four-year loan at 8% and depreciate the equipment straight-line. Kodiak's income tax rate is 25%. Present value factors for an ordinary annuity of \$1 for four periods are 3.465106 at 6% and 3.312127 at 8%. What is the present value of the after-tax cost of buying, for comparison with leasing?
 
@@ -1010,7 +1010,7 @@ Depreciation is \$200,000 ÷ 4 = \$50,000 a year, which saves \$12,500 of tax a 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00328">
 
 Bear Co. holds a European put option on Polar Inc.'s common stock. Holding all other inputs constant, which of the following changes would increase the value of Bear's put?
 

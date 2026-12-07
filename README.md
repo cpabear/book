@@ -4,6 +4,8 @@ An open-source textbook for CPA exam candidates, published at [book.cpabear.com]
 
 The book follows the 2027 CPA Exam Blueprints, which take effect January 1, 2027. Candidates testing in 2026 can use it too; the [blueprint guide](https://book.cpabear.com/blueprint/2027) explains the few differences.
 
+The book is in development: pages, sections, and questions can still move, change, or go away, and old links are not kept working until it launches (see "Development Status" in [AGENTS.md](AGENTS.md)).
+
 The site is built with [Docusaurus 3](https://docusaurus.io/) and TypeScript, with KaTeX for math, Mermaid for diagrams, and [Pagefind](https://pagefind.app/) for search.
 
 ## Requirements
@@ -59,7 +61,7 @@ To add a page, create the Markdown file in the right `docs/<section>/` folder, g
 
 A section can end with a practice question in a `<MultipleChoice>` card, written in the style of the CPA exam, and each chapter closes with a review set of them. The book has about 6,000, split across the exam sections in proportion to their length, and `npm run check-questions` lints them. Every choice needs its own explanation, and every question needs an overall explanation; the build fails without them. See "Practice Questions" in [AGENTS.md](AGENTS.md).
 
-Every chapter and heading has a fixed ID (`far-inventory`, `far-inventory#lower-of-cost-and-net-realizable-value`) that links from the test bank rely on, so never change or reuse one. Each build checks the IDs and publishes them, with the current URL and a hash of each section's text, in `/refs.json`. See "Stable References" in [AGENTS.md](AGENTS.md).
+Every chapter and heading has an ID (`far-inventory`, `far-inventory#lower-of-cost-and-net-realizable-value`) that links from the test bank can rely on. After launch an ID will never change or be reused; while the book is in development, IDs may change and nothing needs to be retired. Each build checks the IDs and publishes them, with the current URL and a hash of each section's text, in `/refs.json`. See "Stable References" in [AGENTS.md](AGENTS.md).
 
 [AGENTS.md](AGENTS.md) has the full conventions, including:
 
@@ -75,7 +77,7 @@ AI coding agents should read [AGENTS.md](AGENTS.md) before making changes; most 
 ## Maintenance Notes
 
 - **Mermaid is pinned to version 11** through `overrides` in `package.json`. Mermaid 12 left many diagrams blank after a switch between light and dark mode. Before removing the pin, check that every diagram still renders in both modes.
-- **Moved pages** need a 301 rule in `static/_redirects` so old links keep working. For example, `/blueprint/2026` redirects to `/blueprint/2027`.
+- **Moved pages** need no redirect while the book is in development. After launch, each will need a 301 rule in `static/_redirects` so old links keep working. Until then the file has only comments, and `retired-refs.json` is empty.
 - **The version is a date.** The footer shows the date of the commit the site was built from, which on `main` is the latest merge, and each chapter shows when it last changed. Notable changes go on the What's new page (`src/pages/whats-new.md`). See "Versioning" in [AGENTS.md](AGENTS.md).
 
 ## Deployment

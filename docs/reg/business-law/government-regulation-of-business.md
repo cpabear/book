@@ -30,7 +30,7 @@ The employer **withholds** the employee's share, along with federal income tax, 
 
 **Tips and overtime** remain fully subject to FICA and to income tax withholding. The new deductions for qualified tips and qualified overtime that took effect in 2025 reduce only the employee's **income tax**. Starting with 2026 wages, employers report qualified tips and qualified overtime separately on Form W-2. Employees must report tips of \$20 or more a month to their employer, and employers in food and beverage service, and now beauty services, can claim a business credit for their share of FICA on certain tips.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00171">
 
 In 2026, Ava works for two unrelated employers. Bear Co. pays her wages of \$120,000, and Polar Co. pays her wages of \$90,000. Each employer withholds Social Security and Medicare tax correctly on the wages it pays. The 2026 Social Security wage base is \$184,500. What amount can Ava claim as a credit for excess Social Security tax withheld on her 2026 return?
 
@@ -43,7 +43,7 @@ In 2026, Ava works for two unrelated employers. Bear Co. pays her wages of \$120
 - \$5,580
   > This treats all of Polar's withholding as excess. Only the tax on her combined wages above the \$184,500 wage base is excess: 6.2% × \$25,500.
 
-Social Security tax applies to an employee's wages up to the wage base, but each unrelated employer must withhold on the wages it pays as though it were the only employer. Ava's employers withheld 6.2% of \$120,000 (\$7,440) and 6.2% of \$90,000 (\$5,580), or \$13,020 in all. The tax on one wage base is 6.2% × \$184,500 = \$11,439, so she claims the \$1,581 difference as a credit. Separately, her combined wages exceed \$200,000, so she owes 0.9% additional Medicare tax on \$10,000 with her return, which neither employer withheld.
+Social Security tax applies to an employee's wages up to the wage base, but each unrelated employer must withhold on the wages it pays as though it were the only employer. Ava's employers withheld 6.2% of \$120,000 (\$7,440) and 6.2% of \$90,000 (\$5,580), or \$13,020 in all. The tax on one wage base is 6.2% × \$184,500 = \$11,439, so she claims the \$1,581 difference as a credit. Separately, if she files as a single taxpayer, her combined wages exceed the \$200,000 threshold, so she owes 0.9% additional Medicare tax on \$10,000 with her return, which neither employer withheld.
 
 </MultipleChoice>
 
@@ -62,7 +62,7 @@ The 401(k) deferral is the one to remember. The employee puts off income tax on 
 
 > **Example:** Polar Co. pays Ben a \$60,000 salary in 2026. Ben defers \$6,000 into Polar's 401(k) plan and pays \$3,000 of health premiums through Polar's cafeteria plan. His FICA wages are \$60,000 - \$3,000 = \$57,000, so Polar withholds 7.65% × \$57,000 = \$4,360.50 of Social Security and Medicare tax. His wages subject to income tax withholding are \$60,000 - \$6,000 - \$3,000 = \$51,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00172">
 
 In 2026, Bear Co. pays Ava a salary of \$104,000. Ava elects to defer \$20,000 of her salary into Bear's 401(k) plan, and Bear adds a matching contribution of \$6,000 to her account. Ava also pays \$4,000 of her health insurance premiums by salary reduction through Bear's cafeteria plan. The 2026 Social Security wage base is \$184,500. What amount of Social Security and Medicare tax should Bear withhold from Ava's 2026 pay?
 
@@ -83,7 +83,7 @@ Ava's FICA wages start with her \$104,000 salary. Her \$20,000 of elective defer
 
 The **Federal Unemployment Tax Act (FUTA)** tax is paid **only by the employer**, and it applies to an employer that paid \$1,500 or more in wages in any calendar quarter or had an employee in at least 20 weeks of the year. Nothing is withheld from employees. The rate is **6.0%** on the first **\$7,000** of each employee's wages each year. Employers receive a credit of up to **5.4%** for state unemployment taxes paid, so the usual net rate is **0.6%**, or \$42 per employee. FUTA is reported annually on **Form 940**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00173">
 
 In 2026, Bear Co. pays one of its employees wages of \$210,000. The Social Security wage base for 2026 is \$184,500. Bear pays its state unemployment tax on time and receives the full credit against FUTA. What is Bear's 2026 payroll tax expense for this employee for FICA and FUTA?
 
@@ -104,7 +104,7 @@ The employer's share of FICA matches the employee's regular FICA: Social Securit
 
 Self-employed people pay both halves of Social Security and Medicare themselves, as **self-employment tax** of 15.3% on 92.35% of net self-employment earnings. They deduct half of it in computing AGI. The full computation is in [Other Individual Taxes](../taxation-of-individuals/other-individual-taxes.md).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00174">
 
 In 2026, Ava runs a consulting business as a sole proprietor, and its net profit is \$80,000. She has no wages, and she also earns \$4,000 of interest on a savings account. Self-employment tax is 15.3% of 92.35% of net self-employment earnings. What amount may Ava deduct in computing her 2026 adjusted gross income for her self-employment tax? Round to the nearest dollar.
 
@@ -113,7 +113,7 @@ In 2026, Ava runs a consulting business as a sole proprietor, and its net profit
 - [o] \$5,652
   > Her self-employment tax is \$80,000 × 92.35% × 15.3% = \$11,304, and she deducts half of it.
 - \$6,120
-  > This applies the 15.3% rate to the full \$80,000 of profit. The tax applies to only 92.35% of net self-employment earnings.
+  > This applies the 15.3% rate to the full \$80,000 of profit (\$12,240) and deducts half. The tax applies to only 92.35% of net self-employment earnings.
 - \$11,304
   > This is the full self-employment tax. Only half of it, the part that corresponds to an employer's share of FICA, is deductible.
 
@@ -125,7 +125,7 @@ A self-employed person pays both halves of Social Security and Medicare as self-
 
 The income tax and employee FICA an employer withholds are held **in trust** for the government. If they are not paid over, the IRS can assess a penalty equal to **100%** of the unpaid trust fund taxes against any **responsible person** (such as an owner, officer, or bookkeeper with authority over payments) who **willfully** failed to pay them. The penalty is personal, so it can be collected from the individual even if the business has failed. The employer's own matching share of FICA and its FUTA tax are not trust fund taxes, so the penalty does not reach them.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00175">
 
 Kodiak Corp. stopped paying over its payroll taxes and later went out of business. The unpaid amounts for its last two quarters are:
 
@@ -162,7 +162,7 @@ An employer deposits the income tax it withholds and both shares of FICA on one 
 
 A new employer has no taxes in its lookback period, so it starts as a monthly depositor. Two rules can change the deadline. An employer that accumulates **\$100,000 or more** of taxes on any day must deposit them by the **next business day**, and a monthly depositor that does so becomes a **semiweekly depositor** for the rest of that year and all of the next. At the other end, an employer whose taxes for the current quarter total less than **\$2,500** may pay them with its Form 941 instead of depositing them. FUTA tax follows its own rule: the employer deposits it by the end of the month after a quarter once the undeposited amount exceeds \$500.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00176">
 
 Panda Industries reported \$72,000 of withheld income tax and FICA for the period July 1, 2024, through June 30, 2025, and \$45,000 for calendar year 2025. On Friday, March 13, 2026, it pays wages on which it owes \$6,000 of withheld income tax and FICA. By what date must Panda deposit these taxes?
 
@@ -179,7 +179,7 @@ An employer's deposit schedule for 2026 depends on the taxes it reported for its
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00177">
 
 Grizzly Inc. is a monthly schedule depositor for 2026. On Tuesday, May 12, 2026, it pays its employees wages and annual bonuses on which it owes \$110,000 of withheld income tax and FICA. By what date must Grizzly deposit these taxes, and which deposit schedule applies to it afterward, respectively?
 
@@ -204,7 +204,7 @@ An employer that accumulates \$100,000 or more of withheld income tax and FICA o
 
 For an **employee**, the business must withhold income tax and FICA, pay the employer's share of FICA and FUTA, and issue a Form W-2. For an **independent contractor**, it does none of these. It simply reports the payments on **Form 1099-NEC** once they reach the reporting threshold, which rose from \$600 to **\$2,000** for payments made after 2025 (and is indexed after 2026, to \$2,100 for payments made in 2027). The contractor pays self-employment tax. Misclassifying an employee as a contractor can leave the business owing the employment taxes it should have withheld and paid, plus penalties and interest.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00178">
 
 In 2026, Polar Co. pays a freelance graphic designer \$9,000 for a new logo and website graphics. The designer works in her own studio with her own equipment, sets her own hours, and serves many other clients, so she is an independent contractor. Which of the following must Polar do with respect to the payments?
 
@@ -237,7 +237,7 @@ No single factor decides the question, and a contract that calls the worker an "
 
 For minimum wage and overtime purposes, the **Fair Labor Standards Act (FLSA)** uses a separate "economic reality" test, and the Department of Labor's rule interpreting it has been revised several times in recent years. The IRS common law test for employment taxes has not changed. Agency law draws the same employee and contractor line for tort liability, as described in [Agency](./agency.md#employees-and-independent-contractors).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00179">
 
 Polar Co. engages a web designer to redesign its online store. Which of the following facts most strongly indicates that the designer is Polar's employee for employment tax purposes?
 
@@ -262,7 +262,7 @@ For a few kinds of workers, the Internal Revenue Code settles the question by st
 
 **Statutory nonemployees** are treated as **self-employed** whatever the control test would say. They are **licensed real estate agents** and **direct sellers**, such as people who sell consumer products in homes rather than in a permanent retail store, whose pay is tied to their sales or output rather than their hours, under a written contract providing that they will not be treated as employees for federal tax purposes. The business withholds nothing and owes no FICA or FUTA on their pay, and the worker pays self-employment tax.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00180">
 
 In 2026, Kodiak Realty pays Ben, a licensed real estate agent, \$90,000 of commissions based entirely on the homes he sells. Their written contract states that Ben will not be treated as an employee for federal tax purposes. Kodiak trains Ben in its sales methods, sets his office hours, and requires him to attend weekly sales meetings. How should Kodiak treat Ben's commissions for employment taxes?
 
@@ -279,7 +279,7 @@ Licensed real estate agents and direct sellers are statutory nonemployees when s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00181">
 
 Polar Co., a wholesale bakery, pays Cara \$50,000 in 2026 to drive full time as a commission driver, delivering Polar's bread to grocery stores on routes Polar assigns. Cara does all of the driving herself, uses her own van, and has no other investment in the work. Under the common law control test alone, she would be an independent contractor. Which taxes must Polar withhold from Cara's pay?
 
@@ -313,7 +313,7 @@ The two payments do not stack: an ALE that offers coverage to at least 95% of it
 
 Individuals no longer face a federal penalty for going without coverage. The individual shared responsibility payment was reduced to zero beginning in 2019.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00182">
 
 Bear Co. is an applicable large employer with 100 full-time employees throughout 2026. It offers all of them health coverage that provides minimum value, but the coverage is unaffordable for 15 lower-paid full-time employees. Five of those 15 decline Bear's coverage, buy coverage on an exchange, and receive a premium tax credit for all 12 months. For 2026, the annual §4980H(a) amount for offering no coverage is \$3,340 per full-time employee, and the §4980H(b) amount for unaffordable coverage is \$5,010 per employee. What is Bear's employer shared responsibility payment for 2026?
 
@@ -336,7 +336,7 @@ Whether an employer is an ALE for a year depends on its workforce in the **prior
 
 > **Example:** In every month of 2025, Grizzly Inc. had 40 full-time employees and 30 part-time employees who each worked 80 hours. The part-time hours total 2,400 a month, or 20 full-time equivalents, so Grizzly averaged 60 and is an ALE for 2026. It risks a §4980H payment if it does not offer coverage to its full-time employees, but it need not offer coverage to the part-time ones.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00183">
 
 In every month of 2025, Panda Industries had 44 full-time employees and 20 part-time employees who each worked 60 hours. On January 1, 2026, Panda laid off all of its part-time employees and 4 of its full-time employees, and it has 40 full-time employees throughout 2026. How many full-time employees, including full-time equivalents, does Panda count in deciding whether it is an applicable large employer for 2026?
 
@@ -363,7 +363,7 @@ Several changes now apply:
 - **Repayment.** Beginning in 2026, the One Big Beautiful Bill Act (OBBBA, enacted July 4, 2025) removed the cap on repaying **excess advance payments**, so a taxpayer whose income turns out higher than estimated repays the full excess.
 - **Eligibility.** Beginning in 2026, no credit is allowed for coverage bought through an income-based special enrollment period, or for certain lawfully present immigrants with income below the poverty line. Further OBBBA limits on which immigrants qualify begin in 2027 and are not expected to be eligible for testing until July 1, 2027.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00184">
 
 Four individuals bought health insurance for all of 2026. None of them was eligible for Medicare or Medicaid, and none was offered coverage by an employer unless stated below. Which of them is most likely eligible for the premium tax credit?
 
@@ -384,7 +384,7 @@ The premium tax credit is a refundable credit that helps individuals and familie
 
 A small employer with **fewer than 25** full-time equivalent employees and low average wages that pays at least half of its employees' premiums for coverage bought through the Small Business Health Options Program (SHOP) can claim a credit of up to **50%** of its premium contributions (35% for tax-exempt employers). The credit is available for two consecutive years.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00185">
 
 Bruin Community Foundation, a tax-exempt organization, has 8 full-time equivalent employees with low average wages. In 2026, the first year it claims the small business health care credit, the total premiums for its employees' coverage bought through SHOP are \$80,000. Bruin pays \$48,000 of the premiums, and the employees pay the other \$32,000. Assume Bruin qualifies for the full credit percentage and no other limit applies. What is Bruin's small business health care credit for 2026?
 
@@ -412,7 +412,7 @@ Both reductions are figured on the credit before any reduction. An employer with
 
 > **Example:** Kodiak Corp., a taxable employer, has 13 FTEs and average wages below the indexed amount, and it pays \$40,000 of its employees' SHOP premiums. The credit before the phase-out is 50% × \$40,000 = \$20,000. Kodiak has 3 FTEs above 10, so the credit is reduced by 3/15 × \$20,000 = \$4,000, to \$16,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00186">
 
 Grizzly Inc., a taxable employer, has 16 full-time equivalent employees, and its average annual wages are below the amount at which the wage reduction begins. In 2026, the first year it claims the small business health care credit, the premiums for its employees' SHOP coverage total \$80,000, of which Grizzly pays \$60,000 and its employees pay \$20,000. Assume no other limit applies. What is Grizzly's small business health care credit for 2026?
 
@@ -445,7 +445,7 @@ There is one narrow exception and two defenses:
 - It is a defense that the payment was **lawful under the written laws** of the foreign country.
 - It is a defense that the payment was a **reasonable and bona fide expenditure**, such as travel and lodging, directly related to promoting products or performing a contract.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00187">
 
 Panda Industries, a U.S. company, is trying to sell its water treatment equipment to foreign governments. Which of the following payments does the Foreign Corrupt Practices Act permit?
 
@@ -470,7 +470,7 @@ The word instrumentality catches many companies off guard. A business that a for
 
 The definition has limits. An employee of a **privately owned** foreign company is not a foreign official, so a kickback to a private customer's purchasing agent falls outside the anti-bribery provisions. It may still violate other laws, and an issuer that records it falsely violates the accounting provisions described below.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00188">
 
 Panda Industries, a U.S. company, is trying to sell its water pumps abroad and is considering payments to four people to help win orders. Which of them is a foreign official under the Foreign Corrupt Practices Act?
 
@@ -501,7 +501,7 @@ On FCPA questions, ask what the payment was for. A payment to **obtain or keep b
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00189">
 
 Panda Industries, a U.S. company, makes the following payments in a foreign country. Which of them is a permitted facilitating payment under the Foreign Corrupt Practices Act?
 
@@ -518,7 +518,7 @@ The FCPA bars corruptly paying, offering, or promising anything of value to a fo
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00190">
 
 Grizzly Inc. is a privately held U.S. company with no securities registered with the SEC. To win a contract with a foreign government's transport ministry, it pays \$75,000 to a ministry official and records the payment in its books as a consulting fee. Which of the following is correct under the Foreign Corrupt Practices Act?
 
@@ -557,7 +557,7 @@ The FCPA's anti-bribery provisions apply to U.S. companies, public or private, a
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00191">
 
 Ben earns wages of \$260,000 from Bear Co. in 2026, his only job. He is married and files a joint return, and his spouse has no wages. The 2026 Social Security wage base is \$184,500. What total Medicare tax, including any additional Medicare tax, should Bear withhold from Ben's 2026 wages?
 
@@ -574,7 +574,7 @@ Medicare tax of 1.45% applies to all wages, with no wage base, so Bear withholds
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00192">
 
 In 2026, Bear Co. has three employees, whom it pays wages of \$5,000, \$7,000, and \$40,000. Bear pays its state unemployment tax on time and receives the full 5.4% credit against FUTA. What is Bear's FUTA tax for 2026?
 
@@ -591,7 +591,7 @@ FUTA tax is paid only by the employer, at 6.0% of the first \$7,000 of each empl
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00193">
 
 In 2026, Kodiak Corp. pays Dee \$50,000 to design its new product packaging. Dee works from her own studio with her own equipment, sets her own hours, and has many other clients, so she is an independent contractor. Her net self-employment earnings for the year are \$50,000, and she has no wages. Self-employment tax is 15.3% of 92.35% of net self-employment earnings. What employment taxes does Kodiak owe on the payments, and what is Dee's self-employment tax, respectively? Round to the nearest dollar.
 
@@ -608,7 +608,7 @@ Dee controls how, when, and where she works, so she is an independent contractor
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00194">
 
 Panda Industries is an applicable large employer with 80 full-time employees throughout 2026. It offers minimum essential coverage to 70 of them and their dependents, but not to the other 10. Four of those 10 buy coverage on an exchange and receive a premium tax credit for all 12 months. For 2026, the annual §4980H(a) amount for not offering coverage is \$3,340 per full-time employee, and the §4980H(b) amount for unaffordable coverage is \$5,010 per employee. What is Panda's employer shared responsibility payment for 2026?
 
@@ -625,7 +625,7 @@ An applicable large employer that fails to offer minimum essential coverage to a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00195">
 
 In every month of 2025, Grizzly Inc. had 42 full-time employees and 12 part-time employees who each worked 60 hours. It also used 8 independent contractors, who each worked about 160 hours a month on Grizzly's projects using their own equipment and methods. How many full-time employees, including full-time equivalents, does Grizzly count in deciding whether it is an applicable large employer for 2026?
 
@@ -642,7 +642,7 @@ Whether Grizzly is an applicable large employer for 2026 depends on its employee
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00196">
 
 Bear Co., an applicable large employer, offers all of its full-time employees health coverage that is affordable and provides minimum value. Ben, a full-time employee whose household income is 250% of the federal poverty line, declines Bear's coverage and buys coverage on an exchange for all of 2026. Is Ben eligible for the premium tax credit, and does his purchase expose Bear to an employer shared responsibility payment, respectively?
 
@@ -659,7 +659,7 @@ The premium tax credit is not available to a person offered employer coverage th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00197">
 
 Honey Security, a U.S. company whose stock is registered with the SEC, pays \$60 to a clerk in a foreign government office to process a routine visa application for one of its engineers on time. It records the payment in its books as "office supplies." Which of the following is correct under the Foreign Corrupt Practices Act?
 

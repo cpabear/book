@@ -34,7 +34,7 @@ The taxpayer then deducts **half of the SE tax** as an adjustment to income on S
 
 Tips and overtime are earnings like any other for these taxes. The income tax deductions for qualified tips and qualified overtime do not reduce FICA or SE tax.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00575">
 
 In 2026, Ivy earns \$160,000 of W-2 wages as an employee of Polar Co. and has \$50,000 of net profit on Schedule C from a consulting business she runs on the side. For 2026, the Social Security wage base is \$184,500. What is Ivy's self-employment tax for 2026?
 
@@ -65,7 +65,7 @@ Spouses are different. SE tax pays for each worker's own Social Security and Med
 >
 > For income tax, though, all three results go on the joint return, so Ruth's loss still reduces the couple's AGI.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00576">
 
 In 2026, Lars, who files single, owns two sole proprietorships: a landscaping business with \$50,000 of net profit and a snow removal business with a \$6,000 net loss. He also receives \$5,000 of dividends and has no wages. What is Lars's self-employment tax for 2026?
 
@@ -82,7 +82,7 @@ Net earnings from self-employment combine all of a taxpayer's businesses: \$50,0
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00577">
 
 Nate and Lia file a joint return for 2026. Nate's Schedule C shows \$60,000 of net profit from his plumbing business. Lia's Schedule C shows a \$12,000 net loss from her pottery studio, and she also earns \$30,000 of wages from Polar Co. What is the total self-employment tax on their 2026 return?
 
@@ -115,7 +115,7 @@ An employer must withhold the extra 0.9% on an employee's wages above \$200,000,
 
 > **Example:** Sarah, who files single, earns \$280,000 of W-2 wages. Her additional Medicare tax is (\$280,000 - \$200,000) × 0.9% = **\$720**, which her employer withholds during the year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00578">
 
 Owen and Mae file a joint return for 2026. Owen earns \$220,000 of wages from Grizzly Inc., which withholds \$180 of additional Medicare tax, and Mae earns \$90,000 of wages from Panda Industries. Neither has self-employment income. What is Owen and Mae's additional Medicare tax for 2026?
 
@@ -132,7 +132,7 @@ The 0.9% additional Medicare tax applies to wages and SE income above \$250,000 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00579">
 
 In 2026, Kira, who files single, earns \$150,000 of wages from Bear Co. She also runs a consulting business on the side, with \$80,000 of net earnings from self-employment after the 92.35% factor, and she receives \$10,000 of dividends. What is Kira's additional Medicare tax for 2026?
 
@@ -157,7 +157,7 @@ The 0.9% tax on self-employment income is also left out of the deduction for hal
 
 > **Example:** Alma, who files single, earns \$240,000 of wages and has a \$25,000 loss from a craft business she runs on the side. Her additional Medicare tax is (\$240,000 - \$200,000) × 0.9% = **\$360**, which her employer withholds. The loss reduces her AGI, but not the wages that bear the tax.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00580">
 
 In 2026, Gwen, who files single, earns \$260,000 of wages from Grizzly Inc. She also has a \$30,000 net loss from a bakery she runs on the side and \$8,000 of interest income. What is Gwen's additional Medicare tax for 2026?
 
@@ -190,7 +190,7 @@ $$
 
 A high-income taxpayer can owe all three taxes at once: regular income tax, the 3.8% NIIT on investment income, and the 0.9% additional Medicare tax on earned income.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00581">
 
 In 2026, Selma, who files single, has the following income:
 
@@ -224,7 +224,7 @@ Gain on property held for personal use or investment is net investment income, a
 
 > **Example:** Hugo, who files single, sells the house he has owned and lived in for 12 years at a gain of \$310,000. He excludes \$250,000, so \$60,000 is taxable long-term capital gain. With \$190,000 of wages and \$5,000 of interest, his MAGI is \$255,000, which exceeds the threshold by \$55,000. His net investment income is the interest and the taxable gain, \$65,000. The tax applies to the lesser amount: 3.8% × \$55,000 = **\$2,090**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00582">
 
 In 2026, Abby and Cole file jointly. They sell the home they have owned and lived in for nine years at a gain of \$580,000 and qualify for the full exclusion of gain on the sale of a principal residence. They also earn \$260,000 of wages and receive \$10,000 of dividends. They have no other income or adjustments. What is their net investment income tax for 2026?
 
@@ -265,7 +265,7 @@ A dependent child's standard deduction is the greater of the base amount or earn
 
 > **Example:** Derek, age 16, is claimed as a dependent by his parents. In 2026 he has no earned income and \$5,700 of interest and dividends. The first \$1,350 is tax free, the next \$1,350 is taxed at Derek's 10% rate, and the remaining \$3,000 is taxed at his parents' rate. If his parents are in the 32% bracket, that \$3,000 is taxed at 32% instead of 10%.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00583">
 
 Nell, age 15, is claimed as a dependent by her parents, who file jointly. In 2026, she earns \$3,000 of wages at a summer job and receives \$6,000 of interest and dividends from investments her grandparents gave her. For 2026, the kiddie tax base amount is \$1,350, and a dependent's standard deduction is the greater of \$1,350 or earned income plus \$450. What amount of Nell's income is taxed at her parents' rate?
 
@@ -282,7 +282,7 @@ Nell is under 18 and has unearned income above \$2,700, so the kiddie tax applie
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00584">
 
 For 2026, each of the following children has \$6,000 of interest and dividends, has at least one living parent, and does not file a joint return. Ages are at the end of the year. Which child is subject to the kiddie tax?
 
@@ -312,7 +312,7 @@ A taxpayer whose withholding does not cover his or her tax, typically a self-emp
 | 3rd | June 1 to August 31 | September 15 |
 | 4th | September 1 to December 31 | January 15 of the next year |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00585">
 
 Pam is a self-employed, calendar-year taxpayer who must make estimated tax payments for 2026. By what date must she pay the installment that covers income earned from September 1 through December 31, 2026?
 
@@ -351,7 +351,7 @@ On an estimated tax question, check the safe harbors first. If the taxpayer's pa
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00586">
 
 Victor is self-employed and files single. His 2025 return, for a full 12-month year, showed total tax of \$40,000 and AGI of \$180,000. He expects his 2026 tax to be \$50,000 and has no withholding. What is the smallest total of 2026 estimated tax payments, made in four equal installments by the due dates, that avoids the underpayment penalty?
 
@@ -374,7 +374,7 @@ Farmers and commercial fishermen get simpler rules, because their income often a
 
 > **Example:** Wade raises cattle, and all of his gross income comes from the ranch. His 2026 tax is \$36,000, his 2025 tax was \$30,000, and his 2025 AGI was \$190,000. He avoids the penalty by paying the lesser of two-thirds × \$36,000 = \$24,000 or 100% × \$30,000 = \$30,000, so **\$24,000**, by January 15, 2027. Or he can skip the estimate and instead file his 2026 return and pay the full \$36,000 by March 1, 2027.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00587">
 
 Ada runs a commercial fishing boat, and 90% of her gross income for both 2025 and 2026 comes from fishing. Her 2025 return, for a full 12-month year, showed tax of \$20,000 and AGI of \$160,000. She expects her 2026 tax to be \$27,000, has no withholding, and will not file her 2026 return until April 2027. What is the smallest estimated tax payment, made by January 15, 2027, that avoids the underpayment penalty for 2026?
 
@@ -395,7 +395,7 @@ At least two-thirds of Ada's gross income comes from fishing, so she makes one i
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00588">
 
 In 2026, Hank, who files single, has no wages. His sole proprietorship reports \$250,000 of net profit on Schedule C, and he receives \$6,000 of dividends. What is Hank's additional Medicare tax for 2026?
 
@@ -412,7 +412,7 @@ The additional Medicare tax on self-employment income starts from the same net e
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00589">
 
 Tess is a qualifying surviving spouse for 2026. She earns \$240,000 of wages from Panda Industries and receives \$30,000 of interest and dividends, and her modified AGI is \$270,000. What are Tess's additional Medicare tax and her net investment income tax for 2026, respectively?
 
@@ -429,7 +429,7 @@ The two thresholds match except for a qualifying surviving spouse. For the addit
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00590">
 
 Finn, age 16, is claimed as a dependent by his parents. In 2026 he earns \$1,000 of wages at a part-time job and receives \$4,000 of interest and dividends. For 2026, the kiddie tax base amount is \$1,350, and a dependent's standard deduction is the greater of \$1,350 or earned income plus \$450. How much of Finn's taxable income is taxed at his own rate?
 
@@ -446,7 +446,7 @@ Finn's gross income is \$5,000, and his standard deduction is the greater of \$1
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00591">
 
 Iris is self-employed and files single. For 2026 she expects \$14,000 of regular income tax and \$9,000 of self-employment tax, and she has no withholding. Her 2025 return, for a full 12-month year, showed total tax of \$19,000, including self-employment tax, and AGI of \$95,000. What is the smallest total of 2026 estimated tax payments, made in four equal installments by the due dates, that avoids the underpayment penalty?
 
@@ -463,7 +463,7 @@ For the estimated tax rules, a self-employed person's tax includes SE tax (and t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00592">
 
 Gus works for Kodiak Corp. and also runs a side business. In October 2026, he realizes that his withholding will cover only part of his 2026 tax and that he made none of the estimated tax payments due in April, June, and September. Which of the following steps, taken before the end of 2026, can avoid the underpayment penalty for the earlier installments as well as the last?
 

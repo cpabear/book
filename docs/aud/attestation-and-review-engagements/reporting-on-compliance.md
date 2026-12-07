@@ -18,18 +18,18 @@ Lenders, regulators, and grantors often care less about whether the financial st
 
 The key distinction is whether compliance is **incidental** or **principal**. In an AU-C 806 report, compliance is incidental: the auditor relies on the evidence already gathered in the financial statement audit and plans no separate compliance procedures. In AT-C 315 and AU-C 935 engagements, compliance is a principal objective, and the CPA plans and performs procedures aimed directly at it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01238">
 
-Kodiak Corp., a nonissuer that receives no government awards, is regulated by a state insurance department. The department requires Kodiak to engage a CPA to express an opinion on whether Kodiak complied with the department's claims-handling rules during Year 2. Kodiak's financial statements are audited by another firm. Under which standard should the CPA perform the engagement?
+Kodiak Corp., a nonissuer that receives no government awards, is regulated by a state insurance department. The department requires Kodiak to engage a CPA to express an opinion on whether Kodiak complied with the department's claims-handling rules during Year 2. Kodiak's financial statements are audited by another firm. Which engagement should the CPA perform?
 
-- [o] AT-C 315, as an examination of Kodiak's compliance
-  > Compliance is the principal objective and the department wants an opinion, so the CPA examines compliance with specified requirements under AT-C 315.
-- AU-C 806, as a report in connection with a financial statement audit
-  > AU-C 806 gives negative assurance on accounting-related terms as a by-product of the auditor's own financial statement audit. This CPA is not Kodiak's auditor, and claims handling is not an accounting matter.
-- AU-C 935, as a compliance audit of government programs
-  > AU-C 935 applies to compliance audits under a governmental audit requirement, such as a single audit, performed with GAAS and GAGAS. Kodiak administers no government programs.
-- AT-C 210, as a review of compliance with the rules
-  > The SSAEs do not permit a review of compliance, and a review would give limited assurance, not the opinion the department requires.
+- [o] An attestation examination of Kodiak's compliance
+  > Compliance is the principal objective and the department wants an opinion, so the CPA examines compliance with specified requirements under the attestation standards (AT-C 315).
+- A compliance report given with a financial statement audit
+  > This report (AU-C 806) gives negative assurance on accounting-related terms as a by-product of the auditor's own financial statement audit. This CPA is not Kodiak's auditor, and claims handling is not an accounting matter.
+- A compliance audit of government programs
+  > The GAAS compliance audit section (AU-C 935) applies to audits under a governmental audit requirement, such as a single audit, performed with GAAS and GAGAS. Kodiak administers no government programs.
+- An attestation review of Kodiak's compliance
+  > The SSAEs (the AICPA's attestation standards) do not permit a review of compliance, and a review would give limited assurance, not the opinion the department requires.
 
 The setting decides the standard. AU-C 806 applies when a financial statement auditor gives negative assurance on accounting-related covenants or regulatory terms, with compliance incidental to the audit. AU-C 935 applies to compliance audits required by a governmental audit requirement, such as the Uniform Guidance, together with GAAS and GAGAS. When compliance with specified requirements is the principal objective outside those settings, AT-C 315 applies: the practitioner may examine compliance and express an opinion, or perform agreed-upon procedures, but may not review it.
 
@@ -50,9 +50,9 @@ The report states that nothing came to the auditor's attention that caused the a
 
 **Example:** Bear Co.'s loan agreement requires a minimum net worth of \$5 million. The audited financial statements show net worth of \$6.2 million. After issuing an unmodified opinion, the auditor issues a separate report stating that nothing came to its attention indicating that Bear Co. failed to comply with the net worth covenant. The report's use is restricted to Bear Co. and its lender.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01239">
 
-Honeycomb & Hollow LLP has issued an unmodified opinion on the Year 2 financial statements of Polar Inc., a nonissuer. Polar's bank asks the auditor for a report, under AU-C 806, on Polar's compliance with the covenants in its loan agreement. On which of the following covenants may the auditor give negative assurance?
+Honeycomb & Hollow LLP has issued an unmodified opinion on the Year 2 financial statements of Polar Inc., a nonissuer. Polar's bank asks the auditor for a report, in connection with the audit, on Polar's compliance with the covenants in its loan agreement. On which of the following covenants may the auditor give negative assurance?
 
 - Maintain casualty insurance on all inventory and equipment
   > Insurance coverage is not an accounting matter subjected to audit procedures, so the auditor cannot comment on it in an AU-C 806 report.
@@ -75,9 +75,9 @@ The violation also matters to the audit itself, because it can change what the f
 
 **Example:** Kodiak Corp.'s \$3,000,000 term loan requires net worth of at least \$5 million, and \$300,000 of principal is due within the next year. At December 31, Year 2, Kodiak's net worth is \$4.6 million, which makes the whole loan callable. If the bank has not waived the violation, Kodiak reports all \$3,000,000 as current. If, before the statements are issued, the bank waives its right to call the loan through March 31, Year 4, more than a year after the balance sheet date, only the \$300,000 due within the year is current. Either way, the compliance report describes the net worth violation.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01240">
 
-Honeycomb & Hollow LLP is completing its audit of the Year 2 financial statements of Polar Inc., a nonissuer, and Polar's bank has asked for a report under AU-C 806 on Polar's compliance with the accounting covenants in its \$2,000,000 term loan agreement. At December 31, Year 2, Polar's current ratio was 1.3, below the 1.5 the agreement requires, and the violation makes the entire loan callable at the bank's option. The bank has not waived its right to call the loan, although its loan officer says the bank has no plans to do so. Polar met every other covenant and will reflect whatever GAAP requires in its statements. How should Polar classify the loan in its December 31, Year 2, balance sheet, and what should the AU-C 806 report do about the current ratio covenant, respectively?
+Honeycomb & Hollow LLP is completing its audit of the Year 2 financial statements of Polar Inc., a nonissuer, and Polar's bank has asked for a report, in connection with the audit, on Polar's compliance with the accounting covenants in its \$2,000,000 term loan agreement. At December 31, Year 2, Polar's current ratio was 1.3, below the 1.5 the agreement requires, and the violation makes the entire loan callable at the bank's option. The bank has not waived its right to call the loan, although its loan officer says the bank has no plans to do so. Polar met every other covenant and will reflect whatever GAAP requires in its statements. How should Polar classify the loan in its December 31, Year 2, balance sheet, and what should the compliance report do about the current ratio covenant, respectively?
 
 - Noncurrent; describe the violation
   > The report treatment is right, but the classification is not. A loan officer's statement that the bank has no plans to call the loan is not a waiver of the right to call it.
@@ -100,20 +100,20 @@ When compliance is the principal objective, the engagement falls under **AT-C 31
 
 Before accepting a compliance engagement, the practitioner needs the responsible party to accept responsibility for the entity's compliance and for its internal control over compliance, and to evaluate whether the entity complied.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01241">
 
-A state regulator requires Panda Industries, a nonissuer, to engage a CPA to examine the effectiveness of Panda's internal control over compliance with the regulator's reporting rules and to express an opinion on it. Panda receives no government awards, and its management accepts responsibility for compliance and for internal control over compliance. Under which AICPA standard should the CPA perform the engagement?
+A state regulator requires Panda Industries, a nonissuer, to engage a CPA to examine the effectiveness of Panda's internal control over compliance with the regulator's reporting rules and to express an opinion on it. Panda receives no government awards, and its management accepts responsibility for compliance and for internal control over compliance. Which AICPA requirements should the CPA follow?
 
-- [o] AT-C 205, the general examination section
-  > An examination of the effectiveness of internal control over compliance follows the general examination standard, AT-C 205, rather than AT-C 315.
-- AT-C 210, the review section
-  > The SSAEs do not permit a review of internal control or compliance, and a review would give a conclusion, not the opinion the regulator requires.
-- AT-C 315, the compliance attestation section
-  > AT-C 315 covers examinations of compliance itself and agreed-upon procedures on compliance or on internal control over compliance. An examination of the controls' effectiveness falls under AT-C 205.
-- AU-C 935, the compliance audit section
-  > AU-C 935 applies to compliance audits under a governmental audit requirement, such as a single audit. Panda has no government awards, and this is an examination of controls.
+- [o] The general examination requirements of the SSAEs
+  > An examination of the effectiveness of internal control over compliance follows the general examination section of the attestation standards (AT-C 205), not the compliance attestation section (AT-C 315).
+- The review requirements of the SSAEs
+  > The SSAEs (AT-C 210) do not permit a review of internal control or compliance, and a review would give a conclusion, not the opinion the regulator requires.
+- The compliance attestation requirements of the SSAEs
+  > The compliance attestation section (AT-C 315) covers examinations of compliance itself and agreed-upon procedures on compliance or on internal control over compliance. An examination of the controls' effectiveness falls under the general examination section (AT-C 205).
+- The GAAS requirements for compliance audits
+  > The GAAS compliance audit section (AU-C 935) applies to compliance audits under a governmental audit requirement, such as a single audit. Panda has no government awards, and this is an examination of controls.
 
-When compliance is the principal objective, AT-C 315 lets a practitioner examine compliance with specified requirements, or perform agreed-upon procedures on compliance or on internal control over compliance. An engagement to examine the effectiveness of internal control over compliance is the exception: it follows AT-C 205, the general examination standard. Reviews of compliance and of internal control are not permitted, and AU-C 935 is limited to compliance audits required by a governmental audit requirement.
+When compliance is the principal objective, the compliance attestation section of the SSAEs (the AICPA's Statements on Standards for Attestation Engagements), AT-C 315, lets a practitioner examine compliance with specified requirements, or perform agreed-upon procedures on compliance or on internal control over compliance. An engagement to examine the effectiveness of internal control over compliance is the exception: it follows AT-C 205, the general examination standard. Reviews of compliance and of internal control are not permitted, and AU-C 935 is limited to compliance audits required by a governmental audit requirement.
 
 </MultipleChoice>
 
@@ -123,7 +123,7 @@ In an examination, the practitioner obtains **reasonable assurance** about wheth
 
 **Example:** Sloth Security holds a government contract that requires specific data handling and security protocols. Management asserts in writing: "Sloth Security complied, in all material respects, with the data security requirements of Contract No. 1234 during the year ended December 31, 20X4." The contracting agency requires an examination, so the CPA tests compliance and issues an opinion.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01242">
 
 Kodiak Corp. engages a CPA to examine its compliance with the data security requirements of a government contract for Year 2, as the contracting agency requires. Kodiak's management accepted responsibility for compliance at the start of the engagement, but near the end it refuses to provide a written assertion about whether Kodiak complied. The CPA's tests found no exceptions. What should the CPA ordinarily do?
 
@@ -159,7 +159,7 @@ When material noncompliance exists, the practitioner reports directly on complia
 
 **Example:** Polar Inc. undergoes an examination of its compliance with a regulator's environmental reporting requirements. It failed to file two of the four quarterly reports required for the year, and the unreported emissions are a large part of the total. Because the noncompliance is material and pervasive, the CPA issues an **adverse opinion** on compliance.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01243">
 
 Polar Inc. engages a CPA to examine its compliance with a state agency's recordkeeping requirements for Year 2. A fire at Polar's records center destroyed the documentation for ten of the twelve months, and no other evidence of compliance for those months exists. The two months the CPA could test showed no exceptions. The CPA concludes that the possible effects of undetected noncompliance could be both material and pervasive. Management has provided a written assertion that Polar complied. Which opinion should the CPA express?
 
@@ -189,9 +189,9 @@ GAGAS adds much less to an agreed-upon procedures engagement on compliance. The 
 
 **Example:** Sloth Security's contract requires a GAGAS examination of its compliance with data security requirements. Sloth complied in all material respects, but the auditor finds a significant deficiency in how Sloth controls access to contract data, and two instances in which employees emailed unencrypted contract files, which are not material but warrant the board's attention. The examination report includes the significant deficiency; the two emails go to Sloth's officials in a separate written communication.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01244">
 
-Honeycomb & Hollow LLP examines Kodiak Corp.'s compliance with the requirements of a state grant under AT-C 315 and Government Auditing Standards, as the grant agreement requires. Kodiak complied in all material respects. Midway through the engagement, the auditor identified a significant deficiency in Kodiak's controls over grant reporting and discussed it with Kodiak's controller, who began fixing it. How should the auditor handle the significant deficiency?
+Honeycomb & Hollow LLP examines Kodiak Corp.'s compliance with the requirements of a state grant under the AICPA attestation standards and Government Auditing Standards, as the grant agreement requires. Kodiak complied in all material respects. Midway through the engagement, the auditor identified a significant deficiency in Kodiak's controls over grant reporting and discussed it with Kodiak's controller, who began fixing it. How should the auditor handle the significant deficiency?
 
 - Report nothing more, since it was communicated during the engagement
   > Early communication does not take a significant deficiency out of the report. GAGAS requires all significant deficiencies and material weaknesses identified, even those communicated early, to be included.
@@ -206,9 +206,9 @@ GAGAS incorporates AT-C 315 and adds reporting requirements. The examination rep
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01245">
 
-Honeycomb & Hollow LLP examines Grizzly County's compliance with the requirements of a state transportation grant under AT-C 315 and Government Auditing Standards. The auditor finds that the county charged \$8,000 of fuel for nongrant vehicles to the grant. This noncompliance is not material to the county's compliance with the grant requirements, but the auditor believes it warrants the attention of those charged with governance. The county otherwise complied in all material respects. How should the auditor report this noncompliance?
+Honeycomb & Hollow LLP examines Grizzly County's compliance with the requirements of a state transportation grant under the AICPA attestation standards and Government Auditing Standards. The auditor finds that the county charged \$8,000 of fuel for nongrant vehicles to the grant. This noncompliance is not material to the county's compliance with the grant requirements, but the auditor believes it warrants the attention of those charged with governance. The county otherwise complied in all material respects. How should the auditor report this noncompliance?
 
 - Qualify the opinion on compliance because of the noncompliance
   > A qualified opinion answers material noncompliance. This noncompliance is not material, so the opinion stays unmodified.
@@ -240,7 +240,7 @@ Do not confuse this with the GAGAS report on compliance that accompanies every Y
 
 **Example:** Grizzly Foundation, a nonprofit, spends \$3 million of federal awards and has a single audit with two major programs. For a workforce training grant, the auditor issues an unmodified compliance opinion. For a research grant, Grizzly did not meet the cost-sharing (matching) requirement, producing \$180,000 of questioned costs that are material to that program. The auditor issues a **qualified opinion** on compliance for the research grant only. Each major program is evaluated on its own.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01246">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, has a single audit for Year 2 with two major programs: a housing program that expended \$4,000,000 and a food assistance program that expended \$600,000. The auditor finds \$45,000 of costs charged to the food assistance program that its grant does not allow. The auditor judges this noncompliance material, but not pervasive, to the food assistance program, and immaterial to total federal awards expended and to the financial statements. How should the auditor report on compliance for the major programs?
 
@@ -265,7 +265,7 @@ The auditor assesses the risks of material noncompliance, whether due to fraud o
 
 **Example:** In Grizzly Foundation's single audit, the research grant's eligibility requirement is simple and well controlled, but its matching requirement is complex, new this year, and tracked on a spreadsheet that no one reviews. The auditor assesses a low risk of material noncompliance for eligibility and a high risk for matching. It accepts a higher detection risk for eligibility and tests matching with a larger sample of cost-sharing entries.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01247">
 
 In the single audit of Bruin Community Foundation, a nongovernmental, not-for-profit entity, the auditor assesses inherent risk of noncompliance with the housing program's allowable-costs requirement as high, because the program pays thousands of small claims. The auditor also finds that Bruin's controls over compliance with that requirement are poorly designed. The housing program expended \$4,000,000, and the auditor wants to hold audit risk of noncompliance at a low level. How should the auditor respond?
 
@@ -299,9 +299,9 @@ AU-C 935 applies the audit risk model to compliance. Audit risk of noncompliance
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01248">
 
-Honeycomb & Hollow LLP audited the Year 2 financial statements of Bear Co., a nonissuer, and issued an unmodified opinion. Bear's lender asks the auditor for a separate report under AU-C 806 on Bear's compliance with the covenants in its loan agreement that relate to accounting matters. The audit found no noncompliance. Which of the following statements should the report include?
+Honeycomb & Hollow LLP audited the Year 2 financial statements of Bear Co., a nonissuer, and issued an unmodified opinion. Bear's lender asks the auditor for a separate report, in connection with the audit, on Bear's compliance with the covenants in its loan agreement that relate to accounting matters. The audit found no noncompliance. Which of the following statements should the report include?
 
 - [o] Our audit was not directed primarily toward compliance
   > An AU-C 806 report notes that the audit was not directed primarily toward obtaining knowledge of compliance, because compliance is incidental to the financial statement audit.
@@ -316,9 +316,9 @@ An AU-C 806 report is a by-product of the financial statement audit. It states t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01249">
 
-Honeycomb & Hollow LLP expressed an adverse opinion on the Year 2 financial statements of Panda Industries, a nonissuer, because Panda did not consolidate a material subsidiary. Panda's lender asks the auditor for an AU-C 806 report on Panda's compliance with the accounting covenants in its loan agreement. The audit evidence indicates that Panda's own balance sheet meets the debt-to-equity covenant. What should the auditor do?
+Honeycomb & Hollow LLP expressed an adverse opinion on the Year 2 financial statements of Panda Industries, a nonissuer, because Panda did not consolidate a material subsidiary. Panda's lender asks the auditor for a report, in connection with the audit, giving negative assurance on Panda's compliance with the accounting covenants in its loan agreement. The audit evidence indicates that Panda's own balance sheet meets the debt-to-equity covenant. What should the auditor do?
 
 - Give negative assurance in a separate report on compliance
   > The form of the report is not the problem. Negative assurance under AU-C 806 is not available after an adverse opinion, in a separate report or anywhere else.
@@ -333,7 +333,7 @@ An auditor may give negative assurance on compliance with accounting-related cov
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01250">
 
 The state agency that funds a job-training grant to Bruin Community Foundation, a nongovernmental, not-for-profit entity, engages a CPA to compare each of Bruin's 24 monthly reimbursement requests with its invoices and payroll records and to report every difference. The agency wants to draw its own conclusions about Bruin's compliance with the grant's cost requirements. Bruin expends no federal awards, and another firm audits its financial statements. Which of the following should the CPA's report contain?
 
@@ -350,7 +350,7 @@ Compliance is the principal objective here, and Bruin has no governmental audit 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01251">
 
 Polar Inc. engages a CPA to examine its compliance with a state regulator's emissions reporting requirements for Year 2. Management's written assertion states that Polar complied, in all material respects, with the requirements. The CPA finds that Polar filed one of its twelve monthly reports with understated figures, noncompliance that is material but not pervasive, and management will not change its assertion. How should the CPA report?
 
@@ -367,7 +367,7 @@ In an examination of compliance, the practitioner requests a written assertion f
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01252">
 
 Grizzly Foundation, a nongovernmental, not-for-profit entity, has a single audit for Year 2 with three major programs. For the research program, the case files for 10 of the 12 months were lost in a ransomware attack, and no other evidence of compliance for those months exists. The auditor concludes that the possible effects of undetected noncompliance could be material and pervasive to that program. Testing of the other two major programs found no material noncompliance. How should the auditor report on compliance?
 

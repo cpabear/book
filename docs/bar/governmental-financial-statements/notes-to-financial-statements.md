@@ -22,7 +22,7 @@ If a question asks whether an item is part of the basic financial statements, th
 
 GASB does not prescribe the order of the notes, but the **summary of significant accounting policies** comes first in practice. Most governments then follow with cash and investments, receivables, capital assets, long-term liabilities, pensions and OPEB, interfund balances and transfers, and commitments and contingencies.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00939">
 
 Grizzly County's annual comprehensive financial report for Year 2 includes the following items. Which of them is part of the county's basic financial statements?
 
@@ -56,7 +56,7 @@ The first note gives the reader the framework for everything that follows. It de
 
 The availability period deserves a closer look because it drives modified accrual revenue. For **property taxes**, "available" generally means collected within 60 days after year-end; a longer period is allowed only in unusual circumstances, and the period and the reasons for it must be disclosed. For other revenues, such as grants and charges, each government sets its own period (60 days, 90 days, and one year are all seen in practice) and discloses it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00940">
 
 Bear City is preparing the notes to its basic financial statements for the year ended June 30, Year 2. Which of the following should Bear City disclose in its summary of significant accounting policies?
 
@@ -73,7 +73,7 @@ The summary of significant accounting policies gives the framework for the rest 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00941">
 
 Bear City's summary of significant accounting policies states that its general fund treats revenues as available if they are collected within 60 days after year-end for property taxes and within 90 days for state reimbursement grants. At June 30, Year 2, the end of its fiscal year, the general fund has the following receivables, all for taxes levied for Year 2 or for qualifying costs incurred in Year 2:
 
@@ -129,7 +129,7 @@ Here is a condensed rollforward for governmental activities. The lease asset row
 
 Notice that the \$1,800,000 decrease in construction in progress matches the \$1,800,000 increase in buildings: a finished project moves from one class to another.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00942">
 
 Bear City's governmental activities report the following capital asset activity for Year 2:
 
@@ -157,9 +157,9 @@ The capital asset note rolls each class forward: beginning balance, increases, d
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00943">
 
-Grizzly County leases an office building for its health department under a 10-year lease and reports a \$4,000,000 lease asset for governmental activities. The county also owns several office buildings, reported at a historical cost of \$45,000,000. Under GASB 104, how should the county present the lease asset in its capital asset note?
+Grizzly County leases an office building for its health department under a 10-year lease and reports a \$4,000,000 lease asset for governmental activities. The county also owns several office buildings, reported at a historical cost of \$45,000,000. How should the county present the lease asset in its capital asset note?
 
 - Within the buildings class, combined with owned buildings
   > GASB 104 does not allow a right to use a building to be lumped in with the buildings the government owns.
@@ -180,7 +180,7 @@ A government may elect the **modified approach** for an infrastructure network o
 
 The notes describe the election in the accounting policies note. The detailed schedules (the results of the last three condition assessments, and estimated versus actual preservation spending for the past five years) are **RSI**, not notes.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00944">
 
 Grizzly County uses the modified approach for its road network and has documented that the roads are preserved at or above the condition level it established. In Year 2, it spent \$3,000,000 resurfacing existing roads to keep them at that level and \$5,000,000 adding lanes that increase the network's capacity. Under the depreciation approach, depreciation on the network for Year 2 would have been \$4,000,000. What amount of expense should Grizzly County report for the road network in its Year 2 government-wide statement of activities?
 
@@ -209,7 +209,7 @@ When a government does not capitalize such a collection, its notes give a **desc
 
 For example, Bear City's history museum holds paintings and artifacts on public display. They are insured and conserved, and city policy requires any sale proceeds to be used to buy other items for the collection. The city may leave the collection out of its capital asset rollforward, but its notes must describe the collection and explain why it is not capitalized.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00945">
 
 Grizzly County's art museum holds a collection of paintings that it exhibits to the public. The collection is insured and conserved, and county policy requires the proceeds of any sale to be used to buy other works for the collection. The county does not capitalize the collection. What must the county disclose about the collection in the notes to its financial statements?
 
@@ -234,7 +234,7 @@ Idle assets get a disclosure of their own: the **carrying amount of impaired cap
 
 For example, Bear City closes an elementary school in Year 2 because enrollment has fallen. The building, with a carrying amount of \$6,000,000, stands empty at year-end, but the city has evidence that rising enrollment will lead it to reopen the school in Year 4. Because the impairment is temporary, the city records no loss, but its capital asset note discloses the \$6,000,000 carrying amount of the idle school.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00946">
 
 At June 30, Year 2, the end of its fiscal year, Grizzly County reports the following capital assets in its governmental activities:
 
@@ -299,7 +299,7 @@ A schedule of debt service requirements for the bonds above looks like this. Not
 
 The \$82,000,000 total principal ties to the \$55,000,000 of general obligation bonds plus the \$27,000,000 of revenue bonds in the rollforward.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00947">
 
 The long-term liability note for Grizzly County's governmental activities shows the following for the year ended June 30, Year 2:
 
@@ -325,17 +325,17 @@ The statement of net position may show long-term liabilities on just two lines, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00948">
 
-Grizzly County's compensated absences liability for governmental activities rose from \$2,500,000 to \$2,800,000 during Year 2: employees earned \$1,100,000 of leave and used \$800,000. Of the ending balance, \$900,000 is due within one year. Under GASB 101, which of the following presentations of compensated absences in the long-term liabilities note is acceptable?
+Grizzly County's compensated absences liability for governmental activities rose from \$2,500,000 to \$2,800,000 during Year 2: employees earned \$1,100,000 of leave and used \$800,000. Of the ending balance, \$900,000 is due within one year. Which of the following statements about how the county presents compensated absences in its long-term liabilities note is correct?
 
-- Gross increases and decreases only, since a net change is not allowed
-  > GASB 101 allows a government to show only the net change in compensated absences, instead of gross increases and decreases.
-- Ending balance only, with the funds that typically liquidate it
-  > The liability still needs a rollforward row. GASB 101 also dropped the requirement to disclose which governmental funds have typically liquidated it.
-- Outside the rollforward, because leave is not long-term debt
+- The county must show the gross \$1,100,000 increase and \$800,000 decrease
+  > This was the rule before GASB 101. A government may now show only the net change in compensated absences instead of gross increases and decreases.
+- The county must name the governmental funds that typically liquidate the liability
+  > GASB 101 dropped the requirement to disclose which governmental funds have typically liquidated the compensated absences liability.
+- The county may leave compensated absences out of the rollforward
   > Compensated absences are a long-term liability of governmental activities, so they appear in the rollforward with the bonds and the other long-term liabilities.
-- [o] A \$300,000 increase, identified as a net change
+- [o] The county may show a \$300,000 increase, labeled as a net change
   > GASB 101 lets a government disclose the \$300,000 net change (the \$2,800,000 ending balance less the \$2,500,000 beginning balance), as long as it is labeled as a net change.
 
 The long-term liabilities note rolls each liability forward and shows the amount due within one year. GASB 101 eased two requirements for compensated absences: a government may present only the net change in the liability, as long as it is identified as a net change, and it no longer has to disclose which governmental funds have typically liquidated it. Grizzly can show a net increase of \$300,000 (or the gross \$1,100,000 and \$800,000), along with the \$900,000 due within one year.
@@ -352,7 +352,7 @@ Two kinds of debt need more than the standard rollforward and debt service sched
 
 For example, Bear City has \$20,000,000 of variable-rate bonds, with no principal due until Year 6. The rate is 3% at June 30, Year 2, so the schedule shows interest of \$600,000 for fiscal Year 3. In October, Year 1, the city also issued \$5,000,000 of tax anticipation notes, which it repaid in April, Year 2. Its notes include a schedule with a \$0 beginning balance, \$5,000,000 of increases, \$5,000,000 of decreases, and a \$0 ending balance, and they explain that the notes financed operations until property taxes were collected.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00949">
 
 Grizzly County's governmental activities have \$15,000,000 of variable-rate bonds outstanding at June 30, Year 2, the end of its fiscal year. The rate resets weekly with a market index. It was 2% when the bonds were issued and is 3% at June 30, Year 2, and the county's financial advisor forecasts an average rate of 4% for fiscal Year 3. Interest is paid monthly, and the next principal payment, \$1,000,000, is due on June 30, Year 3. What amount of interest should the county's schedule of debt service requirements to maturity show for fiscal Year 3?
 
@@ -369,7 +369,7 @@ Because a variable rate changes, GASB 38 requires interest requirements for vari
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00950">
 
 In September, Year 1, Bear City issued \$4,000,000 of tax anticipation notes to pay general fund operating costs until property taxes were collected, and it repaid the notes in March, Year 2. The city had no short-term debt outstanding at the beginning or end of its fiscal year ended June 30, Year 2. What, if anything, should Bear City's notes disclose about the tax anticipation notes?
 
@@ -396,7 +396,7 @@ Because the debt carries the government's name, the notes still report it. The i
 
 For example, Bear City issues \$30,000,000 of bonds to finance a new factory for Panda Industries, which receives the proceeds and pays all debt service. The city's only commitment is to keep the bonds tax-exempt. By June 30, Year 2, Panda has repaid \$2,000,000 of principal. The city reports no liability for the bonds; its notes describe them and its limited commitment and disclose the \$28,000,000 aggregate outstanding principal.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00951">
 
 Grizzly County issued \$18,000,000 of bonds in its own name to finance a distribution center for Polar Inc. Polar received the proceeds and pays all debt service, and the county's only commitment is to maintain the bonds' tax-exempt status. Polar has made every payment when due, and \$16,000,000 of principal is outstanding at June 30, Year 2. How should Grizzly County report the bonds in its Year 2 financial statements?
 
@@ -438,7 +438,7 @@ Four recent GASB statements added disclosures that a 2027 candidate should know:
 
 Finally, under GASB 103 the notes are no longer an option for major component unit information. Each major component unit is shown in its own column on the government-wide statements or, if that would make them hard to read, in combining statements after the fund financial statements.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00952">
 
 While preparing its Year 2 financial statements, Bear City discovered that a formula error had understated Year 1 depreciation on the buildings used in its governmental activities by \$300,000. How should Bear City report the correction?
 
@@ -455,9 +455,9 @@ GASB 100 requires error corrections, like changes in accounting principle, to be
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00953">
 
-Grizzly County is applying GASB 102 to its Year 2 financial statements. Sales taxes provide half of the county's general revenues. Which of the following situations requires the county to disclose a concentration or constraint?
+Grizzly County is preparing its Year 2 financial statements. Sales taxes provide half of the county's general revenues. Which of the following situations requires the county to disclose a concentration or constraint in its notes?
 
 - [o] One shopping mall yields 45% of sales tax revenue, and its owner has announced it will close in six months
   > This is a concentration in a significant revenue source, the mall's closing would have a substantial impact, and the event is more likely than not to begin within 12 months of the date the statements are issued.
@@ -487,7 +487,7 @@ It also discloses abatements that **other governments** entered into that reduce
 
 For example, Bear City agrees to abate half of the property taxes on Panda Industries' new plant for ten years if Panda creates 200 jobs. Panda's Year 2 tax would have been \$600,000 without the abatement, so the city collects \$300,000 and discloses a \$300,000 gross reduction in its tax revenues.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00954">
 
 In Year 1, Bear City agreed to abate 40% of the property taxes on Polar Inc.'s new headquarters for eight years, in return for Polar's promise to create 400 jobs in the city. Without the abatement, Polar's property taxes for Year 2 would have been \$1,000,000. Under a state economic development program, the state reimburses the city for one quarter of the taxes it abates. As part of the agreement, the city also committed to build a \$1,500,000 access road to the site. What amount should Bear City disclose as the gross dollar amount by which its Year 2 tax revenues were reduced by the agreement?
 
@@ -522,7 +522,7 @@ GASB 77 requires a government to disclose the gross dollar amount, on an accrual
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00955">
 
 Grizzly County uses the modified approach for its bridge network. Where in its annual comprehensive financial report should the county present the results of its three most recent condition assessments of the bridges?
 
@@ -539,9 +539,9 @@ A government that uses the modified approach describes the election in its summa
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00956">
 
-Grizzly County's summary of significant accounting policies identifies the Grizzly County Hospital Authority as the county's only component unit, a major component unit that is discretely presented. Under GASB 103, where should the county present the authority's financial information?
+Grizzly County's summary of significant accounting policies identifies the Grizzly County Hospital Authority as the county's only component unit, a major component unit that is discretely presented. Where should the county present the authority's financial information?
 
 - In condensed financial statements in the component unit note
   > Presenting major component unit information in the notes was an option before GASB 103, which removed it.
@@ -556,7 +556,7 @@ The summary of significant accounting policies identifies the reporting entity a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00957">
 
 Bear City's capital asset note for governmental activities reports accumulated depreciation on owned capital assets of \$20,000,000 at July 1, Year 1. The following occurred during its fiscal year ended June 30, Year 2:
 
@@ -583,7 +583,7 @@ The capital asset note rolls accumulated depreciation forward the same way as th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00958">
 
 Grizzly County's governmental activities have \$40,000,000 of general obligation bonds sold to the public and a \$6,000,000 loan made directly to the county by a bank. If the county misses a payment, the bank may demand immediate repayment of the whole loan. How should the county disclose the bank loan in its long-term liabilities note?
 
@@ -600,9 +600,9 @@ The long-term liabilities note discloses the terms of the government's debt. For
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00959">
 
-Grizzly County's Year 2 government-wide statement of activities displays a \$3,000,000 loss as an unusual or infrequent item: a storm destroyed a county marina that was not insured. Under GASB 103, what must the county disclose about this item in its notes?
+Grizzly County's Year 2 government-wide statement of activities displays a \$3,000,000 loss as an unusual or infrequent item: a storm destroyed a county marina that was not insured. What must the county disclose about this item in its notes?
 
 - A restatement table for its effect on net position
   > A restatement table is the GASB 100 disclosure for changes in accounting principle and error corrections. The loss is a current-year event, reported in the Year 2 statement of activities.
@@ -617,7 +617,7 @@ GASB 103 replaced extraordinary and special items with a single category, unusua
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00960">
 
 Bear City's fiscal year ended June 30, Year 2, and its financial statements were available to be issued on October 20, Year 2. Which of the following events, each occurring between those two dates, should the city recognize by adjusting the amounts in its Year 2 financial statements?
 

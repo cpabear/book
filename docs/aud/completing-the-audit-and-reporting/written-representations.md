@@ -18,7 +18,7 @@ They are **necessary but not sufficient** evidence. They never replace procedure
 
 **Example:** In auditing Bear Co.'s revenue, the auditor tests contracts, shipments, and cash receipts. The auditor also asks Bear Co.'s CEO and CFO to represent in writing that there are no side agreements with customers that change the terms of the recorded sales. The representation supports, but does not replace, the revenue testing.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00849">
 
 During the audit of Kodiak Partners, a nonissuer, Honeycomb & Hollow LLP considers which of Kodiak's assertions it will support with written representations from management. For which of the following would a written representation most likely be an important part of the audit evidence?
 
@@ -49,7 +49,7 @@ Management also often states that its representations are made **"to the best of
 
 **Example:** Bear Co.'s CFO cannot personally know whether any salesperson made side agreements with customers, so before signing the letter she asks the controllers of Bear's three divisions. The letter, signed by the CEO and CFO, states that the representations are made to the best of their knowledge and belief, after making the inquiries they considered necessary. The auditor accepts it, because the signers have the responsibility and knowledge the standard requires.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00850">
 
 Panda Industries' chief executive officer and chief financial officer give Honeycomb & Hollow LLP a signed representation letter that includes every representation the auditor requested. Its opening paragraph states that the representations are made "to the best of our knowledge and belief, having made such inquiries as we considered necessary for the purpose of appropriately informing ourselves." Before signing, the CFO asked the controllers of Panda's three divisions about matters in the letter. How should the auditor treat the wording?
 
@@ -100,7 +100,7 @@ The auditor requests additional representations when they are needed to support 
 
 **Example:** During the audit of Kodiak Partners, the auditor learns that a significant customer filed for bankruptcy in January, after the December 31 year-end. After evaluating the customer's condition at year-end and the adjustment to the allowance, the auditor obtains the standard representation on subsequent events and confirms that the letter does not contradict what the auditor found.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00851">
 
 The management representation letter of Bear Co., a nonissuer, states that representations are limited to matters that are material, and it includes a paragraph, agreed with Honeycomb & Hollow LLP, that defines material for this purpose and sets a \$20,000 floor below which matters are not treated as exceptions. Which of the following representations should apply regardless of amount?
 
@@ -125,7 +125,7 @@ Whether an item is a misstatement is the auditor's judgment, not management's. T
 
 **Example:** Kodiak Partners' summary lists four uncorrected misstatements totaling \$90,000, against materiality of \$200,000. Management agrees with three of them but argues that a \$40,000 understatement of its warranty liability is not a misstatement, because its own estimate is reasonable. The letter keeps the item on the summary and adds management's reasons for disagreeing. The auditor is not persuaded, evaluates all \$90,000, and concludes that the uncorrected misstatements are not material.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00852">
 
 Ursa Security, a nonissuer, has four uncorrected misstatements that Honeycomb & Hollow LLP accumulated during its audit, totaling \$120,000. Materiality for the financial statements as a whole is \$250,000. Management agrees that three of them are misstatements but argues that a \$45,000 overstatement of its inventory reserve is not, because the reserve reflects management's best estimate. The auditor has considered management's reasons and still regards the item as a misstatement. How should the \$45,000 item be handled in the representation letter?
 
@@ -158,7 +158,7 @@ A refusal is treated more strictly than in an audit of the financial statements 
 
 **Example:** Polar Inc.'s management assessed its internal control using the COSO framework and concluded that it was effective at December 31. Its representation letter states that conclusion and the framework used, confirms that management did not base its assessment on the auditor's tests, and lists the two significant deficiencies management found, which the auditor compares with its own findings.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00853">
 
 Honeycomb & Hollow LLP performs an integrated audit of Polar Inc., an issuer, covering its Year 1 financial statements and its internal control over financial reporting. Management assessed internal control using the COSO framework and concluded that it was effective. Which of the following representations does the auditor request because of the audit of internal control, beyond those required in an audit of the financial statements alone?
 
@@ -175,7 +175,7 @@ In an integrated audit, AS 2201 adds representations about internal control over
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00854">
 
 Honeycomb & Hollow LLP performs an integrated audit of Grizzly Inc., an issuer. Management concluded that its internal control over financial reporting is effective, and the auditor's tests found no material weaknesses. Management signs every requested representation except the one stating that it has disclosed to the auditor all deficiencies in internal control that it identified. What should the auditor do about its report on internal control?
 
@@ -200,7 +200,7 @@ The representation letter is dated **as of the date of the auditor's report**, n
 
 The representations cover **all the financial statements and periods referred to in the auditor's report**. If the report covers two years, the letter covers both years, even if current management was not in place for the earlier one. When the auditor dual dates the report for a later event, the auditor may need an additional representation about that event as of the later date.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00855">
 
 Honeycomb & Hollow LLP's report on Kodiak Partners, a nonissuer, covers comparative financial statements for Year 1 and Year 2. Kodiak's chief executive officer and chief financial officer both joined in March, Year 2, replacing executives who left the company, and the new officers say they cannot speak for Year 1. From whom, and for which periods, should the auditor request written representations?
 
@@ -217,7 +217,7 @@ Written representations are requested from members of management with appropriat
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00856">
 
 Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer, for the year ended December 31, Year 1. Bear's controller prepared a draft of the management representation letter on February 24, Year 2. The auditor obtained sufficient appropriate audit evidence and dated its report March 3, Year 2, and Bear issued its financial statements on March 20, Year 2. As of what date should the representation letter be dated?
 
@@ -242,7 +242,7 @@ Under AU-C 580, the representation letter is dated as of the date of the auditor
 
 If the auditor has concerns about the competence, integrity, or ethical values of management, or if a written representation is **inconsistent with other evidence**, the auditor performs procedures to resolve the matter. If it remains unresolved, the auditor reconsiders the assessment of management's integrity and the effect on the reliability of all representations and other evidence, and determines the possible effect on the opinion.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00857">
 
 Kodiak Partners, a nonissuer, gives Honeycomb & Hollow LLP a signed representation letter stating that no customer has a right to return goods beyond Kodiak's standard 30-day policy. While testing sales cutoff, the auditor finds an email from Kodiak's sales director granting a major customer a 180-day right of return on a large December shipment. The shipment is 4% of Kodiak's annual revenue. What should the auditor do first?
 
@@ -273,7 +273,7 @@ A refusal to provide the representations about management's responsibilities lea
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00858">
 
 Near the end of the audit of Kodiak Partners, a nonissuer, the auditor asks Kodiak's chief executive officer and chief financial officer to sign the management representation letter. They sign every representation except the one stating that they have provided the auditor with all relevant information and the access agreed in the terms of the engagement. The auditor's procedures found no material misstatements. What should the auditor do?
 
@@ -296,7 +296,7 @@ Under AU-C 580, the representations about management's responsibilities are the 
 
 Written representations are not limited to audits. Accountants obtain them in **reviews** of financial statements under the SSARSs and in **reviews of interim financial information**, and practitioners obtain them from the responsible party in attestation **examinations and reviews**. The content follows the same logic: management takes responsibility for the subject matter and confirms that it has provided all relevant information. Compilations and preparation engagements, which provide no assurance, do not require a representation letter.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00859">
 
 Panda Industries, a nonissuer, engages Honeycomb & Hollow LLP for several services this year. Panda's management is responsible for each subject matter, and Panda plans to give the reports to its bank. For which of the following engagements may Honeycomb & Hollow LLP issue its report without obtaining written representations from Panda's management?
 
@@ -335,7 +335,7 @@ Written representations go with assurance. Accountants obtain them in reviews of
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00860">
 
 Bear Co., a nonissuer, reports a \$2,000,000 note payable due in March, Year 2, as a long-term liability in its December 31, Year 1, balance sheet, because management intends to refinance the note on a long-term basis. Bear's total liabilities are \$9,000,000. Which evidence should Honeycomb & Hollow LLP obtain to support the classification?
 
@@ -352,7 +352,7 @@ Classifying a short-term obligation as long-term depends on management's intent 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00861">
 
 In November, Year 1, a former payroll clerk of Ursa Security, a nonissuer, sent the CFO a letter alleging that the controller had been inflating inventory. The CFO looked into the claim, found nothing, and did not tell Honeycomb & Hollow LLP about it. The auditor learns of the letter after management has signed its representation letter. Which representation in the letter did management sign without being able to make it truthfully?
 
@@ -369,7 +369,7 @@ Among the required representations about fraud, management states that it has di
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00862">
 
 Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Panda Industries, a nonissuer, March 5, Year 2, and Panda's CEO and CFO signed a representation letter dated March 5. Before the report was released, a customer sued Panda on March 15, and Panda added Note 11 to disclose the suit. The auditor dates its report "March 5, Year 2, except for Note 11, as to which the date is March 19, Year 2." Which written representations would best support the report as dated?
 
@@ -386,7 +386,7 @@ Written representations are dated as of the date of the auditor's report, the da
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00863">
 
 Polar Inc., a nonissuer, enters into several leases with a company owned by its CEO's brother. Polar's CEO and CFO sign every representation Honeycomb & Hollow LLP requests except the one stating that the identity of related parties, and all related party relationships and transactions, have been disclosed to the auditor and properly accounted for. The auditor's procedures on related parties found nothing unusual. After discussing the refusal with management, how does it affect the auditor's opinion?
 
@@ -403,9 +403,9 @@ The representation about related parties is one of the specific matters the audi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00864">
 
-Honeycomb & Hollow LLP is engaged to review the financial statements of Panda Records, a nonissuer, for the year ended December 31, Year 1, under the SSARSs. Panda's management finished preparing the statements on January 15, Year 2. The accountant completed its procedures and dated its review report February 20, Year 2, and Panda sent the reviewed statements to its bank on March 1, Year 2. As of what date should management's representation letter be dated?
+Honeycomb & Hollow LLP is engaged to review the financial statements of Panda Industries, a nonissuer, for the year ended December 31, Year 1, under the SSARSs. Panda's management finished preparing the statements on January 15, Year 2. The accountant completed its procedures and dated its review report February 20, Year 2, and Panda sent the reviewed statements to its bank on March 1, Year 2. As of what date should management's representation letter be dated?
 
 - December 31, Year 1
   > This is the balance sheet date. Like an auditor's letter, the review representation letter covers the period through the date of the report on the statements.

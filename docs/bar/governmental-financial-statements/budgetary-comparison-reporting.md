@@ -23,7 +23,7 @@ Budgetary comparisons serve several purposes at once:
 
 The first objective drives the design. To show compliance with the budget, the actual amounts must be measured the same way the budget was, so the actual column is reported on the **budgetary basis**, which may differ from GAAP.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00984">
 
 Bear City's legally adopted budget charges encumbrances against appropriations when purchase orders are issued, and it is prepared on a near-cash basis. Its GAAP fund statements use the modified accrual basis and do not treat encumbrances as expenditures. Why does Bear City's budgetary comparison schedule report actual amounts on the budgetary basis rather than the GAAP basis?
 
@@ -61,7 +61,7 @@ A major special revenue fund **without** a legally adopted annual budget does no
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00985">
 
 Bear City adopts a legally binding annual budget for its general fund. Its other governmental funds are:
 
@@ -107,9 +107,9 @@ GASB Statement No. 103, *Financial Reporting Model Improvements*, effective for 
 
 Because the schedule is RSI, it sits after the notes to the basic financial statements and is not covered by the auditor's opinion on those statements. The auditor applies limited procedures to it instead.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00986">
 
-Bear City has adopted GASB Statement No. 103, *Financial Reporting Model Improvements*. A staff accountant's draft of the general fund budgetary comparison places it among the basic financial statements, right after the statement of revenues, expenditures, and changes in fund balances. The draft shows the original budget, the final budget, actual amounts on the budgetary basis, and one variance column, final budget to actual. What change does GASB 103 require?
+A staff accountant's draft of Bear City's general fund budgetary comparison places it among the basic financial statements, right after the statement of revenues, expenditures, and changes in fund balances. The draft shows the original budget, the final budget, actual amounts on the budgetary basis, and one variance column, final budget to actual. What change must Bear City make to the draft to comply with current GASB requirements?
 
 - Report the actual amounts on the GAAP basis
   > The actual column stays on the budgetary basis, the same basis as the budget, so that it shows compliance with the budget. Differences from GAAP are reconciled separately.
@@ -143,7 +143,7 @@ For example, Grizzly County adopts general fund appropriations of \$8,000,000 in
 
 The original-to-final variance column shows the \$350,000 of changes made during and after the year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00987">
 
 Bear City adopted general fund appropriations of \$20,000,000 in June, Year 1, for the fiscal year beginning July 1, Year 1. Before July 1, the council approved a \$400,000 supplemental appropriation for street repairs, and city law automatically carried forward \$250,000 of prior-year appropriations to cover encumbrances outstanding at June 30, Year 1. During the fiscal year, the council added \$600,000 of appropriations for public safety. Actual expenditures on the budgetary basis were \$21,100,000. What amount should Bear City report as total appropriations in the original budget column of its budgetary comparison schedule for the year ended June 30, Year 2?
 
@@ -160,7 +160,7 @@ The original budget is the first complete appropriated budget, adjusted for lega
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00988">
 
 Grizzly County's original general fund budget appropriated \$1,500,000 for parks, and during the fiscal year the county commission added \$100,000 to that appropriation. Parks spending on the budgetary basis was \$1,640,000. In August, after the fiscal year ended on June 30, the commission approved a \$60,000 supplemental appropriation for parks for the year just ended. What final-to-actual variance should the county report for parks in its budgetary comparison schedule for that year?
 
@@ -206,7 +206,7 @@ Reading the schedule tells a story. During the year the council raised the sales
 
 For the final-to-actual column, a revenue variance is favorable when actual revenue **exceeds** the budget, and an expenditure variance is favorable when actual spending is **less** than the budget. GASB's own illustrations label the variance columns "over (under)" instead. Either labeling works if it is applied consistently.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00989">
 
 Bear City's original general fund budget appropriated \$5,000,000 for public safety. During the year, the council amended the budget to add \$300,000 for police overtime. Public safety spending on the budgetary basis, which charges encumbrances against appropriations, was \$5,360,000; on the GAAP basis it was \$5,310,000. What amounts should Bear City report for public safety in the original-to-final variance column and the final-to-actual variance column of its budgetary comparison schedule, respectively?
 
@@ -223,7 +223,7 @@ The original-to-final column shows how the budget changed during the year: \$5,3
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00990">
 
 Grizzly County's original general fund budget estimated sales taxes of \$2,300,000. During the year, the county commission raised that estimate to \$2,500,000; no other revenue estimate changed. The final budget and actual revenues on the budgetary basis were:
 
@@ -263,7 +263,7 @@ The legal level decides whether overspending violates the budget. Suppose Bear C
 
 The salaries line is \$50,000 over, but the department as a whole is \$30,000 under its appropriation, so there is no violation. Had the council controlled appropriations by object class, the \$50,000 would be an excess of expenditures over appropriations, which the notes to RSI disclose. Had it controlled only the fund total, overspending by one department could be absorbed by savings in another. To decide whether a government overspent, find the legal level first, then compare actual spending on the budgetary basis with the final appropriation at that level.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00991">
 
 Grizzly County's legal level of budgetary control for its general fund is the department. During the year, the county commission raised the parks department's appropriation from \$1,150,000 to \$1,200,000. Final appropriations and actual spending on the budgetary basis were:
 
@@ -307,7 +307,7 @@ Many governments budget on a basis that differs from GAAP. The most common diffe
 
 When the two bases differ, the budgetary schedule must be accompanied by a **reconciliation** of the budgetary amounts to the GAAP amounts in the governmental fund statements. The reconciliation can be a separate schedule or part of the notes to RSI.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00992">
 
 Bear City's budget treats a \$600,000 transfer from the general fund to its debt service fund as a general fund expenditure, and the general fund's budgetary comparison schedule reports it that way. How should Bear City report the transfer in the general fund's GAAP-basis statement of revenues, expenditures, and changes in fund balances?
 
@@ -315,8 +315,8 @@ Bear City's budget treats a \$600,000 transfer from the general fund to its debt
   > This follows the budget's treatment. The general fund is not paying debt service itself; it is moving resources to another fund of the same government, which GAAP reports as a transfer.
 - As a reduction of revenues
   > A transfer out is not a refund or an offset to revenue. Revenues are reported in full, and the transfer appears below the excess of revenues over expenditures.
-- As a special item
-  > Special items are significant transactions within management's control that are unusual in nature or infrequent. A routine transfer to service debt is neither.
+- As an unusual or infrequent item
+  > Unusual or infrequent items, which replaced special items under GASB 103, are transactions or events that are unusual in nature or infrequent in occurrence. A routine transfer to service debt is neither.
 - [o] As an other financing use
   > Under GAAP, transfers between governmental funds are reported as other financing sources (uses), after the excess of revenues over expenditures.
 
@@ -336,7 +336,7 @@ Budgets may place transfers with revenues or expenditures, but GAAP reports them
 
 The reconciliation is a schedule, not a set of journal entries. Nothing is posted to the ledger to prepare it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00993">
 
 Grizzly County's budget treats encumbrances as expenditures when purchase orders are issued, and it charges inventory purchases as expenditures when bought; GAAP statements use the consumption method for inventory. For the year, the general fund's budgetary comparison schedule reports a net change in fund balance of \$500,000. Encumbrances outstanding were \$90,000 at the beginning of the year, charged to the prior year's budget, and the goods arrived this year at those amounts. Encumbrances outstanding at year-end were \$130,000, and inventory increased by \$20,000. What net change in fund balance should the county report on the GAAP basis?
 
@@ -374,7 +374,7 @@ The items in the table above fall into four broader kinds of difference between 
 
 Perspective differences can be so large that a government cannot present comparisons for the general fund and each major special revenue fund at all, because its legally adopted budget does not follow those funds. GASB's rule for that case is that the government presents its budgetary comparison schedules as RSI based on the fund, organization, or program structure that it uses for its legally adopted budget. The schedules still compare the original and final budgets with actual amounts on the budgetary basis.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00994">
 
 Bear City's legally adopted general fund budget includes the operations of the Bear City Housing Commission, a legally separate organization that is not a component unit of the city and is outside its financial reporting entity. The budget uses the modified accrual basis, does not charge encumbrances against appropriations, and covers the city's fiscal year. Which kind of difference between the city's budgetary reporting and its GAAP reporting does the commission create?
 
@@ -391,7 +391,7 @@ Budget-to-GAAP differences fall into four kinds: basis, timing, perspective, and
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00995">
 
 Bear City's council adopts the city's annual budget by program. Several programs are financed partly by the general fund and partly by special revenue funds, and the budget does not show amounts by fund, so the city cannot present a budgetary comparison for its general fund or for its one major special revenue fund. How should Bear City present its budgetary comparison information?
 
@@ -449,7 +449,7 @@ Older study materials describe the GASB 34 rules: a choice between a basic state
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00996">
 
 During the year, Bear City's council added \$900,000 to the general fund's public safety appropriation to pay police overtime at a series of city events. The amendment creates a significant variance between the original and final budgets in the general fund's budgetary comparison schedule. Public safety spending stayed within the final appropriation. Where should Bear City explain the original-to-final variance?
 
@@ -466,7 +466,7 @@ Under GASB 103, the schedule shows two required variance columns, original budge
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00997">
 
 Grizzly County presents budgetary comparison schedules as RSI for its general fund and for its Road Fund, a major special revenue fund with a legally adopted annual budget. The county also chooses to present a budgetary comparison schedule for its Library Fund, a nonmajor special revenue fund with a legally adopted annual budget. How should the county present the Library Fund schedule?
 
@@ -483,7 +483,7 @@ A budgetary comparison is required for the general fund and for each major speci
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00998">
 
 Bear City controls its general fund appropriations at the function level. For the year, parks and recreation spent \$1,380,000 on the budgetary basis against a final appropriation of \$1,300,000, while general fund spending as a whole was \$400,000 under appropriations. The city attorney concludes that the overspending is a significant violation of finance-related legal provisions. Besides explaining the variance in the notes to RSI, what must Bear City do?
 
@@ -500,7 +500,7 @@ Because appropriations are controlled by function, the \$80,000 overspending in 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00999">
 
 Grizzly County's general fund budget charges encumbrances against appropriations when purchase orders are issued. For the year, original appropriations totaled \$8,800,000 and final appropriations totaled \$9,000,000. GAAP-basis expenditures were \$8,850,000. Encumbrances of \$120,000 were outstanding at the beginning of the year; they were charged to the prior year's budget, and the goods arrived this year at those amounts. Encumbrances outstanding at year-end were \$200,000. What final-to-actual variance should the county report for total expenditures in its budgetary comparison schedule?
 
@@ -517,7 +517,7 @@ The actual column is on the budgetary basis, so start with GAAP-basis expenditur
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01000">
 
 Bear City's general fund budget charges supplies to expenditures when they are bought, treats transfers to other funds as expenditures, and does not charge encumbrances against appropriations. Its GAAP fund statements use the consumption method for supplies. For the year, the general fund's budgetary comparison schedule reports actual expenditures of \$9,600,000, including a \$400,000 transfer to the debt service fund, against final appropriations of \$9,750,000. Supplies inventory increased by \$30,000 during the year. What total expenditures should Bear City report in the general fund's GAAP-basis statement of revenues, expenditures, and changes in fund balances?
 

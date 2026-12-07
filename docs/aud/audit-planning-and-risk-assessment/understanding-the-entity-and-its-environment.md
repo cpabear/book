@@ -20,7 +20,7 @@ The understanding of the entity is the auditor's frame of reference for the whol
 
 **Example:** Grizzly Inc. sells products in many countries. An auditor who did not know that Grizzly has large foreign currency transactions would never assess the risk of errors in remeasuring and translating them, which could be a material area.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00197">
 
 Kodiak Corp. raised its prices by 6% on January 1, Year 2, and its sales reports show that it sold about the same number of units in Year 2 as in Year 1. Its payroll costs rose 3%. The auditor uses this knowledge to predict that Year 2 revenue should be about 6% higher than Year 1 revenue and then compares the prediction with recorded revenue. Which use of the understanding of the entity does this illustrate?
 
@@ -56,7 +56,7 @@ Questions often ask which external factor is most relevant to a specific risk. A
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00198">
 
 In obtaining an understanding of Polar Inc., an oil and gas producer, the auditor gathers information on several matters. Which of the following is an external factor?
 
@@ -99,7 +99,7 @@ Demand is **elastic** when the absolute value is greater than 1 (buyers respond 
 | **Bond yields** | The return investors require on bonds | Rising yields lower the value of bond investments and raise discount rates used in impairment tests and fair value models |
 | **Unemployment rate** | The share of the labor force without jobs; a lagging indicator | Higher unemployment hurts collections for lenders and consumer businesses |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00199">
 
 Bear Co. sells 100,000 units a year of its only product at \$50 per unit, and its variable cost is \$30 per unit. Management's going concern forecast assumes that Bear will raise the price to \$55 next year with no change in units sold. The auditor obtains an industry study that estimates the price elasticity of demand for the product at 2.0. Using that elasticity, what revenue should the auditor expect for next year?
 
@@ -116,7 +116,7 @@ Price elasticity of demand equals the percentage change in quantity demanded div
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00200">
 
 Polar Inc. sells lumber and other building products. Its going concern forecast assumes that demand will recover next year as the economy comes out of a recession. To evaluate that assumption, the auditor wants an economic indicator that tends to change before the economy as a whole does. Which indicator best meets that need?
 
@@ -151,7 +151,7 @@ It is positive for **substitutes**: when a rival's product gets cheaper, buyers 
 
 **Example:** Panda Industries sells high-end bicycles with an income elasticity of 2.5. If a recession cuts household income by 4%, Panda should expect unit sales to fall by about 10% (2.5 × 4%). An auditor evaluating a forecast that assumes flat sales through the recession, or an inventory valuation that assumes the bicycles will sell at full price, has reason to challenge it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00201">
 
 Grizzly Inc. sells a budget line of frozen meals, which economists classify as an inferior good. An industry study estimates its income elasticity of demand at -0.5. Grizzly sold 2,000,000 units this year at \$4 per unit, and household income is expected to rise 6% next year. Management's forecast assumes that unit sales will grow 6%, in line with income. Using the elasticity, how many units should the auditor expect Grizzly to sell next year?
 
@@ -168,7 +168,7 @@ Income elasticity of demand equals the percentage change in quantity demanded di
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00202">
 
 Polar Inc. makes ink cartridges that fit only one brand of printer, made by another company. That company raises its printer prices by 10%. An industry study estimates the cross-price elasticity of demand for Polar's cartridges with respect to the printer price at -0.8, and the price elasticity of demand for the cartridges themselves at 1.2. What change in demand for Polar's cartridges should the auditor expect?
 
@@ -199,7 +199,7 @@ Next the auditor looks at the entity itself. The blueprint groups the internal f
 
 **Example:** Kodiak Partners is a private equity fund organized as a limited partnership. The auditor's understanding includes its investment strategy, the valuation methods used for portfolio companies (which involve significant estimation), the management fee and carried interest arrangements, and the division of authority between the general partner and the limited partners.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00203">
 
 Grizzly Inc.'s strategy for Year 2 is to grow sales by 40% by offering 120-day payment terms to new customers with limited credit histories. Grizzly's suppliers have not changed, and its inventory turns over every 30 days. Which risk of material misstatement does this strategy most directly raise?
 
@@ -231,7 +231,7 @@ For issuers, part of the understanding is the entity's responsibilities under th
 
 The provisions that govern auditors themselves, such as the prohibited nonaudit services, are covered in [SEC, PCAOB, and Other Independence Rules](../ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules.md).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00204">
 
 Grizzly Inc. is an issuer. Its auditor is gaining an understanding of how the company meets its governance responsibilities under the Sarbanes-Oxley Act of 2002. Under the Act, which of the following is a responsibility of Grizzly's audit committee?
 
@@ -248,7 +248,7 @@ The Sarbanes-Oxley Act divides governance responsibilities among several parties
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00205">
 
 Bear Co. is an issuer. Its audit committee has three independent directors, none of whom qualifies as an audit committee financial expert. Under the Sarbanes-Oxley Act of 2002, what must Bear do?
 
@@ -273,7 +273,7 @@ Some have an immediate effect on the statements. A shrinking customer base, for 
 
 **Example:** Bear Co. plans to expand into three new countries in Year 2. Its business risks include unfamiliar regulations, currency swings, and the cost of a failed launch. The auditor concentrates on the ones that reach the statements: receivables and payables in foreign currencies that must be remeasured at current exchange rates, new tax filings and the related liabilities, and start-up costs that must be expensed rather than capitalized.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00206">
 
 In discussing business risks with Kodiak Corp.'s management, the auditor learns of four matters. Which of them most likely creates a risk of material misstatement in Kodiak's December 31, Year 2, financial statements?
 
@@ -298,7 +298,7 @@ The purpose is not to judge how well management runs the business but to see the
 
 **Example:** Polar Inc.'s loan agreement requires it to keep its ratio of debt to EBITDA below 3.0, and its regional managers earn bonuses for beating quarterly sales budgets. Both measures put pressure on the same numbers: revenue and earnings. The auditor plans more work on revenue cutoff at the end of each quarter and on year-end expense accruals that may be understated.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00207">
 
 Panda Industries' bank loan requires it to keep a current ratio of at least 1.5 at each year-end, or the loan becomes due on demand. Panda's current ratio was 1.52 at the end of Year 1, and its sales fell during Year 2. Panda's plant managers also earn bonuses based on their safety records. Which risk of material misstatement do these performance measures most directly raise for Panda's Year 2 balance sheet?
 
@@ -328,7 +328,7 @@ The auditor understands the **applicable financial reporting framework** (U.S. G
 | **Disclosure** | Are they adequately disclosed? |
 | **Estimates** | Are significant estimates based on supportable assumptions? |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00208">
 
 For the past five years, Bear Co. has capitalized all routine maintenance on its delivery trucks as part of the trucks' cost, and its notes describe the policy clearly. Maintenance costs were about the same each year. Which of the auditor's considerations about accounting policies does this practice most directly call into question?
 
@@ -365,7 +365,7 @@ Understanding internal control is required in **every** audit. **Testing** contr
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00209">
 
 The auditor of Grizzly Inc., a nonissuer, plans a fully substantive approach and will not rely on any controls. Which of the following must the auditor still do for the controls it identifies as addressing risks at the assertion level, such as controls over journal entries?
 
@@ -382,7 +382,7 @@ Under AU-C 315, as revised by SAS 145, the auditor identifies the controls that 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00210">
 
 In obtaining an understanding of Panda Industries' system of internal control, the auditor identifies the following controls. Which of them is an entity-level control?
 
@@ -403,9 +403,9 @@ Entity-level controls operate across the whole organization: the tone at the top
 
 ## Business Processes and Walkthroughs {/* #business-processes-and-walkthroughs */}
 
-The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows, performing and documenting a walkthrough, and concluding whether transaction-level controls are effectively designed and placed in operation.
+The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows and performing and documenting a walkthrough, and [Controls in Business Processes](../internal-control/controls-in-business-processes.md) covers concluding whether transaction-level controls are effectively designed and placed in operation.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00211">
 
 As part of obtaining an understanding of Bear Co.'s sales process, the auditor follows one credit sale from the customer's purchase order through shipping, billing, and posting to the general ledger, using Bear's own documents and systems and asking employees about the controls they perform at each step. What does this walkthrough primarily provide evidence about?
 
@@ -432,7 +432,7 @@ The auditor documents the key elements of the understanding, the sources used, t
 
 **Example:** For Panda Industries, a music distributor, the auditor documents a highly competitive and fast-changing industry, complex royalty accounting for digital rights, a change in revenue recognition policy this year, and a small accounting department with limited segregation of duties. These findings lead the auditor to treat revenue recognition and royalty liabilities as significant risks.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00212">
 
 In gaining an understanding of Polar Inc., the auditor wants to learn which major transactions Polar's board of directors approved during the year, such as a planned acquisition and a new credit facility. Which source is most likely to provide that information?
 
@@ -461,7 +461,7 @@ The last requirement is the one candidates miss. Last year's narrative of the pu
 
 **Example:** Last year's documentation for Kodiak Corp. describes a manual payroll process with a supervisor's review of time cards. In its continuance procedures, the firm learned that Kodiak moved payroll to an outside service in March of this year. Last year's understanding no longer describes how payroll works, so the auditor updates it for the new process, including the controls at the service organization and Kodiak's own controls over the data it sends.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00213">
 
 Honeycomb & Hollow LLP is beginning its third audit of Polar Inc., a nonissuer. Last year's documentation includes a detailed narrative of Polar's sales process and the conclusion that its sales controls were suitably designed and implemented. Polar's controller says nothing in the sales process has changed. How may the auditor use last year's understanding of the sales process?
 
@@ -496,7 +496,7 @@ On a recurring audit, the auditor may use information from previous audits and i
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00214">
 
 Bear Co. is preparing a production budget that the auditor will use in evaluating Bear's going concern forecast. Bear's analysis shows the marginal revenue and marginal cost of the last unit produced at four levels of annual output:
 
@@ -522,7 +522,7 @@ A firm maximizes profit by producing up to the point where marginal revenue equa
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00215">
 
 Kodiak Corp. is an issuer. During Year 2, its board approved a personal loan from Kodiak to its chief financial officer to help him buy a house. Kodiak is not a bank or other lender, and the loan carries a market rate of interest. Which provision of the Sarbanes-Oxley Act of 2002 does the loan most directly violate?
 
@@ -539,7 +539,7 @@ Section 402 of the Sarbanes-Oxley Act generally prohibits issuers from making pe
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00216">
 
 Grizzly Inc. tests goodwill for impairment by estimating the fair value of its reporting unit with a discounted cash flow model. Management used the same 8% discount rate as last year, although yields on the bonds of companies with similar risk rose by about 3 percentage points during the year. Grizzly's own debt carries a fixed interest rate of 6%. Which risk of material misstatement do these facts most directly raise?
 
@@ -556,7 +556,7 @@ Two parts of the understanding combine here. Bond yields are an economic indicat
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00217">
 
 The auditor of Bear Co. needs to evaluate the design of the three-way match that Bear performs before paying vendor invoices and to determine whether the match has been implemented. Bear's written policy has required the match for many years. Which procedure would best accomplish both?
 
@@ -573,7 +573,7 @@ For each identified control, the auditor evaluates its design and determines whe
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00218">
 
 Reading the minutes of Polar Inc.'s December, Year 2, board meeting, the auditor finds that the board approved a plan to close Polar's East plant in March, Year 3, and sell its equipment, carried at \$4,000,000, for scrap. Management had not mentioned the plan in the auditor's inquiries. Which risk of material misstatement does this most directly raise for Polar's Year 2 financial statements?
 

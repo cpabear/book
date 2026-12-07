@@ -32,9 +32,9 @@ The system has eight components. Two are **processes** that run through everythi
 | **Information and communication** | Getting quality-related information to the people who need it, inside and outside the firm |
 | **The monitoring and remediation process** | Checking whether the system works and fixing what does not |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00154">
 
-Honeycomb & Hollow LLP adopts an AI tool for analyzing journal entries. Before engagement teams may use it, the firm's methodology group tests whether it flags the entries it is designed to flag, and the firm limits teams to the approved version. Under SQMS 1, these policies relate most directly to which component of the firm's system of quality management?
+Honeycomb & Hollow LLP adopts an AI tool for analyzing journal entries. Before engagement teams may use it, the firm's methodology group tests whether it flags the entries it is designed to flag, and the firm limits teams to the approved version. Under the AICPA's quality management standards, these policies relate most directly to which component of the firm's system of quality management?
 
 - [o] Resources
   > The resources component covers human, technological, and intellectual resources. Testing and approving a technology tool before teams use it addresses the firm's technological resources.
@@ -59,12 +59,12 @@ Responsibility is assigned to people. The firm's managing partner (or equivalent
 
 **Example:** Bear Co.'s audit firm identifies a quality risk: teams assigned to clients with complex Level 3 fair value measurements may lack valuation expertise. Its response is a policy requiring each such engagement to include a team member with valuation training and to consult the firm's valuation specialists before concluding on significant estimates.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00155">
 
-Under SQMS 1, Honeycomb & Hollow LLP designs most of its responses to address the quality risks that its own risk assessment process identifies. Which of the following is a specified response that SQMS 1 requires of every firm, regardless of its risk assessment?
+Under the AICPA's quality management standards, Honeycomb & Hollow LLP designs most of its responses to address the quality risks that its own risk assessment process identifies. Which of the following is a specified response that the standards require of every firm, regardless of its risk assessment?
 
 - Requiring valuation training on teams auditing Level 3 measurements
-  > This is a response a firm might design for a quality risk it identified, as in the example above. It is not required of every firm.
+  > This is a response a firm might design for a quality risk it identified, such as teams lacking valuation expertise. It is not required of every firm.
 - [o] Policies for obtaining confirmations of independence
   > SQMS 1 specifies certain responses for every firm, including policies for obtaining confirmations of independence, for identifying engagements that need an engagement quality review, and for dealing with complaints and allegations.
 - An engagement quality review of every audit the firm performs
@@ -76,9 +76,9 @@ SQMS 1 is risk-based: the firm establishes quality objectives, identifies and as
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00156">
 
-Honeycomb & Hollow LLP's managing partner has assigned another partner operational responsibility for the firm's monitoring and remediation process. Under SQMS 1, who holds ultimate responsibility and accountability for the firm's system of quality management, and how often must that individual evaluate whether the system is achieving its objectives, respectively?
+Honeycomb & Hollow LLP's managing partner has assigned another partner operational responsibility for the firm's monitoring and remediation process. Under the AICPA's quality management standards, who holds ultimate responsibility and accountability for the firm's system of quality management, and how often must that individual evaluate whether the system is achieving its objectives, respectively?
 
 - Each engagement partner; at least annually
   > Each engagement partner is responsible for quality on his or her engagements under AU-C 220. Responsibility for the firm's system as a whole sits with the managing partner or equivalent.
@@ -103,7 +103,7 @@ An **engagement quality review** is an objective evaluation of the significant j
 
 Under SQMS 1, a firm's policies must require an engagement quality review when law or regulation requires one, and for any other engagement for which the firm decides a review is an appropriate response to its quality risks. Common triggers include significant public interest (for example, an entity with many outside lenders or investors), unusual circumstances or new industries, significant going concern doubt, and complex estimates. Under AS 1220, every **audit of an issuer**, and every review of an issuer's interim financial information, requires an engagement quality review.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00157">
 
 Which of the following engagements requires an engagement quality review even if the firm's own policies do not call for one?
 
@@ -124,9 +124,9 @@ For nonissuer engagements, SQMS 1 leaves the choice largely to the firm: its pol
 
 The reviewer must have the competence, capability, time, and authority to perform the review, and must comply with ethical requirements, including objectivity and independence. Objectivity is hard to maintain when reviewing your own past decisions, and the two standards deal with a former engagement partner differently. AS 1220 sets a fixed **cooling-off period**: a person who served as engagement partner on either of the two audits before the one under review cannot be its engagement quality reviewer, so the partner sits out **two years**. SQMS 2 sets no fixed period. It requires the firm's policies to **address the threat to objectivity** when a former engagement partner is appointed as the reviewer. A firm may do that with a cooling-off period of its own, and a suitable length depends on the facts and circumstances of the engagement, such as how much the significant judgments have changed since the individual led it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00158">
 
-Honeycomb & Hollow LLP's policies require an engagement quality review of each annual audit of Bear Co., a nonissuer. The partner who served as engagement partner on Bear's audits of Years 1 through 3 moves to other work, and a different partner leads the audits from Year 4 on. The firm is considering the former engagement partner as Bear's engagement quality reviewer for Year 5. What does SQMS 2 require in this situation?
+Honeycomb & Hollow LLP's policies require an engagement quality review of each annual audit of Bear Co., a nonissuer. The partner who served as engagement partner on Bear's audits of Years 1 through 3 moves to other work, and a different partner leads the audits from Year 4 on. The firm is considering the former engagement partner as Bear's engagement quality reviewer for Year 5. What do the AICPA's quality management standards require in this situation?
 
 - No restriction, since the partner has left the engagement team
   > Leaving the team does not remove the threat. Reviewing judgments the partner once made, or that grew out of them, creates a self-review threat that the firm's policies must address.
@@ -158,7 +158,7 @@ The SEC's partner rotation rules use the older name **concurring partner** for t
 
 **Example:** Grizzly Industries is publicly traded, so its audit requires an engagement quality review under AS 1220 regardless of risk. The reviewer, a partner from another office who has never worked on the engagement, evaluates the team's conclusions on inventory obsolescence and warranty reserves and gives concurring approval before the firm releases its report. Panda Records, a private company, has never had one, but this year it has significant going concern doubt and is seeking financing from several new investors. The firm's policy treats those facts as quality risks that call for an engagement quality review.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00159">
 
 Honeycomb & Hollow LLP's audits of Bear Co., a nonissuer, and Grizzly Industries, an issuer, both have engagement quality reviews, the first because the firm's policies call for one. Which action must the firm wait to take until the engagement quality review is complete on the Bear audit and on the Grizzly audit, respectively?
 
@@ -175,7 +175,7 @@ Timing is the engagement quality reviewer's main source of authority. Under SQMS
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00160">
 
 Honeycomb & Hollow LLP assigns a partner from another office, who has never worked on the engagement, to perform the engagement quality review of its audit of Grizzly Industries, an issuer. Which of the following is the reviewer expected to do?
 
@@ -200,9 +200,9 @@ The PCAOB reaches the same place through concurring approval. Under AS 1220, the
 
 **Example:** The reviewer of the audit of Panda Industries, a nonissuer, believes the team accepted management's inventory reserve without challenging its key assumption about future selling prices. She raises the concern with the engagement partner, and the team obtains evidence of recent sales prices. If that evidence satisfies her, she completes the review. If it does not, she tells the people the firm's policies name that the review cannot be completed, and the report waits.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00161">
 
-Honeycomb & Hollow LLP's policies require an engagement quality review of its audit of Bear Co., a nonissuer. The reviewer concludes that the team's judgment about Bear's warranty reserve is not appropriate and tells the engagement partner. After further discussion, the engagement partner stands by the team's conclusion, and the reviewer's concern remains unresolved. Under SQMS 2, what should the reviewer do next?
+Honeycomb & Hollow LLP's policies require an engagement quality review of its audit of Bear Co., a nonissuer. The reviewer concludes that the team's judgment about Bear's warranty reserve is not appropriate and tells the engagement partner. After further discussion, the engagement partner stands by the team's conclusion, and the reviewer's concern remains unresolved. Under the AICPA's quality management standards, what should the reviewer do next?
 
 - Test the warranty claims data and revise the reserve herself
   > The reviewer evaluates the team's judgments from outside the team. Performing procedures and setting the reserve would make her part of the work she is reviewing.
@@ -238,9 +238,9 @@ SAS 146 also redefined the **engagement team**: all partners and staff performin
 
 For issuer audits, the PCAOB's **AS 1000** describes the engagement partner's responsibilities, and AS 1201 covers supervision of the engagement team.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00162">
 
-Honeycomb & Hollow LLP is the group auditor of Grizzly Inc., a nonissuer, and performs the audit under AU-C 220 as revised by SAS 146 and the group audit standard, SAS 149. Which of the following individuals is a member of the engagement team?
+Honeycomb & Hollow LLP is the group auditor of Grizzly Inc., a nonissuer. Under generally accepted auditing standards, as revised for quality management and for group audits, which of the following individuals is a member of the engagement team?
 
 - An external valuation specialist the firm engages to help evaluate goodwill
   > SAS 146 excludes the auditor's external specialists from the engagement team, even though the auditor uses their work.
@@ -255,9 +255,9 @@ SAS 146 defines the engagement team as all partners and staff performing the eng
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00163">
 
-Honeycomb & Hollow LLP audits Panda Industries, a nonissuer, under AU-C 220 as revised by SAS 146. The firm's policies do not call for an engagement quality review of the engagement. Which of the following must the engagement partner do before dating the auditor's report?
+Honeycomb & Hollow LLP audits Panda Industries, a nonissuer, under generally accepted auditing standards. The firm's policies do not call for an engagement quality review of the engagement. Which of the following must the engagement partner do before dating the auditor's report?
 
 - [o] Determine that the partner's own involvement was sufficient
   > Before dating the report, the engagement partner determines that his or her involvement throughout the engagement was sufficient and appropriate to take overall responsibility for managing and achieving quality.
@@ -280,9 +280,9 @@ The partner does not decide alone. SQMS 1 requires the firm to have policies for
 
 **Example:** Midway through the audit of Ursa Security, a nonissuer, the team learns that Ursa's CEO settled fraud charges at a former employer, a fact Ursa did not disclose when the firm evaluated the engagement for acceptance. The engagement partner tells the firm promptly. The firm then follows its policies, starting with consultation, before deciding whether to continue.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00164">
 
-During Honeycomb & Hollow LLP's audit of Panda Industries, a nonissuer, the engagement team learns that Panda's CFO was dismissed by a former employer for falsifying expense reports. Panda concealed this fact when the firm evaluated the engagement for acceptance, and the engagement partner believes the firm would have declined the engagement had it known. Under AU-C 220, what should the engagement partner do?
+During Honeycomb & Hollow LLP's audit of Panda Industries, a nonissuer, the engagement team learns that Panda's CFO was dismissed by a former employer for falsifying expense reports. Panda concealed this fact when the firm evaluated the engagement for acceptance, and the engagement partner believes the firm would have declined the engagement had it known. Under generally accepted auditing standards, what should the engagement partner do?
 
 - Withdraw from the engagement and notify Panda's board of directors
   > Withdrawal is one possible outcome, but the firm decides it under its policies, which may call for consultation and discussion with Panda first. The engagement partner's duty is to bring the information to the firm.
@@ -307,9 +307,9 @@ Two of the engagement partner's engagement performance duties decide what happen
 
 **Example:** Grizzly Inc., a nonissuer, recognized revenue on a bill-and-hold sale near year-end. The firm's policies require consultation on bill-and-hold arrangements, so the team sends the facts to the firm's national accounting group, which concludes that control has not passed to the customer. The engagement partner confirms that the team agrees with that conclusion and proposes the adjustment it calls for. If the senior manager on the team still believes the revenue belongs in the year, the partner resolves the difference under the firm's policy before dating the report.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00165">
 
-Honeycomb & Hollow LLP's audit team for Kodiak Corp., a nonissuer, consults the firm's national accounting group on whether a modification of Kodiak's bank loan should be accounted for as an extinguishment. Under AU-C 220, which of the following must the engagement partner determine about the consultation?
+Honeycomb & Hollow LLP's audit team for Kodiak Corp., a nonissuer, consults the firm's national accounting group on whether a modification of Kodiak's bank loan should be accounted for as an extinguishment. Under generally accepted auditing standards, which of the following must the engagement partner determine about the consultation?
 
 - [o] That its conclusions are agreed with the group and have been implemented
   > AU-C 220 requires the engagement partner to determine that the nature, scope, and conclusions of the consultation are agreed with the party consulted and that the conclusions agreed have been implemented.
@@ -324,9 +324,9 @@ Under AU-C 220, the engagement partner takes responsibility for the team consult
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00166">
 
-During Honeycomb & Hollow LLP's audit of Polar Inc., a nonissuer, the audit manager believes the planning materiality the engagement partner set is too high, and the two cannot agree. Under AU-C 220, which of the following is required?
+During Honeycomb & Hollow LLP's audit of Polar Inc., a nonissuer, the audit manager believes the planning materiality the engagement partner set is too high, and the two cannot agree. Under generally accepted auditing standards, which of the following is required?
 
 - The engagement partner's view prevails, because the partner has overall responsibility
   > The engagement partner does have overall responsibility, but AU-C 220 requires differences of opinion to be resolved under the firm's policies, not by the partner's say-so.
@@ -357,9 +357,9 @@ The AICPA Board of Examiners has announced that the provisions of QC 1000 not af
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00167">
 
-Honeycomb & Hollow LLP performs audits of nonissuers under the SASs and is registered with the PCAOB because it also audits several issuers. Which of the following does the PCAOB's QC 1000 require of the firm that SQMS 1 does not?
+Honeycomb & Hollow LLP performs audits of nonissuers under the SASs and is registered with the PCAOB because it also audits several issuers. Which of the following does the PCAOB's new quality control standard require of the firm that the AICPA's quality management standard does not?
 
 - Setting quality objectives and assessing quality risks
   > QC 1000 follows the same risk-based design as SQMS 1. Both require quality objectives, an assessment of quality risks, and responses to those risks.
@@ -391,9 +391,9 @@ Information from outside the firm feeds the same process. AICPA members' firms t
 
 **Example:** During its annual internal inspection, the firm that audits Ursa Security finds that three engagement files, including Ursa Security's, did not document the assessed risks of material misstatement at the assertion level. The firm evaluates the finding as a deficiency, because the same gap appeared on several engagements. The root-cause analysis shows that staff were not trained on the new risk assessment templates. The firm requires training, updates its templates, and checks the next round of inspected files to confirm the fix worked.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00168">
 
-A CPA firm that is not registered with the PCAOB performs audits of nonissuers under the SASs. Its annual inspection of completed engagements finds that several audit files did not document the auditor's evaluation of management's going concern assessment. The firm concludes that the findings indicate a deficiency in its system of quality management. Under SQMS 1, which of the following must the firm do?
+A CPA firm that is not registered with the PCAOB performs audits of nonissuers under the SASs. Its annual inspection of completed engagements finds that several audit files did not document the auditor's evaluation of management's going concern assessment. The firm concludes that the findings indicate a deficiency in its system of quality management. Under the AICPA's quality management standards, which of the following must the firm do?
 
 - [o] Investigate the root cause of the deficiency
   > SQMS 1 requires the firm to investigate the root cause of each identified deficiency and to design and implement remedial actions that address it.
@@ -408,7 +408,7 @@ When monitoring identifies findings, SQMS 1 has the firm evaluate whether they i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00169">
 
 Honeycomb & Hollow LLP, whose partners are AICPA members, audits 40 issuers and about 200 nonissuers, and it also performs reviews and compilations. What type of AICPA peer review must the firm undergo, and how often, at a minimum, must the PCAOB inspect the firm, respectively?
 
@@ -437,9 +437,9 @@ The three conclusions mirror the auditor's unmodified, qualified, and adverse op
 
 **Example:** A firm's monitoring shows that one of its smaller regional offices ignored many firm policies because the office's leaders focused on revenue over quality. The deficiency is severe, because it goes to the office's culture and its compliance with firm policies, but not pervasive, because it is confined to a small office. If it has not been fixed by the evaluation date, the managing partner concludes that, except for matters related to that deficiency, the system provides reasonable assurance, and the firm acts promptly and informs the affected teams.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00170">
 
-Honeycomb & Hollow LLP's managing partner performs the firm's annual evaluation of its system of quality management under SQMS 1. Monitoring found that the firm's small employee benefit plan audit group did not obtain independence confirmations from its staff. The firm judges the deficiency severe but not pervasive, and it has not been remediated at the date of the evaluation. What should the managing partner conclude?
+Honeycomb & Hollow LLP's managing partner performs the firm's annual evaluation of its system of quality management under the AICPA's quality management standards. Monitoring found that the firm's small employee benefit plan audit group did not obtain independence confirmations from its staff. The firm judges the deficiency severe but not pervasive, and it has not been remediated at the date of the evaluation. What should the managing partner conclude?
 
 - The system provides reasonable assurance that its objectives are being achieved
   > This conclusion fits a system without severe unremediated deficiencies, or one whose severe deficiencies were remediated and their effects corrected by the evaluation date. This deficiency is still open.
@@ -471,9 +471,9 @@ At least annually, the individual with ultimate responsibility and accountabilit
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00171">
 
-A two-partner CPA firm prepares tax returns and performs compilations of financial statements under the SSARSs. It performs no audits, reviews, or examinations. Which of the following describes the firm's obligation under SQMS 1?
+A two-partner CPA firm prepares tax returns and performs compilations of financial statements under the SSARSs. It performs no audits, reviews, or examinations. Which of the following describes the firm's obligation under the AICPA's quality management standards?
 
 - [o] It must have a system of quality management scaled to its practice
   > SQMS 1 applies to every firm that performs engagements under the SASs, SSARSs, or SSAEs, and compilations are SSARS engagements. Because the standard is risk-based, a small compilation practice ends up with a much simpler system.
@@ -488,9 +488,9 @@ SQMS 1 applies to every firm that performs engagements under the SASs, SSARSs, o
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00172">
 
-Honeycomb & Hollow LLP's policies require an engagement quality review of its audit of Bear Co., a nonissuer. During the audit, the team consulted the firm's national office on whether a new equipment agreement contains a lease, and the engagement partner implemented the conclusion agreed with the national office. Under SQMS 2, what should the engagement quality reviewer do about this matter?
+Honeycomb & Hollow LLP's policies require an engagement quality review of its audit of Bear Co., a nonissuer. During the audit, the team consulted the firm's national office on whether a new equipment agreement contains a lease, and the engagement partner implemented the conclusion agreed with the national office. Under the AICPA's quality management standards, what should the engagement quality reviewer do about this matter?
 
 - Repeat the consultation with the national office's leasing group
   > The reviewer evaluates the consultation that took place. Repeating it would duplicate the team's work rather than evaluate it.
@@ -505,9 +505,9 @@ This question draws on both the engagement quality review and the engagement par
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00173">
 
-Honeycomb & Hollow LLP's monitoring finds that, on several audits, teams tested journal entries without considering entries made outside the general ledger system. The firm treats the finding as a deficiency and communicates it to all engagement teams. Under AU-C 220, what is the responsibility of the engagement partner on the audit of Panda Industries, a nonissuer, whose file was not inspected?
+Honeycomb & Hollow LLP's monitoring finds that, on several audits, teams tested journal entries without considering entries made outside the general ledger system. The firm treats the finding as a deficiency and communicates it to all engagement teams. Under generally accepted auditing standards, what is the responsibility of the engagement partner on the audit of Panda Industries, a nonissuer, whose file was not inspected?
 
 - Act on it only if the Panda audit was one of the files inspected
   > The firm communicates monitoring information to all engagement teams because a deficiency found on some files may exist on others. AU-C 220 does not limit the partner's duty to inspected files.
@@ -522,26 +522,26 @@ This question combines the engagement partner's responsibilities under AU-C 220 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00174">
 
-Honeycomb & Hollow LLP, a firm registered with the PCAOB, audits Grizzly Industries, an issuer. Once QC 1000 is effective, which standards govern the firm's system of quality control for its issuer audits and the engagement quality review of Grizzly's audit, respectively?
+Honeycomb & Hollow LLP, a firm registered with the PCAOB, audits Grizzly Industries, an issuer, and also audits several nonissuers. Its partners are AICPA members. Once the PCAOB's new quality control standard is effective, whose standards govern the firm's system of quality control for its issuer audits and the engagement quality review of Grizzly's audit, respectively?
 
-- [o] QC 1000; AS 1220
-  > For issuer audits, the PCAOB's standards apply: QC 1000 for the firm's system of quality control, in place of the PCAOB's interim quality control standards, and AS 1220 for the engagement quality review that every issuer audit requires.
-- QC 1000; SQMS 2
-  > SQMS 2 is the AICPA's engagement quality review standard for engagements under the SASs, SSARSs, and SSAEs. Grizzly's audit is performed under PCAOB standards, whose review standard is AS 1220.
-- SQMS 1; AS 1220
-  > SQMS 1 governs the firm's quality management for its engagements under AICPA standards. For its issuer audits, the PCAOB's QC 1000 applies.
-- SQMS 1 and QC 1000; SQMS 2
-  > This mixes in the AICPA standards. SQMS 1 and SQMS 2 cover engagements under AICPA standards, such as nonissuer audits, not Grizzly's audit under PCAOB standards.
+- [o] The PCAOB's; the PCAOB's
+  > For issuer audits, the PCAOB's standards apply to both: its new quality control standard (QC 1000) for the firm's system, in place of its interim quality control standards, and its engagement quality review standard (AS 1220), which requires a review of every issuer audit.
+- The PCAOB's; the AICPA's
+  > The AICPA's engagement quality review standard (SQMS 2) covers engagements under the SASs, SSARSs, and SSAEs. Grizzly's audit is performed under PCAOB standards, so the PCAOB's review standard, AS 1220, applies.
+- The AICPA's; the PCAOB's
+  > This assumes the AICPA's quality management standard (SQMS 1) covers all of an AICPA member firm's work. It covers the firm's engagements under AICPA standards; for its issuer audits, the PCAOB's QC 1000 applies.
+- The AICPA's and the PCAOB's; the AICPA's
+  > This mixes in the AICPA standards. SQMS 1 and SQMS 2 cover engagements under AICPA standards, such as the firm's nonissuer audits, not Grizzly's audit under PCAOB standards.
 
-This question combines the engagement quality review section with QC 1000. Grizzly is an issuer, so its audit follows PCAOB standards. QC 1000 replaces the PCAOB's interim quality control standards as the standard for a registered firm's system of quality control, and AS 1220 requires an engagement quality review of every issuer audit. SQMS 1 and SQMS 2 cover the firm's engagements under AICPA standards, such as its nonissuer audits.
+Grizzly is an issuer, so its audit follows PCAOB standards. For a registered firm's issuer audits, the PCAOB's QC 1000 replaces the PCAOB's interim quality control standards as the standard for the firm's system of quality control, and the PCAOB's AS 1220 requires an engagement quality review of every issuer audit. The AICPA's standards, SQMS 1 for the firm's system and SQMS 2 for engagement quality reviews, cover the firm's engagements under AICPA standards, such as its nonissuer audits. That the partners are AICPA members does not change which standards govern the issuer audits.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00175">
 
-Honeycomb & Hollow LLP's annual inspection of completed engagements produces the findings below. Under SQMS 1, which finding most clearly indicates a deficiency in the firm's system of quality management?
+Honeycomb & Hollow LLP's annual inspection of completed engagements produces the findings below. Under the AICPA's quality management standards, which finding most clearly indicates a deficiency in the firm's system of quality management?
 
 - One reviewer's sign-off date was missing from a single workpaper
   > An isolated lapse on one workpaper is a finding, but by itself it points to no gap in the firm's quality objectives, risks, or responses.

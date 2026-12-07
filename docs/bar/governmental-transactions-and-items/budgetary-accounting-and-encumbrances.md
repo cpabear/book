@@ -25,7 +25,7 @@ The budget that is formally recorded in the ledger is the **legally adopted annu
 
 The level at which spending cannot exceed appropriations without legislative approval is the **legal level of budgetary control**. It might be the fund, the department, or even the object of expenditure within a department. Spending above an appropriation at that level is an **overexpenditure**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01220">
 
 Bear City's legal level of budgetary control for its general fund is the department. During Year 2, the city council amended the police supplies appropriation from \$450,000 to \$500,000. Final appropriations and actual expenditures for Year 2 are:
 
@@ -52,7 +52,7 @@ An overexpenditure is spending above an appropriation at the legal level of budg
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01221">
 
 Bear City's water utility, an enterprise fund, finds that its costs for treatment chemicals and power rise and fall with the volume of water it treats. Which type of budget is best suited to controlling these costs?
 
@@ -91,7 +91,7 @@ $$
 
 A positive result is a planned surplus and is credited. A negative result is a planned deficit and is debited.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01222">
 
 Grizzly County records its general fund budget, which includes an expected transfer in from a special revenue fund and an authorized transfer out to the debt service fund. Which of the following budgetary accounts normally has a debit balance?
 
@@ -120,7 +120,7 @@ Cr. Budgetary Fund Balance[bud] 200,000
 
 None of these accounts records a real transaction. Estimated Revenues is a plan, not cash collected, and Appropriations is authority to spend, not spending. Actual revenues and expenditures are recorded separately as they occur.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01223">
 
 Bear City's general fund had fund balance of \$1,000,000 at January 1, Year 2. The city recorded a Year 2 budget with estimated revenues of \$5,000,000 and appropriations of \$4,800,000. During Year 2, actual revenues were \$5,100,000 and actual expenditures were \$4,750,000. There were no other financing sources or uses and no encumbrances. What amount should Bear City report as fund balance in its December 31, Year 2, general fund balance sheet?
 
@@ -149,7 +149,7 @@ Cr. Appropriations[bud] 3,500,000
 Cr. Estimated Other Financing Uses[bud] 100,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01224">
 
 Grizzly County's board adopts the following general fund budget for Year 2:
 
@@ -205,7 +205,7 @@ If a question asks for the entry to "record the final budget," check whether it 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01225">
 
 Polar Township's original general fund budget had estimated revenues of \$8,000,000 and appropriations of \$7,700,000. Midyear, the township board lowered estimated revenues by \$100,000 and raised appropriations by \$250,000. What entry should Polar Township record for the amendment?
 
@@ -243,7 +243,7 @@ Cr. Appropriations (Police)[bud] 80,000
 
 Both departments' final budgets reflect the transfer, so the police department's spending is measured against its higher appropriation and the parks department's against its lower one.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01226">
 
 Grizzly County's legal level of budgetary control for its general fund is the department. Midyear, the county's managers propose four changes to the budget, each of which leaves total appropriations unchanged. Which change requires approval by the county board?
 
@@ -260,7 +260,7 @@ The legal level of budgetary control is the level at which spending cannot excee
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01227">
 
 During Year 2, the Bear City council made three changes to its general fund budget: it moved \$150,000 of appropriations from the streets department to the police department, raised the fire department's appropriation by \$60,000, and raised estimated revenues by \$40,000 for a new inspection fee. What amount should Bear City debit to Budgetary Fund Balance in recording these changes?
 
@@ -347,7 +347,7 @@ Cr. Vouchers Payable[l] 42,500
 
 No other entry is needed for the \$2,500 difference. It simply uses \$2,500 more of the available appropriation than was set aside.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01228">
 
 Bear City's legal level of budgetary control is the department. For Year 2, the public works department's original appropriation was \$2,400,000, and the council later amended it to \$2,500,000. During the year, the department:
 
@@ -397,7 +397,7 @@ Cr. Encumbrances[bud] 16,000
 
 In the end the order has used \$24,600 of the appropriation, the actual cost of what arrived, and the other \$15,400 of the \$40,000 first set aside is free to spend.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01229">
 
 Grizzly County's general fund issued a purchase order for 200 laptops at an estimated \$1,100 each. During Year 2, 120 laptops arrived with invoices totaling \$129,600, and the other 80 were still on order at December 31, Year 2. What amount should the county report as outstanding encumbrances for this order at December 31, Year 2?
 
@@ -414,7 +414,7 @@ The order was encumbered at 200 × \$1,100 = \$220,000. When 120 laptops arrived
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01230">
 
 Bear City's parks department had a final appropriation of \$600,000 for Year 2. During the year it spent \$380,000 on items that were not encumbered. It also issued a \$90,000 purchase order for playground equipment. Equipment estimated at \$50,000 arrived with an invoice of \$52,000, and the city then canceled the rest of the order. What amount of the parks department's appropriation remained available at the end of Year 2?
 
@@ -457,7 +457,7 @@ Cr. Contracts Payable (Retained Percentage)[l] 50,000
 
 After the billing, \$1,500,000 remains encumbered, the city has \$500,000 of expenditures, and it owes the contractor \$50,000 of retainage.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01231">
 
 In Year 2, Grizzly County signed a \$4,500,000 contract to build a library, accounted for in a capital projects fund, and encumbered the full amount. By December 31, Year 2, the contractor had submitted progress billings of \$1,800,000. The county paid the billings less 5% retainage, which it will pay when the library is finished and accepted. What amounts should the capital projects fund report as expenditures for Year 2 and as outstanding encumbrances at December 31, Year 2, respectively?
 
@@ -490,7 +490,7 @@ Cr. Estimated Revenues[bud] 5,150,000
 
 Actual revenues and expenditures are closed separately to fund balance, as in any fund.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01232">
 
 Grizzly County's general fund budget for Year 2 had estimated revenues of \$7,800,000 and original appropriations of \$7,200,000. Midyear, the board raised appropriations by \$300,000. Actual expenditures for Year 2 were \$7,350,000, and \$60,000 of purchase orders were open at year-end. In the entry to close the budgetary accounts at year-end, what amount should the county debit to Appropriations?
 
@@ -523,7 +523,7 @@ Outstanding encumbrances do not appear as expenditures in the GAAP-basis stateme
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01233">
 
 At December 31, Year 2, Bear City's general fund has the following purchase orders and contracts open. Appropriations lapse at year-end, and the city intends to honor all of them in Year 3.
 
@@ -548,7 +548,7 @@ GASB 54 has no separate category for encumbrances. An encumbered amount is repor
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01234">
 
 Bear City's general fund budget treats encumbrances outstanding at year-end as expenditures. For Year 2, the general fund's GAAP-basis expenditures were \$6,300,000, and purchase orders of \$200,000 were outstanding at December 31, Year 2. No encumbrances were outstanding at the beginning of the year. What amounts should Bear City report as actual expenditures in its budgetary comparison schedule and in its statement of revenues, expenditures, and changes in fund balances, respectively?
 
@@ -581,7 +581,7 @@ Cr. Fund Balance (Unassigned)[e] 500,000
 
 If \$30,000 of purchase orders payable from ordinary general fund resources are open at year-end, the city then moves \$30,000 from unassigned to assigned fund balance, as in Step 5 of the worked example below. Total fund balance rises by \$500,000: \$470,000 in unassigned and \$30,000 in assigned. The budgetary accounts play no part, because their closing entry only reverses the budget.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01235">
 
 Grizzly County's general fund reports revenues of \$8,200,000, expenditures of \$7,900,000, and a transfer out to the debt service fund of \$250,000 for Year 2. Before closing, Budgetary Fund Balance has a credit balance of \$120,000, the planned surplus. At December 31, Year 2, purchase orders of \$40,000, payable from general fund resources with no other constraints, are open; appropriations lapse, and the county intends to honor the orders in Year 3. By what amount does unassigned fund balance increase as a result of the year-end entries?
 
@@ -670,7 +670,7 @@ Dr. Fund Balance (Assigned)[e] 45,000
 Cr. Fund Balance (Unassigned)[e] 45,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01236">
 
 At December 31, Year 2, Grizzly County's general fund has an open purchase order for computer equipment estimated at \$52,000. Appropriations lapse at year-end, and the county intends to honor the order, so it re-establishes the encumbrance against its Year 3 appropriations. The equipment arrives in February, Year 3, with an invoice of \$53,500. What amounts should the county report as GAAP-basis expenditures for the equipment for Year 2 and Year 3, respectively?
 
@@ -711,7 +711,7 @@ When you work a budget or encumbrance problem, ask three questions. Is this a bu
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01237">
 
 Bear City prepares several budgets each year. Which of the following does the city record in its general fund ledger through budgetary integration?
 
@@ -728,7 +728,7 @@ Budgetary integration builds the legally adopted annual operating budget, usuall
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01238">
 
 Polar Township recorded an original general fund budget for Year 2 with estimated revenues of \$9,000,000, appropriations of \$8,600,000, and an estimated transfer out to the debt service fund of \$200,000. Midyear, the township board amended the budget to raise estimated revenues by \$300,000 and appropriations by \$450,000, and to add an estimated transfer in of \$100,000 from a special revenue fund. After the amendment is recorded, what is the balance in Budgetary Fund Balance?
 
@@ -754,7 +754,7 @@ The balance is a credit of \$200,000 - \$50,000 = \$150,000, the final planned s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01239">
 
 At December 31, Year 2, Bear City's general fund has the following items, all payable from general fund resources with no other constraints. Appropriations lapse at year-end, and the city intends to honor its open orders and contracts in Year 3.
 
@@ -779,7 +779,7 @@ A liability arises when goods or services are received, not when they are ordere
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01240">
 
 Polar Township's final general fund budget for Year 2 included estimated revenues of \$5,600,000, an estimated transfer in of \$200,000, appropriations of \$5,700,000, and an estimated transfer out of \$300,000. Actual revenues for Year 2 were \$5,750,000. In the entry to close the budgetary accounts at December 31, Year 2, should Polar Township debit or credit Budgetary Fund Balance, and by what amount, respectively?
 
@@ -805,7 +805,7 @@ Cr. Budgetary Fund Balance[bud] 200,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01241">
 
 At December 31, Year 2, Bear City's public works department had an open \$70,000 purchase order for a street sweeper. Appropriations lapse at year-end, and the city intends to honor the order, so it re-established the encumbrance against the department's Year 3 appropriation of \$3,000,000. In March, Year 3, the sweeper arrived with an invoice of \$72,000. The department's other Year 3 expenditures were \$2,600,000, and purchase orders of \$50,000 issued in Year 3 were still open at December 31, Year 3. What amount of the department's Year 3 appropriation remained available at the end of Year 3?
 
@@ -822,7 +822,7 @@ Because Year 2 appropriations lapsed, the open order was closed at the end of Ye
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01242">
 
 During Year 2, Bear City's general fund recorded the following events, among others. Which one reduces the total fund balance reported in the general fund's balance sheet?
 

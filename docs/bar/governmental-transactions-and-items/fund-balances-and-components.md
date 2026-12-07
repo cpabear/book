@@ -34,7 +34,7 @@ Nonspendable fund balance includes amounts that are **not in spendable form**, s
 
 Nonspendable does not mean "never spent." It means not spendable now. When inventory is used or a prepaid item expires, the constraint goes away.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01082">
 
 At December 31, Year 2, Polar County's General Fund reports the following assets, among others:
 
@@ -66,7 +66,7 @@ Nonspendable fund balance covers amounts not in spendable form (inventory, prepa
 
 Restricted fund balance carries constraints that the government cannot remove on its own. They come from **outside parties** (creditors through debt covenants, grantors, contributors, or the laws of other governments) or from **constitutional provisions or enabling legislation**. Enabling legislation is a law the government itself passes that both authorizes a revenue (such as a tax) and legally requires it to be used for a specific purpose that outsiders can enforce.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01083">
 
 Bear City's council is its highest level of decision-making authority. At December 31, Year 2, the fund balances of the city's governmental funds include the following amounts:
 
@@ -96,7 +96,7 @@ Restricted fund balance carries constraints the government cannot remove on its 
 
 Committed fund balance is constrained by **formal action** (an ordinance or resolution) of the government's highest level of decision-making authority, typically the city council or county board. Only the same body, through the same type of action, can remove or change the commitment. The action must be taken **before year-end**, although the exact amount may be determined after year-end.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01084">
 
 Bear City's council is its highest level of decision-making authority. At December 31, Year 2, the general fund's balance includes the following amounts:
 
@@ -131,7 +131,7 @@ Assigned fund balance reflects the government's **intent** to use resources for 
 
 In governmental funds other than the General Fund, assigned also serves as the residual: whatever is not nonspendable, restricted, or committed is assigned to the purpose of that fund.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01085">
 
 Panda Township's general fund reports total fund balance of \$3,000,000 at June 30, Year 2. The township board is its highest level of decision-making authority. The fund balance relates to the following items, among others:
 
@@ -168,7 +168,7 @@ Only the **General Fund** reports a **positive** unassigned fund balance. Anothe
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01086">
 
 Polar County's library special revenue fund held resources restricted, committed, and assigned to library operations. During Year 2, its library expenditures exceeded all of those resources, leaving the fund with a deficit fund balance of \$25,000 at December 31, Year 2. The county's General Fund reports unassigned fund balance of \$1,400,000. How should Polar report the \$25,000 deficit in the library fund's balance sheet?
 
@@ -196,7 +196,7 @@ When an expenditure qualifies for more than one classification, which resources 
 
 A government may adopt a different policy, for example spending unassigned before assigned. If an exam question states a policy, follow it; if it does not, assume restricted first and then the GASB 54 default. Either way, the policy is disclosed in the notes.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01087">
 
 At January 1, Year 2, Bear City's general fund holds the following amounts for park improvements, along with \$900,000 of unassigned fund balance:
 
@@ -241,7 +241,7 @@ Other resources may also flow into the fund, such as investment earnings or tran
 
 The test is not passed once and forgotten. If a government no longer expects a substantial portion of the fund's inflows to come from restricted or committed revenue sources, for example because the dedicated grant program that financed it has ended, it stops reporting the fund as a special revenue fund and reports the fund's remaining resources in the general fund. The resources keep their constraints when they move: unspent grant money that the grant agreement still restricts becomes restricted fund balance of the general fund.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01088">
 
 Bear City's council, its highest level of decision-making authority, wants to report the city's parks department in a special revenue fund. Under which of the following circumstances may the city do so?
 
@@ -258,7 +258,7 @@ A special revenue fund accounts for the proceeds of specific revenue sources tha
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01089">
 
 Grizzly County's emergency services fund, a special revenue fund, has been financed mainly by an annual federal grant restricted to emergency services. The grant program ended in Year 2, and the county expects the fund's future inflows to come only from general fund transfers that the finance director assigns to emergency services. At December 31, Year 2, the fund holds \$400,000 of unspent grant money that the grant agreement still restricts to emergency services. How should Grizzly report the \$400,000 in its December 31, Year 2, balance sheet?
 
@@ -289,7 +289,7 @@ Many governments keep a "rainy day" amount for emergencies or revenue shortfalls
 
 The last row is the one candidates miss. A stabilization amount that is only informally earmarked, or whose conditions for use are routine, is **not** assigned. It stays in unassigned fund balance. GASB 54 gives an example of a routine condition: an arrangement that lets the government use the money to offset an anticipated revenue shortfall does not qualify as committed, even if the governing body created it by ordinance, because budget shortfalls can be expected to occur routinely. By contrast, a specific condition that is not expected to recur routinely, such as a declared emergency, can support a commitment.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01090">
 
 Bear City's council, its highest level of decision-making authority, adopted an ordinance that sets aside \$1,000,000 of general fund balance as a budget stabilization amount. The ordinance allows the council to use the money in any year in which budgeted revenues fall short of budgeted expenditures. No outside party, constitutional provision, or enabling legislation requires the set-aside. How should Bear City classify the \$1,000,000 in its general fund balance sheet?
 
@@ -320,7 +320,7 @@ The notes also explain how the government classifies fund balance. GASB 54 requi
 - For stabilization arrangements, even those reported as unassigned, the authority that established them, the requirements for additions, the conditions for spending, and the balance if the statements do not show it.
 - Significant encumbrances, along with the government's other significant commitments, and the purpose of each major special revenue fund.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01091">
 
 At June 30, Year 2, Grizzly County's general fund reports total fund balance of \$6,000,000. The county board is its highest level of decision-making authority. The fund balance relates to the following items, among others:
 
@@ -346,7 +346,7 @@ Unassigned fund balance is the residual: \$6,000,000 - \$200,000 nonspendable - 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01092">
 
 Bear City's council, its highest level of decision-making authority, commits fund balance by ordinance, and the finance director assigns amounts under authority the council delegated. Which of the following must Bear City disclose about its fund balance in the notes to its financial statements?
 
@@ -397,7 +397,7 @@ Dr. Fund Balance (Unassigned)[e] 75,000
 Cr. Fund Balance (Nonspendable)[e] 75,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01093">
 
 At January 1, Year 2, Bear City's General Fund balance of \$1,500,000 was entirely unassigned. The council is the city's highest level of decision-making authority. During Year 2:
 
@@ -438,7 +438,7 @@ Cr. Fund Balance (Unassigned)[e] 135,000
 
 If supplies had risen instead, the entry would debit unassigned and credit nonspendable for the increase. Like every reclassification, these entries leave total fund balance unchanged.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01094">
 
 Polar County's general fund began Year 2 with nonspendable fund balance of \$80,000 for supplies inventory (consumption method) and committed fund balance of \$600,000, set aside by board ordinance for a new fire station. During Year 2, the county spent \$250,000 of the committed resources on the fire station's design, and supplies on hand at December 31, Year 2, were \$50,000. The county closes revenues, expenditures, and other financing sources and uses to unassigned fund balance and then adjusts the other classifications. The board took no other action during the year. In the year-end entry that adjusts the classifications, what net amount should Polar credit to Fund Balance (Unassigned)?
 
@@ -502,7 +502,7 @@ Committed and assigned fund balance have no counterpart in net position. Constra
 
 Nonspendable fund balance splits between the two. Inventory and prepaid items are nonspendable only because of their form; no outside party restricts them, so they are part of unrestricted net position. The principal of a permanent fund must be kept intact under the terms of a donor or a law, so it is restricted net position, reported as **nonexpendable**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01095">
 
 At December 31, Year 2, Bear City's governmental funds report the following fund balances:
 
@@ -537,7 +537,7 @@ Of the \$1,780,000 of total fund balance, restricted net position is the grant (
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01096">
 
 Kodiak County's board is its highest level of decision-making authority, and it has authorized the finance director to assign fund balance. At December 31, Year 2, the general fund's balance includes the following amounts:
 
@@ -561,7 +561,7 @@ A commitment can be modified or rescinded only by the highest level of decision-
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01097">
 
 Grizzly County's board, its highest level of decision-making authority, adopted the general fund's Year 3 budget in December, Year 2. The budget appropriates \$500,000 of existing fund balance, although budgeted expenditures exceed budgeted revenues by only \$350,000. At December 31, Year 2, the general fund's balance also includes the following amounts:
 
@@ -585,7 +585,7 @@ Using existing fund balance to cover a projected deficit in next year's budget i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01098">
 
 At December 31, Year 2, Bear City's general fund reports total fund balance of \$900,000. The council is its highest level of decision-making authority. The fund balance relates to the following items:
 
@@ -611,7 +611,7 @@ Start with the total and take out the more constrained amounts: \$900,000 - \$10
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01099">
 
 At July 1, Year 2, Panda Township's general fund holds the following amounts for park maintenance, along with \$700,000 of unassigned fund balance:
 
@@ -636,7 +636,7 @@ When a government states its own spending order, that order governs; the GASB 54
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01100">
 
 Polar County's board, its highest level of decision-making authority, adopts an ordinance that sets aside \$2,000,000 of general fund balance, which may be spent only after the governor declares a disaster in the county. No outside party, constitutional provision, or enabling legislation requires the set-aside, and the money had been part of unassigned fund balance. Which of the following entries should Polar record when the board adopts the ordinance?
 
@@ -653,7 +653,7 @@ A stabilization amount is committed when the highest level of decision-making au
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01101">
 
 At December 31, Year 2, Bear City's general fund reports total fund balance of \$8,000,000. The council is its highest level of decision-making authority. The fund balance relates to the following items, among others:
 

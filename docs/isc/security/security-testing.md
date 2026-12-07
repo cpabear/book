@@ -26,7 +26,7 @@ People are the target of most social engineering attacks, so a **security awaren
 | **Phishing simulations** | Fake phishing emails that test whether people recognize and report them |
 | **Metrics** | Completion rates, simulation click rates, reporting rates, and trends over time |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00506">
 
 Panda Industries' security awareness program has every new hire complete an online course in the first week. Accounts payable staff, who can change vendor bank details, also take a module on payment fraud. Panda records who completed each course and their quiz scores, and each quarter it sends all staff a simulated phishing email and reports the click rate to management. Employees who joined three years ago have had no security training since their first week. Which element of an effective program is Panda missing?
 
@@ -53,7 +53,7 @@ To understand how the entity communicates security knowledge, and whether the pr
 4. **Interview personnel** to gauge what they actually know.
 5. **Observe behavior**, such as locked screens, badge use, and clean desks, to see whether practice matches training.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00507">
 
 Illini Entertainment requires every employee to complete security awareness training each year and runs a phishing simulation every quarter. Management asks a CPA whether the program is actually changing how employees respond to phishing emails. Which procedure would provide the most relevant evidence?
 
@@ -82,7 +82,7 @@ Each procedure answers a different question. Inspecting materials tests content,
 
 **Example:** **Bear Co.** holds annual security training but runs no phishing simulations. During a SOC 2® examination, the service auditor finds that 15% of employees did not complete the most recent training cycle. The incomplete training is an operating deviation from Bear Co.'s own training requirement. The absence of any way to test whether employees can spot phishing is a weakness in the program's design that the auditor would evaluate as well.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00508">
 
 All of Grizzly Inc.'s employees take the same annual online security course, and this year every employee finished it. Grizzly's quarterly phishing simulations, sent to all staff, show the click rate falling from 18% to 4% during the year. In the same year, two accounts payable clerks paid fake invoices after receiving emails that appeared to come from a long-time supplier announcing new bank details. Which deficiency in the training program do these facts most likely point to?
 
@@ -99,7 +99,7 @@ A training program can look healthy on its overall metrics and still miss the ri
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00509">
 
 In Kodiak Corp.'s SOC 2® Type 2 examination, the service auditor evaluates Kodiak's security awareness program. Kodiak's policy requires every employee to complete security training each year, and the auditor finds that 9 of 60 sampled employees did not complete the Year 2 training. The auditor also finds that Kodiak runs no phishing simulations and has no other way to test whether employees can recognize phishing. How should the auditor classify the incomplete training and the lack of any test of employees, respectively?
 
@@ -124,7 +124,7 @@ So before relying on a completion rate, the CPA tests the population. The CPA ob
 
 **Example:** **Polar Inc.**'s training system reports that 285 of 300 enrolled people completed this year's course, or 95%. HR's roster shows 310 active employees, and the policy also covers 20 contractors on procurement's list. All 300 enrolled people are current employees. Measured against the 330 people required to be trained, completion is 285 ÷ 330, or about 86%, and 30 people, including every contractor, were never enrolled at all.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00510">
 
 Kodiak Corp.'s policy requires all employees and contractors to complete security awareness training each year. Its training system reports that 441 of 460 enrolled users completed this year's course, or about 96%. HR's roster lists 480 active employees, and vendor management lists 40 contractors covered by the policy. A CPA compares the lists and finds that all 460 enrolled users are on HR's roster and that no contractor is enrolled. How many of the people the policy requires to be trained did not complete the training?
 
@@ -169,7 +169,7 @@ Organizations rate severity with their own scales. A typical scheme rates a find
 
 **Example:** Testing at **Polar Inc.** finds that its intrusion detection system has not received new threat signatures in six months. The write-up reads: *Condition:* IDS signatures are six months out of date. *Criteria:* Policy requires monthly signature updates. *Cause:* The administrator responsible left the company and the task was never reassigned. *Effect:* The IDS may miss attacks that use recently discovered techniques. *Rating:* High. *Recommendation:* Assign the task to a role rather than a person, and automate signature updates with alerts on failure.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00511">
 
 A CPA testing Bear Co.'s access controls drafts a finding for a security assessment report. The finding states that 4 of 25 sampled employees who left Bear during the year kept access to its customer database for more than 30 days, that Bear's policy requires access to be removed within one business day, and that HR does not notify IT when employees leave. The next sentence reads: "Former employees could read or export customer data after they leave, increasing the risk of data theft." Which element of the finding does this sentence state?
 
@@ -192,7 +192,7 @@ A recommendation should fix the **cause** of a finding, not just its condition. 
 
 Management decides what to do. Its response to each finding (the action it will take, who owns it, and a target date) is usually recorded beside the finding, and open items are tracked until they are fixed or the risk is formally accepted.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00512">
 
 A CPA testing Panda Industries' network controls finds that 6 of 25 sampled firewall rule changes were made without the security manager's approval that policy requires. Every network engineer can change firewall rules directly, and the ticketing system where approvals are recorded is not connected to the firewall, so approval is a step the engineers must remember to seek. Which recommendation best addresses the cause of the finding?
 
@@ -209,7 +209,7 @@ A finding's recommendation should address its cause. Here the condition (unappro
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00513">
 
 A CPA's security assessment report for Grizzly Inc. includes a finding, rated medium, that the laptops Grizzly's sales staff carry are not encrypted, and recommends encrypting them. Management responds that it will not encrypt the laptops this year because the sales team will switch to company tablets next year, and the CIO formally accepts the risk in writing. How should the finding be handled?
 
@@ -234,7 +234,7 @@ Likelihood depends on the facts around the weakness, including other controls. A
 
 **Example:** **Bear Co.** scores likelihood and impact from 1 to 5 and rates a product of 1 to 4 as low, 5 to 9 as medium, 10 to 16 as high, and 20 to 25 as critical. Default passwords on a payroll server that can be reached from the internet score 4 for likelihood and 5 for impact, a product of 20: critical. The same default passwords on an isolated lab server holding test data score 2 and 2, a product of 4: low.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00514">
 
 Grizzly Inc.'s security assessment reports score likelihood and impact on a scale of 1 to 5, multiply the two scores, and rate a product of 1 to 4 as low, 5 to 9 as medium, 10 to 16 as high, and 20 to 25 as critical. A CPA finds that an internal file server holding customer contracts has received no security patches for a year. The CPA scores likelihood at 3, because the server cannot be reached from the internet, and impact at 4. What rating should the finding carry?
 
@@ -261,7 +261,7 @@ When a retest fails, the finding stays open, with a note that the earlier fix di
 
 **Example:** **Kingfisher Industries** reports that it fixed a finding about unapproved firewall changes by routing every change through an approval workflow on July 1. Its internal auditors select 15 changes made after July 1, find an approval recorded before each, and close the finding.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00515">
 
 A CPA's security assessment report for Panda Industries found that 12 of its 40 servers were missing critical security patches, because administrators installed patches by hand whenever they had time. Management responded that it installed the 12 missing patches in August and, in September, deployed a tool that applies patches automatically to every server. In a follow-up in December, which evidence would best support closing the finding?
 
@@ -311,7 +311,7 @@ A walkthrough shows how a procedure works and whether a control has been impleme
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00516">
 
 In a SOC 2® Type 2 examination covering January 1 through December 31, Year 1, the service auditor walks through Kingfisher Industries' procedure for removing the system access of employees who leave. For one employee who left in March, the auditor traces HR's notice to the IT ticket and confirms that access was removed the same day, as the policy requires. What additional evidence does the auditor need to conclude that the control operated effectively throughout Year 1?
 
@@ -328,7 +328,7 @@ A walkthrough confirms the auditor's understanding of a procedure, shows that th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00517">
 
 Bear Co.'s change management policy, last updated four years ago, requires a change advisory board to approve every production change at its weekly meeting. In a walkthrough, a CPA traces a recent change and finds that a second engineer approved it in the code repository instead. The engineers explain that the board was replaced by peer approval in the repository two years ago, and the CIO shows the CPA her written approval of the new process at the time. What does the difference between practice and policy most likely indicate, and what should the CPA recommend, respectively?
 
@@ -351,7 +351,7 @@ An IT risk management policy usually requires four things: a risk assessment on 
 
 A walkthrough of this process starts from something that should have set it in motion. The CPA picks a recent significant change and traces it: was it assessed, rated, given an owner and a response, approved at the right level, and recorded in the register? An annual assessment completed on schedule can still miss the point if a major system that went live since then never reached the register. The same approach works for the other areas the blueprint names: trace one new hire from offer to first system access for human resources, and one person's training record against the policy's deadline for training and education.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00518">
 
 Bear Co.'s IT risk management policy requires an annual risk assessment, a separate assessment before any new system that processes customer data goes live, and the CIO's approval to accept any risk rated high. In a walkthrough of the process, a CPA makes the following observations. Which observation should the CPA document as a difference between practice and policy?
 
@@ -368,7 +368,7 @@ A walkthrough compares what the entity actually does with what its documented po
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00519">
 
 Polar Inc.'s IT risk management policy requires an annual risk assessment and a separate assessment whenever Polar adds a major vendor or acquires a business. A CPA plans a walkthrough to learn whether the process actually responds to significant changes. Polar completed its annual assessment in March and acquired Kodiak Corp. in August. Which procedure best serves that purpose?
 
@@ -395,7 +395,7 @@ To learn whether everything in the system is supported, start from the system an
 
 **Example:** A CPA walking through **Grizzly Inc.**'s access procedures selects a departure from HR's list and finds the account disabled the next day, as policy requires. She then selects five accounts from the general ledger system's list of active users and finds one belonging to a consultant whose engagement ended four months ago. The consultant was never in the HR system, so no departure notice was ever sent.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00520">
 
 Bear Co.'s policy requires IT to disable a departing employee's access within one business day after the employee's last day. A CPA wants to select instances that will show whether the procedure catches every departure, including any that IT never heard about. Which population should the CPA select from?
 
@@ -412,7 +412,7 @@ To test whether a procedure responds to every event that should set it off, the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00521">
 
 A CPA walking through Polar Inc.'s access procedures wants to learn whether its accounting system has accounts that no current, authorized person owns, such as accounts for consultants who were never entered in the HR system. Which procedure is best suited to finding them?
 
@@ -445,7 +445,7 @@ The Trust Services Criteria point to both kinds of testing. A point of focus for
 
 **Example:** **Polar Inc.**'s policy requires monthly vulnerability scans and remediation of critical findings within 15 days. The service auditor inspects the scan reports and finds that two monthly scans were skipped during a tool migration and that one critical finding stayed open for 60 days with no documented risk acceptance. Both are operating deviations: the policy is suitably designed, but it did not operate as described.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00522">
 
 Polar Inc.'s policy requires an annual penetration test of the systems within the scope of its SOC 2® examination, with high-risk findings fixed within 30 days. The service auditor inspects the latest test report. Which of the following facts about the test should most concern the auditor?
 
@@ -462,7 +462,7 @@ When a CPA uses an entity's penetration test as evidence, the CPA asks four ques
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00523">
 
 Panda Industries hires an outside firm to learn whether an employee with ordinary access could reach payroll data the employee is not authorized to see. Panda gives the testers a standard user account and a network diagram, but not the source code or system designs, and asks them to try to exploit any weaknesses they find. Which type of test is this?
 
@@ -487,7 +487,7 @@ Three details decide most cases. First, the evidence of a fix is a rescan that n
 
 **Example:** **Kodiak Corp.**'s policy requires critical findings to be fixed within 15 days. Of its four critical findings for the year, one was confirmed fixed by a rescan after 9 days, one after 22 days, one was still open at year-end 30 days after it was first reported, with no risk acceptance, and one was formally accepted by the CIO on day 10. The CPA reports two deviations: the finding fixed in 22 days and the finding still open past its deadline.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00524">
 
 Polar Inc.'s policy requires critical scan findings to be fixed within 15 days after the scan that first reports them. Polar confirms each fix with a rescan. In Polar's SOC 2® Type 2 examination covering Year 1, the service auditor examines the six critical findings of the year:
 
@@ -515,7 +515,7 @@ The service auditor measures each finding from the scan that first reported it t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00525">
 
 In Grizzly Inc.'s SOC 2® Type 2 examination, the service auditor tests Grizzly's remediation control, which requires high-risk scan findings to be fixed within 30 days unless the CISO formally accepts the risk in writing within that time. A high-risk finding was first reported on April 1 and has not been fixed. On May 20, after the service auditor asked about it, the CISO signed a formal acceptance of the risk. How should the service auditor treat the finding?
 
@@ -552,7 +552,7 @@ In a SOC 2® engagement, the service auditor evaluates whether the service organ
 
 CC1 through CC5 restate COSO's 17 internal control principles. CC6 through CC9 are **supplemental criteria** that add security-specific detail; the [Planning and Performing SOC Engagements](../soc-engagements/planning-and-performing-soc-engagements.md) chapter explains this structure.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00526">
 
 Polar Inc.'s SOC 2® examination addresses only the security category. The service auditor learns that when Polar retires laptops and server drives that held customer data, it puts them in the office's ordinary trash without wiping or destroying them. Under which series of the common criteria should the service auditor evaluate this finding?
 
@@ -571,9 +571,9 @@ The common criteria apply in every SOC 2® engagement. CC1 through CC5 restate C
 
 ### Design Deficiencies and Operating Deviations {/* #design-deficiencies-and-operating-deviations */}
 
-Each finding against these criteria is either a **design deficiency**, where a needed control is missing or would not meet the criterion even if performed perfectly (a password policy that allows 4-character passwords, or no test environment, so changes reach production untested under CC8.1), or an **operating deviation**, where a suitably designed control was not performed as designed during the period (a quarterly access review skipped during staff turnover, or a monitoring tool left offline for three weeks under CC7.2). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell them apart, how a deviation is investigated, and how the result reaches the report, and its [security case](../soc-engagements/evaluating-soc-2-controls.md#case-3-security) follows late removals of access under CC6.2 from the sample to a qualified opinion.
+Each finding against these criteria is either a **design deficiency**, where a needed control is missing or would not meet the criterion even if performed perfectly (a password policy that allows 4-character passwords, or no test environment, so changes reach production untested under CC8.1), or an **operating deviation**, where a suitably designed control was not performed as designed during the period (a quarterly access review skipped during staff turnover, or a monitoring tool left offline for three weeks under CC7.2). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell them apart, how a deviation is investigated, and how the result reaches the report, and its [security case](../soc-engagements/soc-2-control-cases.md#case-3-security) follows late removals of access under CC6.2 from the sample to a qualified opinion.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00527">
 
 In Bear Co.'s SOC 2® Type 2 examination covering security, the service auditor reports four findings. Which one is an operating deviation rather than a design deficiency?
 
@@ -607,7 +607,7 @@ The service auditor evaluates each finding against the specific criterion it aff
 
 Neighboring criteria are easy to confuse. CC6.2 asks whether each user should have credentials at all, while CC6.3 asks what each user's access allows. CC6.1 covers the access architecture inside the system, while CC6.6 covers the boundary with the outside world and CC6.7 covers information on its way out.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00528">
 
 Bear Co. provides payroll services. In Bear's SOC 2® Type 2 examination covering security, the service auditor learns that Bear's support staff send payroll reports to client companies as unencrypted email attachments over the internet. Bear's firewall, sign-in controls, and anti-malware software all operate as described. Under which criterion should the service auditor evaluate this finding?
 
@@ -640,11 +640,11 @@ The service auditor maps each finding to the specific criterion it affects. Payr
 
 ## Practice Questions {/* #practice-questions */}
 
-1. **Kingfisher Industries** runs quarterly phishing simulations. For a year, the click rate has stayed at 22%, even though employees who click must complete extra training. Management asks the CPA to evaluate the program. What should the CPA look into, and what might the CPA recommend?
+1. {/* #PRB-ISC-00059 */} **Kingfisher Industries** runs quarterly phishing simulations. For a year, the click rate has stayed at 22%, even though employees who click must complete extra training. Management asks the CPA to evaluate the program. What should the CPA look into, and what might the CPA recommend?
 
-2. **Illini Entertainment** is in a SOC 2® Type 2 examination. Its policy says department managers review user access every quarter. Of 25 sampled reviews, 6 were completed 45 days late and 2 have no evidence of being done at all. How should the auditor classify these findings?
+2. {/* #PRB-ISC-00060 */} **Illini Entertainment** is in a SOC 2® Type 2 examination. Its policy says department managers review user access every quarter. Of 25 sampled reviews, 6 were completed 45 days late and 2 have no evidence of being done at all. How should the auditor classify these findings?
 
-3. A new IT security manager at **Bear Co.** walks through the employee termination process. Policy requires system access to be removed within 24 hours of termination. HR notifies IT by ordinary email; there is no workflow, no tracking, and no check that access was actually removed. What kind of deficiency is this, and why?
+3. {/* #PRB-ISC-00061 */} A new IT security manager at **Bear Co.** walks through the employee termination process. Policy requires system access to be removed within 24 hours of termination. HR notifies IT by ordinary email; there is no workflow, no tracking, and no check that access was actually removed. What kind of deficiency is this, and why?
 
 :::tip[Answers]
 
@@ -660,7 +660,7 @@ The service auditor maps each finding to the specific criterion it affects. Payr
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00529">
 
 Panda Industries' annual security awareness course was written four years ago and has not changed since. Every employee completes it each year, and Panda's quarterly phishing simulations, which copy the tactics the course describes, show click rates of about 3%. When the security team adds a simulation that copies a recent attack, a convincing message written with AI that appears to come from Panda's CEO, 31% of employees click. Which deficiency in the program do these results most likely point to?
 
@@ -677,7 +677,7 @@ A program can look healthy on familiar metrics and still miss current threats. P
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00530">
 
 In Grizzly Inc.'s SOC 2® examination covering security, the service auditor evaluates Grizzly's security awareness training program, through which Grizzly explains its security policies to personnel and models the behavior it expects of them. Under which series of the common criteria does the program primarily fall?
 
@@ -694,7 +694,7 @@ In SOC 2® terms, a security awareness training program is part of how the entit
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00531">
 
 A CPA is drafting a security assessment report on Kodiak Corp.'s access controls. The testing covered the general ledger and treasury systems against Kodiak's access control policy; at management's request, the HR system was not tested. How should the report deal with the HR system?
 
@@ -711,7 +711,7 @@ A security assessment report opens with an executive summary, then sets out its 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00532">
 
 Illini Entertainment's policy says that no new hire may receive system access until his or her background check is complete. A CPA is walking through the onboarding procedure. Which step compares the observed practice with the documented requirement?
 
@@ -728,7 +728,7 @@ A walkthrough reads the documented requirement, observes or traces the procedure
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00533">
 
 In Kodiak Corp.'s SOC 2® Type 2 examination covering security, the service auditor walks through the quarterly user access review. Each department manager receives a list of the system's users in his or her department and confirms or removes each one. The auditor traces one manager's review for the second quarter and finds it completed on time, with two removals. The auditor also learns that IT administrator accounts and accounts used by programs belong to no department, so they appear on no manager's list. How should the auditor classify this gap?
 
@@ -745,7 +745,7 @@ A walkthrough shows how a procedure works and can reveal design problems, even t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00534">
 
 Bear Co.'s SOC 2® examination covers its customer payroll portal and the systems that support it. To support its controls over outside threats, Bear gives the service auditor the report of its annual penetration test, performed last month by qualified testers from an independent firm. The testers began with nothing beyond public information, and the test covered Bear's corporate website and email system but not the payroll portal. What should the service auditor conclude about the report as evidence for the portal's controls?
 
@@ -762,7 +762,7 @@ When a CPA uses an entity's penetration test as evidence, four questions apply: 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00535">
 
 Kingfisher Industries hires an outside firm each year to perform a penetration test of the systems within the scope of its SOC 2® examination, and management reviews the results. Under the Trust Services Criteria, the penetration test is an example of which kind of activity?
 
@@ -779,7 +779,7 @@ The Trust Services Criteria point to both kinds of technical testing. Vulnerabil
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00536">
 
 In Bear Co.'s SOC 2® examination covering security, the service auditor learns that Bear sends its customers' payroll data to a cloud-based tax filing provider. Bear has never assessed the provider's security controls or obtained its SOC 2® report. Under which series of the common criteria should the service auditor evaluate this finding?
 

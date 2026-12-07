@@ -22,7 +22,7 @@ A **primary government** is a state government, a general-purpose local governme
 
 A special-purpose government that fails one of these tests, for example a school district whose budget must be approved by the city, is not a primary government. It is likely a component unit of the government it depends on.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01022">
 
 Each of the following special-purpose districts is legally separate, with the right to sue and be sued in its own name. Unless stated otherwise, each can adopt its budget, levy taxes, and issue debt without another government's approval. Which of them is a primary government?
 
@@ -47,7 +47,7 @@ An organization that is not legally separate is part of the primary government t
 
 For example, Bear City creates a Recreation Commission whose five members the mayor appoints. The commission runs the city's pools and summer programs and charges user fees, but the city charter gives it no power to sue or be sued, or to own property, in its own name. The commission is part of Bear City, and its activities are reported in the city's own funds, such as the general fund or an enterprise fund.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01023">
 
 The mayor of Bear City appoints the five members of the Bear City Harbor Commission, which operates the city's marina and pays its costs from slip rental fees. The city charter that created the commission does not give it the power to sue or be sued in its own name or to own property in its own name; those powers rest with the city. The commission adopts its own budget, which the council does not review. How should Bear City report the commission?
 
@@ -90,7 +90,7 @@ flowchart TD
     D -->|No| N["Not a component unit<br/>(disclose if a related<br/>organization)"]
 ```
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01024">
 
 The Bear City School District is a legally separate entity whose board is elected by the city's voters. The district cannot adopt its budget or levy its property tax without the approval of the Bear City council, and city law obligates Bear City to fund any deficit the district incurs. The district serves the public and repays its bonds from its own property tax levy. How should Bear City report the school district?
 
@@ -107,7 +107,7 @@ Work through the criteria in order. The district is legally separate, but it is 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01025">
 
 Bear City has relationships with four legally separate organizations. Which of them is a component unit of Bear City?
 
@@ -142,7 +142,7 @@ A **financial benefit or burden** relationship exists if the primary government 
 
 For example, Bear City appoints five of the seven members of the board of the Bear City Parking Authority. The council cannot remove them at will, review the authority's budget, or approve its parking rates, but state law sends any surplus the authority earns to the city's general fund. The city cannot impose its will, but its right to the surplus is a financial benefit, so the city is financially accountable for the authority, which is a component unit.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01026">
 
 Bear City appoints five of the seven members of the board of the Bear City Water Authority, a legally separate organization that serves the public and repays its revenue bonds from water charges. Bear City is not obligated for the authority's debt and has no right to its resources. Which of the following facts, if true, would make Bear City financially accountable for the authority?
 
@@ -159,7 +159,7 @@ Appointing a voting majority makes a primary government financially accountable 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01027">
 
 Bear City appoints four of the seven members of the board of the Bear City Convention Center Authority, a legally separate organization, and can remove them only for cause. The authority sets its own rates and budget without city approval, serves the public, and repays its own bonds from convention center revenues. State law requires the authority to pay any annual surplus to the city's general fund; last year it paid \$400,000. How should Bear City report the authority?
 
@@ -206,7 +206,7 @@ flowchart TD
     Q4 -->|No| DP["Discretely presented"]
 ```
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01028">
 
 Each of the following legally separate organizations is a component unit of Bear City. Which of them should Bear City report as a blended component unit?
 
@@ -223,7 +223,7 @@ A component unit is blended only when it is, in substance, part of the primary g
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01029">
 
 Grizzly County's Building Authority is a legally separate organization that the county reports as a blended component unit. The Authority's own financial statements include a general fund, a debt service fund, and a capital projects fund. How should Grizzly County report the Authority's general fund in its governmental fund statements?
 
@@ -274,9 +274,9 @@ Discretely presented component units appear **only** in the government-wide stat
 | **Discretely presented component unit** | Separate columns and rows | Not included |
 | **Fiduciary component unit** | Not included | Reported in the fiduciary fund statements |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01030">
 
-Grizzly County has three discretely presented component units: a hospital authority and an airport authority, both of which are major, and a library foundation, which is nonmajor. Grizzly determines that separate columns for its major component units would not reduce the readability of its government-wide statements. Under GASB 103, how should Grizzly present the component units in its government-wide statement of net position?
+Grizzly County has three discretely presented component units: a hospital authority and an airport authority, both of which are major, and a library foundation, which is nonmajor. Grizzly determines that separate columns for its major component units would not reduce the readability of its government-wide statements. How should Grizzly present the component units in its government-wide statement of net position?
 
 - [o] A column for each major component unit and one column for the nonmajor unit
   > Each major component unit gets its own column when that does not reduce readability, and nonmajor component units are aggregated in a single column.
@@ -291,9 +291,9 @@ Under GASB 103, each major component unit is presented separately in the governm
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01031">
 
-Grizzly County has several discretely presented component units. One is a small water authority whose assets, liabilities, revenues, and expenses are each less than 3% of the totals for all of the county's component units. The county guarantees all of the authority's bonds, which the authority repays from water charges, and the county has concluded that this financial burden is significant. Separate columns for major component units would not reduce the readability of the county's government-wide statements. Under GASB Statement No. 103, how should the county present the water authority in its government-wide statement of net position?
+Grizzly County has several discretely presented component units. One is a small water authority whose assets, liabilities, revenues, and expenses are each less than 3% of the totals for all of the county's component units. The county guarantees all of the authority's bonds, which the authority repays from water charges, and the county has concluded that this financial burden is significant. Separate columns for major component units would not reduce the readability of the county's government-wide statements. How should the county present the water authority in its government-wide statement of net position?
 
 - In the nonmajor column, because it falls below the 10% and 5% thresholds
   > The 10% and 5% tests decide which funds are major. Whether a component unit is major is a judgment about its relationship to the primary government, not a size test.
@@ -318,7 +318,7 @@ A **discretely presented** component unit sits outside the primary government's 
 
 For example, Bear City pays a \$2,000,000 operating subsidy to its discretely presented Transit Authority and lends it \$500,000. In the government-wide statement of activities, the city reports the \$2,000,000 as an expense of the primary government, and the authority reports \$2,000,000 of revenue in its own rows. The loan is not an expense: the primary government's column of the statement of net position shows a \$500,000 receivable from component units, and the authority's column shows the payable.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01032">
 
 During the year, Bear City's general fund paid a \$1,200,000 operating subsidy to the Bear City Housing Authority, a discretely presented component unit, and lent the authority \$300,000, to be repaid over three years. The authority paid the city \$100,000 for police patrols at its housing complexes. What total amount should the primary government report as expenses for the subsidy and the loan in its government-wide statement of activities?
 
@@ -335,7 +335,7 @@ Resource flows between a primary government and its discretely presented compone
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01033">
 
 At June 30, Year 2, Grizzly County's general fund has a \$400,000 receivable from the Grizzly County Airport Authority, a discretely presented component unit, and a \$250,000 receivable from the Grizzly County Building Authority, a blended component unit whose funds are reported as governmental funds of the county. How should the two receivables be reported in the governmental activities column of the county's government-wide statement of net position, respectively?
 
@@ -366,7 +366,7 @@ Not every organization with ties to the government is a component unit:
 
 Related organizations are a favorite distractor. The primary government appoints the board, so the organization looks like a component unit, but the government can neither impose its will nor faces a financial benefit or burden. It is disclosed, not included.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01034">
 
 Bear City and Grizzly County created the Bear Valley Water Authority, a legally separate organization. Each government appoints three of the authority's six board members, and neither can control the authority's decisions alone. Each government must fund half of any operating deficit, and each is entitled to half of the authority's net resources if it is dissolved. How should Bear City report the authority?
 
@@ -391,7 +391,7 @@ The measurement works like the equity method in business accounting. The governm
 
 For example, Bear City pays \$4,000,000 for a 40% equity interest in the Bear Valley Landfill Authority, a joint venture. In the first year the authority's net position increases by \$1,000,000, and it distributes \$250,000 to the city. The city reports its investment at \$4,000,000 + (40% × \$1,000,000) - \$250,000 = \$4,150,000. The notes describe the joint venture, the city's ongoing financial interest or responsibility, and where the joint venture's own financial statements can be obtained.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01035">
 
 On January 1, Year 1, Grizzly County paid \$6,000,000 for a 30% equity interest in the Grizzly Regional Water Authority, a joint venture. The authority's net position increased by \$2,000,000 in Year 1 and by \$1,000,000 in Year 2. The authority distributed \$300,000 to the county in Year 1 and \$150,000 in Year 2. At December 31, Year 2, an appraiser estimates the fair value of the county's interest at \$7,000,000. What amount should Grizzly County report as its investment in the joint venture in its December 31, Year 2, government-wide statement of net position?
 
@@ -447,7 +447,7 @@ Work through component unit questions in order: (1) Is the organization legally 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01036">
 
 The Bear City Parks Foundation is a legally separate, tax-exempt organization. Its board is elected by the foundation's own members; Bear City appoints none of them and is not financially accountable for the foundation. The foundation's resources are used almost entirely to improve Bear City's parks, Bear City can access most of those resources, and they are significant to the city. How should Bear City report the foundation?
 
@@ -470,7 +470,7 @@ GASB 39 applies the "misleading to exclude" test to legally separate, tax-exempt
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01037">
 
 Grizzly County created the Grizzly County Housing Authority, a legally separate organization. The county commission serves as the authority's board, and county staff manage the authority's day-to-day operations. The authority serves low-income residents of the county and repays its bonds from rents and federal subsidies. How should Grizzly County report the authority?
 
@@ -487,9 +487,9 @@ The authority is legally separate, so it is analyzed as a potential component un
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01038">
 
-The Bear City Library Foundation is a legally separate, tax-exempt organization whose board is elected by its own members; Bear City appoints none of them. The foundation's resources are used almost entirely to buy books and equipment for the city's libraries, the city can access most of those resources, and they are significant to the city. The foundation makes large grants to the city each year, which the library system depends on. Bear City has several other discretely presented component units, and separate columns for major component units would not reduce the readability of its statements. Under GASB Statement No. 103, how should Bear City present the foundation in its government-wide statement of net position?
+The Bear City Library Foundation is a legally separate, tax-exempt organization whose board is elected by its own members; Bear City appoints none of them. The foundation's resources are used almost entirely to buy books and equipment for the city's libraries, the city can access most of those resources, and they are significant to the city. The foundation makes large grants to the city each year, which the library system depends on. Bear City has several other discretely presented component units, and separate columns for major component units would not reduce the readability of its statements. How should Bear City present the foundation in its government-wide statement of net position?
 
 - In the governmental activities column, as a blended unit
   > An organization that meets the GASB 39 criteria is discretely presented, even though it exists to benefit the primary government.
@@ -504,7 +504,7 @@ Two sections combine here. Under GASB 39, the foundation is a component unit bec
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01039">
 
 The Bear City Hospital Authority is a discretely presented component unit of Bear City. Where should the authority's expenses and program revenues appear in Bear City's government-wide statement of activities?
 
@@ -521,7 +521,7 @@ Discretely presented component units appear only in the government-wide statemen
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01040">
 
 Bear City's reporting entity includes the Bear City Building Authority, a blended component unit; the Bear City Airport Authority, a discretely presented component unit; and the Bear City Employees' Pension Plan, a fiduciary component unit administered through a qualifying trust. Which of them are reported in Bear City's fund financial statements, including its fiduciary fund statements?
 
@@ -538,7 +538,7 @@ The three kinds of component units are reported in different places. A blended c
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01041">
 
 Grizzly County's reporting entity includes the following bonds at December 31, Year 2:
 
@@ -564,7 +564,7 @@ Blended component units are reported as part of the primary government, so the B
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-01042">
 
 Bear City, Grizzly County, and two neighboring towns created the Bear Valley Emergency Radio Authority, a legally separate organization that runs a shared emergency radio network. Each of the four governments appoints two of the authority's eight board members. The authority is financed entirely by a state 911 surcharge on telephone bills, and the participants have no equity interest in it, no obligation to fund its deficits or debt, and no right to its resources. How should Bear City report its participation in the authority?
 

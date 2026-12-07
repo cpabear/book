@@ -16,7 +16,7 @@ Most venture capital funds are organized as a **limited partnership** or as an *
 - A clean split between active managers and passive investors
 - Flexible allocations of profits among the partners
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00884">
 
 Kodiak Ventures is being organized to pool money from 40 individual investors, all U.S. citizens, and invest it in startups. Its sponsors want the fund's income taxed only once. They want the managers to run the fund while the investors stay passive and risk no more than they invest, and they want the managers to receive a larger share of profits than their own capital would earn. Which structure best fits these goals?
 
@@ -47,18 +47,18 @@ The management fee is separately stated too, and that matters to individual inve
 
 > **Example:** Kodiak Ventures LP sells stock it has held for three years at a \$4,000,000 gain and pays its manager a \$1,000,000 fee. It distributes nothing. Derek, a 10% limited partner, reports a \$400,000 long-term capital gain. His \$100,000 share of the fee appears on his K-1 but gives him no deduction.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00885">
 
 Kodiak Ventures LP, a venture capital fund, sells stock of a portfolio company it has held for four years, for a \$10,000,000 long-term capital gain; the stock is not qualified small business stock. The fund also pays a \$2,000,000 management fee to its manager, an affiliate of the general partner. It makes no distributions during the year. Sarah, an individual, is a limited partner who is allocated 5% of every item. What amounts of long-term capital gain and deductible management fee does Sarah report for the year, respectively?
 
 - \$0; \$0
   > This waits for a distribution. A partner reports her share of the partnership's items in the year the partnership earns them, whether or not it distributes cash.
 - \$400,000; \$0
-  > This nets the fee against the gain at the fund level, as if both were part of ordinary business income. A venture fund's gain and its investment expenses are separately stated.
+  > This nets the fee against the gain at the fund level, as if both were part of ordinary business income: 5% × (\$10,000,000 - \$2,000,000) = \$400,000. A venture fund's gain and its investment expenses are separately stated, so the fee cannot reduce the gain.
 - [o] \$500,000; \$0
   > Sarah reports 5% of the \$10,000,000 gain as a long-term capital gain. Her \$100,000 share of the fee is an investment expense, which an individual cannot deduct.
 - \$500,000; \$100,000
-  > This deducts Sarah's share of the fee as if it were a business expense. A fund that invests is not in a trade or business, and individuals' investment expenses are not deductible.
+  > This deducts Sarah's share of the fee, 5% × \$2,000,000 = \$100,000, as if it were a business expense. A fund that invests is not in a trade or business, and individuals' investment expenses are not deductible.
 
 The fund is a partnership, so it pays no tax, and Sarah reports 5% of each item in the year the fund earns it, distribution or not. The \$10,000,000 gain keeps its character, so she reports a \$500,000 long-term capital gain. The management fee is a separately stated §212 investment expense; for an individual it would be a miscellaneous itemized deduction, which is permanently eliminated, so her \$100,000 share is not deductible and does not reduce the gain.
 
@@ -74,9 +74,9 @@ The startup that receives venture money is usually a **C corporation**, very oft
 - Accept institutional, foreign, and tax-exempt investors without passing taxable business income through to them
 - Qualify for the **qualified small business stock (QSBS)** exclusion of §1202, if its requirements are met. For stock acquired after July 4, 2025, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) allows a 50% exclusion after 3 years, 75% after 4 years, and 100% after 5 years, and it raised the per-company gain cap to \$15 million and the gross assets test to \$75 million (both indexed for inflation after 2026: \$15.48 million and \$77.39 million for 2027).
 
-Stock acquired before July 5, 2025, keeps the earlier rule: it must be held **more than 5 years** to qualify for any exclusion, and stock acquired after September 27, 2010, then gets a 100% exclusion. Any part of the gain that is not excluded is long-term capital gain taxed at a maximum rate of 28%.
+Stock acquired before July 5, 2025, keeps the earlier rule: it must be held **more than 5 years** to qualify for any exclusion, and stock acquired after September 27, 2010, then gets a 100% exclusion. Gain left in income only because the exclusion is 50% or 75% (stock acquired after July 4, 2025, and held three or four years) is taxed at a maximum rate of 28%. Gain above the per-company cap is taxed as regular long-term capital gain, at rates of up to 20%.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00886">
 
 On September 2, 2025, Sarah buys newly issued common stock of Cub Robotics Inc. for \$1,000,000. The stock meets every requirement for qualified small business stock under §1202. On October 15, 2029, she sells it for \$9,000,000. What amount of the \$8,000,000 gain must Sarah include in gross income?
 
@@ -85,7 +85,7 @@ On September 2, 2025, Sarah buys newly issued common stock of Cub Robotics Inc. 
 - [o] \$2,000,000
   > Stock acquired after July 4, 2025, and held at least 4 years qualifies for a 75% exclusion, so 25% of the \$8,000,000 gain, or \$2,000,000, is included.
 - \$4,000,000
-  > This applies the 50% exclusion for stock held at least 3 years. Sarah held the stock for more than 4 years, which raises the exclusion to 75%.
+  > This applies the 50% exclusion for stock held at least 3 years and includes 50% × \$8,000,000 = \$4,000,000. Sarah held the stock for more than 4 years, which raises the exclusion to 75%.
 - \$8,000,000
   > This applies the rule for stock acquired before July 5, 2025, which allows no exclusion unless the stock is held more than 5 years. Sarah bought after July 4, 2025.
 
@@ -107,7 +107,7 @@ The excluded gain on each company's stock is also capped at the greater of a dol
 
 > **Example:** In 2016, Derek paid \$2,000,000 for newly issued shares of Cub Robotics Inc. that qualify as QSBS. In 2026 he sells them for \$32,000,000, a \$30,000,000 gain. His cap is the greater of \$10,000,000 or 10 × \$2,000,000 = \$20,000,000, so he excludes \$20,000,000 and includes the other \$10,000,000 in gross income.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00887">
 
 Each of the following investors buys stock after July 4, 2025, and plans to hold it for more than five years. Each issuing company is a domestic corporation whose gross assets have never exceeded \$40 million. Which investor holds qualified small business stock?
 
@@ -124,16 +124,16 @@ Qualified small business stock must be stock of a C corporation, acquired at ori
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00888">
 
 In 2015, Sarah paid \$1,200,000 for newly issued common stock of Cub Robotics Inc., a C corporation whose gross assets were \$30 million at the time. The stock is qualified small business stock, and Sarah has never sold any other Cub stock. In 2026 she sells all of it for \$21,200,000. What amount of her gain must Sarah include in gross income?
 
 - \$5,000,000
-  > This applies the \$15 million dollar cap, which covers only stock acquired after July 4, 2025. For Sarah's stock, the dollar cap is \$10 million.
+  > This applies the \$15 million dollar cap, which covers only stock acquired after July 4, 2025: \$20,000,000 - \$15,000,000 = \$5,000,000. For Sarah's stock, the dollar cap is \$10 million.
 - [o] \$8,000,000
   > The cap is the greater of \$10,000,000 or 10 × \$1,200,000 = \$12,000,000, so \$12,000,000 of the \$20,000,000 gain is excluded and \$8,000,000 is included.
 - \$10,000,000
-  > This applies the \$10 million dollar cap alone. The cap is the greater of that amount or 10 times Sarah's basis, which is \$12,000,000.
+  > This applies the \$10 million dollar cap alone: \$20,000,000 - \$10,000,000 = \$10,000,000. The cap is the greater of that amount or 10 times Sarah's basis, which is \$12,000,000.
 - \$20,000,000
   > This denies the exclusion because the gain exceeds the cap. The cap limits how much gain is excluded; gain up to the cap is still excluded.
 
@@ -147,7 +147,7 @@ Sarah's gain is \$21,200,000 - \$1,200,000 = \$20,000,000. She bought the stock 
 
 An S corporation is usually a poor fit for venture capital because it cannot have ineligible shareholders (such as the fund itself, if it is a partnership, or a corporate investor), more than 100 shareholders, or more than one class of stock. Venture deals almost always involve a partnership investor and preferred stock, so the election would terminate.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00889">
 
 Cub Robotics Inc. is a calendar-year S corporation owned by its three founders, all U.S. citizens. On June 1, 2027, it sells convertible preferred stock to Kodiak Ventures LP, a venture capital fund organized as a limited partnership. What is the effect on Cub Robotics' S election?
 
@@ -168,7 +168,7 @@ An S corporation may have only eligible shareholders and one class of stock. The
 
 An LLC taxed as a partnership can work at an early stage, but it becomes less attractive once investors want preferred equity, standardized exit terms, or corporate-style stock options. Tax-exempt and foreign investors also generally avoid partnerships that run operating businesses, because the business income would flow through to them.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00890">
 
 Cub Robotics is being formed to build warehouse robots. Its first outside investors will be a university endowment that is exempt from federal income tax and a foreign pension fund, and both want convertible preferred stock. Cub expects operating losses for several years and plans to grant stock options to its employees. Which structure best fits Cub Robotics?
 
@@ -218,16 +218,16 @@ When a question mentions venture capital, match the investors to the structure: 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00891">
 
 On March 1, 2022, Derek buys newly issued common stock of Cub Robotics Inc. for \$1,000,000. The stock meets every requirement for qualified small business stock under §1202 except, possibly, the holding period. On June 1, 2026, he sells it for \$5,000,000. What amount of the \$4,000,000 gain may Derek exclude from gross income?
 
 - [o] \$0
   > Derek acquired the stock before July 5, 2025, so he must hold it more than 5 years for any exclusion. He held it just over 4 years.
 - \$2,000,000
-  > This applies the 50% exclusion after 3 years, which is available only for stock acquired after July 4, 2025.
+  > This applies the 50% exclusion after 3 years (50% × \$4,000,000 = \$2,000,000), which is available only for stock acquired after July 4, 2025.
 - \$3,000,000
-  > This applies the 75% exclusion after 4 years, which is available only for stock acquired after July 4, 2025.
+  > This applies the 75% exclusion after 4 years (75% × \$4,000,000 = \$3,000,000), which is available only for stock acquired after July 4, 2025.
 - \$4,000,000
   > This gives the full exclusion that stock acquired before July 5, 2025, earns only after more than 5 years.
 
@@ -235,7 +235,7 @@ The OBBBA's tiered exclusion (50% after 3 years, 75% after 4, and 100% after 5) 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00892">
 
 In 2018, Kodiak Ventures LP, a venture capital fund taxed as a partnership, bought newly issued common stock of Cub Robotics Inc. for \$2,000,000. The stock meets every requirement for qualified small business stock. In 2026 the fund sells it for \$12,000,000 and allocates the \$10,000,000 gain to its partners in proportion to their interests. Three of the partners are Sarah, an individual who has held a 10% interest since 2017; Polar Inc., a C corporation that has held a 20% interest since 2017; and Marcus, an individual who bought a 5% interest from another partner in 2022. What total amount of gain do Sarah, Polar, and Marcus exclude from gross income?
 
@@ -252,7 +252,7 @@ The fund is a partnership, so the gain passes through to the partners and keeps 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00893">
 
 Cub Robotics Inc. is an S corporation owned by its three founders, all U.S. citizens. It needs to raise money and wants to keep its S election. Which of the following sales of stock lets it do so?
 
@@ -269,7 +269,7 @@ An S corporation may have no more than 100 shareholders, only eligible sharehold
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00894">
 
 Ursa University, a private university exempt under Section 501(c)(3), earns the following items from its endowment's investments. None of the investments is debt-financed, and the university does not make or sell robots itself. Which item is unrelated business taxable income to the university?
 
@@ -282,6 +282,6 @@ Ursa University, a private university exempt under Section 501(c)(3), earns the 
 - [o] Its share of the income of an LLC taxed as a partnership that sells robots
   > The LLC's business income passes through to its members, and making robots is unrelated to the university's exempt purpose, so the university's share is unrelated business taxable income.
 
-An exempt organization's investment income (dividends, interest, and gains on investment property) is generally excluded from unrelated business taxable income unless the investment is debt-financed. A partnership's items keep their character when they pass through, so the university's share of Kodiak Ventures' gain on portfolio stock is still an excluded gain. But when a partnership or LLC runs a business, the business income passes through too, and a business unrelated to the university's exempt purpose produces unrelated business taxable income. That is why tax-exempt investors prefer that the companies they back be C corporations, which keep business income at the corporate level.
+Unrelated business taxable income is income from a trade or business that an exempt organization regularly carries on and that is not substantially related to its exempt purpose. An exempt organization's investment income (dividends, interest, and gains on investment property) is generally excluded from it unless the investment is debt-financed. A partnership's items keep their character when they pass through, so the university's share of Kodiak Ventures' gain on portfolio stock is still an excluded gain. But when a partnership or LLC runs a business, the business income passes through too, and a business unrelated to the university's exempt purpose produces unrelated business taxable income. That is why tax-exempt investors prefer that the companies they back be C corporations, which keep business income at the corporate level.
 
 </MultipleChoice>

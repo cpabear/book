@@ -23,7 +23,7 @@ The DRP is usually a component of the BCP: the continuity plan says which busine
 
 When evaluating either plan, ask whether it covers all critical functions and systems, assigns specific people to specific recovery tasks, includes a communication protocol for employees, customers, and regulators, and is updated when systems or personnel change. Above all, ask whether it has been **tested**. Tests range from a tabletop exercise (walking through a scenario in a meeting) to a simulation, to a parallel test (bringing up the recovery site while production keeps running), to a full interruption test (actually switching over). A plan that has never been tested gives false comfort, and exam scenarios often feature a well-written plan that fails the first time it is used.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00058">
 
 Bear Co. plans to test the disaster recovery plan for its order processing system this quarter. Management wants evidence that the recovery site can actually run the system with current data, but customer orders must keep flowing through the production system throughout the test. Which type of test best meets both goals?
 
@@ -40,7 +40,7 @@ Disaster recovery tests trade realism against disruption. A tabletop exercise an
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00059">
 
 Grizzly Inc. is preparing a business continuity plan and a disaster recovery plan for its sales operations. Which item belongs in the business continuity plan rather than in the disaster recovery plan?
 
@@ -70,7 +70,7 @@ A DRP also says **where** processing will resume if the primary site is lost. Th
 
 The site must match the recovery objectives set in the business impact analysis, covered below: a system that must be back within 4 hours cannot rely on a cold site.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00060">
 
 Kodiak Corp.'s business impact analysis sets a recovery time objective of 4 hours for its billing system, which runs on virtual servers that can be copied to another location. Management wants the lowest-cost recovery arrangement that still meets the objective. Which arrangement best fits?
 
@@ -101,7 +101,7 @@ The UPS and the generator work as a pair. The generator needs time to start, and
 
 **Example:** **Bear Co.**'s server room has a UPS that can carry its load for 15 minutes and a generator that starts within 30 seconds. When utility power fails for six hours, the UPS carries the servers for the first 30 seconds and the generator for the rest. Without the generator, the servers would go down after 15 minutes; without the UPS, they would go down the moment the power failed.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00061">
 
 Kodiak Corp.'s data center loses utility power two or three times a year, usually for several hours, and its billing servers must keep running through each outage without interruption. Which arrangement meets that need?
 
@@ -136,7 +136,7 @@ The objectives are to minimize downtime through quick failover, to protect again
 
 Mirroring and replication are not substitutes for backups. They copy everything, including mistakes: if a user deletes a table or ransomware encrypts files, the damage is copied to the mirror too. Only a backup taken before the event lets the organization go back in time.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00062">
 
 Grizzly Inc. mirrors its accounting database to a second data center in real time and takes a full backup every night at 11 p.m. At 3 p.m. on Tuesday, an administrator's script mistakenly deletes the accounts payable invoice table. What is the best way for Grizzly to recover the deleted data?
 
@@ -153,7 +153,7 @@ Mirroring and replication protect against the loss of a disk, a server, or a who
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00063">
 
 Kodiak Corp. copies its order database to a secondary data center 1,500 miles away. To keep order entry fast, each change is sent to the secondary site shortly after it is saved at the primary, and transactions do not wait for the secondary to confirm it. Which technique is Kodiak using, and what is its main drawback, respectively?
 
@@ -186,7 +186,7 @@ Mirroring can also happen inside a single server. A **redundant array of indepen
 
 Two cautions follow. While a failed disk is being replaced and rebuilt, a RAID 5 array has no protection left, so a second failure before the rebuild finishes loses the data; this is one reason large arrays often use RAID 6. And RAID is a form of mirroring, so it is not a backup either: a deleted table or an encrypted file is deleted or encrypted on every disk of the array at once.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00064">
 
 Panda Industries builds a storage array for its accounting database from six 2 TB disks and configures it as RAID 6. How much usable space does the array provide, and how many disks can fail at the same time without losing data, respectively?
 
@@ -203,7 +203,7 @@ RAID 5 and RAID 6 stripe data across all the disks and add parity: one disk's wo
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00065">
 
 One disk in Grizzly Inc.'s four-disk RAID 5 array fails on Monday, and the replacement disk arrives on Thursday. Which statement describes the array from Monday to Thursday?
 
@@ -250,7 +250,7 @@ Recovery objectives drive the backup and recovery design. With an RPO of 1 hour,
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00066">
 
 Polar Inc.'s business impact analysis sets a recovery time objective (RTO) of 8 hours and a maximum tolerable downtime of 72 hours for its order processing system. Its disaster recovery plan relies on a leased facility that has servers and network connections in place, but Polar's staff must install its applications there and restore its latest backups, which takes about two days. What type of recovery site is this, and does it meet the RTO, respectively?
 
@@ -267,7 +267,7 @@ A hot site has current systems and data and takes over in minutes to hours; a wa
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00067">
 
 Polar Inc.'s business impact analysis lists these recovery objectives:
 
@@ -314,7 +314,7 @@ Only time inside the agreed service time counts. If an SLA covers business hours
 
 Two related measures describe reliability. **Mean time between failures (MTBF)** is the average time a system runs between failures (higher is better). **Mean time to repair (MTTR)** is the average time to restore it after a failure (lower is better).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00068">
 
 Grizzly Inc.'s service level agreement with its payroll software provider sets the agreed service time as 8 a.m. to 6 p.m., Monday through Friday. During a four-week period with 20 business days, the system was unavailable for a total of 5 hours, in two outages, during those hours. It was also unavailable for 15 hours on a Sunday for scheduled maintenance. What was the system's availability for the period?
 
@@ -345,7 +345,7 @@ The formula shows the two ways to raise availability. Fewer failures raise the M
 
 This figure describes how reliable a system is over time. Whether a provider met its SLA in a given month is still measured as shown above, from the downtime that fell within the agreed service time.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00069">
 
 Polar Inc.'s payroll server runs an average of 950 hours between failures, and each failure takes an average of 50 hours to repair, mostly while waiting for parts. Using these averages, what is the server's availability?
 
@@ -362,7 +362,7 @@ Availability from reliability measures is MTBF ÷ (MTBF + MTTR). Polar's server 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00070">
 
 Kodiak Corp.'s warehouse system runs an average of 490 hours between failures and takes an average of 10 hours to repair, for availability of 98%. IT can fund one of four projects. Which project would raise the system's availability the most?
 
@@ -402,7 +402,7 @@ The difference is easiest to see over a week. Suppose **Polar Inc.** takes a ful
 
 If the system fails on Thursday morning, the incremental approach requires restoring Sunday's full backup and then Monday's, Tuesday's, and Wednesday's incrementals, in order. The differential approach requires only Sunday's full backup and Wednesday's differential.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00071">
 
 Bear Co. takes a full backup of its general ledger database every Saturday night and an incremental backup every other night. The database is corrupted on Wednesday afternoon. Which backups must Bear restore to recover the data as of Tuesday night?
 
@@ -419,7 +419,7 @@ An incremental backup copies only what changed since the last backup of any type
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00072">
 
 Polar Inc.'s accounting database holds 400 GB of data. Polar takes a full backup every Sunday night and a differential backup every other night. Users change 10 GB of data on Monday, 6 GB on Tuesday, and 8 GB on Wednesday, each day in records not changed earlier in the week, and the database stays at 400 GB. How much data does Wednesday night's differential backup copy?
 
@@ -448,7 +448,7 @@ Choosing a backup type is only part of the design. When evaluating a backup stra
 
 **Example:** **Illini Security** states an RPO of 1 hour for its billing system but backs it up once a day. The backup strategy is not designed to meet the objective, so this is a design deficiency, however reliably the daily backup runs.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00073">
 
 Panda Industries' business impact analysis sets a recovery point objective of 4 hours and a recovery time objective of 12 hours for its billing system. IT takes a full backup every night at midnight, encrypts it, and copies it to cloud storage in another region. A test restore last quarter took 6 hours. Which change is needed for the backup strategy to meet the objectives?
 
@@ -475,7 +475,7 @@ A widely used rule of thumb, the **3-2-1 rule**, calls for at least **three** co
 
 **Example:** **Polar Inc.** keeps 14 daily backups, 5 weekly backups, and 12 monthly backups. Data that was corrupted 20 days ago and is noticed today cannot come from any daily backup, since all 14 were taken after the corruption began, but a weekly backup taken before it can restore the data. The work entered since that backup must then be entered again.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00074">
 
 Grizzly Inc.'s accounting database runs on disks in its headquarters data center. Grizzly is comparing four backup designs. Which design meets the 3-2-1 rule?
 
@@ -492,7 +492,7 @@ The 3-2-1 rule calls for at least three copies of the data, on at least two type
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00075">
 
 Panda Industries keeps backups of its inventory database on this schedule:
 
@@ -529,9 +529,9 @@ When a SOC 2® engagement includes the availability category, the service audito
 | **A1.2** | The entity puts in place and maintains environmental protections, software, data backup processes, and recovery infrastructure, including offsite backups and alternate processing sites |
 | **A1.3** | The entity tests its recovery plan procedures, including whether backup data is complete and can be restored |
 
-Most of the controls in this chapter map to A1.2 (backups, replication, and recovery sites) and A1.3 (recovery testing); A1.1 adds the monitoring of capacity. As in every SOC 2® category, a DRP that ignores the failure of the primary cloud provider, or backups kept in the same location as production, is a **design deficiency**, while a required quarterly recovery test that was not performed is an **operating deviation**. [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and its [availability case](../soc-engagements/evaluating-soc-2-controls.md#case-2-availability) works through a skipped restore test.
+Most of the controls in this chapter map to A1.2 (backups, replication, and recovery sites) and A1.3 (recovery testing); A1.1 adds the monitoring of capacity. As in every SOC 2® category, a DRP that ignores the failure of the primary cloud provider, or backups kept in the same location as production, is a **design deficiency**, while a required quarterly recovery test that was not performed is an **operating deviation**. [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and the [availability case](../soc-engagements/soc-2-control-cases.md#case-2-availability) in SOC 2® Control Cases works through a skipped restore test.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00076">
 
 A service auditor is performing a SOC 2® Type 2 examination of Kodiak Corp.'s hosting service that includes the availability category. Kodiak's system description commits to restoring customer data with no more than 24 hours of loss. Which finding is a deviation in the operation of a control rather than a deficiency in its design?
 
@@ -565,11 +565,11 @@ In a SOC 2® engagement, a design deficiency means a control is missing or would
 
 ## Practice Questions {/* #practice-questions */}
 
-1. **Bear Co.** takes a full backup every Sunday and differential backups Monday through Saturday. The system crashes on Friday morning. Which backups are needed to restore it?
+1. {/* #PRB-ISC-00008 */} **Bear Co.** takes a full backup every Sunday and differential backups Monday through Saturday. The system crashes on Friday morning. Which backups are needed to restore it?
 
-2. **Bear Co.**'s financial reporting system has an RPO of 2 hours and an RTO of 8 hours. IT takes a full backup every night at midnight and stores it on a separate server in the same building. The DRP has not been tested in two years. Identify **two** deficiencies.
+2. {/* #PRB-ISC-00009 */} **Bear Co.**'s financial reporting system has an RPO of 2 hours and an RTO of 8 hours. IT takes a full backup every night at midnight and stores it on a separate server in the same building. The DRP has not been tested in two years. Identify **two** deficiencies.
 
-3. **Illini Entertainment** receives a SOC 2® Type 2 report from its cloud hosting provider. The provider's DRP requires a recovery test every quarter, but the report shows that only one test was performed during the 12-month period. Is this a design deficiency or an operating deviation?
+3. {/* #PRB-ISC-00010 */} **Illini Entertainment** receives a SOC 2® Type 2 report from its cloud hosting provider. The provider's DRP requires a recovery test every quarter, but the report shows that only one test was performed during the 12-month period. Is this a design deficiency or an operating deviation?
 
 :::tip[Answers]
 
@@ -585,7 +585,7 @@ In a SOC 2® engagement, a design deficiency means a control is missing or would
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00077">
 
 Polar Inc. moved its ERP system from its own servers to a cloud provider last year. Its disaster recovery plan, last revised before the move, still lists the steps for restoring the old servers from tape, though it names the recovery team and says how employees and customers will be told of an outage. Which weakness does this most directly show?
 
@@ -602,7 +602,7 @@ When evaluating a continuity or recovery plan, ask whether it covers all critica
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00078">
 
 Grizzly Inc.'s business impact analysis sets a recovery point objective of zero and a recovery time objective of 15 minutes for its payments system. Grizzly has a second data center 20 miles from the first. Which technique best meets both objectives?
 
@@ -619,7 +619,7 @@ A recovery point objective of zero means no completed transaction may be lost, w
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00079">
 
 Kodiak Corp. is performing a business impact analysis. It has identified its critical business functions and the systems each one depends on. What should it establish for each function before setting recovery time and recovery point objectives?
 
@@ -636,7 +636,7 @@ A business impact analysis moves in order: identify critical functions and their
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00080">
 
 Panda Industries' business impact analysis sets a recovery time objective of 36 hours and a recovery point objective of 4 hours for its sales system. Its disaster recovery plan relies on a warm site, where a test showed that IT can load the system and restore the latest backup within 24 hours. Backups run every night at midnight and are copied to the warm site. Does the design meet the recovery time objective and the recovery point objective, respectively?
 
@@ -653,7 +653,7 @@ Test each objective separately. The recovery time objective concerns how fast th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00081">
 
 Bear Co.'s SLA with its hosting provider covers its order system 24 hours a day. During a 30-day month, the system failed 4 times and was down for a total of 6 hours, and the provider's monthly report shows an average response time of 2 seconds. What were the system's availability for the month and its mean time to repair, respectively?
 
@@ -670,7 +670,7 @@ A 30-day month of round-the-clock service is 720 hours of agreed service time. D
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00082">
 
 Kodiak Corp.'s billing system has a recovery point objective of 15 minutes, and management is also worried about ransomware that encrypts every file it can reach on the network. Which design best addresses both concerns?
 
@@ -687,7 +687,7 @@ No single technique covers both risks. Replication or mirroring keeps a current 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00083">
 
 Each quarter, Panda Industries' IT staff restore a sample of backups to a test server and compare record counts and totals with production. In a SOC 2® examination that includes the availability category, which criterion does this control most directly address?
 

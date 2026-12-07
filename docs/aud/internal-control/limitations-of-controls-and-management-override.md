@@ -24,7 +24,7 @@ Two practical constraints make these limitations worse. **Small entities** often
 
 **Example:** Panda Records, a small owner-managed company, has three people in its accounting department, too few to separate authorization, recordkeeping, and custody completely. To compensate, the owner reviews every bank reconciliation and approves all disbursements over \$500. That review reduces the risk of employee error and theft, but it cannot catch everything, and it introduces a different risk: because the owner is involved in so much, the owner is also in a position to override the controls.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00315">
 
 Grizzly Industries requires one employee to order goods, a second to record their receipt, and a third to approve payment. A purchasing agent and a receiving clerk agree to record deliveries of goods that never arrive from a company the agent secretly owns, and they split the payments. Every control operates exactly as designed, and the scheme goes undetected. Which inherent limitation of internal control does this illustrate?
 
@@ -41,7 +41,7 @@ Segregation of duties works because committing and concealing a fraud requires p
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00316">
 
 Sloth Security, a small company, has two accounting employees, too few to separate authorization, recordkeeping, and custody fully. To compensate, its owner-manager reviews every bank reconciliation and approves every disbursement over \$1,000. Which risk does this compensating control leave unaddressed?
 
@@ -73,7 +73,7 @@ In assessing the effect, the auditor considers whether compensating controls exi
 
 **Example:** Bear Co.'s CFO alone selects the method, chooses the assumptions, and approves the final amount of the warranty liability, with no review by anyone else. The absence of oversight creates an opportunity for management to bias the estimate, so the auditor assesses a higher risk of material misstatement for the **valuation** of the warranty liability.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00317">
 
 In planning the audit of Kodiak Corp., the auditor identifies the following control weaknesses. Which one most likely raises the risk of material misstatement at the financial statement level rather than for specific assertions?
 
@@ -102,7 +102,7 @@ Management override is different from a control deficiency. A deficiency means a
 
 **Example:** Honey Entertainment's CEO tells the controller to record a fictitious sale at year-end so the company meets analysts' expectations. The controller records it even though there is no contract, invoice, or shipment. Revenue controls work properly for every other transaction; management has simply bypassed them for this one.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00318">
 
 Bear Co. is a small nonissuer whose owner-manager has run the business for 20 years with no history of disputes with the auditor. The auditor concludes that the owner has little incentive to manipulate the financial statements, because Bear has no outside lenders or investors. Which of the following is correct about the risk of management override of controls?
 
@@ -119,7 +119,7 @@ AU-C 240 and AS 2401 treat the risk of management override as present in every e
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00319">
 
 Ursa Security's auditor tested the controls over revenue and journal entries during the year and found that they operated effectively, with no exceptions. Ursa's CEO has broad authority over the accounting staff. What should the auditor conclude about the risk of management override of controls?
 
@@ -144,7 +144,7 @@ What separates the two is the purpose, and the way the departure is handled usua
 
 **Example:** A court orders Bear Co. to pay a \$250,000 settlement within two days, but the normal disbursement cycle takes a week. The CFO approves a manual wire transfer outside the usual process, documents the court order and the reason for the exception, and reports it to the audit committee. That is intervention. Had the CFO instead told the accounting staff to leave the settlement out of the year's records and to tell no one, it would be override.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00320">
 
 Which of the following actions by Kodiak Corp.'s management is management intervention rather than management override?
 
@@ -173,7 +173,7 @@ Management may record fictitious or unsupported journal entries, often near the 
 
 **Example:** At the CFO's direction, a Grizzly Industries accountant records a \$2.4 million entry on December 31, debiting accounts receivable and crediting revenue. The entry has no invoice, customer order, or shipping record behind it. Its only purpose is to reach the annual revenue target.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00321">
 
 On December 31, Year 2, at the CFO's direction, a Grizzly Industries accountant records the following entry with no explanation. The \$800,000 had been charged to repairs and maintenance expense during the year for routine repairs.
 
@@ -214,7 +214,7 @@ Bias often shows up as a pattern rather than in a single estimate. Each estimate
 
 **Example:** For three years, Polar Inc.'s controller has chosen useful lives at the top of the acceptable range for every new asset class. Each choice is defensible on its own, but the consistent direction, always toward lower expense, suggests possible management bias.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00322">
 
 Polar Inc.'s auditor finds that each of Polar's significant estimates for Year 2 falls within the auditor's range of reasonable amounts. The allowance for credit losses and the warranty liability are both near the low end of their ranges, the useful lives chosen for new equipment are near the long end, and the write-down of slow-moving inventory is near the small end of its range. What should the auditor conclude?
 
@@ -237,7 +237,7 @@ Management may enter into transactions outside the normal course of business, or
 
 **Example:** In December, Ursa Security sells its headquarters building to an entity controlled by the CEO's brother-in-law, at a price well above market value. The sale produces a large gain that offsets the year's operating losses, and there is no apparent business reason for it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00323">
 
 In the last week of Year 2, Kodiak Corp. sells a parcel of land for \$6 million and records a gain that turns a loss for the year into a small profit. Which of the following facts most strongly suggests that the sale may have been arranged to achieve a reporting result?
 
@@ -262,7 +262,7 @@ Each technique calls for a response aimed at it. Timing manipulation is tested t
 
 **Example:** At the CFO's direction, Grizzly Industries' payables clerk holds \$90,000 of invoices for repairs performed in December, Year 2, and records them as Year 3 expenses. Year 2 pretax income is overstated by \$90,000 and Year 3 pretax income is understated by the same amount. The error reverses over the two years, but each year's financial statements are misstated.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00324">
 
 Polar Inc.'s CFO keeps the Year 2 sales journal open until January 8, Year 3. Goods shipped from January 1 through January 8, Year 3, are recorded as Year 2 sales of \$500,000, and their cost of \$350,000 is recorded as Year 2 cost of goods sold. Polar's usual gross margin on its other sales is 32%. Ignore income taxes. By what amount is Polar's Year 2 pretax income overstated?
 
@@ -279,7 +279,7 @@ Keeping the books open after year-end advances the next year's sales into the cu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00325">
 
 Bear Co. recorded large sales to three distributors in the last week of Year 2. Bear's sales staff were under pressure to meet an annual target, and the auditor suspects that management may have given the distributors unrecorded rights to return any goods they do not resell. Which procedure would best address this risk?
 
@@ -321,7 +321,7 @@ Journal entry testing works best when management cannot predict it. Varying the 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00326">
 
 Using data analytics on all of Grizzly Industries' journal entries for the year, the auditor flags entries for follow-up. Which of the following entries has the most characteristics associated with fraudulent entries?
 
@@ -346,7 +346,7 @@ The population is also wider than the general ledger. AU-C 240 requires the audi
 
 **Example:** Polar Inc.'s auditor rolls the year's journal entry listing forward from the opening trial balance and finds that the activity in the revenue account falls \$410,000 short of the change in its balance. The IT department explains that one batch of manual entries was left out of the export. The auditor obtains the missing batch and adds it to the population before running its selection criteria.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00327">
 
 Before running its selection criteria on Grizzly Industries' journal entries for the year, the auditor wants evidence that the listing of entries exported by Grizzly's IT department is complete. Which procedure provides the best evidence?
 
@@ -363,7 +363,7 @@ Journal entry testing can find an inappropriate entry only if the entry is in th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00328">
 
 Kodiak Corp., a nonissuer, prepares its consolidated financial statements in a spreadsheet. After its subsidiaries' general ledgers are closed, the CFO records a \$1.1 million reclassification and two consolidating adjustments directly in the spreadsheet. None of these entries appears in any general ledger. How should the auditor treat them in testing journal entries and other adjustments?
 
@@ -388,7 +388,7 @@ The retrospective review is not a second look at last year's audit. An estimate 
 
 **Example:** Grizzly Industries' auditor reviews the warranty liability for the past four years. Actual warranty costs exceeded management's estimate every year, by an average of 18%. The consistent shortfall suggests a bias toward understating the liability and overstating income, so the auditor raises the assessed risk for the valuation of the warranty liability and expands substantive testing.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00329">
 
 As part of its audit of Polar Inc.'s Year 2 financial statements, the auditor compares the warranty liability Polar reported at December 31, Year 1, with the warranty claims Polar actually paid during Year 2. What is the main purpose of this procedure?
 
@@ -417,7 +417,7 @@ These three procedures are **required on every audit**. The auditor cannot skip 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00330">
 
 In December, Honey Entertainment records \$5 million of revenue from a consulting contract with a newly formed customer. The customer has no employees and shares an office address with Honey's chief operating officer. After evaluating the transaction, the auditor concludes that it has no apparent business rationale and appears designed to inflate revenue. What should the auditor do?
 
@@ -440,7 +440,7 @@ Evaluating the business rationale takes more than asking management for it. PCAO
 
 **Example:** In December, Panda Industries sells a warehouse with a carrying amount of \$2.5 million for \$4 million, receiving \$200,000 in cash and a \$3.8 million note. The buyer was formed in November and has no other assets. Panda's auditor reads the sale agreement and the board minutes and finds that the board never approved the sale, although Panda's policy requires board approval for any sale of property over \$1 million. The buyer's financial information shows that it could pay the note only by reselling the warehouse. The auditor questions whether the sale, and its \$1.5 million gain, has substance, and raises the matter with those charged with governance.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00331">
 
 In the last week of Year 2, Ursa Security sells an office building with a carrying amount of \$3 million for \$5 million. It receives \$250,000 in cash and a note for the rest from a buyer that was formed a month earlier and has no other assets. The sale turns Ursa's loss for the year into a profit. Which procedure would best help the auditor evaluate whether the sale has economic substance?
 
@@ -467,7 +467,7 @@ The auditor changes the **nature** of procedures by relying more on evidence fro
 
 **Example:** Bear Co. hired a new CEO and CFO this year, and the board has set aggressive growth targets. The auditor judges the risk of override to be elevated. The team increases journal entry testing from 25 entries to 60, moves substantive testing of receivables from interim to year-end, sends confirmations to more customers, and develops independent estimates for every significant estimate instead of only the riskiest ones.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00332">
 
 Bear Co. hired a new CEO and CFO this year, and its board has set aggressive growth targets. The auditor judges the risk of management override to be elevated and plans several changes to the audit. Which of the following changes the nature of the auditor's procedures?
 
@@ -498,7 +498,7 @@ The auditor documents the fraud risk assessment and the response to it, includin
 
 **Example:** Bear Co.'s audit file includes a memo describing the risk of management override and the team's response, the data analytics report showing the journal entry selection criteria and results, a schedule comparing last year's five largest estimates with actual outcomes, and an evaluation of the three significant unusual transactions identified during the year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00333">
 
 Bear Co.'s audit file includes a memo describing the risk of management override, the data analytics report showing the journal entry selection criteria and results, and a schedule comparing the prior year's largest estimates with actual outcomes. Which of the following must the auditor also document about fraud?
 
@@ -533,7 +533,7 @@ The auditor documents the fraud risk assessment and the response to it: the sign
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00334">
 
 Honey Entertainment's controller proposes having a second employee count the cash at each of its 40 concession stands every evening. The added labor would cost about \$200,000 a year, while cash shortages at the stands average \$15,000 a year. Management decides not to adopt the control and accepts the small shortages. Which inherent limitation of internal control does this decision illustrate?
 
@@ -550,7 +550,7 @@ Internal control provides only reasonable assurance, partly because an entity we
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00335">
 
 In planning the audit of Grizzly Industries, the auditor learns that the new CEO has told managers to skip controls that "slow down sales" and has twice overruled the controller on accounting matters. The auditor concludes that the control environment is weak and that the risk of material misstatement is higher at the financial statement level. Which of the following responses is directed at that level?
 
@@ -567,9 +567,9 @@ Limitations in internal control raise the risk of material misstatement at two l
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00336">
 
-In testing the appropriateness of journal entries and other adjustments for Bear Co., a nonissuer, which of the following does AU-C 240 require the auditor to do?
+In testing the appropriateness of journal entries and other adjustments for Bear Co., a nonissuer, which of the following is the auditor required to do?
 
 - Test every manual entry above performance materiality
   > AU-C 240 sets no dollar threshold and does not require testing every entry above any amount. The auditor chooses selection criteria based on the characteristics of fraudulent entries.
@@ -584,7 +584,7 @@ AU-C 240 requires the auditor to understand the financial reporting process and 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00337">
 
 In auditing Kodiak Corp.'s Year 3 financial statements, the auditor compares Kodiak's inventory obsolescence reserves at the end of each of the prior three years with the write-downs that followed. Every year, the write-downs exceeded the reserve, by 20% to 25%. Kodiak developed its Year 3 reserve with the same assumptions. How should the auditor respond?
 
@@ -601,7 +601,7 @@ The retrospective review compares the judgments behind prior-year estimates with
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00338">
 
 Polar Inc.'s auditor assesses the risk of management override as normal: management is long-tenured, the board is active, and there are no unusual pressures to meet targets. Which of the following must the auditor still perform?
 

@@ -30,7 +30,7 @@ P.L. 86-272 is a federal statute that limits a state's power to impose a **net i
 
 > **Example:** Bear Co. is based in Illinois and sends sales representatives into Indiana to solicit orders for the widgets it manufactures. Every order is approved in Illinois and shipped from Illinois. Under P.L. 86-272, Indiana cannot impose its income tax on Bear Co. If Bear Co. also began performing consulting services for Indiana customers, the protection would not cover that activity, and Indiana could tax Bear Co.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00864">
 
 Bear Co. manufactures furniture in Illinois and owns no property in Indiana. Which of the following activities in Indiana would cause Bear Co. to lose the protection of P.L. 86-272 from Indiana's net income tax?
 
@@ -47,7 +47,7 @@ P.L. 86-272 bars a state from imposing a net income tax on a company whose only 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00865">
 
 Polar Co. manufactures kitchen equipment in Illinois. Its only activity in State W is sending salespeople to solicit orders, which are approved in Illinois and shipped from Illinois. Polar has no property or employees based in State W, but its sales to State W customers exceed State W's economic nexus threshold. State W imposes both a corporate net income tax and a tax measured by gross receipts. Which of these taxes may State W impose on Polar Co.?
 
@@ -72,7 +72,7 @@ A state's sales tax applies to retail sales of goods (and some services) deliver
 
 > **Example:** Grizzly Inc. operates in State K, which has a 6% sales and use tax. It buys \$20,000 of office furniture from an out-of-state dealer that has no nexus in State K and charges no tax. Grizzly owes State K \$1,200 of use tax. Had the dealer collected State K's sales tax, Grizzly would owe no use tax.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00866">
 
 Polar Co. operates only in State K, which imposes a 6% sales and use tax. During the current year, it makes the following purchases from sellers outside State K:
 
@@ -117,7 +117,7 @@ Once a state has nexus, the next step is deciding how much income it may tax. Th
 
 > **Example:** Kodiak Inc. is commercially domiciled in Illinois. It owns a Florida rental building, unrelated to its business, that produces \$80,000 of rent, and it earns \$25,000 of interest on investments that are not part of its business. The \$80,000 is **allocated entirely to Florida**, where the property sits, and the \$25,000 is **allocated to Illinois**, its commercial domicile. Neither amount is apportioned.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00867">
 
 Kodiak Inc. is commercially domiciled in State A and does business in States A, B, and C. In addition to its apportionable business income, it has the following nonbusiness income for the current year:
 
@@ -143,7 +143,7 @@ UDITPA allocates nonbusiness income to one state instead of apportioning it. Ren
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00868">
 
 Grizzly Inc. manufactures industrial equipment and sells much of it to customers on installment terms. It also holds several investments that have nothing to do with its business. Under UDITPA, which of the following items of Grizzly's income is apportionable business income?
 
@@ -168,7 +168,7 @@ Property that was never part of the business is different. Gain on land held onl
 
 > **Example:** Bear Co. sells a warehouse in State C that it used for ten years to store its inventory, for a \$600,000 gain. Because the warehouse was used in Bear's business, the gain is business income: it is added to Bear's other business income and apportioned among all the states where Bear files. Had Bear held the building only as a rental investment unrelated to its business, the gain would be nonbusiness income allocated entirely to State C.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00869">
 
 Kodiak Inc. is commercially domiciled in State A and also does business in State B, which follows UDITPA. For the current year, Kodiak has \$2,000,000 of business income from its operations and \$100,000 of nonbusiness dividends. It also sells a manufacturing plant in State B that it had used in its business for 12 years, for a \$500,000 gain. Kodiak's State B apportionment percentage is 30%. What is Kodiak's State B taxable income?
 
@@ -209,7 +209,7 @@ $$
 \text{State business income} = \text{Apportionment \%} \times \text{Total business income}
 $$
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00870">
 
 Polar Co. computes its State X property factor under UDITPA. Its average property values for the current year are:
 
@@ -240,7 +240,7 @@ Assigning sales of goods to the state of delivery leaves a gap when the seller i
 
 > **Example:** Polar Co. ships all of its products from its only factory, in State A. Of its \$10,000,000 of sales, \$3,000,000 are delivered to customers in State A, \$5,000,000 to customers in State B, where Polar has a sales office and files returns, and \$2,000,000 to customers in State C, where Polar's only activity is soliciting orders. P.L. 86-272 protects Polar in State C, so if State A has a throwback rule, those sales are thrown back to State A. Its State A sales factor is (\$3,000,000 + \$2,000,000) ÷ \$10,000,000 = 50%, instead of 30%.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00871">
 
 Bear Co. manufactures equipment at its only factory, in State M, and ships all of its products from there. State M follows UDITPA, including its throwback rule, and apportions business income with an equally weighted three-factor formula. Bear's State M property factor is 60%, and its payroll factor is 70%. Its sales for the current year are:
 
@@ -265,7 +265,7 @@ Sales of goods are assigned to the state of delivery, so State M's numerator sta
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00872">
 
 Grizzly Inc. makes outdoor gear at a factory in State A and also ships from a warehouse it owns in State W. State A follows UDITPA, including its throwback rule. Which of the following sales is included in the numerator of Grizzly's State A sales factor?
 
@@ -288,7 +288,7 @@ Delivery works for goods but not for services, so states assign receipts from se
 
 > **Example:** Panda Industries performs engineering studies from offices in States A and B, and on every engagement 70% of its costs are incurred in State A. This year it earns \$2,000,000, all from customers in State B. Under cost of performance, all \$2,000,000 is in State A's sales numerator and none is in State B's. Under market-based sourcing, all of it is in State B's numerator.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00873">
 
 Kodiak Inc. provides consulting services from offices in State A and State B, and it has nexus in both states. On every engagement, 70% of its costs of performance are incurred in State A. Its consulting receipts for the current year are \$1,000,000: \$400,000 from customers in State A and \$600,000 from customers in State B, each of whom receives the benefit of the services in its own state. What amount of these receipts is included in the numerator of State A's sales factor if State A uses cost of performance and if it uses market-based sourcing, respectively?
 
@@ -309,7 +309,7 @@ Under cost of performance, receipts from an activity performed in more than one 
 
 Most states have moved away from equal weighting. Some **double-weight the sales factor** (counting it twice and dividing by four), and many now use a **single sales factor**, which apportions income using only the sales ratio. A sales-heavy formula shifts tax toward the states where a company's customers are and away from the states where its factories and employees are, which is why states use it to attract in-state investment.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00874">
 
 Bear Co. manufactures equipment in State M, where it keeps most of its property and payroll, and ships its products from State M to customers in many states. It files income tax returns in every state where its customers are located. State M apportions business income using a single sales factor. Bear's data for the current year are:
 
@@ -364,7 +364,7 @@ On the exam, the steps are usually:
 4. **Apportion** the business income using the state's formula.
 5. **Add** nonbusiness income allocated to the state.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00875">
 
 Grizzly Inc. is commercially domiciled in State A and also does business in State B. For the current year it has \$3,000,000 of apportionable business income, \$200,000 of nonbusiness rent from an office building it owns in State B, and \$50,000 of nonbusiness dividends. State B follows UDITPA's allocation rules and apportions business income with a three-factor formula that double-weights sales. Grizzly's factors are:
 
@@ -381,7 +381,7 @@ What is Grizzly's State B taxable income?
 - \$893,750
   > This apportions all \$3,250,000 of income, including the rent and dividends. Nonbusiness income is allocated to one state, not apportioned.
 - \$900,000
-  > This weights the three factors equally, (20% + 10% + 40%) ÷ 3 = 23.33%. State B double-weights sales, so the sales ratio counts twice and the sum is divided by four.
+  > This weights the three factors equally: (20% + 10% + 40%) ÷ 3 = 23.33%, and 23.33% × \$3,000,000 = \$700,000, plus the \$200,000 of rent. State B double-weights sales, so the sales ratio counts twice and the sum is divided by four.
 - [o] \$1,025,000
   > The apportionment percentage is (20% + 10% + 40% + 40%) ÷ 4 = 27.5%, so State B gets \$825,000 of business income, plus the \$200,000 of rent from property located there.
 
@@ -389,7 +389,7 @@ The ratios are 20% for property, 10% for payroll, and 40% for sales. With sales 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00876">
 
 Bear Co. does business in State A and State B. Its federal taxable income for the current year is \$1,000,000. That amount is after a \$60,000 deduction for state income taxes, includes \$40,000 of interest on U.S. Treasury bonds, and excludes \$20,000 of interest on bonds issued by State B, which is exempt from federal tax. State A makes the common modifications to federal taxable income. All of Bear's income is business income, and its State A apportionment percentage is 40%. What is Bear's State A taxable income?
 
@@ -421,7 +421,7 @@ Other states use **separate entity reporting**, in which each corporation files 
 
 > **Example:** Panda Industries owns two subsidiaries: Panda Manufacturing, in California, and Panda Sales, in Nevada, which has no corporate income tax. All of Panda Manufacturing's products are sold through Panda Sales. California requires combined reporting for unitary businesses, and the two subsidiaries form one. California therefore **combines** their income before apportioning it, so the group cannot shelter profit in Nevada by routing every sale through the Nevada subsidiary.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00877">
 
 Polar Inc. owns two subsidiaries that form a unitary business. Polar Manufacturing operates only in State M, which requires combined reporting for unitary businesses. Polar Sales operates only in State N, which has no corporate income tax, and resells everything Polar Manufacturing makes. Because of the prices Polar Sales pays for the products, Polar Manufacturing reports \$200,000 of income on its own and Polar Sales reports \$1,800,000. Their combined income, after eliminating intercompany sales, is \$2,000,000. Using the factors of both companies, the group's State M apportionment percentage is 30%. What amount of income is apportioned to State M?
 
@@ -448,7 +448,7 @@ IRS Notice 2020-75 allows the entity-level deduction. The One Big Beautiful Bill
 
 > **Example:** Grizzly Partners, owned equally by two partners, elects its state's PTET and pays \$50,000 of state tax on its \$1,000,000 of income. It deducts the \$50,000 in computing ordinary business income, so each partner's K-1 shows \$475,000 instead of \$500,000. Had the partners paid the tax themselves, it would have counted toward their capped itemized deductions for state and local taxes.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00878">
 
 Sarah owns 60% and Marcus owns 40% of Bear Co., an S corporation. For 2026, Bear's ordinary business income before state income tax is \$500,000. Bear elects its state's pass-through entity tax and pays \$30,000 of state income tax at the entity level. The state gives each shareholder a credit for his or her share of the tax, so Sarah owes no personal state income tax on her Bear income. Sarah also pays \$15,000 of real property tax on her home, and her MAGI is well below the level at which the SALT cap begins to phase down. What are Sarah's share of Bear's ordinary business income and her itemized deduction for state and local taxes, respectively?
 
@@ -490,7 +490,7 @@ Expect to classify income as business (apportioned) or nonbusiness (allocated), 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00879">
 
 Kodiak Inc. provides software consulting from its offices in State A. It has no employees or property in State F and serves its State F customers remotely, but its fees from State F customers exceed State F's economic nexus threshold. May State F impose its net income tax on Kodiak?
 
@@ -507,7 +507,7 @@ Nexus no longer requires physical presence: a business whose sales into a state 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00880">
 
 Panda Industries is commercially domiciled in State A, which follows UDITPA's allocation rules and apportions business income using a single sales factor. For the current year, Panda has \$5,000,000 of apportionable business income, \$100,000 of nonbusiness dividends, and \$200,000 of nonbusiness rent from an apartment building it owns in State B. Its State A property factor is 50%, its payroll factor is 40%, and its sales factor is 20%. What is Panda's State A taxable income?
 
@@ -524,7 +524,7 @@ Business income is apportioned with State A's single sales factor: 20% × \$5,00
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00881">
 
 Kodiak Inc. apportions its business income to State A with an equally weighted three-factor formula. Its State A property factor is 40%, and its State A sales factor is 25%. For the current year it made the following payments for services:
 
@@ -548,7 +548,7 @@ The payroll factor compares compensation paid to employees working in the state 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00882">
 
 Grizzly Inc. is commercially domiciled in State B and also does business in State A. Its federal taxable income for the current year is \$1,500,000. That amount is after a \$60,000 deduction for state income taxes, and it includes \$30,000 of interest on U.S. Treasury bonds and \$90,000 of nonbusiness dividends. State A makes the common modifications to federal taxable income and follows UDITPA's allocation rules, and all of Grizzly's other income is business income. Grizzly's State A apportionment percentage is 40%. What is Grizzly's State A taxable income?
 
@@ -565,7 +565,7 @@ Start with federal taxable income of \$1,500,000, add back the \$60,000 of state
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00883">
 
 State M requires combined reporting for unitary businesses. Which of the following pairs of corporations would most likely have to report as a unitary group in State M?
 

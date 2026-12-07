@@ -22,7 +22,7 @@ An agency can also arise without an agreement:
 
 An agency agreement generally does not need to be in writing. The exception is the **equal dignities rule**: if the contract the agent will sign must be in writing under the Statute of Frauds (a sale of land, for example), the agent's authority must also be in writing. A written grant of authority is called a **power of attorney**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00098">
 
 Bear Co.'s president orally asks Lee, a retired real estate broker, to sell a parcel of Bear's land for at least \$400,000, and Lee agrees to do it without pay. Lee signs a written contract in Bear's name to sell the land to Polar Co. for \$420,000. Bear then refuses to go through with the sale. Which of the following is correct?
 
@@ -60,7 +60,7 @@ A principal is bound by an agent's contract only if the agent acted with authori
 
 > **Example:** Kodiak Inc. has always let its sales manager sign contracts with vendors. It secretly revokes that authority but does not tell the vendors. When the sales manager signs a new contract, Kodiak Inc. is bound, because the vendor reasonably relied on the authority Kodiak Inc. appeared to give.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00099">
 
 Lee works as a clerk in Polar Co.'s warehouse and has no authority to buy anything for Polar. Lee tells Kodiak Inc., a supplier that has never dealt with Polar, that he is Polar's new purchasing manager, and he hands Kodiak a business card with that title that he printed himself. Kodiak believes him, and Lee signs a \$9,000 purchase order for supplies in Polar's name. Polar has never told Kodiak anything about Lee. Which of the following is correct?
 
@@ -88,7 +88,7 @@ A principal can ratify an unauthorized act, which binds the principal as if the 
 
 Ratification may be express or implied from conduct, such as accepting the benefits of the contract. A principal who ratified without knowing the material facts may rescind the ratification.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00100">
 
 Bear Co. authorizes its purchasing agent to buy equipment costing up to \$10,000 without further approval. Acting in Bear's name, the agent signs a contract to buy a used forklift from Polar Co. for \$18,000. Bear's president learns all the terms of the deal, says nothing to Polar, and has the forklift put to work in Bear's warehouse for two months. Bear then tells Polar it will not pay, because the agent exceeded his authority. Which of the following is correct?
 
@@ -113,7 +113,7 @@ Once ratification takes effect, it binds both sides: the principal is bound to t
 
 > **Example:** Without authority, Bear Co.'s agent signs a contract in Bear's name to buy 500 tents from Kodiak Inc. for \$40,000. On May 3, before Bear has decided anything, Kodiak tells Bear it is withdrawing because it has found a better buyer. Bear's attempt to ratify on May 5 comes too late, and there is no contract. If Bear had ratified on May 2, Kodiak would have been bound, and the agent would have owed nothing to either party.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00101">
 
 Without authority, Panda Industries' purchasing agent signs a contract in Panda's name to buy a used delivery truck from Polar Co. for \$35,000. On June 10, Polar notifies Panda in writing that it is withdrawing from the sale. On June 12, after reviewing all the terms, Panda's president notifies Polar that Panda ratifies the contract and offers to pay the \$35,000. Which of the following is correct?
 
@@ -130,7 +130,7 @@ The agent had no authority, so the contract did not bind Panda when it was signe
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00102">
 
 Without authority, Bear Co.'s sales agent signs a contract in Bear's name to sell 300 snowboards to Kodiak Inc. for \$45,000, with delivery in 60 days. When Bear's president learns all the terms, he writes to Kodiak that Bear ratifies the contract. Kodiak had not tried to withdraw. A month later, snowboard prices fall, and Kodiak refuses to accept delivery, pointing out that the agent had no authority to sell. Which of the following is correct?
 
@@ -165,7 +165,7 @@ An agent is a **fiduciary** of the principal and owes these duties:
 
 > **Example:** Grizzly Partners hires an agent to buy a commercial building. The agent learns that the seller will accept far less than the price Grizzly authorized. The duty of **notification** requires the agent to tell Grizzly, and the duty of **loyalty** forbids the agent from buying at the lower price and pocketing the difference.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00103">
 
 Grizzly Partners authorizes an agent to sell a piece of its equipment for at least \$40,000 and agrees to pay her a \$1,000 fee. A buyer offers \$48,000. The agent tells Grizzly that the best offer is \$43,000, sells the equipment to the buyer for \$48,000, sends Grizzly \$43,000, and keeps the other \$5,000. The buyer knows nothing of the arrangement. Which of the following is correct?
 
@@ -199,7 +199,7 @@ Neither duty covers losses the agent brings on itself. The principal owes nothin
 
 > **Example:** Honey Security authorizes an agent to lease office space for it without revealing its identity. When Honey Security falls behind on the rent, the landlord collects \$9,000 from the agent. The agent also spent \$400 on authorized travel to find the space and paid a \$150 fine for parking illegally on one visit. Honey Security owes the agent \$9,400: \$9,000 to indemnify her and \$400 to reimburse her. The fine was for her own violation, so she bears it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00104">
 
 Grizzly Partners authorizes an agent to buy restaurant equipment for it, up to \$50,000, without revealing that she is acting for Grizzly. The agent buys \$45,000 of equipment in her own name and delivers it to Grizzly. Grizzly fails to pay, and the seller collects the \$45,000 from the agent. The agent also paid \$1,200 of authorized travel costs and \$3,000 to repair a rental van she damaged by careless driving on the trip. Grizzly has already paid her the \$2,000 fee it promised. What amount must Grizzly pay the agent?
 
@@ -236,7 +236,7 @@ An agent who signs a contract without any authority, actual or apparent, is pers
 
 > **Example:** Honey Security authorizes an agent to lease office space without revealing that Honey Security is the real tenant. The landlord believes the agent is leasing for himself. Honey Security is an **undisclosed principal**, so both Honey Security and the agent are liable on the lease, and the landlord may elect which one to pursue.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00105">
 
 Grizzly Partners authorizes an agent to buy a used forklift for up to \$30,000. The agent tells the seller, Polar Co., that she is buying for a client who wants to remain anonymous, and she signs a \$28,000 purchase contract as "agent for a client." Grizzly later refuses to pay. Who is liable to Polar Co. on the contract?
 
@@ -259,7 +259,7 @@ A principal is liable for the **torts** of an **employee** committed within the 
 
 > **Example:** A Bear Co. delivery driver stops for coffee on the route and rear-ends another car. The stop is a detour, so Bear Co. is liable. If the driver instead takes the van on a weekend trip to visit family and causes the same accident, the trip is a frolic, and only the driver is liable.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00106">
 
 Polar Co. requires its sales staff to obey speed limits and fires anyone caught speeding. A Polar salesperson, driving her company car to a customer meeting during work hours, stops at a pharmacy along her route to pick up a prescription. Back on the road and speeding to make up the lost time, she hits a pedestrian. Who is liable to the pedestrian?
 
@@ -284,7 +284,7 @@ A separate rule covers **misrepresentations**. A principal is liable for an agen
 
 > **Example:** Kodiak Inc.'s independent sales agent tells a buyer that a used truck has never been in an accident, knowing that it has. Kodiak is liable to the buyer for the fraud, because the agent was authorized to sell the truck and describe it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00107">
 
 Panda Industries employs Lee as a night security guard at its warehouse and tells him never to use force. One night Lee catches a stranger climbing the warehouse fence and, to stop him, strikes him with a flashlight, injuring him. The next week, during his shift, Lee punches a delivery driver in the warehouse lot during an argument over a personal gambling debt between them. For which injury, if either, is Panda liable?
 
@@ -301,7 +301,7 @@ An employer is liable for an employee's intentional torts committed within the s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00108">
 
 Bear Co. hires Ivy, an independent sales agent paid only by commission, to sell its used forklifts. Ivy uses her own car and office and sets her own hours. To close a sale, Ivy tells Polar Co. that a forklift's engine was rebuilt last year, knowing that it was not. Polar buys the forklift for \$20,000 and later learns the truth. Bear knew nothing of Ivy's statement. Which of the following is correct?
 
@@ -337,7 +337,7 @@ A principal is generally **not** liable for an independent contractor's torts. T
 
 > **Example:** Panda Industries hires Cub Demolition, an independent contractor, to knock down an old warehouse. Demolition is **inherently dangerous**, so Panda Industries may be liable for injuries caused by Cub Demolition's negligence despite its independent contractor status.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00109">
 
 Bear Co. hires Cub Courier, a delivery company, to deliver Bear's products to customers in the city. Bear pays Cub \$12 per package and requires every package to arrive within two days. Cub uses its own vans, hires and trains its own drivers, and plans its own routes. While delivering a Bear package, a Cub driver runs a red light and injures a cyclist. Who is liable to the cyclist?
 
@@ -362,7 +362,7 @@ The central test is control over how the work is done. Bear decided what it want
 
 An agency ends by **mutual agreement**, by **expiration** of its term, or when its **purpose is accomplished**. Either party may also end it unilaterally: the principal by **revocation**, or the agent by **renunciation**. A party always has the **power** to end the agency this way, but may not have the **right**. If ending it breaches a contract, the party who ended it owes damages.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00110">
 
 Bear Co. signs a contract appointing Morgan its exclusive sales agent for a 2-year term, and the contract allows Bear to end it early only for cause. Six months later, although Morgan has performed well, Bear notifies Morgan that her authority is revoked. Which of the following is correct?
 
@@ -385,7 +385,7 @@ An agency ends automatically on the **death** or **incapacity** of either party,
 
 An **agency coupled with an interest**, in which the agent holds a property interest in the subject matter (for example, a lender authorized to sell the collateral), is the exception. The principal cannot revoke it, and it survives the principal's death or incapacity.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00111">
 
 Morgan, a sole proprietor, borrows \$80,000 from Polar Bank. As part of the loan, she gives the bank a security interest in her equipment, worth about \$95,000, and signs a written authorization for the bank to sell the equipment if she defaults. A year later Morgan sends the bank written notice that its authority to sell is revoked, and she then defaults on the loan. May Polar Bank sell the equipment?
 
@@ -417,7 +417,7 @@ When a fact pattern says the principal "revoked" an agent's authority, check whe
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00112">
 
 For several years, Bear Co.'s purchasing agent has bought supplies on credit from Kodiak Inc. in Bear's name. Bear fires the agent and publishes a notice of the termination in a trade journal, but it does not notify Kodiak directly, and Kodiak does not see the notice. The former agent then orders \$12,000 of supplies from Kodiak in Bear's name and disappears with them. Which of the following is correct?
 
@@ -455,7 +455,7 @@ When a principal ends an agency, the agent's actual authority ends at once, but 
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00113">
 
 Bear Co. signs a written agency agreement with Sam, age 17, authorizing him to sell Bear's snowboards to retail stores at Bear's listed prices. Sam signs a contract in Bear's name to sell 40 snowboards to Polar Co. for \$12,000, at the listed prices. Before delivery, the market price of snowboards rises sharply, and Bear refuses to perform, arguing that the contract is voidable because Sam is a minor. Which of the following is correct?
 
@@ -472,7 +472,7 @@ An agent's acts bind the principal, so only the principal must have capacity to 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00114">
 
 Panda Industries appoints Lee as manager of one of its sporting goods stores. Store managers in the area customarily buy inventory for their stores, but Panda privately tells Lee not to order more than \$5,000 of goods from any supplier without its approval. Without approval, Lee orders \$8,000 of goods from Kodiak Inc., which knows Lee is the store's manager but knows nothing of the limit. Panda refuses to pay. Which of the following is correct?
 
@@ -489,7 +489,7 @@ Panda's express instruction limited Lee's actual authority, so he had no actual 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00115">
 
 Bear Co. asks Dana, an equipment broker who earns her living on commissions, to find a buyer for Bear's used printing press. They never discuss a fee. Bear authorizes Dana to advertise the press, and she spends \$800 on ads. Dana finds Polar Co., which buys the press from Bear for \$200,000. Brokers in the area customarily charge a 6% commission on such sales. After the sale, Dana asks for 10%, and Bear refuses to pay anything because no fee was ever agreed. What amount must Bear pay Dana?
 
@@ -506,7 +506,7 @@ A principal must pay the agreed compensation or, when none was agreed, the reaso
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00116">
 
 Polar Co. authorizes an agent in writing to buy a used printing press for it for no more than \$50,000 and tells him not to reveal that he is buying for Polar. The agent signs a contract in his own name to buy a press from Kodiak Inc. for \$65,000. Kodiak later learns that the agent was acting for Polar, and Polar refuses to take the press. Which of the following is correct?
 
@@ -523,7 +523,7 @@ With an undisclosed principal, the third party believes it is dealing with the a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00117">
 
 A Bear Co. delivery driver, making deliveries in a Bear van during his shift, runs a stop sign and injures a cyclist. The cyclist sues Bear and the driver and wins a \$60,000 judgment against both, which Bear pays in full. Bear was not negligent itself: it checked the driver's record before hiring him and trained him. What may Bear recover from the driver?
 
@@ -540,7 +540,7 @@ Under respondeat superior, Bear is liable for its driver's negligence within the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00118">
 
 For years, Polar Co.'s advertisements in an industry magazine named Jo as its purchasing agent. Grizzly Supply saw the advertisements but had never sold anything to Jo. Polar fires Jo and publishes a notice of the termination in the same magazine, which Grizzly's managers do not read. Two weeks later, Jo orders \$7,000 of supplies from Grizzly in Polar's name and keeps them. Which of the following is correct?
 

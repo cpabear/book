@@ -29,7 +29,7 @@ Federal awards include awards received directly from a federal agency and awards
 
 **Example:** Panda Community Clinic, a nonprofit, is awarded a \$2 million federal grant but spends only \$820,000 of it during its fiscal year. Because expenditures are below \$1,000,000, no single audit is required, even though the award is larger. The next year the clinic spends \$1.1 million of federal awards, and a single audit is required for that year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01211">
 
 Under the current Uniform Guidance, which of the following entities must have a single audit for the current fiscal year?
 
@@ -46,7 +46,7 @@ A non-federal entity (a state, local government, Indian tribe, institution of hi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01212">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, had the following federal activity in its current fiscal year:
 
@@ -90,7 +90,7 @@ The classification matters on both sides. A subrecipient counts what it spends f
 
 **Example:** Bear County, a county, spends a federal job training grant. It pays \$400,000 to Bruin Community Foundation, which selects the trainees, designs the courses, and must follow the program's rules, and \$90,000 to Polar Inc., which sells the same scheduling software to many governments. Bruin is a subrecipient and counts the \$400,000 toward its own threshold; Polar is a contractor and counts nothing. Bear County counts both payments, along with what it spends directly.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01213">
 
 Grizzly County, a county, spends a federal housing grant partly through four outside organizations. Which of them is most likely a subrecipient, so that the money it receives is a federal award to it?
 
@@ -107,7 +107,7 @@ The Uniform Guidance distinguishes subrecipients from contractors by the substan
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01214">
 
 Bear County, a county, received a \$1,500,000 federal grant for a job training program. During the current fiscal year, it spent the following from the grant:
 
@@ -140,7 +140,7 @@ A program-specific audit is narrower than a single audit. The auditor does not a
 
 **Example:** Cub Arts Council expends \$1,300,000 under one federal arts education program, and its grant agreement does not require a financial statement audit, so it may elect a program-specific audit. Had the council also spent \$50,000 under a second federal program, it would need a single audit, because the election requires a single program.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01215">
 
 Each of the following non-federal entities expended \$1,300,000 of federal awards in its current fiscal year. Which may elect a program-specific audit instead of a single audit?
 
@@ -169,7 +169,7 @@ A single audit stacks three sets of requirements:
 
 All three apply at the same time. GAAS is the foundation, the Yellow Book sits on top of it, and the Uniform Guidance adds the federal program layer.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01216">
 
 Honeycomb & Hollow LLP performs a single audit of Grizzly County, a county. Which of the following requirements comes from the Uniform Guidance, rather than from GAAS or Government Auditing Standards?
 
@@ -203,7 +203,7 @@ The auditor reports on whether the SEFA is fairly stated, in all material respec
 
 **Example:** Polar University, a state university, lists 14 federal programs totaling \$18.5 million on its SEFA, including \$2.1 million passed through to research partners that are subrecipients.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01217">
 
 Polar University, a state university, prepares a schedule of expenditures of federal awards that lists 14 federal programs totaling \$18.5 million, including \$2.1 million passed through to subrecipients. Its auditor issues an unmodified opinion on the financial statements. How does the auditor report on the SEFA?
 
@@ -241,7 +241,7 @@ The auditor does not test compliance for every program. Instead, the Uniform Gui
 
 The 2024 revision raised the first tier. Before it, the minimum Type A threshold was \$750,000 and the 3% rate began above \$25 million, so older study materials show those figures.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01218">
 
 Polar University, a state university, expends \$60 million of federal awards across 30 programs in the current fiscal year, to which the current Uniform Guidance applies. Its largest program expends \$12 million, and it qualifies as a low-risk auditee. What is the Type A threshold for its single audit?
 
@@ -266,7 +266,7 @@ A cluster counts as **one program** when the auditor determines major programs. 
 
 **Example:** Polar University, a state university, expends \$9,000,000 of federal awards, so its Type A threshold is \$1,000,000. Its three student aid programs expend \$600,000, \$500,000, and \$300,000. Taken one at a time, each would be Type B; as the SFA cluster, they total \$1,400,000, and the cluster is a single Type A program.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01219">
 
 Kodiak College, a nongovernmental, not-for-profit college, expends \$12,000,000 of federal awards in the current fiscal year, to which the current Uniform Guidance applies:
 
@@ -303,7 +303,7 @@ A Type A program can be **low risk** only if it was audited as a major program i
 
 Even when those tests are met, the auditor uses judgment: findings, weak oversight by the federal agency, or changes in personnel or systems can make a program high risk.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01220">
 
 The auditor of Polar University, a state university, is identifying low-risk Type A programs for the current year's single audit. None of the Type A programs below had a material weakness in internal control over compliance last year, and the auditor knows of no other reason to treat any of them as high risk. Which program meets the Uniform Guidance criteria to be considered low risk?
 
@@ -324,7 +324,7 @@ A Type A program can be low risk only if it was audited as a major program in at
 
 The auditor assesses risk only for Type B programs that exceed **25% of the Type A threshold**; smaller programs are not risk-assessed. The auditor is not required to identify more high-risk Type B programs than **one-fourth of the number of low-risk Type A programs**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01221">
 
 Polar University, a state university, expends \$30 million of federal awards across 22 programs during the current fiscal year. Its largest program expends \$9 million, and Polar qualifies as a low-risk auditee. Under the current Uniform Guidance, the auditor must perform a risk assessment on each Type B program whose expenditures exceed what amount?
 
@@ -360,7 +360,7 @@ Grizzly Foundation expends \$20 million of federal awards across 10 programs, an
 
 The auditor therefore audits four major programs.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01222">
 
 Bear County, a county, expends \$24,000,000 of federal awards across 15 programs in the current year and qualifies as a low-risk auditee. After the first three steps, the auditor has identified two major programs: a new Type A program that expended \$2,500,000 and is not low risk because it has never been audited as a major program, and a high-risk Type B program that expended \$600,000. All other Type A programs are low risk. Under the percentage-of-coverage rule, what is the minimum amount of additional federal expenditures the auditor must include in major programs?
 
@@ -387,7 +387,7 @@ An auditee qualifies as **low risk**, and so needs only 20% coverage, if it meet
 - The auditor did not report substantial doubt about the auditee's ability to continue as a going concern
 - No Type A program had a material weakness in internal control over compliance, a modified compliance opinion, or known or likely questioned costs exceeding 5% of its expenditures
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01223">
 
 Four non-federal entities each had a single audit in each of the two preceding audit periods. Apart from the matter described, each met every condition for low-risk status in both periods. Which entity qualifies as a low-risk auditee for the current year?
 
@@ -429,7 +429,7 @@ Not every requirement applies to every program. The Compliance Supplement identi
 
 **Example:** Kodiak Partners, a nonprofit, operates a \$1.2 million federal workforce development program that is a major program. The auditor tests **eligibility** by agreeing a sample of participant files to the program's income limits, **activities allowed** by comparing training costs to the grant agreement, **reporting** by agreeing quarterly reports to the accounting records and checking filing dates, and **period of performance** by confirming that no costs fell outside the grant period.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01224">
 
 For a federal research grant that is a major program at Polar University, a state university, the auditor compares the dates on which Polar drew down federal funds with the dates on which it paid the related costs. The auditor finds that Polar often held the federal cash for several weeks before paying. Which type of compliance requirement does this procedure test?
 
@@ -463,7 +463,7 @@ Internal control over compliance is a separate subject from internal control ove
 
 **Example:** Cub Arts Council runs a federal arts education program. Its controls over compliance include an eligibility checklist reviewed before each participant enrolls, supervisory review of quarterly reports before they are filed, and a system control that blocks charges dated outside the grant period. The auditor tests each control, finds them operating effectively, and reports no deficiencies in internal control over compliance.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01225">
 
 Grizzly Foundation, a nongovernmental, not-for-profit entity, runs a federal job training program that is a major program. Early in the single audit, the auditor learns that the employee who reviewed applicants' eligibility left in March and was never replaced, so for the rest of the year no one checked eligibility before enrollment. The auditor concludes that internal control over the eligibility requirement is likely to be ineffective. What does the Uniform Guidance require for this requirement?
 
@@ -495,7 +495,7 @@ A single audit produces these auditor's reports:
 | **Report on compliance for each major program** | An opinion for each major program: unmodified, qualified, adverse, or disclaimer |
 | **Report on internal control over compliance** (usually combined with the major program report) | Scope of testing and any significant deficiencies or material weaknesses; no opinion |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01226">
 
 Bear County, a county, has a single audit. The auditor issues an unmodified opinion on the financial statements, with an in-relation-to opinion on the SEFA, and finds one significant deficiency in internal control over compliance for a major program. Which of the following also expresses an opinion?
 
@@ -525,7 +525,7 @@ When the opinion on a program is modified, the type follows the same logic as an
 
 **Example:** Grizzly County expends \$30,000,000 of federal awards, and materiality for its financial statements is \$2,500,000. In a \$600,000 major program, the auditor finds \$75,000 of costs charged after the period of performance ended, noncompliance that is material to that program but not pervasive. That program receives a qualified opinion, the county's other major programs keep their unmodified opinions, and the opinion on the financial statements is unaffected. The noncompliance is also reported as a federal award finding, with the \$75,000 as questioned costs.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01227">
 
 Bear County, a county, expends \$40,000,000 of federal awards and has five major programs. Materiality for its financial statements is \$3,000,000. In one major program, which expended \$500,000, the auditor finds \$60,000 of unallowable costs. The auditor judges the noncompliance material to that program but not pervasive, and finds no material noncompliance in the other four programs. How should the auditor report on compliance?
 
@@ -542,7 +542,7 @@ In a single audit, materiality for compliance is judged separately for each majo
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01228">
 
 In the single audit of Grizzly Foundation, a nongovernmental, not-for-profit entity, a flood destroys the participant files for one major program before the auditor can test the program's eligibility requirement. No other records show who was eligible, so the auditor cannot obtain sufficient appropriate evidence about eligibility, and it judges the possible effects material and pervasive to the program. How should the auditor report on compliance for that program?
 
@@ -571,7 +571,7 @@ The auditor also prepares the **schedule of findings and questioned costs**, whi
 
 **Example:** Sloth County, a local government, receives a qualified compliance opinion on its federal transit grant because \$85,000 of travel costs were not allowable. The finding gives the program and Assistance Listing Number, the condition (unallowable travel charged to the grant), the criteria (the grant agreement and the federal cost principles), the cause and effect, the \$85,000 of questioned costs, and a recommendation.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01229">
 
 In the single audit of Kodiak Partners, a nonprofit, the auditor tests the allowable costs requirement of a major program that expended \$2,000,000. The sample turns up \$12,000 of unallowable costs. Projecting the sample to the population, the auditor's best estimate of total unallowable costs for that requirement (likely questioned costs, including the \$12,000) is \$38,000. The auditor judges the noncompliance not material to the program. What must the auditor report in the federal award findings?
 
@@ -592,7 +592,7 @@ Federal award findings include significant deficiencies and material weaknesses 
 
 The auditee, not the auditor, prepares the **summary schedule of prior audit findings** (the status of findings from earlier audits) and a **corrective action plan** for each current-year finding. The auditor follows up on prior findings, and if the summary schedule materially misrepresents the status of a prior finding, the auditor reports that as a current-year finding. The full reporting package (financial statements, SEFA, auditor's reports, schedule of findings and questioned costs, summary schedule of prior audit findings, and corrective action plan) is submitted electronically to the **Federal Audit Clearinghouse**, together with the **data collection form (Form SF-SAC)**, which summarizes the audit results. The auditee and the auditor each complete and sign their parts of the form.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01230">
 
 Grizzly County, a county, is assembling the reporting package for its single audit to submit to the Federal Audit Clearinghouse. Its auditor issued an unmodified opinion on the financial statements and identified two findings in a major program. Which of the following documents in the package does the auditor prepare, rather than the county?
 
@@ -620,7 +620,7 @@ The submission is due by the **earlier of**:
 
 Late submission keeps an auditee from qualifying as low risk and can lead federal agencies to impose sanctions, such as withholding payments. The auditor, for its part, keeps the audit documentation for at least **three years** after the date of the auditor's reports, longer if a federal agency or pass-through entity asks in writing.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01231">
 
 Grizzly County, a county, has a fiscal year that ends June 30, Year 1. Its auditor's reports are dated March 10, Year 2, and the county receives them on March 15, Year 2. By what date must the county submit its single audit reporting package to the Federal Audit Clearinghouse?
 
@@ -658,24 +658,24 @@ The reporting package is due by the earlier of 30 calendar days after the audite
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01232">
 
-Honeycomb & Hollow LLP is planning the single audit of Bear County, a county. Which AICPA standard sets the auditor's requirements for the audit of Bear County's compliance with the requirements of each major program?
+Honeycomb & Hollow LLP is planning the single audit of Bear County, a county. Which AICPA standards set the auditor's requirements for the audit of Bear County's compliance with the requirements of each major program?
 
-- [o] AU-C 935, for compliance audits
-  > GAAS is the foundation of a single audit, and AU-C 935 adds the requirements for the compliance audit of the major programs.
-- AU-C 806, for compliance reports in a financial statement audit
-  > AU-C 806 covers a report, given with audited financial statements, on compliance with aspects of contracts or regulations, in the form of negative assurance. A single audit gives an opinion on each major program.
-- AT-C 315, for compliance attestation
-  > AT-C 315 governs compliance examinations and agreed-upon procedures performed as attestation engagements. A single audit's compliance audit is performed under GAAS.
-- AR-C 90, for review engagements
-  > AR-C 90 governs reviews of financial statements, which give limited assurance. A single audit tests compliance to support an opinion on each major program.
+- [o] The GAAS requirements for compliance audits
+  > GAAS is the foundation of a single audit, and its compliance audit section (AU-C 935) adds the requirements for the compliance audit of the major programs.
+- The GAAS requirements for compliance reports on contracts
+  > This GAAS section (AU-C 806) covers a report, given with audited financial statements, on compliance with aspects of contracts or regulations, in the form of negative assurance. A single audit gives an opinion on each major program.
+- The SSAEs' requirements for compliance examinations
+  > The attestation standards (AT-C 315) govern compliance examinations and agreed-upon procedures performed as attestation engagements. A single audit's compliance audit is performed under GAAS.
+- The SSARSs' requirements for review engagements
+  > The accounting and review standards (AR-C 90) govern reviews of financial statements, which give limited assurance. A single audit tests compliance to support an opinion on each major program.
 
-A single audit stacks three layers. GAAS is the foundation, with AU-C 935 for the compliance audit; Government Auditing Standards add ethics, competence, quality management, and the GAGAS reports; and the Uniform Guidance adds major program determination, the SEFA, and the schedule of findings and questioned costs. The audit of compliance with each major program's requirements therefore follows AU-C 935, not the attestation standards.
+A single audit stacks three layers. GAAS is the foundation, with AU-C 935 for the compliance audit; Government Auditing Standards add ethics, competence, quality management, and the GAGAS reports; and the Uniform Guidance adds major program determination, the SEFA, and the schedule of findings and questioned costs. The audit of compliance with each major program's requirements therefore follows the GAAS requirements for compliance audits (AU-C 935), not the attestation standards (the SSAEs, Statements on Standards for Attestation Engagements) or the accounting and review standards (the SSARSs).
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01233">
 
 Polar University, a state university, expends \$50,000,000 of federal awards in the current fiscal year, to which the current Uniform Guidance applies. Last year's in-relation-to opinion on its SEFA was qualified, so it does not qualify as a low-risk auditee. What are the Type A threshold and the minimum amount of federal expenditures its major programs must cover, respectively?
 
@@ -692,7 +692,7 @@ Total federal awards expended of \$50,000,000 fall in the over \$34 million to \
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01234">
 
 In the single audit of Bear County, a county, the auditor identifies 12 Type A programs, of which 8 are low risk. Six Type B programs exceed 25% of the Type A threshold, and the auditor's risk assessment suggests that five of them could be high risk. What is the maximum number of high-risk Type B programs the auditor is required to identify?
 
@@ -709,7 +709,7 @@ In Step 3, the auditor risk-assesses the Type B programs that exceed 25% of the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01235">
 
 In the single audit of Kodiak Partners, a nonprofit, the auditor concludes that internal control over the eligibility requirement of a major program is likely to be ineffective. The auditor does not test those controls, assesses control risk at the maximum, and concludes that the deficiency is a material weakness in internal control over compliance. How does the auditor report the material weakness?
 
@@ -726,7 +726,7 @@ When controls over a compliance requirement are likely to be ineffective, the au
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01236">
 
 Grizzly County's summary schedule of prior audit findings reports that last year's finding on cash management was fully corrected. The auditor's follow-up shows that the county still draws federal cash weeks before it pays the related costs, so the schedule materially misrepresents the status of the finding. What should the auditor do?
 
@@ -743,7 +743,7 @@ The auditee prepares the summary schedule of prior audit findings and the correc
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01237">
 
 Grizzly County's fiscal year ended September 30, Year 1. Its auditor's reports are dated May 12, Year 2, and the county receives them on May 20, Year 2. It submits its reporting package to the Federal Audit Clearinghouse on June 25, Year 2. Its earlier single audits were submitted on time and met every other condition for low-risk status. By what date was the package due, and can the county qualify as a low-risk auditee for its single audit of the fiscal year ending September 30, Year 2, respectively?
 

@@ -1,21 +1,27 @@
-/* Multiple-choice question card, copied from Dataslope's
+/* Multiple-choice question, copied from Dataslope's
    MultipleChoiceQuestion.module.css (github.com/dataslope/dataslope, MIT).
-   The rules are Dataslope's; four things are adapted to the book:
+   The rules are Dataslope's; these things are adapted to the book:
 
+   - The card has no border, offset shadow, or side padding. A 1px rule in
+     the body text color runs along its top, so the question keeps the full
+     text width on phones. "Try again" sits at the top right, and the
+     picked choice's explanation opens with the verdict, so there is no
+     verdict banner or bottom action bar.
    - Dataslope's brand palette (--ds-*, from its app/brand.css) is defined
      here on the shell, since the book does not load it.
    - Its green, red, and blue come from the book's palette (custom.css): the
-     right and wrong colors, and the link color for the Question badge. The
-     solid green and red pass 4.5:1 with white text on the verdict banner.
+     right and wrong colors, and the link color for the badge. The verdict
+     line uses the book's text greens and reds (--cpab-right and
+     --cpab-wrong), which pass 4.5:1 in both modes.
    - Fonts come from the book (Inter through --ifm-font-family-base), and the
-     dark card takes the page background (--ifm-background-color).
-   - Font sizes are in em, so the card follows the reader's text size (the
-     "Aa" control). The card keeps Dataslope's proportions, scaled so the
+     question takes the page background in both modes.
+   - Font sizes are in em, so the question follows the reader's text size
+     (the reader settings slider). The card keeps Dataslope's proportions, scaled so the
      question text is 15.4px beside 17px chapter text (the card itself is
      about 14.4px); each size below is the original px value divided by its
      parent's.
-   - The card has more space above and below than Dataslope's, so it stands
-     apart from the chapter text around it. */
+   - The question has more space above and below than Dataslope's, so it
+     stands apart from the chapter text around it. */
 
 .cardShell {
   --ds-white: #ffffff;
@@ -49,26 +55,21 @@
 
 .card {
   /* Semantic aliases, mirroring Dataslope's challenge card naming. */
-  --mc-bg: var(--ds-white);
+  /* The page background: Infima's is transparent in light mode. */
+  --mc-bg: transparent;
   --mc-bg-subtle: var(--ds-gray-50);
   --mc-bg-hover: var(--ds-gray-100);
   --mc-border: var(--ds-gray-200);
   --mc-border-light: var(--ds-gray-100);
   --mc-text: var(--ds-gray-900);
   --mc-text-muted: var(--ds-gray-400);
+  --mc-text-quiet: #6b7280; /* 4.8:1 on white, for small text that must be read */
   --mc-accent: var(--ds-blue-600);
 
   --mc-font-ui: var(--ifm-font-family-base);
   --mc-font-mono: var(--ifm-font-family-monospace);
-  --mc-radius: 8px;
 
   background: var(--mc-bg);
-  border: 1px solid var(--mc-border);
-  border-radius: var(--mc-radius);
-  /* Elevation comes from the striped `.cardShell::after` (below), not a
-     box-shadow. `overflow: hidden` clips the card's rounded-corner content,
-     so the offset stripe layer lives on the shell to escape that clip. */
-  overflow: hidden;
   font-family: var(--mc-font-ui);
   color: var(--mc-text);
   /* The question text (.bodyMd, 15/14 of the card) is 15.4/17 of the
@@ -79,44 +80,30 @@
   position: relative;
 }
 
-/* Striped hard-offset elevation */
 .cardShell {
-  position: relative;
-  isolation: isolate;
-  /* The striped elevation is absolutely positioned, so it hangs past the
-     bottom edge without taking up layout; the larger bottom margin keeps
-     room for it. */
-  margin: 2.5em 0 calc(3em + 6px);
-  --mc-shadow-offset: 6px;
-  --mc-shadow-color: color-mix(in srgb, var(--ds-black) 6%, transparent);
-  --mc-shadow-stripe: 1px;
-  --mc-shadow-period: 4px;
-  --mc-shadow-border-color: var(--ds-gray-200); /* matches --mc-border */
+  margin: 2.5em 0 3em;
 }
 
-.cardShell::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: var(--mc-shadow-offset) calc(-1 * var(--mc-shadow-offset))
-    calc(-1 * var(--mc-shadow-offset)) var(--mc-shadow-offset);
-  border: 1px solid var(--mc-shadow-border-color);
-  border-radius: 8px; /* matches --mc-radius */
-  background: repeating-linear-gradient(
-    45deg,
-    var(--mc-shadow-color) 0,
-    var(--mc-shadow-color) var(--mc-shadow-stripe),
-    transparent var(--mc-shadow-stripe),
-    transparent var(--mc-shadow-period)
-  );
-  pointer-events: none;
+/* Hidden when the reader turns practice questions off in the reader
+   settings panel (src/components/ReaderSettings), unless a link points to
+   this question (its ID is the URL's #fragment). */
+:global([data-questions="hidden"]) .cardShell:not(:target) {
+  display: none;
+}
+
+/* A link to the question lands with its label just below the navbar. */
+.cardShell {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
 }
 
 /* Header */
 
 .header {
-  padding: 16px 20px 12px;
+  padding: 12px 0 10px;
   display: flex;
+  /* The label, the line, "Try again", and the ID are centered on one line.
+     (A shared baseline does not work here: the label and "Try again" open
+     with an icon, which sets their baseline at its bottom edge.) */
   align-items: center;
   gap: 12px;
 }
@@ -141,24 +128,73 @@
   flex-shrink: 0;
 }
 
-.modeLabel {
+/* The question's ID at the right: quiet text a reader can copy or cite
+   (in an errata report, say). */
+.idText {
   font-size: 0.8571em; /* 12px */
-  color: var(--mc-text-muted);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--mc-text-quiet);
+  white-space: nowrap;
+  /* One click selects the whole ID, to copy it. */
+  user-select: all;
+}
+
+/* The line from the label to the ID: the link color, fading out toward
+   the ID. It takes the space between them. */
+.headerRule {
+  flex: 1;
+  min-width: 1.5em;
+  height: 1px;
+  background: linear-gradient(to right, var(--ifm-color-primary), transparent);
+}
+
+/* The ID, and "Try again" before it once the reader answers. */
+.headerEnd {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.headerRetryBtn {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  margin-left: auto;
+  white-space: nowrap;
+  /* No border: a text button. The negative margins keep the header the
+     same height. */
+  margin: -4px 0;
+  padding: 3px 9px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--mc-text);
+  font-family: var(--mc-font-ui);
+  font-size: 0.8571em; /* 12px */
+  font-weight: 500;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: background 0.12s;
 }
 
-.modeLabel svg {
+.headerRetryBtn svg {
   width: 1.0833em; /* 13px */
   height: 1.0833em;
+}
+
+.headerRetryBtn:hover {
+  background: var(--mc-bg-hover);
+}
+
+.headerRetryBtn:focus-visible {
+  outline: 2px solid var(--ds-blue-500);
+  outline-offset: 1px;
 }
 
 /* Question body */
 
 .body {
-  padding: 10px 20px 14px;
+  padding: 6px 0 12px;
 }
 
 .bodyMd {
@@ -234,7 +270,7 @@
 
 .choiceList {
   margin: 0;
-  padding: 14px 20px 14px;
+  padding: 6px 0 10px;
   display: flex;
   flex-direction: column;
   gap: 2px;
@@ -398,6 +434,21 @@
   margin: 0 0 6px;
 }
 
+/* The verdict on the picked choice's explanation: its first line, in the
+   book's right or wrong color. */
+.verdict {
+  margin: 0 0 4px;
+  font-weight: 600;
+}
+
+.verdict[data-state="pass"] {
+  color: var(--cpab-right);
+}
+
+.verdict[data-state="fail"] {
+  color: var(--cpab-wrong);
+}
+
 .choiceExplanation p:last-child {
   margin-bottom: 0;
 }
@@ -458,88 +509,10 @@
   flex-direction: column;
 }
 
-/* Action bar */
-
-.actionBar {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 12px 20px;
-  border-top: 1px solid var(--mc-border-light);
-  background: var(--mc-bg-subtle);
-}
-
-.retryBtn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: var(--ds-white);
-  color: var(--mc-text);
-  border: 1px solid var(--mc-border);
-  border-radius: 6px;
-  padding: 7px 12px;
-  font-family: var(--mc-font-ui);
-  font-size: 0.9643em; /* 13.5px */
-  font-weight: 500;
-  cursor: pointer;
-  transition:
-    background 0.12s,
-    border-color 0.12s,
-    color 0.12s;
-}
-
-.retryBtn svg {
-  width: 0.963em; /* 13px */
-  height: 0.963em;
-}
-
-.retryBtn:hover {
-  background: var(--mc-bg-hover);
-  border-color: var(--ds-gray-300);
-  color: var(--mc-text);
-}
-
-/* Status banner: a solid green or red band with white text, using the 500
-   shades in light mode and the 600 shades in dark mode (below). */
-.banner {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 20px;
-  font-size: 1em; /* 14px */
-  font-weight: 500;
-  color: #fff;
-}
-
-.banner[data-state="pass"] {
-  background: var(--ds-green-500);
-}
-
-.banner[data-state="fail"] {
-  background: var(--ds-red-500);
-}
-
-.bannerIcon {
-  width: 1.5714em; /* 22px */
-  height: 1.5714em;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  /* A lighter well of the band color, so the white mark reads. */
-  background: rgba(255, 255, 255, 0.22);
-}
-
-.bannerIcon svg {
-  width: 1em; /* 14px */
-  height: 1em;
-}
-
 /* Overall explanation */
 
 .overall {
-  padding: 14px 20px 16px;
+  padding: 8px 0 0;
   background: var(--mc-bg);
 }
 
@@ -576,6 +549,29 @@
   color: var(--ds-gray-900);
 }
 
+/* On phones the label line is too narrow for "Try again" in words beside
+   the ID, so the button shows its icon alone (its name stays for screen
+   readers and in its tooltip), and the gaps tighten. */
+@media (max-width: 480px) {
+  .header,
+  .headerEnd {
+    gap: 8px;
+  }
+
+  .headerRetryBtn {
+    padding: 3px 6px;
+  }
+
+  .retryText {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
 /* Dark mode: re-bind the semantic --mc-* tokens to darker values and leave
    the structural rules above untouched. */
 :global([data-theme="dark"]) .card {
@@ -588,12 +584,7 @@
   --mc-border-light: #232323;
   --mc-text: #e0e0e0;
   --mc-text-muted: #808080;
-}
-
-/* Dark-mode stripe tint (set on the shell, which owns the elevation). */
-:global([data-theme="dark"]) .cardShell {
-  --mc-shadow-color: color-mix(in srgb, var(--ds-white) 10%, transparent);
-  --mc-shadow-border-color: #2e2e2e; /* matches dark --mc-border */
+  --mc-text-quiet: #8c8c8c; /* 5.6:1 on the dark page */
 }
 
 :global([data-theme="dark"]) .choice[data-verdict="correct-selected"],
@@ -603,15 +594,6 @@
 
 :global([data-theme="dark"]) .choice[data-verdict="wrong-selected"] {
   background: color-mix(in srgb, var(--ds-red) 15%, transparent);
-}
-
-/* Verdict banner: the 600 shades on dark surfaces. */
-:global([data-theme="dark"]) .banner[data-state="pass"] {
-  background: var(--ds-green-600);
-}
-
-:global([data-theme="dark"]) .banner[data-state="fail"] {
-  background: var(--ds-red-600);
 }
 
 :global([data-theme="dark"]) .choiceLabel code,
@@ -668,18 +650,6 @@
   color: var(--ds-red-300);
 }
 
-/* The retry button is white in light mode. */
-:global([data-theme="dark"]) .retryBtn {
-  background: var(--mc-bg-subtle);
-  border-color: var(--mc-border);
-  color: var(--mc-text);
-}
-
-:global([data-theme="dark"]) .retryBtn:hover {
-  background: var(--mc-bg-hover);
-  border-color: #3a3a3a;
-}
-
 /* Choice hover in dark mode uses the dark hover token instead of the light
    gray-50 that the base rule names directly. */
 :global([data-theme="dark"]) .choice:not([data-locked="true"]):hover {
@@ -724,12 +694,4 @@
 /* Overall explanation text is white in dark mode. */
 :global([data-theme="dark"]) .overallBody {
   color: #ffffff;
-}
-
-/* A slightly thinner hard shadow, so the offset does not dominate on narrow
-   screens. */
-@media (max-width: 640px) {
-  .cardShell {
-    --mc-shadow-offset: 5px;
-  }
 }

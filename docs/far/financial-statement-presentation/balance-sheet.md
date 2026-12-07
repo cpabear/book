@@ -16,11 +16,11 @@ Lenders and investors read the balance sheet mainly to judge liquidity and solve
 
 ## Classified and Unclassified Balance Sheets {/* #classified-and-unclassified-balance-sheets */}
 
-A **classified** balance sheet separates assets and liabilities into **current** and **noncurrent** groups. Most commercial and industrial companies use it, and it is the format the exam tests almost exclusively. An **unclassified** balance sheet lists assets and liabilities without that split, usually in order of liquidity. Banks and other financial institutions often use it, because for them the current/noncurrent line is less meaningful.
+A **classified** balance sheet separates assets and liabilities into **current** and **noncurrent** groups. Most commercial and industrial companies use it, and it is the format the exam tests almost exclusively. An **unclassified** balance sheet lists assets and liabilities without that split, usually in order of liquidity. Banks and other financial institutions often use it, because for them the current/noncurrent line is less meaningful. The Sample Financial Statements chapter shows [both kinds](./sample-financial-statements.md#how-industries-differ): Bear Co., Apple, Costco, and Con Edison classify their balance sheets, and JPMorgan Chase does not.
 
 The dividing line is **one year from the balance sheet date or the operating cycle, whichever is longer**. The **operating cycle** is the time it takes to turn cash into inventory, inventory into receivables, and receivables back into cash. For most companies it is shorter than a year, so the one-year test applies. A company with a long cycle, such as a winery aging its product, uses the longer cycle.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00086">
 
 Kodiak Corp. distills whiskey and ages it in barrels for four years before selling it, so its operating cycle is about four and a half years. At December 31, Year 2, Kodiak holds whiskey inventory that it expects to sell over the next four years. How should Kodiak classify this inventory in its December 31, Year 2, balance sheet?
 
@@ -69,7 +69,7 @@ Bear Co.'s current assets section looks like this:
 
 Cash that is restricted for a long-term purpose is **not** a current asset. A **sinking fund** set aside to retire bonds in five years is a noncurrent investment, even though it holds cash.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00087">
 
 At December 31, Year 2, Bear Co. held the following:
 
@@ -84,13 +84,13 @@ At December 31, Year 2, Bear Co. held the following:
 What amount should Bear report as cash and cash equivalents in its December 31, Year 2, balance sheet?
 
 - \$85,000
-  > This leaves out the three-month Treasury bill. A Treasury bill with an original maturity of three months or less is a cash equivalent.
+  > This leaves out the three-month Treasury bill: \$60,000 + \$25,000. A Treasury bill with an original maturity of three months or less is a cash equivalent.
 - \$100,000
-  > This leaves out the money market fund. Money market funds are cash equivalents.
+  > This leaves out the money market fund: \$60,000 + \$40,000. Money market funds are highly liquid and are commonly treated as cash equivalents.
 - [o] \$125,000
   > The checking account, the money market fund, and the Treasury bill bought with three months to maturity.
 - \$155,000
-  > This adds the six-month Treasury bill because it matures within three months of year-end. A cash equivalent must have an original maturity of three months or less when the holder buys it, and this bill had six months, so it is a short-term investment.
+  > This adds the six-month Treasury bill because it matures within three months of year-end: \$125,000 + \$30,000. A cash equivalent must have an original maturity of three months or less when the holder buys it, and this bill had six months, so it is a short-term investment.
 
 Cash and cash equivalents are \$60,000 + \$25,000 + \$40,000 = \$125,000. The six-month Treasury bill is a short-term investment, a current asset reported separately, and the sinking fund is restricted for a long-term purpose, so it is a noncurrent investment.
 
@@ -104,7 +104,7 @@ The one-year (or operating cycle) test has a few refinements for receivables and
 
 On December 31, Year 2, Bear Co. pays \$36,000 for a three-year insurance policy that starts on January 1, Year 3, and lends \$50,000 to its chief financial officer, repayable in Year 5. Bear also sells furniture on 24-month installment terms, its normal practice, and holds \$80,000 of such receivables, \$35,000 of which are due after Year 3. Bear reports \$12,000 of prepaid insurance and all \$80,000 of the installment receivables as current assets, and the other \$24,000 of prepaid insurance and the \$50,000 loan to the officer as noncurrent assets.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00088">
 
 Grizzly Inc., whose operating cycle is shorter than one year, reports the following assets at December 31, Year 2:
 
@@ -119,19 +119,19 @@ Grizzly Inc., whose operating cycle is shorter than one year, reports the follow
 What amount should Grizzly report as total current assets in its December 31, Year 2, balance sheet?
 
 - \$405,000
-  > This leaves out the \$70,000 of installment receivables due after Year 3. Installment receivables that follow the company's normal trade terms are current in full.
+  > This leaves out the \$70,000 of installment receivables due after Year 3: \$475,000 - \$70,000. Installment receivables that follow the company's normal trade terms are current in full.
 - \$460,000
-  > This leaves out the advance to the officer. A receivable from an officer is noncurrent only if it will not be collected within 12 months, and this one is due in Year 3.
+  > This leaves out the advance to the officer: \$475,000 - \$15,000. A receivable from an officer is noncurrent only if it will not be collected within 12 months, and this one is due in Year 3.
 - [o] \$475,000
   > Cash, all of the trade installment receivables, inventory, and the officer's advance, which will be repaid within 12 months.
 - \$595,000
-  > This adds the note from the warehouse sale. A receivable from an unusual transaction, such as the sale of a building, is current only for the part to be collected within 12 months, and this note is due in Year 5.
+  > This adds the note from the warehouse sale: \$475,000 + \$120,000. A receivable from an unusual transaction, such as the sale of a building, is current only for the part to be collected within 12 months, and this note is due in Year 5.
 
 Current assets are \$90,000 + \$210,000 + \$160,000 + \$15,000 = \$475,000. The installment receivables are current in full because they follow Grizzly's normal trade terms. The note from the warehouse sale arose from an unusual transaction and will not be collected within 12 months, so it is a noncurrent asset.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00089">
 
 On January 1, Year 2, Panda Industries paid \$90,000 in advance for three years' rent on a warehouse, covering Year 2 through Year 4. On October 1, Year 2, it paid \$24,000 for a one-year insurance policy that runs through September 30, Year 3. Panda's operating cycle is shorter than one year. What amount, if any, should Panda report as prepaid expenses within current assets in its December 31, Year 2, balance sheet?
 
@@ -140,9 +140,9 @@ On January 1, Year 2, Panda Industries paid \$90,000 in advance for three years'
 - [o] \$48,000
   > The \$30,000 of rent for Year 3 and the \$18,000 of insurance for the nine months of Year 3 that the policy still covers.
 - \$54,000
-  > This leaves the whole \$24,000 premium in prepaid insurance. Three months of coverage expired in Year 2, so \$6,000 is Year 2 insurance expense and \$18,000 remains.
+  > This leaves the whole \$24,000 premium in prepaid insurance: \$30,000 + \$24,000. Three months of coverage expired in Year 2, so \$6,000 is Year 2 insurance expense and \$18,000 remains.
 - \$78,000
-  > This classifies all \$60,000 of unexpired rent as current. Only the \$30,000 for Year 3 will be used up in the coming year; the \$30,000 for Year 4 is a noncurrent asset.
+  > This classifies all \$60,000 of unexpired rent as current: \$60,000 + \$18,000. Only the \$30,000 for Year 3 will be used up in the coming year; the \$30,000 for Year 4 is a noncurrent asset.
 
 Of the \$90,000 rent prepayment, \$30,000 expired in Year 2, \$30,000 covers Year 3 and is current, and \$30,000 covers Year 4 and is noncurrent. Of the \$24,000 insurance premium, \$6,000 (3/12) expired in Year 2 and \$18,000 (9/12) covers Year 3. Prepaid expenses within current assets are \$30,000 + \$18,000 = \$48,000, and the other \$30,000 of prepaid rent is reported with other noncurrent assets.
 
@@ -165,7 +165,7 @@ Of the \$90,000 rent prepayment, \$30,000 expired in Year 2, \$30,000 covers Yea
 
 **Other noncurrent assets** include deferred tax assets (which are always classified as noncurrent), long-term prepayments, and operating lease right-of-use assets.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00090">
 
 Panda Industries' records show the following balances at December 31, Year 2:
 
@@ -183,19 +183,19 @@ Panda Industries' records show the following balances at December 31, Year 2:
 Panda's operating cycle is shorter than one year. What amount should Panda report as total current assets in its December 31, Year 2, balance sheet?
 
 - \$393,000
-  > This leaves out the AFS debt securities. Their classification depends on when management expects to turn them into cash, not on the bonds' maturity, and Panda plans to sell them within the year.
+  > This leaves out the AFS debt securities: \$433,000 - \$40,000. Their classification depends on when management expects to turn them into cash, not on the bonds' maturity, and Panda plans to sell them within the year.
 - [o] \$433,000
   > Cash (\$70,000), net receivables (\$134,000), inventory (\$180,000), prepaid insurance (\$9,000), and the AFS securities Panda plans to sell in March, Year 3 (\$40,000).
 - \$448,000
-  > This adds the deferred tax asset. Deferred tax assets are always classified as noncurrent.
+  > This adds the deferred tax asset: \$433,000 + \$15,000. Deferred tax assets are always classified as noncurrent.
 - \$483,000
-  > This adds the sinking fund. Cash set aside to retire long-term debt is restricted for a noncurrent purpose and is reported with investments and funds, even though it is cash.
+  > This adds the sinking fund: \$433,000 + \$50,000. Cash set aside to retire long-term debt is restricted for a noncurrent purpose and is reported with investments and funds, even though it is cash.
 
 Current assets are those expected to be converted to cash, sold, or consumed within one year (or the operating cycle, if longer): \$70,000 + \$134,000 + \$180,000 + \$9,000 + \$40,000 = \$433,000. The sinking fund (\$50,000) and the cash surrender value of life insurance (\$12,000) are noncurrent investments and funds, and the deferred tax asset (\$15,000) is noncurrent by rule.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00091">
 
 Bear Co., a public business entity, owns each of the following assets at December 31, Year 2. Which of them should Bear report net of accumulated amortization in its balance sheet?
 
@@ -239,7 +239,7 @@ Two classification rules for debt come up often.
 
 **Debt covenant violations.** Long-term debt becomes **current** if the borrower has violated a covenant at the balance sheet date and the violation makes the debt callable by the lender. It stays noncurrent only if the lender waives the right to demand repayment for more than one year from the balance sheet date, or if the agreement gives a grace period and it is probable that the violation will be cured within it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00092">
 
 At December 31, Year 2, Polar Co. owed \$2,000,000 on a note payable due in Year 6. On that date Polar was in violation of a debt covenant, which made the note callable by the lender. On February 10, Year 3, before Polar issued its financial statements, the lender waived its right to demand repayment because of the violation until April 1, Year 4. The loan agreement has no grace period. How should Polar classify the note in its December 31, Year 2, balance sheet, and how would it classify the note if the waiver had run only until October 1, Year 3, respectively?
 
@@ -256,7 +256,7 @@ Debt that is callable at the balance sheet date because of a covenant violation 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00093">
 
 At December 31, Year 2, Grizzly Inc.'s records include the following liabilities:
 
@@ -272,13 +272,13 @@ At December 31, Year 2, Grizzly Inc.'s records include the following liabilities
 What amount should Grizzly report as total current liabilities in its December 31, Year 2, balance sheet?
 
 - \$150,000
-  > This leaves the whole note in noncurrent liabilities. The \$100,000 installment due on June 30, Year 3, is the current portion of long-term debt.
+  > This leaves the whole note in noncurrent liabilities: \$250,000 - \$100,000. The \$100,000 installment due on June 30, Year 3, is the current portion of long-term debt.
 - \$232,000
-  > This leaves out the gift cards. Cash received for gift cards is unearned revenue, a liability until the cards are redeemed.
+  > This leaves out the gift cards: \$250,000 - \$18,000. Cash received for gift cards is unearned revenue, a liability until the cards are redeemed.
 - [o] \$250,000
-  > Accounts payable, accrued interest, the gift card liability, the dividends payable, and the \$100,000 installment due within one year.
+  > Accounts payable, accrued interest, the gift card liability, the dividends payable, and the \$100,000 installment due within one year (\$500,000 ÷ 5).
 - \$650,000
-  > This classifies the whole note as current. Only the installment due within one year of the balance sheet date is current; the other \$400,000 remains noncurrent.
+  > This classifies the whole note as current: \$250,000 + \$400,000. Only the installment due within one year of the balance sheet date is current; the other \$400,000 remains noncurrent.
 
 Current liabilities are \$90,000 + \$12,000 + \$18,000 + \$30,000 + \$100,000 = \$250,000. The declared cash dividend is a current liability because the declaration created the obligation. The bonds and the last four installments of the note (\$400,000) are noncurrent.
 
@@ -298,7 +298,7 @@ Some long-term debt agreements contain a **subjective acceleration clause**, whi
 
 A covenant violation, covered above, is different: there an objective breach has already given the lender the right to demand repayment.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00094">
 
 At December 31, Year 2, Kodiak Corp. owes First Bank \$400,000 on a note payable on demand. First Bank has never demanded payment on Kodiak's notes, and Kodiak expects to repay this one in Year 5. Kodiak also owes Second Bank \$900,000 on a note due in Year 8, whose agreement lets the bank demand repayment if, in the bank's judgment, Kodiak's financial condition deteriorates materially. Kodiak is consistently profitable and has ample cash, and Second Bank has never accelerated a loan with a similar clause. How should Kodiak classify the First Bank note and the Second Bank note in its December 31, Year 2, balance sheet, respectively?
 
@@ -315,18 +315,18 @@ Obligations that are due on demand are current liabilities even if the lender is
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00095">
 
 At December 31, Year 2, Grizzly Inc. reports accounts payable of \$200,000 and accrued interest payable of \$15,000. It also owes \$300,000 on a note payable to First Bank in three annual installments of \$100,000, the first due on December 31, Year 3. The note agreement lets the bank demand immediate repayment if, in the bank's judgment, Grizzly's financial condition deteriorates. Grizzly has reported large losses for three years and is struggling to pay its suppliers. Grizzly also has \$500,000 of bonds payable due in Year 9, whose indenture has no acceleration clause. What amount should Grizzly report as total current liabilities in its December 31, Year 2, balance sheet?
 
 - \$215,000
-  > This classifies the whole note by its final installment. Even apart from the acceleration clause, the \$100,000 installment due on December 31, Year 3, is current.
+  > This classifies the whole note by its final installment, counting only \$200,000 + \$15,000. Even apart from the acceleration clause, the \$100,000 installment due on December 31, Year 3, is current.
 - \$315,000
-  > This treats only the first installment as current. Grizzly's recurring losses and liquidity problems make acceleration likely, so the whole note is current.
+  > This treats only the first installment as current: \$215,000 + \$100,000. Grizzly's recurring losses and liquidity problems make acceleration likely, so the whole note is current.
 - [o] \$515,000
   > Accounts payable, accrued interest, and the entire \$300,000 note, which the bank is likely to accelerate given Grizzly's losses and liquidity problems.
 - \$1,015,000
-  > This also moves the bonds to current liabilities. Financial difficulty makes debt current only when the lender has a right to demand repayment, and the bond indenture gives none.
+  > This also moves the bonds to current liabilities: \$515,000 + \$500,000. Financial difficulty makes debt current only when the lender has a right to demand repayment, and the bond indenture gives none.
 
 When recurring losses or liquidity problems make acceleration likely, debt subject to a subjective acceleration clause is a current liability. Current liabilities are \$200,000 + \$15,000 + \$300,000 = \$515,000. The bonds have no acceleration clause and are not due until Year 9, so they stay noncurrent.
 
@@ -345,7 +345,7 @@ Noncurrent liabilities are obligations not due within the next year (or operatin
 
 The portion of long-term debt or a lease liability that is due within the next year is reclassified to current liabilities.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00096">
 
 At December 31, Year 2, Bear Co.'s records include the following liabilities:
 
@@ -361,13 +361,13 @@ At December 31, Year 2, Bear Co.'s records include the following liabilities:
 On February 1, Year 3, before issuing its Year 2 financial statements, Bear issued \$300,000 of 10-year bonds, intending to use the proceeds to repay the note when it comes due. What amount should Bear report as total noncurrent liabilities in its December 31, Year 2, balance sheet?
 
 - \$1,280,000
-  > This classifies the note as current. A short-term obligation is excluded from current liabilities when the entity intends to refinance it on a long-term basis and does so before the statements are issued.
+  > This classifies the note as current: \$1,480,000 - \$200,000. A short-term obligation is excluded from current liabilities when the entity intends to refinance it on a long-term basis and does so before the statements are issued.
 - [o] \$1,480,000
   > The bonds net of the discount (\$960,000), the noncurrent part of the lease liability (\$250,000), the deferred tax liability (\$70,000), and the note refinanced on a long-term basis (\$200,000).
 - \$1,520,000
-  > This reports the bonds at face. Bonds payable are presented net of their unamortized discount, at \$960,000.
+  > This reports the bonds at face: \$1,000,000 + \$250,000 + \$70,000 + \$200,000. Bonds payable are presented net of their unamortized discount, at \$960,000.
 - \$1,530,000
-  > This leaves the whole lease liability in noncurrent liabilities. The \$50,000 due in Year 3 is the current portion and is reported as a current liability.
+  > This leaves the whole lease liability in noncurrent liabilities: \$960,000 + \$300,000 + \$70,000 + \$200,000. The \$50,000 due in Year 3 is the current portion and is reported as a current liability.
 
 Noncurrent liabilities are \$960,000 + \$250,000 + \$70,000 + \$200,000 = \$1,480,000. The note is due within a year, but Bear intended to refinance it and showed it could by issuing long-term bonds after the balance sheet date and before the statements were issued, and the \$300,000 of proceeds covers the whole note. Deferred tax liabilities are always noncurrent. The accounts payable and the \$50,000 current portion of the lease liability are current.
 
@@ -379,7 +379,7 @@ The current portion of long-term debt is current because it will be paid with cu
 
 Kodiak Corp. has \$600,000 of bonds payable due on June 30, Year 3. At December 31, Year 2, its bond sinking fund, reported with investments and funds, holds \$600,000 set aside to retire them, so Kodiak reports the bonds as a noncurrent liability. If the fund held only \$450,000 and Kodiak planned to pay the other \$150,000 from its general cash, the \$150,000 would be a current liability and the \$450,000 would stay noncurrent.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00097">
 
 At December 31, Year 2, Panda Industries' records include the following liabilities:
 
@@ -393,13 +393,13 @@ At December 31, Year 2, Panda Industries' records include the following liabilit
 A bond sinking fund, reported with investments and funds, holds \$380,000 set aside to retire the bonds due March 31, Year 3, and Panda will pay the rest of those bonds from its operating cash. What amount should Panda report as total current liabilities in its December 31, Year 2, balance sheet?
 
 - \$180,000
-  > This keeps all of the Year 3 bonds noncurrent because a sinking fund exists. Only the \$380,000 that the fund will pay is excluded; the \$120,000 to be paid from operating cash is current.
+  > This keeps all of the Year 3 bonds noncurrent because a sinking fund exists, counting only \$150,000 + \$30,000. Only the \$380,000 that the fund will pay is excluded; the \$120,000 to be paid from operating cash is current.
 - [o] \$300,000
-  > Accounts payable, accrued interest, and the \$120,000 of the Year 3 bonds that will be paid with current assets.
+  > Accounts payable, accrued interest, and the \$120,000 of the Year 3 bonds (\$500,000 - \$380,000) that will be paid with current assets.
 - \$560,000
-  > This reverses the split, treating the \$380,000 to be paid from the sinking fund as current and the \$120,000 to be paid from operating cash as noncurrent.
+  > This reverses the split, treating the \$380,000 to be paid from the sinking fund as current and the \$120,000 to be paid from operating cash as noncurrent: \$180,000 + \$380,000.
 - \$680,000
-  > This classifies all of the Year 3 bonds as current. The \$380,000 to be paid from a sinking fund that is not a current asset will not use working capital, so it stays noncurrent.
+  > This classifies all of the Year 3 bonds as current: \$180,000 + \$500,000. The \$380,000 to be paid from a sinking fund that is not a current asset will not use working capital, so it stays noncurrent.
 
 Debt due within a year is current to the extent that it will be paid with current assets. Of the \$500,000 of bonds due March 31, Year 3, \$380,000 will come from the sinking fund, a noncurrent asset, so it stays noncurrent, and the other \$120,000 is current. Current liabilities are \$150,000 + \$30,000 + \$120,000 = \$300,000. The bonds due in Year 10 are noncurrent.
 
@@ -433,7 +433,7 @@ Stockholders' equity is the residual interest in assets after deducting liabilit
 
 Treasury stock is subtracted, not added, and the number of shares authorized, issued, and outstanding is disclosed for each class of stock.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00098">
 
 Grizzly Inc.'s consolidated trial balance at December 31, Year 2, includes the following balances:
 
@@ -451,11 +451,11 @@ Grizzly Inc.'s consolidated trial balance at December 31, Year 2, includes the f
 What amount should Grizzly report as total equity in its December 31, Year 2, consolidated balance sheet?
 
 - \$820,000
-  > This leaves out the noncontrolling interest. NCI is reported within equity in the consolidated balance sheet, separately from the parent's equity.
+  > This leaves out the noncontrolling interest: \$910,000 - \$90,000. NCI is reported within equity in the consolidated balance sheet, separately from the parent's equity.
 - \$890,000
-  > This leaves out accumulated other comprehensive income. AOCI is a separate component of equity, even though the gains in it are unrealized.
+  > This leaves out accumulated other comprehensive income: \$910,000 - \$20,000. AOCI is a separate component of equity, even though the gains in it are unrealized.
 - \$900,000
-  > This treats the stock dividend distributable as a liability. A declared stock dividend will be settled in shares, not assets, so it stays in equity until the shares are issued.
+  > This treats the stock dividend distributable as a liability: \$910,000 - \$10,000. A declared stock dividend will be settled in shares, not assets, so it stays in equity until the shares are issued.
 - [o] \$910,000
   > Common stock, APIC, retained earnings, AOCI, and the stock dividend distributable, less treasury stock, plus the noncontrolling interest.
 
@@ -475,7 +475,7 @@ $$
 
 Bear Co. has current assets of \$548,000 and current liabilities of \$310,000. Its working capital is \$238,000 (\$548,000 - \$310,000), and its current ratio is about 1.77 (\$548,000 ÷ \$310,000). A current ratio above 1.0 means current assets exceed current liabilities. The financial ratio analysis chapter covers the other liquidity ratios.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00099">
 
 At December 31, Year 2, before its year-end transactions, Polar Co. had current assets of \$240,000 and current liabilities of \$300,000. On December 31, Polar paid \$60,000 of its accounts payable in cash. What was the effect of the payment on Polar's working capital and on its current ratio, respectively?
 
@@ -498,7 +498,7 @@ Working capital is \$240,000 - \$300,000 = -\$60,000 before the payment and \$18
 
 In the **account format**, assets appear on the left and liabilities and equity on the right, mirroring the accounting equation. In the **report format**, the most common in practice, assets come first, followed by liabilities and then equity, from top to bottom.
 
-Some details are shown **parenthetically** on the face of the balance sheet, such as the allowance for credit losses, accumulated depreciation, the par value of stock, and the number of shares authorized, issued, and outstanding. Much more appears in the notes: accounting policies (for inventory, depreciation, and revenue), contingencies and guarantees, debt and lease maturities, fair value information, related party transactions, and subsequent events. The notes chapter covers these.
+Some details are shown **parenthetically** on the face of the balance sheet, such as the allowance for credit losses, accumulated depreciation, the par value of stock, and the number of shares authorized, issued, and outstanding. Much more appears in the notes: accounting policies (for inventory, depreciation, and revenue), contingencies and guarantees, debt and lease maturities, fair value information, related party transactions, and subsequent events. The notes chapter covers these. Bear Co.'s [balance sheets](./sample-financial-statements.md#balance-sheets) in the Sample Financial Statements chapter show several of these in their captions.
 
 :::tip[Errors to look for]
 
@@ -506,7 +506,7 @@ When a simulation asks you to agree a balance sheet to a trial balance and suppo
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00100">
 
 At December 31, Year 2, Polar Co. had the following bank balances. Polar has a legal right to offset accounts held at the same bank.
 
@@ -519,11 +519,11 @@ At December 31, Year 2, Polar Co. had the following bank balances. Polar has a l
 What amounts should Polar report as cash and as a current liability for bank overdrafts in its December 31, Year 2, balance sheet, respectively?
 
 - \$37,000; \$0
-  > This nets every overdraft against cash. An overdraft can be offset only against another account at the same bank, and the Second Bank overdraft is money Polar owes that bank.
+  > This nets every overdraft against cash: \$50,000 - \$8,000 - \$5,000. An overdraft can be offset only against another account at the same bank, and the Second Bank overdraft is money Polar owes that bank.
 - [o] \$42,000; \$5,000
   > The First Bank overdraft is offset against the First Bank checking balance, and the Second Bank overdraft, with nothing at that bank to offset it, is a current liability.
 - \$45,000; \$8,000
-  > This offsets the Second Bank overdraft against the First Bank checking balance. The offset is allowed only between accounts at the same bank, so it is the First Bank overdraft that is netted.
+  > This offsets the Second Bank overdraft against the First Bank checking balance (\$50,000 - \$5,000) and reports the First Bank overdraft as a liability. The offset is allowed only between accounts at the same bank, so it is the First Bank overdraft that is netted.
 - \$50,000; \$13,000
   > This reports both overdrafts as liabilities. An overdraft may be offset against another account at the same bank, so the First Bank overdraft reduces the First Bank balance.
 
@@ -544,7 +544,7 @@ The bank overdraft rule above applies this test: accounts at the same bank may b
 
 Panda Industries sells goods to Polar Co. and also buys services from it. At year-end, Polar owes Panda \$70,000 and Panda owes Polar \$30,000. Their contract gives each the legally enforceable right to settle the two balances net, and Panda intends to do so, so Panda may report a single net receivable of \$40,000. Without the contract right, or if Panda planned to collect and pay separately, it would report a \$70,000 receivable and a \$30,000 payable.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00101">
 
 At December 31, Year 2, Grizzly Inc. has the following balances with other companies, all due within 60 days. Grizzly offsets assets and liabilities whenever GAAP permits it to.
 
@@ -560,13 +560,13 @@ At December 31, Year 2, Grizzly Inc. has the following balances with other compa
 Grizzly's agreements with Kodiak and with Cub each give Grizzly a legally enforceable right to settle their balances net. Grizzly intends to settle net with Kodiak, but it plans to collect from and pay Cub separately. What amount should Grizzly report as total receivables in its December 31, Year 2, balance sheet?
 
 - \$40,000
-  > This nets all of the receivables against all of the payables. Amounts owed to and by different parties are never offset, because no right of setoff exists between them.
+  > This nets all of the receivables against all of the payables: \$155,000 - \$115,000. Amounts owed to and by different parties are never offset, because no right of setoff exists between them.
 - \$100,000
-  > This also offsets the Cub balances. A right of setoff requires the intent to set off, and Grizzly plans to settle with Cub separately.
+  > This also offsets the Cub balances, which leaves a \$15,000 net payable to Cub and receivables of \$50,000 + \$50,000. A right of setoff requires the intent to set off, and Grizzly plans to settle with Cub separately.
 - [o] \$125,000
   > The \$50,000 net receivable from Kodiak, where all four conditions are met, plus the Cub and Polar receivables at their full amounts.
 - \$155,000
-  > This reports every receivable gross. Grizzly has an enforceable right to settle with Kodiak net and intends to do so, so those balances may be offset, and Grizzly's policy is to offset them.
+  > This reports every receivable gross: \$80,000 + \$25,000 + \$50,000. Grizzly has an enforceable right to settle with Kodiak net and intends to do so, so those balances may be offset, and Grizzly's policy is to offset them.
 
 A right of setoff requires that each party owe the other determinable amounts, that Grizzly have the right to set off, that it intend to, and that the right be enforceable at law. Only the Kodiak balances meet all four conditions, so they are netted to a \$50,000 receivable. The Cub balances fail the intent condition and stay gross, and the Polar receivable and the Panda payable involve different parties. Total receivables are \$50,000 + \$25,000 + \$50,000 = \$125,000, and total payables are \$40,000 + \$45,000 = \$85,000.
 
@@ -632,7 +632,7 @@ If the bonds were instead due in eight months, they would move to current liabil
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00102">
 
 Which of the following entities is most likely to present an unclassified balance sheet, listing its assets and liabilities in order of liquidity?
 
@@ -649,7 +649,7 @@ Most commercial and industrial companies present a classified balance sheet, sep
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00103">
 
 At December 31, Year 2, Bear Co.'s records include the following assets:
 
@@ -668,17 +668,17 @@ What amount should Bear report as investments and funds in its December 31, Year
 - [o] \$595,000
   > The equity method investment, the held-to-maturity bonds, the sinking fund, and the cash surrender value of life insurance.
 - \$620,000
-  > This adds the deferred tax asset. Deferred tax assets are noncurrent, but they are reported with other noncurrent assets, not with investments.
+  > This adds the deferred tax asset: \$595,000 + \$25,000. Deferred tax assets are noncurrent, but they are reported with other noncurrent assets, not with investments.
 - \$635,000
-  > This adds the trading securities. Trading securities are held for short-term profit, so they are current assets.
+  > This adds the trading securities: \$595,000 + \$40,000. Trading securities are held for short-term profit, so they are current assets.
 - \$645,000
-  > This adds the available-for-sale securities that Bear plans to sell next February. An AFS debt security is current when management expects to turn it into cash within the year, whatever its maturity.
+  > This adds the available-for-sale securities that Bear plans to sell next February: \$595,000 + \$50,000. An AFS debt security is current when management expects to turn it into cash within the year, whatever its maturity.
 
 Investments and funds are \$300,000 + \$200,000 + \$80,000 + \$15,000 = \$595,000. The AFS securities to be sold within the year and the trading securities are current assets, and the deferred tax asset is reported with other noncurrent assets.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00104">
 
 At December 31, Year 2, Polar Co.'s records include the following balances:
 
@@ -694,19 +694,19 @@ At December 31, Year 2, Polar Co.'s records include the following balances:
 The sinking fund is reported with investments and funds. What amount should Polar report as total current liabilities in its December 31, Year 2, balance sheet?
 
 - \$137,000
-  > This leaves out the demand note. A note payable on demand is current, because the bank can require payment at any time.
+  > This leaves out the demand note: \$217,000 - \$80,000. A note payable on demand is current, because the bank can require payment at any time.
 - [o] \$217,000
   > Accounts payable, the Second Bank overdraft, the demand note, and the cash dividends payable.
 - \$247,000
-  > This adds the stock dividend distributable. A stock dividend will be settled in shares, not assets, so it is reported in equity.
+  > This adds the stock dividend distributable: \$217,000 + \$30,000. A stock dividend will be settled in shares, not assets, so it is reported in equity.
 - \$617,000
-  > This adds the bonds due June 30, Year 3. They will be retired from a sinking fund that is not a current asset, so they stay noncurrent.
+  > This adds the bonds due June 30, Year 3: \$217,000 + \$400,000. They will be retired from a sinking fund that is not a current asset, so they stay noncurrent.
 
 Current liabilities are accounts payable (\$100,000), the Second Bank overdraft (\$12,000), which cannot be offset against cash at another bank, the demand note (\$80,000), and the cash dividends payable (\$25,000), a total of \$217,000. The stock dividend distributable is part of equity, and the bonds to be paid from the sinking fund remain noncurrent.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00105">
 
 On December 20, Year 2, Grizzly Inc.'s board declared a cash dividend of \$50,000, payable on January 15, Year 3, and a 5% stock dividend, distributable on January 20, Year 3. Grizzly's current ratio before the declarations was 1.6. What effect did the declaration of the cash dividend and the declaration of the stock dividend have on Grizzly's working capital at December 31, Year 2, respectively?
 
@@ -723,7 +723,7 @@ Working capital is current assets minus current liabilities. Declaring the cash 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00106">
 
 Kodiak Corp., whose operating cycle is shorter than one year, reports the following at December 31, Year 2:
 
@@ -743,17 +743,17 @@ What amount should Kodiak report as working capital at December 31, Year 2?
 - [o] \$192,000
   > Current assets of \$412,000, including all of the installment receivables and the Year 3 rent, less current liabilities of \$220,000, including the demand note and the customer deposits.
 - \$204,000
-  > This counts all \$24,000 of prepaid rent as current. Only the \$12,000 for Year 3 will be used up within the year; the rent for Year 4 is a noncurrent asset.
+  > This counts all \$24,000 of prepaid rent as current: (\$412,000 + \$12,000) - \$220,000. Only the \$12,000 for Year 3 will be used up within the year; the rent for Year 4 is a noncurrent asset.
 - \$222,000
-  > This leaves out the customer deposits. Cash received before goods are delivered is unearned revenue, a current liability.
+  > This leaves out the customer deposits: \$412,000 - \$190,000. Cash received before goods are delivered is unearned revenue, a current liability.
 - \$292,000
-  > This classifies the demand note by when Kodiak expects to pay it. A note payable on demand is current, because the bank can require payment at any time.
+  > This classifies the demand note by when Kodiak expects to pay it: \$412,000 - \$120,000. A note payable on demand is current, because the bank can require payment at any time.
 
 Current assets are \$50,000 + \$200,000 + \$150,000 + \$12,000 = \$412,000; installment receivables on normal trade terms are current in full. Current liabilities are \$90,000 + \$100,000 + \$30,000 = \$220,000; the deferred tax liability is always noncurrent. Working capital is \$412,000 - \$220,000 = \$192,000.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00107">
 
 Bear Co. presents a classified balance sheet in report format. Which of the following is Bear most likely to show parenthetically on the face of the balance sheet rather than only in the notes?
 

@@ -34,7 +34,7 @@ Organizations decide whether to escalate an event using defined criteria: its ac
 
 **Example:** **Bear Co.**'s security information and event management (SIEM) system collects about 10,000 events a day and uses correlation rules to find the few that matter. One morning it links a burst of failed logins on the CFO's account, a successful login from an unfamiliar country, and a large download from the finance file share. The combination is escalated automatically as a **high-severity incident**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00571">
 
 Bear Co.'s security information and event management (SIEM) system logged the following occurrences on the same day. Which of them is a security incident rather than only a security event?
 
@@ -51,7 +51,7 @@ A security event is any observable occurrence that may be relevant to security. 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00572">
 
 Bear Co.'s SOC 2® examination covers the security category. One of Bear's controls reads: "When a security incident is declared, the response team follows the incident response program to isolate the affected systems, remove the cause, and notify affected customers." To which common criterion does this control most directly relate?
 
@@ -82,7 +82,7 @@ HIPAA defines a **breach** as the acquisition, access, use, or disclosure of pro
 
 **Example:** A nurse at **Polar Clinic** hands a patient the discharge papers of another patient, notices at once, and takes them back before the patient reads them. Polar documents why the patient could not reasonably have retained the information. Under the third exception, this is not a breach, and no notices are due.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00573">
 
 Bear Co., a controller subject to the GDPR, is hit by ransomware that encrypts its human resources database, which holds the personal data of 1,200 employees. Bear's forensic firm finds no sign that any data left the network, and Bear restores the database from a clean backup after three days. Bear's cyber insurance covers the restoration costs. Which statement about the incident is correct under the GDPR?
 
@@ -99,7 +99,7 @@ Article 4(12) of the GDPR defines a personal data breach as a breach of security
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00574">
 
 Polar Clinic is a covered entity under HIPAA. Which of the following events is excluded from HIPAA's definition of a breach?
 
@@ -138,7 +138,7 @@ Insurance and incident response are tied together in several ways:
 
 **Example:** **Polar Inc.** carries a cyber policy with a \$5 million limit. After ransomware encrypts its accounting systems, the insurer pays for the forensic investigation (\$250,000), business interruption losses (\$800,000), and notification costs (\$150,000). It denies the data recovery claim, however, because Polar Inc. had not kept the offline backups the policy required. Insurance supplements a security program; it does not replace one.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00575">
 
 Kingfisher Industries buys a cyber insurance policy with first-party and third-party coverage. As a condition of coverage, the policy requires multi-factor authentication on all remote access to Kingfisher's network. Which of the following best describes how the policy addresses Kingfisher's cybersecurity risk?
 
@@ -155,7 +155,7 @@ Cyber insurance does not prevent incidents. As a risk response, it transfers par
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00576">
 
 Polar Inc. carries a cyber insurance policy with first-party and third-party coverage. A ransomware attack halts Polar's online sales for four days, and the attackers also steal cardholder data, for which the card brands later levy assessments on Polar. Under which coverage would the policy pay Polar's lost income from the outage and the card brands' assessments, respectively?
 
@@ -180,7 +180,7 @@ The insurer pays the covered loss above the retention, or after the waiting peri
 
 **Example:** **Polar Inc.**'s policy has a \$1 million limit, a \$50,000 retention on costs, and a 12-hour waiting period, instead of a retention, for lost income. After a ransomware attack, Polar spends \$230,000 on forensic and legal work, and its online store is down for 40 hours, losing \$4,000 of income an hour. The insurer pays \$180,000 of the costs (\$230,000 less the \$50,000 retention) and \$112,000 of the lost income (28 hours × \$4,000), a total of \$292,000. Polar bears the \$50,000 retention and the \$48,000 of income lost in the first 12 hours.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00577">
 
 Bear Co.'s cyber policy covers lost income from an outage after an 8-hour waiting period, with a \$600,000 sub-limit for lost income. Its \$75,000 retention applies only to costs, such as forensic work, and not to lost income. A ransomware attack shuts down Bear's online store for 50 hours, and Bear loses \$9,000 of income for each hour the store is down. How much will the insurer pay for Bear's lost income?
 
@@ -215,7 +215,7 @@ An **incident response plan (IRP)** documents how the organization will detect, 
 | **Documentation and evidence** | What to record during the incident and how to preserve evidence |
 | **Post-incident review** | How lessons learned are captured and the plan is updated |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00578">
 
 Grizzly Inc.'s incident response plan defines what counts as an incident, names the members of the response team, rates incidents by severity, and sets out containment and recovery procedures. A reviewer notes that the plan never says how the team will spot or investigate an incident, such as which SIEM alerts it watches or which logs it analyzes. Which component of the plan is missing?
 
@@ -232,7 +232,7 @@ The blueprint lists roles, responsibilities, methods, steps, and timelines as ty
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00579">
 
 Kodiak Corp.'s senior management approved its incident response plan a year ago, and every member of the response team has read it. Kodiak has had no significant incident since. Before a real incident occurs, which step would best show whether the team can carry out the plan?
 
@@ -262,7 +262,7 @@ An incident response plan should be approved by senior management, tested, and u
 | **Human resources** | Joins when an insider is involved or discipline may follow |
 | **Outside specialists** | Forensic firms, outside counsel, and notification services, often arranged in advance |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00580">
 
 Kingfisher Industries discovers that an attacker copied files holding customers' personal data. Before anyone contacts customers or regulators, the incident commander wants advice on whether state laws and the GDPR require notice, by when, and how evidence should be preserved in case the incident leads to litigation. Under a typical incident response plan, which role gives this advice?
 
@@ -279,7 +279,7 @@ An incident response plan assigns each role in advance. The incident commander h
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00581">
 
 Bear Co.'s response team is investigating a leak of its customer price lists. The team already includes the incident commander, security analysts, and legal counsel. Logs now show that a current salesperson copied the lists to a personal cloud storage account, and discipline may follow. Under a typical incident response plan, which role should join the team because of this finding?
 
@@ -309,7 +309,7 @@ graph TD
     D --> F["External notices as required:<br/>regulators, affected people,<br/>customers"]
 ```
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00582">
 
 Polar Inc.'s response team lead rates a new incident as high severity: an attacker controls a privileged account, and the team does not yet know whether any customer data was taken. Under a typical communication protocol, which outside party should Polar notify at this stage, before any external notices required by law are decided?
 
@@ -334,7 +334,7 @@ The plan should also keep the contact list for the response team, executives, le
 
 **Example:** When **Grizzly Inc.**'s security team finds that an attacker has administrator access to its email server, the incident commander moves the team to a messaging service hosted outside Grizzly's network, reached on company mobile phones, and tells everyone to say nothing about the investigation in company email.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00583">
 
 Kodiak Corp.'s response team confirms that an attacker has had administrator access to Kodiak's email and chat servers for several weeks. The incident commander must coordinate the response with executives, legal counsel, and an outside forensic firm without alerting the attacker. Kodiak's chat system keeps a log of every message for one year. Which channel should the team use?
 
@@ -373,7 +373,7 @@ These SEC rules are not in the ISC References, so treat them as background, but 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00584">
 
 On March 3, a health plan that is a covered entity under HIPAA discovers a breach of unsecured protected health information affecting 300 individuals, all residents of one state. Under the HIPAA Breach Notification Rule, by when must the health plan notify the Secretary of Health and Human Services (HHS)?
 
@@ -390,7 +390,7 @@ HIPAA's deadlines depend on the size of the breach. The affected individuals mus
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00585">
 
 On the evening of May 8, an attacker copies unencrypted records of 20,000 customers, including passport numbers, from Illini Entertainment, a controller subject to the GDPR. Illini's security team discovers the breach and becomes aware of it at 9 a.m. on May 11. The breach is likely to result in a high risk to the customers. Under the GDPR, by when must Illini notify the supervisory authority, and when must it notify the affected customers, respectively?
 
@@ -415,7 +415,7 @@ The 60 days are an outer limit, not a grace period. Notice must go out without u
 
 **Example:** On June 2, a nurse at **Polar Clinic** faxes a patient's records to the wrong number, and Polar's risk assessment cannot show a low probability that the information was compromised. A coworker sees the error on June 4 and tells the nurse's supervisor, who reports it to the privacy officer on June 20. The breach was discovered on June 4, when a workforce member other than the nurse knew of it, so Polar must notify the patient by August 3 at the latest.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00586">
 
 Polar Clinic, a covered entity under HIPAA, keeps patient records in a system that logs every access. On March 2, a receptionist looks up the records of 40 patients who are her neighbors, with no work reason. On March 9, an IT analyst reviewing the access log notices the lookups and reports them to the receptionist's manager, who tells the privacy officer on March 30. Polar's risk assessment cannot show a low probability that the information was compromised. By what date must Polar notify the 40 patients at the latest?
 
@@ -445,7 +445,7 @@ Where the controller cannot provide all of this at once, it may provide it **in 
 
 **Example:** **Illini Entertainment** becomes aware of a breach at 9 a.m. on a Monday. By Wednesday evening it knows which database the attacker reached but not how many customers were affected. It notifies the supervisory authority that evening with an estimate, the likely consequences, the steps taken so far, and its contact point, and it sends the final count the following week.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00587">
 
 Polar Inc., a controller subject to the GDPR, became aware of a breach of its customer database at 10 a.m. on a Tuesday. The breach is likely to result in a risk to customers, but not a high risk. At 8 a.m. on Friday, Polar's team knows that the attacker used a stolen administrator password and saw customers' names and addresses, but it does not yet know how many customers were affected. Polar has a data protection officer. What should Polar do about notifying the supervisory authority?
 
@@ -472,7 +472,7 @@ Notification duties generally attach to data that an outsider can read, so encry
 
 So a lost laptop with full-disk encryption and its key kept elsewhere may need no notices, while the same laptop with its password taped to the lid is treated as unencrypted. The plan should have the team establish early whether the data was encrypted and whether the key was safe, because the answer can start, or stop, every clock in the table above.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00588">
 
 Polar Clinic, a health care provider that is a covered entity under HIPAA, has three incidents in the same month:
 
@@ -497,7 +497,7 @@ The HIPAA Breach Notification Rule applies to unsecured protected health informa
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00589">
 
 Bear Co., a controller subject to the GDPR, loses a USB drive holding the names and addresses of 3,000 customers. The data on the drive was encrypted with AES-256, the key is held only in Bear's key management system, and Bear has a complete copy of the data. Bear's security team concludes that the loss is unlikely to result in a risk to the customers. What does the GDPR require Bear to do?
 
@@ -540,7 +540,7 @@ The four-phase model remains the standard way textbooks describe the work, so ex
 
 **Example:** **Illini Entertainment** notices unusual queries against its customer data table (detection and analysis). The team isolates the database server from the network (containment), finds that an attacker exploited an unpatched SQL injection flaw and patches it (eradication), and restores verified clean data from backups (recovery). The lessons-learned review leads to automated patching for all database servers (post-incident activity).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00590">
 
 Two weeks after Illini Security closes a phishing incident, its response team meets to discuss what went wrong, writes the incident report, and adds a SIEM correlation rule that would have flagged the attacker's logins sooner. In the four-phase model of NIST SP 800-61 Revision 2, to which phase do these activities belong?
 
@@ -557,7 +557,7 @@ NIST's four phases are preparation; detection and analysis; containment, eradica
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00591">
 
 Bear Co. is rewriting its incident response plan to follow NIST SP 800-61 Revision 3, which organizes incident response around the six functions of the NIST Cybersecurity Framework (CSF) 2.0. Bear wants lessons learned from incidents, exercises, and day-to-day operations to be captured and acted on continually, not only after an incident closes. Under Revision 3, in which CSF 2.0 function does this improvement activity sit?
 
@@ -584,7 +584,7 @@ Each item of evidence also needs a **chain of custody**: a record of who collect
 
 **Example:** **Illini Security** finds malware on a file server. Rather than pulling the plug, the responder disconnects the server from the network, captures its memory to an external drive, and only then shuts it down. A forensic firm images the disk and records the image's SHA-256 hash, and each transfer of the drive and the image is logged on a chain-of-custody form.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00592">
 
 Bear Co.'s security analyst finds that a server holding customer records is sending data to an unknown outside address. The server is still running. Bear's incident response plan calls for preserving evidence in case of prosecution, and the server was last backed up two days ago. Which action should the analyst take first?
 
@@ -601,7 +601,7 @@ Containment and evidence preservation must be balanced. Evidence is collected in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00593">
 
 In Year 1, a forensic firm imaged the disk of a compromised laptop for Polar Inc., and Polar may offer the image as evidence in a lawsuit in Year 3. Polar's counsel must show who has had possession of the laptop's drive and the image at every point since they were collected. Which record provides that showing?
 
@@ -646,7 +646,7 @@ Common findings, and why they matter:
 
 **Example:** **Bear Co.**'s plan requires containment within 2 hours after a critical incident is declared. The CPA selects all three critical incidents from the year and traces each one. In one, containment took 8 hours because the on-call analyst could not be reached and the plan named no backup. The CPA reports two things: an **operating deviation** (the 2-hour target was missed for that incident) and a **design deficiency** (the escalation procedure has no backup contact, so the same failure can recur).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00594">
 
 Bear Co.'s incident response plan requires the incident commander to notify Bear's cyber insurer within 24 hours after a critical incident is declared. A CPA is testing whether Bear followed its plan for the four critical incidents of Year 2. Which procedure provides the most persuasive evidence that the insurer was notified on time?
 
@@ -663,7 +663,7 @@ Testing whether an entity followed its plan means selecting actual incidents and
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00595">
 
 Polar Inc.'s incident response plan requires every SIEM alert that meets its incident criteria to be recorded as a ticket in the incident log and classified by severity. A CPA testing whether Polar followed its plan in Year 2 wants evidence that no qualifying alert went unrecorded. Which procedure best provides that evidence?
 
@@ -688,7 +688,7 @@ The auditor still has work to do. First, it confirms that no incidents really oc
 
 **Example:** **Kodiak Corp.** had no security incidents during its Type 2 period. The service auditor examines the SIEM's high-priority alerts for the period and the tickets that closed them, confirming that none met Kodiak's incident criteria. It tests the plan's annual review and the year's tabletop exercise, and it reports that the containment control did not operate during the period because no incident occurred.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00596">
 
 Bear Co.'s SOC 2® Type 2 examination covers January 1 to December 31, Year 2. One of Bear's controls requires the incident commander to notify affected customers within 72 hours after a critical incident is declared. Bear's incident log shows no critical incidents during the period, and Bear had two critical incidents in Year 1. Which approach should the service auditor take to this control?
 
@@ -722,11 +722,11 @@ A control that operates only when an incident occurs cannot be tested in a perio
 
 ## Practice Questions {/* #practice-questions */}
 
-1. **Kingfisher Industries**' SIEM records 50,000 events a day. An analyst sees 3,000 failed logins to the payroll system within ten minutes, followed by a successful login from an IP address not associated with any employee. Is this an event or an incident, and why?
+1. {/* #PRB-ISC-00065 */} **Kingfisher Industries**' SIEM records 50,000 events a day. An analyst sees 3,000 failed logins to the payroll system within ten minutes, followed by a successful login from an IP address not associated with any employee. Is this an event or an incident, and why?
 
-2. **Bear Co.**'s insurer denies its ransomware claim because Bear Co. had not implemented multi-factor authentication, which the policy required. Bear Co.'s IT director argues that the claim should be paid because every premium was paid on time. Is the denial likely valid? Give **two** lessons for organizations.
+2. {/* #PRB-ISC-00066 */} **Bear Co.**'s insurer denies its ransomware claim because Bear Co. had not implemented multi-factor authentication, which the policy required. Bear Co.'s IT director argues that the claim should be paid because every premium was paid on time. Is the denial likely valid? Give **two** lessons for organizations.
 
-3. **Illini Security** had a data breach six months ago. In a SOC 2® engagement, the CPA must evaluate whether the company responded in accordance with its incident response plan. Describe **three** procedures and the evidence each produces.
+3. {/* #PRB-ISC-00067 */} **Illini Security** had a data breach six months ago. In a SOC 2® engagement, the CPA must evaluate whether the company responded in accordance with its incident response plan. Describe **three** procedures and the evidence each produces.
 
 :::tip[Answers]
 
@@ -744,7 +744,7 @@ A control that operates only when an incident occurs cannot be tested in a perio
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00597">
 
 Under the Trust Services Criteria's definitions, which of the following occurrences at Polar Inc. is a security event?
 
@@ -761,7 +761,7 @@ The general definition of a security event is broad: any observable occurrence t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00598">
 
 Grizzly Inc. bought its first cyber insurance policy, with first-party and third-party coverage, on March 1, Year 2. In May, Year 2, it discovers that an intruder has been in its network since January, Year 2. Which of the following losses is most likely excluded from the policy's coverage?
 
@@ -778,7 +778,7 @@ Cyber insurance transfers part of an incident's financial impact, but only withi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00599">
 
 Polar Inc.'s cyber policy requires it to notify the insurer promptly and to use the insurer's approved forensic firms and lawyers. During a ransomware attack, Polar's IT director, who did not know of these terms, hires a forensic firm that is not on the insurer's list and tells the insurer two weeks later. The insurer questions both the forensic costs and the late notice. Which change to Polar's incident response plan would best prevent a repeat?
 
@@ -795,7 +795,7 @@ Insurance and incident response are tied together. Many policies require the ins
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00600">
 
 During a ransomware attack at Kingfisher Industries, one person decides whether to raise the incident's severity and whether to bring in more staff and an outside forensic firm, while another directs the analysts' hands-on work of isolating the affected servers. Kingfisher's plan follows a typical assignment of roles. Which roles do these two people hold, respectively?
 
@@ -812,7 +812,7 @@ A typical plan separates authority from technical direction. The incident comman
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00601">
 
 Kingfisher Industries' SIEM flags a file server that is sending far more data to an outside address than it normally does. An analyst finds no confirmed compromise so far; the transfers might come from a misconfigured backup job. The server holds customer contracts. Under a typical severity scheme and communication protocol, what severity should the event receive, and how should it be handled, respectively?
 
@@ -829,7 +829,7 @@ Incidents are rated by severity, and the rating sets the speed of the response a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00602">
 
 Bear Co., a controller subject to the GDPR, assesses three personal data breaches in the same month:
 
@@ -854,7 +854,7 @@ The GDPR sets three tiers. A breach unlikely to result in a risk to individuals 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00603">
 
 Illini Entertainment has removed ransomware from its accounting servers and closed the flaw the attackers used. It now restores the servers' data from clean backups, checks that the systems work correctly, and returns them to service. Illini's plan follows NIST SP 800-61 Revision 3, which organizes incident response around the CSF 2.0 functions. To which function do these restoration activities belong?
 
@@ -871,7 +871,7 @@ Revision 3 of SP 800-61 organizes incident response around the six CSF 2.0 funct
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00604">
 
 A CPA is testing whether Polar Clinic, a covered entity under HIPAA, followed its incident response plan, which adopts HIPAA's notification rules. One breach of unsecured protected health information was discovered on April 10, Year 2, and affected 800 patients who live in three states, with no more than 400 in any one state. Polar mailed notices to all 800 patients on May 20, Year 2, and reported the breach to HHS only in the log of small breaches it submitted on February 15, Year 3. What should the CPA conclude?
 
@@ -888,7 +888,7 @@ HIPAA's notification duties depend on the breach's size. Affected individuals ar
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00605">
 
 Grizzly Inc.'s incident response plan requires a lessons-learned review within 30 days after each high-severity incident closes, and it requires the changes the review calls for to be made to the plan and to the SIEM's detection rules. A CPA is testing a phishing incident that closed on March 10. Which evidence best shows that the review's lessons were acted on?
 

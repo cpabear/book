@@ -6,7 +6,7 @@ uid: bar-risk-management
 
 Every strategy carries risk. A new product may not sell, a key supplier may fail, interest rates may jump, or a customer may never pay. **Risk management** is the discipline of identifying such events, judging how likely and how serious they are, and deciding what to do about them. The goal is not to eliminate risk, which would mean doing nothing, but to keep it within limits the organization has chosen so it can pursue its strategy with confidence.
 
-The BAR section tests the COSO Enterprise Risk Management (ERM) framework, including its application to environmental, social, and governance (ESG) risks, along with practical tools: strategies for mitigating financial risks, SWOT analysis, and the effect of a proposed transaction on key performance measures. This chapter covers them in that order. The blueprint also lists strategies for managing working capital with these topics; a short section here introduces them, and [Working Capital Management](./working-capital-management.md) covers them in full.
+The BAR section tests the COSO Enterprise Risk Management (ERM) framework, including its application to environmental, social, and governance (ESG) risks, along with practical tools: strategies for mitigating financial risks, SWOT analysis, and the effect of a proposed transaction on key performance measures. This chapter covers them in that order. The blueprint also lists strategies for managing working capital with these topics; a short section here introduces them, and [Working Capital Management](./working-capital-management.md) and [Managing Receivables, Inventory, and Payables](./managing-receivables-inventory-and-payables.md) cover them in full.
 
 ---
 
@@ -36,7 +36,7 @@ Risk appetite and tolerance work at different levels. The board sets the **risk 
 
 **Example (Bear Co.):** Bear Co.'s board adopts this risk appetite statement: "We accept moderate financial risk to pursue organic revenue growth of 8% to 12% a year." The CFO sets a tolerance for currency exposure: "Receivables denominated in foreign currencies shall not exceed 15% of total receivables."
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00329">
 
 Kodiak Partners' board has adopted this statement: "We accept moderate risk in pursuit of steady revenue growth." Kodiak's CFO then sets a limit for the treasury department: "Variable-rate borrowing shall not exceed 30% of total debt." Kodiak estimates that it could absorb a loss of up to \$40,000,000 before it would have to abandon its strategy. Under the COSO Enterprise Risk Management framework, the CFO's limit is an example of which of the following?
 
@@ -61,7 +61,7 @@ The Committee of Sponsoring Organizations of the Treadway Commission (COSO) publ
 
 COSO lists the benefits an organization can expect: a wider range of opportunities, risks identified and managed entity-wide, more positive outcomes with fewer negative surprises, less variability in performance, better deployment of resources, and greater resilience (the ability to anticipate and respond to change).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00330">
 
 Polar Inc.'s board asks its new chief risk officer to describe enterprise risk management (ERM) as COSO's framework *Enterprise Risk Management: Integrating with Strategy and Performance* defines it. Which of the following descriptions should the chief risk officer give?
 
@@ -90,7 +90,7 @@ The framework has five interrelated components, supported by 20 principles. You 
 | **Review and Revision** | Whether the approach is still working | 15-17: assessing substantial change, reviewing risk and performance, pursuing improvement in ERM |
 | **Information, Communication, and Reporting** | Whether the right people get the right risk information | 18-20: leveraging information and technology, communicating risk information, reporting on risk, culture, and performance |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00331">
 
 Panda Industries' board forms a risk committee to oversee enterprise risk management, and management adopts a code of conduct that states the company's core values and the behavior it expects from employees. Under the COSO ERM framework, to which component do these actions belong?
 
@@ -119,7 +119,7 @@ Within the Performance component, management first identifies the events that co
 
 The framework also asks for a **portfolio view**: looking at risks together, because several moderate risks that move together can add up to more than the entity's appetite.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00332">
 
 Grizzly Industries' risk team rates the likelihood and the impact of each risk as low, medium, or high and plots them on a heat map to set priorities. Which of the following risks should the team rate as the most severe?
 
@@ -152,7 +152,7 @@ Velocity and persistence are both about time: how fast the effect arrives and ho
 
 **Example (Panda Industries):** Panda's heat map rates two risks as significant: a gradual shift in customer taste toward lighter tents, and a ransomware attack on its order system. The attack would stop orders within hours, so its velocity is high, and Panda would have no time to react once it began. The shift in taste would build over several years, giving Panda time to adapt its product line. Panda ranks the attack first and funds its response, offline backups and staff training, before it commissions new tent designs. The ranked list then guides the choice of responses, the next step in the Performance component.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00333">
 
 Grizzly Industries' risk team rates two risks as equally likely. Each would halt production at its main plant at once and cost about the same in the first month, and either way Grizzly would shift what work it could to its second plant. A fire would keep the main plant closed for a year while it is rebuilt. A strike at a key supplier would end within a few weeks. Grizzly could return to normal output after either event. The team ranks the fire first. Which COSO prioritization criterion best explains the ranking?
 
@@ -183,7 +183,7 @@ For each significant risk, management chooses a response. COSO 2017 lists five:
 
 Sharing usually means insurance, hedging, or outsourcing. The risk does not disappear; a counterparty bears it in exchange for a premium or fee.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00334">
 
 Kodiak Partners has agreed to pay a Canadian supplier 5,000,000 Canadian dollars in six months. A sharp rise in the Canadian dollar would push the cost of the order beyond the tolerance Kodiak's CFO has set for currency exposure. To stay within that tolerance, Kodiak enters into a forward contract with its bank to buy 5,000,000 Canadian dollars in six months at a fixed rate. Under the COSO Enterprise Risk Management framework, which type of risk response has Kodiak chosen?
 
@@ -214,7 +214,7 @@ Every response has a cost. COSO lists the factors management weighs when it sele
 
 The upgrades have the lowest expected cost. The insurance costs more than accepting the risk, which is normal: the premium must cover the insurer's expected payouts, \$190,000 here (10% × \$1,900,000), plus its own costs and profit. But expected cost is not the whole test. After the upgrades, Bear still faces a 4% chance of a \$2,000,000 loss. If its tolerance for any single loss is \$500,000, only a response that caps the loss, such as the insurance, brings the residual risk within it. In practice Bear might combine the two, since an insurer charges less to cover a company with stronger security.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00335">
 
 Polar Inc. estimates a 5% chance each year that a flood at its main warehouse will cause a loss of \$4,000,000. Flood barriers would cost \$60,000 a year and cut the likelihood to 2%. The warehouse holds about \$6,000,000 of inventory, and Polar's risk capacity is \$40,000,000. Compared with accepting the risk, by how much would the barriers reduce Polar's total expected annual cost of the flood risk?
 
@@ -231,7 +231,7 @@ The expected loss is likelihood × impact. Accepting the risk costs 5% × \$4,00
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00336">
 
 Kodiak Partners estimates a 10% chance each year of a product liability claim of \$3,000,000. Its board's tolerance is that no single loss may exceed \$1,000,000. Kodiak is considering four responses:
 
@@ -286,7 +286,7 @@ The guidance walks each ESG risk through the five components:
 
 ESG regulation keeps changing, so the exam focuses on applying the COSO framework, not on any one set of reporting rules. The SEC's climate disclosure rules adopted in 2024, for example, were stayed and never took effect, and in 2026 the SEC proposed rescinding them. They are not tested as requirements.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00337">
 
 Polar Inc. applies COSO's guidance on enterprise risk management for environmental, social, and governance (ESG) risks. Its risk team estimates how likely water shortages are at each of Polar's bottling plants and how much they would cost, then ranks water risk against Polar's other risks to decide which responses to fund first. Under the COSO ERM framework, to which component does this work belong?
 
@@ -315,7 +315,7 @@ Market risk is the risk of loss from changes in market prices, such as commodity
 
 **Example (Grizzly Industries):** Grizzly Industries uses 50,000 barrels of crude oil a quarter. To protect against rising prices, it buys futures contracts at \$75 a barrel. If the spot price rises to \$85, the hedge saves \$10 a barrel, or \$500,000. If the price falls to \$70, Grizzly effectively pays \$5 a barrel more than the market price. Either way, it has locked in a cost of \$75.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00338">
 
 Panda Industries expects to buy 100,000 barrels of crude oil next quarter. To protect against rising prices, it buys futures contracts for 60,000 barrels at \$70 a barrel, on a day when the spot price is \$68. When Panda buys the oil, the spot price is \$80, and Panda settles the futures contracts at that price. What is Panda's net cost for the 100,000 barrels, after the gain or loss on the futures?
 
@@ -353,7 +353,7 @@ Interest rate risk is the risk that rate changes will raise borrowing costs (on 
 
 The swap converts variable-rate debt into synthetic fixed-rate debt. The reverse swap, receiving fixed and paying variable, converts fixed-rate debt into synthetic variable-rate debt, which suits a borrower that expects rates to fall. Either way, add up every rate the borrower pays and subtract what it receives. Accounting for swaps as hedges is covered in [Derivatives and Hedge Accounting](../technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting.md).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00339">
 
 Polar Inc. has \$6,000,000 of bonds outstanding that pay a fixed 7% a year. Expecting interest rates to fall, Polar enters into an interest rate swap on a \$6,000,000 notional amount under which it receives a fixed 6.25% and pays SOFR plus 0.75%, settled annually. SOFR averages 4% during the year. What is Polar's net interest cost for the year on the bonds and the swap together?
 
@@ -391,7 +391,7 @@ A swap fixes the borrower's rate, so the borrower gives up the benefit if rates 
 
 With SOFR at 6%, the cap pays Bear 1% (\$100,000), so Bear pays 8% on the loan, less 1%, plus the 0.6% premium: 7.6%. With SOFR at 2%, the cap pays nothing, but under the collar Bear must pay the floor's buyer 1% (3% - 2%), which brings its cost to 5%. The cap costs a premium and keeps all of the benefit of falling rates; the collar costs nothing up front and keeps the benefit only down to the floor. As with swaps, add every rate the borrower pays, including the premium, and subtract every rate it receives.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00340">
 
 Polar Inc. has an \$8,000,000 loan at SOFR plus 1.5%, with the rate reset and interest paid once a year. To limit its cost, Polar buys a one-year interest rate cap on an \$8,000,000 notional amount with a cap rate of 4.5%, paying a premium of \$40,000. SOFR is 4% when Polar buys the cap and turns out to be 6% for the year. What is Polar's net interest cost for the year, including the premium?
 
@@ -415,7 +415,7 @@ However high SOFR goes, the cap holds Polar's cost at no more than 4.5% + 1.5% +
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00341">
 
 Grizzly Industries has a \$5,000,000 loan at SOFR plus 2.5%. To limit its interest cost, it enters into a zero-cost collar on a \$5,000,000 notional amount: it buys an interest rate cap at 5.5% and sells an interest rate floor at 3.5%, and the two premiums offset. Both settle once a year, along with the loan's interest. If SOFR averages 2.5% for the year, what is Grizzly's net interest cost?
 
@@ -446,7 +446,7 @@ Currency risk arises when an entity has assets, liabilities, or expected cash fl
 
 Suppose Polar instead buys an option to sell €2,000,000 at \$1.09 in 90 days, paying a premium of \$0.01 per euro, or \$20,000. If the euro falls to \$1.05, Polar exercises the option and receives \$2,180,000, or \$2,160,000 net of the premium. If the euro rises to \$1.15, Polar lets the option lapse and sells its euros at the market rate for \$2,300,000, or \$2,280,000 net. The option sets a floor under the proceeds while keeping the upside, and the premium is the price of that flexibility.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00342">
 
 Grizzly Industries expects to receive €2,000,000 from a European customer in 90 days. To protect against a weaker euro, it buys an option to sell €2,000,000 at \$1.08 per euro in 90 days and pays a premium of \$0.02 per euro. A 90-day forward contract at \$1.09 was also available, but Grizzly chose the option. When the customer pays, the spot rate is \$1.02. How much will Grizzly receive for the euros, net of the premium?
 
@@ -463,7 +463,7 @@ An option to sell gives Grizzly the right, but not the obligation, to sell at \$
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00343">
 
 Kodiak Partners sells about €10,000,000 of products a year to European customers, who pay in euros, and it buys all of its materials and services in U.S. dollars. Kodiak wants to reduce its exposure to a fall in the euro. Which of the following actions would create a natural hedge?
 
@@ -488,7 +488,7 @@ Liquidity risk is the risk that an entity cannot meet its obligations as they co
 
 ## Working Capital Management {/* #working-capital-management */}
 
-Managing working capital is liquidity risk management in daily practice: deciding how much to hold in cash, receivables, and inventory, how quickly to pay suppliers, and how to finance the difference. The blueprint asks you to compare strategies for doing it, and the [Working Capital Management](./working-capital-management.md) chapter does so with one company's numbers, covering conservative, matching, and aggressive strategies, the cash conversion cycle, credit policy, factoring and bank lines, inventory models, and the cost of skipping a trade discount.
+Managing working capital is liquidity risk management in daily practice: deciding how much to hold in cash, receivables, and inventory, how quickly to pay suppliers, and how to finance the difference. The blueprint asks you to compare strategies for doing it, and [Working Capital Management](./working-capital-management.md) and [Managing Receivables, Inventory, and Payables](./managing-receivables-inventory-and-payables.md) do so with one company's numbers. The first covers conservative, matching, and aggressive strategies, the cash conversion cycle, and cash; the second covers credit policy, factoring and bank lines, inventory models, and the cost of skipping a trade discount.
 
 ---
 
@@ -514,7 +514,7 @@ Sloth Security is a mid-size cybersecurity firm deciding whether to expand into 
 
 **Interpretation:** Sloth Security can use its proprietary technology (a strength) to pursue the growing government market (an opportunity). Before it does, it needs to fix its lack of procurement experience (a weakness), through hiring or a partnership, before larger competitors (a threat) take the market. A good SWOT conclusion ties each recommendation to specific factors, which is what exam questions ask you to do.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00344">
 
 Panda Industries is preparing a SWOT analysis before deciding whether to expand into Canada. Which of the following should Panda classify as a weakness?
 
@@ -551,7 +551,7 @@ Sloth Security's analysis yields one option in each cell:
 
 An exam question may describe one option and ask which kind it is, or ask which option best fits the factors. Identify the internal factor and the external factor the option uses; together they name the cell.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00345">
 
 Panda Industries' SWOT analysis finds that it has the lowest production costs in its industry and a strong brand, but a small distribution network in Canada. Online sales of outdoor gear are growing, and a large competitor has announced deep price cuts to win market share. Panda decides to match the competitor's price cuts, relying on its cost advantage to stay profitable. In a TOWS matrix, what type of strategy has Panda chosen?
 
@@ -594,7 +594,7 @@ The bonds bring in \$1,000,000 of cash, and the buyback pays it out, so total as
 
 Leverage more than doubles. ROA falls because of the interest. ROE rises, because the assets earn more (9% after tax, before the new interest) than the debt costs after tax (4.5%), and the earnings are now spread over a smaller equity base. With fewer shares outstanding, EPS would also likely rise. Management has to weigh those gains against the higher financial risk and any loan covenants that limit leverage.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00346">
 
 Polar Inc. has total assets of \$8,000,000, total liabilities of \$3,000,000, equity of \$5,000,000, and net income of \$600,000. Its assets include \$1,500,000 of cash and short-term investments that earn 4% a year, and its current ratio is 2.5. Polar proposes to use \$1,000,000 of that cash to repurchase its own common stock. Its income tax rate is 25%. If nothing else changes, what would Polar's return on equity be after the repurchase, measured as net income divided by equity after the repurchase?
 
@@ -611,7 +611,7 @@ Apply the transaction to every affected account. The repurchase removes \$1,000,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00347">
 
 Grizzly Industries has current assets of \$2,400,000, current liabilities of \$1,200,000, total liabilities of \$3,000,000, and equity of \$4,000,000. It proposes to issue \$1,000,000 of five-year notes at 7%, with no principal due within the next year, and to use \$600,000 of the proceeds to pay accounts payable, keeping the rest as cash. Its income tax rate is 25%. What would Grizzly's current ratio be immediately after the transaction?
 
@@ -642,7 +642,7 @@ The worked example said Bear's EPS would likely rise. Whether it does turns on a
 
 The bonds cost 4.5% after tax, below the 7.5% earnings yield, so EPS rises by 8%. If Bear's shares traded at \$80 instead, an earnings yield of 3.75%, the same \$1,000,000 would buy only 12,500 shares, and EPS would fall to \$2.95 (\$405,000 ÷ 137,500). Higher EPS does not by itself make shareholders better off: the added leverage makes each share riskier, as the jump in debt-to-equity shows. These figures assume the buyback happens at the start of the year. Reported EPS uses the weighted-average shares outstanding, so a buyback during the year counts the retired shares for the part of the year they were outstanding.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00348">
 
 Grizzly Industries has net income of \$1,200,000 and 400,000 common shares outstanding, which trade at \$40 a share. Its debt-to-equity ratio is 0.60. It proposes to issue \$2,000,000 of bonds at par at 8% at the start of the year and use the proceeds to repurchase its own shares at the market price. Its income tax rate is 25%. If nothing else changes, what would Grizzly's EPS be for the year after the transaction?
 
@@ -665,7 +665,7 @@ At \$40 a share, \$2,000,000 buys 50,000 shares, leaving 350,000. Net income fal
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00349">
 
 Polar Inc. buys a key component from a single supplier. Before taking any action, management estimates a 10% chance each year that a disruption at the supplier would halt Polar's production. Polar then qualifies a second supplier, which lowers the chance to 3%. Polar's CFO has also set a limit that no supply disruption may halt production for more than five days. Under the COSO ERM framework, what is the 3% chance that remains?
 
@@ -682,7 +682,7 @@ Inherent risk is the 10% chance before Polar acts. Adding a second supplier is a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00350">
 
 Grizzly Industries acquires a competitor, doubling its size. Over the following months, Grizzly's risk committee considers whether the acquisition, a substantial change, affects its strategy and the way it manages risk, reviews how well its enterprise risk management practices worked during the year, and recommends improvements. Under the COSO ERM framework, to which component does this work belong?
 
@@ -699,7 +699,7 @@ The Review and Revision component asks whether enterprise risk management is sti
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00351">
 
 Panda Industries runs a fabric dyeing plant, which uses large amounts of water, in a region with chronic water shortages. After assessing the risk, Panda closes the plant and moves the dyeing work to its plants in regions with ample water. Its competitors in the region have installed water recycling equipment instead. How should Panda classify the water risk among environmental, social, and governance (ESG) risks, and which COSO risk response has it chosen, respectively?
 
@@ -716,7 +716,7 @@ The COSO and WBCSD guidance brings ESG risks into the same ERM process as other 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00352">
 
 Kodiak Partners produces crude oil and expects to sell 40,000 barrels next quarter at the market price. To protect against falling prices, it sells futures contracts for 40,000 barrels at \$72 a barrel, on a day when the spot price is \$68. When Kodiak sells its oil, the spot price is \$65, and it settles the futures contracts at that price. What are Kodiak's net proceeds for the 40,000 barrels, after the gain or loss on the futures?
 
@@ -733,7 +733,7 @@ A producer that fears falling prices hedges by selling futures, the reverse of a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00353">
 
 Bear Co. owes a European supplier €1,000,000, payable in 90 days. To protect against a stronger euro, it buys an option to buy €1,000,000 at \$1.10 per euro in 90 days and pays a premium of \$0.02 per euro. A 90-day forward contract at \$1.11 was also available, but Bear chose the option. When the payable is due, the spot rate is \$1.06. What is Bear's total cost, in dollars, of settling the payable, including the premium?
 
@@ -750,7 +750,7 @@ An option to buy sets a ceiling on what Bear pays while keeping the benefit if t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00354">
 
 Polar Inc. learns that a new government subsidy will sharply raise demand for electric snowmobiles, a product it does not yet make. Polar's board decides to enter the market quickly with a large investment, judging that the added risk is within its risk appetite. How should Polar classify the subsidy in its SWOT analysis, and which COSO risk response has the board chosen, respectively?
 
@@ -767,7 +767,7 @@ SWOT sorts factors as internal or external and favorable or unfavorable; a subsi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00355">
 
 Grizzly Industries has current assets of \$6,000,000, current liabilities of \$4,000,000, and equity of \$10,000,000. Expecting a cash squeeze, it draws \$2,000,000 on its revolving credit facility, classified as a current liability, and holds the cash as a reserve. What is the effect of the draw on Grizzly's working capital and its current ratio, respectively?
 

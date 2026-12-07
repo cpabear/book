@@ -54,6 +54,17 @@ CPA Bear Book is an open-source, Docusaurus-based textbook for CPA exam candidat
 | ISC | Information Systems and Controls |
 | TCP | Tax Compliance and Planning |
 
+## Development Status
+
+The book is in development and has not launched. No one outside this repository depends on its URLs, anchors, or IDs yet, so change whatever makes the book better, and do not spend effort keeping old links working:
+
+- **Change anything.** Move, rename, merge, split, or delete pages, sections, and questions as the work needs, and edit any chapter, including to add links between chapters. A change that touches many chapters is fine, even though it moves their "Last updated" dates.
+- **No redirects.** When a page moves or is renamed, do not add a rule to `static/_redirects`.
+- **No retired IDs.** When a page, section, or question goes away, do not add its ID to `retired-refs.json`. When a page, section, or question changes enough that its old ID no longer fits, give it a new one. `retired-refs.json` is an empty object (`{}`) and `static/_redirects` has only comments; keep both files, which the build and the scripts read, for use after launch.
+- **Fix links inside the book.** The build still fails on a broken internal link or anchor, so when you move or rename something, update the links that point to it.
+
+The mechanics stay in place, because the build checks them: every page needs a `uid`, every heading an ID, and every question an ID, each unique. Keep an ID when nothing about its page, section, or question changed; `npm run write-heading-ids` and `npm run write-question-ids` leave existing IDs alone and add the missing ones. The rules below that promise permanence (IDs that never change or are never reused, retiring IDs in `retired-refs.json`, and 301 redirects for moved pages) describe how the book will work after launch. Until then, this section takes precedence over them.
+
 ## Tech Stack
 
 - **Framework:** [Docusaurus v3](https://docusaurus.io/) (React, TypeScript, MDX)
@@ -64,6 +75,7 @@ CPA Bear Book is an open-source, Docusaurus-based textbook for CPA exam candidat
 - **Math rendering:** KaTeX via `remark-math` + `rehype-katex`
 - **Diagrams:** Mermaid via `@docusaurus/theme-mermaid`, pinned to Mermaid 11 with an npm `overrides` entry in `package.json` (Mermaid 12 left diagrams blank after switching color modes)
 - **Icons:** `lucide-react`
+- **UI primitives:** [Base UI](https://base-ui.com/) (`@base-ui/react`), unstyled, for the reader settings bottom sheet on phones (`Drawer`)
 
 ## Repository Structure
 
@@ -82,10 +94,11 @@ book/
 ├── src/
 │   ├── components/
 │   │   ├── AuditReport/      # Sample reports and letters styled as signed documents on letterhead
-│   │   ├── GitHubLink/       # GitHub icon button in the navbar
+│   │   ├── FinancialStatement/ # Financial statements from `statement` fences, set as they are printed
 │   │   ├── JournalEntry/     # Journal entries from `journal` fences, with account type labels
-│   │   ├── MultipleChoice/   # In-chapter practice questions (Dataslope's multiple-choice card)
-│   │   └── TextSize/         # "Aa" reader text size control in the navbar
+│   │   ├── MultipleChoice/   # In-chapter multiple-choice practice questions
+│   │   ├── PracticeQuestion/ # Open-ended practice questions, each with a Show answer toggle
+│   │   └── ReaderSettings/   # Gear button and panel in the navbar: text size, light or dark mode, hide questions
 │   ├── clientModules/
 │   │   ├── tableLayout.ts    # Centers wide chapter tables and indents narrow ones
 │   │   └── sidebarScroll.ts  # Scrolls the sidebar to the current page's link
@@ -94,37 +107,42 @@ book/
 │   ├── pages/
 │   │   ├── index.tsx         # Home page
 │   │   ├── about.tsx         # About page
+│   │   ├── question.tsx      # Finds a question by its ID (/question?id=MCQ-REG-00425), the target of /ref/MCQ-... links
 │   │   ├── whats-new.md      # What's new: notable changes by month (/whats-new)
 │   │   └── blueprint/2027/   # CPA Exam Blueprints 2027 guide (/blueprint/2027)
 │   └── theme/
-│       ├── CodeBlock/        # Swizzled CodeBlock to intercept `journal` language fences
+│       ├── CodeBlock/        # Swizzled CodeBlock to intercept `journal` and `statement` language fences
 │       ├── Admonition/Icon/  # Lucide icons for admonitions (Note, Tip, Info, Warning, Danger)
 │       ├── Icon/Menu/        # Lucide menu icon for the phone navbar's drawer toggle
 │       ├── Icon/Close/       # Lucide X for the drawer's close button
 │       ├── AnnouncementBar/CloseButton/ # Lucide X for closing the announcement bar
 │       ├── Mermaid/          # Swizzled Mermaid: serial rendering and click-to-enlarge viewer
-│       ├── MDXComponents.tsx # Makes <MultipleChoice> available on every page without an import
+│       ├── MDXComponents.tsx # Makes <MultipleChoice> and <PracticeQuestion> available on every page without an import
 │       ├── DocBreadcrumbs/   # Library icon home crumb plus the exam section crumb (FAR, AUD, ...)
 │       ├── Navbar/Content/   # Gives the exam section links their own centered column in the navbar
-│       ├── Navbar/ColorModeToggle/ # Two-state light/dark toggle, followed by the GitHub button
-│       ├── NavbarItem/       # Registers custom navbar item types (custom-textSize)
+│       ├── Navbar/ColorModeToggle/ # Renders nothing: light and dark are in ReaderSettings, GitHub is in the footer
+│       ├── NavbarItem/       # Registers custom navbar item types (custom-readerSettings)
 │       ├── PaginatorNavLink/ # Previous and Next links with lucide chevrons
 │       ├── TOC/              # Desktop table of contents: "On this page" heading, no left rule
 │       └── SearchBar/        # Pagefind search: a round icon button in the navbar that opens a search window
 ├── i18n/en/code.json         # Overrides for theme labels (sentence-case admonition titles)
 ├── plugins/
-│   ├── book-refs.ts          # Checks page uids and heading IDs; writes refs.json and /ref/ redirects
+│   ├── book-refs.ts          # Checks page uids, heading IDs, and question IDs; writes refs.json and /ref/ redirects
 │   ├── book-version.ts       # The book version: the date of the commit being built
-│   └── remark-multiple-choice.ts # Splits and checks <MultipleChoice> questions at build time
+│   ├── question-ids.ts       # Where questions are in a chapter's source, and the question ID format
+│   ├── remark-multiple-choice.ts # Splits and checks <MultipleChoice> questions at build time
+│   ├── remark-practice-answers.ts # Moves each open-ended practice question's answer under it
+│   └── remark-question-ids.ts # Turns ID comments on open-ended questions and exercises into anchors
 ├── scripts/
 │   ├── fetch-git-history.mjs # Fetches full git history before a build, for page update dates
-│   └── check-questions.mjs   # Lints practice questions and heading IDs (npm run check-questions)
+│   ├── check-questions.mjs   # Lints practice questions, heading IDs, and question IDs (npm run check-questions)
+│   └── write-question-ids.mjs # Gives every question without an ID a new one (npm run write-question-ids)
 ├── static/                   # Static assets (images, favicons, `_redirects`, `_headers`)
 │   └── img/illustrations/    # Home and blueprint page illustrations (WebP, transparent)
 ├── DESIGN.md                 # Design reference: the Glacier palette, logo and wordmark, typefaces
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
 ├── sidebars.ts               # Sidebar structure for all six exam sections
-├── retired-refs.json         # Retired page and heading IDs, each mapped to its replacement
+├── retired-refs.json         # Retired page and heading IDs, each mapped to its replacement (empty during development)
 ├── tsconfig.json             # TypeScript configuration
 ├── wrangler.jsonc            # Cloudflare Workers config (production domain, previews)
 └── package.json
@@ -140,7 +158,8 @@ All commands are run from the repository root.
 | `npm run start` | Start local dev server at `http://localhost:3030` |
 | `npm run build` | Production build (runs the broken-link, broken-anchor, and stable reference checks) |
 | `npm run typecheck` | Run TypeScript type checking |
-| `npm run check-questions` | Lint practice questions and heading IDs (pass files or folders to check only those) |
+| `npm run check-questions` | Lint practice questions, heading IDs, and question IDs (pass files or folders to check only those) |
+| `npm run write-question-ids` | Give every new practice question an ID (see [Question IDs](#question-ids)) |
 | `npm run clear` | Clear Docusaurus cache |
 | `npm run serve` | Serve the production build locally |
 
@@ -160,7 +179,7 @@ All content lives under `docs/`. Each section has its own subdirectory mirroring
 
 ### Stable References
 
-Every chapter and every heading has a fixed ID, so a test bank question (or any other link) can point to a page or a section and keep working when the page moves to another part, its file is renamed, or its wording changes. A reference is `uid` for a page or `uid#heading-id` for a section, such as `far-inventory#lower-of-cost-and-net-realizable-value`.
+Every chapter and every heading has a fixed ID, so a test bank question (or any other link) can point to a page or a section and keep working when the page moves to another part, its file is renamed, or its wording changes. While the book is in development, IDs may change and nothing needs to be retired (see [Development Status](#development-status)). A reference is `uid` for a page or `uid#heading-id` for a section, such as `far-inventory#lower-of-cost-and-net-realizable-value`.
 
 - **Page uid.** Each chapter's front matter has a `uid`. A new page takes its exam section and file name (`aud-going-concern`); a section's index page is the section alone (`far`). A uid is lowercase words joined by hyphens and unique across the book. Once published it never changes, even if the file, title, part, or exam section does, and it is never reused. Nothing reads meaning from it: `far-inventory` stays `far-inventory` even if the chapter moves to BAR.
 - **Heading IDs.** Every heading from `##` down ends with its ID, written as an MDX comment because the `future.v4` flag turns off the older `{#id}` syntax:
@@ -174,6 +193,20 @@ Every chapter and every heading has a fixed ID, so a test bank question (or any 
 - **Build checks.** `plugins/book-refs.ts` fails the build when a chapter has no uid or repeats one, a heading has no ID or repeats one on its page, or `retired-refs.json` retires an ID that still exists or points to one that does not. The dev server prints the same problems as warnings. `onBrokenAnchors: "throw"` also fails the build on a link to a missing heading.
 - **`refs.json`.** Every build writes `/refs.json` with each page's exam section, part, title, current URL, last update date, and a hash of its text; each section's title, level, parent heading, and hash; the book version; and the retired IDs. A section's hash covers its heading, its text and subsections, and any MDX partial it renders, so the test bank can flag questions whose sections changed since they were last checked. `static/_headers` lets other sites fetch the file.
 - **Permanent links.** The build also adds a `/ref/<uid>` redirect for every page to `_redirects`, so `https://book.cpabear.com/ref/far-inventory#lower-of-cost-and-net-realizable-value` always reaches the page's current URL.
+
+### Question IDs
+
+Every practice question has a fixed ID too: its kind, the exam section it was written for, and a five-digit number, such as `MCQ-REG-00425`. (While the book is in development, a removed question needs no entry in `retired-refs.json`; see [Development Status](#development-status).) The kinds are `MCQ` (multiple choice), `PRB` (an open-ended practice question), and `EX` (a review exercise), and each kind and section counts up from `00001`: the first multiple-choice question in FAR is `MCQ-FAR-00001`. The existing questions were numbered in book order, and a new question takes the next free number, so the numbers say nothing about where a question sits; the label on the page ("Practice Question 3") does that. Like a page uid, an ID never changes once published and is never reused, so a link, an errata report, or the test bank can point to one question and keep working when it moves to another section or chapter or its wording changes. That holds even when it moves to another exam section: `MCQ-FAR-00123` moved to a BAR chapter keeps its ID, as `far-inventory` would. Each kind has its ID written where the question lives (`plugins/question-ids.ts` defines them):
+
+- **Multiple-choice questions** take an `id` prop: `<MultipleChoice id="MCQ-REG-00425">`. The question uses it as its anchor and shows it, quietly, at the right of its label line.
+- **Open-ended practice questions**, the numbered items of a `## Practice Questions` section (outside its `:::tip[Answers]` block), start with an MDX comment: `1. {/* #PRB-BAR-00004 */} A component has ...` (or `**1.** {/* #PRB-BAR-00004 */} ...`). The question gets the ID as its anchor and shows it beside its "Question 1" label. Write the answers, in the same order, as a numbered list in one `:::tip[Answers]` block after the questions; the build moves each answer under its question (see the open-ended practice questions design rule) and fails when the questions and answers do not pair up.
+- **Review exercises**, each `## Exercise ...` section of a Review Exercise page, have the comment on its own line under the heading: `{/* #EX-REG-00001 */}`. It becomes an empty anchor just before the heading, so a link to the exercise shows its heading.
+
+When you add questions, leave the ID out and run `npm run write-question-ids`: it gives each new question the next number for its kind and its chapter's exam section, top to bottom, and leaves existing IDs alone. When you move a question, its ID goes with it. When you edit one, keep its ID, unless the edit makes it a different question (another rule or another answer), which gets a new ID. Never edit an ID by hand or reuse one, and never fill a gap in the numbers. When a question is removed, add its ID to `retired-refs.json`, mapped to the question, page, or section that replaces it: `{ "MCQ-FAR-00123": "MCQ-FAR-00977" }` or `{ "MCQ-FAR-00123": "far-inventory#subsequent-measurement" }`. The script counts retired IDs too, so their numbers are not handed out again.
+
+- **Build checks.** `plugins/book-refs.ts` fails the build when a question has no ID, a malformed one, or one used elsewhere in the book, and `npm run check-questions` reports the same for multiple-choice questions. A page uid may not start with `mcq-`, `prb-`, or `ex-`.
+- **`refs.json`** lists every question under `questions`, by ID, with its kind (`multiple-choice`, `problem`, or `exercise`), its page uid, the heading it sits under, and a hash of its text.
+- **Permanent links.** `https://book.cpabear.com/ref/MCQ-REG-00425` reaches the question wherever it is. There are too many questions for a static redirect each (Cloudflare allows 2,000), so a dynamic rule in `_redirects` for each kind, in capitals and in lowercase, sends `/ref/MCQ-*` to `/question?id=MCQ-...` (`src/pages/question.tsx`). That page reads the ID in any case, with spaces for hyphens and with or without leading zeros, looks it up in a small file the build writes for each kind, section, and thousand (`/questions/mcq-reg-00.json` holds `MCQ-REG-00000` to `MCQ-REG-00999`), and moves on to the page and anchor. With no ID, the page offers a box to type one into. A link to a question still lands on it when the reader has hidden questions in the reader settings: the targeted question shows.
 
 ### Journal Entry Code Blocks
 
@@ -245,6 +278,37 @@ When one line names more than one account, give each named account its own code,
 
 The codes and labels live in `ACCOUNT_TYPES` in `src/components/JournalEntry/index.tsx`. Keep that table and this one in sync.
 
+### Financial Statement Code Blocks
+
+Use a `statement` fence to set a financial statement, or a table in a note, the way it is printed: a centered heading, amounts in aligned columns, a dollar sign on the first amount and the totals, and single and double rules under the amounts they total. The swizzled `CodeBlock` hands the fence to `FinancialStatement` (`src/components/FinancialStatement`). The Sample Financial Statements chapter (`docs/far/financial-statement-presentation/sample-financial-statements.md`) uses it for every statement.
+
+````
+```statement
+Bear Co.
+Balance Sheets
+December 31, Year 2 and Year 1
+
+| Year 2 | Year 1
+# Assets
+Current assets:
+  Cash | $636,000 | $380,000
+  Inventories | 850,000 | 760,000
+---
+    Total current assets | 1,486,000 | 1,140,000
+Total assets | $5,025,000 | $4,298,000
+===
+```
+````
+
+- **Heading.** The lines before the column headings are the heading: the company, then the statement (both at 600), then the date or period, then any further lines, such as "(In millions)", in a quieter gray. A note's table usually has one heading line, its title.
+- **Column headings.** The first line that starts with `|` names the amount columns: `| Year 2 | Year 1`. A statement may have any number of columns; one with more than three, such as a statement of changes in equity, is set with narrower gaps and scrolls sideways on a phone.
+- **Rows.** `Label | amount | amount`, with two spaces of indent for each level. Write amounts as they are printed: `$636,000` (a leading `$` hangs at the left of its column), `(990,000)` for a negative amount, and `-` for zero. Leave a cell empty for no amount: `Net income | | | 510,000`. A line with no `|`, such as `Current assets:`, is a label row, and `# Assets` is a centered section title. A blank line leaves a little space.
+- **Rules.** A line of `---` puts a single rule under each amount of the row above it, and `===` a double rule. To rule only some columns, or columns with no amount, write the rule as cells: `| --- | --- | --- | --- | --- | ---` rules all six columns, and `| | ===` only the second.
+- **Dollar signs.** The fence is not Markdown, so write `$` without a backslash, in labels as well as amounts.
+- **Build checks.** A line with more amounts than the statement has columns, a rule with no row above it, or a fence with no column headings fails the build.
+
+Use a `statement` fence for a statement or a note's table that a reader should see as it would be printed. Comparisons, schedules, and worked computations stay ordinary Markdown tables.
+
 ### Sample Reports and Letters
 
 The `AuditReport` component in `src/components/AuditReport` renders a sample report styled like a signed report on firm letterhead. It is used on the AUD pages `sample-audit-reports.mdx` and `sample-accountant-reports.mdx`. On desktop the report sits on a sheet marked only by a soft shadow; on phones it has no box at all and uses the full text column, set off by its letterhead rule and a closing rule. Keep it that way: no outer card, border, or tinted background. Pass `standard="aicpa"` (nonissuer, SSARS, or SSAE) or `standard="pcaob"` (issuer, which adds the tenure line), and write the report body as MDX children. The title defaults to the auditor's report title for the standard; pass `title` for other reports (such as "Independent Accountant's Review Report"), or `title=""` for a report with no title, such as a compilation report. Pass `firm` and `city` to sign as a firm other than Honeycomb & Hollow LLP. Use `<ReportHeading>` for section headings (they stay out of the page's table of contents) and `<Changed>` (inline) or `<Changed block>` (whole paragraphs) to mark wording that differs from the base report; add `highlightable` to show the Highlight changes button. Sections that repeat across reports live in MDX partials in `_sample-audit-reports/`, which Docusaurus does not publish as pages.
@@ -255,10 +319,10 @@ Base report and letter wording on the current illustrations in the AU-C, AR-C, a
 
 ### Practice Questions
 
-Chapters can end a section with a practice question for the reader to answer on the spot. The `MultipleChoice` component in `src/components/MultipleChoice` is a copy of the multiple-choice card from Dataslope (github.com/dataslope/dataslope, `app/_components/multipleChoice`), which shares its author with this book. `src/theme/MDXComponents.tsx` registers it for every page, so a chapter uses it without an import. Write the question as the tag's children:
+Chapters can end a section with a practice question for the reader to answer on the spot. The `MultipleChoice` component in `src/components/MultipleChoice` renders it; its behavior started as a copy of the multiple-choice card from Dataslope (github.com/dataslope/dataslope, `app/_components/multipleChoice`), which shares its author with this book. `src/theme/MDXComponents.tsx` registers it for every page, so a chapter uses it without an import. Write the question as the tag's children:
 
 ````md
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00425">
 
 On January 1, Year 1, Bear Co. ... What amount should Bear report as ... in its December 31, Year 1, balance sheet?
 
@@ -276,6 +340,7 @@ The overall explanation: the full solution, worked from the facts in the questio
 </MultipleChoice>
 ````
 
+- **The ID.** Write a new question as `<MultipleChoice>` and run `npm run write-question-ids`, which adds its `id` (see [Question IDs](#question-ids)). Keep the ID when you edit or move a question.
 - **Parts.** Everything before the list of choices is the question (the stem), and it may hold several paragraphs and a table. The list is the choices. Everything after the list is the overall explanation. Leave a blank line after the opening tag and before the closing tag.
 - **The answer.** Mark exactly one choice with `[o]` right after its dash.
 - **An explanation for every choice and for the question.** Every choice gets its own explanation: a `>` line indented two spaces under the choice's `-` line (without the indent, the list ends there). Every question also gets an overall explanation after the choices. This is a firm rule: readers see every explanation after they answer, so each wrong choice must say what mistake leads to it, and the answer must say why it is right.
@@ -335,15 +400,21 @@ These rules apply to every page and component, including the home page, the blue
 - **Table of contents.** The desktop table of contents on the right of each chapter (`src/theme/TOC`) opens with an "On this page" heading: lucide's table-of-contents icon at 16px beside the label in Inter at 14px and weight 600, in the body text color, lined up with the links below it. The heading sits inside the sticky box, so it stays with the links as the page scrolls. The list has no rule down its left side. The label reuses the translation of the phone's collapsible "On this page" button. Set in `src/theme/TOC/styles.module.css`.
 - **Chapter tables.** No fills or stripes. Rules are 1px in the text color between rows and columns, including under the header, with no rule on the outer left and right edges (outer cells keep their padding). Tables take their natural width and are centered; tables no wider than half the text column sit at the list indent instead (`src/clientModules/tableLayout.ts` marks them with `data-narrow`). Header cells are Inter and sit on the header rule; body cells align to the top. Body cells use equal-width digits, so right-align amount columns in Markdown (`|---:|`) to line amounts up. That marker right-aligns the column's header too, so the label sits over its numbers; other headers are left-aligned. Set in `custom.css`.
 - **Journal entries.** No fill, with the same 1px rules in the text color as chapter tables, except that the empty header corner over the date and account columns is open: the top rule runs only over Debit and Credit, and Debit keeps the line on its left. Every journal shares a preferred width (`--journal-width`, 38em, which fits 86% of the book's journals) and grows past it only when an account name or amount would otherwise wrap, up to the full text column; journals are centered. On screens up to 768px, amount columns shrink toward their numbers and cells tighten so account names keep whole words. Account names with a type have a faint dotted underline; the type label sits just above the name, in Inter on the surface color with a 1px rule in the text color, and appears on hover (mouse), focus (keyboard), or tap (touch). It is hidden otherwise, so it stays out of copied text, and Pagefind skips it. Set in `src/components/JournalEntry/styles.module.css`.
-- **Practice questions.** The `MultipleChoice` card keeps Dataslope's design; keep it in step with Dataslope's component rather than restyling it to match chapter tables or admonitions. Only its green, red, and blue come from the book's palette. The card is white (the page background in dark mode) with a 1px gray border and 8px corners. It is raised by a hard-offset shadow, not a box shadow: a layer of 45-degree hatching inside its own 1px border, 6px below and to the right of the card. The header has a "Question" badge in the link color with lucide's scroll-text icon and a quiet gray "Select one" with mouse-pointer-click. Choices have a quiet radio dot; once the reader picks one, the picked and correct choices turn red or green with x and check marks, every choice's explanation appears, a full-width green or red banner gives the verdict, and the overall explanation and a "Try again" button (rotate-ccw) follow. It uses Dataslope's `--ds-*` palette, defined in the stylesheet, with the greens and reds set to the book's right and wrong colors (so white text on the verdict banner passes 4.5:1) and the blue set to the link color, and Inter throughout, with sizes in em so it follows the reader's text size. Its question text is 15.4px beside 17px chapter text (15.4/17 of the chapter size), and its other text keeps Dataslope's proportions to it. It has 2.5em of space above and 3em (plus the 6px shadow) below, so it stands apart from the text around it. Set in `src/components/MultipleChoice/styles.module.css`.
+- **Financial statements.** Set as a printed statement, not as a chapter table: no fill and no rules between rows or columns, in Inter at 0.85em of the chapter text (0.8em on screens up to 768px). The heading is centered: company and statement at 600, the date or period at 400, and a unit line in a quieter gray. Column headings are right-aligned over their amounts at 600, on a 1px rule in the text color, and wrap past 9em. Amounts use equal-width digits, and every amount column takes the width of the statement's widest amount, so the columns line up; a `$` hangs at the left of its column, and room is kept for a closing parenthesis on every amount, so digits line up with those of negative amounts. Single rules are 1px and double rules 3px double, in the text color, each under its own column only. Labels indent 1.25em a level and wrap at 24em (`--statement-label-width`) with a hanging indent, so amounts stay near their labels. A statement takes its natural width, at least 36em (`--statement-width`) and at most the text column, and is centered; `src/clientModules/tableLayout.ts` skips statements. Sizes are in em, so statements follow the reader's text size. Set in `src/components/FinancialStatement/styles.module.css`.
+- **Practice questions.** A multiple-choice question (`src/components/MultipleChoice`) keeps the inside of Dataslope's card but not its frame: no border, offset shadow, rule, or side padding, so it keeps the full text width on phones. Its label line opens it, with every item centered on the line. On the left, lucide's scroll-text icon and the question's label in Inter at 600 in the link color: "Practice Question 3" through the chapter, and "Review Question 1" and on in the chapter's Review Questions section (`plugins/remark-multiple-choice.ts` numbers them at build time). The labels are in title case, like the "Practice Questions" and "Review Questions" headings, an exception to the sentence-case rule. On the right, the question's ID in a quiet gray, as plain text rather than a link, since a link would go nowhere new; one click selects all of it, for copying. Between them runs a 1px line in the link color that fades out toward the ID. The stem, the choices, and the explanations are in Inter, a little smaller than chapter text. Each choice is a row with rounded corners and a quiet dot, which takes a faint gray on hover. There is always one answer, so nothing says "Select one". Once the reader picks a choice, the right choice's row turns green and a wrong pick's row red, each with a check or x at its right; every choice's explanation appears under it in a box with a bar on its left; and the picked choice's explanation opens with a verdict line at 600: a green "Correct!" or a red "Not quite, try again". There is no verdict banner and no bar at the bottom. The overall explanation follows under a quiet label that names the question, such as "Explanation for Practice Question 3". "Try again" (lucide's rotate-ccw) appears just before the ID once the reader answers, a text button with no border that takes a soft gray on hover, so the reader can retry without scrolling past the explanations; on screens 480px and narrower it shows its icon alone, so the label line stays on one line. Nothing follows the choices until the reader answers: the next thing in the chapter is a heading, another question, or a section break. It has 2.5em of space above and 3em below. When the reader hides practice questions in the reader settings, it is not shown. Sizes are in em, so it follows the reader's text size. Set in `src/components/MultipleChoice/styles.module.css`.
+- **Open-ended practice questions.** `plugins/remark-practice-answers.ts` moves each answer from the section's `:::tip[Answers]` block to just under its question, as a `PracticeQuestion` (`src/components/PracticeQuestion`), so the reader checks one question at a time without seeing the others. Each question has a 1px rule above it in a light gray (`--ifm-color-emphasis-300`) and no card or fill. Its label line is "Question 1" in Inter at 600 in the link color and its ID in the quiet gray, as plain text; the question and answer are chapter text. Under the question, a "Show answer" text button in the link color, with lucide's chevron-down to the right of the label, opens the answer; the label becomes "Hide answer" and the chevron turns up. The button takes a soft gray on hover. The answer sits right under it with no background or padding. The toggle is a native `<details>`, so it works before scripts load and the answer stays in the page for search. Set in `src/components/PracticeQuestion/styles.module.css`.
 - **Page dates and version.** "Last updated on ..." under each chapter is Inter at 14px and weight 450, upright, in the same quiet gray as the "Previous" and "Next" labels, with the date not bolded. The footer's version note links take the footer text color with an underline, because the link color is too dark on the dark footer. Set in `custom.css`.
 - **Previous and Next links.** The links at the bottom of each page have no box, padding, or hover background. The "Previous" and "Next" labels are Inter at 15px and weight 450 in a quiet gray (Infima's gray-700 in light mode, gray-600 in dark), with lucide chevrons before "Previous" and after "Next" (`src/theme/PaginatorNavLink`) in place of Infima's `«` and `»`. Page names are Source Serif 4 at the body text size (`--cpab-text-base`, 17px) and weight 500 in the link color, underlined on hover. They are navigation, so they do not follow the reader's text size. Set in `custom.css`.
 - **Logo.** The navbar logo is the running bear in the body text color: `static/img/cpabear-logo-040.svg` (`#1c1e21`) in light mode and `cpabear-logo-040-dark.svg` (`#e3e3e3`) in dark mode, through `srcDark` in `docusaurus.config.ts`, because an `<img>` cannot take a CSS color. Keep both fills in step with the body text colors. It is 1.5rem tall, a little smaller than Infima's 2rem, and stands alone: the navbar has no site title beside it (no `navbar.title`), so the logo also drops Infima's right margin. Set in `custom.css`. The favicon is the same bear: `static/img/favicon.svg` in `#1c1e21` that switches to `#e3e3e3` when the system is in dark mode, `favicon.ico` (16, 32, and 48px, in `#1c1e21`) for browsers without SVG favicons, and `apple-touch-icon.png` (the bear on white, 180px). `headTags` in `docusaurus.config.ts` links all three; the ICO link carries `sizes="32x32"` so Chrome prefers the SVG, which is why Docusaurus's `favicon` option is unset. Regenerate all three when the logo changes.
-- **Navbar.** The six exam section links (FAR, AUD, REG, BAR, ISC, TCP) are Source Serif 4 at weight 400 and sit in the center of the desktop navbar, whatever the widths of the logo on the left and the buttons on the right: `src/theme/Navbar/Content` gives them a column of their own between the two, where Docusaurus would put them in the logo's group. On the right of the desktop navbar sit the "Aa" text size button, the light/dark toggle, the GitHub icon button, and search, 0.25rem apart. All four are 2rem round icon buttons in the navbar link color that take a soft gray (`--ifm-color-emphasis-200`) on hover. The navbar itself has the page background in both modes, not Infima's raised surface color in dark mode, and a subtle 1px rule along its bottom (`--cpab-navbar-border`) instead of Infima's shadow. The light/dark toggle (`src/theme/Navbar/ColorModeToggle`) has two states: every click flips between light and dark, with no system mode, and the page follows the system setting only until the reader picks one. Search (`src/theme/SearchBar`) is lucide's search icon alone. It opens a search window whose input row shows the shortcut as quiet text, "Ctrl K", or "⌘K" on Apple devices (either key works everywhere), hidden on touch screens, before the Esc button. Result titles are Inter; excerpts are Source Serif 4 at 14.5px, since they quote chapter text. On phones the bar shows only "Aa" and search on the right, and on the left the drawer toggle: lucide's menu icon at 20px (`src/theme/Icon/Menu`) in a 2rem round button like the others; the light/dark toggle and GitHub sit in the drawer's header, which closes with lucide's X at 20px (`src/theme/Icon/Close`) in the same kind of button.
+- **Navbar.** The six exam section links (FAR, AUD, REG, BAR, ISC, TCP) are Source Serif 4 at weight 400 and sit in the center of the desktop navbar, whatever the widths of the logo on the left and the buttons on the right: `src/theme/Navbar/Content` gives them a column of their own between the two, where Docusaurus would put them in the logo's group. On the right of the desktop navbar sit the reader settings button (lucide's settings gear) and search, 0.25rem apart. Both are 2rem round icon buttons in the navbar link color that take a soft gray (`--ifm-color-emphasis-200`) on hover. The navbar itself has the page background in both modes, not Infima's raised surface color in dark mode, and a subtle 1px rule along its bottom (`--cpab-navbar-border`) instead of Infima's shadow. Search (`src/theme/SearchBar`) is lucide's search icon alone. It opens a search window whose input row shows the shortcut as quiet text, "Ctrl K", or "⌘K" on Apple devices (either key works everywhere), hidden on touch screens, before the Esc button. Result titles are Inter; excerpts are Source Serif 4 at 14.5px, since they quote chapter text. On phones the bar shows only the settings button and search on the right, and on the left the drawer toggle: lucide's menu icon at 20px (`src/theme/Icon/Menu`) in a 2rem round button like the others; the drawer's header has only the logo and its close button, which closes with lucide's X at 20px (`src/theme/Icon/Close`) in the same kind of button.
 - **Announcement bar.** The bar above the navbar is Docusaurus's announcement bar (`announcementBar` in `docusaurus.config.ts`): the lemon highlight with dark text, and no rule under it (`custom.css`). Its close button (`src/theme/AnnouncementBar/CloseButton`) is lucide's X at 16px in the bar's text color, at 70% opacity at rest and full strength on hover or keyboard focus, in place of Docusaurus's heavier cross.
 - **Section breaks.** A `---` in a chapter renders as three small centered dots in the text color, with 3.5rem of space above and below. Set in `custom.css`.
+- **Heading sizes.** Chapter headings keep Infima's desktop sizes (h2 2rem, h3 1.5rem), except h4, which is 1.1875rem (19px) rather than Infima's 1rem, so it stays a step above the 17px body text and below h3. All of them scale with the reader's text size. Set in `custom.css`.
 - **Letter spacing.** Body text uses `-0.01em` (`--ifm-letter-spacing-base`) and chapter headings `-0.02em` (`--ifm-letter-spacing-headings`), both in `custom.css`. Display headings on the home and blueprint pages set their own, slightly tighter values for their larger sizes.
-- **Reader text size.** The "Aa" button in the navbar (`src/components/TextSize`) opens a slider with seven stops from 90% to 150% (default 100%). The slider has a 3px rail and a plain 13px dot for a handle, in the link color with no ring; a tick sits under each stop, 4px below the handle, with the default stop's tick a little taller and darker; and a small and a large "A" at weight 400 flank the rail (the large one 1rem on desktop). It stores the chosen scale in `localStorage` and sets `--cpab-text-scale` inline on `<html>`, and a `headTags` script in `docusaurus.config.ts` applies it before the page paints (and maps the earlier Small, Large, and Extra large presets to 90%, 110%, and 130%), so keep the key, the range, and the legacy mapping in sync between the two. `custom.css` sizes chapter text (`.markdown`) as `--cpab-text-base` (17px on every screen) times `--cpab-text-scale`, and scales content headings the same way. Only chapter content scales; the navbar, sidebar, and table of contents do not. **Components that render inside chapters must size their text in `em`, not `rem`**, so they follow the reader's choice (`JournalEntry` and `AuditReport` do).
+- **Reader settings.** The gear button in the navbar (`src/components/ReaderSettings`) opens a panel with three settings, divided by hairlines: text size, appearance, and practice questions. On desktop the panel hangs from the button, 17rem wide, and Escape or a click outside closes it. On phones (996px and narrower, Docusaurus's breakpoint) the same settings open in a bottom sheet built on Base UI's `Drawer`: it slides up over a dimmed page, has rounded top corners, a grab handle, a "Reader settings" title, and a close button (lucide's X), and closes with a swipe down, a tap on the page, or Escape. The text size slider opts out of horizontal swipes (`data-base-ui-swipe-ignore="x"`), so dragging it does not move the sheet.
+  - **Text size** is a slider with seven stops from 90% to 150% (default 100%). The slider has a 3px rail and a plain 13px dot for a handle, in the link color with no ring; a tick sits under each stop, 4px below the handle, with the default stop's tick a little taller and darker; and a small and a large "A" at weight 400 flank the rail (the large one 1rem on desktop). It stores the chosen scale in `localStorage` and sets `--cpab-text-scale` inline on `<html>`. A `headTags` script in `docusaurus.config.ts` applies the saved text size and question setting before the page paints (and maps the earlier Small, Large, and Extra large presets to 90%, 110%, and 130%), so keep the keys, the range, and the legacy mapping in sync between the two. `custom.css` sizes chapter text (`.markdown`) as `--cpab-text-base` (17px on every screen) times `--cpab-text-scale`, and scales content headings the same way. Only chapter content scales; the navbar, sidebar, and table of contents do not. **Components that render inside chapters must size their text in `em`, not `rem`**, so they follow the reader's choice (`JournalEntry` and `AuditReport` do).
+  - **Appearance** is two segments, Light and Dark, with sun and moon icons; with no borders or rings: a segment takes a faint gray (`--ifm-color-emphasis-100`) on hover, and the current mode the navbar buttons' soft gray (`--ifm-color-emphasis-200`). There is no system mode: the page follows the system setting only until the reader picks one (`respectPrefersColorScheme`).
+  - **Practice questions** is a switch, on by default. Turning it off stores `hidden` in `localStorage` and sets `data-questions="hidden"` on `<html>`, which hides every multiple-choice question and each chapter's Review Questions section (its heading, opening sentence, the section break before it, and its table of contents entry). The open-ended practice questions and exercises stay.
 
 ## Sidebar Configuration
 
@@ -353,8 +424,8 @@ Sidebars are defined in `sidebars.ts` and exported as `farSidebar`, `audSidebar`
 
 The book has one version, and it is a date: the date of the commit being built (`plugins/book-version.ts`). On `main` that is the latest merge, because GitHub stamps the merge, squash, or rebase commit with the time it lands, so every production deploy carries a new version with nothing to bump by hand. Workers Builds passes the commit as `WORKERS_CI_COMMIT_SHA`; local builds use `HEAD`. Dates are in UTC.
 
-- **Footer.** Every page's footer reads "Updated December 5, 2026 (e03d9e5)": the date links to What's new and the short SHA to the commit on GitHub. The same version (date, label, and full SHA) is in `customFields.bookVersion` and in `refs.json`.
-- **Page dates.** Each chapter shows "Last updated on ..." above the Previous and Next links, from the last commit that touched its file (`showLastUpdateTime`). This needs full git history, so `npm run build` first runs `scripts/fetch-git-history.mjs`, which fetches the rest of a shallow clone. If that fails, the build still succeeds, but the dates are left off rather than shown wrong. A commit that touches every chapter, such as a bulk find-and-replace, moves every page's date, so keep sweeping mechanical changes rare. The dev server shows placeholder dates.
+- **Footer.** Every page's footer reads "Updated December 5, 2026 (e03d9e5)": the date links to What's new and the short SHA to the commit on GitHub. A small GitHub mark follows it, dimmed until hovered: the repository link lives in the footer rather than the navbar because most readers do not need it (`githubLink` in `docusaurus.config.ts`, styled in `custom.css`). The same version (date, label, and full SHA) is in `customFields.bookVersion` and in `refs.json`.
+- **Page dates.** Each chapter shows "Last updated on ..." above the Previous and Next links, from the last commit that touched its file (`showLastUpdateTime`). This needs full git history, so `npm run build` first runs `scripts/fetch-git-history.mjs`, which fetches the rest of a shallow clone. If that fails, the build still succeeds, but the dates are left off rather than shown wrong. A commit that touches every chapter, such as a bulk find-and-replace, moves every page's date, so after launch keep sweeping mechanical changes rare. Until then they are fine (see [Development Status](#development-status)). The dev server shows placeholder dates.
 - **What's new.** `src/pages/whats-new.md` lists the changes readers should know about, grouped by month, newest first: new chapters, rewritten sections, corrected rules, and new features. Add an entry in the same pull request as the change. Skip typo and wording fixes.
 - **Announcement bar.** For a change every reader should see, update the announcement bar in `docusaurus.config.ts` and give it a new `id`. Docusaurus remembers who closed the bar by its `id`, so a new one shows it again to those readers.
 
@@ -367,7 +438,7 @@ The site is hosted on Cloudflare Workers as static assets and deployed by Worker
 
 The build and deploy commands live in the Cloudflare dashboard (Worker **Settings** > **Builds**), and the Worker settings live in `wrangler.jsonc`. Keep the Worker `name` in `wrangler.jsonc` in sync with the dashboard, or builds fail. Pull requests also run the `test-deploy.yml` GitHub Actions build check. To reproduce Cloudflare's routing locally (trailing-slash redirects, 404 handling), run `npm run build && npx wrangler dev`.
 
-When a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirects` format) so old links keep working. For example, `/blueprint/2026` redirects to `/blueprint/2027`. The build appends the `/ref/<uid>` redirects to the copy in `build/` (see [Stable References](#stable-references)), so do not add those by hand.
+After launch, when a page moves, add a 301 rule to `static/_redirects` (Cloudflare's `_redirects` format) so old links keep working. While the book is in development, moved pages need no redirect (see [Development Status](#development-status)). A rule reads `/old-page /new-page 301`. The build appends the `/ref/<uid>` redirects to the copy in `build/` (see [Stable References](#stable-references)), so do not add those by hand.
 
 ## TypeScript
 

@@ -4,6 +4,7 @@ import ElementContent from "@theme/CodeBlock/Content/Element";
 import StringContent from "@theme/CodeBlock/Content/String";
 import type { Props } from "@theme/CodeBlock";
 import JournalEntry from "@site/src/components/JournalEntry";
+import FinancialStatement from "@site/src/components/FinancialStatement";
 
 /**
  * Best attempt to make the children a plain string so it is copyable. If there
@@ -33,6 +34,9 @@ export default function CodeBlock({
     if (language === "journal" || language === "{journal}") {
       // No more error!
       return <JournalEntry code={children} />;
+    }
+    if (language === "statement") {
+      return <FinancialStatement code={children} />;
     }
   }
 

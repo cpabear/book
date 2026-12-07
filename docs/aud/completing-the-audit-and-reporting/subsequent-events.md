@@ -42,7 +42,7 @@ The same kind of event can fall on either side of the line. A customer's bankrup
 
 The entity evaluates subsequent events through the date its financial statements are issued (for SEC filers) or available to be issued (for other entities, which must also disclose that date). The auditor's responsibility to search for them runs through the date of the auditor's report.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00807">
 
 Kodiak Partners, a nonissuer, is preparing its financial statements for the year ended December 31, Year 1, and Honeycomb & Hollow LLP expects to date its report March 5, Year 2. Each of the following occurs in February, Year 2, and is material. Which of them requires Kodiak to adjust its Year 1 financial statements?
 
@@ -59,7 +59,7 @@ The test for every subsequent event is whether the condition existed at the bala
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00808">
 
 At December 31, Year 1, Bear Co., a nonissuer, accrued \$100,000 for a lawsuit over an October, Year 1, accident at its plant, its best estimate of a probable loss. On February 10, Year 2, Bear settled the lawsuit for \$160,000. On February 20, Year 2, a fire destroyed uninsured inventory that cost \$80,000. Bear's financial statements will be available to be issued on March 10, Year 2, the date Honeycomb & Hollow LLP expects to date its report. What amount should Bear report as its liability for the lawsuit in its December 31, Year 1, balance sheet?
 
@@ -84,7 +84,7 @@ Inventory works differently, because its year-end measurement is an estimate. Mo
 
 **Example:** At December 31, 20X4, Bear Co. holds equity securities with a fair value of \$500,000 and obsolete inventory that cost \$80,000. In January, the securities fall to \$420,000 in a broad market decline, and the inventory sells for \$50,000, net of selling costs. Bear reports the securities at \$500,000, disclosing the decline if it is material, and writes the inventory down to \$50,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00809">
 
 Honeycomb & Hollow LLP is evaluating subsequent events in its audit of Bear Co.'s financial statements for the year ended December 31, Year 1, and expects to date its report March 4, Year 2. At year-end, Bear held equity securities with a fair value of \$400,000, which had cost \$350,000, and discontinued models in inventory that cost \$90,000. In January, Year 2, the securities fell to a fair value of \$300,000 in a broad market decline, and Bear sold the discontinued models, which were already obsolete at year-end, for \$70,000, net of selling costs. What total amount should Bear report for the equity securities and the inventory in its December 31, Year 1, balance sheet?
 
@@ -101,7 +101,7 @@ The test for each event is whether the condition existed at the balance sheet da
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00810">
 
 Polar Inc. has a \$4,000,000 taxable temporary difference at December 31, Year 1, that will reverse in Year 3 and Year 4. At year-end, the enacted income tax rate for those years was 21%. On February 10, Year 2, before Honeycomb & Hollow LLP dated its report on Polar's Year 1 financial statements, a new law raised the rate for Year 3 and later years to 25%. The effect of the change is material, and Polar's Year 1 pretax income was \$1,500,000. What amount should Polar report as its deferred tax liability at December 31, Year 1, and how should its notes treat the new law, respectively?
 
@@ -126,7 +126,7 @@ The auditor checks that the disclosure is there and complete. A note that descri
 
 **Example:** On February 12, 20X5, a flood closes Grizzly Industries' main plant for an unknown period, and its insurer has not yet said how much it will pay. Grizzly does not adjust its 20X4 statements. Its subsequent events note describes the flood and states that its financial effect cannot yet be estimated, and the auditor's opinion is unmodified.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00811">
 
 Polar Inc., a nonissuer, is preparing its financial statements for the year ended December 31, Year 1, and Honeycomb & Hollow LLP expects to date its report March 6, Year 2. On February 9, Year 2, a fire destroyed Polar's largest distribution center. The loss is material, Polar's insurer has not yet decided how much of it is covered, and management cannot yet estimate Polar's net loss. Polar reported net income of \$2,400,000 for Year 1. What should Polar's Year 1 financial statements include about the fire?
 
@@ -170,7 +170,7 @@ Inquiries of management typically cover whether there have been:
 
 Not every procedure the auditor performs after year-end is a subsequent events procedure. Confirming year-end balances and testing sales and purchases cutoff also use replies and documents dated after the balance sheet date, but they test the year-end balances themselves. Subsequent events procedures look for new information about the period after the balance sheet date.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00812">
 
 Honeycomb & Hollow LLP is completing its audit of Polar Inc.'s financial statements for the year ended December 31, Year 1, and expects to date its report March 8, Year 2. Which of the following procedures would the auditor most likely perform to identify subsequent events?
 
@@ -187,7 +187,7 @@ Subsequent events procedures cover the period from the balance sheet date to the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00813">
 
 Honeycomb & Hollow LLP expects to date its report on Polar Inc.'s Year 1 financial statements March 8, Year 2. In January, Polar sent its outside legal counsel a letter of inquiry about litigation, claims, and assessments, and counsel replied in a letter dated January 25, Year 2, describing two pending lawsuits. Polar's management will sign a representation letter that covers litigation. What should the auditor do about counsel's response?
 
@@ -212,7 +212,7 @@ The auditor's report is dated **no earlier than** the date on which the auditor 
 
 Those facts, known as **subsequently discovered facts**, are facts that become known to the auditor after the report date and that, had they been known at that date, might have caused the auditor to revise the report. How the auditor responds depends on whether the report has been released.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00814">
 
 Honeycomb & Hollow LLP audits the financial statements of Panda Industries, a nonissuer, for the year ended December 31, Year 1. The auditor finished its fieldwork on February 26, Year 2. Panda's management finished the notes and approved the complete set of financial statements, taking responsibility for them, on March 4, and the auditor completed its work on the notes that day. The auditor gave Panda permission to use its report on March 8, and Panda issued the financial statements on March 15. What is the earliest date the auditor may date its report?
 
@@ -229,7 +229,7 @@ The auditor's report is dated no earlier than the date on which the auditor has 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00815">
 
 Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Grizzly Industries, a nonissuer, March 5, Year 2, and released it March 12. In April, Year 2, the auditor learns of each of the following matters, and each is material. Which of them is a subsequently discovered fact that the auditor must respond to?
 
@@ -256,7 +256,7 @@ If such a fact comes to light after the report date but **before the report rele
 
 If management revises the financial statements, the auditor performs the necessary procedures on the revision and either dates the report as of a later date or dual dates it (both are explained below). If management does not make a revision the auditor believes is necessary, the auditor modifies the opinion before releasing the report.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00816">
 
 Honeycomb & Hollow LLP dates its report on the Year 1 financial statements of Grizzly Industries, a nonissuer, March 5, Year 2, and plans to release it March 12. On March 9, the auditor learns that a customer whose large balance was past due at December 31, Year 1, filed for bankruptcy on March 3 because of financial problems that had been building for more than a year. The uncollectible amount is material but not pervasive, and Grizzly's management refuses to increase its allowance for credit losses. What should the auditor do?
 
@@ -273,7 +273,7 @@ A fact that becomes known after the report date but before the report release da
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00817">
 
 Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Kodiak Partners, a nonissuer, March 4, Year 2, and has not yet released it. On March 10, the auditor learns that a large year-end receivable from a customer already in financial difficulty at December 31, Year 1, is uncollectible. Kodiak's management increases its allowance for credit losses and revises the statements and the related note. What should the auditor do before releasing the report?
 
@@ -306,7 +306,7 @@ Do not confuse this situation with ordinary subsequent events. After the report 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00818">
 
 Honeycomb & Hollow LLP dated its report on Panda Industries' Year 1 financial statements March 6, Year 2, and released it March 12. Panda is a nonissuer. In June, Year 2, the auditor learns that a \$900,000 receivable included in Panda's year-end balance sheet was fictitious. The fact existed at the report date, and the report would have been different had the auditor known of it. The auditor discusses the matter with management and the board of directors, but management refuses to revise the financial statements or to inform the bank and others who received them. What should the auditor do next?
 
@@ -323,7 +323,7 @@ For a fact discovered after the report is released, the auditor first discusses 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00819">
 
 Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Bear Co., a nonissuer, in March, Year 2. In May, the auditor learns that Bear's year-end inventory included \$700,000 of goods it held on consignment for another company, a fact that existed at the report date and would have changed the report. Bear's management agrees to revise the statements and to notify the bank and others who received them, and the auditor audits the revision. What should the auditor's new report on the revised statements include?
 
@@ -348,7 +348,7 @@ The auditor first assesses how important the omitted procedure is to its **prese
 
 **Example:** A year after releasing its report on Ursa Security's statements, the auditor's internal inspection finds that the team never tested the valuation of a material investment, and no other procedure covered it. Ursa's lender still relies on the report, so the auditor promptly obtains evidence about the investment's year-end value.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00820">
 
 Six months after Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Kodiak Partners, a nonissuer, the firm's internal inspection finds that the engagement team never sent the confirmations of year-end accounts receivable that its audit plan called for. The audit file shows that the team traced cash received in January and February, Year 2, to every large year-end account and found no exceptions. Kodiak's bank relies on the report. What should the firm do?
 
@@ -365,7 +365,7 @@ When an auditor concludes after the report release date that a procedure conside
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00821">
 
 Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Panda Industries, a nonissuer, in March, Year 2. In September, a peer reviewer finds that the engagement team did not observe Panda's year-end physical inventory count and performed no other procedures on inventory quantities. Inventory is material, the firm concludes that it can no longer support its opinion, and Panda's lenders rely on the report. Nothing suggests that inventory is misstated. What should the firm do?
 
@@ -405,7 +405,7 @@ Dual dating is usually preferred because it limits the auditor's added work and 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00822">
 
 Honeycomb & Hollow LLP completed its audit of Bear Co.'s Year 1 financial statements and dated its report March 5, Year 2. On March 16, a flood destroyed one of Bear's warehouses. The auditor learned of the flood on March 19, before releasing the report, and Bear added Note 14 to disclose it. The auditor dated the report "March 5, Year 2, except for Note 14, as to which the date is March 19, Year 2," and released it on March 24. After March 5, for which subsequent events is the auditor responsible?
 
@@ -430,7 +430,7 @@ With a **single later date**, the whole report speaks as of the new date, so the
 
 **Example:** Polar Inc.'s report was dated March 5, 20X5. On March 18, before the report was released, Polar completed a stock issuance and added Note 12 to disclose it. If the auditor dual dates the report "March 5, 20X5, except for Note 12, as to which the date is March 20, 20X5," its added work covers only the issuance, perhaps with a representation from management about Note 12. If it instead dates the whole report March 20, it extends its subsequent events procedures to March 20 and obtains written representations from management dated March 20.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00823">
 
 Honeycomb & Hollow LLP dated its report on Grizzly Industries' Year 1 financial statements March 5, Year 2, and management signed its representation letter that day. On March 19, before the report was released, Grizzly issued \$10,000,000 of bonds and added Note 16 to disclose the issuance. Rather than dual dating, the auditor dated the entire report March 22, Year 2, the day it finished its added work. Which written representations should the auditor obtain?
 
@@ -462,7 +462,7 @@ A **predecessor auditor** whose report on earlier years appears in the filing ha
 
 **Example:** Panda Industries' auditor dates its report on the December 31, 20X4 statements March 5, 20X5. Panda then files a registration statement for a stock offering, which becomes effective on May 20, 20X5. The auditor's subsequent events procedures now run to May 20: it reads the entire prospectus, reads the latest minutes and interim statements, and obtains written representations from Panda's CEO and CFO near the effective date. If these procedures reveal an event that requires adjustment or disclosure, the auditor responds as described earlier in this chapter.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00824">
 
 Panda Industries, an issuer, files a registration statement under the Securities Act that includes its financial statements for Year 1 and Year 2. Honeycomb & Hollow LLP audited Year 2. Panda's predecessor auditor audited Year 1, and its report on the Year 1 statements is also included in the filing. Before the registration statement becomes effective, what should the predecessor auditor do?
 
@@ -479,7 +479,7 @@ When audited statements appear in a Securities Act registration statement, the a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00825">
 
 Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Polar Inc. March 5, Year 2. Polar filed a registration statement under the Securities Act of 1933 for a stock offering on April 10, Year 2. The registration statement became effective on May 20, and the offering closed on June 3. Through what date should the auditor extend its subsequent events procedures?
 
@@ -519,7 +519,7 @@ Under the Securities Act of 1933, the auditor can be liable for misleading state
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00826">
 
 Kodiak Partners, a nonissuer that is not an SEC filer, completes its Year 1 financial statements. Management approves them on March 10, Year 2, the date they are available to be issued, and Honeycomb & Hollow LLP dates its report the same day. Kodiak plans to mail the statements to its lenders on March 24. What must Kodiak's notes disclose about subsequent events, whether or not any occurred?
 
@@ -536,7 +536,7 @@ An entity evaluates subsequent events through the date its statements are issued
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00827">
 
 Honeycomb & Hollow LLP is auditing the Year 1 financial statements of Bear Co., a nonissuer. On February 3, Year 2, before the auditor's report is dated, Bear completes its \$30,000,000 acquisition of Polar Inc. Bear's management refuses to disclose the acquisition, saying it happened after year-end and does not change any Year 1 amount. The auditor concludes that the omission is material but not pervasive. What opinion should the auditor express on Bear's Year 1 financial statements?
 
@@ -553,7 +553,7 @@ The condition behind the acquisition arose after December 31, Year 1, so it is a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00828">
 
 While reading the minutes of Panda Industries' board meetings held after December 31, Year 1, Honeycomb & Hollow LLP finds two matters, both material. On January 20, Year 2, Panda issued \$5,000,000 of bonds. On February 14, Year 2, Panda accepted \$100,000 in full settlement of a \$300,000 receivable from a customer that was already in financial difficulty at year-end, with payments past due since September, Year 1. The auditor expects to date its report March 6, Year 2. How should Panda treat the bond issuance and the receivable settlement in its Year 1 financial statements, respectively?
 
@@ -570,7 +570,7 @@ Reading minutes of meetings held after year-end is one of the auditor's procedur
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00829">
 
 Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Ursa Security, a nonissuer, in March, Year 2. In August, the firm finds that the engagement team never sent a letter of inquiry to Ursa's legal counsel, and no other procedure covered litigation. Because Ursa's bank relies on the report, the firm sends the inquiry now. Counsel's response describes a lawsuit filed against Ursa in November, Year 1, that will probably result in a material loss, which Ursa neither accrued nor disclosed. What should the firm do next?
 
@@ -587,7 +587,7 @@ When an omitted procedure is performed after the report release date and reveals
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00830">
 
 Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Polar Inc. March 5, Year 2. Polar then filed a registration statement under the Securities Act of 1933 that includes those audited statements and its unaudited statements for the first quarter of Year 2. The registration statement is expected to become effective on June 1. Which procedure should the auditor perform at or near the effective date?
 

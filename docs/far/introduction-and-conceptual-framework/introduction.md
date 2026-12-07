@@ -20,7 +20,7 @@ A company can be strong on one and weak on the other. Suppose Polar Co. has \$90
 
 The chapter on financial ratio analysis turns these ideas into measures, such as the current ratio for liquidity and the debt-to-equity ratio for solvency.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00001">
 
 Grizzly Inc.'s December 31, Year 2, balance sheet shows the following:
 
@@ -60,7 +60,7 @@ A complete set of GAAP financial statements includes the five statements below, 
 
 Each statement answers a different kind of exam question. Classification questions (current or noncurrent, asset or expense) usually come back to the balance sheet. Questions about revenues, expenses, gains, and losses belong to the income statement, while other comprehensive income (OCI) for the period belongs to the statement of comprehensive income. The statement of cash flows sorts activity into operating, investing, and financing, and the statement of changes in stockholders' equity tracks stock issuances, dividends, treasury stock, and the rollforward of accumulated other comprehensive income (AOCI), the running total of OCI that sits in equity on the balance sheet.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00002">
 
 During Year 2, Grizzly Inc. issued common stock for cash, bought treasury stock, and declared a cash dividend payable in January, Year 3. It also reported net income and an unrealized loss on available-for-sale (AFS) debt securities. In which of its Year 2 financial statements will a reader find how each of Grizzly's equity accounts changed during the year?
 
@@ -90,7 +90,7 @@ The balance sheet changes immediately: cash goes up, and so does a liability for
 
 A good study habit follows from this. For every transaction you practice, ask two questions: what is the journal entry, and which statements change right now?
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00003">
 
 On November 1, Year 1, Sloth Security collected \$36,000 in advance for 12 months of security monitoring beginning that day. What amounts should Sloth report for this contract as service revenue in its Year 1 income statement and as an operating cash inflow in its Year 1 statement of cash flows, respectively?
 
@@ -123,16 +123,16 @@ $$\$500{,}000 + \text{Net income} - \$40{,}000 = \$560{,}000$$
 
 Notice that retained earnings fall by the dividends declared, whether or not they have been paid; the payments appear in the statement of cash flows. Simulations use these links both ways: to fill in a missing amount, and to find an error when one statement does not tie to another.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00004">
 
 Grizzly Inc.'s retained earnings were \$300,000 at January 1, Year 2, and \$375,000 at December 31, Year 2. During Year 2, Grizzly declared cash dividends of \$45,000, issued common stock for \$100,000, and reported other comprehensive income of \$8,000. No other items affected retained earnings. What was Grizzly's net income for Year 2?
 
 - \$30,000
-  > This subtracts the dividends from the increase in retained earnings. Dividends reduced retained earnings, so net income must have exceeded the increase by the amount of the dividends.
+  > This subtracts the dividends from the increase in retained earnings (\$75,000 - \$45,000). Dividends reduced retained earnings, so net income must have exceeded the increase by the amount of the dividends.
 - \$75,000
   > This is the increase in retained earnings alone. Net income also covered the \$45,000 of dividends declared during the year.
 - \$112,000
-  > This treats the \$8,000 of other comprehensive income as part of the increase in retained earnings. OCI flows into AOCI, a separate component of equity.
+  > This treats the \$8,000 of other comprehensive income as part of the increase in retained earnings and backs it out: \$75,000 + \$45,000 - \$8,000. OCI flows into AOCI, a separate component of equity, so it does not explain any of the change in retained earnings.
 - [o] \$120,000
   > The \$75,000 increase in retained earnings plus the \$45,000 of dividends declared.
 
@@ -148,7 +148,7 @@ Beginning retained earnings plus net income less dividends declared equals endin
 
 **Disclosure is part of reporting.** The notes are part of the financial statements, and some information appears only there. If Polar Co. depends heavily on one customer, or uses the last-in, first-out (LIFO) method for inventory, a reader learns that from the notes rather than from the face of the statements.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00005">
 
 Kodiak Partners began operations on December 1, Year 1. During December it had the following transactions:
 
@@ -162,13 +162,13 @@ Kodiak Partners began operations on December 1, Year 1. During December it had t
 What amount should Kodiak report as net income for December, Year 1, under accrual accounting?
 
 - \$5,000
-  > This expenses the insurance paid in December. The policy covers Year 2, so the \$6,000 is a prepaid asset at year-end, not a December expense.
+  > This expenses the insurance paid in December: \$15,000 - \$4,000 - \$6,000. The policy covers Year 2, so the \$6,000 is a prepaid asset at year-end, not a December expense.
 - [o] \$11,000
   > Revenue earned in December (\$15,000) less the utilities used in December (\$4,000), whatever the timing of the cash.
 - \$14,000
   > This is the cash basis: \$20,000 collected less \$6,000 paid. Accrual accounting recognizes revenue when earned and expenses when incurred, not when cash changes hands.
 - \$31,000
-  > This counts the \$20,000 advance as revenue. Kodiak has not yet performed those services, so the cash is unearned revenue, a liability.
+  > This counts the \$20,000 advance as revenue: \$20,000 + \$15,000 - \$4,000. Kodiak has not yet performed those services, so the cash is unearned revenue, a liability.
 
 Under accrual accounting, Kodiak recognizes the \$15,000 of services it performed in December, although it collects in January, and the \$4,000 of utilities it used in December, although it pays in January: \$15,000 - \$4,000 = \$11,000. The \$20,000 advance is unearned revenue and the \$6,000 insurance payment is a prepaid asset; both affect income only in Year 2.
 
@@ -187,7 +187,7 @@ Because the first condition requires the same two parties, a receivable from one
 
 For example, Bear Co. sells to Polar Co. and also buys supplies from it. At year-end, Polar owes Bear \$80,000 and Bear owes Polar \$30,000. Their contract gives each company a legally enforceable right to settle net, and Bear intends to do so. Bear may report a single \$50,000 receivable from Polar. Without the intent to settle net, it would report the \$80,000 receivable and the \$30,000 payable separately.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00006">
 
 At December 31, Year 2, Panda Industries has the following balances with three other companies:
 
@@ -200,9 +200,9 @@ At December 31, Year 2, Panda Industries has the following balances with three o
 Panda has a legally enforceable right to set off the amounts it owes to and is owed by Polar, and the same right with Grizzly. It intends to settle with Polar on a net basis, but it will collect from and pay Grizzly separately. Panda reports amounts net whenever GAAP permits. What amounts should Panda report as receivables and payables for these balances, respectively?
 
 - \$90,000; \$0
-  > This nets all receivables against all payables. A right of setoff exists only between two parties that owe each other, and only when every condition is met.
+  > This nets all receivables against all payables: \$180,000 - \$90,000 = \$90,000. A right of setoff exists only between two parties that owe each other, and only when every condition is met, so the Kodiak payable cannot be offset and the Grizzly balances fail the intent condition.
 - \$115,000; \$25,000
-  > This also nets the Grizzly balances. Panda has the right to set them off but does not intend to, and intent is one of the four conditions.
+  > This also nets the Grizzly balances, giving receivables of \$75,000 + \$40,000. Panda has the right to set them off but does not intend to, and intent is one of the four conditions.
 - [o] \$135,000; \$45,000
   > The Polar balances are netted to a \$75,000 receivable. The Grizzly balances stay gross because Panda does not intend to set them off, and the Kodiak payable has nothing to offset.
 - \$180,000; \$90,000
@@ -212,7 +212,7 @@ A right of setoff requires that two parties owe each other determinable amounts,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00007">
 
 At December 31, Year 2, Grizzly Inc.'s records include the following:
 
@@ -226,11 +226,11 @@ At December 31, Year 2, Grizzly Inc.'s records include the following:
 What total amount should Grizzly report as noncurrent liabilities for these items in its December 31, Year 2, balance sheet?
 
 - \$700,000
-  > This nets both liabilities against the assets related to them. Neither the bondholders nor the mortgage lender owes Grizzly anything, so no right of setoff exists.
+  > This nets both liabilities against the assets related to them: the bonds become \$700,000 (\$1,000,000 - \$300,000), and the mortgage disappears into the larger factory balance. Neither the bondholders nor the mortgage lender owes Grizzly anything, so no right of setoff exists.
 - \$1,000,000
   > This nets the mortgage against the factory that secures it. Pledging an asset as collateral does not create a right of setoff, so the mortgage is reported in full.
 - \$1,100,000
-  > This nets the sinking fund against the bonds. The fund is an asset set aside to repay the bonds, not an amount the bondholders owe Grizzly, so the bonds are reported in full.
+  > This nets the sinking fund against the bonds: \$700,000 + \$400,000. The fund is an asset set aside to repay the bonds, not an amount the bondholders owe Grizzly, so the bonds are reported in full.
 - [o] \$1,400,000
   > The bonds (\$1,000,000) and the mortgage note (\$400,000), each reported gross.
 
@@ -256,7 +256,7 @@ Each item affects equity in a different way:
 
 Comprehensive income for the year is \$192,000 (\$180,000 + \$12,000). The dividend is not part of comprehensive income because it is a transaction with owners.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00008">
 
 Panda Industries reports the following for Year 2:
 
@@ -274,9 +274,9 @@ What amount should Panda report as comprehensive income for Year 2?
 - \$250,000
   > This is net income alone. Comprehensive income also includes OCI, here the \$15,000 unrealized loss.
 - \$265,000
-  > This adds the unrealized loss as if it were a gain. An unrealized loss on AFS debt securities reduces OCI, and so reduces comprehensive income.
+  > This adds the unrealized loss as if it were a gain: \$250,000 + \$15,000. An unrealized loss on AFS debt securities reduces OCI, and so reduces comprehensive income.
 - \$335,000
-  > This adds the stock issuance. Investments by owners increase equity, but as transactions with owners they are not part of comprehensive income.
+  > This adds the stock issuance: \$235,000 + \$100,000. Investments by owners increase equity, but as transactions with owners they are not part of comprehensive income.
 
 Comprehensive income is net income plus OCI: \$250,000 - \$15,000 = \$235,000. The \$20,000 gain on the equipment is already in net income and is not added again. The dividend and the stock issuance are transactions with owners: they change retained earnings and contributed capital, but they are not part of comprehensive income.
 
@@ -290,7 +290,7 @@ The conceptual framework, covered in the next chapter, supplies the logic behind
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00009">
 
 Panda Industries bought available-for-sale (AFS) debt securities in Year 1. Because market interest rates rose, their fair value at December 31, Year 2, is \$20,000 below their amortized cost, net of tax. Of that decline, \$8,000, net of tax, occurred during Year 2. Panda has no other items of other comprehensive income. In which of Panda's Year 2 financial statements will a reader find the \$20,000 cumulative decline?
 
@@ -307,7 +307,7 @@ OCI for the period appears in the statement of comprehensive income, and its run
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00010">
 
 On December 20, Year 1, Polar Co.'s board declared a cash dividend of \$30,000, payable on January 15, Year 2, to stockholders of record on January 5, Year 2. Polar's net income for Year 1 was \$210,000. What amounts should Polar report for this dividend as a reduction of retained earnings in its Year 1 statement of changes in stockholders' equity and as a financing cash outflow in its Year 1 statement of cash flows, respectively?
 
@@ -324,9 +324,9 @@ A dividend is a distribution to owners, not an expense, so it does not affect ne
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00011">
 
-Polar Co. sells 70% of its products to a single retailer under a contract the retailer can cancel on 90 days' notice. Polar's sales and receivables are recorded correctly, and the retailer has always paid on time. Polar's management concludes that losing the retailer would have a severe effect on Polar's business. How should Polar's financial statements inform readers of this dependence?
+Polar Co. sells 70% of its products to a single retailer under a contract the retailer can cancel on 90 days' notice. Polar's sales and receivables are recorded correctly, and the retailer has always paid on time. Polar's management believes it is reasonably possible that the retailer will cancel within the next year, and that losing it would have a severe effect on Polar's business. How should Polar's financial statements inform readers of this dependence?
 
 - Accrue a liability for the sales it would lose if the contract ended
   > Losing the customer is a future possibility, not a present obligation. No liability exists, and sales that might be lost are not accrued.
@@ -341,7 +341,7 @@ The notes are an integral part of the financial statements, and some information
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00012">
 
 Bear Co.'s total stockholders' equity was \$900,000 at January 1, Year 2. During Year 2, Bear had the following:
 
@@ -359,9 +359,9 @@ What amount should Bear report as total stockholders' equity at December 31, Yea
 - \$1,150,000
   > This leaves out the unrealized loss. It is not part of net income, but as other comprehensive income it reduces accumulated other comprehensive income, and so total equity.
 - \$1,157,000
-  > This adds the \$25,000 gain on the equipment again. The gain is already included in net income.
+  > This adds the \$25,000 gain on the equipment again: \$1,132,000 + \$25,000. The gain is already included in net income.
 - \$1,168,000
-  > This adds the unrealized loss as if it were a gain. A loss on AFS debt securities reduces other comprehensive income and therefore equity.
+  > This adds the unrealized loss as if it were a gain: \$900,000 + \$240,000 + \$18,000 + \$60,000 - \$50,000. A loss on AFS debt securities reduces other comprehensive income and therefore equity.
 
 Equity changes through comprehensive income and through transactions with owners. Comprehensive income is net income plus OCI: \$240,000 - \$18,000 = \$222,000. The owner transactions add the \$60,000 stock issuance and subtract the \$50,000 of dividends. Ending equity is \$900,000 + \$222,000 + \$60,000 - \$50,000 = \$1,132,000.
 

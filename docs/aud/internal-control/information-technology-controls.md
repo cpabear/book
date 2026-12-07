@@ -24,7 +24,7 @@ The kind of software matters. A **packaged** application bought from a vendor, w
 
 When an application or its infrastructure is run by an outside provider, such as a cloud-based accounting system, the provider is a service organization. The auditor's understanding then often relies on a SOC 1 report, covered in [SOC Reports](/aud/internal-control/soc-reports).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00339">
 
 Kodiak Corp. runs its general ledger and payables on a packaged accounting application licensed from a software vendor. Kodiak cannot change the application's source code, but its controller can change settings such as approval limits and the tolerance for matching invoices to purchase orders. Which general IT controls will the auditor most likely focus on for this application?
 
@@ -55,7 +55,7 @@ Moving to the cloud shifts some general IT controls to the provider, but never a
 
 **Example:** Ursa Security moves its billing to a SaaS application. The provider patches the servers and releases new versions of the software. Ursa's billing manager approves each new user, assigns roles, and sets the rules that determine when an invoice is generated.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00340">
 
 Kodiak Corp. runs its general ledger on a software-as-a-service (SaaS) application. The provider hosts the application in its own data centers and develops and releases all changes to the software. Kodiak's auditor plans to use the provider's SOC 1 Type 2 report. Which general IT control is most likely Kodiak's own responsibility rather than the provider's?
 
@@ -87,7 +87,7 @@ GITCs are the foundation for application controls. An automated control can be t
 
 **Example:** Polar Inc.'s ERP system performs an automated three-way match of purchase orders, receiving reports, and vendor invoices before releasing payments. If Polar Inc. has no effective control over program changes, a programmer could alter the matching logic without anyone knowing, so the auditor could not rely on the three-way match even though it appears well designed.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00341">
 
 Kodiak Corp.'s auditor plans to rely on several automated controls in Kodiak's ERP system. Which of the following is a general IT control that the auditor would test to support that reliance?
 
@@ -116,7 +116,7 @@ Access controls restrict who can use systems and data and what they can do. **Lo
 
 Effective access management rests on a few principles: **least privilege** (users receive only the access their job requires), **segregation of incompatible access** (the same user cannot, for example, both create vendors and approve payments), careful control of **privileged** or administrator access, prompt **removal of access** when employees leave or change jobs, and **periodic reviews** in which managers confirm that each user's access is still appropriate.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00342">
 
 Polar Inc.'s IT department disables a user's ERP account only when the user's manager submits a request. The auditor finds 14 active accounts belonging to people who left Polar during the year, including two former accounts payable clerks. Which control would best address this risk?
 
@@ -141,7 +141,7 @@ Because privileged access cannot simply be taken away, the controls aim to limit
 
 **Example:** Two database administrators at Bear Co. can update the ERP tables directly. Every direct change is written to a log that the administrators cannot edit, and each week the controller traces the logged changes to approved change tickets and investigates any that have none.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00343">
 
 Grizzly Industries' database administrator can change data in the payables tables directly, outside the ERP application and its approval workflow. Management says the access is needed to fix data errors. Which control would best address the risk that the administrator makes unauthorized changes to vendor payment data?
 
@@ -164,7 +164,7 @@ Change management controls make sure that changes to applications, databases, an
 
 **Example:** Grizzly Industries requires every change to its revenue module to go through a written change request, testing in a separate environment, sign-off by the IT manager and the controller, and migration to production by a different IT staff member, with each step recorded in a change log.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00344">
 
 Ursa Security's change process for its billing system requires a written change request, testing in a separate environment, and approval by the IT manager and the controller. After approval, the programmer who wrote each change moves it into the live system herself; apart from that step, programmers have no access to the live system. Which feature of this process should concern the auditor most?
 
@@ -189,7 +189,7 @@ A well-controlled emergency process keeps the shortcut temporary and visible. A 
 
 **Example:** On a Saturday night, Panda Records' payment program fails. The on-call programmer receives a temporary production account, fixes the code, and records the change, and the account is disabled when the fix is done. On Monday, the change is tested, and the IT manager and the controller approve it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00345">
 
 Ursa Security allows emergency changes to its billing system when a problem must be fixed before the normal change process could be completed. A programmer receives temporary access to the live system, makes the fix, and records it in the change log. Which additional control is most important for these changes?
 
@@ -214,7 +214,7 @@ For the auditor, a conversion during the year is a significant change that affec
 
 **Example:** Polar Inc. moves its receivables to a new ERP system on July 1. Before go-live, the accounting team agrees the 4,812 open invoices and their total of \$9.6 million in the new system to the old system's closing report, and the controller signs off.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00346">
 
 Bear Co. will move its fixed asset register to a new ERP system at the start of Year 2. Which control would best ensure that the register is converted completely and accurately?
 
@@ -231,7 +231,7 @@ A data conversion can introduce errors into many records at once, so the control
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00347">
 
 Grizzly Industries replaced its payroll system on July 1, Year 2. Its auditor plans to rely on automated payroll controls for all of Year 2. In October, the auditor tested the automated controls in the new system and found them effective, and the general IT controls over the new system were effective for the rest of the year. The auditor also has evidence that the data conversion was reconciled and approved. What else does the auditor need in order to rely on payroll controls for the whole year?
 
@@ -254,7 +254,7 @@ IT operations controls keep systems running as intended day to day: **job schedu
 
 **Example:** Bear Co. runs a nightly job that posts all subledger activity to the general ledger. Operations controls make sure the job runs every night, send an automated alert to IT if it fails, and require IT to confirm that a failed job was rerun completely before the next business day.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00348">
 
 Panda Industries runs a nightly batch job that posts the day's subledger activity to the general ledger. Last year the job failed on three nights, and no one noticed until the month-end close, when the ledger did not agree with the subledgers. Which control would best address this risk?
 
@@ -295,7 +295,7 @@ The checks complement each other. A validity check accepts any value on the appr
 
 **Example:** Honey Entertainment's billing system accepts an invoice only if it has a valid customer number (validity check), an amount between \$1 and \$1,000,000 (range check), and a due date (completeness check). Rejected invoices go to an exception report that the billing supervisor reviews and clears daily.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00349">
 
 A clerk at Bear Co. keyed an \$8,400 order for customer account 40271 as account 40217. Account 40217 belongs to another active customer, so the order was billed to the wrong customer's account. Which input control would most likely have prevented this error?
 
@@ -312,7 +312,7 @@ Transposition errors in identification numbers are what a check digit is designe
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00350">
 
 Polar Inc.'s payroll clerk enters each week's time cards in a batch. Before entry, a supervisor computes three control totals for the batch, and the system computes the same totals after entry:
 
@@ -351,9 +351,9 @@ Batch totals compare record counts, dollar or quantity totals, and hash totals o
 
 Because an automated control performs consistently, an auditor who tests it once can rely on it for the whole period, but only if GITCs show that the program was not changed and the control was not bypassed. If GITCs are weak, the auditor cannot simply rely on the automated control and must either test it more extensively or obtain the evidence some other way.
 
-Manual controls depend on IT more often than they seem to. A manager who reviews an aging report for unusual balances is performing a manual control, but the review is only as good as the report. When a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate, for example by testing the report's logic and the GITCs over the application that produces it. [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md) shows how the auditor finds automated and manual controls in the flow of a process, records them in a risk and control matrix, and concludes on their design and implementation.
+Manual controls depend on IT more often than they seem to. A manager who reviews an aging report for unusual balances is performing a manual control, but the review is only as good as the report. When a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate, for example by testing the report's logic and the GITCs over the application that produces it. [Controls in Business Processes](./controls-in-business-processes.md) shows how the auditor finds automated and manual controls in the flow of a process, records them in a risk and control matrix, and concludes on their design and implementation.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00351">
 
 Kodiak Corp. is deciding whether to use an automated or a manual control for several risks. For which of the following would a manual control be better suited than an automated one?
 
@@ -378,7 +378,7 @@ Automated controls perform the same way every time, handle large volumes efficie
 
 **Example:** Honey Entertainment calculates its allowance for credit losses in a spreadsheet that one accountant maintains, using data exported from the ERP system. No one else reviews the formulas, and the file is not protected. The auditor treats the calculation as higher risk, tests the completeness of the exported data, and recalculates the allowance independently rather than relying on the spreadsheet.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00352">
 
 Bear Co. calculates its warranty reserve in a spreadsheet that a staff accountant maintains on a shared drive, using claims data exported from the ERP. Which of the following controls would best address the risks that the spreadsheet creates?
 
@@ -403,7 +403,7 @@ The blueprint lists an entity's **adoption and use of technologies, including ar
 
 The risks have some distinctive features. Outputs depend on the **quality and completeness of the data** the tool uses. A model can be **changed or retrained** without the formal change management that applies to ordinary programs. Some outputs are **hard to explain**, and some are simply **wrong** while looking authoritative. And a model can carry **bias** from the data it learned from. The controls follow the general IT control pattern (restricted access to models and data, change management over models, and monitoring of performance), plus management review of the tool's outputs before they are recorded. When the auditor uses information generated by such a tool as evidence, the auditor evaluates its reliability, as discussed in [Reliability of Data and Information](/aud/audit-evidence-and-procedures/reliability-of-data-and-information).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00353">
 
 Panda Industries uses an AI tool to code vendor invoices to general ledger accounts. Each month its data science team retrains the model on recent invoices and puts the new version into use the same day, outside the IT change management process. Which control would best address the risk that a retrained model starts miscoding invoices?
 
@@ -428,7 +428,7 @@ Cyber incidents such as data breaches, ransomware, and unauthorized access can a
 
 **Example:** Panda Records suffers a ransomware attack in November that locks its billing system for two weeks. The auditor asks how transactions were recorded during the outage and how the data was restored, tests the completeness of billings for that period, and evaluates whether the company has properly accounted for and disclosed the costs, any customer claims, and any insurance recoveries.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00354">
 
 In November, a ransomware attack locks Bear Co.'s billing system for two weeks. Sales staff keep taking orders and shipping goods, recording each sale on paper forms to be entered once the system is restored. The system is restored in early December, well before Bear's December 31 year-end. Which assertion about revenue is most directly at risk because of the attack?
 
@@ -464,7 +464,7 @@ A weakness in a GITC is **pervasive** within the applications it covers. If prog
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00355">
 
 During risk assessment for Polar Inc., a nonissuer, the auditor learns that programmers can move their own changes to the ERP system into production without testing or approval, and no one reviews the change log. Polar's access and IT operations controls are effectively designed and implemented. The auditor had planned to rely on two automated controls in the ERP system, the three-way match and an edit check that rejects duplicate vendor invoices, by testing each one once. What is the most likely effect on the audit?
 
@@ -485,7 +485,7 @@ Automated controls perform consistently only if their programs cannot be changed
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00356">
 
 Polar Inc.'s auditor reviews the access rights that users have in Polar's ERP system. Which user's access should concern the auditor most?
 
@@ -502,7 +502,7 @@ Access management rests on least privilege and the segregation of incompatible a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00357">
 
 Bear Co.'s payroll application includes the following controls. Which of them is an output control?
 
@@ -519,7 +519,7 @@ Application controls are grouped by the stage of processing they address. Input 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00358">
 
 Kodiak Corp.'s credit manager reviews a system-generated aged receivables report each month and follows up on every customer balance more than 90 days past due. Kodiak's auditor plans to rely on this review in assessing the risk of material misstatement for the allowance for credit losses. Besides how the credit manager performs the review, what must the auditor obtain evidence about?
 
@@ -536,7 +536,7 @@ A manual control that works from a system report depends on IT more than it seem
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00359">
 
 Bear Co. uses an AI tool to estimate the allowance for credit losses on its small customer accounts. The tool's estimates look precise, but no one at Bear can explain how any particular estimate was produced. Which control would best address the risk that the tool's estimates are wrong?
 
@@ -546,14 +546,14 @@ Bear Co. uses an AI tool to estimate the allowance for credit losses on its smal
   > Backups let Bear recover the tool if it is lost. They do not test whether its outputs are accurate.
 - Limiting access to the tool and its training data to two data scientists
   > Restricting access reduces the risk of unauthorized changes, but a model used exactly as intended can still produce wrong estimates.
-- [o] Reviewing the estimates against actual losses before they are recorded
-  > Outputs that are hard to explain can be wrong while looking authoritative. Management review of the outputs before they are recorded, informed by how the tool's past estimates compared with actual losses, addresses that risk directly.
+- [o] Reviewing the estimates against loss history before they are recorded
+  > Outputs that are hard to explain can be wrong while looking authoritative. Management review of the outputs before they are recorded, comparing them with Bear's actual loss experience and with how the tool's past estimates turned out, addresses that risk directly.
 
 For the auditor, an AI tool is another IT application with some distinctive risks: outputs that depend on the quality of the data, models that can be retrained outside change management, outputs that are hard to explain or simply wrong, and bias learned from the data. The controls follow the general IT control pattern of access, change management, and monitoring of performance, plus management review of the tool's outputs before they are recorded. Comparing the tool's past estimates with actual losses is the most direct check on its accuracy.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00360">
 
 Panda Industries sells its products only through its website. About 300,000 orders a year are accepted, priced, shipped, billed, and recorded electronically, with no paper documents at any step. Panda's auditor would prefer a substantive approach to revenue. Which conclusion is most appropriate?
 

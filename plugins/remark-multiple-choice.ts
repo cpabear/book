@@ -34,6 +34,7 @@ type Node = {
   value?: string;
   checked?: boolean | null;
   ordered?: boolean | null;
+  depth?: number;
   name?: string | null;
   attributes?: { type: string; name?: string; value?: unknown }[];
   data?: Record<string, unknown>;
@@ -185,16 +186,39 @@ function transform(element: Node, file: VFileLike): void {
   ];
 }
 
-function visit(node: Node, file: VFileLike): void {
+/** Numbers the page's questions for their labels: "Practice Question 1",
+ *  "Practice Question 2", ... through the chapter, and "Review Question 1",
+ *  ... again from 1 in the chapter's Review Questions section. */
+type Count = { practice: number; review: number; inReview: boolean };
+
+function label(element: Node, count: Count): void {
+  if (element.attributes?.some((attribute) => attribute.name === "badge")) {
+    return;
+  }
+  const text = count.inReview
+    ? `Review Question ${++count.review}`
+    : `Practice Question ${++count.practice}`;
+  element.attributes = [
+    ...(element.attributes ?? []),
+    { type: "mdxJsxAttribute", name: "badge", value: text },
+  ];
+}
+
+function visit(node: Node, file: VFileLike, count: Count): void {
   for (const child of node.children ?? []) {
+    if (child.type === "heading" && child.depth === 2) {
+      count.inReview = textOf(child).trim().startsWith("Review Questions");
+    }
     if (child.type === "mdxJsxFlowElement" && child.name === "MultipleChoice") {
       transform(child, file);
+      label(child, count);
     } else {
-      visit(child, file);
+      visit(child, file, count);
     }
   }
 }
 
 export default function remarkMultipleChoice() {
-  return (tree: Node, file: VFileLike): void => visit(tree, file);
+  return (tree: Node, file: VFileLike): void =>
+    visit(tree, file, { practice: 0, review: 0, inReview: false });
 }

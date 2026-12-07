@@ -21,7 +21,7 @@ Work every message the same way:
 
 The one thing a reviewer never does is make the message go away without fixing its cause: overriding a computed amount, plugging Schedule M-1 with an unexplained "other" item, or suppressing the message. A message that disappears because the return was forced to agree is still a wrong return.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00806">
 
 A reviewer runs the checks on a draft 2026 Form 1120-S. One message reports that Schedule M-1, line 8, which the preparer built from the book-tax workpaper, is \$7,000 higher than Schedule K, line 18. Which response is most appropriate?
 
@@ -38,7 +38,7 @@ A reconciliation message tells the reviewer where to look, not what the answer i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00807">
 
 A reviewer sorts the messages raised on a draft 2026 Form 1065 into validation checks and diagnostics. Which of the following messages is a diagnostic rather than a validation check?
 
@@ -77,7 +77,7 @@ Three rules need particular care in 2026. Business meals with clients remain **5
 
 Payments that benefit the owners need the same care. Health insurance premiums a partnership pays for a partner are **guaranteed payments**: deducted on page 1, line 10, and reported to that partner on Schedule K, line 4a. An S corporation that pays premiums for a more-than-2% shareholder includes them in the shareholder's W-2 wages. Either way the premiums stay in ordinary business income; what a reviewer checks is that they are reported as the owner's compensation rather than buried in other deductions.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00808">
 
 Kodiak Partners, a general partnership, is preparing its 2026 Form 1065. Which of the following items belongs in ordinary business income on page 1 rather than being separately stated on Schedule K?
 
@@ -94,7 +94,7 @@ An item is separately stated when it can affect partners differently: §1231 gai
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00809">
 
 Polar Partners' draft 2026 Form 1065 deducts each of the following in full among other deductions on page 1:
 
@@ -127,7 +127,7 @@ A reviewer looks for rent in other income and for the expenses that go with it a
 
 > **Example:** Bear Co., an S corporation, leases a floor of its office building to an unrelated tenant for \$48,000 a year. Depreciation, property taxes, and insurance on that floor come to \$18,000. The draft return includes the \$48,000 in other income on line 5 and the \$18,000 among the page 1 deductions. The reviewer moves both to Form 8825 and reports \$30,000 of net rental real estate income on Schedule K, line 2, so ordinary business income falls by \$30,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00810">
 
 Polar Partners, a general partnership that installs commercial kitchens, owns a warehouse that it leases to an unrelated tenant. Its draft 2026 Form 1065 reports ordinary business income of \$250,000, computed after including the following on page 1:
 
@@ -161,7 +161,7 @@ Buildings placed in service after 1986 are depreciated straight-line, so their s
 
 > **Example:** Panda Industries, an S corporation, sells two assets it has used for several years. A forklift that cost \$50,000, with \$35,000 of depreciation taken and no §179 deduction, sells for \$55,000. Its \$40,000 gain is \$35,000 of §1245 recapture on page 1, line 4, and \$5,000 of §1231 gain on Schedule K, line 9. A warehouse that cost \$300,000, with \$60,000 of straight-line depreciation taken, sells for \$330,000. Its whole \$90,000 gain is §1231 gain, and \$60,000 of it is unrecaptured §1250 gain on line 8c.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00811">
 
 Grizzly Inc. has always been an S corporation. In 2026 it sells three assets it had used in its business for more than a year. It depreciated each under MACRS and claimed no §179 deduction on any of them.
 
@@ -186,7 +186,7 @@ The machine's adjusted basis is \$30,000, so its gain is \$60,000: \$50,000 of �
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00812">
 
 Polar Partners sells an office building it has used in its business for eight years for \$650,000. The building cost \$600,000, and Polar has deducted \$120,000 of straight-line depreciation on it. All of Polar's partners are individuals. What amount should Polar report as unrecaptured §1250 gain on Schedule K, line 9c?
 
@@ -211,7 +211,7 @@ The software classifies interest by the account the preparer posted it to, so th
 
 > **Example:** Kodiak Partners borrows \$300,000 against its warehouse. It spends \$200,000 on new equipment and \$100,000 on corporate bonds held as an investment. Of the year's \$18,000 of interest, two-thirds, or \$12,000, is business interest on page 1, and the other \$6,000 is investment interest expense on Schedule K, line 13c, even though the warehouse secures the whole loan.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00813">
 
 Grizzly Inc., an S corporation, deducted \$24,000 of interest on page 1 of its draft 2026 Form 1120-S. The loan files show the following:
 
@@ -247,7 +247,7 @@ An S corporation allocates every item **per share, per day**: each item for the 
 
 The software allocates by the percentages entered, so the reviewer checks them against the stock ledger or the partnership agreement and the date of every transfer. A K-1 that gives a buyer a full year's share of income earned before the purchase is a common error.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00814">
 
 Grizzly Inc., a calendar-year S corporation, has 1,000 shares outstanding throughout 2026. Dana owned 400 shares until she sold all of them to Lee on April 30, 2026, so for 2026 Dana is treated as holding them for 120 days and Lee for 245 days of the 365-day year. Grizzly's 2026 ordinary business income is \$365,000, of which \$100,000 was earned through April 30. Grizzly did not elect to close its books. What amount of ordinary business income should Dana's 2026 Schedule K-1 report?
 
@@ -264,7 +264,7 @@ Without an election to close the books, each item is allocated per share, per da
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00815">
 
 Kodiak Partners, a calendar-year partnership, has 2026 ordinary business income of \$365,000. Its books show that \$150,000 of that income was earned from January 1 through June 30 and \$215,000 after June 30. Ana, a 30% partner, sells her entire interest to Ben effective at the end of the day on June 30, 2026. The partners do not agree to prorate the year's items. What amount of ordinary business income should Ana's 2026 Schedule K-1 report?
 
@@ -285,7 +285,7 @@ When a partner's interest changes during the year, a partnership closes its book
 
 Schedule M-2 of Form 1120-S rolls forward the S corporation's **accumulated adjustments account (AAA)** and its other equity accounts. AAA starts the year at last year's ending balance. It increases by ordinary business income and separately stated income items, except tax-exempt income, which goes to the other adjustments account instead. It decreases by losses and deductions, including separately stated ones such as §179 expense and charitable contributions, and by nondeductible expenses other than those related to tax-exempt income. Distributions come last, and they can reduce AAA to zero but not below it. (In a year when losses and deductions exceed income, the distributions are taken into account before that net decrease.) A reviewer ties the schedule to Schedule K: the year's income and deductions should match, and the distributions should equal Schedule K, line 16d. The full rules, including why AAA matters for a corporation with earnings and profits from C corporation years, are in [S Corporation](./s-corporation.md#accumulated-adjustments-account-aaa).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00816">
 
 Panda Industries has been an S corporation since it was formed. Its AAA was \$50,000 on January 1, 2026. Its 2026 Schedule K shows the following:
 
@@ -313,7 +313,7 @@ AAA increases by all income items except tax-exempt income and decreases by all 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00817">
 
 Grizzly Inc. has been an S corporation since it was formed. Its AAA was \$15,000 on January 1, 2026. Its 2026 Schedule K shows an ordinary business loss of \$40,000, interest income of \$5,000, tax-exempt interest of \$2,000, and distributions of \$25,000. What amount should Grizzly report as AAA at December 31, 2026, on Schedule M-2?
 
@@ -336,7 +336,7 @@ Each partner's Schedule K-1, item L, reports the partner's capital account on th
 
 Tax capital is not outside basis. Outside basis also includes the partner's share of partnership liabilities, so for most partners the two differ by about that share. That is also why a partner's tax capital account can be negative while outside basis, which never goes below zero, is positive: deductions financed with partnership debt reduce capital, but the debt keeps adding to basis.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00818">
 
 Jordan's tax capital account in Kodiak Partners was \$50,000 on January 1, 2026. During 2026, Jordan contributed equipment with an adjusted basis of \$20,000 and a fair market value of \$32,000, not subject to any liability. His Schedule K-1 shows a \$30,000 share of ordinary business income, \$2,000 of tax-exempt interest, \$1,000 of nondeductible expenses, and \$25,000 of cash distributions, and his share of partnership liabilities rose from \$40,000 to \$55,000. What ending capital account should Jordan's K-1 report in item L?
 
@@ -353,7 +353,7 @@ The tax capital account starts at \$50,000, increases by the \$20,000 adjusted b
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00819">
 
 On December 31, 2026, Sarah's Schedule K-1 from Grizzly Partners reports a tax capital account of negative \$30,000, and her own records show an outside basis of \$45,000. She has not bought or inherited any part of her interest. Which of the following most likely explains the difference?
 
@@ -376,7 +376,7 @@ Form 1120-S and Form 1065 are due on the 15th day of the 3rd month after the tax
 
 A partnership or S corporation that files late, or files a return missing required information, owes a penalty for each month or part of a month the failure continues, up to 12 months, multiplied by the number of persons who were partners or shareholders at any time during the year. The base amount, \$195 per person per month in the statute, is indexed for inflation. The penalty applies even though the entity owes no income tax, and only reasonable cause excuses it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00820">
 
 Bear Co., an S corporation, and Polar Partners, a partnership, each have 2026 total receipts of \$220,000 and total assets of \$600,000 at year end. Polar will file its return and furnish its K-1s on time, and neither entity is required to file Schedule M-3. Must Bear and Polar complete Schedule L on their 2026 returns, respectively?
 
@@ -393,7 +393,7 @@ The two forms use different tests. An S corporation skips Schedules L and M-1 on
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00821">
 
 Grizzly Partners, a calendar-year partnership, had four partners on January 1, 2026, and admitted a fifth partner on July 1, 2026. It requested no extension and filed its complete 2026 Form 1065 on May 20, 2027, with no reasonable cause for the delay. Assume the late filing penalty is \$250 for each partner for each month or part of a month. What is Grizzly's penalty, if any?
 
@@ -418,7 +418,7 @@ Two kinds of payment follow different rules. Guaranteed payments to partners are
 
 > **Example:** Bear Co., an accrual-method, calendar-year S corporation, accrues year-end bonuses of \$10,000 to Jamie, who owns 3% of its stock, and \$10,000 to a warehouse supervisor who owns none. Both are paid on February 15, 2027. Bear deducts the supervisor's bonus in 2026 and Jamie's in 2027, the year Jamie includes it in income.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00822">
 
 Panda Industries, an accrual-method, calendar-year S corporation, accrued the following at December 31, 2026. Every payee uses the cash method.
 
@@ -444,7 +444,7 @@ Panda's shareholders are related persons under §267(e), whatever their percenta
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00823">
 
 Kodiak Partners, an accrual-method, calendar-year partnership, accrued the following at December 31, 2026, and paid each item in January 2027. All of its partners are individuals who use the cash method.
 
@@ -477,7 +477,7 @@ Schedule K, line 14a, then follows the self-employment rules. A general partner'
 
 > **Example:** Kodiak Partners reports ordinary business income of \$150,000, which includes \$10,000 of §1245 recapture, after deducting \$40,000 it paid Ben, a 50% general partner, through its payroll. The reviewer moves the \$40,000 to line 10 and Schedule K, line 4a. Ordinary business income stays \$150,000, and Ben's net earnings from self-employment are 50% × (\$150,000 - \$10,000) + \$40,000 = \$110,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00824">
 
 Grizzly Partners' draft 2026 Form 1065 includes in salaries and wages on line 9 \$50,000 that it paid through its payroll to Jordan, a general partner with a 20% share of every item, and its payroll software issued Jordan a Form W-2. The draft reports ordinary business income of \$300,000, after deducting the \$50,000, along with \$4,000 of interest income and a \$10,000 net §1231 gain. No other partner was paid for services. After the reviewer corrects the return, what amount should Jordan's Schedule K-1 report as net earnings from self-employment?
 
@@ -494,7 +494,7 @@ The \$50,000 moves from line 9 to line 10 as a guaranteed payment and goes on Sc
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00825">
 
 After review, Polar Partners' 2026 Form 1065 reports ordinary business income of \$240,000. That amount includes \$40,000 of §1245 depreciation recapture carried from Form 4797, Part II, and is after deducting a \$30,000 guaranteed payment to Sarah for services. Polar also reports \$6,000 of interest income and a \$20,000 net §1231 gain on Schedule K. Sarah is a general partner with a 50% share of every item other than the guaranteed payment. What amount should Sarah's Schedule K-1 report as net earnings from self-employment?
 
@@ -521,7 +521,7 @@ W-2 wages follow the payroll. An S corporation's W-2 wages include the wages it 
 
 > **Example:** Kodiak Partners reports \$200,000 of ordinary business income after deducting \$150,000 of employee wages and a \$50,000 guaranteed payment to Jordan. It also reports \$3,000 of bank interest and a \$20,000 §179 deduction. Its QBI is \$200,000 - \$20,000 = \$180,000, and its W-2 wages are \$150,000. Jordan's guaranteed payment is neither.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00826">
 
 Bear Co., an S corporation whose two shareholders both work in its business, reports the following on its corrected 2026 Form 1120-S:
 
@@ -548,7 +548,7 @@ QBI starts with ordinary business income, which already reflects the deduction f
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00827">
 
 In 2026, Kodiak Partners and Grizzly Inc., an S corporation, each paid \$300,000 of wages through payroll to employees who own no part of the business. Kodiak also paid Jordan, a partner, an \$80,000 guaranteed payment for managing the business. Grizzly paid Dana, a shareholder, \$80,000 of wages through its payroll for the same kind of work. What amounts of W-2 wages should Kodiak and Grizzly report to their owners for the QBI deduction, respectively?
 
@@ -573,7 +573,7 @@ Limits split the same way. A limit on the business's own deductions applies at t
 
 > **Example:** Kodiak Partners elects out of bonus depreciation for its 2026 equipment purchases. Jordan, a partner who would rather have the larger deduction now, must use the depreciation Kodiak computed. He does decide for himself whether to deduct or credit his \$2,000 share of the foreign taxes Kodiak paid.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00828">
 
 Polar Partners is preparing its 2026 Form 1065. Which of the following elections is made by each partner on his or her own return rather than by the partnership?
 
@@ -590,7 +590,7 @@ Elections that affect how a partnership's income is computed, including accounti
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00829">
 
 Grizzly Inc., an S corporation, is computing its 2026 ordinary business income. Which of the following limits does Grizzly apply in that computation rather than leaving it to its shareholders?
 
@@ -610,6 +610,8 @@ A limit on the business's own deductions, such as the 50% limit on business meal
 ---
 
 ## Exercise 1: Cub Supply Inc. (Form 1120-S) {/* #exercise-1-cub-supply-inc-form-1120-s */}
+
+{/* #EX-REG-00004 */}
 
 Cub Supply Inc. is a calendar-year wholesale distributor of camping gear. It has been an S corporation since it was formed, so it has no accumulated earnings and profits. It owns its warehouse. Dana owns 60% of the stock and serves as president; Taylor owns 40% and serves as vice president of sales. Both work in the business full time.
 
@@ -740,7 +742,7 @@ Line 18 is now \$220,000 + \$4,000 + \$18,000 - \$40,000 - \$12,000 = **\$190,00
 
 The accumulated adjustments account rises by \$78,000 under both the draft and the corrected return (\$178,000 of income less deductions and nondeductible expenses, minus \$100,000 of distributions), because nondeductible expenses reduce AAA just as deductions do. The corrections change the character of what each shareholder reports, not the total.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00830">
 
 A reviewer is checking the draft 2026 Form 1120-S of Honey Security, an S corporation that has always been an S corporation. The draft shows ordinary business income of \$300,000. The reviewer finds four errors:
 
@@ -766,7 +768,7 @@ Each correction moves an item off page 1: add back the \$20,000 of contributions
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00831">
 
 Software flags the draft 2026 Form 1120-S of Bear Co., an S corporation: distributions are reported on Schedule K, line 16d, but compensation of officers on line 7 is zero. Bear's two shareholders are its only officers and work in the business full time. The payroll records show no wages paid to either of them in 2026; instead they took \$180,000 of cash distributions. What should the reviewer do?
 
@@ -786,6 +788,8 @@ An S corporation must pay reasonable compensation to shareholders who perform su
 ---
 
 ## Exercise 2: Grizzly Partners (Form 1065) {/* #exercise-2-grizzly-partners-form-1065 */}
+
+{/* #EX-REG-00005 */}
 
 Grizzly Partners is a calendar-year general partnership that designs and installs landscapes. Its three partners, Jamie, Sarah, and Jordan, are individuals who work in the business.
 
@@ -900,7 +904,7 @@ The K-1s now follow the agreement: the guaranteed payment to Jamie alone, everyt
 
 Self-employment earnings for a general partner are his or her share of ordinary business income plus guaranteed payments for services, so Jamie's are \$133,500 + \$60,000 = **\$193,500**. The interest and the §1231 gain are left out. The Analysis of Net Income (Loss) is now \$267,000 + \$60,000 + \$2,000 + \$30,000 = **\$359,000**, which agrees with Schedule M-1. For the QBI deduction, remember that Jamie's guaranteed payment is not qualified business income.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00832">
 
 After review, Kodiak Partners, a general partnership, reports 2026 ordinary business income of \$200,000, after deducting a \$40,000 guaranteed payment to Jordan for services. It also reports \$8,000 of interest income, a \$12,000 net §1231 gain, and \$10,000 of tax-exempt interest. Jordan, a general partner, has a 25% share of every item other than the guaranteed payment. What amount should Jordan's Schedule K-1 report as net earnings from self-employment?
 
@@ -917,7 +921,7 @@ A general partner's net earnings from self-employment are his share of ordinary 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00833">
 
 After review, Kodiak Partners' corrected 2026 Schedule K reports the following:
 
@@ -967,7 +971,7 @@ For each flagged item, ask two questions: which line is it on, and which line sh
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00834">
 
 Bear Co. is an S corporation. Its Schedule M-1, prepared from a book-tax workpaper that the reviewer has verified, shows \$6,000 more than Schedule K, line 18, of the draft Form 1120-S. Which of the following errors in the draft return explains the difference?
 
@@ -984,7 +988,7 @@ Schedule K, line 18, adds up the income and deduction items on Schedule K, so mo
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00835">
 
 Grizzly Partners' draft 2026 Form 1065 reports \$90,000 of other deductions on page 1, line 21, made up of the following:
 
@@ -1016,7 +1020,7 @@ Read each account in other deductions against the rules. The charitable contribu
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00836">
 
 Software raises four messages on the draft 2026 Form 1065 of Polar Partners, a general partnership. The reviewer has traced each amount to the source data, and each message describes the draft accurately. Which message should the reviewer clear with a workpaper note rather than a change to the return?
 
@@ -1033,7 +1037,7 @@ Every message is worked the same way: trace the amount, classify the item, and c
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00837">
 
 Panda Industries, an S corporation, reports the following for 2026. The reviewer has traced each amount to the source data.
 
@@ -1065,7 +1069,7 @@ Page 1 deducts the officers' compensation, the other wages, all of the depreciat
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00838">
 
 Kodiak Partners, a general partnership that runs fitness centers, reports ordinary business income of \$300,000 on its draft 2026 Form 1065. The reviewer finds the following in the draft:
 
@@ -1092,7 +1096,7 @@ The rental's net income, \$45,000 - \$15,000 = \$30,000, moves to Form 8825 and 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00839">
 
 Bear Co., a calendar-year S corporation, has 1,000 shares outstanding throughout 2026. Nora owned 250 shares until she sold all of them to Derek on May 26, 2026, so for 2026 Nora is treated as holding them for 146 days and Derek for 219 days of the 365-day year. On November 2, 2026, Bear sold a warehouse it had used in its business for ten years, at a net §1231 gain of \$73,000. Bear's 2026 ordinary business income is \$400,000, and it did not elect to close its books. What amount of net §1231 gain should Nora's 2026 Schedule K-1 report?
 
@@ -1109,7 +1113,7 @@ Without an election to close the books, an S corporation allocates every item, s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00840">
 
 Grizzly Inc. has always been an S corporation. Its draft 2026 Form 1120-S deducts on page 1 a \$6,000 IRS penalty for late payroll deposits and \$20,000 of cash charitable contributions. Its AAA was \$80,000 on January 1, 2026, and it distributed \$50,000 to its shareholders during 2026. By how much does correcting the two items change Grizzly's AAA at December 31, 2026?
 
@@ -1126,7 +1130,7 @@ Correcting the return moves the \$20,000 of contributions to Schedule K, line 12
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00841">
 
 Ben, a 25% partner in Polar Partners, had a tax capital account of \$60,000 on January 1, 2026. His 2026 Schedule K-1 shows a \$20,000 share of ordinary business income and a \$4,000 share of the §179 deduction. During 2026, Polar distributed to Ben \$10,000 of cash and land with an adjusted basis to Polar of \$15,000 and a fair market value of \$25,000. What ending capital account should Ben's K-1 report in item L?
 
@@ -1143,7 +1147,7 @@ The tax capital account increases by the partner's share of income and decreases
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00842">
 
 Kodiak Partners, a calendar-year partnership, had the same three partners throughout 2026. It filed Form 7004 on March 10, 2027, to extend the due date of its 2026 Form 1065, but it did not file the complete return until October 20, 2027, with no reasonable cause for the delay. Assume the late filing penalty is \$250 for each partner for each month or part of a month. What is Kodiak's penalty, if any?
 
@@ -1160,7 +1164,7 @@ A calendar-year Form 1065 is due March 15, and a Form 7004 filed by then extends
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00843">
 
 Bear Co., an accrual-method, calendar-year S corporation, deducted the following year-end bonuses on its draft 2026 Form 1120-S. Both were paid on January 20, 2027, and both payees use the cash method.
 
@@ -1184,7 +1188,7 @@ An S corporation cannot deduct an amount owed to any shareholder who uses the ca
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00844">
 
 Panda Industries' draft 2026 Form 1120-S fails a validation check: Schedule L shows total assets of \$900,000 but total liabilities and shareholders' equity of \$815,000. Panda's 2026 net income per books was \$135,000, and it distributed \$50,000 to its shareholders. Which of the following most likely explains the difference?
 
@@ -1201,7 +1205,7 @@ Schedule L is the postclosing balance sheet from the books, so it must balance. 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00845">
 
 Polar Partners' draft 2026 Form 1065 passes every validation check: the partners' profit percentages in item J of the K-1s total 100%, the K-1s add up to Schedule K, and Schedule M-1 reconciles. Before signing off on the K-1 allocations, what should the reviewer compare item J with?
 

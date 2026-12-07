@@ -20,9 +20,9 @@ The engagement letter defines what the CPA promised to do. A client may sue if t
 
 > **Example:** Polar Co. engages a CPA firm to file its corporate return by the April 15 due date. The firm misses the deadline, and Polar Co. owes \$25,000 of late-filing penalties. Polar Co. can recover the penalties as damages. It generally cannot recover the tax itself, which it owed anyway.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00080">
 
-Grizzly Inc. engaged a CPA firm, for a \$6,000 fee, to prepare its current-year corporate return and file it by the due date. The firm prepared the return on time but did not file it until two months after the due date. The return correctly showed \$80,000 of tax, and because the return was late, the IRS assessed \$12,000 of penalties. Grizzly sues the firm for breach of contract. What amount of damages can Grizzly most likely recover?
+Grizzly Inc. engaged a CPA firm, for a \$6,000 fee, to prepare its current-year corporate return and file it by the due date. The firm prepared the return on time, and it correctly showed \$80,000 of tax, which Grizzly gave the firm to send with the return. The firm did not file the return or send the payment until three months after the due date, and the IRS assessed \$12,000 of late-filing and late-payment penalties. Grizzly sues the firm for breach of contract. What amount of damages can Grizzly most likely recover?
 
 - \$6,000
   > This refunds the fee. Contract damages put Grizzly where it would have been had the firm performed, and Grizzly would have paid the fee either way. The loss the breach caused is the penalties.
@@ -33,7 +33,7 @@ Grizzly Inc. engaged a CPA firm, for a \$6,000 fee, to prepare its current-year 
 - \$92,000
   > This adds the tax to the penalties. Only the penalties resulted from the breach; the \$80,000 of tax was owed anyway.
 
-To recover for breach of contract, Grizzly must prove the contract, the firm's breach, and resulting damages. The engagement required filing by the due date, and the firm missed it. Damages are the loss the breach caused: the \$12,000 of penalties. The \$80,000 of tax was owed whether or not the firm performed, and Grizzly would have paid the \$6,000 fee in any event, so neither is recoverable.
+To recover for breach of contract, Grizzly must prove the contract, the firm's breach, and resulting damages. The engagement required filing by the due date, and the firm missed it by three months. Damages are the loss the breach caused: the \$12,000 of penalties (a combined 5% a month × 3 months × \$80,000). The \$80,000 of tax was owed whether or not the firm performed, and Grizzly would have paid the \$6,000 fee in any event, so neither is recoverable.
 
 </MultipleChoice>
 
@@ -50,7 +50,7 @@ The standard is reasonable competence, not perfection. Evidence that the CPA ign
 
 > **Example:** Kodiak Partners' CPA fails to make a time-sensitive election that the facts clearly called for. As a result, the partners lose deductions and pay \$12,000 more tax than they would have. The CPA may be liable in negligence for that extra tax, because the partners would not have owed it if the work had been done properly.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00081">
 
 Panda Industries' CPA negligently left a \$30,000 deduction off Panda's current-year return. Before the IRS processed the return, Panda's controller noticed the omission and filed an amended return, and Panda received the full refund with interest. Panda incurred no other cost. Panda sues the CPA for negligence. Which element of its claim will Panda most likely be unable to prove?
 
@@ -73,7 +73,7 @@ Negligence requires duty, breach, causation, and damages. The CPA owed Panda a d
 
 Fraud carries two consequences that ordinary negligence does not. The client may recover **punitive damages**, and contract terms that limit the CPA's liability generally do not protect against fraud.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00082">
 
 Polar Co.'s engagement letter with its CPA limits the CPA's liability for any claim to the \$8,000 fee. To keep the engagement, the CPA told Polar that an aggressive tax position was "certain to be upheld," knowing that was false. Polar relied on the statement and took the position. When the IRS disallowed it, Polar incurred \$90,000 of penalties and costs of contesting the IRS's challenge. Polar proves fraud. Which of the following best describes what Polar may recover?
 
@@ -99,7 +99,7 @@ A CPA sued by a client typically argues one or more of the following:
 - **The client's own fault:** the client withheld information or supplied false information. Depending on the state, this reduces or bars recovery (comparative or contributory negligence).
 - **Statute of limitations:** the claim was filed too late.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00083">
 
 Grizzly Inc. sues its CPA for negligence after the IRS assesses \$40,000 of penalties on Grizzly's return. The court finds that the CPA was negligent in failing to follow up on an obvious gap in Grizzly's sales records, and that Grizzly was also negligent: its controller withheld sales invoices the CPA had asked for. The state follows the contributory negligence rule. What is the most likely result?
 
@@ -122,7 +122,7 @@ A CPA's duty to a client reaches as far as the work the CPA agreed to do, which 
 
 That limit has an important exception. A CPA who **notices signs of a problem** during the work, such as missing invoices or unexplained payments, must tell the client, even if investigating them is outside the engagement. In *1136 Tenants' Corp. v. Max Rothenberg & Co.*, a New York case from the early 1970s, accountants with no written engagement letter said they had been hired only to write up the client's books. The court held them liable for failing to tell the client about missing invoices they had noted in their working papers, which would have exposed the managing agent's theft. The case shows both points: without a letter, a court decides the scope of the engagement from the evidence, and even a limited engagement carries a duty to report what the CPA sees.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00084">
 
 Polar Co. engaged a CPA, under a signed engagement letter, to prepare its current-year corporate return from a trial balance prepared by Polar's bookkeeper. The letter states that the CPA will not audit or verify the information. Nothing in the trial balance or in Polar's answers to the CPA's questions suggested a problem. A year later, Polar discovers that the bookkeeper had embezzled \$70,000 through accounts the CPA never examined. Polar sues the CPA for negligence. What is the most likely result?
 
@@ -139,7 +139,7 @@ A CPA's duty to a client is defined by the engagement, and Polar's signed letter
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00085">
 
 Kodiak Inc. engaged a CPA only to prepare its current-year return. While reviewing Kodiak's bank statements to confirm its interest income, the CPA noticed several large checks to a payee she did not recognize, with no supporting invoices. She noted the checks in her working papers but did not mention them to Kodiak. Kodiak's office manager, who had written the checks, kept stealing for six more months before Kodiak discovered the theft. Kodiak sues the CPA for negligence. What is the most likely result?
 
@@ -178,7 +178,7 @@ The **Restatement (foreseen users)** approach is the majority rule and the one m
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00086">
 
 Panda Industries tells its CPA that it will give its tax returns to Polar Bank to support a loan application. After the returns are finished, Panda also gives copies to a vendor that is deciding whether to extend trade credit; the CPA never knew about the vendor. The returns contain a negligent error, and both Polar Bank and the vendor rely on them and lose money. In a state that follows the Restatement (Second) of Torts approach, which of them can recover from the CPA for negligence?
 
@@ -207,7 +207,7 @@ Federal privacy law adds an obligation to **safeguard** client data. Tax prepare
 
 The AICPA Code of Professional Conduct also bars members from disclosing confidential client information without consent. Its exceptions let a CPA comply with a valid subpoena or summons, respond to an ethics investigation, take part in a peer review, and comply with applicable laws and professional standards.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00087">
 
 A laptop stolen from Polar Tax Services, a tax return preparation firm, held unencrypted names, Social Security numbers, and return information for 650 of its clients. Polar discovers the theft the next morning. Under the Federal Trade Commission's Safeguards Rule, which of the following must Polar do?
 
@@ -234,7 +234,7 @@ A **privilege** lets a client refuse to disclose a communication, even in litiga
 
 > **Example:** Cub Entertainment asks its CPA how to treat a disputed deduction, and the CPA answers in a memo. In a later IRS examination, the memo is protected under §7525. The worksheets the CPA used to prepare the return are not, and if the IRS opens a criminal investigation, the §7525 privilege does not apply at all.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00088">
 
 Grizzly Inc. asks its CPA whether a planned sale of one of its divisions can be structured to defer the gain, and the CPA answers in a letter of tax advice. The CPA later prepares Grizzly's federal return reporting the sale. Which of the following is most likely protected by the federally authorized tax practitioner privilege under §7525?
 
@@ -263,7 +263,7 @@ Three points decide whether the privilege applies:
 
 This is why a taxpayer who may face a criminal tax investigation is usually advised to hire an attorney first and let the attorney engage a CPA. The CPA who prepares the taxpayer's returns stays outside the arrangement, because return preparation is not legal advice.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00089">
 
 The IRS's Criminal Investigation division is investigating Grizzly Inc. for possible tax evasion, and prosecutors seek four sets of communications. Which of them is most likely protected from disclosure?
 
@@ -284,7 +284,7 @@ Federal law has no general accountant-client privilege, and the §7525 privilege
 
 **Working papers** the CPA prepares during an engagement belong to the **CPA**, not the client. The CPA must still keep them confidential and may not release them to others without the client's consent, except as the law requires. The client's own **records**, such as ledgers, source documents, and returns already filed, must be returned on request even if fees are unpaid.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00090">
 
 Kodiak Corp. ends its engagement with its CPA and asks for its files, although it still owes the CPA \$6,000 of fees. The CPA holds Kodiak's general ledger and the bank statements and invoices Kodiak supplied, as well as the CPA's own working papers for the engagement, including analyses the CPA prepared from those records. What must the CPA do?
 
@@ -312,7 +312,7 @@ Privileges that do exist still apply: tax advice protected by §7525 in a noncri
 
 > **Example:** During an examination of Panda Industries, the IRS summons the tax accrual workpapers that Panda's audit firm prepared. Panda objects that the workpapers point the IRS to its weakest tax positions. The firm must still produce them.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00091">
 
 The IRS is examining Polar Co.'s current-year return and serves a summons on Polar's independent auditor for the tax accrual workpapers the auditor prepared while auditing Polar's financial statements. Polar objects, because the workpapers analyze its most uncertain tax positions. Which of the following is correct?
 
@@ -329,7 +329,7 @@ The IRS may summon records and testimony from anyone holding information relevan
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00092">
 
 The IRS is investigating whether Derek, a sole proprietor, underreported his income. Derek gave his CPA his bank statements and sales records to prepare his returns, and the CPA still holds them. The IRS serves a summons on the CPA for the records, and Derek objects that producing them would incriminate him. Which of the following is correct?
 
@@ -366,7 +366,7 @@ The Fifth Amendment privilege against self-incrimination is personal: it protect
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00093">
 
 Panda Industries' CPA researched an unsettled question, found authorities on both sides, explained the risk to Panda, and took a reasonable position on Panda's current-year return. Two years later, the Tax Court rejects the same position in another taxpayer's case, and the IRS assesses \$25,000 of additional tax plus interest against Panda. Panda sues the CPA for negligence. What is the most likely result?
 
@@ -383,7 +383,7 @@ Negligence requires duty, breach, causation, and damages, and the standard is re
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00094">
 
 Kodiak Partners sues its CPA for negligence after the IRS assesses \$60,000 of penalties on its return. The court finds that the CPA was negligent and that Kodiak was also negligent, because it gave the CPA an incorrect basis figure, and it assigns 25% of the fault to Kodiak. The state follows comparative negligence. What amount can Kodiak recover?
 
@@ -400,7 +400,7 @@ A client's own fault is a defense to a negligence claim, and its effect depends 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00095">
 
 Polar Co.'s CPA prepared its current-year return with gross negligence, ignoring obvious signs that the business income Polar reported was overstated. Polar later gave the return to a lender the CPA never knew about, which relied on it in making a loan and lost money. The state follows the Ultramares approach to negligence claims by third parties. Which of the following is correct?
 
@@ -417,7 +417,7 @@ Under Ultramares, the narrowest approach, a third party may sue a CPA for neglig
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00096">
 
 Bear Co. is negotiating to sell its business. The buyer asks Bear's CPA for copies of the working papers from the CPA's preparation of Bear's last three tax returns. Bear has not consented and does not want the buyer to see them. Which of the following is correct?
 
@@ -434,7 +434,7 @@ Working papers a CPA prepares during an engagement belong to the CPA, not the cl
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00097">
 
 During a civil IRS examination of Bear Co.'s current-year return, the IRS asks for four written communications from Bear's CPA to Bear. Which of them is **not** protected by the federally authorized tax practitioner privilege under §7525?
 

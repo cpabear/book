@@ -22,7 +22,7 @@ The operating system matters to an auditor because so many controls live there. 
 
 **Example:** **Bear Co.** runs its accounting software on a Windows server. In evaluating that environment, the auditor would ask whether the server is patched, whether user accounts follow least privilege, and whether audit logging is turned on.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00001">
 
 Polar Inc.'s general ledger application requires 14-character passwords, limits each user to the screens his or her job needs, and logs every journal entry posted through those screens. The auditor finds that the Windows server the application runs on still has the vendor's default administrator password and that audit logging at the operating system level is turned off. Why does the server finding matter to the integrity of the general ledger?
 
@@ -53,7 +53,7 @@ A **server** is a computer, or a program, that provides data or services to othe
 
 Virtualization saves hardware and makes new servers quick to create, but it concentrates risk. A failure or compromise of the physical host or the hypervisor reaches every virtual machine on it, so the host and the hypervisor need tight access control and patching of their own. Each virtual machine still runs its own operating system, which must be patched, hardened, and logged like the operating system of a physical server.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00002">
 
 Bear Co. moves its database server, which holds the general ledger, and its public web server from two physical machines onto one physical host in its own data center. Each now runs as a virtual machine under a hypervisor, and Bear's IT staff run the host, the hypervisor, and both virtual machines. Which statement about the new arrangement is correct?
 
@@ -78,7 +78,7 @@ The control trade-off follows from the design. All the containers on a host shar
 
 **Example:** Polar Inc. runs its ordering portal in 40 containers spread across 4 hosts. When a vulnerability is announced in a software library the portal uses, Polar rebuilds the portal's image with the fixed library, scans it, and replaces the running containers with new ones built from that image.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00003">
 
 Grizzly Inc. is deciding whether to run 30 small internal applications as virtual machines or as containers on one physical host. Its IT director favors containers because they start faster and use less memory. Which control consideration applies to the container approach rather than to virtual machines?
 
@@ -107,7 +107,7 @@ A virtual machine runs its own operating system under a hypervisor, while a cont
 
 You will not be asked to configure any of these, but you should know what each one does for control purposes. A firewall, for example, is a key preventive control: if **Polar Inc.**'s firewall is misconfigured, outsiders may reach its financial systems directly.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00004">
 
 Bear Co.'s customer ordering portal runs on a single web server, which slows to a crawl every holiday season. Bear adds two identical web servers and wants incoming customer requests shared among all three, so that no one server is overwhelmed. Which network component should Bear add?
 
@@ -128,7 +128,7 @@ Each piece of network infrastructure has one main job: routers move traffic betw
 
 **End-user devices** are the desktops, laptops, tablets, and phones that employees use to reach the organization's systems. They are a frequent **entry point** for attacks (a phishing email opened on a laptop) and a frequent **exit point** for data (a lost phone, files copied to a personal account). Typical controls include device encryption, mobile device management (MDM) software, endpoint detection and response (EDR) tools, automatic screen locking, remote wipe, and an acceptable use policy. The [Mitigation](../security/mitigation.md) chapter covers these controls in more depth.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00005">
 
 A Kodiak Corp. sales manager's laptop, which holds spreadsheets of customer names and credit limits, is stolen from her car. Kodiak is reviewing which control would best keep a thief from reading the files on a stolen laptop, whether or not the thief ever connects it to a network. Which control should Kodiak rely on most?
 
@@ -164,7 +164,7 @@ Each layer has its own controls. A database administrator who can change data di
 
 **Example:** Kodiak Corp.'s general ledger application stores its data in a DBMS on a Linux server. In reviewing access, the auditor lists who holds administrator rights at each layer (the application, the DBMS, and the operating system), because a person with those rights at any of the three can change the ledger.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00006">
 
 Panda Industries' accounting application runs on a Linux server and stores its journal entries and balances in a database management system. Panda also uses integration software that passes approved invoices from its procurement system into the accounting application. Which of these components are middleware?
 
@@ -197,7 +197,7 @@ The technology stack runs from physical hardware and facilities through virtuali
 
 For a CPA, the key consequence is that some controls move from the organization to the provider. Which controls move depends on the service model the organization buys.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00007">
 
 Polar Inc.'s online ordering system runs on a public cloud. Polar's IT staff set it up through the provider's web portal without contacting anyone at the provider. During the holiday season, the provider's platform adds virtual servers automatically as order traffic rises and removes them when traffic falls in January, and Polar's monthly invoice charges only for the server hours it actually used. Which NIST essential characteristics do the automatic adding and removing of servers and the billing for hours used show, respectively?
 
@@ -230,7 +230,7 @@ Scenario questions often ask which model is being used. Ask **who manages what**
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00008">
 
 Kodiak Corp. is building a custom inventory application on a cloud provider's development platform. The provider supplies the servers, storage, operating systems, database software, and development tools. Kodiak's developers write and deploy the application's code and load Kodiak's inventory data into it, and Kodiak's customers will check stock levels through the application from their phones. Under this service model, which of the following is Kodiak's responsibility?
 
@@ -257,7 +257,7 @@ Choosing a model shifts operating work, not accountability. Every model leaves t
 
 **Example:** Bear Co. moves three systems to the cloud. Email goes to a SaaS product, because Bear needs nothing unusual. A custom pricing tool that Bear's developers maintain goes to PaaS. A legacy cost accounting system that runs only on an older version of a database product goes to IaaS, where Bear can install that version itself.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00009">
 
 Grizzly Inc. must move its inventory system out of its own data center and does not want to buy or maintain hardware. The system runs on a commercial database product that Grizzly already licenses. A major customer's contract requires Grizzly to apply a specific hardened configuration to the operating system of every server that processes the customer's orders. Which service model best fits Grizzly's needs?
 
@@ -287,7 +287,7 @@ The **deployment model** describes who shares the cloud environment:
 
 **Example:** **Bear Co.** runs its CRM system in the public cloud but keeps its core financial reporting database in a private cloud because the database is subject to stricter regulatory requirements. This hybrid approach balances cost against control.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00010">
 
 Grizzly County and three neighboring counties must all protect their criminal justice records under the same state security policy. Together they contract with a provider to run a cloud environment that only local governments subject to that policy may use, and they share its cost. None of the counties moves any of its other systems to the cloud. Which deployment model is this?
 
@@ -314,7 +314,7 @@ Multi-cloud also multiplies the work of oversight. Each provider has its own sha
 
 **Example:** Panda Industries runs its ERP system on one public cloud provider and its customer analytics on another. Panda is multi-cloud but not hybrid, because it uses no private cloud. Its IT team keeps a separate configuration baseline for each provider and reviews each provider's SOC 2® report every year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00011">
 
 Kodiak Corp. runs its general ledger on one public cloud provider's virtual servers, keeps its document archive with a second public cloud provider, and uses a third provider's SaaS payroll application. Kodiak has no private cloud and no data center of its own. Which term best describes Kodiak's cloud environment?
 
@@ -331,7 +331,7 @@ Hybrid and multi-cloud answer different questions. Hybrid describes a mix of dep
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00012">
 
 Polar Inc. moves from one public cloud provider to two, putting its ERP system on the first and its data warehouse on the second, to use each provider's strongest services. Which effect on Polar's oversight of its cloud environment should management expect?
 
@@ -363,7 +363,7 @@ When an organization moves to the cloud, responsibility for controls is divided 
 
 Two lessons follow. First, moving to the cloud never transfers all of the responsibility: even under SaaS, the customer decides who gets access and how its data is classified. Second, the customer still needs assurance over the controls the provider runs. It usually gets that assurance from the provider's **SOC reports**: a SOC 1® report for controls relevant to financial reporting, or a SOC 2® report for security, availability, and the other Trust Services categories. Those reports list **complementary user entity controls (CUECs)**, which are controls the provider assumes the customer will perform. When evaluating **Kingfisher Industries**' cloud environment, you would read the provider's SOC report and confirm that Kingfisher actually performs the CUECs and every other control that remains its responsibility.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00013">
 
 Grizzly Inc. rents virtual servers, storage, and networking from a cloud service provider. Grizzly installs its own operating system, database software, and general ledger application on the virtual servers, and it decides which employees may sign in to the application. Which cloud service model is Grizzly using, and who is responsible for patching the operating system, respectively?
 
@@ -380,7 +380,7 @@ Ask who manages what. Grizzly rents only infrastructure (virtual servers, storag
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00014">
 
 Panda Industries stores customer files in cloud storage that it rents from a provider as part of an infrastructure as a service arrangement. A Panda administrator changed the storage's sharing setting from private to public while testing a new report, and outsiders downloaded the files before anyone noticed. The provider's data centers, hardware, and virtualization layer were never breached, and its latest SOC 2® report has no exceptions. Under the shared responsibility model, who was responsible for preventing this exposure?
 
@@ -407,7 +407,7 @@ The second is **timing**. A Type 2 report covers a stated period, often 12 month
 
 **Example:** Bear Co.'s year ends December 31. Its SaaS payroll provider's SOC 1® Type 2 report covers October 1, Year 1, through September 30, Year 2, and carves out the IaaS provider that hosts the application. For Year 2, Bear obtains the IaaS provider's SOC report and a bridge letter from the payroll provider covering October 1 through December 31, Year 2, and confirms that it performs the complementary user entity controls both reports list.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00015">
 
 Kingfisher Industries uses a SaaS general ledger application. The SaaS provider's SOC 1® Type 2 report, which carries an unmodified opinion, covers the application and the provider's own controls. It uses the carve-out method for the IaaS provider that hosts the application and lists the complementary subservice organization controls it assumes that IaaS provider performs. What else does Kingfisher need for assurance over the controls at the data center and hardware layers?
 
@@ -424,7 +424,7 @@ A SOC report that uses the carve-out method describes and tests only the service
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00016">
 
 Panda Industries' fiscal year ends December 31, Year 2. Its cloud provider's SOC 2® Type 2 report covers July 1, Year 1, through June 30, Year 2, and reports no exceptions. Panda's controller wants evidence about the provider's controls for the rest of Year 2. Which item should Panda request from the provider?
 
@@ -453,7 +453,7 @@ The CSP's role is to deliver the service it sells, on the terms set out in its c
 
 The customer's job is to confirm that the contract assigns these duties clearly and to monitor that the provider meets them.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00017">
 
 Bear Co. subscribes to a SaaS accounting application under a contract and service level agreement that follow common practice. Bear's controller is listing who is responsible for each control duty under the shared responsibility model. Which of the following duties belongs to the cloud service provider rather than to Bear?
 
@@ -485,7 +485,7 @@ In practice, cloud governance asks a handful of questions:
 
 COSO's guidance organizes questions like these by the five components of the ERM framework: governance and culture (board oversight of cloud use), strategy and objective-setting (aligning cloud adoption with strategy and appetite), performance (identifying, assessing, and responding to cloud risks), review and revision (monitoring changes), and information, communication, and reporting (keeping decision makers informed). The [Mitigation](../security/mitigation.md) chapter applies the same framework to cyber risk.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00018">
 
 Polar Inc. is moving its financial reporting systems to a public cloud provider that will run the hardware, operating systems, and database software. Polar's board asks how COSO's *Enterprise Risk Management for Cloud Computing* treats the decision. Which of the following statements is consistent with that guidance?
 
@@ -502,7 +502,7 @@ COSO's *Enterprise Risk Management for Cloud Computing* applies the ERM framewor
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00019">
 
 Bear Co. built its order system on its cloud provider's proprietary database and messaging services. The provider has announced a 40% price increase at the next renewal. Bear's IT director estimates that moving to another provider would take 18 months, because the system would have to be rewritten for another provider's services. Bear's data is stored in the provider's U.S. data centers, and the provider's latest SOC 2® report has no exceptions. Which cloud governance question does this situation most directly raise?
 
@@ -536,11 +536,11 @@ Cloud governance asks whether the organization can live with its dependence on a
 
 ## Practice Questions {/* #practice-questions */}
 
-1. **Illini Security** plans to move its financial reporting system to a cloud environment in which the CSP provides the hardware, operating system, and middleware. Illini Security will build and deploy its own application on that platform. Which cloud service model is this?
+1. {/* #PRB-ISC-00001 */} **Illini Security** plans to move its financial reporting system to a cloud environment in which the CSP provides the hardware, operating system, and middleware. Illini Security will build and deploy its own application on that platform. Which cloud service model is this?
 
-2. **Polar Inc.** uses a SaaS accounting application. A new employee asks for administrative access to it. Under the shared responsibility model, who decides whether to grant that access: Polar Inc. or the cloud service provider?
+2. {/* #PRB-ISC-00002 */} **Polar Inc.** uses a SaaS accounting application. A new employee asks for administrative access to it. Under the shared responsibility model, who decides whether to grant that access: Polar Inc. or the cloud service provider?
 
-3. **Bear Co.** wants assurance over the design and operating effectiveness of its cloud provider's controls related to security, availability, and processing integrity over the past year. What report should Bear Co. request?
+3. {/* #PRB-ISC-00003 */} **Bear Co.** wants assurance over the design and operating effectiveness of its cloud provider's controls related to security, availability, and processing integrity over the past year. What report should Bear Co. request?
 
 :::tip[Answers]
 
@@ -556,7 +556,7 @@ Cloud governance asks whether the organization can live with its dependence on a
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00020">
 
 Bear Co.'s accountants save workpapers, spreadsheets, and drafts of financial reports as documents in shared folders on a central computer, which controls who may open each folder. Bear's general ledger application keeps its balances on a different computer. What type of server holds the shared folders?
 
@@ -573,7 +573,7 @@ Each type of server has one main job: application servers run business applicati
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00021">
 
 Polar Inc. uses a SaaS accounting application. Its accountants reach the application through a browser on company laptops and, when traveling, on their own phones. Under the shared responsibility model, who is responsible for securing the laptops and phones used to reach the application?
 
@@ -590,7 +590,7 @@ End-user devices are a frequent entry point for attacks and exit point for data,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00022">
 
 Kodiak Corp.'s cloud provider runs the virtual servers of thousands of customers on the same physical machines in its data centers and moves capacity among customers as their demand changes. Kodiak does not know, and cannot choose, which physical machine runs its servers on a given day. Kodiak's staff set up new servers through the provider's portal whenever they need them. Which NIST essential characteristic does the sharing of physical machines among customers illustrate?
 
@@ -607,7 +607,7 @@ NIST's five essential characteristics are on-demand self-service, broad network 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00023">
 
 Grizzly Inc. has run its payroll application on virtual servers rented from a cloud provider under infrastructure as a service, installing and maintaining the operating system and the application itself. It now plans to switch to a SaaS payroll product from another provider. Which responsibility will move from Grizzly to the provider?
 
@@ -624,7 +624,7 @@ The service models differ in how far up the stack the provider's responsibility 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00024">
 
 Bear Co. contracts with a hosting company to run a cloud environment in the hosting company's data center. The environment's servers and storage are dedicated to Bear and used by no other customer, and Bear's staff create and remove virtual servers in it through a self-service portal. All of Bear's systems run in this environment. Which deployment model is Bear using?
 
@@ -641,7 +641,7 @@ The deployment model turns on who shares the environment, not on who owns the bu
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00025">
 
 Polar Inc. is ending its contract with a SaaS accounting provider and moving to another application. Polar's contract with the provider follows common practice. What should the provider do with Polar's data when the contract ends?
 
@@ -658,7 +658,7 @@ A cloud provider's responsibilities include handling customer data only where an
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00026">
 
 Panda Industries' risk team estimates how likely an outage at its cloud provider is and what it would cost, concludes that the risk exceeds Panda's risk appetite, and responds by running its order system in a second region of the provider's network. COSO's *Enterprise Risk Management for Cloud Computing* organizes cloud governance by the five components of the ERM framework. Under which component does this work fall?
 

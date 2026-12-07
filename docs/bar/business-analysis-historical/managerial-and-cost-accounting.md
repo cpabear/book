@@ -6,7 +6,7 @@ uid: bar-managerial-and-cost-accounting
 
 Financial accounting reports to outsiders under GAAP. Managerial and cost accounting serves the people inside the business: it measures what products, services, and activities cost so that managers can plan, set prices, and control operations. Almost every tool it offers starts from one question: how does a cost behave when activity changes?
 
-The BAR blueprint covers managerial and cost accounting in Area I, Group A, Topic 3, with four representative tasks. This chapter serves the first, at the **Application** skill level: "Calculate fixed, variable and mixed costs." It also covers cost-volume-profit (CVP) analysis, which puts that cost behavior to work and whose breakeven calculations the blueprint also lists under budgeting and planning. The other three tasks have chapters of their own. [Costing Methods](./costing-methods.md) covers the task to "Describe and use the different costing methods including absorption, variable, activity-based, process and job order costing," and [Variance Analysis](./variance-analysis.md) covers the two Analysis tasks: deriving the right variance analysis for a business scenario, and interpreting sales results by price, volume, and mix.
+The BAR blueprint covers managerial and cost accounting in Area I, Group A, Topic 3, with four representative tasks. This chapter serves the first, at the **Application** skill level: "Calculate fixed, variable and mixed costs." It also covers cost-volume-profit (CVP) analysis, which puts that cost behavior to work and whose breakeven calculations the blueprint also lists under budgeting and planning. The other three tasks have chapters of their own. [Job Order and Process Costing](./costing-methods.md) and [Activity-Based, Absorption, and Variable Costing](./activity-based-and-variable-costing.md) cover the task to "Describe and use the different costing methods including absorption, variable, activity-based, process and job order costing," and [Variance Analysis](./variance-analysis.md) and [Mix, Yield, and Sales Variances](./mix-yield-and-sales-variances.md) cover the two Analysis tasks: deriving the right variance analysis for a business scenario, and interpreting sales results by price, volume, and mix.
 
 The chapter begins with how costs are classified, then shows how to split a mixed cost into its fixed and variable parts with the high-low method, and then uses those parts in CVP analysis to find the breakeven point, the volume needed for a target profit, and the margin of safety. It ends with short guides to the two chapters that follow and a summary of formulas.
 
@@ -33,7 +33,7 @@ On a per-unit basis the behavior flips. Fixed cost per unit **falls** as volume 
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00057">
 
 At its normal volume of 4,000 kayaks a month, Bear Co.'s monthly assembly costs are \$480,000 for components (variable), \$60,000 for the factory lease (fixed), \$24,000 for supervisors, and \$13,000 for utilities. Bear needs one supervisor, paid \$6,000 a month, for each 1,000 kayaks of monthly volume or part of 1,000. Utilities are a mixed cost: \$5,000 a month plus \$2 per kayak. What total assembly cost should Bear budget for a month in which it makes 4,500 kayaks?
 
@@ -50,7 +50,7 @@ Budget each cost by its behavior. Components are variable at \$480,000 ÷ 4,000 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00058">
 
 Panda Industries makes one product. At 20,000 units a month, its total manufacturing cost is \$500,000, of which \$200,000 is fixed and the rest is variable. Its relevant range is 15,000 to 30,000 units a month. What will Panda's manufacturing cost per unit be in a month in which it makes 16,000 units?
 
@@ -78,7 +78,7 @@ Whether a cost is direct or indirect depends on the **cost object** (the product
 
 For decisions, one more classification matters: a cost is **relevant** only if it differs between the alternatives being considered. Sunk costs, already incurred, never are. The [Investment Alternatives](../business-analysis-prospective/investment-alternatives.md) chapter applies this idea to make-or-buy and replacement decisions.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00059">
 
 Polar Inc. makes ice cream in two departments, Mixing and Freezing, and each department works on every flavor Polar sells. Polar costs both its departments and its flavors. Which of the following is a direct cost of the Mixing Department but an indirect cost of each flavor?
 
@@ -95,7 +95,7 @@ Direct and indirect describe a cost's relationship to a cost object, so the same
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00060">
 
 Kodiak Partners is deciding whether to make 5,000 brackets or buy them from a supplier. Making them would require \$8 a unit of direct materials and direct labor and a \$5,000 fixture used only for this order. It would also use a machine that Kodiak bought two years ago for \$60,000. The machine has a carrying amount of \$36,000, no other use, and no resale value, and its depreciation of \$12,000 a year will be recorded either way. Kodiak's cost system would also allocate \$10,000 of existing plant overhead to the brackets, though total plant overhead would not change. What total cost of making the brackets is relevant to the decision?
 
@@ -124,7 +124,7 @@ Segment margin is the best measure of a segment's long-run profitability, becaus
 
 A traceable cost is not always avoidable. Depreciation on equipment used only by the line is traceable, but if the equipment has no other use and no resale value, the cost is sunk and continues whether the line is kept or dropped. For a keep-or-drop decision, compare the contribution margin lost with the fixed costs that would actually be avoided.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00061">
 
 Panda Industries reports its results by product line. In Year 2, its Outdoor line had sales of \$900,000, variable manufacturing costs of \$420,000, and sales commissions of \$60,000. Fixed costs traceable to the line were \$250,000, and Panda allocated \$150,000 of common corporate costs to it. What was the Outdoor line's segment margin for Year 2?
 
@@ -141,7 +141,7 @@ Segment margin is the contribution margin less the fixed costs traceable to the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00062">
 
 Grizzly Inc.'s cooler line reported Year 2 sales of \$300,000, variable costs of \$180,000, traceable fixed costs of \$100,000, and allocated common costs of \$45,000, an operating loss of \$25,000. The traceable fixed costs include \$30,000 of depreciation on equipment used only for coolers, which has no other use and no resale value; the rest of the traceable fixed costs would be eliminated if the line were dropped. Grizzly's common costs would not change. What would be the effect on Grizzly's total operating income if it dropped the cooler line?
 
@@ -201,7 +201,7 @@ The cost formula is **Total Utility Cost = \$900 + \$0.60 per machine-hour**. Us
 
 The method is quick, but it uses only two data points, so one unusual month can distort the estimate. Regression analysis uses every observation and is more accurate (see the [worked regression example](../business-analysis-prospective/budgeting-forecasting-and-projection.md#forecasting-techniques)). The exam tests both, with high-low appearing most often in calculations.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00063">
 
 Cub Co. recorded the following maintenance costs for the first five months of Year 2:
 
@@ -234,7 +234,7 @@ Cost data sometimes comes as an average cost per unit at each activity level rat
 
 Bear Co.'s maintenance cost averaged \$5.00 per machine hour in a month with 10,000 hours and \$4.40 per hour in a month with 15,000 hours, its lowest and highest months of activity. The totals are \$50,000 and \$66,000, so the variable rate is \$16,000 ÷ 5,000 = \$3.20 per hour, and fixed cost is \$50,000 - (\$3.20 × 10,000) = \$18,000 a month. A month with 12,000 hours should cost \$18,000 + (\$3.20 × 12,000) = \$56,400, or \$4.70 an hour. Neither average is the variable rate, and multiplying 12,000 hours by either of them would misstate the budget.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00064">
 
 Sun Bear Co.'s shipping cost averaged \$9.00 per order in a month in which it shipped 2,000 orders and \$7.50 per order in a month in which it shipped 3,200 orders. These were its lowest and highest months of activity, and both fall within its relevant range. Sun Bear's average sale is \$120 per order. Using the high-low method, what amount should Sun Bear budget for shipping cost in a month with 2,800 orders?
 
@@ -281,7 +281,7 @@ $$
 \text{Margin of Safety \%} = \frac{\text{Margin of Safety}}{\text{Budgeted (or Actual) Sales}}
 $$
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00065">
 
 Grizzly Inc. sells a camp stove for \$50 a unit. Variable manufacturing cost is \$15 a unit, and Grizzly pays its sales staff a commission of 10% of the selling price. Fixed costs are \$420,000 a year, and Grizzly's target operating income for the year is \$60,000. What is Grizzly's breakeven point in sales dollars?
 
@@ -309,7 +309,7 @@ Polar Inc. sells its product for \$50 per unit. Variable cost is \$30 per unit, 
 
 These results hold only under CVP's assumptions: costs are linear and can be split cleanly into fixed and variable, the selling price does not change with volume, and for a company with several products, the sales mix stays constant. When a question changes one of those facts, the breakeven point changes too. [Planning Techniques](../business-analysis-prospective/planning-techniques.md#breakeven-analysis-beyond-the-basics) takes CVP further, to breakeven for several products with a sales mix, after-tax profit targets, and operating leverage.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00066">
 
 Cub Co. sells its product for \$40 a unit. Variable cost is \$24 a unit, fixed costs are \$192,000 a year, and Cub expects to sell 15,000 units. Cub is considering cutting the price to \$36, which it expects would raise sales to 18,000 units, with no change in costs. What would Cub's margin of safety in sales dollars be at the new price?
 
@@ -326,7 +326,7 @@ At the new price, the contribution margin is \$36 - \$24 = \$12 a unit and the C
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00067">
 
 Bear Co. sells camping lanterns for \$45 each. Variable cost is \$27 a lantern, and fixed costs are \$216,000 a year. Bear's budget for the year assumes sales of 16,000 lanterns, and its target operating income is \$54,000. How many lanterns must Bear sell to earn its target operating income?
 
@@ -365,7 +365,7 @@ A traditional income statement groups costs by function: cost of goods sold, the
 
 Within the relevant range, and with the price and fixed costs unchanged, the change in operating income is the CM ratio times the change in sales. If Polar's sales rise by \$50,000, its operating income rises by 40% × \$50,000 = \$20,000. The 32% gross margin ratio cannot be used that way, because cost of goods sold includes fixed overhead that does not grow with sales, and selling expenses include commissions that do.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00068">
 
 Kodiak Partners' income statement for Year 2 showed sales of \$1,000,000, cost of goods sold of \$600,000, selling and administrative expenses of \$250,000, and operating income of \$150,000. Cost of goods sold included \$200,000 of fixed manufacturing overhead, and the only variable selling and administrative cost was \$100,000 of sales commissions. Kodiak expects to sell 10% more units in Year 3 at the same price, with no change in variable cost per unit or fixed costs, and production will equal sales. By how much should Kodiak's operating income increase in Year 3?
 
@@ -388,7 +388,7 @@ The breakeven and target profit formulas assume one level of fixed costs. When a
 
 Suppose Polar Inc. can make only 10,000 units a year on one shift, and a second shift would raise its fixed costs from \$160,000 to \$220,000. Breakeven on one shift is \$160,000 ÷ \$20 = 8,000 units, inside the one-shift range, so it holds. The \$60,000 target profit needs (\$160,000 + \$60,000) ÷ \$20 = 11,000 units on one shift, but one shift cannot make 11,000. With the second shift, it needs (\$220,000 + \$60,000) ÷ \$20 = 14,000 units, which is inside the two-shift range, so that is the answer. Note also that the second shift has its own breakeven point, \$220,000 ÷ \$20 = 11,000 units: at volumes just above 10,000, adding the shift would turn a \$40,000 profit into a loss.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00069">
 
 Moon Bear Outdoors sells a paddleboard for \$40, and its variable cost is \$25 a board. Its plant can make up to 10,000 boards a year on one shift with fixed costs of \$120,000. Above 10,000 boards, it must add a second shift, which raises fixed costs to \$165,000 a year. Moon Bear's target operating income is \$60,000. How many boards must Moon Bear sell to earn its target operating income?
 
@@ -409,13 +409,13 @@ The contribution margin is \$40 - \$25 = \$15 a board. On one shift, the target 
 
 ## Costing Methods {/* #costing-methods */}
 
-Knowing how costs behave is the first step. The next is attaching costs to the units a company makes. Job order costing does that for distinct jobs and process costing for continuous production, activity-based costing assigns overhead more accurately, and absorption and variable costing decide whether fixed manufacturing overhead becomes part of inventory. The [Costing Methods](./costing-methods.md) chapter covers each with worked cases, including the journal entries for a job shop, a full production cost report under the weighted average and FIFO methods, and income statements under absorption and variable costing.
+Knowing how costs behave is the first step. The next is attaching costs to the units a company makes. Job order costing does that for distinct jobs and process costing for continuous production, activity-based costing assigns overhead more accurately, and absorption and variable costing decide whether fixed manufacturing overhead becomes part of inventory. [Job Order and Process Costing](./costing-methods.md) covers the first two with worked cases, including the journal entries for a job shop and a full production cost report under the weighted average and FIFO methods, and [Activity-Based, Absorption, and Variable Costing](./activity-based-and-variable-costing.md) covers the rest, including income statements under absorption and variable costing.
 
 ---
 
 ## Variance Analysis {/* #variance-analysis */}
 
-Budgets and standard costs become control tools when actual results are compared with them. A flexible budget restates the budget for the volume actually achieved, standard cost variances split the difference into price and quantity effects for materials, labor, and overhead, and sales variances explain revenue and margin in terms of price, volume, and mix. The [Variance Analysis](./variance-analysis.md) chapter covers all three and shows how to choose the variance that answers a manager's question. Comparing whole financial statements with a budget or a prior period is covered in [Financial Statement Analysis](./financial-statement-analysis.md#comparing-actual-results-to-budget).
+Budgets and standard costs become control tools when actual results are compared with them. A flexible budget restates the budget for the volume actually achieved, standard cost variances split the difference into price and quantity effects for materials, labor, and overhead, and sales variances explain revenue and margin in terms of price, volume, and mix. [Variance Analysis](./variance-analysis.md) covers flexible budgets and standard cost variances, and [Mix, Yield, and Sales Variances](./mix-yield-and-sales-variances.md) covers sales variances and shows how to choose the variance that answers a manager's question. Comparing whole financial statements with a budget or a prior period is covered in [Financial Statement Analysis](./financial-statement-analysis.md#comparing-actual-results-to-budget).
 
 ---
 
@@ -434,13 +434,13 @@ Budgets and standard costs become control tools when actual results are compared
 | Margin of safety | Budgeted (or actual) sales - Breakeven sales |
 | Margin of safety % | Margin of safety ÷ Budgeted (or actual) sales |
 
-The formulas for overhead rates, equivalent units, and absorption and variable costing are summarized in [Costing Methods](./costing-methods.md#summary-of-key-formulas), and the variance formulas in [Variance Analysis](./variance-analysis.md#summary-of-key-formulas).
+The formulas for overhead rates and equivalent units are summarized in [Job Order and Process Costing](./costing-methods.md#summary-of-key-formulas), absorption and variable costing in [Activity-Based, Absorption, and Variable Costing](./activity-based-and-variable-costing.md#summary-of-key-formulas), and the variance formulas in [Variance Analysis](./variance-analysis.md#summary-of-key-formulas) and [Mix, Yield, and Sales Variances](./mix-yield-and-sales-variances.md#summary-of-key-formulas).
 
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00070">
 
 Panda Industries makes wooden chairs, tables, and desks, and it costs each product line separately. Which of the following is a variable cost that is indirect to each product line?
 
@@ -457,7 +457,7 @@ Cost behavior and traceability are separate classifications, so a cost can be va
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00071">
 
 Grizzly Inc. makes camp tables and has idle capacity. Its cost per table at normal volume is direct materials of \$10, direct labor of \$8, variable manufacturing overhead of \$4, fixed manufacturing overhead of \$10 (allocated on normal volume), and a sales commission of \$3. A retailer offers to buy 2,000 tables at a special price. No commission would be paid on the order, and it would not affect Grizzly's regular sales or its fixed costs. What is the lowest price per table Grizzly could accept without lowering its operating income?
 
@@ -474,7 +474,7 @@ A cost is relevant only if it differs between accepting and rejecting the order.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00072">
 
 Kodiak Partners sells paddles, among other products. Paddles sell for \$30 each and have variable costs of \$18 each. Fixed costs traceable to the paddle line are \$96,000 a year, and Kodiak allocates \$40,000 of common corporate costs to the line. How many paddles must Kodiak sell each year for the paddle line's segment margin to be zero?
 
@@ -491,7 +491,7 @@ Segment margin is the contribution margin less the fixed costs traceable to the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00073">
 
 Sun Bear Co. makes one product, which sells for \$50 a unit. Its total costs for four months were:
 
@@ -517,7 +517,7 @@ The high and low points are chosen by activity: February (14,000 units, \$600,00
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00074">
 
 Bear Co.'s budget shows sales of \$800,000, a contribution margin ratio of 40%, and a margin of safety of 25% of budgeted sales. What is Bear's budgeted operating income?
 

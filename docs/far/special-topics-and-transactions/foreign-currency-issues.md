@@ -18,7 +18,7 @@ The accounting follows three dates:
 
 Nonmonetary items, such as inventory or equipment bought with foreign currency, stay at the historical dollar amount. Only the receivable or payable is exposed to rate changes.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00659">
 
 Bear Co.'s functional currency is the U.S. dollar. Which of the following is a foreign currency transaction for Bear?
 
@@ -43,7 +43,7 @@ The accounting is the same with either quote, but the arithmetic differs. To con
 
 Bear Co. owes a supplier ¥3,000,000, recorded when the rate was 150 yen per dollar, at ¥3,000,000 ÷ 150 = \$20,000. At year-end the rate is 160 yen per dollar. The yen has weakened, so the payable falls to ¥3,000,000 ÷ 160 = \$18,750, and Bear reports a \$1,250 transaction gain.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00660">
 
 On December 1, Year 1, Kodiak Corp., whose functional currency is the U.S. dollar, bought supplies from a supplier in Mexico for 600,000 pesos, payable in pesos on January 31, Year 2. Kodiak had used half of the supplies by December 31. Kodiak's bank quotes exchange rates in pesos per dollar:
 
@@ -74,7 +74,7 @@ The transaction date is the date on which the transaction is recorded under GAAP
 
 Bear Co. orders a machine from a manufacturer in Germany on November 1 for €100,000, when the spot rate is \$1.08/€. The machine is shipped FOB destination and arrives on December 1, when the rate is \$1.10/€, and Bear pays on January 15. Bear records nothing on November 1. On December 1 it records the machine and the payable at €100,000 × \$1.10 = \$110,000. The machine stays at \$110,000 however the euro moves before Bear pays; only the payable changes.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00661">
 
 On November 10, Year 1, Panda Industries, whose functional currency is the U.S. dollar, ordered inventory from a supplier in Japan for ¥20,000,000, payable in yen on January 14, Year 2. The supplier shipped the goods FOB shipping point on December 5, and they arrived on December 15. Panda paid on January 14. At December 31, Year 1, Panda still held all of the goods, and their net realizable value was well above cost. Spot rates were:
 
@@ -121,7 +121,7 @@ Dr. Accounts receivable[a]    130,000
 
 The sale is recorded once, at \$130,000. Later rate changes affect the receivable, never the revenue.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00662">
 
 On October 15, Year 1, Polar Co., whose functional currency is the U.S. dollar, sold goods to a customer in Mexico for 2,000,000 pesos, payable in pesos on January 15, Year 2. Exchange rates were:
 
@@ -161,7 +161,7 @@ Dr. Accounts receivable[a]      5,000
     Cr. Foreign currency gain[g]        5,000
 ```
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00663">
 
 On November 20, Year 1, Kodiak Corp., whose functional currency is the U.S. dollar, sold equipment parts to a customer in Switzerland for 400,000 Swiss francs, to be collected in francs on February 15, Year 2. Kodiak issues its Year 1 financial statements on March 10, Year 2. Exchange rates were:
 
@@ -204,7 +204,7 @@ Dr. Foreign currency loss[lo]   7,000
 
 Over the life of the transaction, Bear Co. recognized a \$5,000 gain in the first year and a \$7,000 loss in the second, a net loss of \$2,000. That equals the difference between the \$130,000 recorded at the sale and the \$128,000 actually collected.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00664">
 
 On November 1, Year 1, Bear Co., whose functional currency is the U.S. dollar, sold goods to a customer in the United Kingdom for £200,000, payable in pounds. Bear collected £80,000 on December 1, Year 1, and the rest on February 1, Year 2. Spot rates for the pound were:
 
@@ -223,7 +223,7 @@ At December 31, Year 1, the forward rate for delivery of pounds on February 1, Y
 - \$12,000
   > This remeasures the whole £200,000 at the year-end rate, as if nothing had been collected. The £80,000 collected December 1 was settled at \$1.28.
 - \$13,200
-  > This remeasures the year-end balance at the forward rate. A foreign currency receivable is adjusted to the spot rate at the balance sheet date.
+  > This remeasures the year-end balance at the forward rate: £120,000 × (\$1.34 - \$1.25) = \$10,800, plus the \$2,400 on the December 1 collection. A foreign currency receivable is adjusted to the spot rate at the balance sheet date.
 
 The sale is recorded once, at £200,000 × \$1.25 = \$250,000, and later rate changes affect only the receivable. The December 1 collection realized a gain of £80,000 × (\$1.28 - \$1.25) = \$2,400. At December 31, the £120,000 still owed is remeasured to the spot rate, a gain of £120,000 × (\$1.31 - \$1.25) = \$7,200. Bear reports \$9,600 of transaction gains in Year 1 net income; any change between December 31 and February 1 belongs to Year 2.
 
@@ -260,7 +260,7 @@ Dr. Accounts payable[l] 72,000
 
 The inventory stays at its original \$70,000 cost throughout.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00665">
 
 On December 10, Year 1, Panda Industries, whose functional currency is the U.S. dollar, bought inventory from a supplier in the United Kingdom for £300,000, payable in pounds on February 10, Year 2. The spot rate was \$1.25 per pound on December 10 and \$1.29 per pound on December 31, Year 1. At year-end, Panda still held all of the inventory, and its net realizable value was well above cost. What amounts should Panda report for the inventory and for the accounts payable, respectively, in its December 31, Year 1, balance sheet?
 
@@ -308,7 +308,7 @@ Dr. Foreign currency loss[lo] 60,000
 
 Bear reports interest expense of \$16,800 and a transaction loss of \$60,600 for the year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00666">
 
 On October 1, Year 1, Grizzly Inc., whose functional currency is the U.S. dollar, borrowed 2,000,000 Swiss francs from a Swiss bank at 4% interest. Principal and interest are due on September 30, Year 2. Grizzly's borrowing rate on dollar loans is 6%. Exchange rates were:
 
@@ -333,7 +333,7 @@ The principal is remeasured from \$2,200,000 to \$2,280,000, an \$80,000 loss. I
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00667">
 
 On July 1, Year 1, Panda Industries, whose functional currency is the U.S. dollar, borrowed 500,000,000 yen from a Japanese bank. The loan bears interest at 2% a year, payable each June 30, and the principal is due in five years. Exchange rates were:
 
@@ -375,7 +375,7 @@ Foreign currency **transaction** gains and losses are reported in **net income**
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00668">
 
 On November 15, Year 1, Bear Co., whose functional currency is the U.S. dollar, bought equipment from a supplier in Germany for €200,000, payable on February 15, Year 2. Bear depreciates the equipment straight-line over 10 years. The spot rates for the euro were:
 
@@ -420,7 +420,7 @@ Dr. Accounts payable[l] 228,000
 | Its local (foreign) currency | **Translation** (current rate method) | Other comprehensive income, as the cumulative translation adjustment (CTA) |
 | The U.S. dollar | **Remeasurement** (temporal method) | Net income |
 
-A subsidiary in a highly inflationary economy (cumulative inflation of about 100% or more over three years) is remeasured as if its functional currency were the dollar. Both methods are worked through in the BAR [Foreign Currency Translation and Remeasurement](../../bar/technical-accounting-combinations-and-reporting/foreign-currency-translation.md) chapter.
+A subsidiary in a highly inflationary economy (cumulative inflation of about 100% or more over three years) is remeasured as if its functional currency were the dollar. Both methods are worked through in the BAR chapters [Foreign Currency Translation](../../bar/technical-accounting-combinations-and-reporting/foreign-currency-translation.md) and [Foreign Currency Remeasurement and Consolidation](../../bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation.md).
 
 ---
 
@@ -428,7 +428,7 @@ A subsidiary in a highly inflationary economy (cumulative inflation of about 100
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00669">
 
 At December 31, Year 2, Bear Co., whose functional currency is the U.S. dollar, has the following balances from transactions on December 1, Year 2:
 
@@ -452,7 +452,7 @@ A foreign currency transaction is one settled in a currency other than the funct
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00670">
 
 On December 1, Year 2, when the euro was worth \$1.08, Polar Co., whose functional currency is the U.S. dollar, recorded the following euro items. It still had all of them at December 31, Year 2:
 
@@ -477,7 +477,7 @@ Monetary items, which are cash, receivables, and payables denominated in a forei
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00671">
 
 On April 1, Year 2, Grizzly Inc., whose functional currency is the U.S. dollar, bought and received equipment from a supplier in Italy for €400,000, payable on May 1, Year 2. Grizzly depreciates the equipment straight-line over 10 years with no salvage value, beginning in the month of purchase. Spot rates for the euro were:
 
@@ -502,7 +502,7 @@ Grizzly records the equipment and the payable at the transaction date rate: €4
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00672">
 
 Bear Co., whose functional currency is the U.S. dollar, had a receivable from a customer in France and a payable to a supplier in Germany outstanding throughout Year 2, both denominated in euros. During Year 2, the euro weakened against the dollar. What effect did the change in the exchange rate have on the receivable and on the payable, respectively?
 
@@ -519,7 +519,7 @@ Ask how many dollars Bear will receive or pay. When the euro weakens, each euro 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00673">
 
 During Year 2, Bear Co., whose functional currency is the U.S. dollar, recognized a \$40,000 increase in the dollar amount of a receivable denominated in pounds. Bear's Canadian subsidiary, whose functional currency is the Canadian dollar, produced a \$25,000 negative adjustment when its financial statements were translated into U.S. dollars for consolidation. What net amount, if any, of foreign currency gain or loss should Bear report in its Year 2 consolidated net income from these two items?
 

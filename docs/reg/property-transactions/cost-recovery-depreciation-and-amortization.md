@@ -8,7 +8,7 @@ uid: reg-cost-recovery-depreciation-and-amortization
 
 A business that buys an asset lasting more than a year generally cannot deduct the cost right away. It recovers the cost over time through **depreciation** (for tangible property) or **amortization** (for intangibles). For most tangible property, the rules come from the **Modified Accelerated Cost Recovery System (MACRS)**. Two provisions let a business deduct much more in the first year: **bonus depreciation** and the **Section 179** election. Both were expanded by the One Big Beautiful Bill Act (OBBBA) in 2025, so they matter more on the exam than ever.
 
-This chapter covers MACRS recovery periods, methods, and conventions; then bonus depreciation and Section 179 and how they fit together; then listed property, amortization of intangibles, and research expenditures. The blueprint also tests reviewing a depreciation schedule against its source data, which has its own chapter, [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md).
+This chapter covers MACRS recovery periods, methods, and conventions; then bonus depreciation and Section 179 and how they fit together; then listed property, amortization of intangibles, and research expenditures. The blueprint also tests reviewing a depreciation schedule against its source data, which has two chapters of its own, [How to Review a Depreciation Schedule](./how-to-review-a-depreciation-schedule.md) and [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md).
 
 ---
 
@@ -33,7 +33,7 @@ Land is never depreciable.
 
 > **Example:** Polar Co. buys office furniture for \$70,000 and a warehouse for \$500,000. The furniture is 7-year property, and the warehouse is 39-year property.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00314">
 
 Panda Industries buys a strip shopping center that it will lease to retail tenants. The price is allocated \$400,000 to the land, \$1,500,000 to the store building, and \$200,000 to the paved parking lot, curbs, and sidewalks. Panda also buys \$30,000 of new furniture for its leasing office. What recovery periods apply to the store building and to the parking lot, curbs, and sidewalks, respectively?
 
@@ -58,7 +58,7 @@ A building is **residential rental property**, depreciated over 27.5 years, only
 
 > **Example:** Grizzly Inc. owns a building with three floors of apartments above a ground-floor restaurant. For 2026, the apartments bring in \$170,000 of rent and the restaurant \$30,000. Rent from dwelling units is \$170,000 ÷ \$200,000 = 85% of the total, so the entire building, restaurant space included, is 27.5-year residential rental property. Had the restaurant paid \$50,000, the apartments' share would have been \$170,000 ÷ \$220,000, about 77%, and the whole building would be 39-year property.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00315">
 
 Kodiak Corp. owns four buildings that it rents out. The rent described for each is its gross rental income for 2026. Which building is 27.5-year residential rental property?
 
@@ -85,7 +85,7 @@ A building is residential rental property, with a 27.5-year recovery period, onl
 
 On the exam, you will usually be given a MACRS percentage table. The first-year rate for 5-year property under the half-year convention, for example, is 20%: the 200% declining balance rate of 2 ÷ 5 = 40%, for half a year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00316">
 
 In July 2026, Kodiak Corp. places in service new fences and sidewalks around its plant at a cost of \$200,000, its only depreciable property for the year. It also buys the adjoining land for \$90,000. Kodiak elects out of bonus depreciation for 15-year property and makes no Section 179 election. Computing depreciation directly rather than from the IRS percentage tables, what is Kodiak's 2026 depreciation deduction for the fences and sidewalks?
 
@@ -121,7 +121,7 @@ In 2029, straight-line and declining balance give the same \$1,152 (\$2,880 × 4
 
 The IRS percentage tables build all of this in. For 5-year property under the half-year convention, the rates are 20%, 32%, 19.20%, 11.52%, 11.52%, and 5.76%: the deductions above as percentages of the cost. A table rate is always applied to the asset's **unadjusted basis**, its cost less any Section 179 deduction and bonus depreciation, never to the basis left after earlier years' depreciation, because the table has already accounted for the decline.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00317">
 
 In 2025, Polar Co. placed in service \$245,000 of new 7-year equipment, its only depreciable property that year. It elected out of bonus depreciation for 7-year property and made no Section 179 election, and the half-year convention applied. In 2026, Polar also bought a parcel of land for \$120,000. Computing depreciation directly rather than from the IRS percentage tables, what is Polar's 2026 depreciation deduction for the equipment?
 
@@ -138,7 +138,7 @@ Under 200% declining balance, each year's deduction is the rate (2 ÷ 7 for 7-ye
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00318">
 
 In March 2025, Kodiak Corp. bought and placed in service new 5-year equipment costing \$150,000, its only depreciable property that year. It elected to expense \$50,000 of the cost under Section 179 and elected out of bonus depreciation for 5-year property. The MACRS percentage table for 5-year property under the half-year convention gives these rates:
 
@@ -175,14 +175,14 @@ The table rates apply to the unadjusted basis: cost less any Section 179 deducti
 | Residential rental property | 30 years |
 | Nonresidential real property | 40 years |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00319">
 
 In May 2026, Bear Co., a calendar-year C corporation, buys new office furniture for \$100,000, its only depreciable property for the year. On its tax return, it claims 100% bonus depreciation on the furniture. Bear must also compute its earnings and profits (E&P) for 2026. Assume the half-year convention applies. What depreciation on the furniture should Bear use in computing its 2026 E&P?
 
 - [o] \$5,000
   > E&P uses ADS: straight-line over 10 years for office furniture, with half a year in 2026: \$100,000 ÷ 10 × 1/2.
 - \$7,143
-  > This uses straight-line over the regular 7-year recovery period. ADS uses its own, longer recovery periods; for office furniture it is 10 years.
+  > This uses straight-line over the regular 7-year recovery period: \$100,000 ÷ 7 × 1/2. ADS uses its own, longer recovery periods; for office furniture it is 10 years.
 - \$10,000
   > This takes a full year of ADS depreciation. Under the half-year convention, the furniture gets half a year in 2026.
 - \$100,000
@@ -210,7 +210,7 @@ The mid-quarter convention replaces the half-year convention for **all** persona
 >
 > If Kodiak elects out of bonus depreciation and the equipment is 7-year property (a 200% declining balance rate of 2 ÷ 7), the March purchase gets 10.5 months and the November purchase 1.5 months: \$30,000 × 2/7 × 10.5/12 = \$7,500, plus \$50,000 × 2/7 × 1.5/12 = \$1,786, for a total of **\$9,286**. The half-year convention would have allowed \$80,000 × 2/7 × 6/12 = \$11,429.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00320">
 
 Polar Co., a calendar-year corporation, placed two pieces of 5-year equipment in service in 2026: one costing \$100,000 in February and one costing \$120,000 in November. They were its only depreciable acquisitions for the year. Polar elects to expense \$60,000 of the November equipment under Section 179 and elects out of bonus depreciation for all 5-year property. Its business income is well above \$60,000. First-year MACRS rates for 5-year property are:
 
@@ -241,7 +241,7 @@ Real property (27.5-year and 39-year) uses the **mid-month** convention: the pro
 
 > **Example:** Panda Industries places a commercial building in service on March 8. Under the mid-month convention, depreciation begins in mid-March, so the first year includes 9.5 months (half of March plus April through December). If the building cost \$390,000 (not counting the land), a full year's depreciation is \$390,000 ÷ 39 = \$10,000, and the first year's is \$10,000 × 9.5/12 = **\$7,917**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00321">
 
 On August 20, 2026, Panda Industries buys an office building for \$1,170,000 and places it in service the same day. An appraisal allocates \$195,000 of the price to the land. Panda also spends \$12,000 that month on new office furniture for the building. Computing depreciation directly rather than from the IRS percentage tables, what is Panda's 2026 depreciation deduction for the building?
 
@@ -270,7 +270,7 @@ Property acquired **before** January 20, 2025 stays on the old phase-down schedu
 
 Bonus depreciation applies automatically. A taxpayer that does not want it must **elect out** for an entire class of property for the year (for example, all 5-year property).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00322">
 
 On December 10, 2024, Kodiak Corp. signed a written binding contract to buy a new machine for \$100,000. The machine, 7-year property, was delivered and placed in service in March 2026, and it was the only property Kodiak placed in service that year. Kodiak does not elect Section 179 and does not elect out of bonus depreciation. The first-year MACRS rate for 7-year property under the half-year convention is 14.29%. What is Kodiak's 2026 depreciation deduction for the machine?
 
@@ -298,7 +298,7 @@ Buildings themselves (27.5-year and 39-year property) are not eligible. OBBBA ad
 
 Bonus depreciation has **no dollar limit** and **no taxable income limit**, so it can create or increase a net operating loss.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00323">
 
 In 2026, Grizzly Inc. placed the following in service, all acquired after January 19, 2025:
 
@@ -342,7 +342,7 @@ Eligible property includes:
 
 Because Section 179 covers these building improvements, which bonus depreciation does not (except for QIP), it remains useful even with 100% bonus depreciation.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00324">
 
 In 2026, Polar Co. places in service the following, all new and bought for use in its business:
 
@@ -377,7 +377,7 @@ Section 179 property includes tangible personal property used more than 50% in a
 
 A taxpayer may revoke a Section 179 election for any property on an amended return, but a revocation cannot later be undone.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00325">
 
 In 2027, Polar Co., a calendar-year C corporation, buys and places in service \$4,300,000 of new equipment, all of it Section 179 property, and elects to expense the largest amount Section 179 allows. For 2027, the Section 179 dollar limit is \$2,640,000, reduced dollar for dollar by the cost of Section 179 property placed in service above \$4,230,000. Polar's taxable income from the active conduct of its business, computed before the Section 179 deduction, is \$2,000,000, and it has no Section 179 carryover from earlier years. What is Polar's Section 179 deduction for 2027?
 
@@ -400,7 +400,7 @@ For an individual, the business income limit is broader than its name suggests. 
 
 > **Example:** Jordan runs a landscaping business as a sole proprietor and also works part-time as an employee of Polar Co. In 2026, his business earns \$30,000 before any Section 179 deduction, he earns \$45,000 of wages, and he receives \$5,000 of dividends. He places \$100,000 of equipment in service and elects to expense all of it under Section 179. His business income limit is \$30,000 + \$45,000 = \$75,000, so he deducts **\$75,000** and carries \$25,000 forward. The dividends do not count.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00326">
 
 Ray, who is single, works as an employee of Grizzly Inc. and earns \$35,000 of wages. He also runs a small engine repair business as a sole proprietor and manages it himself; in 2026 the business earns \$40,000 before any Section 179 deduction. Ray also receives \$8,000 of interest on a savings account. In 2026, he places in service \$120,000 of new equipment for the repair business, elects to expense all of it under Section 179, and elects out of bonus depreciation. The Section 179 dollar limit is far above \$120,000. What is Ray's 2026 Section 179 deduction?
 
@@ -430,7 +430,7 @@ When a taxpayer uses more than one provision on the same asset, they apply in th
 > - **With 100% bonus depreciation**, bonus covers the remaining \$150,000. The first-year deduction is \$50,000 + \$150,000 = **\$200,000**, the entire cost.
 > - **If Salmon elects out of bonus depreciation** for 5-year property, the remaining \$150,000 is depreciated under MACRS at the first-year rate of 20%, or \$30,000. The first-year deduction is \$50,000 + \$30,000 = **\$80,000**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00327">
 
 In May 2026, Kodiak Corp. buys and places in service new machinery costing \$300,000. The machinery is 7-year property and is the only property Kodiak places in service during the year. Kodiak elects to expense \$100,000 of the cost under Section 179 and elects out of bonus depreciation for all 7-year property placed in service in 2026. Kodiak's business income is far above \$100,000. The first-year MACRS rate for 7-year property under the half-year convention is 14.29%. What is Kodiak's total 2026 deduction for the machinery?
 
@@ -460,7 +460,7 @@ A sport utility vehicle with a gross vehicle weight rating of more than **6,000 
 
 > **Example:** Honey Security buys a \$55,000 sedan used 100% for business. Assume the first-year cap for a passenger automobile with bonus depreciation is \$20,000. Honey Security's first-year depreciation is limited to **\$20,000**, even though the full cost would otherwise qualify for bonus depreciation. The unrecovered cost is deducted in later years, subject to the caps for those years.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00328">
 
 In May 2026, Marcus, a sole proprietor, buys a sport utility vehicle with a gross vehicle weight rating of 7,000 pounds for \$60,000. He uses it 40% for business and 60% for personal purposes. It is the only property he places in service in 2026. For 5-year property under the half-year convention, the first-year rate is 10% under ADS and 20% under regular MACRS. What is Marcus's 2026 depreciation deduction for the vehicle?
 
@@ -489,7 +489,7 @@ Second, when business use falls to **50% or less** in a later year, the taxpayer
 
 > **Example:** In 2025, Taylor bought a \$40,000 SUV with a gross vehicle weight rating over 6,000 pounds, used it 75% for business, and claimed 100% bonus depreciation on the business portion, \$30,000. In 2026, her business use falls to 45%. ADS would have allowed \$30,000 × 10% = \$3,000 for 2025 (straight-line over 5 years, half a year), so Taylor includes \$30,000 - \$3,000 = **\$27,000** in ordinary income for 2026.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00329">
 
 In March 2026, Dana, a sole proprietor, buys a new car, a passenger automobile, for \$60,000 and uses it 70% for business. It is the only property she places in service in 2026, and she neither elects out of bonus depreciation nor claims Section 179. For a passenger automobile placed in service in 2026, the first-year depreciation cap is \$20,300 if bonus depreciation is claimed and \$12,300 if it is not. What is Dana's 2026 depreciation deduction for the car?
 
@@ -506,7 +506,7 @@ Dana uses the car more than 50% for business, so bonus depreciation is available
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00330">
 
 In May 2025, Priya, a sole proprietor, bought a new sport utility vehicle with a gross vehicle weight rating of 6,500 pounds for \$50,000. She used it 80% for business in 2025 and claimed 100% bonus depreciation of \$40,000 on the business portion. In 2026, her business use of the SUV falls to 30%. For 5-year property under the half-year convention, the first-year rate is 10% under ADS and 20% under regular MACRS. What amount of excess depreciation must Priya include in her 2026 income?
 
@@ -544,7 +544,7 @@ Most intangibles acquired in the purchase of a business are **Section 197 intang
 
 Organizational costs, start-up costs, and loan costs have their own amortization rules, covered in [Determination of Basis](./determination-of-basis.md#organizational-and-start-up-costs).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00331">
 
 On April 10, 2026, Cub Records, a calendar-year business, buys the assets of a competing record label. Of the price, \$360,000 is allocated to customer lists, \$180,000 to a 3-year covenant not to compete signed by the seller, and \$90,000 to goodwill. What is Cub Records' 2026 amortization deduction for these intangibles?
 
@@ -567,7 +567,7 @@ Starting with tax years beginning after 2024, **domestic** research and experime
 
 > **Example:** In 2026, Grizzly Inc. incurs \$450,000 of research costs at its U.S. laboratory and \$150,000 for research performed in Canada. It deducts the \$450,000 of domestic costs in 2026. The foreign costs are amortized at \$150,000 ÷ 15 = \$10,000 a year, and the first year gets half of that, \$5,000, for a 2026 deduction of **\$455,000**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00332">
 
 In 2026, Bear Co., a calendar-year C corporation, pays \$600,000 of wages to employees who perform research in its U.S. laboratory and \$300,000 to a contractor that performs research for Bear in Germany. Both amounts are research or experimental expenditures. Bear does not elect to capitalize its domestic research costs and claims no research credit. What is Bear's 2026 deduction for these costs?
 
@@ -588,7 +588,7 @@ Under §174A, domestic research or experimental expenditures paid or incurred in
 
 ## Reviewing a Depreciation Schedule {/* #reviewing-a-depreciation-schedule */}
 
-The blueprint asks candidates to review a depreciation and amortization schedule against its source data and to resolve the discrepancies that tax software flags. A reviewer ties each addition to its invoice and placed-in-service date, checks every class, convention, and election against the rules in this chapter, and agrees the schedule to Form 4562 and the return. [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) walks through that review and a full exercise with planted errors, software messages, and a worked solution.
+The blueprint asks candidates to review a depreciation and amortization schedule against its source data and to resolve the discrepancies that tax software flags. A reviewer ties each addition to its invoice and placed-in-service date, checks every class, convention, and election against the rules in this chapter, and agrees the schedule to Form 4562 and the return. [How to Review a Depreciation Schedule](./how-to-review-a-depreciation-schedule.md) walks through that review, and [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) works a full exercise with planted errors, software messages, and a worked solution.
 
 ---
 
@@ -613,7 +613,7 @@ The blueprint asks candidates to review a depreciation and amortization schedule
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00333">
 
 In June 2026, Bear Co. places in service \$84,000 of new equipment that has no class life and is not assigned to any other MACRS class. It is the only property Bear places in service in 2026. Bear elects out of bonus depreciation for the equipment's class and makes no Section 179 election. Computing depreciation directly rather than from the IRS percentage tables, what is Bear's 2026 depreciation deduction for the equipment?
 
@@ -630,7 +630,7 @@ Property that has no class life and is not otherwise classified is 7-year proper
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00334">
 
 Taylor, a sole proprietor, places four assets in service in 2026. Which of them must she depreciate under the Alternative Depreciation System?
 
@@ -647,7 +647,7 @@ ADS is required for listed property used 50% or less for business, property used
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00335">
 
 In 2026, Panda Industries places in service \$200,000 of new 5-year equipment in May and a new office building in November. The building's basis, not counting the land, is \$1,560,000. These are Panda's only depreciable acquisitions for the year. Panda elects out of bonus depreciation for 5-year property and makes no Section 179 election. The first-year MACRS rate for 5-year property is 20% under the half-year convention and 25% under the mid-quarter convention for property placed in service in the second quarter. Computing the building's depreciation directly, what is Panda's total 2026 depreciation for the equipment and the building?
 
@@ -664,7 +664,7 @@ The mid-quarter convention applies only if more than 40% of the year's depreciab
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00336">
 
 In April 2026, Grizzly Inc. buys and places in service new computers costing \$40,000 (5-year property) and new office furniture costing \$70,000 (7-year property). These are its only acquisitions for the year. Grizzly elects out of bonus depreciation for 7-year property only and makes no Section 179 election. First-year MACRS rates under the half-year convention are 20% for 5-year property and 14.29% for 7-year property. What is Grizzly's total 2026 deduction for these assets?
 
@@ -681,7 +681,7 @@ Bonus depreciation applies automatically, and a taxpayer that does not want it e
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00337">
 
 In April 2026, Polar Co. buys a new sport utility vehicle with a gross vehicle weight rating of 6,800 pounds for \$75,000. Polar's employees use it only for business, and it is the only property Polar places in service in 2026. Polar elects to expense the largest amount Section 179 allows for the SUV and elects out of bonus depreciation for 5-year property. For 2026, Section 179 expense for such an SUV is limited to \$32,000, and Polar's business income is well above that. The first-year MACRS rate for 5-year property under the half-year convention is 20%. What is Polar's total 2026 deduction for the SUV?
 
@@ -698,7 +698,7 @@ The SUV weighs more than 6,000 pounds, so it is not a passenger automobile and t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00338">
 
 In January 2024, Cub Records bought the assets of a competing label, allocating \$180,000 of the price to a customer list and \$540,000 to goodwill. In 2026, the customer list loses all its value, and Cub abandons it. After amortization through the date of abandonment, the list's adjusted basis is \$150,000. Cub still owns the goodwill. How should Cub treat the list's \$150,000 adjusted basis?
 
@@ -715,7 +715,7 @@ Section 197 intangibles acquired together are treated as a package. If one is so
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00339">
 
 In 2024, Bear Co., a calendar-year C corporation, paid \$400,000 of domestic research and experimental expenditures and, as the law then required, began amortizing them over 5 years from the midpoint of 2024. For 2025, its first tax year beginning after 2024, Bear elected to deduct the unamortized balance of these costs ratably over two years. In 2026, Bear also pays \$250,000 of new domestic research costs, which it deducts currently. What is Bear's 2026 deduction for the research costs paid in 2024?
 

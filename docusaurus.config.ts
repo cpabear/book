@@ -5,6 +5,8 @@ import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import bookRefs from "./plugins/book-refs";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
+import remarkQuestionIds from "./plugins/remark-question-ids";
+import remarkPracticeAnswers from "./plugins/remark-practice-answers";
 import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
@@ -17,6 +19,15 @@ const repository = "https://github.com/cpabear/book";
 const versionNote = bookVersion.commit
   ? `Updated <a href="/whats-new">${bookVersion.label}</a> (<a href="${repository}/commit/${bookVersion.commit}">${bookVersion.commit.slice(0, 7)}</a>).`
   : `Updated <a href="/whats-new">${bookVersion.label}</a>.`;
+
+// GitHub's mark, from Primer Octicons (mark-github, 16px), as a quiet icon
+// link after the version note at the bottom of the footer. Most readers do
+// not need the repository, so it lives here rather than in the navbar.
+const githubMark =
+  "M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z";
+const githubLink =
+  `<a class="footer__github" href="${repository}" target="_blank" rel="noopener noreferrer" aria-label="CPA Bear on GitHub" title="GitHub">` +
+  `<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="${githubMark}"/></svg></a>`;
 
 const config: Config = {
   title: "CPA Bear",
@@ -74,8 +85,16 @@ const config: Config = {
           // Remove this to remove the "edit this page" links.
           // editUrl: "https://github.com/cpabear/book/",
           // remarkMultipleChoice turns <MultipleChoice> questions into the parts
-          // their component reads, and checks them
-          remarkPlugins: [remarkMath, remarkMultipleChoice],
+          // their component reads, and checks them; remarkQuestionIds turns
+          // the ID comments on open-ended questions and exercises into anchors;
+          // remarkPracticeAnswers moves each open-ended question's answer
+          // under it, as a <PracticeQuestion>
+          remarkPlugins: [
+            remarkMath,
+            remarkMultipleChoice,
+            remarkQuestionIds,
+            remarkPracticeAnswers,
+          ],
           rehypePlugins: [rehypeKatex],
         },
         blog: false,
@@ -124,9 +143,9 @@ const config: Config = {
         href: "/img/apple-touch-icon.png",
       },
     },
-    // Apply the reader's saved text size before the page paints, so chapter
-    // text does not jump after hydration. Keep the key and values in sync with
-    // src/components/TextSize.
+    // Apply the reader's saved text size and question setting before the
+    // page paints, so chapter text does not jump after hydration. Keep the
+    // keys and values in sync with src/components/ReaderSettings.
     {
       tagName: "script",
       attributes: {},
@@ -136,6 +155,8 @@ const config: Config = {
         "var v={small:0.9,large:1.1,xlarge:1.3}[s]||parseFloat(s);" +
         "if(v>=0.9&&v<=1.5&&v!==1){" +
         "document.documentElement.style.setProperty('--cpab-text-scale',String(v));}" +
+        "if(localStorage.getItem('cpabear-questions')==='hidden'){" +
+        "document.documentElement.setAttribute('data-questions','hidden');}" +
         "}catch(e){}})();",
     },
   ],
@@ -224,11 +245,11 @@ const config: Config = {
           position: "left",
           label: "TCP",
         },
-        // Reader text size control (src/components/TextSize). The color mode
-        // toggle and the GitHub icon button follow it, from
-        // src/theme/Navbar/ColorModeToggle.
+        // Reader settings: text size, light or dark mode, and whether practice
+        // questions show (src/components/ReaderSettings). The GitHub icon
+        // button follows it, from src/theme/Navbar/ColorModeToggle.
         {
-          type: "custom-textSize",
+          type: "custom-readerSettings",
           position: "right",
         },
       ],
@@ -281,7 +302,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} CPA Bear. ${versionNote}`,
+      copyright: `Copyright © ${new Date().getFullYear()} CPA Bear. ${versionNote} ${githubLink}`,
     },
     prism: {
       theme: prismThemes.github,

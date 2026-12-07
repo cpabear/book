@@ -28,7 +28,7 @@ The **NIST Cybersecurity Framework (CSF)**, published by the National Institute 
 | **CSF Tiers** | Four levels describing how rigorous an organization's cybersecurity risk governance and management practices are |
 | **CSF Organizational Profiles** | Descriptions of an organization's current or target cybersecurity posture in terms of Core outcomes |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00383">
 
 Grizzly Inc. manages its cybersecurity risk with NIST CSF 2.0, and it uses the CIS Controls to choose specific safeguards. Its audit committee asks the CISO to describe how the CSF itself is put together, and the CISO says the framework has three parts. Which list names the three parts of NIST CSF 2.0?
 
@@ -66,7 +66,7 @@ CSF 2.0 also gathered improvement into one place. Identify now includes an **Imp
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00384">
 
 Polar Inc. uses NIST CSF 2.0. Its board sets the cybersecurity requirements that suppliers must meet, and management builds a program that assesses each supplier before Polar signs a contract and monitors the supplier's cybersecurity for as long as the contract lasts. Under CSF 2.0, which Function includes these cybersecurity supply chain risk management activities?
 
@@ -83,7 +83,7 @@ CSF 2.0 added Govern as a sixth Function and gathered into it the activities tha
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00385">
 
 Bear Co. uses NIST CSF 2.0. When ransomware is found on two file servers, Bear's team disconnects them from the network to stop it from spreading. After restoring its systems from backups, Bear holds a lessons-learned review, which identifies changes to its processes for tracking assets, granting access, and handling incidents, and assigns an owner and a deadline to each change. Which Functions include the Categories for identifying the review's improvements and for disconnecting the servers, respectively?
 
@@ -111,7 +111,7 @@ CSF 2.0 gathered improvement into one Category under Identify, alongside asset m
 
 Tiers describe the maturity of the organization's approach, not a score to maximize; an organization picks the Tier that fits its risks and resources.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00386">
 
 Kodiak Partners' cybersecurity risk management practices are formally approved and expressed as organization-wide policy. Each year, Kodiak reviews and updates them to reflect changes in its business, the threats it faces, and its technology. Its board would like the company to reach the highest Tier within three years. Which NIST CSF 2.0 Tier best describes Kodiak's current practices?
 
@@ -128,7 +128,7 @@ The CSF Tiers describe how rigorous an organization's cybersecurity risk governa
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00387">
 
 Panda Industries, a regional distributor with a small IT staff and a modest budget, uses NIST CSF 2.0 to manage its cybersecurity risk. Its practices are at Tier 2, Risk Informed: management approves them, but they are not yet set as organization-wide policy. A consultant tells Panda's board that any organization using the CSF that has not reached Tier 4, Adaptive, is failing to meet the framework. Which is the best response to the consultant?
 
@@ -158,7 +158,7 @@ The Tier table above sums up each Tier in a phrase. CSF 2.0 describes each one m
 
 For example, Polar Inc.'s IT staff pass threat news to other departments in occasional emails, and Polar knows its cloud host could expose it to attack, but no contract says what the host must do. On these two lines Polar is at Tier 2. Once it writes security requirements into its supplier contracts, has a risk council review its key suppliers, and sends threat reports to every department on a regular schedule, it reaches Tier 3.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00388">
 
 Grizzly Inc. has written agreements that set baseline security requirements for each of its 40 key suppliers. It also subscribes to a service that reports changes in those suppliers' security in near real time, and its team acts on every alert. Cybersecurity information flows constantly among Grizzly's departments and to an industry information-sharing group that Grizzly has authorized to receive it. Grizzly's Current Profile still shows gaps in the Recover Function. Which NIST CSF 2.0 Tier best describes Grizzly's practices for supplier risk and information sharing?
 
@@ -179,7 +179,7 @@ CSF 2.0 describes each Tier's risk management practices in more detail than the 
 
 A **Current Profile** describes the Core outcomes an organization is achieving now. A **Target Profile** describes the outcomes it wants to achieve. The gap between them becomes the action plan. CSF 2.0 also describes **Community Profiles**, shared baselines that a sector or other group develops for organizations with similar needs.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00389">
 
 Kodiak Partners has used NIST CSF 2.0 to describe the cybersecurity outcomes it achieves today, and its practices are at Tier 2, Risk Informed. Its board now wants a description of the outcomes Kodiak should achieve within two years, so that management can compare it with today's outcomes and plan the work to close the gaps. Kodiak's industry association publishes a baseline of outcomes for firms in its sector. What should Kodiak prepare to meet the board's request?
 
@@ -208,7 +208,7 @@ CSF 2.0 sets out five steps for creating and using an Organizational Profile:
 
 Because cybersecurity risk management never ends, an organization repeats the steps as needed. For example, Bear Co. scopes a Profile to its online store, gathers the store's policies and business impact analysis, and documents its current and target outcomes. The comparison shows that customer data is backed up but restores have never been tested, so the action plan assigns quarterly restore tests to the IT manager, with a deadline. Once the tests are running, Bear updates its Current Profile, and the next gap analysis starts from there.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00390">
 
 Panda Industries is preparing a NIST CSF 2.0 Organizational Profile, and its practices are at Tier 2, Risk Informed. Its CISO has documented that the Profile will cover only the e-commerce division, has gathered the division's policies, business impact analysis, and the standards it follows, and has recorded the division's current practices and target outcomes for each selected Subcategory. Under CSF 2.0, what should the CISO do next?
 
@@ -237,7 +237,7 @@ The CSF itself is short and deliberately general. Its Subcategories say what out
 
 Implementation Examples are illustrations, not requirements. They are not a complete list of the actions that could achieve an outcome, and they are not a baseline of actions every organization must take. Take the Identify outcome that inventories of the organization's hardware are maintained. One Implementation Example suggests monitoring networks continuously to detect new hardware and update the inventory automatically. An Informative Reference points instead to the SP 800-53 control for system component inventory, which an organization may already have in place. A small company that does not yet know where to begin might start with neither and read a Quick-Start Guide written for small businesses.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00391">
 
 Bear Co.'s IT manager is working toward the NIST CSF 2.0 outcome that inventories of the company's hardware are maintained. She already has NIST's mapping that links the outcome to controls in SP 800-53, and Bear's practices are at Tier 3, Repeatable. She now wants concrete, action-oriented examples of steps an organization might take to achieve that particular outcome. Which CSF online resource is designed to provide them?
 
@@ -282,7 +282,7 @@ The Core has five functions:
 
 Protect-P covers the security safeguards that protect privacy. For detecting, responding to, and recovering from cybersecurity-related privacy events, the Privacy Framework points organizations to the CSF's Detect, Respond, and Recover functions, which is one reason the two frameworks are designed to be used together.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00392">
 
 Polar Inc. is launching a loyalty app that records shoppers' locations while they are in its stores. Using the NIST Privacy Framework, its privacy officer has the app built so that each shopper can turn location tracking off and view or delete his or her location history, and so that all location history is destroyed automatically after 90 days. Polar also posts a notice explaining what the app collects. Which Function of the Privacy Framework Core do the settings and the automatic deletion support most directly?
 
@@ -299,7 +299,7 @@ The Privacy Framework Core has five Functions. Control-P is about managing data 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00393">
 
 Panda Industries' privacy officer is sorting four recent events using the NIST Privacy Framework. Which of them is a cybersecurity-related privacy event?
 
@@ -331,7 +331,7 @@ A privacy risk assessment finds the problematic data actions, estimates how like
 
 For example, Grizzly Inc. plans to use purchase histories to infer which customers are expecting a baby and mail them coupons. Its assessment flags the inference as a problematic data action, since a coupon arriving at a shared home could reveal a pregnancy to others. Grizzly could mitigate the risk by showing the offers only inside each customer's password-protected account, share it by explaining the inference and asking customers to opt in, or avoid it by dropping the plan.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00394">
 
 Kodiak Partners gives its employees a wellness app that records how many steps each one walks every day. The app's security is strong, and it has never been breached. Kodiak's privacy officer is preparing a privacy risk assessment under the NIST Privacy Framework. Which two factors define the privacy risk she must assess?
 
@@ -348,7 +348,7 @@ The NIST Privacy Framework defines privacy risk as the likelihood that individua
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00395">
 
 Polar Inc. planned to sell the location histories collected by its loyalty app to data brokers for about \$200,000 a year. Its privacy risk assessment under the NIST Privacy Framework finds that the sale would let others track where shoppers go, and that the brokers would not agree to limits on how they use the data. Polar's managers conclude that the risks to shoppers outweigh the revenue and cancel the sale. Which response to privacy risk has Polar chosen?
 
@@ -379,7 +379,7 @@ A privacy risk assessment helps an organization weigh the benefits of processing
 
 **Organizational responsibilities.** Each organization decides which controls it needs. It manages risk through a defined process (NIST's Risk Management Framework, SP 800-37), selects and tailors controls to its systems and risk tolerance, implements them, assesses whether they work, and monitors them over time.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00396">
 
 Kodiak Partners, a private company with no government contracts, is choosing a source for its security and privacy controls, and its consultant recommends NIST SP 800-53, Revision 5. Which of the following best describes the publication's applicability?
 
@@ -396,7 +396,7 @@ NIST SP 800-53 is a catalog of security and privacy controls. Its controls are r
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00397">
 
 Kodiak Partners decides to use NIST SP 800-53, Revision 5, as the source of its security and privacy controls. Its IT director proposes four ways to proceed. Which approach is consistent with the organizational responsibilities the publication describes?
 
@@ -432,7 +432,7 @@ The controls fall into **20 families**:
 
 Each control has a base statement, optional **control enhancements** that strengthen it, a discussion, and a list of related controls. Controls can be implemented as **common controls** (provided once and inherited by many systems, such as a data center's physical security), **system-specific controls**, or **hybrid controls** that are partly each. Revision 5 also integrated privacy controls into the catalog and moved the control baselines to a separate publication (SP 800-53B).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00398">
 
 Polar Inc. applies NIST SP 800-53 to its systems. Its security operations center provides one incident response capability that every Polar system relies on: the incident response policy, a trained response team, and its monitoring tools. The owner of each system adds a written procedure for handling incidents on that particular system. How is the incident response control implemented for each of Polar's systems?
 
@@ -449,7 +449,7 @@ SP 800-53 distinguishes three ways to implement a control. A common control is p
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00399">
 
 Kodiak Partners applies NIST SP 800-53, Revision 5, to its billing system. It is looking for the controls that call for backing up the system's data, arranging an alternate site where the system can run if its data center is unavailable, and testing its plan for restoring operations after a disruption. Kodiak's security team already handles malware alerts under separate incident procedures. In which control family will Kodiak find these controls?
 
@@ -474,7 +474,7 @@ The control on unsuccessful logon attempts (AC-7) shows both forms. It requires 
 
 Bear Co. sets the limit at five attempts in 15 minutes and selects two actions: lock the account until an administrator releases it, and notify the administrator. Grizzly Inc. sets three attempts in 10 minutes and a 30-minute lockout. Both organizations implement the same control.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00400">
 
 Kodiak Partners has adopted NIST SP 800-53, Revision 5. Its IT director reads a control that requires the billing system to enforce a limit of "[Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]." The billing system inherits its physical security from a shared data center. Which statement about the bracketed text is correct?
 
@@ -528,7 +528,7 @@ The safeguards are grouped into three **Implementation Groups (IGs)** so an orga
 
 Each group builds on the one before it, so think of IG1 as essential hygiene, IG2 as intermediate, and IG3 as advanced.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00401">
 
 Grizzly Inc.'s IT team finds that employees have installed unapproved file-sharing and screen-recording programs on their workstations, and no one can produce a list of the software running in the company. None of the programs contains malicious code. Which of the CIS Controls v8.1 most directly addresses this problem?
 
@@ -545,7 +545,7 @@ The CIS Controls begin with two inventories: Control 1 for enterprise assets (th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00402">
 
 Each month, Grizzly Inc.'s IT team runs automated scans of all servers and workstations for missing patches and known software flaws, ranks the findings by severity, and fixes each within a deadline set by its severity. Once a year, Grizzly also hires an outside firm to try to break into its network using an attacker's methods. Which of the CIS Controls v8.1 do the monthly scanning and remediation most directly carry out?
 
@@ -572,7 +572,7 @@ A few Controls sit side by side and sound alike. Their overviews and "Why is thi
 
 In short, Control 5 asks whether the right accounts exist, Control 6 what each account may do, Control 12 whether the network is built and maintained securely, and Control 13 whether anyone would notice an attack crossing it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00403">
 
 Grizzly Inc. keeps a current inventory of every user, administrator, and service account in its ERP system, and each account has a unique password. But every accounts payable clerk was given the same broad role, which lets each clerk both add new vendors and approve payments to them, and the clerks sign in from home with a password alone. Grizzly scans its ERP servers for known vulnerabilities each month. Which of the CIS Controls v8.1 most directly addresses these weaknesses?
 
@@ -589,7 +589,7 @@ The CIS Controls separate managing accounts from managing access. Control 5 make
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00404">
 
 Polar Inc.'s network team keeps its firewalls, routers, and switches on current software, documents the network architecture, and approves every change to a device's settings. But no tool analyzes the traffic crossing the network or gathers security alerts in one place, so no one would notice if a server began sending large volumes of data to an unfamiliar address at night. Polar trains its staff on phishing each quarter. Which of the CIS Controls v8.1 most directly addresses this gap?
 
@@ -612,7 +612,7 @@ Controls 12 and 13 both concern the network but do different jobs. Control 12 ma
 
 **COBIT 2019** is ISACA's framework for the governance and management of enterprise information and technology (I&T). The References cover *COBIT 2019 Framework: Introduction and Methodology*, Chapters 1 through 5. COBIT's starting point is that **governance** and **management** are different activities. Governance, usually the board's job, **evaluates** stakeholder needs, **directs** the enterprise by setting priorities, and **monitors** performance. Management **plans, builds, runs, and monitors** activities in line with that direction. COBIT organizes its 40 governance and management objectives into five domains on that basis: Evaluate, Direct and Monitor (EDM) for governance, and Align, Plan and Organize (APO); Build, Acquire and Implement (BAI); Deliver, Service and Support (DSS); and Monitor, Evaluate and Assess (MEA) for management.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00405">
 
 Each year, Polar Inc.'s board reviews the options for the company's technology strategy, sets priorities for management, including how much I&T risk Polar will accept, and checks whether results meet that direction. Separately, Polar's IT compliance team monitors whether IT controls comply with policy and reports its results to management. Under COBIT 2019, in which domain do the board's activities fall?
 
@@ -629,7 +629,7 @@ COBIT separates governance from management. Governance, usually the board's job,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00406">
 
 Bear Co.'s board has directed management to replace its aging accounting system. Management's IT team selects a new ERP system, buys it, runs the project to configure and install it, and controls the changes as the system goes live. After go-live, the IT service desk will handle users' problems with the new system. Under COBIT 2019, in which domain do the IT team's activities fall?
 
@@ -657,7 +657,7 @@ COBIT 2019 sorts its objectives by who does the work and what kind of work it is
 | 5 | **Tailored to enterprise needs** | The system is customized to the enterprise using design factors |
 | 6 | **End-to-end governance system** | The system covers all of the enterprise's technology and information, not just the IT function |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00407">
 
 Polar Inc. shifts its strategy from cutting costs to growing through acquisitions, and it begins moving its systems to the cloud. Its CIO tells the board that each time a factor such as strategy or technology changes, Polar must consider how the change affects each component of its governance system for I&T and adjust the system to match. Which COBIT 2019 governance system principle does the CIO describe?
 
@@ -674,7 +674,7 @@ Two of COBIT's six governance system principles involve design factors, which is
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00408">
 
 Grizzly Inc. has written thorough policies for its information and technology. Yet its technology projects keep failing: no committee decides among competing project requests, staff lack the skills to apply the policies, and the reports managers would need to track projects do not exist. Grizzly's consultant tells the board that policies alone cannot govern I&T, and that the decision-making bodies, people's skills, information, and technology must be designed to work together with the policies. Which COBIT 2019 governance system principle does the consultant describe?
 
@@ -701,7 +701,7 @@ These describe the COBIT framework itself, rather than the governance system an 
 | 2 | **Open and flexible** | The framework can take in new content and adapt to new issues |
 | 3 | **Aligned to major standards** | The framework aligns with related standards, frameworks, and regulations |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00409">
 
 COBIT 2019 sets out six principles for an enterprise's governance system and three principles for the governance framework itself. Which of the following is one of the governance framework principles?
 
@@ -738,7 +738,7 @@ Do not confuse COBIT's **six governance system principles**, which describe what
 
 ISACA released COBIT 7 in November 2026. The 2027 Blueprint still cites COBIT 2019, and new versions are tested only once the References list them, so study COBIT 2019.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00410">
 
 Polar Inc.'s security policy requires employees to report suspected security incidents at once, its incident procedures are clear and current, and every employee has been trained to recognize and report phishing. Yet an internal survey finds that most employees keep quiet after clicking a suspicious link, because managers have publicly criticized staff who reported such mistakes. Which COBIT 2019 component of a governance system is weakest at Polar?
 
@@ -755,7 +755,7 @@ COBIT's seven components of a governance system work together, and a weakness in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00411">
 
 Kodiak Partners' policy requires its IT steering committee to approve every technology project over \$250,000 and every extension of such a project. The committee meets monthly, and its members have the experience to judge technology projects. But the committee receives no reports on project costs, schedules, or risks, so it approves budgets and extensions without knowing how projects are performing. Which COBIT 2019 component of a governance system is weakest at Kodiak?
 
@@ -789,7 +789,7 @@ Design factors are what two of the governance system principles refer to: the en
 
 A **focus area** is a governance topic, domain, or issue that a collection of governance and management objectives and their components can address. COBIT's examples include small and medium enterprises, cybersecurity, digital transformation, cloud computing, privacy, and DevOps. Guidance for a focus area can include variants of the generic components suited to the topic. Because new topics keep arising, the number of focus areas is virtually unlimited, which is part of what makes COBIT open and flexible.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00412">
 
 Panda Industries runs its accounting, payroll, and customer systems as cloud services from outside providers, and a managed service firm runs its few remaining servers. Panda's leaders adopt new technology only after competitors have proven it. Its CIO is designing Panda's governance system for I&T under COBIT 2019. Which design factor describes Panda's reliance on cloud and managed service providers?
 
@@ -806,7 +806,7 @@ COBIT 2019 lists 11 design factors that shape an enterprise's governance system.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00413">
 
 Bear Co.'s board asks its CIO for COBIT 2019 guidance on cloud computing, which Bear relies on more each year. The board wants the governance and management objectives most relevant to the topic, together with versions of their components suited to it. ISACA publishes guidance of this kind for a number of topics. Under COBIT 2019, what is cloud computing in this sense?
 
@@ -834,7 +834,7 @@ Stakeholder needs, such as "grow without breaking the law," are too broad to tel
 
 Enterprise goals are also one of the 11 design factors, so the cascade is one way an enterprise tailors its governance system. For example, Bear Co.'s shareholders and regulators need it to comply with a growing body of privacy and financial reporting rules, so its board makes compliance with external laws and regulations a top enterprise goal. That goal cascades to the alignment goal of I&T compliance and support for business compliance with external laws and regulations, which leads Bear to emphasize objectives such as MEA03, Managed Compliance With External Requirements.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00414">
 
 Polar Inc.'s board has ranked managed business risk as its most important enterprise goal for the next three years. Polar's IT function combines in-house staff with cloud services. Before deciding which COBIT 2019 governance and management objectives to emphasize, Polar's CIO follows the goals cascade. Into what should the CIO translate the enterprise goal next?
 
@@ -869,7 +869,7 @@ The frameworks are built to connect. The CSF calls its links to other documents 
 
 **Example:** **Polar Inc.**'s board uses COBIT 2019's governance domain to evaluate the company's technology needs, direct its priorities (including how much cybersecurity risk it will accept), and monitor results. The CISO turns that direction into a CSF Target Profile, compares it with the Current Profile, and finds gaps in Protect and Recover. To close them, Polar adopts the CIS Controls' IG2 safeguards, such as multifactor authentication and tested data recovery. For one payroll system that Polar runs on behalf of a federal agency, the agency requires SP 800-53 controls, so Polar selects and tailors them for that system. When the marketing team plans a loyalty app that tracks shoppers' locations, the privacy officer uses the Privacy Framework to assess the risk to the shoppers. Each framework does a different job in the same program.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00415">
 
 Bear Co.'s CISO has compared the company's NIST CSF Current Profile with its Target Profile and found gaps in the Protect Function. Bear's IT team is small and has no security specialists, so the CISO wants a short, prioritized list of specific safeguards, with a clear starting point for an organization of Bear's size. Which framework best meets this need?
 
@@ -903,19 +903,19 @@ The frameworks work at different levels. COBIT governs I&T at the enterprise lev
 
 ## Practice Questions {/* #practice-questions */}
 
-1. **Polar Inc.** has completed a Current Profile under the NIST CSF, and its CISO recommends building a Target Profile. A board member asks how a Profile differs from a Tier. How should the CISO answer?
+1. {/* #PRB-ISC-00046 */} **Polar Inc.** has completed a Current Profile under the NIST CSF, and its CISO recommends building a Target Profile. A board member asks how a Profile differs from a Tier. How should the CISO answer?
 
-2. **Grizzly Inc.** is building its CSF Current Profile. Assign each activity to one of the six CSF 2.0 Functions: (a) the board approves a cybersecurity risk management strategy and sets expectations for suppliers' cybersecurity; (b) IT keeps an inventory of the company's hardware, software, and data; (c) employees sign in with multifactor authentication; (d) a security team monitors network traffic for unusual activity; (e) after ransomware is found, the team contains it and reports it to law enforcement; (f) the team restores systems from backups and tells customers when service is back.
+2. {/* #PRB-ISC-00047 */} **Grizzly Inc.** is building its CSF Current Profile. Assign each activity to one of the six CSF 2.0 Functions: (a) the board approves a cybersecurity risk management strategy and sets expectations for suppliers' cybersecurity; (b) IT keeps an inventory of the company's hardware, software, and data; (c) employees sign in with multifactor authentication; (d) a security team monitors network traffic for unusual activity; (e) after ransomware is found, the team contains it and reports it to law enforcement; (f) the team restores systems from backups and tells customers when service is back.
 
-3. **Panda Industries** gives its warehouse workers an app that tracks their locations to plan shifts. The app works exactly as designed and has never been breached, but it keeps recording workers' locations after they clock out. (a) Is this a privacy risk, a cybersecurity risk, or both? (b) Name the three parts of the NIST Privacy Framework and the five Functions of its Core. (c) If attackers later steal the location data, where does the Privacy Framework point Panda for detecting, responding to, and recovering from the event?
+3. {/* #PRB-ISC-00048 */} **Panda Industries** gives its warehouse workers an app that tracks their locations to plan shifts. The app works exactly as designed and has never been breached, but it keeps recording workers' locations after they clock out. (a) Is this a privacy risk, a cybersecurity risk, or both? (b) Name the three parts of the NIST Privacy Framework and the five Functions of its Core. (c) If attackers later steal the location data, where does the Privacy Framework point Panda for detecting, responding to, and recovering from the event?
 
-4. A consultant tells **Kodiak Partners**, a private company, three things about NIST SP 800-53: (a) it applies only to federal agencies, so private companies cannot use it; (b) each control names the job title responsible for it; (c) the physical security of the data center that 30 of Kodiak's systems rely on must be implemented separately for each system. Evaluate each statement. Who decides which controls Kodiak needs?
+4. {/* #PRB-ISC-00049 */} A consultant tells **Kodiak Partners**, a private company, three things about NIST SP 800-53: (a) it applies only to federal agencies, so private companies cannot use it; (b) each control names the job title responsible for it; (c) the physical security of the data center that 30 of Kodiak's systems rely on must be implemented separately for each system. Evaluate each statement. Who decides which controls Kodiak needs?
 
-5. **Cub Accounting**, a 20-person firm with no security staff, wants to start with the CIS Controls. (a) Which Implementation Group fits it? (b) Which Control addresses each problem: (i) unknown laptops appear on the office network; (ii) the accounts of employees who left months ago are still active; (iii) after a ransomware attack, the firm could not restore its files; (iv) no one has ever evaluated the cloud payroll provider that holds employees' data; (v) staff keep clicking links in phishing emails?
+5. {/* #PRB-ISC-00050 */} **Cub Accounting**, a 20-person firm with no security staff, wants to start with the CIS Controls. (a) Which Implementation Group fits it? (b) Which Control addresses each problem: (i) unknown laptops appear on the office network; (ii) the accounts of employees who left months ago are still active; (iii) after a ransomware attack, the firm could not restore its files; (iv) no one has ever evaluated the cloud payroll provider that holds employees' data; (v) staff keep clicking links in phishing emails?
 
-6. Classify each statement as a COBIT 2019 governance system principle, a governance framework principle, or a component of a governance system: (a) the board evaluates, directs, and monitors, while management plans, builds, runs, and monitors; (b) the framework is kept in line with related standards and frameworks so it can be used alongside them; (c) culture, ethics, and behavior; (d) the governance system covers information and technology used throughout the enterprise, not only in the IT department; (e) the framework can take in new content to address new issues; (f) an IT steering committee that oversees major technology projects.
+6. {/* #PRB-ISC-00051 */} Classify each statement as a COBIT 2019 governance system principle, a governance framework principle, or a component of a governance system: (a) the board evaluates, directs, and monitors, while management plans, builds, runs, and monitors; (b) the framework is kept in line with related standards and frameworks so it can be used alongside them; (c) culture, ethics, and behavior; (d) the governance system covers information and technology used throughout the enterprise, not only in the IT department; (e) the framework can take in new content to address new issues; (f) an IT steering committee that oversees major technology projects.
 
-7. **Sun Bear Co.**'s CFO asks which of the five frameworks fits each need: (a) a short, prioritized list of safeguards for a small IT team; (b) a common language for telling the board which cybersecurity outcomes the company achieves now and which it wants to achieve; (c) the detailed control catalog required for a system the company operates on behalf of a federal agency; (d) a structure for how the board governs information and technology across the enterprise; (e) a way to manage the risks that individuals face from the company's use of their data.
+7. {/* #PRB-ISC-00052 */} **Sun Bear Co.**'s CFO asks which of the five frameworks fits each need: (a) a short, prioritized list of safeguards for a small IT team; (b) a common language for telling the board which cybersecurity outcomes the company achieves now and which it wants to achieve; (c) the detailed control catalog required for a system the company operates on behalf of a federal agency; (d) a structure for how the board governs information and technology across the enterprise; (e) a way to manage the risks that individuals face from the company's use of their data.
 
 :::tip[Answers]
 
@@ -939,7 +939,7 @@ The frameworks work at different levels. COBIT governs I&T at the enterprise lev
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00416">
 
 Grizzly Inc.'s new CISO plans to adopt NIST CSF 2.0 one Function at a time: Govern this year, Identify next year, and so on, reaching Recover in the sixth year. Grizzly's practices are at Tier 2, Risk Informed. Which statement best evaluates the plan?
 
@@ -956,7 +956,7 @@ The CSF 2.0 Core has six Functions: Govern, Identify, Protect, Detect, Respond, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00417">
 
 Panda Industries' privacy officer inventories the systems that process employees' personal data, maps the data actions each one performs from collection through disposal, and assesses which data actions are problematic for employees and how likely and severe the resulting problems would be. Panda also posts a notice that explains its data practices to employees. Under the NIST Privacy Framework Core, which Function includes the inventory, mapping, and assessment work?
 
@@ -973,7 +973,7 @@ The Privacy Framework Core's Identify-P Function builds the understanding needed
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00418">
 
 Kodiak Partners' IT director tells its board that NIST SP 800-53, Revision 5, deals only with deliberate cyberattacks, so Kodiak will need a separate source of controls for floods, power failures, and employee mistakes. Kodiak is a private company with no government contracts. Which statement best responds to the director?
 
@@ -990,24 +990,24 @@ SP 800-53 states its purpose broadly: its security and privacy controls protect 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00419">
 
 Kodiak Partners uses NIST SP 800-53, Revision 5, as its control catalog and the CIS Controls v8.1 to set its priorities. It plans to train every employee to recognize and report phishing emails and to measure whether the training changes their behavior. Its email gateway already filters out known malicious attachments. In which SP 800-53 control family and which CIS Control will Kodiak find this training, respectively?
 
-- [o] Awareness and Training (AT); Control 14
+- [o] Awareness and Training (AT); Control 14, Security Awareness and Skills Training
   > SP 800-53's Awareness and Training family covers training the workforce, and CIS Control 14, Security Awareness and Skills Training, builds a program that makes the workforce security conscious.
-- Awareness and Training (AT); Control 9
+- Awareness and Training (AT); Control 9, Email and Web Browser Protections
   > The family is right, but Control 9, Email and Web Browser Protections, is the technical defense, like Kodiak's gateway. Training people is Control 14.
-- Personnel Security (PS); Control 14
+- Personnel Security (PS); Control 14, Security Awareness and Skills Training
   > The CIS Control is right, but Personnel Security covers matters such as screening, transfers, and terminations. Training is in Awareness and Training.
-- System and Information Integrity (SI); Control 14
+- System and Information Integrity (SI); Control 14, Security Awareness and Skills Training
   > The CIS Control is right, but System and Information Integrity covers technical protections such as malicious code protection and monitoring. Training people is Awareness and Training.
 
 Both frameworks treat training as a control of its own. In SP 800-53, the Awareness and Training (AT) family covers security and privacy awareness and training for the workforce. Among the CIS Controls, Control 14, Security Awareness and Skills Training, calls for a program that influences the workforce's behavior to reduce cybersecurity risk. Kodiak's email gateway is a technical control: Control 9 among the CIS Controls, and the System and Information Integrity family in SP 800-53.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00420">
 
 Polar Inc. has an IT staff that manages its infrastructure, several departments with different risk profiles, and sensitive customer data. It employs no security specialists, and its data is not subject to special regulatory oversight. Polar is adopting the CIS Controls v8.1. Which safeguards should it implement?
 
@@ -1024,7 +1024,7 @@ The CIS Controls group their safeguards into three Implementation Groups. IG1 is
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00421">
 
 Grizzly Inc. classifies its data by sensitivity, keeps an inventory of where its sensitive data is stored, sets a retention period for each type of data, and securely erases data when its retention period ends. Grizzly also backs up its servers every night. Which of the CIS Controls v8.1 do the classification, retention, and disposal practices carry out?
 
@@ -1041,7 +1041,7 @@ CIS Control 3, Data Protection, covers the life cycle of data: identifying it, c
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00422">
 
 Polar Inc.'s IT operations team runs the daily processing schedule, handles users' service requests and incidents, finds the root causes of recurring problems, and keeps the continuity plan for its data center current. Polar's board approved the IT strategy last spring. Under COBIT 2019, in which domain do the operations team's activities fall?
 
@@ -1058,7 +1058,7 @@ COBIT's four management domains follow a cycle of plan (APO), build (BAI), run (
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00423">
 
 Bear Co.'s governance system for I&T covers only the systems its IT department runs. Its sales and marketing units have subscribed to several cloud applications on their own, and no one governs the customer data those applications hold. Bear's consultant tells the board that the governance system must cover all of the information and technology used throughout the enterprise, wherever it sits. Which COBIT 2019 governance system principle does the consultant describe?
 
@@ -1075,7 +1075,7 @@ COBIT 2019's end-to-end governance system principle says the governance system s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00424">
 
 Grizzly Inc. has an approved policy for evaluating technology vendors, a vendor risk committee that meets monthly, and a process that collects each vendor's independent security reports before a contract is signed. Yet the analysts who review the reports have never been trained to read them, and they have approved vendors whose reports describe serious control failures. Which COBIT 2019 component of a governance system is weakest at Grizzly?
 
@@ -1092,7 +1092,7 @@ COBIT's seven components of a governance system must work together. Grizzly has 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00425">
 
 Bear Co. is comparing the control sources it could use for its security program. Which framework scales through Implementation Groups, and which scales through control baselines and tailoring, respectively?
 
@@ -1109,7 +1109,7 @@ The frameworks scale in different ways. The CIS Controls, a short prioritized li
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00426">
 
 Polar Inc.'s board uses COBIT 2019 to govern information and technology, and its CISO uses NIST CSF 2.0, SP 800-53, and the CIS Controls for the cybersecurity program. A director asks whether COBIT is meant to work alongside these other frameworks or to replace them. Which COBIT 2019 principle answers the director's question?
 

@@ -43,7 +43,7 @@ Panda Industries bought a machine for \$100,000 (5-year life, no salvage value) 
 
 For a change in estimate that affects several future periods, such as a change in useful life, the entity discloses its effect on income from continuing operations, net income, and per-share amounts for the current period. Routine estimates made every period, such as credit loss allowances, need no disclosure unless the effect of the change is material.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00597">
 
 On January 1, Year 1, Panda Industries bought a machine for \$250,000. It estimated a useful life of 10 years and a salvage value of \$10,000, and it uses the straight-line method. Early in Year 4, before recording any depreciation for the year, Panda revised the machine's total useful life to 8 years and its salvage value to \$4,000. What amount should Panda report as depreciation expense for Year 4?
 
@@ -54,13 +54,13 @@ On January 1, Year 1, Panda Industries bought a machine for \$250,000. It estima
 - \$35,600
   > This spreads the \$178,000 book value over the 5 remaining years but ignores the \$4,000 salvage value, which is never depreciated.
 - \$51,000
-  > This adds a catch-up for Years 1-3: \$123,000 of depreciation under the new estimates less the \$72,000 recorded. A change in estimate is applied prospectively, with no catch-up for earlier years.
+  > This records a cumulative catch-up: four years of depreciation under the new estimates (4 × \$30,750 = \$123,000) less the \$72,000 recorded for Years 1-3. A change in estimate is applied prospectively, with no catch-up for earlier years.
 
 Through Year 3, depreciation was (\$250,000 - \$10,000) ÷ 10 = \$24,000 a year, so accumulated depreciation is \$72,000 and book value is \$178,000. A change in estimate is applied prospectively: the book value less the revised salvage value is depreciated over the remaining life of 8 - 3 = 5 years, so Year 4 depreciation is (\$178,000 - \$4,000) ÷ 5 = \$34,800. Years 1 through 3 are not restated.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00598">
 
 On January 1, Year 1, Bear Co. bought equipment for \$250,000, with a 10-year useful life and a \$10,000 salvage value, and depreciated it by the double-declining-balance method. On January 1, Year 3, Bear switched to the straight-line method because the equipment's benefits are now consumed evenly. Its estimates of useful life and salvage value did not change, and the equipment's fair value on that date was \$170,000. What amount should Bear report as depreciation expense for Year 3?
 
@@ -93,7 +93,7 @@ Dr. Loss from litigation[lo] 80,000
 
 Had Grizzly accrued only \$30,000 because a clerk dropped a zero from the attorneys' \$300,000 estimate, the \$270,000 shortfall would be an error, and Grizzly would restate Year 1.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00599">
 
 In its Year 1 financial statements, issued March 1, Year 2, Polar Co. accrued a \$500,000 loss for a lawsuit, its attorneys' best estimate of the probable loss at the time. In June, Year 2, Polar settled the suit for \$420,000. Polar's income tax rate is 20%. What amounts should Polar report as an adjustment to retained earnings at January 1, Year 2, and as an increase in its Year 2 pretax income from the settlement, respectively?
 
@@ -117,7 +117,7 @@ Dr. Litigation liability[l] 500,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00600">
 
 Kodiak Corp. made each of the following revisions in Year 2. Which should Kodiak correct by restating its Year 1 financial statements?
 
@@ -165,7 +165,7 @@ A change **to** LIFO from another method is not applied retrospectively, because
 
 **Indirect effects** of a change in principle, such as a change in profit-sharing or royalty payments based on reported income, are recognized in the period of change. They are **not** included in the retrospective restatement.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00601">
 
 During Year 2, Panda Industries made each of the following changes. Which should Panda apply retrospectively?
 
@@ -182,7 +182,7 @@ Changes in accounting principle are applied retrospectively, as if the new princ
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00602">
 
 On January 1, Year 3, Polar Co. changed its inventory method from FIFO to weighted-average. Its Year 3 financial statements present Year 2 and Year 3 for comparison. Inventory under weighted-average would have been \$18,000 lower than under FIFO at December 31, Year 1, and \$25,000 lower at December 31, Year 2. Retained earnings at January 1, Year 2, as previously reported was \$600,000, and the tax rate is 20%. What amount should Polar report as the cumulative effect of the change on retained earnings at the beginning of the earliest period presented?
 
@@ -207,7 +207,7 @@ When retrospective application is impracticable, the change goes back as far as 
 
 Suppose Panda Industries changes from FIFO to weighted-average on January 1, Year 3, but its purchase records for earlier years are too incomplete to compute weighted-average costs for any past date. Panda applies weighted-average prospectively: the FIFO cost of the inventory on hand at January 1, Year 3, becomes its starting weighted-average cost, and no prior period or opening balance is adjusted.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00603">
 
 Polar Co. changed its inventory method from FIFO to weighted-average on January 1, Year 3, and presents comparative financial statements for Year 2 and Year 3. A flood destroyed Polar's purchase records for Year 1 and earlier, so it cannot determine weighted-average inventory at any date before December 31, Year 2. At that date, weighted-average inventory would have been \$30,000 lower than FIFO inventory. Ignore income taxes. How should Polar report the change?
 
@@ -238,7 +238,7 @@ A **change in reporting entity** occurs when the entity being reported on differ
 
 Two events that change what a company reports are **not** changes in reporting entity. A business combination accounted for by the acquisition method brings the acquiree's results into the consolidated statements only from the acquisition date, and earlier periods are not restated. An increase in ownership that brings an investee under the equity method is applied prospectively, from the date the investment qualifies.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00604">
 
 During Year 2, Grizzly Inc. made the following changes. Which of them is a change in reporting entity?
 
@@ -284,7 +284,7 @@ The statement of retained earnings shows the correction as an adjustment to the 
 | Dividends | (\$30,000) |
 | **Ending retained earnings** | **\$558,400** |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00605">
 
 In Year 3, Kodiak Corp. discovers that \$80,000 it paid for land in Year 2 was charged to repairs expense in its Year 2 books and deducted on its Year 2 tax return, which it will amend. Kodiak's retained earnings at January 1, Year 3, as previously reported was \$700,000. For Year 3, Kodiak reports net income of \$150,000 and declares dividends of \$40,000. The tax rate is 25%, and Kodiak presents single-year financial statements. What amount should Kodiak report as restated retained earnings at January 1, Year 3?
 
@@ -329,7 +329,7 @@ Dr. Inventory[a] 10,000
 
 If Polar discovers the error after the Year 2 books are closed, no entry is needed, because retained earnings has already corrected itself. The Year 1 and Year 2 statements are still restated if they are presented for comparison. Other common counterbalancing errors are failures to record accrued expenses, accrued revenue, and prepaid items. Errors such as unrecorded depreciation are **non-counterbalancing**: they do not reverse until the asset is disposed of, so they always require a correcting entry.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00606">
 
 In Year 3, before closing its books for the year, Polar Co. discovers two errors. It did not record \$50,000 of depreciation expense on equipment in Year 1, although its Year 1 tax return deducted the depreciation correctly. It also overstated its ending inventory at December 31, Year 2, by \$20,000, in both its books and its tax return. The tax rate is 25% in all years, and Polar presents single-year financial statements. By what amount should Polar reduce its retained earnings at January 1, Year 3, to correct the errors?
 
@@ -357,7 +357,7 @@ The \$12,500 corrects the deferred tax liability that the missing book depreciat
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00607">
 
 Bear Co. did not accrue \$8,000 of interest owed on a note at December 31, Year 1. It paid the interest in January, Year 2, and charged the payment to Year 2 interest expense. In March, Year 3, after its Year 2 books were closed, Bear discovered the error. Bear presents comparative financial statements for Year 2 and Year 3, and its Year 3 interest expense to date is \$6,000. Ignore income taxes. What entry, if any, should Bear record in its books in Year 3 to correct the error?
 
@@ -385,7 +385,7 @@ Dr. Repairs expense[x]          5,000
 
 Correcting entries are different from **adjusting entries**, which are routine end-of-period entries for accruals and deferrals and are covered in [Adjusting Journal Entries](../accounting-basics/adjusting-journal-entries.md). If a mistake affects a period whose books have already been closed, the income statement accounts for that period no longer exist, so the correction goes through retained earnings as shown above.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00608">
 
 Before issuing its Year 2 financial statements, Polar Co. discovered the following errors. Polar's Year 2 net income before correcting them was \$400,000. Ignore income taxes.
 
@@ -428,7 +428,7 @@ Dr. Machine[a] 60,000
 
 Bear then records \$12,000 of depreciation for Year 3. If Bear also presented Year 2, it would restate Year 2 depreciation upward by \$12,000 and increase retained earnings at January 1, Year 2, by \$48,000 (\$60,000 - \$12,000).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00609">
 
 On January 1, Year 1, Kodiak Corp. bought equipment for \$90,000, with a six-year useful life and no salvage value. Kodiak charged the cost to repairs expense in its books, but its tax returns deducted depreciation of \$15,000 a year, the amount its books should have recorded. Kodiak discovered the error in Year 3, before closing its books. The tax rate is 25%, and Kodiak presents single-year financial statements. By what amount should Kodiak increase its retained earnings at January 1, Year 3, to correct the error?
 
@@ -453,7 +453,7 @@ Dr. Equipment[a] 90,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00610">
 
 On January 1, Year 1, Polar Co. bought a delivery truck for \$40,000, with a five-year useful life and no salvage value, and charged the cost to Year 1 expense. Polar discovered the error during Year 3 and presents comparative financial statements for Year 2 and Year 3. Polar's Year 2 net income as previously reported was \$300,000, and its Year 3 depreciation on its other assets is \$50,000. Ignore income taxes. What amount should Polar report as net income for Year 2 in its comparative statements?
 
@@ -464,7 +464,7 @@ On January 1, Year 1, Polar Co. bought a delivery truck for \$40,000, with a fiv
 - \$300,000
   > This leaves Year 2 as previously reported and puts the whole correction into opening retained earnings. When Year 2 is presented for comparison, its statements are restated.
 - \$332,000
-  > This adds the \$40,000 cost back to Year 2 income. Polar charged the truck to Year 1 expense, so that correction belongs to Year 1 and reaches the comparative statements through opening retained earnings.
+  > This adds the \$40,000 cost back to Year 2 income and deducts Year 2's \$8,000 of depreciation (\$300,000 + \$40,000 - \$8,000). Polar charged the truck to Year 1 expense, so that correction belongs to Year 1 and reaches the comparative statements through opening retained earnings.
 
 Restatement presents each period as if the truck had been capitalized from the start. Year 2 should have recorded \$40,000 ÷ 5 = \$8,000 of depreciation, so restated Year 2 net income is \$300,000 - \$8,000 = \$292,000. Year 1 is not presented, so its effect (\$40,000 of expense removed, less \$8,000 of depreciation) increases retained earnings at January 1, Year 2, by \$32,000. The depreciation on other assets does not change.
 
@@ -484,7 +484,7 @@ Each type of change carries its own disclosures:
 | Change in reporting entity | Nature of and reason for the change; the effect on income from continuing operations, net income, other comprehensive income, and per-share amounts for each period presented |
 | Error correction | That previously issued statements have been restated and the nature of the error; the effect on each line item and per-share amount for each prior period presented; the cumulative effect on retained earnings at the beginning of the earliest period presented |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00611">
 
 Panda Industries made each of the following changes in Year 2. For which of them must Panda disclose why the new method is preferable?
 
@@ -507,7 +507,7 @@ Preferability is the test for a voluntary change in accounting principle, so the
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00612">
 
 On January 1, Year 1, Kodiak Corp. bought a machine for \$300,000, with an eight-year useful life and a \$12,000 salvage value, and depreciated it by the sum-of-the-years'-digits method. On January 1, Year 3, Kodiak switched to the straight-line method, which it judged preferable, and revised the machine's total useful life to six years. The salvage value estimate did not change. What amount should Kodiak report as depreciation expense for Year 3?
 
@@ -524,7 +524,7 @@ The change in method is a change in estimate effected by a change in principle, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00613">
 
 On January 1, Year 3, Grizzly Inc. changed from the weighted-average method to FIFO, which better reflects how its inventory flows, and it presents comparative financial statements for Year 2 and Year 3. FIFO inventory would have been \$40,000 higher than weighted-average inventory at December 31, Year 1, and \$55,000 higher at December 31, Year 2. Grizzly's Year 2 net income as previously reported was \$500,000, and its tax rate is 25%. Its profit-sharing plan pays employees 5% of reported pretax income, and the plan was not changed. What amount should Grizzly report as net income for Year 2 in its comparative statements?
 
@@ -541,7 +541,7 @@ A change in principle is applied retrospectively, so Year 2 is restated as if FI
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00614">
 
 Bear Co. made each of the following accounting changes in Year 2. Which of them should Bear apply prospectively, without adjusting any prior period?
 
@@ -558,7 +558,7 @@ Changes in principle, changes in reporting entity, and error corrections all rea
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00615">
 
 Panda Industries kept its books on the cash basis through Year 2. In Year 3, needing financial statements prepared under GAAP for its bank, it adopted the accrual basis. At December 31, Year 2, Panda had \$60,000 of accounts receivable, \$25,000 of accrued wages, and \$5,000 of prepaid insurance, none of which its cash-basis books recorded, and \$45,000 of cash. Panda presents single-year financial statements. Ignore income taxes. By what amount should Panda increase its retained earnings at January 1, Year 3?
 
@@ -583,7 +583,7 @@ Dr. Prepaid insurance[a] 5,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00616">
 
 On December 1, Year 1, Bear Co. paid \$24,000 for one year of warehouse rent, from December 1, Year 1, through November 30, Year 2, and charged the whole payment to Year 1 rent expense. Bear made no adjustment at year-end, and the error was never corrected. Ignore income taxes. What is the effect of the error on Bear's Year 2 net income and on its retained earnings at December 31, Year 2, respectively?
 
@@ -600,7 +600,7 @@ Only \$2,000 of the rent, for December, belongs to Year 1, so Year 1 expense was
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00617">
 
 In Year 2, Grizzly Inc. revised the estimated useful lives of its production machinery, a change that will affect depreciation for several years. Which of the following must Grizzly disclose about the change in its Year 2 financial statements?
 

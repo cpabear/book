@@ -14,7 +14,7 @@ Under U.S. GAAP (ASC 205-40), **management** must evaluate whether conditions an
 
 The **auditor** evaluates whether substantial doubt exists and whether the disclosures are adequate. For nonissuers, the auditor considers going concern during risk assessment (including whether management has made a preliminary evaluation), evaluates management's evaluation, and stays alert to new conditions throughout the audit. For issuers, AS 2415 bases the evaluation on the procedures performed for other audit objectives; the auditor does not need to design procedures solely to look for going concern problems. In both cases the auditor is not predicting the future. The auditor is judging whether the evidence available up to the report date points to probable trouble within the look-ahead period.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00831">
 
 Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, under PCAOB standards. Grizzly has been profitable for ten years and has no debt maturing in the next two years. Which of the following statements about the going concern evaluation in this audit is correct?
 
@@ -39,7 +39,7 @@ When the plans **alleviate** the doubt, the notes describe the plans that allevi
 
 **Example.** Panda Industries, a nonissuer, lost its largest customer and has a \$5,000,000 loan due in eight months. Before the statements are issued, a bank signs a commitment to refinance the loan over five years, and management concludes that the refinancing alleviates substantial doubt. Panda's notes describe the lost customer and the maturing loan, management's evaluation of their significance, and the refinancing. They do not state that substantial doubt exists. Had there been no commitment and no other workable plan, the notes would also have had to state that there is substantial doubt about Panda's ability to continue as a going concern within one year after the date the statements are issued.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00832">
 
 Cub Entertainment, a nonissuer, has recurring losses and a \$4,000,000 loan that matures in six months. Management concludes that these conditions raise substantial doubt about Cub's ability to continue as a going concern. Before the statements are available to be issued, Cub's owner invests \$5,000,000 of new equity under a signed agreement, and management concludes that the investment alleviates the doubt. Cub's revenue grew 3% during the year. What must Cub's notes to the financial statements include?
 
@@ -72,9 +72,9 @@ AU-C 570 looks to the period the financial reporting framework requires. If the 
 
 **Example.** For a December 31, 20X4 year-end with financial statements issued on March 15, 20X5, a nonissuer's evaluation under U.S. GAAP runs through **March 15, 20X6**. An issuer's evaluation under AS 2415 runs through **December 31, 20X5**. (Management of an issuer still applies the GAAP period in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate.)
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00833">
 
-Grizzly Industries, an issuer, has a December 31, Year 1, year-end. The auditor's report is dated February 28, Year 2, and the financial statements are issued on March 10, Year 2. In evaluating whether there is substantial doubt about Grizzly's ability to continue as a going concern, through what date, at most, does the auditor's look-ahead period under PCAOB AS 2415 extend?
+Grizzly Industries, an issuer, has a December 31, Year 1, year-end. The auditor's report is dated February 28, Year 2, and the financial statements are issued on March 10, Year 2. In evaluating whether there is substantial doubt about Grizzly's ability to continue as a going concern, through what date, at most, does the auditor's look-ahead period under PCAOB auditing standards extend?
 
 - February 28, Year 2
   > This is the report date, when the auditor stops gathering evidence. The look-ahead period reaches up to a year into the future, well past the report date.
@@ -89,7 +89,7 @@ The two auditing standards look ahead from different starting points. For a noni
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00834">
 
 Bear City prepares its financial statements under GASB standards for the fiscal year ended June 30, Year 1. The auditor's report is dated November 30, Year 1, and the financial statements are issued on December 15, Year 1. In evaluating whether there is substantial doubt about Bear City's ability to continue as a going concern, through what date does the look-ahead period generally extend?
 
@@ -114,7 +114,7 @@ If management is unwilling to make or extend its evaluation when the auditor req
 
 **Example.** Sloth Security, a nonissuer, has a December 31, Year 1, year-end, and its statements will be available to be issued on March 20, Year 2. Management's evaluation runs only through December 31, Year 2. The auditor asks management to extend it through March 20, Year 3, one year after the date the statements are available to be issued, which is the period ASC 205-40 requires. If management declined, the auditor would weigh whether it could still obtain sufficient appropriate evidence for its opinion.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00835">
 
 Kodiak Partners, a nonissuer, has a December 31, Year 1, year-end, and its financial statements will be available to be issued on March 15, Year 2. Kodiak has had negative cash flows from operations for two years, and management has prepared a going concern evaluation that looks ahead only through December 31, Year 2. Kodiak's controller has worked there for twelve years. What should the auditor do about the period that management's evaluation covers?
 
@@ -131,7 +131,7 @@ AU-C 570 has the auditor's evaluation cover the same period as management's, the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00836">
 
 Panda Industries, a nonissuer, has recurring losses and has violated a covenant in its loan agreement. The auditor requests that management evaluate whether these conditions raise substantial doubt about Panda's ability to continue as a going concern, but management refuses to prepare an evaluation. Without it, the auditor cannot obtain sufficient appropriate evidence about going concern, and it judges the possible effects to be pervasive. Panda's year-end inventory count went smoothly. What should the auditor's report express?
 
@@ -163,7 +163,7 @@ Going concern problems usually show up through work the auditor is already doing
 
 **Example.** While auditing Polar Inc., the engagement team notes three consecutive years of net losses, negative working capital, and a technical default on a bank loan. Together these conditions trigger a full going concern evaluation.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00837">
 
 Honeycomb & Hollow LLP is auditing Panda Industries, a nonissuer. Which of the following procedures would most likely bring to light conditions that raise substantial doubt about Panda's ability to continue as a going concern?
 
@@ -197,7 +197,7 @@ No single condition automatically means substantial doubt exists. The auditor co
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00838">
 
 During the audit of Polar Inc., a nonissuer, the auditor notes each of the following conditions. Which condition would most likely raise a question about Polar's ability to continue as a going concern?
 
@@ -232,7 +232,7 @@ When the plans depend on forecasts, the auditor evaluates the significant assump
 
 **Example.** Grizzly Industries faces negative cash flows and a line of credit that matures in four months. Management's plan is to "explore strategic alternatives." No buyer, lender, or investor has been identified and no agreements exist, so it is not probable that the plan will be effectively implemented. The plan does not alleviate substantial doubt.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00839">
 
 Cub Entertainment, a nonissuer, has had recurring operating losses and negative cash flows from operations. A \$3,000,000 bank loan matures in five months, and Cub cannot repay it from operations. The auditor concludes that these conditions raise substantial doubt about Cub's ability to continue as a going concern and evaluates management's plans. Which plan would most likely alleviate the substantial doubt?
 
@@ -255,7 +255,7 @@ Many plans rest on a promise from someone else: a parent company that will cover
 
 **Example.** Cub Entertainment's owner-manager signs a letter promising to fund Cub's operating shortfalls, which management projects at about \$600,000 over the look-ahead period. Her personal financial statement shows \$2,000,000 of marketable securities that are not pledged for any other debt. The letter shows intent and the securities show ability, so the support can count toward alleviating the doubt. If her assets were illiquid real estate already pledged against other loans, the letter alone would not be enough.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00840">
 
 Panda Industries, a nonissuer, is a subsidiary of Bear Co. Recurring losses and a \$2,000,000 loan due in seven months raise substantial doubt about Panda's ability to continue as a going concern. Management's plan is for Bear to provide the cash to repay the loan, and Bear's board has signed a letter committing to do so. Bear's own audited statements show negative working capital, a default on its credit line, and cash of \$300,000. Panda's sales rose 5% this year. Does the support letter alleviate the substantial doubt?
 
@@ -289,7 +289,7 @@ The opinion is **not modified**. The auditor adds language that draws attention 
 >
 > *The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 12 to the financial statements, the Company has suffered recurring losses from operations, has a net capital deficiency, and has stated that substantial doubt exists about the Company's ability to continue as a going concern. Management's evaluation of the events and conditions and management's plans regarding these matters are also described in Note 12. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Our opinion is not modified with respect to this matter.*
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00841">
 
 Sloth Security, a nonissuer, has recurring losses and is in default on a bank loan. After evaluating management's plans, the auditor concludes that substantial doubt about Sloth's ability to continue as a going concern remains and that Sloth's note on the matter is adequate. The auditor has no other reason to modify the opinion. How should the auditor report?
 
@@ -326,7 +326,7 @@ A going concern section or paragraph does **not** turn an unmodified opinion int
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00842">
 
 Honeycomb & Hollow LLP's report on Bear Co.'s Year 1 financial statements included a going concern section. During Year 2, Bear refinanced its debt on long-term terms and returned to profitability, and the auditor concludes that substantial doubt no longer exists. Bear, a nonissuer, presents comparative statements for Year 1 and Year 2, and the auditor expresses an unmodified opinion on both years. How should the Year 2 report treat the going concern section from the Year 1 report?
 
@@ -343,7 +343,7 @@ A going concern section draws attention to a doubt that exists at the report dat
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00843">
 
 Kodiak Partners, a nonissuer, has defaulted on its main credit facility and has no committed source of refinancing. After evaluating management's plans, the auditor concludes that substantial doubt about Kodiak's ability to continue as a going concern remains. Management refuses to disclose the substantial doubt, and its notes describe the default only as "a technical matter under discussion with the lender." Liquidation is not imminent, and the auditor judges the effect of the inadequate disclosure to be material but not pervasive. What opinion should the auditor express?
 
@@ -366,7 +366,7 @@ When substantial doubt remains, the opinion depends on the disclosure. If the di
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00844">
 
 While reading the minutes of Bear Co.'s board meetings, the auditor learns that Bear's largest customer, which provided 35% of its sales, has ended its contract, and that a major supplier now requires cash on delivery. Analytical procedures show negative cash flows from operations for the second year in a row. Bear, a nonissuer, has paid its dividends on time for twenty years. What should the auditor do next?
 
@@ -383,7 +383,7 @@ Reading minutes and performing analytical procedures are among the procedures th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00845">
 
 Sloth Security, a nonissuer, has a December 31, Year 1, year-end, and its financial statements will be available to be issued on March 15, Year 2. Recurring losses and a \$6,000,000 loan due May 31, Year 2, which Sloth cannot repay from operations, raise substantial doubt about its ability to continue as a going concern. In February, Year 2, the lender signs an agreement extending the maturity to January 31, Year 3, and Sloth meets the agreement's conditions. Sloth's forecasts show that it still will not be able to repay the loan on the new date, and it has no other plan. Sloth's auditor has served for nine years. Does the extension alleviate the substantial doubt?
 
@@ -400,7 +400,7 @@ Management's plans alleviate substantial doubt only if it is probable that they 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00846">
 
 Cub Entertainment, a nonissuer, has recurring losses that raise substantial doubt about its ability to continue as a going concern. Management's plan to mitigate the conditions depends on a cash flow forecast showing that ticket sales will rise 25% next year after Cub opens two new theaters. Sales across Cub's industry have grown about 3% a year, and Cub has 140 employees. What should the auditor do with the forecast?
 
@@ -417,7 +417,7 @@ When management's plans depend on prospective financial information such as a ca
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00847">
 
 Polar Inc., a nonissuer, lost its principal customer during Year 2, and the auditor concluded that the resulting conditions raised substantial doubt about Polar's ability to continue as a going concern. Before the report date, Polar signed a binding contract to sell an idle factory for \$7,000,000, enough to repay its debts due within the look-ahead period, and the auditor concludes that management's plans alleviate the doubt. Polar's notes describe the lost customer, management's evaluation of its significance, and the sale. Polar has 400 employees. How should the auditor report?
 
@@ -434,7 +434,7 @@ When management's plans alleviate substantial doubt, the report includes no goin
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00848">
 
 Grizzly Industries, an issuer, has defaulted on its senior notes. After evaluating management's plans, its auditor concludes that substantial doubt about Grizzly's ability to continue as a going concern remains, and Grizzly's note on the matter is adequate. The auditor has no other reason to modify the opinion, and Grizzly has 2,000 shareholders of record. How should the auditor's report address the substantial doubt?
 

@@ -4,7 +4,7 @@ uid: bar-consolidated-financial-statements
 
 # Consolidated Financial Statements
 
-Consolidated statements present a parent and the entities it controls as if they were one company. FAR covers the mechanics of combining and eliminating (see the FAR [Consolidated Financial Statements](../../far/special-topics-and-transactions/consolidated-financial-statements.md) chapter). BAR asks the question that comes before them: **when** must an entity consolidate another, under the voting interest model or the variable interest entity model? The 2027 BAR blueprint (Area II, Group G) asks you to recall the basic consolidation terms (controlling interest, noncontrolling interest, primary beneficiary, and variable interest entity). This chapter covers ASC 810: the two routes to control, the noncontrolling interest, and how changes in the parent's ownership are accounted for, and it ends with a short note on foreign subsidiaries. The same blueprint group also tests the functional currency and foreign currency translation adjustments, which have their own chapter, [Foreign Currency Translation and Remeasurement](./foreign-currency-translation.md).
+Consolidated statements present a parent and the entities it controls as if they were one company. FAR covers the mechanics of combining and eliminating (see the FAR [Consolidated Financial Statements](../../far/special-topics-and-transactions/consolidated-financial-statements.md) chapter). BAR asks the question that comes before them: **when** must an entity consolidate another, under the voting interest model or the variable interest entity model? The 2027 BAR blueprint (Area II, Group G) asks you to recall the basic consolidation terms (controlling interest, noncontrolling interest, primary beneficiary, and variable interest entity). This chapter covers ASC 810: the two routes to control, the noncontrolling interest, and how changes in the parent's ownership are accounted for, and it ends with a short note on foreign subsidiaries. The same blueprint group also tests the functional currency and foreign currency translation adjustments, which have chapters of their own, [Foreign Currency Translation](./foreign-currency-translation.md) and [Foreign Currency Remeasurement and Consolidation](./foreign-currency-remeasurement-and-consolidation.md).
 
 ---
 
@@ -30,7 +30,7 @@ graph TD
 
 A few terms recur throughout. The **parent** holds a controlling financial interest in a **subsidiary**. The **noncontrolling interest (NCI)** is the part of a subsidiary's equity not owned by the parent. **Elimination entries** remove intercompany balances and transactions so the consolidated statements show only dealings with outsiders.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00632">
 
 Bear Co. owns 60% of the voting shares of Sun Bear Leasing LLC, which buys trucks and leases them to delivery companies. Sun Bear's equity at risk is too small to finance its activities without additional subordinated financial support, so it is a variable interest entity. Kodiak Corp. owns none of Sun Bear's equity, but under a management agreement that the equity holders cannot cancel, it makes Sun Bear's leasing and financing decisions, and it guarantees all of Sun Bear's debt. How should Bear account for its interest in Sun Bear?
 
@@ -60,7 +60,7 @@ Consolidating means four things:
 3. **Present the NCI** as a separate component of equity.
 4. **Attribute** consolidated net income and comprehensive income between the parent and the NCI.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00633">
 
 Bear Co. owns 60% of the voting shares of Polar Co. and controls it. For Year 2, Bear reports revenue of \$2,400,000, including \$300,000 of sales to Polar, and Polar reports revenue of \$1,000,000, including \$100,000 of sales to Bear. Each company resold to outside customers, before December 31, Year 2, all of the goods it bought from the other. Net income attributable to the noncontrolling interest is \$48,000. What amount should Bear report as revenue in its Year 2 consolidated income statement?
 
@@ -77,7 +77,7 @@ Consolidation combines 100% of the subsidiary's revenues and expenses with the p
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00634">
 
 Bear Co. holds voting shares in four companies. None of them is a variable interest entity, and Bear has no other arrangements with any of them. Which of the following should Bear consolidate under the voting interest model?
 
@@ -104,7 +104,7 @@ Owning more than 50% of the votes creates a presumption of control, and rights h
 
 For example, Bear Co. owns 60% of Polar Co., and an unrelated investor owns the rest. If the investor's approval is needed only to sell Polar or change its charter, Bear Co. consolidates Polar. If the investor must also approve Polar's annual operating budget and the hiring and pay of its senior managers, Bear Co. does not.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00635">
 
 Grizzly Inc. owns 65% of the voting shares of Cub Leasing Co., which is not a variable interest entity. An unrelated investor owns the other 35%. Which of the following rights, if held by that investor under the shareholder agreement, would prevent Grizzly from consolidating Cub?
 
@@ -138,7 +138,7 @@ An entity is a **VIE** if any of the following is true:
 | **Equity holders lack economics** | The equity holders as a group do not absorb the entity's expected losses or receive its expected residual returns |
 | **Nonsubstantive voting rights** | Some investors' voting rights are out of proportion to their economic interests, and substantially all of the entity's activities involve or are conducted on behalf of an investor with disproportionately few votes |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00636">
 
 The equity at risk of Kodiak Ventures LLC is sufficient to finance its activities without additional subordinated financial support. Which of the following, by itself, would make Kodiak a variable interest entity?
 
@@ -163,7 +163,7 @@ Equity at risk of less than 10% of the entity's total assets is presumed insuffi
 
 Suppose Den Holdings LLC has total assets of \$10,000,000 and equity of \$1,200,000, but Den lent \$400,000 of that amount to one of its investors to buy the equity. Its equity at risk is \$800,000, or 8% of its total assets, so its equity is presumed insufficient, and Den is a VIE unless it can show otherwise.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00637">
 
 Kodiak Ventures LLC has total assets of \$25,000,000. Bear Co. paid \$1,200,000 for voting common units of Kodiak. A second investor paid \$800,000 for nonvoting preferred units that share significantly in Kodiak's profits and losses. A third investor paid \$400,000 for voting common units, \$250,000 of which it borrowed from Kodiak itself. What is Kodiak's equity investment at risk?
 
@@ -204,7 +204,7 @@ When the primary beneficiary first consolidates a VIE that is a business, it app
 
 Private companies may elect not to apply the VIE guidance to a legal entity when both it and the private company are under common control and certain other conditions are met. Not-for-profit entities and employee benefit plans are outside the VIE guidance altogether.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00638">
 
 On January 1, Year 1, Polar Co. pays \$200,000 for 20% of the equity of Den Holdings LLC, a variable interest entity that is not a business, and signs an agreement that makes Polar Den's primary beneficiary. On that date, Den's identifiable assets have a fair value of \$3,000,000 and a carrying amount of \$2,800,000, and its liabilities have a fair value and a carrying amount of \$2,100,000. The fair value of the other investors' 80% interest is \$760,000. What amount of loss, if any, should Polar recognize when it first consolidates Den?
 
@@ -229,7 +229,7 @@ Shared power is different from power split among parties who each direct **diffe
 
 For example, Bear Co. and Polar Co., which are unrelated, each own half of Den Holdings LLC, a VIE, and each guarantees half of its debt. If every decision about Den's purchasing, leasing, and financing needs both companies' approval, power is shared, and neither consolidates Den. If Bear Co. instead makes Den's leasing decisions, which drive most of its returns, while Polar Co. handles only routine administration, Bear Co. is the primary beneficiary.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00639">
 
 Kodiak Corp. and Grizzly Inc., which are unrelated, each hold half of the equity of Den Energy LLC, a variable interest entity, and each has guaranteed half of Den's debt. Den's operating plan, its capital spending, and the hiring of its managers, the decisions that most significantly affect its economic performance, each require the approval of both Kodiak and Grizzly. Which of the following describes how Kodiak and Grizzly should account for Den?
 
@@ -266,7 +266,7 @@ Under ASU 2025-03 (eligible for testing starting January 1, 2027), when a VIE th
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00640">
 
 Cub Leasing LLC buys equipment and leases it to customers. Its equity at risk is only 4% of its total assets, too little to finance its activities without additional subordinated financial support, so Cub is a variable interest entity. Polar Co. owns 25% of Cub's equity, has made a subordinated loan to Cub equal to 40% of Cub's total assets, and, under a management agreement, decides which equipment Cub buys and to whom it leases it. An unrelated investor owns the other 75% of the equity and has no say over those decisions. How should Polar account for its interest in Cub?
 
@@ -289,7 +289,7 @@ The two VIE questions are revisited on different schedules. Whether an entity is
 
 The primary beneficiary also presents a consolidated VIE in a particular way. On the face of its balance sheet, it shows separately the VIE's assets that can be used only to settle the VIE's own obligations and the VIE's liabilities whose creditors have no recourse to the primary beneficiary's general credit. Readers can then see which assets are not available to the parent's own creditors and which debts the parent does not owe.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00641">
 
 Bear Co. holds equity in Grizzly Storage LLC and has made loans to it. When Bear first became involved with Grizzly, it concluded that Grizzly's equity at risk was sufficient and that Grizzly was not a variable interest entity. Which of the following events would require Bear to reconsider whether Grizzly is a VIE?
 
@@ -306,7 +306,7 @@ Whether an entity is a VIE is decided when a reporting entity becomes involved w
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00642">
 
 Polar Co. is the primary beneficiary of Cub Leasing LLC, a variable interest entity, and consolidates it. Cub's leased equipment can be used only to settle Cub's bank loans, and the banks have no recourse to Polar's general credit. How should Polar present Cub's equipment and bank loans in its consolidated balance sheet?
 
@@ -347,7 +347,7 @@ Bear Co. owns 80% of Sloth Security. This year, Bear Co.'s own operations earn \
 | Less: net income attributable to the NCI | (\$40,000) |
 | **Net income attributable to Bear Co.** | **\$660,000** |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00643">
 
 Bear Co. owns 80% of Sloth Security. At January 1, Year 2, the noncontrolling interest in Sloth is carried at \$30,000 in Bear's consolidated balance sheet. For Year 2, Bear's own operations earn \$400,000, and Sloth reports a net loss of \$250,000. There are no intercompany transactions, and Sloth paid no dividends. What amount should Bear report as net income attributable to Bear Co. for Year 2?
 
@@ -364,7 +364,7 @@ Consolidated net income is \$400,000 - \$250,000 = \$150,000. The NCI's share is
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00644">
 
 Bear Co. owns 80% of Sloth Security. For Year 2, Bear's own operations earn net income of \$500,000 and have no other comprehensive income. Sloth reports net income of \$200,000 and other comprehensive income of \$50,000 from unrealized gains on available-for-sale debt securities. There are no intercompany transactions. What amount should Bear report as comprehensive income attributable to Bear Co. for Year 2?
 
@@ -401,7 +401,7 @@ Cr. Additional Paid-In Capital[e] 30,000
 
 A purchase of shares from the NCI works the same way in reverse: debit the NCI for the carrying amount of the shares bought, and the difference from the price paid goes to APIC.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00645">
 
 Polar Co. owns 70% of Kodiak Corp. On March 1, Year 3, Kodiak's net assets, including goodwill, are carried at \$1,500,000 in Polar's consolidated statements, and the noncontrolling interest is carried at \$450,000. On that date, Polar buys half of the noncontrolling shares, 15% of Kodiak, from the outside owners for \$270,000 in cash, raising its stake to 85%. An appraisal values Kodiak as a whole at \$1,900,000. How should Polar report the purchase in its consolidated statements?
 
@@ -439,7 +439,7 @@ Cr. Additional Paid-In Capital[e] 32,000
 
 Had Sloth sold the shares for less than their share of its carrying amount, Bear Co.'s APIC would have decreased instead.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00646">
 
 Polar Co. owns 75,000 of the 100,000 outstanding shares of Kodiak Corp. Kodiak's net assets, including goodwill, are carried at \$2,000,000 in Polar's consolidated statements, and the noncontrolling interest is carried at \$500,000. On April 1, Year 3, Kodiak issues 20,000 new shares to outside investors for \$600,000 in cash. Polar buys none of them and keeps control. What amount should Polar credit to additional paid-in capital because of the issue?
 
@@ -478,7 +478,7 @@ Cr. Gain on Deconsolidation[g] 400,000
 
 The gain has two parts: \$300,000 on the shares sold (\$900,000 - 60% × \$1,000,000) and \$100,000 from remeasuring the retained 20% (\$300,000 - 20% × \$1,000,000). The contrast with the first example is the exam point: selling shares while keeping control never produces a gain or loss in net income, but losing control is treated as a sale, with the gain or loss in net income.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00647">
 
 Polar Co. owns 75% of Kodiak Corp. On July 1, Year 3, Kodiak's net assets, including goodwill, are carried at \$2,000,000 in Polar's consolidated statements, and the noncontrolling interest is carried at \$500,000. On that date, Polar sells 45% of Kodiak's shares to outside investors for \$1,170,000 in cash. It keeps 30%, which gives it significant influence but not control, and the retained 30% has a fair value of \$780,000. Kodiak has no accumulated other comprehensive income. What amount of gain should Polar report in its Year 3 net income on the transaction?
 
@@ -504,7 +504,7 @@ Cr. Gain on Deconsolidation[g] 450,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00648">
 
 Bear Co. owns 100% of Kodiak SA, a French subsidiary whose functional currency is the euro. On September 30, Year 3, Kodiak's net assets, including goodwill, are carried at \$3,000,000 in Bear's consolidated statements, and Bear's AOCI includes a \$120,000 credit balance of cumulative translation adjustment from translating Kodiak's statements. On that date, Bear sells 80% of Kodiak's shares to an outside investor for \$2,600,000 in cash. It keeps 20%, which gives it significant influence but not control, and the retained 20% has a fair value of \$650,000. What amount of gain should Bear report in its Year 3 net income on the transaction?
 
@@ -525,7 +525,7 @@ Bear goes from 100% to 20%, so it loses control and deconsolidates Kodiak. With 
 
 ## Foreign Subsidiaries {/* #foreign-subsidiaries */}
 
-A foreign subsidiary's statements must be expressed in the parent's reporting currency before they can be consolidated. How depends on the subsidiary's **functional currency**, the currency of the primary economic environment in which it operates: if that is its local currency, the statements are **translated** at current rates and the translation adjustment goes to other comprehensive income, while if it is the parent's currency, or the economy is highly inflationary, they are **remeasured** and the gain or loss goes to net income. Translation comes before the intercompany eliminations, and the noncontrolling interest shares in the translation adjustment. [Foreign Currency Translation and Remeasurement](./foreign-currency-translation.md) covers the functional currency indicators, both methods, the presentation of the adjustment in comprehensive income, and its release into net income on a sale.
+A foreign subsidiary's statements must be expressed in the parent's reporting currency before they can be consolidated. How depends on the subsidiary's **functional currency**, the currency of the primary economic environment in which it operates: if that is its local currency, the statements are **translated** at current rates and the translation adjustment goes to other comprehensive income, while if it is the parent's currency, or the economy is highly inflationary, they are **remeasured** and the gain or loss goes to net income. Translation comes before the intercompany eliminations, and the noncontrolling interest shares in the translation adjustment. [Foreign Currency Translation](./foreign-currency-translation.md) covers the functional currency indicators, the current rate method, the presentation of the adjustment in comprehensive income, and its release into net income on a sale, and [Foreign Currency Remeasurement and Consolidation](./foreign-currency-remeasurement-and-consolidation.md) covers the temporal method and translation in consolidation.
 
 ---
 
@@ -538,13 +538,13 @@ A foreign subsidiary's statements must be expressed in the parent's reporting cu
 | Noncontrolling interest | Separate component of equity; income and losses attributed even if NCI goes negative |
 | Ownership change, control kept | Equity transaction: adjust the NCI, difference to APIC, no gain or loss |
 | Loss of control | Deconsolidate; gain or loss in net income; any retained investment remeasured to fair value |
-| Foreign subsidiaries | Translated (adjustment to OCI) or remeasured (gain or loss to net income) into the reporting currency before the eliminations; see [Foreign Currency Translation and Remeasurement](./foreign-currency-translation.md) |
+| Foreign subsidiaries | Translated (adjustment to OCI) or remeasured (gain or loss to net income) into the reporting currency before the eliminations; see [Foreign Currency Translation](./foreign-currency-translation.md) and [Foreign Currency Remeasurement and Consolidation](./foreign-currency-remeasurement-and-consolidation.md) |
 
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00649">
 
 Bear Co. owns 70% of the voting shares of Polar Co. and controls it. Bear acquired its interest when Polar's assets and liabilities were carried at their fair values, so there is no goodwill and no fair value adjustment. At December 31, Year 2, Bear's own balance sheet shows total assets of \$5,000,000, including its \$840,000 investment in Polar and a \$100,000 receivable from Polar. Polar's balance sheet shows total assets of \$2,000,000 and equity of \$1,200,000. What amount should Bear report as total assets in its December 31, Year 2, consolidated balance sheet?
 
@@ -561,7 +561,7 @@ Consolidation combines 100% of Polar's assets with Bear's, even though Bear owns
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00650">
 
 Den Storage LLC's equity at risk is sufficient to finance its activities, and its equity holders direct its activities through their votes. Under Den's governing documents, however, the equity holders' return is capped at 6% a year, and all of Den's returns above that go to Polar Co. under a separate agreement; Polar holds no equity in Den. Which of the following describes Den?
 
@@ -578,7 +578,7 @@ An entity is a VIE if any of the conditions applies: insufficient equity at risk
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00651">
 
 Grizzly Inc. has guaranteed the debt of Den Leasing LLC, a variable interest entity, but it has no say over Den's activities. Another investor directs Den's leasing and financing decisions and holds most of Den's subordinated debt, which makes that investor Den's primary beneficiary. Under the VIE guidance, how should Grizzly report its involvement with Den?
 
@@ -595,7 +595,7 @@ Only one party can be a VIE's primary beneficiary: the one with both the power t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00652">
 
 Bear Co. owns 30% of the units of Kodiak Receivables LLC, a variable interest entity, and is its primary beneficiary because it directs Kodiak's purchasing and collections and guarantees most of its debt. Kodiak's equity holders share its profits in proportion to their units. For Year 2, Bear's own operations earn net income of \$1,000,000, and Kodiak reports net income of \$200,000. There are no intercompany transactions. What amount should Bear report as net income attributable to Bear Co. for Year 2?
 
@@ -612,7 +612,7 @@ As primary beneficiary, Bear consolidates all of Kodiak's revenues and expenses,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00653">
 
 Bear Co. owns 90% of Kodiak Corp., whose net assets, including goodwill, are carried at \$1,000,000 in Bear's consolidated statements; the noncontrolling interest is carried at \$100,000. On January 1, Year 3, Bear sells 20% of Kodiak to outside investors for \$260,000 and keeps control. On January 1, Year 4, Bear sells another 40% for \$560,000 and keeps 30%, which gives it significant influence; the retained 30% has a fair value of \$420,000. Assume Kodiak's carrying amount does not change between the two sales and Kodiak has no accumulated other comprehensive income. What total amount should Bear report in net income for Years 3 and 4 from the two sales?
 
@@ -629,7 +629,7 @@ In Year 3, Bear keeps control, so the sale is an equity transaction: the NCI ris
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00654">
 
 Polar Co. owns 80% of Kodiak SA, a French subsidiary whose functional currency is the euro. For Year 2, translating Kodiak's financial statements into U.S. dollars produces a translation adjustment of \$50,000, a gain. Kodiak's net income in dollars is \$300,000, and Polar has no other comprehensive income of its own. What amount of other comprehensive income should be attributed to Polar Co. in its Year 2 consolidated statement of comprehensive income?
 

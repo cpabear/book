@@ -34,7 +34,7 @@ Two terms describe how any set of governmental statements is prepared. The **mea
 
 The current financial resources focus answers a narrow question: what resources does the fund have available to spend in the near term, and what near-term claims are there against them? That is why a governmental fund reports no buildings and no bonds payable. The economic resources focus answers the business-style question: what does the government own and owe, and what did its services cost this year?
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00778">
 
 Grizzly County's motor pool rents vehicles to the county's police, public works, and parks departments and charges each department enough to recover the pool's costs. The county reports the motor pool in an internal service fund. What measurement focus and basis of accounting should Grizzly County use for the motor pool in its fund financial statements, respectively?
 
@@ -82,7 +82,7 @@ Dr. Deferred inflows of resources[di]  150,000
 
 The government-wide statements use accrual accounting, which has no availability test. There, Bear City reports all \$4,950,000 of collectible taxes levied for the year (\$5,000,000 - \$50,000) as revenue of the current year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00779">
 
 Grizzly County levied \$8,000,000 of property taxes for its fiscal year ended December 31, Year 1. By year-end it had collected \$7,300,000. It expects to collect \$300,000 within the first 60 days of Year 2 and \$250,000 between March and June, Year 2, and it does not expect to collect the remaining \$150,000. What amount should Grizzly County report as property tax revenue in its General Fund for Year 1?
 
@@ -106,7 +106,7 @@ Dr. Property taxes receivable[a] 8,000,000
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00780">
 
 Bear City pays the principal and interest on its general obligation bonds from its General Fund, and its fiscal year ends December 31. On January 1, Year 1, \$4,000,000 of the bonds were outstanding. They bear interest at 6%, payable each April 1 and October 1, and \$200,000 of principal is due each October 1. The city paid every amount due in Year 1 on time. What amount should Bear City report in its General Fund as expenditures for the bonds for Year 1?
 
@@ -136,7 +136,7 @@ Dr. Cash[a]                             300,000
 
 In Year 2, the year for which the taxes were levied, Bear City reclassifies the \$300,000 as property tax revenue in both views. A deferred inflow for taxes paid early is easy to confuse with the one for taxes not yet available. The first appears in both views and arises before the levy year; the second appears only in the governmental funds and arises after it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00781">
 
 Grizzly County levied \$6,000,000 of property taxes for its fiscal year ended December 31, Year 1, and expects \$100,000 of them to be uncollectible. By year-end it had collected \$5,500,000 of the levy. It expects to collect \$250,000 more in the first 60 days of Year 2 and \$150,000 later in Year 2. In December, Year 1, owners also paid \$120,000 of the taxes levied for Year 2. What amount should Grizzly County report as property tax revenue in its government-wide statement of activities for Year 1?
 
@@ -161,7 +161,7 @@ Suppose a court orders Bear City in Year 1 to pay \$900,000 to settle a claim, i
 
 The rule has one exception, and it runs the other way. When a government has provided resources to a **debt service fund** during the year for principal and interest due early in the next year, a short period of no more than a month, it may report the expenditure and the liability in the year it provided the resources. The choice is optional, and it does not reach payments due later in the next year, even if their resources are already in the fund.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00782">
 
 In Year 1, a court ordered Grizzly County to pay \$1,200,000 to settle a claim against its road department, in four yearly installments of \$300,000 without interest. The first installment was due and paid from the General Fund on December 15, Year 1, and the others are due each December 15 from Year 2 through Year 4. Ignore the time value of money. What amounts should Grizzly County report for the judgment as expenditures in its General Fund and as expenses of governmental activities in its government-wide statement of activities for Year 1, respectively?
 
@@ -178,7 +178,7 @@ Under modified accrual, claims and judgments become fund liabilities and expendi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00783">
 
 Bear City pays its general obligation bonds from a debt service fund, and its fiscal year ends December 31. In December, Year 1, the General Fund transferred \$750,000 to the debt service fund for two payments due in Year 2: \$500,000 of principal and interest on one issue, due January 10, and \$250,000 of principal and interest on another, due April 1. Of the April 1 payment, \$37,500 is interest that accrued from April 1 to December 31, Year 1. Bear City recognizes debt service expenditures early whenever GASB standards allow it. What amount should the debt service fund report as liabilities for the bonds at December 31, Year 1?
 
@@ -222,7 +222,7 @@ Dr. Depreciation expense[x]            400,000
 
 Compare a governmental fund. If Grizzly County built a new courthouse through a capital projects fund, the fund would report the \$8,000,000 as an **expenditure**, report no capital asset, and record no depreciation. The courthouse would appear, and be depreciated, only in the government-wide statements.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00784">
 
 Polar Valley Water Utility, an enterprise fund of Grizzly County, had the following transactions in Year 1:
 
@@ -279,7 +279,7 @@ Governmental funds account for the government's general activities, which are fi
 | **Capital Projects Fund** | Resources restricted, committed, or assigned to capital outlays, such as acquiring or constructing capital facilities and other capital assets (other than those of proprietary or trust funds) |
 | **Permanent Fund** | Resources legally restricted so that only earnings, not principal, may be used to support the government's own programs (for example, a cemetery perpetual-care endowment) |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00785">
 
 The state awards Bear City a \$2,000,000 grant that may be spent only to build a new branch library for the city. In which fund should Bear City report the grant?
 
@@ -307,7 +307,7 @@ Proprietary funds account for business-type activities financed mainly by user c
 
 An activity **must** be reported as an enterprise fund if any one of three criteria is met: it is financed with debt secured solely by a pledge of the net revenues from its fees and charges; laws or regulations require its costs, including capital costs, to be recovered through fees; or its pricing policies set fees to recover its costs, including capital costs.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00786">
 
 Bear City charges fees for four activities. Which activity must Bear City report in an enterprise fund?
 
@@ -330,7 +330,7 @@ An internal service fund and an enterprise fund can do the same kind of work. Bo
 
 Grizzly County's printing office prints forms and reports for county departments. In Year 1 it began selling printing at cost to five towns and the local school district, which together bought 30% of its output. The county is still the predominant participant, so the internal service fund remains the right choice. If the outside governments came to buy most of the office's work, the county would report the office in an enterprise fund instead. The choice matters beyond the fund statements: an internal service fund is generally folded into governmental activities in the government-wide statements, while an enterprise fund is reported in business-type activities.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00787">
 
 Bear City's information technology department provides computing services on a cost-reimbursement basis. In Year 1 it billed \$2,000,000: \$600,000 to the city's own departments and \$1,400,000 to four neighboring towns, which are separate governments. The department's equipment cost \$3,000,000. In which fund should Bear City report the department?
 
@@ -359,7 +359,7 @@ Fiduciary funds account for resources the government holds **in a trust or custo
 | **Pension Trust Fund** | Resources held in trust for employee pension plans |
 | **Other Employee Benefit Trust Fund** | Resources held in trust for other postemployment benefit (OPEB) plans and similar plans |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00788">
 
 Grizzly County administers a pension plan for its employees. The plan's assets are held in a qualifying trust, and the county reports them in a pension trust fund. Where should Grizzly County report the net position of the pension trust fund in its basic financial statements?
 
@@ -397,7 +397,7 @@ A government should use the **General Fund** unless a law, contract, GASB standa
 
 Two contrasts trip up candidates. A **permanent fund** benefits the government's own programs, while a **private-purpose trust fund** benefits outsiders. An **internal service fund** sells to other departments, while an **enterprise fund** sells to the public.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00789">
 
 A resident gives Bear City \$1,500,000 of investments. The gift agreement requires the city to keep the principal intact and to spend the investment earnings only on books for the city's public library. In which fund should Bear City report the gift?
 
@@ -414,7 +414,7 @@ Two questions sort out the fund: may the principal be spent, and who benefits? W
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00790">
 
 Grizzly County collects property taxes for the Grizzly School District, a separate government, along with its own taxes. It holds the school district's share until it remits it each month, and no trust agreement covers the money. In which fund should Grizzly County report the taxes it collects for the school district?
 
@@ -444,7 +444,7 @@ The construction is reported like any other capital improvement, usually in a ca
 
 "Obligated in some manner" is read broadly. It covers almost any promise to step in if the assessments fall short, so most special assessment debt is serviced through a debt service fund and reported as general long-term debt. Only when the government has no obligation at all, for example because the law bars it from paying the bonds, is its role limited to collecting the assessments and passing them to the bondholders. It then acts as an agent for the property owners and the bondholders, and a custodial fund, which holds resources for others, reports the debt service.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00791">
 
 Grizzly County built sidewalks in the Kodiak Hills neighborhood for \$1,000,000, financed by special assessment bonds that the owners of the benefiting properties repay through assessments over ten years. State law bars the county from paying the bonds, and it is not obligated in any manner for them. In which fund should Grizzly County report the collection of the assessments and the payments to the bondholders?
 
@@ -473,7 +473,7 @@ The **fund financial statements** report each fund category using its own measur
 
 Because governmental funds and governmental activities are measured differently, the government must **reconcile** them. The reconciling items come straight from the measurement focus table above: capital assets (expenditures in the funds, depreciated assets government-wide), long-term debt (an other financing source in the funds, a liability government-wide), accrued interest, and revenues deferred in the funds because they were not available.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00792">
 
 In Year 1, Bear City's General Fund paid police salaries of \$2,000,000. On January 2, Year 1, it also paid \$600,000 for new police vehicles with a five-year useful life and no salvage value, which the city depreciates on the straight-line basis. What amounts should Bear City report for these items as expenditures in its General Fund and as expenses of governmental activities in its government-wide statement of activities, respectively?
 
@@ -505,7 +505,7 @@ Dr. Expenditures (bond issuance costs)[xp]            60,000
 
 In the government-wide statements, Bear City reports the \$4,000,000 of bonds plus the \$80,000 unamortized premium, a liability of \$4,080,000, and a \$60,000 expense for the issuance costs.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00793">
 
 On July 1, Year 1, Bear City issued \$5,000,000 of 20-year general obligation bonds at 103 to finance a new library, and it paid \$75,000 of issuance costs from the proceeds. The bonds pay 4% interest each January 1 and July 1. The city reports the proceeds in a capital projects fund. What amount should the capital projects fund report as other financing sources from the bond issue for Year 1?
 
@@ -532,7 +532,7 @@ The BAR section builds on this foundation with budgetary accounting and encumbra
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00794">
 
 Bear City's General Fund balance sheet reports none of the city's police stations and none of the general obligation bonds that the General Fund repays. Which of the following explains why?
 
@@ -549,9 +549,9 @@ The measurement focus decides which resources a statement reports. The General F
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00795">
 
-The state shares a motor fuel tax with Bear City, and state law requires the city to spend its share on road maintenance. During its fiscal year ended December 31, Year 1, the city received \$1,100,000 for fuel sold from January through November. On January 20, Year 2, it received \$100,000 for fuel sold in December, Year 1. Bear City treats revenues other than property taxes as available if they are collected within 60 days after year-end. In which fund, and in what amount, should Bear City report motor fuel tax revenue for Year 1?
+The state shares a motor fuel tax with Bear City, and state law requires the city to spend its share on road maintenance. During its fiscal year ended December 31, Year 1, the city received \$1,100,000 for fuel sold from January through November. On January 20, Year 2, it received \$100,000 for fuel sold in December, Year 1. Bear City treats revenues other than property taxes as available if they are collected within 60 days after year-end. In which fund and in what amount should Bear City report motor fuel tax revenue for Year 1, respectively?
 
 - Capital projects fund; \$1,200,000
   > A capital projects fund reports resources for acquiring or building capital assets. Maintaining existing roads is an operating purpose.
@@ -566,7 +566,7 @@ A specific revenue source restricted to a purpose other than debt service or cap
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00796">
 
 Bear City Electric, an enterprise fund of Bear City, bills its customers in the month after it delivers power. During Year 1 it sent bills totaling \$2,800,000, including \$220,000 for power delivered in December of the prior year. Power delivered in December, Year 1, will be billed in January, Year 2, for \$250,000. Customers paid \$2,700,000 during Year 1. What amount should the utility report as charges for services for Year 1?
 
@@ -583,7 +583,7 @@ An enterprise fund uses the economic resources focus and the accrual basis, so i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00797">
 
 Bear City's central warehouse buys supplies in bulk and sells them at cost to the city's police, fire, and parks departments. The city reports the warehouse in an internal service fund. In its government-wide statement of net position, where does Bear City generally report the warehouse's assets and liabilities?
 
@@ -600,9 +600,9 @@ Internal service funds are proprietary funds, but because they mainly serve the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00798">
 
-Grizzly County runs an investment pool for its own funds and for four school districts, which are separate governments outside the county's reporting entity. The pool is held in a trust that meets GASB's criteria for a fiduciary trust. At December 31, Year 1, the pool's net position was \$50,000,000, of which \$18,000,000 belonged to the school districts. In which fund, and in what amount, should Grizzly County report the pool's net position held for the school districts?
+Grizzly County runs an investment pool for its own funds and for four school districts, which are separate governments outside the county's reporting entity. The pool is held in a trust that meets GASB's criteria for a fiduciary trust. At December 31, Year 1, the pool's net position was \$50,000,000, of which \$18,000,000 belonged to the school districts. In which fund and in what amount should Grizzly County report the pool's net position held for the school districts, respectively?
 
 - Custodial fund; \$18,000,000
   > A custodial fund reports resources held for others outside a qualifying trust. The external portion of an investment pool held in a trust has a fund type of its own.
@@ -617,7 +617,7 @@ An investment trust fund reports the external portion of an investment pool that
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00799">
 
 Bear City had the following transactions in Year 1. Which of them should Bear City report as an expense of governmental activities in its government-wide statement of activities?
 

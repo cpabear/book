@@ -6,7 +6,7 @@ uid: isc-data-management
 
 Almost every audit procedure and management decision now starts with a data set: a trial balance exported from the ledger, a list of journal entries pulled with a query, or sales figures combined from three regional systems. If the extraction misses records, or the query filters out the wrong ones, every conclusion built on that data inherits the error. That is why the ISC exam asks CPAs to understand how data is extracted, stored, structured, queried, and combined.
 
-This chapter follows data through its life: how it is extracted, where it is stored, how the data life cycle is controlled, how relational databases are structured, how SQL queries retrieve it, and how data from different sources is integrated. Relational databases and SQL queries each have their own chapter, [Relational Databases](./relational-databases.md) and [SQL Queries](./sql-queries.md), so this chapter gives an overview of each. It finishes with a short note on business process models, which also have their own chapter, [Business Process Models](./business-process-models.md). The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
+This chapter follows data through its life: how it is extracted, where it is stored, how the data life cycle is controlled, how relational databases are structured, how SQL queries retrieve it, and how data from different sources is integrated. Relational databases and SQL queries each have two chapters of their own ([Relational Databases](./relational-databases.md) and [Normalization and Database Review](./normalization-and-database-review.md); [SQL Queries](./sql-queries.md) and [SQL Joins and Query Review](./sql-joins-and-query-review.md)), so this chapter gives an overview of each. It finishes with a short note on business process models, which also have chapters of their own, [Business Process Models](./business-process-models.md) and [Reconciling and Improving Processes](./reconciling-and-improving-processes.md). The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
 
 ---
 
@@ -27,7 +27,7 @@ Extractions also differ in how much they pull each time. A **full extraction** c
 
 However data is extracted, check it before relying on it. Compare the extract's record count and control totals (total debits and credits, say, or a hash total of document numbers) with the same figures produced independently from the source, such as the general ledger's totals for the period, and confirm the parameters the extraction used: the period, the entities, and any filters. An auditor who neither ran the extraction nor watched it run needs this evidence before using the data, because a file can look complete and still be missing a whole batch of records.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00115">
 
 Panda Industries loads its data warehouse each night from a 300-million-row sales table in its ERP system. A full extraction now takes 9 hours, but the nightly window is 3 hours. Most changes to the table update its LastModified timestamp, but a monthly pricing script changes rows directly in the database without updating it. Which extraction approach best meets the window without missing changed rows?
 
@@ -44,7 +44,7 @@ A full extraction copies everything, which is simple and complete but too slow f
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00116">
 
 Bear Co.'s IT staff send the external auditor a spreadsheet of all Year 2 journal entries, produced by a query the auditor did not see run. The file holds 48,210 lines, and every line has an entry number, date, account, and amount. Which procedure gives the auditor the best evidence that the file is complete?
 
@@ -76,7 +76,7 @@ ELT suits large, varied data and analysts who want to try new transformations wi
 
 **Example:** Polar Inc. loads raw ERP and CRM data into its cloud warehouse each night and transforms it there. When the controller asks for a new grouping of revenue, the analysts rerun the transformation on the raw data already loaded instead of extracting a year of data again.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00117">
 
 Bear Co.'s data team extracts raw sales, inventory, and web traffic data each night and loads it unchanged into the company's cloud data warehouse. The team then uses the warehouse's own processing to clean, standardize, and combine the data into reporting tables, and keeps the raw tables so that it can apply new transformations later without extracting again. Which approach is the team using, and which control does it most need, respectively?
 
@@ -118,7 +118,7 @@ graph TD
 
 The key contrast is when structure is imposed. A warehouse applies structure before data is loaded (cleaned, consistent, ready for reliable reporting). A lake stores data first and applies structure only when someone reads it (flexible, but less controlled).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00118">
 
 Polar Inc.'s data science team wants to keep several years of raw web server logs, scanned customer contracts, and call center recordings so that it can explore them later for machine learning, without deciding now how each will be structured. Which storage type fits this need, and when is structure applied to the data, respectively?
 
@@ -135,7 +135,7 @@ The key contrast is when structure is imposed. A warehouse, and the marts built 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00119">
 
 Polar Inc.'s finance team runs its monthly reports against the company's data warehouse, which holds integrated data from the ERP system, the CRM system, and external market feeds. The reports use only general ledger, budget, and cost center data, and they run slowly against the whole warehouse. Which storage option best meets the finance team's need?
 
@@ -168,7 +168,7 @@ That is why analysis is moved off the operational database. A query that scans f
 
 **Example:** Kodiak Corp.'s analysts ran a monthly margin analysis directly against the ERP database, and order entry slowed sharply each time it ran. Loading the data into the warehouse each night lets them run the analysis there without touching the ERP database.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00120">
 
 Grizzly Inc.'s analysts want to study five years of sales by product and region each month, a query that reads about 40 million rows. The ERP system's operational database holds all five years of detail, and the analysts propose to run the query against it during business hours, when 200 clerks are entering orders. What is the main reason to run the query against a data warehouse instead?
 
@@ -210,7 +210,7 @@ In a **snowflake schema**, the dimension tables are themselves normalized into s
 | Query speed | Faster (fewer joins) | Slower (more joins) |
 | Storage and redundancy | More redundancy | Less redundancy, more efficient storage |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00121">
 
 Polar Inc.'s data warehouse has a sales fact table joined directly to four dimension tables: date, customer, store, and product. The product dimension is a single table that repeats the category name and category manager on every product row. Which schema does the warehouse use, and what is its main advantage over the other common warehouse design, respectively?
 
@@ -227,7 +227,7 @@ Both designs are built around a fact table of measurements and dimension tables 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00122">
 
 Polar Inc. is designing a star schema for sales analysis. Each sales line records the date, customer, product, and store, along with the quantity sold and the sale amount. Which of the following belongs in the fact table rather than in a dimension table?
 
@@ -252,7 +252,7 @@ So when a data set comes from a warehouse, check its grain against the question.
 
 **Example:** Kodiak Corp.'s sales data mart keeps one row per product per month, with the quantity and the sales amount. It can report sales by product or by product category, for any month, quarter, or year, but it cannot report sales by customer or by day. Those need the warehouse's sales line table, or a mart built at a finer grain.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00123">
 
 Panda Industries' finance data mart has a sales fact table with one row for each product for each month, holding the quantity sold and the sales amount. The fact table is joined to a product dimension, which includes each product's category and brand, and to a date dimension. Which analysis can the mart support?
 
@@ -287,7 +287,7 @@ Someone has to decide what these controls are and see that they run. That is the
 
 Disposition is the stage most often neglected. Deleting a file usually removes only the pointer to it, so the data can often be recovered until it is overwritten or the media is destroyed. The [Confidentiality and Privacy](../confidentiality-privacy-and-incident-response/confidentiality-and-privacy.md) chapter covers secure destruction methods.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00124">
 
 Grizzly Inc. is setting up data governance for its general ledger data. Under the new policy, one person will be accountable for that data set, including approving who may access it and how long it is kept. Who should fill this role?
 
@@ -304,7 +304,7 @@ Data governance sets the policies, roles, and standards for how data is defined,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00125">
 
 Bear Co. must keep its sales invoices for seven years to meet tax and legal requirements. Invoices more than two years old are no longer used in day-to-day work, so Bear moves them from its production database to lower-cost long-term storage. Which control matters most for these invoices at this stage of the data life cycle?
 
@@ -329,7 +329,7 @@ The second is the **legal hold**. A retention schedule says when each class of d
 
 **Example:** Bear Co.'s schedule destroys purchasing records seven years after a contract ends. A vendor sues Bear over a contract that ended six years ago, so the general counsel places that vendor's records on hold, and they are kept until the case ends, even though the schedule would have destroyed them next year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00126">
 
 Grizzly Inc. must keep its general ledger detail for seven years. To keep its ledger database fast, Grizzly purges each year's journal entry detail from the database two years after the year ends, and it relies on its nightly backups of the database, which are kept for 90 days and then overwritten, to preserve the older detail. In Year 6, Grizzly's auditor asks for the journal entry detail for Year 2. Which statement best describes Grizzly's position?
 
@@ -346,7 +346,7 @@ A backup is a copy of current data for restoring systems after a loss, kept on a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00127">
 
 Polar Inc.'s retention schedule calls for customer contracts to be destroyed seven years after they expire, and a monthly job deletes each contract that has reached that point. In March, a former customer sues Polar over a contract that expired six years and eleven months earlier, and the general counsel issues a legal hold covering that customer's records. In April, the contract reaches its destruction date. What should happen to the contract?
 
@@ -367,9 +367,9 @@ A retention schedule sets when each class of data is destroyed, but a legal hold
 
 ## Relational Database Structure {/* #relational-database-structure */}
 
-A **relational database** stores data in **tables** of records (rows) and fields (columns), linked through **primary and foreign keys**. The blueprint asks you to examine a database's structure to see whether it applies data integrity rules (entity, referential, and domain integrity, enforced by constraints), uses a data dictionary that agrees with the schema and the data, and normalizes its data so that each fact is stored in one place. The [Relational Databases](./relational-databases.md) chapter teaches all three on a sample Bear Co. database, then works through the examination of a purchasing database with six planted problems.
+A **relational database** stores data in **tables** of records (rows) and fields (columns), linked through **primary and foreign keys**. The blueprint asks you to examine a database's structure to see whether it applies data integrity rules (entity, referential, and domain integrity, enforced by constraints), uses a data dictionary that agrees with the schema and the data, and normalizes its data so that each fact is stored in one place. [Relational Databases](./relational-databases.md) teaches the integrity rules and the data dictionary on a sample Bear Co. database, and [Normalization and Database Review](./normalization-and-database-review.md) teaches normalization, then works through the examination of a purchasing database with six planted problems.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00128">
 
 An auditor examining Bear Co.'s sales database finds two different invoices, for different customers and amounts, both numbered 5003 in the Invoices table, where InvoiceID is meant to identify each invoice. Which of the following does this finding show the database is not applying?
 
@@ -392,9 +392,9 @@ The blueprint asks whether a database applies three integrity rules, enforced by
 
 **Structured Query Language (SQL)** is the standard language for working with relational databases, and the usual way data is extracted from them. A query names the columns to return (`SELECT`), the tables to read (`FROM`, with `JOIN` to combine tables), the rows to keep (`WHERE`), how to group and total them (`GROUP BY` and `HAVING`, with aggregate functions such as `SUM` and `COUNT`), and how to sort the result (`ORDER BY`). String functions such as `UPPER` and `TRIM` clean text so values can be compared.
 
-The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has its own chapter, [SQL Queries](./sql-queries.md), which works through a sample database with the results of every query.
+The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has two chapters of its own, [SQL Queries](./sql-queries.md) and [SQL Joins and Query Review](./sql-joins-and-query-review.md), which work through a sample database with the results of every query.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00129">
 
 An auditor wants a list of the vendors that Kodiak Corp. paid more than \$100,000 in total during Year 2. Kodiak's Payments table has one row per payment, with VendorID, PaymentDate, and Amount. The auditor's query keeps the Year 2 payments, groups them by VendorID, and totals Amount for each vendor. In which clause should the condition that a vendor's total exceed \$100,000 appear?
 
@@ -411,7 +411,7 @@ A query names the columns to return (`SELECT`), the tables to read (`FROM`), the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00130">
 
 Bear Co.'s Customers table has a Region field, which is NULL for 40 customers whose region was never recorded. To list every customer outside the East region, an analyst writes `SELECT * FROM Customers WHERE Region <> 'East'`. What happens to the 40 customers with no region?
 
@@ -446,7 +446,7 @@ Integration can be done by **ETL** into a central repository (the most common ap
 
 **Example:** **Panda Industries** wants 2025 gross margin by customer. Its online store system holds \$3,000,000 of 2025 sales and its ERP system holds \$7,000,000 of wholesale sales, for \$10,000,000 in total, which agrees with revenue in the general ledger. The two systems use different customer IDs and date formats, and 40 customers buy through both. The analyst converts the store's dates to the ERP format, builds a mapping table that links each store customer ID to its ERP customer number so that each of the 40 shared customers appears once, and then combines the data with product costs from the ERP system. Before anyone uses the margins, the analyst checks that the combined data set still totals \$10,000,000. If it showed \$9,800,000, the missing \$200,000 (perhaps sales to customers left out of the mapping table and dropped by an inner join) would have to be found first.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00131">
 
 Bear Co. combines sales from its online store system and its ERP system to analyze margin by customer. Both extracts were taken after the books for Year 2 were closed, and the general ledger shows Year 2 sales of \$8,000,000. The analyst converts the store's dates to the ERP format, links each store customer ID to an ERP customer number through a mapping table, and combines the data with inner joins. The combined data set totals \$7,850,000. Which is the most likely cause of the difference?
 
@@ -463,7 +463,7 @@ Integrating data means resolving differences in format, duplicates, quality, tim
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00132">
 
 Panda Industries combines order data from its online store system with sales from its ERP system to analyze Year 2 revenue by product. Both extracts were taken after Year 2 was closed. The general ledger shows Year 2 revenue of \$5,000,000: \$4,000,000 from online orders and \$1,000,000 from wholesale. In the store system, each order's total is the amount the customer paid, including the 6% sales tax Panda collects on online orders; the ERP records sales net of tax. The combined data set totals \$5,240,000. Which integration challenge most likely explains the difference?
 
@@ -497,7 +497,7 @@ Two pairs are easy to confuse. Validity is not accuracy: a value can pass every 
 
 Integration tends to expose these problems, because combining sources puts their differences side by side. Profiling each source before combining it, by counting blank fields, duplicate records, and values that break format rules, shows which dimensions need work before the combined data is used.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00133">
 
 Bear Co.'s ERP system checks every customer credit limit as it is entered: the limit must be a whole-dollar amount from \$1,000 to \$100,000. The credit manager approves a limit of \$8,000 for a new customer, and a clerk keys it as \$80,000, which the system accepts. Which data quality dimension has failed?
 
@@ -514,7 +514,7 @@ Validity asks whether a value fits its required format, type, and range; accurac
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00134">
 
 While combining Panda Industries' CRM and ERP data for a customer profitability analysis, the analyst profiles both sources. She finds that 85 customers marked "active" in the CRM system are marked "closed" in the ERP system. Each of the 85 has a valid customer number and a status in both systems, and none appears more than once in either. Which data quality dimension does this finding concern, and what should the analyst do, respectively?
 
@@ -535,9 +535,9 @@ Consistency asks whether the same data agrees across systems and records. A cust
 
 ## Business Process Models {/* #business-process-models */}
 
-A **business process model** is a diagram of the steps, decisions, documents, data, and people in a process. The blueprint names three notations: flowcharts, which show the sequence of steps and decisions; data flow diagrams (DFDs), which show how data moves among sources, processes, and data stores; and diagrams in Business Process Model and Notation (BPMN), which show the work of each role in its own lane. It asks you to investigate a model for improvements, such as redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. The [Business Process Models](./business-process-models.md) chapter explains each notation, gives a checklist for reading a model, and works a purchase-to-pay case from the documented process through a walkthrough to an improved design.
+A **business process model** is a diagram of the steps, decisions, documents, data, and people in a process. The blueprint names three notations: flowcharts, which show the sequence of steps and decisions; data flow diagrams (DFDs), which show how data moves among sources, processes, and data stores; and diagrams in Business Process Model and Notation (BPMN), which show the work of each role in its own lane. It asks you to investigate a model for improvements, such as redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. [Business Process Models](./business-process-models.md) explains each notation and gives a checklist for reading a model, and [Reconciling and Improving Processes](./reconciling-and-improving-processes.md) works a purchase-to-pay case from the documented process through a walkthrough to an improved design.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00135">
 
 Panda Industries' flowchart of purchasing shows requisitions from all 12 departments flowing to one purchasing manager, who approves each one before a buyer may issue a purchase order. Requisitions now wait an average of six days for approval, and urgent orders are often placed by phone outside the system. Which improvement best addresses the problem the model shows?
 
@@ -564,20 +564,20 @@ Investigating a model means asking of each step whether it adds value, whether i
 | Storage types | Warehouses hold structured, integrated data; lakes hold raw data; marts are departmental subsets |
 | Schemas | Star schemas are denormalized and fast; snowflake schemas are normalized and use less storage |
 | Data life cycle | Creation, storage, use, archival, and disposition, each with its own controls, set through data governance and assigned to data owners |
-| Relational databases | Entity, referential, and domain integrity; a data dictionary; normalization to 3NF; see [Relational Databases](./relational-databases.md) |
-| SQL | Read queries for relevance and completeness; see [SQL Queries](./sql-queries.md) |
+| Relational databases | Entity, referential, and domain integrity; a data dictionary; normalization to 3NF; see [Relational Databases](./relational-databases.md) and [Normalization and Database Review](./normalization-and-database-review.md) |
+| SQL | Read queries for relevance and completeness; see [SQL Queries](./sql-queries.md) and [SQL Joins and Query Review](./sql-joins-and-query-review.md) |
 | Data integration | Resolve format, duplicate, quality, timing, and meaning differences, then reconcile to sources |
-| Business process models | Flowcharts, DFDs, and BPMN diagrams; look for redundancy, missing controls, and bottlenecks; see [Business Process Models](./business-process-models.md) |
+| Business process models | Flowcharts, DFDs, and BPMN diagrams; look for redundancy, missing controls, and bottlenecks; see [Business Process Models](./business-process-models.md) and [Reconciling and Improving Processes](./reconciling-and-improving-processes.md) |
 
 ---
 
 ## Practice Questions {/* #practice-questions */}
 
-1. **Bear Co.** loads its data warehouse nightly from its ERP system through an ETL process. The finance team finds the same customer listed twice under slightly different names ("Bear Co." and "Bear Company"). At which ETL step should this be fixed?
+1. {/* #PRB-ISC-00014 */} **Bear Co.** loads its data warehouse nightly from its ERP system through an ETL process. The finance team finds the same customer listed twice under slightly different names ("Bear Co." and "Bear Company"). At which ETL step should this be fixed?
 
-2. **Polar Inc.** extracts journal entries from its ERP system each night, pulling only the entries whose LastModified timestamp is later than the previous run. A batch of corrections was made by a script that did not update LastModified. What happens to those corrections, and what check would catch the problem?
+2. {/* #PRB-ISC-00015 */} **Polar Inc.** extracts journal entries from its ERP system each night, pulling only the entries whose LastModified timestamp is later than the previous run. A batch of corrections was made by a script that did not update LastModified. What happens to those corrections, and what check would catch the problem?
 
-3. **Bear Co.** is considering a data lake alongside its data warehouse. What is the main difference between the two, and when is each more appropriate?
+3. {/* #PRB-ISC-00016 */} **Bear Co.** is considering a data lake alongside its data warehouse. What is the main difference between the two, and when is each more appropriate?
 
 :::tip[Answers]
 
@@ -595,7 +595,7 @@ Investigating a model means asking of each step whether it adds value, whether i
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00136">
 
 Polar Inc. uses a cloud expense management application run by its vendor. The vendor does not let customers reach the application's database directly, but it publishes an interface through which a customer's programs can request records. Polar wants each day's expense transactions loaded into its data warehouse automatically every night, with no one logging in. Which extraction method fits?
 
@@ -612,7 +612,7 @@ Extraction methods differ in how they reach the data. Query-based extraction and
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00137">
 
 Panda Industries' finance team proposes to prepare its monthly revenue report directly from the company's data lake, where raw sales files from three systems are stored in their original formats as they arrive. What is the main concern with this proposal?
 
@@ -629,7 +629,7 @@ A data lake stores raw data in its native format and applies structure only when
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00138">
 
 Polar Inc.'s data warehouse uses a snowflake schema. The sales fact table holds a product_id, a date_id, a customer_id, and a store_id for each sales line, along with its amount. The product dimension holds each product's category_id, which links to a separate category table that holds the category name. An analyst writes a SQL query to total the sales amount by category name. How many joins does the query need?
 
@@ -646,7 +646,7 @@ A snowflake schema normalizes dimensions into sub-tables, so the category name i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00139">
 
 Bear Co.'s retention schedule calls for customer files to be destroyed after seven years. When files reach that age, an administrator selects them on the file server and deletes them, and a log records each deletion and its date. Six months later, a consultant recovers several of the deleted files from the server's disk with a free utility. Which disposition control was missing?
 
@@ -663,7 +663,7 @@ Disposition, the last stage of the data life cycle, needs secure deletion or des
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00140">
 
 Kodiak Corp.'s ERP database links each row of its Invoices table to a customer through CustomerID, a foreign key to the Customers table. An auditor finds that a user deleted a customer record while 14 open invoices for that customer remained, leaving those invoices pointing to a customer that no longer exists. Which integrity rule did the database fail to enforce?
 
@@ -680,7 +680,7 @@ Referential integrity requires every foreign key value to match an existing reco
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00141">
 
 Bear Co.'s analyst is matching vendor names from a newly acquired subsidiary's system to Bear's vendor master. The subsidiary stores names in capital letters, some with a leading space, such as `' POLAR INC.'`, while Bear stores `'Polar Inc.'`. An exact comparison finds no match for most vendors. Which of the following would make the names comparable?
 
@@ -697,7 +697,7 @@ String functions clean text so that values can be compared. `TRIM` removes leadi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00142">
 
 Grizzly Inc. combines each day's orders from its CRM system with shipments from its ERP system to report orders not yet shipped. The CRM extract runs at 6 p.m. and the ERP extract at midnight. Each day, orders entered between 6 p.m. and midnight that ship the same evening appear as shipments with no matching order. Which integration challenge is this, and how should Grizzly fix it, respectively?
 
@@ -714,7 +714,7 @@ Sources updated or extracted at different times do not agree at a given moment. 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-ISC-00143">
 
 Panda Industries' flowchart of order entry shows a sales clerk keying each customer order into the CRM system and then keying the same order into the ERP system, which handles shipping and billing. About 3% of orders differ between the two systems. Which improvement best addresses the problem the model shows?
 

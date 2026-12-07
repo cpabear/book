@@ -24,7 +24,7 @@ Second, **management must acknowledge and understand its responsibilities**:
 
 Management also agrees to provide written representations at the end of the audit confirming these responsibilities. If a precondition is missing, the auditor should not accept the engagement unless law or regulation requires it. Likewise, if management imposes a limitation on the scope of the work so severe that the auditor expects to disclaim an opinion, the auditor should decline.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00099">
 
 The owner-manager of Kodiak Partners, a nonissuer, asks Honeycomb & Hollow LLP to audit Kodiak's Year 1 financial statements, prepared under U.S. GAAP, which its bank has asked to see. He will sign an engagement letter but refuses to acknowledge responsibility for internal control, saying that controls are "what we pay the auditors for." No law or regulation requires Kodiak to be audited. What should the firm do?
 
@@ -41,7 +41,7 @@ Before accepting an audit, the auditor establishes two preconditions: an accepta
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00100">
 
 Grizzly Industries, a nonissuer, asks Honeycomb & Hollow LLP to audit its Year 2 financial statements, prepared under U.S. GAAP, because its lender requires audited statements. Management will acknowledge all of its responsibilities, but it says the firm will not be allowed to observe the physical inventory count or to confirm receivables. Inventory and receivables make up 70% of total assets, and the firm concludes that the limitation would lead it to disclaim an opinion. No law or regulation requires the audit. What should the firm do?
 
@@ -68,7 +68,7 @@ For general purpose financial statements, the frameworks established by recogniz
 
 **Example:** Kodiak Partners prepares its financial statements on the basis it uses to file its federal income tax return. The statements go only to its partners and its bank, which accepts tax-basis statements. The tax basis is a special purpose framework that suits that purpose and those users, so the framework precondition can be met, and the audit follows AU-C 800 as well as the rest of GAAS.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00101">
 
 Grizzly Industries, a privately held manufacturer, asks Honeycomb & Hollow LLP to audit the financial statements it gives its owners and its bank. Grizzly's management will acknowledge all of its responsibilities. In deciding whether the financial reporting framework is acceptable, which of the following frameworks would the firm be **least likely** to accept for Grizzly's statements?
 
@@ -118,7 +118,7 @@ The **successor** initiates the communication, and the **client** must give perm
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00102">
 
 Grizzly Industries, a nonissuer, is changing auditors and asks Honeycomb & Hollow LLP to audit its Year 2 financial statements. When Honeycomb asks Grizzly's management to authorize the predecessor auditor to respond fully to its inquiries, management agrees only on the condition that the predecessor not discuss its communications to the board about a suspected fraud. What should Honeycomb do?
 
@@ -135,7 +135,7 @@ The successor initiates communication with the predecessor before accepting the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00103">
 
 Panda Industries, a nonissuer, has asked Honeycomb & Hollow LLP to replace its current auditor for the Year 3 audit. Panda has authorized the predecessor auditor to respond fully to Honeycomb's inquiries, and Honeycomb has confirmed that it has the staff and expertise to perform the audit. Which of the following must Honeycomb do before accepting the engagement?
 
@@ -162,7 +162,7 @@ What the successor learns may change the nature, timing, and extent of its own p
 
 **Example:** After accepting the audit of Panda Industries, Honeycomb & Hollow LLP asks Panda to authorize the predecessor to allow a review of its prior-year workpapers. The predecessor asks Panda to sign a consent and acknowledgment letter and asks Honeycomb to sign a letter on the use of the workpapers, then lets Honeycomb review its analyses of inventory, fixed assets, and contingencies. Honeycomb uses what it learns to plan less testing of the opening fixed asset balances than it otherwise would, and its report says nothing about the predecessor's work.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00104">
 
 After accepting the audit of Polar Inc., a nonissuer, Honeycomb & Hollow LLP asks to review the predecessor auditor's documentation of the prior-year audit, and Polar authorizes the predecessor to allow the review. The predecessor agrees, but before granting access it asks Polar to sign a consent and acknowledgment letter and asks Honeycomb for a letter on how it will use the documentation. It also says it will decide which workpapers may be copied. How should Honeycomb view these conditions?
 
@@ -179,7 +179,7 @@ After accepting an engagement, the successor may ask the client to authorize the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00105">
 
 In its first audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP reviewed the predecessor auditor's documentation of Bear's property and equipment and found the predecessor's work thorough. As a result, Honeycomb planned less testing of the opening property balances than it otherwise would have. Which of the following statements about Honeycomb's use of the predecessor's work is accurate?
 
@@ -217,7 +217,7 @@ Letters commonly include other terms as well, such as fees and billing, the timi
 
 **Example:** Bear Co.'s engagement letter states that the firm will audit the financial statements in accordance with GAAS to express an opinion, that management is responsible for the financial statements and internal control under U.S. GAAP, and that an audit has inherent limitations. It also describes the expected report, sets out the fee schedule and fieldwork dates, and is signed by the engagement partner and Bear Co.'s CFO.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00106">
 
 Honeycomb & Hollow LLP's draft engagement letter for the audit of Polar Inc., a nonissuer, states the objective and scope of the audit, the auditor's responsibilities under GAAS, management's responsibilities, that the financial statements are prepared under U.S. GAAP, and the expected form and content of the auditor's report, with a statement that the report may differ from that expected. It also sets out the fee schedule and fieldwork dates. Which of the following must the firm add before sending the letter?
 
@@ -249,7 +249,7 @@ For a continuing client, the auditor does not have to issue a new engagement let
 
 Issuer audits work differently. Under AS 1301, the auditor establishes the terms of the engagement with the **audit committee**, records them in an engagement letter, and provides the letter to the audit committee **every year**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00107">
 
 Honeycomb & Hollow LLP has audited Bear Co., an issuer, and Grizzly Industries, a nonissuer, for several years. During the current year, neither company changed its management, those charged with governance, ownership, business, or financial reporting framework, and both understand the terms of their audits. Must the firm provide an engagement letter for the current-year audit of Bear and of Grizzly, respectively?
 
@@ -266,7 +266,7 @@ For a recurring nonissuer audit, AU-C 210 does not require a new engagement lett
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00108">
 
 Honeycomb & Hollow LLP has audited Kodiak Partners, a nonissuer, for six years under its original engagement letter. Kodiak's management has always understood the objective and scope of the audit. Which of the following events during the current year would most likely lead the firm to issue a revised engagement letter?
 
@@ -298,7 +298,7 @@ If the auditor agrees to a justified change, the auditor and management agree on
 
 **Example:** Partway through the audit of Polar Inc., the auditor finds significant problems with revenue recognition. Soon afterward, the CFO asks to convert the audit into a compilation. Because the request appears designed to keep the auditor from investigating further, there is no reasonable justification. The auditor refuses the change, discusses the matter with those charged with governance, and considers withdrawing from the engagement.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00109">
 
 During its audit of the Year 2 financial statements of Grizzly Industries, a nonissuer, Honeycomb & Hollow LLP receives a request from Grizzly's management to change the engagement to a review. Which of the following circumstances would most likely give the firm a reasonable justification for agreeing to the change?
 
@@ -315,7 +315,7 @@ An auditor agrees to change an audit to a lower level of service only with reaso
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00110">
 
 Midway through its audit of the Year 2 financial statements of Panda Industries, a nonissuer, Honeycomb & Hollow LLP learns that Panda's bank, the only outside user of the statements, will now accept reviewed statements. Panda asks to change the engagement to a review, and the firm agrees that the change is reasonably justified. Before the request, the firm had confirmed receivables and observed the inventory count and found no problems. How should the firm's review report treat the audit work?
 
@@ -340,7 +340,7 @@ The change itself is judged the same way as any other: the auditor needs reasona
 
 **Example:** Midway through the audit of Grizzly Industries, Grizzly's only lender decides that it no longer needs audited statements and asks instead for a report on specified procedures applied to receivables and inventory. Grizzly asks to change the engagement, and the firm agrees that the change is justified. The firm had already confirmed receivables, and confirmation is one of the procedures the lender wants. The agreed-upon procedures report lists the confirmation procedure and its findings along with the other procedures, without mentioning that the work began as an audit.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00111">
 
 Partway through its audit of Panda Industries, a nonissuer, Honeycomb & Hollow LLP agrees, with reasonable justification, to change the engagement to an agreed-upon procedures engagement on Panda's receivables, which is all that Panda's lender now requires. Before the change, the firm had confirmed receivables, and the procedures agreed for the new engagement include confirming receivables. How should the agreed-upon procedures report treat the confirmation work?
 
@@ -374,7 +374,7 @@ When an auditor agrees to a justified change in the engagement, the report is th
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00112">
 
 Honeycomb & Hollow LLP is drafting the engagement letter for its first audit of Kodiak Partners, a nonissuer. Kodiak prepares its financial statements under U.S. GAAP. In the section describing management's responsibilities, which of the following must the letter include, because management's acknowledgment of it is also a precondition for the audit?
 
@@ -391,7 +391,7 @@ Before accepting an audit, the auditor establishes that the framework is accepta
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00113">
 
 Polar Inc., a nonissuer, has just acquired a captive insurance subsidiary, and it asks Honeycomb & Hollow LLP to audit its consolidated financial statements, prepared under U.S. GAAP. Polar's management has a good reputation and will acknowledge all of its responsibilities, and the firm is independent of Polar. No one at Honeycomb has audited insurance reserves, and the firm cannot add people or specialists with that expertise before fieldwork must begin. Which consideration most directly bears on whether the firm should accept the engagement?
 
@@ -408,7 +408,7 @@ Meeting the preconditions is necessary but not sufficient. The firm also conside
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00114">
 
 Honeycomb & Hollow LLP is considering an engagement to audit Bear Co., a nonissuer, and Bear authorizes its predecessor auditor to respond fully to Honeycomb's inquiries. The predecessor, which is in a lawsuit with Bear over unpaid fees, answers some of the inquiries and states that its response is limited because of the litigation. What should Honeycomb do?
 
@@ -425,7 +425,7 @@ The successor asks management to authorize the predecessor to respond fully, the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00115">
 
 Honeycomb & Hollow LLP has audited Grizzly Industries, a nonissuer, for several years under its original engagement letter. During the current year, Grizzly's board replaces its CEO and CFO, and the firm sends a revised engagement letter for the current-year audit. The new CFO refuses to acknowledge management's responsibility for internal control relevant to the financial statements. No law or regulation requires Grizzly to be audited. What should the firm do?
 
@@ -442,7 +442,7 @@ For a recurring audit, the auditor assesses each year whether the terms need rev
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00116">
 
 During its audit of Ursa Security, a nonissuer, Honeycomb & Hollow LLP finds evidence that Ursa recorded fictitious sales near year-end. Soon afterward, Ursa's CFO asks the firm to change the engagement to a compilation. The firm concludes that there is no reasonable justification for the change, and Ursa's management will not allow the audit to continue. What should the firm do?
 

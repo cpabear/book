@@ -22,7 +22,7 @@ Two further chapters address presentation (Chapter 7) and notes to financial sta
 
 Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself (ASU 2024-02), which underlines that they guide standard setting rather than govern individual transactions. When no Codification topic addresses a transaction, an entity first looks for guidance on similar transactions within authoritative GAAP, and only then considers nonauthoritative sources such as the Concepts Statements, widely followed industry practice, and textbooks (ASC 105-10-05-2). Even then, a Concepts Statement helps the entity reason; it does not become GAAP. The Concepts Statements are still testable: the FAR blueprint lists the FASB Concepts Statements among its references.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00013">
 
 Grizzly Inc. enters into a transaction that no topic in the FASB Accounting Standards Codification addresses, and the Codification has no guidance on similar transactions. Grizzly's controller turns to the FASB's Concepts Statements for help. Which of the following statements about the Concepts Statements is correct?
 
@@ -51,7 +51,7 @@ The key word is **decision-usefulness**, and the key audience is **capital provi
 
 Consider Polar Co., which is deciding whether to extend a \$500,000 line of credit to Panda Industries. Polar will look at whether Panda has enough assets to cover its existing obligations, whether its revenue trends suggest it can repay, and whether its operating cash flow is positive and stable. That is exactly the kind of decision the framework is designed to support.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00014">
 
 Under the FASB's conceptual framework, which of the following is a primary user of Panda Industries' general purpose financial statements?
 
@@ -80,7 +80,7 @@ Third, the reports rest to a large extent on **estimates, judgments, and models*
 
 For example, Panda Industries reports total stockholders' equity of \$4,000,000 at a date when the market value of its shares is \$10,000,000. Panda's statements can be entirely correct. The \$6,000,000 difference reflects investors' own estimates of Panda's value, which the statements help them make but were never meant to report.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00015">
 
 Polar Co.'s December 31, Year 2, balance sheet reports total stockholders' equity of \$3,000,000. On that date, the market value of Polar's outstanding common stock is \$8,000,000. Polar's auditor has issued an unmodified opinion on the statements. Under the FASB's conceptual framework, which of the following best explains the difference between the two amounts?
 
@@ -127,9 +127,9 @@ Information is **relevant** if it can make a difference in a user's decision. It
 
 **Materiality** is discussed alongside relevance, because both turn on what makes a difference to a decision maker, but the two can be distinguished: relevance is about what type of information is useful, while materiality is entity specific. Under Chapter 3 as amended in 2018, an omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced by including or correcting it. Because materiality depends on the entity's own circumstances, there is no universal dollar threshold: an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00016">
 
-Under the FASB's current conceptual framework (Concepts Statement No. 8, Chapter 3), which of the following statements about materiality is correct?
+Under the FASB's current conceptual framework, which of the following statements about materiality is correct?
 
 - It is an enhancing qualitative characteristic, like comparability.
   > The enhancing characteristics are comparability, verifiability, timeliness, and understandability. Materiality is discussed with relevance, a fundamental characteristic.
@@ -150,7 +150,7 @@ Information **faithfully represents** an economic phenomenon when it is **comple
 
 "Faithful representation" replaced the older term "reliability" when Chapter 3 was issued in 2010. Expect the newer term on the exam.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00017">
 
 Kodiak Corp.'s management can choose among several acceptable estimates of its warranty liability. Each year it picks whichever estimate lets the company meet the earnings target in its executive bonus plan, and it describes the amount accurately in the notes as an estimate. Under the FASB's conceptual framework, which quality of useful financial information does this practice most directly impair?
 
@@ -175,7 +175,7 @@ That does not make every GAAP rule symmetrical. Some standards treat gains and l
 
 For example, suppose Grizzly Inc.'s best estimate of its warranty obligation at year-end is \$100,000. If its controller records \$150,000 "to be safe," this year's income is understated by \$50,000, and a later year's income will be overstated by the same amount when the excess turns out not to be needed. Neutral reporting records the best estimate.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00018">
 
 Bear Co.'s chief financial officer says that, whenever two estimates of an amount are equally well supported, the FASB's conceptual framework requires Bear to report the one that produces lower assets and lower net income. Bear's controller disagrees. Which of the following statements is consistent with the current framework?
 
@@ -201,7 +201,7 @@ The current framework does not include conservatism or prudence as a qualitative
 | **Timeliness** | Information is available to decision makers before it loses its capacity to influence decisions |
 | **Understandability** | Information is classified, characterized, and presented clearly and concisely |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00019">
 
 Grizzly Inc. estimates its liability for cleaning up a contaminated site at \$2,000,000, using an engineering model. Its auditor's specialist and an outside engineering firm, working independently from the same site data, each arrive at an estimate within 2% of Grizzly's. Under the FASB's conceptual framework, which qualitative characteristic do these results most directly demonstrate?
 
@@ -228,7 +228,7 @@ Because consistency serves comparability, GAAP does not let an entity switch met
 
 For example, Polar Co. has costed its inventory under first-in, first-out (FIFO) every year since it began operations, so its own statements are consistent from year to year. Grizzly Inc., a competitor, uses the weighted-average method for similar inventory. A reader comparing the two companies' cost of goods sold has to allow for that difference, which is why each discloses its inventory method in its accounting policies note.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00020">
 
 Panda Industries has depreciated its delivery vehicles on the straight-line method since it was formed, and it discloses that policy each year. Kodiak Corp., a competitor of similar size, depreciates similar vehicles on the double-declining-balance method. Under the FASB's conceptual framework, which of the following statements is correct?
 
@@ -265,9 +265,9 @@ The framework defines **ten elements**, the building blocks of every financial s
 
 These definitions replaced the SFAC No. 6 versions, which described assets and liabilities as "probable" future economic benefits and sacrifices. You may still see the older wording in some study materials.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00021">
 
-Under the FASB's current conceptual framework (Concepts Statement No. 8, Chapter 4), which of the following is the definition of an asset?
+Under the FASB's current conceptual framework, which of the following is the definition of an asset?
 
 - Probable future economic benefits obtained or controlled as a result of past events
   > This is the older SFAC No. 6 wording, which Chapter 4 replaced. The current definition drops the word "probable."
@@ -295,7 +295,7 @@ The obligation does not have to be due immediately, and its amount can be an est
 | A Year 2 advertising budget of \$200,000 approved by the board | No: Bear can cancel or change the budget |
 | Losses expected from operating a store in Year 2 | No: future operating losses are not a present obligation |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00022">
 
 Polar Co. has the following items at December 31, Year 2:
 
@@ -310,13 +310,13 @@ Polar Co. has the following items at December 31, Year 2:
 What total amount should Polar report as liabilities for these items in its December 31, Year 2, balance sheet?
 
 - \$16,000
-  > This leaves out the customer's advance. Polar has not yet performed the services, so it owes the customer either the services or a refund, which is unearned revenue, a liability.
+  > This leaves out the customer's advance, counting only \$6,000 + \$10,000. Polar has not yet performed the services, so it owes the customer either the services or a refund, which is unearned revenue, a liability.
 - [o] \$34,000
   > The accrued interest, the customer's advance, and the declared dividend are each a present obligation to transfer an economic benefit: \$6,000 + \$18,000 + \$10,000.
 - \$64,000
-  > This includes the expected store losses. Future operating losses are not an obligation that exists at the balance sheet date, so they are never accrued.
+  > This includes the expected store losses: \$34,000 + \$30,000. Future operating losses are not an obligation that exists at the balance sheet date, so they are never accrued.
 - \$74,000
-  > This includes the approved roof repairs. No work has been done and Polar can still cancel the plan, so it has no present obligation.
+  > This includes the approved roof repairs: \$34,000 + \$40,000. No work has been done and Polar can still cancel the plan, so it has no present obligation.
 
 A liability is a present obligation of an entity to transfer an economic benefit. The accrued interest (\$6,000), the customer's advance (\$18,000), and the declared dividend (\$10,000) are all obligations that exist at December 31, Year 2, for a total of \$34,000. The approved roof repairs and the expected store losses are future spending that Polar can still avoid, so neither is a liability yet.
 
@@ -333,7 +333,7 @@ A liability is a present obligation of an entity to transfer an economic benefit
 
 Chapter 4 dropped two phrases from the SFAC No. 6 definitions: "ongoing major or central operations" for revenues and expenses, and "peripheral or incidental" for gains and losses. Gains and losses are now defined by what they are not. The older phrases still appear in many study materials, and the Codification's definition of revenue in ASC 606 still refers to an entity's ongoing major or central operations, so the familiar distinction holds. The difference between revenue and a gain is the nature of the activity, not the effect on net assets. For Bear Co., a retailer, selling merchandise produces **revenue**, while selling a delivery truck at a profit produces a **gain**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00023">
 
 Panda Industries manufactures and sells kitchen appliances, and it also installs and repairs the appliances it sells. Which of the following should Panda report as a gain rather than as revenue?
 
@@ -360,16 +360,16 @@ The difference between revenue and a gain is the nature of the activity, not its
 
 Together these elements account for every change in equity. Equity changes either through transactions with owners (investments by owners and distributions to owners, such as dividends and purchases of treasury stock) or through comprehensive income, so comprehensive income can be found as the change in equity with the owner transactions taken out.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00024">
 
 Kodiak Corp.'s total stockholders' equity was \$800,000 at January 1, Year 2, and \$950,000 at December 31, Year 2. During Year 2, Kodiak issued common stock for \$120,000 in cash, purchased treasury stock for \$30,000, and declared cash dividends of \$40,000, of which \$10,000 was unpaid at year-end. Kodiak's net income for Year 2 was \$85,000. What was Kodiak's comprehensive income for Year 2?
 
 - \$70,000
-  > This does not add back the treasury stock purchase. Paying cash to owners to buy back their shares is a distribution to owners, which reduced equity without being a loss.
+  > This does not add back the treasury stock purchase: \$150,000 - \$120,000 + \$40,000. Paying cash to owners to buy back their shares is a distribution to owners, which reduced equity without being a loss.
 - \$85,000
   > This is net income alone. Comprehensive income also includes other comprehensive income, which here is the \$15,000 of nonowner changes in equity beyond net income.
 - \$90,000
-  > This adds back only the \$30,000 of dividends paid. Equity falls when a dividend is declared, so all \$40,000 declared is a distribution to owners.
+  > This adds back only the \$30,000 of dividends paid: \$150,000 - \$120,000 + \$30,000 + \$30,000. Equity falls when a dividend is declared, so all \$40,000 declared is a distribution to owners.
 - [o] \$100,000
   > The \$150,000 increase in equity, less the \$120,000 invested by owners, plus the \$70,000 distributed to owners through treasury stock (\$30,000) and dividends (\$40,000).
 
@@ -395,9 +395,9 @@ The older SFAC No. 5 list had four criteria, with relevance as a separate one. C
 
 **Derecognition** is the reverse: removing an asset, liability, or equity item from the statements. It occurs when an item no longer meets any one of the three recognition criteria. For example, a receivable that has been collected no longer meets the definition of an asset.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00025">
 
-Under the FASB's current conceptual framework (Concepts Statement No. 8, Chapter 5), which of the following is one of the criteria an item must meet to be recognized in the financial statements?
+Under the FASB's current conceptual framework, which of the following is one of the criteria an item must meet to be recognized in the financial statements?
 
 - It is relevant to the decisions of investors and creditors
   > Relevance was a separate criterion in the older SFAC No. 5 list of four. Chapter 5 drops it as a separate test, because an item that meets the three current criteria is already relevant.
@@ -444,7 +444,7 @@ In the Codification, these systems appear as specific **measurement attributes**
 
 Fair value measurement (ASC 820) is covered in its own chapter. In brief, it ranks inputs in a three-level hierarchy: Level 1 (quoted prices in active markets for identical items), Level 2 (other observable inputs), and Level 3 (unobservable inputs). Level 3 requires the most judgment.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00026">
 
 At December 31, Year 2, Bear Co. holds the following assets:
 
@@ -457,13 +457,13 @@ At December 31, Year 2, Bear Co. holds the following assets:
 What total amount should Bear report for these three assets in its December 31, Year 2, balance sheet?
 
 - \$138,000
-  > This carries inventory at replacement cost. Replacement cost was "market" under the lower of cost or market rule, which now applies only to last-in, first-out (LIFO) and the retail inventory method; FIFO inventory uses net realizable value.
+  > This carries inventory at replacement cost: \$44,000 + \$34,000 + \$60,000. Replacement cost was "market" under the lower of cost or market rule, which now applies only to last-in, first-out (LIFO) and the retail inventory method; FIFO inventory uses net realizable value.
 - [o] \$140,000
   > Inventory at net realizable value (\$46,000), the equity securities at fair value (\$34,000), and the equipment at cost less accumulated depreciation (\$60,000).
 - \$144,000
-  > This carries inventory at its \$50,000 cost. Net realizable value is below cost, so the inventory is written down to \$46,000.
+  > This carries inventory at its \$50,000 cost: \$50,000 + \$34,000 + \$60,000. Net realizable value is below cost, so the inventory is written down to \$46,000.
 - \$150,000
-  > This carries the equipment at its appraised value. Equipment stays at historical cost less accumulated depreciation, an entry price system, and is not written up when its value rises.
+  > This carries the equipment at its appraised value: \$46,000 + \$34,000 + \$70,000. Equipment stays at historical cost less accumulated depreciation, an entry price system, and is not written up when its value rises.
 
 Each asset uses its own measurement attribute: FIFO inventory at the lower of cost and net realizable value, \$46,000; equity securities with readily determinable fair values at fair value, \$34,000 (an exit price system); and equipment at depreciated historical cost, \$100,000 - \$40,000 = \$60,000. The total is \$140,000.
 
@@ -483,7 +483,7 @@ Four assumptions underlie financial reporting under GAAP.
 
 **Periodicity.** The life of a business can be divided into artificial time periods (months, quarters, years). This assumption makes interim and annual reporting possible.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00027">
 
 At December 31, Year 1, Panda Industries' management identifies conditions that raise substantial doubt about Panda's ability to continue as a going concern. Management plans to sell a division and refinance its debt. The plans are probable of being effectively implemented and, once implemented, will alleviate the substantial doubt. What should Panda disclose in its Year 1 financial statements?
 
@@ -500,7 +500,7 @@ Under ASC 205-40, management evaluates whether conditions raise substantial doub
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00028">
 
 Bear Co. reports a warehouse it bought many years ago at its original cost of \$400,000 less accumulated depreciation, although general price levels have more than doubled since the purchase. Which assumption underlying financial reporting explains why Bear makes no adjustment for the change in the dollar's purchasing power?
 
@@ -527,7 +527,7 @@ Management's plans count only if two things are both probable: that the plans wi
 
 Substantial doubt does not change the basis of accounting. The statements are still prepared on the going concern basis; only when liquidation becomes imminent does an entity switch to the liquidation basis of accounting.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00029">
 
 Polar Co., which files quarterly and annual reports with the SEC, issues its financial statements for the year ended December 31, Year 1, on March 10, Year 2. Polar's next quarterly reporting period ends on March 31, Year 2. In evaluating whether there is substantial doubt about Polar's ability to continue as a going concern, through what date must management consider whether Polar can meet its obligations as they become due?
 
@@ -544,7 +544,7 @@ Under ASC 205-40, substantial doubt exists when it is probable that the entity w
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00030">
 
 At December 31, Year 2, conditions raise substantial doubt about Kodiak Corp.'s ability to continue as a going concern: \$4,000,000 of debt matures in Year 3, and Kodiak does not expect to have the cash to repay it. Management plans to raise \$5,000,000 by issuing new shares. When the statements are issued, Kodiak's board has not approved the offering, and no investor has committed to buy the shares. What should the notes to Kodiak's Year 2 financial statements include?
 
@@ -571,7 +571,7 @@ It can also be wider than one legal entity. A parent and the subsidiaries it con
 
 For example, Logan owns Brown Bear Landscaping, a sole proprietorship. During Year 1 the business earned \$250,000 of revenue and incurred \$140,000 of business expenses. It also paid \$12,000 of rent on Logan's apartment. The business reports net income of \$110,000, and the \$12,000 is a withdrawal that reduces Logan's capital.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00031">
 
 Logan owns Brown Bear Landscaping, a sole proprietorship. His capital account was \$80,000 at January 1, Year 2. During Year 2, the business had the following:
 
@@ -586,30 +586,30 @@ Logan owns Brown Bear Landscaping, a sole proprietorship. His capital account wa
 What amount should Brown Bear Landscaping report as net income for Year 2?
 
 - \$116,000
-  > This treats the apartment rent and the cash withdrawn as business expenses. Both are withdrawals by the owner, which reduce his capital but not net income.
+  > This treats the apartment rent and the cash withdrawn as business expenses: \$165,000 - \$9,000 - \$40,000. Both are withdrawals by the owner, which reduce his capital but not net income.
 - \$156,000
-  > This deducts the apartment rent. The rent is Logan's personal cost, so paying it from the business account is a withdrawal, not a business expense.
+  > This deducts the apartment rent: \$165,000 - \$9,000. The rent is Logan's personal cost, so paying it from the business account is a withdrawal, not a business expense.
 - [o] \$165,000
   > Revenue of \$300,000 less business expenses of \$135,000. Logan's personal costs, withdrawals, and contributed truck are transactions with the owner.
 - \$185,000
-  > This counts the truck as income. An asset the owner contributes is an investment by the owner, which increases his capital but is neither revenue nor a gain.
+  > This counts the truck as income: \$165,000 + \$20,000. An asset the owner contributes is an investment by the owner, which increases his capital but is neither revenue nor a gain.
 
 Under the economic entity assumption, the business is accounted for separately from Logan, even though a sole proprietorship is not a separate legal entity. Net income is revenue less business expenses: \$300,000 - \$135,000 = \$165,000. The apartment rent and the cash withdrawn (\$49,000 in total) are withdrawals that reduce Logan's capital, and the truck is an investment by the owner that increases it. The \$80,000 opening capital balance does not affect net income.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00032">
 
 Panda Industries owns 100% of the voting stock of Polar Co. During Year 2, Panda lent Polar \$200,000 at 6% interest, and the loan is still outstanding at December 31, Year 2. On that date, Panda's separate balance sheet reports notes receivable of \$500,000, which includes the \$200,000 note from Polar. Polar's separate balance sheet reports notes receivable of \$150,000, all from outside parties, and a \$200,000 note payable to Panda. What amount should Panda report as notes receivable in its December 31, Year 2, consolidated balance sheet?
 
 - \$300,000
-  > This reports only Panda's notes from outside parties. Consolidated statements combine the parent with its subsidiary, so Polar's \$150,000 of notes from outside parties are included too.
+  > This reports only Panda's notes from outside parties: \$500,000 - \$200,000. Consolidated statements combine the parent with its subsidiary, so Polar's \$150,000 of notes from outside parties are included too.
 - [o] \$450,000
   > The two companies' notes receivable, \$500,000 + \$150,000, less the \$200,000 note that one member of the group owes another.
 - \$500,000
   > This is Panda's separate balance. It still includes the \$200,000 note from Polar and leaves out Polar's own notes from outside parties.
 - \$650,000
-  > This adds the two balances without eliminating the intercompany note. A single economic entity cannot have a receivable from itself.
+  > This adds the two balances without eliminating the intercompany note: \$500,000 + \$150,000. A single economic entity cannot have a receivable from itself.
 
 Consolidated statements present Panda and Polar as one economic entity, although they are separate legal entities. The \$200,000 intercompany note is eliminated against Polar's note payable: \$500,000 + \$150,000 - \$200,000 = \$450,000. The 6% interest rate does not affect the answer; the interest income and expense on the loan are eliminated as well.
 
@@ -654,7 +654,7 @@ Dr. Unearned Revenue[l]        10
     Cr. Service Revenue[r]         10
 ```
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00033">
 
 On October 1, Year 1, Cub Entertainment sold 600 annual streaming subscriptions at \$120 each and collected the cash. Each subscription runs for 12 months from October 1, and Cub provides the service evenly over that period. Cub spent \$9,000 on the marketing campaign that sold the subscriptions. What amounts should Cub report as subscription revenue for Year 1 and as unearned revenue at December 31, Year 1, respectively?
 
@@ -681,7 +681,7 @@ Expenses are recognized in the **same period** as the revenues they help generat
 | **Systematic and rational allocation** | The cost benefits multiple periods | Depreciation of equipment over its useful life |
 | **Immediate recognition** | The cost has no future benefit or cannot be reasonably allocated | Advertising expense, CEO salary |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00034">
 
 Under the expense recognition (matching) principle, which of the following costs should Bear Co. recognize as expense through systematic and rational allocation?
 
@@ -737,7 +737,7 @@ When an exam question describes an unfamiliar item, walk through the framework i
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00035">
 
 Polar Co. keeps its books on the cash basis. During Year 2, it paid \$250,000 in cash for operating expenses and collected \$410,000 from customers. Its records show the following balances:
 
@@ -749,19 +749,19 @@ Polar Co. keeps its books on the cash basis. During Year 2, it paid \$250,000 in
 What amount should Polar report as operating expenses for Year 2 under the accrual basis?
 
 - \$240,000
-  > This subtracts the \$4,000 increase in accrued expenses. Costs incurred in Year 2 but not yet paid are Year 2 expenses, so an increase in accrued expenses is added to cash paid.
+  > This subtracts the \$4,000 increase in accrued expenses: \$250,000 - \$6,000 - \$4,000. Costs incurred in Year 2 but not yet paid are Year 2 expenses, so an increase in accrued expenses is added to cash paid.
 - [o] \$248,000
   > Cash paid of \$250,000, less the \$6,000 increase in prepaid expenses (cash paid for later periods), plus the \$4,000 increase in accrued expenses (Year 2 costs not yet paid).
 - \$252,000
-  > This reverses both adjustments: it adds the increase in prepaid expenses and subtracts the increase in accrued expenses.
+  > This reverses both adjustments: it adds the increase in prepaid expenses and subtracts the increase in accrued expenses, \$250,000 + \$6,000 - \$4,000. Prepayments still unused at year-end are assets, and costs incurred but unpaid are expenses.
 - \$260,000
-  > This adds the \$6,000 increase in prepaid expenses. Cash spent on prepayments that are still unused at year-end is an asset, not a Year 2 expense, so the increase is subtracted.
+  > This adds the \$6,000 increase in prepaid expenses: \$250,000 + \$6,000 + \$4,000. Cash spent on prepayments that are still unused at year-end is an asset, not a Year 2 expense, so the increase is subtracted.
 
 Accrual-basis expense is cash paid, adjusted for the changes in the related prepaid and accrued balances: \$250,000 - (\$18,000 - \$12,000) + (\$9,000 - \$5,000) = \$248,000. The \$410,000 collected from customers relates to revenue, not expenses, and is not used.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00036">
 
 Kodiak Partners keeps its books on the cash basis. During Year 2, it collected \$500,000 from customers and paid \$300,000 for operating expenses. Its records show the following balances:
 
@@ -775,11 +775,11 @@ What amount should Kodiak report as revenue for Year 2 under the accrual basis?
 - [o] \$473,000
   > Cash collected of \$500,000, less the \$15,000 decrease in receivables (cash for revenue earned in Year 1) and the \$12,000 increase in unearned revenue (cash for services not yet performed).
 - \$497,000
-  > This adds the \$12,000 increase in unearned revenue. Cash collected for services Kodiak has not yet performed is a liability, not revenue, so the increase is subtracted.
+  > This adds the \$12,000 increase in unearned revenue: \$500,000 - \$15,000 + \$12,000. Cash collected for services Kodiak has not yet performed is a liability, not revenue, so the increase is subtracted.
 - \$503,000
-  > This adds the \$15,000 decrease in receivables. Part of the cash collected in Year 2 paid for revenue earned in Year 1, so a decrease in receivables is subtracted.
+  > This adds the \$15,000 decrease in receivables: \$500,000 + \$15,000 - \$12,000. Part of the cash collected in Year 2 paid for revenue earned in Year 1, so a decrease in receivables is subtracted.
 - \$527,000
-  > This reverses both adjustments, adding the decrease in receivables and the increase in unearned revenue.
+  > This reverses both adjustments, adding the decrease in receivables and the increase in unearned revenue: \$500,000 + \$15,000 + \$12,000. Both changes mean some of the Year 2 cash was not Year 2 revenue, so both are subtracted.
 
 Accrual-basis revenue is cash collected plus the increase in accounts receivable plus the decrease in unearned revenue. Here receivables fell by \$15,000 and unearned revenue rose by \$12,000, so both adjustments are subtracted: \$500,000 - \$15,000 - \$12,000 = \$473,000. The \$300,000 paid for operating expenses relates to expenses, not revenue.
 
@@ -806,7 +806,7 @@ Accrual-basis revenue is cash collected plus the increase in accounts receivable
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00037">
 
 Grizzly Inc. reported Year 2 sales of \$5,000,000, up from \$4,000,000 in Year 1. Before Year 2 began, analysts had forecast Grizzly's Year 2 sales at \$4,800,000. The analysts now compare the reported figure with their forecast and use it to project Grizzly's Year 3 sales. Under the FASB's conceptual framework, which of the following describes the reported Year 2 sales figure?
 
@@ -823,7 +823,7 @@ Information is relevant if it can make a difference in users' decisions, through
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00038">
 
 Bear Co. has a written policy of expensing any piece of equipment that costs less than \$1,000 when it is bought, even though most such items last several years. During Year 2, these purchases totaled \$12,000. Bear's Year 2 pretax income was \$4,000,000, and its total assets were \$30,000,000. Which concept best justifies the policy?
 
@@ -840,7 +840,7 @@ Under the matching principle, an item that benefits several years would normally
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00039">
 
 Kodiak Corp. is a defendant in a lawsuit in a new area of law. At December 31, Year 2, Kodiak's attorneys conclude that Kodiak will probably have to pay damages, but no one can reasonably estimate the amount, even as a range. The lawsuit is material to Kodiak. How should Kodiak report the lawsuit in its Year 2 financial statements?
 
@@ -857,7 +857,7 @@ An item is recognized only when it meets the definition of an element, is measur
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00040">
 
 During Year 2, Polar Co. had the following:
 
@@ -871,19 +871,19 @@ During Year 2, Polar Co. had the following:
 By what amount do these items increase Polar's Year 2 pretax income?
 
 - \$3,000
-  > This leaves the equity securities at cost. They are measured under an exit price system, remeasured to fair value at each reporting date, with the \$10,000 increase in net income.
+  > This leaves the equity securities at cost: -\$4,000 + \$7,000. They are measured under an exit price system, remeasured to fair value at each reporting date, with the \$10,000 increase in net income.
 - [o] \$13,000
   > The \$10,000 increase in the securities' fair value, less the \$4,000 inventory write-down, plus the \$7,000 gain on the truck.
 - \$17,000
-  > This leaves out the inventory write-down. An asset should not be reported above what it can recover, so FIFO inventory is written down to net realizable value, and the \$4,000 reduces income.
+  > This leaves out the inventory write-down: \$10,000 + \$7,000. An asset should not be reported above what it can recover, so FIFO inventory is written down to net realizable value, and the \$4,000 reduces income.
 - \$33,000
-  > This writes the land up to its appraised value. Land stays at historical cost, an entry price system, so the \$20,000 increase is not recognized.
+  > This writes the land up to its appraised value: \$13,000 + \$20,000. Land stays at historical cost, an entry price system, so the \$20,000 increase is not recognized.
 
 Each item follows its own measurement attribute. Equity securities with readily determinable fair values are remeasured to fair value, with the change in net income: +\$10,000. FIFO inventory is written down to net realizable value: -\$4,000. The truck sale is a gain, reported net: \$22,000 - \$15,000 = +\$7,000. The land stays at cost, so its appraisal is ignored. The net increase is \$10,000 - \$4,000 + \$7,000 = \$13,000.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00041">
 
 On January 1, Year 2, Grizzly Inc. sold land with a carrying amount of \$70,000 to Kodiak Corp. in exchange for a \$100,000 noninterest-bearing note due on December 31, Year 3. Neither the land nor the note has a readily determinable fair value, and the market rate of interest for a note of this kind is 10%. Present value factors at 10% are:
 
@@ -899,15 +899,15 @@ What amount, if any, should Grizzly report as a gain on the sale of the land in 
 - [o] \$12,645
   > The note is measured at the present value of its single payment, \$100,000 × 0.826446 = \$82,645 (rounded), and the gain is the excess over the land's \$70,000 carrying amount.
 - \$20,909
-  > This discounts the note for one period. The \$100,000 is due two years after the sale, so the two-period factor applies.
+  > This discounts the note for one period: \$100,000 × 0.909091 = \$90,909, less \$70,000. The \$100,000 is due two years after the sale, so the two-period factor applies.
 - \$30,000
-  > This measures the note at its face amount. A noninterest-bearing note due in two years is worth less than its face; the difference is interest Grizzly will earn over the two years.
+  > This measures the note at its face amount: \$100,000 - \$70,000. A noninterest-bearing note due in two years is worth less than its face; the difference is interest Grizzly will earn over the two years.
 
 When no price is observable for the land or the note, the note is measured at the present value of its future cash flow at the market rate: \$100,000 × 0.826446 = \$82,645 (rounded). The gain is that amount less the land's carrying amount: \$82,645 - \$70,000 = \$12,645. The remaining \$17,355 of the face amount is interest income, earned over Year 2 and Year 3 as the discount is amortized. The annuity factors do not apply, because the note has one payment.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00042">
 
 Grizzly Inc. issues quarterly financial statements. On October 1, Year 2, it paid \$12,000 for a one-year insurance policy, and it reported \$3,000 of insurance expense in its statements for the quarter ended December 31, Year 2. Which underlying assumption creates the need to divide the premium among reporting periods?
 
@@ -924,7 +924,7 @@ The periodicity assumption divides an entity's life into artificial time periods
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00043">
 
 Panda Industries had the following costs in Year 2:
 
@@ -939,17 +939,17 @@ What total amount of expense should Panda recognize for these costs in Year 2?
 - [o] \$22,000
   > Nine months of rent (\$9,000), six months of depreciation (\$5,000), and the trade show booth (\$8,000).
 - \$25,000
-  > This charges a full year of rent, \$12,000. The lease started on April 1, so only nine months, \$9,000, belong to Year 2.
+  > This charges a full year of rent, \$12,000 + \$5,000 + \$8,000. The lease started on April 1, so only nine months, \$9,000, belong to Year 2.
 - \$27,000
-  > This takes a full year of depreciation, \$10,000. The equipment was bought on July 1, so Year 2 has six months, \$5,000.
+  > This takes a full year of depreciation, \$9,000 + \$10,000 + \$8,000. The equipment was bought on July 1, so Year 2 has six months, \$5,000.
 - \$49,000
-  > This expenses all \$36,000 of rent when it is paid. Rent paid for later periods is a prepaid asset, allocated to the months it covers.
+  > This expenses all \$36,000 of rent when it is paid: \$36,000 + \$5,000 + \$8,000. Rent paid for later periods is a prepaid asset, allocated to the months it covers.
 
 Costs that benefit several periods are allocated in a systematic and rational way: rent of \$36,000 × 9/36 = \$9,000, and depreciation of \$50,000 / 5 × 6/12 = \$5,000. The trade show booth has no benefit beyond the September show, so its \$8,000 is expensed immediately. Total expense is \$9,000 + \$5,000 + \$8,000 = \$22,000.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00044">
 
 Sloth Security keeps its books on the cash basis. During Year 2, it collected \$420,000 from customers, paid \$290,000 for operating expenses, and paid \$50,000 of dividends. Its records show the following balances:
 
@@ -964,11 +964,11 @@ What amount should Sloth report as net income for Year 2 under the accrual basis
 - \$130,000
   > This is cash-basis income, \$420,000 - \$290,000. The accrual basis adjusts both revenue and expenses for the changes in the related balances.
 - \$137,000
-  > This leaves out the \$6,000 decrease in unearned revenue. Cash collected in Year 1 for services performed in Year 2 is Year 2 revenue.
+  > This leaves out the \$6,000 decrease in unearned revenue: (\$420,000 + \$15,000) - \$298,000. Cash collected in Year 1 for services performed in Year 2 is Year 2 revenue.
 - [o] \$143,000
   > Accrual revenue of \$441,000 (\$420,000 + \$15,000 + \$6,000) less accrual expenses of \$298,000 (\$290,000 + \$8,000).
 - \$159,000
-  > This subtracts the \$8,000 increase in accrued expenses. Costs incurred in Year 2 but not yet paid are Year 2 expenses, so the increase is added to cash paid.
+  > This subtracts the \$8,000 increase in accrued expenses: \$441,000 - (\$290,000 - \$8,000). Costs incurred in Year 2 but not yet paid are Year 2 expenses, so the increase is added to cash paid.
 
 Accrual revenue is cash collected plus the increase in accounts receivable plus the decrease in unearned revenue: \$420,000 + \$15,000 + \$6,000 = \$441,000. Accrual expense is cash paid plus the increase in accrued expenses: \$290,000 + \$8,000 = \$298,000. Net income is \$441,000 - \$298,000 = \$143,000. The \$50,000 of dividends is a distribution to owners, not an expense.
 

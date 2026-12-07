@@ -26,7 +26,7 @@ Courts also describe contracts by their legal effect. A **valid** contract is fu
 
 Finally, contracts are described by how far performance has gone. An **executory** contract still has performance owed by at least one party. An **executed** contract has been fully performed by both parties.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00119">
 
 Grizzly Inc. makes each of the following agreements. Which of them is voidable?
 
@@ -62,7 +62,7 @@ An offer ends in any of these ways:
 - **Lapse** of the time stated in the offer, or of a reasonable time if none is stated
 - **Death or incapacity** of either party, or destruction of the subject matter, before acceptance
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00120">
 
 On March 1, Polar Co. sends Kodiak Inc. a signed letter offering to sell it a parcel of land for \$300,000 and promising to keep the offer open until March 31. Kodiak gives nothing in return for that promise. On March 10, Polar phones Kodiak and revokes the offer. On March 15, Kodiak mails Polar a signed acceptance. Which of the following is correct?
 
@@ -87,7 +87,7 @@ Under the **mailbox rule**, an acceptance sent by an authorized means is effecti
 
 > **Example:** On May 1, Grizzly Inc. mails an acceptance of Panda Industries' offer. On May 2, before the letter arrives, Panda phones to revoke the offer. A contract was formed on May 1, because the acceptance took effect when it was mailed and the revocation came too late.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00121">
 
 On June 1, Polar Co. mailed Kodiak Inc. an offer to provide consulting services for \$50,000. On June 5, Polar mailed a letter revoking the offer. On June 6, Kodiak, which had not yet received the revocation, mailed an acceptance. The revocation reached Kodiak on June 7, and the acceptance reached Polar on June 9. Which of the following is correct?
 
@@ -113,7 +113,7 @@ This is a contract for services, so the common law applies. An acceptance sent b
 
 A promise can be enforced without consideration under **promissory estoppel**, when the promisor should expect the promisee to rely on it, the promisee does rely on it to their detriment, and injustice can be avoided only by enforcing it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00122">
 
 Polar Co. hires Cub Construction to build a warehouse for \$500,000 under a signed contract. Halfway through the job, with no unforeseen difficulties, Cub tells Polar it will walk off the job unless Polar agrees to pay \$40,000 more. Needing the warehouse on time, Polar signs a written agreement to pay \$540,000. Cub finishes the warehouse, and Polar pays \$500,000. What amount of the \$40,000 increase, if any, can Cub recover from Polar?
 
@@ -140,7 +140,7 @@ An **unliquidated** debt is one whose existence or amount is disputed honestly a
 
 > **Example:** Panda Industries owes Grizzly Inc. \$8,000 for consulting work, and Panda agrees the work was done well. On the due date, Grizzly accepts \$6,000 "in full payment." Grizzly may still recover \$2,000. If Panda had honestly claimed that the work was defective and the parties had settled the dispute for \$6,000, Grizzly could recover nothing more.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00123">
 
 Bear Co. owes Polar Co. \$12,000 for repair services, due June 1. In each situation below, Polar agrees in writing to accept something less than \$12,000 in full satisfaction of the debt, and Bear delivers it. In which situation may Polar still recover the remaining balance from Bear?
 
@@ -161,7 +161,7 @@ A creditor's promise to accept less than a liquidated debt is unenforceable unle
 
 **Minors** may disaffirm (cancel) most contracts until shortly after they reach the age of majority; the contract is voidable at the minor's option. Minors remain liable for the reasonable value of **necessaries**, such as food and shelter, that they actually receive. That value may be less than the contract price, and a minor who disaffirms owes nothing for necessaries not yet furnished. People who are **mentally incompetent** or **intoxicated** when they contract may also be able to avoid the contract. A contract whose purpose is **illegal** is void.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00124">
 
 Sam, age 17, lives on his own with no support from his parents. He signs a 12-month lease with Polar Co. for an apartment at \$1,200 a month; similar apartments rent for \$1,000 a month. After living there for 3 months without paying any rent, Sam disaffirms the lease and moves out. What amount, if any, can Polar recover from Sam?
 
@@ -188,7 +188,7 @@ A **covenant not to compete** restrains trade, so courts enforce it only if it i
 
 > **Example:** Kodiak Inc. hires a sales manager for its northern sales territory, and she promises not to sell competing products in that territory for one year after she leaves. The promise protects Kodiak's customer relationships and is limited in time and area, so most courts would enforce it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00125">
 
 State law requires building contractors to pass an exam on the building code and to post a bond before contracting, to protect the public from unsafe work. Cub Construction, which has never obtained the license, builds an addition to Polar Co.'s office for \$80,000. The work meets the building code, and its reasonable value is \$75,000. Polar refuses to pay anything. Which of the following is correct?
 
@@ -205,7 +205,7 @@ Whether an unlicensed party can enforce a contract depends on the purpose of the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00126">
 
 Grizzly Inc. buys Cub Bakery, a bakery in a small town, including its goodwill, for \$600,000. As part of the sale, Cub's owner promises not to open a bakery within 5 miles of the town for 3 years. Separately, Grizzly pays Dee, who owns a competing bakery across town and is selling nothing to Grizzly, \$20,000 for her promise never to open a bakery in the county again. Are the promise by Cub's owner and the promise by Dee, respectively, enforceable?
 
@@ -238,7 +238,7 @@ Even when an offer was accepted, a party may be able to avoid the contract if th
 | **Duress** | Agreement obtained by an improper threat | Voidable (void if physical force is used) |
 | **Undue influence** | Unfair persuasion by someone in a position of trust or dominance | Voidable |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00127">
 
 Bear Co. asks four roofing contractors for bids to replace its warehouse roof. Three bids come in at \$410,000, \$425,000, and \$440,000. Cub Roofing, which transposed two digits when adding up its costs, bids \$141,000. Bear immediately accepts Cub's bid in writing. Before starting work, Cub discovers its error and tells Bear it will not do the job at that price. Which of the following is correct?
 
@@ -274,7 +274,7 @@ The one-year rule applies only if performance within one year is **impossible** 
 
 > **Example:** Grizzly Partners hires an employee "for life." The contract need not be in writing, because the employee could die within a year, which would complete performance.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00128">
 
 Panda Industries makes four oral agreements. Which of them is unenforceable under the Statute of Frauds?
 
@@ -301,7 +301,7 @@ Even when a contract falls within the Statute of Frauds, courts enforce it witho
 
 > **Example:** Kodiak Inc. needs steel from Cub Steel to finish a large project, but Cub's own supplier has stopped shipping to Cub until Cub pays a \$50,000 overdue bill. To keep the steel coming, Kodiak's president orally promises the supplier that Kodiak will pay the bill if Cub does not. The promise mainly serves Kodiak's own interest, so it is enforceable without a writing.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00129">
 
 Polar Co. orally agrees to sell a vacant lot to Bear Co. for \$200,000. Polar later refuses to go through with the sale and points out that nothing was put in writing. Which of the following facts would most likely let Bear enforce the oral agreement?
 
@@ -318,7 +318,7 @@ A contract to sell land falls within the Statute of Frauds, so an oral agreement
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00130">
 
 Bear Co. has prepaid Cub Mills \$80,000 for custom fabric that Cub is weaving for it. Cub's yarn supplier, Kodiak Inc., stops shipping to Cub until Cub pays a \$30,000 overdue bill. To protect its prepayment and get its fabric on time, Bear's president orally promises Kodiak that Bear will pay the bill if Cub does not. Kodiak resumes shipping, and Cub never pays the bill. Can Kodiak enforce Bear's promise?
 
@@ -348,7 +348,7 @@ When the parties sign a writing intended as their **final and complete agreement
 
 The rule does not apply to agreements made **after** the writing, so a later modification can always be proved.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00131">
 
 Bear Co. and Cub Construction sign a written contract for Cub to build a garage for \$200,000. The contract states that it is the parties' complete and final agreement. In a later dispute with Cub, Bear offers each of the following as evidence. Which of them does the parol evidence rule bar?
 
@@ -382,7 +382,7 @@ When the parties sign a writing intended as their final and complete agreement, 
 
 An **assignment** transfers contract **rights** to a third party. Most rights can be assigned, unless the contract prohibits it, the assignment would materially change the other party's duties or risk, or the rights are personal in nature. A **delegation** transfers contract **duties**. Duties requiring personal skill cannot be delegated, and the delegating party stays liable if the delegate fails to perform, unless all parties agree to a **novation** that substitutes the new party and releases the original one.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00132">
 
 Polar Co. hires Cub Painting to paint the interior of its office building for \$20,000. The contract says nothing about assignment or delegation. Cub, which has too much work, delegates the job to Grizzly Painters, an equally qualified firm, and tells Polar, which lets Grizzly's crew do the work without objecting. Grizzly's work is defective, and fixing it will cost \$5,000. Which of the following is correct?
 
@@ -407,7 +407,7 @@ The assignee also takes the right subject to the obligor's defenses. The obligor
 
 > **Example:** Cub Painting assigns to Polar Bank its right to the \$20,000 that Bear Co. owes for a paint job. Before hearing from the bank, Bear pays Cub. Bear owes the bank nothing, and the bank must collect from Cub. Had the bank notified Bear first, Bear's payment to Cub would not have counted, and Bear would still owe the bank \$20,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00133">
 
 Grizzly Inc. owes Panda Industries \$40,000 for consulting services. On March 1, Panda assigns its right to payment to Kodiak Bank for \$36,000. Grizzly pays Panda \$15,000 on March 5. Kodiak notifies Grizzly of the assignment on March 10, and Grizzly, by oversight, pays Panda the remaining \$25,000 on March 20. What amounts may Kodiak recover from Grizzly and from Panda, respectively?
 
@@ -436,7 +436,7 @@ Under common law, a party who has **substantially performed** in good faith has 
 
 An **anticipatory repudiation**, a clear statement before performance is due that a party will not perform, lets the other party treat the contract as breached and sue immediately.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00134">
 
 Bear Co. hires Cub Construction to build an office building for \$400,000 and makes \$300,000 of progress payments during construction. Cub finishes on time, but through an honest oversight it installs a slightly lower grade of carpet than the contract specifies. Replacing the carpet would cost \$12,000. Cub's own cost to build the building was \$350,000. Bear refuses to pay anything more. What amount can Cub recover from Bear?
 
@@ -468,7 +468,7 @@ Under common law, a party that has substantially performed in good faith has met
 
 The agreement in an accord and satisfaction does not discharge the original obligation by itself. The **accord** (the promise to accept a substitute performance) only suspends the original obligation, and the **satisfaction** (carrying out that performance) discharges it. If the debtor fails to perform the accord, the creditor may sue on either the original obligation or the accord. A **novation** or other substituted contract is different: the new agreement itself replaces the old obligation at once.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00135">
 
 Polar Co. owes Kodiak Inc. \$10,000 for consulting services, and the debt is due and undisputed. The two agree that Kodiak will accept Polar's used delivery van, worth \$8,000, in full satisfaction of the debt, with delivery by May 1. Polar never delivers the van. Which of the following is correct?
 
@@ -507,7 +507,7 @@ In remedy questions, check two limits before computing damages: was the loss **f
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00136">
 
 Panda Industries hires Cub Roofing to replace the roof of its warehouse for \$60,000. Before starting, Cub repudiates the contract. Panda promptly gets bids of \$68,000 and \$75,000 from equally qualified roofers and, for no particular reason, hires the \$75,000 roofer. Because the roof was finished later than Cub had promised, a tenant's move-in was delayed and Panda lost \$10,000 of rent. When the contract was made, Cub did not know, and had no reason to know, about the tenant. What amount of damages can Panda recover from Cub?
 
@@ -547,7 +547,7 @@ Compensatory damages put Panda where it would have been if Cub had performed, wh
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00137">
 
 Polar Co. writes to Cub Painting: "We will pay you \$6,000 if you repaint our warehouse by June 30. We want the finished job, not a promise." On June 10, Cub buys paint and starts work. On June 15, with half the warehouse painted, Cub receives a letter from Polar revoking the offer. Which of the following is correct?
 
@@ -564,7 +564,7 @@ Polar's offer asks for an act, the finished painting, rather than a promise, so 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00138">
 
 On May 1, Kodiak Inc. offers by letter to provide snow removal for Bear Co.'s parking lots next winter for \$18,000. On May 4, Bear replies, "We accept, provided the price is \$16,000." Kodiak does not respond. On May 8, Bear mails a letter saying, "We accept your May 1 offer at \$18,000." Kodiak, which has since signed up another customer, refuses to perform. Which of the following is correct?
 
@@ -581,7 +581,7 @@ Snow removal is a service, so the common law applies. Under the mirror image rul
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00139">
 
 Bear Co. buys an office building from Polar Co. for \$900,000. During negotiations, Polar's president tells Bear that the roof was replaced five years ago. He honestly believes it, based on a roofer's invoice in Polar's files that Polar had no reason to doubt, but the invoice was for a different building, and the roof is 20 years old. Replacing it will cost \$60,000. Bear relied on the statement. Which of the following remedies is available to Bear?
 
@@ -598,7 +598,7 @@ A misstatement of a material fact made without knowledge that it is false is an 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00140">
 
 Grizzly Inc. and Panda Industries orally agree that Grizzly will buy Panda's warehouse for \$750,000. Grizzly's president then signs and sends Panda a letter confirming the parties, the property, and the price. Panda signs nothing. Before closing, warehouse prices rise, and Panda refuses to sell. Which of the following is correct?
 
@@ -615,7 +615,7 @@ A contract to buy land falls within the Statute of Frauds, so it is unenforceabl
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00141">
 
 Cub Construction contracts to renovate Polar Co.'s warehouse for \$300,000, with work to begin in 30 days. Neither party causes any of the events below. Which of them would most likely discharge Cub's duty to perform?
 
@@ -632,7 +632,7 @@ Impossibility discharges a contract when performance becomes objectively impossi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00142">
 
 Bear Co. hires Cub Construction to build a store by October 1 for \$500,000. The contract says Cub will pay Bear \$10,000 for each day of delay, although when the contract was signed both parties expected Bear's losses from any delay to be about \$1,000 a day. Cub finishes 10 days late. Bear proves that the delay cost it \$12,000 in lost profits and extra rent. What amount can Bear recover from Cub?
 

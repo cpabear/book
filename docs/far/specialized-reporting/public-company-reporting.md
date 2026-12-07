@@ -26,7 +26,7 @@ A **smaller reporting company (SRC)** has public float below \$250 million, or a
 
 Two SEC proposals from May 2026 would change this picture. One would collapse the filer categories into two (large accelerated filers, with a \$2 billion public float threshold, and non-accelerated filers), and the other would let companies file a semiannual report on a new Form 10-S instead of quarterly 10-Qs. As of late 2026 neither has been adopted, and proposals are not tested, so learn the current rules in this chapter.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00818">
 
 Kodiak Corp. has filed annual reports with the SEC for several years. On the last business day of its second fiscal quarter of Year 2, the market value of its common stock held by nonaffiliates was \$500 million, and its officers and directors held shares worth another \$300 million. Kodiak's annual revenue for Year 1 was \$80 million. What is Kodiak's filer category for its Year 2 Form 10-K, and must that 10-K include an auditor's attestation report on internal control over financial reporting, respectively?
 
@@ -47,7 +47,7 @@ Public float is measured on the last business day of the second fiscal quarter a
 
 ## Form 10-K (Annual Report) {/* #form-10-k-annual-report */}
 
-The **Form 10-K** is the annual report filed with the SEC. It gives a complete picture of the company for the fiscal year, including its business and risk factors, its audited financial statements, and management's report on internal control over financial reporting (ICFR). Management's ICFR report is required of all filers (a newly public company is exempt in its first 10-K). The auditor's attestation on ICFR is required only for accelerated and large accelerated filers, and emerging growth companies are exempt. The 10-K also includes a cybersecurity section describing the company's processes for managing cybersecurity risk and the roles of the board and management in overseeing it.
+The **Form 10-K** is the annual report filed with the SEC. It gives a complete picture of the company for the fiscal year, including its business and risk factors, its audited financial statements, and management's report on internal control over financial reporting (ICFR). Management's ICFR report is required of all filers (a newly public company is exempt in its first 10-K). The auditor's attestation on ICFR is required only for accelerated and large accelerated filers, and emerging growth companies are exempt. The 10-K also includes a cybersecurity section describing the company's processes for managing cybersecurity risk and the roles of the board and management in overseeing it. The Sample Financial Statements chapter shows [condensed statements](../financial-statement-presentation/sample-financial-statements.md#real-companies-statements) from four companies' recent 10-Ks.
 
 FAR focuses on three items in **Part II** of the 10-K:
 
@@ -67,7 +67,7 @@ The SEC eliminated the former requirement for a five-year table of selected fina
 
 Larger filers have the **shortest** deadlines, on the theory that they have the most resources to prepare their filings.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00819">
 
 Cub Entertainment has been an SEC registrant for five years. It is a non-accelerated filer and qualifies as a smaller reporting company. Which of the following may Cub omit from its annual report on Form 10-K?
 
@@ -84,7 +84,7 @@ Smaller reporting companies get scaled disclosures. Of the items FAR focuses on,
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00820">
 
 Grizzly Inc. is a large accelerated filer that does not qualify as a smaller reporting company. Its fiscal year ends December 31, Year 3. What is the deadline for its Year 3 Form 10-K, and for how many years must the 10-K present audited income statements, respectively?
 
@@ -127,7 +127,7 @@ The interim statements in Item 1 follow ASC 270, which treats each quarter as an
 
 Coming change: ASU 2025-11, eligible for testing January 1, 2028, gives a complete list of the disclosures required in interim financial statements and adds a principle that interim reports disclose events since the last annual period that have a material effect on the entity.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00821">
 
 Polar Co. is an accelerated filer with a December 31 fiscal year-end. What is the deadline for filing its Form 10-Q for the quarter ended March 31, Year 2, and what involvement by its independent auditor do the quarter's financial statements require, respectively?
 
@@ -144,7 +144,7 @@ Large accelerated and accelerated filers file each 10-Q within 40 days after the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00822">
 
 Polar Co. reported pretax income of \$400,000 for the first quarter of Year 2 and \$600,000 for the second quarter. At the end of the first quarter, it estimated its effective income tax rate for Year 2 at 30%. At the end of the second quarter, it revised the estimate to 25%. What amount should Polar report as income tax expense in its Form 10-Q for the second quarter of Year 2?
 
@@ -175,7 +175,7 @@ A balance sheet at the end of the same quarter of the preceding year is added on
 
 Polar Co.'s 10-Q for the quarter ended September 30, Year 2, therefore includes balance sheets at September 30, Year 2, and December 31, Year 1; income statements for the three and nine months ended September 30, Year 2 and Year 1; and statements of cash flows for the nine months ended September 30, Year 2 and Year 1. In the first-quarter 10-Q, the quarter and the year to date are the same period.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00823">
 
 Grizzly Inc. is an accelerated filer with a December 31 fiscal year-end, and its business is not seasonal. Which balance sheets must Item 1 of its Form 10-Q for the quarter ended June 30, Year 3, present?
 
@@ -202,7 +202,7 @@ ASC 270 has two inventory rules that keep a quarter from showing a loss or a pro
 
 Kodiak Corp. writes inventory down \$40,000 at March 31 for a decline it does not expect to reverse. By June 30, the inventory's value has risen \$55,000. The first quarter reports a \$40,000 loss and the second quarter a \$40,000 gain, which restores the inventory to cost; the other \$15,000 of increase is not recognized.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00824">
 
 Bear Co. reports quarterly on Form 10-Q and has a December 31 fiscal year-end. At March 31, Year 2, the net realizable value of one line of its inventory had fallen \$60,000 below cost, and Bear did not expect the decline to reverse by year-end. By June 30, Year 2, prices had improved, and the net realizable value of the same inventory, all still on hand, had risen \$75,000, to \$15,000 above its original cost. What loss should Bear report on this inventory in its first-quarter income statement, and what gain in its second-quarter income statement, respectively?
 
@@ -219,7 +219,7 @@ Under ASC 270, an inventory loss from a decline in value is recognized in the in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00825">
 
 Panda Industries uses the LIFO method and reports quarterly on Form 10-Q. During the first quarter of Year 2, it sold 10,000 units from a LIFO base layer that cost \$20 per unit. The units' current cost at March 31 was \$30 per unit, and Panda expects to replace them before December 31, Year 2, at \$32 per unit. What amount should Panda include in its first-quarter cost of goods sold for these 10,000 units?
 
@@ -254,7 +254,7 @@ The **Form 8-K** reports **material events** that occur between periodic filings
 
 Because the 8-K is event-driven, it does not contain a regular set of financial statements. The main exception is a significant business acquisition, which requires the acquired business's financial statements and pro forma financial information (these may be filed later by amendment).
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00826">
 
 On April 20, Year 2, Polar Co.'s information technology staff discovered a ransomware attack on its systems. Polar's management investigated without unreasonable delay and concluded on May 6, Year 2, that the incident was material. Polar's fiscal quarter ends June 30. When must Polar report the incident on Form 8-K?
 
@@ -271,7 +271,7 @@ Item 1.05 of Form 8-K requires a company to disclose a material cybersecurity in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00827">
 
 Kodiak Corp. is an SEC registrant. Which of the following events requires Kodiak to file a Form 8-K?
 
@@ -301,7 +301,7 @@ EPS is governed by **ASC 260**, *Earnings Per Share*. Public entities report EPS
 
 With a complex capital structure, basic and diluted EPS are presented with **equal prominence**. Basic EPS measures performance using the shares actually outstanding. Diluted EPS shows what EPS would have been if every dilutive security had become common stock.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00828">
 
 Panda Industries is a public company. Its capital structure consists of common stock, nonconvertible preferred stock, and stock options whose exercise price is below the average market price of its common stock. In Year 2, Panda reported a gain from discontinued operations. Which per-share amounts must Panda present on the face of its Year 2 income statement?
 
@@ -335,7 +335,7 @@ Start with **net income** and subtract the dividends that belong to preferred sh
 
 The cumulative rule is the most commonly tested nuance. A cumulative preferred dividend that the board skipped is still owed to preferred shareholders before common shareholders get anything, so it reduces income available to common shareholders this year. Dividends paid in additional preferred shares (paid-in-kind, or PIK, dividends) are subtracted the same way; under ASU 2026-01, effective in 2027, they are measured at the stated PIK rate times the liquidation preference.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00829">
 
 Panda Industries reported net income of \$500,000 for Year 2 and had 100,000 weighted average common shares outstanding. It also had two issues of nonconvertible preferred stock outstanding all year:
 
@@ -373,7 +373,7 @@ Grizzly Inc. reports a loss from continuing operations of \$300,000 and a gain f
 
 The per-share amounts add across, (\$3.40) + \$5.00 = \$1.60, because the dividend reduces both the continuing operations line and net income.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00830">
 
 Panda Industries reported a loss from continuing operations of \$150,000 for Year 2 and a gain from discontinued operations, net of tax, of \$250,000, for net income of \$100,000. It had 50,000 weighted average common shares outstanding and 6%, \$100 par cumulative preferred stock with an annual dividend of \$30,000. The board declared no dividends in Year 2. What amount should Panda report as basic loss per share from continuing operations for Year 2?
 
@@ -420,7 +420,7 @@ $$
 
 A stock dividend or split changes the number of shares without bringing in any resources, so it is treated as if it had occurred at the **beginning of the earliest period presented**. The shares are **retroactively adjusted** for all periods presented, and the new shares are **not** weighted by their issue date. The same treatment applies to a split or stock dividend that occurs **after year-end but before the statements are issued**. If Bear Co. declared a 2-for-1 stock split on July 1, the weighted average computation would use post-split share counts for the **entire year**, and prior-year EPS would be restated.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00831">
 
 Grizzly Inc. had 90,000 shares of common stock outstanding on January 1, Year 1. During Year 1, it issued 30,000 shares for cash on April 1, distributed a 10% stock dividend on July 1, and bought 12,000 shares of its own stock as treasury stock on October 1. What weighted average number of common shares should Grizzly use to compute basic EPS for Year 1?
 
@@ -468,7 +468,7 @@ For **convertible preferred stock**, the numerator adds back the preferred divid
 - **Numerator adjustment:** +\$50,000 (10,000 × \$5 of preferred dividends added back)
 - **Denominator adjustment:** +40,000 shares (10,000 × 4)
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00832">
 
 Polar Co. reported net income of \$1,200,000 for Year 1 and had 400,000 weighted average common shares outstanding. On July 1, Year 1, it issued \$2,000,000 of 6% convertible bonds at face. The bonds are convertible into a total of 80,000 shares of common stock, and none were converted during Year 1. Polar's income tax rate is 25%. What amount should Polar report as diluted EPS for Year 1?
 
@@ -485,7 +485,7 @@ Under the if-converted method, conversion is assumed at the beginning of the per
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00833">
 
 Kodiak Corp. reported net income of \$800,000 for Year 1 and had 200,000 weighted average common shares outstanding. Throughout Year 1, it also had 20,000 shares of 6%, \$100 par convertible preferred stock outstanding, each convertible into 3 shares of common stock, and it declared and paid the \$120,000 preferred dividend. Kodiak's income tax rate is 25%. What amount should Kodiak report as diluted EPS for Year 1?
 
@@ -508,7 +508,7 @@ The numerator adds back the cost the company would have avoided if the bonds had
 
 Bear Co. has \$1,000,000 of 5% convertible bonds, issued at a discount and convertible into 25,000 shares. In Year 2, Bear paid \$50,000 of interest and amortized \$6,000 of the discount, so its interest expense was \$56,000. At a 25% tax rate, diluted EPS adds back \$56,000 × (1 - 0.25) = \$42,000, not the \$37,500 that the after-tax coupon would give, and adds 25,000 shares.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00834">
 
 Polar Co. reported net income of \$900,000 for Year 2 and had 250,000 weighted average common shares outstanding. All year it also had \$2,000,000 of 4% convertible bonds outstanding, convertible into a total of 50,000 shares of common stock. The bonds were issued at a premium in an earlier year; in Year 2, Polar paid \$80,000 of interest and amortized \$8,000 of the premium. The bonds' market value at December 31, Year 2, was \$2,100,000. Polar's income tax rate is 25%. What amount should Polar report as diluted EPS for Year 2?
 
@@ -546,7 +546,7 @@ $$
 
 The numerator does not change (options have no income effect), and the denominator increases by 6,000 shares. Options and warrants are dilutive **only when the exercise price is below the average market price** (in the money). If the exercise price is above the average market price, they are antidilutive and excluded.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00835">
 
 Cub Entertainment had the following outstanding throughout Year 1:
 
@@ -622,7 +622,7 @@ As always, a security is included only if it is dilutive.
 
 On October 1, Year 2, holders converted all of Grizzly Inc.'s \$1,000,000 of 6% bonds, issued at face, into 40,000 shares. Grizzly's tax rate is 25%. Basic EPS weights the new shares for three months, 10,000 weighted shares, and Grizzly's net income already reflects nine months of interest expense, \$45,000. Diluted EPS adds 40,000 × 9/12 = 30,000 shares and \$45,000 × (1 - 0.25) = \$33,750 to the numerator, so the conversion shares count as 40,000 for the full year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00836">
 
 Kodiak Corp. had 300,000 shares of common stock outstanding on January 1, Year 2. On July 1, Year 2, the holders of its \$2,000,000 of 5% convertible bonds, issued at face in an earlier year, converted all of them into 60,000 shares of common stock. There were no other changes in common stock. Kodiak reported net income of \$1,060,000 for Year 2, and its income tax rate is 25%. What amount should Kodiak report as diluted EPS for Year 2?
 
@@ -639,7 +639,7 @@ Basic EPS uses 300,000 + 60,000 × 6/12 = 330,000 weighted shares: \$1,060,000 �
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00837">
 
 Bear Co. had 200,000 shares of common stock outstanding on January 1, Year 2, and 20,000 stock options with an exercise price of \$30. On April 1, Year 2, all the options were exercised. The average market price of Bear's common stock was \$40 from January 1 through March 31, and the price was \$50 at December 31. There were no other changes in common stock, and Bear reported net income of \$860,000 for Year 2. What number of shares should Bear use as the denominator of diluted EPS for Year 2?
 
@@ -691,7 +691,7 @@ Options (treasury stock method): 15,000 - (15,000 × \$25 ÷ \$50) = 15,000 - 7,
 
 **Diluted EPS = \$3.65**
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00838">
 
 Bear Co. reported net income of \$750,000 for Year 1 and had 300,000 weighted average common shares outstanding. It declared and paid \$30,000 of dividends on nonconvertible preferred stock. All year, Bear also had 20,000 stock options outstanding with an exercise price of \$30 and \$1,000,000 of 5% bonds, issued at face in an earlier year and convertible into 40,000 shares of common stock. Bear's common stock had an average market price of \$40 for Year 1 and closed the year at \$48. Bear's income tax rate is 25%. What amount should Bear report as diluted EPS for Year 1?
 
@@ -716,7 +716,7 @@ ASC 260 requires basic and diluted EPS on the face of the income statement for i
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00839">
 
 Polar Co., a large accelerated filer, has a December 31 fiscal year-end. In which report, and by when, does Polar report its results for the fourth quarter of Year 2 (October through December) to the SEC?
 
@@ -733,7 +733,7 @@ Form 10-Q is filed for each of the first three fiscal quarters, and Form 10-K co
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00840">
 
 Polar Co. reports quarterly on Form 10-Q and has a December 31 fiscal year-end. Its income for the first quarter of Year 2, before property tax and income tax, was \$530,000. In January, Year 2, it paid its \$120,000 property tax bill for calendar Year 2. Polar's statutory federal income tax rate is 21%, and it estimates its effective income tax rate for Year 2, including state taxes and permanent differences, at 25%. What amount should Polar report as income tax expense in its income statement for the first quarter of Year 2?
 
@@ -750,7 +750,7 @@ Under ASC 270, each quarter is an integral part of the year. A cost that benefit
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00841">
 
 Kodiak Corp., an SEC registrant, filed a Form 8-K for each of the following events in Year 2. For which event must Kodiak also provide another entity's financial statements and pro forma financial information, in the 8-K or in a later amendment to it?
 
@@ -767,7 +767,7 @@ Because the 8-K is event-driven, it usually contains no financial statements. Th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00842">
 
 Grizzly Inc. had 80,000 shares of common stock outstanding on January 1, Year 2, and issued 20,000 shares for cash on July 1, Year 2. Its Year 2 net income was \$520,000. It also had nonconvertible cumulative preferred stock with an annual dividend of \$40,000, which the board did not declare in Year 2. On February 10, Year 3, before issuing its Year 2 financial statements, Grizzly carried out a 2-for-1 stock split. What amount should Grizzly report as basic EPS for Year 2?
 
@@ -784,7 +784,7 @@ The weighted average before the split is 80,000 + 20,000 × 6/12 = 90,000 shares
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00843">
 
 Panda Industries reported net income of \$600,000 for Year 1 and had 150,000 weighted average common shares outstanding. Throughout Year 1, it had 12,000 shares of convertible preferred stock outstanding, each convertible into 2 shares of common stock, and it declared and paid the \$90,000 preferred dividend. It also had 30,000 stock options outstanding all year with an exercise price of \$20, and the average market price of its common stock was \$25. Panda's income tax rate is 25%. What amount should Panda report as diluted EPS for Year 1?
 
@@ -801,7 +801,7 @@ Basic EPS is (\$600,000 - \$90,000) ÷ 150,000 = \$3.40. The options add 30,000 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00844">
 
 Kodiak Corp. reported a loss from continuing operations of \$200,000 and income from discontinued operations of \$500,000 for Year 2, for net income of \$300,000. It had 100,000 weighted average common shares outstanding and nonconvertible cumulative preferred stock with an annual dividend of \$20,000, which the board did not declare. Stock options outstanding all year would add 20,000 incremental shares under the treasury stock method. What amount should Kodiak report as diluted EPS for net income for Year 2?
 
@@ -818,7 +818,7 @@ Income from continuing operations after preferred dividends, here a loss of \$22
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-FAR-00845">
 
 Panda Industries has a complex capital structure. For Year 2, some of its stock options were left out of diluted EPS because including them would have been antidilutive. Which of the following must Panda disclose about EPS for Year 2?
 

@@ -109,7 +109,7 @@ The FAR chapters build from foundations to specialized topics. The sidebar group
 | Part | Topics |
 |---|---|
 | **Introduction and Conceptual Framework** | Financial reporting foundations, the conceptual framework |
-| **Financial Statement Presentation** | Income statement, comprehensive income, balance sheet, statement of cash flows, statement of changes in stockholders' equity, notes to financial statements |
+| **Financial Statement Presentation** | Income statement, comprehensive income, balance sheet, statement of cash flows, statement of changes in stockholders' equity, notes to financial statements, sample financial statements |
 | **Assets** | Cash and receivables, inventory, PP&E, investments, intangible assets |
 | **Liabilities** | Current liabilities, contingencies and commitments, long-term liabilities and bonds |
 | **Equity** | Stockholders' equity, partnerships |
@@ -117,7 +117,7 @@ The FAR chapters build from foundations to specialized topics. The sidebar group
 | **Specialized Reporting** | Not-for-profit accounting, governmental accounting, modified cash basis, public company reporting, financial ratio analysis |
 | **Accounting Basics** | Types of accounts, adjusting journal entries, reconciliations and rollforwards |
 
-If your debits and credits are rusty, read the first two Accounting Basics chapters first. The third, [Reconciliations and Rollforwards](./accounting-basics/reconciliations-and-rollforwards.md), works bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II; it draws on the asset and liability chapters, so read it after them.
+If your debits and credits are rusty, read the first two Accounting Basics chapters first. The third and fourth, [Reconciliations and Rollforwards](./accounting-basics/reconciliations-and-rollforwards.md) and [Reconciling Inventory, PP&E, and Payables](./accounting-basics/reconciling-inventory-ppe-and-payables.md), work bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II; they draw on the asset and liability chapters, so read them after those.
 
 ### Conventions {/* #conventions */}
 

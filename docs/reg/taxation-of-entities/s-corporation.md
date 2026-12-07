@@ -35,7 +35,7 @@ An S corporation may have voting and nonvoting common stock, because the economi
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00773">
 
 Bear Co. has been an S corporation since it was formed. It has 40 shareholders, all individuals who are U.S. citizens. Which of the following events would terminate its S election?
 
@@ -52,7 +52,7 @@ An S corporation must have only eligible shareholders (U.S. citizen or resident 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00774">
 
 Kodiak Corp., an S corporation, has the following shareholders on December 31, 2026. Each one is an eligible shareholder.
 
@@ -93,7 +93,7 @@ A **QSST** may have only one income beneficiary, a U.S. citizen or resident, and
 
 > **Example:** Polar Co. has 80 unrelated individual shareholders. A QSST for Nora and an ESBT whose trustee may distribute income to any of three unrelated individuals also own stock. Polar has 80 + 1 + 3 = 84 shareholders.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00775">
 
 Bear Co. is an S corporation. Each of the following wants to buy some of its stock. Where a trust's income beneficiary can elect QSST treatment, the beneficiary has done so, but no trust has made an ESBT election. Which of them can hold Bear's stock without terminating its election?
 
@@ -110,7 +110,7 @@ Only a few kinds of trust can hold S stock: grantor trusts, trusts that receive 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00776">
 
 Grizzly Inc., an S corporation, has the following shareholders on December 31, 2026. No individual named or described is related to any other, and none of the trusts' grantors or beneficiaries owns stock directly.
 
@@ -150,7 +150,7 @@ The election is made on **Form 2553** (Election by a Small Business Corporation)
 | **New corporation** | The tax year starts on the earliest of the date it first has shareholders, acquires assets, or begins business, so the 2-month-and-15-day window runs from that date |
 | **Late election** | Takes effect for the **following** tax year, unless the IRS grants relief for reasonable cause |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00777">
 
 Kodiak Corp. is incorporated on January 10, 2027, and adopts a calendar year. It issues stock to its first shareholders and acquires its first assets on February 1, 2027, and it begins business on March 3, 2027. Kodiak wants to be an S corporation for its first tax year. What is the last day on which it can file Form 2553 for the election to take effect for that year?
 
@@ -173,7 +173,7 @@ A new corporation's first tax year begins on the earliest of the dates it first 
 
 > **Example:** Sarah and Marcus each own 50% of Salmon Entertainment, a calendar-year C corporation. To be an S corporation for all of 2027, Salmon must file Form 2553 by **March 15, 2027**, and both Sarah and Marcus must consent.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00778">
 
 Grizzly Inc. has been a calendar-year C corporation since it was formed. On January 25, 2027, Tom sells all of his Grizzly stock to Ann, an existing shareholder. On February 20, 2027, Grizzly files Form 2553 to elect S status for 2027. Every person who owns stock on February 20 consents, but Tom refuses to sign a consent. Grizzly meets every eligibility requirement for all of 2027. On what date does the S election take effect?
 
@@ -206,7 +206,7 @@ Shareholders holding **more than 50%** of the shares (voting and nonvoting) cons
 | After that date | Beginning of the **following** tax year |
 | With a **specific future date** designated | The designated date |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00779">
 
 Grizzly Inc., a calendar-year S corporation, has 1,000 shares outstanding: 700 voting shares and 300 nonvoting shares. On February 10, 2027, shareholders who own 450 of the voting shares, and no nonvoting shares, file a revocation of the S election that names no effective date. No other shareholder consents. What is the effect of the filing?
 
@@ -235,7 +235,7 @@ If an S corporation has **accumulated earnings and profits (E&P)** from years wh
 
 When an election ends mid-year, the year's income is split between the short S year and the short C year either **pro rata by day** (the default) or by an **actual closing of the books**, which requires the consent of every affected shareholder. After a termination or revocation, the corporation generally **cannot re-elect** S status for **five tax years** without IRS consent. The IRS can waive a termination that was inadvertent and promptly corrected.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00780">
 
 Bear Co. has been a calendar-year S corporation since 2020. On March 10, 2027, shareholders holding 60% of its outstanding shares file a revocation of the S election. The revocation names July 1, 2027, as its effective date. On what date does Bear Co. become a C corporation?
 
@@ -252,7 +252,7 @@ A revocation requires the consent of shareholders holding more than 50% of the s
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00781">
 
 Polar Co. has been a calendar-year S corporation for several years. On May 1, 2027, one of its shareholders sells shares to a nonresident alien, and the S election terminates. Polar's ordinary income for all of 2027 is \$730,000, and its books show that \$300,000 of that income was earned from January 1 through April 30. Polar's shareholders do not elect to close the books. What amount of ordinary income does Polar report on its short S corporation return for 2027?
 
@@ -296,7 +296,7 @@ When you review a draft Form 1120-S, look for three kinds of misclassification: 
 
 An S corporation usually pays no federal income tax. The exceptions apply to former C corporations: a **built-in gains tax** on appreciation that existed at conversion and is recognized within five years, and a tax on **excess net passive income** when C corporation E&P remains.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00782">
 
 Panda Industries, an S corporation, reports the following for the current year:
 
@@ -326,7 +326,7 @@ Ordinary business income nets the items that need no special treatment at the sh
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00783">
 
 Each of the following calendar-year corporations sells land at a gain in 2026. A corporation described as converted was a C corporation until its S election took effect on January 1 of the year shown, and any land it owned on that date was then worth more than its basis. Which corporation owes federal income tax at the corporate level on its gain?
 
@@ -347,7 +347,7 @@ An S corporation usually pays no federal income tax, but a former C corporation 
 
 Shareholders may claim the **§199A QBI deduction** of up to **20%** of the qualified business income that passes through, computed on their own returns. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made the deduction permanent. **Reasonable compensation** paid to a shareholder-employee is wages, not QBI. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md) for the computation.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00784">
 
 Lin owns all of the stock of Panda Industries, an S corporation whose business is not a specified service trade or business. In 2026, Panda pays Lin \$90,000 of wages, which is reasonable compensation for his work, and reports \$150,000 of ordinary business income after deducting them. Lin and his spouse file jointly. Their taxable income before the QBI deduction is \$260,000, with no capital gains, which is below the threshold at which the SSTB and W-2 wage limits begin to apply. What is Lin's QBI deduction for 2026?
 
@@ -368,7 +368,7 @@ The QBI deduction is the lesser of 20% of qualified business income or 20% of ta
 
 A shareholder who owns **more than 2%** of the stock is treated like a **partner** for fringe benefit purposes. Health insurance premiums the corporation pays for that shareholder are included in the shareholder's W-2 wages (and the shareholder may then deduct them as self-employed health insurance), and benefits such as group-term life insurance and on-premises meals and lodging are not tax free to that shareholder.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00785">
 
 Maya owns 30% of the stock of Cub Entertainment, an S corporation, and works for it full time at a salary of \$80,000. During the current year, Cub pays \$12,000 of premiums for Maya's coverage under the health insurance plan it maintains for its employees. Maya is not eligible for any other employer's health plan. What amount should Cub report as Maya's wages in box 1 of her Form W-2, and what amount may Maya deduct as self-employed health insurance, respectively?
 
@@ -391,7 +391,7 @@ The 2% test looks through the family and across the whole year. A person is a mo
 
 > **Example:** Lin owns 30% of Panda Industries. His daughter owns no stock but works for Panda, which pays \$6,000 of premiums for her under its health plan for employees. She is treated as owning Lin's 30%, so the \$6,000 is included in her W-2 wages, and she may deduct it as self-employed health insurance if she is not eligible for another employer's plan.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00786">
 
 Polar Co., an S corporation, pays health insurance premiums under the plan it maintains for all of its employees. Ana owns 40% of Polar's stock, and unrelated individuals own the rest. In 2026, Polar pays premiums for the following employees:
 
@@ -437,7 +437,7 @@ AAA starts at zero on the first day of the S election and is adjusted each year 
 
 > **Example:** Panda Industries, an S corporation that was once a C corporation, begins the year with AAA of \$40,000. During the year it has \$60,000 of ordinary income, \$5,000 of tax-exempt interest, and \$2,000 of nondeductible penalties, and it distributes \$30,000. Ending AAA is \$40,000 + \$60,000 - \$2,000 - \$30,000 = **\$68,000**. The tax-exempt interest increases the shareholders' stock basis but not AAA.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00787">
 
 Kodiak Corp. converted from a C corporation to an S corporation several years ago and still has accumulated E&P from its C corporation years. Derek is its sole shareholder. On January 1, 2026, Kodiak's AAA is \$10,000, and Derek's stock basis is \$30,000. For 2026, Kodiak reports a \$25,000 ordinary loss and \$3,000 of tax-exempt interest, and it makes no distributions. What are Kodiak's AAA and Derek's stock basis on December 31, 2026, respectively?
 
@@ -473,7 +473,7 @@ AAA and stock basis start from different amounts and move differently. AAA falls
 
 An S corporation with **no** accumulated E&P (one that has always been an S corporation, for example) skips the AAA layers: distributions are tax free up to stock basis, and any excess is capital gain.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00788">
 
 Polar Co. converted from a C corporation to an S corporation several years ago. On January 1, 2026, it has AAA of \$30,000 and accumulated E&P of \$25,000 from its C corporation years. For 2026 it reports \$50,000 of ordinary business income and \$6,000 of tax-exempt interest. On December 31, 2026, it distributes \$100,000 to its sole shareholder, Sarah, whose stock basis on January 1, 2026, was \$40,000. What amount of the distribution is dividend income to Sarah?
 
@@ -490,7 +490,7 @@ AAA at year end, before the distribution, is \$30,000 + \$50,000 = \$80,000 (the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00789">
 
 Kodiak Inc. has always been an S corporation and has no accumulated E&P. Its sole shareholder, Nora, has a stock basis of \$20,000 on January 1, 2026. For 2026, Kodiak reports \$30,000 of ordinary business income and a \$5,000 long-term capital loss, and on December 31, 2026, it distributes \$65,000 to Nora. What amount of capital gain does Nora recognize on the distribution?
 
@@ -538,7 +538,7 @@ Because distributions come off **before** losses, a large distribution can use u
 | - Charitable contributions | (\$8,000) |
 | **Ending stock basis** | **\$95,000** |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00790">
 
 Ana owns all of the stock of Bear Co., which has always been an S corporation. Her stock basis on January 1, 2026, is \$50,000. For 2026, Bear pays Ana \$60,000 of wages, which is reasonable compensation, and reports \$30,000 of ordinary business income after deducting them, \$2,000 of tax-exempt interest, and \$4,000 of cash charitable contributions. It distributes \$10,000 to Ana during the year. On December 31, 2026, Ana sells all of her Bear stock for \$90,000. What amount of gain does Ana recognize on the sale?
 
@@ -571,7 +571,7 @@ This is one of the most tested distinctions in REG. A **partner's** share of par
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00791">
 
 Lee owns 50% of the stock of Grizzly Inc., an S corporation. He is also a 50% general partner in Polar Partners, a general partnership whose two partners share profits, losses, and liabilities equally. In 2026, Grizzly borrows \$100,000 from a bank, and Lee personally guarantees the loan. Lee also lends Grizzly \$20,000 of his own money in exchange for a note. Polar Partners borrows \$100,000 from a bank on a recourse loan that no partner guarantees. By what amounts do these loans increase Lee's basis in Grizzly (stock and debt basis combined) and his outside basis in Polar Partners, respectively?
 
@@ -596,7 +596,7 @@ Second, what matters is to whom the corporation owes the money, not where the mo
 
 > **Example:** Grizzly Inc. owes a bank \$60,000, and Lee, its sole shareholder, guaranteed the loan. When Grizzly misses payments, Lee pays the bank \$25,000 from his savings. His debt basis increases by \$25,000; the \$35,000 that Grizzly still owes the bank adds nothing.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00792">
 
 Lee owns all of the stock of Grizzly Inc., an S corporation, and had no debt basis at the start of 2026. During 2026, the following occur:
 
@@ -625,7 +625,7 @@ A shareholder can deduct passed-through losses only up to **stock basis plus deb
 
 > **Example:** Marcus owns 100% of Cub Entertainment, an S corporation. His stock basis is \$10,000, and he has lent the corporation \$15,000, so his debt basis is \$15,000. Cub Entertainment passes through a \$35,000 ordinary loss. Marcus deducts **\$25,000** (his total basis), stock and debt basis both fall to zero, and the remaining **\$10,000** is suspended.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00793">
 
 Derek owns 100% of Kodiak Corp., an S corporation. At January 1, 2026, his stock basis is \$20,000, and he has lent Kodiak \$8,000 under a written note. He has also personally guaranteed a \$5,000 bank loan to Kodiak. For 2026, Kodiak reports a \$30,000 ordinary loss, \$4,000 of tax-exempt interest, and \$1,000 of nondeductible penalties, and it distributes \$10,000 to Derek. Before the at-risk and passive activity limits, what amount of the ordinary loss may Derek deduct for 2026?
 
@@ -642,7 +642,7 @@ Stock basis is adjusted in order: increase for the \$4,000 of tax-exempt interes
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00794">
 
 Marcus owns 100% of Cub Entertainment, an S corporation. He lent Cub \$15,000 in exchange for a written note, and losses passed through by December 31, 2026, reduced both his stock basis and his basis in the note to zero. He has no suspended losses. For 2027, Cub reports \$40,000 of ordinary business income and \$3,000 of tax-exempt interest. It makes no distributions and does not repay any of the loan. What are Marcus's basis in the note and his stock basis on December 31, 2027, respectively?
 
@@ -665,7 +665,7 @@ When a shareholder's losses and deductions for the year exceed his or her stock 
 
 > **Example:** Kodiak Inc. passes through to Derek, its sole shareholder, a \$30,000 ordinary loss and a \$10,000 long-term capital loss. Derek's stock and debt basis total \$20,000, half of the \$40,000 of losses. He deducts \$15,000 of the ordinary loss and \$5,000 of the capital loss. The other \$15,000 of ordinary loss and \$5,000 of capital loss are suspended.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00795">
 
 Jamie owns all of the stock of Honey Security, an S corporation, and materially participates in its business. After adjusting for 2026 income items and distributions, her stock basis is \$18,000, and she has \$12,000 of debt basis from a loan she made directly to the corporation. For 2026, Honey Security passes through the following:
 
@@ -698,7 +698,7 @@ When the S election ends, the shareholder gets one last chance. Losses still sus
 
 > **Example:** Derek's stock and debt basis in Kodiak Inc. are zero, and \$15,000 of his losses are suspended, when Kodiak's S election ends at the close of 2026. If he contributes \$10,000 to Kodiak's capital during 2027, he deducts \$10,000 of the suspended losses on December 31, 2027, the end of the period. The other \$5,000 is lost.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00796">
 
 Derek bought all of the stock of Kodiak Inc., an S corporation, several years ago for \$50,000. Losses have since reduced his stock basis and debt basis to zero, and \$15,000 of losses remain suspended. On January 2, 2027, Derek sells all of his stock to Nora, an unrelated individual, for \$40,000. Kodiak has no income or loss for 2027 before the sale. What are Derek's recognized gain (loss) on the sale and the amount of the suspended losses he may deduct for 2027, respectively?
 
@@ -715,7 +715,7 @@ Derek's stock basis is zero, so he recognizes a \$40,000 gain. Losses suspended 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00797">
 
 Ana owns all of the stock of Polar Co., a calendar-year S corporation. On December 31, 2026, her stock basis and debt basis are both zero, and \$30,000 of losses are suspended. Polar's S election is revoked effective January 1, 2027, and Polar files its 2026 Form 1120-S by the original due date. During 2027, Ana contributes \$20,000 of cash to Polar's capital and lends Polar \$8,000 in exchange for a written note. What amount of the suspended losses may Ana deduct?
 
@@ -738,7 +738,7 @@ If the corporation repays a shareholder loan whose debt basis was reduced by los
 
 > **Example:** Continue with Marcus. The next year, a year in which Cub Entertainment has no net income to restore his debt basis, Cub Entertainment repays \$6,000 of the \$15,000 loan, which is evidenced by a note. His debt basis is \$0, so the entire \$6,000 repayment is capital gain. If losses had reduced his debt basis only to \$5,000, the gain would be \$6,000 × (\$10,000 ÷ \$15,000) = \$4,000, and his debt basis would fall to \$5,000 - \$2,000 = \$3,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00798">
 
 Sarah owns 100% of Bear Co., an S corporation. Several years ago she lent Bear \$20,000 in exchange for a written note. Losses passed through in earlier years reduced her stock basis to zero and her basis in the note to \$12,000. In 2027, Bear has no income or loss, and it repays \$5,000 of the note's principal. What amount of gain does Sarah recognize on the repayment, and what is her basis in the note afterward, respectively?
 
@@ -798,7 +798,7 @@ An S corporation gives owners corporate liability protection without corporate-l
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00799">
 
 Bear Co., a calendar-year S corporation, begins 2027 with 99 shareholders, all unrelated individuals who are U.S. citizens. Jamie, one of them, dies on March 1, 2027, and her shares pass to her estate. On August 1, 2027, the estate distributes the shares in equal parts to three of Jamie's friends, none of whom is related to another or already owns Bear stock. On what date does Bear's C corporation year begin?
 
@@ -815,7 +815,7 @@ An estate is an eligible shareholder, so Jamie's death changes nothing: her esta
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00800">
 
 Polar Co. converted from a C corporation to an S corporation in 2020 and still has accumulated E&P from its C corporation years. Its passive investment income exceeded 25% of its gross receipts in 2024, 2025, and 2026, and it expects the same in 2027. Its shareholders have not revoked the election. Which of the following describes Polar's S election?
 
@@ -832,7 +832,7 @@ An S corporation with accumulated E&P from C corporation years loses its electio
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00801">
 
 Jamie owns all of the stock of Honey Security, an S corporation, and works for it full time. Its 2026 records show the following:
 
@@ -862,7 +862,7 @@ Honey Security deducts the wages, all of the health insurance premiums, and the 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00802">
 
 Kodiak Corp. converted from a C corporation to an S corporation several years ago. On December 31, 2026, after adjusting for the year's income and before distributions, its AAA is \$20,000 and its accumulated E&P from C corporation years is \$10,000, and Derek, its sole shareholder, has a stock basis of \$45,000. That day Kodiak distributes \$70,000 to Derek. What amounts of dividend income and capital gain does Derek recognize, respectively?
 
@@ -879,7 +879,7 @@ With accumulated E&P, a distribution comes first from AAA, then from E&P, then f
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00803">
 
 Nora owns all of the stock of Kodiak Inc., an S corporation. Over the years she advanced Kodiak \$10,000 on open account, with no written note, and losses passed through in earlier years reduced her stock basis to zero and her basis in the advances to \$4,000. In 2027, Kodiak has no income or loss, and it repays \$5,000 of the advances. What does Nora recognize on the repayment?
 
@@ -896,7 +896,7 @@ The gain on repaying a shareholder loan with reduced basis is the repayment time
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00804">
 
 Sarah owns all of the stock of Bear Co., an S corporation, and works for it full time. Bear paid her no salary in 2026, distributed \$100,000 to her, and reported \$200,000 of ordinary business income. On examination, the IRS successfully recharacterizes \$60,000 of the distributions as wages, which is reasonable compensation for her work. Ignoring the employer's share of payroll taxes, what are Bear's corrected 2026 ordinary business income and distributions to Sarah, respectively?
 
@@ -913,7 +913,7 @@ A shareholder who works for an S corporation must be paid reasonable compensatio
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00805">
 
 Lin owns all of the stock of Panda Industries, an S corporation. For 2026, Panda's income before any pay to Lin is \$200,000. Panda pays Lin \$90,000 of wages, which is reasonable compensation, and distributes the remaining \$110,000 to him. Ignoring the employer's share of payroll taxes, what amount of Lin's income from Panda is subject to Social Security and Medicare taxes?
 

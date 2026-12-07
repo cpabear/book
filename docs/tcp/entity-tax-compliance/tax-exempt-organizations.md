@@ -19,7 +19,7 @@ An organization must pass two tests. The first looks at its governing documents;
 | **Organizational test** | The articles of incorporation, trust instrument, or articles of association must **limit the organization's purposes** to exempt purposes, must not empower it to engage (other than insubstantially) in activities that do not further those purposes, and must dedicate its assets to exempt purposes if it dissolves |
 | **Operational test** | The organization must be **operated exclusively** for exempt purposes, which in practice means its primary activities further those purposes and no more than an insubstantial part of its activities does not |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00468">
 
 Bruin Literacy Fund is drafting the articles of incorporation it will file with its Form 1023 to be recognized under §501(c)(3). Which of the following provisions would cause it to fail the organizational test?
 
@@ -40,7 +40,7 @@ The organizational test looks only at the governing documents. They must limit t
 
 Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.** "Charitable" is broad. It includes relieving the poor, advancing education or religion, and lessening the burdens of government.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00469">
 
 Four newly formed nonprofit corporations are each organized and operated for the single purpose described below, and each expects an annual budget of about \$300,000. Which one is organized for a purpose listed in §501(c)(3)?
 
@@ -69,7 +69,7 @@ Section 501(c)(3) lists the qualifying purposes: religious, charitable, scientif
 
 Every §501(c)(3) organization is presumed to be a **private foundation** unless it shows that it is a public charity, typically by showing broad public support. The distinction matters because private foundations are subject to additional excise taxes and stricter rules.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00470">
 
 Each of the following organizations was formed in 2026 and meets the organizational and operational tests of §501(c)(3). Which one must apply to the IRS for recognition of its exemption?
 
@@ -96,7 +96,7 @@ An organization below one-third can still be a public charity if its public supp
 
 > **Example:** Over its five-year computation period, Bruin Literacy Fund receives \$800,000 of total support: \$300,000 from its founder, \$340,000 from hundreds of donors who each gave less than \$16,000, a \$60,000 grant from the city, and \$100,000 of interest and dividends. The 2% limit is 2% × \$800,000 = \$16,000, so only \$16,000 of the founder's gifts is public support. Public support is \$16,000 + \$340,000 + \$60,000 = **\$416,000**, or 52% of total support, so Bruin is a public charity.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00471">
 
 Kodiak Wildlife Fund is a §501(c)(3) organization that is not a church, school, or hospital. Over its five-year computation period, it received the following:
 
@@ -115,7 +115,7 @@ What percentage of Kodiak's total support is public support under the mechanical
 - [o] 32%
   > Alex's gifts count as public support only up to \$20,000, 2% of the \$1,000,000 of total support, so public support is \$20,000 + \$200,000 + \$100,000 = \$320,000.
 - 40%
-  > This leaves the interest and dividends out of total support. Gross investment income is part of total support, even though it is not public support.
+  > This divides the \$320,000 of public support by \$800,000, leaving the \$200,000 of interest and dividends out of total support. Gross investment income is part of total support, even though it is not public support.
 - 80%
   > This counts all of Alex's \$500,000 as public support. Gifts from any one donor count as public support only up to 2% of total support for the period.
 
@@ -144,7 +144,7 @@ The political campaign prohibition is the one rule with no substantiality thresh
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00472">
 
 Panda Charitable Foundation is a §501(c)(3) public charity that has not elected the §501(h) expenditure limits. Which of the following activities can cost Panda its exemption even if Panda does it only once?
 
@@ -178,7 +178,7 @@ The total can never exceed \$1,000,000. **Grassroots lobbying**, which urges the
 
 > **Example:** Bruin Literacy Fund has made the election. Its exempt purpose expenditures for 2026 are \$1,200,000, so its lobbying nontaxable amount is 20% × \$500,000 + 15% × \$500,000 + 10% × \$200,000 = **\$195,000**, and its grassroots limit is \$48,750. It spends \$235,000 on lobbying, \$30,000 of it on grassroots lobbying. The \$40,000 excess draws a tax of 25% × \$40,000 = **\$10,000**. Bruin keeps its exemption unless its lobbying for 2023 through 2026 exceeds 150% of its nontaxable amounts for those years.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00473">
 
 Grizzly Foundation, a §501(c)(3) public charity, has elected the §501(h) expenditure test. For 2026, its exempt purpose expenditures are \$2,000,000, and it spends \$290,000 on lobbying, \$70,000 of it on grassroots lobbying. In each earlier year, its lobbying was well within its limits. What is Grizzly's excise tax on excess lobbying expenditures for 2026?
 
@@ -195,7 +195,7 @@ The lobbying nontaxable amount is 20% of the first \$500,000 (\$100,000), 15% of
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00474">
 
 Panda Charitable Foundation, a §501(c)(3) public charity, has had the §501(h) election in effect since 2020 and does no grassroots lobbying. Its recent figures are:
 
@@ -233,7 +233,7 @@ For 2026, Panda's lobbying exceeds its \$100,000 nontaxable amount by \$60,000, 
 
 Churches are not required to file the annual information return. An organization whose exemption is automatically revoked must apply again to be recognized.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00475">
 
 Bruin Literacy Fund is a §501(c)(3) public charity. For 2026 its gross receipts are \$180,000, including \$800 from advertising in its newsletter that is unrelated business income, and its total assets at year-end are \$620,000. Which annual information return must Bruin file for 2026, and must it also file Form 990-T, respectively?
 
@@ -268,7 +268,7 @@ Revoking an exemption punishes the whole organization and the people it serves. 
 
 > **Example:** The executive director of an educational §501(c)(3) organization is paid \$500,000 when comparable positions pay \$300,000. The \$200,000 excess benefit triggers a 25% tax of **\$50,000** on the executive director. If the director does not correct it by repaying the excess, an additional 200% tax of **\$400,000** applies.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00476">
 
 Grizzly Foundation, a §501(c)(3) public charity, pays its executive director, a disqualified person, \$560,000 for the year. Comparable organizations pay \$260,000 for the same position. The board chair, an organization manager, approved the pay knowing that it was an excess benefit transaction. What is the total of the initial excise taxes imposed under §4958 on the executive director and the board chair?
 
@@ -277,7 +277,7 @@ Grizzly Foundation, a §501(c)(3) public charity, pays its executive director, a
 - \$105,000
   > This taxes the board chair at the full 10% of \$300,000, or \$30,000. The tax on organization managers is capped at \$20,000 per transaction.
 - \$160,000
-  > This applies the rates to the director's whole \$560,000 of pay. The taxes apply only to the excess benefit, the \$300,000 above what comparable organizations pay.
+  > This applies the 25% rate to the director's whole \$560,000 of pay (\$140,000) and adds the board chair's capped \$20,000. The taxes apply only to the excess benefit, the \$300,000 above what comparable organizations pay.
 - \$695,000
   > This adds the 200% additional tax of \$600,000. That tax applies only if the excess benefit is not corrected within the taxable period, and it is not an initial tax.
 
@@ -298,7 +298,7 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) changed
 
 Private foundations face their own set of excise taxes, including a tax on net investment income and taxes on self-dealing between the foundation and its insiders.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00477">
 
 Polar University is a private university described in §501(c)(3). In 2026 it has 2,800 tuition-paying students, 2,600 of them in the United States, and its endowment works out to \$2,400,000 per student. Its net investment income for 2026 is \$30,000,000. What amount, if any, of excise tax under §4968 does Polar owe for 2026?
 
@@ -327,7 +327,7 @@ A private foundation must also distribute roughly 5% of the value of its investm
 
 > **Example:** The Kodiak Family Foundation, a private foundation, receives \$500,000 of contributions, \$60,000 of dividends, \$30,000 of interest, and a \$20,000 gain on selling stock it held as an investment, and it pays \$10,000 of investment management fees. Its net investment income is \$60,000 + \$30,000 + \$20,000 - \$10,000 = **\$100,000**, and its §4940 tax is 1.39% × \$100,000 = **\$1,390**. The contributions are not taxed.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00478">
 
 The Bear Family Foundation, a private foundation, reports the following for 2026:
 
@@ -355,7 +355,7 @@ Net investment income is the dividends, interest, and gain on investment propert
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00479">
 
 Sam is a substantial contributor to the Polar Family Foundation, a private foundation. He sells land he has owned for ten years to the foundation for \$300,000, which an independent appraiser confirms is its fair market value. Pat, a foundation manager, approves the purchase knowing that it is an act of self-dealing. What is the total of the initial excise taxes on Sam and Pat?
 
@@ -388,7 +388,7 @@ An exempt organization pays tax on its **unrelated business taxable income (UBTI
 
 > **Example:** The Bear Museum, an educational §501(c)(3) organization, runs a gift shop. Sales of art books and reproductions of works in its collection further its educational purpose and are not unrelated business income. Regular sales of souvenir apparel and novelty items with no educational connection are unrelated business income.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00480">
 
 The Bear Museum, an educational §501(c)(3) organization, runs a gift shop that is staffed by paid employees and open six days a week. All of the shop's profits pay for the museum's school programs. Its sales for 2026 are:
 
@@ -426,14 +426,14 @@ The blueprint asks you to recall the kinds of income that are taxed. The most co
 
 A lease that covers both real and personal property, such as a furnished building, is split by the share of the rent attributable to the personal property (§512(b)(3)). If that share is 10% or less, it is incidental, and all of the rent is excluded as rent from real property. If it is more than 10% but not more than 50%, the rent attributable to the personal property is unrelated business income and the rest stays excluded. If it is more than 50%, or if the rent depends on the tenant's income or profits, all of the rent is unrelated business income.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00481">
 
 Grizzly Foundation, a §501(c)(3) organization with no debt, leases a building it owns, together with the office furniture and equipment in it, to an unrelated company for \$200,000 a year. Of the rent, \$40,000 is attributable to the furniture and equipment. The rent is a fixed amount, and Grizzly provides no services to the tenant. What amount of the rent is gross unrelated business income?
 
 - \$0
   > This treats the furniture and equipment rent as incidental. Rent from personal property is incidental only if it is 10% or less of the total, and here it is 20%.
 - \$20,000
-  > This taxes only the personal property rent above 10% of the total. Once the share exceeds 10%, all of the rent attributable to personal property is unrelated business income.
+  > This taxes only the personal property rent above 10% of the total: \$40,000 - 10% × \$200,000 = \$20,000. Once the share exceeds 10%, all of the rent attributable to personal property is unrelated business income.
 - [o] \$40,000
   > The personal property share is 20%, between 10% and 50%, so the \$40,000 attributable to it is unrelated business income and the building rent stays excluded.
 - \$200,000
@@ -443,7 +443,7 @@ Rent from real property is excluded from UBTI, and rent from personal property l
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00482">
 
 Panda Charitable Foundation, a §501(c)(3) organization with no debt, has the following investment income for 2026:
 
@@ -475,7 +475,7 @@ The exclusions for passive income are written for charities. A social club exemp
 
 > **Example:** Kodiak Country Club, a social club exempt under §501(c)(7), receives \$900,000 of member dues and fees, \$60,000 of greens fees from nonmembers, and \$25,000 of interest on its reserves. Its direct costs of serving nonmembers are \$35,000. Its UBTI is \$60,000 - \$35,000 + \$25,000 - \$1,000 = **\$49,000**, taxed at 21%. A §501(c)(3) organization would exclude the same \$25,000 of interest.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00483">
 
 Polar Yacht Club, a social club exempt under §501(c)(7) and organized as a nonprofit corporation, reports the following for 2026:
 
@@ -516,7 +516,7 @@ Even when the three-part test is met, most passive investment income is excluded
 
 Certain activities are also excluded entirely: a business in which **substantially all the work is done by volunteers**; a business run primarily for the **convenience** of members, students, patients, or employees (such as a university cafeteria); the sale of **donated merchandise** (such as a thrift shop); **qualified sponsorship payments**, which acknowledge a sponsor without advertising its products; and **bingo** games that are legal where they are played.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00484">
 
 The Bear Museum, an educational §501(c)(3) organization with no debt, raises money in each of the following ways, and none of the activities is substantially related to its educational purpose. Which one produces unrelated business income?
 
@@ -548,7 +548,7 @@ Two other limits apply. A payment for an acknowledgment in a periodical the orga
 
 > **Example:** Polar Bank pays the Bear Museum \$50,000 to sponsor its annual exhibition. The museum's banners read "This exhibition is made possible by Polar Bank," with the bank's logo and web address. The payment is a qualified sponsorship payment, and none of it is unrelated business income. If the banners read "Polar Bank: the lowest mortgage rates in the city," they would be advertising.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00485">
 
 The Bear Museum, an educational §501(c)(3) organization, receives \$40,000 from each of four companies to sponsor its annual three-month exhibition. Which company's payment is a qualified sponsorship payment?
 
@@ -576,7 +576,7 @@ A qualified sponsorship payment is one for which the sponsor receives no substan
 
 > **Example:** Grizzly Foundation, a §501(c)(3) organization, runs a public parking garage that is not related to its exempt purpose. The garage has \$150,000 of revenue and \$90,000 of directly connected expenses. UBTI is \$150,000 - \$90,000 - \$1,000 = **\$59,000**, and the tax is 21% × \$59,000 = **\$12,390**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00486">
 
 Grizzly Foundation, a §501(c)(3) organization formed as a nonprofit corporation, runs a parking garage open to the public that is not related to its exempt purpose, and it has no other unrelated business. For 2026 the garage has \$120,000 of revenue, \$40,000 of attendants' wages, and \$15,000 of depreciation. Grizzly also spends \$12,000 on a general fundraising campaign for its exempt programs and earns \$25,000 of interest on bank deposits. What is Grizzly's tax on its unrelated business taxable income for 2026?
 
@@ -599,7 +599,7 @@ When an exempt organization buys income-producing property with borrowed money, 
 
 > **Example:** Panda Charitable Foundation buys an office building for \$1,000,000, financing \$600,000 with a mortgage, and rents it out for \$100,000 a year. For the first year, the debt-financed percentage is about \$600,000 / \$1,000,000 = 60%, so about 60% × \$100,000 = **\$60,000** of the rent is gross UBTI, even though real property rent is normally excluded. Sixty percent of the building's depreciation and interest expense is deductible against it.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00487">
 
 Panda Charitable Foundation, a §501(c)(3) organization, owns an office building that it bought partly with a mortgage and rents to unrelated tenants. The building is not used for any exempt purpose, and Panda has no other unrelated business. For 2026:
 
@@ -633,7 +633,7 @@ Since 2018, an organization with more than one unrelated business must compute U
 
 > **Example:** Suppose Grizzly Foundation's parking garage from the example above has \$60,000 of income before the specific deduction, and the advertising in its newsletter has a \$15,000 loss. Grizzly's UBTI is \$60,000 - \$1,000 = **\$59,000**, not \$44,000. The \$15,000 loss carries forward and can offset only future advertising income.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00488">
 
 The Bear Museum, an educational §501(c)(3) organization, reports the following for the year:
 
@@ -680,7 +680,7 @@ Only the garage and the advertising are unrelated businesses, and each is comput
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00489">
 
 Four nonprofit corporations each have articles of incorporation that limit their purposes to educational purposes and dedicate their assets to other §501(c)(3) organizations on dissolution. Which one fails the operational test?
 
@@ -697,7 +697,7 @@ All four meet the organizational test, because their articles limit their purpos
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00490">
 
 Cub Scholarship Fund, a §501(c)(3) organization formed in 2025 to award college scholarships, receives nearly all of its support from a single gift by the Cub family and cannot meet any public support test. Its gross receipts are normally about \$30,000 a year, and it has no unrelated business income. Which annual return must it file for 2026?
 
@@ -714,7 +714,7 @@ Every §501(c)(3) organization is presumed to be a private foundation unless it 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00491">
 
 Honey Bear Food Pantry is a §501(c)(3) public charity whose gross receipts are normally about \$30,000. It did not file its required annual return, the Form 990-N e-Postcard, for 2023, 2024, or 2025. Which of the following describes its exemption?
 
@@ -731,7 +731,7 @@ An organization that fails to file a required annual return or notice for 3 cons
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00492">
 
 Grizzly University, a private university described in §501(c)(3), has had about 3,200 tuition-paying students in each recent year, 1,800 of them in the United States, and its endowment works out to \$1,500,000 per student. Its net investment income for 2026 is \$40,000,000. What is Grizzly's excise tax under §4968 for 2026?
 
@@ -748,7 +748,7 @@ For tax years beginning after 2025, §4968 reaches private colleges and universi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00493">
 
 Grizzly Foundation, a §501(c)(3) public charity, pays its executive director, a disqualified person, \$1,300,000 for 2026. Comparable organizations pay \$900,000 for the same position. The board approved the pay without knowing that it was excessive, so no organization manager is taxed. What is the total of the initial §4958 tax on the executive director and the §4960 tax on Grizzly for 2026?
 
@@ -765,7 +765,7 @@ The two taxes are separate, and both can apply to the same pay. Under §4958, th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00494">
 
 Polar University, a private university described in §501(c)(3), earns each of the following. Which one is unrelated business income?
 
@@ -782,7 +782,7 @@ Income from a trade or business that is regularly carried on and not substantial
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-TCP-00495">
 
 Panda Charitable Foundation, a §501(c)(3) organization formed as a nonprofit corporation, has the following for 2026:
 

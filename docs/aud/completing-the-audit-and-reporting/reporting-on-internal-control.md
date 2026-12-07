@@ -22,7 +22,7 @@ In an integrated audit, the auditor:
 
 **Example:** Bear Co. is a large accelerated filer. Its auditor issues two opinions each year: one on whether the financial statements are fairly presented for the year, and one on whether Bear Co. maintained effective ICFR as of December 31.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01002">
 
 Honeycomb & Hollow LLP audits the financial statements of each of the following companies. For which company does SOX Section 404(b) require the auditor to express an opinion on internal control over financial reporting?
 
@@ -39,7 +39,7 @@ Section 404(a) requires the management of every public company to assess and rep
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01003">
 
 Bear Co., a large accelerated filer with a December 31 year-end, has an integrated audit for Year 2. The auditor's report is dated February 25, Year 3, and management's annual report concludes that Bear's internal control over financial reporting (ICFR) is effective. What does the auditor's opinion on ICFR address?
 
@@ -72,7 +72,7 @@ The amount of evidence the auditor needs for each control depends on the risk as
 
 **Entity-level controls** include controls related to the control environment; controls over management override; the company's risk assessment process; centralized processing and controls, including shared service centers; controls that monitor results of operations; controls that monitor other controls, such as internal audit, the audit committee, and self-assessment programs; controls over the **period-end financial reporting process**; and policies on significant business control and risk management practices. Some are precise enough to prevent or detect misstatements on their own; others, like the control environment, matter because they affect how well every other control works.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01004">
 
 In planning the integrated audit of Polar Inc., an issuer, the auditor follows the top-down approach and evaluates entity-level controls before selecting the process-level controls to test. Which of the following is an entity-level control?
 
@@ -89,7 +89,7 @@ The top-down approach begins at the financial statement level and evaluates enti
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01005">
 
 In the integrated audit of Grizzly Industries, an issuer, the auditor has evaluated entity-level controls and identified revenue as a significant account, with occurrence and cutoff as relevant assertions. The auditor now wants to understand the likely sources of misstatement in revenue before selecting the controls to test. Which procedure would the auditor usually perform for this purpose?
 
@@ -116,7 +116,7 @@ Management may also change a control before year-end, often to fix a deficiency.
 
 **Example.** In June, Grizzly Industries' auditor finds that the review of manual journal entries is not being performed, a deficiency that would be a material weakness if it still existed at year-end. Grizzly puts a new review process in place in August, and the auditor tests it in November and December and finds it designed and operating effectively. With no other material weakness, the opinion on ICFR as of December 31 is unqualified. For the months before August, the auditor does not rely on the journal entry review in the financial statement audit and tests journal entries substantively instead.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01006">
 
 Honeycomb & Hollow LLP performs the integrated audit of Polar Inc., an issuer with a December 31 year-end. It tests the operating effectiveness of Polar's controls over revenue as of September 30 and finds them effective. What should Honeycomb do about the period from October 1 to December 31?
 
@@ -133,7 +133,7 @@ The opinion on ICFR speaks as of year-end, so evidence from interim tests has to
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01007">
 
 In the integrated audit of Bear Co., an issuer with a December 31, Year 2, year-end, the auditor finds in May that Bear's monthly reconciliation of the inventory subledger to the general ledger is not being performed. Had the deficiency still existed at year-end, it would have been a material weakness. In July, Bear replaces it with an automated reconciliation, which the auditor tests in the fourth quarter and finds designed and operating effectively. The auditor identifies no other material weakness. What opinion should the auditor express on internal control over financial reporting (ICFR)?
 
@@ -168,7 +168,7 @@ Some situations are **indicators of a material weakness**: fraud of any size by 
 
 **Example:** During Polar Inc.'s integrated audit, the auditor finds that the accounts payable clerk who processes cash disbursements also prepares the bank reconciliation, and no one reviews it. No compensating control exists, and the cash balance is material. Because there is a reasonable possibility that a material misstatement of cash would not be prevented or detected, the deficiency is a **material weakness**.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01008">
 
 During an integrated audit of Grizzly Industries, an issuer, the auditor is evaluating the severity of the control deficiencies it has identified. Which of the following findings is an indicator of a material weakness in internal control over financial reporting?
 
@@ -199,7 +199,7 @@ AS 2201 also has the auditor consider what would satisfy prudent officials in th
 
 **Example.** Polar Inc.'s controls over the completeness of accrued liabilities do not operate. The recorded balance is only \$90,000, against materiality of \$500,000, but unrecorded liabilities could be far larger. The CFO's quarterly review of total expenses flags only variances above \$2 million, so it is too coarse to catch a \$500,000 omission and does not compensate. The auditor concludes that a material misstatement is reasonably possible, so the deficiency is a material weakness.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01009">
 
 In the integrated audit of Kodiak Partners, an issuer, the auditor finds that Kodiak's year-end procedures for identifying unrecorded liabilities were not performed, and no other control addresses the completeness of liabilities. Accrued liabilities are recorded at \$80,000, and materiality is \$400,000. Kodiak's controller argues that the deficiency cannot be a material weakness because the recorded balance is far below materiality. Which response to the controller is appropriate?
 
@@ -216,7 +216,7 @@ In evaluating magnitude, the maximum amount by which an account balance can be o
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01010">
 
 During the integrated audit of Grizzly Industries, an issuer, the auditor finds that the three-way match of purchase orders, receiving reports, and vendor invoices was not performed for most of the year. Management points to a compensating control: each month, the CFO compares total operating expenses with budget and investigates any variance greater than \$3 million. Materiality is \$1 million. How should the auditor treat the CFO's review in evaluating the severity of the deficiency?
 
@@ -247,7 +247,7 @@ If the auditor concludes that the audit committee's oversight of financial repor
 
 **Example:** Grizzly Industries' auditor identifies three deficiencies in the revenue cycle, one of which is a significant deficiency. The auditor communicates all three to management in writing, tells the audit committee it has done so, and communicates the significant deficiency to the audit committee in writing. None of the deficiencies, alone or in combination, is a material weakness, so the opinion on ICFR is unqualified.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01011">
 
 During the integrated audit of Polar Inc., an issuer, the auditor concludes that the audit committee's oversight of Polar's external financial reporting and internal control over financial reporting is ineffective. To whom must the auditor communicate this conclusion in writing?
 
@@ -264,7 +264,7 @@ AS 2201 requires written communication of material weaknesses to management and 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01012">
 
 In the integrated audit of Panda Industries, an issuer, the auditor identifies five control deficiencies in the expenditure cycle. None of them, alone or in combination, is a significant deficiency or a material weakness. What must the auditor do about these deficiencies?
 
@@ -302,7 +302,7 @@ A financial statement opinion can be qualified; an ICFR opinion cannot. A materi
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01013">
 
 During the integrated audit of Kodiak Partners, an issuer, management refuses to let the auditor test controls at a subsidiary that accounts for 40% of consolidated revenue, and the auditor cannot obtain sufficient evidence about those controls in any other way. The work completed elsewhere has identified no material weaknesses. How should the auditor report on internal control over financial reporting (ICFR)?
 
@@ -325,7 +325,7 @@ The report on ICFR follows the same plan as the PCAOB report on the financial st
 
 A material weakness is not the only reason to change the report. AS 2201 also requires a modification when, for example, elements of management's report are incomplete or improperly presented, the scope of the engagement is restricted, the auditor relies on and refers to another auditor's report for part of the company, or management's report includes additional information, such as the corrective actions it has taken since year-end. In the last case the auditor disclaims an opinion on that additional information.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01014">
 
 Grizzly Industries, an issuer, had a material weakness in its controls over inventory at December 31, Year 2, and the auditor's opinion on internal control over financial reporting (ICFR) is adverse. In its annual report on ICFR, Grizzly's management adds a description of the corrective actions it took in January, Year 3, to fix the weakness. How should the auditor's ICFR report deal with the information about corrective actions?
 
@@ -355,7 +355,7 @@ Management's conclusion is as all-or-nothing as the auditor's opinion. Managemen
 
 **Example.** Panda Industries' auditor identifies a material weakness in controls over revenue at December 31. Management's draft report says ICFR is "effective, except for the matter described below." Panda must instead state that ICFR is not effective and describe the material weakness. If management's final report still left the weakness out, the auditor's adverse report would say so and describe the weakness.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01015">
 
 Bear Co., an accelerated filer, has a material weakness in its controls over inventory at December 31, Year 2, which management has identified and which the auditor agrees exists. The financial statements, after expanded substantive procedures, are fairly presented. Which conclusion may management state in its Year 2 report on internal control over financial reporting (ICFR)?
 
@@ -390,7 +390,7 @@ If a question asks whether an adverse opinion on ICFR requires a modified opinio
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01016">
 
 Panda Industries, an issuer and an accelerated filer, has an integrated audit for the year ended December 31, Year 2. The auditor finds that Panda's revenue cutoff controls did not operate in the fourth quarter and that, as a result, revenue was materially overstated. Panda's controls did not detect the overstatement; management corrected it after the auditor reported it. The auditor concludes that a material weakness existed at December 31, Year 2. After expanding its substantive procedures, the auditor concludes that the corrected financial statements are fairly presented. What opinions should the auditor express on the financial statements and on internal control over financial reporting, respectively?
 
@@ -417,7 +417,7 @@ When the reports are separate, each refers to the other. The report on the finan
 
 **Example:** Kodiak Partners, a public company, has a material weakness in its controls over inventory valuation. After expanding substantive testing of inventory, the auditor concludes that the financial statements are fairly presented. The auditor issues a combined report, dated the same day for both opinions, with an unmodified opinion on the financial statements and an adverse opinion on ICFR that describes the inventory valuation weakness.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01017">
 
 Grizzly Industries, an issuer, has an integrated audit for Year 2, and the auditor issues separate reports on the financial statements and on internal control over financial reporting. The ICFR opinion is adverse because of a material weakness; after expanding its substantive procedures, the auditor expresses an unmodified opinion on the financial statements. Which of the following is correct?
 
@@ -452,9 +452,9 @@ The auditor may issue one combined report or two separate reports. Separate repo
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01018">
 
-In planning the integrated audit of Polar Inc., an issuer, the auditor is deciding how much evidence to obtain about each control it has selected for testing. Polar has an internal audit function whose competence and objectivity the auditor has assessed as high. Which approach is consistent with AS 2201?
+In planning the integrated audit of Polar Inc., an issuer, the auditor is deciding how much evidence to obtain about each control it has selected for testing. Polar has an internal audit function whose competence and objectivity the auditor has assessed as high. Which approach is consistent with PCAOB auditing standards?
 
 - Obtain the same amount of evidence for every control selected for testing
   > AS 2201 is risk-based. The evidence the auditor needs for each control depends on the risk associated with it, so it is not the same for every control.
@@ -469,7 +469,7 @@ Under AS 2201's top-down, risk-based approach, the auditor tests the controls th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01019">
 
 In the integrated audit of Kodiak Partners, an issuer, the auditor identifies a deficiency in the controls over the valuation of inventory, which is material. No compensating control exists. The auditor concludes that a material misstatement of inventory resulting from the deficiency is reasonably possible, though not probable. How should the auditor classify the deficiency, and what opinion should it express on internal control over financial reporting (ICFR), respectively?
 
@@ -486,7 +486,7 @@ A material weakness is a deficiency, or combination of deficiencies, such that t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01020">
 
 In the integrated audit of Panda Industries, an issuer, the auditor identifies two significant deficiencies and no material weaknesses, and it communicates the significant deficiencies to the audit committee in writing. Panda's audit committee then asks the auditor for a letter stating that no other deficiencies less severe than a material weakness were noted during the audit. What should the auditor do?
 
@@ -503,7 +503,7 @@ AS 2201 requires the auditor to communicate in writing all material weaknesses t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01021">
 
 Grizzly Industries, an issuer, receives an unqualified opinion on internal control over financial reporting (ICFR). Which of the following statements appears in the report's section titled Definition and Limitations of Internal Control over Financial Reporting?
 
@@ -520,7 +520,7 @@ The ICFR report includes a section titled Definition and Limitations of Internal
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-01022">
 
 Kodiak Partners, an issuer, has a material weakness in its controls over accrued liabilities at December 31, Year 2. The auditor also finds that accrued liabilities are understated by an amount that is material but not pervasive to the financial statements, and management refuses to correct the misstatement. What opinions should the auditor express on the financial statements and on internal control over financial reporting (ICFR), respectively?
 

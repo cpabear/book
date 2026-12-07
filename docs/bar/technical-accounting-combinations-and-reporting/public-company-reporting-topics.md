@@ -35,7 +35,7 @@ A smaller reporting company, under Article 8, may present two years of each of t
 
 Several related SEC topics are tested in FAR rather than here: the purpose and contents of Forms 10-K, 10-Q, and 8-K, filer categories and deadlines, interim reporting under ASC 270 (including ASU 2025-11, eligible for testing January 1, 2028), and earnings per share. See the FAR [Public Company Reporting (SEC, EPS)](../../far/specialized-reporting/public-company-reporting.md) chapter.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00772">
 
 Bear Co., a large accelerated filer that is not a smaller reporting company, files its annual report on Form 10-K for the fiscal year ended December 31, Year 3. Under Regulation S-X, which of the following financial statements must the filing include?
 
@@ -52,20 +52,20 @@ A company that is not a smaller reporting company includes in its annual filing 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00773">
 
-Polar Inc., an SEC registrant, completes a significant acquisition and must file pro forma financial information showing how the acquisition would have affected its historical financial statements. Which article of Regulation S-X sets the requirements for that pro forma information?
+Kodiak Corp., a smaller reporting company, files its annual report on Form 10-K for the fiscal year ended December 31, Year 3. Under Regulation S-X, for how many fiscal year-ends must the filing present balance sheets, and for how many fiscal years must it present statements of cash flows, respectively?
 
-- Article 3
-  > Article 3 sets which financial statements are required and for which periods. Pro forma information has an article of its own.
-- Article 8
-  > Article 8 covers the financial statements of smaller reporting companies, which may present two years of each statement instead of three.
-- Article 10
-  > Article 10 covers interim financial statements, such as those in Form 10-Q.
-- [o] Article 11
-  > Article 11 covers pro forma financial information, which is typically required after a significant acquisition.
+- One; one
+  > This assumes a smaller reporting company presents only the current year. Its relief reduces the income, comprehensive income, cash flow, and equity statements from three years to two; it still presents the prior year for comparison.
+- One; two
+  > This cuts the balance sheets to one year-end as well. Every registrant, including a smaller reporting company, presents balance sheets at the two most recent year-ends; the relief applies only to the other statements.
+- [o] Two; two
+  > Kodiak presents balance sheets at December 31, Year 2 and Year 3, and statements of cash flows for Years 2 and 3, the two years Article 8 allows a smaller reporting company.
+- Two; three
+  > This is the requirement for a registrant that is not a smaller reporting company. A smaller reporting company may present two years of the income, comprehensive income, cash flow, and equity statements instead of three.
 
-Regulation S-X governs the form and content of the financial statements filed with the SEC, and its articles divide the subject. Article 3 sets the statements and periods required, Article 8 gives smaller reporting companies their scaled requirements, Article 10 covers interim statements, and Article 11 covers pro forma financial information, which shows how a transaction such as a significant acquisition would have affected the historical statements.
+Regulation S-X generally requires balance sheets at the end of the two most recent fiscal years and statements of income, comprehensive income, cash flows, and changes in stockholders' equity for each of the three most recent fiscal years. Article 8 lets a smaller reporting company present two years of each of those statements instead of three. Its balance sheet requirement stays at two year-ends, so Kodiak presents balance sheets at December 31, Year 2 and Year 3, and statements of cash flows for Years 2 and 3.
 
 </MultipleChoice>
 
@@ -85,7 +85,7 @@ Two details trip people up. The comparative balance sheet is the last annual one
 
 For example, Bear Co., whose fiscal year ends December 31, files its Form 10-Q for the quarter ended September 30, Year 2. It presents balance sheets at September 30, Year 2, and December 31, Year 1; income statements for the three months and the nine months ended September 30, Year 2 and Year 1; and statements of cash flows for the nine months ended September 30, Year 2 and Year 1.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00774">
 
 Grizzly Inc., an accelerated filer whose fiscal year ends December 31, must file its Form 10-Q for the quarter ended June 30, Year 2, within 40 days after the quarter ends. Under Regulation S-X, for which periods must the 10-Q present statements of cash flows?
 
@@ -125,7 +125,7 @@ Two recent changes are worth knowing. Item 106, adopted in 2023, added annual cy
 
 Some SEC rules you may read about are not in force, and proposals are not tested. The climate disclosure rules adopted in March 2024 (Regulation S-K Subpart 1500 and Regulation S-X Article 14) were stayed during litigation and never took effect; the SEC stopped defending them in 2025 and proposed rescinding them in May 2026. Also in May 2026, the SEC proposed letting companies file semiannual reports on a new Form 10-S instead of quarterly 10-Qs, and simplifying filer status categories. As of late 2026 none of these proposals has been adopted, so learn the current rules.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00775">
 
 Bear Co. is preparing its annual report on Form 10-K. Which of the following parts of the filing is governed by Regulation S-K rather than Regulation S-X?
 
@@ -142,7 +142,7 @@ Regulation S-X governs the financial statements themselves: their form and conte
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00776">
 
 Panda Industries, an SEC registrant, determines that a cybersecurity incident it suffered is material. Under the SEC's cybersecurity disclosure rules, how must Panda report the incident?
 
@@ -169,9 +169,9 @@ The SEC's cybersecurity rules have two parts. Regulation S-K Item 106 requires a
 
 Do not confuse SEC MD&A with the MD&A that GASB requires state and local governments to present as required supplementary information. The two serve similar purposes but come from different frameworks.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00777">
 
-Bear Co., a large accelerated filer, is drafting management's discussion and analysis (MD&A) for its annual report on Form 10-K. Which of the following does Regulation S-K Item 303 require Bear to include in MD&A?
+Bear Co., a large accelerated filer, is drafting management's discussion and analysis (MD&A) for its annual report on Form 10-K. Which of the following does Regulation S-K require Bear to include in MD&A?
 
 - A five-year table of selected financial data
   > Selected financial data was Item 301, which the SEC has eliminated. It was never part of MD&A.
@@ -186,9 +186,9 @@ MD&A (Item 303) presents the company's financial condition and results through t
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00778">
 
-Grizzly Inc., an SEC registrant, has material off-balance-sheet arrangements, including guarantees of its suppliers' bank loans. Under Regulation S-K Item 303 as currently in effect, where in its MD&A should Grizzly discuss these arrangements?
+Grizzly Inc., an SEC registrant, has material off-balance-sheet arrangements, including guarantees of its suppliers' bank loans. Under the SEC's current MD&A requirements, where in its MD&A should Grizzly discuss these arrangements?
 
 - In a separate off-balance-sheet section
   > A separate section for off-balance-sheet arrangements was required before the SEC amended Item 303. They are now discussed within liquidity and capital resources.
@@ -224,7 +224,7 @@ Tags come from a **taxonomy**, a dictionary of standardized elements. For financ
 
 When no standard element fits a concept, a company may create an **extension element**, but it should use standard elements whenever possible so its data stay comparable with other filers'. XBRL tagging is not covered by the auditor's opinion on the financial statements.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00779">
 
 Polar Inc. files its annual report on Form 10-K with the SEC, with its financial data tagged in Inline XBRL. Which of the following statements about Polar's XBRL tagging is correct?
 
@@ -241,7 +241,7 @@ XBRL is an XML-based standard for tagging financial data so software can read it
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00780">
 
 Polar Inc. tags its segment note in Inline XBRL, reporting revenue for each of its three reportable segments. Which component of the U.S. GAAP Financial Reporting Taxonomy lets Polar break the Revenues element down by segment?
 
@@ -266,7 +266,7 @@ The taxonomy also fixes certain attributes of each element. Its **data type** sa
 
 For example, Polar's inventory at December 31, Year 2, is tagged with an instant context dated December 31, Year 2, and its Year 2 revenues with a duration context running from January 1 to December 31, Year 2.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00781">
 
 Polar Inc. tags its Year 2 Form 10-K in Inline XBRL. Its statement of cash flows adds back depreciation of \$300,000 in arriving at cash provided by operating activities of \$1,100,000 and ends with cash of \$900,000 at December 31, Year 2. What period types do the elements for depreciation and for the ending cash balance carry, respectively?
 
@@ -301,7 +301,7 @@ An **operating segment** is a component of a public entity that has all three of
 
 A corporate headquarters or a functional department that earns no revenue, or earns only incidental revenue, is not an operating segment. The first characteristic asks whether a component **may** earn revenue, not whether it already does, so a start-up operation can be an operating segment before it earns any. A component that sells mainly or only to other segments of the same company can be one too.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00782">
 
 Bear Co., a public entity, is identifying its operating segments. Its chief executive officer is its chief operating decision maker (CODM). Which of the following is an operating segment?
 
@@ -330,7 +330,7 @@ Before applying the quantitative tests, two or more operating segments **may be 
 
 For example, if Bear Co.'s East Region and West Region both sell commercial insurance to mid-sized businesses through independent agents, under the same regulations and with similar margins, Bear Co. may report them as one "Commercial Insurance" segment.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00783">
 
 Panda Industries, a public entity, has two operating segments, Northern and Southern. Both make the same frozen foods in similar plants, ship them through the same independent distributors, operate under the same food safety regulations, and have similar long-term gross margins. Which additional fact would prevent Panda from aggregating the two segments into one reportable segment?
 
@@ -373,7 +373,7 @@ flowchart TD
     G -- No --> I["Add segments until<br/>75% is reached"]
 ```
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00784">
 
 Bear Co., a public entity, has seven operating segments. Three of them meet at least one of the 10% tests; the other four meet none. Revenue for Year 1 was:
 
@@ -399,7 +399,7 @@ The reportable segments' external revenue is \$2,600,000 + \$1,500,000 + \$900,0
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00785">
 
 Bear Co., a public entity, has six operating segments. For Year 2, they earned \$8,000,000 of revenue from external customers and \$1,500,000 from sales to one another. Bear's corporate headquarters, which is not an operating segment, earned \$200,000 of incidental rental revenue from outside tenants, so Bear's consolidated revenue is \$8,200,000. Under the revenue test, a segment is reportable if its revenue is at least what amount?
 
@@ -447,7 +447,7 @@ Segments A through D are reportable, and E goes in "all other." The 75% check is
 
 The most common mistake on this test is to compare each segment with 10% of **net** profit. The comparison base is the larger of total profits or total losses, each taken separately.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00786">
 
 Polar Inc. has six operating segments. Their profit or loss for Year 2, as reported to the chief operating decision maker, is:
 
@@ -475,7 +475,7 @@ The profit or loss test compares the absolute amount of each segment's result wi
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00787">
 
 Kodiak Corp., a public entity, has five operating segments. All revenue is from external customers. For Year 2:
 
@@ -512,7 +512,7 @@ Operating segments that are not reported separately or combined in either way go
 
 For example, Bear Co.'s Kayak and Canoe segments each fall below all three thresholds. They have similar long-term gross margins, and both build small boats in similar plants under the same safety regulations, but Kayak sells online to consumers while Canoe sells to outfitters through dealers. The two share three of the five criteria, a majority, so Bear may combine them into one reportable segment. It could not aggregate them under the stricter test, because they differ in customers and in distribution methods.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00788">
 
 Panda Industries, a public entity, has seven operating segments. Two of them, Pizza and Desserts, meet none of the 10% tests. They have similar long-term gross margins, and both sell similar frozen foods to grocery chains through the same independent distributors. But Pizza's products are made in bakeries and Desserts' in dairy plants, and the two answer to different food safety regulators. The external revenue of Panda's reportable segments already exceeds 75% of its consolidated revenue. Which of the following describes how Panda may report Pizza and Desserts?
 
@@ -541,7 +541,7 @@ Information is impracticable to present when it is not available and the cost to
 
 For example, Bear Co.'s Outdoor segment met none of the tests in Years 1 and 2 and was included in all other. In Year 3 its revenue passes the 10% threshold. Bear's Year 3 annual report, which presents income statements for three years, shows Outdoor as a separate segment for Years 1, 2, and 3.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00789">
 
 Bear Co., a public entity, reported its Marine segment as a reportable segment in Year 1. In Year 2, a long strike halted most of Marine's production, and Marine met none of the 10% tests. The external revenue of Bear's other reportable segments was 92% of consolidated revenue. Management expects Marine to recover its former size in Year 3 and judges it to be of continuing significance. How should Bear report Marine in its Year 2 segment note?
 
@@ -558,7 +558,7 @@ When a segment that was reportable in the immediately preceding period falls bel
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00790">
 
 Through Year 2, Polar Inc.'s chief operating decision maker (CODM) reviewed results for two geographic segments, Americas and International. At the start of Year 3, Polar reorganizes, and the CODM now reviews results for three product segments, Software, Hardware, and Services, each of which meets a 10% test. Polar's Year 3 annual report presents income statements for Years 1, 2, and 3, and the information needed to recast the earlier years is available at reasonable cost. How should Polar present the segment information for Years 1 and 2 in its Year 3 segment note?
 
@@ -600,7 +600,7 @@ For example, Polar Inc.'s CODM, its chief executive officer, receives monthly re
 | Less: other segment items (rent, travel, and other operating costs) | (50,000) |
 | **Segment operating income** | **\$300,000** |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00791">
 
 Polar Inc., a public entity, reports segment operating income as its measure of segment profit. Its chief operating decision maker (CODM) receives monthly reports for the Cloud segment that show cost of revenue and employee compensation separately. Cloud's other operating costs, mainly rent and travel, are included in segment operating income but are not reported to the CODM separately. A \$150,000 allocation of corporate overhead is not included in segment operating income. For Year 2, Cloud reported:
 
@@ -626,7 +626,7 @@ Significant segment expenses are the categories regularly provided to the CODM a
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00792">
 
 Grizzly Inc., a public entity, manages its business as a single operating segment. Its chief executive officer, the chief operating decision maker (CODM), reviews consolidated net income and receives monthly reports that show cost of sales and selling expenses separately. Under the expanded segment disclosure requirements, which of the following is true of Grizzly's segment disclosures?
 
@@ -655,7 +655,7 @@ The expanded segment disclosures apply in full to a public entity with only one 
 
 The **major customer** disclosure applies when revenue from a single external customer is **10% or more** of total revenue. The company discloses that fact, the amount of revenue from each such customer, and the segment or segments reporting it, but it does not have to name the customer. A group of entities under common control counts as one customer, and so do the federal government, a state government, a local government (a county or city, for example), and a foreign government, each on its own. So if Polar Inc. earns 12% of its revenue from various agencies of the federal government, it must disclose that the federal government is a major customer, the amount, and which segments report the sales.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00793">
 
 Polar Inc., a public entity, reported total revenue of \$50,000,000 for Year 2. Its largest customers were:
 
@@ -701,7 +701,7 @@ For example, Bear Co.'s reportable segments earned \$900,000 of segment profit, 
 | Elimination of intersegment profit in inventory | (30,000) |
 | **Consolidated income before income taxes** | **\$600,000** |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00794">
 
 Kodiak Corp., a public entity, measures inventory at LIFO in its consolidated balance sheet. Its chief operating decision maker (CODM) reviews each segment's assets with inventory measured at FIFO, and Kodiak records its \$400,000 LIFO reserve only at the corporate level. Kodiak also has two small operating segments that it reports in an all other category. How should Kodiak report the assets of its reportable segments in its segment note?
 
@@ -718,7 +718,7 @@ Each segment amount is the measure reported to the CODM, and adjustments made in
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00795">
 
 Grizzly Inc., a public entity, has three reportable segments. Their segment operating profit, the measure its chief operating decision maker (CODM) uses, totaled \$2,400,000 for Year 2, after \$600,000 of depreciation. Grizzly's other operating segments, none of them reportable, earned \$150,000. The CODM's measure leaves out \$300,000 of interest expense and \$500,000 of unallocated corporate expenses, and consolidation eliminates \$100,000 of profit on intersegment sales still in Grizzly's ending inventory. Grizzly's income tax expense for Year 2 was \$420,000. There are no other differences between the segment amounts and the consolidated amounts. What amount should the reconciliation in Grizzly's segment note show as consolidated income before income taxes?
 
@@ -756,7 +756,7 @@ The reconciliation starts with the reportable segments' total profit, adds the a
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00796">
 
 Panda Industries, a large accelerated filer whose fiscal year ends December 31, files its Form 10-Q for the quarter ended June 30, Year 3. Its business is not seasonal. Its most recent Form 10-K presented balance sheets at December 31, Year 2 and Year 1. Under Regulation S-X, as of which dates must the 10-Q present balance sheets?
 
@@ -773,7 +773,7 @@ Under Article 10 of Regulation S-X, a Form 10-Q presents an interim balance shee
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00797">
 
 Grizzly Inc., an SEC registrant, is preparing the management's discussion and analysis (MD&A) section of its annual report on Form 10-K. Which of the following is most likely a critical accounting estimate that Grizzly should discuss in MD&A?
 
@@ -790,7 +790,7 @@ Regulation S-K Item 303 requires MD&A to discuss critical accounting estimates: 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00798">
 
 Polar Inc. presents a line item in its income statement that no element in the U.S. GAAP Financial Reporting Taxonomy describes. Every other amount in its financial statements matches a standard element. How should Polar tag the line item in its Inline XBRL filing?
 
@@ -807,7 +807,7 @@ XBRL tags come from the FASB's U.S. GAAP Financial Reporting Taxonomy, and filer
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00799">
 
 Grizzly Inc., a public entity, has six operating segments, and all of their revenue is from external customers. Camping East and Camping West have similar economic characteristics and are similar in all five qualitative areas, and Grizzly chooses to aggregate them. For Year 2:
 
@@ -835,7 +835,7 @@ Grizzly aggregates Camping East and Camping West before applying the tests, so i
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00800">
 
 Polar Inc., a public entity, has five operating segments. In Year 1, its Training segment met none of the 10% tests and was included in all other. For Year 2, Training's revenue was \$1,300,000, of which \$300,000 came from sales to other Polar segments, and the combined revenue of all operating segments, including \$1,500,000 of intersegment sales, was \$12,000,000. Training's profit and assets were below the Year 2 thresholds. Polar's Year 2 financial statements present comparative segment information for Year 1, and the data needed to restate Year 1 are available at little cost. How should Polar present Training in its Year 2 segment note?
 
@@ -852,7 +852,7 @@ The revenue threshold is 10% of the combined revenue of all operating segments, 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00801">
 
 Kodiak Corp., a public entity, has three divisions, each an operating segment. Its board of directors approves the annual budget. Each month, an executive committee made up of the chief executive officer, the chief financial officer, and the chief operating officer reviews each division's operating results and decides how to allocate capital and staff among the divisions. The chief financial officer's staff prepares the monthly reports. Under the expanded segment disclosure requirements, which of the following must Kodiak disclose about its chief operating decision maker (CODM)?
 
@@ -869,7 +869,7 @@ The CODM is a function, not a title: the person or group that allocates resource
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00802">
 
 Panda Industries, a public entity, has four reportable segments. Its chief operating decision maker (CODM) uses two measures of segment profit to assess performance and allocate resources: adjusted EBITDA and segment operating income. Of the two, segment operating income is determined most consistently with the measurement principles used in Panda's consolidated financial statements. Under the expanded segment disclosure requirements, which of the following describes Panda's reporting of segment profit?
 

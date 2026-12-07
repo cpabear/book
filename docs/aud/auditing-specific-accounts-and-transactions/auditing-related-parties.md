@@ -16,7 +16,7 @@ Importance alone does not make a party related. A customer that buys much of the
 
 The financial statements must disclose material related party transactions: the nature of the relationship, a description of the transactions, the dollar amounts, and the balances owed at year-end. A disclosure may say that a transaction was made on terms equivalent to an arm's-length transaction only if management can substantiate that claim.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00793">
 
 During the audit of Bear Co.'s Year 1 financial statements, the auditor identifies the following parties that did business with Bear during the year. Which of them is a related party of Bear Co.?
 
@@ -43,7 +43,7 @@ Other relationships need disclosure even without transactions. When the entity a
 
 **Example.** Grizzly Industries and Kodiak Partners are both wholly owned by the same investor, who also runs both companies. They had no transactions in Year 1, but the investor could shift work between them at any time. Grizzly's notes disclose that the two companies are under common control.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00794">
 
 Bear Co. prepares consolidated financial statements that include its wholly owned subsidiary, Cub Entertainment. During Year 1, Bear had each of the following material transactions. Which of them is exempt from related party disclosure in Bear's consolidated statements?
 
@@ -60,7 +60,7 @@ ASC 850 requires disclosure of material related party transactions, with two exc
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00795">
 
 Polar Inc. and Panda Industries are both wholly owned by the same individual, who serves as chief executive officer of each. Polar and Panda did no business with each other during Year 1, but the owner could direct customers and contracts from one company to the other, which could significantly change Polar's results. What should Polar's Year 1 notes disclose about Panda?
 
@@ -101,7 +101,7 @@ Other warning signs include prices or terms far from market (a loan to an office
 
 **Example.** While auditing Grizzly Industries, the auditor learns from inquiry that the CEO's brother owns Panda Industries, which supplies promotional materials. The proxy statement shows that a director owns 15% of Cub Entertainment, a major customer. The prior-year file notes purchases from Kodiak Partners, a company co-owned by Grizzly's CFO. The auditor obtains a list of all transactions and year-end balances with all three companies and tests them as described below.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00796">
 
 During the audit of Grizzly Industries, the auditor reviews significant transactions for signs of related parties that management has not identified. Which of the following would most likely indicate an undisclosed related party?
 
@@ -118,7 +118,7 @@ Because management may not volunteer its related parties, the auditor stays aler
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00797">
 
 Polar Inc., an issuer, pays its chief executive officer a salary, an annual bonus based on reported earnings, and perquisites that include personal use of the company aircraft. Polar's proxy statement describes these arrangements. Under PCAOB standards, what must Polar's auditor do with respect to them?
 
@@ -148,7 +148,7 @@ Ownership alone does not show dominance; behavior does. Signs that a related par
 
 Dominant influence is not wrongdoing in itself, and many owner-managed companies are run honestly. But it weakens the controls that would otherwise check the related party's transactions, so the auditor responds, for example with more detailed testing of the transactions the party initiated and a closer reading of board minutes.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00798">
 
 Kodiak Corp., a nonissuer, was founded by its chief executive officer, who owns 60% of its voting stock. During risk assessment for the Year 1 audit, the auditor notes the following facts. Which of them most clearly indicates that the CEO exercises dominant influence over Kodiak?
 
@@ -184,7 +184,7 @@ The auditor generally cannot confirm that a related party transaction was on the
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00799">
 
 Bear Co., a nonissuer, buys most of its packaging from a supplier owned by Bear's CEO. Note 11 discloses the relationship and the purchases, and states that they were made on terms equivalent to those in arm's-length transactions. Management cannot provide evidence to support that statement and refuses to remove it. The auditor concludes that the effect is material but not pervasive. What type of opinion should the auditor express?
 
@@ -201,7 +201,7 @@ Related party transactions often are not negotiated at arm's length, so ASC 850 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00800">
 
 During the audit of Kodiak Corp., a nonissuer, a bank confirmation reports that Kodiak guarantees a loan the bank made to a company owned by Kodiak's president. Management did not identify that company as a related party, and Kodiak's records show purchases from it during the year. What should the auditor do?
 
@@ -230,7 +230,7 @@ If the auditor cannot obtain sufficient appropriate evidence, the problem is a s
 
 **Example.** Bear Co. made 40% of its purchases from a supplier owned by its CEO and disclosed the relationship, the purchases, and the year-end balance in full. The opinion is unmodified, and the auditor may add an emphasis-of-matter paragraph pointing to the note.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00801">
 
 Panda Industries, a nonissuer, bought \$900,000 of equipment during Year 1 from a company owned by Panda's chief executive officer. Management disclosed the relationship and the purchases but refuses to give the auditor the contracts and invoices for them or to let the auditor contact the seller, and the auditor cannot obtain evidence about the purchases another way. The auditor concludes that the possible effects are material but not pervasive. What type of opinion should the auditor express?
 
@@ -255,7 +255,7 @@ Management's written representations include a statement that management has dis
 
 The auditor communicates significant matters about related parties to those charged with governance. For issuers, PCAOB standards require the auditor to communicate its evaluation of the company's identification of, accounting for, and disclosure of related party relationships and transactions, along with other significant matters such as related parties that management did not disclose and significant unusual transactions.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00802">
 
 Bear Co.'s management identified two related parties, and the auditor has tested Bear's transactions with both. Which of the following should management's written representations include about related parties?
 
@@ -278,7 +278,7 @@ Because the risk with related parties is that management leaves something out, t
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00803">
 
 During the Year 1 audit of Polar Inc., the auditor reads Polar's stockholder records and the minutes of its board meetings. Which of the following is a related party of Polar?
 
@@ -295,7 +295,7 @@ ASC 850 treats principal owners, those owning more than 10% of the voting intere
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00804">
 
 During Year 1, Bear Co., a nonissuer, sold \$500,000 of goods to Kodiak Partners, a company owned by Bear's chief financial officer. At December 31, Year 1, Kodiak owed Bear \$200,000. Management cannot substantiate that the terms of the sales were equivalent to arm's-length terms. Which disclosure should the auditor expect in Bear's Year 1 notes?
 
@@ -312,7 +312,7 @@ Kodiak is owned by a member of Bear's management, so it is a related party, and 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00805">
 
 In the last week of Year 1, Grizzly Industries sold land with a carrying amount of \$2,000,000 to a newly formed company for \$5,000,000 and recorded a \$3,000,000 gain. Grizzly received a note with no payments due for five years. Management did not identify the buyer as a related party, and the auditor does not know who owns it. Grizzly's board approved the sale. What should the auditor do first?
 
@@ -329,7 +329,7 @@ A significant unusual transaction, here a year-end sale to a newly formed compan
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00806">
 
 Polar Inc. is an issuer. Its auditor has completed the related party procedures, found no related parties that management failed to disclose, and concluded that Polar's related party disclosures are appropriate. Under PCAOB standards, which of the following must the auditor communicate to Polar's audit committee?
 

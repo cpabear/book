@@ -28,7 +28,7 @@ ASU 2025-07 (eligible for testing starting January 1, 2027) adds a scope excepti
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00703">
 
 Grizzly Inc., a bakery, signs a contract with a mill to buy 50,000 bushels of wheat at a fixed price for delivery in four months. The contract required no initial payment, and because wheat trades on a commodity exchange, it is readily convertible to cash. Grizzly expects to take delivery and use the wheat in its bread, and it has documented the contract as a normal purchase. How should Grizzly account for the contract before the wheat is delivered?
 
@@ -54,9 +54,9 @@ The contract has an underlying (the price of wheat) and a notional amount (50,00
 | **Option** | The **right, but not the obligation**, to buy (call) or sell (put) at a strike price, for a premium | Protecting against an adverse move while keeping the upside |
 | **Interest rate swap** | An agreement to exchange fixed-rate and variable-rate interest payments on a notional principal | Converting variable-rate debt to fixed, or fixed to variable |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00704">
 
-Which of the following must Bear Co. account for as a derivative, measured at fair value, under ASC 815?
+Which of the following must Bear Co. account for as a derivative, measured at fair value?
 
 - [o] A 90-day forward contract to sell euros at a fixed exchange rate
   > A currency forward has an underlying (the exchange rate) and a notional amount, costs nothing at inception, and can be settled net or by delivering a currency that is readily convertible to cash. It has all three characteristics of a derivative.
@@ -67,11 +67,11 @@ Which of the following must Bear Co. account for as a derivative, measured at fa
 - A contract to buy an office building at a fixed price in six months
   > The contract cannot be settled net, and a building is not readily convertible to cash, so it fails the net settlement test.
 
-A contract is a derivative only if it has an underlying and a notional amount (or a payment provision), requires no or little initial net investment, and can be settled net. The forward has all three. The note and the shares require a full initial investment, and the building contract cannot be settled net. Because Bear has not designated the forward as a hedge, every change in its fair value goes to earnings.
+A contract is a derivative only if it has an underlying and a notional amount (or a payment provision), requires no or little initial net investment, and can be settled net. The forward has all three. The note and the shares require a full initial investment, and the building contract cannot be settled net. Unless Bear designates the forward as a hedge, every change in its fair value goes to earnings.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00705">
 
 Panda Industries grows corn and will sell its harvest in six months. It wants protection if corn prices fall before then, but it wants to keep the benefit if prices rise, and it is willing to pay an amount up front for that. Which of the following instruments meets Panda's goal?
 
@@ -117,7 +117,7 @@ The second condition is a common trap. If the whole hybrid is already carried at
 
 The third condition brings in the scope exceptions. If a contract with the feature's terms would fall within one of them, it would not be a derivative on its own, so nothing is separated. Interest that rises and falls with the issuer's own sales is an example: a contract based on one party's sales volume is excluded from ASC 815, as are the other operations-specific underlyings described in the note above.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00706">
 
 Which of the following contains an embedded derivative that Bear Co. must bifurcate, that is, separate from the host contract and account for at fair value?
 
@@ -151,7 +151,7 @@ Cr. Embedded Derivative Liability[l] 200,000
 
 The \$200,000 difference between the host's \$4,800,000 carrying amount and its \$5,000,000 face amount is a discount that Kodiak amortizes to interest expense over the note's term. If the gold feature's fair value rises to \$260,000 by year-end, Kodiak records a \$60,000 loss in earnings and carries the liability at \$260,000.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00707">
 
 On January 1, Year 1, Grizzly Inc. issues a five-year note with a face amount of \$3,000,000 for \$3,000,000 in cash. Besides 2% fixed interest, the note pays holders an amount at maturity based on any increase in the S&P 500 index over its term. Grizzly carries the note at amortized cost and must bifurcate the equity-indexed feature, whose fair value at issuance is \$240,000. A similar note without the feature would have a fair value of \$2,700,000. What amount should Grizzly report as the initial carrying amount of the host note?
 
@@ -168,7 +168,7 @@ When an embedded derivative is bifurcated, it is measured at fair value, and the
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00708">
 
 On January 1, Year 1, Panda Industries issued a \$2,000,000 note at par. Besides fixed interest, the note pays holders an extra amount at maturity based on any rise in the price of copper, and Panda bifurcated that feature. It recorded the host note at \$1,880,000 and the embedded derivative as a liability at its \$120,000 fair value. Panda carries the host at amortized cost, and its Year 1 amortization of the discount under the effective interest method is \$25,000. At December 31, Year 1, the embedded derivative's fair value is a liability of \$150,000. What amounts should Panda report as the carrying amount of the host note and as the embedded derivative liability in its December 31, Year 1, balance sheet, respectively?
 
@@ -193,7 +193,7 @@ The default is simple. A derivative that is not designated as a hedge is carried
 
 The problem with the default is mismatched timing. Suppose a company uses a swap to fix the interest on a variable-rate loan. The swap's fair value changes hit earnings now, while the higher or lower interest on the loan hits earnings in later years. Earnings swing even though the company has reduced its economic risk. Hedge accounting exists to fix that mismatch.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00709">
 
 On January 1, Year 1, Grizzly Inc. borrows \$1,000,000 for 3 years at a variable rate equal to SOFR, reset at the start of each year, with interest paid each December 31. SOFR is 5% for Year 1. Grizzly also enters a 3-year interest rate swap with a notional amount of \$1,000,000, under which it pays 5% fixed and receives SOFR, settled each December 31. Grizzly does not designate the swap as a hedge. On December 31, Year 1, SOFR resets to 4% for Year 2, and the swap's fair value is a liability of \$19,000. What total amount of interest expense and swap loss should Grizzly recognize in its Year 1 income statement?
 
@@ -227,7 +227,7 @@ If the documentation is missing at inception, hedge accounting is not available,
 
 ASU 2025-09 (effective for public business entities for annual periods beginning after December 15, 2026, and eligible for testing starting January 1, 2027) makes targeted improvements. For example, a group of forecasted transactions may now be hedged together if they share a **similar** risk exposure rather than the same one, and there are new rules for hedges of choose-your-rate debt and nonfinancial forecasted transactions. The basic fair value and cash flow hedge mechanics in this chapter do not change.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00710">
 
 On March 1, Year 1, Kodiak Corp., a public business entity, enters into a pay-fixed, receive-variable interest rate swap to hedge the interest payments on its variable-rate bank loan, intending to apply cash flow hedge accounting. Which of the following, by itself, would prevent Kodiak from applying hedge accounting to the swap from March 1?
 
@@ -244,7 +244,7 @@ Hedge accounting is elective, and it must be earned. The entity must formally de
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00711">
 
 Bear Co., an airline, wants cash flow hedge accounting for each of the following relationships. In each, Bear documents the hedge at inception, and unless stated otherwise, the hedging instrument is a fuel swap expected to be highly effective. Under current U.S. GAAP, which relationship qualifies for hedge accounting?
 
@@ -275,7 +275,7 @@ For an interest rate swap that hedges a recognized interest-bearing asset or lia
 
 The typical shortcut hedge is a swap entered into on the same day as the debt it hedges, with the same notional amount and term. A swap entered into months before it is designated usually fails, because by then its fair value is no longer zero. Like any hedge, a shortcut hedge still needs formal designation and documentation at inception.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00712">
 
 Kodiak Corp. has a \$4,000,000 fixed-rate note payable that matures in five years and cannot be prepaid. It designates a receive-fixed, pay-SOFR interest rate swap as a fair value hedge of the note's benchmark interest rate risk, documents the hedge, and wants to use the shortcut method. Which of the following, by itself, would prevent Kodiak from using the shortcut method?
 
@@ -304,7 +304,7 @@ The shortcut method lets an entity assume that a hedge of a recognized interest-
 
 The rest of the chapter works through the two interest rate swap hedges the blueprint names. In both examples, each year's variable rate is set at the start of the year, and the swap settles at the end of the year.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00713">
 
 Grizzly Inc. enters into three derivatives and designates each as a hedge. The first is a receive-fixed, pay-variable interest rate swap that hedges the change in the fair value of its fixed-rate bonds payable caused by changes in the benchmark interest rate. The second is a forward contract to buy jet fuel that hedges a probable forecasted fuel purchase in six months. The third is a euro forward contract that hedges the foreign currency exposure of its net investment in a German subsidiary. Which kind of hedge is each of the three, respectively?
 
@@ -365,7 +365,7 @@ The note's carrying amount is now \$982,000. In Year 2, Bear Co. will pay \$50,0
 
 The giveaway for a fair value hedge on the exam is that the **carrying amount of the hedged item is adjusted**, and both sides go to earnings in the same period.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00714">
 
 On January 1, Year 1, Grizzly Inc. issues a \$2,000,000, five-year note payable at par, with 6% fixed interest paid each December 31. It also enters a five-year interest rate swap with a notional amount of \$2,000,000, under which it receives 6% fixed and pays SOFR, and designates the swap as a fair value hedge of the note's benchmark interest rate risk. SOFR was 6% for Year 1, so the swap had no net settlement. At December 31, Year 1, after market rates fall, the swap has a fair value of \$25,000 (an asset). The note's fair value has risen by \$34,000: \$26,000 from the fall in the benchmark rate and \$8,000 from a narrowing of Grizzly's credit spread. What amount should Grizzly report as the carrying amount of the note payable in its December 31, Year 1, balance sheet?
 
@@ -419,7 +419,7 @@ Cr. Available-for-Sale Debt Securities[a] 130,000
 
 The swap's gain and the hedged loss net to a \$2,000 reduction of earnings, presented with the interest income on the bonds, and the \$30,000 credit-related loss is in OCI.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00715">
 
 Bear Co. holds fixed-rate bonds that it classifies as available-for-sale debt securities. It designates a pay-fixed, receive-variable interest rate swap as a fair value hedge of the bonds' benchmark interest rate risk, with documentation at inception. During Year 2, the bonds' fair value falls by \$80,000: \$60,000 from a rise in the benchmark interest rate and \$20,000 from a widening of the issuer's credit spread. The swap's fair value rises by \$58,000. Ignore income taxes. What amount should Bear report in other comprehensive income for Year 2 from the bonds and the swap?
 
@@ -450,7 +450,7 @@ In a cash flow hedge:
 
 Before ASU 2017-12, the "ineffective portion" of a cash flow hedge was measured and recorded in earnings separately. That is no longer done: the entire change in the fair value of the hedging instrument (other than any components excluded from the effectiveness assessment) goes to OCI.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00716">
 
 Panda Industries designates a pay-fixed, receive-variable interest rate swap as a cash flow hedge of the interest payments on its variable-rate loan, and no component of the swap is excluded from the assessment of effectiveness. During Year 1, the swap's fair value rises by \$40,000, while the present value of the change in Panda's expected interest payments from the hedged risk is \$36,000. The hedge remains highly effective, and no amounts are reclassified from AOCI in Year 1. What amounts should Panda report from the swap in its Year 1 other comprehensive income and Year 1 earnings, respectively?
 
@@ -529,7 +529,7 @@ Cr. Interest Expense[x] 20,000
 
 Polar Inc.'s interest cost is \$80,000, or 4%, in both years: it has locked in the fixed rate. Many textbooks shorten Year 2 by crediting the \$20,000 cash receipt directly to interest expense; the result is the same.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00717">
 
 On January 1, Year 1, Kodiak Corp. borrows \$3,000,000 for two years at a variable rate equal to SOFR, reset at the start of each year, with interest paid each December 31. SOFR is 6% on January 1, Year 1. Kodiak also enters a two-year interest rate swap with a notional amount of \$3,000,000, under which it pays 6% fixed and receives SOFR, settled each December 31, and designates the swap as a cash flow hedge of its interest payments. On December 31, Year 1, SOFR resets to 5% for Year 2, and the swap's fair value is a liability of \$28,571. What amount should Kodiak report as interest expense for Year 2?
 
@@ -587,7 +587,7 @@ Cr. Cost of Goods Sold[x] 60,000
 
 The copper in cost of goods sold, \$1,260,000 less the \$60,000 reclassified, comes to \$1,200,000, or \$4.00 a pound: the price Panda locked in. The other \$40,000 stays in AOCI until the rest of the products are sold.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00718">
 
 Grizzly Inc. expects to buy a machine from a German supplier for €1,000,000 on January 2, Year 2. It designates a forward contract to buy €1,000,000 at \$1.00 per euro as a cash flow hedge of the forecasted purchase. On January 2, Year 2, the spot rate is \$1.04. Grizzly settles the forward for a \$40,000 gain, which is in AOCI, and pays \$1,040,000 for the machine. Grizzly depreciates the machine straight-line over 10 years with no salvage value and takes a full year of depreciation in Year 2. What amounts should Grizzly report as the carrying amount of the machine and as AOCI from the hedge in its December 31, Year 2, balance sheet, respectively?
 
@@ -616,7 +616,7 @@ Under U.S. GAAP, the machine is recorded at the \$1,040,000 Grizzly paid, and th
 | Net investment hedge | OCI, as part of the cumulative translation adjustment, until the foreign operation is sold or liquidated |
 | Components excluded from the effectiveness assessment, such as an option's time value | Earnings, generally through a systematic and rational amortization |
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00719">
 
 At December 31, Year 1, Bear Co. holds four derivatives. None has components excluded from the assessment of effectiveness, and no amounts were reclassified during Year 1. Ignore income taxes.
 
@@ -650,7 +650,7 @@ When an option is designated as a hedge, the entity often excludes its time valu
 
 For example, on October 1, Year 1, Grizzly Inc. pays \$9,000 for a call option to buy 100,000 bushels of wheat at \$6.00 a bushel in March, Year 2, when wheat sells for \$6.00. With no intrinsic value yet, the whole \$9,000 is time value. At December 31, wheat sells for \$6.10, and the option is worth \$14,000: \$10,000 of intrinsic value (\$0.10 × 100,000) and \$4,000 of time value. If the option is not a hedge, Grizzly reports the \$5,000 increase as a gain in earnings.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00720">
 
 On October 1, Year 1, Panda Industries pays \$12,000 for a put option to sell 100,000 bushels of corn at \$4.50 a bushel on March 31, Year 2, when corn sells for \$4.50 a bushel. Panda does not designate the option as a hedge. At December 31, Year 1, corn sells for \$4.30 a bushel, and the option's fair value is \$26,000. What amount should Panda report as a gain on the option in its Year 1 income statement?
 
@@ -667,7 +667,7 @@ The option was at the money when bought, so the \$12,000 premium was all time va
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00721">
 
 On November 1, Year 1, Bear Co. pays \$8,000 for a call option to buy €500,000 at \$1.10 per euro on March 1, Year 2, when the spot rate is \$1.10. Bear designates the option as a cash flow hedge of a probable purchase of inventory priced at €500,000 in March, Year 2, and excludes the option's time value from the assessment of effectiveness. It amortizes the initial time value straight-line over the option's four-month life. At December 31, Year 1, the spot rate is \$1.13, and the option's fair value is \$19,000: \$15,000 of intrinsic value and \$4,000 of time value. Ignore income taxes. What amounts should Bear report from the option in its Year 1 other comprehensive income and Year 1 earnings, respectively?
 
@@ -695,7 +695,7 @@ Hedge accounting stops **prospectively** when the derivative expires or is sold 
 
 A delay alone does not trigger that exception. If a forecasted purchase slips a month past the documented period but is still expected within the two months that follow, the gain or loss stays in AOCI until the purchase affects earnings. Removing the designation works the same way: hedge accounting stops, but the amount already in AOCI waits for the hedged transaction.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00722">
 
 During Year 2, Panda Industries has three cash flow hedges of forecasted transactions, each with a gain deferred in AOCI:
 
@@ -720,7 +720,7 @@ When a cash flow hedge is discontinued, the amount in AOCI generally stays there
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00723">
 
 Grizzly Inc. has designated a receive-fixed, pay-variable interest rate swap as a fair value hedge of its \$2,000,000 fixed-rate note payable. By December 31, Year 2, the hedge adjustments have increased the note's carrying amount to \$2,030,000. On that date, Grizzly terminates the swap and settles it in cash. Three years remain until the note matures. How should Grizzly account for the \$30,000 adjustment to the note's carrying amount?
 
@@ -741,9 +741,9 @@ Hedge accounting stops prospectively when the derivative is terminated. For a fa
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00724">
 
-Polar Inc. enters into four contracts, none of them traded on an exchange. Each has an underlying and a notional amount or payment provision, requires no initial net investment, and can be settled net in cash. Which contract is excluded from ASC 815 by the scope exception for underlyings specific to one of the parties?
+Polar Inc. enters into four contracts, none of them traded on an exchange. Each has an underlying and a notional amount or payment provision, requires no initial net investment, and can be settled net in cash. Which contract is excluded from derivative accounting by the scope exception for underlyings specific to one of the parties?
 
 - Payment tied to SOFR rising above 5%
   > SOFR is a market interest rate. The scope exception does not cover underlyings based on a market rate, price, or index, so this contract is a derivative.
@@ -758,7 +758,7 @@ A contract that meets the definition of a derivative can still be excluded from 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00725">
 
 On January 1, Year 1, Kodiak Corp. issues a \$4,000,000, five-year note payable at par with 6% fixed interest, paid each December 31. The same day, it enters a five-year interest rate swap with a notional amount of \$4,000,000, under which it receives 6% fixed and pays SOFR, to offset changes in the note's fair value. Kodiak's treasurer intends the swap as a hedge, but Kodiak prepares no hedge documentation. SOFR was 6% for Year 1, so the swap had no net settlement. At December 31, Year 1, after market rates fall, the swap's fair value is an asset of \$70,000, and the note's fair value has risen by \$72,000 because of the fall in the benchmark rate. What amounts should Kodiak report as the carrying amount of the note payable at December 31, Year 1, and as the swap's effect on Year 1 earnings, respectively?
 
@@ -775,7 +775,7 @@ Hedge accounting is elective and must be earned, starting with formal designatio
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00726">
 
 Grizzly Inc. holds a \$3,000,000 note receivable that pays interest at SOFR, reset at the start of each year. To lock in its interest income, Grizzly enters an interest rate swap with matching terms, under which it receives 5% fixed and pays SOFR, and it designates and documents the swap as a hedge at inception. The hedge is expected to be highly effective. Which kind of hedge is this, and where does Grizzly report the changes in the swap's fair value until the hedged interest affects earnings, respectively?
 
@@ -792,7 +792,7 @@ Whether a swap hedges fair value or cash flows depends on the hedged item, not o
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00727">
 
 Polar Inc. has a \$2,000,000 note payable with 7% fixed interest paid each December 31. It has designated an interest rate swap with a notional amount of \$2,000,000, under which it receives 7% fixed and pays SOFR, as a fair value hedge of the note's benchmark interest rate risk. The swap settles each December 31, using SOFR set at the start of the year, and SOFR for Year 2 was 5.5%. During Year 2, the change in the swap's fair value and the change in the note's fair value caused by the benchmark rate offset exactly. What amount should Polar report as interest expense for Year 2?
 
@@ -809,7 +809,7 @@ In a fair value hedge, the swap's net settlements and changes in fair value are 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00728">
 
 On January 1, Year 1, Grizzly Inc. borrows \$4,000,000 for three years at SOFR, reset at the start of each year, with interest paid each December 31. It enters a three-year swap with a notional amount of \$4,000,000, under which it pays 5% fixed and receives SOFR, settled each December 31, and designates the swap as a cash flow hedge of its interest payments. SOFR is 5% for Year 1 and resets to 6% for Year 2 and Year 3. The swap's fair value is an asset of \$73,000 at December 31, Year 1, and of \$38,000 at December 31, Year 2, after Grizzly receives the Year 2 net settlement. Ignore income taxes. What amount should Grizzly report as accumulated other comprehensive income from the swap at December 31, Year 2?
 
@@ -826,7 +826,7 @@ The swap's fair value changes go to OCI. In Year 2, the swap rose from \$73,000 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00729">
 
 Bear Co. designated euro forward contracts as a hedge of its net investment in Sun Bear GmbH, its German subsidiary. Net gains of \$45,000 on the forwards are in accumulated other comprehensive income as part of the cumulative translation adjustment, and the forwards have since been settled. In Year 4, Bear sells all of its shares in Sun Bear. How should Bear account for the \$45,000?
 
@@ -843,7 +843,7 @@ A hedge of a net investment in a foreign operation reports the hedging instrumen
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-BAR-00730">
 
 Panda Industries designated a forward contract to buy natural gas as a cash flow hedge of a probable purchase of natural gas in March, Year 3. On June 30, Year 2, the hedge is no longer highly effective, and Panda discontinues hedge accounting prospectively from that date. The purchase is still probable. At June 30, Year 2, AOCI holds a \$40,000 gain on the forward, \$10,000 of which arose from January 1 to June 30, Year 2. From July 1 to December 31, Year 2, the forward's fair value rises by another \$6,000. Ignore income taxes. What amounts should Panda report as AOCI from the forward at December 31, Year 2, and as a gain on the forward in its Year 2 earnings, respectively?
 

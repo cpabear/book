@@ -26,24 +26,24 @@ An **issuer** is, broadly, an entity whose securities are registered with the SE
 
 One review is an exception to that last point. When the firm that audits a nonissuer's annual financial statements also reviews its **interim financial information** (quarterly statements, for example) prepared under the same framework, the review follows **AU-C 930**, a SAS, not the SSARSs. The SSARSs' review standard, AR-C 90, covers the other reviews of a nonissuer's financial statements, such as a quarterly review by an accountant who does not audit the entity. For an issuer, the PCAOB's AS 4105 governs interim reviews.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00079">
 
 Honeycomb & Hollow LLP audited the Year 1 financial statements of Panda Industries, a nonissuer, and has been engaged to audit its Year 2 statements. Panda's bank also asks the firm to review Panda's financial information for the quarter ended March 31, Year 2, which Panda prepares under the same framework as its annual statements. Which standards govern the review?
 
-- SSARSs (AR-C 90), issued by the ARSC
-  > AR-C 90 governs reviews of a nonissuer's financial statements by an accountant who is not engaged to audit them. When the entity's auditor reviews its interim information, AU-C 930 applies instead.
-- [o] SASs (AU-C 930), issued by the ASB
+- SSARSs, issued by the ARSC
+  > The SSARSs' review standard, AR-C 90, governs reviews of a nonissuer's financial statements by an accountant who is not engaged to audit them. When the entity's auditor reviews its interim information, AU-C 930 applies instead.
+- [o] SASs, issued by the ASB
   > A review of interim financial information by the auditor of the entity's annual financial statements, prepared under the same framework, is performed under AU-C 930, which is part of GAAS.
-- SSAEs (AT-C 210), issued by the ASB
-  > AT-C 210 covers attestation reviews of subject matter other than historical financial statements, such as compliance with a contract. Interim financial information is historical financial information.
-- PCAOB standards (AS 4105)
-  > AS 4105 governs reviews of an issuer's interim financial information. Panda is a nonissuer.
+- SSAEs, issued by the ASB
+  > The SSAEs' review standard, AT-C 210, covers attestation reviews of subject matter other than historical financial statements, such as compliance with a contract. Interim financial information is historical financial information.
+- PCAOB auditing standards, issued by the PCAOB
+  > The PCAOB's AS 4105 governs reviews of an issuer's interim financial information. Panda is a nonissuer.
 
 The standard depends on the kind of entity and on who performs the review. When the firm that audits a nonissuer's annual financial statements reviews its interim financial information, prepared under the same framework, the review follows AU-C 930, a SAS issued by the Auditing Standards Board. An accountant who is not the entity's auditor reviews its financial statements under the SSARSs (AR-C 90). The PCAOB's AS 4105 applies only to issuers.
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00080">
 
 Bear City receives a federal grant whose terms require an audit of the city's financial statements under Government Auditing Standards. The city's general obligation bonds are held by the public. Honeycomb & Hollow LLP accepts the engagement. Which of the following describes the standards that govern the audit?
 
@@ -70,7 +70,7 @@ The SASs are not the only auditing guidance an auditor of a nonissuer reads. AU-
 
 **Example:** Honeycomb & Hollow LLP audits Polar Inc., a nonissuer construction contractor. The engagement team considers the auditing guidance in the AICPA Audit and Accounting Guide for construction contractors, an interpretive publication. A staff member also finds a magazine article describing a quicker way to test contract revenue. The article has no authority, so the team uses its approach only if it judges the approach relevant and appropriate to Polar's audit, and the audit must still meet every relevant GAAS requirement.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00081">
 
 Panda Industries, a nonissuer, operates in an industry covered by an AICPA Audit and Accounting Guide. Panda's engagement partner at Honeycomb & Hollow LLP concludes that one procedure described in the guide's auditing guidance does not suit Panda's circumstances, and the firm does not apply it. Panda's revenue grew 8% during the year. What should the firm do about the guidance it did not apply?
 
@@ -87,7 +87,7 @@ Interpretive publications, which include the auditing guidance in AICPA Audit an
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00082">
 
 During the audit of Grizzly Industries, a nonissuer, a senior on the Honeycomb & Hollow LLP team finds an article in a professional journal that describes an analytical approach to testing payroll expense. The senior wants to use the approach in the Grizzly audit. How should the firm treat the article?
 
@@ -114,7 +114,7 @@ The opinion rests on **reasonable assurance**: a high, but not absolute, level o
 
 **Example:** Polar Inc.'s auditor assesses risks, tests controls over revenue and cash, performs substantive procedures on significant accounts, and concludes that the financial statements are presented fairly. The opinion gives Polar Inc.'s lenders good reason to rely on the statements. It does not certify that every number is exactly right.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00083">
 
 Honeycomb & Hollow LLP issues an unmodified opinion on the Year 1 financial statements of Polar Inc., a nonissuer. The firm was not engaged to report on Polar's internal control. One of Polar's lenders asks what level of assurance the opinion provides. Which of the following best describes it?
 
@@ -137,7 +137,7 @@ Several **inherent limitations** keep an audit from providing absolute assurance
 
 The practical consequence is that an auditor is not a guarantor. A properly planned and performed audit can still miss a material misstatement, especially one caused by a well-concealed fraud. Whether the auditor met the standards depends on whether the audit was performed with due care, not on whether a misstatement later surfaced.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00084">
 
 Honeycomb & Hollow LLP issued an unmodified opinion on the Year 1 financial statements of Kodiak Corp., a nonissuer. In Year 2, Kodiak discovers that its CFO and two vendors had colluded to record fictitious purchases supported by forged invoices and forged confirmation replies, materially overstating Year 1 inventory. Which of the following statements about the firm's audit is accurate?
 
@@ -170,7 +170,7 @@ The standards also use two levels of obligation. An **unconditional requirement*
 
 **Example:** Honey Entertainment's revenue rose 40% while the rest of its industry was flat. Skepticism leads the auditor to treat the increase as a possible risk rather than good news, judgment shapes the extra procedures, and the auditor does not conclude until the evidence explains the increase.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00085">
 
 During the audit of Bear Co., a nonissuer, the auditor concludes that a procedure called for by a presumptively mandatory requirement in GAAS would not be effective in Bear's unusual circumstances. Which of the following is appropriate?
 
@@ -187,7 +187,7 @@ GAAS uses two levels of obligation. An unconditional requirement ("must") is fol
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00086">
 
 Panda Industries, a nonissuer, has no internal audit function, so the AU-C section on using the work of internal auditors does not apply to its audit. The auditor complied with every other AU-C section relevant to the audit and obtained sufficient appropriate evidence. May the auditor's report state that the audit was conducted in accordance with GAAS?
 
@@ -214,7 +214,7 @@ How far the modification goes depends on how much the shortfall matters. When th
 
 **Example:** A flood destroys Bear Co.'s detailed customer records, and the auditor cannot obtain sufficient appropriate evidence about receivables, which are 15% of total assets, in any other way. The possible effects are material but confined to receivables, so a qualified opinion is enough, and the failure is documented as a significant finding. Had the flood destroyed the records behind most of the accounts, a qualified opinion would not be enough, and the auditor would disclaim an opinion or withdraw.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00087">
 
 During the audit of Ursa Security, a nonissuer, the auditor performs every procedure that one relevant AU-C section requires but concludes that the section's objective has not been achieved. No other part of the audit is affected so far. What should the auditor do next?
 
@@ -231,7 +231,7 @@ AU-C 200 tells the auditor to use the objectives in the AU-C sections to judge w
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00088">
 
 Most of the Year 2 accounting records of Honey Entertainment, a nonissuer, cannot be located, and the auditor cannot obtain sufficient appropriate evidence about most of the accounts in the financial statements. The auditor concludes that it cannot obtain reasonable assurance and that a qualified opinion would not be enough to inform the users of the statements. Withdrawal is possible under applicable law. Which response do GAAS require?
 
@@ -260,7 +260,7 @@ The blueprint asks you to distinguish the kinds of audits performed for issuers 
 - **Audits under Government Auditing Standards and single audits.** GAGAS adds requirements to GAAS for audits of governments and recipients of government awards. It covers three kinds of engagements: financial audits, attestation engagements and reviews of financial statements, and performance audits of how well a government program works. A nonfederal entity that expends \$1,000,000 or more of federal awards in a fiscal year beginning on or after October 1, 2024 must have a **single audit** under the Uniform Guidance, which covers both the financial statements and compliance for major federal programs. See [Governmental Auditing](/aud/attestation-and-review-engagements/governmental-auditing) and [Uniform Guidance for Single Audits](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits).
 - **Audits of employee benefit plans subject to ERISA.** These follow AU-C 703. In an ERISA section 103(a)(3)(C) audit, plan management may elect to have the auditor exclude from audit procedures investment information certified by a qualified bank or insurance company, but the auditor still performs specified procedures on that information.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00089">
 
 Four entities each engage Honeycomb & Hollow LLP to audit their financial statements for the current year. Which entity is required by law to obtain an integrated audit that includes an opinion on internal control over financial reporting?
 
@@ -277,7 +277,7 @@ An integrated audit combines the financial statement audit with an opinion on th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00090">
 
 The administrator of the Polar Inc. 401(k) plan, which is subject to ERISA, engages Honeycomb & Hollow LLP to audit the plan's financial statements. The plan's investments, about 90% of its net assets, are held by a qualified bank that certifies the investment information, and plan management elects an ERISA section 103(a)(3)(C) audit. How does the election affect the auditor's work on the certified investment information?
 
@@ -287,8 +287,8 @@ The administrator of the Polar Inc. 401(k) plan, which is subject to ERISA, enga
   > In an ERISA section 103(a)(3)(C) audit, the certified investment information is excluded from audit procedures, but AU-C 703 still requires the auditor to perform specified procedures on it.
 - The auditor performs no procedures, relying on the certification
   > The election does not remove the auditor's work on the certified information entirely. AU-C 703 still requires specified procedures on it.
-- The auditor reports on it under AU-C 935 as a compliance audit
-  > AU-C 935 governs compliance audits required by law, regulation, or the terms of an award. ERISA plan audits follow AU-C 703, and the election changes only the procedures on the certified investment information.
+- The auditor reports on it in a separate compliance audit report
+  > A compliance audit (AU-C 935) is a different engagement, performed when a law, regulation, or the terms of an award require an opinion on compliance. ERISA plan audits follow AU-C 703, and the election changes only the procedures on the certified investment information.
 
 Audits of employee benefit plans subject to ERISA follow AU-C 703. When plan management elects an ERISA section 103(a)(3)(C) audit, the auditor may exclude from audit procedures the investment information certified by a qualified bank or insurance company, but still performs specified procedures on that information. The size of the investments does not change the rule.
 
@@ -329,7 +329,7 @@ Match the engagement to the assurance and the wording. Audits and examinations g
 
 :::
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00091">
 
 Bear Co., a nonissuer, needs its Year 2 financial statements for a bank loan, and the bank requires them to be accompanied by an accountant's report. Bear asks Honeycomb & Hollow LLP to perform the engagement. The firm has concluded that it is not independent of Bear. Which engagement may the firm perform?
 
@@ -346,7 +346,7 @@ Independence is required for audits, reviews, examinations, and agreed-upon proc
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00092">
 
 Honeycomb & Hollow LLP, which is independent of Grizzly Industries, a nonissuer, is engaged to review Grizzly's Year 2 financial statements under the SSARSs. Grizzly's lender will accept reviewed statements. Which of the following procedures would the firm most likely perform?
 
@@ -367,7 +367,7 @@ A review of financial statements under AR-C 90 provides limited assurance, mainl
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00093">
 
 Before accepting the audit of Cub Entertainment, a nonissuer, Honeycomb & Hollow LLP confirms that Cub's management acknowledges the responsibilities on which an audit is conducted. Cub has used the same bank for ten years. Which of the following is one of those responsibilities?
 
@@ -384,7 +384,7 @@ An audit is conducted on the premise that management, not the auditor, is respon
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00094">
 
 In the audit of Polar Inc., a nonissuer, the auditor has assessed a significant risk of misstatement in revenue cutoff. The procedure that would address the risk would cost more than the remaining fee budget allows, and the engagement partner suggests omitting it because an audit must be completed in a reasonable time and at a reasonable cost. Which response is appropriate?
 
@@ -401,7 +401,7 @@ An audit must be completed in a reasonable time and at a reasonable cost, which 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00095">
 
 During the audit of Grizzly Industries, a nonissuer, the auditor cannot achieve the objective of one relevant AU-C section. After evaluating the effect, the auditor concludes that the overall objectives of the audit are still achieved and that an unmodified opinion is appropriate. How should the auditor treat the failure to achieve the objective?
 
@@ -418,7 +418,7 @@ When an objective in a relevant AU-C section cannot be achieved, the auditor eva
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00096">
 
 Bear County engages Honeycomb & Hollow LLP to evaluate how well the county's job-training program achieves its goals and to recommend improvements. A state law requires the engagement to follow Government Auditing Standards. The county's financial statements are audited each year by another firm. Which kind of GAGAS engagement is this?
 
@@ -435,7 +435,7 @@ GAAS cover audits of financial statements; Government Auditing Standards add req
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00097">
 
 Honeycomb & Hollow LLP is engaged to compile the Year 2 financial statements of Kodiak Partners, a nonissuer, under the SSARSs and will issue a compilation report. The firm is independent of Kodiak. Which of the following does the firm do in the engagement?
 
@@ -452,7 +452,7 @@ A compilation goes one step below a review. The accountant helps management pres
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-AUD-00098">
 
 Polar Inc., a nonissuer, pays royalties to Grizzly Industries under a license agreement. Grizzly asks Polar to engage a CPA to perform specified procedures on Polar's royalty calculation and report the results, and Polar and Grizzly agree that the procedures are appropriate for their purpose. Polar's financial statements are audited by another firm. Which standards govern the engagement, and what does the CPA's report provide, respectively?
 

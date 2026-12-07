@@ -2,25 +2,24 @@ import React, {
   Children,
   isValidElement,
   useId,
+  useRef,
   useState,
   type ReactElement,
   type ReactNode,
 } from "react";
-import {
-  Check,
-  MousePointerClick,
-  RotateCcw,
-  ScrollText,
-  X,
-} from "lucide-react";
+import { Check, RotateCcw, ScrollText, X } from "lucide-react";
 import styles from "./styles.module.css";
 
 /**
  * In-chapter multiple-choice question, copied from Dataslope's
  * `MultipleChoiceQuestion` (github.com/dataslope/dataslope,
- * app/_components/multipleChoice, MIT): the same card, badge, verdict colors,
- * banner, explanations, and "Try again" behavior. Picking a choice locks the
- * card and reveals every choice's explanation and the overall explanation.
+ * app/_components/multipleChoice, MIT): the same badge, choice rows, verdict
+ * colors, explanations, and "Try again" behavior. Unlike Dataslope's, it has
+ * no card border, shadow, or side padding: a rule above the label line sets
+ * it off, so it keeps the full text width on phones. Picking a choice locks
+ * the question and reveals every choice's explanation, opening the picked
+ * choice's with "Correct!" or "Not quite, try again", then the overall
+ * explanation, and puts "Try again" at the top right.
  *
  * Dataslope parses a Markdown string in the browser. Here the question is
  * written as ordinary MDX children in the same syntax, and
@@ -56,7 +55,12 @@ interface Option {
 
 export interface MultipleChoiceProps {
   children?: ReactNode;
-  /** Label shown in the top-left badge. Defaults to "Question". */
+  /** The question's fixed ID, such as "MCQ-REG-00425" (see "Question IDs" in
+   *  AGENTS.md). It becomes the card's anchor and shows in its header. */
+  id?: string;
+  /** Label shown in the top-left badge, such as "Practice Question 3" or
+   *  "Review Question 1". plugins/remark-multiple-choice.ts numbers each
+   *  question on the page and passes it; defaults to "Practice Question". */
   badge?: string;
 }
 
@@ -98,7 +102,8 @@ function computeVerdict(
 
 export default function MultipleChoice({
   children,
-  badge = "Question",
+  id,
+  badge = "Practice Question",
 }: MultipleChoiceProps): React.JSX.Element {
   const stem = partsOf(children, "stem")[0]?.props.children;
   const options = readOptions(children);
@@ -107,6 +112,7 @@ export default function MultipleChoice({
   const [selected, setSelected] = useState<number | null>(null);
   const [submitted, setSubmitted] = useState(false);
   const groupName = useId();
+  const cardRef = useRef<HTMLElement>(null);
 
   const select = (index: number) => {
     // Picking a choice locks the card and reveals feedback; no Submit step.
@@ -119,27 +125,50 @@ export default function MultipleChoice({
     // Reset; the explanations hide again so the next attempt is not cued.
     setSelected(null);
     setSubmitted(false);
+    // The question shrinks when the explanations close. If its top is now
+    // above the window, bring it back into view.
+    requestAnimationFrame(() => {
+      const card = cardRef.current;
+      if (card && card.getBoundingClientRect().top < 0) {
+        card.scrollIntoView({ block: "start", behavior: "smooth" });
+      }
+    });
   };
-
-  const result: "pass" | "fail" | null = submitted
-    ? selected !== null && options[selected]?.correct
-      ? "pass"
-      : "fail"
-    : null;
 
   return (
     // Practice questions stay out of the search index, so a search lands on
     // the chapter text that teaches the idea.
-    <div className={styles.cardShell} data-pagefind-ignore="all">
-      <section className={styles.card} aria-label="Multiple choice question">
+    <div id={id} className={styles.cardShell} data-pagefind-ignore="all">
+      <section
+        ref={cardRef}
+        className={styles.card}
+        aria-label="Multiple choice question"
+      >
+        {/* The label on the left and the question's ID on the right, joined
+            by a line in the link color that fades toward the ID. Once the
+            reader answers, "Try again" appears just before the ID, so it can
+            be reached without scrolling past the explanations. */}
         <header className={styles.header}>
           <span className={styles.badge}>
             <ScrollText aria-hidden />
             {badge}
           </span>
-          <span className={styles.modeLabel}>
-            <MousePointerClick aria-hidden />
-            Select one
+          <span className={styles.headerRule} aria-hidden="true" />
+          <span className={styles.headerEnd}>
+            {submitted ? (
+              <button
+                type="button"
+                className={styles.headerRetryBtn}
+                onClick={retry}
+                title="Try again"
+              >
+                <RotateCcw aria-hidden />
+                <span className={styles.retryText}>Try again</span>
+              </button>
+            ) : null}
+            {/* Plain text, not a link: a link to the question would go
+                nowhere new. */}
+            {id ? <span className={styles.idText}>{id}</span> : null}
           </span>
         </header>
 
@@ -186,8 +215,19 @@ export default function MultipleChoice({
                     <div id={labelId} className={styles.choiceLabel}>
                       {option.label}
                     </div>
-                    {submitted && option.note ? (
+                    {/* The picked choice's explanation opens with the verdict.
+                        role="status" announces it to screen readers. */}
+                    {submitted && (option.note || isSelected) ? (
                       <div className={styles.choiceExplanation}>
+                        {isSelected ? (
+                          <div
+                            className={styles.verdict}
+                            data-state={option.correct ? "pass" : "fail"}
+                            role="status"
+                          >
+                            {option.correct ? "Correct!" : "Not quite, try again"}
+                          </div>
+                        ) : null}
                         {option.note}
                       </div>
                     ) : null}
@@ -214,38 +254,15 @@ export default function MultipleChoice({
           })}
         </div>
 
-        {/* Feedback before the "Try again" button. role="status" announces
-            the verdict to screen readers. */}
-        {result ? (
-          <div className={styles.banner} data-state={result} role="status">
-            <span className={styles.bannerIcon}>
-              {result === "pass" ? (
-                <Check strokeWidth={3} aria-hidden />
-              ) : (
-                <X strokeWidth={3} aria-hidden />
-              )}
-            </span>
-            <span>
-              {result === "pass" ? "Correct!" : "Not quite, try again"}
-            </span>
-          </div>
-        ) : null}
-
         {submitted && explanation ? (
           <div className={styles.overall}>
-            <div className={styles.overallLabel}>Explanation</div>
+            {/* Names the question, such as "Explanation for Practice Question 3",
+                so a reader scrolling back up knows which question it explains. */}
+            <div className={styles.overallLabel}>Explanation for {badge}</div>
             <div className={styles.overallBody}>{explanation}</div>
           </div>
         ) : null}
 
-        {submitted ? (
-          <div className={styles.actionBar}>
-            <button type="button" className={styles.retryBtn} onClick={retry}>
-              <RotateCcw aria-hidden />
-              Try again
-            </button>
-          </div>
-        ) : null}
       </section>
     </div>
   );

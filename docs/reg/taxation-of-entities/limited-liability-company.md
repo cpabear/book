@@ -26,7 +26,7 @@ Under the "check-the-box" regulations (Reg. §301.7701-3), a domestic LLC that m
 
 A disregarded entity is ignored only for federal income tax. When the single member is a corporation or a partnership, the LLC's income and deductions go straight onto the owner's own return, as if the LLC were a division of the owner. The LLC still exists under state law, so it keeps its liability protection, and it is treated as a separate entity for some employment and excise taxes.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00729">
 
 Bear Co., a calendar-year C corporation, forms Cub Logistics LLC, a domestic LLC, with Bear as its only member. Cub never files Form 8832 or Form 2553, and in its first year it earns \$200,000 of net income from trucking services. How is Cub's income reported for federal income tax purposes?
 
@@ -53,7 +53,7 @@ Elected classification works differently. An LLC that has elected to be taxed as
 
 > **Example:** Cub Logistics LLC, owned by Bear Co. alone, is disregarded. On July 1, 2026, Polar Inc. contributes \$300,000 of cash to Cub for a 40% interest. From July 1, Cub is a partnership and files Form 1065 for the rest of 2026, while its results before July 1 stay on Bear's Form 1120. Neither Bear nor Polar recognizes gain on the change.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00730">
 
 Taylor is the only member of Cub Catering LLC, a domestic LLC that has never filed Form 8832 or Form 2553. On April 1, 2026, Riley contributes \$50,000 of cash to Cub Catering for a 25% interest, and Taylor keeps the other 75%. How is Cub Catering's 2026 income reported?
 
@@ -70,7 +70,7 @@ A domestic LLC's default classification follows its number of members, and it ch
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00731">
 
 Kodiak Holdings LLC, a domestic LLC with three members, has been taxed as a C corporation since its Form 8832 election took effect on January 1, 2024. On June 1, 2026, two of the members sell their entire interests to the third, who becomes the only member. Which of the following describes Kodiak Holdings' classification after the sale?
 
@@ -98,7 +98,7 @@ After an LLC changes its classification by election, it generally cannot change 
 
 > **Example:** Cub Entertainment LLC has two members and makes no election, so it files Form 1065 as a partnership. After a few profitable years, it files Form 2553 to be taxed as an S corporation. From then on it files Form 1120-S, and a member who works in the business must be paid reasonable W-2 compensation.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00732">
 
 Grizzly Design LLC is a domestic LLC with one member, an individual who is a U.S. citizen. It has never filed Form 8832. Early in the current year, it filed a timely Form 2553, and it meets every S corporation requirement. Which return should Grizzly Design file for the current year?
 
@@ -115,7 +115,7 @@ By default, a single-member LLC is a disregarded entity reported on its owner's 
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00733">
 
 Polar Ventures LLC, a domestic LLC with three members, was formed in 2019 and was taxed as a partnership by default. It filed Form 8832 to be taxed as a C corporation, effective January 1, 2025. In 2027, the members decide they want the LLC taxed as a partnership again. Its ownership has not changed, and it has not asked the IRS for permission to change sooner. Which of the following describes when Polar Ventures can change its classification?
 
@@ -142,7 +142,7 @@ The second is its operating agreement. An S corporation may have only one class 
 
 An LLC that elects S status and later admits an ineligible member loses its S election on that date. Its election of corporate classification stays in effect, so from then on it is taxed as a C corporation, not as a partnership.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00734">
 
 Each LLC described below is a domestic LLC with fewer than 100 members, and none of them has filed Form 8832. Which of them may elect S corporation status by filing Form 2553?
 
@@ -174,7 +174,7 @@ Moving into corporate status is usually tax free, because the members control th
 
 > **Example:** Polar Ventures LLC, taxed as a C corporation, elects to be taxed as a partnership effective January 1, 2030. Its assets have a fair market value of \$900,000 and an adjusted basis of \$600,000. Polar Ventures is treated as liquidating, so it recognizes \$300,000 of gain on its final Form 1120, and each member recognizes gain or loss equal to the value received less the basis of his or her interest. The members' deemed contribution of the assets to the new partnership is tax free under §721.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00735">
 
 Which of the following changes in classification is generally a taxable event for the LLC and its members?
 
@@ -206,7 +206,7 @@ Always identify how the LLC is taxed before analyzing basis, distributions, or o
 
 > **Example:** Two members each contribute \$30,000 to an LLC, which borrows \$80,000 from a bank that neither member guarantees. Taxed as a partnership, the LLC's debt is nonrecourse to the members and is shared between them, so each member's outside basis is \$30,000 + \$40,000 = \$70,000. Taxed as an S corporation, the same LLC gives each member a stock basis of only \$30,000, because entity-level debt never adds to a shareholder's basis.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00736">
 
 Kodiak Ventures LLC is a domestic LLC with two equal members, Jamie and Sarah. It filed a timely Form 2553, effective from its formation on January 1, 2026, and meets every S corporation requirement. Each member contributed \$30,000 of cash. During 2026, the LLC borrowed \$80,000 from a bank, which neither member guaranteed, and it reported a \$10,000 ordinary loss. It made no distributions. What is Jamie's basis in her LLC interest, her stock basis for tax purposes, at December 31, 2026?
 
@@ -223,7 +223,7 @@ Find the classification first. Kodiak Ventures elected S status, so it is analyz
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00737">
 
 Morgan is the sole member of Honey Consulting LLC, a domestic LLC. In 2026, the LLC's net profit is \$90,000 before any payment to Morgan, and Morgan withdraws \$40,000 of cash during the year. What amounts of the LLC's income are self-employment income to Morgan, before the 92.35% adjustment, if the LLC keeps its default classification, and if it instead has a valid S election and pays Morgan \$50,000 of reasonable W-2 wages, respectively?
 
@@ -266,7 +266,7 @@ An LLC is often the most flexible choice for a closely held business. The exam t
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00738">
 
 Grizzly Inc., a C corporation, is the only member of Grizzly Freight LLC, a domestic LLC that has never filed Form 8832 or Form 2553. Grizzly Freight has 20 employees and its own employer identification number. Which of the following is true of Grizzly Freight for federal tax purposes?
 
@@ -283,7 +283,7 @@ With one member and no election, Grizzly Freight is a disregarded entity: it fil
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00739">
 
 Panda Studio LLC, a domestic LLC owned equally by Jamie and Sarah, filed a timely Form 2553 effective January 1, 2025, and qualified as an S corporation. On September 1, 2026, it admits Grizzly Partners, a general partnership, as a third member. How is Panda Studio taxed beginning September 1, 2026?
 
@@ -300,7 +300,7 @@ Filing Form 2553 made Panda Studio both a corporation and an S corporation. When
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00740">
 
 Polar Ventures LLC is a domestic LLC with three members, taxed as a C corporation under a Form 8832 election. For 2026, it has \$100,000 of taxable income and pays federal income tax at the 21% corporate rate. It distributes all of its after-tax income to its members as qualified dividends, which are taxed to them at a 15% rate. None of the members works in the business. What is the total federal income tax that Polar Ventures and its members pay on the \$100,000 of income?
 
@@ -317,7 +317,7 @@ Because Polar Ventures elected to be taxed as a C corporation, it pays tax at th
 
 </MultipleChoice>
 
-<MultipleChoice>
+<MultipleChoice id="MCQ-REG-00741">
 
 Grizzly Outfitters LLC is a domestic LLC with two members, Sarah and Pat, and it has never filed Form 8832 or Form 2553. In 2026 it pays Sarah \$50,000 for managing the business full time, an amount set without regard to its income. How should Grizzly Outfitters report the \$50,000?
 
