@@ -74,7 +74,7 @@ The startup that receives venture money is usually a **C corporation**, very oft
 - Accept institutional, foreign, and tax-exempt investors without passing taxable business income through to them
 - Qualify for the **qualified small business stock (QSBS)** exclusion of §1202, if its requirements are met. For stock acquired after July 4, 2025, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) allows a 50% exclusion after 3 years, 75% after 4 years, and 100% after 5 years, and it raised the per-company gain cap to \$15 million and the gross assets test to \$75 million (both indexed for inflation after 2026: \$15.48 million and \$77.39 million for 2027).
 
-Stock acquired before July 5, 2025, keeps the earlier rule: it must be held **more than 5 years** to qualify for any exclusion, and stock acquired after September 27, 2010, then gets a 100% exclusion. Gain left in income only because the exclusion is 50% or 75% (stock acquired after July 4, 2025, and held three or four years) is taxed at a maximum rate of 28%. Gain above the per-company cap is ordinary long-term capital gain, taxed at the usual rates of up to 20%.
+Stock acquired before July 5, 2025, keeps the earlier rule: it must be held **more than 5 years** to qualify for any exclusion, and stock acquired after September 27, 2010, then gets a 100% exclusion. Gain left in income only because the exclusion is 50% or 75% (stock acquired after July 4, 2025, and held three or four years) is taxed at a maximum rate of 28%. Gain above the per-company cap is taxed as regular long-term capital gain, at rates of up to 20%.
 
 <MultipleChoice id="q-rrjvmf">
 
