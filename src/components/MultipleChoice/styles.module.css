@@ -422,7 +422,7 @@
 
 /* "Try again", or "Reset question" after a right answer, at the end of the
    picked choice's explanation: a text button in the text color with no
-   border, shaded on hover. The negative left margin lines its icon up with
+   border or fill, which moves a little toward the quiet gray on hover. The negative left margin lines its icon up with
    the explanation's text. */
 .retryBtn {
   display: flex;
@@ -440,7 +440,7 @@
   font-weight: 500;
   line-height: 1.5;
   cursor: pointer;
-  transition: background 0.12s;
+  transition: color 0.12s;
 }
 
 .retryBtn svg {
@@ -450,7 +450,7 @@
 }
 
 .retryBtn:hover {
-  background: color-mix(in srgb, currentColor 8%, transparent);
+  color: color-mix(in srgb, var(--mc-text) 70%, var(--mc-text-quiet));
 }
 
 .retryBtn:focus-visible {
