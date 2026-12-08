@@ -18,8 +18,8 @@
   },
   // Production is served at cpabear.com. www.cpabear.com and
   // book.cpabear.com (the book's earlier address) are attached too, so they
-  // keep their DNS records and certificates, but two Redirect Rules in the
-  // cpabear.com zone send them to cpabear.com, with the path and query,
+  // keep their DNS records and certificates, but a Redirect Rule in the
+  // cpabear.com zone sends them to cpabear.com, with the path and query,
   // before the Worker runs. This requires the cpabear.com zone to be active
   // on Cloudflare.
   "routes": [

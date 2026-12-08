@@ -457,7 +457,7 @@ The book has one version, and it is a date: the date of the commit being built (
 
 The site is hosted on Cloudflare Workers as static assets and deployed by Workers Builds, Cloudflare's Git integration:
 
-- Pushes to `main` run `npm run build`, then `npx wrangler deploy`, publishing production at `cpabear.com`. `www.cpabear.com` and `book.cpabear.com` (the book's earlier address) are attached to the Worker too, so they keep their DNS records and certificates, and two Redirect Rules in the dashboard (Rules, Redirect Rules) send them to the same path on `cpabear.com` with a 301 before the Worker runs. Keep both rules, and keep all three domains in `wrangler.jsonc`.
+- Pushes to `main` run `npm run build`, then `npx wrangler deploy`, publishing production at `cpabear.com`. `www.cpabear.com` and `book.cpabear.com` (the book's earlier address) are attached to the Worker too, so they keep their DNS records and certificates, and a Redirect Rule in the dashboard (Rules, Redirect Rules) sends them to the same path on `cpabear.com` with a 301 before the Worker runs. Keep the rule, and keep all three domains in `wrangler.jsonc`.
 - Pushes to any other branch run `npm run build`, then `npx wrangler preview`. Cloudflare comments the preview URL on the pull request.
 
 The build and deploy commands live in the Cloudflare dashboard (Worker **Settings** > **Builds**), and the Worker settings live in `wrangler.jsonc`. Keep the Worker `name` in `wrangler.jsonc` in sync with the dashboard, or builds fail. Pull requests also run the `test-deploy.yml` GitHub Actions build check. To reproduce Cloudflare's routing locally (trailing-slash redirects, 404 handling), run `npm run build && npx wrangler dev`.
