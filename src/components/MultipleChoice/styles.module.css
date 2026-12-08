@@ -68,9 +68,13 @@
   display: flex;
   /* The label, the line, "Try again", and the ID are centered on one line.
      (A shared baseline does not work here: the label and "Try again" open
-     with an icon, which sets their baseline at its bottom edge.) */
+     with an icon, which sets their baseline at its bottom edge.) When they
+     do not fit, on a narrow phone or at a large text size, the buttons and
+     the ID drop to a second row at the right, rather than run off the page
+     and scroll it sideways. */
+  flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 6px 12px;
 }
 
 .badge {
@@ -98,7 +102,8 @@
 .idText {
   font-size: 0.8571em; /* 12px */
   font-weight: 500;
-  font-variant-numeric: tabular-nums;
+  /* Proportional figures: Inter's equal-width figures also widen the
+     hyphens, which spreads the ID apart and costs room on a phone. */
   color: var(--mc-text-quiet);
   white-space: nowrap;
   /* One click selects the whole ID, to copy it. */
@@ -108,8 +113,10 @@
 /* The line from the label to the ID: the link color, fading out toward
    the ID. It takes the space between them. */
 .headerRule {
-  flex: 1;
-  min-width: 1.5em;
+  /* It takes no room of its own, so it never pushes the ID to a second
+     row: it shows only in the space left over. */
+  flex: 1 1 0;
+  min-width: 0;
   height: 1px;
   background: linear-gradient(to right, var(--ifm-color-primary), transparent);
 }
@@ -119,6 +126,8 @@
   display: flex;
   align-items: center;
   gap: 12px;
+  /* At the right, on the label's row or the row below it. */
+  margin-inline-start: auto;
 }
 
 .headerRetryBtn {
@@ -516,11 +525,15 @@
 
 /* On phones the label line is too narrow for "Try again" in words beside
    the ID, so the button shows its icon alone (its name stays for screen
-   readers and in its tooltip), and the gaps tighten. */
+   readers and in its tooltip), and the gaps tighten. The buttons' own
+   padding keeps their icons apart. */
 @media (max-width: 480px) {
-  .header,
+  .header {
+    column-gap: 6px;
+  }
+
   .headerEnd {
-    gap: 8px;
+    gap: 2px;
   }
 
   .headerRetryBtn {
