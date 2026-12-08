@@ -29,12 +29,12 @@
   ],
   "workers_dev": false,
   // Sign-in accounts, chat messages, ratings, and daily question counts.
-  // Apply migrations/ with `npx wrangler d1 migrations apply cpabear-book-db`.
+  // The schema is the SQL in migrations/ (see "Ask AI" in AGENTS.md).
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "cpabear-book-db",
-      "database_id": "ce8eff54-fcb7-4fd3-aa76-1991fa684225",
+      "database_name": "cpabear-db",
+      "database_id": "8e83ec02-b46b-4e8a-b2de-883bc542a18c",
       "migrations_dir": "migrations"
     }
   ],
@@ -70,8 +70,8 @@
     "d1_databases": [
       {
         "binding": "DB",
-        "database_name": "cpabear-book-db",
-        "database_id": "ce8eff54-fcb7-4fd3-aa76-1991fa684225",
+        "database_name": "cpabear-db",
+        "database_id": "8e83ec02-b46b-4e8a-b2de-883bc542a18c",
         "migrations_dir": "migrations"
       }
     ],
