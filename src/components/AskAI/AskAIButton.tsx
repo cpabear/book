@@ -8,8 +8,8 @@ import styles from "./buttons.module.css";
  * The "Ask AI" text button on a practice question: in a multiple-choice
  * question's label line, before "Try again", and in an open-ended
  * question's label line. It opens the panel about that question, with
- * suggested questions for it. Sizes are in em, so it follows the reader's
- * text size.
+ * suggested questions for a multiple-choice one. Sizes are in em, so it
+ * follows the reader's text size.
  */
 export default function AskAIButton({
   question,

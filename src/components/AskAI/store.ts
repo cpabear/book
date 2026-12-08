@@ -29,8 +29,9 @@ export type QuestionAttachment = {
   /** As the page labels it, such as "Practice Question 3" or "Question 2". */
   label: string;
   kind: "multiple-choice" | "problem";
-  /** Whether it is worked with numbers (page.ts), which decides whether a
-   *  step-by-step solution is offered. Set when the panel opens. */
+  /** Whether a multiple-choice question is worked with numbers (page.ts),
+   *  which decides whether a step-by-step solution is offered. Set when the
+   *  panel opens. */
   calculation?: boolean;
 };
 
@@ -210,7 +211,9 @@ export function askAboutQuestion(question: QuestionAttachment): void {
     set({
       question: {
         ...question,
-        calculation: question.calculation ?? isCalculation(question.id, question.kind),
+        calculation:
+          question.calculation ??
+          (question.kind === "multiple-choice" && isCalculation(question.id)),
       },
       questionSent: false,
     });
