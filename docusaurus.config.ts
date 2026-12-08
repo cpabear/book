@@ -13,15 +13,10 @@ import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 // The book's version is the date of the commit being built, which on main is
-// the latest merge (see plugins/book-version.ts). It appears in the footer and
+// the latest merge (see plugins/book-version.ts). It is in customFields and
 // in refs.json.
 const bookVersion = getBookVersion();
 const repository = "https://github.com/cpabear/cpabear";
-// The footer's version line links the date to What's new and the short SHA
-// to the commit.
-const versionNote = bookVersion.commit
-  ? `Updated <a href="/whats-new">${bookVersion.label}</a> (<a href="${repository}/commit/${bookVersion.commit}">${bookVersion.commit.slice(0, 7)}</a>)`
-  : `Updated <a href="/whats-new">${bookVersion.label}</a>`;
 
 const config: Config = {
   title: "CPA Bear",
@@ -295,7 +290,7 @@ const config: Config = {
           title: "Book",
           items: [
             { label: "CPA Exam Blueprints 2027", to: "/blueprint/2027" },
-            { label: "What's new", to: "/whats-new" },
+            { label: "Changelog", to: "/changelog" },
             { label: "Find a question", to: "/question" },
           ],
         },
@@ -312,8 +307,6 @@ const config: Config = {
           ],
         },
       ],
-      // Shown under the logo and the book's name
-      copyright: versionNote,
     },
     prism: {
       theme: prismThemes.github,

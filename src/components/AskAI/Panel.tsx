@@ -24,6 +24,7 @@ import {
   ThumbsUp,
   X,
 } from "lucide-react";
+import ReadingBear from "@site/brand/bears/bear-197-reading.svg";
 import Answer from "./Answer";
 import {
   FIRST_PRESETS,
@@ -485,6 +486,9 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
               chapter to ask about it.
             </p>
             <Suggestions items={presets.map(asPreset)} disabled={state.busy} />
+            <div className={styles.introArt} aria-hidden="true">
+              <ReadingBear />
+            </div>
           </div>
         ) : (
           <div className={styles.messages}>

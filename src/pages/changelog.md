@@ -1,18 +1,18 @@
 ---
-title: What's new
+title: Changelog
 description: Changes to the CPA Bear book, newest first.
 ---
 
-# What's new
+# Changelog
 
-CPA Bear is updated often. Chapters are corrected and expanded, and new ones are added as the exam changes. The date at the bottom of every page is the date of the book's latest update, and each chapter shows when it last changed, just above the links to the previous and next chapters.
+CPA Bear is updated often. Chapters are corrected and expanded, and new ones are added as the exam changes. Each chapter shows when it last changed, just above the links to the previous and next chapters.
 
 This page lists the changes worth knowing about, newest first. Small corrections and wording fixes are not listed.
 
 ## December 2026
 
 - **A new logo.** The bear in the top bar, on the sign-in pages, and in your browser tab now sits and plays a harp.
-- **A lighter footer.** The footer now sits on the page instead of a dark band, under a strip of geometric pattern, with the book's version beside the logo and links in two short columns.
+- **A lighter footer.** The footer now sits on the page instead of a dark band, under a strip of geometric pattern in quiet grays that changes from page to page, with the logo and links in two short columns. This page, once called What's new, is now the changelog.
 - **A license.** The book's content is free to share and adapt for noncommercial use under CC BY-NC 4.0, and the site's code is open source under the MIT License. The [License](/license) page explains what each covers.
 - **One formula to a line.** Where a chapter showed two formulas side by side, such as working capital and the current ratio, each now has its own line.
 - **A new address.** The book is now at cpabear.com instead of book.cpabear.com.
@@ -48,7 +48,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
   - ISC: the flowcharts draw the manual operation symbol wide side up.
   - TCP: the section 751 table covers all inventory on the sale of a partnership interest, the 2/37 limit on itemized deductions starts when taxable income plus itemized deductions passes the 37% bracket, a former spouse named on an IRA may lose it at divorce under state law, Form 1122 is filed only for a group's first consolidated year, a corporation that leaves a consolidated group cannot rejoin it until the 61st month after the year it left, and the 27-month window for Form 1023 runs from the end of the month the organization was formed.
 - **Every chapter in the sidebar.** The sidebar lists every chapter in the section, grouped by part, so any chapter is one click away. It opens scrolled to the chapter you are reading, and its first item spells out the section's name, such as Financial Accounting and Reporting (FAR).
-- **Update dates.** The footer shows when the book was last updated, and each chapter shows when it last changed.
+- **Update dates.** Each chapter shows when it last changed.
 - **New colors.** The book has one calmer color palette. Links are a cool cyan and underlined in chapter text, search matches and changed wording in sample reports are highlighted in bright yellow, and the bear logo is the color of the text. Each kind of note has its own color on a faint background: blue for notes, green for tips, teal for info, orange for warnings and cautions, and red for dangers. Practice questions and diagrams use the same greens and reds, each exam section's label on the home page and the blueprint guide takes one of the same colors, and the running bear is now the icon in your browser tab.
 - **Account types in journal entries.** Hover over, focus, or tap an account name in a journal entry to see how it is classified: asset, contra-asset, revenue, expense, gain, loss, OCI, or one of the governmental and fiduciary fund types.
 - **All six sections proofread for 2027.** Every chapter was checked against the 2027 blueprints and current standards, the tax chapters use 2027 amounts, and 21 chapters are new, from reconciliations and rollforwards in FAR to SQL queries in ISC and consolidated returns in TCP.

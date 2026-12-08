@@ -10,11 +10,11 @@ import MixtapeBand from "./MixtapeBand";
 import styles from "./styles.module.css";
 
 // The footer: a band of the Mixtape pattern, then three columns on the page
-// background. The first holds the logo and the book's name, with the book's
-// version under them; the other two are the link columns from
-// docusaurus.config.ts. All three share one grid, so their rows line up.
+// background. The first holds the logo and the book's name; the other two
+// are the link columns from docusaurus.config.ts. All three share one grid,
+// so their rows line up.
 
-export default function FooterLayout({ links, copyright }: Props): React.JSX.Element {
+export default function FooterLayout({ links }: Props): React.JSX.Element {
   const { siteConfig } = useDocusaurusContext();
   const logo = useThemeConfig().footer?.logo;
   const light = useBaseUrl(logo?.src ?? "");
@@ -32,7 +32,6 @@ export default function FooterLayout({ links, copyright }: Props): React.JSX.Ele
             )}
             {siteConfig.title}
           </Link>
-          {copyright}
         </div>
         {links}
       </div>

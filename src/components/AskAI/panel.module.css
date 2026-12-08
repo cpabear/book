@@ -182,8 +182,37 @@
   color: var(--ifm-color-emphasis-800);
 }
 
+/* Before the first question: the lead, any suggested questions, and a bear
+   reading a book (brand/bears) in a light gray, centered in the space left
+   below them. */
 .intro {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
   padding-top: 0.25rem;
+}
+
+.introArt {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 0;
+  color: var(--ifm-color-emphasis-300);
+  pointer-events: none;
+}
+
+[data-theme="dark"] .introArt {
+  color: var(--ifm-color-emphasis-200);
+}
+
+.introArt svg {
+  width: 7.5rem;
+  height: auto;
+}
+
+.introArt path {
+  fill: currentColor;
 }
 
 /* Suggested questions: text buttons in the link color, one per line, that
@@ -729,23 +758,19 @@
   height: 0.75rem;
 }
 
-/* The message box: a soft gray field with no border, and a round send
-   button inside it on the right. */
+/* The message box: one line with a 1px rule under it, like the feedback
+   comment, which turns to the text color while the box has focus, and a
+   round send button at its right end. */
 .inputBox {
   display: flex;
   align-items: flex-end;
   gap: 0.4rem;
-  padding: 0.35rem 0.35rem 0.35rem 0.9rem;
-  border-radius: 1.25rem;
-  background: var(--ifm-color-emphasis-100);
-}
-
-[data-theme="dark"] .inputBox {
-  background: var(--ifm-color-emphasis-200);
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--ifm-color-emphasis-400);
 }
 
 .inputBox:focus-within {
-  outline: 1px solid var(--ifm-color-emphasis-400);
+  border-bottom-color: var(--ifm-font-color-base);
 }
 
 .input {

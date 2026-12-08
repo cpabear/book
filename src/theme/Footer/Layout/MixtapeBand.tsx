@@ -1,11 +1,14 @@
 import React, { useEffect, useRef, useState } from "react";
+import { useLocation } from "@docusaurus/router";
 import styles from "./styles.module.css";
 
 // A full-width band of Tabbied's Mixtape pattern (tabbied.com/patterns/mixtape)
 // above the footer: square tiles, each a quarter disc, a disc, a dot, or a
-// triangle in one of four faint colors, and one in five a hatched quarter
+// triangle in one of four quiet neutrals, and one in five a hatched quarter
 // disc. The tiles are drawn in the browser, so each visit gets a different
-// collage, and are drawn again every so often while the band is in view.
+// collage. They are drawn again on every page change (the footer stays
+// mounted as the reader moves between chapters) and every so often while
+// the band is in view.
 // Its colors and spacing are in styles.module.css, which also sets its
 // height: ROWS tiles of CELL pixels.
 
@@ -30,8 +33,8 @@ const SHAPES = [
   "polygon(100% 100%, 100% 0, 0 100%)",
 ];
 
-// The color numbers in styles.module.css: gray, listed twice so it comes up
-// twice as often, then ice cyan, azure, and green.
+// The color numbers in styles.module.css: the mid gray, listed twice so it
+// comes up twice as often, then the pale gray, slate, and stone.
 const COLORS = [1, 1, 2, 3, 4];
 
 type Tile = { color: number; shape: string; hatch: 45 | 135 | null };
@@ -50,6 +53,17 @@ function randomTile(): Tile {
 export default function MixtapeBand(): React.JSX.Element {
   const ref = useRef<HTMLDivElement>(null);
   const [tiles, setTiles] = useState<Tile[]>([]);
+  const { pathname } = useLocation();
+
+  // A new page gets a new collage. The first draw happens in the effect
+  // below, so skip the first render. Under reduced motion the tiles swap
+  // without a transition (styles.module.css).
+  const shown = useRef(pathname);
+  useEffect(() => {
+    if (shown.current === pathname) return;
+    shown.current = pathname;
+    setTiles((previous) => previous.map(randomTile));
+  }, [pathname]);
 
   useEffect(() => {
     const band = ref.current;
