@@ -80,7 +80,7 @@
   content: "";
   display: block;
   height: 1px;
-  margin-top: 1.75em;
+  margin-top: 3em;
   background: linear-gradient(to right, var(--ifm-color-primary), transparent);
 }
 
