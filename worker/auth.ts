@@ -22,8 +22,8 @@ import { adminEmails, DEFAULT_PLAN, type Member } from "./plans";
 // follow it. So email and password sign-in is on only when email can go out.
 //
 // Each OAuth app needs its callback URL registered:
-//   https://book.cpabear.com/api/auth/callback/google
-//   https://book.cpabear.com/api/auth/callback/github
+//   https://cpabear.com/api/auth/callback/google
+//   https://cpabear.com/api/auth/callback/github
 // and, for local development, the same paths on http://localhost:3030.
 
 /** The providers whose client ID and secret are set. */

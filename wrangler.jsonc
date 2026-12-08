@@ -16,9 +16,17 @@
     // served straight from the static assets.
     "run_worker_first": ["/api/*"]
   },
-  // Production is served only at book.cpabear.com. This requires the
-  // cpabear.com zone to be active on Cloudflare.
-  "routes": [{ "pattern": "book.cpabear.com", "custom_domain": true }],
+  // Production is served at cpabear.com. www.cpabear.com and
+  // book.cpabear.com (the book's earlier address) are attached too, so they
+  // keep their DNS records and certificates, but two Redirect Rules in the
+  // cpabear.com zone send them to cpabear.com, with the path and query,
+  // before the Worker runs. This requires the cpabear.com zone to be active
+  // on Cloudflare.
+  "routes": [
+    { "pattern": "cpabear.com", "custom_domain": true },
+    { "pattern": "www.cpabear.com", "custom_domain": true },
+    { "pattern": "book.cpabear.com", "custom_domain": true }
+  ],
   "workers_dev": false,
   // Sign-in accounts, chat messages, ratings, and daily question counts.
   // Apply migrations/ with `npx wrangler d1 migrations apply cpabear-book-db`.
@@ -36,7 +44,7 @@
     // Questions a reader on the free plan may ask per day (UTC).
     "AI_DAILY_LIMIT": "10",
     // Hosts that sign-in accepts as the site's own address.
-    "AUTH_HOSTS": "book.cpabear.com",
+    "AUTH_HOSTS": "cpabear.com",
     // The sender of verification and password reset emails, on the domain
     // onboarded to Cloudflare Email Service.
     "EMAIL_FROM": "CPA Bear Book <no-reply@cpabear.com>"

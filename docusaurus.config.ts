@@ -47,7 +47,7 @@ const config: Config = {
   },
 
   // Production URL. The site is deployed to Cloudflare Workers (see wrangler.jsonc).
-  url: "https://book.cpabear.com",
+  url: "https://cpabear.com",
   baseUrl: "/",
   customFields: {
     bookVersion,

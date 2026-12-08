@@ -9,7 +9,7 @@ export interface Env {
   /** Questions a reader on the free plan may ask per day (UTC). */
   AI_DAILY_LIMIT: string;
   /** Comma-separated hosts that sign-in accepts as the site's own address,
-   *  such as "book.cpabear.com" or "*.workers.dev". */
+   *  such as "cpabear.com" or "*.workers.dev". */
   AUTH_HOSTS: string;
 
   // Secrets. Ask AI reports itself unavailable until the API key, the auth
