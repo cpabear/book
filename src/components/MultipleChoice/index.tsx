@@ -19,8 +19,9 @@ import styles from "./styles.module.css";
  * app/_components/multipleChoice, MIT): the same badge, choice rows, verdict
  * colors, explanations, and "Try again" behavior. Unlike Dataslope's, it has
  * no card border, shadow, or side padding, so it keeps the full text width
- * on phones. Picking a choice locks the question and reveals every choice's
- * explanation, then the overall explanation. The picked choice's
+ * on phones. Picking a choice locks the question, turns its circle into a
+ * check or an x (and the right answer's into a check), and reveals every
+ * choice's explanation, then the overall explanation. The picked choice's
  * explanation opens with "Correct!" or "Not quite" and ends with a button
  * to answer again: "Try again" after a wrong pick, "Reset question" after
  * the right one.
@@ -220,17 +221,39 @@ export default function MultipleChoice({
                   data-verdict={verdict}
                   onClick={() => !submitted && select(index)}
                 >
-                  <input
-                    className={styles.choiceInput}
-                    type="radio"
-                    name={groupName}
-                    value={index}
-                    checked={isSelected}
-                    disabled={submitted}
-                    aria-labelledby={labelId}
-                    onChange={() => select(index)}
-                    onClick={(event) => event.stopPropagation()}
-                  />
+                  {/* Once answered, the picked choice's circle, and the
+                      right answer's when the pick was wrong, turns into a
+                      check or an x over the radio. */}
+                  <span className={styles.choiceRadio}>
+                    <input
+                      className={styles.choiceInput}
+                      type="radio"
+                      name={groupName}
+                      value={index}
+                      checked={isSelected}
+                      disabled={submitted}
+                      aria-labelledby={labelId}
+                      onChange={() => select(index)}
+                      onClick={(event) => event.stopPropagation()}
+                    />
+                    {submitted && verdict !== "neutral" ? (
+                      <span
+                        className={styles.choiceMark}
+                        role="img"
+                        aria-label={
+                          verdict === "wrong-selected"
+                            ? "Incorrect choice"
+                            : "Correct choice"
+                        }
+                      >
+                        {verdict === "wrong-selected" ? (
+                          <X strokeWidth={3.5} aria-hidden />
+                        ) : (
+                          <Check strokeWidth={3.5} aria-hidden />
+                        )}
+                      </span>
+                    ) : null}
+                  </span>
                   <div className={styles.choiceContent}>
                     <div id={labelId} className={styles.choiceLabel}>
                       {option.label}
@@ -267,22 +290,6 @@ export default function MultipleChoice({
                       </div>
                     ) : null}
                   </div>
-                  {submitted && verdict !== "neutral" ? (
-                    <span
-                      className={styles.choiceMark}
-                      aria-label={
-                        verdict === "wrong-selected"
-                          ? "Incorrect choice"
-                          : "Correct choice"
-                      }
-                    >
-                      {verdict === "wrong-selected" ? (
-                        <X strokeWidth={3} aria-hidden />
-                      ) : (
-                        <Check strokeWidth={3} aria-hidden />
-                      )}
-                    </span>
-                  ) : null}
                 </div>
               </div>
             );

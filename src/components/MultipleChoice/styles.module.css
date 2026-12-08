@@ -3,10 +3,12 @@
    The rules are Dataslope's; these things are adapted to the book:
 
    - The card has no border, offset shadow, rule, or side padding, so the
-     question keeps the full text width on phones, and the choices' dots
-     line up with the chapter text. The picked choice's explanation opens
-     with the verdict and ends with "Try again", so there is no verdict
-     banner or bottom action bar. Choices take no fill on hover.
+     question keeps the full text width on phones, and the choices' radios
+     line up with the chapter text. Once answered, the picked radio turns
+     into a check or an x, so there is no mark at the end of the row. The
+     picked choice's explanation opens with the verdict and ends with "Try
+     again", so there is no verdict banner or bottom action bar. Choices
+     take no fill on hover.
    - Its green, red, and blue come from the book's palette (custom.css): the
      right and wrong colors (--cpab-right* and --cpab-wrong*), and the link
      color for the badge. The verdict line uses the book's text greens and
@@ -32,6 +34,7 @@
   --mc-text: #111827;
   --mc-text-muted: #9ca3af;
   --mc-text-quiet: #6b7280; /* 4.8:1 on white, for small text that must be read */
+  --mc-ring: #9ca3af; /* the empty radio */
 
   background: var(--mc-bg);
   font-family: var(--ifm-font-family-base);
@@ -252,12 +255,12 @@
   }
 }
 
-/* Hovering a choice before answering shades its dot and its text in the
+/* Hovering a choice before answering turns its ring and its text to the
    link color, with no fill: color on a row means a right or wrong answer.
    Only where there is a mouse, so a tap does not leave a choice shaded. */
 @media (hover: hover) {
-  .choice:not([data-locked="true"]):hover .choiceInput:not(:checked) {
-    background: color-mix(in srgb, var(--ifm-color-primary) 25%, transparent);
+  .choice:not([data-locked="true"]):hover .choiceInput {
+    box-shadow: inset 0 0 0 1.5px var(--ifm-color-primary);
   }
 
   .choice:not([data-locked="true"]):hover .choiceLabel {
@@ -281,28 +284,48 @@
   box-shadow: none;
 }
 
-/* A native radio input restyled as a quiet dot, so the browser's focus ring
-   still works. */
+/* The radio's slot is as wide as the mark it turns into once the reader
+   answers, so the text never moves. Its center sits halfway between the
+   middle of the first line's capitals and the middle of its lowercase
+   letters, where the eye puts the middle of a line of text: centered on
+   the line box, which in Inter is the capitals' middle, the text looks a
+   little low. */
+.choiceRadio {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 1.2857em; /* 18px */
+  height: 1.2857em;
+  margin-top: 0.2em;
+}
+
+/* A native radio input restyled as an empty ring, a little smaller than
+   the mark, so the browser's focus ring still works. */
 .choiceInput {
   -webkit-appearance: none;
   appearance: none;
   font-size: inherit;
-  width: 1em; /* 14px */
-  height: 1em;
-  flex-shrink: 0;
-  margin: 0.2143em 0 0; /* 3px */
+  width: 1.1429em; /* 16px */
+  height: 1.1429em;
+  margin: 0;
   cursor: inherit;
-  background: #f3f4f6;
+  background: transparent;
   border-radius: 50%;
-  box-shadow: none;
-  transition:
-    box-shadow 0.12s,
-    background 0.12s;
+  box-shadow: inset 0 0 0 1.5px var(--mc-ring);
+  transition: box-shadow 0.12s;
 }
 
+/* Picking a choice locks the question at once, so a checked ring shows
+   only for a moment before the mark covers it. */
 .choiceInput:checked {
-  background: radial-gradient(circle, #fff 30%, #111827 31%);
-  box-shadow: none;
+  box-shadow: inset 0 0 0 1.5px var(--mc-text);
+}
+
+/* Once answered, the rings of the choices that get no mark fade back. */
+.choice[data-locked="true"][data-verdict="neutral"] .choiceInput {
+  opacity: 0.6;
 }
 
 .choiceLabel {
@@ -359,31 +382,52 @@
   font-size: inherit;
 }
 
+/* The mark that takes the radio's place once the reader answers: a circle
+   that fills the slot, with a check or an x. The picked choice's is solid
+   green or red with a white glyph, and the right answer the reader missed
+   gets a pale green circle with a green check. It grows in from the ring's
+   size. */
 .choiceMark {
-  flex-shrink: 0;
-  display: inline-flex;
+  position: absolute;
+  inset: 0;
+  display: flex;
   align-items: center;
   justify-content: center;
-  width: 1.4286em; /* 20px */
-  height: 1.4286em;
   border-radius: 50%;
-  margin-top: 1px;
+  animation: mcMarkIn 0.16s ease-out;
 }
 
 .choiceMark svg {
-  width: 0.9286em; /* 13px */
-  height: 0.9286em;
+  width: 0.7857em; /* 11px */
+  height: 0.7857em;
 }
 
-.choice[data-verdict="correct-selected"] .choiceMark,
-.choice[data-verdict="correct-missed"] .choiceMark {
-  background: #c8f6d0;
-  color: #006e30;
+@keyframes mcMarkIn {
+  from {
+    transform: scale(0.8889);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .choiceMark {
+    animation: none;
+  }
+}
+
+.choice[data-verdict="correct-selected"] .choiceMark {
+  background: var(--cpab-right-solid);
+  color: #ffffff;
 }
 
 .choice[data-verdict="wrong-selected"] .choiceMark {
-  background: #ffe0db;
-  color: #ad0010;
+  background: var(--cpab-wrong-solid);
+  color: #ffffff;
+}
+
+.choice[data-verdict="correct-missed"] .choiceMark {
+  background: #c8f6d0;
+  color: #006e30;
 }
 
 .choiceExplanation {
@@ -443,10 +487,24 @@
   transition: color 0.12s;
 }
 
+/* The icon turns back a little on hover, the way it points. */
 .retryBtn svg {
   width: 1em;
   height: 1em;
   flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+@media (hover: hover) {
+  .retryBtn:hover svg {
+    transform: rotate(-45deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .retryBtn svg {
+    transition: none;
+  }
 }
 
 .retryBtn:hover {
@@ -565,6 +623,7 @@
   --mc-text: #e0e0e0;
   --mc-text-muted: #808080;
   --mc-text-quiet: #8c8c8c; /* 5.6:1 on the dark page */
+  --mc-ring: #6e6e6e;
 }
 
 :global([data-theme="dark"]) .choice[data-verdict="correct-selected"],
@@ -596,11 +655,6 @@
   background: transparent;
 }
 
-/* Unselected radio: no ring, a subtle fill close to the page background. */
-:global([data-theme="dark"]) .choiceInput:not(:checked) {
-  background: rgba(255, 255, 255, 0.05);
-}
-
 /* Explanation boxes in verdict rows use white in light mode; in dark mode
    they take a translucent tint of the row color. */
 :global([data-theme="dark"])
@@ -618,16 +672,22 @@
   background: color-mix(in srgb, var(--cpab-wrong-solid) 8%, transparent);
 }
 
-/* Choice marks: translucent dark tints instead of the light fills. */
-:global([data-theme="dark"]) .choice[data-verdict="correct-selected"] .choiceMark,
-:global([data-theme="dark"]) .choice[data-verdict="correct-missed"] .choiceMark {
-  background: color-mix(in srgb, var(--cpab-right-solid) 20%, transparent);
-  color: var(--cpab-right);
+/* Marks: the picked choice's circle takes the bright dark-mode green or red
+   with a glyph in the page color; the missed right answer's is a
+   translucent green. */
+:global([data-theme="dark"]) .choice[data-verdict="correct-selected"] .choiceMark {
+  background: var(--cpab-right);
+  color: var(--ifm-background-color);
 }
 
 :global([data-theme="dark"]) .choice[data-verdict="wrong-selected"] .choiceMark {
-  background: color-mix(in srgb, var(--cpab-wrong-solid) 20%, transparent);
-  color: var(--cpab-wrong);
+  background: var(--cpab-wrong);
+  color: var(--ifm-background-color);
+}
+
+:global([data-theme="dark"]) .choice[data-verdict="correct-missed"] .choiceMark {
+  background: color-mix(in srgb, var(--cpab-right-solid) 25%, transparent);
+  color: var(--cpab-right);
 }
 
 /* Explanation text is white in dark mode so it stays legible on every
@@ -635,12 +695,6 @@
    and the tinted green and red verdict rows. */
 :global([data-theme="dark"]) .choiceExplanation {
   color: #ffffff;
-}
-
-/* Neutral checked state for the radio input in dark mode. */
-:global([data-theme="dark"]) .choiceInput:checked {
-  background: radial-gradient(circle, white 30%, #fff6 31%);
-  box-shadow: none;
 }
 
 /* Inline code inside verdict explanations: a tint that blends with the dark
