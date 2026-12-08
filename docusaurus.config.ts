@@ -15,7 +15,7 @@ import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 // the latest merge (see plugins/book-version.ts). It appears in the footer and
 // in refs.json.
 const bookVersion = getBookVersion();
-const repository = "https://github.com/cpabear/book";
+const repository = "https://github.com/cpabear/cpabear";
 const versionNote = bookVersion.commit
   ? `Updated <a href="/whats-new">${bookVersion.label}</a> (<a href="${repository}/commit/${bookVersion.commit}">${bookVersion.commit.slice(0, 7)}</a>).`
   : `Updated <a href="/whats-new">${bookVersion.label}</a>.`;
@@ -83,7 +83,7 @@ const config: Config = {
           showLastUpdateTime: hasFullGitHistory(),
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
-          // editUrl: "https://github.com/cpabear/book/",
+          // editUrl: "https://github.com/cpabear/cpabear/",
           // remarkMultipleChoice turns <MultipleChoice> questions into the parts
           // their component reads, and checks them; remarkQuestionIds turns
           // the ID comments on open-ended questions and exercises into anchors;
@@ -323,7 +323,7 @@ const config: Config = {
             },
             {
               label: "GitHub Repository",
-              href: "https://github.com/cpabear/book",
+              href: "https://github.com/cpabear/cpabear",
             },
           ],
         },

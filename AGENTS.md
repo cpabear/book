@@ -81,7 +81,7 @@ The mechanics stay in place, because the build checks them: every page needs a `
 ## Repository Structure
 
 ```
-book/
+cpabear/
 ├── brand/                    # Wordmark and profile picture for videos and other materials (SVG and PNG; not used on the site)
 ├── content/                  # Raw source material (outlines, Q&A CSV, topic checklists)
 │   └── research/             # Research notes for agents, such as how CPA exam questions are written
