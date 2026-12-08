@@ -63,6 +63,27 @@
   scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
 }
 
+/* The end of a run of questions: under the last question of each run (a
+   question alone is a run of one), a line like the label's, in the link
+   color fading out to the right, so the reader sees where the questions and
+   their explanations end without reading through them. Questions in a run
+   are siblings in the chapter, so the last is the one whose next sibling is
+   not a question. With questions hidden, a question a link points to shows
+   alone, so it takes the line too. */
+.cardShell:not(:has(+ .cardShell)),
+:global([data-questions="hidden"]) .cardShell:target {
+  margin-bottom: 2.5em;
+}
+
+.cardShell:not(:has(+ .cardShell))::after,
+:global([data-questions="hidden"]) .cardShell:target::after {
+  content: "";
+  display: block;
+  height: 1px;
+  margin-top: 1.75em;
+  background: linear-gradient(to right, var(--ifm-color-primary), transparent);
+}
+
 /* Header */
 
 .header {
