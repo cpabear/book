@@ -32,20 +32,6 @@ export function currentSection(): string | null {
   return current;
 }
 
-/** The section a node of the chapter sits in. */
-export function sectionOf(node: Node): string | null {
-  let current: string | null = null;
-  for (const heading of headings()) {
-    if (heading === node || heading.contains(node)) return heading.id;
-    if (heading.compareDocumentPosition(node) & Node.DOCUMENT_POSITION_FOLLOWING) {
-      current = heading.id;
-    } else {
-      break;
-    }
-  }
-  return current;
-}
-
 /** A choice that starts with an amount: "$12,000", "($1,200)", "12.5%",
  *  "1,200 shares". */
 const AMOUNT = /^\s*\(?\s*-?\s*\$?\s*-?\d[\d,]*(?:\.\d+)?/;

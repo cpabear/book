@@ -47,6 +47,10 @@
   --cpab-wrong-fill: #ffedeb;
   --cpab-wrong-solid: #e3121e;
 
+  /* A question's ID under its label: pale on purpose, so it stays out of
+     the way of the label and the question (2.0:1 on the page). */
+  --cpab-question-id: #b4b9c1;
+
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 
@@ -108,6 +112,8 @@
   --cpab-right-fill: #0b2a14;
   --cpab-wrong: #ff7f73;
   --cpab-wrong-fill: #391714;
+
+  --cpab-question-id: #575757; /* 2.4:1 on the page */
 }
 
 /* Highlights: the bright yellow with dark text, in both modes */

@@ -219,8 +219,8 @@ const config: Config = {
     navbar: {
       logo: {
         alt: "CPA Bear Logo",
-        src: "img/cpabear-logo-194.svg",
-        srcDark: "img/cpabear-logo-194-dark.svg",
+        src: "img/cpabear-logo-213.svg",
+        srcDark: "img/cpabear-logo-213-dark.svg",
       },
       items: [
         {
@@ -280,8 +280,8 @@ const config: Config = {
       style: "light",
       logo: {
         alt: "CPA Bear",
-        src: "img/cpabear-logo-194.svg",
-        srcDark: "img/cpabear-logo-194-dark.svg",
+        src: "img/cpabear-logo-213.svg",
+        srcDark: "img/cpabear-logo-213-dark.svg",
         href: "/",
         height: 24,
       },

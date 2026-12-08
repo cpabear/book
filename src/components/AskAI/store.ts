@@ -11,10 +11,10 @@ import {
   type Usage,
 } from "./protocol";
 import { presetById } from "./presets";
-import { currentSection, headingTitle, isCalculation } from "./page";
+import { currentSection, isCalculation } from "./page";
 
 // Ask AI's state, shared by the navbar button, the buttons on practice
-// questions, the highlight button, and the panel. It lives in this module
+// questions, and the panel. It lives in this module
 // rather than in React, so it survives page changes and the panel can load
 // lazily. Nothing is saved between visits: a reload starts a new chat (the
 // API keeps every message in D1 for ratings).
@@ -218,24 +218,6 @@ export function askAboutQuestion(question: QuestionAttachment): void {
       questionSent: false,
     });
   }
-  openAskAI();
-}
-
-/** Opens Ask AI with a passage the reader highlighted. */
-export function askAboutQuote(text: string, section: string | null): void {
-  const trimmed = text.replace(/\s+/g, " ").trim().slice(0, LIMITS.quote);
-  if (!trimmed) return;
-  const quote: QuoteAttachment = {
-    key: nextKey(),
-    text: trimmed,
-    section,
-    sectionTitle: section ? headingTitle(section) : null,
-  };
-  const quotes = [
-    ...state.quotes.filter((existing) => existing.text !== trimmed),
-    quote,
-  ].slice(-LIMITS.quotes);
-  set({ quotes });
   openAskAI();
 }
 

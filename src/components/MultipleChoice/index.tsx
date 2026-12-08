@@ -18,11 +18,13 @@ import styles from "./styles.module.css";
  * `MultipleChoiceQuestion` (github.com/dataslope/dataslope,
  * app/_components/multipleChoice, MIT): the same badge, choice rows, verdict
  * colors, explanations, and "Try again" behavior. Unlike Dataslope's, it has
- * no card border, shadow, or side padding: a rule above the label line sets
- * it off, so it keeps the full text width on phones. Picking a choice locks
- * the question and reveals every choice's explanation, opening the picked
- * choice's with "Correct!" or "Not quite, try again", then the overall
- * explanation, and puts "Try again" at the top right.
+ * no card border, shadow, or side padding, so it keeps the full text width
+ * on phones. Picking a choice locks the question, turns its circle into a
+ * check or an x (and the right answer's into a check), and reveals every
+ * choice's explanation, then the overall explanation. The picked choice's
+ * explanation opens with "Correct!" or "Not quite" and ends with a button
+ * to answer again: "Try again" after a wrong pick, "Reset question" after
+ * the right one.
  *
  * Dataslope parses a Markdown string in the browser. Here the question is
  * written as ordinary MDX children in the same syntax, and
@@ -136,11 +138,17 @@ export default function MultipleChoice({
     // Reset; the explanations hide again so the next attempt is not cued.
     setSelected(null);
     setSubmitted(false);
-    // The question shrinks when the explanations close. If its top is now
-    // above the window, bring it back into view.
     requestAnimationFrame(() => {
       const card = cardRef.current;
-      if (card && card.getBoundingClientRect().top < 0) {
+      if (!card) return;
+      // The button goes away with the explanations, so keyboard focus moves
+      // to the first choice.
+      card
+        .querySelector<HTMLInputElement>('input[type="radio"]')
+        ?.focus({ preventScroll: true });
+      // The question shrinks when the explanations close. If its top is now
+      // above the window, bring it back into view.
+      if (card.getBoundingClientRect().top < 0) {
         card.scrollIntoView({ block: "start", behavior: "smooth" });
       }
     });
@@ -155,40 +163,34 @@ export default function MultipleChoice({
         className={styles.card}
         aria-label="Multiple choice question"
       >
-        {/* The label on the left and the question's ID on the right, joined
-            by a line in the link color that fades toward the ID. Once the
-            reader answers, "Try again" appears just before the ID, so it can
-            be reached without scrolling past the explanations. */}
+        {/* The label on the left and Ask AI on the right, joined by a line
+            in the link color that fades toward the button. The question's
+            ID sits under the label's text. */}
         <header className={styles.header}>
-          <span className={styles.badge}>
-            <ScrollText aria-hidden />
-            {badge}
-          </span>
-          <span className={styles.headerRule} aria-hidden="true" />
-          <span className={styles.headerEnd}>
+          <div className={styles.headerLine}>
+            <span className={styles.badge}>
+              <ScrollText aria-hidden />
+              {badge}
+            </span>
+            <span className={styles.headerRule} aria-hidden="true" />
             {/* Ask AI works before the reader answers too: it can explain
                 every choice or give a hint. */}
             {id ? (
-              <AskAIButton
-                compact
-                question={{ id, label: badge, kind: "multiple-choice" }}
-              />
+              <span className={styles.headerEnd}>
+                <AskAIButton
+                  compact
+                  question={{ id, label: badge, kind: "multiple-choice" }}
+                />
+              </span>
             ) : null}
-            {submitted ? (
-              <button
-                type="button"
-                className={styles.headerRetryBtn}
-                onClick={retry}
-                title="Try again"
-              >
-                <RotateCcw aria-hidden />
-                <span className={styles.retryText}>Try again</span>
-              </button>
-            ) : null}
-            {/* Plain text, not a link: a link to the question would go
-                nowhere new. */}
-            {id ? <span className={styles.idText}>{id}</span> : null}
-          </span>
+          </div>
+          {/* Plain text, not a link: a link to the question would go nowhere
+              new. */}
+          {id ? (
+            <div className={styles.idLine}>
+              <span className={styles.idText}>{id}</span>
+            </div>
+          ) : null}
         </header>
 
         {stem ? (
@@ -219,17 +221,39 @@ export default function MultipleChoice({
                   data-verdict={verdict}
                   onClick={() => !submitted && select(index)}
                 >
-                  <input
-                    className={styles.choiceInput}
-                    type="radio"
-                    name={groupName}
-                    value={index}
-                    checked={isSelected}
-                    disabled={submitted}
-                    aria-labelledby={labelId}
-                    onChange={() => select(index)}
-                    onClick={(event) => event.stopPropagation()}
-                  />
+                  {/* Once answered, the picked choice's circle, and the
+                      right answer's when the pick was wrong, turns into a
+                      check or an x over the radio. */}
+                  <span className={styles.choiceRadio}>
+                    <input
+                      className={styles.choiceInput}
+                      type="radio"
+                      name={groupName}
+                      value={index}
+                      checked={isSelected}
+                      disabled={submitted}
+                      aria-labelledby={labelId}
+                      onChange={() => select(index)}
+                      onClick={(event) => event.stopPropagation()}
+                    />
+                    {submitted && verdict !== "neutral" ? (
+                      <span
+                        className={styles.choiceMark}
+                        role="img"
+                        aria-label={
+                          verdict === "wrong-selected"
+                            ? "Incorrect choice"
+                            : "Correct choice"
+                        }
+                      >
+                        {verdict === "wrong-selected" ? (
+                          <X strokeWidth={3.5} aria-hidden />
+                        ) : (
+                          <Check strokeWidth={3.5} aria-hidden />
+                        )}
+                      </span>
+                    ) : null}
+                  </span>
                   <div className={styles.choiceContent}>
                     <div id={labelId} className={styles.choiceLabel}>
                       {option.label}
@@ -244,29 +268,28 @@ export default function MultipleChoice({
                             data-state={option.correct ? "pass" : "fail"}
                             role="status"
                           >
-                            {option.correct ? "Correct!" : "Not quite, try again"}
+                            {option.correct ? "Correct!" : "Not quite"}
                           </div>
                         ) : null}
                         {option.note}
+                        {/* Under the reader's own answer, where they finish
+                            reading, a way to answer again. */}
+                        {isSelected ? (
+                          <button
+                            type="button"
+                            className={styles.retryBtn}
+                            onClick={(event) => {
+                              event.stopPropagation();
+                              retry();
+                            }}
+                          >
+                            <RotateCcw aria-hidden />
+                            {option.correct ? "Reset question" : "Try again"}
+                          </button>
+                        ) : null}
                       </div>
                     ) : null}
                   </div>
-                  {submitted && verdict !== "neutral" ? (
-                    <span
-                      className={styles.choiceMark}
-                      aria-label={
-                        verdict === "wrong-selected"
-                          ? "Incorrect choice"
-                          : "Correct choice"
-                      }
-                    >
-                      {verdict === "wrong-selected" ? (
-                        <X strokeWidth={3} aria-hidden />
-                      ) : (
-                        <Check strokeWidth={3} aria-hidden />
-                      )}
-                    </span>
-                  ) : null}
                 </div>
               </div>
             );

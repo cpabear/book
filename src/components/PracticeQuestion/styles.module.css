@@ -13,8 +13,11 @@
 
 .label {
   display: flex;
+  /* At a large text size on a narrow phone, "Ask AI" drops to a second row
+     rather than run off the page. */
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.6em;
+  gap: 0.3em 0.6em;
   margin-bottom: 0.45em;
   font-family: var(--ifm-font-family-base);
   font-size: 0.7941em; /* 13.5px */
@@ -33,18 +36,13 @@
   color: var(--ifm-color-primary);
 }
 
-/* The question's ID: quiet text a reader can copy or cite. One click
-   selects all of it. */
+/* The question's ID: pale text a reader can copy or cite, in the same gray
+   as a multiple-choice question's ID. One click selects all of it. */
 .idText {
   font-weight: 500;
-  font-variant-numeric: tabular-nums;
-  color: var(--ifm-color-gray-700);
+  color: var(--cpab-question-id);
   white-space: nowrap;
   user-select: all;
-}
-
-[data-theme="dark"] .idText {
-  color: var(--ifm-color-gray-600);
 }
 
 .text > :last-child,

@@ -5,9 +5,8 @@ import { ASK_AI_NAME, askAboutQuestion, type QuestionAttachment } from "./store"
 import styles from "./buttons.module.css";
 
 /**
- * The "Ask AI" text button on a practice question: in a multiple-choice
- * question's label line, before "Try again", and in an open-ended
- * question's label line. It opens the panel about that question, with
+ * The "Ask AI" text button on a practice question: at the right of a
+ * multiple-choice or open-ended question's label line. It opens the panel about that question, with
  * suggested questions for a multiple-choice one. Sizes are in em, so it
  * follows the reader's text size.
  */

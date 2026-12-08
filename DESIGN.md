@@ -78,7 +78,9 @@ Each admonition has a title (and icon) color, a faint fill, and a 5px bar on the
 | Right answer | `#007f38`, `#ddfbe2`, `#00843b` | `#30c162`, `#0b2a14` | `--cpab-right*` |
 | Wrong answer | `#db0017`, `#ffedeb`, `#e3121e` | `#ff7f73`, `#391714` | `--cpab-wrong*` |
 
-In a multiple-choice question, the fills tint the right and wrong choice rows, the solid colors draw the bar beside their explanations, and the text colors set the verdict line that opens the picked choice's explanation ("Correct!" or "Not quite, try again"). The `MultipleChoice` stylesheet has its own copies of these values (see below).
+In a multiple-choice question, the fills tint the right and wrong choice rows; the solid colors draw the bar beside their explanations and fill the circle, with a white check or x, that the picked choice's radio becomes (in dark mode the text colors fill it, with the glyph in the page color); and the text colors set the verdict line that opens the picked choice's explanation ("Correct!" or "Not quite"). The `MultipleChoice` stylesheet has its own copies of these values (see below).
+
+Every practice question's ID, under its label, is a pale gray, `#b4b9c1` in light mode and `#575757` in dark (`--cpab-question-id`), so it stays out of the way of the label and the question.
 
 #### Exam sections
 
@@ -134,6 +136,7 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 |---|---|---|
 | Body text on the page | 4.5:1 | 16.7:1 light, 15.1:1 dark |
 | Navbar rule on the page (kept faint on purpose) | None | 1.17:1 light, 1.25:1 dark |
+| Question IDs on the page (kept pale on purpose) | None | 2.0:1 light, 2.4:1 dark |
 | Links on the page | 4.5:1 light, 7:1 dark | 5.0:1 light, 9.2:1 dark |
 | Admonition titles on their own fill | 4.5:1 | 4.59 to 4.66:1 light, 6.5 to 7.1:1 dark |
 | Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 14.4:1 or more dark |
@@ -155,7 +158,7 @@ A few rules of use go with the numbers:
 `src/css/custom.css` defines every palette variable. A few values are also written out where a variable cannot reach:
 
 - `docusaurus.config.ts`: the announcement bar (lemon `#fef925` with `#1c1e21` text).
-- `static/img/cpabear-logo-194.svg`, `cpabear-logo-194-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
+- `static/img/cpabear-logo-213.svg`, `cpabear-logo-213-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
@@ -163,7 +166,7 @@ A few rules of use go with the numbers:
 
 ### The bear
 
-The logo is a bear sitting and playing a harp, the bear on the left and the harp on the right. It is one solid shape with the details cut out, so it can be drawn in any single color. On the website it is drawn in the body text color: `static/img/cpabear-logo-194.svg` (`#1c1e21`) in light mode and `cpabear-logo-194-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md).
+The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. On the website it is drawn in the body text color: `static/img/cpabear-logo-213.svg` (`#1c1e21`) in light mode and `cpabear-logo-213-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md). The wordmark and profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
 
 ### Wordmark
 
