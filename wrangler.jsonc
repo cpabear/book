@@ -4,7 +4,7 @@
   // API for Ask AI (worker/index.ts): sign-in, chat, and feedback.
   // Workers Builds runs `npm run build`, then `npx wrangler deploy` for pushes
   // to main (production) and `npx wrangler preview` for every other branch.
-  "name": "cpabear-book",
+  "name": "cpabear",
   "compatibility_date": "2026-10-19",
   "main": "./worker/index.ts",
   "assets": {
