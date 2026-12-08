@@ -86,31 +86,45 @@ export default function Panel(): React.JSX.Element {
 /* Desktop */
 
 function Aside({ open }: { open: boolean }): React.JSX.Element {
-  const ref = useRef<HTMLElement>(null);
-
   // The panel starts where the navbar ends, which moves while the
-  // announcement bar above it scrolls away.
+  // announcement bar above it scrolls away and when it is closed. The
+  // position goes on <html> as --ask-ai-top, so the folded docs sidebar
+  // (src/theme/DocRoot/Layout/Sidebar) hangs from the same line.
   useEffect(() => {
     if (!open) return;
-    const panel = ref.current;
-    const navbar = document.querySelector(".navbar");
-    if (!panel || !navbar) return;
+    const root = document.documentElement;
     let frame = 0;
     const place = () => {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        const bottom = Math.max(0, navbar.getBoundingClientRect().bottom);
-        panel.style.setProperty("--ask-ai-top", `${bottom}px`);
+        // Look the navbar up each time: a page change can replace it.
+        const navbar = document.querySelector<HTMLElement>(".navbar");
+        if (!navbar) return;
+        // custom.css keeps the navbar shown while the panel is open. If the
+        // reader scrolled it away first, it is still sliding back in, so
+        // measure where it will rest rather than where it is now.
+        const transform = getComputedStyle(navbar).transform;
+        const shift =
+          transform && transform !== "none"
+            ? new DOMMatrixReadOnly(transform).m42
+            : 0;
+        const bottom = Math.max(0, navbar.getBoundingClientRect().bottom - shift);
+        root.style.setProperty("--ask-ai-top", `${bottom}px`);
       });
     };
     place();
+    // The window's size, and the page's height, which changes when the
+    // announcement bar is closed.
     const observer = new ResizeObserver(place);
     observer.observe(document.body);
+    const page = document.getElementById("__docusaurus");
+    if (page) observer.observe(page);
     window.addEventListener("scroll", place, { passive: true });
     return () => {
       cancelAnimationFrame(frame);
       observer.disconnect();
       window.removeEventListener("scroll", place);
+      root.style.removeProperty("--ask-ai-top");
     };
   }, [open]);
 
@@ -124,7 +138,6 @@ function Aside({ open }: { open: boolean }): React.JSX.Element {
 
   return (
     <aside
-      ref={ref}
       id="ask-ai-panel"
       className={styles.aside}
       aria-label={ASK_AI_NAME}

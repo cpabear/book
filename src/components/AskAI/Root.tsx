@@ -1,5 +1,6 @@
-import React, { Suspense, lazy, useEffect, useState } from "react";
+import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { useLocation } from "@docusaurus/router";
+import { useActiveDocContext } from "@docusaurus/plugin-content-docs/client";
 import { ASK_AI_FLAG, isFlagOn } from "@site/src/components/ReaderSettings";
 import Launcher from "./Launcher";
 import SelectionButton from "./SelectionButton";
@@ -21,8 +22,10 @@ function isAuthPage(pathname: string): boolean {
 export default function AskAIRoot(): React.JSX.Element | null {
   const { open } = useAskAI();
   const { pathname } = useLocation();
+  const { activeDoc } = useActiveDocContext(undefined);
   const [mounted, setMounted] = useState(false);
   const [loaded, setLoaded] = useState(false);
+  const lastPath = useRef(pathname);
 
   useEffect(() => {
     setMounted(true);
@@ -35,6 +38,17 @@ export default function AskAIRoot(): React.JSX.Element | null {
     window.addEventListener(ASK_AI_FLAG.event, onChange);
     return () => window.removeEventListener(ASK_AI_FLAG.event, onChange);
   }, []);
+
+  // Moving from chapter to chapter keeps the panel open, since the chat is
+  // often about where the reader goes next. Going to a page outside the
+  // book, such as the home page, closes it. The chat stays, so the launcher
+  // reopens it where the reader left off. (Sign-in pages are left alone: the
+  // panel brings the reader back from them.)
+  useEffect(() => {
+    if (pathname === lastPath.current) return;
+    lastPath.current = pathname;
+    if (!activeDoc && !isAuthPage(pathname)) closeAskAI();
+  }, [pathname, activeDoc]);
 
   useEffect(() => {
     if (open) setLoaded(true);

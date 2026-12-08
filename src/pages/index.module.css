@@ -21,7 +21,7 @@
 }
 
 .kickerOnDark {
-  color: var(--land-highlight);
+  color: var(--cpab-highlight);
 }
 
 .sectionHead {
@@ -68,15 +68,15 @@
 }
 
 .btnHighlight {
-  background: var(--land-highlight);
-  color: var(--land-highlight-ink);
+  background: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
 }
 
 .btnHighlight:hover {
-  color: var(--land-highlight-ink);
+  color: var(--cpab-highlight-text);
   text-decoration: none;
   transform: translateY(-1px);
-  background: color-mix(in srgb, var(--land-highlight) 88%, white);
+  background: color-mix(in srgb, var(--cpab-highlight) 88%, white);
 }
 
 .btnGhost {
@@ -105,7 +105,7 @@
 .btnGhost:focus-visible,
 .btnInk:focus-visible,
 .tocRow:focus-visible {
-  outline: 3px solid var(--land-highlight);
+  outline: 3px solid var(--cpab-highlight);
   outline-offset: 3px;
 }
 
@@ -150,7 +150,7 @@
 }
 
 .heroHighlight {
-  color: var(--land-highlight);
+  color: var(--cpab-highlight);
 }
 
 .nowrap {
@@ -224,8 +224,8 @@
   aspect-ratio: 1;
   transform: translateX(-50%);
   border-radius: 50%;
-  background: var(--land-highlight);
-  box-shadow: 0 0 0 18px color-mix(in srgb, var(--land-highlight) 18%, transparent);
+  background: var(--cpab-highlight);
+  box-shadow: 0 0 0 18px color-mix(in srgb, var(--cpab-highlight) 18%, transparent);
 }
 
 .heroBear {
@@ -539,7 +539,7 @@
 
 .sampleCaption a {
   font-weight: 600;
-  color: var(--land-link);
+  color: var(--land-accent);
 }
 
 .sampleBear {
@@ -631,11 +631,11 @@
   align-items: center;
   gap: 0.3rem;
   font-weight: 600;
-  color: var(--land-link);
+  color: var(--land-accent);
 }
 
 .textLink:hover {
-  color: var(--land-link);
+  color: var(--land-accent);
 }
 
 .openArt {

@@ -1,20 +1,16 @@
 /* Sample auditor's report. On wide screens the report sits on a sheet marked
    only by a soft shadow; on phones it flows with the page, set off by its
-   letterhead rule and spacing rather than a box. Its ink and rules are the
-   book's neutral grays; the letterhead mark and the Sample label are in the
-   text color; and changed wording is highlighted in the book's yellow
+   letterhead rule and spacing rather than a box. Its ink is the body text
+   color and its rules the book's neutral grays; the letterhead mark and the
+   Sample label are in the text color; and changed wording is highlighted in the book's yellow
    (--cpab-highlight in custom.css), with dark text in both modes. */
 
 .frame {
-  --report-ink: #1c1e21;
   --report-ink-soft: #5c6169;
   --report-rule: #dadde1;
-  --report-accent: #1c1e21;
   --report-shadow: 0 1px 2px rgba(28, 30, 33, 0.05),
     0 10px 32px -12px rgba(28, 30, 33, 0.22);
   --report-button: rgba(28, 30, 33, 0.06);
-  --report-mark: var(--cpab-highlight);
-  --report-mark-text: var(--cpab-highlight-text);
   --report-mark-block: rgba(254, 249, 37, 0.3);
   --report-mark-edge: #d9cf00;
 
@@ -22,10 +18,8 @@
 }
 
 [data-theme="dark"] .frame {
-  --report-ink: #f0f0f0;
   --report-ink-soft: #a5abb3;
   --report-rule: #3a3c40;
-  --report-accent: #f0f0f0;
   --report-shadow: 0 1px 2px rgba(0, 0, 0, 0.5),
     0 12px 36px -10px rgba(0, 0, 0, 0.85);
   --report-button: rgba(255, 255, 255, 0.08);
@@ -56,7 +50,7 @@
 
 .sampleTag {
   font-weight: 600;
-  color: var(--report-accent);
+  color: var(--ifm-font-color-base);
 }
 
 .highlightToggle {
@@ -74,12 +68,12 @@
 }
 
 .highlightToggle:hover {
-  color: var(--report-ink);
+  color: var(--ifm-font-color-base);
 }
 
 .highlightToggle[aria-pressed="true"] {
-  background: var(--report-mark);
-  color: var(--report-mark-text);
+  background: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
 }
 
 .highlightToggle:focus-visible {
@@ -92,7 +86,7 @@
   padding: 2.75rem 3.25rem 3rem;
   border-radius: 4px;
   box-shadow: var(--report-shadow);
-  color: var(--report-ink);
+  color: var(--ifm-font-color-base);
   font-family: var(--cpab-font-body);
   font-size: 0.97em;
   line-height: 1.62;
@@ -144,7 +138,7 @@
   width: 2.05em;
   height: 2.05em;
   fill: none;
-  stroke: var(--report-accent);
+  stroke: var(--ifm-font-color-base);
   stroke-width: 1.6;
   stroke-linejoin: round;
 }
@@ -209,7 +203,7 @@
   font-size: 2.165em;
   font-weight: 400;
   line-height: 1.15;
-  color: var(--report-ink);
+  color: var(--ifm-font-color-base);
 }
 
 /* Letters: date line, inside address, closing, and signatures */
@@ -291,8 +285,8 @@
 }
 
 .highlightOn .changed {
-  background: var(--report-mark);
-  color: var(--report-mark-text);
+  background: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
 }
 
 .changedBlock {

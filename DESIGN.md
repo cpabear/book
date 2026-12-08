@@ -120,15 +120,11 @@ The home page and the 2027 blueprint guide read every color from `--land-*` toke
 | `--land-ink-3` | `#606770` | `#8d949e` |
 | `--land-line` | `#dadde1` | `#3a3c40` |
 | `--land-hero` | `#1c1e21` | `#111214` |
-| `--land-hero-deep` | `#141517` | `#0b0c0d` |
 | `--land-on-dark` | `#f2f4f7` | `#eef0f3` |
 | `--land-on-dark-2` | `#b4b9c1` | `#a8aeb6` |
-| `--land-highlight` | `#fef925` | `#f1eb00` |
-| `--land-highlight-ink` | `#1c1e21` | `#1c1e21` |
-| `--land-accent` and `--land-link` | `#007a92` | `#00cff7` |
+| `--land-accent` | `#007a92` | `#00cff7` |
 | `--land-accent-soft` | `#e0f4fa` | `#0d2a33` |
 | `--land-blueprint` | `#1c3d6b` | `#132b4b` |
-| `--land-blueprint-deep` | `#163257` | `#0f233e` |
 
 ### Contrast rules
 
@@ -159,17 +155,15 @@ A few rules of use go with the numbers:
 `src/css/custom.css` defines every palette variable. A few values are also written out where a variable cannot reach:
 
 - `docusaurus.config.ts`: the announcement bar (lemon `#fef925` with `#1c1e21` text).
-- `static/img/cpabear-logo-040.svg`, `cpabear-logo-040-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
-- `src/components/MultipleChoice/styles.module.css`: the right and wrong colors in Dataslope's `--ds-*` variables.
-- `src/components/AuditReport/styles.module.css`: the report ink, in the text colors.
+- `static/img/cpabear-logo-194.svg`, `cpabear-logo-194-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
 ## Logo and wordmark
 
-### The running bear
+### The bear
 
-The logo is a running bear, facing right. On the website it is drawn in the body text color: `static/img/cpabear-logo-040.svg` (`#1c1e21`) in light mode and `cpabear-logo-040-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md).
+The logo is a bear sitting and playing a harp, the bear on the left and the harp on the right. It is one solid shape with the details cut out, so it can be drawn in any single color. On the website it is drawn in the body text color: `static/img/cpabear-logo-194.svg` (`#1c1e21`) in light mode and `cpabear-logo-194-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md).
 
 ### Wordmark
 
@@ -180,18 +174,18 @@ The wordmark sets "CPA" on the left, the bear in the middle, and "Bear" on the r
 | `brand/cpa-bear-wordmark.svg` | The master: vector, with the text converted to outlines, so it needs no fonts installed |
 | `brand/cpa-bear-wordmark.png` | A transparent PNG, 720px tall |
 
-It was chosen from four versions (Inter Display or Source Serif 4, with "Bear" or "BEAR"), then from Inter Display weights 400 to 800 and six gap widths. To rebuild or adjust it, keep this layout:
+It was chosen from four versions (Inter Display or Source Serif 4, with "Bear" or "BEAR"), then from Inter Display weights 400 to 800 and six gap widths, with the running bear. When the logo became the harp bear, the bear was swapped in at the same height and the gaps retuned. To rebuild or adjust it, keep this layout:
 
 - **Typeface.** Inter Display Medium (500) for both words. Inter Display is the large-size cut of Inter, the site's heading font, with tighter spacing.
 - **Size.** The capital letters are 42% of the bear's height.
 - **Vertical position.** The capitals are centered on the bear's height, so the baseline falls through the bear's lower body.
-- **Spacing.** The gap from "CPA" to the bear is 13% of the bear's height, and from the bear to "Bear" 20%. The bear's back foot reaches the left edge of its outline but its body sits further in, while its front fist reaches the right edge, so the smaller left gap looks equal to the right one.
+- **Spacing.** The gaps from "CPA" to the bear and from the bear to "Bear" are each 18% of the bear's height. Wider gaps let the three parts drift apart; the harp's frame leans in toward its foot, which already leaves open space at the lower right.
 
 The SVG is tight to the artwork, with no margin. Leave clear space around the wordmark of at least the height of its capital letters.
 
 ### Profile picture
 
-The profile picture is the bear alone in black (`#000000`), centered on a 1024px square for avatars such as the GitHub organization's. The bear spans 76% of the square's width, which leaves enough margin for a rounded-square crop and keeps the bear inside a circular one.
+The profile picture is the bear alone in black (`#000000`), centered on a 1024px square for avatars such as the GitHub organization's. The bear spans 72% of the square's width. The harp bear is nearly as tall as it is wide, and the top of the harp reaches into the corner of its outline, so at this size the farthest ink sits at 86% of the way from the center to the edge of a circular crop, which keeps it clear of a circle and leaves a margin in a rounded square.
 
 | File | Background | Use |
 |---|---|---|
@@ -199,6 +193,18 @@ The profile picture is the bear alone in black (`#000000`), centered on a 1024px
 | `brand/cpa-bear-avatar-white.png` and `.svg` | White | Anywhere the background may be dark |
 
 GitHub shows a transparent avatar on the page background, so in its dark theme a black bear on a transparent background almost disappears. The white version reads in both themes.
+
+### Images for other services
+
+| File | Size | Where it goes |
+|---|---|---|
+| `brand/cpa-bear-avatar-white.png` | 1024px square, white | The GitHub organization's profile picture |
+| `brand/cpa-bear-avatar.png` | 1024px square, transparent | The GitHub OAuth app's logo, with its badge background color set to `#ffffff` |
+| `brand/cpa-bear-avatar-white-120.png` | 120px square, white | The app logo on Google Auth Platform's branding page, which asks for a 120px square |
+| `brand/cpa-bear-social-preview.png` | 1280 by 640, white | The repository's social preview (GitHub, Settings, General) |
+| `static/img/social-card.png` | 1200 by 630, white | The site's link preview image (`image` in `docusaurus.config.ts`) |
+
+The two cards set the wordmark across 60% of their width, centered. They are rendered from the SVG masters, so rebuild them whenever the wordmark or the profile picture changes.
 
 ## Typefaces
 

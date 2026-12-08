@@ -4,6 +4,7 @@ import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import bookRefs from "./plugins/book-refs";
+import bearGallery, { bearGalleryEnabled } from "./plugins/bear-gallery";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
 import remarkPracticeAnswers from "./plugins/remark-practice-answers";
@@ -16,18 +17,11 @@ import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 // in refs.json.
 const bookVersion = getBookVersion();
 const repository = "https://github.com/cpabear/cpabear";
+// The footer's version line links the date to What's new and the short SHA
+// to the commit.
 const versionNote = bookVersion.commit
-  ? `Updated <a href="/whats-new">${bookVersion.label}</a> (<a href="${repository}/commit/${bookVersion.commit}">${bookVersion.commit.slice(0, 7)}</a>).`
-  : `Updated <a href="/whats-new">${bookVersion.label}</a>.`;
-
-// GitHub's mark, from Primer Octicons (mark-github, 16px), as a quiet icon
-// link after the version note at the bottom of the footer. Most readers do
-// not need the repository, so it lives here rather than in the navbar.
-const githubMark =
-  "M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z";
-const githubLink =
-  `<a class="footer__github" href="${repository}" target="_blank" rel="noopener noreferrer" aria-label="CPA Bear on GitHub" title="GitHub">` +
-  `<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="${githubMark}"/></svg></a>`;
+  ? `Updated <a href="/whats-new">${bookVersion.label}</a> (<a href="${repository}/commit/${bookVersion.commit}">${bookVersion.commit.slice(0, 7)}</a>)`
+  : `Updated <a href="/whats-new">${bookVersion.label}</a>`;
 
 const config: Config = {
   title: "CPA Bear",
@@ -119,7 +113,7 @@ const config: Config = {
   ],
 
   headTags: [
-    // Favicons: the running bear from the navbar logo, in the body text color.
+    // Favicons: the bear from the navbar logo, in the body text color.
     // Browsers that take SVG favicons use favicon.svg, which turns light gray
     // when the system is in dark mode; others use favicon.ico. The ICO link
     // carries sizes="32x32" so Chrome prefers the SVG. (Docusaurus's own
@@ -175,6 +169,9 @@ const config: Config = {
   // redirects for the test bank
   plugins: [
     bookRefs,
+    // /dev/bears: the illustrations in brand/bears, for browsing while working
+    // on the book. Left out of production builds.
+    bearGallery,
     // During `npm run start`, send /api (Ask AI and sign-in) to the Worker
     // running under `npx wrangler dev` on port 8787. See "Ask AI" in
     // AGENTS.md. Builds are unaffected.
@@ -199,8 +196,9 @@ const config: Config = {
   },
 
   themeConfig: {
-    // Replace with your project's social card
-    image: "img/docusaurus-social-card.jpg",
+    // The image link previews show: the wordmark on white, 1200 by 630
+    // (brand/ has the source, see DESIGN.md)
+    image: "img/social-card.png",
     colorMode: {
       respectPrefersColorScheme: true,
     },
@@ -226,8 +224,8 @@ const config: Config = {
     navbar: {
       logo: {
         alt: "CPA Bear Logo",
-        src: "img/cpabear-logo-040.svg",
-        srcDark: "img/cpabear-logo-040-dark.svg",
+        src: "img/cpabear-logo-194.svg",
+        srcDark: "img/cpabear-logo-194-dark.svg",
       },
       items: [
         {
@@ -281,54 +279,41 @@ const config: Config = {
       ],
       hideOnScroll: true,
     },
+    // Three columns (src/theme/Footer/Layout): the logo and the book's name
+    // with its version, then these two link columns.
     footer: {
-      style: "dark",
+      style: "light",
+      logo: {
+        alt: "CPA Bear",
+        src: "img/cpabear-logo-194.svg",
+        srcDark: "img/cpabear-logo-194-dark.svg",
+        href: "/",
+        height: 24,
+      },
       links: [
         {
-          title: "CPA Bear Project",
+          title: "Book",
           items: [
-            {
-              label: "About",
-              to: "/about",
-            },
-            {
-              label: "What's new",
-              to: "/whats-new",
-            },
-          ],
-        },
-        {
-          title: "Links",
-          items: [
-            {
-              label: "CPA Exam Blueprints 2027",
-              to: "/blueprint/2027",
-            },
-            {
-              label: "Discord",
-              href: "https://discordapp.com/invite/docusaurus",
-            },
-            {
-              label: "X",
-              href: "https://x.com/docusaurus",
-            },
+            { label: "CPA Exam Blueprints 2027", to: "/blueprint/2027" },
+            { label: "What's new", to: "/whats-new" },
+            { label: "Find a question", to: "/question" },
           ],
         },
         {
           title: "Project",
           items: [
-            {
-              label: "About",
-              to: "/about",
-            },
-            {
-              label: "GitHub Repository",
-              href: "https://github.com/cpabear/cpabear",
-            },
+            { label: "About", to: "/about" },
+            { label: "License", to: "/license" },
+            { label: "GitHub", href: repository },
+            // A development page, so only in builds that have it
+            ...(bearGalleryEnabled
+              ? [{ label: "Bear illustrations", to: "/dev/bears" }]
+              : []),
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} CPA Bear. ${versionNote} ${githubLink}`,
+      // Shown under the logo and the book's name
+      copyright: versionNote,
     },
     prism: {
       theme: prismThemes.github,
