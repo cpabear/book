@@ -36,17 +36,13 @@
   color: var(--ifm-color-primary);
 }
 
-/* The question's ID: quiet text a reader can copy or cite. One click
-   selects all of it. */
+/* The question's ID: pale text a reader can copy or cite, in the same gray
+   as a multiple-choice question's ID. One click selects all of it. */
 .idText {
   font-weight: 500;
-  color: var(--ifm-color-gray-700);
+  color: var(--cpab-question-id);
   white-space: nowrap;
   user-select: all;
-}
-
-[data-theme="dark"] .idText {
-  color: var(--ifm-color-gray-600);
 }
 
 .text > :last-child,

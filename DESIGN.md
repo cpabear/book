@@ -80,6 +80,8 @@ Each admonition has a title (and icon) color, a faint fill, and a 5px bar on the
 
 In a multiple-choice question, the fills tint the right and wrong choice rows; the solid colors draw the bar beside their explanations and fill the circle, with a white check or x, that the picked choice's radio becomes (in dark mode the text colors fill it, with the glyph in the page color); and the text colors set the verdict line that opens the picked choice's explanation ("Correct!" or "Not quite"). The `MultipleChoice` stylesheet has its own copies of these values (see below).
 
+Every practice question's ID, under its label, is a pale gray, `#b4b9c1` in light mode and `#575757` in dark (`--cpab-question-id`), so it stays out of the way of the label and the question.
+
 #### Exam sections
 
 | Section | Light | Dark | Variable |
@@ -134,6 +136,7 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 |---|---|---|
 | Body text on the page | 4.5:1 | 16.7:1 light, 15.1:1 dark |
 | Navbar rule on the page (kept faint on purpose) | None | 1.17:1 light, 1.25:1 dark |
+| Question IDs on the page (kept pale on purpose) | None | 2.0:1 light, 2.4:1 dark |
 | Links on the page | 4.5:1 light, 7:1 dark | 5.0:1 light, 9.2:1 dark |
 | Admonition titles on their own fill | 4.5:1 | 4.59 to 4.66:1 light, 6.5 to 7.1:1 dark |
 | Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 14.4:1 or more dark |

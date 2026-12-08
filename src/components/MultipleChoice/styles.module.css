@@ -132,8 +132,8 @@
   font-size: 0.9231em; /* 12px */
   font-weight: 500;
   /* Proportional figures: Inter's equal-width figures also widen the
-     hyphens, which spreads the ID apart. */
-  color: var(--mc-text-quiet);
+     hyphens, which spreads the ID apart. A pale gray, from custom.css. */
+  color: var(--cpab-question-id);
   white-space: nowrap;
   /* One click selects the whole ID, to copy it. */
   user-select: all;
