@@ -101,7 +101,9 @@ The most useful sensitivity result is often a breakeven of a different kind: the
 
 $$
 (\$30Q - \$90{,}000) \times 0.75 + \$30{,}000 = \$158{,}278
-\qquad
+$$
+
+$$
 Q = 8{,}701 \text{ coolers}
 $$
 
@@ -132,7 +134,9 @@ The NPV is zero when the annual after-tax cash flow equals \$400,000 ÷ 3.790787
 
 $$
 (\$25Q - \$50{,}000) \times 0.75 + \$80{,}000 \times 0.25 = \$105{,}519
-\qquad
+$$
+
+$$
 Q = 6{,}561 \text{ units}
 $$
 
@@ -953,7 +957,9 @@ The NPV is zero when the annual after-tax cash flow equals \$500,000 ÷ 3.790787
 
 $$
 \$32Q \times 0.75 + \$100{,}000 \times 0.25 = \$131{,}899
-\qquad
+$$
+
+$$
 Q = 4{,}454 \text{ units}
 $$
 

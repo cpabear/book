@@ -6,9 +6,11 @@ import type { ClientModule } from "@docusaurus/types";
 // a late chapter the reader could not see where they are. After each page
 // change, this scrolls the sidebar just enough to bring the current page's
 // link into view, placing it a third of the way down. A link that is already
-// visible, such as one the reader just clicked, does not move.
+// visible, such as one the reader just clicked, does not move. The folded
+// sidebar beside Ask AI (src/theme/DocRoot/Layout/Sidebar) calls it too, each
+// time the reader opens it.
 
-function revealCurrentLink(): void {
+export function revealCurrentLink(): void {
   const link = document.querySelector<HTMLElement>(
     '.theme-doc-sidebar-menu a.menu__link[aria-current="page"]',
   );

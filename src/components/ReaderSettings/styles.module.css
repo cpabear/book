@@ -279,8 +279,6 @@
   cursor: pointer;
   -webkit-appearance: none;
   appearance: none;
-  --track-fill: var(--ifm-color-primary);
-  --track-rest: var(--ifm-color-emphasis-300);
 }
 
 .slider::-webkit-slider-runnable-track {
@@ -288,8 +286,8 @@
   border-radius: 1.5px;
   background: linear-gradient(
     to right,
-    var(--track-fill) var(--fill),
-    var(--track-rest) var(--fill)
+    var(--ifm-color-primary) var(--fill),
+    var(--ifm-color-emphasis-300) var(--fill)
   );
 }
 
@@ -298,8 +296,8 @@
   border-radius: 1.5px;
   background: linear-gradient(
     to right,
-    var(--track-fill) var(--fill),
-    var(--track-rest) var(--fill)
+    var(--ifm-color-primary) var(--fill),
+    var(--ifm-color-emphasis-300) var(--fill)
   );
 }
 

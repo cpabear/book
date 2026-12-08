@@ -175,7 +175,11 @@ Dr. Investment in HTM securities[a]    95,900
 At the first interest date, interest income is the carrying amount times the market (effective) rate, and the difference from the cash received is discount amortization:
 
 $$
-\text{Interest income} = \$95{,}900 \times 7\% = \$6{,}713 \qquad \text{Discount amortization} = \$6{,}713 - (\$100{,}000 \times 6\%) = \$713
+\text{Interest income} = \$95{,}900 \times 7\% = \$6{,}713
+$$
+
+$$
+\text{Discount amortization} = \$6{,}713 - (\$100{,}000 \times 6\%) = \$713
 $$
 
 ```journal

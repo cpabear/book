@@ -259,7 +259,9 @@ CVP analysis asks how operating income changes when volume, price, or costs chan
 
 $$
 \text{CM per Unit} = \text{Selling Price} - \text{Variable Cost per Unit}
-\qquad
+$$
+
+$$
 \text{CM Ratio} = \frac{\text{CM per Unit}}{\text{Selling Price}}
 $$
 
@@ -267,7 +269,9 @@ The **breakeven point** is the volume at which CM exactly covers fixed costs. Ad
 
 $$
 \text{Breakeven (units)} = \frac{\text{Total Fixed Costs}}{\text{CM per Unit}}
-\qquad
+$$
+
+$$
 \text{Breakeven (dollars)} = \frac{\text{Total Fixed Costs}}{\text{CM Ratio}}
 $$
 
@@ -277,7 +281,9 @@ $$
 
 $$
 \text{Margin of Safety} = \text{Budgeted (or Actual) Sales} - \text{Breakeven Sales}
-\qquad
+$$
+
+$$
 \text{Margin of Safety \%} = \frac{\text{Margin of Safety}}{\text{Budgeted (or Actual) Sales}}
 $$
 

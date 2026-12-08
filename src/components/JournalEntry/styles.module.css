@@ -3,7 +3,7 @@
    between columns, with open outer edges. The top rule runs only over the
    Debit and Credit labels (see "Open corner").
 
-   Width: every journal shares a preferred width (--journal-width) and grows
+   Width: every journal shares a preferred width (38em, below) and grows
    past it only when an account name or amount would otherwise wrap, up to
    the full text column, where text finally wraps. 38em fits 86% of the
    book's journals; the widest still fits the desktop text column. Journals
@@ -11,8 +11,6 @@
    em so the journal follows the reader's text size. */
 
 .journalContainer {
-  --journal-rule: var(--ifm-font-color-base);
-  --journal-width: 38em;
   --journal-amount-width: 7.5em;
 
   margin-bottom: 2rem;
@@ -25,7 +23,7 @@
 .journalGrid {
   display: grid;
   width: max-content;
-  min-width: min(var(--journal-width), 100%);
+  min-width: min(38em, 100%);
   max-width: 100%;
   margin-left: auto;
   margin-right: auto;
@@ -53,8 +51,8 @@
 .accountCell,
 .amountCell {
   padding: 0.45em 0.75em;
-  border-right: 1px solid var(--journal-rule);
-  border-bottom: 1px solid var(--journal-rule);
+  border-right: 1px solid var(--ifm-font-color-base);
+  border-bottom: 1px solid var(--ifm-font-color-base);
 }
 
 .headerCredit,
@@ -65,7 +63,7 @@
 .headerDate,
 .headerAccount,
 .headerAmount {
-  border-top: 1px solid var(--journal-rule);
+  border-top: 1px solid var(--ifm-font-color-base);
   font-weight: 600;
 }
 
@@ -141,7 +139,7 @@
   left: -0.5em;
   z-index: 10;
   padding: 0.2em 0.5em;
-  border: 1px solid var(--journal-rule);
+  border: 1px solid var(--ifm-font-color-base);
   border-radius: 0.3em;
   background: var(--ifm-background-surface-color);
   box-shadow: 0 0.15em 0.6em rgb(0 0 0 / 0.12);

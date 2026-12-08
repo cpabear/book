@@ -70,7 +70,7 @@
 }
 
 .heroAccent {
-  color: var(--land-highlight);
+  color: var(--cpab-highlight);
 }
 
 .heroSubtitle {
@@ -103,12 +103,12 @@
 }
 
 .primaryCta {
-  background: var(--land-highlight);
-  color: var(--land-highlight-ink);
+  background: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
 }
 
 .primaryCta:hover {
-  color: var(--land-highlight-ink);
+  color: var(--cpab-highlight-text);
   text-decoration: none;
   transform: translateY(-1px);
 }
@@ -130,7 +130,7 @@
 .tocLink:focus-visible,
 .pathItem:focus-visible,
 .panelLink:focus-visible {
-  outline: 3px solid var(--land-highlight);
+  outline: 3px solid var(--cpab-highlight);
   outline-offset: 3px;
 }
 
@@ -227,7 +227,7 @@
 }
 
 .tocActive {
-  border-left-color: var(--land-highlight);
+  border-left-color: var(--cpab-highlight);
   color: var(--land-ink);
   font-weight: 600;
 }
@@ -752,7 +752,7 @@
   width: 0.8rem;
   height: 0.8rem;
   border-radius: 50%;
-  background: var(--land-highlight);
+  background: var(--cpab-highlight);
   box-shadow: 0 0 0 4px var(--land-bg);
 }
 
@@ -863,7 +863,7 @@
 .stair {
   padding: calc(1.1rem + var(--level) * 1.6rem) 1.1rem 1.25rem;
   border-radius: 14px 14px 4px 4px;
-  background: color-mix(in srgb, var(--land-highlight) calc(14% + var(--level) * 9%), var(--land-bg));
+  background: color-mix(in srgb, var(--cpab-highlight) calc(14% + var(--level) * 9%), var(--land-bg));
   color: var(--land-ink);
 }
 
@@ -915,7 +915,7 @@
 }
 
 .sources a {
-  color: var(--land-link);
+  color: var(--land-accent);
 }
 
 .sources p {

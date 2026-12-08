@@ -101,8 +101,8 @@ export default function AuthPage({ mode }: { mode: AuthMode }): React.JSX.Elemen
             <ThemedImage
               alt=""
               sources={{
-                light: useBaseUrl("/img/cpabear-logo-040.svg"),
-                dark: useBaseUrl("/img/cpabear-logo-040-dark.svg"),
+                light: useBaseUrl("/img/cpabear-logo-194.svg"),
+                dark: useBaseUrl("/img/cpabear-logo-194-dark.svg"),
               }}
             />
           </Link>

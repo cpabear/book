@@ -642,7 +642,11 @@ $d$ is the discount rate, $N$ is the net period, and $D$ is the discount period.
 For 2/10, net 30:
 
 $$
-\frac{0.02}{0.98} \times \frac{365}{20} = 37.24\% \qquad \left(1 + \frac{0.02}{0.98}\right)^{365/20} - 1 = 44.59\%
+\frac{0.02}{0.98} \times \frac{365}{20} = 37.24\%
+$$
+
+$$
+\left(1 + \frac{0.02}{0.98}\right)^{365/20} - 1 = 44.59\%
 $$
 
 Panda buys \$7,300,000 a year, \$20,000 a day, from its main tent supplier on these terms and now pays on day 30. Taking the discount would save \$146,000 a year (2% × \$7,300,000). To pay on day 10, Panda must pay each day's \$19,600 net amount 20 days sooner, which keeps about \$392,000 more drawn on its bank line (20 × \$19,600). At the line's 6.67% effective rate, that costs \$26,133, so taking the discount adds \$119,867 a year. The rule gives the same answer more quickly: \$146,000 ÷ \$392,000 is the 37.24% cost of skipping the discount, far above the 6.67% cost of borrowing. **Borrow to take the discount whenever the borrowing rate is below the cost of skipping it.**

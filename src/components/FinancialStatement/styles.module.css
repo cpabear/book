@@ -7,16 +7,13 @@
    parenthesis of a negative amount hangs past the digits, so digits line up.
 
    Width: like a journal entry, a statement takes its natural width, at least
-   --statement-width, centered. Labels wrap at --statement-label-width, so
-   amounts stay close to their labels, and a label that would overflow the
+   36em, centered. Labels wrap at 24em, so amounts stay close to their labels, and a label that would overflow the
    text column wraps sooner. A wide statement (more than three amount
    columns, such as changes in equity) has narrower gaps and scrolls sideways
    on a phone rather than squeezing its labels. Sizes are in em so the
    statement follows the reader's text size. */
 
 .statement {
-  --statement-width: 36em;
-  --statement-label-width: 24em;
   --statement-gap: 1.5em;
 
   margin: 2em 0 2.5em;
@@ -36,7 +33,7 @@
 .statement .table {
   display: table;
   width: max-content;
-  min-width: min(var(--statement-width), 100%);
+  min-width: min(36em, 100%);
   max-width: 100%;
   margin: 0 auto;
   border: none;
@@ -121,7 +118,7 @@
    does not. */
 .labelText {
   display: block;
-  max-width: var(--statement-label-width);
+  max-width: 24em;
 }
 
 .statement .table .amountCell {

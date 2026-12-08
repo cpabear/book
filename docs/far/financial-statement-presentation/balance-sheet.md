@@ -470,7 +470,11 @@ Equity attributable to Grizzly is \$100,000 + \$400,000 + \$350,000 + \$20,000 +
 **Working capital** is current assets minus current liabilities, and the **current ratio** expresses the same relationship as a ratio. Both measure short-term liquidity, which is why classification errors on the balance sheet matter: moving a liability from noncurrent to current lowers both measures and can push a borrower out of compliance with a loan covenant.
 
 $$
-\text{Working capital} = \text{Current assets} - \text{Current liabilities} \qquad \text{Current ratio} = \frac{\text{Current assets}}{\text{Current liabilities}}
+\text{Working capital} = \text{Current assets} - \text{Current liabilities}
+$$
+
+$$
+\text{Current ratio} = \frac{\text{Current assets}}{\text{Current liabilities}}
 $$
 
 Bear Co. has current assets of \$548,000 and current liabilities of \$310,000. Its working capital is \$238,000 (\$548,000 - \$310,000), and its current ratio is about 1.77 (\$548,000 ÷ \$310,000). A current ratio above 1.0 means current assets exceed current liabilities. The financial ratio analysis chapter covers the other liquidity ratios.

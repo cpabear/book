@@ -82,7 +82,9 @@ Added up without regard to timing, five years of savings (\$937,500) exceed the 
 
 $$
 \text{PV of Savings} = \$187{,}500 \times 3.79079 = \$710{,}773
-\qquad
+$$
+
+$$
 \text{NPV} = \$710{,}773 - \$600{,}000 = \$110{,}773
 $$
 
@@ -227,7 +229,9 @@ With more than one product, there is no single breakeven volume until you fix th
 
 $$
 \text{Weighted-Average CM per Unit} = (0.60 \times \$40) + (0.40 \times \$90) = \$60
-\qquad
+$$
+
+$$
 \text{Breakeven} = \frac{\$360{,}000}{\$60} = 6{,}000 \text{ coolers}
 $$
 
@@ -429,7 +433,9 @@ When two alternatives have different cost structures, there is a volume, the **i
 
 $$
 \$60Q - \$360{,}000 = \$90Q - \$570{,}000
-\qquad
+$$
+
+$$
 Q = \frac{\$570{,}000 - \$360{,}000}{\$90 - \$60} = 7{,}000 \text{ coolers}
 $$
 

@@ -1,0 +1,190 @@
+/* The footer (index.tsx): no fill, so it sits on the page background, with
+   the Mixtape band across its top and three columns below. */
+
+.footer {
+  --ifm-footer-background-color: transparent;
+  --ifm-footer-color: var(--ifm-color-emphasis-700);
+  --ifm-footer-link-color: var(--ifm-color-emphasis-700);
+  --ifm-footer-link-hover-color: var(--ifm-font-color-base);
+  --ifm-footer-title-color: var(--ifm-font-color-base);
+  margin-top: 6rem;
+  padding-top: 0;
+  padding-bottom: 4rem;
+  font-size: 0.875rem;
+}
+
+/* The pattern band, the full width of the window, with open space above
+   and below it. Each tile is one shape, cut by its clip-path
+   (MixtapeBand.tsx), in one of four faint colors from the palette: gray
+   (drawn twice as often as the others), ice cyan, azure, and green. */
+.band {
+  --mixtape-1: rgb(128 128 128 / 28%);
+  --mixtape-2: rgb(0 122 146 / 20%);
+  --mixtape-3: rgb(0 159 249 / 20%);
+  --mixtape-4: rgb(0 183 84 / 20%);
+  height: calc(3 * 64px);
+  margin-inline: calc(-1 * var(--ifm-footer-padding-horizontal));
+  margin-bottom: 3rem;
+  overflow: hidden;
+  opacity: 0.45;
+  pointer-events: none;
+  user-select: none;
+}
+
+[data-theme="dark"] .band {
+  --mixtape-2: rgb(0 207 247 / 18%);
+  --mixtape-3: rgb(46 169 255 / 18%);
+  --mixtape-4: rgb(40 188 94 / 18%);
+  opacity: 0.4;
+}
+
+.tiles {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(3, 64px);
+  grid-auto-columns: 64px;
+}
+
+.tile {
+  transition:
+    background 450ms ease,
+    clip-path 450ms ease;
+}
+
+.tile[data-color="1"] {
+  background: var(--mixtape-1);
+}
+
+.tile[data-color="2"] {
+  background: var(--mixtape-2);
+}
+
+.tile[data-color="3"] {
+  background: var(--mixtape-3);
+}
+
+.tile[data-color="4"] {
+  background: var(--mixtape-4);
+}
+
+/* A hatched quarter disc: stripes of the gray */
+.tile[data-hatch="45"] {
+  background: repeating-linear-gradient(
+    45deg,
+    transparent 0 5%,
+    var(--mixtape-1) 5% 10%
+  );
+}
+
+.tile[data-hatch="135"] {
+  background: repeating-linear-gradient(
+    135deg,
+    transparent 0 5%,
+    var(--mixtape-1) 5% 10%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile {
+    transition: none;
+  }
+}
+
+/* Three columns: the logo, name, and version, then the link columns.
+   The link columns' own row (.footer__links) steps aside so they join this
+   grid, and every column starts with a 1.5rem line (the logo or a title)
+   followed by lines of the same height, so the rows line up across. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.grid :global(.footer__links) {
+  display: contents;
+}
+
+.grid :global(.footer__col) {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.grid :global(.footer__title) {
+  margin-bottom: 0.5rem;
+  font: 600 0.875rem / 1.5rem var(--ifm-font-family-base);
+}
+
+.grid :global(.footer__items) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grid :global(.footer__link-item) {
+  display: inline-block;
+  line-height: 2;
+}
+
+.grid :global(.footer__link-item:hover) {
+  text-decoration: none;
+}
+
+/* The logo and the book's name, a link to the home page, on the row of
+   the column titles */
+.home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--ifm-font-color-base);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.home:hover {
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+}
+
+.logo {
+  display: block;
+  height: 1.5rem;
+  width: auto;
+}
+
+.brand :global(.footer__copyright) {
+  line-height: 2;
+}
+
+.brand :global(.footer__copyright a) {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.brand :global(.footer__copyright a:hover) {
+  color: var(--ifm-font-color-base);
+}
+
+/* Phones: the logo column across the top, the two link columns below it */
+@media (max-width: 996px) {
+  .footer {
+    padding-inline: 1.5rem;
+  }
+
+  .band {
+    margin-inline: -1.5rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0;
+  }
+
+  .brand {
+    grid-column: 1 / -1;
+  }
+}

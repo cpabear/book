@@ -380,7 +380,11 @@ $$
 **Sum-of-the-years'-digits (SYD)** is an accelerated method. For an asset with a life of $n$ years, the denominator is the sum of the digits 1 through $n$, and year $k$ gets a fraction with the remaining life in the numerator:
 
 $$
-\text{SYD} = \frac{n(n+1)}{2} \qquad \text{Depreciation}_k = \frac{n - k + 1}{\text{SYD}} \times (\text{Cost} - \text{Salvage value})
+\text{SYD} = \frac{n(n+1)}{2}
+$$
+
+$$
+\text{Depreciation}_k = \frac{n - k + 1}{\text{SYD}} \times (\text{Cost} - \text{Salvage value})
 $$
 
 **Declining balance (DB)** applies a constant rate to the **beginning book value** rather than to the depreciable base:
@@ -455,7 +459,11 @@ The DDB rate is 40% (2 × 1/5). Year 1 covers nine months: \$120,000 × 40% × 9
 **Composite (or group) depreciation** goes the other way, depreciating a group of similar assets with a single rate:
 
 $$
-\text{Composite rate} = \frac{\text{Total annual depreciation}}{\text{Total cost}} \qquad \text{Composite life} = \frac{\text{Total depreciable base}}{\text{Total annual depreciation}}
+\text{Composite rate} = \frac{\text{Total annual depreciation}}{\text{Total cost}}
+$$
+
+$$
+\text{Composite life} = \frac{\text{Total depreciable base}}{\text{Total annual depreciation}}
 $$
 
 Under composite depreciation, **no gain or loss** is recognized when an individual asset is retired. The asset's cost is removed, the proceeds are recorded, and the difference goes to accumulated depreciation.
