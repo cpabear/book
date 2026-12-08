@@ -11,7 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
-- **A new logo.** The bear in the top bar, on the sign-in pages, and in your browser tab now sits and plays a harp.
+- **A new logo.** The bear in the top bar, on the sign-in pages, and in your browser tab now rides a broomstick, in a witch's hat.
 - **A lighter footer.** The footer now sits on the page instead of a dark band, under a strip of geometric pattern in quiet grays that changes from page to page, with the logo and links in two short columns. This page, once called What's new, is now the changelog.
 - **A license.** The book's content is free to share and adapt for noncommercial use under CC BY-NC 4.0, and the site's code is open source under the MIT License. The [License](/license) page explains what each covers.
 - **One formula to a line.** Where a chapter showed two formulas side by side, such as working capital and the current ratio, each now has its own line.

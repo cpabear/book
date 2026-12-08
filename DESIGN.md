@@ -158,7 +158,7 @@ A few rules of use go with the numbers:
 `src/css/custom.css` defines every palette variable. A few values are also written out where a variable cannot reach:
 
 - `docusaurus.config.ts`: the announcement bar (lemon `#fef925` with `#1c1e21` text).
-- `static/img/cpabear-logo-194.svg`, `cpabear-logo-194-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
+- `static/img/cpabear-logo-213.svg`, `cpabear-logo-213-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
@@ -166,7 +166,7 @@ A few rules of use go with the numbers:
 
 ### The bear
 
-The logo is a bear sitting and playing a harp, the bear on the left and the harp on the right. It is one solid shape with the details cut out, so it can be drawn in any single color. On the website it is drawn in the body text color: `static/img/cpabear-logo-194.svg` (`#1c1e21`) in light mode and `cpabear-logo-194-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md).
+The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. On the website it is drawn in the body text color: `static/img/cpabear-logo-213.svg` (`#1c1e21`) in light mode and `cpabear-logo-213-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md). The wordmark and profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
 
 ### Wordmark
 
