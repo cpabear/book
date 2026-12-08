@@ -79,7 +79,9 @@
     "vars": {
       "AI_MODEL": "claude-haiku-5-5",
       "AI_DAILY_LIMIT": "10",
-      "AUTH_HOSTS": "*.workers.dev",
+      // A preview's host is <preview>-<worker>.<account>.workers.dev, and `*`
+      // matches one label, so the pattern needs two.
+      "AUTH_HOSTS": "*.*.workers.dev",
       "EMAIL_FROM": "CPA Bear Book <no-reply@cpabear.com>"
     }
   }
