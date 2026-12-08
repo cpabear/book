@@ -619,7 +619,9 @@ It then divides all the costs, beginning WIP plus June's, by those equivalent un
 
 $$
 \text{Materials} = \frac{\$12{,}900 + \$90{,}000}{21{,}000} = \$4.90
-\qquad
+$$
+
+$$
 \text{Conversion} = \frac{\$10{,}200 + \$168{,}000}{18{,}000} = \$9.90
 $$
 
@@ -682,7 +684,9 @@ It divides only June's costs by June's work:
 
 $$
 \text{Materials} = \frac{\$90{,}000}{18{,}000} = \$5.00
-\qquad
+$$
+
+$$
 \text{Conversion} = \frac{\$168{,}000}{16{,}800} = \$10.00
 $$
 

@@ -439,7 +439,11 @@ When a franchisee pays an initial franchise fee, it records an **intangible asse
 Bear Co. acquires a franchise from a national chain. The initial fee is \$50,000, payable \$10,000 at signing and \$10,000 at the end of each of the next four years. The appropriate discount rate is 8%:
 
 $$
-\text{PV of remaining payments} = \$10{,}000 \times 3.3121 = \$33{,}121 \qquad \text{Franchise cost} = \$10{,}000 + \$33{,}121 = \$43{,}121
+\text{PV of remaining payments} = \$10{,}000 \times 3.3121 = \$33{,}121
+$$
+
+$$
+\text{Franchise cost} = \$10{,}000 + \$33{,}121 = \$43{,}121
 $$
 
 ```journal

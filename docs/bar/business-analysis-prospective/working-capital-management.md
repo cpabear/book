@@ -609,7 +609,11 @@ Cash beyond operating needs should earn a return, but in instruments chosen for 
 Short-term investments are not all taxed alike, so compare their yields after tax. Interest on most municipal securities, issued by state and local governments, is exempt from federal income tax, so a tax-exempt instrument can yield less than a taxable one and still earn more. Interest on commercial paper, certificates of deposit, and most money market funds is fully taxable. Either formula puts the two on the same footing, where $t$ is the tax rate:
 
 $$
-\text{After-tax yield} = \text{Taxable yield} \times (1 - t) \qquad \text{Taxable-equivalent yield} = \frac{\text{Tax-exempt yield}}{1 - t}
+\text{After-tax yield} = \text{Taxable yield} \times (1 - t)
+$$
+
+$$
+\text{Taxable-equivalent yield} = \frac{\text{Tax-exempt yield}}{1 - t}
 $$
 
 Suppose Panda could invest its \$800,000 of surplus cash in commercial paper yielding 4.4% or in a tax-exempt money market fund that holds municipal securities and yields 3.0%. At Panda's 25% tax rate, the commercial paper yields 4.4% × (1 - 0.25) = 3.3% after tax, or \$26,400 a year, against \$24,000 from the fund. Comparing the other way gives the same answer: the fund's taxable-equivalent yield is 3.0% ÷ 0.75 = 4.0%, below the 4.4% on commercial paper. The fund would come out ahead only if Panda's tax rate were above about 31.8% (1 - 3.0 ÷ 4.4). Compare instruments of similar safety and maturity, because a higher yield is often pay for more risk, and safety and liquidity come first.

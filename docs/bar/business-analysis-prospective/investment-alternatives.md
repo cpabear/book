@@ -18,7 +18,9 @@ A dollar today is worth more than a dollar next year, because today's dollar can
 
 $$
 FV = PV \times (1 + r)^n
-\qquad
+$$
+
+$$
 PV = \frac{FV}{(1 + r)^n}
 $$
 
@@ -405,7 +407,9 @@ ARR uses accounting income instead of cash flows. It divides average annual net 
 
 $$
 ARR = \frac{\text{Average Annual Net Income}}{\text{Average Investment}}
-\qquad
+$$
+
+$$
 \text{Average Investment} = \frac{\text{Initial Investment} + \text{Salvage Value}}{2}
 $$
 

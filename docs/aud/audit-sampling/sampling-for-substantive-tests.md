@@ -84,7 +84,9 @@ When the auditor expects no misstatements, the formulas are simple:
 
 $$
 \text{Sample Size} = \frac{\text{Recorded Balance} \times \text{Reliability Factor}}{\text{Tolerable Misstatement}}
-\qquad
+$$
+
+$$
 \text{Sampling Interval} = \frac{\text{Recorded Balance}}{\text{Sample Size}} = \frac{\text{Tolerable Misstatement}}{\text{Reliability Factor}}
 $$
 
@@ -103,7 +105,9 @@ When the auditor expects some misstatement, the expected amount (multiplied by a
 
 $$
 \text{Sample Size} = \frac{\$6{,}000{,}000 \times 3.00}{\$200{,}000} = 90
-\qquad
+$$
+
+$$
 \text{Sampling Interval} = \frac{\$6{,}000{,}000}{90} = \$66{,}667
 $$
 
