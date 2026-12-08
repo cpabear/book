@@ -16,16 +16,14 @@
     // served straight from the static assets.
     "run_worker_first": ["/api/*"]
   },
-  // Production is served at cpabear.com. www.cpabear.com and
-  // book.cpabear.com (the book's earlier address) are attached too, so they
-  // keep their DNS records and certificates, but a Redirect Rule in the
-  // cpabear.com zone sends them to cpabear.com, with the path and query,
-  // before the Worker runs. This requires the cpabear.com zone to be active
-  // on Cloudflare.
+  // Production is served at cpabear.com. www.cpabear.com is attached too, so
+  // it keeps its DNS record and certificate, but a Redirect Rule in the
+  // cpabear.com zone sends it to cpabear.com, with the path and query, before
+  // the Worker runs. This requires the cpabear.com zone to be active on
+  // Cloudflare.
   "routes": [
     { "pattern": "cpabear.com", "custom_domain": true },
-    { "pattern": "www.cpabear.com", "custom_domain": true },
-    { "pattern": "book.cpabear.com", "custom_domain": true }
+    { "pattern": "www.cpabear.com", "custom_domain": true }
   ],
   "workers_dev": false,
   // Sign-in accounts, chat messages, ratings, and daily question counts.
