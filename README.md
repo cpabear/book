@@ -84,7 +84,7 @@ AI coding agents should read [AGENTS.md](AGENTS.md) before making changes; most 
 
 The site is hosted on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) as static assets, deployed by Workers Builds (Cloudflare's Git integration). `wrangler.jsonc` holds the configuration.
 
-- **Production:** every push to `main` runs `npm run build`, then `npx wrangler deploy`, which publishes to [cpabear.com](https://cpabear.com). A Redirect Rule in the Cloudflare dashboard sends `www.cpabear.com` and `book.cpabear.com`, the book's earlier address, to the same page on `cpabear.com`.
+- **Production:** every push to `main` runs `npm run build`, then `npx wrangler deploy`, which publishes to [cpabear.com](https://cpabear.com). A Redirect Rule in the Cloudflare dashboard sends `www.cpabear.com` to the same page on `cpabear.com`.
 - **Previews:** every other branch runs `npm run build`, then `npx wrangler preview`. Cloudflare posts the preview URL as a comment on the pull request and updates it on each push. Preview pages are marked `noindex`.
 
 Pull requests into `main` also run a GitHub Actions build check (`.github/workflows/test-deploy.yml`).
