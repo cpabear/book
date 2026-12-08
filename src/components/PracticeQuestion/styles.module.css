@@ -22,6 +22,12 @@
   letter-spacing: 0;
 }
 
+/* "Ask AI" at the right end of the label line. */
+.askAi {
+  margin-left: auto;
+  font-size: 1em;
+}
+
 .number {
   font-weight: 600;
   color: var(--ifm-color-primary);

@@ -1,0 +1,199 @@
+import { betterAuth, type BetterAuthOptions } from "better-auth";
+import { admin } from "better-auth/plugins";
+import { waitUntil } from "cloudflare:workers";
+import type { Provider } from "../src/components/AskAI/protocol";
+import {
+  emailConfigured,
+  resetPasswordMessage,
+  sendEmail,
+  verifyEmailMessage,
+} from "./email";
+import type { Env } from "./env";
+import { hostPatterns } from "./http";
+import { adminEmails, DEFAULT_PLAN, type Member } from "./plans";
+
+// Sign-in with better-auth, stored in D1. Readers sign in with Google,
+// GitHub, or an email and password on the sign-in pages (src/pages/sign-in
+// and its siblings), which call better-auth's routes under /api/auth/ on the
+// same domain, so the session is a first-party cookie.
+//
+// A password account needs a verified email: better-auth sends a link when
+// the reader signs up (worker/email.ts), and they can sign in once they
+// follow it. So email and password sign-in is on only when email can go out.
+//
+// Each OAuth app needs its callback URL registered:
+//   https://cpabear.com/api/auth/callback/google
+//   https://cpabear.com/api/auth/callback/github
+// and, for local development, the same paths on http://localhost:3030.
+
+/** The providers whose client ID and secret are set. */
+export function configuredProviders(env: Env): Provider[] {
+  const providers: Provider[] = [];
+  if (env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET) providers.push("google");
+  if (env.GITHUB_CLIENT_ID && env.GITHUB_CLIENT_SECRET) providers.push("github");
+  return providers;
+}
+
+function createAuth(env: Env) {
+  const socialProviders: BetterAuthOptions["socialProviders"] = {};
+  if (env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET) {
+    socialProviders.google = {
+      clientId: env.GOOGLE_CLIENT_ID,
+      clientSecret: env.GOOGLE_CLIENT_SECRET,
+      // Always show Google's account chooser, so a reader with several
+      // Google accounts picks one.
+      prompt: "select_account",
+    };
+  }
+  if (env.GITHUB_CLIENT_ID && env.GITHUB_CLIENT_SECRET) {
+    socialProviders.github = {
+      clientId: env.GITHUB_CLIENT_ID,
+      clientSecret: env.GITHUB_CLIENT_SECRET,
+    };
+  }
+
+  return betterAuth({
+    appName: "CPA Bear Book",
+    // better-auth talks to D1 directly through its built-in Kysely dialect.
+    database: env.DB,
+    secret: env.BETTER_AUTH_SECRET,
+    // The site is served at one production host, and previews at
+    // workers.dev hosts; the base URL is whichever of them the request came
+    // to.
+    baseURL: { allowedHosts: hostPatterns(env), protocol: "auto" },
+    basePath: "/api/auth",
+    socialProviders,
+    emailAndPassword: {
+      enabled: emailConfigured(env),
+      requireEmailVerification: true,
+      minPasswordLength: 8,
+      maxPasswordLength: 128,
+      // A reset signs the account out everywhere.
+      revokeSessionsOnPasswordReset: true,
+      resetPasswordTokenExpiresIn: 60 * 60,
+      sendResetPassword: async ({ user, url }) => {
+        await sendEmail(env, user.email, resetPasswordMessage(url), url);
+      },
+    },
+    emailVerification: {
+      sendOnSignUp: true,
+      // Signing in before verifying sends a fresh link.
+      sendOnSignIn: true,
+      autoSignInAfterVerification: true,
+      expiresIn: 60 * 60 * 24,
+      sendVerificationEmail: async ({ user, url }) => {
+        await sendEmail(env, user.email, verifyEmailMessage(url), url);
+      },
+    },
+    // A failed Google or GitHub sign-in lands on the sign-in page, which
+    // explains the error code it is given.
+    onAPIError: { errorURL: "/sign-in" },
+    // Limit attempts per visitor address, counted in D1 so the limits hold
+    // across the Worker's instances. Sign-in, sign-up, and the requests
+    // that send email get tighter limits.
+    rateLimit: {
+      enabled: true,
+      storage: "database",
+      window: 60,
+      max: 60,
+      customRules: {
+        "/sign-in/email": { window: 60, max: 5 },
+        "/sign-up/email": { window: 60, max: 3 },
+        "/request-password-reset": { window: 300, max: 3 },
+        "/send-verification-email": { window: 300, max: 3 },
+        "/reset-password": { window: 60, max: 5 },
+      },
+    },
+    user: {
+      additionalFields: {
+        // The membership plan (worker/plans.ts). Readers cannot set it.
+        plan: {
+          type: "string",
+          required: false,
+          defaultValue: DEFAULT_PLAN,
+          input: false,
+        },
+      },
+    },
+    // Roles ("user" or "admin") and bans, with endpoints under
+    // /api/auth/admin/ that only admins may call.
+    plugins: [admin({ defaultRole: "user", adminRoles: ["admin"] })],
+    databaseHooks: {
+      session: {
+        create: {
+          // Make a reader listed in ADMIN_EMAILS an admin when they sign in,
+          // once their email is verified. Taking an address off the list
+          // does not demote anyone: change their role instead.
+          before: async (session) => {
+            await promoteListedAdmin(env, session.userId);
+          },
+        },
+      },
+    },
+    session: {
+      // Keep sessions for 30 days, and refresh them once a day of use.
+      expiresIn: 60 * 60 * 24 * 30,
+      updateAge: 60 * 60 * 24,
+      // Check most requests against a signed cookie instead of D1.
+      cookieCache: { enabled: true, maxAge: 5 * 60 },
+    },
+    advanced: {
+      // Workers send the visitor's address in cf-connecting-ip, not
+      // x-forwarded-for.
+      ipAddress: { ipAddressHeaders: ["cf-connecting-ip"] },
+      backgroundTasks: { handler: waitUntil },
+    },
+    telemetry: { enabled: false },
+  });
+}
+
+export type Auth = ReturnType<typeof createAuth>;
+
+// One instance per isolate: the bindings object stays the same between
+// requests, and better-auth sets itself up lazily.
+const instances = new WeakMap<Env, Auth>();
+
+export function getAuth(env: Env): Auth {
+  let auth = instances.get(env);
+  if (!auth) {
+    auth = createAuth(env);
+    instances.set(env, auth);
+  }
+  return auth;
+}
+
+async function promoteListedAdmin(env: Env, userId: string): Promise<void> {
+  const emails = adminEmails(env);
+  if (emails.length === 0) return;
+  await env.DB.prepare(
+    `update "user" set "role" = 'admin'
+     where "id" = ?1 and "role" <> 'admin' and "emailVerified" = 1
+       and lower("email") in (select value from json_each(?2))`,
+  )
+    .bind(userId, JSON.stringify(emails))
+    .run();
+}
+
+export type SessionUser = Member & { name: string; image: string | null };
+
+/** The signed-in reader, or null. */
+export async function currentUser(
+  request: Request,
+  env: Env,
+): Promise<SessionUser | null> {
+  if (!env.BETTER_AUTH_SECRET) return null;
+  const session = await getAuth(env).api.getSession({
+    headers: request.headers,
+  });
+  if (!session) return null;
+  const { id, name, email, emailVerified, image, role, plan } = session.user;
+  return {
+    id,
+    name,
+    email,
+    emailVerified,
+    image: image ?? null,
+    role: role ?? null,
+    plan: plan ?? null,
+  };
+}

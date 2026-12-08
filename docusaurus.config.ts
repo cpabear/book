@@ -15,7 +15,7 @@ import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 // the latest merge (see plugins/book-version.ts). It appears in the footer and
 // in refs.json.
 const bookVersion = getBookVersion();
-const repository = "https://github.com/cpabear/book";
+const repository = "https://github.com/cpabear/cpabear";
 const versionNote = bookVersion.commit
   ? `Updated <a href="/whats-new">${bookVersion.label}</a> (<a href="${repository}/commit/${bookVersion.commit}">${bookVersion.commit.slice(0, 7)}</a>).`
   : `Updated <a href="/whats-new">${bookVersion.label}</a>.`;
@@ -47,7 +47,7 @@ const config: Config = {
   },
 
   // Production URL. The site is deployed to Cloudflare Workers (see wrangler.jsonc).
-  url: "https://book.cpabear.com",
+  url: "https://cpabear.com",
   baseUrl: "/",
   customFields: {
     bookVersion,
@@ -83,7 +83,7 @@ const config: Config = {
           showLastUpdateTime: hasFullGitHistory(),
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
-          // editUrl: "https://github.com/cpabear/book/",
+          // editUrl: "https://github.com/cpabear/cpabear/",
           // remarkMultipleChoice turns <MultipleChoice> questions into the parts
           // their component reads, and checks them; remarkQuestionIds turns
           // the ID comments on open-ended questions and exercises into anchors;
@@ -143,9 +143,10 @@ const config: Config = {
         href: "/img/apple-touch-icon.png",
       },
     },
-    // Apply the reader's saved text size and question setting before the
-    // page paints, so chapter text does not jump after hydration. Keep the
-    // keys and values in sync with src/components/ReaderSettings.
+    // Apply the reader's saved text size, question setting, and Ask AI
+    // setting before the page paints, so chapter text does not jump and
+    // hidden buttons do not flash after hydration. Keep the keys and values
+    // in sync with src/components/ReaderSettings.
     {
       tagName: "script",
       attributes: {},
@@ -157,6 +158,8 @@ const config: Config = {
         "document.documentElement.style.setProperty('--cpab-text-scale',String(v));}" +
         "if(localStorage.getItem('cpabear-questions')==='hidden'){" +
         "document.documentElement.setAttribute('data-questions','hidden');}" +
+        "if(localStorage.getItem('cpabear-ask-ai')==='off'){" +
+        "document.documentElement.setAttribute('data-ask-ai','off');}" +
         "}catch(e){}})();",
     },
   ],
@@ -170,7 +173,25 @@ const config: Config = {
 
   // Checks page uids and heading IDs, and writes refs.json and the /ref/
   // redirects for the test bank
-  plugins: [bookRefs],
+  plugins: [
+    bookRefs,
+    // During `npm run start`, send /api (Ask AI and sign-in) to the Worker
+    // running under `npx wrangler dev` on port 8787. See "Ask AI" in
+    // AGENTS.md. Builds are unaffected.
+    () => ({
+      name: "ask-ai-dev-proxy",
+      configureWebpack(_config, isServer) {
+        if (isServer || process.env.NODE_ENV === "production") return;
+        // webpack's types leave out devServer, which Docusaurus merges into
+        // the dev server's options.
+        return {
+          devServer: {
+            proxy: [{ context: ["/api"], target: "http://localhost:8787" }],
+          },
+        } as object;
+      },
+    }),
+  ],
 
   themes: ["@docusaurus/theme-mermaid"],
   markdown: {
@@ -245,9 +266,14 @@ const config: Config = {
           position: "left",
           label: "TCP",
         },
+        // Ask AI, on phones only: opens the chat panel (src/components/AskAI).
+        // Desktop has the launcher at the bottom right instead.
+        {
+          type: "custom-askAi",
+          position: "right",
+        },
         // Reader settings: text size, light or dark mode, and whether practice
-        // questions show (src/components/ReaderSettings). The GitHub icon
-        // button follows it, from src/theme/Navbar/ColorModeToggle.
+        // questions show (src/components/ReaderSettings). Search follows it.
         {
           type: "custom-readerSettings",
           position: "right",
@@ -297,7 +323,7 @@ const config: Config = {
             },
             {
               label: "GitHub Repository",
-              href: "https://github.com/cpabear/book",
+              href: "https://github.com/cpabear/cpabear",
             },
           ],
         },

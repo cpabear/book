@@ -75,6 +75,10 @@
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme="dark"] {
+  /* Body text: nearer white than Infima's #e3e3e3. The logo, the favicon,
+     --land-ink, and the AuditReport ink use the same value. */
+  --ifm-color-content: #f0f0f0;
+
   --ifm-color-primary: #00cff7;
   --ifm-color-primary-dark: #00bade;
   --ifm-color-primary-darker: #00b0d2;
@@ -898,7 +902,7 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   --land-bg: #1b1b1d;
   --land-surface: #242526;
   --land-surface-2: #2c2d30;
-  --land-ink: #e3e3e3;
+  --land-ink: #f0f0f0;
   --land-ink-2: #b4b9c1;
   --land-ink-3: #8d949e;
   --land-line: #3a3c40;
@@ -923,4 +927,68 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   --sec-bar: #d67ff0;
   --sec-isc: #00beaf;
   --sec-tcp: #fd8a00;
+}
+
+/* Ask AI (src/components/AskAI). The panel sits on the page background,
+   which Infima leaves transparent in light mode. */
+:root {
+  --cpab-page-background: #ffffff;
+  --ask-ai-width: clamp(22rem, 32vw, 28rem);
+}
+
+[data-theme="dark"] {
+  --cpab-page-background: var(--ifm-background-color);
+}
+
+/* Turned off in the reader settings: every way into Ask AI is hidden. */
+html[data-ask-ai="off"] [data-ask-ai-control] {
+  display: none !important;
+}
+
+/* On desktop, Docusaurus's back-to-top button stacks above the Ask AI
+   launcher in the bottom right corner, and moves left of the panel while it
+   is open. Phones have no launcher, so it keeps its place there. */
+@media (min-width: 997px) {
+  html:not([data-ask-ai="off"]) .theme-back-to-top-button {
+    bottom: 5rem;
+  }
+}
+
+/* Desktop, while the panel is open: the sidebar and the table of contents
+   step aside, the page leaves room for the panel on the right, and the
+   chapter keeps its usual column, centered in the space left. The navbar
+   stays shown while scrolling, since the panel hangs from it. */
+@media (min-width: 997px) {
+  html[data-ask-ai-panel="open"] .main-wrapper {
+    padding-right: var(--ask-ai-width);
+  }
+
+  html[data-ask-ai-panel="open"] .footer {
+    padding-right: calc(
+      var(--ask-ai-width) + var(--ifm-footer-padding-horizontal)
+    );
+  }
+
+  html[data-ask-ai-panel="open"] .theme-doc-sidebar-container,
+  html[data-ask-ai-panel="open"] .col:has(> .theme-doc-toc-desktop) {
+    display: none;
+  }
+
+  html[data-ask-ai-panel="open"] main[class*="docMainContainer"] {
+    max-width: 100%;
+  }
+
+  html[data-ask-ai-panel="open"] [class*="docItemCol"] {
+    max-width: min(100%, 860px) !important;
+    margin: 0 auto;
+  }
+
+  html[data-ask-ai-panel="open"] .theme-back-to-top-button {
+    right: calc(var(--ask-ai-width) + 1.3rem);
+    bottom: 1.3rem;
+  }
+
+  html[data-ask-ai-panel="open"] .navbar[class*="navbarHidden"] {
+    transform: none;
+  }
 }

@@ -14,6 +14,17 @@ import {
   isQuestionRef,
   type QuestionKind,
 } from "./question-ids";
+import {
+  cleanLines,
+  practiceAnswers,
+  questionText,
+  writeAskAiContext,
+  type AskAiContext,
+} from "./ask-ai-context";
+import type {
+  AskAiQuestion,
+  AskAiSection,
+} from "../src/components/AskAI/protocol";
 
 // Stable references for the test bank.
 //
@@ -38,6 +49,8 @@ import {
 // - `/ref/<uid>` redirects in `_redirects`, so a link such as
 //   `/ref/far-inventory#lower-of-cost-and-net-realizable-value` always reaches
 //   the page's current URL. Browsers keep the `#section` through a redirect.
+// - `ask-ai-context/`: the text of every section and question, which the Ask
+//   AI chat API reads (see plugins/ask-ai-context.ts).
 //
 // Every practice question has a fixed ID too, such as MCQ-REG-00425 (see
 // plugins/question-ids.ts). This plugin checks that each has one, unique
@@ -237,6 +250,11 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
   const questionPlaces = new Map<string, string>();
   const version = content.loadedVersions[0];
   const parts = partsByDoc(version.sidebars);
+  const askAi: AskAiContext = {
+    version: siteConfig.customFields?.bookVersion ?? null,
+    pages: [],
+    questions: {},
+  };
 
   for (const doc of version.docs) {
     const file = path.join(siteDir, doc.source.replace(/^@site\//, ""));
@@ -266,6 +284,7 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
     const partials = readPartials(lines, file);
     const headings = parseHeadings(lines).filter((h) => h.level > 1);
     const sections: Record<string, SectionRef> = {};
+    const askSections: AskAiSection[] = [];
     const stack: Heading[] = [];
 
     headings.forEach((heading, index) => {
@@ -295,10 +314,25 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
         parent: stack.length ? stack[stack.length - 1].id : null,
         hash: hash(withPartials(text, partials)),
       };
+      // Ask AI takes each section's own text, up to the next heading of any
+      // level, and puts a section back together from its subsections.
+      askSections.push({
+        id: heading.id,
+        ...sections[heading.id],
+        text: cleanLines(
+          lines.slice(heading.line, headings[index + 1]?.line ?? lines.length),
+          partials,
+        ),
+      });
       stack.push(heading);
     });
 
-    for (const question of findQuestions(lines)) {
+    const found = findQuestions(lines);
+    const answers = practiceAnswers(
+      lines,
+      found.filter((question) => question.kind === "problem"),
+    );
+    for (const question of found) {
       const where = `${relative}:${question.line + 1}`;
       if (question.id === null) {
         errors.push(
@@ -329,6 +363,10 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
         section: heading?.id ?? null,
         hash: hash(lines.slice(question.line, question.end).join("\n")),
       };
+      askAi.questions[question.id] = {
+        ...questions[question.id],
+        ...questionText(question, lines, partials, answers),
+      } as AskAiQuestion;
     }
 
     pages[uid] = {
@@ -342,6 +380,19 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
       hash: hash([lines.join("\n"), ...partials.values()].join("\n")),
       sections,
     };
+    askAi.pages.push({
+      uid,
+      exam: pages[uid].exam,
+      part: pages[uid].part,
+      title: doc.title,
+      url: doc.permalink,
+      hash: pages[uid].hash,
+      intro: cleanLines(
+        lines.slice(0, headings[0]?.line ?? lines.length),
+        partials,
+      ),
+      sections: askSections,
+    });
   }
 
   const retired = readRetired(siteDir, errors);
@@ -371,7 +422,7 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
     questions,
     retired,
   };
-  return { refs, errors };
+  return { refs, errors, askAi };
 }
 
 function redirects(refs: Refs): string {
@@ -436,6 +487,7 @@ function questionIndex(refs: Refs): Map<string, Record<string, string>> {
 
 export default function bookRefs(context: LoadContext): Plugin {
   let refs: Refs | null = null;
+  let askAi: AskAiContext | null = null;
   return {
     name: "book-refs",
 
@@ -446,6 +498,7 @@ export default function bookRefs(context: LoadContext): Plugin {
       if (!content) return;
       const result = collectRefs(context, content);
       refs = result.refs;
+      askAi = result.askAi;
       if (result.errors.length === 0) return;
       const message = [
         `Stable reference check found ${result.errors.length} problem(s). See "Stable references" in AGENTS.md.`,
@@ -467,6 +520,7 @@ export default function bookRefs(context: LoadContext): Plugin {
       for (const [key, shard] of questionIndex(refs)) {
         writeFileSync(path.join(dir, `${key}.json`), JSON.stringify(shard));
       }
+      if (askAi) writeAskAiContext(outDir, askAi);
     },
   };
 }

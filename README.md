@@ -1,8 +1,8 @@
 # CPA Bear Book
 
-An open-source textbook for CPA exam candidates, published at [book.cpabear.com](https://book.cpabear.com). It covers the three Core sections (FAR, AUD, REG) and the three Discipline sections (BAR, ISC, TCP) of the Uniform CPA Examination.
+An open-source textbook for CPA exam candidates, published at [cpabear.com](https://cpabear.com). It covers the three Core sections (FAR, AUD, REG) and the three Discipline sections (BAR, ISC, TCP) of the Uniform CPA Examination.
 
-The book follows the 2027 CPA Exam Blueprints, which take effect January 1, 2027. Candidates testing in 2026 can use it too; the [blueprint guide](https://book.cpabear.com/blueprint/2027) explains the few differences.
+The book follows the 2027 CPA Exam Blueprints, which take effect January 1, 2027. Candidates testing in 2026 can use it too; the [blueprint guide](https://cpabear.com/blueprint/2027) explains the few differences.
 
 The book is in development: pages, sections, and questions can still move, change, or go away, and old links are not kept working until it launches (see "Development Status" in [AGENTS.md](AGENTS.md)).
 
@@ -84,7 +84,7 @@ AI coding agents should read [AGENTS.md](AGENTS.md) before making changes; most 
 
 The site is hosted on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) as static assets, deployed by Workers Builds (Cloudflare's Git integration). `wrangler.jsonc` holds the configuration.
 
-- **Production:** every push to `main` runs `npm run build`, then `npx wrangler deploy`, which publishes to [book.cpabear.com](https://book.cpabear.com).
+- **Production:** every push to `main` runs `npm run build`, then `npx wrangler deploy`, which publishes to [cpabear.com](https://cpabear.com). A Redirect Rule in the Cloudflare dashboard sends `www.cpabear.com` and `book.cpabear.com`, the book's earlier address, to the same page on `cpabear.com`.
 - **Previews:** every other branch runs `npm run build`, then `npx wrangler preview`. Cloudflare posts the preview URL as a comment on the pull request and updates it on each push. Preview pages are marked `noindex`.
 
 Pull requests into `main` also run a GitHub Actions build check (`.github/workflows/test-deploy.yml`).

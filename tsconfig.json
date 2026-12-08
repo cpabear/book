@@ -10,5 +10,6 @@
     }
   },
 
-  "exclude": [".docusaurus", "build"]
+  // The Worker has its own settings, in worker/tsconfig.json.
+  "exclude": [".docusaurus", "build", "worker"]
 }

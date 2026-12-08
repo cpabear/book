@@ -22,10 +22,10 @@
 }
 
 [data-theme="dark"] .frame {
-  --report-ink: #e3e3e3;
+  --report-ink: #f0f0f0;
   --report-ink-soft: #a5abb3;
   --report-rule: #3a3c40;
-  --report-accent: #e3e3e3;
+  --report-accent: #f0f0f0;
   --report-shadow: 0 1px 2px rgba(0, 0, 0, 0.5),
     0 12px 36px -10px rgba(0, 0, 0, 0.85);
   --report-button: rgba(255, 255, 255, 0.08);
