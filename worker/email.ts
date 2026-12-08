@@ -1,15 +1,14 @@
 import type { Env } from "./env";
 
 // Email for sign-in: verifying a new address and resetting a password. It
-// goes out through Resend's HTTP API, since a Worker can only make HTTP
-// requests, not open SMTP connections.
+// goes out through Cloudflare Email Service, from the EMAIL binding
+// (send_email in wrangler.jsonc), so there is no API key to keep.
 //
-// Setup: verify the sending domain in Resend, set the RESEND_API_KEY secret,
-// and set EMAIL_FROM in wrangler.jsonc to an address on that domain. Until
-// a key is set, sign-in with an email and password is turned off (it needs
-// verified addresses), and Google and GitHub still work. For local
-// development, EMAIL_LOG=1 in .dev.vars prints each email's link to the
-// wrangler console instead of sending it.
+// Setup: onboard cpabear.com in the Cloudflare dashboard (Compute, Email
+// Service, Email Sending), which adds its DNS records, and keep EMAIL_FROM in
+// wrangler.jsonc on that domain. Sending to any address needs the Workers
+// Paid plan. For local development, EMAIL_LOG=1 in .dev.vars prints each
+// email's link to the wrangler console instead of sending it.
 
 const DEFAULT_FROM = "CPA Bear Book <no-reply@cpabear.com>";
 
@@ -22,37 +21,44 @@ const FONT =
 
 /** Whether email can go out, so sign-in with a password can be offered. */
 export function emailConfigured(env: Env): boolean {
-  return Boolean(env.RESEND_API_KEY) || env.EMAIL_LOG === "1";
+  return Boolean(env.EMAIL) || env.EMAIL_LOG === "1";
 }
 
 type Message = { subject: string; html: string; text: string };
 
-/** Sends one email. Throws when Resend refuses it, so better-auth reports
- *  the failure rather than dropping the message. */
+/** EMAIL_FROM as the binding takes it: "Name <address>" becomes a name and
+ *  an address, so inboxes show the book's name. */
+function sender(env: Env): string | EmailAddress {
+  const from = (env.EMAIL_FROM || DEFAULT_FROM).trim();
+  const match = /^(.+?)\s*<([^<>\s]+@[^<>\s]+)>$/.exec(from);
+  return match ? { name: match[1].trim(), email: match[2] } : from;
+}
+
+/** Sends one email. Throws when Email Service refuses it, so better-auth
+ *  reports the failure rather than dropping the message. */
 export async function sendEmail(
   env: Env,
   to: string,
   message: Message,
   link: string,
 ): Promise<void> {
-  if (!env.RESEND_API_KEY) {
-    if (env.EMAIL_LOG === "1") {
-      console.log(`Email to ${to}: ${message.subject}\n  ${link}`);
-      return;
-    }
-    throw new Error("RESEND_API_KEY is not set, so no email can be sent.");
+  if (env.EMAIL_LOG === "1") {
+    console.log(`Email to ${to}: ${message.subject}\n  ${link}`);
+    return;
   }
-  const response = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${env.RESEND_API_KEY}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({ from: env.EMAIL_FROM || DEFAULT_FROM, to, ...message }),
-  });
-  if (!response.ok) {
-    const detail = await response.text().catch(() => "");
-    throw new Error(`Resend refused the email (${response.status}): ${detail}`);
+  if (!env.EMAIL) {
+    throw new Error("The EMAIL binding is missing, so no email can be sent.");
+  }
+  try {
+    await env.EMAIL.send({ from: sender(env), to, ...message });
+  } catch (error) {
+    // The binding throws errors with a string code, such as
+    // E_SENDER_DOMAIN_NOT_AVAILABLE when the domain is not onboarded.
+    const code = (error as { code?: unknown }).code;
+    const detail = error instanceof Error ? error.message : String(error);
+    throw new Error(
+      `Email Service refused the email${typeof code === "string" ? ` (${code})` : ""}: ${detail}`,
+    );
   }
 }
 

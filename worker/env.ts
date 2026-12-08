@@ -25,10 +25,10 @@ export interface Env {
    *  A secret rather than a var, so the addresses stay out of the repo. */
   ADMIN_EMAILS?: string;
 
-  /** Resend's API key, for verification and password reset emails. Email
-   *  and password sign-in is off until it is set (worker/email.ts). */
-  RESEND_API_KEY?: string;
-  /** The sender, on a domain verified in Resend, such as
+  /** Cloudflare Email Service, for verification and password reset emails
+   *  (send_email in wrangler.jsonc, and worker/email.ts). */
+  EMAIL?: SendEmail;
+  /** The sender, on the domain onboarded to Email Service, such as
    *  "CPA Bear Book <no-reply@cpabear.com>". */
   EMAIL_FROM?: string;
 
