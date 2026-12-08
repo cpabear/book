@@ -15,13 +15,14 @@
 
 /* The pattern band, the full width of the window, with open space above
    and below it. Each tile is one shape, cut by its clip-path
-   (MixtapeBand.tsx), in one of four faint colors from the palette: gray
-   (drawn twice as often as the others), ice cyan, azure, and green. */
+   (MixtapeBand.tsx), in one of four quiet neutrals that read on both
+   backgrounds: a mid gray (drawn twice as often as the others), a paler
+   gray, a slate with a hint of blue, and a stone with a hint of warmth. */
 .band {
   --mixtape-1: rgb(128 128 128 / 28%);
-  --mixtape-2: rgb(0 122 146 / 20%);
-  --mixtape-3: rgb(0 159 249 / 20%);
-  --mixtape-4: rgb(0 183 84 / 20%);
+  --mixtape-2: rgb(128 128 128 / 14%);
+  --mixtape-3: rgb(112 122 136 / 24%);
+  --mixtape-4: rgb(138 129 118 / 22%);
   height: calc(3 * 64px);
   margin-inline: calc(-1 * var(--ifm-footer-padding-horizontal));
   margin-bottom: 3rem;
@@ -32,9 +33,6 @@
 }
 
 [data-theme="dark"] .band {
-  --mixtape-2: rgb(0 207 247 / 18%);
-  --mixtape-3: rgb(46 169 255 / 18%);
-  --mixtape-4: rgb(40 188 94 / 18%);
   opacity: 0.4;
 }
 
@@ -152,21 +150,6 @@
   display: block;
   height: 1.5rem;
   width: auto;
-}
-
-.brand :global(.footer__copyright) {
-  line-height: 2;
-}
-
-.brand :global(.footer__copyright a) {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.15em;
-}
-
-.brand :global(.footer__copyright a:hover) {
-  color: var(--ifm-font-color-base);
 }
 
 /* Phones: the logo column across the top, the two link columns below it */

@@ -24,6 +24,7 @@ import {
   ThumbsUp,
   X,
 } from "lucide-react";
+import ReadingBear from "@site/brand/bears/bear-197-reading.svg";
 import Answer from "./Answer";
 import {
   FIRST_PRESETS,
@@ -31,7 +32,6 @@ import {
   presetsFor,
   type Preset,
   type PresetFacts,
-  type PresetScope,
 } from "./presets";
 import { FEEDBACK_REASONS, LIMITS } from "./protocol";
 import { currentSection, headingTitle } from "./page";
@@ -317,15 +317,11 @@ function factsOf(state: AskState): PresetFacts {
   };
 }
 
-/** The presets a new chat starts with: for highlighted text, the attached
- *  question, or the section the reader is on. */
-function firstPresets(state: AskState, hasChapter: boolean): Preset[] {
-  let scope: PresetScope | null = null;
-  if (state.quotes.length > 0) scope = "highlight";
-  else if (state.question) scope = state.question.kind;
-  else if (hasChapter) scope = "page";
-  if (!scope) return [];
-  return presetsFor(scope, factsOf(state)).slice(0, FIRST_PRESETS);
+/** The presets a new chat starts with: only a chat about a multiple-choice
+ *  question has them, and not once the reader adds highlighted text. */
+function firstPresets(state: AskState): Preset[] {
+  if (state.quotes.length > 0 || state.question?.kind !== "multiple-choice") return [];
+  return presetsFor(factsOf(state)).slice(0, FIRST_PRESETS);
 }
 
 /** A suggested question: a preset, or a follow-up the model wrote. */
@@ -392,7 +388,7 @@ function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
 
   const preset = asked.presetId ? presetById(asked.presetId) : undefined;
   if (preset) {
-    const presets = presetsFor(preset.scope, factsOf(state));
+    const presets = presetsFor(factsOf(state));
     if (presets.some((item) => !state.used.includes(item.id))) {
       return (
         <div className={styles.followUps}>
@@ -423,12 +419,9 @@ function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
 
 /** The section the reader is reading, kept up to date as they scroll and
  *  move between pages, or the chapter's title in its opening. */
-function useReading(): { title: string | null; hasChapter: boolean } {
+function useReading(): { title: string | null } {
   const location = useLocation();
-  const [reading, setReading] = useState<{ title: string | null; hasChapter: boolean }>({
-    title: null,
-    hasChapter: false,
-  });
+  const [reading, setReading] = useState<{ title: string | null }>({ title: null });
   useEffect(() => {
     let frame = 0;
     const update = () => {
@@ -440,11 +433,7 @@ function useReading(): { title: string | null; hasChapter: boolean } {
           (section && headingTitle(section)) ||
           chapter?.querySelector("h1")?.textContent?.trim() ||
           null;
-        setReading((previous) =>
-          previous.title === title && previous.hasChapter === Boolean(chapter)
-            ? previous
-            : { title, hasChapter: Boolean(chapter) },
-        );
+        setReading((previous) => (previous.title === title ? previous : { title }));
       });
     };
     update();
@@ -467,7 +456,7 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
   const stick = useRef(true);
   const reading = useReading();
   const count = state.messages.length;
-  const presets = firstPresets(state, reading.hasChapter);
+  const presets = firstPresets(state);
 
   const onScroll = () => {
     const el = scrollRef.current;
@@ -497,6 +486,9 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
               chapter to ask about it.
             </p>
             <Suggestions items={presets.map(asPreset)} disabled={state.busy} />
+            <div className={styles.introArt} aria-hidden="true">
+              <ReadingBear />
+            </div>
           </div>
         ) : (
           <div className={styles.messages}>
@@ -511,12 +503,7 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
           </div>
         )}
       </div>
-      <Composer
-        state={state}
-        phone={phone}
-        reading={reading.title}
-        presets={count > 0 && state.quotes.length > 0 ? presets : []}
-      />
+      <Composer state={state} phone={phone} reading={reading.title} />
     </>
   );
 }
@@ -747,12 +734,10 @@ function Composer({
   state,
   phone,
   reading,
-  presets,
 }: {
   state: AskState;
   phone: boolean;
   reading: string | null;
-  presets: Preset[];
 }): React.JSX.Element {
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const usage = state.status?.usage ?? null;
@@ -803,7 +788,6 @@ function Composer({
           )}
         </div>
       ) : null}
-      <Suggestions items={presets.map(asPreset)} disabled={state.busy} />
       <Attachments state={state} reading={reading} />
       <div className={styles.inputBox}>
         <textarea
