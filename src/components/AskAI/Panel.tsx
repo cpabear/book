@@ -482,8 +482,7 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
           <div className={styles.intro}>
             <p className={styles.lead}>
               Ask about anything in the book. {ASK_AI_NAME} reads the section
-              you are on, and any question or passage you add. Select text in a
-              chapter to ask about it.
+              you are on, and any practice question you open it from.
             </p>
             <Suggestions items={presets.map(asPreset)} disabled={state.busy} />
             <div className={styles.introArt} aria-hidden="true">

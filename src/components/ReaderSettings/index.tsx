@@ -127,8 +127,8 @@ export const QUESTIONS_FLAG: Flag = {
   event: "cpabear-questions-change",
 };
 
-/** Ask AI's buttons: in the navbar, on practice questions, and by
- *  selected text. src/components/AskAI closes its panel when this goes off. */
+/** Ask AI's buttons: in the navbar and on practice questions.
+ *  src/components/AskAI closes its panel when this goes off. */
 export const ASK_AI_FLAG: Flag = {
   key: "cpabear-ask-ai",
   attribute: "data-ask-ai",
@@ -334,7 +334,7 @@ function SettingsList(): React.JSX.Element {
       <SwitchSetting
         flag={ASK_AI_FLAG}
         label="Ask AI"
-        description="Turn off to hide the Ask AI buttons in the navbar, on practice questions, and by text you select."
+        description="Turn off to hide the Ask AI buttons in the navbar and on practice questions."
       />
     </>
   );

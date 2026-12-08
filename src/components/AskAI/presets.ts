@@ -1,11 +1,11 @@
 // The questions Ask AI offers as one-click buttons on a multiple-choice
-// question. Other chats (an open-ended question, highlighted text, or the
-// section the reader is on) start from the message box alone. The panel
-// shows a preset's label and sends only its ID; the chat API
-// (worker/chat.ts) sends the model the prompt kept here. A stable ID per
-// preset lets the API record which preset each message used, and later
-// serve saved answers for the most common ones. Change a prompt's wording
-// freely, but give it a new ID if it starts asking for something else.
+// question. Other chats (an open-ended question, or the section the reader
+// is on) start from the message box alone. The panel shows a preset's label
+// and sends only its ID; the chat API (worker/chat.ts) sends the model the
+// prompt kept here. A stable ID per preset lets the API record which preset
+// each message used, and later serve saved answers for the most common ones.
+// Change a prompt's wording freely, but give it a new ID if it starts asking
+// for something else.
 
 export type Preset = {
   id: string;
