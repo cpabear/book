@@ -1,5 +1,5 @@
 import { betterAuth, type BetterAuthOptions } from "better-auth";
-import { admin } from "better-auth/plugins";
+import { admin, oAuthProxy } from "better-auth/plugins";
 import { waitUntil } from "cloudflare:workers";
 import type { Provider } from "../src/components/AskAI/protocol";
 import {
@@ -25,6 +25,16 @@ import { adminEmails, DEFAULT_PLAN, type Member } from "./plans";
 //   https://cpabear.com/api/auth/callback/google
 //   https://cpabear.com/api/auth/callback/github
 // and, for local development, the same paths on http://localhost:3030.
+//
+// Previews sign in with Google and GitHub through the production site, so
+// their workers.dev addresses need no callback of their own (better-auth's
+// OAuth proxy). A preview sends the reader to Google or GitHub with
+// production's callback; production finishes the sign-in with the provider
+// and sends the reader's profile back to the preview, encrypted with
+// OAUTH_PROXY_SECRET; the preview signs the reader in on its own address.
+// So previews use production's client IDs and secrets, and the proxy is on
+// only where OAUTH_PROXY_SECRET is set, to the same value in production and
+// in previews. Production needs it too, for the middle step.
 
 /** The providers whose client ID and secret are set. */
 export function configuredProviders(env: Env): Provider[] {
@@ -115,9 +125,22 @@ function createAuth(env: Env) {
         },
       },
     },
-    // Roles ("user" or "admin") and bans, with endpoints under
-    // /api/auth/admin/ that only admins may call.
-    plugins: [admin({ defaultRole: "user", adminRoles: ["admin"] })],
+    plugins: [
+      // Roles ("user" or "admin") and bans, with endpoints under
+      // /api/auth/admin/ that only admins may call.
+      admin({ defaultRole: "user", adminRoles: ["admin"] }),
+      // Google and GitHub sign-in on previews, through production (see the
+      // top of this file). A request to OAUTH_PROXY_URL itself is never
+      // proxied, so production signs readers in directly.
+      ...(env.OAUTH_PROXY_SECRET && env.OAUTH_PROXY_URL
+        ? [
+            oAuthProxy({
+              productionURL: env.OAUTH_PROXY_URL,
+              secret: env.OAUTH_PROXY_SECRET,
+            }),
+          ]
+        : []),
+    ],
     databaseHooks: {
       session: {
         create: {
