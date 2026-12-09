@@ -1,7 +1,15 @@
+import {
+  VIEW_LIMITS,
+  type ReaderView,
+  type ViewPart,
+  type ViewQuestion,
+  type ViewSection,
+} from "./protocol";
+
 // Where the reader is in the chapter, read from the page itself: the
 // headings in the chapter's text carry the same IDs as the book's sections
-// (see "Stable References" in AGENTS.md), so the API can find a section's
-// text from its ID.
+// (see "Stable References" in AGENTS.md), and practice questions carry their
+// question IDs, so the API can find their text from the IDs alone.
 
 const HEADINGS = "article .markdown :is(h2, h3, h4)[id]";
 
@@ -18,18 +26,190 @@ export function headingTitle(id: string): string | null {
   return copy.textContent?.replace(/\s+/g, " ").trim() || null;
 }
 
-/** The section the reader is reading: the last heading above a line a
- *  little below the navbar, or null in a chapter's opening. */
-export function currentSection(): string | null {
+/** The reading line: a little below the navbar, or 30% down the window,
+ *  where a reader's eyes usually rest. */
+function readingLine(): number {
   const navbar = document.querySelector(".navbar");
   const top = navbar ? navbar.getBoundingClientRect().bottom : 0;
-  const line = Math.max(top + 80, window.innerHeight * 0.3);
+  return Math.max(top + 80, window.innerHeight * 0.3);
+}
+
+/** The section the reader is reading: the last heading above the reading
+ *  line, or null in a chapter's opening. */
+export function currentSection(): string | null {
+  const line = readingLine();
   let current: string | null = null;
   for (const heading of headings()) {
     if (heading.getBoundingClientRect().top > line) break;
     current = heading.id;
   }
   return current;
+}
+
+/* What is on screen */
+
+const QUESTION_ID = /^(MCQ|PRB)-[A-Z]{3}-\d{5}$/;
+/** How long a click or tap in a question marks it as the one the reader is
+ *  working on. */
+const TOUCH_MS = 10 * 60 * 1000;
+/** Less of a section or question than this, in pixels, is not counted. */
+const MIN_VISIBLE = 32;
+
+const touches = new Map<string, number>();
+let watching = false;
+
+/**
+ * Notes when the reader clicks, taps, or types in a practice question, the
+ * strongest sign of what they will ask about. Call once; it lasts for the
+ * visit and dispatches `ask-ai-view` so the panel can update.
+ */
+export function watchQuestions(): void {
+  if (watching) return;
+  watching = true;
+  const note = (event: Event) => {
+    const target = event.target instanceof Element ? event.target : null;
+    const root = target?.closest<HTMLElement>("[data-question]");
+    if (!root || !QUESTION_ID.test(root.id)) return;
+    // The question's own Ask AI button attaches it anyway.
+    if (target?.closest("[data-ask-ai-control]")) return;
+    touches.set(root.id, Date.now());
+    window.dispatchEvent(new Event("ask-ai-view"));
+  };
+  document.addEventListener("pointerdown", note, true);
+  document.addEventListener("keydown", note, true);
+  // Toggling an open-ended question's answer.
+  document.addEventListener("toggle", note, true);
+}
+
+function partOf(top: number, bottom: number, from: number, to: number): ViewPart {
+  const startShown = top >= from;
+  const endShown = bottom <= to;
+  if (startShown && endShown) return "all";
+  if (startShown) return "start";
+  if (endShown) return "end";
+  return "middle";
+}
+
+const round = (value: number) => Math.round(value * 100) / 100;
+
+export type View = ReaderView & {
+  /** What to show the reader for the focus: a question's label, a
+   *  section's title, or the chapter's title in its opening. */
+  focusLabel: string | null;
+  chapter: string | null;
+};
+
+/**
+ * What the reader can see of the chapter, top to bottom: each section (from
+ * one heading to the next) and each practice question that shows, with how
+ * much of the screen it fills, and the one they are most likely looking at:
+ *
+ * 1. a question they clicked or tapped in the last ten minutes that is
+ *    still on screen;
+ * 2. else the question that fills the most of the screen, when it crosses
+ *    the reading line or fills at least 40% of the screen;
+ * 3. else the section at the reading line.
+ *
+ * `picked` gives a multiple-choice question's picked choice. Null outside a
+ * chapter. On phones the Ask AI sheet covers the page, but the page keeps
+ * its place, so this reads what the reader saw before opening it.
+ */
+export function readView(picked: (id: string) => number | null): View | null {
+  const chapter = document.querySelector<HTMLElement>("article .markdown");
+  if (!chapter) return null;
+  const navbar = document.querySelector(".navbar")?.getBoundingClientRect();
+  const from = Math.max(0, navbar && navbar.bottom > 0 ? navbar.bottom : 0);
+  const to = window.innerHeight;
+  const height = to - from;
+  if (height <= 0) return null;
+  const overlap = (top: number, bottom: number) =>
+    Math.max(0, Math.min(bottom, to) - Math.max(top, from));
+
+  // Sections: from each heading to the next, after the opening.
+  const box = chapter.getBoundingClientRect();
+  const shown = headings().filter((heading) => heading.getClientRects().length > 0);
+  const starts = [box.top, ...shown.map((heading) => heading.getBoundingClientRect().top)];
+  const ids = [null, ...shown.map((heading) => heading.id)];
+  const sections: ViewSection[] = [];
+  starts.forEach((top, index) => {
+    const bottom = index + 1 < starts.length ? starts[index + 1] : box.bottom;
+    const visible = overlap(top, bottom);
+    if (visible < MIN_VISIBLE) return;
+    sections.push({
+      id: ids[index],
+      share: round(visible / height),
+      part: partOf(top, bottom, from, to),
+    });
+  });
+
+  // Practice questions, with the reader's answer and their last touch.
+  const now = Date.now();
+  const line = readingLine();
+  type Found = ViewQuestion & { visible: number; crossesLine: boolean };
+  const found: Found[] = [];
+  for (const root of chapter.querySelectorAll<HTMLElement>("[data-question]")) {
+    if (!QUESTION_ID.test(root.id) || root.getClientRects().length === 0) continue;
+    const rect = root.getBoundingClientRect();
+    const visible = overlap(rect.top, rect.bottom);
+    if (visible < MIN_VISIBLE) continue;
+    const touchedAt = touches.get(root.id);
+    const touched =
+      touchedAt && now - touchedAt < TOUCH_MS ? Math.round((now - touchedAt) / 1000) : null;
+    const kind = root.dataset.question;
+    found.push({
+      id: root.id,
+      label: root.dataset.questionLabel ?? null,
+      share: round(visible / height),
+      part: partOf(rect.top, rect.bottom, from, to),
+      ...(kind === "multiple-choice" ? { picked: picked(root.id) } : {}),
+      ...(kind === "problem"
+        ? { answerShown: Boolean(root.querySelector("details")?.open) }
+        : {}),
+      touched,
+      visible,
+      crossesLine: rect.top <= line && rect.bottom >= line,
+    });
+  }
+
+  let focus: ReaderView["focus"] = null;
+  let focusLabel: string | null = null;
+  const recent = found
+    .filter((question) => question.touched !== null)
+    .sort((a, b) => (a.touched ?? 0) - (b.touched ?? 0))[0];
+  const largest = [...found].sort((a, b) => b.visible - a.visible)[0];
+  const question =
+    recent ??
+    (largest && (largest.crossesLine || largest.share >= 0.4) ? largest : undefined);
+  if (question) {
+    focus = { kind: "question", id: question.id };
+    focusLabel = question.label;
+  } else if (sections.length > 0) {
+    const id = currentSection();
+    focus = { kind: "section", id };
+    focusLabel = id ? headingTitle(id) : null;
+  }
+  const title = chapter.querySelector("h1")?.textContent?.trim() || null;
+
+  // The focus first, then the most of the screen, but listed top to bottom.
+  const kept = new Set(
+    [...found]
+      .sort((a, b) =>
+        a.id === focus?.id ? -1 : b.id === focus?.id ? 1 : b.visible - a.visible,
+      )
+      .slice(0, VIEW_LIMITS.questions)
+      .map((question) => question.id),
+  );
+  const questions = found
+    .filter((question) => kept.has(question.id))
+    .map(({ visible: _visible, crossesLine: _crossesLine, ...question }) => question);
+
+  return {
+    sections: sections.slice(0, VIEW_LIMITS.sections),
+    questions,
+    focus,
+    focusLabel: focusLabel ?? title,
+    chapter: title,
+  };
 }
 
 /** A choice that starts with an amount: "$12,000", "($1,200)", "12.5%",

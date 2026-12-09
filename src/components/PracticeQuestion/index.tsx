@@ -48,7 +48,14 @@ export default function PracticeQuestion({
   const question = parts.filter((part) => !isAnswer(part));
 
   return (
-    <div id={id} className={styles.question}>
+    // data-question and its label tell Ask AI which question is on screen
+    // (src/components/AskAI/page.ts).
+    <div
+      id={id}
+      className={styles.question}
+      data-question="problem"
+      data-question-label={`Question ${number}`}
+    >
       <div className={styles.label}>
         <span className={styles.number}>Question {number}</span>
         {/* Plain text, not a link: a link to the question would go nowhere

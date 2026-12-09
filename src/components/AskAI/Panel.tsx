@@ -37,11 +37,11 @@ import {
   type PresetFacts,
 } from "./presets";
 import { FEEDBACK_REASONS, LIMITS } from "./protocol";
-import { currentSection, headingTitle } from "./page";
 import {
   ASK_AI_NAME,
   answerTo,
   ask,
+  currentView,
   closeAskAI,
   closeFeedback,
   dismissNotice,
@@ -455,35 +455,45 @@ function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
 
 /* Where the reader is */
 
-/** The section the reader is reading, kept up to date as they scroll and
- *  move between pages, or the chapter's title in its opening. */
-function useReading(): { title: string | null } {
+/** What the reader is most likely looking at (page.ts): a practice
+ *  question, a section, or the chapter's opening. */
+type Reading = { kind: "question" | "section"; id: string | null; label: string };
+
+/** What Ask AI will read with the next message, kept up to date as the
+ *  reader scrolls, answers questions, and moves between pages. */
+function useReading(): Reading | null {
   const location = useLocation();
-  const [reading, setReading] = useState<{ title: string | null }>({ title: null });
+  const { open } = useAskAI();
+  const [reading, setReading] = useState<Reading | null>(null);
   useEffect(() => {
     let frame = 0;
     const update = () => {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        const chapter = document.querySelector("article .markdown");
-        const section = currentSection();
-        const title =
-          (section && headingTitle(section)) ||
-          chapter?.querySelector("h1")?.textContent?.trim() ||
-          null;
-        setReading((previous) => (previous.title === title ? previous : { title }));
+        const view = currentView();
+        const next =
+          view?.focus && view.focusLabel
+            ? { kind: view.focus.kind, id: view.focus.id, label: view.focusLabel }
+            : null;
+        setReading((previous) =>
+          previous?.label === next?.label && previous?.id === next?.id ? previous : next,
+        );
       });
     };
     update();
     // The new page renders just after the location changes.
     const timer = window.setTimeout(update, 150);
     window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    window.addEventListener("ask-ai-view", update);
     return () => {
       cancelAnimationFrame(frame);
       window.clearTimeout(timer);
       window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+      window.removeEventListener("ask-ai-view", update);
     };
-  }, [location.pathname]);
+  }, [location.pathname, open]);
   return reading;
 }
 
@@ -519,8 +529,9 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
         {count === 0 ? (
           <div className={styles.intro}>
             <p className={styles.lead}>
-              Ask about anything in the book. {ASK_AI_NAME} reads the section
-              you are on, and any practice question you open it from.
+              Ask about anything in the book. {ASK_AI_NAME} reads what is on
+              your screen, practice questions included, so you can ask about
+              "this table" or "question 3".
             </p>
             <Suggestions items={presets.map(asPreset)} disabled={state.busy} />
             <div className={styles.introArt} aria-hidden="true">
@@ -540,7 +551,7 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
           </div>
         )}
       </div>
-      <Composer state={state} phone={phone} reading={reading.title} />
+      <Composer state={state} phone={phone} reading={reading} />
     </>
   );
 }
@@ -552,6 +563,17 @@ function UserBubble({ message }: { message: UserMessage }): React.JSX.Element {
         <span className={styles.attachmentLabel}>
           <ScrollText aria-hidden="true" />
           {message.question.label}
+        </span>
+      ) : null}
+      {/* Where the reader was, when that changed since their last message. */}
+      {message.whereText ? (
+        <span className={styles.attachmentLabel} title="What you were reading">
+          {message.where?.kind === "question" ? (
+            <ScrollText aria-hidden="true" />
+          ) : (
+            <BookOpen aria-hidden="true" />
+          )}
+          {message.whereText}
         </span>
       ) : null}
       {message.quotes.map((quote) => (
@@ -712,16 +734,25 @@ function Attachments({
 }: {
   state: AskState;
   removable?: boolean;
-  reading?: string | null;
+  reading?: Reading | null;
 }): React.JSX.Element | null {
   const question = state.question && !state.questionSent ? state.question : null;
-  if (!reading && !question && state.quotes.length === 0) return null;
+  // The question chip already says so when the reader is on that question.
+  const where = reading && reading.id !== question?.id ? reading : null;
+  if (!where && !question && state.quotes.length === 0) return null;
   return (
     <div className={styles.attachments}>
-      {reading ? (
-        <span className={styles.reading} title="The section you are reading">
-          <BookOpen aria-hidden="true" />
-          <span className={styles.chipText}>{reading}</span>
+      {where ? (
+        <span
+          className={styles.reading}
+          title={`${ASK_AI_NAME} reads what is on your screen, starting with this`}
+        >
+          {where.kind === "question" ? (
+            <ScrollText aria-hidden="true" />
+          ) : (
+            <BookOpen aria-hidden="true" />
+          )}
+          <span className={styles.chipText}>{where.label}</span>
         </span>
       ) : null}
       {question ? (
@@ -774,7 +805,7 @@ function Composer({
 }: {
   state: AskState;
   phone: boolean;
-  reading: string | null;
+  reading: Reading | null;
 }): React.JSX.Element {
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const usage = state.status?.usage ?? null;

@@ -42,13 +42,59 @@ export type QuoteRef = {
   section?: string | null;
 };
 
+/** Which part of a section or question is on the reader's screen. */
+export type ViewPart = "all" | "start" | "middle" | "end";
+
+export type ViewSection = {
+  /** The heading's ID, or null for the chapter's opening, before its first
+   *  heading. A section runs to the next heading of any level. */
+  id: string | null;
+  /** How much of the screen it fills, from 0 to 1. */
+  share: number;
+  part: ViewPart;
+};
+
+export type ViewQuestion = {
+  /** A question ID, such as MCQ-FAR-00123. */
+  id: string;
+  /** The page's label for it, such as "Practice Question 3" or "Question 2". */
+  label: string | null;
+  share: number;
+  part: ViewPart;
+  /** A multiple-choice question's picked choice (0-based), or null. */
+  picked?: number | null;
+  /** Whether an open-ended question's answer is open. */
+  answerShown?: boolean;
+  /** Seconds since the reader last clicked, tapped, or typed in it, when
+   *  that was in the last ten minutes. */
+  touched?: number | null;
+};
+
+/**
+ * What is on the reader's screen when they ask (page.ts), top to bottom,
+ * and what they are most likely looking at. The API reads the book's text
+ * for these from the build, so the browser sends only IDs and positions.
+ */
+export type ReaderView = {
+  sections: ViewSection[];
+  questions: ViewQuestion[];
+  /** A question ID or a heading ID; a section with a null ID is the
+   *  chapter's opening. */
+  focus: { kind: "question" | "section"; id: string | null } | null;
+};
+
+export const VIEW_LIMITS = { sections: 8, questions: 4 } as const;
+
 export type ChatContext = {
   /** The page's path, such as /far/assets/inventory. */
   path?: string | null;
   /** The ID of the heading the reader is reading under. */
   section?: string | null;
+  /** The question the chat is about: the one the reader opened Ask AI
+   *  from. */
   question?: QuestionRef | null;
   quotes?: QuoteRef[];
+  view?: ReaderView | null;
 };
 
 export type ChatRequest = {
