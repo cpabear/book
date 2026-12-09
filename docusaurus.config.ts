@@ -4,6 +4,7 @@ import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import bookRefs from "./plugins/book-refs";
+import homeContent from "./plugins/home-content";
 import bearGallery, { bearGalleryEnabled } from "./plugins/bear-gallery";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
@@ -40,9 +41,6 @@ const config: Config = {
   baseUrl: "/",
   customFields: {
     bookVersion,
-    // Prototypes to choose from, such as the ways to show what Ask AI
-    // reads (src/components/AskAI/prototype): dev and preview builds only.
-    prototypes: bearGalleryEnabled,
   },
   trailingSlash: false, // Don't add a trailing slash to the end of URLs
 
@@ -167,6 +165,8 @@ const config: Config = {
   // redirects for the test bank
   plugins: [
     bookRefs,
+    // Real questions and counts from the chapters, for the home page.
+    homeContent,
     // /dev/bears: the illustrations in brand/bears, for browsing while working
     // on the book. Left out of production builds.
     bearGallery,

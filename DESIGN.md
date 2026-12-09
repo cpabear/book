@@ -110,7 +110,7 @@ For example: `style X fill:#b4efbf,stroke:#333`.
 
 #### Home and blueprint pages
 
-The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. The home page sits on the page background rather than `--land-bg` and draws its bears in `--land-art`, a quiet gray, or in the exam section colors. The blueprint band is blueprint blue, on purpose.
+The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. The home page sits on the page background rather than `--land-bg` and draws its bears in the exam section colors, or in `--land-art`, a quiet gray; its 3D bears are full-color images. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link color on hover. The blueprint band is blueprint blue, on purpose.
 
 | Token | Light | Dark |
 |---|---|---|
@@ -129,7 +129,7 @@ The home page and the 2027 blueprint guide read every color from `--land-*` toke
 
 #### Pattern bands
 
-The bands of geometric tiles on the home page and above the footer (`src/components/PatternBand`) take one of four palettes of four colors each. `neutral`, the footer's, is four grays with transparency, shown at 45% (40% in dark mode). The other three are pale tints of the palette's hues, set in OKLCH at a lightness of 0.92 to 0.965 in light mode and 0.26 to 0.335 in dark mode with little chroma, so they sit only 1.1 to 1.5:1 from the page. They are decoration and carry no meaning, so they have no contrast minimum.
+The bands of geometric tiles behind the home page's pricing table and above the footer (`src/components/PatternBand`) take one of four palettes of four colors each. `neutral`, the footer's, is four grays with transparency, shown at 45% (40% in dark mode). The other three are pale tints of the palette's hues, set in OKLCH at a lightness of 0.92 to 0.965 in light mode and 0.26 to 0.335 in dark mode with little chroma, so they sit only 1.1 to 1.5:1 from the page. They are decoration and carry no meaning, so they have no contrast minimum.
 
 | Palette | Hues | Light | Dark |
 |---|---|---|---|
@@ -173,6 +173,7 @@ A few rules of use go with the numbers:
 - `static/img/cpabear-logo-213.svg`, `cpabear-logo-213-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - `src/components/PatternBand/styles.module.css`: the pattern band palettes.
+- `src/components/Home/shared.tsx` (`usePalette`): the link, right, and line colors and the exam section colors in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
 ## Logo and wordmark

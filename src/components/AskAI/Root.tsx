@@ -1,7 +1,6 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { useLocation } from "@docusaurus/router";
 import { useActiveDocContext } from "@docusaurus/plugin-content-docs/client";
-import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import { ASK_AI_FLAG, isFlagOn } from "@site/src/components/ReaderSettings";
 import Launcher from "./Launcher";
 import CornerToggle from "./Toggle";
@@ -18,8 +17,8 @@ import {
 // and the chat) loads the first time the reader opens it.
 
 const Panel = lazy(() => import("./Panel"));
-// Prototypes of ways to show what Ask AI reads, in dev and preview builds.
-const ContextSignal = lazy(() => import("./prototype/ContextSignal"));
+// What Ask AI reads, shown on the chapter while the panel is open.
+const Spotlight = lazy(() => import("./Spotlight"));
 
 /** Pages that stand alone, with no Ask AI: sign-in and its siblings. */
 const AUTH_PAGES = ["/sign-in", "/sign-up", "/forgot-password", "/reset-password"];
@@ -33,7 +32,6 @@ export default function AskAIRoot(): React.JSX.Element | null {
   const { open } = useAskAI();
   const { pathname } = useLocation();
   const { activeDoc } = useActiveDocContext(undefined);
-  const prototypes = Boolean(useDocusaurusContext().siteConfig.customFields?.prototypes);
   const [mounted, setMounted] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const lastPath = useRef(pathname);
@@ -93,7 +91,7 @@ export default function AskAIRoot(): React.JSX.Element | null {
       {loaded ? (
         <Suspense fallback={null}>
           <Panel />
-          {prototypes ? <ContextSignal /> : null}
+          <Spotlight />
         </Suspense>
       ) : null}
     </>

@@ -806,7 +806,6 @@ function Attachments({
       {where ? (
         <span
           className={styles.reading}
-          data-ask-ai-reading=""
           title={`${ASK_AI_NAME} reads what is on your screen, starting with this`}
         >
           {where.kind === "question" ? (

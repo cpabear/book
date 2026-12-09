@@ -1,5 +1,6 @@
 /* The Ask AI panel: the same page as the book, not a card. It sits on the
-   page background, with one hairline along its left edge on desktop, Inter
+   page background, with the spotlight's bar along its left edge on desktop
+   (Spotlight.tsx) in place of a border, Inter
    for the interface, and the chapter serif for answers. Fills are kept for
    the few things a reader acts on (the message box, the reader's own
    messages, and chips), and are soft grays with no borders. Answer text
@@ -23,7 +24,6 @@
   bottom: 0;
   z-index: calc(var(--ifm-z-index-fixed) - 1);
   width: var(--ask-ai-width);
-  border-left: 1px solid var(--cpab-navbar-border);
   background: var(--cpab-page-background);
 }
 

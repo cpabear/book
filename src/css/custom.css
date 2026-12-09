@@ -514,6 +514,12 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   border-bottom: 1px solid var(--cpab-navbar-border);
 }
 
+/* The home page (src/pages/index.tsx) runs straight up into the navbar,
+   with no rule between them. */
+html.home-page .navbar {
+  border-bottom: 0;
+}
+
 /* Announcement bar: no rule under it. The lemon fill already sets it apart
    from the navbar. Its close button is swizzled in
    src/theme/AnnouncementBar/CloseButton. */

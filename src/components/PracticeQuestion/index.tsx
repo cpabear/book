@@ -35,12 +35,15 @@ export interface PracticeQuestionProps {
   id?: string;
   /** Its number in the chapter's list. */
   number?: string;
+  /** The label to show in place of "Question 1", such as on the home page. */
+  label?: string;
   children?: ReactNode;
 }
 
 export default function PracticeQuestion({
   id,
   number,
+  label = `Question ${number}`,
   children,
 }: PracticeQuestionProps): React.JSX.Element {
   const parts = Children.toArray(children);
@@ -54,17 +57,17 @@ export default function PracticeQuestion({
       id={id}
       className={styles.question}
       data-question="problem"
-      data-question-label={`Question ${number}`}
+      data-question-label={label}
     >
       <div className={styles.label}>
-        <span className={styles.number}>Question {number}</span>
+        <span className={styles.number}>{label}</span>
         {/* Plain text, not a link: a link to the question would go nowhere
             new. */}
         {id ? <span className={styles.idText}>{id}</span> : null}
         {id ? (
           <AskAIButton
             className={styles.askAi}
-            question={{ id, label: `Question ${number}`, kind: "problem" }}
+            question={{ id, label, kind: "problem" }}
           />
         ) : null}
       </div>
