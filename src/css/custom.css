@@ -47,6 +47,16 @@
   --cpab-wrong-fill: #ffedeb;
   --cpab-wrong-solid: #e3121e;
 
+  /* Accents: the link, right, and wrong hues for shapes rather than text
+     (underlines, beams, check marks, badges, rails), as bright as 3:1 on
+     the page allows, near their dark-mode look. Text and marks on an
+     accent fill take --cpab-on-accent. Text itself keeps the deeper
+     colors above, for 4.5:1. */
+  --cpab-link-accent: #00a2c2;
+  --cpab-right-accent: #00ab4f;
+  --cpab-wrong-accent: #ff5e55;
+  --cpab-on-accent: #1c1e21;
+
   /* A question's ID under its label: pale on purpose, so it stays out of
      the way of the label and the question (2.0:1 on the page). */
   --cpab-question-id: #b4b9c1;
@@ -112,6 +122,11 @@
   --cpab-right-fill: #0b2a14;
   --cpab-wrong: #ff7f73;
   --cpab-wrong-fill: #391714;
+
+  --cpab-link-accent: #00cff7;
+  --cpab-right-accent: #30c162;
+  --cpab-wrong-accent: #ff7f73;
+  --cpab-on-accent: #1b1b1d;
 
   --cpab-question-id: #575757; /* 2.4:1 on the page */
 }

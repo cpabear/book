@@ -3,6 +3,7 @@ import Link from "@docusaurus/Link";
 import {
   BookOpen,
   Check,
+  ClipboardList,
   HardDrive,
   ListChecks,
   MessageCircleQuestion,
@@ -16,7 +17,7 @@ import { Highlighter } from "@site/src/components/magicui/highlighter";
 import { SectionHeading, floorTo, useHomeContent, usePalette } from "./shared";
 import styles from "./styles.module.css";
 
-// The two ways to read the book, as Dataslope's pricing table sets out its
+// The two ways to use CPA Bear, as Dataslope's pricing table sets out its
 // free plans: a column each, with the same rows side by side, on a striped
 // shell over a band of tiles. Both are free; an account adds Ask AI.
 
@@ -47,16 +48,17 @@ function usePlans(): Plan[] {
   const { counts } = useHomeContent();
   const questions = `${floorTo(counts.multipleChoice, 1000).toLocaleString("en-US")}+`;
   const shared: Feature[] = [
-    { icon: BookOpen, text: "Every chapter of all six sections" },
+    { icon: BookOpen, text: "The textbook for all six sections" },
     { icon: ListChecks, text: `${questions} practice questions`, note: "An explanation for every choice" },
     { icon: PencilLine, text: "Open-ended problems and review exercises" },
+    { icon: ClipboardList, text: "Task-based simulations", note: "Coming soon" },
     { icon: HardDrive, text: "Reader settings", note: "Saved in this browser" },
   ];
   return [
     {
       name: "Guest",
       art: { src: "/img/home/bear-guest.webp", width: 186, height: 360 },
-      description: "Open any chapter and start reading.",
+      description: "Read any chapter and practice its questions.",
       note: "No account needed",
       features: [
         ...shared,
@@ -68,7 +70,7 @@ function usePlans(): Plan[] {
     {
       name: "Free Member",
       art: { src: "/img/home/bear-member.webp", width: 255, height: 360 },
-      description: "Sign up for free to ask about what you read.",
+      description: "Sign up for free to ask AI as you study.",
       note: "Free forever",
       features: [
         ...shared,
@@ -188,7 +190,7 @@ export default function Pricing() {
   return (
     <div className={styles.pricing}>
       <SectionHeading id="pricing" title="Pricing">
-        Every chapter and practice question is free to read, with no account.
+        The textbook and every practice question are free, with no account.
         Create a free account to ask AI about the section or question on your
         screen.
       </SectionHeading>
@@ -211,7 +213,14 @@ export default function Pricing() {
           <PatternBand pattern="bauhaus" palette="meadow" cell={54} rows={20} />
         </div>
         <div className={styles.stripedShell}>
-          <div className={styles.pricingTable}>
+          <div
+            className={styles.pricingTable}
+            style={
+              {
+                "--plan-rows": 3 + Math.max(...plans.map((plan) => plan.features.length)),
+              } as React.CSSProperties
+            }
+          >
             {plans.map((plan, i) => (
               <PlanColumn key={plan.name} plan={plan} previous={plans[i - 1]} />
             ))}

@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, type ReactNode } from "react";
-import type { SectionId, Bear } from "./shared";
+import type { Bear } from "./shared";
 import Bicycle from "@site/brand/bears/bear-220-bicycle.svg";
 import Camera from "@site/brand/bears/bear-201-camera.svg";
 import Coffee from "@site/brand/bears/bear-234-coffee.svg";
@@ -19,29 +19,30 @@ import Reading from "@site/brand/bears/bear-245-sitting-cross-legged.svg";
 import styles from "./styles.module.css";
 
 // The hero's two scrolling rows, after Dataslope's: "Learn" and the book's
-// topics, each after a bear in its exam section's color, and the other way,
-// in a pale gray, what the book is, with a bear between the words.
+// topics, each after a bear, and the other way, in a pale gray, what CPA
+// Bear is, with a bear between the words. The bears take the row's color.
 
-const TOPICS: { name: string; section: SectionId; bear: Bear }[] = [
-  { name: "Leases", section: "far", bear: Bicycle },
-  { name: "Audit reports", section: "aud", bear: Camera },
-  { name: "Individual tax", section: "reg", bear: Coffee },
-  { name: "Variances", section: "bar", bear: Biplane },
-  { name: "SOC reports", section: "isc", bear: Lantern },
-  { name: "Partnerships", section: "tcp", bear: HighFive },
-  { name: "Revenue", section: "far", bear: Balloons },
-  { name: "Sampling", section: "aud", bear: Fishing },
-  { name: "Contracts", section: "reg", bear: Painting },
-  { name: "Government funds", section: "bar", bear: WateringCan },
-  { name: "SQL", section: "isc", bear: Knitting },
-  { name: "Gift tax", section: "tcp", bear: Cake },
+// One topic from each exam section in turn.
+const TOPICS: { name: string; bear: Bear }[] = [
+  { name: "Leases", bear: Bicycle },
+  { name: "Audit reports", bear: Camera },
+  { name: "Individual tax", bear: Coffee },
+  { name: "Variances", bear: Biplane },
+  { name: "SOC reports", bear: Lantern },
+  { name: "Partnerships", bear: HighFive },
+  { name: "Revenue", bear: Balloons },
+  { name: "Sampling", bear: Fishing },
+  { name: "Contracts", bear: Painting },
+  { name: "Government funds", bear: WateringCan },
+  { name: "SQL", bear: Knitting },
+  { name: "Gift tax", bear: Cake },
 ];
 
-const TAGLINE: { words: string; bear: Bear; section: SectionId }[] = [
-  { words: "Free", bear: JumpingForJoy, section: "far" },
-  { words: "Plain English", bear: Reading, section: "aud" },
-  { words: "All six sections", bear: Dancing, section: "bar" },
-  { words: "2027 Blueprints", bear: ShootingStar, section: "tcp" },
+const TAGLINE: { words: string; bear: Bear }[] = [
+  { words: "Free", bear: JumpingForJoy },
+  { words: "Plain English", bear: Reading },
+  { words: "All six sections", bear: Dancing },
+  { words: "2027 Blueprints", bear: ShootingStar },
 ];
 
 /**
@@ -131,14 +132,9 @@ export default function HeroMarquee() {
       <JsMarquee secondsPerLoop={48}>
         <span className={styles.roster}>
           <span>Learn</span>
-          {TOPICS.map(({ name, section, bear: Art }) => (
+          {TOPICS.map(({ name, bear: Art }) => (
             <span key={name} className={styles.rosterItem}>
-              <Art
-                className={styles.rosterBear}
-                style={{ color: `var(--sec-${section})` }}
-                title=""
-                aria-hidden="true"
-              />
+              <Art className={styles.rosterBear} title="" aria-hidden="true" />
               <span>{name}</span>
             </span>
           ))}
@@ -146,15 +142,10 @@ export default function HeroMarquee() {
       </JsMarquee>
       <JsMarquee secondsPerLoop={30} reverse className={styles.marqueeQuiet}>
         <span className={styles.tagline}>
-          {TAGLINE.map(({ words, bear: Art, section }) => (
+          {TAGLINE.map(({ words, bear: Art }) => (
             <React.Fragment key={words}>
               {words}
-              <Art
-                className={styles.taglineBear}
-                style={{ color: `var(--sec-${section})` }}
-                title=""
-                aria-hidden="true"
-              />
+              <Art className={styles.taglineBear} title="" aria-hidden="true" />
             </React.Fragment>
           ))}
         </span>

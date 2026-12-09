@@ -17,7 +17,7 @@ import { AnimationPauseGate, SectionHeading, usePalette } from "@site/src/compon
 import styles from "@site/src/components/Home/styles.module.css";
 
 // The home page, after Dataslope's: two scrolling rows and a question to try
-// from the book, the six exam sections joined to the logo, the book at a
+// from the book, the six exam sections joined to the logo, CPA Bear at a
 // glance, a preview of a task-based simulation, pricing, and questions
 // readers ask. The parts are in src/components/Home, and the Magic UI
 // components they use in src/components/magicui.
@@ -41,7 +41,9 @@ function Hero() {
   return (
     <section className={styles.heroSection}>
       {/* The rows are the visible heading; this is the page's h1. */}
-      <h1 className={styles.srOnly}>CPA Bear: a free textbook for all six sections of the CPA exam</h1>
+      <h1 className={styles.srOnly}>
+        CPA Bear: a free textbook and practice environment for all six sections of the CPA exam
+      </h1>
       <AnimationPauseGate>
         <BlurFade delay={0.05}>
           <HeroMarquee />
@@ -49,8 +51,10 @@ function Hero() {
         <BlurFade delay={0.12}>
           <p className={styles.heroLine}>
             <AnimatedShinyText className={styles.heroShiny}>
-              A textbook for the CPA exam, following the 2027 blueprints. Read
-              every chapter and answer every practice question for free,{" "}
+              A textbook and practice environment for the CPA exam, following
+              the 2027 blueprints. Read the chapters, then practice with
+              exam-style questions and, soon, task-based simulations, all free
+              and{" "}
               <span className={styles.nowrap}>
                 <Highlighter action="underline" color={palette.right} isView>
                   <span className={styles.heroHighlight}>without creating an account</span>
@@ -72,12 +76,13 @@ function Sections() {
   const palette = usePalette();
   return (
     <section className={styles.beamSection}>
-      <SectionHeading id="sections" title="All six sections, in one book">
-        The three core sections every candidate takes, and all three
-        disciplines. <Underline after=",">Free</Underline> in{" "}
-        <Underline after=",">plain English</Underline> following the{" "}
-        <Underline after=",">2027 blueprints</Underline> with{" "}
-        <Underline>practice questions</Underline> in every chapter.
+      <SectionHeading id="sections" title="All six sections, in one place">
+        The three core sections every candidate takes and all three
+        disciplines, each with <Underline>chapters to read</Underline> and{" "}
+        <Underline after=".">questions to practice</Underline>{" "}
+        <Underline after=",">Free</Underline> in{" "}
+        <Underline after=",">plain English</Underline> following the 2027
+        blueprints.
       </SectionHeading>
       <div className={styles.beamStage}>
         <FlickeringGrid
@@ -100,8 +105,8 @@ export default function Home(): React.JSX.Element {
   return (
     <HtmlClassNameProvider className="home-page">
       <Layout
-        title="Free CPA Exam Textbook"
-        description="A free, open-source textbook for all six sections of the CPA Exam, written in plain English and kept current with the 2027 CPA Exam Blueprints."
+        title="Free CPA Exam Textbook and Practice"
+        description="A free, open-source textbook and practice environment for all six sections of the CPA Exam: chapters in plain English and exam-style practice questions, kept current with the 2027 CPA Exam Blueprints."
       >
         <main className={clsx("landing", styles.page)}>
           <Hero />

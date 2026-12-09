@@ -10,7 +10,7 @@ import styles from "./styles.module.css";
 
 // A preview of a task-based simulation, in place of Dataslope's "Try the
 // playground": a window on a striped shell that opens, at a click, a sample
-// simulation for the section picked above it. The book has no simulations
+// simulation for the section picked above it. CPA Bear has no simulations
 // yet; the sample shows how they will work.
 
 /** The closed window: a skeleton of a simulation behind the bears and the
@@ -55,7 +55,7 @@ function Facade({ section, onOpen }: { section: SectionId; onOpen: () => void })
           <Play size={16} aria-hidden="true" />
           <span className={styles.facadeShort}>Preview a simulation</span>
           <span className={styles.facadeLong}>
-            Preview a {sectionById(section).code} task-based simulation
+            Preview a {sectionById(section).name} simulation
           </span>
         </ShimmerButton>
       </div>
@@ -127,7 +127,7 @@ function MockSimulation({ simulation }: { simulation: Simulation }) {
     <div className={styles.tbs}>
       <div className={styles.tbsNotice}>
         <span className={styles.tbsBadge}>Coming soon</span>
-        Simulations are on their way to the book. This sample shows how they will work.
+        Simulations are on their way. This sample shows how they will work.
       </div>
       <div className={styles.tbsGrid}>
         <ExhibitView simulation={simulation} />
@@ -221,14 +221,15 @@ export default function SimulationPreview() {
   const [open, setOpen] = useState(false);
   const [linkHover, setLinkHover] = useState(false);
   const simulation = SIMULATIONS.find((s) => s.section === section) ?? SIMULATIONS[0];
-  const { code } = sectionById(section);
+  const { name } = sectionById(section);
 
   return (
     <div className={styles.simulation}>
       <SectionHeading id="simulations" title="Preview a simulation">
         On the exam, a task-based simulation gives you a case with exhibits and
-        asks for a response to each part of it. Simulations are coming to the
-        book: try a sample for any of the core sections.
+        asks for a response to each part of it. Simulations are coming to
+        CPA Bear's practice environment: try a sample for any of the core
+        sections.
       </SectionHeading>
 
       <div className={styles.simulationPicker}>
@@ -251,7 +252,7 @@ export default function SimulationPreview() {
               <span />
             </span>
             <span className={styles.windowTitle}>
-              {code} task-based simulation: {simulation.title}
+              {name}: {simulation.title}
             </span>
             {open ? (
               <button type="button" className={styles.windowClose} onClick={() => setOpen(false)}>

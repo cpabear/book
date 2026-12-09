@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { AnimatePresence, useInView } from "motion/react";
-import { BookOpen, Check, X } from "lucide-react";
+import { Check, X } from "lucide-react";
 import clsx from "clsx";
 import { BentoCard, BentoGrid } from "@site/src/components/magicui/bento-grid";
 import { AnimatedListItem } from "@site/src/components/magicui/animated-list";
@@ -35,27 +35,20 @@ const AskAIBear = bearIcon("bear-ask-ai.webp", 462, 480);
 const QuestionsBear = bearIcon("bear-questions.webp", 448, 480);
 const JournalBear = bearIcon("bear-journal.webp", 445, 480);
 
-/* Chapters: a feed of the book's chapters, a new one springing in at the top
-   every so often, from every exam section in turn. */
+/* All six sections: a feed of the book's chapters, a new one springing in at
+   the top every so often, from every exam section in turn, each under its
+   section's bear and name. */
 
 type ChapterItem = { section: string; title: string; key: number };
 
 function ChapterPill({ section, title }: { section: string; title: string }) {
-  const code = sectionById(section).code;
+  const { name, bear: Art } = sectionById(section);
   return (
     <figure className={styles.chapterPill}>
-      <span
-        className={styles.chapterPillIcon}
-        style={{ "--sec": `var(--sec-${section})` } as React.CSSProperties}
-        aria-hidden="true"
-      >
-        <BookOpen size={16} />
-      </span>
+      <Art className={styles.chapterPillBear} title="" aria-hidden="true" />
       <figcaption className={styles.chapterPillText}>
-        <span className={styles.chapterPillCode} style={{ color: `var(--sec-${section})` }}>
-          {code}
-        </span>
-        {title}
+        <span className={styles.chapterPillSection}>{name}</span>
+        <span className={styles.chapterPillTitle}>{title}</span>
       </figcaption>
     </figure>
   );
@@ -293,13 +286,12 @@ function JournalBackground() {
 
 export default function StatsBento() {
   const { counts } = useHomeContent();
-  const chapters = Object.values(counts.chapters).reduce((a, b) => a + b, 0);
   const features = [
     {
       Icon: ChaptersBear,
-      name: `${chapters} chapters`,
+      name: "All six sections",
       description:
-        "Every topic in the 2027 blueprints for all six sections, written as a book you can read straight through.",
+        "Every topic the 2027 blueprints test, in chapters you can read straight through, with questions to practice as you go.",
       href: "/far",
       cta: "Start reading",
       className: styles.bentoWide,
@@ -317,7 +309,7 @@ export default function StatsBento() {
     {
       Icon: QuestionsBear,
       name: `${floorTo(counts.multipleChoice, 1000).toLocaleString("en-US")}+ practice questions`,
-      description: `Multiple choice in the style of the exam, plus ${floorTo(counts.problems, 50)}+ open-ended problems.`,
+      description: `Multiple choice in the style of the exam, with an explanation for every choice, plus ${floorTo(counts.problems, 50)}+ open-ended problems.`,
       className: styles.bentoNarrow,
       iconClassName: styles.bentoBear,
       background: <AnswerRailBackground />,

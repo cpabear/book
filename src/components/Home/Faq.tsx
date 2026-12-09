@@ -16,19 +16,19 @@ function useItems(): Item[] {
   return [
     {
       q: "Is it really free?",
-      a: "Yes. Every chapter and every practice question is free to read, with no paywall and no trial. An account is free too, and it adds Ask AI.",
+      a: "Yes. The textbook and every practice question are free, with no paywall and no trial. An account is free too, and it adds Ask AI.",
     },
     {
       q: "Do I need an account?",
-      a: "No. You can read the whole book and answer every question without one. A free account, with Google, GitHub, or an email address, lets you use Ask AI.",
+      a: "No. You can read the whole textbook and answer every practice question without one. A free account, with Google, GitHub, or an email address, lets you use Ask AI.",
     },
     {
-      q: "Which exam does the book follow?",
+      q: "Which exam does CPA Bear follow?",
       a: "The 2027 CPA Exam Blueprints, which take effect on January 1, 2027. The blueprint guide sets out what each section covers and what changed for 2027.",
     },
     {
       q: "Which sections does it cover?",
-      a: "All six: the three core sections every candidate takes (FAR, AUD, and REG) and the three disciplines, of which you choose one (BAR, ISC, and TCP).",
+      a: "All six: the three core sections every candidate takes (Financial Accounting and Reporting, Auditing and Attestation, and Taxation and Regulation) and the three disciplines, of which you choose one (Business Analysis and Reporting, Information Systems and Controls, and Tax Compliance and Planning). Each has its chapters and its practice questions.",
     },
     {
       q: "What are the practice questions like?",
@@ -40,14 +40,14 @@ function useItems(): Item[] {
     },
     {
       q: "Are there task-based simulations?",
-      a: "Not yet. Simulations are in the works; the preview above shows how they will work.",
+      a: "Not yet. Simulations are coming to the practice environment, beside the multiple-choice questions; the preview above shows how they will work.",
     },
     {
       q: "Can I read it on my phone?",
-      a: "Yes. The book works on phones and tablets, and the reader settings let you change the text size, switch to dark mode, and hide the multiple-choice questions.",
+      a: "Yes. The textbook and the practice questions work on phones and tablets, and the reader settings let you change the text size, switch to dark mode, and hide the multiple-choice questions while you read.",
     },
     {
-      q: "Is the book open source?",
+      q: "Is CPA Bear open source?",
       a: (
         <>
           Yes. Its{" "}

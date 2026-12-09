@@ -53,13 +53,15 @@ export function floorTo(n: number, step: number): number {
 
 /** Palette values for the color mode, for the places that take a color as a
  *  value (a canvas fill, an SVG stop or stroke) rather than a CSS variable.
- *  They repeat custom.css: keep them in step (see DESIGN.md). */
+ *  Every one draws a shape (an underline, a beam, a grid), so link and right
+ *  are the accents, --cpab-link-accent and --cpab-right-accent. They repeat
+ *  custom.css: keep them in step (see DESIGN.md). */
 export function usePalette() {
   const { colorMode } = useColorMode();
   const dark = colorMode === "dark";
   return {
-    link: dark ? "#00cff7" : "#007a92",
-    right: dark ? "#30c162" : "#007f38",
+    link: dark ? "#00cff7" : "#00a2c2",
+    right: dark ? "#30c162" : "#00ab4f",
     line: dark ? "#3a3c40" : "#dadde1",
     sections: dark
       ? { far: "#28bc5e", aud: "#2ea9ff", reg: "#ff786d", bar: "#d67ff0", isc: "#00beaf", tcp: "#fd8a00" }

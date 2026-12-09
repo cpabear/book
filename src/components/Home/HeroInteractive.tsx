@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
-import Link from "@docusaurus/Link";
 import { Select } from "@base-ui/react/select";
-import { ArrowRight, ChevronDown, ListChecks, PencilLine, type LucideIcon } from "lucide-react";
+import { ChevronDown, ListChecks, PencilLine, type LucideIcon } from "lucide-react";
 import { motion } from "motion/react";
 import clsx from "clsx";
 import { Ripple } from "@site/src/components/magicui/ripple";
@@ -22,13 +21,13 @@ const TABS: { id: TabId; label: string; icon: LucideIcon }[] = [
   { id: "problem", label: "Problems", icon: PencilLine },
 ];
 
-/** A section's bear, in its color, for the picker. */
-function SectionBear({ id, size = 18 }: { id: SectionId; size?: number }) {
+/** A section's bear, in the text color, for the picker. */
+function SectionBear({ id, size = 20 }: { id: SectionId; size?: number }) {
   const Art = sectionById(id).bear;
   return (
     <Art
       className={styles.pickerBear}
-      style={{ color: `var(--sec-${id})`, width: size, height: size }}
+      style={{ width: size, height: size }}
       title=""
       aria-hidden="true"
     />
@@ -41,12 +40,13 @@ export function SelectBeam() {
   return <BorderBeam size={40} duration={6} colorFrom={palette.link} colorTo={palette.right} />;
 }
 
-/** A compact Base UI Select for the exam section. */
+/** A compact Base UI Select for the exam section, each named in full. The
+ *  label is for screen readers; the bears and names say what it picks. */
 export function SectionPicker({
   value,
   onValueChange,
   options,
-  label = "Section",
+  label = "Exam section",
 }: {
   value: SectionId;
   onValueChange: (value: SectionId) => void;
@@ -56,7 +56,6 @@ export function SectionPicker({
   const active = sectionById(value);
   return (
     <div className={styles.picker}>
-      <span className={styles.pickerLabel}>{label}</span>
       <Select.Root
         value={value}
         onValueChange={(next) => {
@@ -66,7 +65,7 @@ export function SectionPicker({
         <Select.Trigger aria-label={label} className={styles.selectTrigger}>
           <SectionBear id={active.id} />
           <Select.Value className={styles.selectValue}>
-            {`${active.code}: ${active.name}`}
+            {active.name}
           </Select.Value>
           <Select.Icon className={styles.selectIcon}>
             <ChevronDown size={14} />
@@ -85,9 +84,7 @@ export function SectionPicker({
                 return (
                   <Select.Item key={id} value={id} className={styles.selectItem}>
                     <SectionBear id={id} />
-                    <Select.ItemText>
-                      <span className={styles.selectCode}>{section.code}</span> {section.name}
-                    </Select.ItemText>
+                    <Select.ItemText>{section.name}</Select.ItemText>
                   </Select.Item>
                 );
               })}
@@ -139,45 +136,30 @@ export function RippleFrame({ children }: { children: React.ReactNode }) {
   );
 }
 
-function SourceLine({ chapter, url }: { chapter: string; url: string }) {
-  return (
-    <p className={styles.source}>
-      From <span className={styles.sourceChapter}>{chapter}</span>
-      <Link to={url} className={styles.sourceLink}>
-        Open in the book
-        <ArrowRight size={14} aria-hidden="true" />
-      </Link>
-    </p>
-  );
-}
-
 function MultipleChoicePanel({ section }: { section: SectionId }) {
   const question = useHomeContent().multipleChoice[section];
   if (!question) return null;
   // The parts MultipleChoice reads, as plugins/remark-multiple-choice.ts
   // builds them in a chapter. No id: the home page has no Ask AI.
   return (
-    <>
-      <div className={styles.questionCard}>
-        <MultipleChoice key={question.id} badge="Practice Question">
-          <div data-mcq="stem">
-            <BookMarkdown>{question.stem}</BookMarkdown>
-          </div>
-          {question.choices.map((choice) => (
-            <div key={choice.label} data-mcq="option" data-correct={String(choice.correct)}>
-              <BookMarkdown>{choice.label}</BookMarkdown>
-              <div data-mcq="note">
-                <BookMarkdown>{choice.note}</BookMarkdown>
-              </div>
+    <div className={styles.questionCard}>
+      <MultipleChoice key={question.id} badge="Practice Question">
+        <div data-mcq="stem">
+          <BookMarkdown>{question.stem}</BookMarkdown>
+        </div>
+        {question.choices.map((choice) => (
+          <div key={choice.label} data-mcq="option" data-correct={String(choice.correct)}>
+            <BookMarkdown>{choice.label}</BookMarkdown>
+            <div data-mcq="note">
+              <BookMarkdown>{choice.note}</BookMarkdown>
             </div>
-          ))}
-          <div data-mcq="explanation">
-            <BookMarkdown>{question.explanation}</BookMarkdown>
           </div>
-        </MultipleChoice>
-      </div>
-      <SourceLine chapter={question.chapter} url={question.url} />
-    </>
+        ))}
+        <div data-mcq="explanation">
+          <BookMarkdown>{question.explanation}</BookMarkdown>
+        </div>
+      </MultipleChoice>
+    </div>
   );
 }
 
@@ -185,17 +167,14 @@ function ProblemPanel({ section }: { section: SectionId }) {
   const problem = useHomeContent().problems[section];
   if (!problem) return null;
   return (
-    <>
-      <div className={clsx(styles.questionCard, styles.problemCard)}>
-        <PracticeQuestion key={problem.id} label="Practice Problem">
-          <BookMarkdown>{problem.question}</BookMarkdown>
-          <div data-practice="answer">
-            <BookMarkdown>{problem.answer}</BookMarkdown>
-          </div>
-        </PracticeQuestion>
-      </div>
-      <SourceLine chapter={problem.chapter} url={problem.url} />
-    </>
+    <div className={clsx(styles.questionCard, styles.problemCard)}>
+      <PracticeQuestion key={problem.id} label="Practice Problem">
+        <BookMarkdown>{problem.question}</BookMarkdown>
+        <div data-practice="answer">
+          <BookMarkdown>{problem.answer}</BookMarkdown>
+        </div>
+      </PracticeQuestion>
+    </div>
   );
 }
 

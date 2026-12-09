@@ -32,7 +32,8 @@
 .rosterBear path,
 .taglineBear path,
 .pickerBear path,
-.beamBear path {
+.beamBear path,
+.beamLogo path {
   fill: currentColor;
 }
 
@@ -329,15 +330,10 @@
   max-width: 100%;
 }
 
-.pickerLabel {
-  flex-shrink: 0;
-  color: var(--land-ink-3);
-  font-size: 0.8125rem;
-  font-weight: 500;
-}
-
+/* The bears stay in the text color, also beside the picked section. */
 .pickerBear {
   flex-shrink: 0;
+  color: var(--land-ink);
 }
 
 .selectTrigger {
@@ -363,7 +359,7 @@
 
 .selectTrigger:hover,
 .selectTrigger:focus-visible {
-  border-color: var(--ifm-color-primary);
+  border-color: var(--cpab-link-accent);
   outline: none;
 }
 
@@ -382,7 +378,7 @@
 }
 
 /* The popup is in a portal, outside the page's `.landing`, so the
-   positioner carries `landing` too (for --sec-* and --land-*), without its
+   positioner carries `landing` too (for the --land-* tokens), without its
    fill. */
 :global(.landing).selectPositioner {
   z-index: 50;
@@ -440,10 +436,6 @@
 .selectItem[data-selected] {
   color: var(--ifm-color-primary);
   font-weight: 500;
-}
-
-.selectCode {
-  font-weight: 600;
 }
 
 /* A soft ripple behind the question, sized from its shorter edge. */
@@ -515,12 +507,12 @@
 
 /* On hover the stripes and their border take the link color. */
 .stripedShellHover:hover {
-  --shell-color: color-mix(in srgb, var(--ifm-color-primary) 32%, transparent);
-  --shell-border: var(--ifm-color-primary);
+  --shell-color: color-mix(in srgb, var(--cpab-link-accent) 40%, transparent);
+  --shell-border: var(--cpab-link-accent);
 }
 
 [data-theme="dark"] .stripedShellHover:hover {
-  --shell-color: color-mix(in srgb, var(--ifm-color-primary) 34%, transparent);
+  --shell-color: color-mix(in srgb, var(--cpab-link-accent) 34%, transparent);
 }
 
 /* The question from the book, on a card. MultipleChoice and
@@ -592,34 +584,11 @@
   font-family: var(--cpab-font-body);
 }
 
-.source {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.25rem 0.75rem;
-  margin: 1.25rem 0 0;
-  color: var(--land-ink-3);
-  font-size: 0.875rem;
-}
-
-.sourceChapter {
-  color: var(--land-ink);
-  font-weight: 500;
-}
-
-.sourceLink {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  font-weight: 500;
-}
-
 /* All six sections, joined to the logo by beams (SectionsBeam.tsx) */
 
 .beamStage {
   position: relative;
-  max-width: 42rem;
+  max-width: 54rem;
   margin-inline: auto;
 }
 
@@ -637,19 +606,28 @@
 
 .beamDiagram {
   position: relative;
-  display: flex;
+  display: grid;
+  grid-template-areas:
+    "core hub"
+    "disciplines hub";
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
+  column-gap: 3.5rem;
+  row-gap: 2rem;
   width: 100%;
-  height: 24rem;
   margin-inline: auto;
-  padding-inline: 0.5rem;
+  padding: 1.5rem 0.5rem;
   overflow: hidden;
 }
 
+/* With room for two sides, the core sections sit on the left of the logo
+   and the disciplines on the right. */
 @media (min-width: 640px) {
   .beamDiagram {
-    padding-inline: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    height: 26rem;
+    padding: 0 1.5rem;
   }
 }
 
@@ -657,85 +635,131 @@
   z-index: 10;
   display: flex;
   flex-direction: column;
+  align-items: flex-end;
   justify-content: center;
-  gap: 1.5rem;
+  gap: 1.25rem;
 }
 
 .beamColumn[data-side="left"] {
-  align-items: flex-end;
+  grid-area: core;
 }
 
 .beamColumn[data-side="right"] {
-  align-items: flex-start;
+  grid-area: disciplines;
 }
 
-.beamGroup {
-  color: var(--land-ink-3);
-  font-size: 0.8125rem;
-  font-weight: 600;
+@media (min-width: 640px) {
+  .beamColumn {
+    gap: 2rem;
+  }
+
+  .beamColumn[data-side="right"] {
+    align-items: flex-start;
+  }
 }
 
+/* A section: its bear, in the text color, and its name. The name sits on
+   the outer side of the bear, away from the beams: on the left in one
+   column, and on each side's outer edge with two. */
 .beamNode,
 .beamNode:hover {
   display: flex;
+  flex-direction: row-reverse;
   align-items: center;
   gap: 0.75rem;
-  color: inherit;
+  color: var(--land-ink);
   text-decoration: none;
 }
 
-.beamCircle {
-  z-index: 10;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 3rem;
-  height: 3rem;
-  padding: 0.5rem;
-  border: 2px solid var(--land-line);
-  border-radius: 9999px;
-  background: var(--cpab-page-background);
-  box-shadow: 0 0 20px -12px rgb(0 0 0 / 0.8);
-  transition:
-    border-color 0.2s,
-    transform 0.2s;
+@media (min-width: 640px) {
+  .beamNode[data-side="right"] {
+    flex-direction: row;
+  }
 }
 
-.beamNode:hover .beamCircle {
-  border-color: currentColor;
+.beamBearWrap {
+  position: relative;
+  z-index: 10;
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  transition: transform 0.2s;
+}
+
+@media (min-width: 640px) {
+  .beamBearWrap {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+}
+
+.beamNode:hover .beamBearWrap {
   transform: translateY(-2px);
 }
 
 .beamBear {
+  display: block;
   width: 100%;
   height: 100%;
+}
+
+/* Where a beam starts: a point just past the bear's inner edge. */
+.beamAnchor {
+  position: absolute;
+  top: 50%;
+  right: -0.375rem;
+  width: 0;
+  height: 0;
+}
+
+@media (min-width: 640px) {
+  .beamAnchor[data-side="right"] {
+    right: auto;
+    left: -0.375rem;
+  }
 }
 
 .beamLabel {
   display: flex;
   flex-direction: column;
-  white-space: nowrap;
-}
-
-.beamLabel[data-side="left"] {
   align-items: flex-end;
+  max-width: 10.5rem;
   text-align: right;
 }
 
-.beamCode {
-  font-size: 0.9375rem;
+@media (min-width: 640px) {
+  .beamLabel {
+    width: 10rem;
+  }
+
+  .beamLabel[data-side="right"] {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+.beamName {
+  font-size: 0.875rem;
   font-weight: 600;
+  line-height: 1.3;
+  text-wrap: balance;
+  transition: color 0.15s;
+}
+
+.beamNode:hover .beamName {
+  color: var(--ifm-color-primary);
 }
 
 .beamCount {
   display: none;
+  margin-top: 0.125rem;
   color: var(--land-ink-3);
   font-size: 0.8125rem;
 }
 
 @media (min-width: 640px) {
-  .beamLabel {
-    width: 7rem;
+  .beamName {
+    font-size: 0.9375rem;
   }
 
   .beamCount {
@@ -743,36 +767,43 @@
   }
 }
 
-.beamNode:hover .beamCount {
+/* The logo at the hub, bare like the bears, a little larger. */
+.beamCenter {
+  position: relative;
+  z-index: 10;
+  grid-area: hub;
+  flex-shrink: 0;
+  width: 3.5rem;
+  height: 3.5rem;
   color: var(--land-ink);
 }
 
-.beamCenter {
-  z-index: 10;
-  display: flex;
-  flex-shrink: 0;
-  align-items: center;
-  justify-content: center;
-  width: 3.5rem;
-  height: 3.5rem;
-  border: 2px solid var(--land-line);
-  border-radius: 9999px;
-  background: var(--cpab-page-background);
-  box-shadow: 0 8px 30px -8px color-mix(in srgb, var(--ifm-color-primary) 45%, transparent);
+@media (min-width: 640px) {
+  .beamCenter {
+    width: 5.5rem;
+    height: 5.5rem;
+  }
 }
 
-.beamCenter img {
-  width: auto;
-  height: 1.75rem;
-}
-
-.logoDark,
-[data-theme="dark"] .logoLight {
-  display: none;
-}
-
-[data-theme="dark"] .logoDark {
+.beamLogo {
   display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.beamHubAnchor {
+  position: absolute;
+  top: 50%;
+  width: 0;
+  height: 0;
+}
+
+.beamHubAnchor[data-side="left"] {
+  left: -0.5rem;
+}
+
+.beamHubAnchor[data-side="right"] {
+  right: -0.5rem;
 }
 
 /* The book at a glance, in a bento grid (StatsBento.tsx) */
@@ -863,30 +894,39 @@
   backdrop-filter: blur(8px);
 }
 
-.chapterPillIcon {
-  display: grid;
+.chapterPillBear {
   flex-shrink: 0;
-  place-items: center;
   width: 2rem;
   height: 2rem;
-  border-radius: 0.5rem;
-  background: color-mix(in srgb, var(--sec) 12%, transparent);
-  color: var(--sec);
+  color: var(--land-ink);
+}
+
+.chapterPillBear path {
+  fill: currentColor;
 }
 
 .chapterPillText {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
+}
+
+.chapterPillSection,
+.chapterPillTitle {
   overflow: hidden;
-  color: var(--land-ink);
-  font-size: 0.875rem;
-  font-weight: 500;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.chapterPillCode {
-  margin-right: 0.5rem;
-  font-weight: 600;
+.chapterPillSection {
+  color: var(--land-ink-3);
+  font-size: 0.75rem;
+}
+
+.chapterPillTitle {
+  color: var(--land-ink);
+  font-size: 0.875rem;
+  font-weight: 500;
 }
 
 /* Ask AI: questions typed out in turn */
@@ -945,8 +985,8 @@
 }
 
 .railBadge[data-all] {
-  background: var(--cpab-right);
-  color: var(--cpab-page-background);
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-accent);
 }
 
 .railRow {
@@ -972,7 +1012,7 @@
   height: 34px;
   margin-top: 0.25rem;
   border-radius: 9999px;
-  color: var(--cpab-page-background);
+  color: var(--cpab-on-accent);
   font-size: 15px;
   font-weight: 600;
   line-height: 1;
@@ -985,11 +1025,11 @@
 }
 
 .railNode[data-state="right"] {
-  background: var(--cpab-right);
+  background: var(--cpab-right-accent);
 }
 
 .railNode[data-state="wrong"] {
-  background: var(--cpab-wrong);
+  background: var(--cpab-wrong-accent);
 }
 
 .railLine {
@@ -1003,11 +1043,11 @@
 }
 
 .railLine[data-state="right"] {
-  background: var(--cpab-right);
+  background: var(--cpab-right-accent);
 }
 
 .railLine[data-state="wrong"] {
-  background: var(--cpab-wrong);
+  background: var(--cpab-wrong-accent);
 }
 
 .railLabel {
@@ -1177,7 +1217,7 @@
 }
 
 .stripedShellHover:hover .window {
-  border-color: var(--ifm-color-primary);
+  border-color: var(--cpab-link-accent);
 }
 
 .windowChrome {
@@ -1305,7 +1345,7 @@
 }
 
 .facade:hover .facadeBar {
-  background: color-mix(in srgb, var(--ifm-color-primary) 25%, transparent);
+  background: color-mix(in srgb, var(--cpab-link-accent) 30%, transparent);
 }
 
 @keyframes home-pulse {
@@ -1354,7 +1394,7 @@
 }
 
 .facade:hover .facadeButton {
-  border-color: var(--ifm-color-primary);
+  border-color: var(--cpab-link-accent);
   color: var(--ifm-color-primary);
 }
 
@@ -1466,7 +1506,7 @@
 }
 
 .tbsExhibitTab[data-active] {
-  border-bottom-color: var(--ifm-color-primary);
+  border-bottom-color: var(--cpab-link-accent);
 }
 
 .tbsExhibitBody {
@@ -1606,11 +1646,11 @@
 }
 
 .tbsRow[data-state="right"] .tbsSelect {
-  border-color: var(--cpab-right);
+  border-color: var(--cpab-right-accent);
 }
 
 .tbsRow[data-state="wrong"] .tbsSelect {
-  border-color: var(--cpab-wrong);
+  border-color: var(--cpab-wrong-accent);
 }
 
 .tbsMark {
@@ -1620,15 +1660,15 @@
   width: 1.125rem;
   height: 1.125rem;
   border-radius: 9999px;
-  color: var(--cpab-page-background);
+  color: var(--cpab-on-accent);
 }
 
 .tbsMark[data-state="right"] {
-  background: var(--cpab-right);
+  background: var(--cpab-right-accent);
 }
 
 .tbsMark[data-state="wrong"] {
-  background: var(--cpab-wrong);
+  background: var(--cpab-wrong-accent);
 }
 
 .tbsWhy {
@@ -1725,7 +1765,7 @@
 
 .connectorLine[data-hover] {
   height: 4rem;
-  background: var(--ifm-color-primary);
+  background: var(--cpab-link-accent);
 }
 
 .connectorDot {
@@ -1737,7 +1777,7 @@
 }
 
 .connectorDot[data-hover] {
-  background: var(--ifm-color-primary);
+  background: var(--cpab-link-accent);
 }
 
 .connectorLink,
@@ -1855,18 +1895,18 @@
 }
 
 /* On desktop the plans' rows line up across the columns: each column is a
-   subgrid of the table's eight rows (heading, price, button, five
-   features). */
+   subgrid of the table's rows (heading, price, button, and one for each
+   feature), which Pricing.tsx counts into --plan-rows. */
 @media (min-width: 1024px) {
   .pricingTable {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(8, auto);
+    grid-template-rows: repeat(var(--plan-rows), auto);
     row-gap: 0.75rem;
   }
 
   .plan {
     display: grid;
-    grid-row: 1 / span 8;
+    grid-row: 1 / span var(--plan-rows);
     grid-template-rows: subgrid;
     padding: 0 2rem;
   }
@@ -1913,8 +1953,8 @@
   align-items: center;
   padding: 0.125rem 0.625rem;
   border-radius: 9999px;
-  background: var(--cpab-right);
-  color: var(--cpab-page-background);
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-accent);
   font-size: 0.75rem;
   font-weight: 600;
 }
@@ -1933,7 +1973,7 @@
   top: 50%;
   right: -0.5rem;
   width: auto;
-  height: 6.5rem;
+  height: 5rem;
   object-fit: contain;
   pointer-events: none;
   transform: translateY(-60%);
@@ -1942,7 +1982,7 @@
 @media (min-width: 1024px) {
   .planArt {
     right: 0;
-    height: 150px;
+    height: 112px;
     transform: translateY(-50%);
   }
 }
@@ -2019,12 +2059,12 @@
   height: 1.25rem;
   margin-top: 0.125rem;
   border-radius: 9999px;
-  background: var(--cpab-wrong);
-  color: var(--cpab-page-background);
+  background: var(--cpab-wrong-accent);
+  color: var(--cpab-on-accent);
 }
 
 .featureMark[data-included="true"] {
-  background: var(--cpab-right);
+  background: var(--cpab-right-accent);
 }
 
 .assurance .featureMark {

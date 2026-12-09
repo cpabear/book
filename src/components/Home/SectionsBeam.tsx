@@ -1,43 +1,46 @@
-import React, { forwardRef, useRef } from "react";
+import React, { forwardRef, useEffect, useRef, useState } from "react";
 import Link from "@docusaurus/Link";
 import { AnimatedBeam } from "@site/src/components/magicui/animated-beam";
+import Logo from "@site/brand/bears/bear-213-broomstick.svg";
 import { type Section, SECTIONS, useHomeContent, usePalette } from "./shared";
 import styles from "./styles.module.css";
 
-// The six exam sections, each a node with its bear, joined to the book's logo
-// by moving beams: the three core sections on the left, the three
-// disciplines on the right. After Dataslope's "Everything runs in your
-// browser" diagram, where the nodes are languages.
+// The six exam sections, each a bear with the section's name, joined to the
+// book's logo by moving beams: the three core sections on the left, the
+// three disciplines on the right. After Dataslope's "Everything runs in your
+// browser" diagram, where the nodes are languages. The bears stand bare, in
+// the text color, so each beam starts at a small anchor beside its bear and
+// ends beside the logo rather than under them. On phones the six stack in
+// one column, names on the left, with the logo on the right.
+
+/** Whether the window is 640px or wider, where the diagram has two sides. */
+function useTwoSides(): boolean {
+  const [wide, setWide] = useState(true);
+  useEffect(() => {
+    const query = window.matchMedia("(min-width: 640px)");
+    const update = () => setWide(query.matches);
+    update();
+    query.addEventListener("change", update);
+    return () => query.removeEventListener("change", update);
+  }, []);
+  return wide;
+}
 
 const Node = forwardRef<
   HTMLSpanElement,
   { section: Section; chapters?: number; side: "left" | "right" }
 >(({ section, chapters, side }, ref) => {
   const Art = section.bear;
-  const text = (
-    <span className={styles.beamLabel} data-side={side}>
-      <span className={styles.beamCode} style={{ color: `var(--sec-${section.id})` }}>
-        {section.code}
-      </span>
-      {chapters ? <span className={styles.beamCount}>{chapters} chapters</span> : null}
-    </span>
-  );
   return (
-    <Link
-      to={`/${section.id}`}
-      className={styles.beamNode}
-      aria-label={`${section.name} (${section.code})`}
-    >
-      {side === "left" ? text : null}
-      <span ref={ref} className={styles.beamCircle}>
-        <Art
-          className={styles.beamBear}
-          style={{ color: `var(--sec-${section.id})` }}
-          title=""
-          aria-hidden="true"
-        />
+    <Link to={`/${section.id}`} className={styles.beamNode} data-side={side}>
+      <span className={styles.beamBearWrap}>
+        <Art className={styles.beamBear} title="" aria-hidden="true" />
+        <span ref={ref} className={styles.beamAnchor} data-side={side} />
       </span>
-      {side === "right" ? text : null}
+      <span className={styles.beamLabel} data-side={side}>
+        <span className={styles.beamName}>{section.name}</span>
+        {chapters ? <span className={styles.beamCount}>{chapters} chapters</span> : null}
+      </span>
     </Link>
   );
 });
@@ -46,8 +49,10 @@ Node.displayName = "Node";
 export default function SectionsBeam() {
   const { counts } = useHomeContent();
   const palette = usePalette();
+  const twoSides = useTwoSides();
   const containerRef = useRef<HTMLDivElement>(null);
-  const centerRef = useRef<HTMLDivElement>(null);
+  const hubLeftRef = useRef<HTMLSpanElement>(null);
+  const hubRightRef = useRef<HTMLSpanElement>(null);
   const refs = [
     useRef<HTMLSpanElement>(null),
     useRef<HTMLSpanElement>(null),
@@ -62,7 +67,6 @@ export default function SectionsBeam() {
   return (
     <div ref={containerRef} className={styles.beamDiagram}>
       <div className={styles.beamColumn} data-side="left">
-        <span className={styles.beamGroup}>Core</span>
         {core.map((section, i) => (
           <Node
             key={section.id}
@@ -74,13 +78,13 @@ export default function SectionsBeam() {
         ))}
       </div>
 
-      <div ref={centerRef} className={styles.beamCenter} aria-label="CPA Bear">
-        <img src="/img/cpabear-logo-213.svg" alt="" className={styles.logoLight} />
-        <img src="/img/cpabear-logo-213-dark.svg" alt="" className={styles.logoDark} />
+      <div className={styles.beamCenter} role="img" aria-label="CPA Bear">
+        <Logo className={styles.beamLogo} title="" aria-hidden="true" />
+        <span ref={hubLeftRef} className={styles.beamHubAnchor} data-side="left" />
+        <span ref={hubRightRef} className={styles.beamHubAnchor} data-side="right" />
       </div>
 
       <div className={styles.beamColumn} data-side="right">
-        <span className={styles.beamGroup}>Disciplines</span>
         {disciplines.map((section, i) => (
           <Node
             key={section.id}
@@ -92,23 +96,27 @@ export default function SectionsBeam() {
         ))}
       </div>
 
-      {/* Every beam flows from a section into the logo. The right side's
-          are reversed so their light still travels toward the center. */}
-      {refs.map((ref, i) => (
-        <AnimatedBeam
-          key={i}
-          containerRef={containerRef}
-          fromRef={ref}
-          toRef={centerRef}
-          reverse={i >= 3}
-          gradientStartColor={palette.link}
-          gradientStopColor={palette.right}
-          pathColor={palette.line}
-          pathOpacity={1}
-          delay={(i % 3) * 0.3 + (i >= 3 ? 0.15 : 0)}
-          duration={4}
-        />
-      ))}
+      {/* Every beam flows from a section into the logo. With two sides, the
+          right side's are reversed so their light still travels toward the
+          center; in one column, all six come in from the left. */}
+      {refs.map((ref, i) => {
+        const rightSide = twoSides && i >= 3;
+        return (
+          <AnimatedBeam
+            key={i}
+            containerRef={containerRef}
+            fromRef={ref}
+            toRef={rightSide ? hubRightRef : hubLeftRef}
+            reverse={rightSide}
+            gradientStartColor={palette.link}
+            gradientStopColor={palette.right}
+            pathColor={palette.line}
+            pathOpacity={1}
+            delay={(i % 3) * 0.3 + (i >= 3 ? 0.15 : 0)}
+            duration={4}
+          />
+        );
+      })}
     </div>
   );
 }

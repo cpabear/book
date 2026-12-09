@@ -26,6 +26,7 @@ Every color is set in OKLCH, a color space where equal steps in lightness look e
 | Level | Light mode (OKLCH L) | Dark mode (OKLCH L) |
 |---|---|---|
 | Titles and colored text | 0.53 to 0.57, as deep as the hue needs for 4.5:1 on its own fill | 0.70 to 0.75 |
+| Accents (shapes, not text) | 0.65 to 0.69, as bright as 3:1 on the page allows, at the hue's full chroma | Same as the titles |
 | Admonition bars | 0.68 | 0.70 |
 | Admonition fills | 0.975, chroma up to about 0.03 | 0.235, chroma about 0.045 |
 | Answer fills (practice questions) | 0.96 | 0.255 |
@@ -80,6 +81,17 @@ Each admonition has a title (and icon) color, a faint fill, and a 5px bar on the
 
 In a multiple-choice question, the fills tint the right and wrong choice rows; the solid colors draw the bar beside their explanations and fill the circle, with a white check or x, that the picked choice's radio becomes (in dark mode the text colors fill it, with the glyph in the page color); and the text colors set the verdict line that opens the picked choice's explanation ("Correct!" or "Not quite"). The `MultipleChoice` stylesheet has its own copies of these values (see below).
 
+#### Accents
+
+Text in the link, right, and wrong hues has to be deep in light mode to keep 4.5:1, so it looks duller there than in dark mode. Shapes that carry those hues (underlines, beams, check marks, badges, rails, borders on hover) need only 3:1, so they take brighter accents, close to their dark-mode look. Text and marks drawn on an accent fill take `--cpab-on-accent`, a near black in both modes. In dark mode the accents are the text colors. The home page uses them; the book's components keep the text colors for now.
+
+| Role | Light | Dark | Variable |
+|---|---|---|---|
+| Link accent (ice cyan) | `#00a2c2` | `#00cff7` | `--cpab-link-accent` |
+| Right accent (green) | `#00ab4f` | `#30c162` | `--cpab-right-accent` |
+| Wrong accent (red) | `#ff5e55` | `#ff7f73` | `--cpab-wrong-accent` |
+| Text and marks on an accent | `#1c1e21` | `#1b1b1d` | `--cpab-on-accent` |
+
 Every practice question's ID, under its label, is a pale gray, `#b4b9c1` in light mode and `#575757` in dark (`--cpab-question-id`), so it stays out of the way of the label and the question.
 
 #### Exam sections
@@ -110,7 +122,7 @@ For example: `style X fill:#b4efbf,stroke:#333`.
 
 #### Home and blueprint pages
 
-The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. The home page sits on the page background rather than `--land-bg` and draws its bears in the exam section colors, or in `--land-art`, a quiet gray; its 3D bears are full-color images. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link color on hover. The blueprint band is blueprint blue, on purpose.
+The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. The home page sits on the page background rather than `--land-bg` and draws its bears in the text color, or in `--land-art`, a quiet gray, never in the exam section colors; its 3D bears are full-color images. Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover. The blueprint band is blueprint blue, on purpose.
 
 | Token | Light | Dark |
 |---|---|---|
@@ -154,6 +166,8 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 | Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 14.4:1 or more dark |
 | Right and wrong text on their fills | 4.5:1 | 4.6:1 light, 6.5:1 dark |
 | White text on the right and wrong solids | 4.5:1 | 4.8:1 |
+| Accents on the page (shapes, not text) | 3:1 | 3.0:1 light, 7.0:1 or more dark |
+| Text and marks on an accent | 4.5:1 | 5.5:1 or more light, 7.0:1 or more dark |
 | Section colors on the page and on their 10% tint | 4.5:1 | 4.9:1 or more light, 5.7:1 or more dark |
 | Dark text on the highlight | 4.5:1 | 14.9:1 light, 13.2:1 dark |
 | Dark text on diagram fills | 4.5:1 | 12.2:1 or more |
@@ -173,7 +187,7 @@ A few rules of use go with the numbers:
 - `static/img/cpabear-logo-213.svg`, `cpabear-logo-213-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - `src/components/PatternBand/styles.module.css`: the pattern band palettes.
-- `src/components/Home/shared.tsx` (`usePalette`): the link, right, and line colors and the exam section colors in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
+- `src/components/Home/shared.tsx` (`usePalette`): the link and right accents, the line color, and the exam section colors in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
 ## Logo and wordmark
