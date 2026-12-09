@@ -13,7 +13,7 @@ import {
 
 const HEADINGS = "article .markdown :is(h2, h3, h4)[id]";
 
-function headings(): HTMLElement[] {
+export function headings(): HTMLElement[] {
   return Array.from(document.querySelectorAll<HTMLElement>(HEADINGS));
 }
 
@@ -28,7 +28,7 @@ export function headingTitle(id: string): string | null {
 
 /** The reading line: a little below the navbar, or 30% down the window,
  *  where a reader's eyes usually rest. */
-function readingLine(): number {
+export function readingLine(): number {
   const navbar = document.querySelector(".navbar");
   const top = navbar ? navbar.getBoundingClientRect().bottom : 0;
   return Math.max(top + 80, window.innerHeight * 0.3);
@@ -81,6 +81,55 @@ export function watchQuestions(): void {
   document.addEventListener("toggle", note, true);
 }
 
+/** Marks a question as the one the reader is working on, as a click in it
+ *  does. Its Ask AI button calls this. */
+export function touchQuestion(id: string): void {
+  touches.set(id, Date.now());
+  window.dispatchEvent(new Event("ask-ai-view"));
+}
+
+/** The part of the window the chapter shows in: below the navbar while it
+ *  is in view. */
+export function band(): { from: number; to: number } {
+  const navbar = document.querySelector(".navbar")?.getBoundingClientRect();
+  return {
+    from: Math.max(0, navbar && navbar.bottom > 0 ? navbar.bottom : 0),
+    to: window.innerHeight,
+  };
+}
+
+/** A practice question on the page, by ID, while it is shown (not hidden
+ *  in the reader settings). */
+function questionRoot(id: string): HTMLElement | null {
+  const root = document.getElementById(id);
+  return root?.dataset.question && root.getClientRects().length > 0 ? root : null;
+}
+
+/** A practice question's kind and label, as the page shows it. */
+export function questionOnPage(
+  id: string,
+): { kind: "multiple-choice" | "problem"; label: string } | null {
+  const root = questionRoot(id);
+  const kind = root?.dataset.question;
+  if (kind !== "multiple-choice" && kind !== "problem") return null;
+  return { kind, label: root!.dataset.questionLabel ?? id };
+}
+
+/**
+ * Whether a practice question is on screen or just off it: within a
+ * quarter of the window (at least 120px) above or below. The question a
+ * chat's suggestions are for keeps them until the reader scrolls this far
+ * away, so a small scroll does not take them away.
+ */
+export function questionNear(id: string): boolean {
+  const root = questionRoot(id);
+  if (!root) return false;
+  const { from, to } = band();
+  const margin = Math.max(120, (to - from) * 0.25);
+  const rect = root.getBoundingClientRect();
+  return rect.bottom > from - margin && rect.top < to + margin;
+}
+
 function partOf(top: number, bottom: number, from: number, to: number): ViewPart {
   const startShown = top >= from;
   const endShown = bottom <= to;
@@ -117,9 +166,7 @@ export type View = ReaderView & {
 export function readView(picked: (id: string) => number | null): View | null {
   const chapter = document.querySelector<HTMLElement>("article .markdown");
   if (!chapter) return null;
-  const navbar = document.querySelector(".navbar")?.getBoundingClientRect();
-  const from = Math.max(0, navbar && navbar.bottom > 0 ? navbar.bottom : 0);
-  const to = window.innerHeight;
+  const { from, to } = band();
   const height = to - from;
   if (height <= 0) return null;
   const overlap = (top: number, bottom: number) =>

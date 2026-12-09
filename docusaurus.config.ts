@@ -40,6 +40,9 @@ const config: Config = {
   baseUrl: "/",
   customFields: {
     bookVersion,
+    // Prototypes to choose from, such as the ways to show what Ask AI
+    // reads (src/components/AskAI/prototype): dev and preview builds only.
+    prototypes: bearGalleryEnabled,
   },
   trailingSlash: false, // Don't add a trailing slash to the end of URLs
 

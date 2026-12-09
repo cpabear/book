@@ -11,7 +11,14 @@ import {
   type Usage,
 } from "./protocol";
 import { presetById } from "./presets";
-import { currentSection, isCalculation, readView } from "./page";
+import {
+  currentSection,
+  isCalculation,
+  questionNear,
+  questionOnPage,
+  readView,
+  touchQuestion,
+} from "./page";
 
 // Ask AI's state, shared by the navbar button, the buttons on practice
 // questions, and the panel. It lives in this module rather than in React,
@@ -62,6 +69,10 @@ export type UserMessage = {
   quotes: QuoteAttachment[];
   /** The preset this message asked, if it was one. */
   presetId: string | null;
+  /** The practice question the message was about: the one attached to the
+   *  chat, else the one the reader was on. Its suggestions under the answer
+   *  show only while that question is on screen. */
+  about: string | null;
   where: Where | null;
   /** What to show above the message: `where`'s label, after the chapter's
    *  title when the reader changed pages, or null when nothing changed
@@ -116,9 +127,14 @@ export type AskState = {
   notice: Notice | null;
   /** Bumped to ask the panel to focus the message box. */
   focusRequest: number;
-  /** Presets (by ID) and suggested follow-ups (by text) already asked in
-   *  this chat, which the panel shows as done. */
+  /** Presets (as `question/preset`, from usedKey) and suggested follow-ups
+   *  (by text) already asked in this chat, which the panel shows as done. */
   used: string[];
+  /** The practice question the reader is on, which the panel offers
+   *  suggested questions for. It stays while the question is near the
+   *  screen and comes back when the reader returns to it (updateTarget).
+   *  Kept in memory only. */
+  target: QuestionAttachment | null;
 };
 
 const initial: AskState = {
@@ -135,6 +151,7 @@ const initial: AskState = {
   notice: null,
   focusRequest: 0,
   used: [],
+  target: null,
 };
 
 let state: AskState = initial;
@@ -264,7 +281,12 @@ export function restoreChat(): { open: boolean } | null {
   if (!saved || saved.version !== 1 || !Array.isArray(saved.messages)) return null;
   const messages = saved.messages.map((message): Message => {
     if (message.role === "user") {
-      return { ...message, where: message.where ?? null, whereText: message.whereText ?? null };
+      return {
+        ...message,
+        about: message.about ?? null,
+        where: message.where ?? null,
+        whereText: message.whereText ?? null,
+      };
     }
     const unfinished = message.state === "thinking" || message.state === "streaming";
     return {
@@ -314,22 +336,67 @@ export function toggleAskAI(): void {
   else openAskAI();
 }
 
-/** Opens Ask AI about a practice question. A chat about another question
- *  starts over, so each chat stays on one question. */
+function withFacts(question: QuestionAttachment): QuestionAttachment {
+  return {
+    ...question,
+    calculation:
+      question.calculation ??
+      (question.kind === "multiple-choice" && isCalculation(question.id)),
+  };
+}
+
+/** Opens Ask AI about a practice question, from its Ask AI button. A chat
+ *  about another question starts over, so each chat starts on one
+ *  question. */
 export function askAboutQuestion(question: QuestionAttachment): void {
+  // The reader is on this question now, which makes it the one the panel
+  // suggests questions for.
+  touchQuestion(question.id);
+  const attached = withFacts(question);
   if (state.question?.id !== question.id) {
     if (state.messages.length > 0 || state.busy) newChat();
-    set({
-      question: {
-        ...question,
-        calculation:
-          question.calculation ??
-          (question.kind === "multiple-choice" && isCalculation(question.id)),
-      },
-      questionSent: false,
-    });
+    set({ question: attached, questionSent: false });
   }
+  set({ target: state.target?.id === question.id ? state.target : attached });
   openAskAI();
+}
+
+/**
+ * Works out which practice question the panel suggests questions for, as
+ * the reader scrolls: the question they are on (readView's focus), else
+ * the one before it while it is still near the screen (questionNear), so
+ * scrolling a little past it does not take its suggestions away. Scrolling
+ * well away clears it, and coming back brings it, and what was asked about
+ * it, back.
+ */
+export function updateTarget(view: ReturnType<typeof currentView>): void {
+  const focus = view?.focus?.kind === "question" ? view.focus.id : null;
+  let next: QuestionAttachment | null = null;
+  if (focus) {
+    if (state.target?.id === focus) {
+      next = state.target;
+    } else {
+      const found = questionOnPage(focus);
+      next = found ? withFacts({ id: focus, ...found }) : null;
+    }
+  } else if (state.target && questionNear(state.target.id)) {
+    next = state.target;
+  }
+  if (next !== state.target) set({ target: next });
+}
+
+/** Marks a preset as asked about a question. */
+export function usedKey(questionId: string | null | undefined, presetId: string): string {
+  return `${questionId ?? ""}/${presetId}`;
+}
+
+/** Asks a preset about a question on the page: the chat's question, or
+ *  another one the reader moved to, which then becomes the chat's
+ *  question. The chat goes on. */
+export function askPreset(presetId: string, question: QuestionAttachment): void {
+  if (state.busy) return;
+  if (state.question?.id !== question.id) set({ question, questionSent: false });
+  void ask({ presetId });
 }
 
 export function removeQuote(key: string): void {
@@ -515,7 +582,6 @@ async function readError(response: Response): Promise<ApiError> {
     : { code: "server", message: "Something went wrong. Try again." };
 }
 
-/** Asks a preset question (by ID) or the reader's own. */
 /**
  * Sends a question: a preset by ID, the reader's own text, or a follow-up
  * the model suggested (`suggested`), which leaves the message box alone.
@@ -541,6 +607,14 @@ export async function ask(input: {
 
   const where = whereNow(view);
   const question = state.questionSent ? null : state.question;
+  // The chat's question while the reader is still near it, else the
+  // question they are on, else none: a section.
+  const about =
+    state.question && questionNear(state.question.id)
+      ? state.question.id
+      : view?.focus?.kind === "question"
+        ? view.focus.id
+        : null;
   const previous = [...state.messages]
     .reverse()
     .find((message): message is UserMessage => message.role === "user");
@@ -551,6 +625,7 @@ export async function ask(input: {
     question,
     quotes: state.quotes,
     presetId: preset?.id ?? null,
+    about,
     where,
     whereText: describeWhere(where, previous?.where ?? null, question),
   };
@@ -572,10 +647,14 @@ export async function ask(input: {
     questionSent: state.questionSent,
     used: state.used,
   };
-  const usedKey = preset ? preset.id : input.suggested ? text : null;
+  const asked = preset
+    ? usedKey(state.question?.id, preset.id)
+    : input.suggested
+      ? text
+      : null;
   set({
     messages: [...state.messages, userMessage, answer],
-    used: usedKey && !state.used.includes(usedKey) ? [...state.used, usedKey] : state.used,
+    used: asked && !state.used.includes(asked) ? [...state.used, asked] : state.used,
     draft: keepDraft ? state.draft : "",
     quotes: [],
     questionSent: true,

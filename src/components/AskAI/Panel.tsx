@@ -31,7 +31,6 @@ import PanelIcon from "./PanelIcon";
 import { focusToggle } from "./Toggle";
 import {
   FIRST_PRESETS,
-  presetById,
   presetsFor,
   type Preset,
   type PresetFacts,
@@ -41,6 +40,7 @@ import {
   ASK_AI_NAME,
   answerTo,
   ask,
+  askPreset,
   currentView,
   closeAskAI,
   closeFeedback,
@@ -54,9 +54,12 @@ import {
   goToSignIn,
   signOut,
   stop,
+  updateTarget,
   useAskAI,
+  usedKey,
   type AskState,
   type AssistantMessage,
+  type QuestionAttachment,
   type UserMessage,
 } from "./store";
 import styles from "./panel.module.css";
@@ -347,75 +350,103 @@ function SignIn({ state }: { state: AskState }): React.JSX.Element {
 
 /* Suggested questions */
 
-function factsOf(state: AskState): PresetFacts {
-  const answer = state.question ? answerTo(state.question.id) : null;
+function factsOf(question: QuestionAttachment): PresetFacts {
   return {
-    wrong: answer?.correct === false,
-    calculation: state.question?.calculation ?? false,
+    wrong: answerTo(question.id).correct === false,
+    calculation: question.calculation ?? false,
   };
 }
 
-/** The presets a new chat starts with: only a chat about a multiple-choice
- *  question has them, and not once the reader adds highlighted text. */
-function firstPresets(state: AskState): Preset[] {
-  if (state.quotes.length > 0 || state.question?.kind !== "multiple-choice") return [];
-  return presetsFor(factsOf(state)).slice(0, FIRST_PRESETS);
+/** The presets for a question: only multiple-choice questions have them. */
+function presetsOf(question: QuestionAttachment | null): Preset[] {
+  return question?.kind === "multiple-choice" ? presetsFor(factsOf(question)) : [];
 }
 
-/** A suggested question: a preset, or a follow-up the model wrote. */
-type Suggestion = { key: string; label: string; presetId?: string };
-
-function Suggestions({
-  items,
-  used = [],
-  disabled,
-  label = "Suggested questions",
-}: {
-  items: Suggestion[];
-  used?: string[];
-  disabled: boolean;
-  label?: string;
-}): React.JSX.Element | null {
-  if (items.length === 0) return null;
-  return (
-    <ul className={styles.suggestions} aria-label={label}>
-      {items.map((item) => {
-        const done = used.includes(item.key);
-        return (
-          <li key={item.key}>
-            <button
-              type="button"
-              className={styles.suggestion}
-              disabled={disabled || done}
-              data-used={done ? "" : undefined}
-              title={done ? "Asked" : undefined}
-              onClick={() =>
-                void (item.presetId
-                  ? ask({ presetId: item.presetId })
-                  : ask({ text: item.label, suggested: true }))
-              }
-            >
-              {done ? <Check className={styles.usedIcon} aria-label="Asked:" /> : null}
-              {item.label}
-            </button>
-          </li>
-        );
-      })}
-    </ul>
+/** Whether some of a question's presets are not asked yet. */
+function presetsLeft(state: AskState, question: QuestionAttachment): boolean {
+  return presetsOf(question).some(
+    (preset) => !state.used.includes(usedKey(question.id, preset.id)),
   );
 }
 
-const asPreset = (preset: Preset): Suggestion => ({
-  key: preset.id,
-  label: preset.label,
-  presetId: preset.id,
-});
+/** A suggested question: a preset about a question, or a follow-up the
+ *  model wrote. */
+type Suggestion = { key: string; label: string; presetId?: string };
+
+const asPreset =
+  (question: QuestionAttachment) =>
+  (preset: Preset): Suggestion => ({
+    key: usedKey(question.id, preset.id),
+    label: preset.label,
+    presetId: preset.id,
+  });
+
+function Suggestions({
+  items,
+  question = null,
+  used = [],
+  disabled,
+  label = "Suggested questions",
+  caption,
+}: {
+  items: Suggestion[];
+  /** The question the presets in `items` are about. */
+  question?: QuestionAttachment | null;
+  used?: string[];
+  disabled: boolean;
+  label?: string;
+  /** Names the question the presets are about, above them. */
+  caption?: string;
+}): React.JSX.Element | null {
+  if (items.length === 0) return null;
+  return (
+    <div>
+      {caption ? (
+        <p className={styles.suggestionsFor}>
+          <ScrollText aria-hidden="true" />
+          {caption}
+        </p>
+      ) : null}
+      <ul
+        className={styles.suggestions}
+        aria-label={caption ? `${label} about ${caption}` : label}
+      >
+        {items.map((item) => {
+          const done = used.includes(item.key);
+          return (
+            <li key={item.key}>
+              <button
+                type="button"
+                className={styles.suggestion}
+                disabled={disabled || done}
+                data-used={done ? "" : undefined}
+                title={done ? "Asked" : undefined}
+                onClick={() =>
+                  item.presetId && question
+                    ? askPreset(item.presetId, question)
+                    : void ask({ text: item.label, suggested: true })
+                }
+              >
+                {done ? <Check className={styles.usedIcon} aria-label="Asked:" /> : null}
+                {item.label}
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
 
 /**
- * What to ask next, under the latest answer. After a preset, the chat's
- * other presets, with the ones already asked marked as done; after the
- * reader's own question, or once every preset is asked, the three
- * follow-ups the model wrote.
+ * What to ask next, under the latest answer. Suggestions belong to the
+ * practice question the reader is on (state.target), so they follow the
+ * reader: scrolled well away from the question an answer was about, its
+ * suggestions go, and they come back, with what was asked, when the reader
+ * returns. On the same question: after a preset, its other presets, with
+ * the asked ones marked as done; after the reader's own question, or once
+ * every preset is asked, the three follow-ups the model wrote. On another
+ * multiple-choice question: that question's presets, under its label.
  */
 function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
   const count = state.messages.length;
@@ -424,21 +455,39 @@ function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
   if (state.busy || answer?.role !== "assistant" || answer.state !== "done") return null;
   if (asked?.role !== "user") return null;
 
-  const preset = asked.presetId ? presetById(asked.presetId) : undefined;
-  if (preset) {
-    const presets = presetsFor(factsOf(state));
-    if (presets.some((item) => !state.used.includes(item.id))) {
-      return (
-        <div className={styles.followUps}>
-          <Suggestions
-            items={presets.map(asPreset)}
-            used={state.used}
-            disabled={state.busy}
-            label="Ask next"
-          />
-        </div>
-      );
-    }
+  const target = state.target;
+  const about = asked.about;
+  // The reader moved on to another question.
+  if (target && target.id !== about) {
+    if (!presetsLeft(state, target)) return null;
+    return (
+      <div className={styles.followUps}>
+        <Suggestions
+          items={presetsOf(target).map(asPreset(target))}
+          question={target}
+          used={state.used}
+          disabled={state.busy}
+          label="Ask next"
+          caption={target.label}
+        />
+      </div>
+    );
+  }
+  // The question the answer was about is off screen, for now.
+  if (about && !target) return null;
+
+  if (target && asked.presetId && presetsLeft(state, target)) {
+    return (
+      <div className={styles.followUps}>
+        <Suggestions
+          items={presetsOf(target).map(asPreset(target))}
+          question={target}
+          used={state.used}
+          disabled={state.busy}
+          label="Ask next"
+        />
+      </div>
+    );
   }
   if (answer.followups.length === 0) return null;
   return (
@@ -478,6 +527,7 @@ function useReading(): Reading | null {
         setReading((previous) =>
           previous?.label === next?.label && previous?.id === next?.id ? previous : next,
         );
+        updateTarget(view);
       });
     };
     update();
@@ -504,7 +554,11 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
   const stick = useRef(true);
   const reading = useReading();
   const count = state.messages.length;
-  const presets = firstPresets(state);
+  const target = state.target;
+  // A new chat starts with the presets for the question the reader is on,
+  // unless they have highlighted text to ask about.
+  const presets =
+    target && state.quotes.length === 0 ? presetsOf(target).slice(0, FIRST_PRESETS) : [];
 
   const onScroll = () => {
     const el = scrollRef.current;
@@ -533,7 +587,14 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
               your screen, practice questions included, so you can ask about
               "this table" or "question 3".
             </p>
-            <Suggestions items={presets.map(asPreset)} disabled={state.busy} />
+            {target ? (
+              <Suggestions
+                items={presets.map(asPreset(target))}
+                question={target}
+                disabled={state.busy}
+                caption={target.label}
+              />
+            ) : null}
             <div className={styles.introArt} aria-hidden="true">
               <WavingBear />
             </div>
@@ -745,6 +806,7 @@ function Attachments({
       {where ? (
         <span
           className={styles.reading}
+          data-ask-ai-reading=""
           title={`${ASK_AI_NAME} reads what is on your screen, starting with this`}
         >
           {where.kind === "question" ? (

@@ -234,16 +234,18 @@ export function questionBlock(id: string, question: AskAiQuestion): string {
 
 /** Whether the reader has answered a multiple-choice question, and how. */
 export function readerAnswerBlock(
+  id: string,
   question: AskAiQuestion,
   picked: number | null | undefined,
 ): string | null {
   if (question.kind !== "multiple-choice") return null;
   const choice =
     typeof picked === "number" ? question.choices[picked] : undefined;
+  const open = `<reader_answer question="${attribute(id)}">`;
   if (!choice) {
-    return "<reader_answer>The reader has not answered this question yet.</reader_answer>";
+    return `${open}The reader has not answered this question yet.</reader_answer>`;
   }
-  return `<reader_answer>The reader picked choice ${picked! + 1} (${choice.text}), which is ${choice.correct ? "correct" : "wrong"}.</reader_answer>`;
+  return `${open}The reader picked choice ${picked! + 1} (${choice.text}), which is ${choice.correct ? "correct" : "wrong"}.</reader_answer>`;
 }
 
 export function highlightBlock(

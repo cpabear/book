@@ -1,5 +1,6 @@
 import React from "react";
 import clsx from "clsx";
+import { useActiveDocContext } from "@docusaurus/plugin-content-docs/client";
 import { ASK_AI_NAME, toggleAskAI, useAskAI } from "./store";
 import PanelIcon from "./PanelIcon";
 import styles from "./buttons.module.css";
@@ -11,7 +12,8 @@ import styles from "./buttons.module.css";
  * desktop it steps out while the panel is open, since the panel's own header
  * then has the same button, and the corner toggle (Toggle.tsx) stands in for
  * it while the navbar is scrolled away. Like the settings button, it is left
- * out of the mobile drawer.
+ * out of the mobile drawer, and from pages outside the book, such as the
+ * home page, where Ask AI has nothing to read.
  */
 export default function AskAINavbarItem({
   mobile = false,
@@ -19,7 +21,8 @@ export default function AskAINavbarItem({
   mobile?: boolean;
 }): React.JSX.Element | null {
   const { open } = useAskAI();
-  if (mobile) return null;
+  const { activeDoc } = useActiveDocContext(undefined);
+  if (mobile || !activeDoc) return null;
   return (
     <div className={styles.navWrapper} data-ask-ai-control="">
       <button

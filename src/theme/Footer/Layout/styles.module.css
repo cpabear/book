@@ -110,8 +110,8 @@
 }
 
 .grid :global(.footer__title) {
-  margin-bottom: 0.5rem;
-  font: 600 0.875rem / 1.5rem var(--ifm-font-family-base);
+  margin-bottom: 0;
+  font: 500 0.875rem / 1.5rem var(--ifm-font-family-base);
 }
 
 .grid :global(.footer__items) {
@@ -129,17 +129,17 @@
   text-decoration: none;
 }
 
-/* The logo and the book's name, a link to the home page, on the row of
-   the column titles */
+/* The logo, with the book's name under it, a link to the home page. Its
+   top lines up with the column titles. */
 .home {
   display: inline-flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 0.5rem;
-  height: 1.5rem;
-  margin-bottom: 0.5rem;
   color: var(--ifm-font-color-base);
   font-size: 1rem;
   font-weight: 600;
+  line-height: 1.5rem;
 }
 
 .home:hover {
@@ -149,7 +149,7 @@
 
 .logo {
   display: block;
-  height: 1.5rem;
+  height: 3rem;
   width: auto;
 }
 

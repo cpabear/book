@@ -328,10 +328,24 @@ function readerViewBlock(
   view: ReaderView | null,
   reading: { title: string } | undefined,
   questions: Map<string, AskAiQuestion>,
+  about: { id: string; preset: boolean } | null,
 ): string {
   const lines = [`The reader is in the chapter "${page.title}" (${page.exam}).`];
+  // The question attached to the message, which a preset is about.
+  const aboutLine = about
+    ? (() => {
+        const name = questionName(
+          about.id,
+          view?.questions.find((item) => item.id === about.id)?.label ?? null,
+        );
+        return about.preset
+          ? `Their message is a suggested question about ${name}.`
+          : `Their message comes with ${name} attached: they opened you from it, or asked a suggested question about it earlier.`;
+      })()
+    : null;
   if (!view || (view.sections.length === 0 && view.questions.length === 0)) {
     if (reading) lines[0] = lines[0].replace(/\.$/, `, in the section "${reading.title}".`);
+    if (aboutLine) lines.push(aboutLine);
     return `<reader_view>\n${lines.join("\n")}\n</reader_view>`;
   }
   const titleOf = (id: string | null) =>
@@ -375,6 +389,7 @@ function readerViewBlock(
       );
     }
   }
+  if (aboutLine) lines.push(aboutLine);
   return `<reader_view>\n${lines.join("\n")}\n</reader_view>`;
 }
 
@@ -434,7 +449,7 @@ async function buildTurn(
       );
       const state = answerState(question, request.question.picked);
       if (firstTime || answersBefore[request.question.id] !== state) {
-        const answer = readerAnswerBlock(question, request.question.picked);
+        const answer = readerAnswerBlock(request.question.id, question, request.question.picked);
         if (answer) blocks.push(answer);
       }
       answers[request.question.id] = state;
@@ -505,7 +520,11 @@ async function buildTurn(
     blocks.push(highlightBlock(quote.text, title ?? null));
   }
 
-  if (page) blocks.push(readerViewBlock(page, view, reading, screenQuestions));
+  const about =
+    question && request.question
+      ? { id: request.question.id, preset: Boolean(request.preset) }
+      : null;
+  if (page) blocks.push(readerViewBlock(page, view, reading, screenQuestions, about));
 
   const content: Anthropic.TextBlockParam[] = [];
   if (blocks.length) content.push({ type: "text", text: blocks.join("\n\n") });

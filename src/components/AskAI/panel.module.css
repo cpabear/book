@@ -243,6 +243,25 @@
   margin: 0 0 0.5rem -0.6rem;
 }
 
+/* The question a list of presets is about, when it is not the one the
+   chat was on: its label, quiet, over the list. */
+.suggestionsFor {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0 0 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.suggestionsFor svg {
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
 /* Under the latest answer: what to ask next. */
 .followUps {
   margin-top: -0.25rem;
