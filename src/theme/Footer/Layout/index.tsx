@@ -25,7 +25,7 @@ export default function FooterLayout({ links }: Props): React.JSX.Element {
     >
       <MixtapeBand />
       <div className={clsx("container", styles.grid)}>
-        <div className={styles.brand}>
+        <div>
           <Link to="/" className={styles.home}>
             {logo && (
               <ThemedImage className={styles.logo} alt="" sources={{ light, dark }} />

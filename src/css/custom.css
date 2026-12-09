@@ -375,6 +375,21 @@ th {
   border-right: none;
 }
 
+/* Phones: with no rules on the outer edges, the outer cells need no padding
+   there, so a table's text lines up with the text around it and its columns
+   keep the room. */
+@media (max-width: 996px) {
+  .markdown table th:first-child,
+  .markdown table td:first-child {
+    padding-left: 0;
+  }
+
+  .markdown table th:last-child,
+  .markdown table td:last-child {
+    padding-right: 0;
+  }
+}
+
 /* Section breaks (<hr>): three small centered dots in the text color, like
    a printed section break, with generous space around them. The following
    heading's top margin collapses into this space. */
