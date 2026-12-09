@@ -835,11 +835,12 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 
 /* Design tokens for the home page and the blueprint guide. Both pages wrap
    their content in `.landing` and read every color from these variables.
-   They follow the book's palette: neutral grays, a near-black hero band, the
-   lemon highlight for the headline accent and main buttons (with dark text),
-   and the link color for kickers and links. The highlight is the book's own
-   (--cpab-highlight and --cpab-highlight-text). The blueprint band keeps its
-   blueprint blue. Each exam section has its own color (--sec-*), one of the
+   They follow the book's palette: neutral grays, the lemon highlight for
+   main buttons (with dark text), and the link color for kickers and links.
+   The highlight is the book's own (--cpab-highlight and
+   --cpab-highlight-text). The home page sits on the page background rather
+   than --land-bg, and draws its bears in --land-art, a quiet gray. The
+   blueprint band keeps its blueprint blue. Each exam section has its own color (--sec-*), one of the
    palette's accent hues: FAR green, AUD azure, REG red, BAR purple, ISC
    teal, and TCP orange. In dark mode they are the admonition title colors
    (purple is Glacier's own); in light mode they are a little deeper than
@@ -853,15 +854,13 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   --land-ink-2: #444950;
   --land-ink-3: #606770;
   --land-line: #dadde1;
-  --land-hero: #1c1e21;
   --land-on-dark: #f2f4f7;
-  --land-on-dark-2: #b4b9c1;
   --land-accent: #007a92;
   --land-accent-soft: #e0f4fa;
+  --land-art: #bfc4cb;
   --land-blueprint: #1c3d6b;
   --land-grid: rgba(255, 255, 255, 0.08);
   --land-grid-major: rgba(255, 255, 255, 0.14);
-  --land-shadow: 0 1px 2px rgba(28, 30, 33, 0.06), 0 8px 24px -12px rgba(28, 30, 33, 0.18);
 
   --sec-far: #007533;
   --sec-aud: #0068a5;
@@ -890,15 +889,13 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   --land-ink-2: #b4b9c1;
   --land-ink-3: #8d949e;
   --land-line: #3a3c40;
-  --land-hero: #111214;
   --land-on-dark: #eef0f3;
-  --land-on-dark-2: #a8aeb6;
   --land-accent: #00cff7;
   --land-accent-soft: #0d2a33;
+  --land-art: #50555d;
   --land-blueprint: #132b4b;
   --land-grid: rgba(255, 255, 255, 0.06);
   --land-grid-major: rgba(255, 255, 255, 0.11);
-  --land-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 28px -14px rgba(0, 0, 0, 0.6);
 
   --sec-far: #28bc5e;
   --sec-aud: #2ea9ff;

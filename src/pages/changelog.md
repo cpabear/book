@@ -11,6 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **A simpler home page.** The home page is shorter and plainer: a one-line introduction, the six exam sections with a bear for each, and a few lines on the practice questions, Ask AI, the blueprint guide, and the book's source, separated by bands of pale geometric patterns.
 - **Ask AI reads your screen.** Ask AI now reads what is on your screen when you send a message: the sections in view and any practice questions, with your answers. So you can ask about "this table" or "question 3" without opening Ask AI from the question. Above the message box it shows what it will read first, and when you move to another section or chapter mid-chat, your next message is labeled with where you were. Your chat now survives a reload of the page, with Ask AI open again if it was, until you close the tab.
 - **Ask AI in the top bar.** A new button at the right end of the top bar opens and closes Ask AI, on a computer and on a phone. On a computer it stays in the top right corner when the top bar scrolls away, and once Ask AI is open the same button at the top of its panel closes it. The empty chat now shows a bear waving hello.
 - **A new logo.** The bear in the top bar, on the sign-in pages, and in your browser tab now rides a broomstick, in a witch's hat.
