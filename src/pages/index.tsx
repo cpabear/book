@@ -1,18 +1,36 @@
-import type { CSSProperties } from "react";
+import type { ComponentType, CSSProperties, SVGProps } from "react";
 import clsx from "clsx";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
-import useBaseUrl from "@docusaurus/useBaseUrl";
 import { useLatestVersion } from "@docusaurus/plugin-content-docs/client";
-import JournalEntry from "@site/src/components/JournalEntry";
-import { ArrowRight, ArrowUpRight, GitPullRequest } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import PatternBand from "@site/src/components/PatternBand";
+import PencilRide from "@site/brand/bears/bear-107-pencil-ride.svg";
+import HoneyPot from "@site/brand/bears/bear-229-honey-pot.svg";
+import Binoculars from "@site/brand/bears/bear-202-binoculars.svg";
+import Conductor from "@site/brand/bears/bear-196-conductor.svg";
+import Rocket from "@site/brand/bears/bear-207-rocket.svg";
+import Peeking from "@site/brand/bears/bear-240-peeking.svg";
+import Acorn from "@site/brand/bears/bear-182-acorn.svg";
+import Juggling from "@site/brand/bears/bear-162-juggling.svg";
+import PaperAirplane from "@site/brand/bears/bear-039-paper-airplane.svg";
+import Lantern from "@site/brand/bears/bear-203-lantern.svg";
+import HighFive from "@site/brand/bears/bear-071-high-five.svg";
 import styles from "./index.module.css";
+
+// The home page: a short introduction, the six exam sections, and a few
+// lines on what else the book has, on the page background, with bands of
+// geometric tiles (src/components/PatternBand) between the parts. The bears
+// come from brand/bears, drawn in currentColor.
+
+type Bear = ComponentType<SVGProps<SVGSVGElement> & { title?: string }>;
 
 interface Section {
   id: "far" | "aud" | "reg" | "bar" | "isc" | "tcp";
   code: string;
   name: string;
   description: string;
+  bear: Bear;
 }
 
 const CORE: Section[] = [
@@ -20,19 +38,25 @@ const CORE: Section[] = [
     id: "far",
     code: "FAR",
     name: "Financial Accounting and Reporting",
-    description: "U.S. GAAP for businesses, not-for-profits, and governments, from the conceptual framework to leases and income taxes.",
+    description:
+      "U.S. GAAP for businesses, not-for-profits, and governments, from the conceptual framework to leases and income taxes.",
+    bear: HoneyPot,
   },
   {
     id: "aud",
     code: "AUD",
     name: "Auditing and Attestation",
-    description: "Ethics, risk assessment, evidence, and the reports an auditor signs at the end of an engagement.",
+    description:
+      "Ethics, risk assessment, evidence, and the reports an auditor signs at the end of an engagement.",
+    bear: Binoculars,
   },
   {
     id: "reg",
     code: "REG",
     name: "Taxation and Regulation",
-    description: "Federal taxation of individuals and entities, business law, and the rules for tax practice.",
+    description:
+      "Federal taxation of individuals and entities, business law, and the rules for tax practice.",
+    bear: Conductor,
   },
 ];
 
@@ -41,34 +65,25 @@ const DISCIPLINES: Section[] = [
     id: "bar",
     code: "BAR",
     name: "Business Analysis and Reporting",
-    description: "Financial analysis, planning and forecasting, technical accounting, and state and local governments.",
+    description:
+      "Financial analysis, planning and forecasting, technical accounting, and state and local governments.",
+    bear: Rocket,
   },
   {
     id: "isc",
     code: "ISC",
     name: "Information Systems and Controls",
-    description: "Information systems, data management, security and privacy, and SOC engagements.",
+    description:
+      "Information systems, data management, security and privacy, and SOC engagements.",
+    bear: Peeking,
   },
   {
     id: "tcp",
     code: "TCP",
     name: "Tax Compliance and Planning",
-    description: "Tax compliance and planning for individuals and entities, and property transactions.",
-  },
-];
-
-const STEPS = [
-  {
-    title: "The idea in plain English",
-    body: "Each topic opens with what it is, why it matters, and how it fits with what you already know.",
-  },
-  {
-    title: "The precise rule",
-    body: "Next, the rule itself, stated as precisely as the standard states it.",
-  },
-  {
-    title: "A worked example",
-    body: "Last, a short example with round numbers and journal entries, using companies such as Bear Co. and Polar Inc.",
+    description:
+      "Tax compliance and planning for individuals and entities, and property transactions.",
+    bear: Acorn,
   },
 ];
 
@@ -85,33 +100,71 @@ function useChapterCounts(): Record<string, number> {
 }
 
 function SectionRow({ section, chapters }: { section: Section; chapters?: number }) {
+  const Art = section.bear;
   return (
     <li>
       <Link
         to={`/${section.id}`}
-        className={styles.tocRow}
+        className={styles.row}
         style={{ "--sec": `var(--sec-${section.id})` } as CSSProperties}
       >
-        <span className={styles.tocArt} aria-hidden="true">
-          <img src={useBaseUrl(`/img/illustrations/spot-${section.id}.webp`)} alt="" loading="lazy" />
-        </span>
-        <span className={styles.tocText}>
-          <span className={styles.tocCode}>{section.code}</span>
-          <span className={styles.tocName}>{section.name}</span>
-          <span className={styles.tocDesc}>{section.description}</span>
-        </span>
-        <span className={styles.tocMeta}>
-          {chapters ? <span className={styles.tocCount}>{chapters} chapters</span> : null}
-          <ArrowRight className={styles.tocArrow} size={18} aria-hidden="true" />
+        <Art className={styles.rowBear} title="" aria-hidden="true" />
+        <span className={styles.rowText}>
+          <span className={styles.rowCode}>{section.code}</span>
+          <span className={styles.rowName}>{section.name}</span>
+          <span className={styles.rowDesc}>{section.description}</span>
+          {chapters ? <span className={styles.rowCount}>{chapters} chapters</span> : null}
         </span>
       </Link>
     </li>
   );
 }
 
+function Group({
+  title,
+  note,
+  sections,
+  counts,
+}: {
+  title: string;
+  note: string;
+  sections: Section[];
+  counts: Record<string, number>;
+}) {
+  return (
+    <div>
+      <h3 className={styles.groupTitle}>
+        {title} <span className={styles.groupNote}>{note}</span>
+      </h3>
+      <ul className={styles.rows}>
+        {sections.map((s) => (
+          <SectionRow key={s.id} section={s} chapters={counts[s.id]} />
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function Extra({
+  bear: Art,
+  title,
+  children,
+}: {
+  bear: Bear;
+  title: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <li className={styles.extra}>
+      <Art className={styles.extraBear} title="" aria-hidden="true" />
+      <h3 className={styles.extraTitle}>{title}</h3>
+      <p className={styles.extraText}>{children}</p>
+    </li>
+  );
+}
+
 export default function Home(): React.JSX.Element {
   const counts = useChapterCounts();
-  const totalChapters = Object.values(counts).reduce((sum, n) => sum + n, 0);
 
   return (
     <Layout
@@ -119,240 +172,81 @@ export default function Home(): React.JSX.Element {
       description="A free, open-source textbook for all six sections of the CPA Exam, written in plain English and kept current with the 2027 CPA Exam Blueprints."
     >
       <div className={clsx("landing", styles.page)}>
-        <header className={styles.hero}>
-          <div className={clsx(styles.container, styles.heroGrid)}>
-            <div className={styles.heroCopy}>
-              <p className={styles.heroKicker}>Updated for the 2027 CPA Exam Blueprints</p>
-              <h1 className={styles.heroTitle}>
-                A free, <span className={styles.nowrap}>open-source</span> textbook for the{" "}
-                <span className={styles.heroHighlight}>CPA Exam</span>
-              </h1>
-              <p className={styles.heroLede}>
-                Chapters for all six sections of the CPA Exam. Each topic explains the
-                idea in plain English, states the rule, and works through a short
-                example.
-              </p>
-              <div className={styles.heroActions}>
-                <a href="#contents" className={styles.btnHighlight}>
-                  Start reading <ArrowRight size={18} aria-hidden="true" />
-                </a>
-                <Link to="/blueprint/2027" className={styles.btnGhost}>
-                  What&apos;s tested in 2027
-                </Link>
-              </div>
-              <dl className={styles.heroStats}>
-                <div>
-                  <dt>Exam sections</dt>
-                  <dd>6</dd>
-                </div>
-                <div>
-                  <dt>Chapters</dt>
-                  <dd>{totalChapters || "100+"}</dd>
-                </div>
-                <div>
-                  <dt>Blueprints</dt>
-                  <dd>2027</dd>
-                </div>
-              </dl>
-            </div>
+        <PatternBand pattern="rings" palette="dusk" cell={48} rows={1} />
 
-            <div className={styles.heroArt}>
-              <span className={styles.heroDisc} aria-hidden="true" />
-              <img
-                className={styles.heroBear}
-                src={useBaseUrl("/img/illustrations/bear-reading.webp")}
-                alt="A brown bear sitting on a stack of textbooks, reading an open book, with a pencil tucked behind one ear"
-                width={790}
-                height={1000}
-                fetchPriority="high"
-              />
-              <figure className={styles.ledgerCard} aria-label="A playful journal entry">
-                <figcaption>Today&apos;s entry</figcaption>
-                <div className={styles.ledgerRow}>
-                  <span>Dr. Knowledge</span>
-                  <span>300</span>
-                </div>
-                <div className={clsx(styles.ledgerRow, styles.ledgerCredit)}>
-                  <span>Cr. Study hours</span>
-                  <span>300</span>
-                </div>
-              </figure>
-            </div>
+        <header className={clsx(styles.container, styles.hero)}>
+          <div>
+            <h1 className={styles.title}>A free textbook for the CPA exam</h1>
+            <p className={styles.lede}>
+              Chapters for all six exam sections, in plain English, following the
+              2027 CPA Exam Blueprints.
+            </p>
           </div>
+          <PencilRide className={styles.heroBear} title="" aria-hidden="true" />
         </header>
 
-        <section id="contents" className={styles.contents} aria-labelledby="contents-title">
-          <div className={styles.container}>
-            <div className={styles.sectionHead}>
-              <p className={styles.kicker}>Contents</p>
-              <h2 id="contents-title" className={styles.sectionTitle}>
-                The six exam sections
-              </h2>
-              <p className={styles.sectionLede}>
-                Every candidate takes the three Core sections and one Discipline of
-                their choice. Each section opens with an overview of its blueprint.
-              </p>
-            </div>
+        <PatternBand pattern="arcs" palette="glacier" cell={64} rows={2} />
 
-            <div className={styles.parts}>
-              <div>
-                <div className={styles.partHead}>
-                  <span className={styles.partLabel}>Part I</span>
-                  <h3 className={styles.partTitle}>Core sections</h3>
-                  <span className={styles.partNote}>Take all three</span>
-                </div>
-                <ol className={styles.toc}>
-                  {CORE.map((s) => (
-                    <SectionRow key={s.id} section={s} chapters={counts[s.id]} />
-                  ))}
-                </ol>
-              </div>
-              <div>
-                <div className={styles.partHead}>
-                  <span className={styles.partLabel}>Part II</span>
-                  <h3 className={styles.partTitle}>Disciplines</h3>
-                  <span className={styles.partNote}>Choose one</span>
-                </div>
-                <ol className={styles.toc}>
-                  {DISCIPLINES.map((s) => (
-                    <SectionRow key={s.id} section={s} chapters={counts[s.id]} />
-                  ))}
-                </ol>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section className={styles.method} aria-labelledby="method-title">
-          <div className={clsx(styles.container, styles.methodGrid)}>
-            <div>
-              <p className={styles.kicker}>How chapters are organized</p>
-              <h2 id="method-title" className={styles.sectionTitle}>
-                The idea, the rule, then an example
-              </h2>
-              <ol className={styles.steps}>
-                {STEPS.map((step, i) => (
-                  <li key={step.title} className={styles.step}>
-                    <span className={styles.stepNum} aria-hidden="true">
-                      {i + 1}
-                    </span>
-                    <div>
-                      <h3 className={styles.stepTitle}>{step.title}</h3>
-                      <p className={styles.stepBody}>{step.body}</p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
-            </div>
-
-            <div className={styles.sampleWrap}>
-              <figure className={styles.samplePage}>
-                <div className={styles.sampleBar}>
-                  <span className={styles.sampleSection}>FAR</span>
-                  <span>Revenue Recognition (ASC 606)</span>
-                </div>
-                <div className={styles.sampleBody}>
-                  <h3 className={styles.sampleHeading}>Contract liabilities</h3>
-                  <p>
-                    When a customer pays before you deliver, you owe them the goods or
-                    services. That obligation is a <strong>contract liability</strong>,
-                    and it becomes revenue as you perform.
-                  </p>
-                  <p>Cub Entertainment receives $30,000 upfront for a 12-month subscription:</p>
-                  <div className={styles.sampleEntry}>
-                    <JournalEntry code={"Dr. Cash[a] 30,000\nCr. Contract liability[l] 30,000"} />
-                  </div>
-                  <p className={styles.sampleNote}>
-                    Each month it earns $2,500 ($30,000 ÷ 12) and moves that amount from
-                    the liability to revenue.
-                  </p>
-                </div>
-                <figcaption className={styles.sampleCaption}>
-                  From the FAR chapter on revenue recognition.{" "}
-                  <Link to="/far/special-topics-and-transactions/revenue-recognition">
-                    Read it
-                  </Link>
-                </figcaption>
-              </figure>
-              <img
-                className={styles.sampleBear}
-                src={useBaseUrl("/img/illustrations/bear-writing.webp")}
-                alt=""
-                aria-hidden="true"
-                loading="lazy"
-                width={701}
-                height={760}
-              />
-            </div>
-          </div>
-        </section>
-
-        <section className={styles.blueprint} aria-labelledby="blueprint-title">
-          <div className={clsx(styles.container, styles.blueprintGrid)}>
-            <img
-              className={styles.blueprintArt}
-              src={useBaseUrl("/img/illustrations/bear-blueprint-scroll.webp")}
-              alt="A bear kneeling to unroll a long blueprint"
-              loading="lazy"
-              width={1100}
-              height={762}
+        <section
+          id="sections"
+          className={clsx(styles.container, styles.sections)}
+          aria-labelledby="sections-title"
+        >
+          <h2 id="sections-title" className={styles.heading}>
+            The six exam sections
+          </h2>
+          <p className={styles.headingNote}>
+            Every candidate takes the three core sections and one discipline.
+          </p>
+          <div className={styles.groups}>
+            <Group title="Core" note="Take all three" sections={CORE} counts={counts} />
+            <Group
+              title="Disciplines"
+              note="Choose one"
+              sections={DISCIPLINES}
+              counts={counts}
             />
-            <div>
-              <p className={styles.kickerOnDark}>2027 CPA Exam Blueprints</p>
-              <h2 id="blueprint-title" className={styles.bandTitle}>
-                What the 2027 blueprints change
-              </h2>
-              <p className={styles.bandLede}>
-                The 2027 blueprints take effect January 1, 2027. They clarify a handful
-                of tasks without changing the format, weights, or skill levels, so this
-                book applies whether you test in 2026 or 2027.
-              </p>
-              <Link to="/blueprint/2027" className={styles.btnHighlight}>
-                Read the blueprint guide <ArrowRight size={18} aria-hidden="true" />
+          </div>
+        </section>
+
+        <PatternBand pattern="bauhaus" palette="meadow" cell={64} rows={2} />
+
+        <section
+          className={clsx(styles.container, styles.more)}
+          aria-labelledby="extras-title"
+        >
+          <h2 id="extras-title" className={styles.heading}>
+            Also in the book
+          </h2>
+          <ul className={styles.extras}>
+            <Extra bear={Juggling} title="Practice questions">
+              About 6,000 multiple-choice questions in the style of the exam,
+              with an explanation for every choice.
+            </Extra>
+            <Extra bear={PaperAirplane} title="Ask AI">
+              Ask about the chapter or the question on your screen. Free with an
+              account, for up to 10 questions a day.
+            </Extra>
+            <Extra bear={Lantern} title="The 2027 blueprints">
+              What the 2027 CPA Exam Blueprints test, section by section.{" "}
+              <Link to="/blueprint/2027" className={styles.link}>
+                Read the guide
+                <ArrowRight size={16} aria-hidden="true" />
               </Link>
-            </div>
-          </div>
-        </section>
-
-        <section className={styles.openSource} aria-labelledby="open-title">
-          <div className={clsx(styles.container, styles.openGrid)}>
-            <div>
-              <p className={styles.kicker}>Open source</p>
-              <h2 id="open-title" className={styles.sectionTitle}>
-                Corrections and contributions
-              </h2>
-              <p className={styles.sectionLede}>
-                The book&apos;s source is on GitHub. If you find an error or a rule that
-                has changed, you can open an issue or send a pull request.
-              </p>
-              <div className={styles.openActions}>
-                <a
-                  href="https://github.com/cpabear/cpabear"
-                  className={styles.btnInk}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <GitPullRequest size={18} aria-hidden="true" /> View on GitHub
-                </a>
-                <a
-                  href="https://github.com/cpabear/cpabear/issues"
-                  className={styles.textLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Report an issue <ArrowUpRight size={16} aria-hidden="true" />
-                </a>
-              </div>
-            </div>
-            <img
-              className={styles.openArt}
-              src={useBaseUrl("/img/illustrations/bears-building-book.webp")}
-              alt="A brown bear and a polar bear working together on a giant open book"
-              loading="lazy"
-              width={1100}
-              height={742}
-            />
-          </div>
+            </Extra>
+            <Extra bear={HighFive} title="Open source">
+              Found an error? Open an issue or send a pull request.{" "}
+              <a
+                href="https://github.com/cpabear/cpabear"
+                className={styles.link}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+                <ArrowRight size={16} aria-hidden="true" />
+              </a>
+            </Extra>
+          </ul>
         </section>
       </div>
     </Layout>

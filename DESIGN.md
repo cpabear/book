@@ -110,7 +110,7 @@ For example: `style X fill:#b4efbf,stroke:#333`.
 
 #### Home and blueprint pages
 
-The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, a near-black hero, lemon for the headline accent and main buttons (with dark text), and the link color for kickers and links. The blueprint band is blueprint blue, on purpose.
+The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. The home page sits on the page background rather than `--land-bg` and draws its bears in `--land-art`, a quiet gray, or in the exam section colors. The blueprint band is blueprint blue, on purpose.
 
 | Token | Light | Dark |
 |---|---|---|
@@ -121,12 +121,24 @@ The home page and the 2027 blueprint guide read every color from `--land-*` toke
 | `--land-ink-2` | `#444950` | `#b4b9c1` |
 | `--land-ink-3` | `#606770` | `#8d949e` |
 | `--land-line` | `#dadde1` | `#3a3c40` |
-| `--land-hero` | `#1c1e21` | `#111214` |
 | `--land-on-dark` | `#f2f4f7` | `#eef0f3` |
-| `--land-on-dark-2` | `#b4b9c1` | `#a8aeb6` |
 | `--land-accent` | `#007a92` | `#00cff7` |
 | `--land-accent-soft` | `#e0f4fa` | `#0d2a33` |
+| `--land-art` | `#bfc4cb` | `#50555d` |
 | `--land-blueprint` | `#1c3d6b` | `#132b4b` |
+
+#### Pattern bands
+
+The bands of geometric tiles on the home page and above the footer (`src/components/PatternBand`) take one of four palettes of four colors each. `neutral`, the footer's, is four grays with transparency, shown at 45% (40% in dark mode). The other three are pale tints of the palette's hues, set in OKLCH at a lightness of 0.92 to 0.965 in light mode and 0.26 to 0.335 in dark mode with little chroma, so they sit only 1.1 to 1.5:1 from the page. They are decoration and carry no meaning, so they have no contrast minimum.
+
+| Palette | Hues | Light | Dark |
+|---|---|---|---|
+| `glacier` | Ice cyan, azure, teal, pale ice cyan | `#d1f0f9` `#dff1ff` `#c8eee8` `#e5f7fd` | `#16353e` `#1b2c3a` `#173e3a` `#16272c` |
+| `meadow` | Green, lemon, teal, pale green | `#daf1dd` `#f7f8c1` `#c8eee8` `#ebf8ec` | `#213625` `#1c3329` `#173e3a` `#1b281e` |
+| `dusk` | Purple, azure, red, pale purple | `#f4e3f9` `#dff1ff` `#fedbd6` `#f9f0fc` | `#392a3e` `#1b2c3a` `#4b2d2a` `#29202c` |
+| `neutral` | Mid gray, pale gray, slate, stone | `rgb(128 128 128 / 28%)` `rgb(128 128 128 / 14%)` `rgb(112 122 136 / 24%)` `rgb(138 129 118 / 22%)` | The same |
+
+In dark mode a lemon that dark turns olive, so `meadow` uses a green leaning to teal in its place.
 
 ### Contrast rules
 
@@ -160,6 +172,7 @@ A few rules of use go with the numbers:
 - `docusaurus.config.ts`: the announcement bar (lemon `#fef925` with `#1c1e21` text).
 - `static/img/cpabear-logo-213.svg`, `cpabear-logo-213-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
+- `src/components/PatternBand/styles.module.css`: the pattern band palettes.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
 ## Logo and wordmark
