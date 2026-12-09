@@ -1,15 +1,17 @@
 import React from "react";
 import clsx from "clsx";
-import { Sparkles } from "lucide-react";
 import { ASK_AI_NAME, toggleAskAI, useAskAI } from "./store";
+import PanelIcon from "./PanelIcon";
 import styles from "./buttons.module.css";
 
 /**
  * Navbar item registered as `custom-askAi` in
- * src/theme/NavbarItem/ComponentTypes.tsx: on phones, a round button before
- * the reader settings that opens and closes the Ask AI panel. Desktop
- * hides it (buttons.module.css) and uses the launcher at the bottom right
- * instead. Like the settings button, it is left out of the mobile drawer.
+ * src/theme/NavbarItem/ComponentTypes.tsx: a round button at the right end of
+ * the navbar, after search, that opens and closes the Ask AI panel. On
+ * desktop it steps out while the panel is open, since the panel's own header
+ * then has the same button, and the corner toggle (Toggle.tsx) stands in for
+ * it while the navbar is scrolled away. Like the settings button, it is left
+ * out of the mobile drawer.
  */
 export default function AskAINavbarItem({
   mobile = false,
@@ -27,9 +29,10 @@ export default function AskAINavbarItem({
         title={ASK_AI_NAME}
         aria-expanded={open}
         aria-controls="ask-ai-panel"
+        data-ask-ai-toggle="navbar"
         onClick={toggleAskAI}
       >
-        <Sparkles size={20} strokeWidth={1.8} aria-hidden="true" />
+        <PanelIcon />
       </button>
     </div>
   );

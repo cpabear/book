@@ -6,6 +6,7 @@ import React, {
   useSyncExternalStore,
   type KeyboardEvent,
   type ReactNode,
+  type Ref,
 } from "react";
 import clsx from "clsx";
 import { useLocation } from "@docusaurus/router";
@@ -24,8 +25,10 @@ import {
   ThumbsUp,
   X,
 } from "lucide-react";
-import ReadingBear from "@site/brand/bears/bear-197-reading.svg";
+import WavingBear from "@site/brand/bears/bear-244-waving.svg";
 import Answer from "./Answer";
+import PanelIcon from "./PanelIcon";
+import { focusToggle } from "./Toggle";
 import {
   FIRST_PRESETS,
   presetById,
@@ -130,10 +133,7 @@ function Aside({ open }: { open: boolean }): React.JSX.Element {
 
   const onKeyDown = (event: KeyboardEvent) => {
     if (event.key !== "Escape" || event.defaultPrevented) return;
-    closeAskAI();
-    document
-      .querySelector<HTMLElement>('[aria-controls="ask-ai-panel"]')
-      ?.focus();
+    closeFromPanel();
   };
 
   return (
@@ -147,6 +147,15 @@ function Aside({ open }: { open: boolean }): React.JSX.Element {
       <Chat phone={false} />
     </aside>
   );
+}
+
+/** Closes the desktop panel from inside it and hands keyboard focus to the
+ *  toggle that shows again outside it, once the panel is gone. */
+function closeFromPanel(): void {
+  const focused = document.activeElement;
+  const inPanel = Boolean(focused?.closest("#ask-ai-panel"));
+  closeAskAI();
+  if (inPanel) requestAnimationFrame(focusToggle);
 }
 
 /* Phones */
@@ -180,6 +189,7 @@ function IconButton({
   disabled,
   pressed,
   className,
+  buttonRef,
   children,
 }: {
   label: string;
@@ -187,10 +197,12 @@ function IconButton({
   disabled?: boolean;
   pressed?: boolean;
   className?: string;
+  buttonRef?: Ref<HTMLButtonElement>;
   children: ReactNode;
 }): React.JSX.Element {
   return (
     <button
+      ref={buttonRef}
       type="button"
       className={clsx(styles.iconButton, className)}
       aria-label={label}
@@ -209,6 +221,19 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
   const Title = phone ? Drawer.Title : "h2";
   const empty = s.messages.length === 0 && !s.question && s.quotes.length === 0;
   const signedIn = Boolean(s.status?.available && s.status.user);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
+  // On desktop the toggle that opened the panel, in the navbar or the
+  // corner, steps out while it is open, so focus moves into the panel: to the
+  // message box when there is one (Composer, a child, does that first), or
+  // else to the panel's own toggle.
+  useEffect(() => {
+    if (phone || !s.open) return;
+    const active = document.activeElement;
+    if (!active || active === document.body || active.matches("[data-ask-ai-toggle]")) {
+      toggleRef.current?.focus();
+    }
+  }, [phone, s.open, s.focusRequest]);
 
   return (
     <div className={styles.chat}>
@@ -219,20 +244,33 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
         </Title>
         <div className={styles.headerActions}>
           {signedIn ? (
-            <IconButton label="New chat" onClick={newChat} disabled={empty}>
+            <IconButton
+              label="New chat"
+              onClick={newChat}
+              disabled={empty}
+              className={styles.newChat}
+            >
               <SquarePen aria-hidden="true" />
             </IconButton>
           ) : null}
+          {/* The panel toggle, in place of a close button: the same button
+              that opens the panel from the navbar. */}
           {phone ? (
             <Drawer.Close
-              className={styles.iconButton}
+              className={clsx(styles.iconButton, styles.toggle)}
               aria-label={`Close ${ASK_AI_NAME}`}
+              title={`Close ${ASK_AI_NAME}`}
             >
-              <X aria-hidden="true" />
+              <PanelIcon />
             </Drawer.Close>
           ) : (
-            <IconButton label={`Close ${ASK_AI_NAME}`} onClick={closeAskAI}>
-              <X aria-hidden="true" />
+            <IconButton
+              label={`Close ${ASK_AI_NAME}`}
+              onClick={closeFromPanel}
+              className={styles.toggle}
+              buttonRef={toggleRef}
+            >
+              <PanelIcon />
             </IconButton>
           )}
         </div>
@@ -486,7 +524,7 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
             </p>
             <Suggestions items={presets.map(asPreset)} disabled={state.busy} />
             <div className={styles.introArt} aria-hidden="true">
-              <ReadingBear />
+              <WavingBear />
             </div>
           </div>
         ) : (

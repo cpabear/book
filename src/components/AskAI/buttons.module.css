@@ -1,12 +1,13 @@
-/* The ways into Ask AI: the launcher at the bottom right of the page on
-   desktop, the navbar button on phones, and the "Ask AI" button on
-   practice questions. */
+/* The ways into Ask AI: the panel toggle at the right end of the navbar
+   (and in the top right corner while the navbar is scrolled away), the
+   launcher at the bottom right of the page on desktop, and the "Ask AI"
+   button on practice questions. */
 
 /* The launcher: a pill fixed at the bottom right of every page, lined up
    with Docusaurus's back-to-top button above it. It is set in the text color
    with the page color for its label, so it reads in both modes without a
    border, and a soft shadow lifts it off the text it floats over. Phones
-   use the navbar button instead. */
+   have only the navbar toggle. */
 .launcher {
   position: fixed;
   right: 1.3rem;
@@ -63,19 +64,28 @@
   }
 }
 
-/* Phones: a 2rem round icon button in the navbar, like reader settings and
-   search, as far before the settings button as search is after it. Desktop
-   hides it. */
+/* The panel toggle: a 2rem round icon button at the right end of the
+   navbar, after search, like the reader settings and search buttons, and as
+   far from search as search is from the settings button. On desktop it steps
+   out while the panel is open, since the panel's header then has the same
+   button, but keeps its place, so search does not slide under the pointer
+   that just opened the panel. */
 .navWrapper {
   display: flex;
   flex: none;
   align-items: center;
-  padding: 0 0.75rem 0 0;
+  padding: 0 0 0 0.5rem;
+}
+
+@media (max-width: 996px) {
+  .navWrapper {
+    padding-left: 0.75rem;
+  }
 }
 
 @media (min-width: 997px) {
-  .navWrapper {
-    display: none;
+  :global(html[data-ask-ai-panel="open"]) .navWrapper {
+    visibility: hidden;
   }
 }
 
@@ -100,8 +110,49 @@
   outline-offset: 2px;
 }
 
+/* Desktop, while the navbar is scrolled away and the panel is closed: the
+   same button, fixed in the top right corner of the window where the
+   navbar's was, so it seems to stay put as the navbar slides away. It sits
+   on the page background with a hairline and a soft shadow, so it reads over
+   whatever scrolls under it, and fades in and out with the navbar. Phones
+   leave it out: there it would sit over the chapter text. */
+.cornerToggle {
+  position: fixed;
+  top: calc((var(--ifm-navbar-height) - 2rem - 1px) / 2);
+  right: var(--ifm-navbar-padding-horizontal);
+  z-index: calc(var(--ifm-z-index-fixed) - 1);
+  background: var(--cpab-page-background);
+  box-shadow:
+    0 0 0 1px var(--cpab-navbar-border),
+    0 2px 8px rgb(0 0 0 / 8%);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--ifm-transition-fast),
+    visibility var(--ifm-transition-fast),
+    background-color var(--ifm-transition-fast);
+}
+
+[data-theme="dark"] .cornerToggle {
+  box-shadow:
+    0 0 0 1px var(--cpab-navbar-border),
+    0 2px 10px rgb(0 0 0 / 40%);
+}
+
+:global(html):has(:global(.navbar)[class*="navbarHidden"]) .cornerToggle {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 996px) {
+  .cornerToggle {
+    display: none;
+  }
+}
+
 @media print {
-  .launcher {
+  .launcher,
+  .cornerToggle {
     display: none;
   }
 }

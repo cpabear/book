@@ -1,9 +1,10 @@
-/* Search button in the navbar: a round 2rem icon button, like the "Aa",
-   color mode, and GitHub buttons beside it, in the navbar link color with
-   the same soft gray on hover. The keyboard shortcut is shown in the search
-   window instead. */
+/* Search button in the navbar: a round 2rem icon button, like the reader
+   settings button before it and the Ask AI toggle after it, in the navbar
+   link color with the same soft gray on hover. The toggle sets the space on
+   its right. The keyboard shortcut is shown in the search window instead. */
 :global(.navbar__items--right) > :global([class*="navbarSearchContainer"]) {
   padding-left: 0.25rem;
+  padding-right: 0;
 }
 
 .searchButton {

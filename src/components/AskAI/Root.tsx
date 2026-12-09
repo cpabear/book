@@ -3,6 +3,7 @@ import { useLocation } from "@docusaurus/router";
 import { useActiveDocContext } from "@docusaurus/plugin-content-docs/client";
 import { ASK_AI_FLAG, isFlagOn } from "@site/src/components/ReaderSettings";
 import Launcher from "./Launcher";
+import CornerToggle from "./Toggle";
 import { closeAskAI, resumeAfterSignIn, useAskAI } from "./store";
 
 // Mounted once, from src/theme/Root.tsx. The panel's code (Markdown, math,
@@ -61,7 +62,12 @@ export default function AskAIRoot(): React.JSX.Element | null {
   if (!mounted || isAuthPage(pathname)) return null;
   return (
     <>
-      {open ? null : <Launcher />}
+      {open ? null : (
+        <>
+          <CornerToggle />
+          <Launcher />
+        </>
+      )}
       {loaded ? (
         <Suspense fallback={null}>
           <Panel />

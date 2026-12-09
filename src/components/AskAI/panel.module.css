@@ -31,7 +31,8 @@
   display: none;
 }
 
-/* Header: the name on the left, New chat and Close on the right. */
+/* Header: the name on the left, New chat and the panel toggle (which
+   closes it) on the right. */
 .header {
   display: flex;
   flex: none;
@@ -85,6 +86,18 @@
 .iconButton svg {
   width: 1.1rem;
   height: 1.1rem;
+}
+
+/* New chat's pen sits a little smaller than the toggle beside it, whose
+   icon is the navbar toggle's size. */
+.header .newChat svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.header .toggle svg {
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 .iconButton:hover:not(:disabled) {
@@ -183,7 +196,7 @@
 }
 
 /* Before the first question: the lead, any suggested questions, and a bear
-   reading a book (brand/bears) in a light gray, centered in the space left
+   waving hello (brand/bears) in a light gray, centered in the space left
    below them. */
 .intro {
   display: flex;

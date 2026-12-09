@@ -11,6 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Ask AI in the top bar.** A new button at the right end of the top bar opens and closes Ask AI, on a computer and on a phone. On a computer it stays in the top right corner when the top bar scrolls away, and once Ask AI is open the same button at the top of its panel closes it. The empty chat now shows a bear waving hello.
 - **A new logo.** The bear in the top bar, on the sign-in pages, and in your browser tab now rides a broomstick, in a witch's hat.
 - **A lighter footer.** The footer now sits on the page instead of a dark band, under a strip of geometric pattern in quiet grays that changes from page to page, with the logo and links in two short columns. This page, once called What's new, is now the changelog.
 - **A license.** The book's content is free to share and adapt for noncommercial use under CC BY-NC 4.0, and the site's code is open source under the MIT License. The [License](/license) page explains what each covers.
