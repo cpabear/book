@@ -9,10 +9,10 @@ import styles from "./styles.module.css";
 // collage. They are drawn again on every page change (the footer stays
 // mounted as the reader moves between chapters) and every so often while
 // the band is in view.
-// Its colors and spacing are in styles.module.css, which also sets its
-// height: ROWS tiles of CELL pixels.
+// Its colors and spacing are in styles.module.css. Its height, ROWS tiles of
+// CELL pixels, goes to the stylesheet as --mixtape-rows and --mixtape-cell.
 
-const CELL = 64;
+const CELL = 96;
 const ROWS = 3;
 const REDRAW_MS = 18000;
 
@@ -104,7 +104,17 @@ export default function MixtapeBand(): React.JSX.Element {
   }, []);
 
   return (
-    <div ref={ref} className={styles.band} aria-hidden="true">
+    <div
+      ref={ref}
+      className={styles.band}
+      style={
+        {
+          "--mixtape-cell": `${CELL}px`,
+          "--mixtape-rows": ROWS,
+        } as React.CSSProperties
+      }
+      aria-hidden="true"
+    >
       <div className={styles.tiles}>
         {tiles.map((tile, index) => (
           <span

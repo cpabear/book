@@ -17,13 +17,14 @@
    and below it. Each tile is one shape, cut by its clip-path
    (MixtapeBand.tsx), in one of four quiet neutrals that read on both
    backgrounds: a mid gray (drawn twice as often as the others), a paler
-   gray, a slate with a hint of blue, and a stone with a hint of warmth. */
+   gray, a slate with a hint of blue, and a stone with a hint of warmth.
+   MixtapeBand.tsx sets the tile size and the number of rows. */
 .band {
   --mixtape-1: rgb(128 128 128 / 28%);
   --mixtape-2: rgb(128 128 128 / 14%);
   --mixtape-3: rgb(112 122 136 / 24%);
   --mixtape-4: rgb(138 129 118 / 22%);
-  height: calc(3 * 64px);
+  height: calc(var(--mixtape-rows) * var(--mixtape-cell));
   margin-inline: calc(-1 * var(--ifm-footer-padding-horizontal));
   margin-bottom: 3rem;
   overflow: hidden;
@@ -39,8 +40,8 @@
 .tiles {
   display: grid;
   grid-auto-flow: column;
-  grid-template-rows: repeat(3, 64px);
-  grid-auto-columns: 64px;
+  grid-template-rows: repeat(var(--mixtape-rows), var(--mixtape-cell));
+  grid-auto-columns: var(--mixtape-cell);
 }
 
 .tile {
