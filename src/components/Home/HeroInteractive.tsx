@@ -21,17 +21,10 @@ const TABS: { id: TabId; label: string; icon: LucideIcon }[] = [
   { id: "problem", label: "Problems", icon: PencilLine },
 ];
 
-/** A section's bear, in the text color, for the picker. */
-function SectionBear({ id, size = 20 }: { id: SectionId; size?: number }) {
-  const Art = sectionById(id).bear;
-  return (
-    <Art
-      className={styles.pickerBear}
-      style={{ width: size, height: size }}
-      title=""
-      aria-hidden="true"
-    />
-  );
+/** A section's code (FAR, AUD, ...), in a column of its own, so the full
+ *  names after it line up. */
+function SectionCode({ id }: { id: SectionId }) {
+  return <span className={styles.pickerCode}>{sectionById(id).code}</span>;
 }
 
 /** The trigger's moving light, in the link color, as on Dataslope's pickers. */
@@ -40,8 +33,9 @@ export function SelectBeam() {
   return <BorderBeam size={40} duration={6} colorFrom={palette.link} colorTo={palette.right} />;
 }
 
-/** A compact Base UI Select for the exam section, each named in full. The
- *  label is for screen readers; the bears and names say what it picks. */
+/** A compact Base UI Select for the exam section, each shown by its code
+ *  and its full name. The label is for screen readers; the codes and names
+ *  say what it picks. */
 export function SectionPicker({
   value,
   onValueChange,
@@ -63,7 +57,7 @@ export function SectionPicker({
         }}
       >
         <Select.Trigger aria-label={label} className={styles.selectTrigger}>
-          <SectionBear id={active.id} />
+          <SectionCode id={active.id} />
           <Select.Value className={styles.selectValue}>
             {active.name}
           </Select.Value>
@@ -83,7 +77,7 @@ export function SectionPicker({
                 const section = sectionById(id);
                 return (
                   <Select.Item key={id} value={id} className={styles.selectItem}>
-                    <SectionBear id={id} />
+                    <SectionCode id={id} />
                     <Select.ItemText>{section.name}</Select.ItemText>
                   </Select.Item>
                 );

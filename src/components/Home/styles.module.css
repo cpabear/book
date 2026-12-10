@@ -27,12 +27,6 @@
   border: 0;
 }
 
-/* The bears from brand/bears are one shape, filled in the book's text
-   color; here they take the color of the element that draws them. */
-.pickerBear path {
-  fill: currentColor;
-}
-
 /* CSS animations stop while their part of the page is off screen
    (AnimationPauseGate in shared.tsx). */
 .page [data-anims="paused"],
@@ -153,11 +147,13 @@
   color: var(--land-art);
 }
 
+/* Half the gap on each side, so where one copy of the row meets the next,
+   "Gift tax" and "Learn" sit the same 1.5rem apart as everything else. */
 .roster {
   display: inline-flex;
   align-items: center;
   gap: 1.5rem;
-  margin-inline: 1.5rem;
+  margin-inline: 0.75rem;
 }
 
 .rosterItem {
@@ -176,10 +172,11 @@
   -webkit-user-drag: none;
 }
 
+/* No margin of its own: the last bear's margin is the space before the
+   next copy's "Free", as between every other bear and word. */
 .tagline {
   display: inline-flex;
   align-items: center;
-  margin-inline: 2rem;
 }
 
 .taglineBear {
@@ -328,9 +325,13 @@
 }
 
 /* The bears stay in the text color, also beside the picked section. */
-.pickerBear {
+/* The section's code before its name, at 600 in the name's color, in a
+   column wide enough for the widest code, so the names line up in the
+   popup. */
+.pickerCode {
   flex-shrink: 0;
-  color: var(--land-ink);
+  min-width: 2.25rem;
+  font-weight: 600;
 }
 
 .selectTrigger {
