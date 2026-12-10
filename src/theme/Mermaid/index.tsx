@@ -25,13 +25,26 @@ const ZOOM_STEP = 1.25;
 // one at a time instead.
 let renderQueue: Promise<unknown> = Promise.resolve();
 
+// Flowcharts fade their node tooltips in and out with d3's
+// selection.transition(), which d3-transition adds to d3-selection when it
+// loads. Mermaid imports only select() from d3, which is marked free of side
+// effects, so the bundler leaves d3-transition out, and leaving any node
+// then threw "transition is not a function". Loading it here, beside Mermaid,
+// adds the method back to the one copy of d3-selection they share.
+let transitions: Promise<unknown> | null = null;
+
+function loadTransitions(): Promise<unknown> {
+  transitions ??= import("d3-transition");
+  return transitions;
+}
+
 function renderSerially(
   id: string,
   text: string,
   config: MermaidConfig,
 ): Promise<RenderResult> {
   const run = renderQueue.then(async () => {
-    const mermaid = await loadMermaid();
+    const [mermaid] = await Promise.all([loadMermaid(), loadTransitions()]);
     // Mermaid measures label text to size each node, so load the label font
     // (the body serif) first; otherwise it measures a fallback font.
     await document.fonts?.load('16px "Source Serif 4"').catch(() => undefined);
