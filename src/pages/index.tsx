@@ -51,13 +51,11 @@ function Hero() {
         <BlurFade delay={0.12}>
           <p className={styles.heroLine}>
             <AnimatedShinyText className={styles.heroShiny}>
-              A textbook and practice environment for the CPA exam, following
-              the 2027 blueprints. Read the chapters, then practice with
-              exam-style questions and, soon, task-based simulations, all free
-              and{" "}
+              A free textbook and practice environment for the USCPA exam,
+              following the 2027 blueprints.{" "}
               <span className={styles.nowrap}>
                 <Highlighter action="underline" color={palette.right} isView>
-                  <span className={styles.heroHighlight}>without creating an account</span>
+                  <span className={styles.heroHighlight}>No account needed</span>
                 </Highlighter>
                 .
               </span>
