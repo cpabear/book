@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { useLocation } from "@docusaurus/router";
 import { currentView, getAskState, useAskAI } from "./store";
 import { spot, type Region, type Spot } from "./spotlight";
+import type { Outline } from "./reading";
 import styles from "./spotlight.module.css";
 
 // The spotlight: while the panel is open on desktop, the parts of the chapter
@@ -12,6 +13,44 @@ import styles from "./spotlight.module.css";
 // have neither, since the panel covers the chapter there.
 
 const DESKTOP = "(min-width: 997px)";
+
+/* Chapter outlines, which the build writes beside the book's text for the
+   Worker (plugins/ask-ai-context.ts), so the spotlight knows which sections
+   fit in what Ask AI sends. Each file is read once a visit. Where they are
+   missing, as on the dev server without the Worker, spot() works from the
+   page instead. */
+
+const CONTEXT_DIR = "/ask-ai-context";
+let paths: Promise<Record<string, string> | null> | null = null;
+const outlines = new Map<string, Promise<Outline | null>>();
+
+async function readJson<T>(url: string): Promise<T | null> {
+  try {
+    const response = await fetch(url);
+    return response.ok ? ((await response.json()) as T) : null;
+  } catch {
+    return null;
+  }
+}
+
+/** The outline of the chapter at a URL path, as the Worker finds it
+ *  (pageAtPath in worker/context.ts). */
+async function loadOutline(pathname: string): Promise<Outline | null> {
+  paths ??= readJson<Record<string, string>>(`${CONTEXT_DIR}/paths.json`);
+  let path = pathname;
+  try {
+    path = decodeURI(pathname);
+  } catch {
+    // Keep the path as it is.
+  }
+  if (path.length > 1) path = path.replace(/\/+$/, "");
+  const uid = (await paths)?.[path];
+  if (!uid) return null;
+  if (!outlines.has(uid)) {
+    outlines.set(uid, readJson<Outline>(`${CONTEXT_DIR}/outlines/${uid}.json`));
+  }
+  return outlines.get(uid)!;
+}
 
 type Edge = { left: number; top: number; bottom: number };
 
@@ -58,6 +97,9 @@ export default function Spotlight(): React.JSX.Element | null {
   const [desktop, setDesktop] = useState(false);
   const [edge, setEdge] = useState<Edge | null>(null);
   const [current, setCurrent] = useState<Spot | null>(null);
+  const [outline, setOutline] = useState<{ path: string; outline: Outline | null } | null>(
+    null,
+  );
 
   useEffect(() => {
     const query = window.matchMedia(DESKTOP);
@@ -68,6 +110,18 @@ export default function Spotlight(): React.JSX.Element | null {
   }, []);
 
   const active = open && desktop;
+
+  useEffect(() => {
+    if (!active) return;
+    let live = true;
+    loadOutline(pathname).then((found) => {
+      if (live) setOutline({ path: pathname, outline: found });
+    });
+    return () => {
+      live = false;
+    };
+  }, [active, pathname]);
+  const chapterOutline = outline?.path === pathname ? outline.outline : null;
 
   // Where everything is, on every scroll and resize, and twice a second for
   // changes in place (an answer opening, a question picked).
@@ -82,7 +136,7 @@ export default function Spotlight(): React.JSX.Element | null {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         setEdge(panelEdge());
-        setCurrent(spot(currentView(), getAskState().question?.id ?? null));
+        setCurrent(spot(currentView(), getAskState().question?.id ?? null, chapterOutline));
       });
     };
     update();
@@ -97,7 +151,7 @@ export default function Spotlight(): React.JSX.Element | null {
       window.removeEventListener("resize", update);
       window.removeEventListener("ask-ai-view", update);
     };
-  }, [active, pathname, question?.id]);
+  }, [active, pathname, question?.id, chapterOutline]);
 
   useMarks(current);
 

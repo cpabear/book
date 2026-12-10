@@ -5,6 +5,14 @@ import {
   type AskAiQuestion,
   type AskAiSection,
 } from "../src/components/AskAI/protocol";
+import {
+  outlineOf,
+  sectionSpan,
+  isQuestionSetTitle,
+  SECTION_CHARS,
+  SECTION_CUT,
+  type Outline,
+} from "../src/components/AskAI/reading";
 import type { Env } from "./env";
 
 // The book's text for a question, read from the files the build writes under
@@ -81,31 +89,16 @@ export async function loadQuestion(
 
 /* Sections */
 
-/** About 10,000 tokens: a long section is sent from the reader's own
- *  subsection instead of its whole `##` section. */
-const SECTION_CHARS = 40_000;
+/** A chapter's outline, worked out once per chapter file. */
+const outlines = new WeakMap<AskAiPage, Outline>();
 
-/** A section with its subsections, in page order. */
-function subtree(page: AskAiPage, index: number): AskAiSection[] {
-  const { level } = page.sections[index];
-  const result = [page.sections[index]];
-  for (let i = index + 1; i < page.sections.length; i++) {
-    if (page.sections[i].level <= level) break;
-    result.push(page.sections[i]);
+export function pageOutline(page: AskAiPage): Outline {
+  let outline = outlines.get(page);
+  if (!outline) {
+    outline = outlineOf(page);
+    outlines.set(page, outline);
   }
-  return result;
-}
-
-/** The IDs of a section and every heading above it. */
-export function ancestry(page: AskAiPage, id: string): string[] {
-  const byId = new Map(page.sections.map((section) => [section.id, section]));
-  const ids: string[] = [];
-  let current = byId.get(id);
-  while (current) {
-    ids.push(current.id);
-    current = current.parent ? byId.get(current.parent) : undefined;
-  }
-  return ids;
+  return outline;
 }
 
 export type SectionText = {
@@ -118,41 +111,31 @@ export type SectionText = {
 
 /**
  * The text to send for a reader reading under heading `id`: its whole `##`
- * section when that is not too long, so the model sees the section the
- * subsection belongs to; otherwise the reader's own subsection, cut short if
- * even that is too long.
+ * section when that is not too long, otherwise the reader's own subsection,
+ * cut short if even that is too long (sectionSpan in
+ * src/components/AskAI/reading.ts, which the spotlight shares).
  */
 export function sectionText(page: AskAiPage, id: string): SectionText | null {
-  const index = page.sections.findIndex((section) => section.id === id);
-  if (index === -1) return null;
-  const top = ancestry(page, id).at(-1)!;
-  const candidates = [top, id];
-  for (const candidate of candidates) {
-    const at = page.sections.findIndex((section) => section.id === candidate);
-    const parts = subtree(page, at);
-    const text = parts.map((part) => part.text).join("\n\n");
-    if (text.length <= SECTION_CHARS || candidate === id) {
-      const section = page.sections[at];
-      return {
-        id: section.id,
-        title: section.title,
-        hash: section.hash,
-        text:
-          text.length > SECTION_CHARS
-            ? `${text.slice(0, SECTION_CHARS)}\n\n[The section goes on.]`
-            : text,
-      };
-    }
-  }
-  return null;
+  const span = sectionSpan(pageOutline(page).sections, id);
+  if (!span) return null;
+  const section = page.sections[span.index];
+  const text = page.sections
+    .slice(span.index, span.end)
+    .map((part) => part.text)
+    .join("\n\n");
+  return {
+    id: section.id,
+    title: section.title,
+    hash: section.hash,
+    text:
+      text.length > SECTION_CHARS ? `${text.slice(0, SECTION_CHARS)}${SECTION_CUT}` : text,
+  };
 }
 
 /** Practice sets, whose text is only question markers, the problems, and
  *  their answers. A question in one is sent without its section. */
 export function isQuestionSet(section: AskAiSection | undefined): boolean {
-  return Boolean(
-    section && /^(Review|Practice) (Questions|Problems)\b/.test(section.title),
-  );
+  return Boolean(section && isQuestionSetTitle(section.title));
 }
 
 /* What the model reads */

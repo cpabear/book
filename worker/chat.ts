@@ -12,9 +12,13 @@ import {
   type ViewQuestion,
 } from "../src/components/AskAI/protocol";
 import { presetById, type Preset } from "../src/components/AskAI/presets";
-import { configuredProviders, currentUser } from "./auth";
 import {
   ancestry,
+  SCREEN_QUESTIONS,
+  screenSections,
+} from "../src/components/AskAI/reading";
+import { configuredProviders, currentUser } from "./auth";
+import {
   bookVersion,
   chapterBlock,
   highlightBlock,
@@ -23,6 +27,7 @@ import {
   loadPage,
   loadQuestion,
   pageAtPath,
+  pageOutline,
   questionBlock,
   readerAnswerBlock,
   sectionBlock,
@@ -261,15 +266,6 @@ function replay(rows: MessageRow[]): {
 
 /* This question */
 
-/** Practice questions on the screen whose full text goes with a message,
- *  besides the one the chat is about. */
-const SCREEN_QUESTIONS = 2;
-/** Book text, in characters, for sections on the screen beyond the one
- *  the reader is reading. */
-const SCREEN_SECTION_CHARS = 24_000;
-/** Less of the screen than this, a section beyond the one the reader is
- *  reading is only named. */
-const SCREEN_SECTION_SHARE = 0.25;
 
 /** The reader's answer to a question, as a short key, to tell whether it
  *  changed since the model last heard it. */
@@ -410,17 +406,17 @@ async function buildTurn(
     sent.push(ref);
     hashes[ref] = hash;
   };
-  /** Adds a section's text; returns how many characters it added. */
-  const addSection = (page: AskAiPage, id: string, budget = Infinity): number => {
+  /** Adds a section's text, unless it, or a heading above it, went
+   *  earlier. */
+  const addSection = (page: AskAiPage, id: string): void => {
     const section = sectionText(page, id);
-    if (!section) return 0;
-    // Already covered if this section, or a heading above it, went earlier.
-    const covered = ancestry(page, section.id).some((above) =>
+    if (!section) return;
+    const covered = ancestry(pageOutline(page).sections, section.id).some((above) =>
       isSent(`section:${page.uid}#${above}`),
     );
-    if (covered || section.text.length > budget) return 0;
-    add(`section:${page.uid}#${section.id}`, section.hash, sectionBlock(page, section));
-    return section.text.length;
+    if (!covered) {
+      add(`section:${page.uid}#${section.id}`, section.hash, sectionBlock(page, section));
+    }
   };
 
   const uid = request.path ? await pageAtPath(env, request.path) : null;
@@ -498,20 +494,18 @@ async function buildTurn(
     else if ((atOpening || (!reading && !question)) && page.intro) {
       add(`intro:${page.uid}`, page.hash, introBlock(page));
     }
-    // Other sections that fill much of the screen, within a budget.
-    let budget = SCREEN_SECTION_CHARS;
-    for (const section of view?.sections ?? []) {
-      if (section.share < SCREEN_SECTION_SHARE || section.id === reading?.id) continue;
-      if (section.id === null) {
-        if (page.intro && page.intro.length <= budget && !isSent(`intro:${page.uid}`)) {
-          add(`intro:${page.uid}`, page.hash, introBlock(page));
-          budget -= page.intro.length;
-        }
-        continue;
-      }
-      const found = page.sections.find((s) => s.id === section.id);
-      if (!found || isQuestionSet(found)) continue;
-      budget -= addSection(page, found.id, budget);
+    // Other sections that fill much of the screen, within a budget
+    // (screenSections in src/components/AskAI/reading.ts, which the
+    // spotlight shares).
+    const others = screenSections(
+      pageOutline(page),
+      view?.sections ?? [],
+      reading?.id,
+      (id) => isSent(id === null ? `intro:${page.uid}` : `section:${page.uid}#${id}`),
+    );
+    for (const id of others) {
+      if (id === null) add(`intro:${page.uid}`, page.hash, introBlock(page));
+      else addSection(page, id);
     }
   }
 
