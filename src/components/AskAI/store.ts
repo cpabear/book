@@ -595,18 +595,16 @@ function pause(ms: number, signal: AbortSignal): Promise<void> {
 }
 
 // A saved answer comes in the way a live one does, a few words at a time,
-// only quicker: after a short pause, at about 1,800 characters a second,
-// taking at least 0.8 seconds, so a short one still reads as written, and
-// never more than a few. Readers who prefer reduced motion get it whole
-// after the pause.
-const SAVED_PAUSE_MS = 400;
+// only quicker: it starts at once and runs at about 1,800 characters a
+// second, taking at least 0.8 seconds, so a short one still reads as
+// written, and never more than a few. Readers who prefer reduced motion get
+// it whole.
 const SAVED_CHARS_PER_SECOND = 1800;
 const SAVED_MIN_MS = 800;
 const SAVED_MAX_MS = 2600;
 const SAVED_TICK_MS = 40;
 
 async function playSaved(key: string, answer: SavedAnswer, signal: AbortSignal): Promise<void> {
-  await pause(SAVED_PAUSE_MS, signal);
   const text = answer.text;
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!still) {
