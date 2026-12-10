@@ -82,7 +82,7 @@ The mechanics stay in place, because the build checks them: every page needs a `
 - **Hosting:** Cloudflare Workers static assets, deployed with Wrangler (`wrangler.jsonc`)
 - **Package manager:** npm (use `npm ci` for installs, not `yarn`)
 - **Math rendering:** KaTeX via `remark-math` + `rehype-katex`
-- **Diagrams:** Mermaid via `@docusaurus/theme-mermaid`, pinned to Mermaid 11 with an npm `overrides` entry in `package.json` (Mermaid 12 left diagrams blank after switching color modes). `d3-transition` is a direct dependency because `src/theme/Mermaid` loads it beside Mermaid: without it the bundle leaves it out, and pointing at a flowchart's node throws
+- **Diagrams:** Mermaid via `@docusaurus/theme-mermaid`, pinned to Mermaid 11 with an npm `overrides` entry in `package.json` (Mermaid 12 left diagrams blank after switching color modes). `d3-transition` is a direct dependency, which `src/theme/Mermaid` loads beside Mermaid: the bundle otherwise leaves it out, and moving the pointer off a flowchart's node throws an error
 - **Icons:** `lucide-react`
 - **UI primitives:** [Base UI](https://base-ui.com/) (`@base-ui/react`), unstyled, for the bottom sheets on phones (`Drawer`): reader settings and Ask AI; the navbar's account menu (`Menu`); and on the home page, the section pickers (`Select`) and the questions at the end (`Accordion`)
 - **Home page effects:** [Magic UI](https://magicui.design/) components, copied into `src/components/magicui` with their Tailwind classes rewritten as plain CSS in one CSS module (the site does not use Tailwind, whose global utilities would reach the chapters); [Motion](https://motion.dev/) (`motion`) for their animations, and `rough-notation` for the Highlighter's hand-drawn underlines
