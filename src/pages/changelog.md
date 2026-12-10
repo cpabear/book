@@ -11,6 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Instant answers to suggested questions.** In the first FAR chapter, Financial Reporting Foundations, Ask AI's suggested questions about a practice question, such as "Explain why each answer choice is right or wrong", now answer at once, and they do not count toward your 10 questions a day. More chapters will follow.
 - **Green links.** Links, and the underlines, lines, and marks that go with them, are now green instead of ice cyan. In light mode, link text is as bright a green as stays easy to read on a white page, and the underlines and other marks are brighter still.
 - **A new top bar.** Two menus in the middle of the top bar, Textbook and Practice, take the place of the six section links. Point at one to see the six exam sections. At the right end are a switch between light and dark mode and a Sign in button, which shows your picture once you are signed in. The reader settings gear and the Ask AI button now appear only in the book's chapters, where they apply. On a phone, the menus, the switch, and Sign in are in the menu that slides in from the left. The bear in the top bar is now drawn in 3D, a little larger, with the name CPA Bear beside it. In a chapter, when the top bar scrolls away, the list of chapters on the left moves up into its place.
 - **Practice pages.** Practice in the top bar opens a page for each exam section that lists its chapters, part by part, with how many practice questions each has and a link straight to its review set.

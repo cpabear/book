@@ -11,7 +11,7 @@ import {
 
 // What Ask AI reads with the next message, as parts of the page, for the
 // spotlight (Spotlight.tsx). It follows what the Worker sends (buildTurn in
-// worker/chat.ts), with the same rules for sections (reading.ts):
+// worker/turn.ts), with the same rules for sections (reading.ts):
 //
 // - the question the chat is about, and the section that teaches it;
 // - up to two practice questions on screen, the focus first;

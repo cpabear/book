@@ -3,39 +3,30 @@
 // is on) start from the message box alone. The panel shows a preset's label
 // and sends only its ID; the chat API (worker/chat.ts) sends the model the
 // prompt kept here. A stable ID per preset lets the API record which preset
-// each message used, and later serve saved answers for the most common ones.
-// Change a prompt's wording freely, but give it a new ID if it starts asking
-// for something else.
+// each message used, and names the answers written ahead of time for it
+// (saved.ts). Change a prompt's wording freely, but give it a new ID if it
+// starts asking for something else.
 
 export type Preset = {
   id: string;
   label: string;
   prompt: string;
-  /** Show only after a wrong answer, only for a question worked with
-   *  numbers, or only for one that is not. */
-  when?: "wrong" | "calculation" | "no-calculation";
+  /** Show only for a question worked with numbers, or only for one that
+   *  is not. */
+  when?: "calculation" | "no-calculation";
 };
 
 /** What decides which presets a question gets. */
 export type PresetFacts = {
-  /** Whether the reader picked a wrong choice. */
-  wrong: boolean;
   /** Whether most of the question's choices are amounts, so a
    *  step-by-step solution helps. */
   calculation: boolean;
 };
 
-// A chat starts with three, in this order; the panel offers the rest after
-// an answer. A question answered wrong starts with "Why is my answer
-// wrong?".
+// Each question gets three, in this order: the first two, then "step by
+// step" or "remember" as its choices are amounts or not. None depends on the
+// reader's pick, so one saved answer serves every reader (saved.ts).
 export const PRESETS: Preset[] = [
-  {
-    id: "mcq-my-answer",
-    label: "Why is my answer wrong?",
-    prompt:
-      "Explain why the choice I picked is wrong: what reasoning leads to it, and what I should do differently next time.",
-    when: "wrong",
-  },
   {
     id: "mcq-explain-choices",
     label: "Explain why each answer choice is right or wrong",
@@ -72,10 +63,21 @@ export function presetsFor(facts: PresetFacts): Preset[] {
   return PRESETS.filter(
     (preset) =>
       !preset.when ||
-      (preset.when === "wrong" && facts.wrong) ||
       (preset.when === "calculation" && facts.calculation) ||
       (preset.when === "no-calculation" && !facts.calculation),
   );
+}
+
+/** A choice that starts with an amount: "$12,000", "($1,200)", "12.5%",
+ *  "1,200 shares". */
+const AMOUNT = /^\s*\(?\s*-?\s*\\?\$?\s*-?\d[\d,]*(?:\.\d+)?/;
+
+/** Whether most of a question's choices are amounts, so a step-by-step
+ *  solution helps. Choices may be the book's Markdown, which escapes
+ *  dollar signs. */
+export function isCalculationChoices(choices: string[]): boolean {
+  const amounts = choices.filter((choice) => AMOUNT.test(choice)).length;
+  return choices.length > 0 && amounts * 2 > choices.length;
 }
 
 export function presetById(id: string | null | undefined): Preset | undefined {

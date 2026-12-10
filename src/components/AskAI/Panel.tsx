@@ -38,7 +38,6 @@ import {
 import { FEEDBACK_REASONS, LIMITS } from "./protocol";
 import {
   ASK_AI_NAME,
-  answerTo,
   ask,
   askPreset,
   currentView,
@@ -377,7 +376,6 @@ function SignIn({ state }: { state: AskState }): React.JSX.Element {
 
 function factsOf(question: QuestionAttachment): PresetFacts {
   return {
-    wrong: answerTo(question.id).correct === false,
     calculation: question.calculation ?? false,
   };
 }
@@ -698,7 +696,7 @@ function AnswerBlock({
         </p>
       ) : null}
       {message.state === "error" ? <p className={styles.error}>{message.error}</p> : null}
-      {message.id && (message.state === "done" || message.state === "stopped") ? (
+      {(message.id || message.saved) && (message.state === "done" || message.state === "stopped") ? (
         <AnswerActions message={message} />
       ) : null}
     </div>

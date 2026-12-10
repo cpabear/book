@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { FoundQuestion } from "./question-ids";
 import type {
@@ -8,7 +8,17 @@ import type {
   AskAiMeta,
 } from "../src/components/AskAI/protocol";
 import { questionShard } from "../src/components/AskAI/protocol";
+import { presetById } from "../src/components/AskAI/presets";
 import { outlineOf } from "../src/components/AskAI/reading";
+import {
+  parseSavedId,
+  SAVED_SOURCE_DIR,
+  savedId,
+  savedKey,
+  type SavedAnswer,
+  type SavedAnswers,
+  type SavedAnswersSource,
+} from "../src/components/AskAI/saved";
 
 // The book's text for Ask AI. The chat API (worker/) never trusts page text
 // from the browser: the browser names the page, section, and question the
@@ -28,6 +38,10 @@ import { outlineOf } from "../src/components/AskAI/reading";
 //   ID, with its text, a hundred IDs to a file. A multiple-choice question is split into its stem,
 //   choices (with the answer marked and each choice's explanation), and
 //   overall explanation. A practice problem comes with its answer.
+// - ask-ai-context/answers/<question-id>.json: a question's saved answers to
+//   the suggested questions (src/components/AskAI/saved.ts), from
+//   ask-ai-answers/ in the repository, if they were written for the
+//   question as it is now (writeSavedAnswers). The panel fetches them.
 //
 // The text stays in the book's Markdown, which the model reads well, with the
 // heading ID comments and imports taken out, each MDX partial written in
@@ -287,4 +301,122 @@ export function writeAskAiContext(outDir: string, context: AskAiContext): void {
       JSON.stringify(shard),
     );
   }
+}
+
+/* Saved answers */
+
+/** What writeSavedAnswers found, for the build's log. */
+export type SavedAnswersReport = {
+  questions: number;
+  answers: number;
+  /** Questions whose text changed since their answers were written. */
+  stale: string[];
+  /** Files for questions no longer in the book. */
+  gone: string[];
+  /** Files that break the format, which fail a production build. */
+  errors: string[];
+};
+
+/** Checks one saved answer to a question; returns a problem, or null. */
+function savedAnswerProblem(answer: SavedAnswer, questionId: string): string | null {
+  const parsed = parseSavedId(answer.id);
+  if (!parsed) return `${answer.id}: not a saved answer ID`;
+  const preset = presetById(answer.preset);
+  if (!preset) return `${answer.id}: no preset "${answer.preset}" in presets.ts`;
+  const expected = savedId(savedKey(questionId, preset.id), parsed.version);
+  if (answer.id !== expected) return `${answer.id}: should be ${expected}`;
+  if (typeof answer.text !== "string" || !answer.text.trim()) {
+    return `${answer.id}: no text`;
+  }
+  if (
+    !Array.isArray(answer.followups) ||
+    answer.followups.some((followup) => typeof followup !== "string")
+  ) {
+    return `${answer.id}: followups should be a list of questions`;
+  }
+  return null;
+}
+
+/**
+ * Serves the saved answers in the repository's ask-ai-answers/ folder
+ * (src/components/AskAI/saved.ts) that were written for their question as
+ * it is now: one file a question, under ask-ai-context/answers/. A question
+ * edited since its answers were written gets none until
+ * `npm run write-ask-ai-answers` writes them again; until then the panel
+ * asks the API, as it does for any question without saved answers.
+ */
+export function writeSavedAnswers(
+  siteDir: string,
+  outDir: string,
+  context: AskAiContext,
+): SavedAnswersReport {
+  const report: SavedAnswersReport = {
+    questions: 0,
+    answers: 0,
+    stale: [],
+    gone: [],
+    errors: [],
+  };
+  const source = path.join(siteDir, SAVED_SOURCE_DIR);
+  if (!existsSync(source)) return report;
+  const dir = path.join(outDir, ASK_AI_DIR, "answers");
+  mkdirSync(dir, { recursive: true });
+
+  for (const exam of readdirSync(source, { withFileTypes: true })) {
+    if (!exam.isDirectory()) continue;
+    for (const name of readdirSync(path.join(source, exam.name))) {
+      if (!name.endsWith(".json")) continue;
+      const relative = `${SAVED_SOURCE_DIR}/${exam.name}/${name}`;
+      const id = name.slice(0, -".json".length);
+      let file: SavedAnswersSource;
+      try {
+        file = JSON.parse(readFileSync(path.join(source, exam.name, name), "utf8"));
+      } catch (error) {
+        report.errors.push(`${relative}: ${(error as Error).message}`);
+        continue;
+      }
+      if (file.question !== id || id.split("-")[1]?.toLowerCase() !== exam.name) {
+        report.errors.push(
+          `${relative}: should hold the answers for ${file.question}, in ${SAVED_SOURCE_DIR}/${file.question?.split("-")[1]?.toLowerCase()}/`,
+        );
+        continue;
+      }
+      if (!Array.isArray(file.answers)) {
+        report.errors.push(`${relative}: no answers`);
+        continue;
+      }
+      const question = context.questions[id];
+      if (!question || question.kind !== "multiple-choice") {
+        report.gone.push(id);
+        continue;
+      }
+      const problems = file.answers
+        .map((answer) => savedAnswerProblem(answer, id))
+        .filter((problem): problem is string => problem !== null);
+      const ids = file.answers.map((answer) => answer.id);
+      if (new Set(ids).size !== ids.length) problems.push("an answer ID is used twice");
+      if (problems.length) {
+        report.errors.push(...problems.map((problem) => `${relative}: ${problem}`));
+        continue;
+      }
+      if (file.hash !== question.hash) {
+        report.stale.push(id);
+        continue;
+      }
+      const served: SavedAnswers = {
+        question: id,
+        answers: file.answers.map(({ id: answerId, preset, text, followups, model }) => ({
+          id: answerId,
+          preset,
+          text,
+          followups,
+          model,
+        })),
+      };
+      writeFileSync(path.join(dir, `${id.toLowerCase()}.json`), JSON.stringify(served));
+      report.questions++;
+      report.answers += served.answers.length;
+    }
+  }
+  return report;
 }
