@@ -174,8 +174,9 @@ const config: Config = {
     // on the book. Left out of production builds.
     bearGallery,
     // During `npm run start`, send /api (Ask AI and sign-in) to the Worker
-    // running under `npx wrangler dev` on port 8787. See "Ask AI" in
-    // AGENTS.md. Builds are unaffected.
+    // running under `npx wrangler dev` on port 8787, and /ask-ai-context
+    // (the book's text for Ask AI, from the last build), which only the
+    // build has. See "Ask AI" in AGENTS.md. Builds are unaffected.
     () => ({
       name: "ask-ai-dev-proxy",
       configureWebpack(_config, isServer) {
@@ -184,7 +185,7 @@ const config: Config = {
         // the dev server's options.
         return {
           devServer: {
-            proxy: [{ context: ["/api"], target: "http://localhost:8787" }],
+            proxy: [{ context: ["/api", "/ask-ai-context"], target: "http://localhost:8787" }],
           },
         } as object;
       },
