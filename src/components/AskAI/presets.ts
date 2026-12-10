@@ -3,9 +3,9 @@
 // is on) start from the message box alone. The panel shows a preset's label
 // and sends only its ID; the chat API (worker/chat.ts) sends the model the
 // prompt kept here. A stable ID per preset lets the API record which preset
-// each message used, and later serve saved answers for the most common ones.
-// Change a prompt's wording freely, but give it a new ID if it starts asking
-// for something else.
+// each message used, and names the answers written ahead of time for it
+// (saved.ts). Change a prompt's wording freely, but give it a new ID if it
+// starts asking for something else.
 
 export type Preset = {
   id: string;
@@ -14,6 +14,9 @@ export type Preset = {
   /** Show only after a wrong answer, only for a question worked with
    *  numbers, or only for one that is not. */
   when?: "wrong" | "calculation" | "no-calculation";
+  /** Whether its answer depends on the choice the reader picked, so a saved
+   *  answer is written for each wrong choice (saved.ts). */
+  byChoice?: boolean;
 };
 
 /** What decides which presets a question gets. */
@@ -35,6 +38,7 @@ export const PRESETS: Preset[] = [
     prompt:
       "Explain why the choice I picked is wrong: what reasoning leads to it, and what I should do differently next time.",
     when: "wrong",
+    byChoice: true,
   },
   {
     id: "mcq-explain-choices",
@@ -76,6 +80,18 @@ export function presetsFor(facts: PresetFacts): Preset[] {
       (preset.when === "calculation" && facts.calculation) ||
       (preset.when === "no-calculation" && !facts.calculation),
   );
+}
+
+/** A choice that starts with an amount: "$12,000", "($1,200)", "12.5%",
+ *  "1,200 shares". */
+const AMOUNT = /^\s*\(?\s*-?\s*\\?\$?\s*-?\d[\d,]*(?:\.\d+)?/;
+
+/** Whether most of a question's choices are amounts, so a step-by-step
+ *  solution helps. Choices may be the book's Markdown, which escapes
+ *  dollar signs. */
+export function isCalculationChoices(choices: string[]): boolean {
+  const amounts = choices.filter((choice) => AMOUNT.test(choice)).length;
+  return choices.length > 0 && amounts * 2 > choices.length;
 }
 
 export function presetById(id: string | null | undefined): Preset | undefined {

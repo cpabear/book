@@ -1,8 +1,8 @@
 -- Ask AI (worker/chat.ts): chats, every message in them, readers' ratings of
--- answers, and how many questions each reader has asked today. Readers do
--- not get a list of past chats; the messages are kept so ratings can be read
--- against the exact answer and the book text it was given. Times are
--- milliseconds since the Unix epoch.
+-- answers and of saved answers, and how many questions each reader has asked
+-- today. Readers do not get a list of past chats; the messages are kept so
+-- ratings can be read against the exact answer and the book text it was
+-- given. Times are milliseconds since the Unix epoch.
 
 create table "ai_conversation" (
   "id" text not null primary key,
@@ -39,6 +39,10 @@ create table "ai_message" (
   "cache_read_tokens" integer,
   "cache_write_tokens" integer,
   "latency_ms" integer,
+  -- For an answer the panel played from the saved answers
+  -- (src/components/AskAI/saved.ts), recorded when the reader asked
+  -- something after it: the saved answer's ID.
+  "saved_id" text,
   "created_at" integer not null,
   unique ("conversation_id", "seq")
 );
@@ -55,6 +59,20 @@ create table "ai_feedback" (
   "comment" text,
   "created_at" integer not null,
   "updated_at" integer not null
+);
+
+-- Ratings of saved answers, which every reader who asks gets alike: one per
+-- reader and answer. An answer written again gets a new ID, so its ratings
+-- start over.
+create table "ai_saved_feedback" (
+  "saved_id" text not null,
+  "user_id" text not null references "user" ("id") on delete cascade,
+  "rating" integer not null check ("rating" in (-1, 1)),
+  "reason" text,
+  "comment" text,
+  "created_at" integer not null,
+  "updated_at" integer not null,
+  primary key ("saved_id", "user_id")
 );
 
 create table "ai_usage" (

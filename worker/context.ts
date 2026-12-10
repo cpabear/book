@@ -13,6 +13,11 @@ import {
   SECTION_CUT,
   type Outline,
 } from "../src/components/AskAI/reading";
+import {
+  parseSavedId,
+  type SavedAnswer,
+  type SavedAnswers,
+} from "../src/components/AskAI/saved";
 import type { Env } from "./env";
 
 // The book's text for a question, read from the files the build writes under
@@ -85,6 +90,21 @@ export async function loadQuestion(
     `questions/${questionShard(id)}.json`,
   );
   return shard?.[id] ?? null;
+}
+
+/** A saved answer by its ID (src/components/AskAI/saved.ts), if this build
+ *  serves it. */
+export async function loadSavedAnswer(
+  env: Env,
+  id: string,
+): Promise<SavedAnswer | null> {
+  const parsed = parseSavedId(id);
+  if (!parsed) return null;
+  const file = await readAsset<SavedAnswers>(
+    env,
+    `answers/${parsed.question.toLowerCase()}.json`,
+  );
+  return file?.answers.find((answer) => answer.id === id) ?? null;
 }
 
 /* Sections */

@@ -2,8 +2,6 @@ import Anthropic from "@anthropic-ai/sdk";
 import {
   LIMITS,
   VIEW_LIMITS,
-  type AskAiPage,
-  type AskAiQuestion,
   type ChatRequest,
   type ReaderView,
   type StreamEvent,
@@ -13,31 +11,25 @@ import {
 } from "../src/components/AskAI/protocol";
 import { presetById, type Preset } from "../src/components/AskAI/presets";
 import {
-  ancestry,
-  SCREEN_QUESTIONS,
-  screenSections,
-} from "../src/components/AskAI/reading";
+  parseSavedId,
+  type SavedAnswer,
+  type SavedTurn,
+} from "../src/components/AskAI/saved";
 import { configuredProviders, currentUser } from "./auth";
-import {
-  bookVersion,
-  chapterBlock,
-  highlightBlock,
-  introBlock,
-  isQuestionSet,
-  loadPage,
-  loadQuestion,
-  pageAtPath,
-  pageOutline,
-  questionBlock,
-  readerAnswerBlock,
-  sectionBlock,
-  sectionText,
-} from "./context";
+import { bookVersion, loadPage, loadQuestion, loadSavedAnswer } from "./context";
 import type { Env } from "./env";
 import { apiError, fromOwnSite, onOwnHost, readJson } from "./http";
 import { SYSTEM_PROMPT } from "./prompts";
 import { emailConfigured } from "./email";
 import { questionLimit } from "./plans";
+import {
+  buildTurn,
+  FollowupSplitter,
+  type BuiltTurn,
+  type Quote,
+  type TurnContext,
+  type TurnRequest,
+} from "./turn";
 import { refundQuestion, takeQuestion } from "./usage";
 
 // POST /api/ask-ai/chat: one question from a signed-in reader, answered by
@@ -54,7 +46,10 @@ import { refundQuestion, takeQuestion } from "./usage";
 // The chat's history lives in D1, not in the browser: each question replays
 // the earlier messages exactly as they were sent and returned, which the
 // prompt cache and the model's thinking both rely on. The history is only
-// ever added to.
+// ever added to. Saved answers the panel played (saved.ts) are not in it
+// until the reader asks something after them: that question names them, and
+// this handler records each, with the preset it answered, before the new
+// question.
 
 /** Room for the model's thinking and a long answer. */
 const MAX_TOKENS = 8000;
@@ -75,17 +70,9 @@ export function isAvailable(request: Request, env: Env): boolean {
 
 /* The request */
 
-type Quote = { text: string; section: string | null };
-
-type ValidRequest = {
+type ValidRequest = TurnRequest & {
   conversationId: string | null;
-  preset: Preset | undefined;
-  message: string;
-  path: string | null;
-  section: string | null;
-  question: { id: string; picked: number | null } | null;
-  quotes: Quote[];
-  view: ReaderView | null;
+  saved: SavedTurn[];
 };
 
 const ID = /^[\w-]{1,200}$/;
@@ -200,7 +187,22 @@ function validate(body: ChatRequest | null): ValidRequest | string {
       ? body.conversationId
       : null;
   const view = validView(context.view);
-  return { conversationId, preset, message, path, section, question, quotes, view };
+  const saved = (Array.isArray(body.saved) ? body.saved : [])
+    .slice(0, LIMITS.turns)
+    .flatMap((turn): SavedTurn[] =>
+      typeof turn?.id === "string" && parseSavedId(turn.id)
+        ? [
+            {
+              id: turn.id,
+              picked:
+                Number.isInteger(turn.picked) && turn.picked! >= 0 && turn.picked! < 10
+                  ? turn.picked
+                  : null,
+            },
+          ]
+        : [],
+    );
+  return { conversationId, preset, message, path, section, question, quotes, view, saved };
 }
 
 /* The chat so far */
@@ -211,25 +213,6 @@ type MessageRow = {
   content: string;
   context: string | null;
   stop_reason: string | null;
-};
-
-/** Stored with each question: where the reader was, and which pieces of
- *  book text went with it, by reference, with the hash of each (see
- *  refs.json). */
-type TurnContext = {
-  path: string | null;
-  page: string | null;
-  section: string | null;
-  question: { id: string; picked: number | null } | null;
-  quotes: Quote[];
-  /** What was on the reader's screen (absent before the browser sent it). */
-  view?: ReaderView | null;
-  /** "chapter:<uid>", "intro:<uid>", "section:<uid>#<id>", "question:<id>" */
-  sent: string[];
-  hashes: Record<string, string>;
-  /** The reader's answer to the chat's question, as last told to the model
-   *  (answerState), so it is told again only when it changes. */
-  answers?: Record<string, string>;
 };
 
 /** The earlier questions and answers to send again. A question the model
@@ -264,349 +247,43 @@ function replay(rows: MessageRow[]): {
   return { messages, sent, answers, questions };
 }
 
-/* This question */
+/* Saved answers */
 
-
-/** The reader's answer to a question, as a short key, to tell whether it
- *  changed since the model last heard it. */
-function answerState(question: AskAiQuestion, picked: number | null): string {
-  return question.kind === "multiple-choice" ? `picked:${picked ?? "none"}` : "none";
-}
-
-function percent(share: number): string {
-  return `${Math.max(1, Math.round(share * 100))}% of the screen`;
-}
-
-const PART_WORDS: Record<ViewPart, string> = {
-  all: "all of it",
-  start: "its start",
-  middle: "part of its middle",
-  end: "its end",
-};
-
-function ago(seconds: number): string {
-  if (seconds < 60) return "just now";
-  const minutes = Math.round(seconds / 60);
-  return minutes === 1 ? "a minute ago" : `${minutes} minutes ago`;
-}
-
-function clip(text: string, length = 80): string {
-  // Choices are the book's Markdown, which escapes dollar signs.
-  const flat = text.replace(/\\\$/g, "$").replace(/\s+/g, " ").trim();
-  return flat.length > length ? `${flat.slice(0, length - 3)}...` : flat;
-}
-
-/** A practice question on the screen, named as the reader sees it. */
-function questionName(id: string, label: string | null): string {
-  return label ? `${label} (${id})` : id;
-}
-
-/** What the reader has done with a question on the screen. */
-function questionDoing(view: ViewQuestion, question: AskAiQuestion | undefined): string {
-  if (question?.kind === "multiple-choice") {
-    const choice = view.picked === null || view.picked === undefined ? undefined : question.choices[view.picked];
-    return choice
-      ? `they answered it, picking "${clip(choice.text)}", which is ${choice.correct ? "correct" : "wrong"}`
-      : "they have not answered it";
-  }
-  if (question?.kind === "problem") {
-    return view.answerShown ? "they have opened the book's answer" : "the book's answer is closed";
-  }
-  return "";
-}
+type SavedExchange = { request: TurnRequest; answer: SavedAnswer };
 
 /**
- * <reader_view>: the chapter, then what is on the reader's screen, top to
- * bottom, and what they are most likely looking at.
+ * The saved answers the panel played since the chat's last answer from the
+ * API, each with the question it answered, built as the reader would have
+ * asked it. Only answers this build serves count, so the browser cannot put
+ * words in the model's mouth; one the build no longer serves (its question
+ * changed) is left out.
  */
-function readerViewBlock(
-  page: AskAiPage,
-  view: ReaderView | null,
-  reading: { title: string } | undefined,
-  questions: Map<string, AskAiQuestion>,
-  about: { id: string; preset: boolean } | null,
-): string {
-  const lines = [`The reader is in the chapter "${page.title}" (${page.exam}).`];
-  // The question attached to the message, which a preset is about.
-  const aboutLine = about
-    ? (() => {
-        const name = questionName(
-          about.id,
-          view?.questions.find((item) => item.id === about.id)?.label ?? null,
-        );
-        return about.preset
-          ? `Their message is a suggested question about ${name}.`
-          : `Their message comes with ${name} attached: they opened you from it, or asked a suggested question about it earlier.`;
-      })()
-    : null;
-  if (!view || (view.sections.length === 0 && view.questions.length === 0)) {
-    if (reading) lines[0] = lines[0].replace(/\.$/, `, in the section "${reading.title}".`);
-    if (aboutLine) lines.push(aboutLine);
-    return `<reader_view>\n${lines.join("\n")}\n</reader_view>`;
+async function savedTurns(env: Env, turns: SavedTurn[]): Promise<SavedExchange[]> {
+  const exchanges: SavedExchange[] = [];
+  for (const turn of turns) {
+    const parsed = parseSavedId(turn.id);
+    const preset = presetById(parsed?.preset);
+    const answer = parsed && preset ? await loadSavedAnswer(env, turn.id) : null;
+    const question = answer ? await loadQuestion(env, parsed!.question) : null;
+    const page = question ? await loadPage(env, question.page) : null;
+    if (!parsed || !answer || !question || !page) continue;
+    exchanges.push({
+      answer,
+      request: {
+        preset,
+        message: "",
+        path: page.url,
+        section: question.section,
+        question: {
+          id: parsed.question,
+          picked: preset!.byChoice ? parsed.picked : turn.picked,
+        },
+        quotes: [],
+        view: null,
+      },
+    });
   }
-  const titleOf = (id: string | null) =>
-    id === null ? "the chapter's opening" : page.sections.find((s) => s.id === id)?.title;
-  const sectionLines = view.sections.flatMap((section) => {
-    const title = titleOf(section.id);
-    if (!title) return [];
-    const name = section.id === null ? title : `the section "${title}"`;
-    return [`- ${name}: ${PART_WORDS[section.part]}, ${percent(section.share)}`];
-  });
-  if (sectionLines.length) {
-    lines.push("On their screen, from top to bottom:", ...sectionLines);
-  }
-  if (view.questions.length) {
-    lines.push(
-      sectionLines.length
-        ? "Practice questions on their screen, within those sections:"
-        : "Practice questions on their screen:",
-    );
-    for (const item of view.questions) {
-      const doing = questionDoing(item, questions.get(item.id));
-      const touched = item.touched !== null && item.touched !== undefined
-        ? `; they last clicked in it ${ago(item.touched)}`
-        : "";
-      lines.push(
-        `- ${questionName(item.id, item.label ?? null)}: ${PART_WORDS[item.part]}, ${percent(item.share)}${doing ? `; ${doing}` : ""}${touched}`,
-      );
-    }
-  }
-  const focus = view.focus;
-  if (focus?.kind === "question" && focus.id) {
-    const item = view.questions.find((question) => question.id === focus.id);
-    lines.push(
-      `They are most likely looking at ${questionName(focus.id, item?.label ?? null)}.`,
-    );
-  } else if (focus?.kind === "section") {
-    const title = titleOf(focus.id);
-    if (title) {
-      lines.push(
-        `They are most likely reading ${focus.id === null ? title : `the section "${title}"`}.`,
-      );
-    }
-  }
-  if (aboutLine) lines.push(aboutLine);
-  return `<reader_view>\n${lines.join("\n")}\n</reader_view>`;
-}
-
-async function buildTurn(
-  env: Env,
-  request: ValidRequest,
-  sentBefore: Set<string>,
-  answersBefore: Record<string, string>,
-): Promise<{ content: Anthropic.TextBlockParam[]; context: TurnContext }> {
-  const blocks: string[] = [];
-  const sent: string[] = [];
-  const hashes: Record<string, string> = {};
-  const answers: Record<string, string> = {};
-  const isSent = (ref: string) => sentBefore.has(ref) || sent.includes(ref);
-  const add = (ref: string, hash: string, block: string) => {
-    if (isSent(ref)) return;
-    blocks.push(block);
-    sent.push(ref);
-    hashes[ref] = hash;
-  };
-  /** Adds a section's text, unless it, or a heading above it, went
-   *  earlier. */
-  const addSection = (page: AskAiPage, id: string): void => {
-    const section = sectionText(page, id);
-    if (!section) return;
-    const covered = ancestry(pageOutline(page).sections, section.id).some((above) =>
-      isSent(`section:${page.uid}#${above}`),
-    );
-    if (!covered) {
-      add(`section:${page.uid}#${section.id}`, section.hash, sectionBlock(page, section));
-    }
-  };
-
-  const uid = request.path ? await pageAtPath(env, request.path) : null;
-  const page = uid ? await loadPage(env, uid) : null;
-  const view = page ? request.view : null;
-
-  // The question the reader opened Ask AI from, with its chapter and the
-  // section that teaches it. The reader's answer to it is told again only
-  // when it changes.
-  let question: AskAiQuestion | null = null;
-  if (request.question) {
-    question = await loadQuestion(env, request.question.id);
-    if (question) {
-      const home =
-        question.page === page?.uid ? page : await loadPage(env, question.page);
-      if (home) {
-        add(`chapter:${home.uid}`, home.hash, chapterBlock(home));
-        const section = home.sections.find((s) => s.id === question!.section);
-        if (section && !isQuestionSet(section)) addSection(home, section.id);
-      }
-      const firstTime = !isSent(`question:${request.question.id}`);
-      add(
-        `question:${request.question.id}`,
-        question.hash,
-        questionBlock(request.question.id, question),
-      );
-      const state = answerState(question, request.question.picked);
-      if (firstTime || answersBefore[request.question.id] !== state) {
-        const answer = readerAnswerBlock(request.question.id, question, request.question.picked);
-        if (answer) blocks.push(answer);
-      }
-      answers[request.question.id] = state;
-    }
-  }
-
-  // Practice questions on the screen, from this chapter: what the reader is
-  // most likely looking at first, then the ones that fill the most of the
-  // screen.
-  const screenQuestions = new Map<string, AskAiQuestion>();
-  if (question && request.question) screenQuestions.set(request.question.id, question);
-  if (page && view) {
-    const ordered = [...view.questions].sort((a, b) =>
-      a.id === view.focus?.id ? -1 : b.id === view.focus?.id ? 1 : b.share - a.share,
-    );
-    let added = 0;
-    for (const item of ordered) {
-      if (screenQuestions.has(item.id)) continue;
-      const found = await loadQuestion(env, item.id);
-      if (!found || found.page !== page.uid) continue;
-      screenQuestions.set(item.id, found);
-      if (isSent(`question:${item.id}`)) continue;
-      if (added < SCREEN_QUESTIONS || item.id === view.focus?.id) {
-        add(`question:${item.id}`, found.hash, questionBlock(item.id, found));
-        added++;
-      }
-    }
-  }
-
-  // The chapter and the section the reader is reading: the one they are
-  // most likely looking at, or the section of the question they are on.
-  const focus = view?.focus ?? null;
-  const atOpening = focus?.kind === "section" && focus.id === null;
-  const focusQuestion =
-    focus?.kind === "question" && focus.id ? screenQuestions.get(focus.id) : undefined;
-  const readingId =
-    focus?.kind === "section"
-      ? focus.id
-      : focusQuestion?.page === page?.uid && focusQuestion?.section
-        ? focusQuestion.section
-        : request.section;
-  const reading = page?.sections.find((s) => s.id === readingId);
-  if (page) {
-    add(`chapter:${page.uid}`, page.hash, chapterBlock(page));
-    if (reading && !isQuestionSet(reading)) addSection(page, reading.id);
-    else if ((atOpening || (!reading && !question)) && page.intro) {
-      add(`intro:${page.uid}`, page.hash, introBlock(page));
-    }
-    // Other sections that fill much of the screen, within a budget
-    // (screenSections in src/components/AskAI/reading.ts, which the
-    // spotlight shares).
-    const others = screenSections(
-      pageOutline(page),
-      view?.sections ?? [],
-      reading?.id,
-      (id) => isSent(id === null ? `intro:${page.uid}` : `section:${page.uid}#${id}`),
-    );
-    for (const id of others) {
-      if (id === null) add(`intro:${page.uid}`, page.hash, introBlock(page));
-      else addSection(page, id);
-    }
-  }
-
-  for (const quote of request.quotes) {
-    const title = page?.sections.find((s) => s.id === quote.section)?.title;
-    blocks.push(highlightBlock(quote.text, title ?? null));
-  }
-
-  const about =
-    question && request.question
-      ? { id: request.question.id, preset: Boolean(request.preset) }
-      : null;
-  if (page) blocks.push(readerViewBlock(page, view, reading, screenQuestions, about));
-
-  const content: Anthropic.TextBlockParam[] = [];
-  if (blocks.length) content.push({ type: "text", text: blocks.join("\n\n") });
-  content.push({
-    type: "text",
-    text: request.preset ? request.preset.prompt : request.message,
-  });
-
-  return {
-    content,
-    context: {
-      path: request.path,
-      page: uid,
-      section: reading ? reading.id : null,
-      question: request.question,
-      quotes: request.quotes,
-      view,
-      sent,
-      hashes,
-      answers,
-    },
-  };
-}
-
-/* The handler */
-
-/* Follow-up questions */
-
-const FOLLOWUPS_OPEN = "<followups>";
-const FOLLOWUPS_CLOSE = "</followups>";
-
-/**
- * Splits the model's output into the answer, which streams to the reader,
- * and the follow-up questions it writes after the answer between
- * <followups> tags (prompts.ts), which go out with the "done" event. Text
- * that might be the start of the tag is held back until it is clear.
- */
-class FollowupSplitter {
-  answer = "";
-  private held = "";
-  private tail: string | null = null;
-
-  /** Takes a piece of the model's output; returns the part to show. */
-  push(chunk: string): string {
-    if (this.tail !== null) {
-      this.tail += chunk;
-      return "";
-    }
-    this.held += chunk;
-    const at = this.held.indexOf(FOLLOWUPS_OPEN);
-    if (at !== -1) {
-      const shown = this.held.slice(0, at);
-      this.tail = this.held.slice(at + FOLLOWUPS_OPEN.length);
-      this.held = "";
-      this.answer += shown;
-      return shown;
-    }
-    let keep = 0;
-    for (let k = Math.min(FOLLOWUPS_OPEN.length - 1, this.held.length); k > 0; k--) {
-      if (FOLLOWUPS_OPEN.startsWith(this.held.slice(-k))) {
-        keep = k;
-        break;
-      }
-    }
-    const shown = this.held.slice(0, this.held.length - keep);
-    this.held = this.held.slice(this.held.length - keep);
-    this.answer += shown;
-    return shown;
-  }
-
-  /** At the end: whatever was held back that turned out not to be a tag. */
-  flush(): string {
-    const shown = this.tail === null ? this.held : "";
-    this.held = "";
-    this.answer += shown;
-    return shown;
-  }
-
-  followups(): string[] {
-    if (this.tail === null) return [];
-    const end = this.tail.indexOf(FOLLOWUPS_CLOSE);
-    return (end === -1 ? this.tail : this.tail.slice(0, end))
-      .split("\n")
-      .map((line) => line.replace(/^\s*(?:[-*]|\d+[.)])\s*/, "").trim())
-      .filter((line) => line.length > 3)
-      .slice(0, 3)
-      .map((line) => line.slice(0, 160));
-  }
+  return exchanges;
 }
 
 export async function handleChat(
@@ -646,7 +323,8 @@ export async function handleChat(
     rows = result.results;
   }
   const history = replay(rows);
-  if (history.questions >= LIMITS.turns) {
+  const saved = await savedTurns(env, valid.saved);
+  if (history.questions + saved.length >= LIMITS.turns) {
     return apiError(
       409,
       "too-long",
@@ -665,13 +343,31 @@ export async function handleChat(
   }
   let usage: Usage = taken.usage;
 
-  const turn = await buildTurn(env, valid, history.sent, history.answers);
+  // The saved answers first, each after the question it answered, then
+  // this question, so each sends only the book text the chat does not have.
+  const sent = new Set(history.sent);
+  const answers = { ...history.answers };
+  const messages: Anthropic.MessageParam[] = [...history.messages];
+  const savedAsked: (SavedExchange & { asked: BuiltTurn })[] = [];
+  for (const item of saved) {
+    const asked = await buildTurn(env, item.request, sent, answers);
+    for (const ref of asked.context.sent) sent.add(ref);
+    Object.assign(answers, asked.context.answers);
+    messages.push(
+      { role: "user", content: asked.content },
+      { role: "assistant", content: [{ type: "text", text: item.answer.text }] },
+    );
+    savedAsked.push({ ...item, asked });
+  }
+  const turn = await buildTurn(env, valid, sent, answers);
+  messages.push({ role: "user", content: turn.content });
+
   const now = Date.now();
   const isNew = !valid.conversationId;
   const conversationId = valid.conversationId ?? crypto.randomUUID();
   const questionId = crypto.randomUUID();
   const answerId = crypto.randomUUID();
-  const seq = rows.length ? rows[rows.length - 1].seq + 1 : 0;
+  let seq = rows.length ? rows[rows.length - 1].seq + 1 : 0;
 
   const writes: D1PreparedStatement[] = [];
   if (isNew) {
@@ -689,27 +385,47 @@ export async function handleChat(
       ),
     );
   }
-  writes.push(
+  const askQuestion = (
+    id: string,
+    at: number,
+    preset: Preset | undefined,
+    text: string,
+    asked: BuiltTurn,
+  ) =>
     env.DB.prepare(
       `insert into "ai_message" ("id", "conversation_id", "seq", "role", "prompt_id", "text", "content", "context", "created_at")
        values (?1, ?2, ?3, 'user', ?4, ?5, ?6, ?7, ?8)`,
     ).bind(
-      questionId,
+      id,
       conversationId,
-      seq,
-      valid.preset?.id ?? null,
-      valid.preset ? valid.preset.label : valid.message,
-      JSON.stringify(turn.content),
-      JSON.stringify(turn.context),
+      at,
+      preset?.id ?? null,
+      preset ? preset.label : text,
+      JSON.stringify(asked.content),
+      JSON.stringify(asked.context),
       now,
-    ),
-  );
+    );
+  for (const item of savedAsked) {
+    writes.push(
+      askQuestion(crypto.randomUUID(), seq, item.request.preset, "", item.asked),
+      env.DB.prepare(
+        `insert into "ai_message" ("id", "conversation_id", "seq", "role", "text", "content", "model", "stop_reason", "saved_id", "created_at")
+         values (?1, ?2, ?3, 'assistant', ?4, ?5, ?6, 'end_turn', ?7, ?8)`,
+      ).bind(
+        crypto.randomUUID(),
+        conversationId,
+        seq + 1,
+        item.answer.text,
+        JSON.stringify([{ type: "text", text: item.answer.text }]),
+        item.answer.model,
+        item.answer.id,
+        now,
+      ),
+    );
+    seq += 2;
+  }
+  writes.push(askQuestion(questionId, seq, valid.preset, valid.message, turn));
   await env.DB.batch(writes);
-
-  const messages: Anthropic.MessageParam[] = [
-    ...history.messages,
-    { role: "user", content: turn.content },
-  ];
 
   // Stream the answer to the browser as it arrives, then record it.
   const encoder = new TextEncoder();

@@ -5,6 +5,7 @@ import {
   type ViewQuestion,
   type ViewSection,
 } from "./protocol";
+import { isCalculationChoices } from "./presets";
 
 // Where the reader is in the chapter, read from the page itself: the
 // headings in the chapter's text carry the same IDs as the book's sections
@@ -259,10 +260,6 @@ export function readView(picked: (id: string) => number | null): View | null {
   };
 }
 
-/** A choice that starts with an amount: "$12,000", "($1,200)", "12.5%",
- *  "1,200 shares". */
-const AMOUNT = /^\s*\(?\s*-?\s*\$?\s*-?\d[\d,]*(?:\.\d+)?/;
-
 /**
  * Whether a multiple-choice question on the page is worked with numbers, so
  * a step-by-step solution helps: most of its choices are amounts. Questions
@@ -277,6 +274,5 @@ export function isCalculation(id: string): boolean {
     const labelId = input.getAttribute("aria-labelledby");
     return (labelId ? document.getElementById(labelId)?.textContent : "") ?? "";
   });
-  const amounts = labels.filter((label) => AMOUNT.test(label)).length;
-  return labels.length > 0 && amounts * 2 > labels.length;
+  return isCalculationChoices(labels);
 }

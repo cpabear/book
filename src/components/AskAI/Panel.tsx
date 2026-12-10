@@ -698,7 +698,7 @@ function AnswerBlock({
         </p>
       ) : null}
       {message.state === "error" ? <p className={styles.error}>{message.error}</p> : null}
-      {message.id && (message.state === "done" || message.state === "stopped") ? (
+      {(message.id || message.saved) && (message.state === "done" || message.state === "stopped") ? (
         <AnswerActions message={message} />
       ) : null}
     </div>

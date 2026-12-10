@@ -1,7 +1,7 @@
 import type { AskAiPage } from "./protocol";
 
 // Which of a chapter's sections Ask AI reads with a message, shared by the
-// chat API (buildTurn in worker/chat.ts), which sends their text, and the
+// chat API (buildTurn in worker/turn.ts), which sends their text, and the
 // spotlight (spotlight.ts), which shows the reader what goes. Both work from
 // a chapter's outline: each section's level, parent, and the length of its
 // own text, as plugins/ask-ai-context.ts writes it. The spotlight reads the

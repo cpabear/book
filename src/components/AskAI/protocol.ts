@@ -3,6 +3,8 @@
 // API (plugins/ask-ai-context.ts). Both sides import this file, so keep it
 // free of browser and Worker APIs.
 
+import type { SavedTurn } from "./saved";
+
 export const API = {
   status: "/api/ask-ai/status",
   chat: "/api/ask-ai/chat",
@@ -105,6 +107,10 @@ export type ChatRequest = {
   /** The reader's own question. */
   message?: string | null;
   context?: ChatContext;
+  /** Saved answers (saved.ts) the panel played since the chat's last answer
+   *  from the API, in order. The API adds them to the chat before this
+   *  question, so the model sees them. */
+  saved?: SavedTurn[];
 };
 
 export type FeedbackRating = 1 | -1 | 0;
@@ -116,8 +122,11 @@ export const FEEDBACK_REASONS = [
   "Didn't answer my question",
 ] as const;
 
+/** A rating names either an answer from the API or a saved answer. */
 export type FeedbackRequest = {
-  messageId: string;
+  messageId?: string;
+  /** A saved answer's ID (saved.ts). */
+  savedId?: string;
   /** 1 for thumbs up, -1 for thumbs down, 0 to take a rating back. */
   rating: FeedbackRating;
   reason?: string | null;

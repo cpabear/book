@@ -10,7 +10,13 @@ import {
   type StreamEvent,
   type Usage,
 } from "./protocol";
-import { presetById } from "./presets";
+import { presetById, type Preset } from "./presets";
+import {
+  savedAnswersPath,
+  type SavedAnswer,
+  type SavedAnswers,
+  type SavedTurn,
+} from "./saved";
 import {
   currentSection,
   isCalculation,
@@ -25,7 +31,9 @@ import {
 // so it survives page changes and the panel can load lazily. The chat is
 // also kept in the tab's sessionStorage, so it survives a reload, or a phone
 // reloading a tab it had put away; closing the tab ends it (the API keeps
-// every message in D1 for ratings).
+// every message in D1 for ratings). A suggested question with a saved answer
+// (saved.ts) is answered here, from a file the build serves, without the
+// API.
 
 /** The feature's name on buttons and in the panel. Change it here. */
 export const ASK_AI_NAME = "Ask AI";
@@ -101,6 +109,10 @@ export type AssistantMessage = {
   feedback: "none" | "asking" | "sent";
   /** Three questions the model suggests asking next. */
   followups: string[];
+  /** For a saved answer (saved.ts), played here rather than written by the
+   *  API: its ID, which ratings go to, and the reader's pick when they
+   *  asked. The next question to the API names it, so the chat keeps it. */
+  saved: SavedTurn | null;
 };
 
 export type Message = UserMessage | AssistantMessage;
@@ -291,6 +303,7 @@ export function restoreChat(): { open: boolean } | null {
     const unfinished = message.state === "thinking" || message.state === "streaming";
     return {
       ...message,
+      saved: message.saved ?? null,
       feedback: message.feedback === "asking" ? "none" : message.feedback,
       ...(unfinished
         ? message.text
@@ -353,6 +366,7 @@ export function askAboutQuestion(question: QuestionAttachment): void {
   // suggests questions for.
   touchQuestion(question.id);
   const attached = withFacts(question);
+  if (attached.kind === "multiple-choice") void loadSavedAnswers(attached.id);
   if (state.question?.id !== question.id) {
     if (state.messages.length > 0 || state.busy) newChat();
     set({ question: attached, questionSent: false });
@@ -382,7 +396,12 @@ export function updateTarget(view: ReturnType<typeof currentView>): void {
   } else if (state.target && questionNear(state.target.id)) {
     next = state.target;
   }
-  if (next !== state.target) set({ target: next });
+  if (next !== state.target) {
+    // Fetches the question's saved answers while the reader looks at its
+    // suggestions, so one they pick can start at once.
+    if (next?.kind === "multiple-choice") void loadSavedAnswers(next.id);
+    set({ target: next });
+  }
 }
 
 /** Marks a preset as asked about a question. */
@@ -517,6 +536,117 @@ export function resumeAfterSignIn(): void {
   openAskAI();
 }
 
+/* Saved answers */
+
+const savedFiles = new Map<string, Promise<SavedAnswers | null>>();
+
+/** A question's saved answers, fetched once a page view. A question
+ *  without any has no file, which the panel takes as none. */
+export function loadSavedAnswers(questionId: string): Promise<SavedAnswers | null> {
+  let file = savedFiles.get(questionId);
+  if (!file) {
+    file = fetch(savedAnswersPath(questionId), { headers: { accept: "application/json" } })
+      .then((response) => (response.ok ? (response.json() as Promise<SavedAnswers>) : null))
+      .catch(() => {
+        // Offline for a moment: try again next time.
+        savedFiles.delete(questionId);
+        return null;
+      });
+    savedFiles.set(questionId, file);
+  }
+  return file;
+}
+
+/** How long to wait for a saved answer's file before asking the API. */
+const SAVED_WAIT_MS = 2500;
+
+/** The saved answer to a preset about a question, if one was written for
+ *  it (and, for a byChoice preset, for the reader's pick). */
+async function findSaved(
+  question: QuestionAttachment,
+  preset: Preset,
+  picked: number | null,
+): Promise<SavedAnswer | null> {
+  if (question.kind !== "multiple-choice") return null;
+  if (preset.byChoice && picked === null) return null;
+  const wanted = preset.byChoice ? picked : null;
+  const file = await Promise.race([
+    loadSavedAnswers(question.id),
+    new Promise<null>((resolve) => window.setTimeout(() => resolve(null), SAVED_WAIT_MS)),
+  ]);
+  return (
+    file?.answers.find(
+      (answer) => answer.preset === preset.id && (answer.picked ?? null) === wanted,
+    ) ?? null
+  );
+}
+
+/** Waits, or stops waiting when the answer is stopped. */
+function pause(ms: number, signal: AbortSignal): Promise<void> {
+  return new Promise((resolve) => {
+    const timer = window.setTimeout(done, ms);
+    signal.addEventListener("abort", done, { once: true });
+    function done() {
+      window.clearTimeout(timer);
+      signal.removeEventListener("abort", done);
+      resolve();
+    }
+  });
+}
+
+// A saved answer comes in the way a live one does, a few words at a time,
+// only quicker: after a short pause, at about 1,800 characters a second,
+// taking at least 0.8 seconds, so a short one still reads as written, and
+// never more than a few. Readers who prefer reduced motion get it whole
+// after the pause.
+const SAVED_PAUSE_MS = 400;
+const SAVED_CHARS_PER_SECOND = 1800;
+const SAVED_MIN_MS = 800;
+const SAVED_MAX_MS = 2600;
+const SAVED_TICK_MS = 40;
+
+async function playSaved(key: string, answer: SavedAnswer, signal: AbortSignal): Promise<void> {
+  await pause(SAVED_PAUSE_MS, signal);
+  const text = answer.text;
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!still) {
+    const duration = Math.min(
+      SAVED_MAX_MS,
+      Math.max(SAVED_MIN_MS, (text.length / SAVED_CHARS_PER_SECOND) * 1000),
+    );
+    const start = performance.now();
+    let shown = 0;
+    while (!signal.aborted) {
+      const due = Math.floor((text.length * (performance.now() - start)) / duration);
+      if (due >= text.length) break;
+      // Whole words, as a stream brings them.
+      let end = Math.max(due, shown);
+      while (end < text.length && !/\s/.test(text[end])) end++;
+      if (end > shown) {
+        shown = end;
+        updateMessage(key, { text: text.slice(0, shown), state: "streaming" });
+      }
+      await pause(SAVED_TICK_MS, signal);
+    }
+  }
+  if (signal.aborted) return;
+  updateMessage(key, { text, state: "done", followups: answer.followups });
+}
+
+/** The saved answers played since the chat's last answer from the API,
+ *  which the next request names so the API adds them to the chat. A saved
+ *  answer the reader stopped partway is left out, as the API leaves out a
+ *  question that got no answer. */
+function savedSinceLastAnswer(): SavedTurn[] {
+  const turns: SavedTurn[] = [];
+  for (const message of state.messages) {
+    if (message.role !== "assistant") continue;
+    if (message.id) turns.length = 0;
+    else if (message.saved && message.state === "done") turns.push(message.saved);
+  }
+  return turns.slice(-LIMITS.turns);
+}
+
 /* Asking */
 
 /** What the reader can see now (page.ts), with their answers. */
@@ -603,6 +733,7 @@ export async function ask(input: {
     promptId: preset?.id ?? null,
     message: preset ? null : text.slice(0, LIMITS.message),
     context: contextForRequest(view),
+    saved: savedSinceLastAnswer(),
   };
 
   const where = whereNow(view);
@@ -640,6 +771,7 @@ export async function ask(input: {
     rating: 0,
     feedback: "none",
     followups: [],
+    saved: null,
   };
   const before = {
     draft: state.draft,
@@ -680,6 +812,23 @@ export async function ask(input: {
 
   const abort = new AbortController();
   controller = abort;
+
+  // A preset with a saved answer is answered here, at once, with no call to
+  // the API and nothing taken from the daily limit.
+  const chatQuestion = state.question;
+  if (preset && chatQuestion) {
+    const picked = answerTo(chatQuestion.id).picked;
+    const saved = await findSaved(chatQuestion, preset, picked);
+    if (abort.signal.aborted) return;
+    if (saved) {
+      updateMessage(answerKey, { saved: { id: saved.id, picked } });
+      await playSaved(answerKey, saved, abort.signal);
+      if (controller === abort) controller = null;
+      if (!abort.signal.aborted) set({ busy: false });
+      return;
+    }
+  }
+
   let response: Response;
   try {
     response = await fetch(API.chat, {
@@ -816,7 +965,7 @@ export async function rate(
   details: { reason?: string; comment?: string } = {},
 ): Promise<void> {
   const message = state.messages.find((m) => m.key === key);
-  if (message?.role !== "assistant" || !message.id) return;
+  if (message?.role !== "assistant" || !(message.id || message.saved)) return;
   const previous = { rating: message.rating, feedback: message.feedback };
   const feedback =
     rating === -1
@@ -830,7 +979,11 @@ export async function rate(
       method: "POST",
       credentials: "same-origin",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ messageId: message.id, rating, ...details }),
+      body: JSON.stringify({
+        ...(message.saved ? { savedId: message.saved.id } : { messageId: message.id }),
+        rating,
+        ...details,
+      }),
     });
     if (!response.ok) throw new Error(String(response.status));
   } catch {
