@@ -170,10 +170,14 @@
   gap: 0.75rem;
 }
 
-.rosterBear {
+/* The 3D bears stand 1.25em tall (90px at the widest), a little taller
+   than the words, since each image is trimmed to the bear and its props. */
+.rosterBear,
+.taglineBear {
   flex-shrink: 0;
-  width: 0.9em;
-  height: 0.9em;
+  width: auto;
+  height: 1.25em;
+  -webkit-user-drag: none;
 }
 
 .tagline {
@@ -183,9 +187,6 @@
 }
 
 .taglineBear {
-  flex-shrink: 0;
-  width: 1.05em;
-  height: 1.05em;
   margin-inline: 0.75rem;
 }
 

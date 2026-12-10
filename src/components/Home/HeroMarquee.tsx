@@ -1,49 +1,53 @@
 import React, { useEffect, useRef, type ReactNode } from "react";
-import type { Bear } from "./shared";
-import Bicycle from "@site/brand/bears/bear-220-bicycle.svg";
-import Camera from "@site/brand/bears/bear-201-camera.svg";
-import Coffee from "@site/brand/bears/bear-234-coffee.svg";
-import Biplane from "@site/brand/bears/bear-212-biplane.svg";
-import Lantern from "@site/brand/bears/bear-203-lantern.svg";
-import HighFive from "@site/brand/bears/bear-071-high-five.svg";
-import Balloons from "@site/brand/bears/bear-211-balloons.svg";
-import Fishing from "@site/brand/bears/bear-093-fishing.svg";
-import Painting from "@site/brand/bears/bear-198-painting.svg";
-import WateringCan from "@site/brand/bears/bear-179-watering-can.svg";
-import Knitting from "@site/brand/bears/bear-200-knitting.svg";
-import Cake from "@site/brand/bears/bear-232-birthday-cake.svg";
-import JumpingForJoy from "@site/brand/bears/bear-149-jumping-for-joy.svg";
-import Dancing from "@site/brand/bears/bear-156-dancing.svg";
-import ShootingStar from "@site/brand/bears/bear-215-shooting-star.svg";
-import Reading from "@site/brand/bears/bear-245-sitting-cross-legged.svg";
 import styles from "./styles.module.css";
 
 // The hero's two scrolling rows, after Dataslope's: "Learn" and the book's
 // topics, each after a bear, and the other way, in a pale gray, what CPA
-// Bear is, with a bear between the words. The bears take the row's color.
+// Bear is, with a bear between the words. The bears are 3D renders
+// (static/img/home/marquee) of the outline bears in brand/bears, in the
+// same poses, as brown bears, polar bears, and giant pandas.
+
+type Art = { file: string; width: number; height: number };
+
+// Each file is 180px tall, twice the largest size the rows show.
+const art = (file: string, width: number): Art => ({ file, width, height: 180 });
 
 // One topic from each exam section in turn.
-const TOPICS: { name: string; bear: Bear }[] = [
-  { name: "Leases", bear: Bicycle },
-  { name: "Audit reports", bear: Camera },
-  { name: "Individual tax", bear: Coffee },
-  { name: "Variances", bear: Biplane },
-  { name: "SOC reports", bear: Lantern },
-  { name: "Partnerships", bear: HighFive },
-  { name: "Revenue", bear: Balloons },
-  { name: "Sampling", bear: Fishing },
-  { name: "Contracts", bear: Painting },
-  { name: "Government funds", bear: WateringCan },
-  { name: "SQL", bear: Knitting },
-  { name: "Gift tax", bear: Cake },
+const TOPICS: { name: string; bear: Art }[] = [
+  { name: "Leases", bear: art("bicycle", 120) },
+  { name: "Audit reports", bear: art("camera", 134) },
+  { name: "Individual tax", bear: art("coffee", 110) },
+  { name: "Variances", bear: art("biplane", 187) },
+  { name: "SOC reports", bear: art("lantern", 140) },
+  { name: "Partnerships", bear: art("high-five", 202) },
+  { name: "Revenue", bear: art("balloons", 122) },
+  { name: "Sampling", bear: art("fishing", 183) },
+  { name: "Contracts", bear: art("painting", 179) },
+  { name: "Government funds", bear: art("watering-can", 116) },
+  { name: "SQL", bear: art("knitting", 155) },
+  { name: "Gift tax", bear: art("birthday-cake", 129) },
 ];
 
-const TAGLINE: { words: string; bear: Bear }[] = [
-  { words: "Free", bear: JumpingForJoy },
-  { words: "Plain English", bear: Reading },
-  { words: "All six sections", bear: Dancing },
-  { words: "2027 Blueprints", bear: ShootingStar },
+const TAGLINE: { words: string; bear: Art }[] = [
+  { words: "Free", bear: art("jumping-for-joy", 148) },
+  { words: "Plain English", bear: art("sitting-cross-legged", 136) },
+  { words: "All six sections", bear: art("dancing", 127) },
+  { words: "2027 Blueprints", bear: art("shooting-star", 187) },
 ];
+
+function BearImage({ bear, className }: { bear: Art; className: string }) {
+  return (
+    <img
+      className={className}
+      src={`/img/home/marquee/bear-${bear.file}.webp`}
+      width={bear.width}
+      height={bear.height}
+      alt=""
+      decoding="async"
+      draggable={false}
+    />
+  );
+}
 
 /**
  * A row scrolled by a requestAnimationFrame loop that writes translateX, as
@@ -132,9 +136,9 @@ export default function HeroMarquee() {
       <JsMarquee secondsPerLoop={48}>
         <span className={styles.roster}>
           <span>Learn</span>
-          {TOPICS.map(({ name, bear: Art }) => (
+          {TOPICS.map(({ name, bear }) => (
             <span key={name} className={styles.rosterItem}>
-              <Art className={styles.rosterBear} title="" aria-hidden="true" />
+              <BearImage bear={bear} className={styles.rosterBear} />
               <span>{name}</span>
             </span>
           ))}
@@ -142,10 +146,10 @@ export default function HeroMarquee() {
       </JsMarquee>
       <JsMarquee secondsPerLoop={30} reverse className={styles.marqueeQuiet}>
         <span className={styles.tagline}>
-          {TAGLINE.map(({ words, bear: Art }) => (
+          {TAGLINE.map(({ words, bear }) => (
             <React.Fragment key={words}>
               {words}
-              <Art className={styles.taglineBear} title="" aria-hidden="true" />
+              <BearImage bear={bear} className={styles.taglineBear} />
             </React.Fragment>
           ))}
         </span>

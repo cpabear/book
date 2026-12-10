@@ -124,7 +124,7 @@ For example: `style X fill:#b4efbf,stroke:#333`.
 
 #### Home and blueprint pages
 
-The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. The home page sits on the page background rather than `--land-bg` and draws its bears in the text color, or in `--land-art`, a quiet gray, never in the exam section colors; its 3D bears are full-color images. Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover. The blueprint band is blueprint blue, on purpose.
+The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. The home page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray, never in the exam section colors; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover. The blueprint band is blueprint blue, on purpose.
 
 | Token | Light | Dark |
 |---|---|---|
@@ -237,6 +237,17 @@ GitHub shows a transparent avatar on the page background, so in its dark theme a
 | `static/img/social-card.png` | 1200 by 630, white | The site's link preview image (`image` in `docusaurus.config.ts`) |
 
 The two cards set the wordmark across 60% of their width, centered. They are rendered from the SVG masters, so rebuild them whenever the wordmark or the profile picture changes.
+
+## 3D bears
+
+The home page's full-color bears are generated images: the hero's two rows (`static/img/home/marquee`), and the bento grid, the simulation preview, and the pricing table (`static/img/home`). They share one look, and new ones should match it. The rules for generating them (low quality, a transparent background, and the batch API where it is cheaper) are under Generated images in AGENTS.md.
+
+- **Style.** A stylized 3D render, like a polished isometric game asset: smooth rounded forms, soft studio lighting, clean matte surfaces, and short fur suggested by shading rather than drawn strand by strand, seen from a little above and to one side.
+- **Bears.** Brown bears (a tan muzzle and a dark nose), polar bears (creamy white with a black nose), and giant pandas, mixed so that bears side by side differ. They are grown bears, not cubs or teddy bears: small dark eyes, small rounded ears, a calm or quietly happy closed-mouth expression, and no blush or pink on the face.
+- **Props.** Each prop is one solid piece in one bright color: blue `#2b8cff`, cyan `#00c8f0`, green `#2fbf6e`, lemon `#fef925`, or red `#ff5b4d`, the values the prompts give, with no blend between two colors. No text, confetti, sparkles, motion lines, or steam.
+- **Ground.** The bento grid's bears stand on a small isometric tile or slab, and the simulation's three sit at a desk on one. The hero's bears stand on nothing, so they sit in the line of text.
+- **The hero's bears** are the outline bears of `brand/bears` in the same poses, each with its prop: the bear on a bicycle, the bear taking a photo, and so on.
+- **Files.** A transparent background with no glow or ground shadow, trimmed to the art, at twice the largest size shown, saved as WebP with alpha. The hero's are 180px tall and shown 1.25em tall, 90px at most.
 
 ## Typefaces
 
