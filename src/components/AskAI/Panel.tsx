@@ -93,30 +93,46 @@ export default function Panel(): React.JSX.Element {
 
 function Aside({ open }: { open: boolean }): React.JSX.Element {
   // The panel starts where the navbar ends, which moves while the
-  // announcement bar above it scrolls away and when it is closed. The
-  // position goes on <html> as --ask-ai-top, so the folded docs sidebar
+  // announcement bar above it scrolls away and when it is closed, and as
+  // the navbar slides away and back with scrolling. The position goes on
+  // <html> as --ask-ai-top, so the folded docs sidebar
   // (src/theme/DocRoot/Layout/Sidebar) hangs from the same line.
   useEffect(() => {
     if (!open) return;
     const root = document.documentElement;
+    // If the navbar's slide is skipped, it jumps instead: its class changes.
+    const navbarClass = new MutationObserver(() => place());
+    let watched: Element | null = null;
+    const measure = () => {
+      // Look the navbar up each time: a page change can replace it.
+      const navbar = document.querySelector<HTMLElement>(".navbar");
+      if (!navbar) return;
+      if (navbar !== watched) {
+        navbarClass.disconnect();
+        navbarClass.observe(navbar, { attributeFilter: ["class"] });
+        watched = navbar;
+      }
+      const bottom = Math.max(0, navbar.getBoundingClientRect().bottom);
+      root.style.setProperty("--ask-ai-top", `${bottom}px`);
+    };
     let frame = 0;
     const place = () => {
       cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(() => {
-        // Look the navbar up each time: a page change can replace it.
-        const navbar = document.querySelector<HTMLElement>(".navbar");
-        if (!navbar) return;
-        // custom.css keeps the navbar shown while the panel is open. If the
-        // reader scrolled it away first, it is still sliding back in, so
-        // measure where it will rest rather than where it is now.
-        const transform = getComputedStyle(navbar).transform;
-        const shift =
-          transform && transform !== "none"
-            ? new DOMMatrixReadOnly(transform).m42
-            : 0;
-        const bottom = Math.max(0, navbar.getBoundingClientRect().bottom - shift);
-        root.style.setProperty("--ask-ai-top", `${bottom}px`);
-      });
+      frame = requestAnimationFrame(measure);
+    };
+    // While the navbar slides (a transform transition), follow it frame by
+    // frame. The panel sits under the navbar, so it never shows a gap.
+    let sliding = 0;
+    const follow = () => {
+      measure();
+      sliding = requestAnimationFrame(follow);
+    };
+    const onSlide = (event: TransitionEvent) => {
+      const target = event.target as Element | null;
+      if (event.propertyName !== "transform" || !target?.classList?.contains("navbar")) return;
+      cancelAnimationFrame(sliding);
+      if (event.type === "transitionrun") sliding = requestAnimationFrame(follow);
+      else place();
     };
     place();
     // The window's size, and the page's height, which changes when the
@@ -126,10 +142,18 @@ function Aside({ open }: { open: boolean }): React.JSX.Element {
     const page = document.getElementById("__docusaurus");
     if (page) observer.observe(page);
     window.addEventListener("scroll", place, { passive: true });
+    for (const type of ["transitionrun", "transitionend", "transitioncancel"] as const) {
+      document.addEventListener(type, onSlide, true);
+    }
     return () => {
       cancelAnimationFrame(frame);
+      cancelAnimationFrame(sliding);
       observer.disconnect();
+      navbarClass.disconnect();
       window.removeEventListener("scroll", place);
+      for (const type of ["transitionrun", "transitionend", "transitioncancel"] as const) {
+        document.removeEventListener(type, onSlide, true);
+      }
       root.style.removeProperty("--ask-ai-top");
     };
   }, [open]);
@@ -226,10 +250,10 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
   const signedIn = Boolean(s.status?.available && s.status.user);
   const toggleRef = useRef<HTMLButtonElement>(null);
 
-  // On desktop the toggle that opened the panel, in the navbar or the
-  // corner, steps out while it is open, so focus moves into the panel: to the
-  // message box when there is one (Composer, a child, does that first), or
-  // else to the panel's own toggle.
+  // On desktop, focus moves into the panel when it opens from a toggle in
+  // the navbar or the corner: to the message box when there is one
+  // (Composer, a child, does that first), or else to the panel's own
+  // toggle.
   useEffect(() => {
     if (phone || !s.open) return;
     const active = document.activeElement;
@@ -256,15 +280,16 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
               <SquarePen aria-hidden="true" />
             </IconButton>
           ) : null}
-          {/* The panel toggle, in place of a close button: the same button
-              that opens the panel from the navbar. */}
+          {/* The panel toggle, in place of a close button: the navbar's
+              button, with its icon flipped while the panel is open, as the
+              navbar's is. */}
           {phone ? (
             <Drawer.Close
               className={clsx(styles.iconButton, styles.toggle)}
               aria-label={`Close ${ASK_AI_NAME}`}
               title={`Close ${ASK_AI_NAME}`}
             >
-              <PanelIcon />
+              <PanelIcon flipped />
             </Drawer.Close>
           ) : (
             <IconButton
@@ -273,7 +298,7 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
               className={styles.toggle}
               buttonRef={toggleRef}
             >
-              <PanelIcon />
+              <PanelIcon flipped />
             </IconButton>
           )}
         </div>

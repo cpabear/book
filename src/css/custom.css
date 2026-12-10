@@ -989,8 +989,9 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
    usual column, centered in the space between the sidebar and the panel.
    When the window is too narrow for all three, the docs sidebar folds into a
    rail on the left with a button that slides it out over the page
-   (src/theme/DocRoot/Layout/Sidebar). The navbar stays shown while
-   scrolling, since the panel and the sidebar hang from it. */
+   (src/theme/DocRoot/Layout/Sidebar). The navbar still hides and returns
+   with scrolling, and the panel and the sidebar follow its bottom edge
+   (--ask-ai-top, from Panel.tsx). */
 @media (min-width: 997px) {
   html[data-ask-ai-panel="open"] .main-wrapper {
     padding-right: var(--ask-ai-width);
@@ -1017,10 +1018,6 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
   html[data-ask-ai-panel="open"] .theme-back-to-top-button {
     right: calc(var(--ask-ai-width) + 1.3rem);
     bottom: 1.3rem;
-  }
-
-  html[data-ask-ai-panel="open"] .navbar[class*="navbarHidden"] {
-    transform: none;
   }
 }
 
