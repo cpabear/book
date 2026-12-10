@@ -12,19 +12,22 @@ type Art = { file: string; width: number; height: number };
 // Each file is 180px tall, twice the largest size the rows show.
 const art = (file: string, width: number): Art => ({ file, width, height: 180 });
 
-// One topic from each exam section in turn.
+// Each topic goes with a bear whose pose fits it: the camera bear gathers
+// audit evidence, the rented bicycle is a lease, the lantern keeps the
+// lights on for a going concern, and so on. The order keeps bears of one
+// kind apart, and topics of one exam section apart.
 const TOPICS: { name: string; bear: Art }[] = [
   { name: "Leases", bear: art("bicycle", 120) },
-  { name: "Audit reports", bear: art("camera", 134) },
-  { name: "Individual tax", bear: art("coffee", 110) },
+  { name: "Audit evidence", bear: art("camera", 134) },
+  { name: "Form 1040", bear: art("coffee", 110) },
   { name: "Variances", bear: art("biplane", 187) },
-  { name: "SOC reports", bear: art("lantern", 140) },
+  { name: "Going concern", bear: art("lantern", 140) },
   { name: "Partnerships", bear: art("high-five", 202) },
   { name: "Revenue", bear: art("balloons", 122) },
   { name: "Sampling", bear: art("fishing", 183) },
-  { name: "Contracts", bear: art("painting", 179) },
-  { name: "Government funds", bear: art("watering-can", 116) },
-  { name: "SQL", bear: art("knitting", 155) },
+  { name: "Fair value", bear: art("painting", 179) },
+  { name: "Capital budgeting", bear: art("watering-can", 116) },
+  { name: "SQL joins", bear: art("knitting", 155) },
   { name: "Gift tax", bear: art("birthday-cake", 129) },
 ];
 
