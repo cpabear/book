@@ -1,17 +1,25 @@
 import React, { forwardRef, useEffect, useRef, useState } from "react";
 import Link from "@docusaurus/Link";
 import { AnimatedBeam } from "@site/src/components/magicui/animated-beam";
-import Logo from "@site/brand/bears/bear-213-broomstick.svg";
 import { type Section, SECTIONS, useHomeContent, usePalette } from "./shared";
 import styles from "./styles.module.css";
 
 // The six exam sections, each a bear with the section's name, joined to the
-// book's logo by moving beams: the three core sections on the left, the
-// three disciplines on the right. After Dataslope's "Everything runs in your
-// browser" diagram, where the nodes are languages. The bears stand bare, in
-// the text color, so each beam starts at a small anchor beside its bear and
-// ends beside the logo rather than under them. On phones the six stack in
-// one column, names on the left, with the logo on the right.
+// logo bear by moving beams: the three core sections on the left, the three
+// disciplines on the right. After Dataslope's "Everything runs in your
+// browser" diagram, where the nodes are languages. The bears are 3D renders
+// (static/img/home/sections), each in a pose for its section, and the hub is
+// the logo bear on its broomstick. They stand bare, so each beam starts at a
+// small anchor beside its bear and ends beside the hub rather than under
+// them. On phones the six stack in one column, names on the left, with the
+// hub on the right.
+
+// What each section's bear is doing: FAR writes in a ledger, AUD looks
+// through a magnifying glass, REG holds a gavel, BAR points at a rising bar
+// chart, ISC works at a laptop beside a padlock, and TCP holds a calculator
+// beside a stack of forms. The files are 160px squares (the hub's 180px),
+// twice the size shown.
+const sectionArt = (id: string) => `/img/home/sections/bear-${id}.webp`;
 
 /** Whether the window is 640px or wider, where the diagram has two sides. */
 function useTwoSides(): boolean {
@@ -30,11 +38,19 @@ const Node = forwardRef<
   HTMLSpanElement,
   { section: Section; chapters?: number; side: "left" | "right" }
 >(({ section, chapters, side }, ref) => {
-  const Art = section.bear;
   return (
     <Link to={`/${section.id}`} className={styles.beamNode} data-side={side}>
       <span className={styles.beamBearWrap}>
-        <Art className={styles.beamBear} title="" aria-hidden="true" />
+        <img
+          className={styles.beamBear}
+          src={sectionArt(section.id)}
+          width={160}
+          height={160}
+          alt=""
+          decoding="async"
+          loading="lazy"
+          draggable={false}
+        />
         <span ref={ref} className={styles.beamAnchor} data-side={side} />
       </span>
       <span className={styles.beamLabel} data-side={side}>
@@ -79,7 +95,16 @@ export default function SectionsBeam() {
       </div>
 
       <div className={styles.beamCenter} role="img" aria-label="CPA Bear">
-        <Logo className={styles.beamLogo} title="" aria-hidden="true" />
+        <img
+          className={styles.beamLogo}
+          src={sectionArt("hub")}
+          width={180}
+          height={180}
+          alt=""
+          decoding="async"
+          loading="lazy"
+          draggable={false}
+        />
         <span ref={hubLeftRef} className={styles.beamHubAnchor} data-side="left" />
         <span ref={hubRightRef} className={styles.beamHubAnchor} data-side="right" />
       </div>
