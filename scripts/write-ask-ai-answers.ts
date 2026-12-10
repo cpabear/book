@@ -4,7 +4,9 @@
 // The panel plays a saved answer back at once, with no call to the API. Each
 // answer is written from the same book text a reader's question would send
 // (worker/turn.ts) and the same system prompt (worker/prompts.ts), with a
-// note that every reader who asks will get it.
+// note that every reader who asks will get it. Each suggested question has one
+// answer per question: "Why is my answer wrong?" is answered for every wrong
+// choice at once (savedPrompt in presets.ts), not choice by choice.
 //
 // Run `npm run build` first: the script reads the book's text from build/.
 //
@@ -32,12 +34,29 @@
 //   --effort E  low, medium, high, xhigh, or max (default: medium)
 //
 // The API key comes from ANTHROPIC_API_KEY or `ant auth login`.
+//
+// Answers can also be written without the API, such as in a Claude Code
+// session, and filed with --import, which checks each one and gives it its
+// ID and version as the API's answers get theirs:
+//
+//   npm run write-ask-ai-answers -- --import answers.md [--model claude-code]
+//
+// The file holds any number of questions' answers, each answer after a
+// comment that names it and followed by its follow-up questions:
+//
+//   <!-- question MCQ-FAR-00001 -->
+//   <!-- answer mcq-explain-choices -->
+//   The answer, in Markdown, as the system prompt (worker/prompts.ts) asks.
+//   <!-- followups -->
+//   - A follow-up question?
+//
+// --model names who wrote them (default: claude-code).
 
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
 import type { AskAiPage, AskAiQuestion } from "../src/components/AskAI/protocol";
-import { isCalculationChoices, PRESETS, type Preset } from "../src/components/AskAI/presets";
+import { asSaved, isCalculationChoices, PRESETS, type Preset } from "../src/components/AskAI/presets";
 import {
   SAVED_SOURCE_DIR,
   savedId,
@@ -66,7 +85,7 @@ type Effort = (typeof EFFORTS)[number];
 /** Told to the model with every request, after the system prompt. */
 const SAVED_NOTE = `# This answer is saved
 
-This answer is written once, saved, and shown to every reader who asks this suggested question about this practice question. When the message has a <reader_answer>, every reader who gets the answer picked that choice: answer them. When it has none, readers who get it may not have answered yet, or may have picked any choice: do not mention or guess what they picked or whether they answered, and give the correct answer with its reasoning. Do not refer to what is on the reader's screen beyond the question and its section.`;
+This answer is written once, saved, and shown to every reader who asks this suggested question about this practice question. When the message has a <reader_answer>, every reader who gets the answer picked that choice: answer them. When it has none, readers who get it may not have answered yet, or may have picked any choice (unless their message says which kind): do not mention or guess what they picked or whether they answered, and give the correct answer with its reasoning. Do not refer to what is on the reader's screen beyond the question and its section.`;
 
 /* Options */
 
@@ -77,9 +96,11 @@ type Options = {
   presets: Set<string>;
   rewrite: boolean;
   limit: number;
-  mode: "dry-run" | "now" | "batch" | "collect";
+  mode: "dry-run" | "now" | "batch" | "collect" | "import";
   model: string;
   effort: Effort;
+  /** Files of answers for --import. */
+  files: string[];
 };
 
 function liveModel(): string {
@@ -100,6 +121,7 @@ function parseOptions(args: string[]): Options {
     mode: "batch",
     model: "",
     effort: "medium",
+    files: [],
   };
   for (let i = 0; i < args.length; i++) {
     const flag = args[i];
@@ -144,6 +166,10 @@ function parseOptions(args: string[]): Options {
       case "--collect":
         options.mode = "collect";
         break;
+      case "--import":
+        options.mode = "import";
+        options.files.push(value());
+        break;
       case "--model":
         options.model = value();
         break;
@@ -157,7 +183,7 @@ function parseOptions(args: string[]): Options {
         throw new Error(`Unknown option ${flag}. See the top of scripts/write-ask-ai-answers.ts.`);
     }
   }
-  options.model ||= liveModel();
+  options.model ||= options.mode === "import" ? "claude-code" : liveModel();
   return options;
 }
 
@@ -260,7 +286,7 @@ async function requestFor(
   question: MultipleChoice,
   options: Options,
 ): Promise<Anthropic.Messages.MessageCreateParamsNonStreaming> {
-  const preset = PRESETS.find((p) => p.id === job.preset)!;
+  const preset = asSaved(PRESETS.find((p) => p.id === job.preset)!);
   const page = await loadPage(env, question.page);
   if (!page) throw new Error(`${job.question}: no chapter ${question.page} in the build.`);
   const turn = await buildTurn(
@@ -325,21 +351,45 @@ const FLAGGED =
 
 type Written = { job: Job; message: Anthropic.Message };
 
+/** An answer ready to file, from the API or from --import. */
+type Draft = { job: Job; text: string; followups: string[]; model: string };
+
+/** The API's answers as drafts; an answer that did not finish is skipped. */
+function draftsOf(results: Written[], skipped: string[]): Draft[] {
+  const drafts: Draft[] = [];
+  for (const { job, message } of results) {
+    if (message.stop_reason !== "end_turn") {
+      skipped.push(`${job.customId}: stopped with ${message.stop_reason}`);
+      continue;
+    }
+    const splitter = new FollowupSplitter();
+    for (const block of message.content) {
+      if (block.type === "text") splitter.push(block.text);
+    }
+    splitter.flush();
+    drafts.push({ job, text: splitter.answer, followups: splitter.followups(), model: message.model });
+  }
+  return drafts;
+}
+
 function today(): string {
   return new Date().toISOString().slice(0, 10);
 }
 
 /** Adds finished answers to their questions' files. An answer whose
  *  question changed since it was sent is dropped. */
-function writeAnswers(results: Written[], questions: Map<string, MultipleChoice>): void {
-  const byQuestion = new Map<string, Written[]>();
-  for (const result of results) {
-    const list = byQuestion.get(result.job.question) ?? [];
-    list.push(result);
-    byQuestion.set(result.job.question, list);
+function writeAnswers(
+  drafts: Draft[],
+  questions: Map<string, MultipleChoice>,
+  skipped: string[] = [],
+): void {
+  const byQuestion = new Map<string, Draft[]>();
+  for (const draft of drafts) {
+    const list = byQuestion.get(draft.job.question) ?? [];
+    list.push(draft);
+    byQuestion.set(draft.job.question, list);
   }
   let written = 0;
-  const skipped: string[] = [];
   const flagged: string[] = [];
   for (const [id, list] of byQuestion) {
     const question = questions.get(id);
@@ -351,21 +401,12 @@ function writeAnswers(results: Written[], questions: Map<string, MultipleChoice>
       answers: source && source.hash === question?.hash ? source.answers : [],
       versions: { ...source?.versions },
     };
-    for (const { job, message } of list) {
+    for (const { job, ...draft } of list) {
       if (!question || job.hash !== question.hash) {
         skipped.push(`${job.customId}: the question changed since it was sent`);
         continue;
       }
-      if (message.stop_reason !== "end_turn") {
-        skipped.push(`${job.customId}: stopped with ${message.stop_reason}`);
-        continue;
-      }
-      const splitter = new FollowupSplitter();
-      for (const block of message.content) {
-        if (block.type === "text") splitter.push(block.text);
-      }
-      splitter.flush();
-      let text = splitter.answer.trim();
+      let text = draft.text.trim();
       for (const [pattern, replacement] of TIDY) text = text.replace(pattern, replacement);
       if (!text) {
         skipped.push(`${job.customId}: no text`);
@@ -381,8 +422,8 @@ function writeAnswers(results: Written[], questions: Map<string, MultipleChoice>
         preset: job.preset,
         ...(job.picked === null ? {} : { picked: job.picked }),
         text,
-        followups: splitter.followups(),
-        model: message.model,
+        followups: draft.followups,
+        model: draft.model,
         written: today(),
       });
       written++;
@@ -449,7 +490,8 @@ async function runNow(jobs: Job[], questions: Map<string, MultipleChoice>, optio
       throw error;
     }
   }
-  writeAnswers(results, questions);
+  const skipped: string[] = [];
+  writeAnswers(draftsOf(results, skipped), questions, skipped);
 }
 
 async function sendBatches(jobs: Job[], questions: Map<string, MultipleChoice>, options: Options): Promise<void> {
@@ -509,15 +551,102 @@ async function collect(questions: Map<string, MultipleChoice>): Promise<void> {
       }
     }
     console.log(`Batch ${id}: ${results.length} answer(s), ${failed} failed or expired (run the command again to send those).`);
-    writeAnswers(results, questions);
+    const skipped: string[] = [];
+    writeAnswers(draftsOf(results, skipped), questions, skipped);
     rmSync(path.join(BATCHES, name));
   }
+}
+
+/** Answers written without the API, from --import files (the format is at
+ *  the top of this file). Nothing is written unless every answer checks
+ *  out. */
+function importAnswers(options: Options, questions: Map<string, MultipleChoice>): void {
+  const drafts: Draft[] = [];
+  const problems: string[] = [];
+  const keys = new Set<string>();
+  for (const file of options.files) {
+    const source = readFileSync(path.resolve(file), "utf8");
+    const marks = [...source.matchAll(/<!--\s*(question|answer|followups)\b\s*(.*?)\s*-->/g)];
+    let question: { id: string; parts: MultipleChoice } | null = null;
+    let last: Draft | null = null;
+    for (const [index, mark] of marks.entries()) {
+      const [, kind, name] = mark;
+      const start = mark.index! + mark[0].length;
+      const body = source.slice(start, marks[index + 1]?.index ?? source.length).trim();
+      const where = `${file}, ${kind} ${name}`.trim();
+      if (kind === "question") {
+        const id = name.toUpperCase();
+        const parts = questions.get(id);
+        question = parts ? { id, parts } : null;
+        last = null;
+        if (!parts) problems.push(`${where}: no multiple-choice question ${id} in the build`);
+        continue;
+      }
+      if (kind === "followups") {
+        if (!last) {
+          if (question) problems.push(`${where}: follow-ups with no answer before them`);
+          continue;
+        }
+        last.followups = body
+          .split("\n")
+          .map((line) => line.trim())
+          .filter(Boolean)
+          .map((line) => line.replace(/^[-*]\s+/, ""));
+        if (last.followups.length > 3) problems.push(`${where}: more than three follow-ups`);
+        continue;
+      }
+      // An answer: "mcq-concept", or "mcq-my-answer choice 2" for a preset
+      // answered choice by choice.
+      last = null;
+      if (!question) continue;
+      const match = /^([a-z][a-z0-9-]*)(?:\s+choice\s+(\d))?$/.exec(name);
+      const offered = presetsFor(question.parts).find(
+        ({ preset, picked }) =>
+          preset.id === match?.[1] && picked === (match?.[2] ? Number(match[2]) - 1 : null),
+      );
+      if (!offered) {
+        problems.push(`${where}: ${question.id} does not offer this suggested question`);
+        continue;
+      }
+      if (!body) {
+        problems.push(`${where}: no answer`);
+        continue;
+      }
+      const { preset, picked } = offered;
+      const key = savedKey(question.id, preset.id, picked);
+      if (keys.has(key)) problems.push(`${where}: answered twice`);
+      keys.add(key);
+      last = {
+        job: {
+          customId: `${question.id}_${preset.id}${picked === null ? "" : `_c${picked + 1}`}`,
+          key,
+          question: question.id,
+          preset: preset.id,
+          picked,
+          hash: question.parts.hash,
+        },
+        text: body,
+        followups: [],
+        model: options.model,
+      };
+      drafts.push(last);
+    }
+  }
+  if (problems.length) {
+    console.log(`Nothing written. Fix these first:\n  ${problems.join("\n  ")}`);
+    process.exitCode = 1;
+    return;
+  }
+  const missing = drafts.filter((draft) => !draft.followups.length).map((draft) => draft.job.customId);
+  if (missing.length) console.log(`These have no follow-up questions:\n  ${missing.join("\n  ")}`);
+  writeAnswers(drafts, questions);
 }
 
 async function main(): Promise<void> {
   const options = parseOptions(process.argv.slice(2));
   const questions = readQuestions();
   if (options.mode === "collect") return collect(questions);
+  if (options.mode === "import") return importAnswers(options, questions);
   const jobs = chooseJobs(options, questions);
   if (!jobs.length) {
     console.log("Every answer asked for is written and current.");
