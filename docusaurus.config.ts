@@ -5,6 +5,7 @@ import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import bookRefs from "./plugins/book-refs";
 import homeContent from "./plugins/home-content";
+import practicePages from "./plugins/practice-pages";
 import bearGallery, { bearGalleryEnabled } from "./plugins/bear-gallery";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
@@ -167,6 +168,8 @@ const config: Config = {
     bookRefs,
     // Real questions and counts from the chapters, for the home page.
     homeContent,
+    // /practice and /practice/<section>, which the Practice menu opens.
+    practicePages,
     // /dev/bears: the illustrations in brand/bears, for browsing while working
     // on the book. Left out of production builds.
     bearGallery,
@@ -220,50 +223,48 @@ const config: Config = {
       },
     },
     navbar: {
+      // A trial of the 3D logo bear (static/img/cpabear-logo-3d.webp, the
+      // beam diagram's bear on its broomstick), the same in both modes.
       logo: {
         alt: "CPA Bear Logo",
-        src: "img/cpabear-logo-213.svg",
-        srcDark: "img/cpabear-logo-213-dark.svg",
+        src: "img/cpabear-logo-3d.webp",
+        width: 32,
+        height: 32,
       },
       items: [
+        // Two menus in the middle of the navbar, Textbook and Practice, each
+        // listing the six exam sections with their icons
+        // (src/components/SiteNav/SectionLink.tsx). They open on hover on
+        // desktop and fold open in the phone drawer.
         {
-          type: "docSidebar",
-          sidebarId: "farSidebar",
+          type: "dropdown",
+          label: "Textbook",
           position: "left",
-          label: "FAR",
+          items: [
+            { type: "custom-sectionLink", section: "far", kind: "textbook" },
+            { type: "custom-sectionLink", section: "aud", kind: "textbook" },
+            { type: "custom-sectionLink", section: "reg", kind: "textbook" },
+            { type: "custom-sectionLink", section: "bar", kind: "textbook" },
+            { type: "custom-sectionLink", section: "isc", kind: "textbook" },
+            { type: "custom-sectionLink", section: "tcp", kind: "textbook" },
+          ],
         },
         {
-          type: "docSidebar",
-          sidebarId: "audSidebar",
+          type: "dropdown",
+          label: "Practice",
           position: "left",
-          label: "AUD",
-        },
-        {
-          type: "docSidebar",
-          sidebarId: "regSidebar",
-          position: "left",
-          label: "REG",
-        },
-        {
-          type: "docSidebar",
-          sidebarId: "barSidebar",
-          position: "left",
-          label: "BAR",
-        },
-        {
-          type: "docSidebar",
-          sidebarId: "iscSidebar",
-          position: "left",
-          label: "ISC",
-        },
-        {
-          type: "docSidebar",
-          sidebarId: "tcpSidebar",
-          position: "left",
-          label: "TCP",
+          items: [
+            { type: "custom-sectionLink", section: "far", kind: "practice" },
+            { type: "custom-sectionLink", section: "aud", kind: "practice" },
+            { type: "custom-sectionLink", section: "reg", kind: "practice" },
+            { type: "custom-sectionLink", section: "bar", kind: "practice" },
+            { type: "custom-sectionLink", section: "isc", kind: "practice" },
+            { type: "custom-sectionLink", section: "tcp", kind: "practice" },
+          ],
         },
         // Reader settings: text size, light or dark mode, and whether practice
-        // questions and Ask AI show (src/components/ReaderSettings).
+        // questions and Ask AI show (src/components/ReaderSettings). Only on
+        // book pages.
         {
           type: "custom-readerSettings",
           position: "right",
@@ -278,6 +279,17 @@ const config: Config = {
         // panel (src/components/AskAI).
         {
           type: "custom-askAi",
+          position: "right",
+        },
+        // The light and dark pill, then Sign in or the account menu, after
+        // Dataslope's header (src/components/SiteNav). On phones the pill is
+        // in the drawer's header and the account at the end of its menu.
+        {
+          type: "custom-themePill",
+          position: "right",
+        },
+        {
+          type: "custom-account",
           position: "right",
         },
       ],

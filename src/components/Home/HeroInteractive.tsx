@@ -7,6 +7,7 @@ import { Ripple } from "@site/src/components/magicui/ripple";
 import { BorderBeam } from "@site/src/components/magicui/border-beam";
 import MultipleChoice from "@site/src/components/MultipleChoice";
 import PracticeQuestion from "@site/src/components/PracticeQuestion";
+import { examSection } from "@site/src/components/sections";
 import { BookMarkdown, SECTIONS, sectionById, useHomeContent, usePalette, type SectionId } from "./shared";
 import styles from "./styles.module.css";
 
@@ -21,10 +22,16 @@ const TABS: { id: TabId; label: string; icon: LucideIcon }[] = [
   { id: "problem", label: "Problems", icon: PencilLine },
 ];
 
-/** A section's code (FAR, AUD, ...), in a column of its own, so the full
- *  names after it line up. */
+/** A section's icon and code (FAR, AUD, ...), the code in a column of its
+ *  own, so the full names after it line up. */
 function SectionCode({ id }: { id: SectionId }) {
-  return <span className={styles.pickerCode}>{sectionById(id).code}</span>;
+  const { icon: Icon, code } = examSection(id);
+  return (
+    <>
+      <Icon className={styles.pickerIcon} size={16} aria-hidden />
+      <span className={styles.pickerCode}>{code}</span>
+    </>
+  );
 }
 
 /** The trigger's moving light, in the link color, as on Dataslope's pickers. */
@@ -33,8 +40,9 @@ export function SelectBeam() {
   return <BorderBeam size={40} duration={6} colorFrom={palette.link} colorTo={palette.right} />;
 }
 
-/** A compact Base UI Select for the exam section, each shown by its code
- *  and its full name. The label is for screen readers; the codes and names
+/** A compact Base UI Select for the exam section, each shown by its icon,
+ *  its code, and its full name, as Dataslope's pickers show a language's
+ *  icon before its name. The label is for screen readers; the codes and names
  *  say what it picks. */
 export function SectionPicker({
   value,

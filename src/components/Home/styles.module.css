@@ -324,7 +324,13 @@
   max-width: 100%;
 }
 
-/* The bears stay in the text color, also beside the picked section. */
+/* The section's lucide icon (src/components/sections.ts) leads, in a quiet
+   gray, as a language's icon leads on Dataslope's pickers. */
+.pickerIcon {
+  flex-shrink: 0;
+  color: var(--land-ink-3);
+}
+
 /* The section's code before its name, at 600 in the name's color, in a
    column wide enough for the widest code, so the names line up in the
    popup. */
@@ -434,6 +440,11 @@
 .selectItem[data-selected] {
   color: var(--ifm-color-primary);
   font-weight: 500;
+}
+
+/* The picked section's icon takes the link color with its name. */
+.selectItem[data-selected] .pickerIcon {
+  color: inherit;
 }
 
 /* A soft ripple behind the question, sized from its shorter edge. */

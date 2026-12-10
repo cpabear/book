@@ -195,7 +195,7 @@ A few rules of use go with the numbers:
 
 ### The bear
 
-The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. On the website it is drawn in the body text color: `static/img/cpabear-logo-213.svg` (`#1c1e21`) in light mode and `cpabear-logo-213-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md). The wordmark and profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
+The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. On the website it is drawn in the body text color: `static/img/cpabear-logo-213.svg` (`#1c1e21`) in light mode and `cpabear-logo-213-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md). The navbar and the sign-in pages are trying out its 3D version instead, the beam diagram's logo bear (`static/img/cpabear-logo-3d.webp`), one image for both modes; in dark mode its black hat sits close to the page color. The wordmark and profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
 
 ### Wordmark
 
@@ -240,7 +240,7 @@ The two cards set the wordmark across 60% of their width, centered. They are ren
 
 ## 3D bears
 
-The home page's full-color bears are generated images: the hero's two rows (`static/img/home/marquee`), the six sections and the logo bear in the beam diagram (`static/img/home/sections`), and the bento grid, the simulation preview, and the pricing table (`static/img/home`). They share one look, and new ones should match it. The rules for generating them (low quality, a transparent background, and the batch API where it is cheaper) are under Generated images in AGENTS.md.
+The full-color bears are generated images: on the home page, the hero's two rows (`static/img/home/marquee`), the six sections and the logo bear in the beam diagram (`static/img/home/sections`), and the bento grid, the simulation preview, and the pricing table (`static/img/home`); the 3D logo in the navbar (`static/img/cpabear-logo-3d.webp`); and the bears on the sign-in pages' globe (`static/img/auth`). They share one look, and new ones should match it. The rules for generating them (low quality, a transparent background, and the batch API where it is cheaper) are under Generated images in AGENTS.md.
 
 - **Style.** A stylized 3D render, like a polished isometric game asset: smooth rounded forms, soft studio lighting, clean matte surfaces, and short fur suggested by shading rather than drawn strand by strand, seen from a little above and to one side.
 - **Bears.** Brown bears (a tan muzzle and a dark nose), polar bears (creamy white with a black nose), and giant pandas, mixed so that bears side by side differ. They are grown bears, not cubs or teddy bears: small dark eyes, small rounded ears, a calm or quietly happy closed-mouth expression, and no blush or pink on the face.
@@ -248,13 +248,14 @@ The home page's full-color bears are generated images: the hero's two rows (`sta
 - **Ground.** The bento grid's bears stand on a small isometric tile or slab, and the simulation's three sit at a desk on one. The hero's bears stand on nothing, so they sit in the line of text.
 - **The hero's bears** are the outline bears of `brand/bears` in the same poses, each with its prop: the bear on a bicycle, the bear taking a photo, and so on.
 - **The beam diagram's bears** each show what their section is about: FAR writes in a ledger, AUD looks through a magnifying glass, REG holds a gavel, BAR points at a rising bar chart, ISC works at a laptop beside a padlock, and TCP holds a calculator beside a stack of forms. In the middle, the logo bear rides its broomstick in a witch's hat. Each image is padded to a square, so the beams' anchors stay at the edges of its box.
-- **Files.** A transparent background with no glow or ground shadow, trimmed to the art, at twice the largest size shown, saved as WebP with alpha. The hero's are 180px tall and shown 1.25em tall, 90px at most; the beam diagram's are 160px squares shown at 72px, and its logo bear a 180px square shown at 88px.
+- **The sign-in globe's bears** are stickers after Dataslope's, nineteen bears with what a candidate studies with or wins: a textbook, a calculator, a bar chart on an easel, a pie chart, coins, a piggy bank, a light bulb, a graduation cap and diploma, a star, an hourglass, a laptop, a clipboard, a flag on a hill, a coffee mug, a balance scale, a stack of books, a desk globe, a rocket, and a trophy. About half stand on a small isometric tile of grass and soil with a pine tree or a rock at its corner, as Dataslope's marmots do.
+- **Files.** A transparent background with no glow or ground shadow, trimmed to the art, at twice the largest size shown, saved as WebP with alpha. The hero's are 180px tall and shown 1.25em tall, 90px at most; the beam diagram's are 160px squares shown at 72px, and its logo bear a 180px square shown at 88px; the navbar's logo bear is 96px tall and shown at 32px; the globe's bears fit a 176px square and show in an 88px one.
 
 ## Typefaces
 
 | Typeface | Used for |
 |---|---|
 | [Inter](https://rsms.me/inter/) | Headings and interface text on the website; the wordmark (Inter Display, its large-size cut) |
-| [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs, search excerpts, and the navbar's exam section links |
+| [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs and search excerpts |
 
 Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. Both typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.

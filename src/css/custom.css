@@ -551,13 +551,15 @@ html.home-page .navbar {
   border-bottom: none;
 }
 
-/* Navbar logo: the bear in the body text color (a separate file for
-   dark mode, since an <img> cannot take a CSS color), a little smaller than
-   Infima's 2rem. The navbar has no title beside it, so it drops Infima's
-   margin for one. */
+/* Navbar logo: the 3D bear on its broomstick, at Infima's 2rem. The
+   navbar has no title beside it, so it drops Infima's margin for one. */
 .navbar__logo {
-  height: 1.5rem;
+  height: 2rem;
   margin-right: 0;
+}
+
+.navbar__logo img {
+  width: auto;
 }
 
 /* Phone navbar: the drawer toggle is a 2rem round icon button like the
