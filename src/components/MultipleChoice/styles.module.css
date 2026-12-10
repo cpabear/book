@@ -9,10 +9,15 @@
      picked choice's explanation opens with the verdict and ends with "Try
      again", so there is no verdict banner or bottom action bar. Choices
      take no fill on hover.
-   - Its green, red, and blue come from the book's palette (custom.css): the
-     right and wrong colors (--cpab-right* and --cpab-wrong*), and the link
-     color for the badge. The verdict line uses the book's text greens and
-     reds (--cpab-right and --cpab-wrong), which pass 4.5:1 in both modes.
+   - Its green, red, and blue come from the book's palette (custom.css). Text
+     takes the deeper colors, which pass 4.5:1 in both modes: the link color
+     for the badge and a hovered choice, and the right and wrong colors
+     (--cpab-right and --cpab-wrong) for the verdict line. Shapes take the
+     brighter accents: the label and end lines and a hovered ring
+     (--cpab-link-accent), and the picked choice's mark and the bars beside
+     the explanations (--cpab-right-accent and --cpab-wrong-accent, with
+     the mark's glyph in --cpab-on-accent). The rows' fills are
+     --cpab-right-fill and --cpab-wrong-fill.
      Dataslope's grays and its lighter and darker tints of green and red
      are written in place, from its app/brand.css.
    - Fonts come from the book (Inter through --ifm-font-family-base), and the
@@ -81,7 +86,7 @@
   display: block;
   height: 1px;
   margin-top: 3em;
-  background: linear-gradient(to right, var(--ifm-color-primary), transparent);
+  background: linear-gradient(to right, var(--cpab-link-accent), transparent);
 }
 
 /* Header */
@@ -122,14 +127,14 @@
   flex-shrink: 0;
 }
 
-/* The line from the label to Ask AI: the link color, fading out toward the
+/* The line from the label to Ask AI: the link accent, fading out toward the
    button. It takes no room of its own, so it never pushes the button to a
    second row: it shows only in the space left over. */
 .headerRule {
   flex: 1 1 0;
   min-width: 0;
   height: 1px;
-  background: linear-gradient(to right, var(--ifm-color-primary), transparent);
+  background: linear-gradient(to right, var(--cpab-link-accent), transparent);
 }
 
 /* Ask AI, at the right of the label's row or of the row below it. */
@@ -276,12 +281,13 @@
   }
 }
 
-/* Hovering a choice before answering turns its ring and its text to the
-   link color, with no fill: color on a row means a right or wrong answer.
+/* Hovering a choice before answering turns its ring to the link accent and
+   its text to the link color, with no fill: color on a row means a right
+   or wrong answer.
    Only where there is a mouse, so a tap does not leave a choice shaded. */
 @media (hover: hover) {
   .choice:not([data-locked="true"]):hover .choiceInput {
-    box-shadow: inset 0 0 0 1.5px var(--ifm-color-primary);
+    box-shadow: inset 0 0 0 1.5px var(--cpab-link-accent);
   }
 
   .choice:not([data-locked="true"]):hover .choiceLabel {
@@ -436,14 +442,16 @@
   }
 }
 
+/* The picked choice's circle takes the bright accent, with its glyph in the
+   near black that goes on accents, in both modes. */
 .choice[data-verdict="correct-selected"] .choiceMark {
-  background: var(--cpab-right-solid);
-  color: #ffffff;
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-accent);
 }
 
 .choice[data-verdict="wrong-selected"] .choiceMark {
-  background: var(--cpab-wrong-solid);
-  color: #ffffff;
+  background: var(--cpab-wrong-accent);
+  color: var(--cpab-on-accent);
 }
 
 .choice[data-verdict="correct-missed"] .choiceMark {
@@ -551,12 +559,12 @@
 
 .choice[data-verdict="correct-selected"] .choiceExplanation,
 .choice[data-verdict="correct-missed"] .choiceExplanation {
-  border-left-color: var(--cpab-right-solid);
+  border-left-color: var(--cpab-right-accent);
   background: #ffffff;
 }
 
 .choice[data-verdict="wrong-selected"] .choiceExplanation {
-  border-left-color: var(--cpab-wrong-solid);
+  border-left-color: var(--cpab-wrong-accent);
   background: #ffffff;
 }
 
@@ -693,19 +701,8 @@
   background: color-mix(in srgb, var(--cpab-wrong-solid) 8%, transparent);
 }
 
-/* Marks: the picked choice's circle takes the bright dark-mode green or red
-   with a glyph in the page color; the missed right answer's is a
-   translucent green. */
-:global([data-theme="dark"]) .choice[data-verdict="correct-selected"] .choiceMark {
-  background: var(--cpab-right);
-  color: var(--ifm-background-color);
-}
-
-:global([data-theme="dark"]) .choice[data-verdict="wrong-selected"] .choiceMark {
-  background: var(--cpab-wrong);
-  color: var(--ifm-background-color);
-}
-
+/* Marks: the missed right answer's circle is a translucent green. (The
+   picked choice's takes the accents, as in light mode.) */
 :global([data-theme="dark"]) .choice[data-verdict="correct-missed"] .choiceMark {
   background: color-mix(in srgb, var(--cpab-right-solid) 25%, transparent);
   color: var(--cpab-right);

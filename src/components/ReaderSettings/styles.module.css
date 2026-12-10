@@ -1,6 +1,6 @@
 /* A round gear button in the navbar, before search, that opens the reader
-   settings panel. It sits 0.25rem from search (a little more on phones,
-   where the Ask AI button sits the same distance before it). */
+   settings panel. It sits 0.5rem from search (0.75rem on phones), as far as
+   the Ask AI toggle after search sits from it. */
 .wrapper {
   position: relative;
   display: flex;
@@ -286,7 +286,7 @@
   border-radius: 1.5px;
   background: linear-gradient(
     to right,
-    var(--ifm-color-primary) var(--fill),
+    var(--cpab-link-accent) var(--fill),
     var(--ifm-color-emphasis-300) var(--fill)
   );
 }
@@ -296,7 +296,7 @@
   border-radius: 1.5px;
   background: linear-gradient(
     to right,
-    var(--ifm-color-primary) var(--fill),
+    var(--cpab-link-accent) var(--fill),
     var(--ifm-color-emphasis-300) var(--fill)
   );
 }
@@ -307,7 +307,7 @@
   margin-top: -4px;
   border: none;
   border-radius: 50%;
-  background: var(--ifm-color-primary);
+  background: var(--cpab-link-accent);
   -webkit-appearance: none;
   appearance: none;
 }
@@ -317,7 +317,7 @@
   height: 11px;
   border: none;
   border-radius: 50%;
-  background: var(--ifm-color-primary);
+  background: var(--cpab-link-accent);
 }
 
 .slider:focus {
@@ -327,12 +327,12 @@
 /* Keyboard focus: a soft halo around the dot */
 .slider:focus-visible::-webkit-slider-thumb {
   box-shadow: 0 0 0 4px
-    color-mix(in srgb, var(--ifm-color-primary) 30%, transparent);
+    color-mix(in srgb, var(--cpab-link-accent) 30%, transparent);
 }
 
 .slider:focus-visible::-moz-range-thumb {
   box-shadow: 0 0 0 4px
-    color-mix(in srgb, var(--ifm-color-primary) 30%, transparent);
+    color-mix(in srgb, var(--cpab-link-accent) 30%, transparent);
 }
 
 /* One tick per stop, centered under each thumb position (the thumb's center
@@ -474,7 +474,7 @@
 }
 
 .switch[aria-checked="true"] {
-  background: var(--ifm-color-primary);
+  background: var(--cpab-link-accent);
 }
 
 .switchThumb {

@@ -26,6 +26,7 @@ Every color is set in OKLCH, a color space where equal steps in lightness look e
 | Level | Light mode (OKLCH L) | Dark mode (OKLCH L) |
 |---|---|---|
 | Titles and colored text | 0.53 to 0.57, as deep as the hue needs for 4.5:1 on its own fill | 0.70 to 0.75 |
+| Accents (shapes, not text) | 0.65 to 0.69, as bright as 3:1 on the page allows, at the hue's full chroma | Same as the titles |
 | Admonition bars | 0.68 | 0.70 |
 | Admonition fills | 0.975, chroma up to about 0.03 | 0.235, chroma about 0.045 |
 | Answer fills (practice questions) | 0.96 | 0.255 |
@@ -78,7 +79,20 @@ Each admonition has a title (and icon) color, a faint fill, and a 5px bar on the
 | Right answer | `#007f38`, `#ddfbe2`, `#00843b` | `#30c162`, `#0b2a14` | `--cpab-right*` |
 | Wrong answer | `#db0017`, `#ffedeb`, `#e3121e` | `#ff7f73`, `#391714` | `--cpab-wrong*` |
 
-In a multiple-choice question, the fills tint the right and wrong choice rows; the solid colors draw the bar beside their explanations and fill the circle, with a white check or x, that the picked choice's radio becomes (in dark mode the text colors fill it, with the glyph in the page color); and the text colors set the verdict line that opens the picked choice's explanation ("Correct!" or "Not quite"). The `MultipleChoice` stylesheet has its own copies of these values (see below).
+In a multiple-choice question, the fills tint the right and wrong choice rows; the accents (below) draw the bar beside their explanations and fill the circle, with a near-black check or x, that the picked choice's radio becomes; the solid colors are left for the dark-mode tints of the rows, explanation boxes, and code, and of the circle on a missed answer; and the text colors set the verdict line that opens the picked choice's explanation ("Correct!" or "Not quite"). The `MultipleChoice` stylesheet has its own copies of these values (see below).
+
+#### Accents
+
+Text in the link, right, and wrong hues has to be deep in light mode to keep 4.5:1, so it looks duller there than in dark mode. Shapes that carry those hues (underlines, beams, check marks, badges, rails, borders on hover) need only 3:1, so they take brighter accents, close to their dark-mode look. Text and marks drawn on an accent fill take `--cpab-on-accent`, a near black in both modes. In dark mode the accents are the text colors.
+
+The home page and the book's components use them: the underline under a chapter link (in light mode; dark mode keeps half the link color, since the full accent there is as bright as the text), the active tab's underline, a practice question's label and end lines, its hovered ring, its picked mark, and its explanation bars, the reader settings slider and switches, Ask AI's send button, title icon, and spotlight beams, and the borders of the Mermaid and code block buttons on hover. Text in these hues and focus rings keep the deeper text colors.
+
+| Role | Light | Dark | Variable |
+|---|---|---|---|
+| Link accent (ice cyan) | `#00a2c2` | `#00cff7` | `--cpab-link-accent` |
+| Right accent (green) | `#00ab4f` | `#30c162` | `--cpab-right-accent` |
+| Wrong accent (red) | `#ff5e55` | `#ff7f73` | `--cpab-wrong-accent` |
+| Text and marks on an accent | `#1c1e21` | `#1b1b1d` | `--cpab-on-accent` |
 
 Every practice question's ID, under its label, is a pale gray, `#b4b9c1` in light mode and `#575757` in dark (`--cpab-question-id`), so it stays out of the way of the label and the question.
 
@@ -110,7 +124,7 @@ For example: `style X fill:#b4efbf,stroke:#333`.
 
 #### Home and blueprint pages
 
-The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, a near-black hero, lemon for the headline accent and main buttons (with dark text), and the link color for kickers and links. The blueprint band is blueprint blue, on purpose.
+The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. The home page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray, never in the exam section colors; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover. The blueprint band is blueprint blue, on purpose.
 
 | Token | Light | Dark |
 |---|---|---|
@@ -121,12 +135,24 @@ The home page and the 2027 blueprint guide read every color from `--land-*` toke
 | `--land-ink-2` | `#444950` | `#b4b9c1` |
 | `--land-ink-3` | `#606770` | `#8d949e` |
 | `--land-line` | `#dadde1` | `#3a3c40` |
-| `--land-hero` | `#1c1e21` | `#111214` |
 | `--land-on-dark` | `#f2f4f7` | `#eef0f3` |
-| `--land-on-dark-2` | `#b4b9c1` | `#a8aeb6` |
 | `--land-accent` | `#007a92` | `#00cff7` |
 | `--land-accent-soft` | `#e0f4fa` | `#0d2a33` |
+| `--land-art` | `#bfc4cb` | `#50555d` |
 | `--land-blueprint` | `#1c3d6b` | `#132b4b` |
+
+#### Pattern bands
+
+The bands of geometric tiles behind the home page's pricing table and above the footer (`src/components/PatternBand`) take one of four palettes of four colors each. `neutral`, the footer's, is four grays with transparency, shown at 45% (40% in dark mode). The other three are pale tints of the palette's hues, set in OKLCH at a lightness of 0.92 to 0.965 in light mode and 0.26 to 0.335 in dark mode with little chroma, so they sit only 1.1 to 1.5:1 from the page. They are decoration and carry no meaning, so they have no contrast minimum.
+
+| Palette | Hues | Light | Dark |
+|---|---|---|---|
+| `glacier` | Ice cyan, azure, teal, pale ice cyan | `#d1f0f9` `#dff1ff` `#c8eee8` `#e5f7fd` | `#16353e` `#1b2c3a` `#173e3a` `#16272c` |
+| `meadow` | Green, lemon, teal, pale green | `#daf1dd` `#f7f8c1` `#c8eee8` `#ebf8ec` | `#213625` `#1c3329` `#173e3a` `#1b281e` |
+| `dusk` | Purple, azure, red, pale purple | `#f4e3f9` `#dff1ff` `#fedbd6` `#f9f0fc` | `#392a3e` `#1b2c3a` `#4b2d2a` `#29202c` |
+| `neutral` | Mid gray, pale gray, slate, stone | `rgb(128 128 128 / 28%)` `rgb(128 128 128 / 14%)` `rgb(112 122 136 / 24%)` `rgb(138 129 118 / 22%)` | The same |
+
+In dark mode a lemon that dark turns olive, so `meadow` uses a green leaning to teal in its place.
 
 ### Contrast rules
 
@@ -141,7 +167,8 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 | Admonition titles on their own fill | 4.5:1 | 4.59 to 4.66:1 light, 6.5 to 7.1:1 dark |
 | Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 14.4:1 or more dark |
 | Right and wrong text on their fills | 4.5:1 | 4.6:1 light, 6.5:1 dark |
-| White text on the right and wrong solids | 4.5:1 | 4.8:1 |
+| Accents on the page (shapes, not text) | 3:1 | 3.0:1 light, 7.0:1 or more dark |
+| Text and marks on an accent | 4.5:1 | 5.5:1 or more light, 7.0:1 or more dark |
 | Section colors on the page and on their 10% tint | 4.5:1 | 4.9:1 or more light, 5.7:1 or more dark |
 | Dark text on the highlight | 4.5:1 | 14.9:1 light, 13.2:1 dark |
 | Dark text on diagram fills | 4.5:1 | 12.2:1 or more |
@@ -149,7 +176,7 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 A few rules of use go with the numbers:
 
 - Highlights always carry dark text (`#1c1e21`), never light, and stay bright in dark mode.
-- Links in chapter text are underlined (a 50% tint of the link color, full color on hover), so they never depend on color alone. Links are never green or red, so they cannot be mistaken for right or wrong answers.
+- Links in chapter text are underlined (in the link accent, or half the link color in dark mode, and in the link color on hover), so they never depend on color alone. Links are never green or red, so they cannot be mistaken for right or wrong answers.
 - Notes are always blue or aqua, and warnings are orange.
 - Ice cyan links look lighter than blue ones at the same contrast, which is one more reason they keep the underline.
 
@@ -160,13 +187,15 @@ A few rules of use go with the numbers:
 - `docusaurus.config.ts`: the announcement bar (lemon `#fef925` with `#1c1e21` text).
 - `static/img/cpabear-logo-213.svg`, `cpabear-logo-213-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
+- `src/components/PatternBand/styles.module.css`: the pattern band palettes.
+- `src/components/Home/shared.tsx` (`usePalette`): the link and right accents, the line color, and the exam section colors in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
 ## Logo and wordmark
 
 ### The bear
 
-The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. On the website it is drawn in the body text color: `static/img/cpabear-logo-213.svg` (`#1c1e21`) in light mode and `cpabear-logo-213-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md). The wordmark and profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
+The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. On the website it is drawn in the body text color: `static/img/cpabear-logo-213.svg` (`#1c1e21`) in light mode and `cpabear-logo-213-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md). The navbar and the sign-in pages are trying out its 3D version instead, the beam diagram's logo bear (`static/img/cpabear-logo-3d.webp`). Its black hat would sit close to the page color in dark mode, so dark mode has a copy with a light rim on the hat (`cpabear-logo-3d-dark.webp`): the hat's pixels within 40 pixels of the background, in the 1024px render, are blended toward `#c9d2dc`, by up to 90% at the edge and less further in, so the rim follows the hat's outline and leaves its inside black. Remake it the same way if the logo is regenerated. The wordmark and profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
 
 ### Wordmark
 
@@ -209,11 +238,24 @@ GitHub shows a transparent avatar on the page background, so in its dark theme a
 
 The two cards set the wordmark across 60% of their width, centered. They are rendered from the SVG masters, so rebuild them whenever the wordmark or the profile picture changes.
 
+## 3D bears
+
+The full-color bears are generated images: on the home page, the hero's two rows (`static/img/home/marquee`), the six sections and the logo bear in the beam diagram (`static/img/home/sections`), and the bento grid, the simulation preview, and the pricing table (`static/img/home`); the 3D logo in the navbar (`static/img/cpabear-logo-3d.webp`, with its dark-mode copy); and the bears on the sign-in pages' globe (`static/img/auth`). They share one look, and new ones should match it. The rules for generating them (low quality, a transparent background, and the batch API where it is cheaper) are under Generated images in AGENTS.md.
+
+- **Style.** A stylized 3D render, like a polished isometric game asset: smooth rounded forms, soft studio lighting, clean matte surfaces, and short fur suggested by shading rather than drawn strand by strand, seen from a little above and to one side.
+- **Bears.** Brown bears (a tan muzzle and a dark nose), polar bears (creamy white with a black nose), and giant pandas, mixed so that bears side by side differ. They are grown bears, not cubs or teddy bears: small dark eyes, small rounded ears, a calm or quietly happy closed-mouth expression, and no blush or pink on the face.
+- **Props.** Each prop is one solid piece in one bright color: blue `#2b8cff`, cyan `#00c8f0`, green `#2fbf6e`, lemon `#fef925`, or red `#ff5b4d`, the values the prompts give, with no blend between two colors. No text, confetti, sparkles, motion lines, or steam.
+- **Ground.** The bento grid's bears stand on a small isometric tile or slab, and the simulation's three sit at a desk on one. The hero's bears stand on nothing, so they sit in the line of text.
+- **The hero's bears** are the outline bears of `brand/bears` in the same poses, each with its prop: the bear on a bicycle, the bear taking a photo, and so on.
+- **The beam diagram's bears** each show what their section is about: FAR writes in a ledger, AUD looks through a magnifying glass, REG holds a gavel, BAR points at a rising bar chart, ISC works at a laptop beside a padlock, and TCP holds a calculator beside a stack of forms. In the middle, the logo bear rides its broomstick in a witch's hat. Each image is padded to a square, so the beams' anchors stay at the edges of its box.
+- **The sign-in globe's bears** are stickers after Dataslope's, nineteen bears with what a candidate studies with or wins: a textbook, a calculator, a bar chart on an easel, a pie chart, coins, a piggy bank, a light bulb, a graduation cap and diploma, a star, an hourglass, a laptop, a clipboard, a flag on a hill, a coffee mug, a balance scale, a stack of books, a desk globe, a rocket, and a trophy. About half stand on a small isometric tile of grass and soil with a pine tree or a rock at its corner, as Dataslope's marmots do.
+- **Files.** A transparent background with no glow or ground shadow, trimmed to the art, at twice the largest size shown, saved as WebP with alpha. The hero's are 180px tall and shown 1.25em tall, 90px at most; the beam diagram's are 160px squares shown at 72px, and its logo bear a 180px square shown at 88px; the navbar's logo bear is 96px tall and shown at 32px; the globe's bears fit a 176px square and show in an 88px one.
+
 ## Typefaces
 
 | Typeface | Used for |
 |---|---|
 | [Inter](https://rsms.me/inter/) | Headings and interface text on the website; the wordmark (Inter Display, its large-size cut) |
-| [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs, search excerpts, and the navbar's exam section links |
+| [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs and search excerpts |
 
 Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. Both typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.

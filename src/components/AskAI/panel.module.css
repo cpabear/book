@@ -1,5 +1,6 @@
 /* The Ask AI panel: the same page as the book, not a card. It sits on the
-   page background, with one hairline along its left edge on desktop, Inter
+   page background, with the spotlight's bar along its left edge on desktop
+   (Spotlight.tsx) in place of a border, Inter
    for the interface, and the chapter serif for answers. Fills are kept for
    the few things a reader acts on (the message box, the reader's own
    messages, and chips), and are soft grays with no borders. Answer text
@@ -23,7 +24,6 @@
   bottom: 0;
   z-index: calc(var(--ifm-z-index-fixed) - 1);
   width: var(--ask-ai-width);
-  border-left: 1px solid var(--cpab-navbar-border);
   background: var(--cpab-page-background);
 }
 
@@ -31,7 +31,8 @@
   display: none;
 }
 
-/* Header: the name on the left, New chat and Close on the right. */
+/* Header: the name on the left, New chat and the panel toggle (which
+   closes it) on the right. */
 .header {
   display: flex;
   flex: none;
@@ -55,7 +56,7 @@
 .title svg {
   width: 1.1rem;
   height: 1.1rem;
-  color: var(--ifm-color-primary);
+  color: var(--cpab-link-accent);
 }
 
 .headerActions {
@@ -85,6 +86,18 @@
 .iconButton svg {
   width: 1.1rem;
   height: 1.1rem;
+}
+
+/* New chat's pen sits a little smaller than the toggle beside it, whose
+   icon is the navbar toggle's size. */
+.header .newChat svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.header .toggle svg {
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 .iconButton:hover:not(:disabled) {
@@ -183,7 +196,7 @@
 }
 
 /* Before the first question: the lead, any suggested questions, and a bear
-   reading a book (brand/bears) in a light gray, centered in the space left
+   waving hello (brand/bears) in a light gray, centered in the space left
    below them. */
 .intro {
   display: flex;
@@ -228,6 +241,25 @@
 
 .composer .suggestions {
   margin: 0 0 0.5rem -0.6rem;
+}
+
+/* The question a list of presets is about, when it is not the one the
+   chat was on: its label, quiet, over the list. */
+.suggestionsFor {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0 0 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.suggestionsFor svg {
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
 }
 
 /* Under the latest answer: what to ask next. */
@@ -383,7 +415,7 @@
 .answer a {
   color: var(--ifm-color-primary);
   text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, var(--ifm-color-primary) 50%, transparent);
+  text-decoration-color: var(--cpab-link-underline);
   text-underline-offset: 0.15em;
 }
 
@@ -581,7 +613,7 @@
 }
 
 .commentRow:focus-within {
-  border-bottom-color: var(--ifm-color-primary);
+  border-bottom-color: var(--cpab-link-accent);
 }
 
 .feedbackComment {
@@ -646,8 +678,8 @@
   padding: 0.35rem 0.9rem;
   border: none;
   border-radius: 999px;
-  background: var(--ifm-color-primary);
-  color: var(--cpab-page-background);
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-accent);
   font: inherit;
   font-size: 0.8125rem;
   font-weight: 500;
@@ -806,8 +838,8 @@
   padding: 0;
   border: none;
   border-radius: 50%;
-  background: var(--ifm-color-primary);
-  color: var(--cpab-page-background);
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-accent);
   cursor: pointer;
   transition: background-color var(--ifm-transition-fast);
 }

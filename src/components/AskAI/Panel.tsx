@@ -6,6 +6,7 @@ import React, {
   useSyncExternalStore,
   type KeyboardEvent,
   type ReactNode,
+  type Ref,
 } from "react";
 import clsx from "clsx";
 import { useLocation } from "@docusaurus/router";
@@ -24,21 +25,23 @@ import {
   ThumbsUp,
   X,
 } from "lucide-react";
-import ReadingBear from "@site/brand/bears/bear-197-reading.svg";
+import WavingBear from "@site/brand/bears/bear-244-waving.svg";
 import Answer from "./Answer";
+import PanelIcon from "./PanelIcon";
+import { focusToggle } from "./Toggle";
 import {
   FIRST_PRESETS,
-  presetById,
   presetsFor,
   type Preset,
   type PresetFacts,
 } from "./presets";
 import { FEEDBACK_REASONS, LIMITS } from "./protocol";
-import { currentSection, headingTitle } from "./page";
 import {
   ASK_AI_NAME,
   answerTo,
   ask,
+  askPreset,
+  currentView,
   closeAskAI,
   closeFeedback,
   dismissNotice,
@@ -51,9 +54,12 @@ import {
   goToSignIn,
   signOut,
   stop,
+  updateTarget,
   useAskAI,
+  usedKey,
   type AskState,
   type AssistantMessage,
+  type QuestionAttachment,
   type UserMessage,
 } from "./store";
 import styles from "./panel.module.css";
@@ -130,10 +136,7 @@ function Aside({ open }: { open: boolean }): React.JSX.Element {
 
   const onKeyDown = (event: KeyboardEvent) => {
     if (event.key !== "Escape" || event.defaultPrevented) return;
-    closeAskAI();
-    document
-      .querySelector<HTMLElement>('[aria-controls="ask-ai-panel"]')
-      ?.focus();
+    closeFromPanel();
   };
 
   return (
@@ -147,6 +150,15 @@ function Aside({ open }: { open: boolean }): React.JSX.Element {
       <Chat phone={false} />
     </aside>
   );
+}
+
+/** Closes the desktop panel from inside it and hands keyboard focus to the
+ *  toggle that shows again outside it, once the panel is gone. */
+function closeFromPanel(): void {
+  const focused = document.activeElement;
+  const inPanel = Boolean(focused?.closest("#ask-ai-panel"));
+  closeAskAI();
+  if (inPanel) requestAnimationFrame(focusToggle);
 }
 
 /* Phones */
@@ -180,6 +192,7 @@ function IconButton({
   disabled,
   pressed,
   className,
+  buttonRef,
   children,
 }: {
   label: string;
@@ -187,10 +200,12 @@ function IconButton({
   disabled?: boolean;
   pressed?: boolean;
   className?: string;
+  buttonRef?: Ref<HTMLButtonElement>;
   children: ReactNode;
 }): React.JSX.Element {
   return (
     <button
+      ref={buttonRef}
       type="button"
       className={clsx(styles.iconButton, className)}
       aria-label={label}
@@ -209,6 +224,19 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
   const Title = phone ? Drawer.Title : "h2";
   const empty = s.messages.length === 0 && !s.question && s.quotes.length === 0;
   const signedIn = Boolean(s.status?.available && s.status.user);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
+  // On desktop the toggle that opened the panel, in the navbar or the
+  // corner, steps out while it is open, so focus moves into the panel: to the
+  // message box when there is one (Composer, a child, does that first), or
+  // else to the panel's own toggle.
+  useEffect(() => {
+    if (phone || !s.open) return;
+    const active = document.activeElement;
+    if (!active || active === document.body || active.matches("[data-ask-ai-toggle]")) {
+      toggleRef.current?.focus();
+    }
+  }, [phone, s.open, s.focusRequest]);
 
   return (
     <div className={styles.chat}>
@@ -219,20 +247,33 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
         </Title>
         <div className={styles.headerActions}>
           {signedIn ? (
-            <IconButton label="New chat" onClick={newChat} disabled={empty}>
+            <IconButton
+              label="New chat"
+              onClick={newChat}
+              disabled={empty}
+              className={styles.newChat}
+            >
               <SquarePen aria-hidden="true" />
             </IconButton>
           ) : null}
+          {/* The panel toggle, in place of a close button: the same button
+              that opens the panel from the navbar. */}
           {phone ? (
             <Drawer.Close
-              className={styles.iconButton}
+              className={clsx(styles.iconButton, styles.toggle)}
               aria-label={`Close ${ASK_AI_NAME}`}
+              title={`Close ${ASK_AI_NAME}`}
             >
-              <X aria-hidden="true" />
+              <PanelIcon />
             </Drawer.Close>
           ) : (
-            <IconButton label={`Close ${ASK_AI_NAME}`} onClick={closeAskAI}>
-              <X aria-hidden="true" />
+            <IconButton
+              label={`Close ${ASK_AI_NAME}`}
+              onClick={closeFromPanel}
+              className={styles.toggle}
+              buttonRef={toggleRef}
+            >
+              <PanelIcon />
             </IconButton>
           )}
         </div>
@@ -309,75 +350,103 @@ function SignIn({ state }: { state: AskState }): React.JSX.Element {
 
 /* Suggested questions */
 
-function factsOf(state: AskState): PresetFacts {
-  const answer = state.question ? answerTo(state.question.id) : null;
+function factsOf(question: QuestionAttachment): PresetFacts {
   return {
-    wrong: answer?.correct === false,
-    calculation: state.question?.calculation ?? false,
+    wrong: answerTo(question.id).correct === false,
+    calculation: question.calculation ?? false,
   };
 }
 
-/** The presets a new chat starts with: only a chat about a multiple-choice
- *  question has them, and not once the reader adds highlighted text. */
-function firstPresets(state: AskState): Preset[] {
-  if (state.quotes.length > 0 || state.question?.kind !== "multiple-choice") return [];
-  return presetsFor(factsOf(state)).slice(0, FIRST_PRESETS);
+/** The presets for a question: only multiple-choice questions have them. */
+function presetsOf(question: QuestionAttachment | null): Preset[] {
+  return question?.kind === "multiple-choice" ? presetsFor(factsOf(question)) : [];
 }
 
-/** A suggested question: a preset, or a follow-up the model wrote. */
-type Suggestion = { key: string; label: string; presetId?: string };
-
-function Suggestions({
-  items,
-  used = [],
-  disabled,
-  label = "Suggested questions",
-}: {
-  items: Suggestion[];
-  used?: string[];
-  disabled: boolean;
-  label?: string;
-}): React.JSX.Element | null {
-  if (items.length === 0) return null;
-  return (
-    <ul className={styles.suggestions} aria-label={label}>
-      {items.map((item) => {
-        const done = used.includes(item.key);
-        return (
-          <li key={item.key}>
-            <button
-              type="button"
-              className={styles.suggestion}
-              disabled={disabled || done}
-              data-used={done ? "" : undefined}
-              title={done ? "Asked" : undefined}
-              onClick={() =>
-                void (item.presetId
-                  ? ask({ presetId: item.presetId })
-                  : ask({ text: item.label, suggested: true }))
-              }
-            >
-              {done ? <Check className={styles.usedIcon} aria-label="Asked:" /> : null}
-              {item.label}
-            </button>
-          </li>
-        );
-      })}
-    </ul>
+/** Whether some of a question's presets are not asked yet. */
+function presetsLeft(state: AskState, question: QuestionAttachment): boolean {
+  return presetsOf(question).some(
+    (preset) => !state.used.includes(usedKey(question.id, preset.id)),
   );
 }
 
-const asPreset = (preset: Preset): Suggestion => ({
-  key: preset.id,
-  label: preset.label,
-  presetId: preset.id,
-});
+/** A suggested question: a preset about a question, or a follow-up the
+ *  model wrote. */
+type Suggestion = { key: string; label: string; presetId?: string };
+
+const asPreset =
+  (question: QuestionAttachment) =>
+  (preset: Preset): Suggestion => ({
+    key: usedKey(question.id, preset.id),
+    label: preset.label,
+    presetId: preset.id,
+  });
+
+function Suggestions({
+  items,
+  question = null,
+  used = [],
+  disabled,
+  label = "Suggested questions",
+  caption,
+}: {
+  items: Suggestion[];
+  /** The question the presets in `items` are about. */
+  question?: QuestionAttachment | null;
+  used?: string[];
+  disabled: boolean;
+  label?: string;
+  /** Names the question the presets are about, above them. */
+  caption?: string;
+}): React.JSX.Element | null {
+  if (items.length === 0) return null;
+  return (
+    <div>
+      {caption ? (
+        <p className={styles.suggestionsFor}>
+          <ScrollText aria-hidden="true" />
+          {caption}
+        </p>
+      ) : null}
+      <ul
+        className={styles.suggestions}
+        aria-label={caption ? `${label} about ${caption}` : label}
+      >
+        {items.map((item) => {
+          const done = used.includes(item.key);
+          return (
+            <li key={item.key}>
+              <button
+                type="button"
+                className={styles.suggestion}
+                disabled={disabled || done}
+                data-used={done ? "" : undefined}
+                title={done ? "Asked" : undefined}
+                onClick={() =>
+                  item.presetId && question
+                    ? askPreset(item.presetId, question)
+                    : void ask({ text: item.label, suggested: true })
+                }
+              >
+                {done ? <Check className={styles.usedIcon} aria-label="Asked:" /> : null}
+                {item.label}
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
 
 /**
- * What to ask next, under the latest answer. After a preset, the chat's
- * other presets, with the ones already asked marked as done; after the
- * reader's own question, or once every preset is asked, the three
- * follow-ups the model wrote.
+ * What to ask next, under the latest answer. Suggestions belong to the
+ * practice question the reader is on (state.target), so they follow the
+ * reader: scrolled well away from the question an answer was about, its
+ * suggestions go, and they come back, with what was asked, when the reader
+ * returns. On the same question: after a preset, its other presets, with
+ * the asked ones marked as done; after the reader's own question, or once
+ * every preset is asked, the three follow-ups the model wrote. On another
+ * multiple-choice question: that question's presets, under its label.
  */
 function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
   const count = state.messages.length;
@@ -386,21 +455,39 @@ function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
   if (state.busy || answer?.role !== "assistant" || answer.state !== "done") return null;
   if (asked?.role !== "user") return null;
 
-  const preset = asked.presetId ? presetById(asked.presetId) : undefined;
-  if (preset) {
-    const presets = presetsFor(factsOf(state));
-    if (presets.some((item) => !state.used.includes(item.id))) {
-      return (
-        <div className={styles.followUps}>
-          <Suggestions
-            items={presets.map(asPreset)}
-            used={state.used}
-            disabled={state.busy}
-            label="Ask next"
-          />
-        </div>
-      );
-    }
+  const target = state.target;
+  const about = asked.about;
+  // The reader moved on to another question.
+  if (target && target.id !== about) {
+    if (!presetsLeft(state, target)) return null;
+    return (
+      <div className={styles.followUps}>
+        <Suggestions
+          items={presetsOf(target).map(asPreset(target))}
+          question={target}
+          used={state.used}
+          disabled={state.busy}
+          label="Ask next"
+          caption={target.label}
+        />
+      </div>
+    );
+  }
+  // The question the answer was about is off screen, for now.
+  if (about && !target) return null;
+
+  if (target && asked.presetId && presetsLeft(state, target)) {
+    return (
+      <div className={styles.followUps}>
+        <Suggestions
+          items={presetsOf(target).map(asPreset(target))}
+          question={target}
+          used={state.used}
+          disabled={state.busy}
+          label="Ask next"
+        />
+      </div>
+    );
   }
   if (answer.followups.length === 0) return null;
   return (
@@ -417,35 +504,46 @@ function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
 
 /* Where the reader is */
 
-/** The section the reader is reading, kept up to date as they scroll and
- *  move between pages, or the chapter's title in its opening. */
-function useReading(): { title: string | null } {
+/** What the reader is most likely looking at (page.ts): a practice
+ *  question, a section, or the chapter's opening. */
+type Reading = { kind: "question" | "section"; id: string | null; label: string };
+
+/** What Ask AI will read with the next message, kept up to date as the
+ *  reader scrolls, answers questions, and moves between pages. */
+function useReading(): Reading | null {
   const location = useLocation();
-  const [reading, setReading] = useState<{ title: string | null }>({ title: null });
+  const { open } = useAskAI();
+  const [reading, setReading] = useState<Reading | null>(null);
   useEffect(() => {
     let frame = 0;
     const update = () => {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        const chapter = document.querySelector("article .markdown");
-        const section = currentSection();
-        const title =
-          (section && headingTitle(section)) ||
-          chapter?.querySelector("h1")?.textContent?.trim() ||
-          null;
-        setReading((previous) => (previous.title === title ? previous : { title }));
+        const view = currentView();
+        const next =
+          view?.focus && view.focusLabel
+            ? { kind: view.focus.kind, id: view.focus.id, label: view.focusLabel }
+            : null;
+        setReading((previous) =>
+          previous?.label === next?.label && previous?.id === next?.id ? previous : next,
+        );
+        updateTarget(view);
       });
     };
     update();
     // The new page renders just after the location changes.
     const timer = window.setTimeout(update, 150);
     window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    window.addEventListener("ask-ai-view", update);
     return () => {
       cancelAnimationFrame(frame);
       window.clearTimeout(timer);
       window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+      window.removeEventListener("ask-ai-view", update);
     };
-  }, [location.pathname]);
+  }, [location.pathname, open]);
   return reading;
 }
 
@@ -456,7 +554,11 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
   const stick = useRef(true);
   const reading = useReading();
   const count = state.messages.length;
-  const presets = firstPresets(state);
+  const target = state.target;
+  // A new chat starts with the presets for the question the reader is on,
+  // unless they have highlighted text to ask about.
+  const presets =
+    target && state.quotes.length === 0 ? presetsOf(target).slice(0, FIRST_PRESETS) : [];
 
   const onScroll = () => {
     const el = scrollRef.current;
@@ -481,12 +583,20 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
         {count === 0 ? (
           <div className={styles.intro}>
             <p className={styles.lead}>
-              Ask about anything in the book. {ASK_AI_NAME} reads the section
-              you are on, and any practice question you open it from.
+              Ask about anything in the book. {ASK_AI_NAME} reads what is on
+              your screen, practice questions included, so you can ask about
+              "this table" or "question 3".
             </p>
-            <Suggestions items={presets.map(asPreset)} disabled={state.busy} />
+            {target ? (
+              <Suggestions
+                items={presets.map(asPreset(target))}
+                question={target}
+                disabled={state.busy}
+                caption={target.label}
+              />
+            ) : null}
             <div className={styles.introArt} aria-hidden="true">
-              <ReadingBear />
+              <WavingBear />
             </div>
           </div>
         ) : (
@@ -502,7 +612,7 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
           </div>
         )}
       </div>
-      <Composer state={state} phone={phone} reading={reading.title} />
+      <Composer state={state} phone={phone} reading={reading} />
     </>
   );
 }
@@ -514,6 +624,17 @@ function UserBubble({ message }: { message: UserMessage }): React.JSX.Element {
         <span className={styles.attachmentLabel}>
           <ScrollText aria-hidden="true" />
           {message.question.label}
+        </span>
+      ) : null}
+      {/* Where the reader was, when that changed since their last message. */}
+      {message.whereText ? (
+        <span className={styles.attachmentLabel} title="What you were reading">
+          {message.where?.kind === "question" ? (
+            <ScrollText aria-hidden="true" />
+          ) : (
+            <BookOpen aria-hidden="true" />
+          )}
+          {message.whereText}
         </span>
       ) : null}
       {message.quotes.map((quote) => (
@@ -674,16 +795,25 @@ function Attachments({
 }: {
   state: AskState;
   removable?: boolean;
-  reading?: string | null;
+  reading?: Reading | null;
 }): React.JSX.Element | null {
   const question = state.question && !state.questionSent ? state.question : null;
-  if (!reading && !question && state.quotes.length === 0) return null;
+  // The question chip already says so when the reader is on that question.
+  const where = reading && reading.id !== question?.id ? reading : null;
+  if (!where && !question && state.quotes.length === 0) return null;
   return (
     <div className={styles.attachments}>
-      {reading ? (
-        <span className={styles.reading} title="The section you are reading">
-          <BookOpen aria-hidden="true" />
-          <span className={styles.chipText}>{reading}</span>
+      {where ? (
+        <span
+          className={styles.reading}
+          title={`${ASK_AI_NAME} reads what is on your screen, starting with this`}
+        >
+          {where.kind === "question" ? (
+            <ScrollText aria-hidden="true" />
+          ) : (
+            <BookOpen aria-hidden="true" />
+          )}
+          <span className={styles.chipText}>{where.label}</span>
         </span>
       ) : null}
       {question ? (
@@ -736,7 +866,7 @@ function Composer({
 }: {
   state: AskState;
   phone: boolean;
-  reading: string | null;
+  reading: Reading | null;
 }): React.JSX.Element {
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const usage = state.status?.usage ?? null;

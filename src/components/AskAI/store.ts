@@ -11,13 +11,21 @@ import {
   type Usage,
 } from "./protocol";
 import { presetById } from "./presets";
-import { currentSection, isCalculation } from "./page";
+import {
+  currentSection,
+  isCalculation,
+  questionNear,
+  questionOnPage,
+  readView,
+  touchQuestion,
+} from "./page";
 
 // Ask AI's state, shared by the navbar button, the buttons on practice
-// questions, and the panel. It lives in this module
-// rather than in React, so it survives page changes and the panel can load
-// lazily. Nothing is saved between visits: a reload starts a new chat (the
-// API keeps every message in D1 for ratings).
+// questions, and the panel. It lives in this module rather than in React,
+// so it survives page changes and the panel can load lazily. The chat is
+// also kept in the tab's sessionStorage, so it survives a reload, or a phone
+// reloading a tab it had put away; closing the tab ends it (the API keeps
+// every message in D1 for ratings).
 
 /** The feature's name on buttons and in the panel. Change it here. */
 export const ASK_AI_NAME = "Ask AI";
@@ -42,6 +50,17 @@ export type QuoteAttachment = {
   sectionTitle: string | null;
 };
 
+/** Where the reader was when they asked: what they were most likely
+ *  looking at, shown above their message when it changed since the last. */
+export type Where = {
+  kind: "question" | "section";
+  label: string;
+  /** The chapter's title, shown with the label when the reader moved to
+   *  another page since the last message. */
+  chapter: string | null;
+  path: string;
+};
+
 export type UserMessage = {
   role: "user";
   key: string;
@@ -50,6 +69,15 @@ export type UserMessage = {
   quotes: QuoteAttachment[];
   /** The preset this message asked, if it was one. */
   presetId: string | null;
+  /** The practice question the message was about: the one attached to the
+   *  chat, else the one the reader was on. Its suggestions under the answer
+   *  show only while that question is on screen. */
+  about: string | null;
+  where: Where | null;
+  /** What to show above the message: `where`'s label, after the chapter's
+   *  title when the reader changed pages, or null when nothing changed
+   *  since the message before. */
+  whereText: string | null;
 };
 
 export type AnswerState =
@@ -99,9 +127,14 @@ export type AskState = {
   notice: Notice | null;
   /** Bumped to ask the panel to focus the message box. */
   focusRequest: number;
-  /** Presets (by ID) and suggested follow-ups (by text) already asked in
-   *  this chat, which the panel shows as done. */
+  /** Presets (as `question/preset`, from usedKey) and suggested follow-ups
+   *  (by text) already asked in this chat, which the panel shows as done. */
   used: string[];
+  /** The practice question the reader is on, which the panel offers
+   *  suggested questions for. It stays while the question is near the
+   *  screen and comes back when the reader returns to it (updateTarget).
+   *  Kept in memory only. */
+  target: QuestionAttachment | null;
 };
 
 const initial: AskState = {
@@ -118,6 +151,7 @@ const initial: AskState = {
   notice: null,
   focusRequest: 0,
   used: [],
+  target: null,
 };
 
 let state: AskState = initial;
@@ -126,6 +160,7 @@ const listeners = new Set<() => void>();
 function set(patch: Partial<AskState>): void {
   state = { ...state, ...patch };
   for (const listener of listeners) listener();
+  scheduleSave();
 }
 
 function subscribe(listener: () => void): () => void {
@@ -151,8 +186,10 @@ function updateMessage(key: string, patch: Partial<AssistantMessage>): void {
   });
 }
 
+// Keys are unique across reloads, since a restored chat keeps its own.
+const keyPrefix = Math.random().toString(36).slice(2, 7);
 let keyCounter = 0;
-const nextKey = () => `m${++keyCounter}`;
+const nextKey = () => `m${keyPrefix}${++keyCounter}`;
 
 /* Answers to multiple-choice questions on the page */
 
@@ -180,6 +217,102 @@ export function answerTo(
   return answers.get(id) ?? { picked: null, correct: null };
 }
 
+/* Keeping the chat in the tab */
+
+const CHAT_KEY = "cpabear-ask-ai-chat";
+
+type SavedChat = {
+  version: 1;
+  open: boolean;
+  conversationId: string | null;
+  messages: Message[];
+  question: QuestionAttachment | null;
+  questionSent: boolean;
+  used: string[];
+  draft: string;
+};
+
+let saveTimer = 0;
+
+// Writes at most a few times a second, since an answer streams in as many
+// small updates.
+function scheduleSave(): void {
+  if (typeof window === "undefined") return;
+  window.clearTimeout(saveTimer);
+  saveTimer = window.setTimeout(saveChat, 400);
+}
+
+function saveChat(): void {
+  try {
+    if (!state.conversationId && state.messages.length === 0 && !state.draft) {
+      sessionStorage.removeItem(CHAT_KEY);
+      return;
+    }
+    const saved: SavedChat = {
+      version: 1,
+      open: state.open,
+      conversationId: state.conversationId,
+      messages: state.messages,
+      question: state.question,
+      questionSent: state.questionSent,
+      used: state.used,
+      draft: state.draft,
+    };
+    sessionStorage.setItem(CHAT_KEY, JSON.stringify(saved));
+  } catch {
+    // Storage is full or blocked: the chat still works, it just does not
+    // survive a reload.
+  }
+}
+
+/**
+ * Brings back the tab's chat after a reload. An answer that was still
+ * coming in when the page went away is marked as stopped, since the
+ * stream went with the page. Returns whether the panel was open, for
+ * AskAIRoot to reopen it.
+ */
+export function restoreChat(): { open: boolean } | null {
+  let saved: SavedChat | null = null;
+  try {
+    saved = JSON.parse(sessionStorage.getItem(CHAT_KEY) ?? "null") as SavedChat | null;
+  } catch {
+    return null;
+  }
+  if (!saved || saved.version !== 1 || !Array.isArray(saved.messages)) return null;
+  const messages = saved.messages.map((message): Message => {
+    if (message.role === "user") {
+      return {
+        ...message,
+        about: message.about ?? null,
+        where: message.where ?? null,
+        whereText: message.whereText ?? null,
+      };
+    }
+    const unfinished = message.state === "thinking" || message.state === "streaming";
+    return {
+      ...message,
+      feedback: message.feedback === "asking" ? "none" : message.feedback,
+      ...(unfinished
+        ? message.text
+          ? { state: "stopped" as const }
+          : {
+              state: "error" as const,
+              error: "The page reloaded before the answer came. Try asking again.",
+            }
+        : {}),
+    };
+  });
+  set({
+    conversationId: saved.conversationId ?? null,
+    messages,
+    question: saved.question ?? null,
+    questionSent: Boolean(saved.questionSent),
+    used: Array.isArray(saved.used) ? saved.used : [],
+    draft: typeof saved.draft === "string" ? saved.draft : "",
+  });
+  return { open: Boolean(saved.open) };
+}
+
 /* Opening and closing */
 
 const RESUME_KEY = "cpabear-ask-ai-resume";
@@ -203,22 +336,67 @@ export function toggleAskAI(): void {
   else openAskAI();
 }
 
-/** Opens Ask AI about a practice question. A chat about another question
- *  starts over, so each chat stays on one question. */
+function withFacts(question: QuestionAttachment): QuestionAttachment {
+  return {
+    ...question,
+    calculation:
+      question.calculation ??
+      (question.kind === "multiple-choice" && isCalculation(question.id)),
+  };
+}
+
+/** Opens Ask AI about a practice question, from its Ask AI button. A chat
+ *  about another question starts over, so each chat starts on one
+ *  question. */
 export function askAboutQuestion(question: QuestionAttachment): void {
+  // The reader is on this question now, which makes it the one the panel
+  // suggests questions for.
+  touchQuestion(question.id);
+  const attached = withFacts(question);
   if (state.question?.id !== question.id) {
     if (state.messages.length > 0 || state.busy) newChat();
-    set({
-      question: {
-        ...question,
-        calculation:
-          question.calculation ??
-          (question.kind === "multiple-choice" && isCalculation(question.id)),
-      },
-      questionSent: false,
-    });
+    set({ question: attached, questionSent: false });
   }
+  set({ target: state.target?.id === question.id ? state.target : attached });
   openAskAI();
+}
+
+/**
+ * Works out which practice question the panel suggests questions for, as
+ * the reader scrolls: the question they are on (readView's focus), else
+ * the one before it while it is still near the screen (questionNear), so
+ * scrolling a little past it does not take its suggestions away. Scrolling
+ * well away clears it, and coming back brings it, and what was asked about
+ * it, back.
+ */
+export function updateTarget(view: ReturnType<typeof currentView>): void {
+  const focus = view?.focus?.kind === "question" ? view.focus.id : null;
+  let next: QuestionAttachment | null = null;
+  if (focus) {
+    if (state.target?.id === focus) {
+      next = state.target;
+    } else {
+      const found = questionOnPage(focus);
+      next = found ? withFacts({ id: focus, ...found }) : null;
+    }
+  } else if (state.target && questionNear(state.target.id)) {
+    next = state.target;
+  }
+  if (next !== state.target) set({ target: next });
+}
+
+/** Marks a preset as asked about a question. */
+export function usedKey(questionId: string | null | undefined, presetId: string): string {
+  return `${questionId ?? ""}/${presetId}`;
+}
+
+/** Asks a preset about a question on the page: the chat's question, or
+ *  another one the reader moved to, which then becomes the chat's
+ *  question. The chat goes on. */
+export function askPreset(presetId: string, question: QuestionAttachment): void {
+  if (state.busy) return;
+  if (state.question?.id !== question.id) set({ question, questionSent: false });
+  void ask({ presetId });
 }
 
 export function removeQuote(key: string): void {
@@ -341,7 +519,12 @@ export function resumeAfterSignIn(): void {
 
 /* Asking */
 
-function contextForRequest(): ChatContext {
+/** What the reader can see now (page.ts), with their answers. */
+export function currentView() {
+  return readView((id) => answerTo(id).picked);
+}
+
+function contextForRequest(view: ReturnType<typeof currentView>): ChatContext {
   const question = state.question
     ? {
         id: state.question.id,
@@ -359,6 +542,36 @@ function contextForRequest(): ChatContext {
       text: quote.text,
       section: quote.section,
     })),
+    view: view
+      ? { sections: view.sections, questions: view.questions, focus: view.focus }
+      : null,
+  };
+}
+
+function describeWhere(
+  where: Where | null,
+  before: Where | null,
+  question: QuestionAttachment | null,
+): string | null {
+  if (!where) return null;
+  const samePage = before !== null && where.path === before.path;
+  if (samePage && where.label === before.label) return null;
+  // A chat about a question already shows the question's label.
+  if (where.label === question?.label) return null;
+  if (before && !samePage && where.chapter && where.chapter !== where.label) {
+    return `${where.chapter}: ${where.label}`;
+  }
+  return where.label;
+}
+
+/** Where the reader is, for the label above their message. */
+function whereNow(view: ReturnType<typeof currentView>): Where | null {
+  if (!view?.focus || !view.focusLabel) return null;
+  return {
+    kind: view.focus.kind,
+    label: view.focusLabel,
+    chapter: view.chapter,
+    path: window.location.pathname,
   };
 }
 
@@ -369,7 +582,6 @@ async function readError(response: Response): Promise<ApiError> {
     : { code: "server", message: "Something went wrong. Try again." };
 }
 
-/** Asks a preset question (by ID) or the reader's own. */
 /**
  * Sends a question: a preset by ID, the reader's own text, or a follow-up
  * the model suggested (`suggested`), which leaves the message box alone.
@@ -385,20 +597,37 @@ export async function ask(input: {
   if (!text) return;
   const keepDraft = Boolean(preset || input.suggested);
 
+  const view = currentView();
   const request: ChatRequest = {
     conversationId: state.conversationId,
     promptId: preset?.id ?? null,
     message: preset ? null : text.slice(0, LIMITS.message),
-    context: contextForRequest(),
+    context: contextForRequest(view),
   };
 
+  const where = whereNow(view);
+  const question = state.questionSent ? null : state.question;
+  // The chat's question while the reader is still near it, else the
+  // question they are on, else none: a section.
+  const about =
+    state.question && questionNear(state.question.id)
+      ? state.question.id
+      : view?.focus?.kind === "question"
+        ? view.focus.id
+        : null;
+  const previous = [...state.messages]
+    .reverse()
+    .find((message): message is UserMessage => message.role === "user");
   const userMessage: UserMessage = {
     role: "user",
     key: nextKey(),
     text,
-    question: state.questionSent ? null : state.question,
+    question,
     quotes: state.quotes,
     presetId: preset?.id ?? null,
+    about,
+    where,
+    whereText: describeWhere(where, previous?.where ?? null, question),
   };
   const answerKey = nextKey();
   const answer: AssistantMessage = {
@@ -418,10 +647,14 @@ export async function ask(input: {
     questionSent: state.questionSent,
     used: state.used,
   };
-  const usedKey = preset ? preset.id : input.suggested ? text : null;
+  const asked = preset
+    ? usedKey(state.question?.id, preset.id)
+    : input.suggested
+      ? text
+      : null;
   set({
     messages: [...state.messages, userMessage, answer],
-    used: usedKey && !state.used.includes(usedKey) ? [...state.used, usedKey] : state.used,
+    used: asked && !state.used.includes(asked) ? [...state.used, asked] : state.used,
     draft: keepDraft ? state.draft : "",
     quotes: [],
     questionSent: true,

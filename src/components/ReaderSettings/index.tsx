@@ -8,6 +8,7 @@ import React, {
 } from "react";
 import clsx from "clsx";
 import { useColorMode } from "@docusaurus/theme-common";
+import { useActiveDocContext } from "@docusaurus/plugin-content-docs/client";
 import { Drawer } from "@base-ui/react/drawer";
 import { Moon, Settings, Sun, X } from "lucide-react";
 import styles from "./styles.module.css";
@@ -461,5 +462,8 @@ export default function ReaderSettingsNavbarItem({
 }: {
   mobile?: boolean;
 }): React.JSX.Element | null {
-  return mobile ? null : <ReaderSettingsButton />;
+  // Only on book pages (the docs): the settings are about reading a chapter,
+  // so the home page and the other pages outside the book have no gear.
+  const { activeDoc } = useActiveDocContext(undefined);
+  return mobile || !activeDoc ? null : <ReaderSettingsButton />;
 }

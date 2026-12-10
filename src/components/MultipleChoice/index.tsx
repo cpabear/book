@@ -157,7 +157,15 @@ export default function MultipleChoice({
   return (
     // Practice questions stay out of the search index, so a search lands on
     // the chapter text that teaches the idea.
-    <div id={id} className={styles.cardShell} data-pagefind-ignore="all">
+    // data-question and its label tell Ask AI which question is on screen
+    // (src/components/AskAI/page.ts).
+    <div
+      id={id}
+      className={styles.cardShell}
+      data-pagefind-ignore="all"
+      data-question="multiple-choice"
+      data-question-label={badge}
+    >
       <section
         ref={cardRef}
         className={styles.card}

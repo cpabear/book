@@ -19,11 +19,11 @@ import styles from "./styles.module.css";
 
 // Swizzled (ejected) navbar content. Docusaurus puts the left navbar items in
 // the same group as the logo; this version gives them a group of their own
-// between the logo and the right-hand buttons, so the six exam section links
-// (FAR, AUD, REG, BAR, ISC, TCP) can be centered on the navbar on desktop.
-// It also leaves out the color mode toggle: light and dark mode are in the
-// reader settings (src/components/ReaderSettings), and the GitHub link is in
-// the footer. Everything else follows Docusaurus's component.
+// between the logo and the right-hand buttons, so the Textbook and Practice
+// menus can be centered on the navbar on desktop. It also leaves out
+// Docusaurus's color mode toggle: the light and dark pill is a navbar item
+// of its own (custom-themePill, before the account control), and the GitHub
+// link is in the footer. Everything else follows Docusaurus's component.
 
 function useNavbarItems() {
   // TODO temporary casting until ThemeConfig type is improved

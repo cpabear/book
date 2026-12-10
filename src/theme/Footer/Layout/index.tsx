@@ -6,13 +6,14 @@ import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import ThemedImage from "@theme/ThemedImage";
 import { ThemeClassNames, useThemeConfig } from "@docusaurus/theme-common";
 import type { Props } from "@theme/Footer/Layout";
-import MixtapeBand from "./MixtapeBand";
+import PatternBand from "@site/src/components/PatternBand";
 import styles from "./styles.module.css";
 
-// The footer: a band of the Mixtape pattern, then three columns on the page
-// background. The first holds the logo and the book's name; the other two
-// are the link columns from docusaurus.config.ts. All three share one grid,
-// so their rows line up.
+// The footer: a band of Tabbied's Mixtape pattern in quiet grays
+// (src/components/PatternBand), then three columns on the page background.
+// The first holds the logo, with the book's name under it; the other two are
+// the link columns from docusaurus.config.ts. All three share one grid, so
+// their tops line up.
 
 export default function FooterLayout({ links }: Props): React.JSX.Element {
   const { siteConfig } = useDocusaurusContext();
@@ -23,9 +24,15 @@ export default function FooterLayout({ links }: Props): React.JSX.Element {
     <footer
       className={clsx(ThemeClassNames.layout.footer.container, "footer", styles.footer)}
     >
-      <MixtapeBand />
+      <PatternBand
+        pattern="mixtape"
+        palette="neutral"
+        cell={96}
+        rows={3}
+        className={styles.band}
+      />
       <div className={clsx("container", styles.grid)}>
-        <div className={styles.brand}>
+        <div>
           <Link to="/" className={styles.home}>
             {logo && (
               <ThemedImage className={styles.logo} alt="" sources={{ light, dark }} />

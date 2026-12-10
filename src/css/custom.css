@@ -47,6 +47,21 @@
   --cpab-wrong-fill: #ffedeb;
   --cpab-wrong-solid: #e3121e;
 
+  /* Accents: the link, right, and wrong hues for shapes rather than text
+     (underlines, rules, rings, check marks, buttons, beams, sliders), as
+     bright as 3:1 on the page allows, near their dark-mode look. Text and
+     marks on an accent fill take --cpab-on-accent. Text itself keeps the
+     deeper colors above, for 4.5:1, and so do focus rings. */
+  --cpab-link-accent: #00a2c2;
+  --cpab-right-accent: #00ab4f;
+  --cpab-wrong-accent: #ff5e55;
+  --cpab-on-accent: #1c1e21;
+  /* The underline under a link at rest: the link accent. It turns to the
+     link color on hover. */
+  --cpab-link-underline: var(--cpab-link-accent);
+  /* A tab's underline (Docusaurus tabs in chapters) */
+  --ifm-tabs-color-active-border: var(--cpab-link-accent);
+
   /* A question's ID under its label: pale on purpose, so it stays out of
      the way of the label and the question (2.0:1 on the page). */
   --cpab-question-id: #b4b9c1;
@@ -112,6 +127,14 @@
   --cpab-right-fill: #0b2a14;
   --cpab-wrong: #ff7f73;
   --cpab-wrong-fill: #391714;
+
+  --cpab-link-accent: #00cff7;
+  --cpab-right-accent: #30c162;
+  --cpab-wrong-accent: #ff7f73;
+  --cpab-on-accent: #1b1b1d;
+  /* The link color is already bright here, so the underline at rest is
+     half of it. */
+  --cpab-link-underline: color-mix(in srgb, var(--ifm-color-primary) 50%, transparent);
 
   --cpab-question-id: #575757; /* 2.4:1 on the page */
 }
@@ -215,13 +238,14 @@ h6 {
 
 /* Links in chapter text are underlined, so they never depend on color
    alone (the ice cyan reads lighter than a blue at the same contrast). The
-   underline is a lighter tint of the link and darkens on hover. Heading
-   anchors (#) are left alone. */
+   underline rests in the link accent (half the link color in dark mode)
+   and takes the link's own color on hover. Heading anchors (#) are left
+   alone. */
 .markdown a:not(.hash-link) {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
-  text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);
+  text-decoration-color: var(--cpab-link-underline);
 }
 
 .markdown a:not(.hash-link):hover {
@@ -375,6 +399,21 @@ th {
   border-right: none;
 }
 
+/* Phones: with no rules on the outer edges, the outer cells need no padding
+   there, so a table's text lines up with the text around it and its columns
+   keep the room. */
+@media (max-width: 996px) {
+  .markdown table th:first-child,
+  .markdown table td:first-child {
+    padding-left: 0;
+  }
+
+  .markdown table th:last-child,
+  .markdown table td:last-child {
+    padding-right: 0;
+  }
+}
+
 /* Section breaks (<hr>): three small centered dots in the text color, like
    a printed section break, with generous space around them. The following
    heading's top margin collapses into this space. */
@@ -499,6 +538,12 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   border-bottom: 1px solid var(--cpab-navbar-border);
 }
 
+/* The home page (src/pages/index.tsx) runs straight up into the navbar,
+   with no rule between them. */
+html.home-page .navbar {
+  border-bottom: 0;
+}
+
 /* Announcement bar: no rule under it. The lemon fill already sets it apart
    from the navbar. Its close button is swizzled in
    src/theme/AnnouncementBar/CloseButton. */
@@ -506,13 +551,15 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   border-bottom: none;
 }
 
-/* Navbar logo: the bear in the body text color (a separate file for
-   dark mode, since an <img> cannot take a CSS color), a little smaller than
-   Infima's 2rem. The navbar has no title beside it, so it drops Infima's
-   margin for one. */
+/* Navbar logo: the 3D bear on its broomstick, at Infima's 2rem. The
+   navbar has no title beside it, so it drops Infima's margin for one. */
 .navbar__logo {
-  height: 1.5rem;
+  height: 2rem;
   margin-right: 0;
+}
+
+.navbar__logo img {
+  width: auto;
 }
 
 /* Phone navbar: the drawer toggle is a 2rem round icon button like the
@@ -820,11 +867,12 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 
 /* Design tokens for the home page and the blueprint guide. Both pages wrap
    their content in `.landing` and read every color from these variables.
-   They follow the book's palette: neutral grays, a near-black hero band, the
-   lemon highlight for the headline accent and main buttons (with dark text),
-   and the link color for kickers and links. The highlight is the book's own
-   (--cpab-highlight and --cpab-highlight-text). The blueprint band keeps its
-   blueprint blue. Each exam section has its own color (--sec-*), one of the
+   They follow the book's palette: neutral grays, the lemon highlight for
+   main buttons (with dark text), and the link color for kickers and links.
+   The highlight is the book's own (--cpab-highlight and
+   --cpab-highlight-text). The home page sits on the page background rather
+   than --land-bg, and draws its bears in --land-art, a quiet gray. The
+   blueprint band keeps its blueprint blue. Each exam section has its own color (--sec-*), one of the
    palette's accent hues: FAR green, AUD azure, REG red, BAR purple, ISC
    teal, and TCP orange. In dark mode they are the admonition title colors
    (purple is Glacier's own); in light mode they are a little deeper than
@@ -838,15 +886,13 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   --land-ink-2: #444950;
   --land-ink-3: #606770;
   --land-line: #dadde1;
-  --land-hero: #1c1e21;
   --land-on-dark: #f2f4f7;
-  --land-on-dark-2: #b4b9c1;
   --land-accent: #007a92;
   --land-accent-soft: #e0f4fa;
+  --land-art: #bfc4cb;
   --land-blueprint: #1c3d6b;
   --land-grid: rgba(255, 255, 255, 0.08);
   --land-grid-major: rgba(255, 255, 255, 0.14);
-  --land-shadow: 0 1px 2px rgba(28, 30, 33, 0.06), 0 8px 24px -12px rgba(28, 30, 33, 0.18);
 
   --sec-far: #007533;
   --sec-aud: #0068a5;
@@ -875,15 +921,13 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   --land-ink-2: #b4b9c1;
   --land-ink-3: #8d949e;
   --land-line: #3a3c40;
-  --land-hero: #111214;
   --land-on-dark: #eef0f3;
-  --land-on-dark-2: #a8aeb6;
   --land-accent: #00cff7;
   --land-accent-soft: #0d2a33;
+  --land-art: #50555d;
   --land-blueprint: #132b4b;
   --land-grid: rgba(255, 255, 255, 0.06);
   --land-grid-major: rgba(255, 255, 255, 0.11);
-  --land-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 28px -14px rgba(0, 0, 0, 0.6);
 
   --sec-far: #28bc5e;
   --sec-aud: #2ea9ff;
