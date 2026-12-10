@@ -224,10 +224,12 @@ const config: Config = {
     },
     navbar: {
       // A trial of the 3D logo bear (static/img/cpabear-logo-3d.webp, the
-      // beam diagram's bear on its broomstick), the same in both modes.
+      // beam diagram's bear on its broomstick). The dark-mode copy gives its
+      // black hat a light rim, so the hat stands out from the dark page.
       logo: {
         alt: "CPA Bear Logo",
         src: "img/cpabear-logo-3d.webp",
+        srcDark: "img/cpabear-logo-3d-dark.webp",
         width: 32,
         height: 32,
       },

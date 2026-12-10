@@ -93,6 +93,11 @@
   background-color: transparent;
 }
 
+/* Holds rough-notation's drawing, so it moves with the words it marks. */
+:where(.highlighterAnchor) {
+  position: relative;
+}
+
 /* Border Beam */
 
 :where(.borderBeam) {

@@ -4,6 +4,7 @@ import Link from "@docusaurus/Link";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import { PageMetadata } from "@docusaurus/theme-common";
 import LayoutProvider from "@theme/Layout/Provider";
+import ThemedImage from "@theme/ThemedImage";
 import { ArrowLeft, Eye, EyeOff, KeyRound, LogIn, Mail, UserPlus } from "lucide-react";
 import { ASK_AI_NAME } from "@site/src/components/AskAI/store";
 import type { Provider, Status } from "@site/src/components/AskAI/protocol";
@@ -107,9 +108,13 @@ export default function AuthPage({ mode }: { mode: AuthMode }): React.JSX.Elemen
         <AuthGlobe />
         <div className={styles.column}>
           <Link to="/" className={styles.brand} aria-label="CPA Bear home">
-            <img
+            {/* The dark-mode copy gives the hat a light rim. */}
+            <ThemedImage
               className={styles.brandLogo}
-              src={useBaseUrl("/img/cpabear-logo-3d.webp")}
+              sources={{
+                light: useBaseUrl("/img/cpabear-logo-3d.webp"),
+                dark: useBaseUrl("/img/cpabear-logo-3d-dark.webp"),
+              }}
               alt=""
               width={32}
               height={32}

@@ -1,7 +1,8 @@
 "use client"
 
 // Magic UI Highlighter (https://magicui.design/r/highlighter.json),
-// with its Tailwind classes moved to styles.module.css.
+// with its Tailwind classes moved to styles.module.css, and an anchor span
+// around it so the drawing moves with the words.
 
 import { useLayoutEffect, useRef } from "react"
 import type React from "react"
@@ -99,9 +100,15 @@ export function Highlighter({
     multiline,
   ])
 
+  // rough-notation puts its drawing beside the element, placed against the
+  // nearest positioned ancestor, and redraws only when the element or the
+  // window changes size. The anchor keeps the drawing with the words when
+  // something above them grows, such as an answered question.
   return (
-    <span ref={elementRef} className={styles.highlighter}>
-      {children}
+    <span className={styles.highlighterAnchor}>
+      <span ref={elementRef} className={styles.highlighter}>
+        {children}
+      </span>
     </span>
   )
 }
