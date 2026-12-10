@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00586",
+  "hash": "ead3e895a7ac",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00586.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Record a $50,000 liability and income tax expense in Year 2.\" The court ruling is new information, and a change in judgment about a tax position is recorded in the period the information arrives.\n\n**Restate Year 1 to record a $50,000 liability for unrecognized tax benefits.** Restatement corrects errors, and the Year 1 statements had none. When they were prepared, the deduction was highly likely to be sustained, so recognizing the full benefit was right on the information available. The ruling came later, in September, Year 2.\n\n**Charge $50,000 to retained earnings at January 1, Year 2.** A cumulative-effect adjustment to retained earnings goes with a change in accounting principle. A change in judgment about a tax position is not a change in principle, so it goes through Year 2 income tax expense.\n\n**Disclose the ruling and record a liability only when a tax is assessed.** A liability for unrecognized tax benefits does not wait for an assessment. Once the position no longer meets the more-likely-than-not threshold, Kodiak derecognizes the benefit, whether or not the tax authority has acted.\n\n**Record a $50,000 liability and income tax expense in Year 2.** This is the answer. A benefit recognized earlier is derecognized in the first period in which the position no longer meets the threshold. The ruling arrived in Year 2, so Kodiak records the liability and the expense in Year 2, along with any interest and penalties that now apply:\n\n```journal\nDr. Income tax expense[x] 50,000\nCr. Liability for unrecognized tax benefits[l] 50,000\n```",
+      "followups": [
+        "What if the ruling had come before the statements were issued?",
+        "How would interest and penalties on the liability be recorded?",
+        "What if a later ruling favored Kodiak again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00586.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests derecognition of an uncertain tax position and the timing of the change.\n\nA tax position is not judged once and left alone. At every reporting date, the company asks again whether the position is more likely than not to be sustained on examination. The rules run both ways:\n\n- A position that did not meet the threshold is **recognized** in the first period in which it meets the threshold because of new information, is effectively settled, or reaches the end of its statute of limitations.\n- A benefit recognized earlier is **derecognized** in the first period the position no longer meets the threshold, and a recognized benefit is remeasured when new information changes the possible outcomes or their probabilities.\n\nEach change is recorded in the period it occurs, through income tax expense, with any related interest and penalties. Earlier statements are not restated, because they used the information available when they were prepared. This holds even for new information that arrives after year-end but before the statements are issued: it is recorded in the period it occurs.\n\nKodiak's Year 1 judgment was sound when made. The September, Year 2, ruling against another taxpayer with the same deduction is new information that drops the position below the threshold. So in Year 2, Kodiak records a $50,000 liability for unrecognized tax benefits and $50,000 of income tax expense. Nothing goes to Year 1 or to opening retained earnings. See [Later Changes in Uncertain Tax Positions](/far/special-topics-and-transactions/accounting-for-income-taxes#later-changes-in-uncertain-tax-positions).",
+      "followups": [
+        "How does this differ from correcting an error?",
+        "What triggers recognition of a benefit not recognized before?",
+        "Does the measurement step apply when a position is derecognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00586.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "New facts, new period.\n\n| Situation | Where it goes |\n|---|---|\n| An error: the old judgment ignored facts available then | Restate the earlier statements |\n| A change in judgment: new facts arrived later | Current period, through income tax expense |\n\nKodiak's Year 1 judgment used the facts it had. The court ruling is a new fact, so the $50,000 liability and expense land in Year 2, the period the ruling arrived.\n\nThe trap is to treat the change as backward-looking: restating Year 1, or charging opening retained earnings. Changes in judgment about uncertain tax positions never look back: each reassessment, in either direction, hits income tax expense in the period it happens.",
+      "followups": [
+        "What if Kodiak's original judgment had been an error?",
+        "Do changes in a valuation allowance work the same way?",
+        "What if the position were still 55% likely to be sustained?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00586.mcq-explain-choices": 1,
+    "MCQ-FAR-00586.mcq-concept": 1,
+    "MCQ-FAR-00586.mcq-remember": 1
+  }
+}
