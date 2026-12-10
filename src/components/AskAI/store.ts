@@ -208,25 +208,14 @@ const nextKey = () => `m${keyPrefix}${++keyCounter}`;
 // Each multiple-choice question reports the choice the reader picked, so a
 // message about it says whether the reader has answered, even when they
 // answered after opening Ask AI.
-const answers = new Map<
-  string,
-  { picked: number | null; correct: boolean | null }
->();
+const answers = new Map<string, { picked: number | null }>();
 
-export function reportAnswer(
-  id: string,
-  picked: number | null,
-  correct: boolean | null,
-): void {
-  answers.set(id, { picked, correct });
-  // Re-render the panel, whose suggestions depend on the answer.
-  if (state.question?.id === id) set({});
+export function reportAnswer(id: string, picked: number | null): void {
+  answers.set(id, { picked });
 }
 
-export function answerTo(
-  id: string,
-): { picked: number | null; correct: boolean | null } {
-  return answers.get(id) ?? { picked: null, correct: null };
+export function answerTo(id: string): { picked: number | null } {
+  return answers.get(id) ?? { picked: null };
 }
 
 /* Keeping the chat in the tab */
@@ -560,24 +549,18 @@ export function loadSavedAnswers(questionId: string): Promise<SavedAnswers | nul
 /** How long to wait for a saved answer's file before asking the API. */
 const SAVED_WAIT_MS = 2500;
 
-/** The saved answer to a preset about a question, if one was written for
- *  it (and, for a byChoice preset, for the reader's pick). */
+/** The saved answer to a preset about a question, if one was written. */
 async function findSaved(
   question: QuestionAttachment,
   preset: Preset,
-  picked: number | null,
 ): Promise<SavedAnswer | null> {
   if (question.kind !== "multiple-choice") return null;
-  if (preset.byChoice && picked === null) return null;
-  const wanted = preset.byChoice ? picked : null;
   const file = await Promise.race([
     loadSavedAnswers(question.id),
     new Promise<null>((resolve) => window.setTimeout(() => resolve(null), SAVED_WAIT_MS)),
   ]);
   return (
-    file?.answers.find(
-      (answer) => answer.preset === preset.id && (answer.picked ?? null) === wanted,
-    ) ?? null
+    file?.answers.find((answer) => answer.preset === preset.id) ?? null
   );
 }
 
@@ -815,10 +798,10 @@ export async function ask(input: {
   // the API and nothing taken from the daily limit.
   const chatQuestion = state.question;
   if (preset && chatQuestion) {
-    const picked = answerTo(chatQuestion.id).picked;
-    const saved = await findSaved(chatQuestion, preset, picked);
+    const saved = await findSaved(chatQuestion, preset);
     if (abort.signal.aborted) return;
     if (saved) {
+      const picked = answerTo(chatQuestion.id).picked;
       updateMessage(answerKey, { saved: { id: saved.id, picked } });
       await playSaved(answerKey, saved, abort.signal);
       if (controller === abort) controller = null;

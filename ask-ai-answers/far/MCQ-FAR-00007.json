@@ -3,18 +3,6 @@
   "hash": "f2a6b3ab6ad0",
   "answers": [
     {
-      "id": "MCQ-FAR-00007.mcq-my-answer.v1",
-      "preset": "mcq-my-answer",
-      "text": "Each wrong choice nets a liability against an asset related to it, which the setoff rule does not allow. Find the one you picked.\n\n**$700,000.** This nets both liabilities against their related assets: the bonds become $1,000,000 - $300,000 = $700,000, and the $400,000 mortgage disappears into the $900,000 factory. Neither the bondholders nor the mortgage lender owes Grizzly anything, so there is no right of setoff for either. Next time, ask whether the other party owes the entity money; if not, nothing can be netted.\n\n**$1,000,000.** This keeps the bonds gross but nets the mortgage against the factory that secures it. Pledging an asset as collateral does not create a right of setoff, so the mortgage is reported in full. Next time, read \"secured by\" as a fact about collateral, not a reason to net.\n\n**$1,100,000.** This keeps the mortgage gross but nets the sinking fund against the bonds: $700,000 + $400,000. The fund is Grizzly's own asset, set aside to repay the bonds, not an amount the bondholders owe Grizzly. Next time, remember that money saved to pay a debt stays on the asset side until the debt is paid.\n\nBoth liabilities are reported gross: $1,000,000 + $400,000 = $1,400,000.",
-      "followups": [
-        "Where does the bond sinking fund appear on the balance sheet?",
-        "Why isn't collateral a right of setoff?",
-        "What does a right of setoff require?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
-    },
-    {
       "id": "MCQ-FAR-00007.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
       "text": "The answer is $1,400,000. Offsetting is improper unless a right of setoff exists, and that requires two parties that owe each other. Neither the bondholders nor the mortgage lender owes Grizzly anything, so both liabilities are reported in full.\n\n**$700,000.** This nets both liabilities against the assets related to them: the bonds against the sinking fund ($1,000,000 - $300,000) and the mortgage against the factory. A related asset is not a right of setoff.\n\n**$1,000,000.** This nets the mortgage against the factory that secures it. Collateral does not create a right of setoff, so the $400,000 mortgage stays.\n\n**$1,100,000.** This nets the $300,000 sinking fund against the bonds: $700,000 + $400,000. The fund is an asset Grizzly holds to repay the bonds, not a debt the bondholders owe Grizzly.\n\n**$1,400,000.** This is the answer: the bonds, $1,000,000, plus the mortgage note, $400,000, each reported gross.\n\nThe assets stay on their own side of the balance sheet: the sinking fund among noncurrent assets as an investment, and the factory in property, plant, and equipment.",
@@ -52,7 +40,6 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00007.mcq-my-answer": 1,
     "MCQ-FAR-00007.mcq-explain-choices": 1,
     "MCQ-FAR-00007.mcq-concept": 1,
     "MCQ-FAR-00007.mcq-steps": 1

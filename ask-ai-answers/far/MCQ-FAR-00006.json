@@ -3,18 +3,6 @@
   "hash": "0a8396d55509",
   "answers": [
     {
-      "id": "MCQ-FAR-00006.mcq-my-answer.v1",
-      "preset": "mcq-my-answer",
-      "text": "Each wrong choice applies the setoff rule to too many balances or too few. Find the one you picked.\n\n**$90,000; $0.** This nets every receivable against every payable: $180,000 - $90,000. A right of setoff exists only between two parties that owe each other, and only when all four conditions are met. Kodiak owes Panda nothing, so Panda's $25,000 payable to Kodiak cannot be offset, and the Grizzly balances fail the intent condition. Next time, test each counterparty separately.\n\n**$115,000; $25,000.** This nets the Grizzly balances as well as Polar's, giving receivables of $75,000 + $40,000. Panda has the right to set off with Grizzly but does not intend to, and intent is one of the four conditions. Next time, check all four conditions, not just the legal right.\n\n**$180,000; $90,000.** This reports everything gross. That is the general rule, but the Polar balances meet all four conditions, and Panda reports net whenever GAAP permits. Next time, look for the counterparty where every condition is met.\n\nOnly Polar qualifies: $120,000 - $45,000 = a $75,000 net receivable. Receivables are $75,000 + $60,000 = $135,000, and payables are $20,000 + $25,000 = $45,000.",
-      "followups": [
-        "What are the four conditions for a right of setoff?",
-        "Why does intent matter if the right exists?",
-        "Can a sinking fund be netted against bonds payable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
-    },
-    {
       "id": "MCQ-FAR-00006.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
       "text": "The answer is $135,000; $45,000. Assets and liabilities are reported gross unless a right of setoff exists, and that takes all four conditions: two parties owe each other determinable amounts, the entity has the right to set off, it intends to set off, and the right is enforceable at law.\n\nTest each company:\n\n| Company | Conditions met? | What Panda reports |\n|---|---|---|\n| Polar Co. | All four | A net receivable of $120,000 - $45,000 = $75,000 |\n| Grizzly Inc. | No intent | A $60,000 receivable and a $20,000 payable, gross |\n| Kodiak Corp. | Kodiak owes Panda nothing | A $25,000 payable |\n\n**$90,000; $0.** This nets all receivables against all payables: $180,000 - $90,000. Setoff works only between two parties that owe each other, and only when every condition holds.\n\n**$115,000; $25,000.** This nets Grizzly too: $75,000 + $40,000. Panda has the right but not the intent, so the Grizzly balances stay gross.\n\n**$135,000; $45,000.** This is the answer: receivables of $75,000 + $60,000, and payables of $20,000 + $25,000.\n\n**$180,000; $90,000.** This reports everything gross. The Polar balances meet all four conditions, and Panda reports net whenever GAAP permits.",
@@ -52,7 +40,6 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00006.mcq-my-answer": 1,
     "MCQ-FAR-00006.mcq-explain-choices": 1,
     "MCQ-FAR-00006.mcq-concept": 1,
     "MCQ-FAR-00006.mcq-steps": 1

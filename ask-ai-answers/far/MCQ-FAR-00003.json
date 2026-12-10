@@ -3,18 +3,6 @@
   "hash": "ca2b5b2fa130",
   "answers": [
     {
-      "id": "MCQ-FAR-00003.mcq-my-answer.v1",
-      "preset": "mcq-my-answer",
-      "text": "Each wrong choice gets the timing of one of the two amounts wrong. Find the one you picked.\n\n**$0; $36,000.** The cash flow is right, but this waits until the whole year of monitoring is done to recognize any revenue. Sloth earns revenue as it provides the service, $36,000 / 12 = $3,000 a month, so November and December give $6,000 in Year 1. Next time, ask how much of the service was performed by year-end.\n\n**$6,000; $6,000.** The revenue is right, but this makes the cash flow follow the revenue. The statement of cash flows reports cash when it moves, and all $36,000 came in on November 1, Year 1. Next time, treat the two statements separately: the income statement follows the earning, and the statement of cash flows follows the cash.\n\n**$36,000; $36,000.** This treats the cash receipt as revenue. Until Sloth performs, the $30,000 for January through October of Year 2 is unearned revenue, a liability. Next time, remember that collecting cash in advance creates an obligation, not revenue.\n\nThe pattern to keep: one transaction, three statements, different timing. The cash flow is reported when collected, the revenue when earned, and the unearned rest sits on the balance sheet.",
-      "followups": [
-        "What entry records the cash collected in advance?",
-        "Why is the advance an operating cash inflow?",
-        "How does unearned revenue appear on the balance sheet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
-    },
-    {
       "id": "MCQ-FAR-00003.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
       "text": "The answer is $6,000; $36,000. Revenue follows the service performed, and the cash flow follows the cash collected.\n\n**$0; $36,000.** This recognizes no revenue until the 12 months of monitoring end. Sloth earns $36,000 / 12 = $3,000 a month as it provides the service, so two months, November and December, are earned in Year 1.\n\n**$6,000; $6,000.** This gets the revenue right but reports only the earned portion as cash. The statement of cash flows reports the full $36,000 as an operating inflow when Sloth collects it, however much is earned by then.\n\n**$6,000; $36,000.** This is the answer. Revenue is $36,000 × 2/12 = $6,000, and the operating cash inflow is the $36,000 collected on November 1, Year 1.\n\n**$36,000; $36,000.** This treats the cash receipt as revenue. The $30,000 for the 10 months of Year 2 has not been earned, so it is unearned revenue, a liability, at December 31, Year 1.\n\nAt year-end Sloth records the two months earned:\n\n```journal\nDec 31, Year 1\nDr. Unearned revenue[l] 6,000\nCr. Service revenue[r] 6,000\n```",
@@ -52,7 +40,6 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00003.mcq-my-answer": 1,
     "MCQ-FAR-00003.mcq-explain-choices": 1,
     "MCQ-FAR-00003.mcq-concept": 1,
     "MCQ-FAR-00003.mcq-steps": 1

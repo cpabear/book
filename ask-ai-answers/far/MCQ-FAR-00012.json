@@ -3,18 +3,6 @@
   "hash": "4f64f8232653",
   "answers": [
     {
-      "id": "MCQ-FAR-00012.mcq-my-answer.v1",
-      "preset": "mcq-my-answer",
-      "text": "Each wrong choice mishandles one of the items that change equity. Find the one you picked.\n\n**$1,150,000.** This leaves out the $18,000 unrealized loss. It is not part of net income, but as other comprehensive income it reduces AOCI, and AOCI is part of total equity. Next time, remember that equity changes by comprehensive income, not just net income.\n\n**$1,157,000.** This adds the $25,000 equipment gain on top of net income: $1,132,000 + $25,000. The gain is already inside the $240,000. Next time, read \"including\" as a sign that the item is already counted.\n\n**$1,168,000.** This adds the unrealized loss as if it were a gain: $900,000 + $240,000 + $18,000 + $60,000 - $50,000. A loss on AFS debt securities reduces OCI, and so reduces equity. Next time, check the sign of each OCI item.\n\nEnding equity is $900,000 + $240,000 - $18,000 + $60,000 - $50,000 = $1,132,000.",
-      "followups": [
-        "Which equity accounts did each item change?",
-        "Why does the stock issuance count here but not in comprehensive income?",
-        "What is Bear's comprehensive income for Year 2?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
-    },
-    {
       "id": "MCQ-FAR-00012.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
       "text": "The answer is $1,132,000. Equity changes through comprehensive income (net income plus OCI) and through transactions with owners (stock issued and dividends).\n\n**$1,132,000.** This is the answer: $900,000 + $240,000 - $18,000 + $60,000 - $50,000.\n\n**$1,150,000.** This leaves out the $18,000 unrealized loss. It bypasses net income, but as OCI it reduces AOCI, and so total equity.\n\n**$1,157,000.** This adds the $25,000 gain on the equipment again: $1,132,000 + $25,000. The gain is already included in net income.\n\n**$1,168,000.** This adds the unrealized loss as if it were a gain: $900,000 + $240,000 + $18,000 + $60,000 - $50,000. A loss on AFS debt securities reduces OCI and therefore equity.\n\nThe pieces fit together like this:\n\n| Item | Equity account | Effect |\n|---|---|---|\n| Net income | Retained earnings | +$240,000 |\n| Unrealized loss on AFS debt securities | AOCI | -$18,000 |\n| Stock issued | Contributed capital | +$60,000 |\n| Dividends declared and paid | Retained earnings | -$50,000 |\n\nThe total change is $232,000, so equity goes from $900,000 to $1,132,000.",
@@ -52,7 +40,6 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00012.mcq-my-answer": 1,
     "MCQ-FAR-00012.mcq-explain-choices": 1,
     "MCQ-FAR-00012.mcq-concept": 1,
     "MCQ-FAR-00012.mcq-steps": 1

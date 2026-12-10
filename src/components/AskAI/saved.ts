@@ -17,9 +17,6 @@ export type SavedAnswer = {
   id: string;
   /** The preset it answers (presets.ts). */
   preset: string;
-  /** For a preset written once for each wrong choice (Preset.byChoice):
-   *  the choice the reader picked, 0-based. */
-  picked?: number;
   /** The answer, in the Markdown the panel renders. */
   text: string;
   /** Three questions to suggest after it, as the model writes after a live
@@ -61,18 +58,10 @@ export function savedAnswersPath(questionId: string): string {
   return `/ask-ai-context/answers/${questionId.toLowerCase()}.json`;
 }
 
-/** The question, preset, and (for a byChoice preset) choice an answer is
- *  for: MCQ-FAR-00012.mcq-explain-choices, or
- *  MCQ-FAR-00012.mcq-my-answer.choice-2 for the second choice. Choices are
- *  numbered from 1 here, as the model is told them. */
-export function savedKey(
-  questionId: string,
-  presetId: string,
-  picked: number | null,
-): string {
-  return picked === null
-    ? `${questionId}.${presetId}`
-    : `${questionId}.${presetId}.choice-${picked + 1}`;
+/** The question and preset an answer is for:
+ *  MCQ-FAR-00012.mcq-explain-choices. */
+export function savedKey(questionId: string, presetId: string): string {
+  return `${questionId}.${presetId}`;
 }
 
 /** An answer's ID: its key and a version, such as
@@ -84,20 +73,14 @@ export function savedId(key: string, version: number): string {
 }
 
 const SAVED_ID =
-  /^((?:MCQ|PRB)-(?:FAR|AUD|REG|BAR|ISC|TCP)-\d{5})\.([a-z][a-z0-9-]{0,60})(?:\.choice-(\d))?\.v(\d{1,4})$/;
+  /^((?:MCQ|PRB)-(?:FAR|AUD|REG|BAR|ISC|TCP)-\d{5})\.([a-z][a-z0-9-]{0,60})\.v(\d{1,4})$/;
 
 export function parseSavedId(id: string): {
   question: string;
   preset: string;
-  picked: number | null;
   version: number;
 } | null {
   const match = SAVED_ID.exec(id);
   if (!match) return null;
-  return {
-    question: match[1],
-    preset: match[2],
-    picked: match[3] ? Number(match[3]) - 1 : null,
-    version: Number(match[4]),
-  };
+  return { question: match[1], preset: match[2], version: Number(match[3]) };
 }

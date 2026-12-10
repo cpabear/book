@@ -4,9 +4,8 @@
 // The panel plays a saved answer back at once, with no call to the API. Each
 // answer is written from the same book text a reader's question would send
 // (worker/turn.ts) and the same system prompt (worker/prompts.ts), with a
-// note that every reader who asks will get it. Each suggested question has one
-// answer per question: "Why is my answer wrong?" is answered for every wrong
-// choice at once (savedPrompt in presets.ts), not choice by choice.
+// note that every reader who asks will get it. No suggested question depends
+// on the reader's pick, so each has one answer per question.
 //
 // Run `npm run build` first: the script reads the book's text from build/.
 //
@@ -56,7 +55,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
 import type { AskAiPage, AskAiQuestion } from "../src/components/AskAI/protocol";
-import { asSaved, isCalculationChoices, PRESETS, type Preset } from "../src/components/AskAI/presets";
+import { isCalculationChoices, PRESETS, type Preset } from "../src/components/AskAI/presets";
 import {
   SAVED_SOURCE_DIR,
   savedId,
@@ -85,7 +84,7 @@ type Effort = (typeof EFFORTS)[number];
 /** Told to the model with every request, after the system prompt. */
 const SAVED_NOTE = `# This answer is saved
 
-This answer is written once, saved, and shown to every reader who asks this suggested question about this practice question. When the message has a <reader_answer>, every reader who gets the answer picked that choice: answer them. When it has none, readers who get it may not have answered yet, or may have picked any choice (unless their message says which kind): do not mention or guess what they picked or whether they answered, and give the correct answer with its reasoning. Do not refer to what is on the reader's screen beyond the question and its section.`;
+This answer is written once, saved, and shown to every reader who asks this suggested question about this practice question. Readers who get it may not have answered yet, or may have picked any choice: do not mention or guess what they picked or whether they answered, and give the correct answer with its reasoning. Do not refer to what is on the reader's screen beyond the question and its section.`;
 
 /* Options */
 
@@ -237,20 +236,17 @@ type Job = {
   key: string;
   question: string;
   preset: string;
-  picked: number | null;
   hash: string;
 };
 
-/** The presets a question gets, each with the choice it is written for:
- *  null, or each wrong choice for a byChoice preset. */
-function presetsFor(question: MultipleChoice): { preset: Preset; picked: number | null }[] {
+/** The presets a question gets, as the panel offers them. */
+function presetsFor(question: MultipleChoice): Preset[] {
   const calculation = isCalculationChoices(question.choices.map((choice) => choice.text));
-  return PRESETS.flatMap((preset): { preset: Preset; picked: number | null }[] => {
-    if (preset.when === "calculation" && !calculation) return [];
-    if (preset.when === "no-calculation" && calculation) return [];
-    if (!preset.byChoice) return [{ preset, picked: null }];
-    return question.choices.flatMap((choice, picked) => (choice.correct ? [] : [{ preset, picked }]));
-  });
+  return PRESETS.filter(
+    (preset) =>
+      !(preset.when === "calculation" && !calculation) &&
+      !(preset.when === "no-calculation" && calculation),
+  );
 }
 
 function chooseJobs(options: Options, questions: Map<string, MultipleChoice>): Job[] {
@@ -261,19 +257,12 @@ function chooseJobs(options: Options, questions: Map<string, MultipleChoice>): J
     if (options.questions.size && !options.questions.has(id)) continue;
     const source = readSource(id);
     const current = source?.hash === question.hash ? source : null;
-    for (const { preset, picked } of presetsFor(question)) {
+    for (const preset of presetsFor(question)) {
       if (options.presets.size && !options.presets.has(preset.id)) continue;
-      const key = savedKey(id, preset.id, picked);
+      const key = savedKey(id, preset.id);
       const written = current?.answers.some((answer) => answer.id.startsWith(`${key}.v`));
       if (written && !options.rewrite) continue;
-      jobs.push({
-        customId: `${id}_${preset.id}${picked === null ? "" : `_c${picked + 1}`}`,
-        key,
-        question: id,
-        preset: preset.id,
-        picked,
-        hash: question.hash,
-      });
+      jobs.push({ customId: `${id}_${preset.id}`, key, question: id, preset: preset.id, hash: question.hash });
       if (jobs.length >= options.limit) return jobs;
     }
   }
@@ -286,7 +275,7 @@ async function requestFor(
   question: MultipleChoice,
   options: Options,
 ): Promise<Anthropic.Messages.MessageCreateParamsNonStreaming> {
-  const preset = asSaved(PRESETS.find((p) => p.id === job.preset)!);
+  const preset = PRESETS.find((p) => p.id === job.preset)!;
   const page = await loadPage(env, question.page);
   if (!page) throw new Error(`${job.question}: no chapter ${question.page} in the build.`);
   const turn = await buildTurn(
@@ -296,18 +285,18 @@ async function requestFor(
       message: "",
       path: page.url,
       section: question.section,
-      question: { id: job.question, picked: job.picked },
+      question: { id: job.question, picked: null },
       quotes: [],
       view: null,
-      withoutPick: !preset.byChoice,
+      withoutPick: true,
     },
     new Set(),
     {},
   );
   // The system prompt is the same for every answer, and a question's book
-  // text the same for each of its answers, so both end a cached prefix. What
-  // the reader picked and where they are come after the book text, in a
-  // block of their own, so they do not break it.
+  // text the same for each of its answers, so both end a cached prefix.
+  // Where the reader is comes after the book text, in a block of its own, so
+  // it does not break it.
   const [first, ...rest] = turn.content;
   const at = first.text.search(/\n\n<reader_(?:answer|view)[ >]/);
   const content: Anthropic.TextBlockParam[] =
@@ -420,7 +409,6 @@ function writeAnswers(
       file.answers.push({
         id: answerId,
         preset: job.preset,
-        ...(job.picked === null ? {} : { picked: job.picked }),
         text,
         followups: draft.followups,
         model: draft.model,
@@ -431,7 +419,7 @@ function writeAnswers(
     if (!question || file.answers.length === 0) continue;
     // In the order the panel offers them.
     const order = (preset: string) => PRESETS.findIndex((p) => p.id === preset);
-    file.answers.sort((a, b) => order(a.preset) - order(b.preset) || (a.picked ?? 0) - (b.picked ?? 0));
+    file.answers.sort((a, b) => order(a.preset) - order(b.preset));
     mkdirSync(path.dirname(sourcePath(id)), { recursive: true });
     writeFileSync(sourcePath(id), `${JSON.stringify(file, null, 2)}\n`);
   }
@@ -595,16 +583,11 @@ function importAnswers(options: Options, questions: Map<string, MultipleChoice>)
         if (last.followups.length > 3) problems.push(`${where}: more than three follow-ups`);
         continue;
       }
-      // An answer: "mcq-concept", or "mcq-my-answer choice 2" for a preset
-      // answered choice by choice.
+      // An answer, named by its preset: "mcq-concept".
       last = null;
       if (!question) continue;
-      const match = /^([a-z][a-z0-9-]*)(?:\s+choice\s+(\d))?$/.exec(name);
-      const offered = presetsFor(question.parts).find(
-        ({ preset, picked }) =>
-          preset.id === match?.[1] && picked === (match?.[2] ? Number(match[2]) - 1 : null),
-      );
-      if (!offered) {
+      const preset = presetsFor(question.parts).find((offered) => offered.id === name);
+      if (!preset) {
         problems.push(`${where}: ${question.id} does not offer this suggested question`);
         continue;
       }
@@ -612,17 +595,15 @@ function importAnswers(options: Options, questions: Map<string, MultipleChoice>)
         problems.push(`${where}: no answer`);
         continue;
       }
-      const { preset, picked } = offered;
-      const key = savedKey(question.id, preset.id, picked);
+      const key = savedKey(question.id, preset.id);
       if (keys.has(key)) problems.push(`${where}: answered twice`);
       keys.add(key);
       last = {
         job: {
-          customId: `${question.id}_${preset.id}${picked === null ? "" : `_c${picked + 1}`}`,
+          customId: `${question.id}_${preset.id}`,
           key,
           question: question.id,
           preset: preset.id,
-          picked,
           hash: question.parts.hash,
         },
         text: body,

@@ -3,18 +3,6 @@
   "hash": "087d0dc681f6",
   "answers": [
     {
-      "id": "MCQ-FAR-00002.mcq-my-answer.v1",
-      "preset": "mcq-my-answer",
-      "text": "Each wrong choice names a statement that shows only part of the equity story. Find the one you picked.\n\n**Statement of financial position, equity section.** The balance sheet gives each equity account's balance at December 31, Year 2, not how it got there. Comparing two balance sheets gives the net change in each account, but not the stock issued, the treasury stock bought, and the dividend declared behind it. Next time, ask whether the question wants a balance at a date or the movement during the year.\n\n**Statement of cash flows, financing activities.** This section shows only the cash paid to and received from owners and creditors. The dividend is not paid until January, Year 3, so it is not there at all, and the unrealized loss involves no cash. Next time, remember that the statement of cash flows sees only the cash side of an equity transaction.\n\n**Statement of comprehensive income.** This statement shows the period's other comprehensive income, such as the unrealized loss on the AFS debt securities, but not transactions with owners: stock issuances, treasury stock, and dividends. Next time, sort the items first. Transactions with owners never appear in comprehensive income.\n\nThe one statement that reconciles every equity account from beginning to end, owner transactions and comprehensive income together, is the statement of changes in stockholders' equity.",
-      "followups": [
-        "What columns does the statement of changes in equity have?",
-        "Why isn't a dividend part of comprehensive income?",
-        "Where does the unpaid dividend appear at year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
-    },
-    {
       "id": "MCQ-FAR-00002.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
       "text": "The answer is the statement of changes in stockholders' equity. Each statement answers a different question, and only this one reconciles the beginning and ending balance of each equity account.\n\n**Statement of financial position, equity section.** The balance sheet shows each equity account's balance at the reporting date. Comparing two years gives the net change, but not the issuance, treasury stock purchase, dividend, and change in accumulated other comprehensive income (AOCI) behind it.\n\n**Statement of cash flows, financing activities.** Financing activities show the cash received from issuing stock and paid for treasury stock. The dividend payable in January, Year 3, is not a Year 2 cash flow, and the unrealized loss on the AFS debt securities involves no cash at all.\n\n**Statement of comprehensive income.** This statement reports net income and other comprehensive income, including the unrealized loss. But stock issuances, treasury stock, and dividends are transactions with owners, and they never pass through comprehensive income.\n\n**Statement of changes in stockholders' equity.** This is the answer. It shows each equity account's change for the year: contributed capital rises for the stock issued, treasury stock grows for the shares bought back, retained earnings rise for net income and fall for the dividend declared, and AOCI falls for the unrealized loss.",
@@ -52,7 +40,6 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00002.mcq-my-answer": 1,
     "MCQ-FAR-00002.mcq-explain-choices": 1,
     "MCQ-FAR-00002.mcq-concept": 1,
     "MCQ-FAR-00002.mcq-remember": 1

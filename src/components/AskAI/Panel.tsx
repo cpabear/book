@@ -38,7 +38,6 @@ import {
 import { FEEDBACK_REASONS, LIMITS } from "./protocol";
 import {
   ASK_AI_NAME,
-  answerTo,
   ask,
   askPreset,
   currentView,
@@ -377,7 +376,6 @@ function SignIn({ state }: { state: AskState }): React.JSX.Element {
 
 function factsOf(question: QuestionAttachment): PresetFacts {
   return {
-    wrong: answerTo(question.id).correct === false,
     calculation: question.calculation ?? false,
   };
 }

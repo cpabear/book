@@ -317,29 +317,13 @@ export type SavedAnswersReport = {
   errors: string[];
 };
 
-/** Checks one saved answer against its question; returns a problem, or
- *  null. */
-function savedAnswerProblem(
-  answer: SavedAnswer,
-  questionId: string,
-  question: AskAiQuestion & { kind: "multiple-choice" },
-): string | null {
+/** Checks one saved answer to a question; returns a problem, or null. */
+function savedAnswerProblem(answer: SavedAnswer, questionId: string): string | null {
   const parsed = parseSavedId(answer.id);
   if (!parsed) return `${answer.id}: not a saved answer ID`;
   const preset = presetById(answer.preset);
   if (!preset) return `${answer.id}: no preset "${answer.preset}" in presets.ts`;
-  const picked = answer.picked ?? null;
-  if (preset.byChoice) {
-    if (picked === null || !question.choices[picked]) {
-      return `${answer.id}: "${preset.id}" answers need the choice the reader picked`;
-    }
-    if (question.choices[picked].correct) {
-      return `${answer.id}: choice ${picked + 1} is the correct one`;
-    }
-  } else if (picked !== null) {
-    return `${answer.id}: "${preset.id}" answers are the same for every choice`;
-  }
-  const expected = savedId(savedKey(questionId, preset.id, picked), parsed.version);
+  const expected = savedId(savedKey(questionId, preset.id), parsed.version);
   if (answer.id !== expected) return `${answer.id}: should be ${expected}`;
   if (typeof answer.text !== "string" || !answer.text.trim()) {
     return `${answer.id}: no text`;
@@ -407,7 +391,7 @@ export function writeSavedAnswers(
         continue;
       }
       const problems = file.answers
-        .map((answer) => savedAnswerProblem(answer, id, question))
+        .map((answer) => savedAnswerProblem(answer, id))
         .filter((problem): problem is string => problem !== null);
       const ids = file.answers.map((answer) => answer.id);
       if (new Set(ids).size !== ids.length) problems.push("an answer ID is used twice");
@@ -421,10 +405,9 @@ export function writeSavedAnswers(
       }
       const served: SavedAnswers = {
         question: id,
-        answers: file.answers.map(({ id: answerId, preset, picked, text, followups, model }) => ({
+        answers: file.answers.map(({ id: answerId, preset, text, followups, model }) => ({
           id: answerId,
           preset,
-          ...(picked === undefined ? {} : { picked }),
           text,
           followups,
           model,

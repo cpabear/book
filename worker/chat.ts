@@ -9,7 +9,7 @@ import {
   type ViewPart,
   type ViewQuestion,
 } from "../src/components/AskAI/protocol";
-import { asSaved, presetById, type Preset } from "../src/components/AskAI/presets";
+import { presetById, type Preset } from "../src/components/AskAI/presets";
 import {
   parseSavedId,
   type SavedAnswer,
@@ -270,14 +270,11 @@ async function savedTurns(env: Env, turns: SavedTurn[]): Promise<SavedExchange[]
     exchanges.push({
       answer,
       request: {
-        preset: asSaved(preset!),
+        preset: preset!,
         message: "",
         path: page.url,
         section: question.section,
-        question: {
-          id: parsed.question,
-          picked: preset!.byChoice ? parsed.picked : turn.picked,
-        },
+        question: { id: parsed.question, picked: turn.picked },
         quotes: [],
         view: null,
       },

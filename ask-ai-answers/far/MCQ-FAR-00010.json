@@ -3,18 +3,6 @@
   "hash": "c30e087fb376",
   "answers": [
     {
-      "id": "MCQ-FAR-00010.mcq-my-answer.v1",
-      "preset": "mcq-my-answer",
-      "text": "Each wrong choice ties one of the dividend's effects to the wrong date. Find the one you picked.\n\n**$0; $0.** This waits for the payment before reducing retained earnings. A cash dividend becomes a liability, and reduces retained earnings, when the board declares it: December 20, Year 1. Next time, tie the retained earnings effect to the declaration date.\n\n**$0; $30,000.** This reverses the two effects. Retained earnings fall at the declaration in Year 1, but the cash leaves only on January 15, Year 2. Next time, match each statement to its own event: equity to the declaration, cash flows to the payment.\n\n**$30,000; $30,000.** The retained earnings effect is right, but this reports the cash outflow when the dividend is declared. The statement of cash flows reports it when it is paid, in Year 2. Next time, ask whether cash actually left by year-end.\n\nAt December 31, Year 1, Polar reports a $30,000 reduction of retained earnings, a $30,000 dividends payable, and no cash outflow. The record date, January 5, affects neither amount.",
-      "followups": [
-        "What entry does Polar make on December 20?",
-        "Why doesn't the record date matter here?",
-        "Where does dividends payable appear on the balance sheet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
-    },
-    {
       "id": "MCQ-FAR-00010.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
       "text": "The answer is $30,000; $0. A cash dividend reduces retained earnings when the board declares it, and it reaches the statement of cash flows only when it is paid.\n\n**$0; $0.** This waits for the payment to reduce retained earnings. The declaration on December 20, Year 1, creates the liability and reduces retained earnings.\n\n**$0; $30,000.** This reverses the timing of the two effects: retained earnings fall in Year 1, and the cash leaves in Year 2.\n\n**$30,000; $0.** This is the answer. The declaration reduces retained earnings by $30,000 and creates dividends payable on the Year 1 balance sheet. No cash leaves until January 15, Year 2, so the Year 1 statement of cash flows shows no outflow.\n\n**$30,000; $30,000.** This reports the cash outflow at declaration. The payment is a Year 2 financing outflow.\n\nThe dividend is a distribution to owners, not an expense, so the $210,000 of net income is not affected. The declaration entry:\n\n```journal\nDec 20, Year 1\nDr. Retained earnings[e] 30,000\nCr. Dividends payable[l] 30,000\n```",
@@ -52,7 +40,6 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00010.mcq-my-answer": 1,
     "MCQ-FAR-00010.mcq-explain-choices": 1,
     "MCQ-FAR-00010.mcq-concept": 1,
     "MCQ-FAR-00010.mcq-steps": 1

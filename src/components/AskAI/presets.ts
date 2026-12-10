@@ -11,41 +11,22 @@ export type Preset = {
   id: string;
   label: string;
   prompt: string;
-  /** Show only after a wrong answer, only for a question worked with
-   *  numbers, or only for one that is not. */
-  when?: "wrong" | "calculation" | "no-calculation";
-  /** Whether its answer depends on the choice the reader picked, so a saved
-   *  answer is written for each wrong choice (saved.ts). No preset is
-   *  answered choice by choice for now: each has one saved answer. */
-  byChoice?: boolean;
-  /** The question a saved answer to it answers, when that differs from the
-   *  prompt. A saved answer is written once for every reader, so it cannot
-   *  ask about one reader's pick. */
-  savedPrompt?: string;
+  /** Show only for a question worked with numbers, or only for one that
+   *  is not. */
+  when?: "calculation" | "no-calculation";
 };
 
 /** What decides which presets a question gets. */
 export type PresetFacts = {
-  /** Whether the reader picked a wrong choice. */
-  wrong: boolean;
   /** Whether most of the question's choices are amounts, so a
    *  step-by-step solution helps. */
   calculation: boolean;
 };
 
-// A chat starts with three, in this order; the panel offers the rest after
-// an answer. A question answered wrong starts with "Why is my answer
-// wrong?".
+// Each question gets three, in this order: the first two, then "step by
+// step" or "remember" as its choices are amounts or not. None depends on the
+// reader's pick, so one saved answer serves every reader (saved.ts).
 export const PRESETS: Preset[] = [
-  {
-    id: "mcq-my-answer",
-    label: "Why is my answer wrong?",
-    prompt:
-      "Explain why the choice I picked is wrong: what reasoning leads to it, and what I should do differently next time.",
-    when: "wrong",
-    savedPrompt:
-      "I picked one of the wrong choices. For each wrong choice, explain what reasoning leads to it and what I should do differently next time, so I can find the one I picked.",
-  },
   {
     id: "mcq-explain-choices",
     label: "Explain why each answer choice is right or wrong",
@@ -74,12 +55,6 @@ export const PRESETS: Preset[] = [
   },
 ];
 
-/** The preset as a saved answer answers it: with its savedPrompt, if it has
- *  one, in place of its prompt. */
-export function asSaved(preset: Preset): Preset {
-  return preset.savedPrompt ? { ...preset, prompt: preset.savedPrompt } : preset;
-}
-
 /** How many presets a chat starts with. */
 export const FIRST_PRESETS = 3;
 
@@ -88,7 +63,6 @@ export function presetsFor(facts: PresetFacts): Preset[] {
   return PRESETS.filter(
     (preset) =>
       !preset.when ||
-      (preset.when === "wrong" && facts.wrong) ||
       (preset.when === "calculation" && facts.calculation) ||
       (preset.when === "no-calculation" && !facts.calculation),
   );

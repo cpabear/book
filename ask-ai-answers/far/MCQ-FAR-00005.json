@@ -3,18 +3,6 @@
   "hash": "ed1d7067aede",
   "answers": [
     {
-      "id": "MCQ-FAR-00005.mcq-my-answer.v1",
-      "preset": "mcq-my-answer",
-      "text": "Each wrong choice recognizes something when the cash moves instead of when it is earned or used. Find the one you picked.\n\n**$5,000.** This expenses the $6,000 insurance paid in December: $15,000 - $4,000 - $6,000. The policy covers Year 2, so at December 31 the payment is a prepaid asset, not a December expense. Next time, ask which period a payment benefits before you expense it.\n\n**$14,000.** This is the cash basis: $20,000 collected less $6,000 paid. Accrual accounting recognizes revenue when it is earned and expenses when they are incurred, whatever the timing of the cash. Next time, set the cash aside and ask what Kodiak did and used in December.\n\n**$31,000.** This counts the $20,000 advance as revenue: $20,000 + $15,000 - $4,000. Kodiak has not performed those services yet, so the cash is unearned revenue, a liability. Next time, remember that cash received before the work is an obligation, not revenue.\n\nUnder accrual accounting, December has the $15,000 of services performed and the $4,000 of utilities used: $15,000 - $4,000 = $11,000.",
-      "followups": [
-        "How is the prepaid insurance reported at year-end?",
-        "What entry records the unpaid utilities?",
-        "When does the $20,000 advance become revenue?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
-    },
-    {
       "id": "MCQ-FAR-00005.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
       "text": "The answer is $11,000. Under accrual accounting, December's net income is the revenue earned in December less the expenses incurred in December, whenever the cash moves.\n\n**$5,000.** This expenses the insurance: $15,000 - $4,000 - $6,000. The policy covers Year 2, so the $6,000 is a prepaid asset at December 31, Year 1.\n\n**$11,000.** This is the answer. The $15,000 of services performed and billed in December is earned, although it is collected in January. The $4,000 of utilities used in December is incurred, although it is paid in January. $15,000 - $4,000 = $11,000.\n\n**$14,000.** This is cash-basis income: $20,000 collected less $6,000 paid. Accrual accounting does not follow the cash.\n\n**$31,000.** This counts the $20,000 advance as revenue: $20,000 + $15,000 - $4,000. Kodiak has not performed those services, so the cash is unearned revenue, a liability, until it does.\n\nEach of the four transactions tests one accrual idea:\n\n| Transaction | December effect |\n|---|---|\n| Cash collected for January services | Unearned revenue, a liability |\n| Services performed, collected in January | Revenue, and a receivable |\n| Insurance paid for Year 2 | Prepaid insurance, an asset |\n| Utilities used, paid in January | Expense, and a liability |",
@@ -52,7 +40,6 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00005.mcq-my-answer": 1,
     "MCQ-FAR-00005.mcq-explain-choices": 1,
     "MCQ-FAR-00005.mcq-concept": 1,
     "MCQ-FAR-00005.mcq-steps": 1

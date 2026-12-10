@@ -119,13 +119,11 @@ export default function MultipleChoice({
   const groupName = useId();
   const cardRef = useRef<HTMLElement>(null);
 
-  // Ask AI tells the model whether the reader has answered, and offers a
-  // hint before an answer and "Why is my answer wrong?" after a wrong one.
-  const pickedCorrect =
-    submitted && selected !== null ? options[selected]?.correct ?? null : null;
+  // Ask AI tells the model whether the reader has answered, and with which
+  // choice.
   useEffect(() => {
-    if (id) reportAnswer(id, submitted ? selected : null, pickedCorrect);
-  }, [id, submitted, selected, pickedCorrect]);
+    if (id) reportAnswer(id, submitted ? selected : null);
+  }, [id, submitted, selected]);
 
   const select = (index: number) => {
     // Picking a choice locks the card and reveals feedback; no Submit step.

@@ -3,18 +3,6 @@
   "hash": "04c5a5f65349",
   "answers": [
     {
-      "id": "MCQ-FAR-00008.mcq-my-answer.v1",
-      "preset": "mcq-my-answer",
-      "text": "Each wrong choice gets one piece of comprehensive income wrong. Find the one you picked.\n\n**$250,000.** This is net income alone. Comprehensive income is net income plus other comprehensive income, and the $15,000 unrealized loss on the AFS debt securities is OCI. Next time, look for OCI items, such as unrealized gains and losses on AFS debt securities, and include them.\n\n**$265,000.** This adds the unrealized loss as if it were a gain: $250,000 + $15,000. A loss reduces OCI, and so reduces comprehensive income. Next time, check the sign of each OCI item before you combine it.\n\n**$335,000.** This adds the $100,000 stock issuance: $235,000 + $100,000. Investments by owners increase equity, but as transactions with owners they are never part of comprehensive income, and neither are dividends. Next time, set the transactions with owners aside before you start.\n\nComprehensive income is $250,000 - $15,000 = $235,000. The $20,000 gain on the equipment is already inside net income, so it is not added again.",
-      "followups": [
-        "Why aren't dividends part of comprehensive income?",
-        "What other items count as OCI?",
-        "Where does the $15,000 loss accumulate on the balance sheet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
-    },
-    {
       "id": "MCQ-FAR-00008.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
       "text": "The answer is $235,000. Comprehensive income is net income plus other comprehensive income (OCI), and transactions with owners are left out.\n\n**$235,000.** This is the answer: net income of $250,000 less the $15,000 unrealized loss on AFS debt securities, which is OCI.\n\n**$250,000.** This is net income alone. Comprehensive income also includes OCI, here the $15,000 loss.\n\n**$265,000.** This adds the unrealized loss as if it were a gain: $250,000 + $15,000. A loss reduces OCI and comprehensive income.\n\n**$335,000.** This adds the stock issuance: $235,000 + $100,000. Investments by owners increase equity, but they are transactions with owners, not comprehensive income.\n\nTwo other facts are there to tempt you. The $20,000 gain on the sale of equipment is already in the $250,000 of net income, so adding it would count it twice. The $50,000 of dividends, like the stock issuance, is a transaction with owners: it reduces retained earnings, but it is not part of comprehensive income.",
@@ -52,7 +40,6 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00008.mcq-my-answer": 1,
     "MCQ-FAR-00008.mcq-explain-choices": 1,
     "MCQ-FAR-00008.mcq-concept": 1,
     "MCQ-FAR-00008.mcq-steps": 1
