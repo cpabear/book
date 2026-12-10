@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00185",
+  "hash": "aa58fae3f78a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00185.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"When the receivable is recognized, for its lifetime expected losses.\" CECL looks ahead from day one, so the expense falls in the period of the sale, before any account goes bad.\n\n**When a loss on the receivable becomes probable, for that loss.** This is the incurred loss model that CECL replaced. Waiting until a loss is probable pushes the expense past the period of the sale, into whatever later period the trouble shows up.\n\n**When the customer fails to pay, for the amount written off.** This is the direct write-off method. It records expense only when a specific account proves uncollectible, which puts the expense in the wrong period and overstates receivables until the write-off. It is not acceptable under GAAP when credit losses are material.\n\n**When the receivable is recognized, for losses expected in the next 12 months.** This gets the timing right but cuts the measurement short. CECL measures expected losses over the receivable's whole life, not a 12-month window.\n\n**When the receivable is recognized, for its lifetime expected losses.** This is the answer. Under ASC 326, Bear records an allowance for the lifetime expected credit losses on its receivables starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts.",
+      "followups": [
+        "What information goes into a CECL estimate?",
+        "Why is the direct write-off method not acceptable?",
+        "What entry records credit loss expense under CECL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00185.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the current expected credit loss (CECL) model in ASC 326, which U.S. GAAP uses for trade receivables and most other financial assets measured at amortized cost.\n\nThe idea in plain English: when Bear sells on credit, it already knows from experience that some customers will not pay. CECL makes Bear record that expected loss right away, in the period of the sale, rather than waiting for a particular customer to default.\n\nThe rule has two parts:\n\n- **When:** from the day the receivable is recognized.\n- **How much:** the **lifetime** expected credit losses, estimated from historical loss experience adjusted for current conditions and reasonable and supportable forecasts.\n\nThe result is an allowance for credit losses, recorded with credit loss expense, that shows receivables at the net amount Bear expects to collect.\n\nThe other choices describe older or narrower approaches:\n\n| Approach | When expense is recorded | Acceptable under GAAP? |\n|---|---|---|\n| CECL | When the receivable is recognized, lifetime losses | Yes |\n| Incurred loss | When a loss becomes probable | No, CECL replaced it |\n| Direct write-off | When an account proves uncollectible | No, when losses are material |\n| 12-month expected loss | When recognized, but only 12 months of losses | No, CECL is lifetime |\n\nSo Bear first recognizes credit losses when the receivable is recognized, for its lifetime expected losses. See [The Allowance for Credit Losses (CECL)](/far/assets/cash-and-receivables#the-allowance-for-credit-losses-cecl).",
+      "followups": [
+        "What practical expedient applies to current receivables?",
+        "Does a write-off create credit loss expense under CECL?",
+        "How does the aging approach estimate expected losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00185.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Read the name: **Current Expected Credit Loss.** It answers both parts of the question.\n\n- **When:** day one, at recognition. \"Expected\" means Bear does not wait for anything to go wrong.\n- **How much:** the whole life of the receivable. Expected losses are for every dollar Bear may fail to collect, not a 12-month slice.\n\n| Model | Trigger | Amount |\n|---|---|---|\n| CECL | Recognition | Lifetime expected losses |\n| Incurred loss (replaced) | Loss probable | The incurred loss |\n\nThe trap is the 12-month choice. It gets the timing right, so it looks like CECL, but cuts the horizon short. The other trap is the direct write-off method, which waits for the customer to fail to pay.",
+      "followups": [
+        "Does CECL apply to notes receivable too?",
+        "When is the direct write-off method acceptable?",
+        "What happens to the allowance when an account is written off?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00185.mcq-explain-choices": 1,
+    "MCQ-FAR-00185.mcq-concept": 1,
+    "MCQ-FAR-00185.mcq-remember": 1
+  }
+}

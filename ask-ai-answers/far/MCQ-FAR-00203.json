@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00203",
+  "hash": "b99492805a10",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00203.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000; $50,000. An assignment is a secured borrowing: Panda keeps the assigned receivables, moved to their own account, and reports the full loan it owes the bank.\n\n**$0; $0.** This treats the assignment as a sale of the receivables. In an assignment, specific receivables serve as collateral for a loan. Panda has not given up control, still collects the accounts, and owes the bank $50,000.\n\n**$20,000; $0.** This nets the loan against the assigned receivables, $70,000 - $50,000 = $20,000, reporting only Panda's equity in them. The receivables and the loan are reported separately, and the arrangement is disclosed.\n\n**$70,000; $49,000.** This records the loan net of the fee: $50,000 - $1,000 = $49,000, which is the cash Panda received. Panda owes the bank the full $50,000. The fee, 2% of the loan, is a finance charge, which the chapter records as interest expense.\n\n**$70,000; $50,000.** This is the answer. None of the assigned accounts has been collected, so all $70,000 is still in accounts receivable assigned, and none of the loan has been repaid, so the note payable is $50,000.\n\nPanda's entries on November 1:\n\n```journal\nNov 1, Year 2\nDr. Cash[a] 49,000\nDr. Interest expense[x] 1,000\nCr. Notes payable[l] 50,000\n```\n\n```journal\nNov 1, Year 2\nDr. Accounts receivable assigned[a] 70,000\nCr. Accounts receivable[a] 70,000\n```",
+      "followups": [
+        "How does an assignment differ from a pledge?",
+        "What does Panda disclose about the assignment?",
+        "When do the assigned receivables come off the books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00203.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the assignment of receivables, one of the two simplest ways to borrow against receivables.\n\nWhen a company raises cash on its receivables, the question is always whether it **sold** them or **borrowed** using them as collateral. A sale requires the company to give up control. In an **assignment**, it does not: specific receivables are assigned to a lender as collateral for a loan, and the company usually keeps collecting them. So an assignment is a **secured borrowing**.\n\nThe company:\n\n- records the loan at the amount owed, with the lender's finance fee as interest expense;\n- reclassifies the assigned receivables to a separate account, Accounts receivable assigned;\n- discloses the arrangement.\n\n| Arrangement | Receivables | Loan | Disclosure |\n|---|---|---|---|\n| Pledge | Stay in accounts receivable | Recorded | The pledge |\n| Assignment | Moved to accounts receivable assigned | Recorded | The arrangement |\n| Factoring that is a sale | Removed | None | - |\n\nFor Panda, the fee is 2% × $50,000 = $1,000, so the bank advances $49,000 in cash. Neither balance has changed by December 31: Panda reports $70,000 of accounts receivable assigned and a $50,000 note payable, each on its own side of the balance sheet. See [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
+      "followups": [
+        "Why is the fee interest expense rather than a loss?",
+        "Does the allowance for credit losses still apply here?",
+        "What three conditions would make a transfer a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00203.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide sale or borrowing.** An assignment uses specific receivables as collateral for a loan, so it is a secured borrowing. Nothing comes off the balance sheet.\n2. **Reclassify the receivables.** $70,000 moves from accounts receivable to accounts receivable assigned.\n3. **Record the loan.** The note payable is the full $50,000 Panda owes.\n4. **Compute the fee.** 2% × $50,000 = $1,000, recorded as interest expense. Cash received: $50,000 - $1,000 = $49,000.\n5. **Roll to December 31.** None of the assigned accounts was collected, so accounts receivable assigned is still $70,000. None of the loan was repaid, so the note payable is still $50,000.\n6. **Answer in the order asked.** $70,000; $50,000.\n\nOn the exam, the fee in an assignment is a cost of borrowing. Keep the liability at the amount owed and put the fee in interest expense.",
+      "followups": [
+        "What if Panda had factored them without recourse?",
+        "What entries record the assignment on November 1?",
+        "What if the bank's fee were 2% of the receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00203.mcq-explain-choices": 1,
+    "MCQ-FAR-00203.mcq-concept": 1,
+    "MCQ-FAR-00203.mcq-steps": 1
+  }
+}
