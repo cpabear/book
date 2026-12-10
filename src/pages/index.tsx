@@ -23,12 +23,13 @@ import styles from "@site/src/components/Home/styles.module.css";
 // components they use in src/components/magicui.
 
 /** Words underlined in the link color as they come into view, kept on one
- *  line with the punctuation after them. */
+ *  line with the punctuation after them. The underline is drawn under the
+ *  line box, so a negative padding brings it up toward the descenders. */
 function Underline({ children, after }: { children: React.ReactNode; after?: string }) {
   const palette = usePalette();
   return (
     <span className={styles.nowrap}>
-      <Highlighter action="underline" color={palette.link} isView>
+      <Highlighter action="underline" color={palette.link} padding={-2} isView>
         {children}
       </Highlighter>
       {after}
@@ -54,7 +55,7 @@ function Hero() {
               A free textbook and practice environment for the USCPA exam,
               following the 2027 blueprints.{" "}
               <span className={styles.nowrap}>
-                <Highlighter action="underline" color={palette.right} isView>
+                <Highlighter action="underline" color={palette.right} padding={-2} isView>
                   <span className={styles.heroHighlight}>No account needed</span>
                 </Highlighter>
                 .
@@ -82,7 +83,7 @@ function Sections() {
         <Underline after=",">plain English</Underline> following the 2027
         blueprints.
       </SectionHeading>
-      <div className={styles.beamStage}>
+      <AnimationPauseGate className={styles.beamStage}>
         <FlickeringGrid
           className={styles.flicker}
           squareSize={3}
@@ -94,7 +95,7 @@ function Sections() {
         <div className={styles.beamStageInner}>
           <SectionsBeam />
         </div>
-      </div>
+      </AnimationPauseGate>
     </section>
   );
 }

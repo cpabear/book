@@ -6,7 +6,7 @@ The website's design rules (how chapters, the sidebar, admonitions, and other co
 
 ## Color palette: Glacier
 
-Glacier is a cool palette named for blue ice: ice cyan links, an azure note, a bright lemon highlight, and one hue for each other role. Neutral grays carry the page; color marks meaning (a link, a kind of admonition, a right or wrong answer, an exam section), so the page stays calm.
+Glacier is a cool palette named for blue ice: an azure note, a teal info, green links, a bright lemon highlight, and one hue for each other role. Neutral grays carry the page; color marks meaning (a link, a kind of admonition, a right or wrong answer, an exam section), so the page stays calm.
 
 ### How it is built
 
@@ -14,9 +14,9 @@ Every color is set in OKLCH, a color space where equal steps in lightness look e
 
 | Hue | OKLCH hue | Used for |
 |---|---:|---|
-| Ice cyan | 218 | Links, home page accent |
+| Green | 150 | Links, home page accent, Tip, right answer, FAR, the good diagram fill |
 | Azure | 245 | Note, AUD |
-| Green | 150 | Tip, right answer, FAR, the good diagram fill |
+| Ice cyan | 218 | The `glacier` pattern band only |
 | Teal | 185 | Info, ISC |
 | Orange | 58 | Warning and Caution, TCP |
 | Red | 27 | Danger, wrong answer, REG, the bad diagram fill |
@@ -43,22 +43,25 @@ Light mode is the page on white; dark mode is the page on `#1b1b1d`. Outside the
 |---|---|---|---|
 | Page background | `#ffffff` | `#1b1b1d` | Infima defaults |
 | Body text, logo, and favicon | `#1c1e21` | `#f0f0f0` | Infima's default in light mode; `--ifm-color-content` in dark mode |
-| Links (ice cyan) | `#007a92` | `#00cff7` | `--ifm-color-primary` |
+| Links (green) | `#008940` | `#30c162` | `--ifm-color-primary` |
+| Links on a tinted fill | `#007b3a` | `#30c162` | `--cpab-link-on-fill` |
 | Navbar rule (1px, under the navbar) | `#ebedf0` | `#2c2d30` | `--cpab-navbar-border` |
 | Highlight (lemon) | `#fef925` | `#f1eb00` | `--cpab-highlight` |
 | Text on a highlight | `#1c1e21` | `#1c1e21` | `--cpab-highlight-text` |
+
+The light-mode link color is the brightest green at the link accent's hue (`#00ab4f`) that keeps 4.5:1 on white. `#00ab4f` itself is 3.0:1 on white, too pale for text, so it draws the link's underline and other shapes instead (see Accents). On a tinted fill, such as an admonition or a collapsible block, links take the `-dark` step through `--cpab-link-on-fill`, which keeps 4.5:1 there; in dark mode they keep the link color. In dark mode the link color is the right answer's green.
 
 The link color has Infima's six-step scale around it, used for hover and pressed states:
 
 | Step | Light | Dark |
 |---|---|---|
-| `-darkest` | `#005566` | `#0091ad` |
-| `-darker` | `#00687c` | `#00b0d2` |
-| `-dark` | `#006e83` | `#00bade` |
-| Base | `#007a92` | `#00cff7` |
-| `-light` | `#0086a1` | `#11d8ff` |
-| `-lighter` | `#008ca8` | `#1ddaff` |
-| `-lightest` | `#009fbe` | `#42e0ff` |
+| `-darkest` | `#00602d` | `#228745` |
+| `-darker` | `#007436` | `#29a453` |
+| `-dark` | `#007b3a` | `#2bae58` |
+| Base | `#008940` | `#30c162` |
+| `-light` | `#009746` | `#3bce6e` |
+| `-lighter` | `#009e4a` | `#45d175` |
+| `-lightest` | `#00b253` | `#61d88a` |
 
 #### Admonitions
 
@@ -89,10 +92,12 @@ The home page and the book's components use them: the underline under a chapter 
 
 | Role | Light | Dark | Variable |
 |---|---|---|---|
-| Link accent (ice cyan) | `#00a2c2` | `#00cff7` | `--cpab-link-accent` |
+| Link accent (green) | `#00ab4f` | `#30c162` | `--cpab-link-accent` |
 | Right accent (green) | `#00ab4f` | `#30c162` | `--cpab-right-accent` |
 | Wrong accent (red) | `#ff5e55` | `#ff7f73` | `--cpab-wrong-accent` |
 | Text and marks on an accent | `#1c1e21` | `#1b1b1d` | `--cpab-on-accent` |
+
+Links and right answers share the green hue, so the link accent and the right accent are the same value. They keep separate variables, because they stand for different things.
 
 Every practice question's ID, under its label, is a pale gray, `#b4b9c1` in light mode and `#575757` in dark (`--cpab-question-id`), so it stays out of the way of the label and the question.
 
@@ -124,7 +129,7 @@ For example: `style X fill:#b4efbf,stroke:#333`.
 
 #### Home and blueprint pages
 
-The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. The home page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray, never in the exam section colors; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover. The blueprint band is blueprint blue, on purpose.
+The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. `--land-accent` is the link color's `-dark` step in light mode, because the blueprint guide sets it on its gray page and its pale green callout; `--land-ink-4`, a step quieter than `--land-ink-3`, is for captions such as the beam diagram's chapter counts. The home page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray, never in the exam section colors; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover. The blueprint band is blueprint blue, on purpose.
 
 | Token | Light | Dark |
 |---|---|---|
@@ -134,10 +139,11 @@ The home page and the 2027 blueprint guide read every color from `--land-*` toke
 | `--land-ink` | `#1c1e21` | `#f0f0f0` |
 | `--land-ink-2` | `#444950` | `#b4b9c1` |
 | `--land-ink-3` | `#606770` | `#8d949e` |
+| `--land-ink-4` | `#6e757e` | `#7d848e` |
 | `--land-line` | `#dadde1` | `#3a3c40` |
 | `--land-on-dark` | `#f2f4f7` | `#eef0f3` |
-| `--land-accent` | `#007a92` | `#00cff7` |
-| `--land-accent-soft` | `#e0f4fa` | `#0d2a33` |
+| `--land-accent` | `#007b3a` | `#30c162` |
+| `--land-accent-soft` | `#e6f4e8` | `#182b1c` |
 | `--land-art` | `#bfc4cb` | `#50555d` |
 | `--land-blueprint` | `#1c3d6b` | `#132b4b` |
 
@@ -163,7 +169,9 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 | Body text on the page | 4.5:1 | 16.7:1 light, 15.1:1 dark |
 | Navbar rule on the page (kept faint on purpose) | None | 1.17:1 light, 1.25:1 dark |
 | Question IDs on the page (kept pale on purpose) | None | 2.0:1 light, 2.4:1 dark |
-| Links on the page | 4.5:1 light, 7:1 dark | 5.0:1 light, 9.2:1 dark |
+| Links on the page | 4.5:1 light, 7:1 dark | 4.51:1 light, 7.3:1 dark |
+| Links on admonition fills and `--land-bg` | 4.5:1 | 5.0:1 or more light, 7.0:1 or more dark |
+| `--land-ink-4` captions on the page | 4.5:1 | 4.66:1 light, 4.56:1 dark |
 | Admonition titles on their own fill | 4.5:1 | 4.59 to 4.66:1 light, 6.5 to 7.1:1 dark |
 | Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 14.4:1 or more dark |
 | Right and wrong text on their fills | 4.5:1 | 4.6:1 light, 6.5:1 dark |
@@ -176,9 +184,8 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 A few rules of use go with the numbers:
 
 - Highlights always carry dark text (`#1c1e21`), never light, and stay bright in dark mode.
-- Links in chapter text are underlined (in the link accent, or half the link color in dark mode, and in the link color on hover), so they never depend on color alone. Links are never green or red, so they cannot be mistaken for right or wrong answers.
+- Links in chapter text are underlined (in the link accent, or half the link color in dark mode, and in the link color on hover), so they never depend on color alone. Links are green, the hue of a right answer, so the underline also tells them apart. Links are never red.
 - Notes are always blue or aqua, and warnings are orange.
-- Ice cyan links look lighter than blue ones at the same contrast, which is one more reason they keep the underline.
 
 ### Where the colors live
 
@@ -189,6 +196,7 @@ A few rules of use go with the numbers:
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - `src/components/PatternBand/styles.module.css`: the pattern band palettes.
 - `src/components/Home/shared.tsx` (`usePalette`): the link and right accents, the line color, and the exam section colors in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
+- `worker/email.ts`: the light-mode link color, for the link in sign-in email.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
 ## Logo and wordmark

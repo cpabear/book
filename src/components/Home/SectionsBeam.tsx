@@ -9,9 +9,10 @@ import styles from "./styles.module.css";
 // disciplines on the right. After Dataslope's "Everything runs in your
 // browser" diagram, where the nodes are languages. The bears are 3D renders
 // (static/img/home/sections), each in a pose for its section, and the hub is
-// the logo bear on its broomstick. They stand bare, so each beam starts at a
-// small anchor beside its bear and ends beside the hub rather than under
-// them. On phones the six stack in one column, names on the left, with the
+// the logo bear on its broomstick, which bobs gently as it flies. They stand
+// bare, so each beam starts at a small anchor beside its bear and ends beside
+// the hub rather than under them, and a line behind the hub joins the two
+// sides. On phones the six stack in one column, names on the left, with the
 // hub on the right.
 
 // What each section's bear is doing: FAR writes in a ledger, AUD looks
@@ -95,6 +96,7 @@ export default function SectionsBeam() {
       </div>
 
       <div className={styles.beamCenter} role="img" aria-label="CPA Bear">
+        <span className={styles.beamHubLine} aria-hidden="true" />
         <img
           className={styles.beamLogo}
           src={sectionArt("hub")}
