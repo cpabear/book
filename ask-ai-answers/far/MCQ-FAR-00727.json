@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00727",
+  "hash": "5461a9df6fed",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00727.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a contribution with donor restrictions.\" The gift is unconditional, so Polar recognizes it as revenue in Year 1, when it is received. The donor's restriction to scholarships for Year 2 students decides its class, not its timing.\n\n**As a liability, deferred until the scholarships are awarded.** A restriction on how or when money may be used does not delay recognition. Only a conditional gift received in advance, one with a barrier and a right of return, is a liability (a refundable advance). This gift has no conditions.\n\n**As a contribution without donor restrictions.** This recognizes the gift in the right year but in the wrong class. The donor limited the money to scholarships for students who enroll in Year 2, so it belongs in net assets with donor restrictions until Polar awards those scholarships.\n\n**As a contribution with donor restrictions.** This is the answer. Polar records $300,000 of contribution revenue with donor restrictions in December, Year 1. When it awards the scholarships in Year 2, the restriction is satisfied, and $300,000 is released to net assets without donor restrictions.\n\n**In the notes only, until the scholarships are awarded.** Disclosure without recognition is for conditional promises whose conditions are not yet met. This gift is unconditional and already received in cash, so Polar must recognize it.",
+      "followups": [
+        "What if the gift required matching funds first?",
+        "How does the release appear in the statement of activities?",
+        "What if Polar awarded the scholarships in December, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00727.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a principle that runs through NFP contribution accounting: a restriction affects classification, not timing.\n\nThe idea: when a donor gives money with strings on how or when it can be spent, the NFP still has the money, and the donor cannot take it back. So the gift is revenue now. What the strings change is which class of net assets the revenue goes into. The NFP carries the gift in net assets with donor restrictions and releases it when the restriction is met.\n\nThree situations are easy to confuse:\n\n| Situation | Recognized when | Reported until then |\n|---|---|---|\n| Unconditional gift, restricted | Received or pledged | Contribution with donor restrictions from the start |\n| Conditional gift, cash received in advance | Barrier overcome | Refundable advance, a liability |\n| Conditional promise, nothing received | Barrier overcome | Disclosed in the notes only |\n\nPolar's gift has no conditions: no barrier and no right of return. It has a restriction, scholarships for students who enroll in Year 2. So Polar reports $300,000 of contribution revenue with donor restrictions in Year 1:\n\n```journal\nDecember, Year 1\nDr. Cash[a] 300,000\nCr. Contribution revenue (with donor restrictions)[r] 300,000\n```\n\nWhen Polar awards the scholarships in Year 2, the restriction is satisfied, and $300,000 is released to net assets without donor restrictions. See [Timing of Restricted Contributions](/far/specialized-reporting/not-for-profit-accounting#timing-of-restricted-contributions).",
+      "followups": [
+        "What entry records the release in Year 2?",
+        "How do I tell a condition from a restriction in a stem?",
+        "Can an NFP ever defer a restricted gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00727.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "A restriction changes the column; a condition changes the timing.\n\n| Feature | Question it answers | Effect |\n|---|---|---|\n| Restriction | How or when may the money be spent? | Revenue now, with donor restrictions |\n| Condition (barrier plus right of return or release) | Has the NFP earned the right to it? | No revenue until the barrier is overcome |\n\nMemory aid: \"Restricted is still received.\" A gift with strings on its use is revenue the day it arrives; only the column changes.\n\nThe trap here is the word \"until.\" \"Until the scholarships are awarded\" sounds like a deferral, which pulls you toward a liability or a note. But awarding scholarships is the purpose of the gift, not a hurdle Polar must clear to keep it, and nothing requires Polar to return the money.",
+      "followups": [
+        "What would make this gift conditional?",
+        "When does the $300,000 move to without donor restrictions?",
+        "Is a time restriction treated like a purpose restriction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00727.mcq-explain-choices": 1,
+    "MCQ-FAR-00727.mcq-concept": 1,
+    "MCQ-FAR-00727.mcq-remember": 1
+  }
+}
