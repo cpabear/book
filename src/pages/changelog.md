@@ -11,6 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Brighter colors in light mode.** Link underlines, the lines, marks, and bars on practice questions, the reader settings controls, and Ask AI's send button and spotlight now use brighter shades, close to how they look in dark mode. Text keeps its deeper colors, so it stays easy to read.
 - **See what Ask AI reads.** On a computer, while Ask AI is open, the chapter fades the parts Ask AI will not read with your next message, and a thin line along the edge of the Ask AI panel lights up beside the parts it will.
 - **Suggested questions follow the question on your screen.** Ask AI's suggested questions now go with the multiple-choice question you are on, not only the one you opened Ask AI from. Scroll well past a question and its suggestions step aside; scroll back and they return, with the ones you already asked checked off. Asking a suggestion about another question goes on with the same chat. The Ask AI buttons now appear only in the book's chapters, where there is something for Ask AI to read.
 - **A new home page.** CPA Bear is a textbook and a place to practice. Try a practice question or an open-ended problem from any exam section right on the home page, then see the six sections, CPA Bear at a glance, a preview of how task-based simulations will work, what a free account adds, and answers to common questions.

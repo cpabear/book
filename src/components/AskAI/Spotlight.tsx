@@ -8,7 +8,7 @@ import styles from "./spotlight.module.css";
 // Ask AI does not read with the next message fade back, the parts it reads
 // alongside the focus fade a little, and the focus stays as it is. The
 // panel's left edge is the spotlight's bar: a hairline that lights up in the
-// link color beside what Ask AI reads, full strength beside the focus. Phones
+// link accent beside what Ask AI reads, full strength beside the focus. Phones
 // have neither, since the panel covers the chapter there.
 
 const DESKTOP = "(min-width: 997px)";

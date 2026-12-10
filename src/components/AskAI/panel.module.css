@@ -56,7 +56,7 @@
 .title svg {
   width: 1.1rem;
   height: 1.1rem;
-  color: var(--ifm-color-primary);
+  color: var(--cpab-link-accent);
 }
 
 .headerActions {
@@ -415,7 +415,7 @@
 .answer a {
   color: var(--ifm-color-primary);
   text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, var(--ifm-color-primary) 50%, transparent);
+  text-decoration-color: var(--cpab-link-underline);
   text-underline-offset: 0.15em;
 }
 
@@ -613,7 +613,7 @@
 }
 
 .commentRow:focus-within {
-  border-bottom-color: var(--ifm-color-primary);
+  border-bottom-color: var(--cpab-link-accent);
 }
 
 .feedbackComment {
@@ -678,8 +678,8 @@
   padding: 0.35rem 0.9rem;
   border: none;
   border-radius: 999px;
-  background: var(--ifm-color-primary);
-  color: var(--cpab-page-background);
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-accent);
   font: inherit;
   font-size: 0.8125rem;
   font-weight: 500;
@@ -838,8 +838,8 @@
   padding: 0;
   border: none;
   border-radius: 50%;
-  background: var(--ifm-color-primary);
-  color: var(--cpab-page-background);
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-accent);
   cursor: pointer;
   transition: background-color var(--ifm-transition-fast);
 }

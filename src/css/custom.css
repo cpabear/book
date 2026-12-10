@@ -48,14 +48,19 @@
   --cpab-wrong-solid: #e3121e;
 
   /* Accents: the link, right, and wrong hues for shapes rather than text
-     (underlines, beams, check marks, badges, rails), as bright as 3:1 on
-     the page allows, near their dark-mode look. Text and marks on an
-     accent fill take --cpab-on-accent. Text itself keeps the deeper
-     colors above, for 4.5:1. */
+     (underlines, rules, rings, check marks, buttons, beams, sliders), as
+     bright as 3:1 on the page allows, near their dark-mode look. Text and
+     marks on an accent fill take --cpab-on-accent. Text itself keeps the
+     deeper colors above, for 4.5:1, and so do focus rings. */
   --cpab-link-accent: #00a2c2;
   --cpab-right-accent: #00ab4f;
   --cpab-wrong-accent: #ff5e55;
   --cpab-on-accent: #1c1e21;
+  /* The underline under a link at rest: the link accent. It turns to the
+     link color on hover. */
+  --cpab-link-underline: var(--cpab-link-accent);
+  /* A tab's underline (Docusaurus tabs in chapters) */
+  --ifm-tabs-color-active-border: var(--cpab-link-accent);
 
   /* A question's ID under its label: pale on purpose, so it stays out of
      the way of the label and the question (2.0:1 on the page). */
@@ -127,6 +132,9 @@
   --cpab-right-accent: #30c162;
   --cpab-wrong-accent: #ff7f73;
   --cpab-on-accent: #1b1b1d;
+  /* The link color is already bright here, so the underline at rest is
+     half of it. */
+  --cpab-link-underline: color-mix(in srgb, var(--ifm-color-primary) 50%, transparent);
 
   --cpab-question-id: #575757; /* 2.4:1 on the page */
 }
@@ -230,13 +238,14 @@ h6 {
 
 /* Links in chapter text are underlined, so they never depend on color
    alone (the ice cyan reads lighter than a blue at the same contrast). The
-   underline is a lighter tint of the link and darkens on hover. Heading
-   anchors (#) are left alone. */
+   underline rests in the link accent (half the link color in dark mode)
+   and takes the link's own color on hover. Heading anchors (#) are left
+   alone. */
 .markdown a:not(.hash-link) {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
-  text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);
+  text-decoration-color: var(--cpab-link-underline);
 }
 
 .markdown a:not(.hash-link):hover {

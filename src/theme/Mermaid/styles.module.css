@@ -46,7 +46,7 @@
 }
 
 .expandButton:hover {
-  border-color: var(--ifm-color-primary);
+  border-color: var(--cpab-link-accent);
 }
 
 /* Full-screen overlay */
@@ -83,7 +83,7 @@
 }
 
 .toolButton:hover {
-  border-color: var(--ifm-color-primary);
+  border-color: var(--cpab-link-accent);
 }
 
 .zoomLevel {

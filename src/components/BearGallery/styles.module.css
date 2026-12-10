@@ -170,7 +170,7 @@
 
 .tile[data-backdrop="light"]:hover,
 .tile[data-backdrop="dark"]:hover {
-  border-color: var(--ifm-color-primary);
+  border-color: var(--cpab-link-accent);
 }
 
 .tileArt {

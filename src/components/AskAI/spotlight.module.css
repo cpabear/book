@@ -16,7 +16,7 @@
 
 /* The bar: the panel's edge, in place of a border. A hairline runs its whole
    length, so the panel keeps its edge, and beside each part Ask AI reads a
-   2px beam in the link color straddles it, faint beside the parts read with
+   2px beam in the link accent straddles it, faint beside the parts read with
    the focus and full beside the focus, its ends fading out like the edge of
    a spotlight. Above the panel, below the navbar. */
 .bar {
@@ -41,7 +41,7 @@
   left: -0.5px;
   width: 2px;
   border-radius: 1px;
-  background: var(--ifm-color-primary);
+  background: var(--cpab-link-accent);
   opacity: 0.35;
   -webkit-mask-image: linear-gradient(
     to bottom,
