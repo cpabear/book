@@ -466,13 +466,70 @@ function setUsage(usage: Usage | null | undefined): void {
   set({ status: { ...state.status, usage } });
 }
 
+/** What goToSignIn keeps for the trip to the sign-in page and back. */
+type Resume = {
+  question: QuestionAttachment | null;
+  quotes: AskState["quotes"];
+  draft: string;
+  /** The question the panel suggested questions for. */
+  target: QuestionAttachment | null;
+  place: Place;
+};
+
+/** Where the reader was on the page: the question the panel suggested
+ *  questions for and how far down the window it sat, or else how far down
+ *  the page they had scrolled. */
+type Place = { id: string; top: number } | { y: number };
+
+function placeOnPage(): Place {
+  const root = state.target ? document.getElementById(state.target.id) : null;
+  return root
+    ? { id: state.target!.id, top: root.getBoundingClientRect().top }
+    : { y: window.scrollY };
+}
+
+/** Scrolls back to where the reader was before signing in. The page comes
+ *  back at the top, and a question's suggestions show only while it is near
+ *  the screen. Fonts and images that load after the page can move it, so
+ *  it goes again once they have, unless the reader has started scrolling. */
+function returnToPlace(place: Place): void {
+  const go = () => {
+    if ("id" in place) {
+      const root = document.getElementById(place.id);
+      if (!root) return;
+      const by = root.getBoundingClientRect().top - place.top;
+      window.scrollTo({ top: window.scrollY + by, behavior: "instant" });
+    } else {
+      window.scrollTo({ top: place.y, behavior: "instant" });
+    }
+  };
+  go();
+  const own = ["wheel", "touchstart", "keydown", "pointerdown"];
+  let moved = false;
+  const stop = () => {
+    moved = true;
+  };
+  for (const name of own) window.addEventListener(name, stop, { once: true, passive: true });
+  const again = () => {
+    if (!moved) go();
+  };
+  void document.fonts?.ready.then(again);
+  if (document.readyState !== "complete") window.addEventListener("load", again, { once: true });
+  window.setTimeout(() => {
+    again();
+    for (const name of own) window.removeEventListener(name, stop);
+  }, 1500);
+}
+
 /** Sends the reader to the sign-in or sign-up page, then back to this page
- *  with the panel open and what they had attached. */
+ *  with the panel open, what they had attached, and the page where it was. */
 export function goToSignIn(page: "sign-in" | "sign-up"): void {
-  const resume = {
+  const resume: Resume = {
     question: state.question,
     quotes: state.quotes,
     draft: state.draft,
+    target: state.target,
+    place: placeOnPage(),
   };
   try {
     sessionStorage.setItem(RESUME_KEY, JSON.stringify(resume));
@@ -497,7 +554,9 @@ export async function signOut(): Promise<void> {
 }
 
 /** After sign-in returns to the page (with ?ask-ai=1), reopens the panel
- *  with what the reader had attached, and takes the flag out of the URL. */
+ *  with what the reader had attached, scrolled back to where they were
+ *  with the suggested questions they had, and takes the flag out of the
+ *  URL. */
 export function resumeAfterSignIn(): void {
   const url = new URL(window.location.href);
   if (url.searchParams.get("ask-ai") !== "1") return;
@@ -511,13 +570,22 @@ export function resumeAfterSignIn(): void {
     const saved = sessionStorage.getItem(RESUME_KEY);
     sessionStorage.removeItem(RESUME_KEY);
     if (saved) {
-      const resume = JSON.parse(saved) as Partial<AskState>;
+      const resume = JSON.parse(saved) as Partial<Resume>;
       set({
         question: resume.question ?? null,
         questionSent: false,
         quotes: Array.isArray(resume.quotes) ? resume.quotes : [],
         draft: typeof resume.draft === "string" ? resume.draft : "",
       });
+      if (resume.place) returnToPlace(resume.place);
+      // The question the panel suggested questions for, as the one the
+      // reader is on, as its Ask AI button would make it.
+      const target = resume.target?.id && questionOnPage(resume.target.id) ? resume.target : null;
+      if (target) {
+        touchQuestion(target.id);
+        if (target.kind === "multiple-choice") void loadSavedAnswers(target.id);
+        set({ target: withFacts(target) });
+      }
     }
   } catch {
     // Open the panel without the attachments.
