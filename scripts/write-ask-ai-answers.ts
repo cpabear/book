@@ -1,11 +1,11 @@
 // Writes Ask AI's saved answers: an answer to each suggested question
 // (src/components/AskAI/presets.ts) about each multiple-choice question, kept
 // in ask-ai-answers/<section>/<question ID>.json (src/components/AskAI/saved.ts).
-// The panel plays a saved answer back at once, with no call to the API. Each
-// answer is written from the same book text a reader's question would send
-// (worker/turn.ts) and the same system prompt (worker/prompts.ts), with a
-// note that every reader who asks will get it. No suggested question depends
-// on the reader's pick, so each has one answer per question.
+// The panel plays a saved answer back like a live one, with no call to the
+// API. Each answer is written from the same book text a reader's question
+// would send (worker/turn.ts) and the same system prompt (worker/prompts.ts),
+// with a note that every reader who asks will get it. No suggested question
+// depends on the reader's pick, so each has one answer per question.
 //
 // Run `npm run build` first: the script reads the book's text from build/.
 //

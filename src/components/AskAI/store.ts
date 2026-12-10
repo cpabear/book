@@ -645,17 +645,32 @@ function pause(ms: number, signal: AbortSignal): Promise<void> {
   });
 }
 
-// A saved answer comes in the way a live one does, a few words at a time,
-// only quicker: it starts at once and runs at about 1,800 characters a
-// second, taking at least 0.8 seconds, so a short one still reads as
-// written, and never more than a few. Readers who prefer reduced motion get
-// it whole.
-const SAVED_CHARS_PER_SECOND = 1800;
-const SAVED_MIN_MS = 800;
-const SAVED_MAX_MS = 2600;
-const SAVED_TICK_MS = 40;
+// A saved answer comes in the way a live one does. It first shows
+// "Thinking", as a live answer does while the model reads the question, for
+// 1.2 to 2.2 seconds from the reader's click, picked at random so no two
+// feel timed alike. Then it streams a few words at a time, in uneven bursts,
+// at about 1,000 characters a second, taking at least 1.5 seconds and at
+// most 4. Readers who prefer reduced motion get the pause, then the whole
+// answer.
+const SAVED_THINK_MS = { min: 1200, max: 2200 };
+const SAVED_CHARS_PER_SECOND = 1000;
+const SAVED_MIN_MS = 1500;
+const SAVED_MAX_MS = 4000;
+const SAVED_TICK_MS = { min: 30, max: 80 };
 
-async function playSaved(key: string, answer: SavedAnswer, signal: AbortSignal): Promise<void> {
+function between(range: { min: number; max: number }): number {
+  return range.min + Math.random() * (range.max - range.min);
+}
+
+async function playSaved(
+  key: string,
+  answer: SavedAnswer,
+  clicked: number,
+  signal: AbortSignal,
+): Promise<void> {
+  // The message is still "Thinking" from when it was asked.
+  await pause(clicked + between(SAVED_THINK_MS) - performance.now(), signal);
+  if (signal.aborted) return;
   const text = answer.text;
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!still) {
@@ -675,7 +690,7 @@ async function playSaved(key: string, answer: SavedAnswer, signal: AbortSignal):
         shown = end;
         updateMessage(key, { text: text.slice(0, shown), state: "streaming" });
       }
-      await pause(SAVED_TICK_MS, signal);
+      await pause(between(SAVED_TICK_MS), signal);
     }
   }
   if (signal.aborted) return;
@@ -862,16 +877,18 @@ export async function ask(input: {
   const abort = new AbortController();
   controller = abort;
 
-  // A preset with a saved answer is answered here, at once, with no call to
-  // the API and nothing taken from the daily limit.
+  // A preset with a saved answer is answered here, after a short pause
+  // (playSaved), with no call to the API and nothing taken from the daily
+  // limit.
   const chatQuestion = state.question;
   if (preset && chatQuestion) {
+    const clicked = performance.now();
     const saved = await findSaved(chatQuestion, preset);
     if (abort.signal.aborted) return;
     if (saved) {
       const picked = answerTo(chatQuestion.id).picked;
       updateMessage(answerKey, { saved: { id: saved.id, picked } });
-      await playSaved(answerKey, saved, abort.signal);
+      await playSaved(answerKey, saved, clicked, abort.signal);
       if (controller === abort) controller = null;
       if (!abort.signal.aborted) set({ busy: false });
       return;
