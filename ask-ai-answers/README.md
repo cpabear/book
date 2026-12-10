@@ -4,7 +4,7 @@ This folder holds Ask AI's saved answers: an answer, written in advance, to each
 
 There is one file per question, in its exam section's folder: `far/MCQ-FAR-00012.json`. `npm run write-ask-ai-answers` writes them (see `scripts/write-ask-ai-answers.ts`); do not edit them by hand. It can ask the Claude API for them, or file answers written elsewhere, such as in a Claude Code session, with `--import`: a Markdown file that names each answer's question and suggested question in comments, with its follow-up questions after it (the script's header shows the format). Either way, the script checks each answer and gives it its ID and version.
 
-Each question gets three suggested questions (`src/components/AskAI/presets.ts`), and none depends on the choice the reader picked, so each has one answer per question, the same for every reader. The answers so far cover the FAR chapter Financial Reporting Foundations (`far-introduction`), written in a Claude Code session (`"model": "claude-code"`).
+Each question gets three suggested questions (`src/components/AskAI/presets.ts`), and none depends on the choice the reader picked, so each has one answer per question, the same for every reader. The answers so far cover every FAR chapter, 2,985 answers for 995 questions, written in Claude Code sessions (`"model": "claude-code"`).
 
 ```json
 {
