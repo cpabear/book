@@ -557,15 +557,23 @@ html.home-page .navbar {
   border-bottom: none;
 }
 
-/* Navbar logo: the 3D bear on its broomstick, at Infima's 2rem. The
-   navbar has no title beside it, so it drops Infima's margin for one. */
+/* Navbar logo: the 3D bear on its broomstick, at 2.5rem, a step larger
+   than Infima's 2rem, with the book's name beside it in Inter at 600 and
+   18px, as in the sign-in pages' lockup. */
 .navbar__logo {
-  height: 2rem;
-  margin-right: 0;
+  height: 2.5rem;
+  margin-right: 0.5rem;
 }
 
 .navbar__logo img {
   width: auto;
+}
+
+.navbar__title {
+  color: var(--ifm-font-color-base);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
 }
 
 /* Phone navbar: the drawer toggle is a 2rem round icon button like the

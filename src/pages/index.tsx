@@ -79,9 +79,7 @@ function Sections() {
         The three core sections every candidate takes and all three
         disciplines, each with <Underline>chapters to read</Underline> and{" "}
         <Underline after=".">questions to practice</Underline>{" "}
-        <Underline after=",">Free</Underline> in{" "}
-        <Underline after=",">plain English</Underline> following the 2027
-        blueprints.
+        <Underline after=",">Free</Underline> following the 2027 blueprints.
       </SectionHeading>
       <AnimationPauseGate className={styles.beamStage}>
         <FlickeringGrid
@@ -105,7 +103,7 @@ export default function Home(): React.JSX.Element {
     <HtmlClassNameProvider className="home-page">
       <Layout
         title="Free CPA Exam Textbook and Practice"
-        description="A free, open-source textbook and practice environment for all six sections of the CPA Exam: chapters in plain English and exam-style practice questions, kept current with the 2027 CPA Exam Blueprints."
+        description="A free, open-source textbook and practice environment for all six sections of the CPA Exam: chapters to read and exam-style practice questions, kept current with the 2027 CPA Exam Blueprints."
       >
         <main className={clsx("landing", styles.page)}>
           <Hero />

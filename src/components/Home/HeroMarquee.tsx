@@ -33,7 +33,6 @@ const TOPICS: { name: string; bear: Art }[] = [
 
 const TAGLINE: { words: string; bear: Art }[] = [
   { words: "Free", bear: art("jumping-for-joy", 148) },
-  { words: "Plain English", bear: art("sitting-cross-legged", 136) },
   { words: "All six sections", bear: art("dancing", 127) },
   { words: "2027 Blueprints", bear: art("shooting-star", 187) },
 ];
@@ -147,7 +146,7 @@ export default function HeroMarquee() {
           ))}
         </span>
       </JsMarquee>
-      <JsMarquee secondsPerLoop={30} reverse className={styles.marqueeQuiet}>
+      <JsMarquee secondsPerLoop={22} reverse className={styles.marqueeQuiet}>
         <span className={styles.tagline}>
           {TAGLINE.map(({ words, bear }) => (
             <React.Fragment key={words}>
