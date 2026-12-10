@@ -10,8 +10,9 @@ import styles from "./styles.module.css";
 
 // The book at a glance, in Magic UI's bento grid, as on Dataslope's home page:
 // four cards, each with a bear (static/img/home) and a moving background that
-// shows what the card counts. The figures come from the chapters at build
-// time (plugins/home-content.ts), floored, with "+" after them.
+// shows what the card holds. The names are in title case. The question count
+// comes from the chapters at build time (plugins/home-content.ts), floored,
+// with "+" after it.
 
 /** One of the home page's bears, as the Icon a BentoCard draws. */
 function bearIcon(file: string, width: number, height: number) {
@@ -289,7 +290,7 @@ export default function StatsBento() {
   const features = [
     {
       Icon: ChaptersBear,
-      name: "All six sections",
+      name: "All Six Sections",
       description:
         "Every topic the 2027 blueprints test, in chapters you can read straight through, with questions to practice as you go.",
       href: "/far",
@@ -308,15 +309,15 @@ export default function StatsBento() {
     },
     {
       Icon: QuestionsBear,
-      name: `${floorTo(counts.multipleChoice, 1000).toLocaleString("en-US")}+ practice questions`,
-      description: `Multiple choice in the style of the exam, with an explanation for every choice, plus ${floorTo(counts.problems, 50)}+ open-ended problems.`,
+      name: `${floorTo(counts.multipleChoice, 1000).toLocaleString("en-US")}+ Practice Questions`,
+      description: "Multiple choice in the style of the exam, with an explanation for every choice.",
       className: styles.bentoNarrow,
       iconClassName: styles.bentoBear,
       background: <AnswerRailBackground />,
     },
     {
       Icon: JournalBear,
-      name: `${floorTo(counts.journals, 50).toLocaleString("en-US")}+ journal entries`,
+      name: "Master Journal Entries",
       description:
         "Every account is labeled with its type, from asset to deferred inflow, so you can check the classification as you study.",
       className: styles.bentoWide,

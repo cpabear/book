@@ -29,6 +29,31 @@
     max-height: 100vh;
   }
 
+  /* The navbar hides on scroll, and Docusaurus keeps a copy of the logo at
+     the top of the sidebar, under the navbar, to show in its place. The book
+     leaves the logo out and keeps the navbar's room as padding instead, which
+     goes while the navbar is hidden, so the chapter links rise into its
+     place, sliding up with the navbar, and come back down when it returns.
+     Docusaurus shows the logo with display: flex !important from its own
+     cascade layer, which an !important here cannot beat, so it is folded to
+     no height instead. */
+  .sidebarViewport [class*="sidebarLogo"] {
+    visibility: hidden;
+    min-height: 0;
+    max-height: 0;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  .sidebarViewport > div {
+    padding-top: var(--ifm-navbar-height);
+    transition: padding-top var(--ifm-transition-fast) ease;
+  }
+
+  :global(html):has(:global(.navbar)[class*="navbarHidden"]) .sidebarViewport > div {
+    padding-top: 0;
+  }
+
   /* Folded beside Ask AI: a rail as wide as --doc-sidebar-rail-width
      (custom.css), holding one button that sticks just under the navbar. The
      clip is lifted, so the sidebar can slide out past the rail. */
@@ -40,11 +65,14 @@
 
   /* The rail starts under the navbar (the column's negative top margin), so
      its padding clears the navbar, and it lets clicks through to the navbar
-     where the two overlap. It sits above the slid-out sidebar, so the same
-     button puts the sidebar away, and below the navbar. */
+     where the two overlap. Stuck, it follows the navbar's bottom edge
+     (--ask-ai-top, from Ask AI's panel), so its button rises with the panel
+     and the slid-out sidebar when the navbar scrolls away. It sits above the
+     slid-out sidebar, so the same button puts the sidebar away, and below
+     the navbar. */
   .rail {
     position: sticky;
-    top: 0;
+    top: calc(var(--ask-ai-top, var(--ifm-navbar-height)) - var(--ifm-navbar-height));
     z-index: calc(var(--ifm-z-index-fixed) - 1);
     display: flex;
     justify-content: center;
@@ -118,21 +146,11 @@
   }
 
   /* Inside it, the sidebar fills the height with no room kept for the navbar
-     or the announcement bar, and leaves out the logo Docusaurus puts at the
-     top of the sidebar for when the navbar hides. */
-  .slideOut > div {
+     or the announcement bar: the slid-out sidebar itself starts under the
+     navbar. */
+  :global(html) .sidebarViewport.slideOut > div {
     padding-top: 0;
-  }
-
-  /* Docusaurus shows that logo with display: flex !important from its own
-     cascade layer, which an !important here cannot beat, so it is folded to
-     no height instead. */
-  .slideOut [class*="sidebarLogo"] {
-    visibility: hidden;
-    min-height: 0;
-    max-height: 0;
-    margin: 0;
-    overflow: hidden;
+    transition: none;
   }
 
   .slideOut nav {

@@ -2,9 +2,9 @@
    in the Textbook and Practice menus, the light and dark pill, and the Sign
    in button or account menu. All in Inter. */
 
-/* Section links in the menus: icon, code, and full name, like the home
-   page's section pickers. Rows are rounded and take a soft gray when
-   pointed at, as Dataslope's picker rows do. */
+/* Section links in the menus: code and full name, like the home page's
+   section pickers. Rows are rounded and take a soft gray when pointed at,
+   as Dataslope's picker rows do. */
 .sectionLink {
   display: flex;
   align-items: center;
@@ -12,11 +12,6 @@
   font-family: var(--ifm-font-family-base);
   font-size: 0.875rem;
   white-space: nowrap;
-}
-
-.sectionIcon {
-  flex-shrink: 0;
-  color: var(--ifm-color-emphasis-600);
 }
 
 .sectionCode {
@@ -29,9 +24,11 @@
   font-weight: 400;
 }
 
-.sectionLinkActive,
-.sectionLinkActive:hover,
-.sectionLinkActive .sectionIcon {
+/* The section the reader is in, in the link color. The element and both
+   classes outrank the menu's own row color (.center .dropdown__link in
+   src/theme/Navbar/Content). */
+a.sectionLink.sectionLinkActive,
+a.sectionLink.sectionLinkActive:hover {
   color: var(--ifm-link-color);
 }
 

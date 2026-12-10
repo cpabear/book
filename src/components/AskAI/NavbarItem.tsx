@@ -8,12 +8,12 @@ import styles from "./buttons.module.css";
 /**
  * Navbar item registered as `custom-askAi` in
  * src/theme/NavbarItem/ComponentTypes.tsx: a round button at the right end of
- * the navbar, after search, that opens and closes the Ask AI panel. On
- * desktop it steps out while the panel is open, since the panel's own header
- * then has the same button, and the corner toggle (Toggle.tsx) stands in for
- * it while the navbar is scrolled away. Like the settings button, it is left
- * out of the mobile drawer, and from pages outside the book, such as the
- * home page, where Ask AI has nothing to read.
+ * the navbar, after search, that opens and closes the Ask AI panel. While the
+ * panel is open its icon is flipped, with the bar on the side where the
+ * panel sits, and it closes the panel. The corner toggle (Toggle.tsx) stands
+ * in for it while the navbar is scrolled away. Like the settings button, it
+ * is left out of the mobile drawer, and from pages outside the book, such as
+ * the home page, where Ask AI has nothing to read.
  */
 export default function AskAINavbarItem({
   mobile = false,
@@ -23,19 +23,20 @@ export default function AskAINavbarItem({
   const { open } = useAskAI();
   const { activeDoc } = useActiveDocContext(undefined);
   if (mobile || !activeDoc) return null;
+  const label = open ? `Close ${ASK_AI_NAME}` : ASK_AI_NAME;
   return (
     <div className={styles.navWrapper} data-ask-ai-control="">
       <button
         type="button"
         className={clsx("clean-btn", styles.navToggle)}
-        aria-label={ASK_AI_NAME}
-        title={ASK_AI_NAME}
+        aria-label={label}
+        title={label}
         aria-expanded={open}
         aria-controls="ask-ai-panel"
         data-ask-ai-toggle="navbar"
         onClick={toggleAskAI}
       >
-        <PanelIcon />
+        <PanelIcon flipped={open} />
       </button>
     </div>
   );

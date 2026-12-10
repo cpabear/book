@@ -3,7 +3,7 @@
  * bundles Infima by default. Infima is a CSS framework designed to
  * work well for content-centric websites.
  */
-/* The book's palette (Glacier). Links are ice cyan, the logo is the body
+/* The book's palette (Glacier). Links are green, the logo is the body
    text color, highlights are a bright lemon yellow with dark text in both
    modes, and each admonition has its own hue: Note azure, Tip green, Info
    teal, Warning and Caution orange, Danger red. Practice questions use the
@@ -11,13 +11,17 @@
    least 13:1 on them in light mode and 11:1 in dark mode; every title and
    colored text passes 4.5:1 on its own fill. Keep DESIGN.md in step. */
 :root {
-  --ifm-color-primary: #007a92;
-  --ifm-color-primary-dark: #006e83;
-  --ifm-color-primary-darker: #00687c;
-  --ifm-color-primary-darkest: #005566;
-  --ifm-color-primary-light: #0086a1;
-  --ifm-color-primary-lighter: #008ca8;
-  --ifm-color-primary-lightest: #009fbe;
+  --ifm-color-primary: #008940;
+  --ifm-color-primary-dark: #007b3a;
+  --ifm-color-primary-darker: #007436;
+  --ifm-color-primary-darkest: #00602d;
+  --ifm-color-primary-light: #009746;
+  --ifm-color-primary-lighter: #009e4a;
+  --ifm-color-primary-lightest: #00b253;
+  /* Links on a tinted fill (admonitions, collapsible blocks): the link
+     color is as bright as 4.5:1 on white allows, so on a tint it takes the
+     -dark step, which keeps 4.5:1 there. Dark mode keeps the link color. */
+  --cpab-link-on-fill: var(--ifm-color-primary-dark);
 
   --cpab-highlight: #fef925;
   --cpab-highlight-text: #1c1e21;
@@ -52,7 +56,7 @@
      bright as 3:1 on the page allows, near their dark-mode look. Text and
      marks on an accent fill take --cpab-on-accent. Text itself keeps the
      deeper colors above, for 4.5:1, and so do focus rings. */
-  --cpab-link-accent: #00a2c2;
+  --cpab-link-accent: #00ab4f;
   --cpab-right-accent: #00ab4f;
   --cpab-wrong-accent: #ff5e55;
   --cpab-on-accent: #1c1e21;
@@ -96,13 +100,14 @@
      --land-ink, and the AuditReport ink use the same value. */
   --ifm-color-content: #f0f0f0;
 
-  --ifm-color-primary: #00cff7;
-  --ifm-color-primary-dark: #00bade;
-  --ifm-color-primary-darker: #00b0d2;
-  --ifm-color-primary-darkest: #0091ad;
-  --ifm-color-primary-light: #11d8ff;
-  --ifm-color-primary-lighter: #1ddaff;
-  --ifm-color-primary-lightest: #42e0ff;
+  --ifm-color-primary: #30c162;
+  --ifm-color-primary-dark: #2bae58;
+  --ifm-color-primary-darker: #29a453;
+  --ifm-color-primary-darkest: #228745;
+  --ifm-color-primary-light: #3bce6e;
+  --ifm-color-primary-lighter: #45d175;
+  --ifm-color-primary-lightest: #61d88a;
+  --cpab-link-on-fill: var(--ifm-color-primary);
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 
   --cpab-highlight: #f1eb00;
@@ -128,7 +133,7 @@
   --cpab-wrong: #ff7f73;
   --cpab-wrong-fill: #391714;
 
-  --cpab-link-accent: #00cff7;
+  --cpab-link-accent: #30c162;
   --cpab-right-accent: #30c162;
   --cpab-wrong-accent: #ff7f73;
   --cpab-on-accent: #1b1b1d;
@@ -171,8 +176,9 @@ h6 {
 /* Admonitions in the book's palette: a faint tint of the type's hue, a bar
    in the full hue on the left, the title and icon in a deeper shade, and
    body text in the normal text color. No shadow. Links inside keep the
-   book's link color (Infima would color them like the text), and inline
-   code gets a neutral wash that works on every tint. */
+   book's link color (Infima would color them like the text), at the step
+   that keeps 4.5:1 on a tint, and inline code gets a neutral wash that
+   works on every tint. */
 .theme-admonition {
   --ifm-alert-foreground-color: var(--ifm-font-color-base);
   --ifm-alert-shadow: none;
@@ -181,8 +187,8 @@ h6 {
     var(--ifm-font-color-base) 7%,
     transparent
   );
-  --ifm-link-color: var(--ifm-color-primary);
-  --ifm-link-hover-color: var(--ifm-color-primary);
+  --ifm-link-color: var(--cpab-link-on-fill);
+  --ifm-link-hover-color: var(--cpab-link-on-fill);
 }
 
 .theme-admonition-note {
@@ -232,12 +238,12 @@ h6 {
     transparent
   );
   --ifm-alert-shadow: none;
-  --ifm-link-color: var(--ifm-color-primary);
-  --ifm-link-hover-color: var(--ifm-color-primary);
+  --ifm-link-color: var(--cpab-link-on-fill);
+  --ifm-link-hover-color: var(--cpab-link-on-fill);
 }
 
 /* Links in chapter text are underlined, so they never depend on color
-   alone (the ice cyan reads lighter than a blue at the same contrast). The
+   alone (green is also the hue of a right answer). The
    underline rests in the link accent (half the link color in dark mode)
    and takes the link's own color on hover. Heading anchors (#) are left
    alone. */
@@ -551,15 +557,23 @@ html.home-page .navbar {
   border-bottom: none;
 }
 
-/* Navbar logo: the 3D bear on its broomstick, at Infima's 2rem. The
-   navbar has no title beside it, so it drops Infima's margin for one. */
+/* Navbar logo: the 3D bear on its broomstick, at 2.5rem, a step larger
+   than Infima's 2rem, with the book's name beside it in Inter at 600 and
+   18px, as in the sign-in pages' lockup. */
 .navbar__logo {
-  height: 2rem;
-  margin-right: 0;
+  height: 2.5rem;
+  margin-right: 0.5rem;
 }
 
 .navbar__logo img {
   width: auto;
+}
+
+.navbar__title {
+  color: var(--ifm-font-color-base);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
 }
 
 /* Phone navbar: the drawer toggle is a 2rem round icon button like the
@@ -885,10 +899,13 @@ html.home-page .navbar {
   --land-ink: #1c1e21;
   --land-ink-2: #444950;
   --land-ink-3: #606770;
+  /* Quiet captions, such as the beam diagram's chapter counts: a step paler
+     than --land-ink-3, still 4.5:1 on the page. */
+  --land-ink-4: #6e757e;
   --land-line: #dadde1;
   --land-on-dark: #f2f4f7;
-  --land-accent: #007a92;
-  --land-accent-soft: #e0f4fa;
+  --land-accent: #007b3a;
+  --land-accent-soft: #e6f4e8;
   --land-art: #bfc4cb;
   --land-blueprint: #1c3d6b;
   --land-grid: rgba(255, 255, 255, 0.08);
@@ -920,10 +937,11 @@ html.home-page .navbar {
   --land-ink: #f0f0f0;
   --land-ink-2: #b4b9c1;
   --land-ink-3: #8d949e;
+  --land-ink-4: #7d848e;
   --land-line: #3a3c40;
   --land-on-dark: #eef0f3;
-  --land-accent: #00cff7;
-  --land-accent-soft: #0d2a33;
+  --land-accent: #30c162;
+  --land-accent-soft: #182b1c;
   --land-art: #50555d;
   --land-blueprint: #132b4b;
   --land-grid: rgba(255, 255, 255, 0.06);
@@ -971,8 +989,9 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
    usual column, centered in the space between the sidebar and the panel.
    When the window is too narrow for all three, the docs sidebar folds into a
    rail on the left with a button that slides it out over the page
-   (src/theme/DocRoot/Layout/Sidebar). The navbar stays shown while
-   scrolling, since the panel and the sidebar hang from it. */
+   (src/theme/DocRoot/Layout/Sidebar). The navbar still hides and returns
+   with scrolling, and the panel and the sidebar follow its bottom edge
+   (--ask-ai-top, from Panel.tsx). */
 @media (min-width: 997px) {
   html[data-ask-ai-panel="open"] .main-wrapper {
     padding-right: var(--ask-ai-width);
@@ -999,10 +1018,6 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
   html[data-ask-ai-panel="open"] .theme-back-to-top-button {
     right: calc(var(--ask-ai-width) + 1.3rem);
     bottom: 1.3rem;
-  }
-
-  html[data-ask-ai-panel="open"] .navbar[class*="navbarHidden"] {
-    transform: none;
   }
 }
 

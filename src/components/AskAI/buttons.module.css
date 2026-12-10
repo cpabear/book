@@ -83,12 +83,6 @@
   }
 }
 
-@media (min-width: 997px) {
-  :global(html[data-ask-ai-panel="open"]) .navWrapper {
-    visibility: hidden;
-  }
-}
-
 .navToggle {
   display: flex;
   align-items: center;

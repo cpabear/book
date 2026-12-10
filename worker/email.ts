@@ -13,7 +13,7 @@ import type { Env } from "./env";
 const DEFAULT_FROM = "CPA Bear Book <no-reply@cpabear.com>";
 
 /** The book's link color in light mode, which passes 4.5:1 on white. */
-const LINK = "#007a92";
+const LINK = "#008940";
 const INK = "#1c1e21";
 const QUIET = "#5c6066";
 const FONT =

@@ -60,7 +60,7 @@ export function usePalette() {
   const { colorMode } = useColorMode();
   const dark = colorMode === "dark";
   return {
-    link: dark ? "#00cff7" : "#00a2c2",
+    link: dark ? "#30c162" : "#00ab4f",
     right: dark ? "#30c162" : "#00ab4f",
     line: dark ? "#3a3c40" : "#dadde1",
     sections: dark

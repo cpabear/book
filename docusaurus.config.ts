@@ -224,18 +224,21 @@ const config: Config = {
     },
     navbar: {
       // A trial of the 3D logo bear (static/img/cpabear-logo-3d.webp, the
-      // beam diagram's bear on its broomstick). The dark-mode copy gives its
-      // black hat a light rim, so the hat stands out from the dark page.
+      // beam diagram's bear on its broomstick), with the book's name beside
+      // it, as on the sign-in pages. The dark-mode copy gives its black hat
+      // a light rim, so the hat stands out from the dark page. The image has
+      // no alt text, since the name beside it already names the link.
+      title: "CPA Bear",
       logo: {
-        alt: "CPA Bear Logo",
+        alt: "",
         src: "img/cpabear-logo-3d.webp",
         srcDark: "img/cpabear-logo-3d-dark.webp",
-        width: 32,
-        height: 32,
+        width: 40,
+        height: 40,
       },
       items: [
         // Two menus in the middle of the navbar, Textbook and Practice, each
-        // listing the six exam sections with their icons
+        // listing the six exam sections by code and name
         // (src/components/SiteNav/SectionLink.tsx). They open on hover on
         // desktop and fold open in the phone drawer.
         {
