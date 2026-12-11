@@ -11,6 +11,10 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Ask AI from your answer.** Once you answer a multiple-choice question, an Ask AI button sits beside Try again, and the question's suggested questions, such as "Explain why each answer choice is right or wrong", are listed after its explanation, each a click away from its answer. The Ask AI button at the top of the question stays.
+- **Five questions to try on the home page.** The practice question on the home page now has five easy questions for each exam section, numbered 1 to 5.
+- **A tidier menu on phones.** The menu on a phone lists each exam section once, by its code, with buttons for its textbook and its practice page. Your account stays at the bottom of the menu, with a sign-out button beside your name.
+- **The new logo everywhere.** Your browser tab and the footer now show the bear on its broomstick as it appears in the top bar. The top bar has no line under it, and the yellow bar above it is gone.
 - **Corrected: rules in the BAR chapters.** Writing Ask AI's answers for every BAR, ISC, and TCP question turned up rules the book had wrong or left out, now fixed. In BAR:
   - When collecting a lessee's payments is not probable, a lessor's operating lease income is the lesser of straight-line income and the payments collected.
   - The 75% and 90% thresholds are one reasonable way to apply the lease classification criteria, not bright lines.

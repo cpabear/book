@@ -9,8 +9,8 @@ import styles from "./styles.module.css";
 // book (/dev/bears). plugins/bear-gallery.ts reads the files and adds this
 // page to the dev server and preview builds only.
 
-// The illustration the navbar logo and favicons are drawn from
-const SITE_LOGO = "194";
+// The illustration the logo is drawn from (the site shows its 3D version)
+const SITE_LOGO = "213";
 
 type Backdrop = "page" | "light" | "dark";
 
@@ -44,7 +44,9 @@ function Art({
   );
 }
 
-function Segmented<T extends string | number>({
+/** Segments on a gray track, the current one raised. The illustration
+ *  styles page (src/components/IllustrationStyles) uses it too. */
+export function Segmented<T extends string | number>({
   label,
   options,
   value,

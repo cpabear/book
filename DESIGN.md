@@ -42,10 +42,10 @@ Light mode is the page on white; dark mode is the page on `#1b1b1d`. Outside the
 | Role | Light | Dark | Variable |
 |---|---|---|---|
 | Page background | `#ffffff` | `#1b1b1d` | Infima defaults |
-| Body text, logo, and favicon | `#1c1e21` | `#f0f0f0` | Infima's default in light mode; `--ifm-color-content` in dark mode |
+| Body text | `#1c1e21` | `#f0f0f0` | Infima's default in light mode; `--ifm-color-content` in dark mode |
 | Links (green) | `#008940` | `#30c162` | `--ifm-color-primary` |
 | Links on a tinted fill | `#007b3a` | `#30c162` | `--cpab-link-on-fill` |
-| Navbar rule (1px, under the navbar) | `#ebedf0` | `#2c2d30` | `--cpab-navbar-border` |
+| Hairline (1px: the Ask AI panel's edge, the slid-out sidebar, the home page's popups) | `#ebedf0` | `#2c2d30` | `--cpab-hairline` |
 | Highlight (lemon) | `#fef925` | `#f1eb00` | `--cpab-highlight` |
 | Text on a highlight | `#1c1e21` | `#1c1e21` | `--cpab-highlight-text` |
 
@@ -102,6 +102,8 @@ Links and right answers share the green hue, so the link accent and the right ac
 Every practice question's ID, under its label, is a pale gray, `#b4b9c1` in light mode and `#575757` in dark (`--cpab-question-id`), so it stays out of the way of the label and the question.
 
 #### Exam sections
+
+Set on the root, so any page can use them: the home page, the blueprint guide, and the book covers in the phone drawer's trial (`src/components/SiteNav/drawer.module.css`).
 
 | Section | Light | Dark | Variable |
 |---|---|---|---|
@@ -167,7 +169,7 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 | Rule | Minimum | Current |
 |---|---|---|
 | Body text on the page | 4.5:1 | 16.7:1 light, 15.1:1 dark |
-| Navbar rule on the page (kept faint on purpose) | None | 1.17:1 light, 1.25:1 dark |
+| Hairline on the page (kept faint on purpose) | None | 1.17:1 light, 1.25:1 dark |
 | Question IDs on the page (kept pale on purpose) | None | 2.0:1 light, 2.4:1 dark |
 | Links on the page | 4.5:1 light, 7:1 dark | 4.51:1 light, 7.3:1 dark |
 | Links on admonition fills and `--land-bg` | 4.5:1 | 5.0:1 or more light, 7.0:1 or more dark |
@@ -191,8 +193,7 @@ A few rules of use go with the numbers:
 
 `src/css/custom.css` defines every palette variable. A few values are also written out where a variable cannot reach:
 
-- `docusaurus.config.ts`: the announcement bar (lemon `#fef925` with `#1c1e21` text).
-- `static/img/cpabear-logo-213.svg`, `cpabear-logo-213-dark.svg`, and `favicon.svg`: the body text colors, because an `<img>` cannot take a CSS color. `favicon.ico` and `apple-touch-icon.png` are rendered from them.
+- `docusaurus.config.ts`: the announcement bar, when there is one (lemon `#fef925` with `#1c1e21` text). The site has none for now.
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - `src/components/PatternBand/styles.module.css`: the pattern band palettes.
 - `src/components/Home/shared.tsx` (`usePalette`): the link and right accents, the line color, and the exam section colors in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
@@ -203,7 +204,7 @@ A few rules of use go with the numbers:
 
 ### The bear
 
-The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. On the website it is drawn in the body text color: `static/img/cpabear-logo-213.svg` (`#1c1e21`) in light mode and `cpabear-logo-213-dark.svg` (`#f0f0f0`) in dark mode. The favicons are the same bear (see the Logo rule in AGENTS.md). The navbar and the sign-in pages are trying out its 3D version instead, the beam diagram's logo bear (`static/img/cpabear-logo-3d.webp`). Its black hat would sit close to the page color in dark mode, so dark mode has a copy with a light rim on the hat (`cpabear-logo-3d-dark.webp`): the hat's pixels within 40 pixels of the background, in the 1024px render, are blended toward `#c9d2dc`, by up to 90% at the edge and less further in, so the rim follows the hat's outline and leaves its inside black. Remake it the same way if the logo is regenerated. The wordmark and profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
+The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. The website shows its 3D version, the beam diagram's logo bear, in the navbar, the footer, and the sign-in pages (`static/img/cpabear-logo-3d.webp`), and in the favicons (see the Logo rule in AGENTS.md). Its black hat would sit close to the page color in dark mode, so dark mode has a copy with a light rim on the hat (`cpabear-logo-3d-dark.webp`): the hat's pixels within 40 pixels of the background, in the 1024px render, are blended toward `#c9d2dc`, by up to 90% at the edge and less further in, so the rim follows the hat's outline and leaves its inside black. Remake it the same way if the logo is regenerated. The wordmark and profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
 
 ### Wordmark
 

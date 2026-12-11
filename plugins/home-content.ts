@@ -8,16 +8,19 @@ import { findQuestions, sectionOf } from "./question-ids";
 // tabs, how many questions, chapters, and journal entries the book has, and
 // the chapters' titles. The home page reads it with usePluginData("home-content").
 
-/** The questions the hero shows, one per exam section and kind. A problem's
- *  section has none in REG, which has review exercises instead. */
+/** The questions the hero shows. Multiple choice: five per exam section,
+ *  easiest first, picked to be approachable for a visitor who has not
+ *  studied the topic yet: short, with a concept a newcomer can reason
+ *  about, and no computation. Problems: one per section, and none in REG,
+ *  which has review exercises instead. */
 const HOME_QUESTIONS = {
   multipleChoice: {
-    far: "MCQ-FAR-00876",
-    aud: "MCQ-AUD-00223",
-    reg: "MCQ-REG-00574",
-    bar: "MCQ-BAR-00205",
-    isc: "MCQ-ISC-00158",
-    tcp: "MCQ-TCP-00526",
+    far: ["MCQ-FAR-00014", "MCQ-FAR-00102", "MCQ-FAR-00884", "MCQ-FAR-00356", "MCQ-FAR-00813"],
+    aud: ["MCQ-AUD-00602", "MCQ-AUD-00793", "MCQ-AUD-00356", "MCQ-AUD-00198", "MCQ-AUD-00210"],
+    reg: ["MCQ-REG-00179", "MCQ-REG-00042", "MCQ-REG-00598", "MCQ-REG-00847", "MCQ-REG-00157"],
+    bar: ["MCQ-BAR-00311", "MCQ-BAR-00184", "MCQ-BAR-00398", "MCQ-BAR-00403", "MCQ-BAR-00344"],
+    isc: ["MCQ-ISC-00489", "MCQ-ISC-00283", "MCQ-ISC-00571", "MCQ-ISC-00484", "MCQ-ISC-00376"],
+    tcp: ["MCQ-TCP-00502", "MCQ-TCP-00216", "MCQ-TCP-00636", "MCQ-TCP-00715", "MCQ-TCP-00327"],
   },
   problem: {
     far: "PRB-FAR-00013",
@@ -57,7 +60,8 @@ export type HomeContent = {
     journals: number;
     statements: number;
   };
-  multipleChoice: Record<string, HomeMultipleChoice>;
+  /** Each section's questions, in the order HOME_QUESTIONS lists them. */
+  multipleChoice: Record<string, HomeMultipleChoice[]>;
   problems: Record<string, HomeProblem>;
   /** Every chapter's title, exam section, and URL. */
   chapters: { section: string; title: string; url: string }[];
@@ -150,12 +154,17 @@ export default function homeContent(context: LoadContext): Plugin {
       const docs = (allContent["docusaurus-plugin-content-docs"]?.default as DocsContent | undefined)
         ?.loadedVersions[0]?.docs;
       if (!docs) return;
-      const wanted = new Map<string, { kind: "multipleChoice" | "problem"; section: string }>();
-      for (const kind of ["multipleChoice", "problem"] as const) {
-        for (const [section, id] of Object.entries(HOME_QUESTIONS[kind])) {
-          wanted.set(id, { kind, section });
-        }
+      const wanted = new Map<
+        string,
+        { kind: "multipleChoice" | "problem"; section: string; order: number }
+      >();
+      for (const [section, ids] of Object.entries(HOME_QUESTIONS.multipleChoice)) {
+        ids.forEach((id, order) => wanted.set(id, { kind: "multipleChoice", section, order }));
       }
+      for (const [section, id] of Object.entries(HOME_QUESTIONS.problem)) {
+        wanted.set(id, { kind: "problem", section, order: 0 });
+      }
+      const order = (id: string) => wanted.get(id)?.order ?? 0;
       const result: HomeContent = {
         counts: {
           chapters: {},
@@ -192,12 +201,12 @@ export default function homeContent(context: LoadContext): Plugin {
           if (!want || !found.id) continue;
           const url = `/question?id=${found.id}`;
           if (want.kind === "multipleChoice") {
-            result.multipleChoice[want.section] = {
+            (result.multipleChoice[want.section] ??= []).push({
               id: found.id,
               url,
               chapter: doc.title,
               ...readMultipleChoice(lines.slice(found.line, found.end)),
-            };
+            });
           } else {
             result.problems[want.section] = {
               id: found.id,
@@ -209,9 +218,12 @@ export default function homeContent(context: LoadContext): Plugin {
         }
       }
 
+      for (const questions of Object.values(result.multipleChoice)) {
+        questions.sort((a, b) => order(a.id) - order(b.id));
+      }
       const missing = [...wanted.keys()].filter(
         (id) =>
-          !Object.values(result.multipleChoice).some((q) => q.id === id) &&
+          !Object.values(result.multipleChoice).some((qs) => qs.some((q) => q.id === id)) &&
           !Object.values(result.problems).some((q) => q.id === id),
       );
       if (missing.length > 0) {

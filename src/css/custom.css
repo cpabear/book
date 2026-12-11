@@ -96,8 +96,8 @@
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme="dark"] {
-  /* Body text: nearer white than Infima's #e3e3e3. The logo, the favicon,
-     --land-ink, and the AuditReport ink use the same value. */
+  /* Body text: nearer white than Infima's #e3e3e3. --land-ink and the
+     AuditReport ink use the same value. */
   --ifm-color-content: #f0f0f0;
 
   --ifm-color-primary: #30c162;
@@ -526,28 +526,25 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 }
 
 /* Navbar: the page background in both modes (Infima gives it the raised
-   surface color, #242526, in dark mode), set off from the page by a subtle
-   1px rule instead of Infima's shadow. The rule is about as faint in both
-   modes: 1.17:1 on white and 1.25:1 on the dark page. With border-box
-   sizing it sits inside the bar, so the bar's height is unchanged. */
+   surface color, #242526, in dark mode), with no shadow and no rule under
+   it, so the page runs straight up into it. */
 :root {
   --ifm-navbar-shadow: none;
-  --cpab-navbar-border: #ebedf0;
 }
 
 [data-theme="dark"] {
   --ifm-navbar-background-color: var(--ifm-background-color);
-  --cpab-navbar-border: #2c2d30;
 }
 
-.navbar {
-  border-bottom: 1px solid var(--cpab-navbar-border);
+/* Hairline: the faint 1px line along the Ask AI panel's edge, the slid-out
+   sidebar, and the home page's popups. It is about as faint in both modes:
+   1.17:1 on white and 1.25:1 on the dark page. */
+:root {
+  --cpab-hairline: #ebedf0;
 }
 
-/* The home page (src/pages/index.tsx) runs straight up into the navbar,
-   with no rule between them. */
-html.home-page .navbar {
-  border-bottom: 0;
+[data-theme="dark"] {
+  --cpab-hairline: #2c2d30;
 }
 
 /* Announcement bar: no rule under it. The lemon fill already sets it apart
@@ -617,6 +614,29 @@ html.home-page .navbar {
 /* Sidebar and mobile drawer menu items: a touch lighter than Infima's 500 */
 .menu__link {
   font-weight: 450;
+}
+
+/* The phone drawer's main menu fills its panel, so the account, its last
+   item (src/components/SiteNav/Account.tsx), sits at the bottom edge and
+   stays there while the menus scroll. The panel scrolls rather than the
+   whole drawer, and its menus are 16px (Infima's) at 500, a step above the
+   section codes and the reader's name under them. */
+.navbar-sidebar__item:first-child {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding-bottom: 0;
+}
+
+.navbar-sidebar__item:first-child > .menu__list {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+}
+
+.navbar-sidebar__item:first-child > .menu__list > .menu__list-item > .menu__link {
+  font-size: 1rem;
+  font-weight: 500;
 }
 
 /* Sidebar and breadcrumbs: no backgrounds. The current page is marked by
@@ -891,7 +911,26 @@ html.home-page .navbar {
    teal, and TCP orange. In dark mode they are the admonition title colors
    (purple is Glacier's own); in light mode they are a little deeper than
    the titles, so section labels keep 4.5:1 on the page background and on
-   their own tint. */
+   their own tint. They are set on the root, since the phone drawer uses
+   them too. */
+:root {
+  --sec-far: #007533;
+  --sec-aud: #0068a5;
+  --sec-reg: #cb0015;
+  --sec-bar: #a127c0;
+  --sec-isc: #007268;
+  --sec-tcp: #9a5200;
+}
+
+[data-theme="dark"] {
+  --sec-far: #28bc5e;
+  --sec-aud: #2ea9ff;
+  --sec-reg: #ff786d;
+  --sec-bar: #d67ff0;
+  --sec-isc: #00beaf;
+  --sec-tcp: #fd8a00;
+}
+
 .landing {
   --land-bg: #f5f6f7;
   --land-surface: #ffffff;
@@ -910,13 +949,6 @@ html.home-page .navbar {
   --land-blueprint: #1c3d6b;
   --land-grid: rgba(255, 255, 255, 0.08);
   --land-grid-major: rgba(255, 255, 255, 0.14);
-
-  --sec-far: #007533;
-  --sec-aud: #0068a5;
-  --sec-reg: #cb0015;
-  --sec-bar: #a127c0;
-  --sec-isc: #007268;
-  --sec-tcp: #9a5200;
 
   background: var(--land-bg);
   color: var(--land-ink);
@@ -946,13 +978,6 @@ html.home-page .navbar {
   --land-blueprint: #132b4b;
   --land-grid: rgba(255, 255, 255, 0.06);
   --land-grid-major: rgba(255, 255, 255, 0.11);
-
-  --sec-far: #28bc5e;
-  --sec-aud: #2ea9ff;
-  --sec-reg: #ff786d;
-  --sec-bar: #d67ff0;
-  --sec-isc: #00beaf;
-  --sec-tcp: #fd8a00;
 }
 
 /* Ask AI (src/components/AskAI). The panel sits on the page background,
