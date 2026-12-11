@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00792",
+  "hash": "b2f8c4a862cf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00792.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an unqualified opinion with a critical audit matter on the reserve. Grizzly is an issuer that is not an emerging growth company, so its report must communicate critical audit matters, and the reserve meets the definition. The accounting is appropriate and supported, so the opinion itself is not modified.\n\n**Qualified, because the reserve rests on subjective estimates.** Subjective judgment is not a misstatement or a lack of evidence. The accounting and disclosure are appropriate and supported, so the opinion is not modified.\n\n**Unqualified with a critical audit matter on the reserve.** This is the answer. A critical audit matter is a matter communicated to the audit committee that relates to material accounts or disclosures and involved especially challenging, subjective, or complex auditor judgment. Grizzly's reserve meets all three conditions. The CAM section identifies the reserve, describes why it was a CAM and how the auditor addressed it, and refers to the litigation note.\n\n**Unqualified with an emphasis paragraph on the reserve.** An emphasis paragraph is optional and does not take the place of a required critical audit matter. A matter that meets the definition is communicated in the critical audit matters section.\n\n**Disclaimer, because the outcome cannot be predicted.** An uncertain outcome is not a scope limitation. The auditor obtained sufficient appropriate evidence, so there is no basis for a disclaimer.",
+      "followups": [
+        "Do emerging growth companies report critical audit matters?",
+        "What does the CAM section say about the reserve?",
+        "Would a reserve never discussed with the audit committee qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00792.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a material, judgmental litigation reserve shows up in an issuer's report when nothing is wrong with it.\n\nTwo separate questions decide the report. First, the opinion: is the reserve properly accounted for and disclosed, and does the auditor have sufficient appropriate evidence? For Grizzly, yes on both, so the opinion is unqualified. Subjective estimates and an unpredictable outcome do not by themselves modify an opinion.\n\nSecond, for an issuer that is not an emerging growth company: does the matter meet the definition of a critical audit matter (CAM)? A CAM has three features:\n\n| Feature | Grizzly's reserve |\n|---|---|\n| Communicated to the audit committee | Discussed with the audit committee |\n| Relates to accounts or disclosures that are material | Material |\n| Involved especially challenging, subjective, or complex auditor judgment | Especially subjective judgment |\n\nAll three are present, so the reserve is a CAM. The CAM section identifies it, describes why it was a CAM and how it was addressed, and refers to the litigation note. An emphasis paragraph is optional and cannot take its place. A large, judgmental litigation reserve is a common CAM. See [Issuers](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#issuers).",
+      "followups": [
+        "How does a CAM differ from an emphasis paragraph?",
+        "What would make this reserve lead to a qualified opinion?",
+        "Does the integrated audit add other work on this reserve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00792.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "\"A CAM flags hard, not wrong.\"\n\nA critical audit matter tells readers that the auditor found a material area especially difficult to judge, and how it handled it. It does not say the numbers are wrong or the evidence is missing, so it sits in an unqualified report.\n\nFor the three parts, think \"talked, material, tough\": discussed with the audit committee, material accounts or disclosures, and especially challenging, subjective, or complex judgment.\n\nThe trap is the emphasis paragraph. It also points readers to a matter, but it is optional and cannot replace a CAM the standard requires.",
+      "followups": [
+        "Which issuers are exempt from reporting CAMs?",
+        "Is every matter discussed with the audit committee a CAM?",
+        "Could the reserve also affect the controls opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00792.mcq-explain-choices": 1,
+    "MCQ-AUD-00792.mcq-concept": 1,
+    "MCQ-AUD-00792.mcq-remember": 1
+  }
+}
