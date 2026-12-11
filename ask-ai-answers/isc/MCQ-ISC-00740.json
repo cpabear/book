@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00740",
+  "hash": "e94a863b2fc5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00740.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it is not included in Bear's description of its system. Another control can carry a criterion only if it is in the description, was tested and operated effectively, and addresses the risk in time.\n\n**It is not included in Bear's description of its system.** This is the answer. The service auditor's opinion covers the controls stated in the description, so a control left out of it cannot support the conclusion on CC6.2, however well it may work. If the token collection was in place throughout the period, management could add it to the description, and the service auditor would then test it.\n\n**It is performed by HR rather than by the identity team.** Who performs a control does not matter, as long as it is described, tested, effective, and timely. Many access controls depend on HR's part of the process.\n\n**It is a physical control rather than a logical one.** CC6 covers both logical and physical access, and a physical control can address a logical access risk. Here it plausibly does: signing in to any Bear system requires the hardware token, so taking it back removes a credential the departed employee would need.\n\n**It occurs on the employee's last day, not within 24 hours.** Collecting the token on the last day is sooner than the 24-hour commitment requires, so timing is not the problem.\n\nThe token collection might well meet the second and third conditions, which is what makes this question tricky: it fails the first. Either way, the 4 late removals in the sample of 25 are reported in the results.",
+      "followups": [
+        "What if Bear adds the token collection to its description?",
+        "Would a laptop collection work the same way as a token?",
+        "How are the 4 late removals reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00740.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when another control can make up for one that failed, and in particular the first of the three conditions.\n\nThe idea: a criterion is judged as a whole, considering every control that addresses it, so one failed control does not automatically mean the criterion fails. A **redundant** control independently addresses the same risk; a **compensating** control makes up for a weakness in another. But the service auditor's opinion is about the system as described, so a backup control has to be part of that described system to count.\n\nThe rule: either kind counts only if it\n\n1. is in the description,\n2. was tested and operated effectively, and\n3. addresses the risk in time to meet the commitment.\n\nApplied to Bear Co.'s token collection:\n\n| Condition | Token collection |\n|---|---|\n| In the description? | No |\n| Tested and operated effectively? | Possibly: HR's checkout records show every token collected on time |\n| Addresses the risk in time? | Plausibly: a token is required for every sign-in, and it is collected on the last day |\n\nOne \"no\" is enough to stop the service auditor from relying on it. The type of control (physical) and who performs it (HR) are not among the conditions at all.\n\nSo the token collection cannot support a conclusion that CC6.2 was met, because it is not in Bear's description. If it operated all period, management could add it to the description and the service auditor could test it. See [Other Controls That Address the Criterion](/isc/soc-engagements/evaluating-soc-2-controls#other-controls-that-address-the-criterion).",
+      "followups": [
+        "What is the difference between redundant and compensating controls?",
+        "Can a quarterly access review make up for late removals?",
+        "Why does the opinion depend on the description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00740.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember the three P's for a backup control:\n\n- **Paper:** it is written into the system description.\n- **Proof:** the service auditor tested it and it operated effectively.\n- **Punctual:** it addresses the same risk in time to meet the commitment.\n\nMiss any one and the backup does not count.\n\nThe token collection looks strong on proof and punctuality: HR's records show every token collected on the last day, and no one can sign in without one. It fails on paper. That is the trap: the stem spends its detail on how well the control works, then mentions in one quiet sentence that it is not in the description.",
+      "followups": [
+        "Does who performs a backup control ever matter?",
+        "Can a physical control back up a logical one?",
+        "What if the token collection had missed a few employees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00740.mcq-explain-choices": 1,
+    "MCQ-ISC-00740.mcq-concept": 1,
+    "MCQ-ISC-00740.mcq-remember": 1
+  }
+}

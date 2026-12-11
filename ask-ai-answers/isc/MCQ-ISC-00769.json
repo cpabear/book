@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00769",
+  "hash": "97f859a29811",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00769.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is its inspection of all 14 terminations in the window, with the results. A results entry must state the extent of testing that found the deviations, and the inspection of the whole window is part of that extent.\n\n**Its inspection of all 14 terminations in the window, with the results.** This is the answer. Because the 3 late items in the sample shared a systematic cause, the service auditor examined every termination the cause could have touched: all 14 recorded during the two-week maintenance window, the 3 from the sample among them. It found each disabled 3 to 9 days late. The entry should describe both procedures, the sample of 25 and the inspection of the 14, and the deviations each found.\n\n**A statement that the deviations were confined to the window and not significant.** Whether deviations are significant is a conclusion for the opinion. The results state facts, in the service auditor's voice.\n\n**Management's statement that maintenance windows now include manual checks.** A fix is management's own statement about events after the deviations, and it does not change what happened during the period. It belongs in management's response in the other information.\n\n**Nothing further, since the sample of 25 already discloses the exception.** The entry must give the extent of testing, including the additional procedures that measured the full effect of the systematic cause. Stopping at the sample would tell users about 3 late removals when the service auditor knows of 14.\n\nA complete entry might read: \"Exception noted. For 3 of the 25 terminations sampled, access was not disabled within 24 hours; all 3 occurred during a two-week system maintenance window. The service auditor inspected all 14 terminations recorded during that window and noted that access for each was disabled 3 to 9 days after termination.\"",
+      "followups": [
+        "Would CC6.2 likely be met with 14 late removals?",
+        "Why examine the whole window instead of extending the sample?",
+        "Where would management's manual checks be described?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00769.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a results entry must include when the service auditor has gone beyond its sample to measure a systematic cause.\n\nThe idea: users read the results to learn what the service auditor found and how hard it looked. When a sample turns up a systematic problem and the service auditor then examines every affected item, that extra work is the most informative part of the story. Leaving it out would understate both the testing and the deviations.\n\nThe rule: when deviations have a systematic cause, the service auditor identifies every item the cause could have touched rather than extending the sample. With deviations, the results must state:\n\n- the **extent of testing** that found them, including the **number of items tested**,\n- the **number and nature** of the deviations, and\n- every deviation, even if the criterion was still met.\n\nThe cause, where identified, helps users. Conclusions about significance belong in the opinion, and management's fixes in its own response.\n\nApplied to Panda Industries:\n\n| Procedure | Items tested | Deviations found |\n|---|---:|---|\n| Sample of terminations across the period | 25 | 3 disabled late, all during the maintenance window |\n| Inspection of every termination in the window | 14 | All 14 disabled 3 to 9 days late |\n\nThe 3 sampled items fall inside the window, so the window's 14 include them. The draft already gives the sample and the cause; it still needs the second row.\n\nSo the entry should also include the inspection of all 14 terminations in the window, with its results. See [Writing the Test Result](/isc/soc-engagements/evaluating-soc-2-controls#writing-the-test-result).",
+      "followups": [
+        "How should the cause be worded in the results?",
+        "Does a systematic cause make this a design deficiency?",
+        "What if the window's terminations were all on time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00769.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "**Report the whole dig, not just the first shovel.** The sample was the first shovel: it found 3. The inspection of the window was the dig: it found 14. Users are told about both.\n\nA results entry with deviations always carries:\n\n- how much was tested (both procedures, with their counts),\n- how many deviations, and what kind,\n- and, where known, the cause.\n\nThe trap is \"Nothing further, since the sample of 25 already discloses the exception.\" Disclosing an exception is not the same as disclosing its extent, and the extent is what the extra testing measured.",
+      "followups": [
+        "Is \"confined to the window\" a fact or a conclusion?",
+        "Must every deviation be reported even if CC6.2 is met?",
+        "How would the entry change if the cause were unknown?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00769.mcq-explain-choices": 1,
+    "MCQ-ISC-00769.mcq-concept": 1,
+    "MCQ-ISC-00769.mcq-remember": 1
+  }
+}
