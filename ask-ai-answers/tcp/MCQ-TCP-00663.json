@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00663",
+  "hash": "18b306c40ed5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00663.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the sale must occur more than 5 years after the 2023 exchange. A home acquired in a §1031 exchange qualifies for the §121 exclusion only if it is sold more than 5 years after the exchange.\n\n**Jordan must reinvest the proceeds in another home within 2 years.** This confuses §121 with §1033, under which gain is deferred only when proceeds are reinvested. The §121 exclusion requires no reinvestment: the excluded gain is simply never taxed.\n\n**Jordan must first report the gain deferred in the 2023 exchange.** Nothing requires that. The gain deferred in the exchange stays in the house's carryover basis, so it is part of the gain on the eventual sale.\n\n**Jordan must have lived in the house for at least 5 years.** This confuses the 5-year rule for exchanged homes with the use test, which requires only 2 years of ownership and use as a principal residence during the 5 years before the sale. Jordan moved in during 2024, so the use test will be met in 2026.\n\n**The sale must occur more than 5 years after the 2023 exchange.** This is the answer. The rule stops a taxpayer from deferring gain on a rental through an exchange, moving in, and then excluding the gain. Jordan's sale can qualify only once more than 5 years have passed since the 2023 exchange, sometime in 2028. Until then, the whole gain on a sale is taxable.",
+      "followups": [
+        "What if Jordan sells the house in 2027?",
+        "Why does the law add a 5-year rule here?",
+        "Do Jordan's rental years count toward the use test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00663.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where §1031 and the §121 home sale exclusion meet.\n\nSection 1031 defers gain on a rental, and §121 excludes gain on a principal residence. Put together without a limit, they would let a taxpayer exchange a rental for a rental house, move in for 2 years, and then exclude gain that had only been deferred. The Code closes that path: a home acquired in a §1031 exchange qualifies for the exclusion only if it is sold more than 5 years after the exchange.\n\nSo two tests apply to Jordan, and both must be met:\n\n| Test | Requirement | Jordan |\n|---|---|---|\n| Ownership and use | Owned and used as a principal residence for 2 of the 5 years before the sale | Moved in during 2024; met in 2026 |\n| Exchanged home | Sold more than 5 years after the §1031 exchange | Exchanged in 2023; met in 2028 |\n\nNeither test asks Jordan to reinvest anything, and nothing makes Jordan report the 2023 deferred gain first. The condition the question asks about is the second row. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
+      "followups": [
+        "What if Jordan had bought the house for cash instead?",
+        "How much gain can a single filer exclude?",
+        "Could Jordan exchange the house again under §1031 now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00663.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Two different 5s, counted from two different events:\n\n- **5 years back from the sale:** within that window, Jordan must have owned and lived in the home for 2 years. That is the ordinary §121 use test.\n- **5 years forward from the exchange:** a home that came in through §1031 must be sold more than 5 years after the exchange.\n\nPicture what the second rule blocks: defer the gain as a rental, move in, then exclude it. The wait makes that slow.\n\nThe trap is the \"lived there 5 years\" choice. It merges the two 5s into one.",
+      "followups": [
+        "When exactly does Jordan's 5-year wait end?",
+        "What if Jordan had moved in right after the exchange?",
+        "How does §121 apply to a home destroyed by fire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00663.mcq-explain-choices": 1,
+    "MCQ-TCP-00663.mcq-concept": 1,
+    "MCQ-TCP-00663.mcq-remember": 1
+  }
+}

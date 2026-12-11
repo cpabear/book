@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00668",
+  "hash": "87ed5f840852",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00668.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in 2019 for the building and on February 1, 2026, for the truck. The like-kind property takes the holding period of the property given up; boot property starts a new one.\n\n**In 2019; in 2019.** This tacks the land's holding period onto the truck too. The truck is boot, not like-kind property, so it takes a basis equal to its FMV and starts a new holding period on the day of the exchange.\n\n**In 2019; on February 1, 2026.** This is the answer. The building is like-kind property, so the holding period of the land Morgan bought in 2019 tacks on, and the building is treated as held for more than one year when she sells it on October 1, 2026. The truck is boot, so its holding period begins on February 1, 2026, only 8 months before the sale.\n\n**On February 1, 2026; in 2019.** This reverses the two rules. The like-kind building takes the land's holding period, and the truck, which is boot, starts its own on the day of the exchange.\n\n**On February 1, 2026; on February 1, 2026.** This starts a new holding period for both properties, as in a purchase. The like-kind building's holding period includes the time Morgan held the land.",
+      "followups": [
+        "Why does the truck take a basis equal to its FMV?",
+        "Is the building's gain long-term though it was held 8 months?",
+        "Does a §1033 replacement also take the old holding period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00668.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the holding period of property received in a like-kind exchange.\n\nThe holding period follows the basis. Like-kind property received carries over the old property's basis, with the deferred gain built in, so the investment is treated as continuing, and the old holding period comes along with it. Boot property is different: it takes a fresh basis equal to its FMV, as if bought that day, so its holding period starts fresh too.\n\n| Property received | Basis | Holding period |\n|---|---|---|\n| Like-kind property (the apartment building) | Old basis - boot received + boot given + gain recognized | Tacks: includes the time the old property was held |\n| Boot property (the pickup truck) | Its FMV | New: starts on the date of the exchange |\n\nFor Morgan, the building's holding period runs back to 2019, when she bought the land, so her October 1, 2026, sale of the building is of property held more than one year. The truck's holding period starts on February 1, 2026, so she has held it for only 8 months when she sells it. The two items she sells on the same day get different holding periods. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
+      "followups": [
+        "How is Morgan's basis in the building computed?",
+        "Does the holding period tack after a failed exchange?",
+        "Would cash boot change the building's holding period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00668.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Old basis, old clock; new basis, new clock.\n\nThe building carries the land's old basis, so it carries the land's old clock, back to 2019. The truck gets a fresh basis equal to its FMV, so it starts a fresh clock on the exchange date, February 1, 2026.\n\nThe trap is that Morgan sells both on the same day, 8 months after the exchange, so it is tempting to treat them alike. One has been held since 2019; the other for eight months.",
+      "followups": [
+        "Is Morgan's gain on the truck short-term?",
+        "What if Morgan kept the truck until March 2027?",
+        "Does the land's purchase date matter for the truck?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00668.mcq-explain-choices": 1,
+    "MCQ-TCP-00668.mcq-concept": 1,
+    "MCQ-TCP-00668.mcq-remember": 1
+  }
+}
