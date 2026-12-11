@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00778",
+  "hash": "ca86acd77fe7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00778.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Within liquidity and capital resources.\" Under the current Item 303, off-balance-sheet arrangements do not get a section of their own. Grizzly discusses its guarantees where it explains its material cash requirements and the commitments that could affect its liquidity.\n\n**In a separate off-balance-sheet section.** This was required before the SEC amended Item 303. The separate section is gone, and the arrangements are now discussed within liquidity and capital resources.\n\n**Within liquidity and capital resources.** This is the answer. A guarantee of a supplier's bank loan could require Grizzly to pay if the supplier does not, so it bears on Grizzly's future cash needs. That is exactly what this part of MD&A covers, along with material cash requirements from known contractual and other obligations.\n\n**Within critical accounting estimates.** Critical accounting estimates are estimates that involve significant uncertainty and are reasonably likely to have a material effect. The guarantees are commitments that could affect liquidity, and those are discussed in liquidity and capital resources.\n\n**In a contractual obligations table.** The SEC's amendments to Item 303 eliminated the contractual obligations table too. Material cash requirements, including any that arrangements like these guarantees could create, are discussed within liquidity and capital resources.\n\nTwo of the wrong choices describe MD&A as it was before the amendments. Older materials that show a separate off-balance-sheet section or a contractual obligations table are out of date.",
+      "followups": [
+        "What else does liquidity and capital resources discuss?",
+        "What are the three parts of MD&A?",
+        "Is a five-year selected data table still required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00778.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where off-balance-sheet arrangements fit in MD&A after the SEC's amendments to Item 303.\n\nThe idea: an off-balance-sheet arrangement, such as a guarantee of someone else's debt, is not fully reflected in the balance sheet, but it can still call on the company's cash. Investors care about it for the same reason they care about any cash need: can the company meet its obligations?\n\nThe current rule follows that logic. MD&A has three parts: liquidity and capital resources, results of operations, and critical accounting estimates. Off-balance-sheet arrangements are discussed as part of liquidity and capital resources, together with material cash requirements from known contractual and other obligations. The amendments did away with two older features:\n\n| Older MD&A | Current Item 303 |\n|---|---|\n| A separate off-balance-sheet section | Discussed within liquidity and capital resources |\n| A contractual obligations table | Material cash requirements, discussed within liquidity and capital resources |\n\nGrizzly's guarantees of its suppliers' bank loans could require cash if a supplier defaults, so they belong with the rest of its cash needs. That is why the answer is within liquidity and capital resources.",
+      "followups": [
+        "How do known trends and uncertainties fit into MD&A?",
+        "What does results of operations cover in MD&A?",
+        "Is GASB's MD&A organized the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00778.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Ask one question about any item in MD&A: **\"Could it pull cash out the door?\"** If yes, it goes in liquidity and capital resources.\n\nA guarantee of a supplier's loan can pull cash out the door if the supplier defaults, so it sits there, beside Grizzly's other material cash requirements.\n\nThe trap is the outdated layout. Older materials show a separate off-balance-sheet section and a contractual obligations table, and both choices look familiar for that reason. The amendments to Item 303 folded both into liquidity and capital resources. If a choice names a standalone box for cash commitments, it is describing old MD&A.",
+      "followups": [
+        "What other cash requirements go in that section?",
+        "What makes an estimate a critical accounting estimate?",
+        "Why are off-balance-sheet arrangements a liquidity matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00778.mcq-explain-choices": 1,
+    "MCQ-BAR-00778.mcq-concept": 1,
+    "MCQ-BAR-00778.mcq-remember": 1
+  }
+}
