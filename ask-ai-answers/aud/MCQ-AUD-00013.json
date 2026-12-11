@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00013",
+  "hash": "063d3a383437",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00013.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is yes, because the period of the engagement did not end in March. For a recurring client, the period of the professional engagement runs for the whole relationship, so the husband held the shares while it was still running.\n\n**No, because the shares were bought after Year 2, the period audited.** Independence is required during the period covered by the financial statements and during the period of the professional engagement. Buying after Year 2 keeps the shares out of the period the Year 2 statements cover, but not out of the period of the professional engagement, which was still running in May, Year 3.\n\n**No, because the shares were sold before the next engagement letter.** This treats each year's audit as a separate engagement, ending with the report on March 10 and starting again with the letter on September 1. The period does not stop between one report and the next letter. It lasts for the entire professional relationship and ends when the member or the client gives notice that the relationship is over, or when a report is issued, whichever is later. Neither side gave notice.\n\n**No, because the shares and the gain were immaterial to the couple.** The husband is immediate family of the engagement partner, a covered member, and a direct financial interest of immediate family impairs independence however small it is. Materiality would matter only for an indirect interest.\n\n**Yes, because the period of the engagement did not end in March.** This is the answer. Honeycomb has audited Panda every year since Year 1 and neither party ended the relationship, so May 15 to August 20, Year 3, fell inside the period of the professional engagement.\n\nThe small gain is there to distract. Selling at a gain or a loss makes no difference; holding a direct interest during the period is what impairs independence.",
+      "followups": [
+        "What would have ended the period of the engagement?",
+        "When does the period begin for a brand-new client?",
+        "What if the husband held the shares through a mutual fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00013.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a covered member must be independent. Independence is required during the period covered by the financial statements and during the **period of the professional engagement**, and the second period is the one candidates misjudge.\n\nThe period of the professional engagement:\n\n- **Begins** when the member signs an initial engagement letter or other agreement to perform attest services, or begins the attest work, whichever comes first.\n- **Lasts** for the entire professional relationship, which can span many years.\n- **Ends** when the member or the client gives notice, formal or informal, that the relationship is over, or when the report is issued, whichever is later.\n\n\"Whichever is later\" is the key. For a recurring client, issuing one year's report does not end the period, because the relationship continues and no one has given notice. The gap between a report and the next engagement letter is still inside the period.\n\n| Date | Event | Inside the period? |\n|---|---|---|\n| March 10, Year 3 | Report on Year 2 issued | Yes; the relationship continues |\n| May 15, Year 3 | Husband buys Panda stock | Yes |\n| August 20, Year 3 | Husband sells | Yes |\n| September 1, Year 3 | Year 3 engagement letter signed | Yes |\n\nThe husband is immediate family of the engagement partner, so his shares are a direct financial interest that impairs independence at any size. Held inside the period, they impair the firm's independence. See [The Period of the Professional Engagement](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-period-of-the-professional-engagement).",
+      "followups": [
+        "Can informal notice end the professional relationship?",
+        "Who else counts as the partner's immediate family?",
+        "Why doesn't the immaterial size of the shares matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00013.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Think of a recurring audit relationship as a **subscription, not a series of tickets**. It does not lapse when one year's report goes out; it runs until someone cancels.\n\n- **Starts:** engagement letter signed or attest work begun, whichever is first.\n- **Ends:** notice that the relationship is over, or the report, whichever is later.\n\nFor a client the firm keeps auditing, \"whichever is later\" means the cancellation, and until then every month counts.\n\nThe trap is the quiet gap between the March report and the September letter. It feels like time off, but nobody canceled, so a spouse's stock bought and sold in that gap still impairs independence, at any size.",
+      "followups": [
+        "Does the period restart with each new engagement letter?",
+        "Would a brother's stock in that gap impair independence?",
+        "Which period of independence do candidates usually forget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00013.mcq-explain-choices": 1,
+    "MCQ-AUD-00013.mcq-concept": 1,
+    "MCQ-AUD-00013.mcq-remember": 1
+  }
+}
