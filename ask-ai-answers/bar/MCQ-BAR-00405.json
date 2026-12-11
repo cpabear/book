@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00405",
+  "hash": "4f7e257f029e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00405.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $104,840. Taking the discount saves $146,000 a year, and the extra borrowing needed to pay 30 days sooner costs $41,160.\n\n**$84,260.** This borrows for the full 45 days: 45 × $19,600 = $882,000, at 7% = $61,740, and $146,000 - $61,740 = $84,260. That treats each payment as moving from day 45 to day 0. Sun Bear needs to pay only by day 15, the last day of the discount period, so each payment moves 30 days earlier, not 45.\n\n**$104,000.** This borrows the gross invoice amount: 30 × $20,000 = $600,000, at 7% = $42,000, and $146,000 - $42,000 = $104,000. When Sun Bear takes the discount, it pays the net amount, 98% × $20,000 = $19,600 a day, so the extra borrowing is 30 × $19,600 = $588,000.\n\n**$104,840.** This is the answer. Sun Bear buys $7,300,000 ÷ 365 = $20,000 a day. The discounts save 2% × $7,300,000 = $146,000. Paying each day's $19,600 net amount 30 days sooner keeps $588,000 more drawn on the line, which costs $588,000 × 7% = $41,160. Net gain: $146,000 - $41,160 = $104,840.\n\n**$146,000.** This is the discount alone. Paying sooner means borrowing more, and the interest on that borrowing, $41,160, comes off the saving.",
+      "followups": [
+        "Why does Sun Bear borrow the net amount, not the gross?",
+        "What borrowing rate would leave Sun Bear indifferent?",
+        "Should Sun Bear pay on day 15 or earlier?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00405.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the dollar version of the trade discount decision: whether to borrow to take a discount.\n\nSkipping a discount is a loan from the supplier, and an expensive one. To take the discount, Sun Bear must pay sooner, which means borrowing more on its bank line for those days. The decision compares the discount saved with the interest on that extra borrowing.\n\nThe rule: added borrowing = net amount paid a day × days paid sooner, and the gain = discount saved - interest on the added borrowing.\n\n| Item | Amount |\n|---|---:|\n| Purchases a day ($7,300,000 ÷ 365) | $20,000 |\n| Net amount paid a day (98%) | $19,600 |\n| Added borrowing (30 days × $19,600) | $588,000 |\n| Discount saved (2% × $7,300,000) | $146,000 |\n| Interest on added borrowing (7% × $588,000) | (41,160) |\n| Increase in pretax income | $104,840 |\n\nThe rate formula reaches the same decision faster: skipping 2/15, net 45 costs 0.02 ÷ 0.98 × 365 ÷ 30 = 24.83% a year, far above the 7% line. Borrow to take the discount whenever the borrowing rate is below the cost of skipping it. See [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
+      "followups": [
+        "How does this change Sun Bear's cash conversion cycle?",
+        "What if the bank line cost 26%?",
+        "Why is the discount divided by 0.98 in the formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00405.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Purchases a day.** $7,300,000 ÷ 365 = $20,000.\n2. **Net payment a day.** $20,000 × 98% = $19,600.\n3. **Days paid sooner.** From day 45 to day 15: 30 days.\n4. **Added borrowing.** 30 × $19,600 = $588,000.\n5. **Interest.** $588,000 × 7% = $41,160.\n6. **Discount saved.** 2% × $7,300,000 = $146,000.\n7. **Net gain.** $146,000 - $41,160 = $104,840.\n\nThe answer is $104,840.\n\nOn the exam, check the direction with the rate: 0.02 ÷ 0.98 × 365 ÷ 30 = 24.83%, far above 7%, so the dollar answer must be a gain.",
+      "followups": [
+        "What if the terms were 2/10, net 45?",
+        "What if Sun Bear could borrow only by factoring?",
+        "What if Sun Bear currently paid on day 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00405.mcq-explain-choices": 1,
+    "MCQ-BAR-00405.mcq-concept": 1,
+    "MCQ-BAR-00405.mcq-steps": 1
+  }
+}
