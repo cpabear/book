@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00353",
+  "hash": "80042c910b3f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00353.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $30,000. In a complete liquidation, Panda recognizes loss as well as gain as if it sold the land at FMV. The loss passes through and lowers Sam's basis before he measures his gain on the stock.\n\n**$0; $10,000.** This applies the rule for a nonliquidating distribution, under which a corporation recognizes no loss, and measures Sam's gain against his original basis: $50,000 - $40,000. In a complete liquidation, Panda recognizes the $20,000 loss (§336), and it passes through.\n\n**$0; $30,000.** This recognizes no loss and values the land at Panda's $50,000 basis: $20,000 + $50,000 - $40,000 = $30,000. The gain happens to match, but for the wrong reasons. The land is worth $30,000, and Panda's loss passes through.\n\n**$20,000; $10,000.** This passes the loss through but does not reduce Sam's basis by it before measuring his gain: $50,000 - $40,000 = $10,000. The loss reduces basis first, to $20,000.\n\n**$20,000; $30,000.** This is the answer. Panda's loss is $50,000 - $30,000 = $20,000, a capital loss that reduces Sam's basis from $40,000 to $20,000. Sam receives $20,000 of cash and land worth $30,000, $50,000 in all, for stock with a $20,000 basis: a $30,000 capital gain.\n\nTogether, the $20,000 loss and the $30,000 gain net to $10,000, what Sam received less his original basis. The facts that Panda bought the land long ago for cash and distributes it pro rata are there to keep the related-party limits on liquidation losses from applying.",
+      "followups": [
+        "What if Panda had distributed the land without liquidating?",
+        "How would a mortgage on the land change Sam's gain?",
+        "What basis does Sam take in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00353.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one place an S corporation can recognize a loss on distributing property: a complete liquidation.\n\nIn a nonliquidating distribution, a corporation recognizes gain on appreciated property but never loss. In a complete liquidation, the rule is symmetric: the corporation recognizes **gain and loss** on its assets as if it sold them at FMV (§336). For an S corporation, that gain or loss passes through and adjusts stock basis first. Then the shareholder treats what is received as payment for the stock and recognizes capital gain or loss (§331).\n\n| Distribution | Corporation's gain | Corporation's loss |\n|---|---|---|\n| Nonliquidating | Recognized | Not recognized |\n| Complete liquidation | Recognized | Recognized |\n\n| Sam | Amount |\n|---|---:|\n| Beginning stock basis | $40,000 |\n| Panda's loss on the land ($30,000 - $50,000) | (20,000) |\n| Adjusted stock basis | $20,000 |\n| Received: $20,000 cash + $30,000 land | $50,000 |\n| Capital gain on the stock | $30,000 |\n\nThe loss and the gain together come to $10,000, the amount by which what Sam received exceeds his original basis: one level of tax. His basis in the land is its $30,000 FMV. The answer is $20,000; $30,000. See [Liquidating Distributions](/tcp/entity-tax-compliance/s-corporations#liquidating-distributions).",
+      "followups": [
+        "Is Panda's pass-through loss capital or ordinary?",
+        "What if Sam's stock basis had been $80,000?",
+        "Would a built-in gains tax ever apply to Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00353.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Panda's loss on the land.** In a complete liquidation, the land is treated as sold at FMV: $30,000 - $50,000 = a $20,000 loss, recognized under §336.\n2. **Pass the loss through to Sam.** It reduces his stock basis: $40,000 - $20,000 = $20,000.\n3. **Total what Sam receives.** $20,000 of cash + $30,000 of land = $50,000. Panda has no liabilities to subtract.\n4. **Compute the gain on the stock.** $50,000 - $20,000 = $30,000 capital gain (§331).\n5. **Check the total.** $30,000 - $20,000 = $10,000 net, equal to $50,000 received - $40,000 original basis.\n6. **Answer in the order asked.** Loss passed through, then gain on the stock: $20,000; $30,000.\n\nFirst ask whether the distribution liquidates the corporation. That one fact decides whether a loss on property that has fallen in value is recognized.",
+      "followups": [
+        "How would a nonliquidating distribution change step 1?",
+        "What if the land were worth $60,000 instead?",
+        "How should Panda have handled the land before a nonliquidating distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00353.mcq-explain-choices": 1,
+    "MCQ-TCP-00353.mcq-concept": 1,
+    "MCQ-TCP-00353.mcq-steps": 1
+  }
+}

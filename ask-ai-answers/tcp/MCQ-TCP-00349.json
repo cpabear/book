@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00349",
+  "hash": "33bd1357293a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00349.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000; $40,000. Alex owns 95% of Polar after the exchange, so §351 applies, but the $10,000 of cash is boot, and he recognizes gain to the extent of it.\n\n**$0; $30,000.** This treats the exchange as wholly tax-free yet still subtracts the cash from basis: $40,000 - $10,000 = $30,000. Under §351, gain is recognized to the extent of boot, and the recognized gain is added back to basis.\n\n**$10,000; $40,000.** This is the answer. Alex realizes $100,000 - $40,000 = $60,000 of gain but recognizes only the $10,000 of boot. His basis in the new shares is the land's $40,000 basis, less the $10,000 of boot, plus the $10,000 of gain recognized: $40,000.\n\n**$10,000; $50,000.** This adds the gain to basis but does not subtract the cash: $40,000 + $10,000 = $50,000. The cash Alex received reduces the basis of his shares. ($50,000 is Polar's basis in the land: $40,000 + $10,000 of gain.)\n\n**$60,000; $90,000.** This taxes the whole realized gain and gives the shares their $90,000 FMV, the result when §351 does not apply. Alex controls at least 80% of Polar immediately after the exchange, so it does apply.\n\nThe $10,000 Alex recognizes is capital gain, since he held the land as an investment.",
+      "followups": [
+        "What if Alex had owned only 70% afterward?",
+        "Why does the cash count as boot?",
+        "What if Polar had issued only stock worth $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00349.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a §351 exchange in which the shareholder receives cash as well as stock.\n\nSection 351 defers gain when the transferors of property control at least 80% of the corporation immediately afterward, because they have only changed the form of their investment. Cash is different. To the extent Alex takes money out, he has cashed in part of his investment, so gain is recognized up to the amount of that **boot**. The rest of the gain is deferred, and the basis rules preserve it.\n\n| Item | §351 rule | Alex |\n|---|---|---:|\n| Realized gain | Value received - basis of property | $100,000 - $40,000 = $60,000 |\n| Recognized gain | Realized gain, but no more than the boot | $10,000 |\n| Basis in new shares | Property's basis - boot + gain recognized | $40,000 - $10,000 + $10,000 = $40,000 |\n| Polar's basis in the land | Shareholder's basis + gain recognized | $40,000 + $10,000 = $50,000 |\n\nAlex owned 90% before and 95% after, and he is the only transferor, so the control test is met. The $60,000 - $10,000 = $50,000 of deferred gain sits in his new shares: they are worth $90,000 and have a $40,000 basis. The answer is $10,000; $40,000. See [Contributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#contributions-of-noncash-property).",
+      "followups": [
+        "What if Polar had assumed a $10,000 mortgage instead?",
+        "Does the S election change the §351 rules?",
+        "Is Alex's $10,000 gain capital or ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00349.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for §351.** Alex is the only transferor and owns 95% immediately afterward, at least 80%, so §351 applies.\n2. **Compute the realized gain.** Stock worth $90,000 + cash of $10,000 = $100,000 received, less the land's $40,000 basis: $60,000.\n3. **Compute the recognized gain.** Gain is recognized only to the extent of boot: the $10,000 of cash, which is less than the $60,000 realized.\n4. **Compute basis in the new shares.** Land's basis - boot + gain recognized: $40,000 - $10,000 + $10,000 = $40,000.\n5. **Check Polar's side.** Its basis in the land is $40,000 + $10,000 = $50,000.\n6. **Answer in the order asked.** Gain, then basis: $10,000; $40,000.\n\nWhen the gain recognized equals the boot, the two cancel in the basis formula, and the new shares keep the property's basis. That makes a quick check on this kind of question.",
+      "followups": [
+        "What if Alex had received $70,000 of cash?",
+        "How much of Alex's gain is deferred?",
+        "What if Polar were a C corporation instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00349.mcq-explain-choices": 1,
+    "MCQ-TCP-00349.mcq-concept": 1,
+    "MCQ-TCP-00349.mcq-steps": 1
+  }
+}
