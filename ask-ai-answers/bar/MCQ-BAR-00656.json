@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00656",
+  "hash": "2df1cbccf715",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00656.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The currency in which it mainly generates and spends cash.\" That is the definition of the functional currency: the currency of the primary economic environment in which the subsidiary operates.\n\n**Mainly generates and spends cash.** This is the answer. The functional currency follows where the business really runs, judged from the indicators: cash flows, sales prices, the sales market, expenses, financing, and intercompany transactions. For Polar Canada it is often the Canadian dollar, but the indicators decide, not the location.\n\n**Keeps its books.** That is the local currency. The local and functional currencies are usually the same, but not always. A subsidiary can keep its books in Canadian dollars while its business runs in U.S. dollars, for example one that sells the parent's products at dollar prices and is funded by the parent.\n\n**Bear Co. presents its consolidated statements.** That is the reporting currency, the U.S. dollar. It is Polar Canada's functional currency only if the indicators point to the parent's currency, and the question gives no facts that do. Presenting the consolidated statements in dollars says nothing about where Polar Canada earns and spends its cash.\n\n**Most borrowings denominated.** Financing is one indicator among six. No single indicator decides the functional currency; management weighs all of them together and uses judgment when they are mixed.",
+      "followups": [
+        "Can the local and functional currencies ever differ?",
+        "What happens if the functional currency is a third currency?",
+        "Which method applies when the functional currency is the local currency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00656.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three currencies in foreign currency reporting and which one decides the method.\n\nIn plain English: a subsidiary records its transactions in one currency, does its business in a currency, and is reported by its parent in a currency. Usually the first two are the same, but the rules keep them apart because only one of them, the currency the business really runs on, decides how its statements are converted.\n\n| Currency | What it is | For Polar Canada |\n|---|---|---|\n| Local | The currency it keeps its books in | Canadian dollar |\n| Functional | The currency of its primary economic environment: where it mainly generates and spends cash | Decided by the indicators |\n| Reporting | The currency the consolidated statements are presented in | U.S. dollar |\n\nThe functional currency decides the method. If it is the local currency, the statements are translated under the current rate method, and the translation adjustment goes to OCI. If it is the parent's currency, they are remeasured, and the gain or loss goes to net income. If it is a third currency, they are remeasured into it and then translated.\n\nThe question asks for the definition, and only \"the currency in which it mainly generates and spends cash\" states it. The books currency is the local currency, the presentation currency is the reporting currency, and the borrowing currency is a single indicator.",
+      "followups": [
+        "What indicators show where Polar Canada spends its cash?",
+        "How is a third functional currency handled?",
+        "When would the U.S. dollar be Polar Canada's functional currency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00656.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Match each currency to a verb:\n\n- **Local:** the currency it **records** in (its books).\n- **Functional:** the currency it **lives** on (where it earns and spends cash).\n- **Reporting:** the currency the parent **reports** in (the consolidated statements).\n\nRecords, lives, reports. Only the one it lives on decides whether the statements are translated or remeasured.\n\nThe trap is that the books currency is the usual outcome, so it sounds right. It describes Polar Canada's ledger, not its business. A definition question wants the definition, not the typical result. Borrowing in a currency is the other bait: it is one indicator, never the whole test.",
+      "followups": [
+        "What are the six functional currency indicators?",
+        "Why does the functional currency decide the method?",
+        "Is the reporting currency always the U.S. dollar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00656.mcq-explain-choices": 1,
+    "MCQ-BAR-00656.mcq-concept": 1,
+    "MCQ-BAR-00656.mcq-remember": 1
+  }
+}
