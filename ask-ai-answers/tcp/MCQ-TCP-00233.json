@@ -1,47 +1,47 @@
 {
   "question": "MCQ-TCP-00233",
-  "hash": "1ce1e1a899c9",
+  "hash": "f03e819b19ce",
   "answers": [
     {
-      "id": "MCQ-TCP-00233.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00233.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $55,000. In a complete liquidation Panda recognizes gain and loss as if it sold each asset at FMV, except that the loss on the equipment distributed to Dana is disallowed.\n\n**$0.** This treats the liquidation as tax-free to the corporation. Nonrecognition applies only to distributions to an 80% corporate parent under §332 and §337. Panda's shareholders are individuals, so Panda recognizes gain and loss under §336.\n\n**$15,000.** This allows the equipment loss: $70,000 - $15,000 - $40,000 = $15,000. Dana owns 60%, more than 50%, so she is a related shareholder, and Panda acquired the equipment in a §351 transfer within the previous 5 years. No loss is allowed on that distribution.\n\n**$55,000.** This is the answer. The land produces a gain of $100,000 - $30,000 = $70,000. The securities produce a loss of $35,000 - $20,000 = $15,000, allowed because Jordan, at 40%, is not a related shareholder. The equipment's $100,000 - $60,000 = $40,000 loss is disallowed. Net gain: $70,000 - $15,000 = $55,000.\n\n**$70,000.** This recognizes no loss at all, the rule for nonliquidating distributions. In a liquidation, losses are recognized unless a limit applies, and no limit applies to the securities distributed to Jordan.\n\nThe equipment was worth more than its basis when Dana contributed it, so its loss arose entirely while Panda held it. The whole loss is disallowed anyway: once the related-shareholder rule applies, even a decline in value after the contribution is not deductible. The $120,000 of cash produces no gain or loss.",
+      "text": "The answer is $55,000. Panda recognizes gain and loss as if it sold each asset at FMV, except that the loss on the equipment distributed to Dana, a more-than-50% shareholder, is disallowed: $70,000 - $15,000 = $55,000.\n\n**$0.** This treats the liquidation as tax-free to the corporation. Nonrecognition applies only to distributions to an 80% corporate parent under §332 and §337. Panda's shareholders are individuals, so §336 applies and Panda is taxed as if it sold its assets.\n\n**$15,000.** This allows the $40,000 loss on the equipment: $70,000 - $15,000 - $40,000 = $15,000. Dana owns 60%, more than 50%, and either of two facts disallows the loss. The equipment came to Panda in a §351 transfer within the previous 5 years, and it goes to Dana alone, so its distribution is not pro rata.\n\n**$55,000.** This is the answer. The land produces a $100,000 - $30,000 = $70,000 gain. The securities produce a $20,000 - $35,000 = $15,000 loss, which is allowed because Jordan owns only 40% and is not related to Dana. The equipment's $60,000 - $100,000 = $40,000 loss is disallowed in full. The cash produces nothing. Net: $70,000 - $15,000 = $55,000.\n\n**$70,000.** This recognizes no loss at all, the rule for nonliquidating distributions. In a complete liquidation, losses are recognized unless a limit applies, and no limit reaches the securities Panda bought years ago and distributes to Jordan.\n\nThe note that the equipment was worth more than its basis when Dana contributed it is there to distract. It rules out the separate rule for property contributed to generate a loss, but the related-party rule still disallows the whole loss, even the part from a decline in value after Panda acquired the equipment.",
       "followups": [
-        "What if Dana owned 50% instead of 60%?",
-        "What if Jordan had received the equipment instead?",
-        "How do Dana and Jordan compute their own gains?"
+        "What if the equipment had gone to Jordan instead?",
+        "What gain does Dana recognize on her stock?",
+        "What if Panda had bought the equipment eight years ago?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00233.mcq-concept.v1",
+      "id": "MCQ-TCP-00233.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a corporation is taxed when it liquidates, and the related-shareholder limit on its losses.\n\nThe idea: when a corporation distributes everything and goes out of existence, it is treated as if it sold each asset at FMV (§336). Unlike an ordinary distribution of property, where losses are never recognized, a liquidation recognizes both gains **and** losses.\n\nLosses have limits, though. No loss is allowed on a distribution to a **related shareholder**, one owning more than 50%, if the distribution is not pro rata or the property was acquired in a §351 transfer or capital contribution during the previous 5 years. In that second case the whole loss is disallowed, even the part from a decline in value after the corporation acquired the property.\n\n| Asset | Distributed to | Realized | Recognized |\n|---|---|---:|---:|\n| Land | Jordan (40%) | $70,000 | $70,000 |\n| Securities | Jordan (40%) | (15,000) | (15,000) |\n| Equipment | Dana (60%) | (40,000) | 0 |\n| Total | | $15,000 | $55,000 |\n\nJordan is not a related shareholder, so both of his assets count in full. The equipment distributed to Dana is caught: she owns more than 50%, and it came to Panda in a §351 transfer three years ago. That its value exceeded its basis at the time does not save the loss. Panda's net gain is $55,000. See [Liquidating Distributions](/tcp/entity-tax-compliance/c-corporations#liquidating-distributions).",
+      "text": "This question tests how a corporation is taxed when it liquidates, and when it may not deduct a loss on the distribution.\n\nIn plain English, a complete liquidation is treated as if the corporation sold everything at FMV and handed out the proceeds. Under §336, the corporation recognizes gain **and loss** on each asset it distributes. Losses are where the limits come in, because a corporation could otherwise push losses out to its controlling shareholder.\n\nThe rule: no loss is allowed on property distributed to a **related shareholder**, one owning more than 50%, if either:\n\n- the distribution is **not pro rata**, meaning the asset is not shared among the shareholders in proportion to their stock, or\n- the property was acquired in a **§351 transfer or capital contribution during the previous 5 years**, in which case the whole loss is disallowed, even the part from a decline after the corporation acquired it.\n\nLosses on distributions to other shareholders are recognized as usual.\n\n| Asset | To | Gain or (loss) | Allowed? |\n|---|---|---:|---|\n| Land | Jordan (40%) | $70,000 | Yes |\n| Securities | Jordan (40%) | (15,000) | Yes: Jordan is not related |\n| Equipment | Dana (60%) | (40,000) | No: §351 within 5 years, and not pro rata |\n| Cash | Dana | 0 | |\n| Net recognized | | $55,000 | |\n\nDana fails both tests for the equipment, though failing either one would be enough. Jordan's securities loss passes because he owns less than 50% and is not related to Dana. So Panda's net gain is $55,000. See [Liquidating Distributions](/tcp/entity-tax-compliance/c-corporations#liquidating-distributions).",
       "followups": [
-        "What basis do Dana and Jordan take in the assets?",
-        "How is an 80% subsidiary's liquidation different?",
-        "Would a nonliquidating distribution allow the securities loss?"
+        "How does Dana figure her own gain on the liquidation?",
+        "What makes a distribution pro rata?",
+        "What basis does Jordan take in the land?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00233.mcq-steps.v1",
+      "id": "MCQ-TCP-00233.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the regime.** Panda's shareholders are individuals, so this is a taxable liquidation: Panda recognizes gain and loss as if it sold each asset at FMV.\n2. **Compute each asset's gain or loss.** Land: $100,000 - $30,000 = $70,000 gain. Securities: $20,000 - $35,000, a $15,000 loss. Equipment: $60,000 - $100,000, a $40,000 loss. Cash: none.\n3. **Test the land.** A gain is always recognized: $70,000.\n4. **Test the securities.** Jordan owns 40%, so he is not a related shareholder, and the $15,000 loss is allowed.\n5. **Test the equipment.** Dana owns 60%, more than 50%, and Panda acquired the equipment in a §351 transfer within 5 years. The whole $40,000 loss is disallowed.\n6. **Net the recognized amounts.** $70,000 - $15,000 = $55,000.\n\nAnswer: $55,000.\n\nIn a liquidation, check every loss asset for two facts: who receives it, and how and when the corporation got it.",
+      "text": "1. **Confirm the general rule.** Panda's shareholders are individuals, so §332 does not apply. Under §336, Panda recognizes gain and loss as if it sold each asset at FMV.\n2. **Compute each asset's gain or loss.** Land: $100,000 - $30,000 = $70,000 gain. Securities: $20,000 - $35,000 = $15,000 loss. Equipment: $60,000 - $100,000 = $40,000 loss. Cash: none.\n3. **Test each loss against the related-shareholder rule.** Equipment goes to Dana, who owns 60%, more than 50%. It came to Panda in a §351 transfer three years ago, within 5 years, and it goes to her alone, so it is not pro rata. Either fact disallows the whole $40,000. Securities go to Jordan, who owns 40% and is not related, so the $15,000 loss is allowed.\n4. **Net the recognized items.** $70,000 - $15,000 = $55,000.\n\nAnswer: $55,000.\n\nOn the exam, sort the assets by who receives them before computing anything. The related-shareholder limit looks only at losses on property going to a shareholder who owns more than 50%.",
       "followups": [
-        "Does the $120,000 of cash affect Panda's gain?",
-        "What is the built-in loss rule for contributed property?",
-        "Why does it matter that Panda bought the securities?"
+        "Would the answer change if Dana owned exactly 50%?",
+        "What if the land had gone to Dana?",
+        "How would §332 change the result for a corporate parent?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-TCP-00233.mcq-explain-choices": 1,
-    "MCQ-TCP-00233.mcq-concept": 1,
-    "MCQ-TCP-00233.mcq-steps": 1
+    "MCQ-TCP-00233.mcq-explain-choices": 2,
+    "MCQ-TCP-00233.mcq-concept": 2,
+    "MCQ-TCP-00233.mcq-steps": 2
   }
 }

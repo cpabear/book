@@ -1,47 +1,47 @@
 {
   "question": "MCQ-BAR-00974",
-  "hash": "a7cf40183a3c",
+  "hash": "33bed9558568",
   "answers": [
     {
-      "id": "MCQ-BAR-00974.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00974.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Describe it among currently known facts or conditions.\" MD&A rests on facts, decisions, or conditions known when the statements are issued, and the plant closing was announced before Panda City issued its Year 2 statements.\n\n**Omit it, because it occurred after the fiscal year ended.** The cutoff for MD&A is the date the statements are issued, not year-end. The closing was known in February, Year 3, before issuance, so it is a currently known fact.\n\n**Describe it among currently known facts or conditions.** This is the answer. The final section of MD&A describes facts expected to significantly affect financial position or to make future results differ significantly from this year's. The city's largest private employer pays a large share of its property taxes, so its closing is exactly that kind of fact. Management describes it objectively, without forecasting amounts.\n\n**Explain it in the detailed analyses of Year 2 results.** The detailed analyses explain why this year's financial position and results changed. The closing was announced after Year 2 ended and did not affect Year 2's results.\n\n**Show the projected revenue loss in the financial summary.** The financial summary presents condensed government-wide amounts for the current and prior years only. A projection of future revenues is a forecast, which does not belong in MD&A.\n\nThe closing may also be a subsequent event for the notes to the basic statements, but that does not change where it belongs in MD&A.",
+      "text": "The answer is \"Describe it among currently known facts or conditions.\" MD&A rests on what management knows when the statements are issued, and its final section covers known facts expected to make future results differ significantly from this year's. A major taxpayer's announced closing is exactly that.\n\n**Omit it, because it occurred after the fiscal year ended.** This ties MD&A to the end of the fiscal year. Its basis is currently known facts, decisions, or conditions, meaning what management knows when the statements are issued, not only what existed at year-end. The closing was announced in February, Year 3, before Panda City issued its Year 2 statements, so it is currently known.\n\n**Describe it among currently known facts or conditions.** This is the answer. The closing is a known fact that is expected to significantly affect the city's financial position and make future results differ from Year 2's, chiefly through the property taxes the plant pays. Management describes it objectively, from what is known, such as the share of Year 2 property taxes the plant paid, rather than forecasting future revenues.\n\n**Explain it in the detailed analyses of Year 2 results.** The detailed analyses explain why this year's financial position and results changed. The plant was still operating and paying taxes in Year 2, so the closing explains nothing about Year 2's numbers.\n\n**Show the projected revenue loss in the financial summary.** The financial summary presents condensed government-wide amounts for the current and prior years only. A projected loss is not one of those amounts, and putting a forecast into the summary would mix it with actual results. The expected effect is described in the final section instead.\n\nThe closing may also be a subsequent event that the notes disclose, but that does not change where it belongs in MD&A.",
       "followups": [
-        "Does the closing change Year 2's financial summary?",
-        "What if the closing were announced after the statements were issued?",
-        "Which examples does GASB give for this section?"
+        "Would a tax rate increase adopted for Year 3 go here too?",
+        "Could MD&A describe next year's adopted budget here?",
+        "What if the closing were announced after issuance?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00974.mcq-concept.v1",
+      "id": "MCQ-BAR-00974.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the timing behind MD&A's last section: what management knows when the statements are issued.\n\nThe idea: MD&A is written for readers who will use the statements after they are issued. A fact that management knows at that moment, and that will shape the government's finances, is something those readers need, even if it arose after year-end. What MD&A must not do is guess at amounts; it describes what is known.\n\nThe rule: the section on currently known facts, decisions, or conditions describes facts, decisions, or conditions, known when the statements are issued, that are expected to significantly affect financial position or to make future results differ significantly from the current year's. These items may or may not also be subsequent events.\n\n| Date | Event | Effect on Year 2 MD&A |\n|---|---|---|\n| End of Year 2 | Fiscal year ends | Year 2 results are fixed |\n| February, Year 3 | Largest employer announces closing | Becomes a currently known fact |\n| Later | Panda City issues Year 2 statements | MD&A includes the closing in its final section |\n\nBecause the plant pays a large share of the city's property taxes, the closing is expected to make future results differ significantly from Year 2's. So Panda City describes it, objectively and without a projected dollar loss, among currently known facts or conditions. See [Section 5: Currently Known Facts, Decisions, or Conditions](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-5-currently-known-facts-decisions-or-conditions).",
+      "text": "This question tests the timing and content of MD&A's final section.\n\nThe idea: MD&A is mostly about the year just ended, but readers also need to know about things already in motion that will change the picture. The final section gives them that, without guessing. It looks ahead only from facts management already has in hand when the statements go out.\n\nThe rule: under GASB 103, the section on currently known facts, decisions, or conditions describes facts, decisions, or conditions that management knows when the statements are issued and that are expected to significantly affect financial position or to make future results differ significantly from this year's. GASB's examples include trends in economic and demographic data, such as unemployment, and actions other parties have taken that will affect the government. A known fact is one that has already occurred or been decided. A forecast built on assumptions about conditions not yet known does not belong in MD&A.\n\nEach of MD&A's sections answers a different question:\n\n| Question | Section |\n|---|---|\n| What were this year's and last year's amounts? | Financial summary |\n| Why did this year's position and results change? | Detailed analyses |\n| What known facts will make future results differ? | Currently known facts, decisions, or conditions |\n\nThe plant closing did not change Year 2's results, but it was known before issuance and will affect future property tax revenue. So Panda City describes it in the final section, objectively and without projecting the revenue loss. See [Section 5: Currently Known Facts, Decisions, or Conditions](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-5-currently-known-facts-decisions-or-conditions).",
       "followups": [
-        "Can MD&A mention the plant's share of property taxes?",
-        "Would a new state law on the city go here too?",
-        "How is this section different from a forecast?"
+        "Can MD&A quote the plant's share of property taxes?",
+        "How is a known fact different from a forecast?",
+        "Must an item here also be a subsequent event?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00974.mcq-remember.v1",
+      "id": "MCQ-BAR-00974.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "MD&A's clock stops at issuance, not at year-end.\n\n| Question | Year-end clock | Issuance clock |\n|---|---|---|\n| What do the Year 2 numbers show? | Yes | |\n| What does management know when it signs off? | | Yes |\n\nThe detailed analyses and the financial summary run on the year-end clock: they report Year 2. The last section runs on the issuance clock: anything known before the statements go out, and expected to change future results, is fair game.\n\nThe trap is \"it happened after year-end, so leave it out.\" That rule fits Year 2's numbers, not MD&A's look ahead.",
+      "text": "MD&A's clock stops when the statements are issued, not when the fiscal year ends.\n\nSort any event by when it happened and what it touches:\n\n| Event | Where it goes in MD&A |\n|---|---|\n| Changed this year's results | Detailed analyses: explain why |\n| Known by issuance, will change future results | Final section: describe what is known |\n| Guessed at from assumptions | Nowhere: that is a forecast |\n\nThe question sets two traps. The date tempts you to omit the closing because it came after year-end. The other is the urge to put a number on it: MD&A can state known facts, such as the share of Year 2 property taxes the plant paid, but not a projected revenue loss.",
       "followups": [
-        "Is a February announcement a subsequent event too?",
-        "Could MD&A estimate the lost property tax revenue?",
-        "What other conditions might Panda City describe here?"
+        "What other items belong in the final section?",
+        "Where does a credit rating downgrade go in MD&A?",
+        "Why can't MD&A include a revenue forecast?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-BAR-00974.mcq-explain-choices": 1,
-    "MCQ-BAR-00974.mcq-concept": 1,
-    "MCQ-BAR-00974.mcq-remember": 1
+    "MCQ-BAR-00974.mcq-explain-choices": 2,
+    "MCQ-BAR-00974.mcq-concept": 2,
+    "MCQ-BAR-00974.mcq-remember": 2
   }
 }
