@@ -18,4 +18,5 @@ export const MEMORY_AIDS: Record<string, string> = {
   "MCQ-FAR-01281": "OWNES: a lease is a finance lease if any one test is met: Ownership transfers, Written purchase option reasonably certain to be exercised, Net present value of payments at least substantially all (90%) of fair value, Economic life mostly used (75%), Specialized asset with no alternative use to the lessor",
   "MCQ-ISC-00452": "STRIDE: the six threat categories are Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, and Elevation of privilege",
   "MCQ-REG-00911": "The three Es: education, examination, and experience",
+  "MCQ-REG-00961": "MY LEGS: Marriage, Year (cannot be performed within one year), Land, Executor (paying the estate's debts from the executor's own funds), Goods of $500 or more, and Surety (paying another's debt)",
 };
