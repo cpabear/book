@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00467",
+  "hash": "406722ebb39a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00467.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000: the $3,200,000 price less the $2,500,000 of identifiable net assets and the $600,000 of goodwill acquired with Cub Outfitters.\n\n**($1,300,000).** This includes all $2,000,000 of the reporting unit's goodwill: $3,200,000 - $2,500,000 - $2,000,000 = ($1,300,000). Only the goodwill acquired with Cub Outfitters goes with it.\n\n**($100,000).** This allocates 40% of the unit's goodwill by relative fair values: 40% × $2,000,000 = $800,000, and $3,200,000 - $2,500,000 - $800,000 = ($100,000). The relative fair value rule assumes the goodwill benefits the whole unit. Cub Outfitters ran as a stand-alone business and was never integrated, so the rest of the unit never realized the benefits of its goodwill, and the goodwill acquired with it goes with it instead.\n\n**$100,000.** This is the answer. Carrying amount disposed of: $2,500,000 + $600,000 = $3,100,000. Gain: $3,200,000 - $3,100,000 = $100,000. The unit keeps $2,000,000 - $600,000 = $1,400,000 of goodwill.\n\n**$700,000.** This leaves goodwill out of the carrying amount disposed of: $3,200,000 - $2,500,000 = $700,000. When a business is sold from a reporting unit, goodwill goes with it.\n\nThe $3,000,000 original price and the 40% fair value share are there to distract. With no impairment recognized, the goodwill acquired with Cub Outfitters is still carried at $600,000.",
+      "followups": [
+        "What if Cub Outfitters had been fully integrated?",
+        "Is the unit's remaining $1,400,000 tested after the sale?",
+        "What entry records the sale of Cub Outfitters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00467.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second limit on the relative fair value rule: a business that was never integrated takes its own goodwill.\n\nThe relative fair value rule assumes the goodwill in a reporting unit benefits the whole unit, so a business sold takes a share in proportion to its fair value. That assumption fails when the business sold was never integrated into the unit, because it was run on its own or sold soon after it was acquired. The rest of the unit never realized the benefits of that business's goodwill. So the current carrying amount of the goodwill acquired with that business goes with it in full.\n\n| | Integrated business | Never-integrated business |\n|---|---|---|\n| Goodwill that goes with it | A share of the unit's goodwill, by relative fair values | The goodwill acquired with it |\n| For Cub Outfitters | 40% × $2,000,000 = $800,000 | $600,000 |\n\nPanda ran Cub Outfitters as a stand-alone business, so the right column applies, and with no impairment recognized, that goodwill is still carried at $600,000. The carrying amount disposed of is $2,500,000 + $600,000 = $3,100,000, and the gain is $3,200,000 - $3,100,000 = $100,000.\n\n```journal\nDec 1, Year 2\nDr. Cash[a] 3,200,000\nCr. Net Assets of Business Sold[a] 2,500,000\nCr. Goodwill[a] 600,000\nCr. Gain on Disposal[g] 100,000\n```\n\nSee [When Goodwill Does Not Follow Relative Fair Values](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#when-goodwill-does-not-follow-relative-fair-values).",
+      "followups": [
+        "Does selling soon after acquisition count as never integrated?",
+        "What if Panda had sold Cub Outfitters for $3,000,000?",
+        "Does a warehouse sale take any goodwill with it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00467.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask whether the business was integrated.** Panda ran Cub Outfitters as a stand-alone business and never integrated it, so the relative fair value allocation does not apply.\n2. **Find the goodwill that goes with it.** The current carrying amount of the goodwill acquired with Cub Outfitters: $600,000, since no impairment was recognized.\n3. **Find the carrying amount disposed of.** $2,500,000 + $600,000 = $3,100,000.\n4. **Compute the gain.** $3,200,000 - $3,100,000 = $100,000.\n5. **Check the unit.** $2,000,000 - $600,000 = $1,400,000 of goodwill stays with the retail unit.\n\nThe answer is $100,000.\n\nOn the exam, words like \"stand-alone\" or \"never integrated\" signal that the acquired goodwill goes with the business, not a fair value share.",
+      "followups": [
+        "Why does integration change which goodwill goes with the business?",
+        "What if the business's identifiable net assets were $2,700,000?",
+        "How is the retail unit's remaining goodwill tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00467.mcq-explain-choices": 1,
+    "MCQ-BAR-00467.mcq-concept": 1,
+    "MCQ-BAR-00467.mcq-steps": 1
+  }
+}

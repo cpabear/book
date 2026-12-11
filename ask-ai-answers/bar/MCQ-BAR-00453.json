@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00453",
+  "hash": "85e5ef114772",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00453.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. In a business combination achieved in stages, goodwill is measured for all of Kodiak: $2,700,000 paid + $600,000 fair value of the noncontrolling interest + $1,000,000 fair value of the previously held 25% - $3,600,000 of identifiable net assets = $700,000.\n\n**$100,000.** This leaves out the noncontrolling interest: $2,700,000 + $1,000,000 - $3,600,000 = $100,000. Bear consolidates all of Kodiak's identifiable net assets, so the other side of the comparison must include the 15% Bear does not own, at its $600,000 fair value.\n\n**$500,000.** This uses the $800,000 equity method carrying amount of the original 25%: $2,700,000 + $600,000 + $800,000 - $3,600,000 = $500,000. When Bear obtains control, it remeasures its previously held interest to fair value, $1,000,000, and that fair value enters the goodwill formula.\n\n**$640,000.** This measures the noncontrolling interest at its share of the identifiable net assets, 15% × $3,600,000 = $540,000: $2,700,000 + $540,000 + $1,000,000 - $3,600,000 = $640,000. IFRS allows that option, but U.S. GAAP measures the noncontrolling interest at fair value, $600,000.\n\n**$700,000.** This is the answer, with every ownership piece at fair value. Remeasuring the original interest from $800,000 to $1,000,000 also gives Bear a $200,000 gain in earnings on July 1, Year 2, but the gain does not change goodwill.",
+      "followups": [
+        "Why is the original 25% remeasured when Bear gains control?",
+        "What if the 25% interest were worth only $700,000?",
+        "How is the $700,000 of goodwill tested afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00453.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the full goodwill formula, which matters whenever the acquirer does not buy 100% of the acquiree in one transaction.\n\nGoodwill is measured for the whole acquiree, not only for the part the acquirer just bought. Bear consolidates 100% of Kodiak's identifiable net assets, so it compares them with the fair value of 100% of Kodiak's ownership: what it paid for the new 60%, the fair value of the 25% it already held, and the fair value of the 15% held by others.\n\nGoodwill = consideration transferred + FV of noncontrolling interest + FV of previously held interest - FV of identifiable net assets\n\n| Term | Amount |\n|---|---:|\n| Consideration transferred for 60% | $2,700,000 |\n| Fair value of the 15% noncontrolling interest | 600,000 |\n| Fair value of the previously held 25% | 1,000,000 |\n| Total for 100% of Kodiak | $4,300,000 |\n| Less: fair value of identifiable net assets | (3,600,000) |\n| Goodwill | $700,000 |\n\nTwo details decide the amount. The previously held interest enters at fair value, not its $800,000 equity method carrying amount, and the $200,000 difference is a gain in earnings. The noncontrolling interest also enters at fair value, as U.S. GAAP requires. With every piece at fair value, goodwill is $700,000. See [Goodwill and Its Initial Measurement](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#goodwill-and-its-initial-measurement).",
+      "followups": [
+        "How would a 100% purchase change the formula?",
+        "What if the total came to less than $3,600,000?",
+        "Would Bear amortize this goodwill as a public company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00453.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the ownership pieces at fair value.** New 60%: $2,700,000 paid. Previously held 25%: $1,000,000 fair value. Noncontrolling 15%: $600,000 fair value. Together they cover 100% of Kodiak.\n2. **Add them.** $2,700,000 + $600,000 + $1,000,000 = $4,300,000.\n3. **Subtract the identifiable net assets.** $4,300,000 - $3,600,000 = $700,000 of goodwill.\n4. **Record the remeasurement gain separately.** $1,000,000 - $800,000 = $200,000 gain in earnings on the original interest. It does not change goodwill.\n\nThe answer is $700,000.\n\nOn the exam, check that the percentages in the goodwill formula add to 100% (here 60% + 25% + 15%) and that every piece is at fair value.",
+      "followups": [
+        "What if Bear had paid $2,000,000 for the 60%?",
+        "Which reporting unit receives this goodwill?",
+        "What if Kodiak's net assets were worth $4,500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00453.mcq-explain-choices": 1,
+    "MCQ-BAR-00453.mcq-concept": 1,
+    "MCQ-BAR-00453.mcq-steps": 1
+  }
+}
