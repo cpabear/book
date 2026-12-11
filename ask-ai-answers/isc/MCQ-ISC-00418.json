@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00418",
+  "hash": "468e1960b168",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00418.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that SP 800-53's controls also address disasters, failures, and human errors. The catalog's purpose is to protect against a wide range of threats and risks, not only deliberate cyberattacks, so Kodiak does not need a separate source for floods, power failures, and employee mistakes.\n\n**Its controls address hostile cyberattacks and nothing else.** This is the IT director's own claim restated. The catalog does protect against hostile attacks, but its stated purpose is much broader: human errors, natural disasters, structural failures, foreign intelligence entities, and privacy risks are on the list too.\n\n**Its controls also address disasters, failures, and human errors.** This is the answer. SP 800-53 aims to protect organizational operations and assets, individuals, other organizations, and the nation from a diverse set of threats and risks, including natural disasters, structural failures, and human errors as well as hostile attacks. Floods are natural disasters, power failures are structural failures, and employee mistakes are human errors.\n\n**Its controls address only threats to federal information systems.** This confuses applicability with purpose. The controls are required for federal systems, but Revision 5 wrote them as outcomes so any organization can use them, and the threats they address are not limited to federal systems.\n\n**Its controls address only privacy risks from processing personal data.** Revision 5 integrated privacy controls into the catalog, but it remains a catalog of security and privacy controls against a wide range of threats. Privacy risk is one item on the list, not the whole list.\n\nKodiak being a private company with no government contracts does not change the answer. It uses the catalog voluntarily, but the catalog's scope of threats is the same for every user.",
+      "followups": [
+        "Which SP 800-53 families would cover floods and outages?",
+        "What are the four things the blueprint tests about SP 800-53?",
+        "How does Kodiak choose which controls to adopt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00418.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the purpose of NIST SP 800-53, Revision 5, one of the four things the blueprint asks candidates to recall about it.\n\nThe idea: a control catalog built only for hackers would leave an organization exposed to everything else that can go wrong. A flood can wipe out a data center as surely as ransomware, and an employee's mistake can corrupt data as surely as an attacker. SP 800-53 is designed to cover all of it.\n\nThe rule: the catalog gives organizations controls to protect their operations and assets, individuals, other organizations, and the nation from a wide range of threats and risks:\n\n- hostile attacks\n- human errors\n- natural disasters\n- structural failures\n- foreign intelligence entities\n- privacy risks\n\nKodiak's IT director is worried about three things outside cyberattacks:\n\n| Kodiak's concern | Category in the purpose statement |\n|---|---|\n| Floods | Natural disasters |\n| Power failures | Structural failures |\n| Employee mistakes | Human errors |\n\nEach falls squarely within the catalog's purpose. Kodiak can draw controls for them from the same catalog, for example from the Contingency Planning family for keeping systems running through an outage and the Awareness and Training family for reducing employee mistakes. So the best response is that SP 800-53's controls also address disasters, failures, and human errors. See [NIST SP 800-53](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53).",
+      "followups": [
+        "Who is the target audience of SP 800-53?",
+        "Is SP 800-53 required for Kodiak?",
+        "What did Revision 5 change about privacy controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00418.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember SP 800-53's threat list as **\"bad actors, bad luck, and bad days\"**:\n\n- **Bad actors:** hostile attacks, foreign intelligence entities.\n- **Bad luck:** natural disasters, structural failures.\n- **Bad days:** human errors.\n\nPlus privacy risks, which Revision 5 built into the catalog.\n\nThe trap is the IT director's confident framing: a \"security\" catalog sounds like it must be about attackers. But \"security\" in SP 800-53 means protecting operations and assets from anything that threatens them, deliberate or not.",
+      "followups": [
+        "Which family covers backups and alternate sites?",
+        "Does SP 800-53 cover foreign intelligence threats?",
+        "What is the catalog's applicability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00418.mcq-explain-choices": 1,
+    "MCQ-ISC-00418.mcq-concept": 1,
+    "MCQ-ISC-00418.mcq-remember": 1
+  }
+}
