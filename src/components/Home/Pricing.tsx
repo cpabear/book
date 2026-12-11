@@ -13,13 +13,15 @@ import {
 } from "lucide-react";
 import clsx from "clsx";
 import PatternBand from "@site/src/components/PatternBand";
+import { LIMITS } from "@site/src/components/AskAI/protocol";
 import { Highlighter } from "@site/src/components/magicui/highlighter";
 import { SectionHeading, floorTo, useHomeContent, usePalette } from "./shared";
 import styles from "./styles.module.css";
 
 // The two ways to use CPA Bear, as Dataslope's pricing table sets out its
 // free plans: a column each, with the same rows side by side, on a striped
-// shell over a band of tiles. Both are free; an account adds Ask AI.
+// shell over a band of tiles. Both are free; a guest reads Ask AI's saved
+// answers to suggested questions, and an account asks it anything.
 
 type Feature = {
   text: string;
@@ -62,7 +64,11 @@ function usePlans(): Plan[] {
       note: "No account needed",
       features: [
         ...shared,
-        { text: "No Ask AI", note: "Sign in to ask about what you read", included: false },
+        {
+          icon: MessageCircleQuestion,
+          text: "Ask AI's answers to suggested questions",
+          note: `Up to ${LIMITS.guestAnswers} a day`,
+        },
       ],
       cta: "Start reading",
       href: "/far",
@@ -77,7 +83,7 @@ function usePlans(): Plan[] {
         {
           icon: MessageCircleQuestion,
           text: "Ask AI about any section or question",
-          note: "10 questions a day",
+          note: "10 of your own questions a day, and every suggested answer",
           highlight: "Ask AI",
         },
       ],

@@ -2,6 +2,7 @@ import React from "react";
 import Link from "@docusaurus/Link";
 import { Accordion } from "@base-ui/react/accordion";
 import { ChevronDown } from "lucide-react";
+import { LIMITS } from "@site/src/components/AskAI/protocol";
 import { floorTo, useHomeContent } from "./shared";
 import styles from "./styles.module.css";
 
@@ -16,11 +17,11 @@ function useItems(): Item[] {
   return [
     {
       q: "Is it really free?",
-      a: "Yes. The textbook and every practice question are free, with no paywall and no trial. An account is free too, and it adds Ask AI.",
+      a: "Yes. The textbook and every practice question are free, with no paywall and no trial. An account is free too, and it lets you ask Ask AI your own questions.",
     },
     {
       q: "Do I need an account?",
-      a: "No. You can read the whole textbook and answer every practice question without one. A free account, with Google, GitHub, or an email address, lets you use Ask AI.",
+      a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to a question's suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions.`,
     },
     {
       q: "Which exam does CPA Bear follow?",
@@ -36,7 +37,7 @@ function useItems(): Item[] {
     },
     {
       q: "What does Ask AI do?",
-      a: "It reads the section or question on your screen and answers questions about it: why a choice is wrong, a hint, a step-by-step solution, or the idea behind a table. It is free with an account, up to 10 questions a day.",
+      a: `It reads the section or question on your screen and answers questions about it: why a choice is wrong, a hint, a step-by-step solution, or the idea behind a table. Without an account, you can read its answers to a practice question's suggested questions, up to ${LIMITS.guestAnswers} a day. A free account lets you ask your own, up to 10 a day.`,
     },
     {
       q: "Are there task-based simulations?",

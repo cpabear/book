@@ -35,7 +35,8 @@ import { holdReadingPlace } from "./keepPlace";
 // reloading a tab it had put away; closing the tab ends it (the API keeps
 // every message in D1 for ratings). A suggested question with a saved answer
 // (saved.ts) is answered here, from a file the build serves, without the
-// API.
+// API, so a reader who is not signed in can read it too, up to a soft daily
+// limit (LIMITS.guestAnswers).
 
 /** The feature's name on buttons and in the panel. Change it here. */
 export const ASK_AI_NAME = "Ask AI";
@@ -120,7 +121,9 @@ export type AssistantMessage = {
 export type Message = UserMessage | AssistantMessage;
 
 export type Notice = {
-  kind: "limit" | "error" | "too-long" | "ended";
+  /** "signin": the reader is not signed in and asked for something only a
+   *  live answer gives, or has read the day's saved answers. */
+  kind: "limit" | "error" | "too-long" | "ended" | "signin";
   message: string;
 };
 
@@ -149,6 +152,8 @@ export type AskState = {
    *  screen and comes back when the reader returns to it (updateTarget).
    *  Kept in memory only. */
   target: QuestionAttachment | null;
+  /** Saved answers played today in this browser while not signed in. */
+  guestPlayed: number;
 };
 
 const initial: AskState = {
@@ -166,6 +171,7 @@ const initial: AskState = {
   focusRequest: 0,
   used: [],
   target: null,
+  guestPlayed: 0,
 };
 
 let state: AskState = initial;
@@ -455,21 +461,82 @@ export function dismissNotice(): void {
 
 /* Status and sign-in */
 
-export async function loadStatus(): Promise<void> {
+/** The status request on its way, which ask() waits for, to know whether
+ *  the reader is signed in. */
+let statusLoad: Promise<void> | null = null;
+
+export function loadStatus(): Promise<void> {
   set({ statusState: "loading" });
+  statusLoad = (async () => {
+    try {
+      const response = await fetch(API.status, {
+        credentials: "same-origin",
+        headers: { accept: "application/json" },
+      });
+      if (!response.ok) throw new Error(String(response.status));
+      const status = (await response.json()) as Status;
+      set({ status, statusState: "ready", guestPlayed: guestPlayedToday() });
+    } catch {
+      // The API is not running (a local `npm run start` without the Worker) or
+      // not reachable: the panel says Ask AI is unavailable.
+      set({ status: null, statusState: "error" });
+    }
+  })();
+  return statusLoad;
+}
+
+/* Reading saved answers without signing in */
+
+// A reader who is not signed in may play LIMITS.guestAnswers saved answers
+// a day. The count is kept in this browser, by local date: a soft limit,
+// which asks the reader to sign in rather than keeping anyone out, since
+// a saved answer costs nothing to serve.
+const GUEST_KEY = "cpabear-ask-ai-guest";
+
+function localDay(): string {
+  const now = new Date();
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
+
+function guestPlayedToday(): number {
   try {
-    const response = await fetch(API.status, {
-      credentials: "same-origin",
-      headers: { accept: "application/json" },
-    });
-    if (!response.ok) throw new Error(String(response.status));
-    const status = (await response.json()) as Status;
-    set({ status, statusState: "ready" });
+    const saved = JSON.parse(localStorage.getItem(GUEST_KEY) ?? "null") as {
+      day?: string;
+      played?: number;
+    } | null;
+    return saved?.day === localDay() && typeof saved.played === "number" ? saved.played : 0;
   } catch {
-    // The API is not running (a local `npm run start` without the Worker) or
-    // not reachable: the panel says Ask AI is unavailable.
-    set({ status: null, statusState: "error" });
+    return 0;
   }
+}
+
+function countGuestAnswer(): void {
+  const played = guestPlayedToday() + 1;
+  try {
+    localStorage.setItem(GUEST_KEY, JSON.stringify({ day: localDay(), played }));
+  } catch {
+    // Storage blocked: the count lasts as long as the page.
+  }
+  set({ guestPlayed: Math.max(played, state.guestPlayed + 1) });
+}
+
+/** Whether the reader is known to be signed out (not still loading). */
+function signedOut(): boolean {
+  return Boolean(state.status?.available && !state.status.user);
+}
+
+/** Saved answers a reader who is not signed in has left today. */
+export function guestAnswersLeft(s: AskState = state): number {
+  return Math.max(0, LIMITS.guestAnswers - s.guestPlayed);
+}
+
+/** For a reader who is not signed in: keeps a question the model suggested
+ *  in the message box and goes to sign in, so it is there to send when they
+ *  come back. */
+export function askAfterSignIn(text: string): void {
+  set({ draft: text });
+  goToSignIn("sign-in");
 }
 
 function setUsage(usage: Usage | null | undefined): void {
@@ -798,10 +865,38 @@ export async function ask(input: {
   suggested?: boolean;
 }): Promise<void> {
   if (state.busy) return;
+  // Whether the reader is signed in decides what may be asked: wait for a
+  // status already on its way, as when a question's own button opens the
+  // panel and asks at once.
+  if (state.statusState === "loading" && statusLoad) await statusLoad;
+  if (state.busy || (state.status && !state.status.available)) return;
   const preset = input.presetId ? presetById(input.presetId) : undefined;
   const text = preset ? preset.label : (input.text ?? "").trim();
   if (!text) return;
   const keepDraft = Boolean(preset || input.suggested);
+
+  // Not signed in, only a saved answer can be read, and only so many a day.
+  const guest = signedOut();
+  if (guest && !preset) {
+    set({
+      draft: text,
+      notice: { kind: "signin", message: "Sign in to ask your own questions." },
+    });
+    return;
+  }
+  if (guest) {
+    const played = guestPlayedToday();
+    if (played !== state.guestPlayed) set({ guestPlayed: played });
+    if (played >= LIMITS.guestAnswers) {
+      set({
+        notice: {
+          kind: "signin",
+          message: `You have read ${LIMITS.guestAnswers} answers today without an account. Sign in, for free, to keep going.`,
+        },
+      });
+      return;
+    }
+  }
 
   const view = currentView();
   const request: ChatRequest = {
@@ -900,11 +995,21 @@ export async function ask(input: {
     if (saved) {
       const picked = answerTo(chatQuestion.id).picked;
       updateMessage(answerKey, { saved: { id: saved.id, picked } });
+      if (guest) countGuestAnswer();
       await playSaved(answerKey, saved, clicked, abort.signal);
       if (controller === abort) controller = null;
       if (!abort.signal.aborted) set({ busy: false });
       return;
     }
+  }
+  // Without a saved answer, only the API can answer, which needs sign-in.
+  if (guest) {
+    if (controller === abort) controller = null;
+    withdraw({
+      kind: "signin",
+      message: "This answer is not written yet. Sign in to have Ask AI write it.",
+    });
+    return;
   }
 
   let response: Response;

@@ -11,6 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Ask AI without an account.** You no longer need to sign in to read Ask AI's answers to a practice question's suggested questions, such as "Explain the underlying concept", up to 20 a day. A free account still lets you ask your own questions.
 - **Ask AI from your answer.** Once you answer a multiple-choice question, an Ask AI button sits beside Try again, and the question's suggested questions, such as "Explain why each answer choice is right or wrong", are listed after its explanation, each a click away from its answer. The Ask AI button at the top of the question stays.
 - **Five questions to try on the home page.** The practice question on the home page now has five easy questions for each exam section, numbered 1 to 5.
 - **A tidier menu on phones.** The menu on a phone lists each exam section once, by its code, with buttons for its textbook and its practice page. Your account stays at the bottom of the menu, with a sign-out button beside your name.
