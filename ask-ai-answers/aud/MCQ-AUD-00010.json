@@ -1,47 +1,47 @@
 {
   "question": "MCQ-AUD-00010",
-  "hash": "ed891c874756",
+  "hash": "b2a693897a74",
   "answers": [
     {
-      "id": "MCQ-AUD-00010.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00010.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is self-review. This year's audit team must evaluate an intangible asset recorded at a value the firm's own valuation group produced, so the firm would be auditing the results of its own earlier work.\n\n**Advocacy.** Advocacy arises when the firm promotes the client's position to others, such as promoting its shares or testifying for it in a lawsuit. Valuing an asset for Panda's own records does not put the firm in front of outsiders arguing Panda's case.\n\n**Self-review.** This is the answer. Self-review arises whenever the firm will later audit something its own people produced, whether a depreciation schedule, a valuation, or a system. The customer relationships are material and were recorded at the firm's value, and the audit team must now decide whether that value is fairly stated.\n\n**Familiarity.** Familiarity arises from a long or close relationship that makes the member too sympathetic to the client. Nothing in the facts describes such a relationship; the concern is the firm's own work product, not its ties to Panda's people.\n\n**Self-interest.** A self-interest threat would arise if the firm stood to gain from the result, for example through a fee based on the value. The fee was fixed and has been paid in full, which is in the stem precisely to rule this out.\n\nValuations are common enough that the Code addresses them in a specific interpretation, which the firm checks once it has named the threat.",
+      "text": "The answer is self-review. This year's audit team must evaluate an intangible asset recorded at the value the firm's own valuation group produced, so the firm would be auditing the results of its own earlier work.\n\n**Advocacy.** Advocacy arises when the firm promotes the client's position to others, such as promoting its shares or testifying for it in a lawsuit. Valuing an asset for Panda's own records puts the firm in front of no one on Panda's behalf.\n\n**Self-review.** This is the answer. The customer relationships are material, and the audit team will audit them, so the firm would be judging a number its own people produced. A specific interpretation also settles the result. Under the interpretation on appraisal, valuation, and actuarial services, a valuation whose results are material and that involves a significant degree of subjectivity, as a business combination valuation does, impairs independence, and no safeguard can cure it.\n\n**Familiarity.** Familiarity arises from a long or close relationship that makes the member too sympathetic to the client, such as an engagement partner who has audited a client for 15 years and vacations with its CFO. Nothing in the facts describes such a relationship.\n\n**Self-interest.** A self-interest threat would arise if the firm stood to gain from the result, for example through a fee based on the value. The fee was a fixed amount and has been paid in full, which is why the stem mentions it: it rules this threat out.",
       "followups": [
-        "Does a material business combination valuation impair independence?",
-        "Would an actuarial pension valuation raise the same threat?",
-        "What if the valuation fee were based on the value?"
+        "Would an immaterial valuation of the customer relationships be allowed?",
+        "Can the firm audit an outside appraiser's value instead?",
+        "What if the valuation were of Panda's pension liability?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00010.mcq-concept.v1",
+      "id": "MCQ-AUD-00010.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the self-review threat: the threat that a member will not appropriately evaluate the results of work the firm performed earlier, when the firm relies on that work in the attest engagement.\n\nIn plain English, people are poor judges of their own work. An audit team asked to test a number its colleagues produced may be slow to find fault with it, and an outsider would reasonably doubt the result. That is why self-review appears wherever the firm will later audit something its own people produced: a depreciation schedule, a valuation, or a system.\n\nMatching the facts to the threat:\n\n- The firm's valuation group valued the customer relationships Panda acquired.\n- Panda recorded the intangible asset at that value, and it is material.\n- This year's audit team will audit it.\n\nThat is self-review. The other facts rule out the neighbors: the fixed, paid fee gives the firm no stake in the result (not self-interest), the firm is not arguing Panda's case to anyone (not advocacy), and nothing describes a close relationship (not familiarity).\n\nNaming the threat is the first step. Valuations then have their own interpretation, built around this very threat: independence is impaired when a valuation's results are material and the service involves a significant degree of subjectivity, as business combination valuations generally do. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
+      "text": "This question tests the self-review threat and the interpretation that governs valuation services. An auditor checking its own firm's work is less likely to find fault with it, so the Code treats that situation as a threat: **self-review** arises whenever the firm will later audit something its own people produced, whether a depreciation schedule, a valuation, or a system.\n\nIdentifying the threat comes first. The firm then checks whether a specific interpretation addresses the service, because a rule, where one exists, decides the matter and safeguards cannot override it. Valuations have their own interpretation, which draws the line with two tests. Independence is impaired if the firm performs an appraisal, valuation, or actuarial service for an attest client when the results, individually or in the aggregate, would be **material** to the financial statements **and** the service involves a **significant degree of subjectivity**. Both conditions must be met:\n\n| Service | Material? | Significantly subjective? | Independence |\n|---|---|---|---|\n| Valuing intangible assets acquired in a business combination | Yes | Yes | Impaired |\n| Actuarial valuation of a pension liability | Yes | Ordinarily no | Not impaired, if the general requirements for nonattest services are met |\n| Subjective valuation with immaterial results | No | Yes | Not impaired |\n\nPanda's customer relationships came from a business combination, a valuation that generally involves a significant degree of subjectivity, and the asset is material. Both tests are met, so the valuation impairs the firm's independence for this year's audit, whatever safeguards the firm might apply. The threat behind the rule is self-review: the audit team would be evaluating the firm's own valuation. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
       "followups": [
-        "Does this valuation impair Honeycomb's independence?",
+        "What are the general requirements for nonattest services?",
         "Why is an actuarial valuation treated differently?",
-        "How else can a self-review threat arise?"
+        "Who must accept responsibility for a nonattest service's results?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00010.mcq-remember.v1",
+      "id": "MCQ-AUD-00010.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "A one-line hook: **self-review is grading your own homework.** The firm made the number, and now the firm checks the number.\n\nTo tell it from its neighbors, look at what the firm gets or does:\n\n| If the firm... | The threat is |\n|---|---|\n| Audits a number its own people produced | Self-review |\n| Stands to gain from the number, such as through a fee based on the value | Self-interest |\n| Argues the client's case to outsiders | Advocacy |\n\nThe trap is the valuation fee. Any mention of a fee nudges toward self-interest, but the stem makes it fixed and paid, so the firm gains nothing from the value. What remains is the firm auditing its own work.",
+      "text": "Self-review means the firm grades its own homework. If the audit team will test a number the firm's own people produced, that is the threat.\n\nFor valuations, the interpretation is an AND, not an OR. It takes both tests to impair independence:\n\n| Test | Panda's valuation |\n|---|---|\n| The result is material | Yes: a material intangible asset |\n| The work involves a significant degree of subjectivity | Yes: a business combination valuation |\n\nBoth are met, so independence is impaired and no safeguard can cure it. Fail either test, as an immaterial valuation or a routine pension actuarial valuation does, and the service can be provided if the general nonattest requirements are met.\n\nThe trap is the fee: fixed and paid, it rules out self-interest, which can make the valuation look harmless.",
       "followups": [
-        "Would preparing depreciation schedules create the same threat?",
-        "What would make this valuation impair independence?",
-        "Does an immaterial valuation impair independence?"
+        "How does self-review differ from management participation?",
+        "Does preparing depreciation schedules create the same threat?",
+        "What threat comes from testifying for an audit client?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-AUD-00010.mcq-explain-choices": 1,
-    "MCQ-AUD-00010.mcq-concept": 1,
-    "MCQ-AUD-00010.mcq-remember": 1
+    "MCQ-AUD-00010.mcq-explain-choices": 2,
+    "MCQ-AUD-00010.mcq-concept": 2,
+    "MCQ-AUD-00010.mcq-remember": 2
   }
 }

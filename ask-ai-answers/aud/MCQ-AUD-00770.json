@@ -1,47 +1,47 @@
 {
   "question": "MCQ-AUD-00770",
-  "hash": "e0ea71bcbd46",
+  "hash": "9b3bb9538bcf",
   "answers": [
     {
-      "id": "MCQ-AUD-00770.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00770.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate Bear's estimation process and look for signs of bias. Comparing last year's estimate with how it turned out is a retrospective review, a risk assessment procedure for the current audit.\n\n**To evaluate Bear's estimation process and look for signs of bias.** This is the answer. The review shows how reliable management's process has been and whether its estimates lean in one direction. Here the reserve fell short by $460,000 - $400,000 = $60,000, and the auditor weighs that, with the results for other years and other estimates, in assessing the risk in Bear's current warranty reserve.\n\n**To restate Bear's Year 1 statements for the $60,000 the reserve fell short.** A difference between an estimate and its outcome is not an error when the estimate was reasonable with the information available at the time. The point of the review is not to second-guess those judgments.\n\n**To set Bear's Year 2 reserve by adding the $60,000 shortfall to it.** Management, not the auditor, makes Bear's estimates. And the Year 2 reserve depends on the claims expected on the products it covers, not on last year's shortfall.\n\n**To decide whether last year's opinion on Bear should be withdrawn.** The review looks forward, at the current audit's risks. A difference that arose from information that was not available at the time does not call the prior opinion into question.\n\nThe unmodified opinion on the Year 1 statements is there to make the last two choices tempting. It does not change what the review is for.",
+      "text": "The answer is to evaluate Bear's estimation process and look for signs of bias. Comparing a prior-year estimate with how it turned out is a retrospective review, a risk assessment procedure for the current audit.\n\n**To evaluate Bear's estimation process and look for signs of bias.** This is the answer. The comparison shows how reliable management's process has been and whether its estimates lean in one direction. The shortfall here is $460,000 - $400,000 = $60,000. The auditor weighs it, together with the results for other years and other estimates, in assessing the risk in Bear's current warranty reserve. A pattern of reserves that come up short would be an indicator of possible bias toward higher income.\n\n**To restate Bear's Year 1 statements for the $60,000 the reserve fell short.** A difference between an estimate and its outcome is not an error when the estimate was reasonable with the information available at the time. Estimates rarely match outcomes exactly, and the review does not second-guess those judgments.\n\n**To set Bear's Year 2 reserve by adding the $60,000 shortfall to it.** Management makes Bear's estimates, not the auditor. And the Year 2 reserve depends on the claims expected on all products still under warranty at December 31, Year 2, not on last year's shortfall.\n\n**To decide whether last year's opinion on Bear should be withdrawn.** The review serves the current audit's risk assessment. A difference that arose from information that was not available at the time does not call the prior opinion into question.\n\nThe unmodified opinion on Bear's Year 1 statements is in the stem to make withdrawal sound like a live issue. It does not change the purpose of the comparison.",
       "followups": [
-        "What if Bear's reserves fell short every year?",
-        "How does the review affect this year's audit procedures?",
-        "When would a prior-year difference be an error?"
+        "What other indicators of management bias should the auditor watch for?",
+        "Does a pattern of bias mean the estimate is misstated?",
+        "How does the retrospective review affect the Year 2 procedures?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00770.mcq-concept.v1",
+      "id": "MCQ-AUD-00770.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the retrospective review: what it is, and what it is for.\n\nBefore responding to the risks in the current year's estimates, the auditor learns how management makes them and performs a retrospective review, comparing last year's estimates with how they actually turned out. The chapter is direct about its purpose: the point is not to second-guess judgments made with the information available at the time. It is to learn how reliable management's process is and to spot a pattern of bias.\n\nTwo ideas sit behind that:\n\n- **An outcome is not an error.** An estimate is a judgment under uncertainty. If it was reasonable with what management knew, a different outcome does not make the prior statements wrong.\n- **A pattern is information.** A process that misses by a lot, or always misses in the same direction, says something about the current estimate made by the same process. Reserves that consistently come in low, for example, may point to assumptions that favor management's goals.\n\nFor Bear, the Year 1 reserve of $400,000 against $460,000 of claims paid is a $60,000 shortfall. The auditor does not restate Year 1, revisit last year's opinion, or set this year's reserve. It uses the result, together with other years and other estimates, to assess the risk in Bear's current warranty reserve and decide how much evidence it needs. See [Why Estimates Carry Risk](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#why-estimates-carry-risk).",
+      "text": "This question tests the purpose of a retrospective review. Estimates are judgments about the future, so they rarely match the outcome exactly. A miss is not an error in itself. But management's past estimates are a track record, and the auditor can learn two things from it: how good management's process is at predicting outcomes, and whether its misses keep leaning the same way.\n\nAU-C 540 has the auditor learn, before responding to the risks in estimates, how management makes each one: the method, the significant assumptions, the data, any specialists used, and the controls over the process. As part of that risk assessment, the auditor performs a **retrospective review**, comparing last year's estimates with how they actually turned out. The point is not to second-guess judgments made with the information available at the time. It is to learn how reliable management's process is and to spot a pattern of bias.\n\nBias is a lack of neutrality, and it can hide in estimates that each look reasonable. That is why the auditor looks across estimates and across years rather than at one number. Indicators of possible bias do not by themselves make an estimate misstated, but they raise the assessed risk and affect the auditor's evaluation of the statements as a whole.\n\nFor Bear, the December 31, Year 1, warranty reserve of $400,000 compares with $460,000 of claims later paid, a $60,000 shortfall. If Bear's reserves have come up short year after year, or its other estimates lean the same way, the auditor assesses a higher risk for the Year 2 reserve and plans its work accordingly. A shortfall that arose from information not available at the time does not restate Year 1 or reopen the prior opinion. The main purpose is to evaluate Bear's estimation process and look for signs of bias. See [Why Estimates Carry Risk](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#why-estimates-carry-risk).",
       "followups": [
-        "Why isn't the review meant to second-guess management?",
-        "What indicators of bias could a review reveal?",
-        "Does the review count as a substantive procedure?"
+        "What are the three inherent risk factors for estimates?",
+        "When might bias in estimates amount to fraud?",
+        "What if the shortfall came from an unforeseeable flood?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00770.mcq-remember.v1",
+      "id": "MCQ-AUD-00770.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Look back to look ahead. The retrospective review studies last year's estimates only to judge this year's risk.\n\n| The review is | The review is not |\n|---|---|\n| A risk assessment procedure for the current audit | A re-audit of last year |\n| A test of how reliable management's process is | A finding that last year's estimate was wrong |\n| A search for patterns of bias | A way for the auditor to set this year's amount |\n\nThe trap is the $60,000. A specific shortfall invites a specific fix, a restatement or an addition to this year's reserve. But an estimate that was reasonable with the information available is not an error just because the outcome differed.",
+      "text": "Think of the retrospective review as a rearview mirror, not a courtroom. The auditor glances back at last year's estimates to steer the current audit, not to put last year's numbers on trial.\n\nWhat the mirror shows is how reliable management's process is and whether its misses lean one way, which feeds the risk assessment for this year's estimates. What it does not do is restate last year, set this year's amount, or reopen last year's opinion.\n\nThe trap is the $60,000 shortfall. A number that turned out wrong invites a fix, and three of the choices are fixes. But an estimate that was reasonable with the information available at the time is not an error, so nothing needs fixing. The shortfall is evidence about the process, nothing more.",
       "followups": [
-        "What if claims had come in at $390,000 instead?",
-        "Is a single year's shortfall evidence of bias?",
-        "Who sets the Year 2 warranty reserve?"
+        "Who is responsible for making Bear's warranty estimate?",
+        "Is one short year enough to suggest bias?",
+        "How does the auditor test Bear's current warranty reserve?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-AUD-00770.mcq-explain-choices": 1,
-    "MCQ-AUD-00770.mcq-concept": 1,
-    "MCQ-AUD-00770.mcq-remember": 1
+    "MCQ-AUD-00770.mcq-explain-choices": 2,
+    "MCQ-AUD-00770.mcq-concept": 2,
+    "MCQ-AUD-00770.mcq-remember": 2
   }
 }

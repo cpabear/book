@@ -297,7 +297,7 @@ An effect is **pervasive** if it is not confined to specific elements, accounts,
 
 <MultipleChoice id="MCQ-AUD-00894">
 
-Bear Co., a nonissuer, is a holding company with significant influence over an investee that makes up 70% of Bear's total assets. Bear carries the investment at cost instead of using the equity method, and it refuses to correct the error. The investee has retained most of its earnings for years, so the investment is understated by an amount equal to 40% of Bear's reported total assets. The misstatement affects only the investment account and the related line of the income statement. How should the auditor assess the effect of the misstatement?
+Bear Co., a nonissuer, is a holding company with significant influence over an investee, and its investment in the investee makes up 70% of Bear's total assets. Bear carries the investment at cost instead of using the equity method, and it refuses to correct the error. The investee has retained most of its earnings for years, so the investment is understated by an amount equal to 40% of Bear's reported total assets. The misstatement affects only the investment account and the related line of the income statement. How should the auditor assess the effect of the misstatement?
 
 - Not pervasive, because it is confined to specific accounts
   > Being confined to specific accounts does not end the test. A confined effect is still pervasive when it represents a substantial portion of the statements, and this understatement equals 40% of total assets.
