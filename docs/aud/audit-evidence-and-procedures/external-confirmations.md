@@ -297,7 +297,7 @@ Sometimes management asks the auditor not to confirm a particular balance. The a
 2. **Evaluate the implications** for the assessed risk of material misstatement, including the risk of **fraud**, and for the other procedures planned
 3. **Perform alternative procedures** to obtain relevant and reliable evidence
 
-If the refusal is **unreasonable**, or alternative procedures cannot provide sufficient evidence, the auditor communicates the matter to those charged with governance and considers the effect on the audit and the opinion. Usually that means a **scope limitation**, which leads to a qualified opinion or a disclaimer.
+If the refusal is **unreasonable**, or alternative procedures cannot provide sufficient evidence, the auditor communicates the matter to those charged with governance and considers the effect on the audit and the opinion. When alternative procedures fail, that usually means a **scope limitation**, which leads to a qualified opinion or a disclaimer. When they succeed, an unreasonable refusal still goes to those charged with governance, but it does not by itself limit the scope of the audit.
 
 **Example:** Grizzly Inc.'s management refuses to let the auditor confirm balances with its five largest customers, saying the customers would take their business elsewhere if they received audit confirmations. The auditor finds the explanation unreasonable, because confirmations are routine business practice, and tells the audit committee. Alternative procedures (subsequent cash receipts, shipping documents, contracts) do not provide enough evidence for these material balances, so the auditor issues a qualified opinion because of the scope limitation.
 
