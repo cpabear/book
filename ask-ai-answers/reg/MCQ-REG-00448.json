@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00448",
+  "hash": "bc684b4acee4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00448.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is interest forfeited on an early withdrawal from a bank CD. The penalty on early withdrawal of savings is one of the adjustments §62 allows in computing AGI, so it is deductible whether or not the taxpayer itemizes.\n\n**Unreimbursed travel costs of an employee.** These were once miscellaneous itemized deductions, subject to the 2%-of-AGI floor. OBBBA permanently eliminated that category, so an employee's unreimbursed business expenses are not deductible on Schedule A, and they are not an adjustment either.\n\n**Moving costs of a civilian employee.** OBBBA permanently repealed the moving expense deduction for almost everyone. It survives only for active-duty members of the Armed Forces moving under military orders for a permanent change of station and for certain intelligence-community employees who must relocate. An ordinary civilian moving for a new job is in neither group.\n\n**Alimony under a 2021 decree.** Whether alimony is deductible depends on when the divorce or separation instrument was executed. Under an instrument executed after December 31, 2018, the payor gets no deduction and the payee reports no income. Only alimony under a pre-2019 instrument is an adjustment.\n\n**Interest forfeited on an early CD withdrawal.** This is the answer. When a bank keeps part of the interest because a certificate of deposit is cashed before it matures, the forfeited amount is a penalty on early withdrawal of savings. The taxpayer reports the interest earned and deducts the penalty above the line, so it reduces AGI even for someone who takes the standard deduction.\n\nEach wrong choice describes something that was deductible under older law, which is what makes it tempting.",
+      "followups": [
+        "Is the early withdrawal penalty deductible without itemizing?",
+        "Who still qualifies for the moving expense deduction?",
+        "What makes a pre-2019 alimony payment deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00448.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as an adjustment to gross income. Adjustments, also called above-the-line deductions, are subtracted from gross income to reach AGI. They are available whether or not the taxpayer itemizes, and because they lower AGI, they also loosen every later limit tied to AGI, such as the 7.5% floor on medical expenses.\n\nThe list is set by statute (§62), and the exam likes to test items that used to be on it or that now apply only to some taxpayers. For 2026:\n\n| Item | Treatment for 2026 |\n|---|---|\n| Penalty on early withdrawal of savings | Adjustment, for the amount forfeited |\n| Unreimbursed employee business expenses | Not deductible; miscellaneous itemized deductions were permanently eliminated |\n| Moving expenses | Adjustment only for active-duty military moving under orders and certain intelligence-community employees |\n| Alimony | Adjustment only under an instrument executed before 2019 |\n\nApply it to the four items. The employee's travel costs fall in a category that no longer exists. The civilian employee is in neither group that keeps the moving deduction. The 2021 decree comes after the 2018 cutoff, so its alimony is neither deductible nor taxable. That leaves the interest a bank keeps when a CD is cashed early, which is the penalty on early withdrawal of savings and is deductible in arriving at AGI. See [Adjustments to Gross Income](/reg/taxation-of-individuals/adjustments-and-deductions#adjustments-to-gross-income).",
+      "followups": [
+        "Why does lowering AGI matter for other deductions?",
+        "Which other adjustments are most often tested?",
+        "Can a teacher still deduct classroom supplies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00448.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "The bank's penalty survived; the other three are \"used to be\" deductions.\n\n- **Employee business expenses:** used to be itemized; now gone for good.\n- **Moving costs:** used to be for anyone who moved for work; now only for military moving under orders (and certain intelligence-community employees).\n- **Alimony:** used to be deductible under any decree; now only under one executed before 2019.\n\nThe trap is a familiar name. Each wrong choice was deductible once, so it sounds right. Before counting moving costs or alimony, ask the gatekeeping question: who is moving, and when was the decree signed?",
+      "followups": [
+        "Is alimony under a 2021 decree taxable to the recipient?",
+        "Do intelligence-community employees deduct moving costs too?",
+        "Are investment fees still deductible as itemized deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00448.mcq-explain-choices": 1,
+    "MCQ-REG-00448.mcq-concept": 1,
+    "MCQ-REG-00448.mcq-remember": 1
+  }
+}
