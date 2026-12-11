@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01098",
+  "hash": "5328808a910f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01098.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to inform those charged with governance of the matter. Under AU-C 930, when the auditor believes a material modification should be made to the interim information, it tells the appropriate level of management. If management does not respond appropriately within a reasonable time, the auditor informs those charged with governance.\n\n**Inform those charged with governance of the matter.** This is the answer. The auditor told the controller and the CFO, and three weeks later they have neither recorded the write-down nor responded. That is not an appropriate response within a reasonable time, so the matter goes to those charged with governance.\n\n**Withdraw from the review engagement immediately.** Withdrawal comes later, if at all. The auditor considers it only if those charged with governance also fail to respond appropriately.\n\n**Notify Grizzly's lender, which receives the interim information.** The auditor may not disclose confidential client information to the lender without Grizzly's consent. The communications run to management and then to those charged with governance.\n\n**Resign as auditor of the annual financial statements.** Like withdrawal, resigning as annual auditor is something the auditor considers only after those charged with governance have also failed to respond appropriately.",
+      "followups": [
+        "What if those charged with governance also do nothing?",
+        "What else must the auditor tell those charged with governance?",
+        "Would the answer change if management had refused outright?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01098.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order in which the auditor escalates a needed modification in a review. The idea is to give each level of the entity a chance to fix the problem before the auditor reaches for its own remedies.\n\nThe rule under AU-C 930:\n\n1. **Management.** When the auditor believes a material modification should be made to the interim information, it tells the appropriate level of management.\n2. **Those charged with governance.** If management does not respond appropriately within a reasonable time, the auditor informs them.\n3. **The auditor's own options.** If they also do not respond appropriately, the auditor considers whether to modify the report or withdraw from the review engagement, and whether to resign as auditor of the annual statements.\n\nSeparately, the auditor communicates to those charged with governance any fraud or noncompliance with laws and regulations that comes to its attention, and any significant deficiencies or material weaknesses identified during the review.\n\nAt Grizzly, step 1 is done: the auditor told the controller and CFO about the material inventory write-down. Three weeks of silence, with nothing recorded, is not an appropriate response within a reasonable time. The next step is step 2, informing those charged with governance. Withdrawal and resignation belong to step 3, and the lender is not part of the chain at all. See [Communications](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#communications).",
+      "followups": [
+        "Would the review report be modified for the write-down?",
+        "Does the auditor ever tell the lender directly?",
+        "What if management responds but disagrees with the write-down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01098.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Climb one rung at a time.\n\n| Rung | Who hears about it | When |\n|---|---|---|\n| 1 | Management | As soon as the auditor believes a material modification is needed |\n| 2 | Those charged with governance | Management does not respond appropriately within a reasonable time |\n| 3 | The auditor considers modifying the report, withdrawing, and resigning as annual auditor | Those charged with governance also fail to respond appropriately |\n\nGrizzly's management has gone silent, so the auditor is moving from rung 1 to rung 2.\n\nThe trap is skipping a rung. Withdrawal and resignation are real options, but only on rung 3, and the lender is not on the ladder at all.",
+      "followups": [
+        "Can the auditor modify the report without withdrawing?",
+        "Does this ladder apply to issuers too?",
+        "Is fraud reported up the same ladder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01098.mcq-explain-choices": 1,
+    "MCQ-AUD-01098.mcq-concept": 1,
+    "MCQ-AUD-01098.mcq-remember": 1
+  }
+}
