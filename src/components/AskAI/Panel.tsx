@@ -583,10 +583,18 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
   const presets =
     target && state.quotes.length === 0 ? presetsOf(target).slice(0, FIRST_PRESETS) : [];
 
+  // The view stays at the end until the reader scrolls up, and returns to it
+  // when they scroll back down. Only scrolling up lets go: by the time a
+  // scroll event arrives, more of the conversation may have appeared below,
+  // such as the suggested questions under a finished answer, and that gap
+  // is not the reader's doing.
+  const lastTop = useRef(0);
   const onScroll = () => {
     const el = scrollRef.current;
     if (!el) return;
-    stick.current = el.scrollHeight - el.scrollTop - el.clientHeight < 48;
+    if (el.scrollHeight - el.scrollTop - el.clientHeight < 48) stick.current = true;
+    else if (el.scrollTop < lastTop.current - 1) stick.current = false;
+    lastTop.current = el.scrollTop;
   };
 
   // A new question scrolls to the bottom; an answer coming in keeps the
