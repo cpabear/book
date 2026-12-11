@@ -941,7 +941,7 @@ Kodiak Corp.'s Orders table holds six orders with these statuses: Paid, Open, NU
 Under standard SQL, which of these queries against Bear Co.'s sample Invoices table fails with an error?
 
 - [o] `SELECT CustomerID, Status, SUM(Amount) FROM Invoices GROUP BY CustomerID`
-  > Status is neither in the `GROUP BY` nor inside an aggregate. Customer 101 has a paid and an open invoice, so its one result row has no single status to show.
+  > Status is neither in the `GROUP BY` nor inside an aggregate. Customer 101 has a paid and an open invoice, and customer 103 a disputed and an open one, so each of their result rows has no single status to show.
 - `SELECT Status, COUNT(*) FROM Invoices GROUP BY Status`
   > Status is the grouping column and `COUNT(*)` is an aggregate, so each output column has one value per group: Paid 1, Open 6, and Disputed 1.
 - `SELECT COUNT(*), SUM(Amount) FROM Invoices WHERE Amount > 10000`
@@ -949,7 +949,7 @@ Under standard SQL, which of these queries against Bear Co.'s sample Invoices ta
 - `SELECT CustomerID, SUM(Amount) FROM Invoices WHERE Status = 'Open' GROUP BY CustomerID`
   > CustomerID is grouped and Amount is summed, so the query is valid. The `WHERE` clause filters rows before grouping, as it may.
 
-Every column in a grouped query's `SELECT` list must either appear in the `GROUP BY` or sit inside an aggregate function, because the result has one row per group and each column must have one value for that row. Grouping by CustomerID gives customer 101 one row, but its invoices carry two statuses, Paid and Open, so the database cannot choose and rejects the query. (SQLite, and MySQL with `ONLY_FULL_GROUP_BY` off, would instead run it and show the status of any one of customer 101's invoices, a result that looks valid but is not.) Adding Status to the `GROUP BY` would make it valid, with one row for each combination of customer and status.
+Every column in a grouped query's `SELECT` list must either appear in the `GROUP BY` or sit inside an aggregate function, because the result has one row per group and each column must have one value for that row. Grouping by CustomerID gives customer 101 one row, but its invoices carry two statuses, Paid and Open, as customer 103's carry Disputed and Open, so the database cannot choose and rejects the query. (SQLite, and MySQL with `ONLY_FULL_GROUP_BY` off, would instead run it and show the status of any one of each customer's invoices, a result that looks valid but is not.) Adding Status to the `GROUP BY` would make it valid, with one row for each combination of customer and status.
 
 </MultipleChoice>
 

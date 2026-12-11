@@ -655,18 +655,18 @@ Cr. Capitalized Software Costs[a] 70,000
 
 <MultipleChoice id="MCQ-BAR-00493">
 
-Polar Inc. capitalized \$600,000 of costs for a software product it sells, which became available for general release on January 1, Year 1. At release, Polar estimated an economic life of 5 years and total gross revenue of \$2,000,000. Year 1 revenue was \$500,000. At December 31, Year 1, after recording Year 1 amortization, a competitor's better product leads Polar to cut its estimate of further revenue to \$400,000, with future costs of \$30,000 to sell and distribute the product and \$70,000 for maintenance and customer support. What amount should Polar report as the carrying amount of the capitalized software costs in its December 31, Year 1, balance sheet?
+Polar Inc. capitalized \$1,200,000 of costs for a software product it sells, which became available for general release on January 1, Year 1. At release, Polar estimated an economic life of 5 years and total gross revenue of \$3,000,000. Year 1 revenue was \$400,000. In December, Year 1, a competitor's better product leads Polar to cut its estimate of revenue after Year 1 to \$600,000, with future costs of \$60,000 to sell and distribute the product and \$240,000 for maintenance and customer support. What amount should Polar report as the carrying amount of the capitalized software costs in its December 31, Year 1, balance sheet?
 
 - [o] \$300,000
-  > After Year 1 amortization of \$150,000, the unamortized cost of \$450,000 exceeds net realizable value of \$400,000 - \$30,000 - \$70,000 = \$300,000, so it is written down to \$300,000.
-- \$370,000
+  > After Year 1 amortization of \$480,000, the unamortized cost of \$720,000 exceeds net realizable value of \$600,000 - \$60,000 - \$240,000 = \$300,000, so it is written down to \$300,000.
+- \$540,000
   > This leaves maintenance and customer support out of net realizable value. The test subtracts all estimated future costs of completing and disposing of the product, including maintenance and support.
-- \$400,000
+- \$600,000
   > This compares the unamortized cost with gross future revenue. Net realizable value is future revenue less the future costs of completing and disposing of the product.
-- \$450,000
+- \$720,000
   > This records Year 1 amortization but skips the net realizable value test, which is required at each balance sheet date.
 
-Year 1 amortization, recorded before the estimate changed, is the greater of the revenue-based amount, \$600,000 × (\$500,000 ÷ \$2,000,000) = \$150,000, and the straight-line amount, \$600,000 ÷ 5 = \$120,000, so it is \$150,000, leaving \$450,000. Net realizable value under the new estimate is \$400,000 - \$30,000 - \$70,000 = \$300,000, so Polar writes off \$150,000. The \$300,000 becomes the new cost basis and is not written back up later.
+Year 1 amortization uses the latest revenue estimate. The revenue-based amount is \$1,200,000 × \$400,000 ÷ (\$400,000 + \$600,000) = \$480,000, more than the straight-line \$1,200,000 ÷ 5 = \$240,000, so amortization is \$480,000, leaving \$720,000. Net realizable value is \$600,000 - \$60,000 - \$240,000 = \$300,000, so Polar writes off \$420,000. The \$300,000 becomes the new cost basis and is not written back up later. Amortizing with the original estimate would leave more cost on the books, but the write-down would bring it to the same \$300,000.
 
 </MultipleChoice>
 
