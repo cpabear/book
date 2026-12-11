@@ -243,6 +243,8 @@ AS 2201 requires the auditor to communicate **in writing**:
 - **all significant deficiencies** to the audit committee; and
 - **all deficiencies** of any severity to management, informing the audit committee that this communication was made.
 
+That goes further than AU-C 265 in a financial statement audit of a nonissuer, where only significant deficiencies and material weaknesses must be communicated in writing, and other deficiencies that merit management's attention may be communicated orally (see [Misstatements and Internal Control Deficiencies](./misstatements-and-internal-control-deficiencies.md#communicating-deficiencies)).
+
 If the auditor concludes that the audit committee's oversight of financial reporting and ICFR is ineffective, the auditor communicates that conclusion in writing to the board of directors. And because an audit of ICFR does not give assurance that every lesser deficiency was found, the auditor may not issue a report stating that no deficiencies less severe than a material weakness were noted.
 
 **Example:** Grizzly Industries' auditor identifies three deficiencies in the revenue cycle, one of which is a significant deficiency. The auditor communicates all three to management in writing, tells the audit committee it has done so, and communicates the significant deficiency to the audit committee in writing. None of the deficiencies, alone or in combination, is a material weakness, so the opinion on ICFR is unqualified.
@@ -275,7 +277,7 @@ In the integrated audit of Panda Industries, an issuer, the auditor identifies f
 - [o] Communicate them in writing to management and inform the audit committee
   > AS 2201 requires the auditor to communicate all deficiencies to management in writing and to tell the audit committee that it has done so.
 - Communicate them orally to management, documenting the discussion
-  > AU-C 265 lets a nonissuer's auditor communicate lesser deficiencies orally, but AS 2201 requires the communication to management to be in writing.
+  > In a nonissuer's financial statement audit, AU-C 265 allows oral communication of deficiencies that merit management's attention, but AS 2201 requires every deficiency to be communicated to management in writing.
 
 AS 2201 calls for three written communications: material weaknesses to management and the audit committee before the ICFR report is issued, significant deficiencies to the audit committee, and all deficiencies, of any severity, to management, with notice to the audit committee that the communication was made. Lesser deficiencies are not reported publicly and do not affect the ICFR opinion, but management must still hear about them in writing.
 

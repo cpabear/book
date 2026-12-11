@@ -89,7 +89,7 @@ A trust is a separate taxpayer, so letting any trust own S corporation stock wou
 | Qualified subchapter S trust (QSST) | The one income beneficiary |
 | Electing small business trust (ESBT) | The trust, but each potential current beneficiary counts toward the 100-shareholder limit |
 
-A **QSST** may have only one income beneficiary, a U.S. citizen or resident, and must distribute all of its income to that beneficiary currently. The beneficiary elects QSST treatment and reports the S corporation items as if he or she owned the stock. An **ESBT** suits a trust with several beneficiaries or one that accumulates income. Its trustee makes the election, its beneficiaries must be individuals, estates, or certain charities, and the trust itself pays tax on its share of the S corporation's income at the highest rate that applies to trusts. For the 100-shareholder limit, every potential current beneficiary (anyone entitled to, or eligible at the trustee's discretion for, a distribution) counts, but a remainder beneficiary who can receive nothing yet does not. An IRA is not an eligible shareholder at all.
+A **QSST** may have only one income beneficiary, a U.S. citizen or resident, and must distribute all of its income to that beneficiary currently. The beneficiary elects QSST treatment and reports the S corporation items as if he or she owned the stock. An **ESBT** suits a trust with several beneficiaries or one that accumulates income. Its trustee makes the election, its beneficiaries must be individuals, estates, or certain charities, and the trust itself pays tax on its share of the S corporation's income at the highest rate that applies to trusts. For the 100-shareholder limit, every potential current beneficiary (anyone entitled to, or eligible at the trustee's discretion for, a distribution) counts, but a remainder beneficiary who can receive nothing yet does not. Since 2018, a nonresident alien may be a potential current beneficiary of an ESBT, though a nonresident alien still cannot own S stock directly or be a QSST's income beneficiary. An IRA is not an eligible shareholder at all.
 
 > **Example:** Polar Co. has 80 unrelated individual shareholders. A QSST for Nora and an ESBT whose trustee may distribute income to any of three unrelated individuals also own stock. Polar has 80 + 1 + 3 = 84 shareholders.
 
@@ -100,13 +100,13 @@ Bear Co. is an S corporation. Each of the following wants to buy some of its sto
 - A trust that accumulates its income for two grandchildren
   > A trust with two beneficiaries that accumulates income cannot be a QSST. It could qualify only as an ESBT, and its trustee has made no ESBT election.
 - A trust that pays all of its income to a nonresident alien
-  > A QSST's income beneficiary must be a U.S. citizen or resident. A nonresident alien cannot hold S stock directly or through a trust.
+  > A QSST's income beneficiary must be a U.S. citizen or resident, so this trust cannot be a QSST. A trust for a nonresident alien could hold S stock only as an ESBT, and its trustee has made no ESBT election.
 - A traditional IRA that holds the stock for its owner
   > An IRA is not one of the trusts allowed to hold S stock, even though its owner could hold the shares directly.
 - [o] A trust that pays all of its income to one U.S. citizen
   > A trust with one income beneficiary who is a U.S. citizen or resident and receives all of the income currently can be a QSST, and the beneficiary has elected.
 
-Only a few kinds of trust can hold S stock: grantor trusts, trusts that receive stock under a will (for 2 years), QSSTs, and ESBTs. A QSST has one income beneficiary, a U.S. citizen or resident, who receives all of its income currently and elects QSST treatment, so the trust for one U.S. citizen qualifies. The accumulation trust could qualify only by electing ESBT status, the trust for a nonresident alien cannot qualify, and an IRA is not an eligible shareholder.
+Only a few kinds of trust can hold S stock: grantor trusts, trusts that receive stock under a will (for 2 years), QSSTs, and ESBTs. A QSST has one income beneficiary, a U.S. citizen or resident, who receives all of its income currently and elects QSST treatment, so the trust for one U.S. citizen qualifies. The accumulation trust could qualify only by electing ESBT status, the trust for a nonresident alien cannot be a QSST and has made no ESBT election, and an IRA is not an eligible shareholder.
 
 </MultipleChoice>
 
@@ -233,7 +233,7 @@ If an S corporation has **accumulated earnings and profits (E&P)** from years wh
 
 ### Short years and the 5-year wait {/* #short-years-and-the-5-year-wait */}
 
-When an election ends mid-year, the year's income is split between the short S year and the short C year either **pro rata by day** (the default) or by an **actual closing of the books**, which requires the consent of every affected shareholder. After a termination or revocation, the corporation generally **cannot re-elect** S status for **five tax years** without IRS consent. The IRS can waive a termination that was inadvertent and promptly corrected.
+When an election ends mid-year, the year's income is split between the short S year and the short C year either **pro rata by day** (the default) or by an **actual closing of the books**, which requires the consent of every affected shareholder. The books must be closed, with or without consent, when 50% or more of the stock is sold or exchanged during the year. After a termination or revocation, the corporation generally **cannot re-elect** S status for **five tax years** without IRS consent. The IRS can waive a termination that was inadvertent and promptly corrected.
 
 <MultipleChoice id="MCQ-REG-00780">
 
@@ -254,7 +254,7 @@ A revocation requires the consent of shareholders holding more than 50% of the s
 
 <MultipleChoice id="MCQ-REG-00781">
 
-Polar Co. has been a calendar-year S corporation for several years. On May 1, 2027, one of its shareholders sells shares to a nonresident alien, and the S election terminates. Polar's ordinary income for all of 2027 is \$730,000, and its books show that \$300,000 of that income was earned from January 1 through April 30. Polar's shareholders do not elect to close the books. What amount of ordinary income does Polar report on its short S corporation return for 2027?
+Polar Co. has been a calendar-year S corporation for several years. On May 1, 2027, one of its shareholders sells 5% of Polar's outstanding shares to a nonresident alien, and the S election terminates. No other shares are sold or exchanged in 2027. Polar's ordinary income for all of 2027 is \$730,000, and its books show that \$300,000 of that income was earned from January 1 through April 30. Polar's shareholders do not elect to close the books. What amount of ordinary income does Polar report on its short S corporation return for 2027?
 
 - [o] \$240,000
   > The S short year runs from January 1 through April 30, 120 of the year's 365 days, so it gets 120/365 × \$730,000 = \$240,000.

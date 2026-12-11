@@ -196,7 +196,7 @@ Failing to obtain the written representations AS 2201 requires, including manage
 
 ## Date and Periods Covered {/* #date-and-periods-covered */}
 
-The representation letter is dated **as of the date of the auditor's report**, not the balance sheet date. That is the date through which the auditor is responsible for subsequent events, so management's representations need to cover the same period. A letter dated earlier leaves a gap, and the auditor would need an updated letter.
+The representation letter is dated **as of the date of the auditor's report**, not the balance sheet date. That is the date through which the auditor performs subsequent events procedures, so management's representations need to cover the same period. A letter dated earlier leaves a gap, and the auditor would need an updated letter.
 
 The representations cover **all the financial statements and periods referred to in the auditor's report**. If the report covers two years, the letter covers both years, even if current management was not in place for the earlier one. When the auditor dual dates the report for a later event, the auditor may need an additional representation about that event as of the later date.
 
@@ -226,11 +226,11 @@ Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer,
 - February 24, Year 2
   > This is when the draft was prepared. A letter dated before the report leaves a gap between its date and the report date, and the auditor would need an updated letter to close it.
 - [o] March 3, Year 2
-  > The letter is dated as of the date of the auditor's report, the date through which the auditor is responsible for subsequent events, so management's representations cover the same period.
+  > The letter is dated as of the date of the auditor's report, the date through which the auditor performs subsequent events procedures, so management's representations cover the same period.
 - March 20, Year 2
-  > This is the date Bear issued its financial statements. The auditor's responsibility for subsequent events runs to the report date, not the issuance date, and the letter matches the report date.
+  > This is the date Bear issued its financial statements. Subsequent events procedures run to the report date, not the issuance date. The auditor still responds to facts that come to its attention later, but the letter matches the report date.
 
-Under AU-C 580, the representation letter is dated as of the date of the auditor's report, here March 3, Year 2. That is the date through which the auditor is responsible for subsequent events, so management's representations, including the one that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed, need to run to the same date. The balance sheet date and the date of a draft are too early and leave a gap, and the issuance date is later than the period the auditor's report covers.
+Under AU-C 580, the representation letter is dated as of the date of the auditor's report, here March 3, Year 2. That is the date through which the auditor performs subsequent events procedures, so management's representations, including the one that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed, need to run to the same date. The balance sheet date and the date of a draft are too early and leave a gap, and the issuance date is later than the period the auditor's report covers.
 
 </MultipleChoice>
 
@@ -382,7 +382,7 @@ Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Pa
 - A new letter dated March 15, when the lawsuit was filed
   > Representations are dated to match the auditor's report dates, not the date of the event. A March 15 letter matches neither date in the report.
 
-Written representations are dated as of the date of the auditor's report, the date through which the auditor is responsible for subsequent events. A dual-dated report has two dates: March 5 for the report as a whole and March 19 for Note 11 alone. The March 5 letter supports the first, and an additional representation about the lawsuit and Note 11, as of March 19, supports the second. A new letter covering everything would be needed only if the auditor redated the entire report.
+Written representations are dated as of the date of the auditor's report, the date through which the auditor performs subsequent events procedures. A dual-dated report has two dates: March 5 for the report as a whole and March 19 for Note 11 alone. The March 5 letter supports the first, and an additional representation about the lawsuit and Note 11, as of March 19, supports the second. A new letter covering everything would be needed only if the auditor redated the entire report.
 
 </MultipleChoice>
 
