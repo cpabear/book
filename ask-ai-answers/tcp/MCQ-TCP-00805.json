@@ -1,47 +1,47 @@
 {
   "question": "MCQ-TCP-00805",
-  "hash": "87b3341349e9",
+  "hash": "30b35cfdea69",
   "answers": [
     {
-      "id": "MCQ-TCP-00805.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00805.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that §483 treats part of the $200,000 as interest. The price is $250,000 or less, so §1274 does not apply, but §483 imputes interest in much the same way on payments due more than one year after the sale.\n\n**Section 483 treats part of the $200,000 as interest.** This is the answer. The note carries no interest, and its single payment is due 3 years after the sale, so §483 recasts part of it as interest, computed at the 4% short-term AFR. Only the rest is the selling price that enters Avery's gain on the land.\n\n**Section 1274 treats part of the $200,000 as original issue discount.** Section 1274 applies only when the selling price is more than $250,000. At or below that line, §483 imputes the interest instead.\n\n**No interest is imputed, because the price is not over $250,000.** The $250,000 line divides §483 from §1274; it is not an exemption. Interest is still imputed, because the payment is due more than one year after the sale.\n\n**Section 7872 treats the forgone interest as a contribution to capital.** This applies the below-market loan rules to seller financing. A note received for property is recast under §483 or §1274, not §7872, even though Avery owns the buyer.",
+      "text": "The answer is that §483 treats part of the $200,000 as interest. A seller-financed sale with too little interest is recast whatever the price; the $250,000 line decides only which section does it.\n\n**Section 483 treats part of the $200,000 as interest.** This is the answer. The price is $250,000 or less, so §1274 does not apply, but §483 imputes interest in much the same way on payments due more than 6 months after the sale, when some payment is due more than one year after it. Avery's single payment is due December 31, 2029, 3 years after the sale. Part of it is interest, computed at the 4% short-term AFR because the note's term is 3 years or less, and only the rest is the selling price that enters her gain.\n\n**Section 1274 treats part of the $200,000 as original issue discount.** This has the right idea but the wrong section. Section 1274 applies only when the selling price is more than $250,000; below that line, §483 does the work.\n\n**No interest is imputed, because the price is not over $250,000.** This reads the $250,000 line as an exemption. It only divides §483 from §1274. Interest is still imputed here, because the payment is due more than one year after the sale.\n\n**Section 7872 treats the forgone interest as a contribution to capital.** That is the treatment of a below-market loan of money from a shareholder to her corporation. Avery owns Polar entirely, so the relationship fits, but she did not lend money: she sold land and took a note. A note given for property is recast under §483 or §1274, not §7872.\n\nAvery's $80,000 basis does not affect which rule applies. It matters only when her gain is computed from the reduced selling price.",
       "followups": [
         "What if the price had been $300,000?",
-        "Is Avery's gain on the land capital gain?",
-        "Does the $10,000 de minimis rule apply to seller financing?"
+        "Does Polar deduct the interest part of the payment?",
+        "What is Polar's basis in the land?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00805.mcq-concept.v1",
+      "id": "MCQ-TCP-00805.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which rule imputes interest on a seller-financed sale, and that the $250,000 line chooses between two rules rather than switching interest off.\n\nIn plain English, when a seller takes a note with too little interest, part of the stated price is really interest. The Code recasts it either way; it just uses one of two sections depending on the size of the sale.\n\n| Selling price | Rule |\n|---|---|\n| $250,000 or less | §483 imputes interest on payments due more than one year after the sale |\n| More than $250,000 | §1274 treats part of the price as original issue discount if the stated rate is below the AFR |\n\nBoth work the same basic way: discount the payments at the AFR, treat the difference as interest, and count only the rest as the selling price.\n\nSection 7872 is a different rule for a different transaction: below-market loans of money, such as a parent's loan to a child or a corporation's loan to a shareholder. A note received for property falls under §483 or §1274 instead.\n\nAvery sold the land for $200,000, which is not over $250,000, with a single payment due 3 years after the sale. So §483 treats part of the $200,000 as interest, computed at the 4% short-term AFR, and only the rest enters her gain. See [Seller-Financed Sales and Original Issue Discount (IRC §1274)](/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274).",
+      "text": "This question tests how the Code imputes interest on a seller-financed sale, and which section does the work.\n\nIn plain English, a seller who finances a sale can shift value from interest to price: raise the price, drop the interest, and the buyer pays the same total. That turns ordinary interest income into capital gain for the seller and inflates the buyer's basis. The imputed interest rules undo the shift by treating part of the deferred payments as interest at the AFR, whatever the note says.\n\nWhich section applies depends on the price:\n\n| Selling price | Rule |\n|---|---|\n| More than $250,000 | §1274 recasts part of the price as original issue discount if the stated rate is below the AFR |\n| $250,000 or less | §1274 does not apply, but §483 imputes interest in much the same way on payments due more than 6 months after the sale, when some payment is due more than one year after it |\n\nSection 7872, the below-market loan rule, is for loans of money. A note received in exchange for property falls under §483 or §1274 instead.\n\nAvery's price is $200,000, below the line, and her only payment is due 3 years after the sale, so §483 applies. Part of the $200,000 is interest at the 4% short-term AFR, the rate for a term of 3 years or less, and only the rest is the selling price that enters Avery's gain on the land. See [Seller-Financed Sales and Original Issue Discount (IRC §1274)](/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274).",
       "followups": [
-        "How would a $260,000 price change the answer?",
-        "How is Polar's basis in the land affected?",
-        "Why is the 4% short-term rate the right one here?"
+        "How do I compute the interest part of the payment?",
+        "Can Avery report her gain on the installment method?",
+        "Why does a 3-year note use the short-term AFR?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00805.mcq-remember.v1",
+      "id": "MCQ-TCP-00805.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Keep the two dollar lines in their own lanes:\n\n| Line | Rule | Applies to |\n|---|---|---|\n| $10,000 | §7872 de minimis | Below-market loans of money |\n| $250,000 | §483 at or below, §1274 above | Notes received for property |\n\nFor a seller-financed sale, the $250,000 line is a fork in the road, not an exit: both paths impute interest. One way to keep the order: 483 is the smaller section number, and it takes the smaller sales.\n\nThe trap is the choice that says no interest is imputed because the price is not over $250,000. It reads the line as an exemption.",
+      "text": "Picture one line at $250,000, with interest imputed on both sides of it:\n\n| Price | Section | Interest imputed? |\n|---|---|---|\n| More than $250,000 | §1274 (OID) | Yes |\n| $250,000 or less | §483 | Yes |\n\nThe line picks the section; it never decides whether interest is imputed. A hook: §483 is the smaller number, so it handles the smaller sales.\n\nKeep §7872 in its own box: it recasts below-market loans of money, not notes received for property.\n\nThe trap here is reading \"not over $250,000\" as an exemption. The chapter warns about a related mix-up: the $10,000 de minimis rule for loans under §7872 is a real exemption for small loans, while the $250,000 figure is only the dividing line between §483 and §1274.",
       "followups": [
-        "What if the only payment were due within one year?",
-        "Which AFR applies to Avery's 3-year note?",
-        "What does §1274 do to the buyer's basis?"
+        "When does §483 not reach a deferred payment?",
+        "How does §1274 change the buyer's basis?",
+        "What does the $10,000 de minimis rule cover?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-TCP-00805.mcq-explain-choices": 1,
-    "MCQ-TCP-00805.mcq-concept": 1,
-    "MCQ-TCP-00805.mcq-remember": 1
+    "MCQ-TCP-00805.mcq-explain-choices": 2,
+    "MCQ-TCP-00805.mcq-concept": 2,
+    "MCQ-TCP-00805.mcq-remember": 2
   }
 }
