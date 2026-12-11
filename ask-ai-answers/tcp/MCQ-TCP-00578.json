@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00578",
+  "hash": "3f0c2f177289",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00578.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $102,900. Without an election to close the books, the year's income is allocated between the short years by days, and the C short year's share is taxed at 21%.\n\n**$50,400.** This is 21% × $240,000, the income allocated to the 120-day S short year ($730,000 × 120/365). That share passes through to the shareholders on Form 1120-S. The corporation pays tax only on the C short year's share.\n\n**$69,300.** This is 21% × $330,000, the income actually earned after April 30 ($730,000 - $400,000). Using actual results for each short year requires all shareholders to consent to close the books on the termination date. Grizzly's shareholders did not, so income is allocated per day.\n\n**$102,900.** This is the answer. The C short year's share is $730,000 × 245/365 = $490,000, and 21% × $490,000 = $102,900. The C short year's income is annualized to figure the tax, which makes no difference at a flat 21% rate.\n\n**$153,300.** This is 21% × $730,000, the whole year's income taxed at the corporate rate, as if the election had ended on January 1. The election ended May 1, so the 120 days before then are an S short year whose income passes through.\n\nThe $400,000 earned before May 1 is there to tempt the closing-of-the-books computation; without the shareholders' consent, it does not matter.",
+      "followups": [
+        "Why might the shareholders want to close the books?",
+        "What returns does Grizzly file for 2027?",
+        "Could this termination be treated as inadvertent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00578.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to the year in which an S election ends partway through.\n\nIn plain English, a corporation cannot be an S corporation and a C corporation at the same time, so the year splits in two. The days before the termination are an **S short year**, whose income passes through to the shareholders. The days from the termination date on are a **C short year**, whose income the corporation pays tax on. The question is how to divide the year's income between them.\n\nThe rule:\n\n| Method | How income is split | When it applies |\n|---|---|---|\n| Per-day allocation | Year's income × days in each short year ÷ days in the year | Default |\n| Closing the books | Actual income earned in each short year | Only if all shareholders consent |\n\nThe corporation files Form 1120-S for the S period and Form 1120 for the C period.\n\nFor Grizzly, the default applies:\n\n- S short year: $730,000 × 120/365 = $240,000, passed through\n- C short year: $730,000 × 245/365 = $490,000, taxed at 21% = $102,900\n\nClosing the books would have put the actual $400,000 in the S short year and only $330,000 in the C short year, cutting the corporate tax to $69,300. Whether that is worth it depends on the shareholders' own rates on the extra $160,000 that would pass through. See [What Termination Means](/tcp/entity-tax-planning/tax-planning-for-s-corporations#what-termination-means).",
+      "followups": [
+        "Why does the sale to a nonresident alien end the election?",
+        "Can Grizzly elect S status again in 2028?",
+        "How could a shareholder agreement have prevented this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00578.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the short years.** The election ends May 1, 2027. S short year: January 1 through April 30, 120 days. C short year: May 1 through December 31, 245 days. Check: 120 + 245 = 365.\n2. **Pick the allocation method.** The shareholders did not elect to close the books, so income is allocated per day.\n3. **Allocate to the C short year.** $730,000 × 245/365 = $490,000.\n4. **Allocate to the S short year (as a check).** $730,000 × 120/365 = $240,000. $240,000 + $490,000 = $730,000.\n5. **Compute the tax.** 21% × $490,000 = $102,900. Annualizing the short year's income does not change the result at a flat rate.\n\nAnswer: $102,900.\n\nRead whether the shareholders elected to close the books before using the \"earned before\" figure. Without that election, the actual split is a distractor.",
+      "followups": [
+        "What would the C short year tax be with closed books?",
+        "How much income passes through to the shareholders?",
+        "What if the termination date were July 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00578.mcq-explain-choices": 1,
+    "MCQ-TCP-00578.mcq-concept": 1,
+    "MCQ-TCP-00578.mcq-steps": 1
+  }
+}
