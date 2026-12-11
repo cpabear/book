@@ -197,13 +197,13 @@ A voluntary revocation needs the consent of shareholders holding more than 50% o
 
 ### What Termination Means {/* #what-termination-means */}
 
-When an election ends partway through a year, the year splits into an **S short year** and a **C short year**. Income is allocated between them per day, unless all shareholders consent to close the books on the termination date. The corporation files Form 1120-S for the S period and Form 1120 for the C period. It generally **cannot re-elect S status for 5 years** without IRS consent.
+When an election ends partway through a year, the year splits into an **S short year** and a **C short year**. Income is allocated between them per day, unless all shareholders consent to close the books on the termination date. If 50% or more of the stock is sold or exchanged during the year, the books must be closed and the per-day allocation is not allowed. The corporation files Form 1120-S for the S period and Form 1120 for the C period. It generally **cannot re-elect S status for 5 years** without IRS consent.
 
 An **inadvertent termination**, such as stock passing to an ineligible trust without anyone noticing, can be forgiven under §1362(f) if the corporation and its shareholders fix the problem promptly once it is discovered and the IRS agrees the termination was inadvertent.
 
 <MultipleChoice id="MCQ-TCP-00578">
 
-Grizzly Inc., a calendar-year S corporation, loses its election on May 1, 2027, when a shareholder sells shares to a nonresident alien. Grizzly's ordinary income for all of 2027 is \$730,000, of which \$400,000 was earned before May 1. The S short year (January 1 through April 30) has 120 days, and the C short year (May 1 through December 31) has 245 days. Grizzly's shareholders do not elect to close the books on the termination date. What is Grizzly's federal income tax for its C short year?
+Grizzly Inc., a calendar-year S corporation, loses its election on May 1, 2027, when a shareholder sells 5% of its stock to a nonresident alien; no other Grizzly stock changes hands in 2027. Grizzly's ordinary income for all of 2027 is \$730,000, of which \$400,000 was earned before May 1. The S short year (January 1 through April 30) has 120 days, and the C short year (May 1 through December 31) has 245 days. Grizzly's shareholders do not elect to close the books on the termination date. What is Grizzly's federal income tax for its C short year?
 
 - \$50,400
   > This taxes the income allocated to the 120-day S short year. That income passes through to the shareholders; the corporation pays tax only on the C short year's share.
@@ -755,8 +755,8 @@ Kim and Riley form Panda Industries, which elects S corporation status from its 
   > This reduces Kim's basis by the mortgage only down to zero and then adds the gain. The full \$120,000 liability reduces basis, and the \$40,000 gain only brings it back to zero.
 - \$120,000; \$0
   > This treats the whole mortgage as boot. A liability the corporation assumes produces gain only to the extent it exceeds the basis of the property contributed.
-- \$220,000; \$0
-  > This taxes the land's whole \$220,000 of appreciation, as if §351 did not apply. Kim and Riley own all of the stock after the transfers, so the exchange is tax-free except for the excess liability.
+- \$220,000; \$180,000
+  > This treats the exchange as taxable, as if §351 did not apply: \$180,000 of stock plus \$120,000 of debt relief, less the \$80,000 basis, with the stock taking its value as basis. Kim and Riley own all of the stock after the transfers, so the exchange is tax-free except for the excess liability.
 
 Kim and Riley together own 100% of Panda after the transfers, so §351 applies. A liability the corporation assumes is not boot, but when liabilities exceed the total basis of the property a shareholder contributes, the excess is gain: \$120,000 - \$80,000 = \$40,000. Kim's stock basis starts at the land's \$80,000 basis, rises by the \$40,000 of gain, and falls by the \$120,000 liability, to zero. Panda's basis in the land is \$80,000 + \$40,000 = \$120,000. Because S corporation debt never adds to stock basis, Kim has no basis to absorb early losses unless she contributes more or lends to Panda directly.
 

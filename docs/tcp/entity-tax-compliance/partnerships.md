@@ -246,7 +246,7 @@ Without a §754 election, a §743(b) adjustment is still required when the partn
 | Election | What it does |
 |---|---|
 | **§704(c) method** | Chooses how to allocate built-in gain or loss on contributed property: the traditional method, traditional with curative allocations, or the remedial method (see [Tax Planning for Partnerships](../entity-tax-planning/tax-planning-for-partnerships.md)) |
-| **Electing out of the centralized audit regime** | A partnership with 100 or fewer partners, all of them eligible types (individuals, C and S corporations, estates), can elect each year on a timely return to be audited partner by partner |
+| **Electing out of the centralized audit regime** | A partnership with 100 or fewer partners, all of them eligible types (individuals, C and S corporations, foreign entities that would be C corporations if domestic, and estates of deceased partners), can elect each year on a timely return to be audited partner by partner |
 
 <MultipleChoice id="MCQ-TCP-00362">
 
@@ -261,7 +261,7 @@ Four partnerships want to elect out of the centralized partnership audit regime 
 - Polar Partners, with 20 individuals and another partnership
   > A partnership is not an eligible partner, so a partnership with another partnership among its partners cannot elect out.
 
-A partnership may elect out of the centralized audit regime, one year at a time on a timely filed return, if it has 100 or fewer partners and every partner is an eligible type: an individual, a C corporation, an S corporation, or an estate. Kodiak's 42 partners are all individuals and C corporations, so it qualifies. Bear has too many partners, and Grizzly and Polar each have a partner of an ineligible type, a trust and a partnership. The size of a partnership's gross receipts does not matter.
+A partnership may elect out of the centralized audit regime, one year at a time on a timely filed return, if it has 100 or fewer partners and every partner is an eligible type: an individual, a C corporation (or a foreign entity that would be one if it were domestic), an S corporation, or the estate of a deceased partner. Kodiak's 42 partners are all individuals and C corporations, so it qualifies. Bear has too many partners, and Grizzly and Polar each have a partner of an ineligible type, a trust and a partnership. The size of a partnership's gross receipts does not matter.
 
 </MultipleChoice>
 

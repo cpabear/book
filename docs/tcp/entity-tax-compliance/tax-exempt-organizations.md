@@ -508,7 +508,7 @@ Even when the three-part test is met, most passive investment income is excluded
 
 | Excluded income | Note |
 |---|---|
-| **Dividends, interest, and annuities** | Unless debt-financed or from a controlled entity |
+| **Dividends, interest, and annuities** | Unless debt-financed; interest and annuities from a controlled entity are also taxed, but dividends from one stay excluded |
 | **Royalties** | Unless from a controlled entity |
 | **Rents from real property** | Rent from personal property leased with real property is also excluded if it is incidental (10% or less of the total rent) |
 | **Gains from the sale of property** | Other than inventory or property held for sale to customers |
@@ -601,7 +601,7 @@ When an exempt organization buys income-producing property with borrowed money, 
 
 <MultipleChoice id="MCQ-TCP-00487">
 
-Panda Charitable Foundation, a §501(c)(3) organization, owns an office building that it bought partly with a mortgage and rents to unrelated tenants. The building is not used for any exempt purpose, and Panda has no other unrelated business. For 2026:
+Panda Charitable Foundation, a §501(c)(3) organization formed as a nonprofit corporation, owns an office building that it bought partly with a mortgage and rents to unrelated tenants. The building is not used for any exempt purpose, and Panda has no other unrelated business. For 2026:
 
 | Item | Amount |
 |---|---:|
@@ -623,7 +623,7 @@ What is Panda's unrelated business taxable income for 2026?
 - [o] \$71,000
   > The debt-financed percentage is 50%, so half of the \$144,000 of net rent, \$72,000, is taxed, less the \$1,000 specific deduction.
 
-The debt-financed percentage is average acquisition indebtedness divided by average adjusted basis: \$800,000 / \$1,600,000 = 50%. Half of the rent (\$120,000) is gross UBTI, and half of the depreciation and interest (\$48,000) is deductible against it, leaving \$72,000. After the \$1,000 specific deduction, UBTI is \$71,000, taxed at 21% (\$14,910).
+The debt-financed percentage is average acquisition indebtedness divided by average adjusted basis: \$800,000 / \$1,600,000 = 50%. Half of the rent (\$120,000) is gross UBTI, and half of the depreciation and interest (\$48,000) is deductible against it, leaving \$72,000. After the \$1,000 specific deduction, UBTI is \$71,000, taxed at the 21% corporate rate because Panda is a corporation (\$14,910).
 
 </MultipleChoice>
 
@@ -651,7 +651,7 @@ Neither the garage nor the magazine advertising is related to the museum's exemp
 - [o] \$29,000
   > The garage's \$30,000 of net income less the \$1,000 specific deduction is \$29,000. The advertising loss counts as zero, and the dividends and thrift shop are excluded.
 - \$43,000
-  > This adds the \$14,000 of dividends. Dividends are passive investment income, excluded from UBTI unless they are debt-financed or come from a controlled entity.
+  > This adds the \$14,000 of dividends. Dividends are passive investment income, excluded from UBTI unless the stock is debt-financed, and these shares were bought without debt.
 - \$47,000
   > This adds the thrift shop's \$18,000 of net income. Selling donated merchandise is excluded from unrelated business income.
 

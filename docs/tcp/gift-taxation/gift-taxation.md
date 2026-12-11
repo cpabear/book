@@ -474,7 +474,7 @@ Jordan, the founder of Panda Industries, expects an estate well above the basic 
 - Treasury bonds with a basis of \$600,000, expected to hold their value
   > The bonds use \$600,000 of exclusion and remove only their current value. With no expected growth, nothing more leaves the estate.
 - Kodiak Corp. stock with a basis of \$700,000, expected to rise 10%
-  > This stock is worth less than its basis, so a gift wastes the \$100,000 loss, and its expected growth is small. Jordan should sell it, deduct the loss, and give cash instead.
+  > This stock is worth \$100,000 less than its basis, and its expected growth is small. After a gift, the child's \$700,000 basis for gain would shelter only the expected \$60,000 of growth, so about \$40,000 of the loss would never be deducted. Jordan should sell it, deduct the loss, and give cash instead.
 - Farmland with a basis of \$100,000, expected to rise 40%
   > The land would remove \$240,000 of growth, less than the Polar Inc. stock, and it carries a \$500,000 built-in gain that a step-up at death would erase.
 - [o] Polar Inc. stock with a basis of \$550,000, expected to double

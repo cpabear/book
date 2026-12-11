@@ -207,26 +207,26 @@ The FSA salary reduction is excluded from Parker's income and FICA wages. Income
 
 ### Required Minimum Distributions {/* #required-minimum-distributions */}
 
-A traditional IRA owner must take required minimum distributions (RMDs) starting at the applicable age: 73 for people born from 1951 through 1959, and 75 for people born in 1960 or later (see [Traditional IRA](../personal-financial-planning/personal-financial-planning.md#traditional-ira)). Each year's RMD is the account balance at the end of the prior year divided by a life expectancy factor from the IRS tables, and it must be taken by December 31. The first RMD alone may wait until April 1 of the next year. Waiting has a cost, though: the second RMD is still due by December 31 of that year, so two distributions land in one year, where they can push the client into a higher bracket, trim the senior deduction, or make more Social Security benefits taxable. As with any income, the choice is made by projecting both years.
+A traditional IRA owner must take required minimum distributions (RMDs) starting at the applicable age: 73 for people born from 1951 through 1959, and 75 for people born in 1960 or later (see [Traditional IRA](../personal-financial-planning/personal-financial-planning.md#traditional-ira)). Each year's RMD is the account balance at the end of the prior year divided by a life expectancy factor from the IRS tables, and it must be taken by December 31. The first RMD alone may wait until April 1 of the next year. Waiting has a cost, though: the second RMD is still due by December 31 of that year, so two distributions land in one year, where they can push the client into a higher bracket, trim the senior deduction, or make more Social Security benefits taxable. The second RMD is also a little larger, because it is figured on the account balance at the end of the first year, and a first RMD not yet taken is still in that balance. As with any income, the choice is made by projecting both years.
 
 Missing an RMD is expensive. The excise tax is 25% of the amount that should have been distributed but was not, reduced to 10% if the client takes the missed amount and files Form 5329 within the correction window, which generally ends with the second year after the year of the shortfall (earlier if the IRS assesses the tax or mails a deficiency notice first). The IRS may also waive the tax for a reasonable error that is being corrected, if the client asks. An RMD cannot be rolled over or converted to a Roth IRA, and the first dollars distributed in a year count toward it, so a client planning a December Roth conversion must take the RMD first.
 
-> **Example:** Lou was born in 1953, reached 73 in 2026, and has a \$20,000 RMD for 2026 and a \$21,000 RMD for 2027. Taking the first RMD by December 31, 2026, puts \$20,000 in 2026 and \$21,000 in 2027. Waiting until March 2027 puts all \$41,000 in 2027.
+> **Example:** Lou was born in 1953, reached 73 in 2026, and has a \$20,000 RMD for 2026. Taking it by December 31, 2026, puts \$20,000 in 2026 and leaves a 2027 RMD of \$21,000. If Lou waits until March 2027, the \$20,000 is still in the IRA on December 31, 2026, and adds about \$784 (\$20,000 ÷ 25.5, the life expectancy factor at age 74) to the 2027 RMD, so about \$41,784 lands in 2027.
 
 <MultipleChoice id="MCQ-TCP-00090">
 
-Rory, who files as single, was born in 1953 and has taken no IRA distributions. Rory's first RMD, for 2026, is \$20,000, and the 2027 RMD will be \$21,000. Rory's MAGI exceeds \$175,000 in both years without any IRA distribution, so the senior deduction is fully phased out, and Rory has no investment income. In each year, the first \$25,000 of additional ordinary income would be taxed at 24% and any more at 32%. Rory will take exactly the RMDs. How much federal income tax would Rory save over the two years by taking the 2026 RMD in December 2026 rather than in March 2027?
+Rory, who files as single, was born in 1953 and has taken no IRA distributions. Rory's first RMD, for 2026, is \$20,000. If Rory takes it in 2026, the 2027 RMD will be \$21,000; if Rory waits until March 2027, the \$20,000 will still be in the IRA on December 31, 2026, and the 2027 RMD will be \$21,800. Rory's MAGI exceeds \$175,000 in both years without any IRA distribution, so the senior deduction is fully phased out, and Rory has no investment income. In each year, the first \$25,000 of additional ordinary income would be taxed at 24% and any more at 32%. Rory will take exactly the RMDs. How much federal income tax would Rory save over the two years by taking the 2026 RMD in December 2026 rather than in March 2027?
 
-- [o] \$1,280
-  > Waiting would put \$41,000 in 2027, so \$16,000 would be taxed at 32% instead of 24%: 8% × \$16,000.
-- \$1,600
-  > This prices the whole \$20,000 at the 8-point difference. Only the \$16,000 that would spill over the \$25,000 band in 2027 is taxed at 32%.
-- \$5,120
-  > This is the 32% tax on the \$16,000 that would spill over in 2027. Taking it in 2026 still costs 24%, so the saving is only the difference in rates.
-- \$6,400
-  > This prices the whole first RMD at 32%. Taken in 2026, it would still be taxed at 24%, and in 2027 only part of it would reach 32%.
+- \$1,280
+  > This holds the 2027 RMD at \$21,000. Waiting leaves the \$20,000 in the IRA at the end of 2026, which raises the 2027 RMD to \$21,800, and the extra \$800 is taxed at 32%.
+- \$1,344
+  > This takes the 8-point rate difference on all \$16,800 that would spill over, as if the extra \$800 of 2027 RMD were also taxed in the December plan. It is not: if Rory takes the first RMD in December, that \$800 stays in the IRA.
+- [o] \$1,536
+  > Waiting would put \$41,800 in 2027, so \$16,800 would be taxed at 32%: \$11,376 of tax over the two years, against \$9,840 if Rory takes the first RMD in December.
+- \$5,376
+  > This is the 32% tax on the \$16,800 that would spill over in 2027. Taking the first RMD in December still costs 24% on it, so the saving is the difference between the two years' totals.
 
-Taken in December, the RMDs add 24% × \$20,000 = \$4,800 in 2026 and 24% × \$21,000 = \$5,040 in 2027, a total of \$9,840. Delayed, both land in 2027: 24% × \$25,000 = \$6,000 plus 32% × \$16,000 = \$5,120, or \$11,120. Taking the first RMD in December saves \$11,120 - \$9,840 = \$1,280. The April 1 deadline for the first RMD is a choice, not a requirement, and here it costs money.
+Taken in December, the RMDs add 24% × \$20,000 = \$4,800 in 2026 and 24% × \$21,000 = \$5,040 in 2027, a total of \$9,840. Delayed, both land in 2027, and the second is \$21,800 because the first was still in the IRA at the end of 2026: 24% × \$25,000 = \$6,000 plus 32% × \$16,800 = \$5,376, or \$11,376. Taking the first RMD in December saves \$11,376 - \$9,840 = \$1,536. Part of the saving is the 8-point rate difference on income that would otherwise spill into the 32% bracket, and part is the tax on the extra \$800 of RMD, which stays in the IRA if Rory takes the first RMD in December. The April 1 deadline for the first RMD is a choice, not a requirement, and here it costs money.
 
 </MultipleChoice>
 
@@ -431,18 +431,18 @@ Itemized deductions would be \$15,000 + \$9,000 + (\$12,000 - 0.5% × \$140,000)
 
 <MultipleChoice id="MCQ-TCP-00099">
 
-In 2026, Remy, a sole proprietor whose bakery is not a specified service business, has net profit of \$70,000 and self-employment tax of \$9,890. Remy files jointly with Quinn, whose wages are \$50,000. Their taxable income is below the threshold at which the QBI wage and property limits begin, and 20% of their taxable income is more than 20% of their QBI. Remy makes no retirement contributions and pays no health insurance premiums. What is their 2026 QBI deduction?
+In 2026, Remy, a sole proprietor whose bakery is not a specified service business, has net profit of \$70,000 and self-employment tax of \$9,891. Remy files jointly with Quinn, whose wages are \$50,000. Their taxable income is below the threshold at which the QBI wage and property limits begin, and 20% of their taxable income is more than 20% of their QBI. Remy makes no retirement contributions and pays no health insurance premiums. What is their 2026 QBI deduction?
 
 - \$12,022
-  > This subtracts all of the self-employment tax from the profit. Only the deductible half, \$4,945, reduces qualified business income.
+  > This subtracts all of the self-employment tax from the profit. Only the deductible half, \$4,946, reduces qualified business income.
 - [o] \$13,011
-  > QBI is the \$70,000 profit less the \$4,945 deductible part of self-employment tax, \$65,055, and the deduction is 20% of that.
+  > QBI is the \$70,000 profit less the \$4,946 deductible part of self-employment tax, \$65,054, and the deduction is 20% of that, rounded to the dollar.
 - \$14,000
   > This takes 20% of the profit without subtracting the deductible part of self-employment tax, which reduces QBI.
 - \$23,011
   > This counts Quinn's wages as qualified business income. Wages earned as an employee are never QBI.
 
-Below the threshold, the QBI deduction is 20% of qualified business income, limited by 20% of taxable income, which does not bind here. A sole proprietor's QBI is the business profit less deductions attributable to the business, including the deductible half of self-employment tax: \$70,000 - \$4,945 = \$65,055. The deduction is 20% × \$65,055 = \$13,011, the same method the Bruins' projection uses for Den Cabinetry.
+Below the threshold, the QBI deduction is 20% of qualified business income, limited by 20% of taxable income, which does not bind here. A sole proprietor's QBI is the business profit less deductions attributable to the business, including the deductible half of self-employment tax: \$70,000 - \$4,946 (half of \$9,891, rounded) = \$65,054. The deduction is 20% × \$65,054 = \$13,011 (rounded to the dollar), the same method the Bruins' projection uses for Den Cabinetry.
 
 </MultipleChoice>
 

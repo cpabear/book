@@ -819,7 +819,7 @@ When you review a disposition, ask three questions in order:
 2. **If not, was business or investment real property exchanged for other like-kind real property**, directly or through a qualified intermediary within the 45-day and 180-day deadlines? If so, gain is recognized only to the extent of net boot received.
 3. **If neither applies**, the disposition is a taxable sale, unless the client reinvested a capital gain in a qualified opportunity fund.
 
-A sale of the client's **principal residence** is the other common case of untaxed gain: the §121 exclusion, covered in REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter, shelters up to \$250,000 of gain (\$500,000 on a joint return). It interacts with this chapter's rules in two ways. A home that is destroyed or condemned is treated as sold, so §121 applies first, and for §1033 the proceeds are reduced by the excluded gain; only the rest must be reinvested to defer the remaining gain. And a home acquired in a §1031 exchange, such as a rental the client later moves into, qualifies for the exclusion only if it is sold more than 5 years after the exchange.
+A sale of the client's **principal residence** is the other common case of untaxed gain: the §121 exclusion, covered in REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter, shelters up to \$250,000 of gain (\$500,000 on a joint return). It interacts with this chapter's rules in two ways. A home that is destroyed or condemned is treated as sold, so §121 applies first, and for §1033 the proceeds are reduced by the excluded gain; only the rest must be reinvested to defer the remaining gain. And a home acquired in a §1031 exchange, such as a rental the client later moves into, qualifies for the exclusion only if it is sold more than 5 years after the exchange. Even then, as for any rental converted to a home, gain allocated to periods of nonqualified use is not excluded. Nonqualified use is time after 2008 when the home was not the principal residence of the client or the client's spouse, such as the years it was rented out before the client moved in. That share of the gain is the nonqualified time divided by the whole time the client owned the home. Time after the client moves out, within the 5 years before the sale, does not count as nonqualified use.
 
 <MultipleChoice id="MCQ-TCP-00662">
 
@@ -851,7 +851,7 @@ In 2023, Jordan exchanged a rental condominium for a rental house in a valid §1
 - [o] The sale must occur more than 5 years after the 2023 exchange
   > A home acquired in a §1031 exchange qualifies for the exclusion only if it is sold more than 5 years after the exchange.
 
-The §121 exclusion requires that the taxpayer owned and used the home as a principal residence for 2 of the 5 years before the sale. A home acquired in a §1031 exchange must also be held more than 5 years after the exchange, which keeps a taxpayer from deferring gain on a rental in an exchange and then excluding it by moving in. Jordan will meet the use test in 2026, but a sale qualifies only once more than 5 years have passed since the 2023 exchange, sometime in 2028. Until then, the whole gain on a sale is taxable.
+The §121 exclusion requires that the taxpayer owned and used the home as a principal residence for 2 of the 5 years before the sale. A home acquired in a §1031 exchange must also be held more than 5 years after the exchange, which keeps a taxpayer from deferring gain on a rental in an exchange and then excluding it by moving in. Jordan will meet the use test in 2026, but a sale qualifies only once more than 5 years have passed since the 2023 exchange, sometime in 2028. Until then, the whole gain on a sale is taxable. Even after that, the share of the gain allocated to the time Jordan rented the house out is gain from nonqualified use, which the exclusion does not cover.
 
 </MultipleChoice>
 
@@ -1005,7 +1005,7 @@ Bear's realized gain is \$450,000 + \$50,000 - \$300,000 = \$200,000. A lease of
 
 <MultipleChoice id="MCQ-TCP-00668">
 
-On February 1, 2026, Morgan exchanges investment land she bought in 2019 for an apartment building, which she will hold for rent, and a pickup truck. On October 1, 2026, Morgan sells both the building and the truck at a gain. When did Morgan's holding periods for the building and for the truck begin, respectively?
+On February 1, 2026, in an exchange that qualifies under §1031, Morgan exchanges investment land she bought in 2019 for an apartment building, which she will hold for rent, and a pickup truck. On October 1, 2026, Morgan sells the truck at a gain; she still holds the building for rent. When did Morgan's holding periods for the building and for the truck begin, respectively?
 
 - In 2019; in 2019
   > This tacks the land's holding period onto the truck too. The truck is boot, not like-kind property, and boot property received starts a new holding period.
@@ -1016,7 +1016,7 @@ On February 1, 2026, Morgan exchanges investment land she bought in 2019 for an 
 - On February 1, 2026; on February 1, 2026
   > This starts a new holding period for both properties, as in a purchase. The like-kind building's holding period includes the time Morgan held the land.
 
-The holding period of the relinquished property tacks onto the like-kind property received, so Morgan is treated as having held the building since 2019, more than one year before the October 1, 2026, sale. Boot property received takes a basis equal to its FMV and starts a new holding period, so Morgan has held the truck only since February 1, 2026, or 8 months, not more than one year.
+The holding period of the relinquished property tacks onto the like-kind property received, so Morgan is treated as having held the building since 2019, and has already held it more than one year. Boot property received takes a basis equal to its FMV and starts a new holding period, so when Morgan sells the truck on October 1, 2026, she has held it only since February 1, 2026, or 8 months, not more than one year.
 
 </MultipleChoice>
 

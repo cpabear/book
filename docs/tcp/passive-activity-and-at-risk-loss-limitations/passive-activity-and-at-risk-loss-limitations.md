@@ -182,6 +182,8 @@ The house is a rental real estate activity in which Robin actively participates,
 
 A limited partner can generally qualify only under tests 1, 5, or 6.
 
+Not every hour counts. Work done as an investor, such as reviewing financial statements or reports on operations, preparing summaries or analyses for the owner's own use, or monitoring the finances without a managing role, is not participation unless the owner is also directly involved in the day-to-day management or operations of the business (Temp. Reg. §1.469-5T(f)(2)(ii)).
+
 <MultipleChoice id="MCQ-TCP-00123">
 
 Each of the following individuals owns an interest in a trade or business that is neither a rental activity nor a personal service activity. Except as stated, none of them worked in the business before 2026. Which of them materially participates in the business for 2026?
@@ -369,7 +371,7 @@ Which of the following taxpayers qualifies as a real estate professional for the
 - A spouse who spends 400 hours on rentals while the other spouse spends 500 hours
   > On a joint return, one spouse must meet both tests alone. Neither spouse has more than 750 hours, and their hours cannot be combined to qualify.
 
-A real estate professional must spend more than 750 hours during the year in real property trades or businesses in which the taxpayer materially participates, and those hours must be more than half of all the personal services the taxpayer performs. Only the retiree meets both: 800 hours, and no other work. Employee hours count only for a more-than-5% owner, and spouses cannot combine hours to qualify, although a spouse's hours do count toward material participation once one spouse qualifies.
+A real estate professional must spend more than 750 hours during the year in real property trades or businesses in which the taxpayer materially participates, and those hours must be more than half of all the personal services the taxpayer performs. Only the retiree meets both: 800 hours, and no other work. Employee hours count only for a more-than-5% owner, and spouses cannot combine hours to qualify, although a spouse's hours do count toward material participation in the rentals.
 
 </MultipleChoice>
 
@@ -683,7 +685,7 @@ A significant participation activity is a trade or business in which the taxpaye
 
 <MultipleChoice id="MCQ-TCP-00144">
 
-In 2026, Finley has three passive activities: Activity A produces \$10,000 of net income, Activity B a \$30,000 net loss, and Activity C a \$10,000 net loss. Finley has no other passive income. In 2027, Finley sells the entire interest in Activity B to an unrelated buyer in a fully taxable sale at a \$5,000 gain. Activities A and C break even in 2027. What amount of Activity B's suspended loss is treated as a nonpassive loss in 2027?
+In 2026, Finley has three passive activities: Activity A produces \$10,000 of net income, Activity B a \$30,000 net loss, and Activity C a \$10,000 net loss. Finley has no other passive income. In 2027, Finley sells the entire interest in Activity B to an unrelated buyer in a fully taxable sale at a \$5,000 gain. Apart from that gain, Activity B has no income or loss in 2027, and Activities A and C break even. What amount of Activity B's suspended loss is treated as a nonpassive loss in 2027?
 
 - \$15,000
   > This nets all of Activity A's income against Activity B's loss, leaving B \$20,000 of suspended loss. The 2026 net loss is shared by both loss activities in proportion to their losses.

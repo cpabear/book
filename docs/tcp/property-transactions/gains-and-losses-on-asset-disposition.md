@@ -109,6 +109,8 @@ Payment in a digital asset is income at the asset's fair market value when recei
 | Unharvested crops sold with the land | Business property held 1 year or less (ordinary) |
 | Livestock held for draft, breeding, dairy, or sporting purposes (with required holding periods) | Copyrights and artistic works held by their creator |
 
+Livestock has its own holding periods: cattle and horses must be held for 24 months or more, and other livestock for 12 months or more. Poultry is never §1231 property.
+
 <MultipleChoice id="MCQ-TCP-00680">
 
 Avery, a sole proprietor, had the following sales in 2027, all to unrelated buyers:
@@ -635,7 +637,7 @@ The warehouse produces a \$90,000 net §1231 gain, all long-term capital gain be
 When a taxpayer sells business property during the year, characterize the results in this order:
 
 1. **Compute the gain or loss** on each asset.
-2. **Apply recapture** to each asset sold at a gain: §1245 (all depreciation), §1250 (excess depreciation), and, for corporations, §291. Recapture is ordinary income. If the buyer is a related controlled entity, §1239 makes the entire gain on depreciable property ordinary (see [Related Party Transactions](/tcp/property-transactions/related-party-transactions)).
+2. **Apply recapture** to each asset sold at a gain: §1245 (all depreciation), §1250 (excess depreciation), and, for corporations, §291. Recapture is ordinary income. If the buyer is the seller's controlled entity, §1239 makes the entire gain on property the buyer can depreciate ordinary, not just the recapture. A controlled entity is a corporation in which the seller owns more than 50% of the stock by value, or a partnership in which the seller owns more than 50% of the capital or profits, counting interests owned constructively, such as a family member's. Section 1239 does not reach land or other property the buyer cannot depreciate (see [Related Party Transactions](/tcp/property-transactions/related-party-transactions)).
 3. **Treat the rest as §1231 gain or loss** for business property held more than one year. For buildings sold by noncorporate taxpayers, note how much of the §1231 gain is unrecaptured §1250 gain.
 4. **Net all §1231 gains and losses.** A net loss is ordinary, and you are done.
 5. **Apply the lookback rule** to a net gain: it is ordinary income to the extent of nonrecaptured net §1231 losses from the prior 5 years.
@@ -1377,10 +1379,10 @@ Dana's gross profit percentage is (\$200,000 - \$80,000) ÷ \$200,000 = 60%. Wit
 
 <MultipleChoice id="MCQ-TCP-00725">
 
-In 2025, Kai's father sold investment land with a basis of \$100,000 to an unrelated buyer for \$400,000. The buyer paid \$100,000 at closing and gave a note for \$300,000, payable in three annual installments of \$100,000 beginning in 2026, with adequate stated interest. Kai's father reported the sale under the installment method and collected the 2026 installment. He died in January 2027 and left the note to Kai. The note was worth \$195,000 at his death. In 2027, Kai collects the \$100,000 installment due that year. What amount of gain does Kai recognize in 2027?
+In 2025, Kai's father sold investment land with a basis of \$100,000 to an unrelated buyer for \$400,000. The buyer paid \$100,000 at closing and gave a note for \$300,000, payable in three annual installments of \$100,000 beginning in 2026, with adequate stated interest. Kai's father reported the sale under the installment method and collected the 2026 installment. He died in January 2027 and left the note to Kai. The note was worth \$200,000 at his death. In 2027, Kai collects the \$100,000 installment due that year. What amount of gain does Kai recognize in 2027?
 
 - \$0
-  > This gives the note a basis equal to its \$195,000 value at death, as for most inherited property. The deferred gain in an installment note is income in respect of a decedent, so the note keeps the father's basis.
+  > This gives the note a basis equal to its \$200,000 value at death, as for most inherited property, so each payment would be a recovery of basis. The deferred gain in an installment note is income in respect of a decedent, so the note keeps the father's basis.
 - \$25,000
   > This reverses the two parts of the payment. Of each \$100,000 payment, 75% is gain and 25% is a recovery of basis.
 - [o] \$75,000

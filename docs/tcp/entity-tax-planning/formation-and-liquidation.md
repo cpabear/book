@@ -915,7 +915,7 @@ Grizzly Inc., a C corporation, is owned 70% by Pat and 30% by Jordan, who are no
 - \$0
   > This treats the liquidation as tax-free to the corporation, as a partnership's would be. Grizzly recognizes gain and loss on each asset as if it sold it.
 - \$80,000
-  > This allows both losses. The \$50,000 loss on the land is disallowed, because Pat owns more than 50%, the land goes to him alone, and Grizzly acquired it in a §351 exchange within 5 years.
+  > This allows both losses. The \$50,000 loss on the land is disallowed, because Pat owns more than 50%, the land goes to Pat alone, and Grizzly acquired it in a §351 exchange within 5 years.
 - [o] \$130,000
   > The \$150,000 gain on the building less the \$20,000 loss on the equipment; the \$50,000 loss on the land distributed to Pat is disallowed.
 - \$150,000

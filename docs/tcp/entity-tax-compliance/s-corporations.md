@@ -135,7 +135,7 @@ The corporation's assumption of a liability on the property is treated as money 
 
 <MultipleChoice id="MCQ-TCP-00331">
 
-Pat contributes land she has held as an investment (adjusted basis \$30,000, FMV \$100,000) to Kodiak Corp., an S corporation, in exchange for newly issued shares, worth \$100,000, that give her 25% of Kodiak's outstanding stock. No other shareholder transfers property to Kodiak as part of the same plan. What amount of gain does Pat recognize, and what is her basis in the new shares, respectively?
+Pat contributes land she has held as an investment for six years (adjusted basis \$30,000, FMV \$100,000) to Kodiak Corp., an S corporation, in exchange for newly issued shares, worth \$100,000, that give her 25% of Kodiak's outstanding stock. No other shareholder transfers property to Kodiak as part of the same plan. What amount of gain does Pat recognize, and what is her basis in the new shares, respectively?
 
 - \$0; \$30,000
   > This applies §351, which requires the transferors to control at least 80% of the corporation immediately afterward. Pat, the only transferor, ends up with 25%.
@@ -368,7 +368,7 @@ An S corporation recognizes gain, but not loss, when it distributes property. Be
 
 ### Liquidating Distributions {/* #liquidating-distributions */}
 
-In a complete liquidation, the S corporation recognizes gain and loss on its assets as if it sold them at FMV (§336). That gain or loss passes through and adjusts stock basis first. Then each shareholder treats the distribution as payment for the stock and recognizes **capital gain or loss** equal to the FMV received minus the adjusted stock basis (§331). The shareholder's basis in the property received is FMV. If the corporation converted from C status within the last 5 years, the built-in gains tax may also apply at the entity level (see [Tax Planning for S Corporations](../entity-tax-planning/tax-planning-for-s-corporations.md)).
+In a complete liquidation, the S corporation recognizes gain and loss on its assets as if it sold them at FMV (§336). That gain or loss passes through and adjusts stock basis first. Then each shareholder treats the distribution as payment for the stock and recognizes **capital gain or loss** equal to the FMV received minus the adjusted stock basis (§331). The shareholder's basis in the property received is FMV. If the corporation converted from C status within the last 5 years, the built-in gains tax may also apply at the entity level (see [Tax Planning for S Corporations](../entity-tax-planning/tax-planning-for-s-corporations.md)). The C corporation limits on liquidation losses apply as well: no loss is recognized on property distributed to a shareholder who owns more than 50% if the distribution is not pro rata or the corporation acquired the property in a §351 transfer or as a contribution to capital during the 5 years before the distribution (see [C Corporations](./c-corporations.md#liquidating-distributions)).
 
 > **Example:** Polar Inc., an S corporation owned entirely by Alex, liquidates by distributing land (FMV \$300,000, basis \$120,000). Alex's stock basis is \$100,000. Polar's \$180,000 gain passes through and raises Alex's basis to \$280,000. Alex then receives land worth \$300,000 and recognizes a **\$20,000 capital gain**. In total Alex is taxed on \$200,000, which is exactly the land's value minus his original basis. There is one level of tax, not two.
 
@@ -570,7 +570,7 @@ Polar's election ends on October 1, when a nonresident alien, an ineligible shar
 
 <MultipleChoice id="MCQ-TCP-00349">
 
-Alex owns 90% of the stock of Polar Inc., an S corporation. During 2026, he contributes land he has held as an investment (adjusted basis \$40,000, FMV \$100,000) to Polar in exchange for additional Polar stock worth \$90,000 and \$10,000 of cash, and afterward he owns 95% of Polar's stock. What gain does Alex recognize, and what is his basis in the new shares, respectively?
+Alex owns 90% of the stock of Polar Inc., an S corporation. During 2026, he contributes land he has held as an investment for ten years (adjusted basis \$40,000, FMV \$100,000) to Polar in exchange for additional Polar stock worth \$90,000 and \$10,000 of cash, and afterward he owns 95% of Polar's stock. What gain does Alex recognize, and what is his basis in the new shares, respectively?
 
 - \$0; \$30,000
   > This treats the exchange as wholly tax-free but still subtracts the cash from basis. Under §351, gain is recognized to the extent of boot, and the gain is added back to basis.
@@ -621,7 +621,7 @@ The net increase is the year's \$30,000 of income less the \$10,000 distribution
 
 <MultipleChoice id="MCQ-TCP-00352">
 
-Grizzly Inc. was a C corporation before it elected S status, and it still has \$40,000 of accumulated E&P. At the start of 2026, its AAA is \$10,000, and Sam, its only shareholder, has a stock basis of \$60,000. During 2026, Grizzly distributes to Sam land it has held as an investment for several years (FMV \$50,000, adjusted basis \$30,000) and has no other items. Grizzly makes no election to change the order of distributions. What amount of dividend income does Sam report, and what is his basis in the land, respectively?
+Grizzly Inc. was a C corporation until its S election took effect on January 1, 2016, and it still has \$40,000 of accumulated E&P. At the start of 2026, its AAA is \$10,000, and Sam, its only shareholder, has a stock basis of \$60,000. During 2026, Grizzly distributes to Sam land it has held as an investment for several years (FMV \$50,000, adjusted basis \$30,000) and has no other items. Grizzly makes no election to change the order of distributions. What amount of dividend income does Sam report, and what is his basis in the land, respectively?
 
 - \$0; \$50,000
   > This treats the distribution as tax-free because Sam's basis covers it, the rule for an S corporation without AE&P. The part beyond AAA comes out of Grizzly's AE&P as a dividend.
@@ -632,7 +632,7 @@ Grizzly Inc. was a C corporation before it elected S status, and it still has \$
 - \$40,000; \$50,000
   > This leaves Grizzly's gain on the land out of AAA. The gain increases AAA, as it does stock basis, before the distribution is applied.
 
-Grizzly recognizes a \$20,000 gain under §311(b) on distributing the land, which passes through to Sam and increases both AAA (to \$30,000) and his stock basis (to \$80,000). The distribution is measured at the land's \$50,000 FMV. The first \$30,000 comes from AAA, tax-free, and reduces basis to \$50,000; the next \$20,000 comes from AE&P and is a dividend, which does not reduce basis. Sam takes the land at its \$50,000 FMV, and Grizzly has \$20,000 of AE&P left.
+Grizzly recognizes a \$20,000 gain under §311(b) on distributing the land. Its S election took effect more than 5 years ago, so the built-in gains tax does not apply, and the whole gain passes through to Sam and increases both AAA (to \$30,000) and his stock basis (to \$80,000). The distribution is measured at the land's \$50,000 FMV. The first \$30,000 comes from AAA, tax-free, and reduces basis to \$50,000; the next \$20,000 comes from AE&P and is a dividend, which does not reduce basis. Sam takes the land at its \$50,000 FMV, and Grizzly has \$20,000 of AE&P left.
 
 </MultipleChoice>
 
@@ -649,7 +649,7 @@ Panda Industries, an S corporation since it was formed, is owned entirely by Sam
 - [o] \$20,000; \$30,000
   > Panda's \$20,000 loss passes through and reduces Sam's basis to \$20,000, and he receives \$50,000 for his stock.
 
-In a complete liquidation, an S corporation recognizes gain and loss as if it sold its assets at FMV (§336), unlike a nonliquidating distribution, which can produce gain but never loss. Panda's \$20,000 loss on the land passes through to Sam as a capital loss and reduces his stock basis from \$40,000 to \$20,000. Sam then receives \$20,000 of cash and land worth \$30,000 for his stock (§331), a \$30,000 capital gain. Together, the \$20,000 loss and the \$30,000 gain equal the \$10,000 by which what he received exceeds his original basis, and his basis in the land is its \$30,000 FMV. The related-party limits on liquidation losses do not apply, because Panda bought the land long ago and distributes it pro rata.
+In a complete liquidation, an S corporation recognizes gain and loss as if it sold its assets at FMV (§336), unlike a nonliquidating distribution, which can produce gain but never loss. Panda's \$20,000 loss on the land passes through to Sam as a capital loss and reduces his stock basis from \$40,000 to \$20,000. Sam then receives \$20,000 of cash and land worth \$30,000 for his stock (§331), a \$30,000 capital gain. Together, the \$20,000 loss and the \$30,000 gain equal the \$10,000 by which what he received exceeds his original basis, and his basis in the land is its \$30,000 FMV. Sam owns more than 50%, but the related-party limits on liquidation losses do not apply: Panda bought the land for cash rather than receiving it in a §351 transfer or as a contribution to capital, and a distribution to its only shareholder is pro rata.
 
 </MultipleChoice>
 

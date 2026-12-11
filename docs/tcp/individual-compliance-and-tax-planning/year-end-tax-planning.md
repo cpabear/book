@@ -334,7 +334,7 @@ On December 18, 2026, Sloane sells 1,000 shares of Polar Inc., which trade on th
 - \$12,000
   > This applies the installment method, 60% of the \$20,000 received. The method is not available for stock traded on an established market, even in a private sale.
 - \$20,000
-  > This reports only the cash received in 2026. For publicly traded stock, all the payments are treated as received in the year of sale.
+  > This counts the \$20,000 received in 2026 as all gain, with no recovery of basis, and leaves the rest for 2027. Even the installment method would make only 60% of it gain, and for publicly traded stock all the payments are treated as received in the year of sale.
 - [o] \$60,000
   > Because Polar Inc. shares trade on an established market, the whole \$60,000 gain is reported in 2026, the year of sale.
 - \$100,000

@@ -160,7 +160,7 @@ While Sam was alive, the trust was a grantor trust and he was treated as owning 
 
 After the grantor's death, a revocable trust often does the work a probate estate would otherwise do, but the tax law treats estates more generously than trusts. An estate may choose a fiscal year and deducts a \$600 exemption; a trust must use the calendar year and deducts \$300 or \$100. Section 645 lets the trustee and the executor elect to treat a **qualified revocable trust**, one that was a grantor trust because the decedent could revoke it, as part of the decedent's estate for income tax purposes. The trust's income is then reported on the estate's Form 1041 under the estate's rules.
 
-The election is made on Form 8855 by the due date, including extensions, of the estate's first income tax return, and it cannot be revoked. It lasts until two years after the date of death if no estate tax return is required; if one is required, it lasts until the later of two years after death or six months after the estate tax liability is finally determined. When the election period ends, the trust is taxed as a separate trust again.
+The election is made on Form 8855 by the due date, including extensions, of the estate's first income tax return, and it cannot be revoked. If no estate tax return is required, the election period ends the day before the second anniversary of the date of death; if one is required, it ends the day before the later of that anniversary or the date six months after the estate tax liability is finally determined. It ends sooner if the trust and the estate have distributed all their assets. When the election period ends, the trust is taxed as a separate trust again.
 
 > **Example:** Sam's revocable trust becomes irrevocable at his death on March 1, 2026, and his estate needs no estate tax return. If the executor and the trustee make the §645 election, the trust's income can be reported on the estate's return for a fiscal year ending February 28, 2027, with a \$600 exemption. Without the election, the trust files its own Form 1041 for the period from Sam's death through December 31, 2026, and deducts \$300 or \$100.
 
@@ -177,7 +177,7 @@ Sam died on March 1, 2026, and the revocable trust he had created and funded bec
 - The trust's income is taxed on Sam's final Form 1040
   > Sam's final return reports income only up to his death. After that, the trust's income is reported on a Form 1041.
 
-The §645 election treats a trust that was a grantor trust because the decedent could revoke it as part of the decedent's estate for income tax purposes. The main benefits are the estate's rules: a fiscal year, which a trust cannot use, and the \$600 exemption. Because Sam's estate needs no estate tax return, the election lasts until March 1, 2028, two years after his death. The basis step-up and the inclusion of the trust's assets in Sam's gross estate do not depend on the election.
+The §645 election treats a trust that was a grantor trust because the decedent could revoke it as part of the decedent's estate for income tax purposes. The main benefits are the estate's rules: a fiscal year, which a trust cannot use, and the \$600 exemption. Because Sam's estate needs no estate tax return, the election period ends on February 29, 2028, the day before the second anniversary of his death. The basis step-up and the inclusion of the trust's assets in Sam's gross estate do not depend on the election.
 
 </MultipleChoice>
 
@@ -432,7 +432,7 @@ Under §643(e), a distribution in kind counts at the lesser of the property's ba
 
 <MultipleChoice id="MCQ-TCP-00454">
 
-The Kodiak Family Trust, a complex trust, has DNI of \$80,000 for 2026, all of it taxable interest. The trustee distributes \$10,000 of cash to Dana and, to Sam, land with an adjusted basis of \$12,000 and a fair market value of \$30,000, and makes the §643(e)(3) election. What gain does the trust recognize on the land, and what is its distribution deduction, respectively?
+The Kodiak Family Trust, a complex trust, has DNI of \$80,000 for 2026, all of it taxable interest, not counting any gain on the land described below. The trustee distributes \$10,000 of cash to Dana and, to Sam, land with an adjusted basis of \$12,000 and a fair market value of \$30,000, and makes the §643(e)(3) election. What gain does the trust recognize on the land, and what is its distribution deduction, respectively?
 
 - \$0; \$22,000
   > This is the result without the election: no gain, and the land counts at its \$12,000 basis, so the deduction is \$10,000 + \$12,000 = \$22,000.
@@ -443,7 +443,7 @@ The Kodiak Family Trust, a complex trust, has DNI of \$80,000 for 2026, all of i
 - [o] \$18,000; \$40,000
   > The election treats the land as sold to Sam for \$30,000, so the trust recognizes \$18,000 of gain, and the land counts at \$30,000 along with Dana's \$10,000.
 
-With the §643(e)(3) election, the trust recognizes gain as if it sold the land to Sam at its \$30,000 fair market value: \$30,000 - \$12,000 = \$18,000. The land then counts as a \$30,000 distribution, so total distributions are \$30,000 + \$10,000 = \$40,000. That is less than DNI, so the distribution deduction is \$40,000. Sam's basis in the land is \$30,000, and the election applies to every in-kind distribution the trust makes in 2026.
+With the §643(e)(3) election, the trust recognizes gain as if it sold the land to Sam at its \$30,000 fair market value: \$30,000 - \$12,000 = \$18,000. The land then counts as a \$30,000 distribution, so total distributions are \$30,000 + \$10,000 = \$40,000. That is less than DNI, which is at least \$80,000 whether or not the gain on the land adds to it, so the distribution deduction is \$40,000. Sam's basis in the land is \$30,000, and the election applies to every in-kind distribution the trust makes in 2026.
 
 </MultipleChoice>
 
