@@ -11,6 +11,40 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Corrected: rules in the BAR chapters.** Writing Ask AI's answers for every BAR, ISC, and TCP question turned up rules the book had wrong or left out, now fixed. In BAR:
+  - When collecting a lessee's payments is not probable, a lessor's operating lease income is the lesser of straight-line income and the payments collected.
+  - The 75% and 90% thresholds are one reasonable way to apply the lease classification criteria, not bright lines.
+  - The SEC's MD&A rules discuss off-balance-sheet arrangements within the broader discussion, usually under liquidity and capital resources.
+  - A defined contribution plan usually reports interest on participant loans as its own addition, not as investment income.
+  - A government's guarantee of an organization's debt makes the organization a component unit only when the government also appoints a voting majority of its board or the organization is fiscally dependent on it.
+  - A government's MD&A may describe the expected effects of decisions already made, such as a budgeted change in fund balance. Only forecasts that depend on unknown conditions stay out.
+  - GASB 103's unusual or infrequent items replace both special and extraordinary items.
+  - Shares a seller is to receive from a customer stay noncash consideration under Topic 606 until the seller's right to them is unconditional, so a rise in their value before then is not a gain on an equity investment.
+  - A share-based award that vests or pays only if the company is sold has a performance condition, and its cost is recognized once the sale is probable.
+
+  The chapters now also teach the option to report debt service due within a month after year-end as an expenditure of the current year, and when private companies may finish their hedge documentation. About forty BAR practice questions have clearer facts or explanations.
+- **Corrected: rules in the ISC chapters.**
+  - A table is in second normal form only when no nonkey column depends on part of any candidate key, so adding a surrogate key does not cure a partial dependency.
+  - A dollar batch total adds money amounts, such as invoice totals.
+  - Standard SQL rejects a grouped query that selects a column neither grouped nor aggregated. SQLite, and MySQL with its `ONLY_FULL_GROUP_BY` setting turned off, run it anyway.
+  - The description of the system in a SOC 1 Type 2 report includes relevant changes during the period, as a SOC 2 description does.
+  - A service auditor who learns of fraud, noncompliance, or uncorrected errors that may affect user entities finds out whether management has told them, and acts if it has not.
+  - A capacity alert must fire early enough to leave time for the response the control calls for.
+
+  About twenty ISC practice questions have clearer facts or explanations.
+- **Corrected: rules in the TCP chapters.**
+  - Dividends from a controlled entity stay out of an exempt organization's unrelated business taxable income. Only interest, annuities, royalties, and rents from one are taxed.
+  - The period of a §645 election ends the day before the second anniversary of the decedent's death, when no estate tax return is required.
+  - A member's short-period return after it leaves a consolidated group is due on the member's own due date, unless the group files its consolidated return by then.
+  - The §362(e)(2) limit on built-in losses compares total basis, after any gain the shareholder recognizes, with total value.
+  - Estates of deceased partners are among the partners that still let a partnership elect out of the centralized audit regime.
+  - §483 reaches payments due more than 6 months after a sale when some payment is due more than a year after it.
+  - The limit of imputed interest to net investment income on a small gift loan applies for income tax only. The gift is the full forgone interest.
+  - An HSA owner may have a direct primary care arrangement only if its fees are no more than \$150 a month (\$300 for more than one person). The REG chapters now say so too.
+  - A 401(k) loan may be as much as the lesser of \$50,000 or the greater of half the vested balance or \$10,000, in REG as well.
+  - Putting off the first required minimum distribution until April 1 of the next year also makes the second year's distribution larger, since the first is still in the account at year-end. The question on it has a new answer and a new ID, MCQ-TCP-00819.
+
+  Several chapters now teach rules their questions relied on: closing the books when half an S corporation's stock is sold, nonqualified use under the home sale exclusion, holding periods for livestock under §1231, sales to a controlled entity under §1239, when a distribution is not pro rata under §336(d), totalization agreements, and work done as an investor under the material participation rules. About thirty-five TCP practice questions have clearer facts or explanations.
 - **Corrected: rules in the AUD chapters.** Writing Ask AI's answers for every AUD question turned up rules the book had wrong or left out, now fixed:
   - When management limits the audit and the possible effects are pervasive, a nonissuer's auditor may disclaim an opinion or withdraw (when practicable), at its choice. Sample Audit Reports had said withdrawal comes first, which is the international standard's rule.
   - A nonissuer's auditor, like an issuer's, tells those charged with governance about material corrected misstatements, its views on management's consultations with other accountants, difficult or contentious matters it consulted on, and significant unusual transactions.
