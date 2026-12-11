@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01402",
+  "hash": "72d9acca21af",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01402.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is private-purpose trust fund; excluded. Resources held in a qualifying trust for others belong in a fiduciary fund, the type turns on who benefits, here another government, and fiduciary funds are left out of the government-wide statements.\n\n**Private-purpose trust fund; excluded.** This is the answer. The trust's principal and income benefit the Kodiak Hills School District, a separate government, and the assets are held in an irrevocable trust protected from the county's creditors. Because the resources belong to others, the fund appears only in the fiduciary fund statements.\n\n**Private-purpose trust fund; included.** The fund is right, but the government-wide statements show the governmental and business-type activities of the county itself. Fiduciary resources cannot support the county's programs, so they are excluded.\n\n**Permanent fund; included.** A permanent fund also keeps its principal intact and spends only its earnings, which makes it the natural confusion. But a permanent fund supports the government's own programs. These earnings go to the school district, an outside government. Had they paid for the county's own library or parks, a permanent fund would be right, and as a governmental fund it would be included in governmental activities.\n\n**Custodial fund; excluded.** The exclusion is right, but a custodial fund holds resources for others that are not held in a qualifying trust, such as taxes collected for another government. These resources are held in a formal trust, so they go in a trust fund.\n\n| Who benefits from the earnings | Fund | Government-wide |\n|---|---|---|\n| The government's own programs | Permanent fund | Included |\n| Individuals, private organizations, or other governments | Private-purpose trust fund | Excluded |",
+      "followups": [
+        "What if the earnings bought books for the county library?",
+        "Which fund reports scholarships for local students?",
+        "How does an investment trust fund differ from this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01402.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a fiduciary fund is chosen and where it is reported.\n\nIn plain English, when a government holds money for someone else, it acts as a trustee, not as the owner. Those resources go in fiduciary funds, and because they are not the government's to use, they stay out of the statements that show the government's own activities.\n\nThe rule: fiduciary funds report resources the government holds in a trust or custodial capacity for others, and they are excluded from the government-wide statements. Among them, a private-purpose trust fund reports trust arrangements whose principal and income benefit individuals, private organizations, or other governments. A custodial fund holds resources for others outside a qualifying trust. A permanent fund looks similar to a private-purpose trust, with principal kept and earnings spent, but it is a governmental fund because it benefits the government's own programs.\n\nApplied to Grizzly County: the teacher's gift is held in an irrevocable trust, protected from the county's creditors, and its earnings go to the Kodiak Hills School District, a separate government. That is a private-purpose trust fund, reported only in the fiduciary fund statements and excluded from the government-wide statements.\n\nThe fund types are listed in [Fiduciary Funds (CIPPOE)](/far/specialized-reporting/governmental-accounting#fiduciary-funds-cippoe), and the contrast with a permanent fund is in [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
+      "followups": [
+        "What basis of accounting does a private-purpose trust fund use?",
+        "What does CIPPOE stand for?",
+        "When is a custodial fund the right choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01402.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Ask two questions in order:\n\n1. **Whose money is it?** If it is held for others, it goes in a fiduciary fund and stays out of the government-wide statements.\n2. **Who benefits from the earnings?** The government's own programs point to a permanent fund (governmental, included government-wide). Individuals, private organizations, or other governments point to a private-purpose trust fund (fiduciary, excluded).\n\nA short contrast: \"permanent for us, private-purpose for them.\" Grizzly County's trust pays a separate school district, so it is \"for them\": a private-purpose trust fund, excluded.",
+      "followups": [
+        "What if no trust agreement covered the gift?",
+        "Which fiduciary fund holds retirement plan assets?",
+        "In which basic statements do fiduciary funds appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01402.mcq-explain-choices": 1,
+    "MCQ-FAR-01402.mcq-concept": 1,
+    "MCQ-FAR-01402.mcq-remember": 1
+  }
+}
