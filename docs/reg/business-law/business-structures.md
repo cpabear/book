@@ -290,24 +290,24 @@ An LLC interest has two parts: the economic rights (the member's share of profit
 
 ### LLP {/* #llp */}
 
-A **limited liability partnership (LLP)** is a general partnership that has registered with the state as an LLP. It is popular with accounting and law firms. An LLP partner is **not** personally liable for the negligence or misconduct of **other** partners or of employees the partner does not supervise. Each partner remains liable for the partner's **own** negligence and for the work of those the partner directly supervises, and the firm's assets remain exposed. Under RUPA, and in most states, the LLP shield covers all partnership obligations, including contract debts such as the firm's lease, not just malpractice claims.
+A **limited liability partnership (LLP)** is a general partnership that has registered with the state as an LLP. It is popular with accounting and law firms. An LLP partner is **not** personally liable for the negligence or misconduct of **other** partners or of employees the partner does not supervise. Each partner remains liable for the partner's **own** negligence, which includes careless supervision of others, and many state statutes also keep a partner liable for misconduct by anyone under the partner's direct supervision and control. The firm's assets remain exposed. Under RUPA, and in most states, the LLP shield covers all partnership obligations, including contract debts such as the firm's lease, not just malpractice claims.
 
 > **Example:** Kodiak Partners LLP is an accounting firm. One partner commits malpractice on an audit. The firm's assets and that partner's personal assets are exposed, but the other partners are **not** personally liable for the malpractice.
 
 <MultipleChoice id="MCQ-REG-00207">
 
-Ann, Bo, and Cy are partners in Kodiak Partners LLP, a CPA firm registered as a limited liability partnership. Dee, a staff accountant whom Bo directly supervises, negligently performs an audit, and the client wins a \$900,000 judgment against the firm. The firm's assets and insurance cover only \$600,000. Who is personally liable for the remaining \$300,000?
+Ann, Bo, and Cy are partners in Kodiak Partners LLP, a CPA firm registered as a limited liability partnership. Dee, a staff accountant whom Bo directly supervises, negligently performs an audit, and Bo carelessly reviews and approves her work. The client wins a \$900,000 judgment against the firm. The firm's assets and insurance cover only \$600,000. Who is personally liable for the remaining \$300,000?
 
 - Bo only
-  > Bo is liable because he directly supervised the work, but Dee is liable too. Everyone remains personally liable for his or her own negligence.
+  > Bo is liable because he carelessly supervised the work, but Dee is liable too. Everyone remains personally liable for his or her own negligence.
 - [o] Dee and Bo only
-  > Dee is liable for her own negligence, and Bo for the work of someone he directly supervised. The LLP shield protects Ann and Cy.
+  > Dee is liable for her own negligence, and Bo for his own careless supervision of her work. The LLP shield protects Ann and Cy.
 - Dee only
-  > The LLP shield does not protect a partner from liability for the work of those the partner directly supervises, so Bo is liable as well.
+  > The LLP shield does not protect a partner from his own negligence, including careless supervision of someone he directly supervises, so Bo is liable as well.
 - Dee, Ann, Bo, and Cy
   > This is the rule for a general partnership. Registering as an LLP shields partners from liability for negligence they did not commit or supervise.
 
-In an LLP, the firm's assets are exposed to every claim against it, but a partner is not personally liable for the negligence of other partners or of employees the partner does not supervise. Each person remains liable for his or her own negligence, and a partner is also liable for the work of those he or she directly supervises. Dee committed the negligence and Bo supervised her, so both are personally liable for the \$300,000 the firm cannot pay. Ann and Cy, who had no part in the audit, are not.
+In an LLP, the firm's assets are exposed to every claim against it, but a partner is not personally liable for the negligence of other partners or of employees the partner does not supervise. Each person remains liable for his or her own negligence, which for a partner includes careless supervision of those he or she directly supervises (and many states keep a partner liable for those under the partner's direct supervision and control even without careless supervision). Dee committed the negligence and Bo supervised her carelessly, so both are personally liable for the \$300,000 the firm cannot pay. Ann and Cy, who had no part in the audit, are not.
 
 </MultipleChoice>
 

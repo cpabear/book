@@ -238,16 +238,6 @@ When the auditor obtains some or all of the other information by the report date
 
 </MultipleChoice>
 
-### Issuers {/* #issuers */}
-
-PCAOB AS 2710 imposes the same read-and-consider duty but does **not** require a separate section in the auditor's report. If a material inconsistency is not resolved, the auditor considers adding an explanatory paragraph to the report describing it, withholding the report, or withdrawing from the engagement. For a material misstatement of fact that management will not correct, the auditor considers steps such as notifying the company in writing of its views and consulting its own legal counsel.
-
-:::warning[Exam Trap]
-
-The auditor provides **no assurance** on other information. It is not limited assurance, and it is not an opinion. The auditor only reads and considers the information for material inconsistencies and misstatements, and the report says so.
-
-:::
-
 <MultipleChoice id="MCQ-AUD-01084">
 
 Bear Co., a nonissuer, will publish an annual report containing its audited financial statements, a letter to shareholders, and operating highlights. Management tells the auditor that the letter and the highlights will not be ready until two weeks after the date of the auditor's report, and gives the auditor a written representation that it will provide them when they are ready. How should the auditor's report deal with the other information?
@@ -264,6 +254,16 @@ Bear Co., a nonissuer, will publish an annual report containing its audited fina
 Under AU-C 720, the auditor's report includes an Other Information section when the auditor has obtained some or all of the other information by the report date. If none has been obtained by then, the section is left out, and the auditor relies on management's written representation that the documents will be provided. When they arrive, the auditor reads them and, if it finds a material misstatement that management will not correct, takes appropriate steps, such as communicating with those charged with governance. For an issuer, AS 2710 never calls for a separate section in the report.
 
 </MultipleChoice>
+
+### Issuers {/* #issuers */}
+
+PCAOB AS 2710 imposes the same read-and-consider duty but does **not** require a separate section in the auditor's report. If a material inconsistency is not resolved, the auditor considers adding an explanatory paragraph to the report describing it, withholding the report, or withdrawing from the engagement. For a material misstatement of fact that management will not correct, the auditor considers steps such as notifying the company in writing of its views and consulting its own legal counsel.
+
+:::warning[Exam Trap]
+
+The auditor provides **no assurance** on other information. It is not limited assurance, and it is not an opinion. The auditor only reads and considers the information for material inconsistencies and misstatements, and the report says so.
+
+:::
 
 <MultipleChoice id="MCQ-AUD-01085">
 

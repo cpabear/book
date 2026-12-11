@@ -409,18 +409,18 @@ The assignee also takes the right subject to the obligor's defenses. The obligor
 
 <MultipleChoice id="MCQ-REG-00133">
 
-Grizzly Inc. owes Panda Industries \$40,000 for consulting services. On March 1, Panda assigns its right to payment to Kodiak Bank for \$36,000. Grizzly pays Panda \$15,000 on March 5. Kodiak notifies Grizzly of the assignment on March 10, and Grizzly, by oversight, pays Panda the remaining \$25,000 on March 20. What amounts may Kodiak recover from Grizzly and from Panda, respectively?
+Grizzly Inc. owes Panda Industries \$40,000 for consulting services. On March 1, Panda assigns its right to payment to Kodiak Bank for \$36,000. Grizzly pays Panda \$15,000 on March 5. Kodiak notifies Grizzly of the assignment on March 10, and Grizzly, by oversight, pays Panda the remaining \$25,000 on March 20. What amount may Kodiak recover from Grizzly, and what amount may it collect only from Panda, respectively?
 
 - \$0; \$40,000
   > This treats every payment to Panda as discharging Grizzly. A payment to the assignor discharges the obligor only if it is made before the obligor has notice of the assignment.
 - \$15,000; \$25,000
   > This reverses the rule. The payment made before notice discharges Grizzly; the payment made after notice does not.
 - [o] \$25,000; \$15,000
-  > The March 5 payment came before notice and discharged \$15,000 of Grizzly's debt, so Kodiak collects that amount from Panda. The March 20 payment came after notice, so Grizzly still owes Kodiak \$25,000.
+  > The March 5 payment came before notice and discharged \$15,000 of Grizzly's debt, so Kodiak can collect that amount only from Panda. The March 20 payment came after notice, so Grizzly still owes Kodiak \$25,000.
 - \$40,000; \$0
   > This measures from the date of the assignment rather than the date of notice. Grizzly had not heard of the assignment when it paid on March 5, so that payment counts.
 
-An assignment needs no consent from the obligor, but until the obligor receives notice of it, the obligor may pay the assignor and be discharged. Grizzly's \$15,000 payment on March 5 came before Kodiak's March 10 notice, so it discharged that much of the debt, and Panda holds the \$15,000 for Kodiak. Grizzly's \$25,000 payment on March 20 came after notice, so it did not discharge Grizzly, which still owes Kodiak \$25,000. The \$36,000 Kodiak paid for the assignment does not limit what it may collect.
+An assignment needs no consent from the obligor, but until the obligor receives notice of it, the obligor may pay the assignor and be discharged. Grizzly's \$15,000 payment on March 5 came before Kodiak's March 10 notice, so it discharged that much of the debt, and Kodiak can collect the \$15,000 only from Panda, which holds it for Kodiak. Grizzly's \$25,000 payment on March 20 came after notice, so it did not discharge Grizzly, which still owes Kodiak \$25,000 (Panda holds that payment for Kodiak too, but Kodiak need not look to Panda for it). The \$36,000 Kodiak paid for the assignment does not limit what it may collect.
 
 </MultipleChoice>
 
