@@ -22,6 +22,7 @@ import {
   isCalculation,
   questionNear,
   questionOnPage,
+  questionReached,
   readView,
   touchQuestion,
 } from "./page";
@@ -376,10 +377,11 @@ export function askAboutQuestion(question: QuestionAttachment): void {
 /**
  * Works out which practice question the panel suggests questions for, as
  * the reader scrolls: the question they are on (readView's focus), else
- * the one before it while it is still near the screen (questionNear), so
- * scrolling a little past it does not take its suggestions away. Scrolling
- * well away clears it, and coming back brings it, and what was asked about
- * it, back.
+ * the one before it while the reader has reached it and not gone far past
+ * it (questionReached), so scrolling a little past it does not take its
+ * suggestions away. Scrolling well past it, or back up into the text
+ * before it, clears it, and coming back brings it, and what was asked
+ * about it, back.
  */
 export function updateTarget(view: ReturnType<typeof currentView>): void {
   const focus = view?.focus?.kind === "question" ? view.focus.id : null;
@@ -391,7 +393,7 @@ export function updateTarget(view: ReturnType<typeof currentView>): void {
       const found = questionOnPage(focus);
       next = found ? withFacts({ id: focus, ...found }) : null;
     }
-  } else if (state.target && questionNear(state.target.id)) {
+  } else if (state.target && questionReached(state.target.id)) {
     next = state.target;
   }
   if (next !== state.target) {
