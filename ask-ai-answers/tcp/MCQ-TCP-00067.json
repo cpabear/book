@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00067",
+  "hash": "cfec89b056c2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. The installment method is not available for stock traded on an established securities market, so Sloane reports the whole gain in 2026, even though most of the cash arrives in March 2027.\n\n**$12,000.** This applies the installment method: the gross profit percentage is $60,000 ÷ $100,000 = 60%, and 60% × $20,000 = $12,000. That would be right for investment land, but Polar Inc. shares trade on the New York Stock Exchange. Selling them privately to a friend does not change that; the method is unavailable for publicly traded stock however it is sold.\n\n**$20,000.** This reports the cash received in 2026 as the gain. It misses both rules at once: the $40,000 basis is recovered before there is any gain, and for publicly traded stock all the payments are treated as received in the year of sale.\n\n**$60,000.** This is the answer: $100,000 - $40,000 = $60,000, all reported in 2026, as long-term capital gain because Sloane held the shares six years.\n\n**$100,000.** This reports the whole price as gain and forgets the $40,000 Sloane paid for the shares. Only the excess over basis is gain.\n\nThe adequate interest on the deferred $80,000 is separate from the gain: Sloane reports it as income when it is received.",
+      "followups": [
+        "Which other sales cannot use the installment method?",
+        "What if the shares were in a privately held company?",
+        "Is the March 2027 payment taxed again in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a limit on the installment method. Normally, when at least one payment arrives after the year of sale, a seller reports gain as the cash comes in, at the gross profit percentage. But the method does not reach every sale. It does not apply to:\n\n- A sale at a loss,\n- Inventory, or\n- **Stock or securities traded on an established securities market**, even when a private buyer pays over time.\n\nFor these, the whole gain is reported in the year of sale, as if every payment had been received then.\n\nSloane's shares trade on the New York Stock Exchange, so the sale to a friend falls in the third group. Sloane reports the whole $100,000 - $40,000 = $60,000 gain in 2026, long-term because the shares were held six years. Had the property been investment land, Sloane would have reported only 60% × $20,000 = $12,000 in 2026 and the rest as the cash arrived. The interest the friend pays on the deferred $80,000 is separate and is income when received.\n\nFor year-end planning, this means a December sale of listed stock cannot be stretched into the next year with a payment schedule. To move the gain, the sale itself has to wait until January. See [Deferring a Gain with an Installment Sale](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deferring-a-gain-with-an-installment-sale).",
+      "followups": [
+        "How else could Sloane push the gain into 2027?",
+        "Is depreciation recapture deferred in an installment sale?",
+        "What if Sloane sold the shares at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00067.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the property.** Polar Inc. shares trade on the New York Stock Exchange, an established securities market.\n2. **Check the installment method.** It does not apply to publicly traded stock, even in a private sale with payments over time. All payments are treated as received in the year of sale.\n3. **Compute the gain.** $100,000 - $40,000 basis = $60,000.\n4. **Report it in 2026.** The whole $60,000, as long-term capital gain (held six years).\n5. **Set aside the interest.** The interest on the $80,000 is income when received in 2027, not part of the gain.\n\nAnswer: $60,000.\n\nOn the exam, check the kind of property before computing a gross profit percentage. If it is publicly traded stock, inventory, or a sale at a loss, there is no percentage to compute.",
+      "followups": [
+        "What if the buyer had paid the full $100,000 in March?",
+        "When is the interest on the deferred payment taxed?",
+        "What if Sloane had held the shares only eight months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00067.mcq-explain-choices": 1,
+    "MCQ-TCP-00067.mcq-concept": 1,
+    "MCQ-TCP-00067.mcq-steps": 1
+  }
+}
