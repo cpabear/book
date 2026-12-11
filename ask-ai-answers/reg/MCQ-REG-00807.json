@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00807",
+  "hash": "5bc22c0b01c7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00807.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the message that other deductions include an account described as partner draws. A validation check tests whether the return agrees with itself. A diagnostic reads the inputs and flags an item that looks out of place, usually from its account description or input code. Only the draws message does the second.\n\n**Schedule L total assets do not equal total liabilities and capital.** A balance sheet that does not balance is the return disagreeing with itself, so this is a validation check.\n\n**The Schedules K-1, box 1, do not add up to Schedule K, line 1.** The K-1s should sum to Schedule K. Comparing two parts of the same return is a validation check.\n\n**The partners' ending profit percentages total 110%.** The owners' percentages must total 100%. Percentages that do not are an internal inconsistency, which a validation check catches.\n\n**Other deductions include an account described as partner draws.** This is the answer. The message comes from the account's name, not from a total that fails to tie. The return may still agree with itself; the problem is what the account is. Draws are distributions, which are never deductible, so they belong on Schedule K, line 19a, not among the page 1 deductions.\n\nThe distinction matters because software often requires validation checks to be cleared before the return can be filed electronically, while diagnostics are review notes. A return can pass every validation check and still be wrong, which is why the diagnostics, and the reviewer's own reading of the source data, matter.",
+      "followups": [
+        "Where should the partner draws be reported instead?",
+        "Can a return pass every validation check and still be wrong?",
+        "What other items do diagnostics typically flag?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00807.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two kinds of checks tax software runs after a return is prepared. One kind asks whether the numbers agree; the other asks whether an item belongs where it was put.\n\n| | Validation check | Diagnostic |\n|---|---|---|\n| What it tests | Whether the return agrees with itself | Whether an input looks misclassified |\n| Typical messages | Schedule M-1 does not reconcile, Schedule L does not balance, the K-1s do not add up to Schedule K, the owners' percentages do not total 100% | An account description or input code that looks out of place, such as partner draws or charitable contributions among other deductions |\n| Usual status | Often must be cleared before the return can be filed electronically | A review note |\n\nThree of the messages compare one part of the return with another: assets against liabilities and capital, the K-1s against Schedule K, and the profit percentages against 100%. Those are validation checks. The fourth reads an account name in other deductions and recognizes that draws are distributions, which are not deductible. That is a diagnostic.\n\nNeither kind tells the reviewer the answer. And passing every validation check proves only the arithmetic: in the chapter's partnership exercise, giving each partner a one-third share would total 100% and tie to Schedule K, yet every K-1 would be wrong. See [How to work a diagnostic message](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message).",
+      "followups": [
+        "How would a reviewer fix a profit share total of 110%?",
+        "What usually causes Schedule L to be out of balance?",
+        "Do diagnostics have to be cleared before e-filing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00807.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "**Validation checks the math; diagnostics check the label.**\n\n- A validation check compares two numbers the return already holds: a balance sheet that should balance, K-1s that should add to Schedule K, percentages that should total 100%. No outside knowledge is needed.\n- A diagnostic reads a description, such as an account called \"partner draws\" sitting in other deductions, and asks whether the item belongs there.\n\nThe trap is that three of the four messages sound like errors in the return, and they are, but they are errors of internal agreement. Only the draws message turns on what an item is rather than whether the totals tie.",
+      "followups": [
+        "Why are partner draws not deductible?",
+        "Is the Schedule M-1 message a validation check or diagnostic?",
+        "What if the draws were guaranteed payments instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00807.mcq-explain-choices": 1,
+    "MCQ-REG-00807.mcq-concept": 1,
+    "MCQ-REG-00807.mcq-remember": 1
+  }
+}
