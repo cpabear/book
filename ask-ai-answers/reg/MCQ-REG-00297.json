@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00297",
+  "hash": "b30596e2737b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00297.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000; $4,000. Each group's net loss keeps its own character, and the $3,000 deduction comes out of the short-term loss first.\n\n**$0; $6,000.** This treats the whole $9,000 net capital loss as long-term and subtracts the $3,000 from it: $9,000 - $3,000 = $6,000. Losses keep their character when they carry forward, and Quinn has both a net short-term and a net long-term loss.\n\n**$2,000; $4,000.** This is the answer. Short-term: $2,000 - $7,000 = a $5,000 net loss. Long-term: $1,000 - $5,000 = a $4,000 net loss. The $3,000 deduction uses short-term loss first, leaving $5,000 - $3,000 = $2,000 to carry forward. None of the long-term loss is used, so all $4,000 carries forward.\n\n**$5,000; $1,000.** This takes the $3,000 deduction out of the long-term loss: $4,000 - $3,000 = $1,000. The rule is the reverse. The deduction uses up the net short-term loss first and reaches long-term loss only when the short-term loss is less than $3,000.\n\n**$5,000; $4,000.** This carries both net losses forward in full, as if nothing were deducted this year. The $3,000 deducted against ordinary income reduces what carries forward: the total carryforward is $9,000 - $3,000 = $6,000, not $9,000.",
+      "followups": [
+        "How will the short-term carryforward be netted next year?",
+        "What if Quinn's net short-term loss were only $1,000?",
+        "Do capital loss carryforwards ever expire for individuals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00297.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When a net capital loss is bigger than the $3,000 annual deduction, two questions follow: how much carries forward, and with what character.\n\nA carryforward keeps its character. Next year, a short-term carryforward is treated as a short-term capital loss and a long-term carryforward as a long-term capital loss, and each is netted with that year's gains and losses in its own group. So when both groups end in a loss, it matters which one the $3,000 deduction uses up.\n\nThe rule is that the deduction comes out of the **net short-term capital loss first**. Only the part of the $3,000 that the short-term loss cannot cover uses up long-term loss.\n\n| | Short-term | Long-term |\n|---|---:|---:|\n| Net loss | $5,000 | $4,000 |\n| Used by the $3,000 deduction | 3,000 | 0 |\n| Carried forward | $2,000 | $4,000 |\n\nQuinn's short-term items net to $2,000 - $7,000 = a $5,000 loss, and the long-term items to $1,000 - $5,000 = a $4,000 loss, for a $9,000 net capital loss. The whole $3,000 deduction fits inside the $5,000 short-term loss, so Quinn carries forward $2,000 of short-term loss and all $4,000 of long-term loss, and neither expires.\n\nCompare the chapter's Avery example in [Which Losses Carry Forward](/reg/property-transactions/gains-and-losses#which-losses-carry-forward): there the short-term loss was only $2,000, so the deduction used all of it plus $1,000 of the long-term loss.",
+      "followups": [
+        "Why does it matter whether a carryforward is short-term?",
+        "What if only the long-term group ended in a loss?",
+        "How much can a married person filing separately deduct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00297.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the short-term items.** $2,000 - $7,000 = $5,000 net short-term loss.\n2. **Net the long-term items.** $1,000 - $5,000 = $4,000 net long-term loss.\n3. **Total the net capital loss.** Both groups ended in a loss, so there is no gain to net against: $5,000 + $4,000 = $9,000.\n4. **Deduct $3,000, short-term first.** The $5,000 short-term loss covers the whole $3,000, leaving $5,000 - $3,000 = $2,000.\n5. **Carry forward what is left of each loss.** Short-term: $2,000. Long-term: $4,000, untouched.\n6. **Check the total.** $2,000 + $4,000 = $6,000, which equals $9,000 - $3,000.\n\nThe answer is $2,000; $4,000. The check in step 6 is worth the few seconds it takes: it rules out any choice that forgets this year's $3,000 deduction. It cannot tell you which group the deduction came from, though, so apply the short-term-first rule before you trust the split.",
+      "followups": [
+        "What if Quinn also had a $4,000 long-term gain?",
+        "Can Quinn choose to use the long-term loss first?",
+        "How would the answer change for a C corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00297.mcq-explain-choices": 1,
+    "MCQ-REG-00297.mcq-concept": 1,
+    "MCQ-REG-00297.mcq-steps": 1
+  }
+}
