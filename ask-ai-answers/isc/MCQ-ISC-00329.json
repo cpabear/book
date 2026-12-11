@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00329",
+  "hash": "1359ee2320a8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00329.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,800,000. The invoices that skip the match are the 1,000 of $3,000 or less, totaling $900,000 in a typical month, and twelve typical months give $900,000 × 12 = $10,800,000 a year.\n\n**$900,000.** This is the unmatched value for one month, June. The question asks for a year, so it has to be multiplied by 12.\n\n**$10,800,000.** This is the answer. The clerks match only invoices over $3,000, so the 1,000 invoices of $3,000 or less go unmatched. They total $900,000 in June, and if June is typical, $900,000 × 12 = $10,800,000 a year is paid with no comparison to a purchase order or a receipt.\n\n**$61,200,000.** This is the value matched each year, $5,100,000 × 12, from the 400 invoices over $3,000. It is the part of the population that does go through the match, the opposite of what the question asks.\n\n**$72,000,000.** This is the total value of all invoices for a year, ($900,000 + $5,100,000) × 12 = $6,000,000 × 12, matched and unmatched together.\n\nThe counts, 1,000 and 400 invoices, do not enter the dollar answer, but they measure the deviation's other dimension: by count, 1,000 of 1,400 invoices, about 71%, skip the match, while by value only $900,000 of $6,000,000, or 15%, do. A deviation's extent is measured both ways.",
+      "followups": [
+        "Why measure a deviation by count and by value?",
+        "What risk does the unmatched $10,800,000 create?",
+        "How would the ERP's automatic match fix this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00329.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure the extent of a deviation, here an informal practice of skipping a well-designed control on small items.\n\nThe idea in plain English: the three-way match is a well-designed control, and the clerks perform it only on invoices over $3,000. No one approved that change or assessed its risk, so it is a deviation, a control not performed as designed. To judge how much it matters, the reviewer measures how much of the population skips the control, by count and by value, and scales a typical month to a year.\n\n| Measure | Unmatched | Total | Share |\n|---|---:|---:|---:|\n| Count, June | 1,000 | 1,400 | about 71% |\n| Value, June | $900,000 | $6,000,000 | 15% |\n| Value, a year (June × 12) | $10,800,000 | $72,000,000 | 15% |\n\nThe two measures tell different stories. Most invoices by count skip the match, but they are the small ones, so most of the value is still matched. Both matter: $10,800,000 a year is paid with no comparison to a receipt, so Grizzly could pay for goods it never received, and a fictitious invoice kept at $3,000 or less would never be matched at all. That second point is why a threshold that looks like sensible cost-cutting still leaves a real hole.\n\nThe fix the chapter recommends for Polar's same problem fits here: turn on the ERP's automatic match for every invoice, with a tolerance and an exception queue, so that every invoice is matched and clerks handle only the exceptions. See [Solution: The Reconciliation](/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
+      "followups": [
+        "Why is skipping the small invoices a deviation, not a gap?",
+        "How did Polar's case measure its unmatched invoices?",
+        "Why doesn't the 15% by value make the deviation minor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00329.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find which invoices skip the match.** Clerks match only invoices over $3,000, so the 1,000 invoices of $3,000 or less are unmatched.\n2. **Take their monthly value.** June's unmatched invoices total $900,000.\n3. **Scale to a year.** If June is typical, $900,000 × 12 = $10,800,000.\n4. **Check against the totals.** June's total is $900,000 + $5,100,000 = $6,000,000, so the unmatched share by value is $900,000 ÷ $6,000,000 = 15%. A year's total is $72,000,000, and 15% × $72,000,000 = $10,800,000, which agrees.\n\nThe answer is $10,800,000. On the exam, underline the period the question asks for (\"each year\") and the population it asks about (\"goes unmatched\") before computing, since the distractors are the one-month figure, the matched value, and the total.",
+      "followups": [
+        "What share of invoices by count skip the match?",
+        "What if management had approved the $3,000 threshold?",
+        "How many invoices a year go unmatched?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00329.mcq-explain-choices": 1,
+    "MCQ-ISC-00329.mcq-concept": 1,
+    "MCQ-ISC-00329.mcq-steps": 1
+  }
+}
