@@ -1,47 +1,47 @@
 {
   "question": "MCQ-REG-00207",
-  "hash": "2997a3e088cd",
+  "hash": "37224ffd623f",
   "answers": [
     {
-      "id": "MCQ-REG-00207.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00207.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Dee and Bo only. In an LLP, the firm's assets answer for every claim, but a partner is not personally liable for the negligence of other partners or of employees the partner does not supervise. Each person stays liable for his or her own negligence, and a partner stays liable for the work of those he or she directly supervises.\n\n**Bo only.** Bo is liable, because he directly supervised Dee's work. But this leaves out Dee herself. Everyone, partner or employee, remains personally liable for his or her own negligence.\n\n**Dee and Bo only.** This is the answer. Dee performed the audit negligently, so she is liable for her own negligence. Bo directly supervised her, and the LLP shield does not cover a partner's liability for the work of those he supervises. Both are personally liable for the $900,000 - $600,000 = $300,000 the firm cannot pay. Ann and Cy had no part in the audit, so the shield protects them.\n\n**Dee only.** This gives Bo the same shield as Ann and Cy. The shield covers negligence a partner did not commit or supervise. Bo supervised Dee, so he is exposed.\n\n**Dee, Ann, Bo, and Cy.** This is the rule for a general partnership, where every partner is jointly and severally liable for the firm's obligations. Kodiak registered as an LLP, which shields Ann and Cy from negligence they did not commit or supervise.",
+      "text": "The answer is Dee and Bo only. In an LLP, each person stays personally liable for his or her own negligence, and for a partner that includes careless supervision of the people the partner directly supervises. Dee did the negligent audit, and Bo carelessly reviewed and approved it. Ann and Cy had no part in it, so the LLP shield protects them.\n\n**Bo only.** This catches Bo's careless supervision but lets Dee off. The LLP shield protects partners from other people's wrongs; it never protects anyone, partner or employee, from his or her own negligence. Dee committed the negligence, so she is personally liable.\n\n**Dee and Bo only.** This is the answer. Dee is liable for her own negligent work. Bo is liable for his own negligence too: he directly supervised Dee and carelessly reviewed and approved her work. Many states would also keep a partner liable for those under his direct supervision and control even without careless supervision, but here the careless review settles it.\n\n**Dee only.** This treats Bo as shielded like the other partners. The shield covers the negligence of other partners and of employees a partner does not supervise. Bo directly supervised Dee and was careless in doing it, so his own negligence makes him liable.\n\n**Dee, Ann, Bo, and Cy.** This is the general partnership rule, where every partner is jointly and severally liable for the firm's obligations. Registering as an LLP changes that: Ann and Cy did not commit or supervise the negligence, so their personal assets are safe. What they have invested in the firm is still at risk, because the firm's assets remain exposed to every claim against it.",
       "followups": [
-        "What if Ann had reviewed Dee's workpapers?",
-        "What if the firm's assets covered the whole judgment?",
-        "Would Bo be liable if Dee reported to Cy?"
+        "What if Bo had reviewed Dee's work carefully?",
+        "Would Ann be liable if she had supervised Dee?",
+        "Is an LLP taxed differently from a general partnership?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00207.mcq-concept.v1",
+      "id": "MCQ-REG-00207.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the liability shield of a limited liability partnership (LLP).\n\nAn LLP is a general partnership that has registered with the state as an LLP, a form popular with accounting and law firms. Registration changes one thing: a partner is no longer personally liable for the firm's obligations just because he or she is a partner. It does not let anyone escape his or her own wrongs.\n\n| Who | Personally liable for the malpractice? |\n|---|---|\n| The person who was negligent (Dee) | Yes, for her own negligence |\n| A partner who directly supervised that person (Bo) | Yes, for the work of those he supervises |\n| Other partners (Ann and Cy) | No |\n| The firm | Yes, all of its assets are exposed |\n\nIn a general partnership that never registered, all three partners would be jointly and severally liable for the shortfall. The LLP registration is what protects Ann and Cy.\n\nHere the firm's assets and insurance pay $600,000 of the $900,000 judgment. The remaining $300,000 can be collected from Dee, who did the negligent work, and Bo, who directly supervised her, but not from Ann or Cy. See [LLP](/reg/business-law/business-structures#llp).",
+      "text": "This question tests the liability shield of a limited liability partnership (LLP).\n\nAn LLP is a general partnership that has registered with the state as an LLP, a form popular with accounting and law firms. Registration changes the point that matters here: partners no longer answer personally for one another's mistakes.\n\n| Who or what | Exposed to the claim? |\n|---|---|\n| The firm's assets | Yes, for every claim against the firm |\n| The person who committed the negligence, and a partner who carelessly supervised that person | Yes, personally; no one is shielded from his or her own negligence |\n| Other partners, who did not commit or supervise the negligence | No, not personally |\n\nMany state statutes go a step further and keep a partner liable for misconduct by anyone under the partner's direct supervision and control, even without careless supervision.\n\nApply it to Kodiak Partners. The firm's assets and insurance pay the first $600,000. For the remaining $300,000, Dee is liable for her own negligent audit, and Bo is liable for his own negligence in carelessly reviewing and approving her work. Ann and Cy neither did the work nor supervised it, so the shield protects their personal assets. That is why the answer is Dee and Bo only. Had Kodiak been an unregistered general partnership, all three partners would have been jointly and severally liable for the shortfall. See [LLP](/reg/business-law/business-structures#llp).",
       "followups": [
-        "How does a general partnership become an LLP?",
-        "Does the LLP shield cover the firm's contract debts?",
-        "Why are LLPs popular with accounting firms?"
+        "How does an LLP partner's shield compare with an LLC member's?",
+        "Does the LLP shield cover the firm's lease?",
+        "How does a firm become an LLP?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00207.mcq-remember.v1",
+      "id": "MCQ-REG-00207.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Two questions decide each person's exposure in an LLP: did it, or supervised it?\n\n- **Dee** did it: personally liable.\n- **Bo** supervised it directly: personally liable.\n- **Ann and Cy** did neither: shielded.\n- **The firm** pays first, with all of its assets.\n\nThe trap runs two ways. \"Dee, Ann, Bo, and Cy\" applies the general partnership rule and ignores the LLP registration. \"Bo only\" forgets that the employee who was negligent is liable too: the shield protects partners from other people's wrongs, never anyone from his or her own.",
+      "text": "\"Own work, own watch.\" Those are the two things an LLP partner answers for personally: the partner's own negligence, and the partner's own careless supervision of others. Everyone else's mistakes stop at the firm's assets.\n\n| Person | What he or she did | Personally liable? |\n|---|---|---|\n| Dee | The negligent audit (own work) | Yes |\n| Bo | Careless review of Dee's work (own watch) | Yes |\n| Ann and Cy | Nothing | No |\n\nThe contrast to keep straight is a general partnership, where every partner is jointly and severally liable for the firm's obligations, at fault or not. LLP registration removes the \"everyone pays\" part, not the \"the wrongdoer pays\" part.\n\nThe trap here is treating careless supervision as someone else's negligence. It is the supervising partner's own, so Bo is not shielded.",
       "followups": [
-        "Is a supervising partner liable in a general partnership too?",
-        "Can Dee's liability be shielded by the LLP?",
-        "How much can the client collect from Ann?"
+        "What if no partner had supervised Dee?",
+        "Does an LLP have to file with the state?",
+        "What if a partner commits malpractice entirely alone?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-REG-00207.mcq-explain-choices": 1,
-    "MCQ-REG-00207.mcq-concept": 1,
-    "MCQ-REG-00207.mcq-remember": 1
+    "MCQ-REG-00207.mcq-explain-choices": 2,
+    "MCQ-REG-00207.mcq-concept": 2,
+    "MCQ-REG-00207.mcq-remember": 2
   }
 }

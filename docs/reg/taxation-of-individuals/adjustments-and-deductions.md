@@ -755,7 +755,7 @@ Interest on debt secured by a **qualified residence** (the main home and one oth
 
 - Interest is deductible on up to **\$750,000** of acquisition debt (\$375,000 MFS). Debt incurred on or before December 15, 2017 keeps the older \$1,000,000 limit (\$500,000 MFS).
 - A home equity loan or line of credit is deductible only if its proceeds are used to buy, build, or substantially improve the home that secures it. Proceeds used to pay off credit cards, take a vacation, or buy a car produce nondeductible interest.
-- Starting in 2026, **mortgage insurance premiums** are again treated as qualified residence interest. The deduction is reduced by 10% for each \$1,000 of AGI over \$100,000 (\$500 and \$50,000 for MFS).
+- Starting in 2026, **mortgage insurance premiums** are again treated as qualified residence interest. The deduction is reduced by 10% for each \$1,000 of AGI over \$100,000, or part of \$1,000 (\$500 and \$50,000 for MFS).
 
 > **Example:** David and Elena bought their home with a \$400,000 mortgage. In Year 4 they borrow \$45,000 on a home equity line of credit and use all of it to remodel the kitchen and replace the HVAC system. They also take out an \$8,000 unsecured personal loan to buy computer parts for a hobby. In Year 4 they pay \$22,000 of mortgage interest, \$3,100 of HELOC interest, and \$650 of personal loan interest.
 >
