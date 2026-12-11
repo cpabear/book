@@ -11,7 +11,8 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
-- **Practice sets.** Each chapter now has a practice set: more multiple-choice questions on the chapter, kept apart from the book and grouped by the chapter's sections, each group with a link to the section it tests. Find them on each section's practice page, beside the chapters' review sets. Ask AI works on them as in the chapters, with ready answers to their suggested questions. Sets are being added chapter by chapter.
+- **Practice sets.** Each chapter now has a practice set: more multiple-choice questions on the chapter, kept apart from the book and grouped by the chapter's sections, each group with a link to the section it tests. Find them on each section's practice page, beside the chapters' review sets. Ask AI works on them as in the chapters, with ready answers to their suggested questions. The sets hold 3,000 questions in all.
+- **Memory aids only where they exist.** Ask AI offers "Help me remember this rule" only on a question whose rule has a well-known memory aid, one that review courses and textbooks commonly teach, and its answer teaches that aid.
 - **Ask AI from your answer.** Once you answer a multiple-choice question, an Ask AI button sits beside Try again, and the question's suggested questions, such as "Explain why each answer choice is right or wrong", are listed after its explanation, each a click away from its answer. The Ask AI button at the top of the question stays.
 - **Five questions to try on the home page.** The practice question on the home page now has five easy questions for each exam section, numbered 1 to 5.
 - **A tidier menu on phones.** The menu on a phone lists each exam section once, by its code, with buttons for its textbook and its practice page. Your account stays at the bottom of the menu, with a sign-out button beside your name.
