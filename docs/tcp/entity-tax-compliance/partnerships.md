@@ -246,7 +246,7 @@ Without a §754 election, a §743(b) adjustment is still required when the partn
 | Election | What it does |
 |---|---|
 | **§704(c) method** | Chooses how to allocate built-in gain or loss on contributed property: the traditional method, traditional with curative allocations, or the remedial method (see [Tax Planning for Partnerships](../entity-tax-planning/tax-planning-for-partnerships.md)) |
-| **Electing out of the centralized audit regime** | A partnership with 100 or fewer partners, all of them eligible types (individuals, C and S corporations, foreign entities that would be C corporations if domestic, and estates of deceased partners), can elect each year on a timely return to be audited partner by partner |
+| **Electing out of the centralized audit regime** | A partnership with 100 or fewer partners, counting each shareholder of an S corporation partner as one, all of them eligible types (individuals, C and S corporations, foreign entities that would be C corporations if domestic, and estates of deceased partners), can elect each year on a timely return to be audited partner by partner |
 
 <MultipleChoice id="MCQ-TCP-00362">
 
