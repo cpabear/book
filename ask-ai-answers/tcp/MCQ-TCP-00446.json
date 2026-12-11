@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00446",
+  "hash": "62338e0984a5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00446.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the trust's income can be reported for a fiscal year. The §645 election treats Sam's revocable trust as part of his estate for income tax purposes, and an estate may choose a fiscal year, which a trust cannot.\n\n**The trust's assets take a basis equal to their value at Sam's death.** This is true, but it is not a result of the election. Sam could revoke the trust until he died, so its assets are in his gross estate, and their basis steps up to fair market value at death either way.\n\n**The trust's assets are removed from Sam's gross estate.** The election is an income tax rule and has no effect on the estate tax. Assets in a trust the decedent could revoke stay in the gross estate, election or not.\n\n**The trust's income can be reported for a fiscal year.** This is the answer. Treated as part of the estate, the trust reports its income on the estate's Form 1041 under the estate's rules. The estate's first fiscal year can end as late as February 28, 2027, and the trust also gets the estate's $600 exemption instead of $300 or $100.\n\n**The trust's income is taxed on Sam's final Form 1040.** Sam's final return reports income only up to his death. After that, the trust's income is reported on a Form 1041: the estate's with the election, or the trust's own without it.\n\nBecause Sam's estate needs no estate tax return, the election lasts until two years after his death, March 1, 2028.",
+      "followups": [
+        "How long does the election last with an estate tax return?",
+        "When must the §645 election be made?",
+        "What exemption does the trust get without the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00446.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the §645 election does, and what it leaves alone.\n\nAfter a grantor dies, a revocable trust often does the work a probate estate would otherwise do, but the income tax law treats estates more generously than trusts. Section 645 lets the executor and the trustee elect to treat a **qualified revocable trust**, one that was a grantor trust because the decedent could revoke it, as part of the decedent's estate for income tax purposes.\n\n| Item | Without the election | With the election |\n|---|---|---|\n| Return | The trust's own Form 1041 | The estate's Form 1041 |\n| Tax year | Calendar year | The estate's fiscal year, if it chooses one |\n| Exemption | $300 or $100 | $600 |\n\nThe election is made on Form 8855 by the due date, including extensions, of the estate's first income tax return, and it cannot be revoked. Sam's estate needs no estate tax return, so the election lasts until two years after his death.\n\nWhat the election does not touch is just as testable. It is an income tax rule, so it does not move the trust's assets out of the gross estate, and the basis step-up comes from that inclusion, not from the election. Sam's final Form 1040 covers only the period before his death either way.\n\nThe result the election produces here is a fiscal year. See [The §645 Election](/tcp/entity-tax-compliance/trusts#the-645-election).",
+      "followups": [
+        "Can the executor revoke the election later?",
+        "What happens to the trust when the election period ends?",
+        "Which trusts can make the §645 election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00446.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Read \"§645\" as \"file as the estate.\" The election changes only how the trust's income is reported, borrowing the estate's two advantages: a **fiscal year** and the **$600 exemption**.\n\nEverything that comes from the estate tax happens with or without it. The assets of a revocable trust are in the gross estate because the decedent could revoke the trust, and the step-up in basis follows from that inclusion. An income tax election cannot reach either one.\n\nThe trap is the basis choice: it is a true statement about Sam's trust, so it feels like a result of the election. Ask whether the result would still happen without the election. If it would, the election did not cause it.",
+      "followups": [
+        "Who reports income the trust earned before Sam died?",
+        "What exemption applies after the election period ends?",
+        "What fiscal year could Sam's estate choose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00446.mcq-explain-choices": 1,
+    "MCQ-TCP-00446.mcq-concept": 1,
+    "MCQ-TCP-00446.mcq-remember": 1
+  }
+}

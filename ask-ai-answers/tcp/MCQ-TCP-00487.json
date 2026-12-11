@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00487",
+  "hash": "9256df6cdec7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00487.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $71,000. The debt-financed percentage is $800,000 / $1,600,000 = 50%, so half of the rent and half of the deductions count: 50% × ($240,000 - $50,000 - $46,000) = $72,000, less the $1,000 specific deduction.\n\n**$0.** This applies the exclusion for rent from real property. Income from debt-financed property is taxed in proportion to the debt, even when it would otherwise be excluded rent.\n\n**$23,000.** This includes half of the rent, $120,000, but deducts all of the depreciation and interest: $120,000 - $96,000 - $1,000 = $23,000. Deductions are allowed in the same 50% proportion as the income, so only $48,000 is deductible.\n\n**$56,600.** This divides the debt by the building's $2,000,000 original cost, giving 40%: 40% × $144,000 = $57,600, less $1,000 = $56,600. The debt-financed percentage uses the average adjusted basis for the year, $1,600,000, not the cost.\n\n**$71,000.** This is the answer. Gross UBTI is 50% × $240,000 = $120,000; deductions are 50% × ($50,000 + $46,000) = $48,000; and $120,000 - $48,000 - $1,000 = $71,000. At the 21% corporate rate, the tax is $14,910.\n\nThe $2,000,000 original cost is there to distract. Only average acquisition indebtedness and average adjusted basis enter the percentage.",
+      "followups": [
+        "Would a gain on selling the building be taxed too?",
+        "What if the building had no mortgage at all?",
+        "How does the percentage change as the mortgage is repaid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00487.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the debt-financed property rule. Rent from real property is normally excluded from UBTI, but when an exempt organization buys income-producing property with borrowed money, part of the income, and part of any gain on selling the property, becomes UBTI even though it would otherwise be excluded.\n\nThe rule:\n\n1. The **debt-financed percentage** is average acquisition indebtedness for the year divided by the property's average adjusted basis.\n2. That percentage of the income is gross UBTI.\n3. The same percentage of the property's deductions, such as depreciation and interest, is deductible.\n\n| Item | Total | Debt-financed 50% |\n|---|---:|---:|\n| Rent | $240,000 | $120,000 |\n| Depreciation | (50,000) | (25,000) |\n| Mortgage interest | (46,000) | (23,000) |\n| Net | $144,000 | $72,000 |\n\nPanda's percentage is $800,000 / $1,600,000 = 50%. Half of the $144,000 of net rent is $72,000, and the $1,000 specific deduction leaves UBTI of $71,000. The original cost of $2,000,000 is not part of the formula, because the denominator is the average adjusted basis for the year. See [Debt-Financed Property](/tcp/entity-tax-compliance/tax-exempt-organizations#debt-financed-property).",
+      "followups": [
+        "Does the rule apply to stock bought with borrowed money?",
+        "Must Panda file Form 990-T for this rent?",
+        "What tax would Panda owe on the $71,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00487.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the debt-financed percentage.** Average acquisition indebtedness / average adjusted basis = $800,000 / $1,600,000 = 50%.\n2. **Apply it to the rent.** 50% × $240,000 = $120,000 of gross UBTI.\n3. **Apply it to the deductions.** 50% × ($50,000 + $46,000) = 50% × $96,000 = $48,000.\n4. **Net them.** $120,000 - $48,000 = $72,000.\n5. **Subtract the specific deduction.** $72,000 - $1,000 = $71,000.\n\nAnswer: $71,000 of UBTI.\n\nOn the exam, apply the same percentage to the income and to its deductions. A choice that uses the percentage on only one side is a distractor.",
+      "followups": [
+        "What if average acquisition indebtedness were $400,000?",
+        "Is the $1,000 specific deduction also cut to 50%?",
+        "Why is average adjusted basis used rather than original cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00487.mcq-explain-choices": 1,
+    "MCQ-TCP-00487.mcq-concept": 1,
+    "MCQ-TCP-00487.mcq-steps": 1
+  }
+}

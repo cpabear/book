@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00454",
+  "hash": "7a1ba55442ed",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00454.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000; $40,000. With the §643(e)(3) election, the trust is treated as selling the land to Sam at fair market value: it recognizes the gain, and the land counts as a distribution at that value.\n\n**$0; $22,000.** This is the result without the election. The trust recognizes no gain, and the land counts at the lesser of its $12,000 basis or $30,000 value, so the deduction is $10,000 + $12,000 = $22,000. The trustee made the election, so this does not apply.\n\n**$0; $40,000.** This counts the land at its $30,000 value but recognizes no gain. The two go together: the land counts at fair market value only because the election treats it as sold, and selling land with a $12,000 basis for $30,000 produces gain.\n\n**$18,000; $22,000.** This recognizes the gain but still counts the land at its old $12,000 basis, for a deduction of $10,000 + $12,000 = $22,000. With the election, the land counts at $30,000.\n\n**$18,000; $40,000.** This is the answer. The gain is $30,000 - $12,000 = $18,000. Distributions are $30,000 of land + $10,000 of cash to Dana = $40,000. That is less than the $80,000 of DNI, and DNI is all taxable interest, so the deduction is $40,000.\n\nSam's basis in the land is $30,000, and the election covers every in-kind distribution the trust makes in 2026.",
+      "followups": [
+        "What does Sam report from the land distribution?",
+        "What does Dana report from her $10,000?",
+        "What if the land were worth less than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00454.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the §643(e)(3) election for distributions of property in kind.\n\nBy default, a trust that distributes property recognizes no gain or loss, the distribution counts at the lesser of the property's basis or its fair market value, and the beneficiary takes the trust's basis. The trustee can instead elect to treat the property as sold to the beneficiary at fair market value. Then every piece moves to fair market value together:\n\n| Item | Without the election | With the election |\n|---|---:|---:|\n| Gain recognized on the land | $0 | $18,000 |\n| Land counted as distributed | 12,000 | 30,000 |\n| Cash to Dana | 10,000 | 10,000 |\n| Distribution deduction (below $80,000 of DNI) | 22,000 | 40,000 |\n| Sam's basis in the land | 12,000 | 30,000 |\n\nThe election makes the trust pay tax on the appreciation now. In return the land counts at $30,000, so the trust deducts $18,000 more, and Sam, who reports $18,000 more interest, takes a $30,000 basis instead of $12,000. The election is made on the trust's return and covers every in-kind distribution that year, so a trustee cannot use it for one asset and not another.\n\nHere the trustee elected, so the trust recognizes $18,000 of gain and deducts $40,000. See [Distributions of Property in Kind](/tcp/entity-tax-compliance/trusts#distributions-of-property-in-kind).",
+      "followups": [
+        "Does the election change what Dana reports?",
+        "Would a directed gift of the land carry out DNI?",
+        "What if the trust distributed the land and no cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00454.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the election.** The trustee made the §643(e)(3) election, so the land is treated as sold to Sam at its $30,000 fair market value.\n2. **Compute the trust's gain.** $30,000 - $12,000 basis = $18,000.\n3. **Value the land as a distribution.** With the election it counts at fair market value: $30,000.\n4. **Add the cash.** $30,000 + $10,000 to Dana = $40,000 of distributions.\n5. **Apply the DNI cap.** $40,000 is less than the $80,000 of DNI, so DNI does not limit it.\n6. **Remove tax-exempt income.** DNI is all taxable interest, so nothing comes out. The deduction is $40,000.\n7. **Answer in the order asked.** Gain, then deduction: $18,000; $40,000.\n\nWith the election, the land is measured at fair market value throughout; without it, at basis, with no gain. A choice that mixes the two is a distractor.",
+      "followups": [
+        "How much interest does Sam report from the land?",
+        "What if DNI had been only $25,000?",
+        "What is Sam's basis in the land with the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00454.mcq-explain-choices": 1,
+    "MCQ-TCP-00454.mcq-concept": 1,
+    "MCQ-TCP-00454.mcq-steps": 1
+  }
+}

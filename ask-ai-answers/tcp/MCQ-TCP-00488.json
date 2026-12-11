@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00488",
+  "hash": "81352fa85b30",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00488.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,000. Each unrelated business is computed separately: the garage earns $90,000 - $60,000 = $30,000, the magazine advertising loses $25,000 - $33,000 = $8,000 and counts as zero, and the dividends and the thrift shop are excluded. UBTI is $30,000 - $1,000 = $29,000.\n\n**$21,000.** This nets the $8,000 advertising loss against the garage: $30,000 - $8,000 - $1,000 = $21,000. Since 2018, a loss from one unrelated business cannot offset income from another. The loss carries forward against future advertising income only.\n\n**$29,000.** This is the answer. The specific deduction is taken once, against the total of the separately computed amounts.\n\n**$43,000.** This adds the $14,000 of dividends: $29,000 + $14,000 = $43,000. Dividends on stock bought without debt are passive investment income, excluded from UBTI.\n\n**$47,000.** This adds the thrift shop's $40,000 - $22,000 = $18,000 of net income: $29,000 + $18,000 = $47,000. Selling donated merchandise is excluded from unrelated business income.",
+      "followups": [
+        "What if the advertising had earned $8,000 instead?",
+        "What if the dividend stock had been bought with debt?",
+        "Is a magazine acknowledgment ever a qualified sponsorship payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00488.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two things at once: which activities produce UBTI, and the rule that each unrelated business is computed separately (§512(a)(6)).\n\nSince 2018, an organization with more than one unrelated business computes UBTI business by business. A loss from one cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business. UBTI is the total of the separately computed amounts, with a business that has a loss counting as zero, and the $1,000 specific deduction is taken once, against that total.\n\n| Activity | Unrelated business? | Net | Counts in UBTI |\n|---|---|---:|---:|\n| Parking garage | Yes | $30,000 | $30,000 |\n| Magazine advertising | Yes | (8,000) | 0 |\n| Dividends, no debt | No: excluded passive income | 14,000 | 0 |\n| Thrift shop, donated goods | No: excluded activity | 18,000 | 0 |\n| Specific deduction | | | (1,000) |\n| UBTI | | | $29,000 |\n\nThe $8,000 advertising loss is not lost. It carries forward and can offset future advertising income, but never the garage's income. See [Each Business Computed Separately](/tcp/entity-tax-compliance/tax-exempt-organizations#each-business-computed-separately).",
+      "followups": [
+        "What if the garage had a loss too?",
+        "Which other activities are excluded entirely?",
+        "Does the museum need to file Form 990-T?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00488.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the unrelated businesses.** The garage and the magazine advertising.\n2. **Drop the excluded items.** The dividends are on stock bought without debt, so they are excluded passive income, and the thrift shop sells donated goods. Neither enters UBTI.\n3. **Compute each business separately.** Garage: $90,000 - $60,000 = $30,000. Advertising: $25,000 - $33,000 = $8,000 loss.\n4. **Count the loss business as zero.** The $8,000 loss carries forward against future advertising income.\n5. **Total the separate amounts.** $30,000 + $0 = $30,000.\n6. **Subtract the specific deduction once.** $30,000 - $1,000 = $29,000.\n\nAnswer: $29,000.\n\nOn the exam, give each unrelated business its own column before adding anything. Netting one business's loss against another's income is the mistake these questions are built to catch.",
+      "followups": [
+        "What if advertising earns $10,000 next year?",
+        "Would weekly bingo nights add to the museum's UBTI?",
+        "What tax rate applies to the $29,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00488.mcq-explain-choices": 1,
+    "MCQ-TCP-00488.mcq-concept": 1,
+    "MCQ-TCP-00488.mcq-steps": 1
+  }
+}
