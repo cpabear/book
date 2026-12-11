@@ -58,6 +58,8 @@ A **permanent difference** is an item that is counted for book purposes but neve
 | **Public company pay over \$1 million** to a covered employee | Expense | Not deductible (§162(m)) | Add back the excess |
 | **Federal income tax expense** | Expense | Not deductible (§275) | Add back |
 
+Under §162(m), a **covered employee** is the chief executive officer, the chief financial officer, the three other highest-paid officers, or anyone who was a covered employee in any year after 2016 (see [C Corporation](./c-corporation.md#compensation)).
+
 The **dividends-received deduction** is also a permanent difference. Because it is a special deduction taken after the line where Schedule M-1 ends, it does not appear in the M-1 reconciliation.
 
 > **Example:** Bear Co. reports \$500,000 of book income after taxes. Its books include \$10,000 of municipal bond interest and \$20,000 of federal income tax expense. On Schedule M-1, Bear Co. subtracts the \$10,000 of tax-exempt interest and adds back the \$20,000 of federal income tax, a net increase of \$10,000, for taxable income of \$510,000 (before any other adjustments).
@@ -171,7 +173,7 @@ A **temporary difference** arises when an item is recognized in **different year
 | **Charitable contributions over the 10% limit** | Expense | Carried forward 5 years | **Higher** than book in the year given |
 | **NOL carryforward** | No book deduction | Deducted in later years, up to 80% of taxable income | **Lower** than book in the carryforward year |
 
-Starting in 2026, a corporation may deduct charitable contributions only to the extent they exceed **1%** of taxable income, still subject to the 10% cap. The part below the 1% floor carries forward only from a year in which contributions also exceeded the 10% cap; otherwise it is lost, which makes it a **permanent** difference. The details are in [C Corporation](./c-corporation.md#charitable-contributions).
+Starting in 2026, a corporation may deduct charitable contributions only to the extent they exceed **1%** of taxable income and do not exceed the 10% cap, so the deduction is at most 9% of taxable income. The part below the 1% floor carries forward only from a year in which contributions also exceeded the 10% cap; otherwise it is lost, which makes it a **permanent** difference. The details are in [C Corporation](./c-corporation.md#charitable-contributions).
 
 **Domestic** research and experimental costs no longer create a difference for most corporations. For tax years beginning after 2024, §174A lets a corporation deduct them when paid or incurred, as the books expense them. From 2022 through 2024 they had to be capitalized and amortized over 5 years, so a corporation still deducting that older balance has a reversing temporary difference.
 
@@ -211,7 +213,7 @@ Polar Co., an accrual-method, calendar-year C corporation with audited financial
 - \$48,000
   > This applies the full inclusion method to the support contract. Polar uses the deferral method, which lets it include \$11,000 of the support payment in 2027.
 
-Advance rent is taxable when received, whatever the books do, so all \$36,000 is included in 2026, although the books recognize only \$6,000 for November and December. The support contract is an advance payment for services, and under the deferral method Polar includes the amount its financial statements recognize in 2026, \$12,000 × 1/12 = \$1,000, and the remaining \$11,000 in 2027. The 2026 inclusion is \$36,000 + \$1,000 = \$37,000. Both differences are temporary and reverse in 2027.
+Advance rent is taxable when received, whatever the books do, so all \$36,000 is included in 2026, although the books recognize only \$6,000 for November and December. The support contract is an advance payment for services, and under the deferral method Polar includes the amount its financial statements recognize in 2026, \$12,000 × 1/12 = \$1,000, and the remaining \$11,000 in 2027. The 2026 inclusion is \$36,000 + \$1,000 = \$37,000. Only the rent creates a book-tax difference: the \$30,000 the books defer is a temporary difference that reverses in 2027. The support contract creates none, because the books also recognize \$1,000 in 2026 and the other \$11,000 in 2027.
 
 </MultipleChoice>
 
