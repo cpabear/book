@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01171",
+  "hash": "e1f4be003ea0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01171.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is none, because the fire occurred after the report date. The subsequent discovery steps apply only to facts that existed at the report date and might have changed the report. A fire on June 5, Year 3, is a new event that the December 31, Year 2, statements could not have reflected.\n\n**None, because the fire occurred after the report date.** This is the answer. The fire did not exist on March 10, Year 3, let alone at December 31, Year 2, so the Year 2 statements and the review report are unaffected. The accountant has no duty to keep watching for events after the report date.\n\n**Ask management to revise the Year 2 statements for the fire.** Revision is considered only for facts that existed at the report date. The Year 2 statements were not misstated when issued; the fire belongs in Kodiak's Year 3 statements.\n\n**Seek to prevent further use of the review report.** Steps to prevent use of the report come only after a subsequently discovered fact calls for revision and management fails to act. Neither condition applies.\n\n**Reissue the report with an emphasis-of-matter paragraph.** Nothing calls for a reissued report. An event almost three months after the report date does not affect the report or the Year 2 statements.\n\nThe bank's continued use of the Year 2 statements is there to distract. Users relying on a report do not make later events the accountant's responsibility.",
+      "followups": [
+        "What if the fire had happened in December, Year 2?",
+        "Where will Kodiak report the fire loss?",
+        "Does this rule work the same after a compilation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01171.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the timing test for subsequent discovery of facts. After the report date, the engagement is over, but the accountant still acts when it learns of facts that **existed at the report date** and might have changed the report. Then it discusses the matter with management, determines whether the statements need revision, considers whether management is informing users, and, if management does not act, seeks to prevent further use of the report.\n\nThe test turns on when the fact arose:\n\n| Fact | Existed at the report date? | Accountant's duty |\n|---|---|---|\n| Inventory destroyed before the balance sheet date, discovered months later | Yes | Follow the subsequent discovery steps |\n| Inventory destroyed by a fire after the report date | No | None; the loss belongs in the next period's statements |\n\nThe accountant has no duty to keep watching for events after the report date, and a later event does not make the earlier statements wrong.\n\nKodiak's report is dated March 10, Year 3, and the fire happened on June 5, Year 3. The $800,000 loss did not exist at the report date, let alone at December 31, Year 2, so the Year 2 statements and the review report are unaffected. The accountant has no responsibility for the fire; Kodiak will report the loss in its Year 3 statements. See [Subsequent Discovery of Facts](/aud/attestation-and-review-engagements/accounting-and-review-services#subsequent-discovery-of-facts).",
+      "followups": [
+        "What is the first step when an earlier fact surfaces?",
+        "When would the accountant seek to prevent use of a report?",
+        "What if management won't revise misstated statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01171.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "**Then or later?** Ask when the fact came into being:\n\n- **Existed by the report date** and was found afterward: the accountant acts, starting with a talk with management.\n- **Happened after the report date:** not the accountant's problem. It is news for next year's statements.\n\nThe trap is the bank. Its continued reliance makes it feel as though the accountant must do something, but reliance does not reach back and make the Year 2 statements wrong. A June fire is a Year 3 event.",
+      "followups": [
+        "Would a fire before the report date be different?",
+        "What counts as a fact that existed at the report date?",
+        "Is the engagement over once the report is dated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01171.mcq-explain-choices": 1,
+    "MCQ-AUD-01171.mcq-concept": 1,
+    "MCQ-AUD-01171.mcq-remember": 1
+  }
+}

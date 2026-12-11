@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01136",
+  "hash": "e9d9f7f8dbac",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is pro forma financial information reflecting a completed acquisition. AT-C 210 allows a review of most subject matters, but the SSAEs do not permit a review of prospective financial information, internal control, or compliance with specified requirements. Pro forma information is not on that list, and AT-C 310 expressly permits a review of it.\n\n**Panda's financial forecast for the next two years.** A forecast is prospective financial information. It may be examined, compiled, or subjected to agreed-upon procedures, but not reviewed.\n\n**The effectiveness of Panda's internal control over payroll processing.** Internal control cannot be reviewed under the SSAEs. The CPA could examine it or perform agreed-upon procedures.\n\n**Panda's compliance with the covenants of its loan agreement.** Compliance with specified requirements, such as loan covenants, cannot be reviewed either. Under AT-C 315 the CPA could examine it or perform agreed-upon procedures.\n\n**Pro forma financial information reflecting a completed acquisition.** This is the answer. AT-C 310 permits an examination or a review of pro forma information, as long as the historical statements it is built on were audited or reviewed and the assurance on it does not exceed theirs. Panda's statements are audited, so a review gives the limited assurance Panda wants at less cost than an examination.",
+      "followups": [
+        "What can a CPA do with Panda's covenant compliance?",
+        "What would an examination of the pro forma information require?",
+        "What procedures does a review mainly rely on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one big exception to the rule that a review is available for almost any subject matter. A review under AT-C 210 gives limited assurance, mainly through inquiry and analytical procedures, and it suits users who want some comfort at a lower cost than an examination. But the SSAEs do not permit a review of three subject matters:\n\n| Subject matter | Review? | What is available |\n|---|---|---|\n| Prospective financial information | No | Examination, compilation, or agreed-upon procedures |\n| Internal control | No | Examination or agreed-upon procedures |\n| Compliance with specified requirements | No | Examination or agreed-upon procedures |\n| Pro forma financial information | Yes | Examination or review under AT-C 310 |\n\nPro forma information shows the effects of a transaction, such as an acquisition, on historical statements as if it had occurred at an earlier date. AT-C 310 lets a practitioner review it, provided the assurance on it does not exceed the assurance on the historical statements it is built on.\n\nThree of Panda's four subject matters fall into the barred group: the forecast is prospective, payroll controls are internal control, and covenant compliance is compliance with specified requirements. The pro forma information is the only one a review can cover, and Panda's audited statements give it a sound base. So the CPA may review the pro forma financial information reflecting the completed acquisition. See [Review Engagements](/aud/attestation-and-review-engagements/attestation-engagements#review-engagements).",
+      "followups": [
+        "What does a review report on pro forma information conclude?",
+        "Can an AUP engagement cover Panda's payroll controls?",
+        "How do the historical statements limit pro forma assurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01136.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Three subject matters never get a review. Remember them as **no review for the PIC**:\n\n- **P**rospective financial information\n- **I**nternal control\n- **C**ompliance with specified requirements\n\nFor all three, the choices are an examination or agreed-upon procedures, plus a compilation for prospective statements.\n\nThe trap is the word \"pro.\" Pro forma and prospective sound alike, but pro forma information looks back: it shows historical results as if a transaction had happened earlier. It is not in the PIC, and AT-C 310 permits a review of it.",
+      "followups": [
+        "Can a forecast be compiled instead of reviewed?",
+        "Does pro forma information need audited statements behind it?",
+        "What does a review report say in its conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01136.mcq-explain-choices": 1,
+    "MCQ-AUD-01136.mcq-concept": 1,
+    "MCQ-AUD-01136.mcq-remember": 1
+  }
+}
