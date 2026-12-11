@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00438",
+  "hash": "286a4e1dfaf8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00438.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a disclaimer of opinion. Polar's auditor cannot obtain sufficient appropriate evidence about sales, receivables, and cash receipts: there is no SOC 1 report, no access to the service organization, and no records at Polar to test. That is a scope limitation, and because the possible effects are material and pervasive, the auditor disclaims an opinion.\n\n**A disclaimer of opinion.** This is the answer. When the auditor cannot obtain sufficient appropriate evidence and the possible effects are both material and pervasive, it does not express an opinion.\n\n**A qualified opinion.** A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. The auditor concluded that these effects are pervasive, which is not surprising when sales, receivables, and cash receipts are all untestable.\n\n**An adverse opinion.** An adverse opinion is for misstatements that are material and pervasive. The auditor has not found misstatements; it cannot obtain evidence. A scope limitation leads to a qualified opinion or a disclaimer, not an adverse opinion.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to a matter properly presented in the financial statements. It cannot make up for evidence the auditor could not obtain.\n\nNote what made this a scope limitation: every route to evidence was closed. A missing SOC report alone would not be enough if the auditor could perform procedures at the service organization or test Polar's own records substantively.",
+      "followups": [
+        "What if Polar kept detailed records of its own sales?",
+        "Would the auditor's report mention the service organization here?",
+        "When are possible effects material but not pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00438.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the effect on the auditor's report when the user auditor cannot obtain evidence about a service organization's work.\n\nThe idea: a missing SOC report is a problem only if it leaves the auditor without evidence. When no suitable report is available, the auditor can perform procedures at the service organization, have another auditor perform them, or perform more substantive procedures on the records the user entity keeps. When every route is closed for services significant to the financial statements, the auditor has a scope limitation.\n\nThe rule: a scope limitation leads to a modified opinion, chosen by how material and pervasive the possible effects are.\n\n| Possible effects of the scope limitation | Opinion |\n|---|---|\n| Material but not pervasive | Qualified opinion |\n| Material and pervasive | Disclaimer of opinion |\n\nAn adverse opinion is not on this table. It is for misstatements that are material and pervasive, not for evidence the auditor could not obtain.\n\nFor Polar, all three routes are closed: no SOC 1 report, no procedures allowed at the service organization, and no records at Polar that would let the auditor test sales, receivables, and cash receipts substantively. The auditor concluded that the possible effects are material and pervasive, so it disclaims an opinion. See [Effect on the Auditor's Report](/aud/internal-control/soc-reports#effect-on-the-auditors-report).",
+      "followups": [
+        "Could another auditor perform procedures at the service organization?",
+        "Why isn't an adverse opinion used for a scope limitation?",
+        "What if the service organization allowed procedures there?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00438.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Sort modified opinions by two questions: what went wrong, and how far does it reach?\n\n| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| **Misstatement found** | Qualified | Adverse |\n| **Evidence not obtainable** | Qualified | Disclaimer |\n\nA hook for the bottom row: an auditor can't be adverse to what it never saw. Without evidence, it has no basis to say the statements are wrong, only that it cannot say they are right.\n\nThe trap is the adverse opinion, which matches \"material and pervasive\" but belongs to the other row. Polar's problem is missing evidence across sales, receivables, and cash receipts, so it lands in the bottom-right box.",
+      "followups": [
+        "How did the chapter's Panda Industries example end up qualified?",
+        "Can an emphasis-of-matter paragraph ever fix a scope limitation?",
+        "When does a missing SOC report not limit the scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00438.mcq-explain-choices": 1,
+    "MCQ-AUD-00438.mcq-concept": 1,
+    "MCQ-AUD-00438.mcq-remember": 1
+  }
+}
