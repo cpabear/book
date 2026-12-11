@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00152",
+  "hash": "5d36a141eb21",
+  "answers": [
+    {
+      "id": "MCQ-REG-00152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 10; March 25. The interest attached when the last requirement for attachment, value, was met, and it was perfected when Polar Bank filed.\n\n**March 5; March 25.** This dates attachment from the signed security agreement. That is one of three requirements, along with value and the debtor's rights in the collateral. Bear owned the machine and signed on March 5, but Polar Bank gave value when it advanced the loan on March 10, and the interest cannot attach until all three requirements are met.\n\n**March 10; March 10.** This treats the interest as perfected automatically when it attached. Automatic perfection applies only to a purchase money security interest in consumer goods. A packaging machine used in Bear's business is equipment, and Polar Bank's loan did not finance its purchase, so Polar Bank had to file.\n\n**March 10; March 25.** This is the answer. All three requirements were met on March 10: value (the loan), Bear's rights in the machine (it already owned it), and the signed security agreement (March 5). Filing on March 25 perfected the interest. Between those dates, the interest was enforceable against Bear but not against third parties.\n\n**March 25; March 25.** This treats filing as a requirement for attachment. Filing is a method of perfection. The interest was already enforceable against Bear on March 10.\n\nThe $80,000 loan amount does not affect either date.",
+      "followups": [
+        "What if Polar Bank had filed on March 1?",
+        "Who would win if another lender filed on March 20?",
+        "Could Polar Bank perfect by taking the machine instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between attachment and perfection, and the date each one happens.\n\n**Attachment** makes a security interest enforceable against the debtor. It happens at the moment the last of three requirements is met: the secured party has given value, the debtor has rights in the collateral, and the debtor has signed a security agreement describing the collateral (or the secured party has possession or control).\n\n**Perfection** makes the interest effective against third parties, such as other creditors and a bankruptcy trustee. For equipment, it usually takes a filing. Perfection can never come before attachment: if the secured party files first, the interest is perfected the moment it attaches; if it files later, the interest is perfected on the filing date.\n\n| Date | Event | Status |\n|---|---|---|\n| March 5 | Bear signs the security agreement | Not yet attached: no value given |\n| March 10 | Polar Bank advances the $80,000 | Attached, unperfected |\n| March 25 | Polar Bank files | Perfected |\n\nBear already owned the machine, so the advance on March 10 completed attachment. The machine is equipment, not consumer goods, so there was no automatic perfection, and the filing on March 25 perfected the interest. That is why the answer is March 10; March 25. See [Perfection](/reg/business-law/debtor-creditor-relationships#perfection).",
+      "followups": [
+        "What risk did Polar Bank run between March 10 and 25?",
+        "What is a financing statement?",
+        "What if the machine were Bear's inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00152.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Attachment comes before perfection, in the alphabet and in the law.\n\n- **Attachment** binds the debtor. Its date is the day the **last** of value, rights, and a signed agreement falls into place, so look for the latest of the three dates.\n- **Perfection** binds everyone else. For equipment, its date is the filing date, or the attachment date if the filing came first.\n\nThe trap is grabbing the first date in the question. The March 5 signing feels like the start of the deal, but the interest does not attach until Polar Bank advances the money on March 10.",
+      "followups": [
+        "What if Polar Bank had filed before Bear signed?",
+        "Is a PMSI in equipment perfected automatically?",
+        "What does attachment let Polar Bank do against Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00152.mcq-explain-choices": 1,
+    "MCQ-REG-00152.mcq-concept": 1,
+    "MCQ-REG-00152.mcq-remember": 1
+  }
+}

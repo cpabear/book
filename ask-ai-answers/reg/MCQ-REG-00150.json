@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00150",
+  "hash": "c0d318691a8d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the June 6 print and the June 9 painting, but not the June 20 painting. Ava holds the paintings for her home, so they are consumer goods, and an after-acquired property clause reaches consumer goods only if the debtor acquires them within 10 days after the secured party gives value.\n\n**None of them, because consumer goods cannot be after-acquired collateral.** This overstates the consumer limit. An after-acquired property clause can reach consumer goods; it just reaches only those acquired within the 10-day window.\n\n**Only the June 6 print, bought within 10 days after Ava signed the agreement.** This starts the 10 days on May 28, the signing date. They run from the date the secured party gives value, June 1, when Polar Bank advanced the loan. Counted from June 1, the June 9 painting (8 days later) is also inside the window.\n\n**All three, because the agreement covers paintings Ava later acquires.** This would be the result for equipment or inventory, where the clause has no such time limit. For consumer goods, the June 20 painting, bought 19 days after June 1, falls outside the 10 days.\n\n**The June 6 print and the June 9 painting, but not the June 20 painting.** This is the answer. Polar Bank gave value on June 1. The print came 5 days later and the first new painting 8 days later, both within 10 days. The June 20 painting came 19 days later, too late.\n\nPolar Bank's filing does not extend the 10 days. The paintings Ava already owned on June 1 are covered in any case, since the limit applies only to after-acquired consumer goods.",
+      "followups": [
+        "Why does the law limit after-acquired consumer goods?",
+        "What if Ava were an art dealer?",
+        "Does the interest cover paintings Ava already owned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far an after-acquired property clause reaches when the collateral is consumer goods.\n\nIn plain English, a security agreement can cover property the debtor does not own yet. A clause such as \"all paintings Ava now owns or later acquires\" makes the security interest attach to each new item as soon as the debtor gets rights in it, with no new agreement. Lenders that finance inventory or accounts receivable rely on this, because the collateral turns over constantly.\n\nConsumers get one protection: the clause reaches consumer goods only if the debtor acquires them within 10 days after the secured party gives value. The clock starts when the lender advances the money, not when the debtor signs.\n\n| Purchase | Days after June 1 | Covered? |\n|---|---:|---|\n| Print, June 6 | 5 | Yes |\n| Painting, June 9 | 8 | Yes |\n| Painting, June 20 | 19 | No |\n\nAva is a retired teacher who hangs the paintings in her home, so they are consumer goods. Polar Bank gave value on June 1, when it advanced the $8,000 loan. The two purchases within the next 10 days are covered, and the June 20 painting is not. That is why the answer is the June 6 print and the June 9 painting. See [After-Acquired Property and Proceeds](/reg/business-law/debtor-creditor-relationships#after-acquired-property-and-proceeds).",
+      "followups": [
+        "When does a lender give value?",
+        "Is there a time limit for after-acquired equipment?",
+        "What are proceeds of collateral?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00150.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "\"Ten days from the money, and only for the home.\"\n\n- **The money:** the 10 days start when the secured party gives value (here, the June 1 advance), not when the debtor signs or the lender files.\n- **The home:** the 10-day limit applies only to consumer goods. For inventory or equipment, an after-acquired property clause reaches new items with no such limit.\n\nThe question sets two traps. One counts from the May 28 signing, which drops the June 9 painting. The other ignores the consumer limit, which sweeps in the June 20 painting.",
+      "followups": [
+        "What if Polar Bank had advanced the loan on May 28?",
+        "Does Polar Bank's filing change the 10-day limit?",
+        "Why do inventory lenders rely on these clauses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00150.mcq-explain-choices": 1,
+    "MCQ-REG-00150.mcq-concept": 1,
+    "MCQ-REG-00150.mcq-remember": 1
+  }
+}
