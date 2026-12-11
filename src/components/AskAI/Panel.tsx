@@ -16,6 +16,7 @@ import {
   BookOpen,
   Check,
   Copy,
+  LogIn,
   Quote,
   ScrollText,
   Sparkles,
@@ -39,11 +40,13 @@ import { FEEDBACK_REASONS, LIMITS } from "./protocol";
 import {
   ASK_AI_NAME,
   ask,
+  askAfterSignIn,
   askPreset,
   currentView,
   closeAskAI,
   closeFeedback,
   dismissNotice,
+  guestAnswersLeft,
   newChat,
   openAskAI,
   rate,
@@ -246,7 +249,7 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
   const s = useAskAI();
   const Title = phone ? Drawer.Title : "h2";
   const empty = s.messages.length === 0 && !s.question && s.quotes.length === 0;
-  const signedIn = Boolean(s.status?.available && s.status.user);
+  const available = Boolean(s.status?.available);
   const toggleRef = useRef<HTMLButtonElement>(null);
 
   // On desktop, focus moves into the panel when it opens from a toggle in
@@ -269,7 +272,7 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
           {ASK_AI_NAME}
         </Title>
         <div className={styles.headerActions}>
-          {signedIn ? (
+          {available ? (
             <IconButton
               label="New chat"
               onClick={newChat}
@@ -330,46 +333,9 @@ function Body({ state, phone }: { state: AskState; phone: boolean }): React.JSX.
       </div>
     );
   }
-  if (!state.status.user) return <SignIn state={state} />;
-  return <Conversation state={state} phone={phone} />;
-}
-
-/* Signing in */
-
-function SignIn({ state }: { state: AskState }): React.JSX.Element {
-  const status = state.status!;
-  return (
-    <div className={styles.scroll}>
-      <div className={styles.signIn}>
-        <h3 className={styles.signInTitle}>Sign in to ask questions</h3>
-        <p className={styles.lead}>
-          {ASK_AI_NAME} explains the book's rules and practice questions, using
-          the chapter you are reading. It is free, for up to {status.limit}{" "}
-          questions a day.
-        </p>
-        <Attachments state={state} removable={false} />
-        <div className={styles.providers}>
-          <button
-            type="button"
-            className={styles.signInButton}
-            onClick={() => goToSignIn("sign-in")}
-          >
-            Sign in
-          </button>
-          <button
-            type="button"
-            className={styles.providerButton}
-            onClick={() => goToSignIn("sign-up")}
-          >
-            Create an account
-          </button>
-        </div>
-        <p className={styles.fine}>
-          Your questions and {ASK_AI_NAME}'s answers are saved to improve it.
-        </p>
-      </div>
-    </div>
-  );
+  // A reader who is not signed in can read the saved answers to suggested
+  // questions (store.ts), and signs in to ask anything else.
+  return <Conversation state={state} phone={phone} guest={!state.status.user} />;
 }
 
 /* Suggested questions */
@@ -412,6 +378,7 @@ function Suggestions({
   disabled,
   label = "Suggested questions",
   caption,
+  signIn = false,
 }: {
   items: Suggestion[];
   /** The question the presets in `items` are about. */
@@ -421,6 +388,9 @@ function Suggestions({
   label?: string;
   /** Names the question the presets are about, above them. */
   caption?: string;
+  /** For a reader who is not signed in: questions only a live answer can
+   *  answer, which go to sign-in, kept in the message box for after. */
+  signIn?: boolean;
 }): React.JSX.Element | null {
   if (items.length === 0) return null;
   return (
@@ -429,6 +399,12 @@ function Suggestions({
         <p className={styles.suggestionsFor}>
           <ScrollText aria-hidden="true" />
           {caption}
+        </p>
+      ) : null}
+      {signIn ? (
+        <p className={styles.suggestionsFor}>
+          <LogIn aria-hidden="true" />
+          Sign in to ask one of these
         </p>
       ) : null}
       <ul
@@ -448,7 +424,9 @@ function Suggestions({
                 onClick={() =>
                   item.presetId && question
                     ? askPreset(item.presetId, question)
-                    : void ask({ text: item.label, suggested: true })
+                    : signIn
+                      ? askAfterSignIn(item.label)
+                      : void ask({ text: item.label, suggested: true })
                 }
               >
                 {done ? <Check className={styles.usedIcon} aria-label="Asked:" /> : null}
@@ -472,7 +450,13 @@ function Suggestions({
  * every preset is asked, the three follow-ups the model wrote. On another
  * multiple-choice question: that question's presets, under its label.
  */
-function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
+function FollowUps({
+  state,
+  guest,
+}: {
+  state: AskState;
+  guest: boolean;
+}): React.JSX.Element | null {
   const count = state.messages.length;
   const answer = state.messages[count - 1];
   const asked = state.messages[count - 2];
@@ -514,13 +498,15 @@ function FollowUps({ state }: { state: AskState }): React.JSX.Element | null {
     );
   }
   if (answer.followups.length === 0) return null;
+  // Not signed in, the model's follow-ups lead to signing in.
   return (
     <div className={styles.followUps}>
       <Suggestions
         items={answer.followups.map((text) => ({ key: text, label: text }))}
         used={state.used}
         disabled={state.busy}
-        label="Ask next"
+        label={guest ? "Ask next, after signing in" : "Ask next"}
+        signIn={guest}
       />
     </div>
   );
@@ -573,7 +559,17 @@ function useReading(): Reading | null {
 
 /* The conversation */
 
-function Conversation({ state, phone }: { state: AskState; phone: boolean }): React.JSX.Element {
+function Conversation({
+  state,
+  phone,
+  guest,
+}: {
+  state: AskState;
+  phone: boolean;
+  /** Not signed in: suggested questions with saved answers, and a way to
+   *  sign in in place of the message box. */
+  guest: boolean;
+}): React.JSX.Element {
   const scrollRef = useRef<HTMLDivElement>(null);
   const stick = useRef(true);
   const reading = useReading();
@@ -629,9 +625,21 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
         {count === 0 ? (
           <div className={styles.intro}>
             <p className={styles.lead}>
-              Ask about anything in the book. {ASK_AI_NAME} reads what is on
-              your screen, practice questions included, so you can ask about
-              "this table" or "question 3".
+              {!guest ? (
+                <>
+                  Ask about anything in the book. {ASK_AI_NAME} reads what is on
+                  your screen, practice questions included, so you can ask about
+                  "this table" or "question 3".
+                </>
+              ) : target ? (
+                <>Pick a question to read {ASK_AI_NAME}'s answer. No account needed.</>
+              ) : (
+                <>
+                  {ASK_AI_NAME} answers questions about the book, reading what is
+                  on your screen. On a multiple-choice question, you can read its
+                  answers to the suggested questions without an account.
+                </>
+              )}
             </p>
             {target ? (
               <Suggestions
@@ -651,14 +659,18 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
               message.role === "user" ? (
                 <UserBubble key={message.key} message={message} />
               ) : (
-                <AnswerBlock key={message.key} message={message} phone={phone} />
+                <AnswerBlock key={message.key} message={message} phone={phone} guest={guest} />
               ),
             )}
-            <FollowUps state={state} />
+            <FollowUps state={state} guest={guest} />
           </div>
         )}
       </div>
-      <Composer state={state} phone={phone} reading={reading} />
+      {guest ? (
+        <GuestBar state={state} />
+      ) : (
+        <Composer state={state} phone={phone} reading={reading} />
+      )}
     </>
   );
 }
@@ -696,9 +708,11 @@ function UserBubble({ message }: { message: UserMessage }): React.JSX.Element {
 function AnswerBlock({
   message,
   phone,
+  guest,
 }: {
   message: AssistantMessage;
   phone: boolean;
+  guest: boolean;
 }): React.JSX.Element {
   return (
     <div className={styles.answerTurn}>
@@ -720,13 +734,20 @@ function AnswerBlock({
       ) : null}
       {message.state === "error" ? <p className={styles.error}>{message.error}</p> : null}
       {(message.id || message.saved) && (message.state === "done" || message.state === "stopped") ? (
-        <AnswerActions message={message} />
+        <AnswerActions message={message} canRate={!guest} />
       ) : null}
     </div>
   );
 }
 
-function AnswerActions({ message }: { message: AssistantMessage }): React.JSX.Element {
+/** Copying an answer, and rating it, which needs an account. */
+function AnswerActions({
+  message,
+  canRate,
+}: {
+  message: AssistantMessage;
+  canRate: boolean;
+}): React.JSX.Element {
   const [copied, setCopied] = useState(false);
   const copy = async () => {
     try {
@@ -743,22 +764,26 @@ function AnswerActions({ message }: { message: AssistantMessage }): React.JSX.El
         <IconButton label={copied ? "Copied" : "Copy answer"} onClick={() => void copy()}>
           {copied ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}
         </IconButton>
-        <IconButton
-          label="Good answer"
-          pressed={message.rating === 1}
-          className={message.rating === 1 ? styles.rated : undefined}
-          onClick={() => void rate(message.key, message.rating === 1 ? 0 : 1)}
-        >
-          <ThumbsUp aria-hidden="true" />
-        </IconButton>
-        <IconButton
-          label="Bad answer"
-          pressed={message.rating === -1}
-          className={message.rating === -1 ? styles.rated : undefined}
-          onClick={() => void rate(message.key, message.rating === -1 ? 0 : -1)}
-        >
-          <ThumbsDown aria-hidden="true" />
-        </IconButton>
+        {canRate ? (
+          <>
+            <IconButton
+              label="Good answer"
+              pressed={message.rating === 1}
+              className={message.rating === 1 ? styles.rated : undefined}
+              onClick={() => void rate(message.key, message.rating === 1 ? 0 : 1)}
+            >
+              <ThumbsUp aria-hidden="true" />
+            </IconButton>
+            <IconButton
+              label="Bad answer"
+              pressed={message.rating === -1}
+              className={message.rating === -1 ? styles.rated : undefined}
+              onClick={() => void rate(message.key, message.rating === -1 ? 0 : -1)}
+            >
+              <ThumbsDown aria-hidden="true" />
+            </IconButton>
+          </>
+        ) : null}
       </div>
       {message.feedback === "asking" ? <FeedbackForm message={message} /> : null}
       {message.feedback === "sent" ? (
@@ -1011,6 +1036,47 @@ function Composer({
         <button type="button" className={styles.textButton} onClick={() => void signOut()}>
           Sign out
         </button>
+      </div>
+    </div>
+  );
+}
+
+/**
+ * In place of the message box, for a reader who is not signed in: why to
+ * sign in, the two ways to, and, once they have read a few saved answers,
+ * how many are left today. A notice from the store (a question only a live
+ * answer gives, or the day's last saved answer read) shows above it.
+ */
+function GuestBar({ state }: { state: AskState }): React.JSX.Element {
+  const left = guestAnswersLeft(state);
+  return (
+    <div className={styles.composer}>
+      {state.notice ? (
+        <div className={styles.notice} role="status">
+          <span>{state.notice.message}</span>
+          <IconButton label="Dismiss" onClick={dismissNotice}>
+            <X aria-hidden="true" />
+          </IconButton>
+        </div>
+      ) : null}
+      <p className={styles.guestLead}>
+        Sign in to ask your own questions. It is free, for up to{" "}
+        {state.status?.limit ?? 0} a day.
+      </p>
+      <div className={styles.guestButtons}>
+        <button type="button" className={styles.signInButton} onClick={() => goToSignIn("sign-in")}>
+          Sign in
+        </button>
+        <button type="button" className={styles.providerButton} onClick={() => goToSignIn("sign-up")}>
+          Create an account
+        </button>
+      </div>
+      <div className={styles.footnote}>
+        <span>
+          {state.guestPlayed > 0
+            ? `${left} of ${LIMITS.guestAnswers} answers left today without an account. Answers can be wrong.`
+            : "Answers can be wrong. Check them against the chapter."}
+        </span>
       </div>
     </div>
   );

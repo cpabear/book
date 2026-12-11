@@ -110,11 +110,11 @@ export function AskAIInline({
 }
 
 /** Opens Ask AI about the question and asks one of its suggested
- *  questions. A reader who is not signed in sees the panel's sign-in. */
+ *  questions. A reader who is not signed in reads its saved answer, within
+ *  the day's soft limit (store.ts). */
 function askFromQuestion(question: QuestionAttachment, presetId: string): void {
   askAboutQuestion(question);
   const state = getAskState();
-  if (state.status?.available && !state.status.user) return;
   if (state.question) askPreset(presetId, state.question);
 }
 

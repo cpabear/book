@@ -26,6 +26,10 @@ export const LIMITS = {
   turns: 20,
   /** Characters in a comment on a rating. */
   comment: 1000,
+  /** Saved answers a reader who is not signed in may play a day, in one
+   *  browser: a soft limit, kept in the browser (store.ts), since a saved
+   *  answer costs nothing to serve. */
+  guestAnswers: 20,
 } as const;
 
 /* Requests */
