@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00221",
+  "hash": "da9b824377fa",
+  "answers": [
+    {
+      "id": "MCQ-REG-00221.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is none of the partners, because the LLP shield covers contract debts. Under RUPA, and in most states, an LLP partner is not personally liable for partnership obligations just because he or she is a partner, and the shield covers all of them, including contract debts such as the firm's lease. No partner did anything wrongful, so the landlord can collect only from the firm's assets.\n\n**None of the partners, because the LLP shield covers contract debts.** This is the answer. The lease is a partnership obligation, the firm defaulted, and no partner was negligent or acted wrongfully. The LLP shield protects every partner, including Ann, from the shortfall on the $240,000.\n\n**Only Ann, because she signed the lease on the firm's behalf.** Ann signed as the firm's agent, for a disclosed principal, so the lease is the firm's obligation, not hers. The LLP shield also protects her as a partner.\n\n**Every partner, because the LLP shield covers only malpractice claims.** Some older LLP statutes shielded partners only from malpractice claims. Under RUPA and in most states, the shield covers all partnership obligations, in contract as well as in tort.\n\n**Every partner, after the firm's assets are used up, as in a general partnership.** This is the rule for a general partnership that has not registered as an LLP: creditors pursue the firm's assets first, then the partners personally. Kodiak registered, so its partners are shielded.\n\nThe firm's assets remain exposed to every claim, and a partner would still be liable for his or her own negligence or misconduct. Neither changes the answer here.",
+      "followups": [
+        "What if Ann had signed the lease in her own name?",
+        "Would a partner's malpractice change who pays the landlord?",
+        "How does a partnership register as an LLP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00221.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far the LLP shield reaches.\n\nA limited liability partnership is a general partnership that has registered with the state as an LLP. In an unregistered general partnership, every partner is jointly and severally liable for the firm's obligations, with unlimited personal liability. Registering as an LLP removes that: a partner is not personally liable for partnership obligations just because he or she is a partner.\n\nWhat stays exposed:\n\n- **The firm's assets,** to every claim against the firm.\n- **Each partner,** for his or her own negligence or misconduct, and for the work of those the partner directly supervises.\n\nUnder RUPA, and in most states, the shield covers all partnership obligations, including contract debts such as the firm's lease, not just malpractice claims. Some older statutes protected partners only from malpractice, which is why the stem names RUPA.\n\n| Obligation | Partners personally liable? |\n|---|---|\n| Another partner's malpractice that the partner did not supervise | No |\n| A contract debt of the firm, such as its lease | No |\n| The partner's own negligence | Yes |\n\nKodiak's $240,000 lease default is a contract obligation of the firm. Ann signed as the firm's agent, and no partner acted wrongfully, so the landlord can collect only from the firm's assets. None of the partners is personally liable. See [LLP](/reg/business-law/business-structures#llp).",
+      "followups": [
+        "Who is liable when an LLP employee commits malpractice?",
+        "Is an LLP taxed differently from a general partnership?",
+        "Why do accounting firms favor the LLP form?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00221.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "**In an LLP, a partner never pays just for being a partner.**\n\n| A partner pays personally when | Not when |\n|---|---|\n| The partner was negligent or acted wrongfully, or directly supervised the person who was | The debt is simply the firm's, such as its lease or another partner's malpractice |\n\nThe first trap is the old idea that the LLP shield covers only malpractice. Under RUPA and in most states, it covers contract debts too. The second is Ann's signature: she signed as the firm's agent, so the lease is the firm's debt, not hers.",
+      "followups": [
+        "Are the firm's own assets shielded in an LLP?",
+        "What if Ann had concealed the firm's finances from the landlord?",
+        "Does the shield cover partners of a general partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00221.mcq-explain-choices": 1,
+    "MCQ-REG-00221.mcq-concept": 1,
+    "MCQ-REG-00221.mcq-remember": 1
+  }
+}

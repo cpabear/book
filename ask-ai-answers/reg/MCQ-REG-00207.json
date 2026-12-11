@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00207",
+  "hash": "2997a3e088cd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00207.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Dee and Bo only. In an LLP, the firm's assets answer for every claim, but a partner is not personally liable for the negligence of other partners or of employees the partner does not supervise. Each person stays liable for his or her own negligence, and a partner stays liable for the work of those he or she directly supervises.\n\n**Bo only.** Bo is liable, because he directly supervised Dee's work. But this leaves out Dee herself. Everyone, partner or employee, remains personally liable for his or her own negligence.\n\n**Dee and Bo only.** This is the answer. Dee performed the audit negligently, so she is liable for her own negligence. Bo directly supervised her, and the LLP shield does not cover a partner's liability for the work of those he supervises. Both are personally liable for the $900,000 - $600,000 = $300,000 the firm cannot pay. Ann and Cy had no part in the audit, so the shield protects them.\n\n**Dee only.** This gives Bo the same shield as Ann and Cy. The shield covers negligence a partner did not commit or supervise. Bo supervised Dee, so he is exposed.\n\n**Dee, Ann, Bo, and Cy.** This is the rule for a general partnership, where every partner is jointly and severally liable for the firm's obligations. Kodiak registered as an LLP, which shields Ann and Cy from negligence they did not commit or supervise.",
+      "followups": [
+        "What if Ann had reviewed Dee's workpapers?",
+        "What if the firm's assets covered the whole judgment?",
+        "Would Bo be liable if Dee reported to Cy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00207.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the liability shield of a limited liability partnership (LLP).\n\nAn LLP is a general partnership that has registered with the state as an LLP, a form popular with accounting and law firms. Registration changes one thing: a partner is no longer personally liable for the firm's obligations just because he or she is a partner. It does not let anyone escape his or her own wrongs.\n\n| Who | Personally liable for the malpractice? |\n|---|---|\n| The person who was negligent (Dee) | Yes, for her own negligence |\n| A partner who directly supervised that person (Bo) | Yes, for the work of those he supervises |\n| Other partners (Ann and Cy) | No |\n| The firm | Yes, all of its assets are exposed |\n\nIn a general partnership that never registered, all three partners would be jointly and severally liable for the shortfall. The LLP registration is what protects Ann and Cy.\n\nHere the firm's assets and insurance pay $600,000 of the $900,000 judgment. The remaining $300,000 can be collected from Dee, who did the negligent work, and Bo, who directly supervised her, but not from Ann or Cy. See [LLP](/reg/business-law/business-structures#llp).",
+      "followups": [
+        "How does a general partnership become an LLP?",
+        "Does the LLP shield cover the firm's contract debts?",
+        "Why are LLPs popular with accounting firms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00207.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Two questions decide each person's exposure in an LLP: did it, or supervised it?\n\n- **Dee** did it: personally liable.\n- **Bo** supervised it directly: personally liable.\n- **Ann and Cy** did neither: shielded.\n- **The firm** pays first, with all of its assets.\n\nThe trap runs two ways. \"Dee, Ann, Bo, and Cy\" applies the general partnership rule and ignores the LLP registration. \"Bo only\" forgets that the employee who was negligent is liable too: the shield protects partners from other people's wrongs, never anyone from his or her own.",
+      "followups": [
+        "Is a supervising partner liable in a general partnership too?",
+        "Can Dee's liability be shielded by the LLP?",
+        "How much can the client collect from Ann?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00207.mcq-explain-choices": 1,
+    "MCQ-REG-00207.mcq-concept": 1,
+    "MCQ-REG-00207.mcq-remember": 1
+  }
+}
