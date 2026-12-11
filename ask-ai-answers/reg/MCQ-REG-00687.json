@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00687",
+  "hash": "7bf9c80efdcd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00687.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,891. Jamie's net profit is $60,000 + $25,000 + $5,000 - $20,000 = $70,000. Net earnings from self-employment are $70,000 × 92.35% = $64,645, and SE tax is $64,645 × 15.3% = $9,891.\n\n**$4,945.** This is half of the SE tax ($9,890.69 ÷ 2 before rounding), the part Jamie deducts as an adjustment to income. She owes the whole tax; only the deduction is halved.\n\n**$9,184.** This leaves out the car: ($60,000 + $25,000 - $20,000) × 92.35% × 15.3% = $65,000 × 92.35% × 15.3%. Property received in exchange for services is income at its fair market value, and as business income it is self-employment income too.\n\n**$9,891.** This is the answer. $64,645 is well under the $184,500 wage base, and Jamie has no wages, so the full 15.3% applies.\n\n**$11,304.** This counts the $10,000 of loan proceeds as income: $80,000 × 92.35% × 15.3%. Borrowed money must be repaid, so it is not income and not part of net profit.\n\nEvery choice includes the $25,000 of fees from clients that issued no Form 1099, and rightly so: income is taxable whether or not a payor files an information return.",
+      "followups": [
+        "What if Jamie also had $150,000 of wages?",
+        "Does the half-SE-tax deduction reduce her QBI?",
+        "What if the client had paid with services instead of a car?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00687.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: what goes into Schedule C income, and how self-employment tax is figured from Schedule C net profit.\n\n**Income first.** Gross receipts include every fee, whether or not a client issued a Form 1099, and the fair market value of property received in barter. Borrowed money is not income.\n\n| Item | Included |\n|---|---:|\n| Fees reported on Forms 1099-NEC | $60,000 |\n| Fees with no Form 1099 | 25,000 |\n| Used car received for design work, at fair market value | 5,000 |\n| Business loan proceeds | 0 |\n| Gross income | $90,000 |\n| Less: deductible business expenses | (20,000) |\n| Net profit | $70,000 |\n\n**Then SE tax.** A sole proprietor pays both halves of Social Security and Medicare on her net earnings from self-employment:\n\n1. Net profit × 92.35% = $70,000 × 92.35% = $64,645.\n2. 12.4% Social Security up to the $184,500 wage base, plus 2.9% Medicare with no cap. $64,645 is under the base, so the full 15.3% applies: $64,645 × 15.3% = $9,891.\n\nJamie deducts half of that as an adjustment to income on Schedule 1, but her tax is the full $9,891. See [Self-Employment Tax](/reg/taxation-of-entities/sole-proprietorship#self-employment-tax).",
+      "followups": [
+        "Why does SE tax use 92.35% of net profit?",
+        "When does the 0.9% additional Medicare tax apply?",
+        "Would an S corporation reduce Jamie's payroll taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00687.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gross income.** $60,000 + $25,000 + $5,000 = $90,000. The car counts at fair market value; the $10,000 loan does not count.\n2. **Net profit.** $90,000 - $20,000 = $70,000.\n3. **Net earnings from self-employment.** $70,000 × 92.35% = $64,645.\n4. **Check the wage base.** $64,645 is under $184,500, and Jamie has no wages, so the whole amount takes 15.3%.\n5. **SE tax.** $64,645 × 15.3% = $9,891.\n\nOn the exam, finish net profit before you touch the SE tax rates. Every wrong choice here comes from one slip: a missed barter item, a loan counted as income, or stopping at the deductible half.",
+      "followups": [
+        "What if Jamie's expenses had been $30,000?",
+        "What is Jamie's deduction for half of SE tax?",
+        "How would Jamie's health insurance premiums affect SE tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00687.mcq-explain-choices": 1,
+    "MCQ-REG-00687.mcq-concept": 1,
+    "MCQ-REG-00687.mcq-steps": 1
+  }
+}

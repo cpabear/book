@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00655",
+  "hash": "44df3c077c9d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00655.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,000: all $36,000 of the advance rent, plus $1,000 of the support payment.\n\n**$7,000.** This applies the deferral method to the rent too, including only the $36,000 × 2/12 = $6,000 the books recognize for November and December, plus $1,000 of support. Advance rent never qualifies for the deferral method; it is taxed when received.\n\n**$36,000.** This taxes the rent correctly but defers the whole support payment to 2027. The deferral method defers only what the financial statements have not yet recognized. They recognize $12,000 × 1/12 = $1,000 for December 2026, so that $1,000 is taxed in 2026.\n\n**$37,000.** This is the answer: $36,000 of rent + $1,000 of support.\n\n**$48,000.** This applies the full inclusion method to the support contract as well: $36,000 + $12,000. Polar chose the deferral method, so the remaining $11,000 of the support payment waits until 2027.\n\nThe rent creates a temporary difference: the return taxes $30,000 more than the books recognize in 2026, and it reverses in 2027 as the books recognize the rest. The support contract creates no difference: a one-year contract finishes within the next tax year, which is as far as the deferral method reaches, so the return follows the books exactly.",
+      "followups": [
+        "What if the support contract ran for two years?",
+        "Does the advance rent create a deferred tax asset?",
+        "What if the rent were received in January 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00655.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two timing rules that look alike but differ: advance rent and advance payments for services.\n\nOn the books, Polar recognizes both receipts as it earns them. For tax:\n\n- **Advance rent** is taxable when received, whatever the books do. It never qualifies for any deferral.\n- **Advance payments for goods or services** (§451(c)) may use the deferral method: include in the year of receipt the amount the financial statements recognize that year, and all the rest in the next tax year.\n\nApplied to Polar's 2026 receipts:\n\n| Receipt | Tax rule | Included in 2026 |\n|---|---|---:|\n| Rent for November 2026 through October 2027, $36,000 | Taxed when received | $36,000 |\n| One-year support contract from December 1, $12,000 | Deferral method: the books' 2026 amount | 1,000 |\n| Total | | $37,000 |\n\nThe books recognize only $6,000 of the rent in 2026, so the rent makes taxable income $30,000 higher than book income, a temporary difference that reverses in 2027. The support payment's remaining $11,000 is included in 2027, the year the books recognize it too. See [Temporary Differences](/reg/taxation-of-entities/book-tax-differences#temporary-differences).",
+      "followups": [
+        "Does the deferral method cover advance payments for goods?",
+        "Which temporary differences create deferred tax assets?",
+        "What is the full inclusion method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00655.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each receipt.** The $36,000 is advance rent. The $12,000 is an advance payment for services.\n2. **Rent.** Advance rent is taxed when received: include all $36,000 in 2026.\n3. **Support contract, year of receipt.** The books recognize $12,000 ÷ 12 = $1,000 a month, and only December falls in 2026: include $1,000.\n4. **Support contract, the rest.** $12,000 - $1,000 = $11,000 goes to 2027.\n5. **Add the 2026 amounts.** $36,000 + $1,000 = $37,000.\n\nOn the exam, pull advance rent out of the advance payments first. The deferral method never reaches it, however the books treat it.",
+      "followups": [
+        "What if the support contract began on October 1?",
+        "How much rent do the books recognize in 2027?",
+        "How would the rent appear on Schedule M-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00655.mcq-explain-choices": 1,
+    "MCQ-REG-00655.mcq-concept": 1,
+    "MCQ-REG-00655.mcq-steps": 1
+  }
+}
