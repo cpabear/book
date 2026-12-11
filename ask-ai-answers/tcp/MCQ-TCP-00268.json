@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00268",
+  "hash": "a28693414814",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00268.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is October 15, 2027; April 15, 2027. Bear Co.'s one Form 7004 extends the consolidated return for the whole group, but it does not reach a return that Kodiak Realty files outside the group.\n\n**April 15, 2027; April 15, 2027.** This treats the group's return as unextended, as if each member had to file its own Form 7004. The common parent extends the consolidated return for all members with one Form 7004 filed by the original due date, with a list of every member's name, address, and employer identification number. Bear Co. did that on April 12.\n\n**September 15, 2027; April 15, 2027.** This uses the wrong extended date. September 15 is the extended due date for a calendar-year partnership or S corporation. The consolidated return is a C corporation return, due April 15 and extended 6 months to October 15.\n\n**October 15, 2027; April 15, 2027.** This is the answer. The group's 2026 return, which includes Kodiak Realty's results through August 31, is extended to October 15, 2027. Kodiak Realty's separate return for September 1 through December 31, 2026, is a short-period return outside the group. The parent's extension does not cover it, and Kodiak Realty filed no extension of its own, so it is due on its original date, April 15, 2027.\n\n**October 15, 2027; October 15, 2027.** This stretches the parent's extension to Kodiak Realty's separate return. A member that must file its own return for a short period needs its own Form 7004.\n\nEither way, an extension gives more time to file, not to pay: tax not paid by April 15 still bears interest and penalties.",
+      "followups": [
+        "What must Bear Co. attach to its Form 7004?",
+        "Could Kodiak Realty have extended its own return?",
+        "Which return reports Kodiak Realty's January through August income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00268.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a consolidated return is extended, and what the extension does not reach.\n\nThe idea: the common parent acts for the group, so one extension request covers the consolidated return and every member's results on it. A former member's separate return is not part of the group's return, so the parent's request does not cover it.\n\nThe rules:\n\n1. The common parent files one Form 7004 by the return's original due date, with a list of every member's name, address, and employer identification number attached.\n2. The extension is automatic and runs 6 months: a calendar-year group's return, due April 15, is extended to October 15. It extends the time to file, not to pay.\n3. A member that must file its own return for a short period, such as a subsidiary that left the group during the year, is not covered by the parent's extension and files its own Form 7004.\n\n| Return | What it covers | Extension | Due |\n|---|---|---|---|\n| Group's 2026 consolidated return | Kodiak Realty through August 31 | Bear Co.'s Form 7004 | October 15, 2027 |\n| Kodiak Realty's separate return | September 1 to December 31, 2026 | None | April 15, 2027 |\n\nKodiak Realty left at the end of the day on August 31 and keeps the calendar year, so its short-period return is due on the regular date for a calendar-year corporation's 2026 return. Without its own Form 7004, it stays at April 15, 2027. See [Extensions and Estimated Tax](/tcp/entity-tax-compliance/consolidated-returns#extensions-and-estimated-tax).",
+      "followups": [
+        "Does the extension also delay paying the group's tax?",
+        "Why does Kodiak Realty's year split on August 31?",
+        "Is Kodiak Realty still liable for the group's 2026 tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00268.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "One Form 7004 covers one return. The parent's request covers the consolidated return and everyone on it. A corporation that leaves is not on it for the rest of the year, so it needs its own.\n\n- **Group's return:** the parent's Form 7004 extends it 6 months, from April 15 to October 15.\n- **Departed member's short-period return:** its own Form 7004, or no extension at all.\n\nKeep the C corporation date apart from the pass-through date: a calendar-year C corporation is extended to October 15, while a partnership or S corporation is extended to September 15.\n\nThe trap is assuming the parent's extension follows Kodiak Realty out the door. It does not.",
+      "followups": [
+        "Do members still in the group need their own Form 7004?",
+        "When is an unextended calendar-year C corporation return due?",
+        "What if Bear Co. filed the Form 7004 after April 15?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00268.mcq-explain-choices": 1,
+    "MCQ-TCP-00268.mcq-concept": 1,
+    "MCQ-TCP-00268.mcq-remember": 1
+  }
+}
