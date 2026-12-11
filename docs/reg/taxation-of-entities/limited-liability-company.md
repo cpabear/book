@@ -37,7 +37,7 @@ Bear Co., a calendar-year C corporation, forms Cub Logistics LLC, a domestic LLC
 - On a Form 1065 filed by Cub
   > Partnership treatment is the default for an LLC with two or more members. Cub has only one.
 - On a separate Form 1120 filed by Cub
-  > A corporate owner does not make the LLC a corporation. Cub would be taxed as a corporation only if it elected to be on Form 8832 or Form 2553.
+  > A corporate owner does not make the LLC a corporation. Cub would be taxed as a corporation only if it elected to be on Form 8832; with a C corporation as its only member, it could not elect S status on Form 2553.
 
 Classification depends on the number of members, not on who they are. A domestic LLC with one member that makes no election is a disregarded entity, so its activity is reported on the owner's return as if the owner had earned it directly. Because Bear is a C corporation, the \$200,000 is part of Bear's own taxable income on its Form 1120, and Cub files no income tax return of its own.
 
@@ -72,7 +72,7 @@ A domestic LLC's default classification follows its number of members, and it ch
 
 <MultipleChoice id="MCQ-REG-00731">
 
-Kodiak Holdings LLC, a domestic LLC with three members, has been taxed as a C corporation since its Form 8832 election took effect on January 1, 2024. On June 1, 2026, two of the members sell their entire interests to the third, who becomes the only member. Which of the following describes Kodiak Holdings' classification after the sale?
+Kodiak Holdings LLC, a domestic LLC with three members, was formed in 2020 and taxed as a partnership by default until its Form 8832 election to be taxed as a C corporation took effect on January 1, 2024. On June 1, 2026, two of the members sell their entire interests to the third, who becomes the only member. Which of the following describes Kodiak Holdings' classification after the sale?
 
 - It becomes a disregarded entity on June 1.
   > Only a default classification follows the number of members. An LLC that has elected to be taxed as a corporation keeps that classification when it drops to one member.
@@ -94,7 +94,7 @@ An LLC that wants a different result can elect it:
 - **Corporate classification.** The LLC files **Form 8832** to be taxed as a C corporation. It then files Form 1120 and pays corporate tax, and its members are shareholders for tax purposes.
 - **S corporation status.** An LLC that meets the S corporation requirements (domestic, no more than 100 eligible shareholders, one class of stock) can file **Form 2553**. Filing Form 2553 is treated as also electing corporate classification, so no separate Form 8832 is needed.
 
-After an LLC changes its classification by election, it generally cannot change again for 60 months.
+After an LLC changes its classification by election, it generally cannot change again for 60 months. An election that takes effect on the date the LLC is formed is not a change, so it does not start the 60 months.
 
 > **Example:** Cub Entertainment LLC has two members and makes no election, so it files Form 1065 as a partnership. After a few profitable years, it files Form 2553 to be taxed as an S corporation. From then on it files Form 1120-S, and a member who works in the business must be paid reasonable W-2 compensation.
 
@@ -273,7 +273,7 @@ Grizzly Inc., a C corporation, is the only member of Grizzly Freight LLC, a dome
 - [o] It is the employer for its employees' payroll taxes.
   > A disregarded entity is treated as a separate entity for employment taxes, so Grizzly Freight reports and pays payroll taxes on its employees under its own name and number.
 - It files its own Form 1120 and pays corporate tax.
-  > A single-member LLC is taxed as a corporation only if it elects to be on Form 8832 or Form 2553. Grizzly Freight has made no election, so it is disregarded for income tax.
+  > A single-member LLC is taxed as a corporation only if it elects to be. With a C corporation as its only member, Grizzly Freight could elect only on Form 8832, not Form 2553, and it has made no election, so it is disregarded for income tax.
 - It files Form 1065 and gives Grizzly Inc. a K-1.
   > Partnership treatment is the default only for an LLC with two or more members. Grizzly Freight has one.
 - It is ignored for every federal tax, including payroll taxes.

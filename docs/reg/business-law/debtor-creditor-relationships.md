@@ -192,7 +192,7 @@ Collateral is classified by how the debtor uses or holds it. Ava, the debtor, us
 
 A security interest **attaches**, meaning it becomes enforceable against the debtor, when three things are true:
 
-1. The secured party has given **value** (for example, made the loan).
+1. The secured party has given **value** (for example, made the loan, or made a binding commitment to make it).
 2. The debtor has **rights in the collateral**.
 3. The debtor has **signed** a **security agreement** that describes the collateral, or the secured party has **possession** or **control** of the collateral. An electronic signature on an electronic record counts.
 
@@ -223,7 +223,7 @@ Proceeds matter most when the debtor sells inventory. As the priority rules belo
 
 <MultipleChoice id="MCQ-REG-00150">
 
-On May 28, Ava, a retired teacher, signs a security agreement with Polar Bank covering "all paintings Ava now owns or later acquires" to secure a personal loan, and Polar Bank files a financing statement. Polar Bank advances the \$8,000 loan on June 1, when Ava owns paintings worth \$4,000 that hang in her home. Paying cash each time, she later buys a print on June 6, a painting on June 9, and another painting on June 20, all for her home. Which of these later purchases are subject to Polar Bank's security interest?
+On May 28, Ava, a retired teacher, signs a security agreement with Polar Bank covering "all paintings Ava now owns or later acquires" to secure a personal loan, and Polar Bank files a financing statement. Polar Bank makes no commitment to lend until June 1, when it approves the loan and advances the \$8,000. Ava then owns paintings worth \$4,000 that hang in her home. Paying cash each time, she later buys a print on June 6, a painting on June 9, and another painting on June 20, all for her home. Which of these later purchases are subject to Polar Bank's security interest?
 
 - None of them, because consumer goods cannot be after-acquired collateral
   > An after-acquired property clause can reach consumer goods. The limit is that it reaches only those the debtor acquires within 10 days after the secured party gives value.
@@ -234,7 +234,7 @@ On May 28, Ava, a retired teacher, signs a security agreement with Polar Bank co
 - [o] The June 6 print and the June 9 painting, but not the June 20 painting
   > Polar Bank gave value on June 1, and Ava bought the print and the first painting within the next 10 days. The June 20 painting came too late.
 
-Ava holds the paintings for personal use, so they are consumer goods. An after-acquired property clause reaches consumer goods only if the debtor acquires rights in them within 10 days after the secured party gives value. Polar Bank gave value on June 1, when it advanced the loan, so the security interest reaches the paintings Ava already owned and the items she bought on June 6 (5 days later) and June 9 (8 days later), but not the painting bought on June 20 (19 days later). The date Ava signed the agreement does not start the 10 days, and Polar Bank's filing does not extend them.
+Ava holds the paintings for personal use, so they are consumer goods. An after-acquired property clause reaches consumer goods only if the debtor acquires rights in them within 10 days after the secured party gives value. Polar Bank gave value on June 1, when it approved and advanced the loan (it had made no binding commitment to lend before then), so the security interest reaches the paintings Ava already owned and the items she bought on June 6 (5 days later) and June 9 (8 days later), but not the painting bought on June 20 (19 days later). The date Ava signed the agreement does not start the 10 days, and Polar Bank's filing does not extend them.
 
 </MultipleChoice>
 
@@ -278,10 +278,10 @@ A **PMSI in consumer goods** is perfected automatically. A PMSI in inventory or 
 
 <MultipleChoice id="MCQ-REG-00152">
 
-Bear Co. owns a packaging machine. On March 5, Bear signs a security agreement giving Polar Bank a security interest in the machine to secure a loan Polar Bank has agreed to make. Polar Bank advances the \$80,000 loan on March 10 and files a financing statement covering the machine on March 25. On what dates did Polar Bank's security interest attach and become perfected, respectively?
+Bear Co. owns a packaging machine. On March 5, Bear applies to Polar Bank for an \$80,000 loan and signs a security agreement giving Polar Bank a security interest in the machine. Polar Bank makes no commitment to lend until March 10, when it approves the loan and advances the \$80,000. It files a financing statement covering the machine on March 25. On what dates did Polar Bank's security interest attach and become perfected, respectively?
 
 - March 5; March 25
-  > A signed security agreement is only one requirement for attachment. The interest could not attach until Polar Bank gave value by making the loan on March 10.
+  > A signed security agreement is only one requirement for attachment. Polar Bank made no commitment to lend before March 10, so it gave value only when it approved and made the loan that day.
 - March 10; March 10
   > Perfection on attachment, with no filing, is automatic only for a PMSI in consumer goods. A machine used in Bear's business is equipment, so Polar Bank had to file.
 - [o] March 10; March 25
@@ -289,7 +289,7 @@ Bear Co. owns a packaging machine. On March 5, Bear signs a security agreement g
 - March 25; March 25
   > Filing is a method of perfection, not a requirement for attachment. The interest was already enforceable against Bear on March 10.
 
-A security interest attaches when the secured party has given value, the debtor has rights in the collateral, and the debtor has signed a security agreement describing it. Bear already owned the machine and signed the agreement on March 5, and Polar Bank gave value on March 10, so the interest attached on March 10. Equipment must be perfected by filing (or possession), and Polar Bank filed on March 25, so the interest was perfected that day. Between March 10 and March 25, the interest was enforceable against Bear but not against third parties.
+A security interest attaches when the secured party has given value, the debtor has rights in the collateral, and the debtor has signed a security agreement describing it. Bear already owned the machine and signed the agreement on March 5, and Polar Bank gave value on March 10, when it first committed to the loan and made it, so the interest attached on March 10. (A binding commitment to lend would have been value too, but Polar Bank made none before March 10.) Equipment must be perfected by filing (or possession), and Polar Bank filed on March 25, so the interest was perfected that day. Between March 10 and March 25, the interest was enforceable against Bear but not against third parties.
 
 </MultipleChoice>
 
@@ -664,7 +664,7 @@ A discharge releases the debtor from personal liability, but it does not affect 
 
 <MultipleChoice id="MCQ-REG-00166">
 
-On March 1, Panda Industries signs a security agreement giving Polar Bank a security interest in a valuable painting that hangs in Panda's lobby, and Polar Bank files a financing statement covering the painting that day. Polar Bank does not advance its \$50,000 loan until April 10. Meanwhile, on March 15, Panda borrows \$30,000 from Kodiak Lending, signs a security agreement covering the same painting, and delivers the painting to Kodiak to hold. Panda later defaults on both loans. Which creditor has priority in the painting?
+On March 1, Panda Industries signs a security agreement giving Polar Bank a security interest in a valuable painting that hangs in Panda's lobby, and Polar Bank files a financing statement covering the painting that day. Polar Bank does not commit to or advance its \$50,000 loan until April 10. Meanwhile, on March 15, Panda borrows \$30,000 from Kodiak Lending, signs a security agreement covering the same painting, and delivers the painting to Kodiak to hold. Panda later defaults on both loans. Which creditor has priority in the painting?
 
 - Kodiak, because it perfected its interest first, on March 15
   > Kodiak's interest was perfected before Polar Bank's, but priority between perfected interests goes to the first to file or perfect, and Polar Bank's filing came first, on March 1.

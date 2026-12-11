@@ -828,9 +828,9 @@ Polar Co. converted from a C corporation to an S corporation in 2020 and still h
 - The election ends on January 1, 2028
   > This waits for a fourth year of excess passive income. Three consecutive years are enough, and the election ends as the fourth begins.
 - The election continues, with a tax due
-  > The tax on excess net passive income applies in each year the test is failed, but it does not replace termination. After three consecutive years, the election ends.
+  > The tax on excess net passive income can apply in each year the test is failed, but it does not replace termination. After three consecutive years, the election ends.
 
-An S corporation with accumulated E&P from C corporation years loses its election if its passive investment income exceeds 25% of gross receipts for three consecutive tax years. Polar's third such year is 2026, so the election ends at the start of the fourth, January 1, 2027, and Polar is a C corporation for 2027. In each of the three years it also owed the tax on excess net passive income. A corporation that has always been an S corporation has no C corporation E&P and cannot lose its election this way.
+An S corporation with accumulated E&P from C corporation years loses its election if its passive investment income exceeds 25% of gross receipts for three consecutive tax years. Polar's third such year is 2026, so the election ends at the start of the fourth, January 1, 2027, and Polar is a C corporation for 2027. In each of the three years it was also subject to the corporate tax on any excess net passive income. A corporation that has always been an S corporation has no C corporation E&P and cannot lose its election this way.
 
 </MultipleChoice>
 

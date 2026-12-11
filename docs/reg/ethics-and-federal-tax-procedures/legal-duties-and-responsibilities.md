@@ -33,7 +33,7 @@ Grizzly Inc. engaged a CPA firm, for a \$6,000 fee, to prepare its current-year 
 - \$92,000
   > This adds the tax to the penalties. Only the penalties resulted from the breach; the \$80,000 of tax was owed anyway.
 
-To recover for breach of contract, Grizzly must prove the contract, the firm's breach, and resulting damages. The engagement required filing by the due date, and the firm missed it by three months. Damages are the loss the breach caused: the \$12,000 of penalties (a combined 5% a month × 3 months × \$80,000). The \$80,000 of tax was owed whether or not the firm performed, and Grizzly would have paid the \$6,000 fee in any event, so neither is recoverable.
+To recover for breach of contract, Grizzly must prove the contract, the firm's breach, and resulting damages. The engagement required filing by the due date, and the firm missed it by three months. Damages are the loss the breach caused: the \$12,000 of penalties. The \$80,000 of tax was owed whether or not the firm performed, and Grizzly would have paid the \$6,000 fee in any event, so neither is recoverable.
 
 </MultipleChoice>
 

@@ -164,12 +164,12 @@ Grizzly is not a small business, so §163(j) applies. ATI is taxable income comp
 
 ### Charitable contributions {/* #charitable-contributions */}
 
-A corporation may deduct charitable contributions up to **10%** of its taxable income computed **before** the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback. Beginning in 2026, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) adds a **1% floor**: contributions are deductible only to the extent they exceed 1% of that same taxable income.
+A corporation may deduct charitable contributions up to **10%** of its taxable income computed **before** the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback. Beginning in 2026, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) adds a **1% floor**: contributions are deductible only to the extent they exceed 1% of that same taxable income and do not exceed the 10% cap. Only the contributions between 1% and 10% of modified taxable income are deductible, so the deduction can be no more than 9% of it. That is how the staff of the Joint Committee on Taxation explains the provision, and this book follows it, though the staff has said a technical correction may be needed to make the statute say so clearly, and some practitioners read the statute to allow up to 10% once contributions reach 11%.
 
 | Rule | Detail |
 |------|--------|
 | Floor | Contributions are deductible only above **1%** of modified taxable income (from 2026) |
-| Cap | Total deductible contributions cannot exceed **10%** of modified taxable income |
+| Cap | Contributions above **10%** of modified taxable income are not deductible this year, so with the floor the deduction is at most **9%** (from 2026) |
 | Carryforward | Contributions over the cap carry forward **5 years**. Amounts disallowed by the 1% floor carry forward only from a year in which the 10% cap was also exceeded |
 | Carryback | Not allowed |
 | Accrual-method timing | A contribution authorized by the board during the year may be deducted that year if it is paid by the **15th day of the 4th month** after year end |
@@ -463,7 +463,7 @@ The limits interact, so apply them in order: compute taxable income before the c
 > | Operating expenses | (\$250,000) |
 > | Dividends received | \$50,000 |
 > | Taxable income before the charitable deduction and the DRD | \$400,000 |
-> | Charitable deduction: \$40,000 cap (10%) minus \$4,000 floor (1%) | (\$36,000) |
+> | Charitable deduction: the contributions between the \$4,000 floor (1%) and the \$40,000 cap (10%) | (\$36,000) |
 > | Taxable income before the DRD | \$364,000 |
 > | DRD: 50% × \$50,000 (the limit, 50% × \$364,000 = \$182,000, does not bind) | (\$25,000) |
 > | **Taxable income** | **\$339,000** |
@@ -806,7 +806,7 @@ Taxable income before the charitable deduction and the DRD is \$900,000 - \$500,
 
 <MultipleChoice id="MCQ-REG-00771">
 
-Polar Co., a calendar-year C corporation, has 2026 taxable income of \$300,000 and regular tax of \$63,000. It is not subject to the corporate alternative minimum tax and has no other credits. Its qualified research expenses were \$600,000 in 2026 and averaged \$400,000 for 2023 through 2025, and it computes its research credit under the alternative simplified method. What amount of research credit may Polar use against its 2026 tax?
+Polar Co., a calendar-year C corporation, has 2026 taxable income of \$300,000 and regular tax of \$63,000. It is not subject to the corporate alternative minimum tax and has no other credits. Its qualified research expenses were \$600,000 in 2026 and averaged \$400,000 for 2023 through 2025, with some in each of those three years. It computes its research credit under the alternative simplified method. What amount of research credit may Polar use against its 2026 tax?
 
 - \$28,000
   > This uses the full three-year average as the base (14% × \$200,000). The base is 50% of the average, \$200,000.
