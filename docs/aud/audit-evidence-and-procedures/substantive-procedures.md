@@ -348,7 +348,7 @@ Both sets of standards require substantive procedures that respond specifically 
 
 <MultipleChoice id="MCQ-AUD-00521">
 
-In vouching a sample of Kodiak Corp.'s sales, the auditor finds four invoices for one product line billed with a 20% discount instead of the approved 10%. The auditor learns that since a pricing update on August 1, Kodiak's billing system has applied the 20% discount to every sale of that product line. Which response is most appropriate?
+In vouching a sample of Kodiak Partners' sales, the auditor finds four invoices for one product line billed with a 20% discount instead of the approved 10%. The auditor learns that since a pricing update on August 1, Kodiak's billing system has applied the 20% discount to every sale of that product line. Which response is most appropriate?
 
 - Treat the four errors as an anomaly and exclude them from the projection
   > An anomaly requires a high degree of certainty that the misstatement is not representative of the population. A setting applied to every sale since August 1 is the opposite: the error is systematic.

@@ -191,7 +191,7 @@ The auditor compares the sample deviation rate with the tolerable rate set durin
 Each month, Cub Entertainment's assistant controller reconciles the cash account in the general ledger to the bank statement, and the controller reviews and initials the reconciliation. About 3,000 checks and transfers clear Cub's bank account each month. The auditor plans to rely on the controller's review for the whole year. How should the auditor select items to test the control?
 
 - [o] A sample of the monthly reconciliations, from across the year
-  > The control operates once a month, so the population is the twelve monthly reconciliations. The auditor tests a sample of those periods for evidence of the controller's review.
+  > The control operates once a month, so the population is the twelve monthly reconciliations. For each month sampled, the auditor looks past the controller's initials to how the reconciling items were followed up and resolved.
 - A sample of the checks and transfers that cleared the bank during the year
   > Individual transactions are the population for a control applied to each transaction, such as an approval. This control operates once each period.
 - The December reconciliation only, since it supports the year-end balance
@@ -199,7 +199,7 @@ Each month, Cub Entertainment's assistant controller reconciles the cash account
 - A sample of the reconciling items on the year-end bank reconciliation
   > Testing reconciling items is a substantive test of the cash balance, not a test of whether the monthly review operated.
 
-The auditor evaluates how a control was applied at relevant times during the period, how consistently, by whom, and by what means. For a control that operates on every transaction, such as an approval, the auditor samples transactions. For a periodic control, such as a monthly reconciliation and its review, the auditor samples the periods. The 3,000 monthly transactions are not the population for this control, and the December reconciliation alone covers only one month of the year of reliance.
+The auditor evaluates how a control was applied at relevant times during the period, how consistently, by whom, and by what means. For a control that operates on every transaction, such as an approval, the auditor samples transactions. For a periodic control, such as a monthly reconciliation and its review, the auditor samples the periods. Because initials alone do not show that a review worked, the auditor inspects, for each month selected, how the controller investigated and resolved the reconciling items. The 3,000 monthly transactions are not the population for this control, and the December reconciliation alone covers only one month of the year of reliance.
 
 </MultipleChoice>
 

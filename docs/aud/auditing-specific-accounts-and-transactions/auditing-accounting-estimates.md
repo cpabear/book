@@ -323,7 +323,7 @@ Planning its Year 2 audit of Bear Co., the auditor compares Bear's December 31, 
 - To restate Bear's Year 1 statements for the \$60,000 the reserve fell short
   > A difference between an estimate and its outcome is not an error when the estimate was reasonable with the information available at the time. The review does not second-guess those judgments.
 - To set Bear's Year 2 reserve by adding the \$60,000 shortfall to it
-  > Management, not the auditor, makes Bear's estimates, and the Year 2 reserve depends on the claims expected on Year 2 sales, not on last year's shortfall.
+  > Management, not the auditor, makes Bear's estimates, and the Year 2 reserve depends on the claims expected on all products still under warranty at December 31, Year 2, not on last year's shortfall.
 - To decide whether last year's opinion on Bear should be withdrawn
   > The review is a risk assessment procedure for the current audit. A difference that arose from information that was not available at the time does not call the prior opinion into question.
 

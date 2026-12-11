@@ -173,7 +173,7 @@ Polar Inc.'s general ledger shows retained earnings of \$4,000,000 at January 1,
 - [o] \$120,000
   > The expected ending balance is \$4,000,000 + \$900,000 - \$250,000 = \$4,650,000. The ledger shows \$4,770,000, so \$120,000 of credits came from other entries, which bypass the income statement.
 - \$130,000
-  > This leaves out the dividends: \$4,770,000 - (\$4,000,000 + \$900,000). Dividends declared reduce retained earnings, so they are part of the expected change.
+  > This leaves out the dividends. Without them the expected balance is \$4,000,000 + \$900,000 = \$4,900,000, and the ledger's \$4,770,000 falls \$130,000 short of it. Dividends declared reduce retained earnings, so they are part of the expected change.
 - \$180,000
   > This also charges the treasury stock purchase to retained earnings. Under the cost method, treasury stock goes to its own contra-equity account, so it explains none of the change in retained earnings.
 - \$770,000
