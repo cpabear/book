@@ -208,7 +208,7 @@ Donors to a private operating foundation are treated as if they gave to a public
 
 Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) starting in 2026:
 
-- **Excess compensation (§4960).** An exempt organization pays a 21% excise tax on compensation above \$1,000,000 paid to a covered employee. A covered employee now includes **any** current employee, and any former employee who was employed in a year after 2016, rather than only the five highest paid.
+- **Excess compensation (§4960).** An exempt organization pays a 21% excise tax on compensation above \$1,000,000 paid to a covered employee. Pay to a licensed medical professional, such as a doctor, nurse, or veterinarian, for medical or veterinary services does not count. Before 2026, a covered employee was one of the organization's five highest-paid employees for the year or anyone who had been a covered employee in an earlier year after 2016. A covered employee now includes **any** current employee, and any former employee who was employed in a year after 2016.
 - **College endowments (§4968).** Private colleges with at least 3,000 tuition-paying students (up from 500; more than half of them in the U.S.) and an endowment of at least \$500,000 per student pay a tiered tax on net investment income: 1.4%, 4%, or 8%, rising with endowment per student.
 
 <MultipleChoice id="MCQ-REG-00853">
@@ -469,7 +469,7 @@ Polar University, a private university exempt under §501(c)(3), pays the follow
 What is Polar's excise tax under §4960 for 2026?
 
 - \$336,000
-  > This taxes only the five highest-paid employees, the rule before 2026: 21% × \$1,600,000. Starting in 2026, a covered employee includes any employee.
+  > This taxes only this year's five highest-paid employees, as the rule before 2026 did for anyone not covered in an earlier year: 21% × \$1,600,000. Starting in 2026, a covered employee includes any employee.
 - [o] \$378,000
   > Pay above \$1,000,000 totals \$1,800,000 across all seven employees, and 21% of it is \$378,000.
 - \$1,638,000
@@ -477,7 +477,7 @@ What is Polar's excise tax under §4960 for 2026?
 - \$1,848,000
   > This applies the 21% tax to all of the pay. The tax reaches only the part of each employee's pay above \$1,000,000.
 
-Starting in 2026, every employee is a covered employee for §4960, so the 21% tax applies to each employee's pay above \$1,000,000, not just to the five highest-paid. The excess pay is \$500,000 + \$400,000 + \$300,000 + \$200,000 + \$200,000 + \$100,000 + \$100,000 = \$1,800,000, and 21% × \$1,800,000 = \$378,000. The university, not the employees, owes the tax.
+Starting in 2026, every employee is a covered employee for §4960, so the 21% tax applies to each employee's pay above \$1,000,000, not just to the five highest-paid and those covered in earlier years. The excess pay is \$500,000 + \$400,000 + \$300,000 + \$200,000 + \$200,000 + \$100,000 + \$100,000 = \$1,800,000, and 21% × \$1,800,000 = \$378,000. The university, not the employees, owes the tax.
 
 </MultipleChoice>
 
