@@ -22,7 +22,7 @@ Governmental funds account for activities financed mainly by taxes, grants, and 
 | **Capital projects funds** | Resources restricted, committed, or assigned to acquire or build capital facilities and other capital assets | When legally required or chosen for major projects |
 | **Permanent funds** | Resources legally restricted so that only the **earnings**, not the principal, may be spent on the government's programs | When the government holds such resources |
 
-The general fund is always reported as a **major fund** and is the only fund every government must have. Permanent funds are easy to confuse with private-purpose trust funds. The difference is the beneficiary: a permanent fund's earnings support the **government's own** programs (for example, an endowment for a city cemetery), while a private-purpose trust benefits individuals or organizations outside the government.
+The general fund is always reported as a **major fund** and is the only fund every government must have. Permanent funds are easy to confuse with private-purpose trust funds. The difference is whose resources they are: a permanent fund holds the **government's own** resources, whose earnings support its programs or its residents (for example, an endowment for a city cemetery, or a donor's gift whose earnings pay scholarships for local students), while a private-purpose trust fund holds resources **in trust for others**, such as escheat property held for its owners. Under GASB 84, a gift the government receives is never a fiduciary activity, whoever its earnings benefit.
 
 <MultipleChoice id="MCQ-BAR-00855">
 
@@ -33,11 +33,11 @@ A donor gives Bear City \$1,000,000 in cash. The donor requires the city to inve
 - Permanent fund; restricted
   > The donor's terms are an external restriction, but GASB 54 classifies amounts that must be maintained intact, such as a permanent fund's principal, as nonspendable. The earnings, once received, are restricted.
 - Private-purpose trust fund; restricted
-  > A private-purpose trust benefits individuals, private organizations, or other governments. The earnings here support the city's own library, so the gift belongs in a governmental fund.
+  > A private-purpose trust fund holds resources in trust for others. A donor's gift to the city comes from a voluntary nonexchange transaction, which GASB 84 excludes from fiduciary activities, so it belongs in a governmental fund.
 - Special revenue fund; committed
   > Resources whose principal must be kept intact belong in a permanent fund. Committed amounts are constrained by the government's own highest decision-making authority, not by a donor.
 
-Permanent funds report resources that are legally restricted so that only the earnings, not the principal, may be spent, and only on the government's own programs. The \$1,000,000 principal must be kept intact, so GASB 54 classifies it as nonspendable fund balance. As the investments earn income, the earnings are restricted to buying library books. Had the earnings benefited individuals or organizations outside the government, such as scholarships for students, a private-purpose trust fund would be used instead.
+Permanent funds report resources that are legally restricted so that only the earnings, not the principal, may be spent, for the government's programs or its residents. The \$1,000,000 principal must be kept intact, so GASB 54 classifies it as nonspendable fund balance. As the investments earn income, the earnings are restricted to buying library books. Had the donor let the city spend the gift itself, a special revenue fund would be used instead. A gift is never reported in a private-purpose trust fund, even when its earnings pay scholarships for students, because GASB 84 excludes donations from fiduciary activities.
 
 </MultipleChoice>
 
