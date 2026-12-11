@@ -647,12 +647,12 @@ function pause(ms: number, signal: AbortSignal): Promise<void> {
 
 // A saved answer comes in the way a live one does. It first shows
 // "Thinking", as a live answer does while the model reads the question, for
-// 1.2 to 2.2 seconds from the reader's click, picked at random so no two
+// 0.8 to 1.6 seconds from the reader's click, picked at random so no two
 // feel timed alike. Then it streams a few words at a time, in uneven bursts,
 // at about 1,000 characters a second, taking at least 1.5 seconds and at
 // most 4. Readers who prefer reduced motion get the pause, then the whole
 // answer.
-const SAVED_THINK_MS = { min: 1200, max: 2200 };
+const SAVED_THINK_MS = { min: 800, max: 1600 };
 const SAVED_CHARS_PER_SECOND = 1000;
 const SAVED_MIN_MS = 1500;
 const SAVED_MAX_MS = 4000;
