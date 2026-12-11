@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00692",
+  "hash": "c30ba0b18f28",
+  "answers": [
+    {
+      "id": "MCQ-REG-00692.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Jordan, who receives his interest for services. Section 721 makes a contribution of money or property for a partnership interest tax free, but services are not property, so Jordan has $24,000 of ordinary income.\n\n**Jamie, who contributes appreciated land.** The $80,000 - $30,000 = $50,000 of appreciation does not matter. Under §721, neither Jamie nor Kodiak recognizes gain when she exchanges property for a partnership interest, however much the property has gone up. The gain is deferred, not forgiven: Jamie's outside basis starts with the land's $30,000 basis, so the built-in gain is still there for later.\n\n**Pat, who contributes equipment subject to a $20,000 loan.** Debt relief can create gain, but not here. Kodiak assumes the $20,000 loan, and Pat takes on her 30% share of it as a partner, $6,000, so the net decrease in her liabilities is $20,000 - $6,000 = $14,000. That is a deemed cash distribution, and it is gain only to the extent it exceeds her basis. Her basis in the equipment is $60,000, so she has no gain, and her outside basis is $60,000 - $14,000 = $46,000.\n\n**Sarah, who contributes $80,000 of cash.** Cash for a partnership interest produces no gain or loss. Her basis starts with the $80,000.\n\n**Jordan, who receives his interest for services.** This is the answer. Jordan contributes no cash or property; he receives a fully vested 10% interest in capital and profits for agreeing to manage the business. That is compensation, taxed as if Kodiak had paid him $24,000 in cash, so he has $24,000 of ordinary income. His outside basis is that $24,000 plus his share of Kodiak's liabilities.",
+      "followups": [
+        "What is Jordan's outside basis after the formation?",
+        "What if Jordan had received only a profits interest?",
+        "When would Pat's debt relief create a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00692.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reach of §721, the rule that makes forming a partnership tax free.\n\nIn plain English, exchanging property for a partnership interest is treated as a change in the form of an investment, not a sale. The partner still owns the property indirectly, so the tax waits. Services are different. A partner who works in exchange for an interest is being paid, and pay is income.\n\n| What the partner gives | Tax on formation |\n|---|---|\n| Cash or property, even appreciated property | None; basis carries over |\n| Property subject to debt the partnership assumes | None, unless the net debt relief exceeds the partner's basis |\n| Services, for a fully vested capital interest | Ordinary income equal to the interest's fair market value |\n\nA profits interest, a share only of future profits, is generally not taxed when received. Jordan's interest is in capital and profits, so that exception does not help him.\n\nApply it to Kodiak's four partners. Jamie's land and Sarah's cash are property, so neither recognizes anything. Pat's net debt relief is $20,000 - (30% × $20,000) = $14,000, well under her $60,000 basis in the equipment, so she has no gain. Jordan contributes only his agreement to manage the business and receives a fully vested 10% interest worth $24,000. That is $24,000 of ordinary income to him, as if Kodiak had paid him in cash, so Jordan is the partner who recognizes income on the formation. See [Contributions to the partnership](/reg/taxation-of-entities/general-partnership#contributions-to-the-partnership).",
+      "followups": [
+        "What is Jamie's outside basis after the contribution?",
+        "What holding period does Kodiak take in the land?",
+        "Does Jordan's share of the loan add to his basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00692.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "\"Property in, tax waits; work in, paycheck.\"\n\n| Partner gives | Taxed at formation? |\n|---|---|\n| Cash or property | No. Basis carries over, and any gain waits. |\n| Services, for a vested capital interest | Yes. Ordinary income at the interest's value. |\n\nThe question sets two traps. Jamie's $50,000 of appreciation looks like a gain, but §721 defers it however large it is. Pat's $20,000 loan looks like debt relief that must be taxed, but only the net $14,000 decrease counts, and it is gain only if it exceeds her $60,000 basis.\n\nJordan is the one partner who gave no property at all, and that is the clue: Kodiak paid him for his work with a $24,000 interest.",
+      "followups": [
+        "When does debt relief on a contribution become taxable gain?",
+        "Is a profits interest received for services taxed?",
+        "What basis does Kodiak take in Pat's equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00692.mcq-explain-choices": 1,
+    "MCQ-REG-00692.mcq-concept": 1,
+    "MCQ-REG-00692.mcq-remember": 1
+  }
+}
