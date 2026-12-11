@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00262",
+  "hash": "3c877d50713f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00262.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `WHERE UPPER(Description) LIKE '%REVERS%'`. `UPPER` removes the differences in capitals, and `%` on both sides finds the stem anywhere in the text.\n\n**`WHERE Description LIKE '%revers%'`.** In a database that compares text with case sensitivity, this pattern matches only text with the stem in small letters, which is entry 902, \"Accrual reversal, rent.\" Entries 901 and 904 start with a capital R, and 903 is all capitals.\n\n**`WHERE UPPER(Description) LIKE 'REVERS%'`.** With no `%` in front, the pattern matches only descriptions that begin with the stem. It finds 901, 903, and 904 but misses 902, where \"reversal\" is the second word.\n\n**`WHERE LOWER(Description) LIKE '%REVERS%'`.** `LOWER` turns every description into small letters, and a pattern in capitals then matches nothing at all. The case of the text and of the pattern must agree.\n\n**`WHERE UPPER(Description) LIKE '%REVERS%'`.** This is the answer. Every description is turned into capitals, and `'%REVERS%'` matches any text containing REVERS anywhere. Entries 901 through 904 match. Entry 905's REVENUE ADJUSTMENT starts like the stem but does not contain it, and entry 906's NULL description makes the test unknown, so neither is returned.\n\nEntry 906 deserves a test of its own: a journal entry with no description is itself worth a look, and no keyword search can find it.",
+      "followups": [
+        "How would I find entries with blank or NULL descriptions?",
+        "Why search for REVERS rather than REVERSAL?",
+        "Would '%ADJ%' be a good stem for adjustments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00262.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three parts of a keyword search: the case of the text, the case of the pattern, and the wildcards.\n\nIn SQL, a keyword search is a `LIKE` pattern. `%` stands for any number of characters, including none, so `%` on both sides finds the word anywhere in the text. In a database that compares text with case sensitivity, R and r are different characters, so the search changes the description to one case first and writes the pattern in the same case. Searching for the stem REVERS rather than a whole word catches Reversal, reversing, and REVERSED alike.\n\n| Clause | Case handled? | Stem found anywhere? | Entries returned |\n|---|---|---|---|\n| `Description LIKE '%revers%'` | No | Yes | 902 |\n| `UPPER(Description) LIKE 'REVERS%'` | Yes | No, only at the start | 901, 903, 904 |\n| `LOWER(Description) LIKE '%REVERS%'` | No, the cases disagree | Yes | None |\n| `UPPER(Description) LIKE '%REVERS%'` | Yes | Yes | 901, 902, 903, 904 |\n\nOnly the last clause returns entries 901 through 904 and no others. Each part of a pattern trades completeness against noise, and no keyword search finds a blank or NULL description like entry 906's, so keyword tests supplement tests based on amounts, accounts, users, and timing rather than replace them. See [Searching Descriptions for Keywords](/isc/data-management/sql-joins-and-query-review#searching-descriptions-for-keywords).",
+      "followups": [
+        "Do all databases compare text with case sensitivity?",
+        "Why do keyword tests point to management override?",
+        "What other keywords do journal entry tests search for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00262.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Run three checks, in order, like a lock that opens only when every pin is set:\n\n1. **Same case on both sides.** `UPPER` with a pattern in capitals, or `LOWER` with one in small letters. Mix them, and nothing matches.\n2. **`%` in front.** Without it, only descriptions that begin with the word match.\n3. **`%` behind.** It lets the stem catch Reversal, reversing, and REVERSED.\n\nEach wrong choice fails exactly one check: no change of case (only 902 matches), no leading `%` (902 is missed), and mismatched cases (nothing matches). The gap that remains even in the right answer: a NULL description, like entry 906's, never matches any pattern.",
+      "followups": [
+        "What does the underscore wildcard match in LIKE?",
+        "Would LOWER with '%revers%' also work here?",
+        "Why is a stem that is too short a problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00262.mcq-explain-choices": 1,
+    "MCQ-ISC-00262.mcq-concept": 1,
+    "MCQ-ISC-00262.mcq-remember": 1
+  }
+}
