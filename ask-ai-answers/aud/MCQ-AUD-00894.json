@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00894",
+  "hash": "bb06d7d29f1d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00894.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is pervasive, because it affects a substantial portion of the statements. An effect is pervasive if it is not confined to specific elements, accounts, or items; if it is confined but represents a substantial portion of the financial statements; or, for a disclosure, if it is fundamental to users' understanding of the statements. Bear's misstatement meets the second test.\n\n**Not pervasive, because it is confined to specific accounts.** Being confined is only the first test. A confined effect is still pervasive when the accounts it touches represent a substantial portion of the statements, and an investment equal to 70% of total assets does.\n\n**Pervasive, because it affects a substantial portion of the statements.** This is the answer. The misstatement touches only the investment account and the related income statement line, but that investment is 70% of Bear's total assets, a substantial portion of the financial statements.\n\n**Not pervasive, because the auditor has sufficient appropriate evidence.** This mixes up the two questions behind a modified opinion. Having the evidence tells the auditor what kind of problem it has, a misstatement rather than a scope limitation. It says nothing about how far the effect reaches.\n\n**Pervasive, because every misstatement of net income is pervasive.** Pervasiveness depends on how far the effect reaches, not on which line it touches. A misstatement of net income confined to one minor item can be material but not pervasive.\n\nWith a misstatement that is material and pervasive, the auditor would express an adverse opinion. Had the investment been a small part of Bear's assets, the same error, if still material, would have called for a qualified opinion.",
+      "followups": [
+        "What opinion would Bear receive for this misstatement?",
+        "What if the investment were 5% of total assets?",
+        "Can an omitted disclosure alone be pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00894.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the meaning of pervasive, the size test that separates a qualified opinion from an adverse opinion or a disclaimer. In plain English, an effect is pervasive when it is too large or too widespread for an \"except for\" opinion to make sense, because the exception would swallow the statements.\n\nThe rule: an effect is pervasive if it is\n\n1. Not confined to specific elements, accounts, or items;\n2. Confined, but represents a substantial portion of the financial statements; or\n3. For a disclosure, fundamental to users' understanding of the statements.\n\nPervasiveness is one of the two questions that decide a modified opinion:\n\n| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Financial statements are materially misstated | Qualified | Adverse |\n| Auditor could not obtain sufficient appropriate evidence | Qualified | Disclaimer |\n\nBear carries its investment at cost instead of using the equity method. The misstatement is confined to the investment account and one income statement line, so the first test is not met. But the investment is 70% of total assets, so the effect is confined yet represents a substantial portion of the statements, which meets the second test. The effect is pervasive, and because the problem is a misstatement, the auditor would express an adverse opinion. See [Modified Opinions](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions).",
+      "followups": [
+        "What would the Basis for Adverse Opinion section include?",
+        "Does the same pervasive test apply to scope limitations?",
+        "How does adverse opinion wording differ from qualified wording?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00894.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Pervasive has three doors, and any one is enough: **wide**, **big**, or **basic**.\n\n- **Wide:** not confined to specific accounts or items.\n- **Big:** confined, but a substantial portion of the statements.\n- **Basic:** a disclosure fundamental to users' understanding.\n\nBear walks through the \"big\" door: two lines only, but one of them is 70% of total assets.\n\nThe trap is the word \"confined.\" It sounds like the end of the analysis, and it is only the first door. Always ask next how large the confined accounts are.",
+      "followups": [
+        "Would a scope limitation on this investment cause a disclaimer?",
+        "What does the except-for language in a qualified opinion say?",
+        "Do PCAOB standards judge pervasiveness the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00894.mcq-explain-choices": 1,
+    "MCQ-AUD-00894.mcq-concept": 1,
+    "MCQ-AUD-00894.mcq-remember": 1
+  }
+}
