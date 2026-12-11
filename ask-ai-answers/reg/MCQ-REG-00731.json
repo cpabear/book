@@ -1,47 +1,47 @@
 {
   "question": "MCQ-REG-00731",
-  "hash": "07c16697a17a",
+  "hash": "9ff9a590d341",
   "answers": [
     {
-      "id": "MCQ-REG-00731.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00731.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it remains a C corporation and files Form 1120. Only a default classification follows the number of members. Kodiak Holdings elected to be taxed as a corporation, and an elected classification stays in place however many members the LLC has.\n\n**It becomes a disregarded entity on June 1.** This applies the default rule for a single-member LLC. The default rules classify an LLC that has made no election. Kodiak Holdings made one, so dropping to one member changes nothing.\n\n**It remains a C corporation and files Form 1120.** This is the answer. An LLC classified as a corporation stays a corporation when its membership changes, just as a corporation does not stop being one when one shareholder buys out the others. Kodiak Holdings keeps filing Form 1120 for 2026 and later years.\n\n**It must file Form 8832 to stay a C corporation.** No new filing is needed. The election that took effect on January 1, 2024, stays in effect after the sale. Form 8832 is for changing a classification, not for keeping one.\n\n**It becomes an S corporation with one shareholder.** A corporation may have a single shareholder and still be an S corporation, but S status requires a Form 2553 election. Having one owner does not by itself make a corporation an S corporation.\n\nTo become a disregarded entity, Kodiak Holdings would have to elect that status on Form 8832, and the 60-month rule generally bars a new election effective before January 1, 2029, 60 months after its corporate election took effect.",
+      "text": "The answer is that it remains a C corporation and files Form 1120. Only a default classification moves with the number of members. Kodiak Holdings has been a corporation by election since January 1, 2024, and an LLC classified as a corporation stays one however many members it has.\n\n**It becomes a disregarded entity on June 1.** This applies the default rule: an LLC taxed as a partnership by default becomes a disregarded entity, automatically, when it is left with one member. That would be right if Kodiak Holdings were still a default partnership. Its classification now comes from its Form 8832 election, and an elected corporate classification does not follow the member count.\n\n**It remains a C corporation and files Form 1120.** This is the answer. The 2024 election stays in effect after the sale. Kodiak Holdings keeps filing Form 1120 and paying corporate tax, now with one member, who is its only shareholder for tax purposes.\n\n**It must file Form 8832 to stay a C corporation.** No new filing is needed. An election stays in effect until the LLC elects something else; a change in membership does not end it.\n\n**It becomes an S corporation with one shareholder.** S status requires a Form 2553 election. Having a single shareholder does not by itself make a corporation an S corporation.\n\nThe dates in the question matter for a different reason. The 2024 election changed Kodiak Holdings' classification from partnership to corporation; it did not take effect when the LLC was formed in 2020, so it started the 60-month limit. To become a disregarded entity now, it would have to elect that status on Form 8832, which the 60-month rule generally bars until January 1, 2029.",
       "followups": [
-        "What would it cost to elect disregarded status later?",
+        "Would admitting new members later change its classification?",
         "What if Kodiak Holdings had never filed Form 8832?",
-        "Could Kodiak Holdings now elect S status?"
+        "Who are the shareholders of an LLC taxed as a corporation?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00731.mcq-concept.v1",
+      "id": "MCQ-REG-00731.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between a default classification and an elected one.\n\nA default classification applies to an LLC that has not chosen one: disregarded with one member, a partnership with two or more. Because it rests on the head count, it changes by itself when the head count changes.\n\nAn elected classification is a choice the LLC made, and it does not rest on the head count. An LLC that has elected to be taxed as a corporation stays a corporation whether it has one member or many, so a corporate LLC that drops to one member does not become disregarded.\n\n| Classification | Changes when the number of members changes? |\n|---|---|\n| Default (disregarded entity or partnership) | Yes, automatically, on the date of the change |\n| Elected corporation | No |\n\nKodiak Holdings has been taxed as a C corporation under its Form 8832 election since January 1, 2024. When two members sell out to the third on June 1, 2026, the LLC has one member, but it is still an elected corporation, so it remains a C corporation and files Form 1120.\n\nLeaving corporate status would take a new election on Form 8832, which the 60-month rule generally bars before January 1, 2029. Even then, a corporation that becomes a disregarded entity is treated as liquidating into its single member, which is taxable if the member is an individual. See [When the number of members changes](/reg/taxation-of-entities/limited-liability-company#when-the-number-of-members-changes).",
+      "text": "This question tests the difference between a default classification and an elected one when an LLC's membership changes.\n\nA domestic LLC with no election is classified by counting its members: one member makes it a disregarded entity, and two or more make it a partnership. Because the default turns on the count, it changes by itself, with no form, when the count changes. Elected classification works differently. An LLC that has elected to be taxed as a corporation stays a corporation however many members it has.\n\n| How the LLC got its classification | Effect of dropping to one member |\n|---|---|\n| Default partnership (no election) | Becomes a disregarded entity on that date, automatically |\n| Elected corporation (Form 8832) | No effect; it stays a corporation and files Form 1120 |\n\nKodiak Holdings started as a default partnership in 2020. Had it stayed one, the June 1 sale would have made it disregarded that day. But its Form 8832 election made it a C corporation from January 1, 2024, so after the sale it is still a C corporation, with one shareholder, filing Form 1120.\n\nGetting out of corporate status would take a new Form 8832 election. Because the 2024 election was a change in classification, not one effective at formation, the 60-month rule generally bars another change effective before January 1, 2029. See [When the number of members changes](/reg/taxation-of-entities/limited-liability-company#when-the-number-of-members-changes).",
       "followups": [
-        "Why is a deemed liquidation into one member taxable?",
-        "What happens when a disregarded LLC admits a second member?",
-        "How is the 60-month period counted?"
+        "Is anyone taxed when a disregarded LLC admits a member?",
+        "When does an election not start the 60-month clock?",
+        "Is converting from corporation to disregarded entity taxable?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00731.mcq-remember.v1",
+      "id": "MCQ-REG-00731.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Defaults float; elections are anchored.\n\nThe default rule is a head count, so it floats with the membership: one member, disregarded; two or more, partnership. An election drops anchor. Once Kodiak Holdings elected to be taxed as a corporation, the head count stopped mattering, and only another election, after the 60 months run, can move it.\n\nThe trap is applying the single-member default to an LLC that has already chosen. Before counting members, ask whether the LLC ever filed Form 8832 or Form 2553. If it did, the count decides nothing.",
+      "text": "\"Defaults follow the head count; elections ignore it.\"\n\n| Classification | Member count changes | Result |\n|---|---|---|\n| Default (no election) | Yes | Classification changes by itself |\n| Elected corporation | Yes | Nothing changes |\n\nBefore you count members, check the history for an election. Kodiak Holdings filed Form 8832 effective January 1, 2024, so it is a corporation by choice, and losing two members does not undo that choice.\n\nThe trap is the question's own backstory: it mentions that Kodiak Holdings was a partnership by default, which invites you to apply the default rule and call it disregarded after June 1. The election ended the default years before the sale.",
       "followups": [
-        "Does an LLC taxed as a partnership ever need Form 8832?",
-        "What does Form 2553 elect besides S status?",
-        "When can Kodiak Holdings next change its classification?"
+        "How does a single-member LLC become a partnership?",
+        "What does the 60-month rule prevent here?",
+        "Does an S election survive admitting an ineligible member?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-REG-00731.mcq-explain-choices": 1,
-    "MCQ-REG-00731.mcq-concept": 1,
-    "MCQ-REG-00731.mcq-remember": 1
+    "MCQ-REG-00731.mcq-explain-choices": 2,
+    "MCQ-REG-00731.mcq-concept": 2,
+    "MCQ-REG-00731.mcq-remember": 2
   }
 }

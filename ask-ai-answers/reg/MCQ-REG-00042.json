@@ -1,47 +1,47 @@
 {
   "question": "MCQ-REG-00042",
-  "hash": "7bbd6df93917",
+  "hash": "f98910d6eed9",
   "answers": [
     {
-      "id": "MCQ-REG-00042.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00042.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is issuing and renewing the permits CPA firms need to practice. A state board of accountancy is a government agency that grants and renews individual licenses and firm permits; the AICPA is a voluntary association that grants neither.\n\n**Writing the Code of Professional Conduct that binds members.** This is the AICPA's job. It writes its Code of Professional Conduct, which binds only its voluntary members. A board's own rules come from state law and bind every licensee, but the Code is the AICPA's.\n\n**Issuing and renewing the permits CPA firms need to practice.** This is the answer. Boards license firms as well as individuals: a firm with an office in the state that performs attest services or uses the title \"CPA\" or \"CPA firm\" needs a permit from the board, which renews it on conditions such as meeting the ownership rules and undergoing peer review.\n\n**Administering the peer review program most boards rely on.** This is the closest trap. The board requires peer review as a condition of renewing a permit, but the program most boards rely on is the AICPA's. The board sets the requirement; the AICPA runs the program.\n\n**Expelling members who violate the Code of Professional Conduct.** Expulsion from membership is the AICPA's strongest sanction. A board acts on licenses and permits, not membership, and its sanctions run from reprimand to revocation.",
+      "text": "The answer is issuing and renewing the permits CPA firms need to practice. A state board of accountancy is a government agency that controls the right to practice, for firms as well as individuals. The AICPA is a voluntary association that controls its own membership.\n\n**Writing the Code of Professional Conduct that binds members.** This is the AICPA's work. Its Code binds only its voluntary members. A board's authority comes from statute instead and reaches every licensee in the state, whether or not that person belongs to the AICPA.\n\n**Issuing and renewing the permits CPA firms need to practice.** This is the answer. Boards license firms as well as individuals. Under the Uniform Accountancy Act approach, a firm with an office in the state needs a permit from the board if it performs attest services or uses the title \"CPA\" or \"CPA firm\". The board renews the permit on conditions: the firm must meet the ownership rules, and a firm that performs attest or compilation services must undergo peer review.\n\n**Administering the peer review program most boards rely on.** This is the trap, because peer review involves both bodies. The board requires peer review as a condition of renewing a firm's permit. But the program most boards rely on is the AICPA's: the AICPA sets its standards and oversees it, and for most firms a state CPA society administers the reviews. Requiring peer review is the board's role; administering it is not.\n\n**Expelling members who violate the Code of Professional Conduct.** Expulsion from membership is the AICPA's strongest sanction. A board acts on licenses and permits, with sanctions from reprimand to revocation. An expelled member keeps the license unless the board itself acts, although the expulsion may lead the board to open its own investigation.",
       "followups": [
+        "Which firms need a system review rather than an engagement review?",
         "What ownership rules must a firm meet for a permit?",
-        "What kinds of peer review does the AICPA's program use?",
-        "Which sanctions can a state board impose?"
+        "Can the AICPA revoke a CPA's license?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00042.mcq-concept.v1",
+      "id": "MCQ-REG-00042.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between what a state board of accountancy does and what the AICPA does.\n\nIn plain English, the board is the government, and the AICPA is a voluntary professional association. The government decides who may practice as a CPA; the association writes rules for its members and runs programs the profession uses.\n\n| State board of accountancy | AICPA |\n|---|---|\n| Government agency created by state law | Voluntary professional association |\n| Grants and renews individual licenses and firm permits | Writes the Code of Professional Conduct for its members |\n| Sets the education, examination, experience, and CPE requirements | Sets professional standards |\n| Requires peer review for firms that perform attest or compilation services | Runs the peer review program most boards rely on |\n| Investigates complaints and disciplines licensees, up to revocation | Can expel members |\n\nThe peer review row is where the two meet: the board makes peer review a condition of renewing a permit, and the AICPA runs the program that carries it out.\n\nOf the four choices, only one is a function the board performs. The Code, the peer review program, and expulsion all belong to the AICPA, while issuing and renewing firm permits is the board's job. See [Role and Authority](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#role-and-authority).",
+      "text": "This question tests the difference between a state board of accountancy and the AICPA, two bodies that both shape a CPA's professional life but get their power from different places.\n\nA **state board of accountancy** is a government agency created by its jurisdiction's accountancy law, so its rules have the force of law. It controls who may practice: it grants and renews individual licenses and firm permits, sets the requirements for them, and disciplines licensees, up to revocation. The **AICPA** is a voluntary professional association. Its rules reach only its members, and its strongest sanction is expulsion from membership.\n\n| Function | State board | AICPA |\n|---|---|---|\n| Individual licenses and firm permits | Issues and renews them | None |\n| Code of Professional Conduct | None | Writes it, for its members |\n| Peer review | Requires it to renew a firm's permit | Sets the program's standards and oversees it |\n| Discipline | Reprimand through revocation of a license | Expulsion from membership |\n\nPeer review is the one function they share, and they share it in different roles. Most boards rely on the AICPA's program, and for most firms a state CPA society, not the board or the AICPA itself, administers the reviews.\n\nOf the four choices, only issuing and renewing firm permits belongs to the board alone. See [How State Boards Fit With Other Regulators](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#how-state-boards-fit-with-other-regulators).",
       "followups": [
-        "Does the AICPA's Code bind every licensed CPA?",
-        "What does NASBA do for the state boards?",
-        "Who wrote the Uniform Accountancy Act?"
+        "How often must a firm undergo peer review?",
+        "Does a firm that only prepares tax returns need peer review?",
+        "Do board rules bind a CPA who is not an AICPA member?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00042.mcq-remember.v1",
+      "id": "MCQ-REG-00042.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Split the work into \"permission\" and \"profession.\"\n\n- **Permission** comes from the government: licenses, firm permits, renewals, and taking them away. That is the board.\n- **Profession** comes from the association: the Code, the peer review program, and membership. That is the AICPA.\n\nThe trap is peer review, because it belongs to both in different ways. The board **requires** it as a condition of renewing a permit; the AICPA **runs** the program most boards rely on. A choice about administering the program points to the AICPA.",
+      "text": "Ask what each body controls: the board controls the **right to practice**, and the AICPA controls **membership**.\n\n| Body | Controls | So it can |\n|---|---|---|\n| State board | Licenses and firm permits | Issue, renew, suspend, or revoke them |\n| AICPA | Membership | Write the Code for members, set peer review standards and oversee the program, expel |\n\nA permit is a right to practice, so it is the board's.\n\nThe trap is peer review, which sounds like the board's job because the board requires it. Split it three ways: the board **requires** it, the AICPA **sets the standards and oversees** it, and state CPA societies **administer** most reviews. A choice that says the board administers the program mixes up requiring with running.",
       "followups": [
-        "How often does the AICPA's program review a firm?",
-        "Can the AICPA take away a firm's permit?",
-        "Which firms need a permit from a state board?"
+        "What sanctions can a state board impose on a licensee?",
+        "What role does NASBA play alongside the boards?",
+        "What happens to a firm's permit without peer review?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-REG-00042.mcq-explain-choices": 1,
-    "MCQ-REG-00042.mcq-concept": 1,
-    "MCQ-REG-00042.mcq-remember": 1
+    "MCQ-REG-00042.mcq-explain-choices": 2,
+    "MCQ-REG-00042.mcq-concept": 2,
+    "MCQ-REG-00042.mcq-remember": 2
   }
 }

@@ -1,47 +1,47 @@
 {
   "question": "MCQ-REG-00738",
-  "hash": "8e8f92691002",
+  "hash": "0253083009e3",
   "answers": [
     {
-      "id": "MCQ-REG-00738.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00738.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it is the employer for its employees' payroll taxes. A disregarded entity is ignored for federal income tax, but it is treated as a separate entity for some employment and excise taxes.\n\n**It is the employer for its employees' payroll taxes.** This is the answer. With one member and no election, Grizzly Freight is disregarded for income tax, but for employment taxes it stands on its own. It reports and pays payroll taxes on its 20 employees under its own name and employer identification number.\n\n**It files its own Form 1120 and pays corporate tax.** This assumes that a corporate owner makes the LLC a corporation. A single-member LLC is taxed as a corporation only if it elects to be. Grizzly Freight has made no election, so its income and deductions go on Grizzly Inc.'s Form 1120, and it files no income tax return of its own.\n\n**It files Form 1065 and gives Grizzly Inc. a K-1.** Partnership treatment is the default only for an LLC with two or more members. Grizzly Freight has one.\n\n**It is ignored for every federal tax, including payroll taxes.** This stretches \"disregarded\" too far. A disregarded entity is ignored for federal income tax only. For some employment and excise taxes it is a separate entity, and under state law it still exists and keeps its liability protection.\n\nThe 20 employees and the separate employer identification number are the facts that point to the answer: a disregarded entity with workers of its own has payroll obligations of its own.",
+      "text": "The answer is that it is the employer for its employees' payroll taxes. Grizzly Freight is a disregarded entity, but only for federal income tax. For employment taxes it is treated as a separate entity, so it reports and pays payroll taxes on its 20 employees under its own name and employer identification number.\n\n**It is the employer for its employees' payroll taxes.** This is the answer. With one member and no election, Grizzly Freight is disregarded, and its income and deductions go on Grizzly Inc.'s Form 1120. That treatment stops at income tax. A disregarded entity is treated as a separate entity for some employment and excise taxes, so Grizzly Freight, not Grizzly Inc., is the employer of its workers for payroll taxes.\n\n**It files its own Form 1120 and pays corporate tax.** A single-member LLC is taxed as a corporation only if it elects to be. With a C corporation as its only member, Grizzly Freight could elect only on Form 8832; Form 2553 is not available, because a corporation is not an eligible S corporation shareholder. It has filed neither, so it is disregarded for income tax and files no income tax return.\n\n**It files Form 1065 and gives Grizzly Inc. a K-1.** Partnership treatment is the default only for an LLC with two or more members. Grizzly Freight has one.\n\n**It is ignored for every federal tax, including payroll taxes.** This stretches \"disregarded\" too far. The LLC is ignored for federal income tax, but it is still treated as a separate entity for some employment and excise taxes.\n\nIts own employer identification number fits the payroll answer, but it does not change the income tax answer: having its own number does not make Grizzly Freight a separate income tax filer. Under state law, it also keeps its liability protection.",
       "followups": [
-        "Whose return reports Grizzly Freight's income and deductions?",
-        "Does Grizzly Freight keep its liability protection?",
-        "What if Grizzly Freight elected corporate status on Form 8832?"
+        "How would Grizzly Freight elect to be taxed as a corporation?",
+        "What if a second member joined Grizzly Freight?",
+        "What if an individual owned Grizzly Freight instead?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00738.mcq-concept.v1",
+      "id": "MCQ-REG-00738.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what \"disregarded\" means, and where it stops.\n\nA single-member LLC that makes no election is a disregarded entity. For federal income tax it is ignored: its income and deductions go straight onto its owner's return, as if it were a division of the owner. But the disregard is narrow. The LLC still exists under state law, so it keeps its liability protection, and it is treated as a separate entity for some employment and excise taxes.\n\n| Purpose | Grizzly Freight is treated as |\n|---|---|\n| Federal income tax | Part of Grizzly Inc., reported on Grizzly Inc.'s Form 1120 |\n| Employment taxes | A separate entity and the employer |\n| Liability under state law | A separate entity |\n\nGrizzly Freight has one member, Grizzly Inc., and has never filed Form 8832 or Form 2553, so it is disregarded and files no income tax return. Its 20 employees, though, work for it, and it reports and pays their payroll taxes under its own name and employer identification number. That is why the answer is that it is the employer for its employees' payroll taxes. See [Default classification rules](/reg/taxation-of-entities/limited-liability-company#default-classification-rules).",
+      "text": "This question tests what \"disregarded\" really means for a single-member LLC.\n\nThe word sounds as if the LLC vanishes for tax purposes, but it disappears in only one place. A domestic LLC with one member and no election is a disregarded entity for federal income tax, so its activity is reported on its owner's return as if the owner had earned it directly. For the other purposes that matter here, the LLC is still there:\n\n| Purpose | How Grizzly Freight is treated |\n|---|---|\n| Federal income tax | Ignored; its income and deductions go on Grizzly Inc.'s Form 1120 |\n| Employment taxes (and some excise taxes) | A separate entity; it is the employer of its 20 workers and reports payroll taxes under its own employer identification number |\n| State law | A separate entity that keeps its liability protection |\n\nNothing in the facts changes the default. Grizzly Freight has never filed Form 8832, which is the only way it could become a corporation for tax purposes; Form 2553 is closed to it, because its only member is a C corporation and a corporation cannot be an S corporation shareholder. One member also rules out partnership treatment.\n\nSo Grizzly Freight files no income tax return, but it is the employer for its employees' payroll taxes. See [Default classification rules](/reg/taxation-of-entities/limited-liability-company#default-classification-rules).",
       "followups": [
-        "Is a disregarded entity also separate for excise taxes?",
-        "What if Grizzly Freight admitted a second member?",
-        "Would an individual owner report its income on Schedule C?"
+        "Would electing corporate status trigger tax for Grizzly Inc.?",
+        "Which LLCs are not allowed to elect S status?",
+        "How long must an LLC wait between classification changes?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00738.mcq-remember.v1",
+      "id": "MCQ-REG-00738.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Disregarded for income, regarded for payroll.\n\nA disregarded entity vanishes from one place only: the income tax return. Grizzly Freight's profit shows up on Grizzly Inc.'s Form 1120, but its paychecks still go out in its own name, under its own employer identification number.\n\nThe trap is taking \"disregarded\" literally, as if the LLC disappeared for every purpose. It disappears for income tax and nothing else. It is still the employer for payroll taxes, still separate for some excise taxes, and still a shield under state law.",
+      "text": "\"Disregarded for income, regarded for payroll.\"\n\nPicture Grizzly Freight wearing two hats:\n\n| Tax | Hat | Return |\n|---|---|---|\n| Income tax | A division of Grizzly Inc. | Grizzly Inc.'s Form 1120 |\n| Payroll taxes | Its own employer | Under its own name and employer identification number |\n\nThe trap is reading \"disregarded\" as \"invisible.\" The choice that says Grizzly Freight is ignored for every federal tax takes the income tax rule and spreads it to employment taxes, where a disregarded entity is treated as a separate entity. The opposite trap is the separate Form 1120: having employees and an employer identification number does not make the LLC a corporation for income tax.",
       "followups": [
-        "Who pays the income tax on Grizzly Freight's profit?",
-        "Could Grizzly Freight elect S corporation status?",
-        "How does a disregarded LLC become taxable on its own?"
+        "Does state law still protect Grizzly Inc. from Freight's debts?",
+        "Why does Grizzly Freight need its own employer identification number?",
+        "Is a disregarded LLC ignored for excise taxes too?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-REG-00738.mcq-explain-choices": 1,
-    "MCQ-REG-00738.mcq-concept": 1,
-    "MCQ-REG-00738.mcq-remember": 1
+    "MCQ-REG-00738.mcq-explain-choices": 2,
+    "MCQ-REG-00738.mcq-concept": 2,
+    "MCQ-REG-00738.mcq-remember": 2
   }
 }
