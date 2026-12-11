@@ -1,47 +1,47 @@
 {
   "question": "MCQ-BAR-00934",
-  "hash": "0ccf568c3ab9",
+  "hash": "0a16b026955c",
   "answers": [
     {
-      "id": "MCQ-BAR-00934.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00934.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"It now has a statement of changes in net position.\" Agency funds had no operating statement. Custodial funds report net position and a statement of changes in fiduciary net position, like the trust funds.\n\n**It now appears in the government-wide statements.** Fiduciary activities, custodial funds included, are never included in the government-wide statements. That did not change with GASB 84.\n\n**It now uses the modified accrual basis of accounting.** Custodial funds, like all fiduciary funds, use the economic resources measurement focus and the accrual basis.\n\n**It now has a statement of changes in net position.** This is the answer. Grizzly County's sales taxes for the towns now appear as additions and deductions in a statement of changes in fiduciary net position, and the fund reports net position, restricted for the towns, until an event compels the county to pay.\n\n**It now reports only assets and offsetting liabilities.** This describes the old agency fund, which is what GASB 84 replaced. Custodial funds report net position and a statement of changes instead.",
+      "text": "The answer is \"It now has a statement of changes in fiduciary net position.\" When GASB 84 replaced agency funds with custodial funds, the reporting changed: an agency fund had no operating statement, while a custodial fund reports net position and a statement of changes in fiduciary net position, like the trust funds.\n\n**It now appears in the government-wide statements.** Nothing changed here. Fiduciary activities, custodial funds included, are never in the government-wide statements. The sales taxes belong to the towns, not to Grizzly County, so they appear only in the fiduciary fund statements.\n\n**It now uses the modified accrual basis of accounting.** Modified accrual is the basis of governmental funds. Custodial funds, like all fiduciary funds, use the economic resources measurement focus and the accrual basis, the same as proprietary funds and the government-wide statements.\n\n**It now has a statement of changes in fiduciary net position.** This is the answer. Grizzly now reports the sales taxes it collects as additions and the amounts it pays to the towns as deductions. Any amount it holds that no event yet compels it to pay is net position, restricted for the towns, rather than a liability.\n\n**It now reports only assets and the liabilities that offset them.** This describes the old agency fund, not the new custodial fund. It is the format GASB 84 did away with. Under it, every dollar held was matched by a liability to the towns, so there was never any net position and nothing to report in an operating statement.",
       "followups": [
-        "When does a custodial fund record a liability to the towns?",
-        "May the fund show additions as a single line?",
-        "When did custodial funds replace agency funds?"
+        "When does Grizzly report a liability to the towns?",
+        "May a custodial fund show additions as a single line?",
+        "How is a custodial fund different from a trust fund?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00934.mcq-concept.v1",
+      "id": "MCQ-BAR-00934.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what changed when GASB 84 replaced agency funds with custodial funds.\n\nThe idea: agency funds treated everything they held as owed to someone else right away, so they reported only assets and an equal amount of liabilities, with no net position and no operating statement. GASB 84 recognized that resources are often held for a while before anything compels the government to pay them out, so custodial funds now report the way the trust funds do.\n\n| | Agency fund (before GASB 84) | Custodial fund (GASB 84) |\n|---|---|---|\n| Statement of net position | Assets and offsetting liabilities only | Assets, liabilities, and net position |\n| Operating statement | None | Statement of changes in fiduciary net position |\n| In government-wide statements? | No | No |\n\nA custodial fund recognizes a liability only when an event compels the government to pay, such as a demand for payment. Until then, what it holds is net position, here restricted for the towns. Grizzly County's sales tax activity now has a statement of changes, with collections as additions and remittances as deductions, and it still uses the accrual basis. See [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
+      "text": "This question tests what changed when GASB 84 replaced agency funds with custodial funds.\n\nThe idea: a government sometimes holds money that belongs to someone else, such as sales taxes it collects for the towns within the county. Under the old model, an agency fund treated every dollar held as owed to the towns at once, so it reported assets and an equal liability, never any net position, and had no statement showing flows. GASB 84 brought custodial funds into line with the trust funds: they report the money coming in and going out, and they report net position for amounts not yet owed.\n\nThe rule: a fiduciary fund recognizes a liability to its beneficiaries only when an event has occurred that compels the government to disburse the resources, such as a demand for payment or the absence of any further condition the beneficiary must meet. Until then, the amount is net position, restricted for the beneficiaries.\n\n| Feature | Old agency fund | Custodial fund (GASB 84) |\n|---|---|---|\n| Balance sheet | Assets and offsetting liabilities only | Assets, liabilities, and net position |\n| Amounts not yet owed to the towns | A liability anyway | Net position, restricted for the towns |\n| Operating statement | None | Statement of changes in fiduciary net position |\n\nTwo things hold for every fiduciary fund and are not part of the change: fiduciary funds use the accrual basis, and they stay out of the government-wide statements. What is new is the operating statement, with collections as additions and payments to the towns as deductions. That is why the answer is the statement of changes in fiduciary net position. See [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
       "followups": [
-        "What event compels the county to pay the towns?",
-        "How much detail must the statement of changes show?",
-        "Which fund types are trust funds?"
+        "What entries record collecting and paying the towns' taxes?",
+        "Which fiduciary fund types are trust funds?",
+        "Why are donations excluded from fiduciary activities?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00934.mcq-remember.v1",
+      "id": "MCQ-BAR-00934.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "\"Custodial funds caught up with the trusts.\" Since GASB 84, every fiduciary fund type, custodial included, presents both statements: fiduciary net position, and changes in fiduciary net position.\n\n| What changed | What stayed the same |\n|---|---|\n| Net position, not just offsetting liabilities | The accrual basis |\n| A statement of changes, with additions and deductions | Exclusion from the government-wide statements |\n\nThe trap is mixing up old and new. \"Only assets and offsetting liabilities\" describes the agency fund format, which GASB 84 did away with. The government-wide statements and the modified accrual basis are changes that never happened: fiduciary funds stayed on the accrual basis and stayed out of the government-wide statements.",
+      "text": "Think of an agency fund as a snapshot and a custodial fund as a short film.\n\n| | Agency fund (before GASB 84) | Custodial fund (now) |\n|---|---|---|\n| What it shows | One picture: assets = liabilities | The picture plus the flows: additions, deductions, net position |\n| Statements | No operating statement | Statement of fiduciary net position and statement of changes in fiduciary net position |\n\nNeither choice about the frame is a change: every fiduciary fund, custodial funds included, uses the accrual basis and stays out of the government-wide statements.\n\nThe trap is the choice that describes the old agency fund. \"Only assets and the liabilities that offset them\" is true of what Grizzly used to report, so it sounds familiar, but the question asks what is new. Read \"now\" in each choice and ask whether it describes the custodial fund.",
       "followups": [
-        "What did agency funds report before GASB 84?",
-        "When does a custodial fund report a liability?",
-        "Which other fund types present these two statements?"
+        "What makes an amount held a liability under GASB 84?",
+        "What appears as additions in a custodial fund?",
+        "Where are fiduciary component units reported?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-BAR-00934.mcq-explain-choices": 1,
-    "MCQ-BAR-00934.mcq-concept": 1,
-    "MCQ-BAR-00934.mcq-remember": 1
+    "MCQ-BAR-00934.mcq-explain-choices": 2,
+    "MCQ-BAR-00934.mcq-concept": 2,
+    "MCQ-BAR-00934.mcq-remember": 2
   }
 }
