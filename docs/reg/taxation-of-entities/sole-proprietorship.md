@@ -530,7 +530,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 Jamie operates Bear Co., a design studio, as a sole proprietorship and has no wages. Her 2026 records show \$60,000 of fees reported to her on Forms 1099-NEC, \$25,000 of fees from clients that issued no Form 1099, a used car worth \$5,000 that a client gave her in exchange for design work, \$10,000 of proceeds from a business loan, and \$20,000 of deductible business expenses. The Social Security wage base for 2026 is \$184,500. What is Jamie's 2026 self-employment tax?
 
-- \$4,945
+- \$4,946
   > This is half of the self-employment tax, the part Jamie deducts as an adjustment to income. She owes the whole tax.
 - \$9,184
   > This leaves out the car received in exchange for services. Property received in barter is income at its fair market value, and it is self-employment income too.
@@ -539,7 +539,7 @@ Jamie operates Bear Co., a design studio, as a sole proprietorship and has no wa
 - \$11,304
   > This counts the \$10,000 of loan proceeds as income. Borrowed money must be repaid, so it is not income.
 
-Jamie's gross income includes every fee, whether or not a Form 1099 was issued, and the \$5,000 fair market value of the car received for her services, but not the loan proceeds: \$90,000. Less \$20,000 of expenses, net profit is \$70,000. Net earnings from self-employment are \$70,000 × 92.35% = \$64,645, below the wage base, so SE tax is \$64,645 × 15.3% = \$9,891. She deducts half, \$4,945, as an adjustment to income.
+Jamie's gross income includes every fee, whether or not a Form 1099 was issued, and the \$5,000 fair market value of the car received for her services, but not the loan proceeds: \$90,000. Less \$20,000 of expenses, net profit is \$70,000. Net earnings from self-employment are \$70,000 × 92.35% = \$64,645, below the wage base, so SE tax is \$64,645 × 15.3% = \$9,891. She deducts half, \$4,946, as an adjustment to income.
 
 </MultipleChoice>
 
