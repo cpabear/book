@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01134",
+  "hash": "a0361d080efa",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01134.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $273,000. Government-wide, interest expense is accrued for the two half-years within Year 2, on the principal outstanding in each, net of $6,000 of premium amortization per period.\n\n**$273,000.** This is the answer. The premium is amortized at $120,000 ÷ 20 = $6,000 a period. January through June: $6,000,000 × 5% × ½ = $150,000, less $6,000, or $144,000. After the $600,000 installment on July 1, July through December: $5,400,000 × 5% × ½ = $135,000, less $6,000, or $129,000. Total: $144,000 + $129,000 = $273,000.\n\n**$285,000.** This gets the interest right, $150,000 + $135,000, but leaves out the premium amortization. Each period's $6,000 of amortization reduces interest expense, $12,000 for the year.\n\n**$288,000.** This figures interest on the full $6,000,000 for the whole year, $300,000, less the $12,000 of amortization. After the July 1 installment, only $5,400,000 is outstanding, so interest for the second half is $135,000, not $150,000.\n\n**$300,000.** This is the interest that came due during Year 2: $150,000 on January 1 (for July through December, Year 1) and $150,000 on July 1 (for January through June, Year 2). That is what the debt service fund records as interest expenditures. Government-wide, the January 1 payment settled interest payable accrued in Year 1, and Year 2's expense is the interest for the periods within Year 2, net of amortization.",
+      "followups": [
+        "What interest payable is reported at December 31, Year 2?",
+        "What does the debt service fund record on July 1, Year 2?",
+        "What is the bonds' carrying amount at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01134.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests government-wide interest expense on serial bonds, where the principal shrinks each year.\n\nAt the government-wide level, interest expense is accrued for the time the debt is outstanding, on the principal actually outstanding, whatever the payment dates. A premium reduces interest expense as it is amortized. With serial bonds, each principal installment lowers the base for the next period's interest, so the year has to be split at each installment date.\n\n| Period in Year 2 | Principal outstanding | Interest (5% × ½) | Premium amortization | Interest expense |\n|---|--:|--:|--:|--:|\n| January to June | $6,000,000 | $150,000 | ($6,000) | $144,000 |\n| July to December | 5,400,000 | 135,000 | (6,000) | 129,000 |\n| **Year 2** | | **$285,000** | **($12,000)** | **$273,000** |\n\nThe second half's interest is not paid until January 1, Year 3, so it is accrued at year-end:\n\n```journal\nDec 31, Year 2\nDr. Interest Expense[x] 129,000\nDr. Premium on Bonds Payable[l] 6,000\nCr. Interest Payable[l] 135,000\n```\n\nThe debt service fund sees Year 2 through the payment dates instead: $150,000 of interest on January 1, and $150,000 of interest plus $600,000 of principal on July 1, each an expenditure when due. See [Government-Wide Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#government-wide-entries).",
+      "followups": [
+        "Why is the July 1 principal payment not an expense?",
+        "What net general long-term debt remains at year-end?",
+        "How would a discount change the Year 2 interest expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01134.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Amortization per period.** The stem fixes the method, straight-line over the 20 interest periods: $120,000 ÷ 20 = $6,000.\n2. **January to June.** $6,000,000 × 5% × ½ = $150,000, less $6,000 = $144,000.\n3. **Principal after July 1.** $6,000,000 - $600,000 = $5,400,000.\n4. **July to December.** $5,400,000 × 5% × ½ = $135,000, less $6,000 = $129,000. This half is accrued at December 31 as interest payable.\n5. **Add the two halves.** $144,000 + $129,000 = $273,000.\n\nThe answer is $273,000.\n\nOn the exam, government-wide interest follows the periods within the fiscal year, not the payment dates. For serial bonds, split the year at each principal date and use the principal outstanding in each part.",
+      "followups": [
+        "What would Year 3's interest expense be?",
+        "Why isn't the January 1 payment part of Year 2 expense?",
+        "When would effective interest amortization be required here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01134.mcq-explain-choices": 1,
+    "MCQ-BAR-01134.mcq-concept": 1,
+    "MCQ-BAR-01134.mcq-steps": 1
+  }
+}
