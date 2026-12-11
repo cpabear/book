@@ -248,7 +248,7 @@ Polar Tax Services ran a weekly newspaper advertisement from January 5 through F
 - [o] Polar may charge no more than \$250, because it last published the fee within 30 days
   > The advertisement last ran on February 10, and March 1 falls within the 30 calendar days that follow, so Polar must honor the published \$250 fee.
 
-Under Circular 230 §10.30, a practitioner who publishes fee information must adhere to it for at least 30 calendar days after the last date on which it was published. Polar's advertisement last ran on February 10, and the 30-day period runs to March 12, so on March 1 Polar may charge Marcus no more than the \$250 it advertised. The date the advertisement first ran, January 5, does not matter, and neither do Polar's rising costs.
+Under Circular 230 §10.30, a practitioner who publishes fee information must adhere to it for at least 30 calendar days after the last date on which it was published. Polar's advertisement last ran on February 10, and the 30 days that follow end in mid-March, so on March 1 Polar may charge Marcus no more than the \$250 it advertised. The date the advertisement first ran, January 5, does not matter, and neither do Polar's rising costs.
 
 </MultipleChoice>
 
@@ -337,12 +337,12 @@ OPR may censure, suspend, or disbar a practitioner, or impose a monetary penalty
 Under IRC §7701(a)(36), a **tax return preparer** is any person who prepares for compensation, or who employs others to prepare for compensation, all or a substantial portion of a tax return or claim for refund. Every paid preparer must have a **Preparer Tax Identification Number (PTIN)**. Three parts of the definition drive most exam questions:
 
 - **Compensation is required.** Someone who prepares a return for a friend or relative for free is not a tax return preparer.
-- **A substantial portion is enough.** A person who prepares a schedule, or gives advice on an entry, that is a substantial portion of the return is a preparer even without preparing the whole return. For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return (for an individual, adjusted gross income).
+- **A substantial portion is enough.** A person who prepares a schedule, or gives advice on an entry, that is a substantial portion of the return is a preparer even without preparing the whole return. For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return (for an individual, adjusted gross income). Outside that safe harbor, a portion is substantial if the tax it affects is a substantial part of the tax the return should show, judged by facts such as the item's size and complexity compared with the return's gross income and the understatement it causes compared with the tax reported.
 - **Some helpers are excluded.** A person is not a preparer if they provide only typing, data entry, or other mechanical help, prepare a return for their regular employer, or prepare a return as a fiduciary (such as an executor).
 
 <MultipleChoice id="MCQ-REG-00013">
 
-Morgan, a tax consultant, is paid to advise on one deduction on a corporate client's income tax return. She does not prepare or sign the return, and that deduction is the only part of it she works on. In which of the following cases does her advice make her a nonsigning tax return preparer?
+Morgan, a tax consultant, is paid to advise on one deduction on a corporate client's income tax return. She does not prepare or sign the return, and that deduction is the only part of it she works on. In each case, the tax the deduction affects is a large part of the tax the return should show. In which of the following cases does her advice make her a nonsigning tax return preparer?
 
 - A \$9,500 deduction on a return showing \$30,000 of gross income
   > A portion involving less than \$10,000 is never substantial, even though this deduction is about 32% of gross income.
@@ -351,9 +351,9 @@ Morgan, a tax consultant, is paid to advise on one deduction on a corporate clie
 - A \$300,000 deduction on a return showing \$2,000,000 of gross income
   > An amount over \$10,000 is not automatically substantial. \$300,000 is less than \$400,000 and only 15% of gross income, so it falls within the safe harbor.
 - [o] A \$120,000 deduction on a return showing \$500,000 of gross income
-  > \$120,000 is under \$400,000 but is 24% of the \$500,000 of gross income, so it is a substantial portion, and paid advice on it makes Morgan a preparer.
+  > \$120,000 is under \$400,000 but is 24% of the \$500,000 of gross income, so it falls outside the safe harbor. The tax it affects is a large part of the return's tax, so it is a substantial portion, and paid advice on it makes Morgan a preparer.
 
-A paid adviser who neither prepares nor signs the return is a nonsigning preparer if the advice concerns a substantial portion of it. The regulations treat a portion as not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return (adjusted gross income for an individual). Only the \$120,000 deduction fails both tests: it is at least \$10,000, and although it is under \$400,000, it is 24% of gross income. Morgan is then subject to the preparer penalties for that return.
+A paid adviser who neither prepares nor signs the return is a nonsigning preparer if the advice concerns a substantial portion of it. The regulations treat a portion as not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return (adjusted gross income for an individual). Only the \$120,000 deduction fails both tests: it is at least \$10,000, and although it is under \$400,000, it is 24% of gross income. Outside the safe harbor, a portion is substantial when the tax it affects is a substantial part of the tax the return should show, as it is here, so Morgan is a nonsigning preparer and is subject to the preparer penalties for that return.
 
 </MultipleChoice>
 
@@ -420,7 +420,7 @@ Taylor, a CPA, signs Panda Industries' current-year income tax return as its pai
 - \$3,000
   > This is 50% of the \$6,000 fee, treating substantial authority as the standard for every position. Substantial authority is required only when a position is not disclosed.
 - \$4,500
-  > This is 75% of the fee, the §6694(b) rate for willful or reckless conduct. Nothing suggests Taylor tried to understate the tax, and Taylor disclosed the position.
+  > This is 75% of the fee, the §6694(b) rate for willful or reckless conduct, and even that penalty would be its \$5,000 minimum here, since 75% × \$6,000 is only \$4,500. Nothing suggests Taylor tried to understate the tax, and Taylor disclosed the position.
 
 Section 6694(a) penalizes a preparer for an understatement caused by a position the preparer knew or should have known was unreasonable. An undisclosed position must have substantial authority, but a position disclosed on Form 8275 needs only a reasonable basis (tax shelters and reportable transactions need a reasonable belief that the position is more likely than not to be sustained, disclosed or not). Taylor's position was disclosed and has a reasonable basis, so the penalty is \$0. Had Taylor not disclosed it, the penalty would have been the greater of \$1,000 or 50% × \$6,000, which is \$3,000.
 
@@ -692,10 +692,10 @@ For disreputable conduct, OPR may censure, suspend, or disbar a practitioner, an
 
 <MultipleChoice id="MCQ-REG-00027">
 
-Polar Co. pays an outside consultant \$4,000 to advise on a single \$150,000 deduction on its current-year return, which shows \$600,000 of gross income. The consultant neither prepares nor signs the return. The deduction lacks substantial authority and is not disclosed, and the consultant knew or should have known that. The IRS disallows the deduction, which had reduced Polar's tax by \$31,500. What is the consultant's penalty under §6694(a)?
+Polar Co. pays an outside consultant \$4,000 to advise on a single \$150,000 deduction on its current-year return, which shows \$600,000 of gross income and \$63,000 of tax. The consultant neither prepares nor signs the return. The deduction lacks substantial authority and is not disclosed, and the consultant knew or should have known that. The IRS disallows the deduction, which had reduced Polar's tax by \$31,500. What is the consultant's penalty under §6694(a)?
 
 - \$0
-  > This treats the consultant as outside the preparer rules, because she did not sign or because the deduction is under \$400,000. But a paid adviser on a substantial portion is a nonsigning preparer, and \$150,000 is 25% of gross income, which is substantial.
+  > This treats the consultant as outside the preparer rules, because she did not sign or because the deduction is under \$400,000. But a paid adviser on a substantial portion is a nonsigning preparer, and \$150,000 is 25% of gross income, outside the safe harbor, while the \$31,500 of tax it saved is half the tax the return shows. The portion is substantial.
 - \$1,000
   > This applies the \$1,000 minimum without comparing it with 50% of the fee. The penalty is the greater of the two.
 - [o] \$2,000
@@ -703,7 +703,7 @@ Polar Co. pays an outside consultant \$4,000 to advise on a single \$150,000 ded
 - \$5,000
   > This is the minimum §6694(b) penalty for willful or reckless conduct. An undisclosed position the preparer should have known lacked substantial authority falls under §6694(a).
 
-A paid adviser who neither prepares nor signs a return is a nonsigning preparer if the advice concerns a substantial portion of it. A portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return. The \$150,000 deduction is under \$400,000 but is 25% of the \$600,000 of gross income, so it is substantial. Because the undisclosed position lacked substantial authority, the §6694(a) penalty applies: the greater of \$1,000 or 50% × \$4,000, which is \$2,000. The \$31,500 of tax saved does not enter the computation.
+A paid adviser who neither prepares nor signs a return is a nonsigning preparer if the advice concerns a substantial portion of it. A portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return. The \$150,000 deduction is under \$400,000 but is 25% of the \$600,000 of gross income, so it falls outside the safe harbor, and the \$31,500 of tax it saved is half the \$63,000 of tax the return shows, so it is substantial. Because the undisclosed position lacked substantial authority, the §6694(a) penalty applies: the greater of \$1,000 or 50% × \$4,000, which is \$2,000. The \$31,500 of tax saved shows that the portion is substantial, but it does not enter the penalty computation.
 
 </MultipleChoice>
 

@@ -22,9 +22,11 @@ import {
   isCalculation,
   questionNear,
   questionOnPage,
+  questionReached,
   readView,
   touchQuestion,
 } from "./page";
+import { holdReadingPlace } from "./keepPlace";
 
 // Ask AI's state, shared by the navbar button, the buttons on practice
 // questions, and the panel. It lives in this module rather than in React,
@@ -319,7 +321,14 @@ export function restoreChat(): { open: boolean } | null {
 
 const RESUME_KEY = "cpabear-ask-ai-resume";
 
-export function openAskAI(options: { focus?: boolean } = {}): void {
+/** How the panel opens or closes. Opening moves focus into it unless focus
+ *  is false. The reader's place in the chapter holds still on desktop
+ *  (holdReadingPlace) unless keepPlace is false, for an opening or closing
+ *  that comes with a page load or a page change of its own. */
+type OpenOptions = { focus?: boolean; keepPlace?: boolean };
+
+export function openAskAI(options: OpenOptions = {}): void {
+  if (!state.open && options.keepPlace !== false) holdReadingPlace();
   set({
     open: true,
     focusRequest: options.focus === false ? state.focusRequest : state.focusRequest + 1,
@@ -329,7 +338,8 @@ export function openAskAI(options: { focus?: boolean } = {}): void {
   }
 }
 
-export function closeAskAI(): void {
+export function closeAskAI(options: Pick<OpenOptions, "keepPlace"> = {}): void {
+  if (state.open && options.keepPlace !== false) holdReadingPlace();
   set({ open: false });
 }
 
@@ -367,10 +377,11 @@ export function askAboutQuestion(question: QuestionAttachment): void {
 /**
  * Works out which practice question the panel suggests questions for, as
  * the reader scrolls: the question they are on (readView's focus), else
- * the one before it while it is still near the screen (questionNear), so
- * scrolling a little past it does not take its suggestions away. Scrolling
- * well away clears it, and coming back brings it, and what was asked about
- * it, back.
+ * the one before it while the reader has reached it and not gone far past
+ * it (questionReached), so scrolling a little past it does not take its
+ * suggestions away. Scrolling well past it, or back up into the text
+ * before it, clears it, and coming back brings it, and what was asked
+ * about it, back.
  */
 export function updateTarget(view: ReturnType<typeof currentView>): void {
   const focus = view?.focus?.kind === "question" ? view.focus.id : null;
@@ -382,7 +393,7 @@ export function updateTarget(view: ReturnType<typeof currentView>): void {
       const found = questionOnPage(focus);
       next = found ? withFacts({ id: focus, ...found }) : null;
     }
-  } else if (state.target && questionNear(state.target.id)) {
+  } else if (state.target && questionReached(state.target.id)) {
     next = state.target;
   }
   if (next !== state.target) {
@@ -590,7 +601,8 @@ export function resumeAfterSignIn(): void {
   } catch {
     // Open the panel without the attachments.
   }
-  openAskAI();
+  // returnToPlace puts the reader back where they were.
+  openAskAI({ keepPlace: false });
 }
 
 /* Saved answers */
@@ -645,17 +657,32 @@ function pause(ms: number, signal: AbortSignal): Promise<void> {
   });
 }
 
-// A saved answer comes in the way a live one does, a few words at a time,
-// only quicker: it starts at once and runs at about 1,800 characters a
-// second, taking at least 0.8 seconds, so a short one still reads as
-// written, and never more than a few. Readers who prefer reduced motion get
-// it whole.
-const SAVED_CHARS_PER_SECOND = 1800;
-const SAVED_MIN_MS = 800;
-const SAVED_MAX_MS = 2600;
-const SAVED_TICK_MS = 40;
+// A saved answer comes in the way a live one does. It first shows
+// "Thinking", as a live answer does while the model reads the question, for
+// 0.8 to 1.6 seconds from the reader's click, picked at random so no two
+// feel timed alike. Then it streams a few words at a time, in uneven bursts,
+// at about 1,000 characters a second, taking at least 1.5 seconds and at
+// most 4. Readers who prefer reduced motion get the pause, then the whole
+// answer.
+const SAVED_THINK_MS = { min: 800, max: 1600 };
+const SAVED_CHARS_PER_SECOND = 1000;
+const SAVED_MIN_MS = 1500;
+const SAVED_MAX_MS = 4000;
+const SAVED_TICK_MS = { min: 30, max: 80 };
 
-async function playSaved(key: string, answer: SavedAnswer, signal: AbortSignal): Promise<void> {
+function between(range: { min: number; max: number }): number {
+  return range.min + Math.random() * (range.max - range.min);
+}
+
+async function playSaved(
+  key: string,
+  answer: SavedAnswer,
+  clicked: number,
+  signal: AbortSignal,
+): Promise<void> {
+  // The message is still "Thinking" from when it was asked.
+  await pause(clicked + between(SAVED_THINK_MS) - performance.now(), signal);
+  if (signal.aborted) return;
   const text = answer.text;
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!still) {
@@ -675,7 +702,7 @@ async function playSaved(key: string, answer: SavedAnswer, signal: AbortSignal):
         shown = end;
         updateMessage(key, { text: text.slice(0, shown), state: "streaming" });
       }
-      await pause(SAVED_TICK_MS, signal);
+      await pause(between(SAVED_TICK_MS), signal);
     }
   }
   if (signal.aborted) return;
@@ -862,16 +889,18 @@ export async function ask(input: {
   const abort = new AbortController();
   controller = abort;
 
-  // A preset with a saved answer is answered here, at once, with no call to
-  // the API and nothing taken from the daily limit.
+  // A preset with a saved answer is answered here, after a short pause
+  // (playSaved), with no call to the API and nothing taken from the daily
+  // limit.
   const chatQuestion = state.question;
   if (preset && chatQuestion) {
+    const clicked = performance.now();
     const saved = await findSaved(chatQuestion, preset);
     if (abort.signal.aborted) return;
     if (saved) {
       const picked = answerTo(chatQuestion.id).picked;
       updateMessage(answerKey, { saved: { id: saved.id, picked } });
-      await playSaved(answerKey, saved, abort.signal);
+      await playSaved(answerKey, saved, clicked, abort.signal);
       if (controller === abort) controller = null;
       if (!abort.signal.aborted) set({ busy: false });
       return;

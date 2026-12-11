@@ -297,7 +297,7 @@ Sometimes management asks the auditor not to confirm a particular balance. The a
 2. **Evaluate the implications** for the assessed risk of material misstatement, including the risk of **fraud**, and for the other procedures planned
 3. **Perform alternative procedures** to obtain relevant and reliable evidence
 
-If the refusal is **unreasonable**, or alternative procedures cannot provide sufficient evidence, the auditor communicates the matter to those charged with governance and considers the effect on the audit and the opinion. Usually that means a **scope limitation**, which leads to a qualified opinion or a disclaimer.
+If the refusal is **unreasonable**, or alternative procedures cannot provide sufficient evidence, the auditor communicates the matter to those charged with governance and considers the effect on the audit and the opinion. When alternative procedures fail, that usually means a **scope limitation**, which leads to a qualified opinion or a disclaimer. When they succeed, an unreasonable refusal still goes to those charged with governance, but it does not by itself limit the scope of the audit.
 
 **Example:** Grizzly Inc.'s management refuses to let the auditor confirm balances with its five largest customers, saying the customers would take their business elsewhere if they received audit confirmations. The auditor finds the explanation unreasonable, because confirmations are routine business practice, and tells the audit committee. Alternative procedures (subsequent cash receipts, shipping documents, contracts) do not provide enough evidence for these material balances, so the auditor issues a qualified opinion because of the scope limitation.
 
@@ -306,7 +306,7 @@ If the refusal is **unreasonable**, or alternative procedures cannot provide suf
 The auditor of Grizzly Inc., a nonissuer, selects a \$350,000 receivable from Kodiak Corp. for confirmation. Grizzly's management asks the auditor not to send the request, explaining that Grizzly is suing Kodiak over the invoices that make up the balance and that Grizzly's lawyers have asked that all contact with Kodiak go through counsel. What should the auditor do?
 
 - Express a qualified opinion because of the scope limitation
-  > A refusal leads to a scope limitation only if it is unreasonable or alternative procedures cannot provide sufficient evidence. Neither has been established yet.
+  > A refusal leads to a scope limitation only if alternative procedures cannot provide sufficient evidence, and the auditor has not yet performed them.
 - [o] Seek evidence about the reason, then perform alternative procedures
   > The auditor asks why, seeks evidence that the reason is valid (for example, by inspecting the court filings), evaluates the effect on assessed risks, including fraud risk, and performs alternative procedures.
 - Send the request anyway, since the auditor controls the confirmation process
@@ -314,7 +314,7 @@ The auditor of Grizzly Inc., a nonissuer, selects a \$350,000 receivable from Ko
 - Withdraw from the engagement, since management has limited the audit's scope
   > Withdrawal is far too severe a response to a refusal with a plausible, verifiable reason. The auditor evaluates the reason and seeks other evidence first.
 
-When management refuses to let the auditor confirm a balance, AU-C 505 requires the auditor to inquire about the reasons and seek evidence about their validity and reasonableness, evaluate the implications for the assessed risks of material misstatement (including fraud) and for other procedures, and perform alternative procedures. Pending litigation is a common, reasonable reason, and court filings can corroborate it. Only if the refusal is unreasonable or alternative procedures fail does the auditor communicate with those charged with governance and consider a scope limitation. The dispute also raises a valuation question, which the auditor addresses through the legal letter and an evaluation of collectibility.
+When management refuses to let the auditor confirm a balance, AU-C 505 requires the auditor to inquire about the reasons and seek evidence about their validity and reasonableness, evaluate the implications for the assessed risks of material misstatement (including fraud) and for other procedures, and perform alternative procedures. Pending litigation is a common, reasonable reason, and court filings can corroborate it. Only if the refusal is unreasonable or alternative procedures fail does the auditor communicate with those charged with governance and determine the implications for the audit and the opinion, and only failed alternative procedures lead to a scope limitation. The dispute also raises a valuation question, which the auditor addresses through the legal letter and an evaluation of collectibility.
 
 </MultipleChoice>
 

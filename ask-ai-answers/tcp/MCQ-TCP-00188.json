@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00188",
+  "hash": "1933b37c3b50",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00188.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reinvestment risk. Jordan's worry is that money coming back at maturity will have to be invested again at lower rates.\n\n**Credit risk.** Credit risk is the chance that the issuer fails to pay interest or principal. U.S. Treasury securities carry minimal credit risk, and Jordan's concern is not whether the notes will pay, but what the new ones will pay.\n\n**Interest rate risk.** Interest rate risk is the fall in a fixed-income investment's value when rates rise, because bond prices move opposite to rates. It matters to an investor who may sell before maturity. Jordan will hold to maturity, so market value does not matter, and Jordan's worry runs the other way: rates falling, not rising.\n\n**Liquidity risk.** Liquidity risk is the chance that an investment cannot be sold quickly at a fair price. Jordan plans to hold the notes to maturity, not sell them.\n\n**Reinvestment risk.** This is the answer. Reinvestment risk is the chance that cash flows, such as maturing principal or interest, must be reinvested at lower rates. Jordan will receive the principal next year and must buy new notes, and if rates have fallen, the new notes will pay less interest.",
+      "followups": [
+        "Which investments carry the most market risk?",
+        "What is inflation risk?",
+        "Does interest rate risk rise with a bond's maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00188.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the types of investment risk, in particular the difference between interest rate risk and reinvestment risk, which both come from changes in market rates.\n\nIn plain English, a change in rates can hurt a bond investor in one of two ways, depending on which way rates move and what the investor plans to do. If rates rise, existing bonds lose value, which hurts someone who may sell. If rates fall, money that comes back from maturing bonds or interest payments must be invested again at the lower rates, which hurts someone who will reinvest.\n\nThe chapter's definitions:\n\n| Risk | Description |\n|---|---|\n| Market risk | Value falls with the overall market |\n| Interest rate risk | Rising rates lower the value of fixed-income investments |\n| Credit (default) risk | The issuer fails to pay interest or principal |\n| Inflation (purchasing power) risk | Returns do not keep pace with inflation |\n| Liquidity risk | The investment cannot be sold quickly at a fair price |\n| Reinvestment risk | Cash flows must be reinvested at lower rates |\n\nJordan holds Treasury notes, which carry minimal credit risk, to maturity, so market value and the ability to sell do not matter. Jordan's fear is that rates will fall before the principal comes back and has to be invested again. That is reinvestment risk. See [Types of Investment Risk](/tcp/personal-financial-planning/#types-of-investment-risk).",
+      "followups": [
+        "Which risk would worry Jordan if rates might rise?",
+        "What is purchasing power risk?",
+        "What are the main risks of municipal bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00188.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Pair the two rate risks by direction and by plan:\n\n| Risk | Rates | Hurts the investor who |\n|---|---|---|\n| Interest rate risk | Rise | Might sell before maturity (the price drops) |\n| Reinvestment risk | Fall | Must invest cash again (the new yield drops) |\n\nA quick cue: \"reinvestment\" is \"re-invest,\" so look for money coming back that has to go out again, such as maturing principal or interest payments.\n\nThe trap is that the question is all about interest rates, which pulls toward \"interest rate risk.\" But Jordan holds to maturity and fears falling rates, while interest rate risk is about rising rates and a lower price.",
+      "followups": [
+        "Does interest rate risk grow with longer maturities?",
+        "Which risk concerns returns that lag inflation?",
+        "What risk does a hard-to-sell investment carry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00188.mcq-explain-choices": 1,
+    "MCQ-TCP-00188.mcq-concept": 1,
+    "MCQ-TCP-00188.mcq-remember": 1
+  }
+}

@@ -126,7 +126,7 @@ Roth IRA withdrawals come out in order: regular contributions, then conversions 
 | **Traditional 401(k)** | Pretax deferrals; distributions are ordinary income |
 | **Roth 401(k)** | After-tax deferrals; qualified distributions are tax-free; since 2024, no RMDs during the owner's lifetime, the same as a Roth IRA |
 | **RMDs (traditional)** | Begin at the applicable age; an employee who is not a 5% owner can generally wait until retiring from that employer, but only for that employer's plan (IRAs and former employers' plans get no such delay) |
-| **Loans** | A plan may allow loans up to the lesser of \$50,000 or half the vested balance; IRAs cannot make loans |
+| **Loans** | A plan may allow loans up to the lesser of \$50,000 or the greater of half the vested balance or \$10,000; IRAs cannot make loans |
 
 <MultipleChoice id="MCQ-TCP-00179">
 
@@ -150,15 +150,15 @@ Jamie, born in 1951, has an applicable age of 73, which she reached in 2024, so 
 Morgan's account in Polar Co.'s 401(k) plan has a balance of \$90,000, of which \$20,000 is employer matching contributions that are not yet vested. Morgan also has a \$60,000 traditional IRA. Polar's plan permits loans, and Morgan has never borrowed from it. What is the most Morgan can borrow from the plan?
 
 - [o] \$35,000
-  > The limit is the lesser of \$50,000 or half the vested balance, and half of Morgan's \$70,000 vested balance is \$35,000.
+  > Half of Morgan's \$70,000 vested balance is \$35,000, which is more than the \$10,000 floor and less than the \$50,000 cap.
 - \$45,000
   > This takes half of the whole \$90,000 balance. The limit uses the vested balance, which leaves out the \$20,000 of unvested matching contributions.
 - \$50,000
-  > This applies the \$50,000 cap alone. The limit is the lesser of \$50,000 or half the vested balance.
+  > This applies the \$50,000 cap alone. The limit is the lesser of \$50,000 or the greater of half the vested balance or \$10,000.
 - \$65,000
   > This adds the IRA to the vested 401(k) balance before halving. IRAs cannot make loans, and the plan's limit looks only at the vested plan balance.
 
-A 401(k) plan may lend a participant up to the lesser of \$50,000 or half of the vested balance. Morgan's vested balance is \$90,000 - \$20,000 = \$70,000, and half of it, \$35,000, is less than \$50,000. The IRA does not count: an IRA cannot lend to its owner, and its balance does not raise the plan's limit.
+A 401(k) plan may lend a participant up to the lesser of \$50,000 or the greater of half the vested balance or \$10,000. Morgan's vested balance is \$90,000 - \$20,000 = \$70,000, and half of it, \$35,000, is more than \$10,000 and less than \$50,000. The IRA does not count: an IRA cannot lend to its owner, and its balance does not raise the plan's limit.
 
 </MultipleChoice>
 

@@ -103,9 +103,9 @@ The §1202 exclusion is a large part of why venture investors accept a C corpora
 - **An active business.** At least 80% of the corporation's assets must be used in a qualified business. Professional services, such as health, law, accounting, engineering, and consulting, do not qualify, and neither do banking, investing, farming, or hotels and restaurants.
 - **A noncorporate holder.** Corporations get no exclusion. When a venture fund sells qualifying stock, the exclusion passes through to its noncorporate partners, but only to those who held their fund interests when the fund bought the stock, and only to the extent of those interests.
 
-The excluded gain on each company's stock is also capped at the greater of a dollar cap, reduced by gain excluded on that company's stock in earlier years, or **10 times the basis** of the shares sold during the year. The dollar cap is \$10 million for stock acquired before July 5, 2025, and \$15 million (indexed after 2026) for stock acquired later.
+The gain on each company's stock that is eligible for the exclusion is also capped, at the greater of a dollar cap, reduced by the eligible gain on that company's stock taken into account in earlier years, or **10 times the basis** of the shares sold during the year. The dollar cap is \$10 million for stock acquired before July 5, 2025, and \$15 million (indexed after 2026) for stock acquired later. The exclusion percentage then applies to the gain within the cap, so at the 50% or 75% tier a holder excludes at most half or three-quarters of the cap.
 
-> **Example:** In 2016, Derek paid \$2,000,000 for newly issued shares of Cub Robotics Inc. that qualify as QSBS. In 2026 he sells them for \$32,000,000, a \$30,000,000 gain. His cap is the greater of \$10,000,000 or 10 × \$2,000,000 = \$20,000,000, so he excludes \$20,000,000 and includes the other \$10,000,000 in gross income.
+> **Example:** In 2016, Derek paid \$2,000,000 for newly issued shares of Cub Robotics Inc. that qualify as QSBS. In 2026 he sells them for \$32,000,000, a \$30,000,000 gain. His cap is the greater of \$10,000,000 or 10 × \$2,000,000 = \$20,000,000, so \$20,000,000 of the gain is eligible. His stock gets the 100% exclusion, so he excludes all \$20,000,000 and includes the other \$10,000,000 in gross income.
 
 <MultipleChoice id="MCQ-REG-00887">
 

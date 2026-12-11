@@ -619,7 +619,7 @@ Dr. Income tax expense[x] 20,000
 
 A tax position is reassessed at every reporting date. A position that did not meet the more-likely-than-not threshold is recognized in the first period in which any of three things happens: it meets the threshold, because of new information such as a court ruling on a similar case; it is effectively settled through examination, negotiation, or litigation; or the statute of limitations for the tax authority to examine and challenge it expires. In the other direction, a benefit recognized earlier is derecognized in the first period in which the position no longer meets the threshold, and a recognized benefit is remeasured when new information changes the possible outcomes or their probabilities.
 
-Each of these changes is recorded in the period it occurs, through income tax expense, along with any related interest and penalties. Earlier statements are not restated, because they used the information available when they were prepared.
+Each of these changes is recorded in the period it occurs, through income tax expense, along with any related interest and penalties. Earlier statements are not restated, because they measured the position on the information available at their balance sheet date. That holds even when the new information arrives before those statements are issued.
 
 Return to Polar Co., which recognized \$15,000 of a \$21,000 benefit and recorded a \$6,000 liability. If the statute of limitations on that return expires in Year 4 without an examination, the tax authority can no longer challenge the deduction, so Polar removes the liability and recognizes the rest of the benefit:
 
@@ -656,7 +656,7 @@ Dr. Interest payable[l] 6,000
 At December 31, Year 1, Kodiak Corp. recognized the full \$50,000 benefit of a deduction on its Year 1 tax return, concluding that the deduction was highly likely to be sustained. Kodiak issued its Year 1 financial statements in March, Year 2. In September, Year 2, a court ruled against another taxpayer that had taken the same deduction, and Kodiak now concludes that its position is no longer more likely than not to be sustained. How should Kodiak account for the change?
 
 - Restate Year 1 to record a \$50,000 liability for unrecognized tax benefits
-  > The Year 1 statements used the information available when they were prepared, so they were not in error. A change in judgment about a tax position is recorded in the period of the new information.
+  > The Year 1 statements measured the position on the information available at December 31, Year 1, so they were not in error. A change in judgment about a tax position is recorded in the period of the new information.
 - Charge \$50,000 to retained earnings at January 1, Year 2
   > A change in judgment about a tax position is not a change in accounting principle, so there is no cumulative-effect adjustment. It goes through Year 2 income tax expense.
 - Disclose the ruling and record a liability only when a tax is assessed
@@ -664,7 +664,7 @@ At December 31, Year 1, Kodiak Corp. recognized the full \$50,000 benefit of a d
 - [o] Record a \$50,000 liability and income tax expense in Year 2
   > The ruling is new information that makes the position fail the more-likely-than-not threshold, so Kodiak derecognizes the benefit in Year 2, the period of the change.
 
-A benefit recognized earlier is derecognized in the first period in which the position no longer meets the more-likely-than-not threshold. The court ruling came after the Year 1 statements were issued, so it is a Year 2 event: Kodiak records a \$50,000 liability for unrecognized tax benefits and \$50,000 of income tax expense in Year 2, along with any interest and penalties that now apply. Year 1 is not restated.
+A benefit recognized earlier is derecognized in the first period in which the position no longer meets the more-likely-than-not threshold. The court ruling is new information that arrived in September, Year 2, so the change belongs to Year 2: Kodiak records a \$50,000 liability for unrecognized tax benefits and \$50,000 of income tax expense in Year 2, along with any interest and penalties that now apply. Year 1 is not restated. The date the Year 1 statements were issued does not matter here: a ruling that came in February, Year 2, before they were issued, would also be recorded in Year 2, because a tax position is measured on the information available at the balance sheet date.
 
 </MultipleChoice>
 

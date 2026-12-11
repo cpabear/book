@@ -51,7 +51,7 @@ A reviewer sorts the messages raised on a draft 2026 Form 1065 into validation c
 - [o] Other deductions include an account described as partner draws
   > This message flags a likely misclassification from an account description. The return may still agree with itself, so this is a diagnostic.
 
-Validation checks test whether the return agrees with itself: Schedule M-1 against the income total, Schedule L against itself, the K-1s against Schedule K, and the owners' percentages against 100%. Software often requires them to be cleared before the return can be filed electronically. Diagnostics read the inputs and flag items that look out of place, such as an account named partner draws among the deductions. A return can pass every validation check and still deduct the draws, which is why the diagnostics, and the reviewer's own reading of the source data, matter.
+Validation checks test whether the return agrees with itself: Schedule M-1 against the income total, Schedule L against itself, the K-1s against Schedule K, and the owners' percentages against 100%. Software often requires them to be cleared before the return can be filed electronically. Diagnostics read the inputs and flag items that look out of place, such as an account named partner draws among the deductions. A return whose Schedule M-1 is taken from the return's own figures, rather than built from the books, can pass every validation check and still deduct the draws, which is why the diagnostics, and the reviewer's own reading of the source data, matter.
 
 </MultipleChoice>
 

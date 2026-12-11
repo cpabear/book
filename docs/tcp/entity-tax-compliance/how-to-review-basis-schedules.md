@@ -686,7 +686,7 @@ Kim and Alex are married and file a joint return for 2026. Kim owns all of the s
 - \$294,000
   > This uses the threshold for a single taxpayer. A joint return uses \$512,000 for 2026.
 
-The loss passes the basis limit first: \$600,000 is allowed and \$100,000 is suspended under §1366(d). The \$600,000 is at risk and nonpassive, so all of it reaches §461(l). On a joint return the spouses' business items are combined: \$600,000 of business deductions less Alex's \$50,000 of business income is a \$550,000 net business loss, \$38,000 more than the \$512,000 threshold. Alex's wages are not business income. The couple deducts \$562,000 in 2026, and the \$38,000 becomes part of their net operating loss carryforward to 2027.
+The loss passes the basis limit first: \$600,000 is allowed and \$100,000 is suspended under §1366(d). The \$600,000 is at risk and nonpassive, so all of it reaches §461(l). On a joint return the spouses' business items are combined: \$600,000 of business deductions less Alex's \$50,000 of business income is a \$550,000 net business loss, \$38,000 more than the \$512,000 threshold. Alex's wages are not business income. Of the \$600,000 loss, \$562,000 is allowed in 2026, but that is more than the couple's \$250,000 of wages and consulting income, so the part their income does not absorb is a net operating loss too. The \$38,000 excess business loss is added to it, and both carry forward to 2027 as an NOL.
 
 </MultipleChoice>
 

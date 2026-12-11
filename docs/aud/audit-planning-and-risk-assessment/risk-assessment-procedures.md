@@ -185,7 +185,7 @@ SAS 145 has the auditor assess inherent risk on a spectrum, from lower to higher
 
 <MultipleChoice id="MCQ-AUD-00242">
 
-The auditor of Sloth Security performs a walkthrough of the payroll process and concludes that the payroll controls are suitably designed and implemented. Because a substantive approach will be more efficient, the auditor does not plan to test their operating effectiveness. Inherent risk for payroll is assessed as moderate. How should the auditor assess control risk for the payroll assertions?
+The auditor of Sloth Security, a nonissuer, performs a walkthrough of the payroll process and concludes that the payroll controls are suitably designed and implemented. Because a substantive approach will be more efficient, the auditor does not plan to test their operating effectiveness. Inherent risk for payroll is assessed as moderate. How should the auditor assess control risk for the payroll assertions?
 
 - [o] At the maximum, so the RMM equals inherent risk
   > Control risk can be assessed below the maximum only if the auditor tests the controls' operating effectiveness. With no testing, control risk is at the maximum, and the risk of material misstatement equals inherent risk.

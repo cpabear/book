@@ -462,6 +462,23 @@ The FCPA bars corruptly paying, offering, or promising anything of value to a fo
 
 </MultipleChoice>
 
+<MultipleChoice id="MCQ-REG-00189">
+
+Panda Industries, a U.S. company, makes the following payments in a foreign country. Which of them is a permitted facilitating payment under the Foreign Corrupt Practices Act?
+
+- A \$5,000 payment to a customs official to reduce the import duty Panda owes
+  > Lowering a duty Panda owes is preferential treatment from a foreign government, not a routine action, so the payment is a bribe.
+- A \$20,000 consulting fee, knowing most of it will go to the minister awarding a contract
+  > Paying through an intermediary does not help when the payer knows the money will be passed on to win business. This is a bribe.
+- A vacation for the procurement officer who is evaluating Panda's bid
+  > The FCPA covers anything of value, including travel, and this gift is meant to help win a contract.
+- [o] A \$40 payment to a clerk to process a routine permit application on time
+  > A small payment that only speeds up a routine, nondiscretionary action the official must take anyway is a facilitating payment.
+
+The FCPA bars corruptly paying, offering, or promising anything of value to a foreign official to obtain or keep business or to win preferential treatment. The narrow exception is a facilitating payment to speed up a routine governmental action, such as processing a permit, that the official has no discretion to refuse. Reducing a duty, steering a contract through a consultant, and a vacation for the officer judging a bid all seek a favorable decision, so each is prohibited whatever its size.
+
+</MultipleChoice>
+
 #### Who Is a Foreign Official {/* #who-is-a-foreign-official */}
 
 The anti-bribery provisions reach payments to a **foreign official**, and the statute defines the term broadly: any officer or employee of a foreign government or of any department, agency, or **instrumentality** of one, or of a **public international organization** such as the World Bank, and anyone acting in an official capacity for any of them. Rank does not matter. A clerk is a foreign official just as a minister is.
@@ -500,23 +517,6 @@ Violations can bring criminal fines, civil penalties, and imprisonment for indiv
 On FCPA questions, ask what the payment was for. A payment to **obtain or keep business** or to win preferential treatment is prohibited, no matter how small. A payment only to speed up a **routine, nondiscretionary** action the official must perform anyway is a facilitating payment.
 
 :::
-
-<MultipleChoice id="MCQ-REG-00189">
-
-Panda Industries, a U.S. company, makes the following payments in a foreign country. Which of them is a permitted facilitating payment under the Foreign Corrupt Practices Act?
-
-- A \$5,000 payment to a customs official to reduce the import duty Panda owes
-  > Lowering a duty Panda owes is preferential treatment from a foreign government, not a routine action, so the payment is a bribe.
-- A \$20,000 consulting fee, knowing most of it will go to the minister awarding a contract
-  > Paying through an intermediary does not help when the payer knows the money will be passed on to win business. This is a bribe.
-- A vacation for the procurement officer who is evaluating Panda's bid
-  > The FCPA covers anything of value, including travel, and this gift is meant to help win a contract.
-- [o] A \$40 payment to a clerk to process a routine permit application on time
-  > A small payment that only speeds up a routine, nondiscretionary action the official must take anyway is a facilitating payment.
-
-The FCPA bars corruptly paying, offering, or promising anything of value to a foreign official to obtain or keep business or to win preferential treatment. The narrow exception is a facilitating payment to speed up a routine governmental action, such as processing a permit, that the official has no discretion to refuse. Reducing a duty, steering a contract through a consultant, and a vacation for the officer judging a bid all seek a favorable decision, so each is prohibited whatever its size.
-
-</MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00190">
 
@@ -604,7 +604,7 @@ In 2026, Kodiak Corp. pays Dee \$50,000 to design its new product packaging. Dee
 - \$3,825; \$7,065
   > This has Kodiak pay an employer's share of FICA on top of Dee's self-employment tax. A business owes no FICA on payments to an independent contractor.
 
-Dee controls how, when, and where she works, so she is an independent contractor. Kodiak withholds nothing and owes no FICA or FUTA on her pay; it only reports the payments on Form 1099-NEC. Dee pays both halves of Social Security and Medicare herself as self-employment tax: \$50,000 × 92.35% = \$46,175, and \$46,175 × 15.3% = \$7,065, rounded. She deducts half of it, \$3,532, in computing AGI.
+Dee controls how, when, and where she works, so she is an independent contractor. Kodiak withholds nothing and owes no FICA or FUTA on her pay; it only reports the payments on Form 1099-NEC. Dee pays both halves of Social Security and Medicare herself as self-employment tax: \$50,000 × 92.35% = \$46,175, and \$46,175 × 15.3% = \$7,065, rounded. She deducts half of the unrounded tax, \$3,532, in computing AGI.
 
 </MultipleChoice>
 

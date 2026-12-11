@@ -360,11 +360,11 @@ Panda Industries' production department sends a batch of 60 job time tickets to 
 - Record count
   > A record count compares the number of documents, 60 here. The slip shows the sum of the employee numbers, and a count alone would miss a ticket keyed under the wrong employee number.
 - Dollar total
-  > A dollar (financial) total adds a field that has meaning as a total, such as hours or gross pay. Employee numbers mean nothing when added together.
+  > A dollar (financial) total adds a money field, such as gross pay. Employee numbers are not amounts and mean nothing when added together.
 - [o] Hash total
   > A hash total sums a field that has no meaning as a total, such as employee numbers, so that a ticket added, dropped, or keyed under a different employee number changes the total.
 
-Batch totals compare a control figure prepared before entry with the same figure computed after entry. A record count compares the number of items, a dollar total compares a meaningful amount such as hours or pay, and a hash total compares the sum of a field, such as employee numbers, that no one uses as a total. The control slip here holds the sum of the employee numbers, so the control is a hash total. It would catch a ticket charged to the wrong employee, which neither a record count nor a total of hours would reveal.
+Batch totals compare a control figure prepared before entry with the same figure computed after entry. A record count compares the number of items, a dollar total compares a money amount such as gross pay, and a hash total compares the sum of a field, such as employee numbers, that no one uses as a total. The control slip here holds the sum of the employee numbers, so the control is a hash total. It would catch a ticket charged to the wrong employee, which neither a record count nor a total of hours would reveal.
 
 </MultipleChoice>
 

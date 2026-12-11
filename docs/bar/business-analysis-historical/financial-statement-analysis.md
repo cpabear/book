@@ -883,7 +883,7 @@ Bear Co. used \$200,000 of cash to buy back shares of its own common stock, whic
 - Decrease; no effect
   > Paying cash to shareholders does not reduce net income, and the smaller equity raises ROE rather than lowering it. Debt-to-equity also rises as equity falls.
 
-Treasury stock is a reduction of stockholders' equity, so the repurchase lowers both cash and equity by \$200,000 and leaves liabilities unchanged. With net income unchanged and average equity lower, ROE rises; with liabilities unchanged and equity lower, debt-to-equity rises. In DuPont terms the equity multiplier went up: the higher ROE comes from more leverage, not from better margins or asset use.
+Treasury stock is a reduction of stockholders' equity, so the repurchase lowers both cash and equity by \$200,000 and leaves liabilities unchanged. With net income unchanged and average equity lower, ROE rises; with liabilities unchanged and equity lower, debt-to-equity rises. In DuPont terms the net profit margin is unchanged. Asset turnover rises, but only because the cash paid out shrank total assets, and the equity multiplier rises because assets and equity fell by the same \$200,000 and equity is the smaller of the two. Neither reflects better operations: the higher ROE comes from a smaller, more leveraged balance sheet.
 
 </MultipleChoice>
 
@@ -940,7 +940,7 @@ Grizzly Inc.'s analyst is combining sales data from two subsidiaries. One subsid
 - Structure
   > Structure is how the data is organized, such as tables or time series. Two files with the same layout can still write their dates differently.
 - Timeliness
-  > Timeliness is whether data is current enough for the analysis. The problem here is how the dates are encoded, not how old the data is.
+  > Timeliness, whether data is current enough for the analysis, is a quality the data should have, not one of the three attributes that describe it. The problem here is how the dates are encoded, not how old the data is.
 
 Data is described by its structure (how it is organized), its format (data types and encoding), and its source (where it comes from). Writing day and month in different orders is a format difference. Unless the analyst converts both files to one date format, such as YYYY-MM-DD, sales will land in the wrong months and any trend analysis will be wrong.
 

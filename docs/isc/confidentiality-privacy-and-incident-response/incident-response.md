@@ -62,7 +62,7 @@ Bear Co.'s SOC 2® examination covers the security category. One of Bear's contr
 - [o] CC7.4, responding to identified security incidents
   > CC7.4 calls for a defined incident response program to understand, contain, remediate, and communicate incidents. Isolating systems contains, removing the cause remediates, and notifying customers communicates.
 - CC7.5, recovering from identified security incidents
-  > CC7.5 covers recovery: restoring the affected environment, finding the root cause, and preventing a recurrence. Containment and communication come under CC7.4.
+  > CC7.5 covers recovery: restoring the affected environment, communicating about the incident and the recovery, finding the root cause, and preventing a recurrence. Isolating systems and removing the cause are containment and remediation, which come under CC7.4.
 
 The common criteria trace a path. Under CC7.2 the entity monitors for anomalies and finds security events; under CC7.3 it evaluates those events to identify incidents; under CC7.4 it responds to incidents through a defined program that understands, contains, remediates, and communicates them; and under CC7.5 it recovers. Bear's control describes containment, remediation, and communication once an incident is declared, so it relates most directly to CC7.4. A service auditor testing it would trace declared incidents through those steps.
 

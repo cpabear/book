@@ -134,7 +134,7 @@ In 2026, Sun Bear Foods Inc., a calendar-year corporation, places in service new
 - \$28,571
   > This claims a full year of 200% declining balance depreciation, \$100,000 × 2/7, as if no convention applied. Every MACRS asset uses a convention in its first year.
 
-Qualified improvement property is 15-year property, not nonresidential real property, so it counts in the 40% test, at its basis before bonus depreciation. The fourth quarter holds \$150,000 ÷ (\$100,000 + \$150,000) = 60% of the basis, more than 40%, so the mid-quarter convention applies to all personal property placed in service during the year. The machinery, placed in service in the first quarter, gets 25.00%: \$100,000 × 25.00% = \$25,000. The qualified improvement property is fully deducted by bonus depreciation.
+Qualified improvement property is 15-year property, not nonresidential real property, so it counts in the 40% test, at its basis before bonus depreciation. The fourth quarter holds \$150,000 ÷ (\$100,000 + \$150,000) = 60% of the basis, more than 40%, so the mid-quarter convention applies to all property placed in service during the year other than residential rental and nonresidential real property. The machinery, placed in service in the first quarter, gets 25.00%: \$100,000 × 25.00% = \$25,000. The qualified improvement property is fully deducted by bonus depreciation.
 
 </MultipleChoice>
 
@@ -279,7 +279,7 @@ Which convention applies to the machinery and the computers?
 - The mid-quarter convention for both assets
   > This result comes from counting the \$60,000 expensed under Section 179 (\$140,000 of \$290,000 is 48%) or the warehouse (\$880,000 of \$1,030,000 is 85%) in the test. Both are left out.
 - The mid-quarter convention for the computers only
-  > When the mid-quarter convention applies, it applies to all personal property placed in service during the year, not just the fourth-quarter assets. In any case, the 40% test is not met here.
+  > When the mid-quarter convention applies, it applies to all property placed in service during the year other than residential rental and nonresidential real property, not just the fourth-quarter assets. In any case, the 40% test is not met here.
 - [o] The half-year convention for both assets
   > After the Section 179 expense, only \$80,000 of the \$230,000 of basis in the test was placed in service in the fourth quarter, about 35%. That is not more than 40%, so the half-year convention applies.
 

@@ -316,7 +316,7 @@ Bear City's budget treats a \$600,000 transfer from the general fund to its debt
 - As a reduction of revenues
   > A transfer out is not a refund or an offset to revenue. Revenues are reported in full, and the transfer appears below the excess of revenues over expenditures.
 - As an unusual or infrequent item
-  > Unusual or infrequent items, which replaced special items under GASB 103, are transactions or events that are unusual in nature or infrequent in occurrence. A routine transfer to service debt is neither.
+  > Unusual or infrequent items, which replaced both extraordinary and special items under GASB 103, are transactions or events that are unusual in nature or infrequent in occurrence. A routine transfer to service debt is neither.
 - [o] As an other financing use
   > Under GAAP, transfers between governmental funds are reported as other financing sources (uses), after the excess of revenues over expenditures.
 

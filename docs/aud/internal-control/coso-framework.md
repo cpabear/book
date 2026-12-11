@@ -371,7 +371,9 @@ Preventive controls are designed to stop an error or fraud before it occurs or i
 | 14 | The organization **internally communicates** information, including objectives and responsibilities for internal control |
 | 15 | The organization **communicates with external parties** about matters affecting internal control |
 
-**Example:** Honey Entertainment's ERP system captures every ticket sale and produces a daily revenue report that managers use to spot unusual activity (Principle 13). Accounting policies are posted on the company intranet and new staff are trained on them, and employees can report concerns through an anonymous hotline (Principle 14). The company also has procedures for responding to inquiries from regulators and for communicating with its external auditors (Principle 15).
+What places an activity in this component is that it produces or moves information. A review that uses the information to find and correct errors is a control activity, and one that uses it to judge whether controls are working is monitoring.
+
+**Example:** Honey Entertainment's ERP system captures every ticket sale and produces an accurate daily revenue report for each manager who needs it (Principle 13). Accounting policies are posted on the company intranet and new staff are trained on them, and employees can report concerns through an anonymous hotline (Principle 14). The company also has procedures for responding to inquiries from regulators and for communicating with its external auditors (Principle 15).
 
 <MultipleChoice id="MCQ-AUD-00306">
 
@@ -383,10 +385,10 @@ Which of the following at Bear Co. is part of the information and communication 
   > This is a communication, but communicating deficiencies to those responsible for corrective action is Principle 17, in the monitoring activities component.
 - The audit committee meets privately with the external auditor each quarter
   > Board and audit committee oversight of internal control is Principle 2, in the control environment.
-- [o] Managers use a daily ERP sales report to spot unusual activity
-  > Obtaining or generating relevant, quality information and using it to support internal control is Principle 13, in the information and communication component.
+- [o] Bear's ERP captures each sale and reports daily sales to managers
+  > Capturing transactions and generating relevant, quality information for the people who need it is Principle 13, in the information and communication component.
 
-The information and communication component covers the systems that capture and process transactions and the channels that share expectations and problems. Its principles are using relevant, quality information (Principle 13), communicating internally (Principle 14), and communicating with external parties (Principle 15). Not every communication belongs to this component: reporting deficiencies to those who must correct them is Principle 17, part of monitoring.
+The information and communication component covers the systems that capture and process transactions and the channels that share expectations and problems. Its principles are using relevant, quality information (Principle 13), communicating internally (Principle 14), and communicating with external parties (Principle 15). Not every communication belongs to this component: reporting deficiencies to those who must correct them is Principle 17, part of monitoring. And a manager's review of the daily sales report to find errors would be a control activity; the component covers producing and delivering the report.
 
 </MultipleChoice>
 
@@ -401,7 +403,7 @@ The information and communication component covers the systems that capture and 
 | 16 | The organization selects, develops, and performs **ongoing and/or separate evaluations** |
 | 17 | The organization evaluates and communicates **deficiencies** in a timely manner to those responsible for corrective action, including senior management and the board |
 
-**Example:** At Panda Records, the controller reviews exception reports from the payroll system every pay period, an ongoing evaluation. Once a year, the internal audit department tests key financial controls and reports its findings to the audit committee, a separate evaluation. When internal audit finds that terminated employees kept system access for weeks, it reports the deficiency to the CFO and the audit committee, who assign someone to fix it.
+**Example:** At Panda Records, the controller reviews exception reports from the payroll system every pay period for signs that its controls are not working, an ongoing evaluation. Once a year, the internal audit department tests key financial controls and reports its findings to the audit committee, a separate evaluation. When internal audit finds that terminated employees kept system access for weeks, it reports the deficiency to the CFO and the audit committee, who assign someone to fix it.
 
 <MultipleChoice id="MCQ-AUD-00307">
 

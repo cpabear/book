@@ -704,7 +704,7 @@ Bear Co. reported net income of \$750,000 for Year 1 and had 300,000 weighted av
 - [o] \$2.20
   > (\$750,000 - \$30,000 + \$37,500) ÷ (300,000 + 5,000 + 40,000) = \$757,500 ÷ 345,000 = \$2.20.
 
-Basic EPS is (\$750,000 - \$30,000) ÷ 300,000 = \$2.40. The options add 5,000 net shares and nothing to income, and the bonds add \$37,500 of after-tax interest (\$1,000,000 × 5% × 0.75) and 40,000 shares, an incremental \$0.94 per share. Both are below \$2.40, so both are dilutive: \$757,500 ÷ 345,000 = \$2.196, which rounds to \$2.20.
+Basic EPS is (\$750,000 - \$30,000) ÷ 300,000 = \$2.40. Each security is tested in order, starting with the most dilutive. The options add 5,000 net shares and nothing to income, an incremental \$0 per share, so they go first and lower EPS to \$720,000 ÷ 305,000 = \$2.36. The bonds add \$37,500 of after-tax interest (\$1,000,000 × 5% × 0.75) and 40,000 shares, an incremental \$0.94 per share. That is below \$2.36, so the bonds are dilutive too: \$757,500 ÷ 345,000 = \$2.196, which rounds to \$2.20.
 
 </MultipleChoice>
 

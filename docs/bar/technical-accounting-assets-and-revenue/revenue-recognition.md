@@ -331,7 +331,7 @@ On January 1, Year 1, Panda Industries agrees to provide consulting services to 
 - \$260,000
   > This measures the shares when Panda receives them. The rise in their price after contract inception comes from the form of the consideration, not from Panda's performance, so it is not revenue.
 
-Noncash consideration, such as shares received from a customer, is measured at fair value at contract inception: 10,000 × \$20 = \$200,000. The shares are accounted for as noncash consideration under Topic 606 until Panda's right to them is unconditional. After that, changes in their fair value, up to \$260,000 on June 30 and back to \$230,000 at year-end, are reported as gains and losses on an equity investment, not as revenue.
+Noncash consideration, such as shares received from a customer, is measured at fair value at contract inception: 10,000 × \$20 = \$200,000. The shares are accounted for as noncash consideration under Topic 606 until Panda's right to them becomes unconditional on June 30, when it completes the work. Their rise to \$26 before then comes from the form of the consideration, not from Panda's performance, so it is not revenue. From June 30, the shares are an equity investment, and changes in their fair value, such as the fall to \$23 by year-end, are investment gains and losses, not revenue.
 
 </MultipleChoice>
 
@@ -1108,7 +1108,7 @@ Grizzly Inc.'s fourth-quarter dashboard shows revenue of \$9,000,000 and gross p
 - 38.6%
   > This removes the \$2,000,000 of furniture sales but leaves Grizzly's \$200,000 fee out of revenue while keeping it in gross profit (\$2,700,000 ÷ \$7,000,000).
 
-The suppliers set the price, fulfill the orders, and bear the inventory risk, so Grizzly is an agent for the furniture and reports only its \$200,000 fee as revenue. Corrected revenue is \$9,000,000 - \$2,000,000 + \$200,000 = \$7,200,000. Gross profit does not change, because the fee was already the difference between the \$2,000,000 and the \$1,800,000. The corrected gross margin is \$2,700,000 ÷ \$7,200,000 = 37.5%, so most of the apparent drop came from reporting the agency sales gross.
+The suppliers set the price, fulfill the orders, and bear the inventory risk, so Grizzly is an agent for the furniture and reports only its \$200,000 fee as revenue. Corrected revenue is \$9,000,000 - \$2,000,000 + \$200,000 = \$7,200,000. Gross profit does not change, because the fee was already the difference between the \$2,000,000 and the \$1,800,000. The corrected gross margin is \$2,700,000 ÷ \$7,200,000 = 37.5%, above the third quarter's 36%, so all of the apparent drop came from reporting the agency sales gross.
 
 </MultipleChoice>
 

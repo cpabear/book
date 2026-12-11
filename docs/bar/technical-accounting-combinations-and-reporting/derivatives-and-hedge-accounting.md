@@ -225,7 +225,9 @@ Hedge accounting is **elective**, and it must be earned. The entity must meet al
 
 If the documentation is missing at inception, hedge accounting is not available, and the derivative gets the default treatment. If a hedge later stops being highly effective, hedge accounting is discontinued prospectively.
 
-ASU 2025-09 (effective for public business entities for annual periods beginning after December 15, 2026, and eligible for testing starting January 1, 2027) makes targeted improvements. For example, a group of forecasted transactions may now be hedged together if they share a **similar** risk exposure rather than the same one, and there are new rules for hedges of choose-your-rate debt and nonfinancial forecasted transactions. The basic fair value and cash flow hedge mechanics in this chapter do not change.
+Private companies that are not financial institutions get more time. One that uses the simplified hedge accounting approach for a pay-fixed, receive-variable interest rate swap that hedges a variable-rate borrowing may complete its hedge documentation as late as the date its financial statements are available to be issued. For their other hedges, such companies may document the method of assessing effectiveness, and perform the first assessment, by that date too. A public business entity gets neither form of relief: it documents the hedging relationship at inception.
+
+ASU 2025-09 (effective for public business entities for annual periods beginning after December 15, 2026, and for other entities a year later, and eligible for testing starting January 1, 2027) makes targeted improvements. For example, a group of forecasted transactions may now be hedged together if they share a **similar** risk exposure rather than the same one, and there are new rules for hedges of choose-your-rate debt and nonfinancial forecasted transactions. The basic fair value and cash flow hedge mechanics in this chapter do not change.
 
 <MultipleChoice id="MCQ-BAR-00710">
 
@@ -246,7 +248,7 @@ Hedge accounting is elective, and it must be earned. The entity must formally de
 
 <MultipleChoice id="MCQ-BAR-00711">
 
-Bear Co., an airline, wants cash flow hedge accounting for each of the following relationships. In each, Bear documents the hedge at inception, and unless stated otherwise, the hedging instrument is a fuel swap expected to be highly effective. Under current U.S. GAAP, which relationship qualifies for hedge accounting?
+Bear Co., an airline and a public business entity, wants cash flow hedge accounting for each of the following relationships. In each, Bear documents the hedge at inception, and unless stated otherwise, the hedging instrument is a fuel swap expected to be highly effective. Under current U.S. GAAP, which relationship qualifies for hedge accounting?
 
 - A forecasted fuel purchase that is reasonably possible but not probable
   > A forecasted transaction can be hedged only if it is probable. A reasonably possible purchase is not an eligible hedged item.

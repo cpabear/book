@@ -1245,11 +1245,11 @@ Kodiak Corp. is deciding whether to sell goods to Cub Entertainment on 30-day cr
 - Debt-to-equity ratio
   > The debt-to-equity ratio measures long-term solvency, how a company is financed. Kodiak's question is about paying a bill within a month.
 - Inventory turnover
-  > Inventory turnover measures how quickly inventory sells, an activity ratio. It does not compare Cub's liquid assets with what it owes.
+  > Inventory turnover measures how quickly inventory sells, and the blueprint lists it with the liquidity ratios, but it does not compare Cub's liquid assets with what it owes, so it cannot show whether Cub can pay a bill within 30 days.
 - [o] Quick ratio
   > The quick ratio compares cash, marketable securities, and receivables with current liabilities, leaving out the inventory that Cub may not be able to turn into cash in time.
 
-A supplier deciding on short-term credit cares about liquidity: whether the customer can pay its current liabilities as they come due. When much of a company's current assets are slow-moving inventory, the current ratio overstates that ability, so the quick ratio, which leaves out inventory and prepaid expenses, is the better measure. Solvency and activity ratios answer different questions.
+A supplier deciding on short-term credit cares about liquidity: whether the customer can pay its current liabilities as they come due. When much of a company's current assets are slow-moving inventory, the current ratio overstates that ability, so the quick ratio, which leaves out inventory and prepaid expenses, is the better measure. Solvency ratios and turnover ratios answer different questions.
 
 </MultipleChoice>
 
@@ -1328,13 +1328,13 @@ On December 31, Year 2, Polar Co. borrowed \$200,000 on a five-year note and imm
 - Decrease; increase
   > This counts the borrowed cash as an increase in assets. Polar spent it at once on the buyback, so total assets end where they started.
 - [o] No effect; increase
-  > Total assets and net income are unchanged, so return on assets is too. Equity falls by \$200,000, so the same income is spread over less equity and return on equity rises.
+  > Total assets and net income are unchanged, so return on assets is too. Equity falls by \$200,000 at year-end, which lowers average equity by \$100,000, so the same income is spread over less equity and return on equity rises.
 - No effect; no effect
   > Return on assets is unchanged, but replacing equity with debt lowers equity. With the same net income, return on equity rises, as the higher equity multiplier shows.
 - Increase; increase
   > This counts the cash paid for the shares as a decrease in assets but not the cash borrowed. The borrowing brought in the same \$200,000, so total assets are unchanged.
 
-The note brings in \$200,000 of cash and the buyback pays it out, so total assets do not change; liabilities rise by \$200,000 and equity falls by \$200,000. Net income is unchanged because the note was signed on the last day of the year. Return on assets is unchanged, but return on equity rises because equity is lower. In DuPont terms, the net profit margin and total asset turnover are unchanged, and the higher equity multiplier raises return on equity.
+The note brings in \$200,000 of cash and the buyback pays it out, so total assets do not change; liabilities rise by \$200,000 and equity falls by \$200,000. Net income is unchanged because the note was signed on the last day of the year. Return on assets is unchanged. Return on equity divides net income by average equity, which is \$100,000 lower, half the \$200,000 drop at year-end, so return on equity rises. In DuPont terms, the net profit margin and total asset turnover are unchanged, and the higher equity multiplier raises return on equity.
 
 </MultipleChoice>
 

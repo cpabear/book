@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01180",
+  "hash": "1b05addb8d8d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01180.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it may add an emphasis-of-matter paragraph but is not required to. In a compilation, which gives no assurance, AR-C 80 leaves the going concern paragraph to the accountant's judgment.\n\n**It must add an emphasis-of-matter paragraph, as in a review.** This carries the review rule into a compilation. AR-C 90 requires the paragraph in a review report when substantial doubt remains and is adequately disclosed. AR-C 80 does not require it in a compilation report.\n\n**It must add a separate paragraph describing a departure from GAAP.** Note 4 discloses the doubt adequately, so the statements do not depart from GAAP, and there is no departure to describe. A departure paragraph would come into play only if the disclosure were inadequate and management would not fix it.\n\n**It may add an emphasis-of-matter paragraph but is not required to.** This is the answer. Birch & Burrow can draw readers' attention to Note 4 in an emphasis-of-matter paragraph if it thinks that helpful, or it can leave the matter to the note.\n\n**It must withdraw, since a compilation cannot address going concern.** Substantial doubt that is adequately disclosed is no reason to withdraw. Withdrawal in a compilation is for a known departure that a paragraph in the report could not adequately communicate, and there is no departure here. The compilation report can be issued.\n\nBirch & Burrow's independence and the complete disclosures are there to rule out the other paragraphs a compilation report might need. Neither one is triggered, so the only open question is the going concern paragraph.",
+      "followups": [
+        "Why does a review require the paragraph but a compilation not?",
+        "What would an audit report do with the same doubt?",
+        "What if Note 4 left out management's plans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01180.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the going concern rules change from one engagement to the next. The more assurance an engagement gives, the more the report must say about substantial doubt that the statements disclose:\n\n| Engagement | Substantial doubt, adequately disclosed |\n|---|---|\n| Compilation (AR-C 80) | The accountant **may** add an emphasis-of-matter paragraph |\n| Review (AR-C 90) | The report **must** add an emphasis-of-matter paragraph; the conclusion is not modified |\n| Audit (AU-C 570) | The doubt gets a section of its own in the auditor's report |\n\nIn every one, adequate disclosure means the statements are in accordance with GAAP on this point, so nothing is wrong with them. The added paragraph, where there is one, only draws attention to the note. If the disclosure were inadequate, the statements would depart from GAAP, and the departure rules would apply instead: in a compilation, a separate paragraph describing the departure.\n\nPanda's statements include all required disclosures, Note 4 adequately describes the conditions, and Birch & Burrow is independent. So no departure paragraph and no independence paragraph are needed, and the going concern paragraph is Birch & Burrow's choice: it may add one but is not required to.",
+      "followups": [
+        "What does the emphasis-of-matter paragraph say in a review?",
+        "Would the optional paragraph modify the compilation report?",
+        "Would a lack of independence change the going concern rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01180.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Compilation may, review must.\n\nClimb the assurance ladder and the going concern duty grows with it: optional in a compilation, required in a review, and a full section of its own in an audit.\n\nThe trap is the review rule. \"It must add an emphasis-of-matter paragraph\" is exactly right one rung up, so a candidate who remembers the review rule well is the one most likely to carry it down to the compilation. Check which engagement the stem names before applying the rule.",
+      "followups": [
+        "What changes if Birch & Burrow reviewed Panda instead?",
+        "How would inadequate disclosure change the compilation report?",
+        "Why does the duty grow with the level of assurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01180.mcq-explain-choices": 1,
+    "MCQ-AUD-01180.mcq-concept": 1,
+    "MCQ-AUD-01180.mcq-remember": 1
+  }
+}

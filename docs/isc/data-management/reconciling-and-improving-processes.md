@@ -85,7 +85,7 @@ A control gap is a deficiency in **design** and a deviation a failure in **opera
 
 <MultipleChoice id="MCQ-ISC-00310">
 
-Panda Industries' payroll narrative states that only the human resources department can add employees to the employee master file. During a walkthrough, the IT auditor inspects the system's access listing and finds that the payroll clerk's role can also add employees. The clerk says she has never used that ability, and the year's change log confirms that HR added every new employee. How should the auditor classify this difference?
+Panda Industries' payroll narrative states that only the human resources department can add employees to the employee master file. During a walkthrough, the IT auditor inspects the system's access listing and finds that the payroll clerk's role, which enters hours and runs each payroll, can also add employees. The clerk says she has never used that ability, and the year's change log confirms that HR added every new employee. How should the auditor classify this difference?
 
 - [o] A control gap, because the restriction was never set up in the system
   > The narrative describes a restriction the system does not enforce, so there is nothing to perform and nothing to stop the clerk from adding a fictitious employee. That is a design problem, whether or not she has used the access.
@@ -599,7 +599,7 @@ Grizzly Inc.'s AP clerks match only invoices over \$3,000 to the purchase order 
 - \$72,000,000
   > This is the total value of all invoices for a year (\$6,000,000 × 12), matched and unmatched together.
 
-The extent of a deviation is measured by count and by value. By count, 1,000 of 1,400 invoices, about 71%, skip the match; by value, \$900,000 of \$6,000,000, or 15%. Over a year, \$900,000 × 12 = \$10,800,000 is paid with no comparison to a receipt, so Grizzly could pay for goods it never received, and a fictitious invoice kept at \$3,000 or less would never be matched. Turning on the ERP's automatic match for every invoice, with a tolerance and an exception queue, would close the gap.
+The extent of a deviation is measured by count and by value. By count, 1,000 of 1,400 invoices, about 71%, skip the match; by value, \$900,000 of \$6,000,000, or 15%. Over a year, \$900,000 × 12 = \$10,800,000 is paid with no comparison to a receipt, so Grizzly could pay for goods it never received, and a fictitious invoice kept at \$3,000 or less would never be matched. Turning on the ERP's automatic match for every invoice, with a tolerance and an exception queue, would end the deviation, since the clerks would no longer choose which invoices to match.
 
 </MultipleChoice>
 

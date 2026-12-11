@@ -776,10 +776,10 @@ At year-end, the drawing account is closed to Bear's capital account.
 
 <MultipleChoice id="MCQ-FAR-00502">
 
-On January 1, Year 2, Bear and Polar formed Kodiak Partners. Bear contributed \$120,000 of cash. Polar contributed equipment with a fair value of \$90,000 and a carrying amount on Polar's books of \$60,000, and the partnership assumed a \$30,000 note payable on the equipment. The partnership agreement allows each partner interest of 10% on beginning capital and divides the remainder equally. Kodiak's net income for Year 2 was \$50,000. What amount of the net income should be allocated to Polar?
+On January 1, Year 2, Bear and Polar formed Kodiak Partners. Bear contributed \$120,000 of cash. Polar contributed equipment with a fair value of \$90,000 and a carrying amount on Polar's books of \$45,000, and the partnership assumed a \$30,000 note payable on the equipment. The partnership agreement allows each partner interest of 10% on beginning capital and divides the remainder equally. Kodiak's net income for Year 2 was \$50,000. What amount of the net income should be allocated to Polar?
 
-- \$20,500
-  > This bases Polar's capital on the equipment's \$60,000 carrying amount on Polar's books, so capital is \$30,000 after the note, interest is \$3,000, and Polar gets half of the \$35,000 remainder (\$3,000 + \$17,500). Contributed assets are recorded at fair value, so Polar's capital is \$60,000 after the note.
+- \$19,750
+  > This bases Polar's capital on the equipment's \$45,000 carrying amount on Polar's books, so capital is \$15,000 after the note, interest is \$1,500, and Polar gets half of the \$36,500 remainder (\$1,500 + \$18,250). Contributed assets are recorded at fair value, so Polar's capital is \$60,000 after the note.
 - [o] \$22,000
   > Polar's capital is \$60,000 (\$90,000 less the \$30,000 note), so its interest is \$6,000, and it receives half of the \$32,000 left after both partners' interest.
 - \$23,500

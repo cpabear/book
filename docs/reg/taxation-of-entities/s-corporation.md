@@ -89,7 +89,7 @@ A trust is a separate taxpayer, so letting any trust own S corporation stock wou
 | Qualified subchapter S trust (QSST) | The one income beneficiary |
 | Electing small business trust (ESBT) | The trust, but each potential current beneficiary counts toward the 100-shareholder limit |
 
-A **QSST** may have only one income beneficiary, a U.S. citizen or resident, and must distribute all of its income to that beneficiary currently. The beneficiary elects QSST treatment and reports the S corporation items as if he or she owned the stock. An **ESBT** suits a trust with several beneficiaries or one that accumulates income. Its trustee makes the election, its beneficiaries must be individuals, estates, or certain charities, and the trust itself pays tax on its share of the S corporation's income at the highest rate that applies to trusts. For the 100-shareholder limit, every potential current beneficiary (anyone entitled to, or eligible at the trustee's discretion for, a distribution) counts, but a remainder beneficiary who can receive nothing yet does not. An IRA is not an eligible shareholder at all.
+A **QSST** may have only one income beneficiary, a U.S. citizen or resident, and must distribute all of its income to that beneficiary currently. The beneficiary elects QSST treatment and reports the S corporation items as if he or she owned the stock. An **ESBT** suits a trust with several beneficiaries or one that accumulates income. Its trustee makes the election, its beneficiaries must be individuals, estates, or certain charities, and the trust itself pays tax on its share of the S corporation's income at the highest rate that applies to trusts. For the 100-shareholder limit, every potential current beneficiary (anyone entitled to, or eligible at the trustee's discretion for, a distribution) counts, but a remainder beneficiary who can receive nothing yet does not. Since 2018, a nonresident alien may be a potential current beneficiary of an ESBT, though a nonresident alien still cannot own S stock directly or be a QSST's income beneficiary. An IRA is not an eligible shareholder at all.
 
 > **Example:** Polar Co. has 80 unrelated individual shareholders. A QSST for Nora and an ESBT whose trustee may distribute income to any of three unrelated individuals also own stock. Polar has 80 + 1 + 3 = 84 shareholders.
 
@@ -100,13 +100,13 @@ Bear Co. is an S corporation. Each of the following wants to buy some of its sto
 - A trust that accumulates its income for two grandchildren
   > A trust with two beneficiaries that accumulates income cannot be a QSST. It could qualify only as an ESBT, and its trustee has made no ESBT election.
 - A trust that pays all of its income to a nonresident alien
-  > A QSST's income beneficiary must be a U.S. citizen or resident. A nonresident alien cannot hold S stock directly or through a trust.
+  > A QSST's income beneficiary must be a U.S. citizen or resident, so this trust cannot be a QSST. A trust for a nonresident alien could hold S stock only as an ESBT, and its trustee has made no ESBT election.
 - A traditional IRA that holds the stock for its owner
   > An IRA is not one of the trusts allowed to hold S stock, even though its owner could hold the shares directly.
 - [o] A trust that pays all of its income to one U.S. citizen
   > A trust with one income beneficiary who is a U.S. citizen or resident and receives all of the income currently can be a QSST, and the beneficiary has elected.
 
-Only a few kinds of trust can hold S stock: grantor trusts, trusts that receive stock under a will (for 2 years), QSSTs, and ESBTs. A QSST has one income beneficiary, a U.S. citizen or resident, who receives all of its income currently and elects QSST treatment, so the trust for one U.S. citizen qualifies. The accumulation trust could qualify only by electing ESBT status, the trust for a nonresident alien cannot qualify, and an IRA is not an eligible shareholder.
+Only a few kinds of trust can hold S stock: grantor trusts, trusts that receive stock under a will (for 2 years), QSSTs, and ESBTs. A QSST has one income beneficiary, a U.S. citizen or resident, who receives all of its income currently and elects QSST treatment, so the trust for one U.S. citizen qualifies. The accumulation trust could qualify only by electing ESBT status, the trust for a nonresident alien cannot be a QSST and has made no ESBT election, and an IRA is not an eligible shareholder.
 
 </MultipleChoice>
 
@@ -233,7 +233,7 @@ If an S corporation has **accumulated earnings and profits (E&P)** from years wh
 
 ### Short years and the 5-year wait {/* #short-years-and-the-5-year-wait */}
 
-When an election ends mid-year, the year's income is split between the short S year and the short C year either **pro rata by day** (the default) or by an **actual closing of the books**, which requires the consent of every affected shareholder. After a termination or revocation, the corporation generally **cannot re-elect** S status for **five tax years** without IRS consent. The IRS can waive a termination that was inadvertent and promptly corrected.
+When an election ends mid-year, the year's income is split between the short S year and the short C year either **pro rata by day** (the default) or by an **actual closing of the books**, which requires the consent of every affected shareholder. The books must be closed, with or without consent, when 50% or more of the stock is sold or exchanged during the year. After a termination or revocation, the corporation generally **cannot re-elect** S status for **five tax years** without IRS consent. The IRS can waive a termination that was inadvertent and promptly corrected.
 
 <MultipleChoice id="MCQ-REG-00780">
 
@@ -254,7 +254,7 @@ A revocation requires the consent of shareholders holding more than 50% of the s
 
 <MultipleChoice id="MCQ-REG-00781">
 
-Polar Co. has been a calendar-year S corporation for several years. On May 1, 2027, one of its shareholders sells shares to a nonresident alien, and the S election terminates. Polar's ordinary income for all of 2027 is \$730,000, and its books show that \$300,000 of that income was earned from January 1 through April 30. Polar's shareholders do not elect to close the books. What amount of ordinary income does Polar report on its short S corporation return for 2027?
+Polar Co. has been a calendar-year S corporation for several years. On May 1, 2027, one of its shareholders sells 5% of Polar's outstanding shares to a nonresident alien, and the S election terminates. No other shares are sold or exchanged in 2027. Polar's ordinary income for all of 2027 is \$730,000, and its books show that \$300,000 of that income was earned from January 1 through April 30. Polar's shareholders do not elect to close the books. What amount of ordinary income does Polar report on its short S corporation return for 2027?
 
 - [o] \$240,000
   > The S short year runs from January 1 through April 30, 120 of the year's 365 days, so it gets 120/365 × \$730,000 = \$240,000.
@@ -437,6 +437,8 @@ AAA starts at zero on the first day of the S election and is adjusted each year 
 
 > **Example:** Panda Industries, an S corporation that was once a C corporation, begins the year with AAA of \$40,000. During the year it has \$60,000 of ordinary income, \$5,000 of tax-exempt interest, and \$2,000 of nondeductible penalties, and it distributes \$30,000. Ending AAA is \$40,000 + \$60,000 - \$2,000 - \$30,000 = **\$68,000**. The tax-exempt interest increases the shareholders' stock basis but not AAA.
 
+One timing rule matters in a year when losses and deductions (other than distributions) exceed the items that increase AAA. In applying that year's distributions, AAA is measured before the year's **net negative adjustment**, the amount of that excess, so a distribution can come out of AAA as it stood before the loss. The loss is then subtracted after the distribution and can take AAA below zero. With AAA of \$40,000 at the start of a year, a \$50,000 loss, and a \$30,000 distribution, the whole distribution comes out of AAA, and AAA ends the year at \$40,000 - \$30,000 - \$50,000 = (\$40,000).
+
 <MultipleChoice id="MCQ-REG-00787">
 
 Kodiak Corp. converted from a C corporation to an S corporation several years ago and still has accumulated E&P from its C corporation years. Derek is its sole shareholder. On January 1, 2026, Kodiak's AAA is \$10,000, and Derek's stock basis is \$30,000. For 2026, Kodiak reports a \$25,000 ordinary loss and \$3,000 of tax-exempt interest, and it makes no distributions. What are Kodiak's AAA and Derek's stock basis on December 31, 2026, respectively?
@@ -450,7 +452,7 @@ Kodiak Corp. converted from a C corporation to an S corporation several years ag
 - \$0; \$8,000
   > This stops AAA at zero. Only distributions cannot reduce AAA below zero; losses can make it negative.
 
-AAA and stock basis start from different amounts and move differently. AAA falls by the \$25,000 loss, from \$10,000 to (\$15,000); the tax-exempt interest is ignored, and a loss can push AAA below zero. Stock basis rises by the \$3,000 of tax-exempt interest and falls by the loss: \$30,000 + \$3,000 - \$25,000 = \$8,000, so the whole loss is within Derek's basis. Until later income restores the negative AAA, no distribution can come out of AAA, so a distribution would come from accumulated E&P as a dividend.
+AAA and stock basis start from different amounts and move differently. AAA falls by the \$25,000 loss, from \$10,000 to (\$15,000); the tax-exempt interest is ignored, and a loss can push AAA below zero. Stock basis rises by the \$3,000 of tax-exempt interest and falls by the loss: \$30,000 + \$3,000 - \$25,000 = \$8,000, so the whole loss is within Derek's basis. Had Kodiak made a distribution in 2026, up to \$10,000 of it could have come out of AAA, because in a net loss year AAA is measured before the year's loss. From 2027 on, until later income restores the negative AAA, no distribution can come out of AAA, so a distribution would come from accumulated E&P as a dividend.
 
 </MultipleChoice>
 
@@ -826,9 +828,9 @@ Polar Co. converted from a C corporation to an S corporation in 2020 and still h
 - The election ends on January 1, 2028
   > This waits for a fourth year of excess passive income. Three consecutive years are enough, and the election ends as the fourth begins.
 - The election continues, with a tax due
-  > The tax on excess net passive income applies in each year the test is failed, but it does not replace termination. After three consecutive years, the election ends.
+  > The tax on excess net passive income can apply in each year the test is failed, but it does not replace termination. After three consecutive years, the election ends.
 
-An S corporation with accumulated E&P from C corporation years loses its election if its passive investment income exceeds 25% of gross receipts for three consecutive tax years. Polar's third such year is 2026, so the election ends at the start of the fourth, January 1, 2027, and Polar is a C corporation for 2027. In each of the three years it also owed the tax on excess net passive income. A corporation that has always been an S corporation has no C corporation E&P and cannot lose its election this way.
+An S corporation with accumulated E&P from C corporation years loses its election if its passive investment income exceeds 25% of gross receipts for three consecutive tax years. Polar's third such year is 2026, so the election ends at the start of the fourth, January 1, 2027, and Polar is a C corporation for 2027. In each of the three years it was also subject to the corporate tax on any excess net passive income. A corporation that has always been an S corporation has no C corporation E&P and cannot lose its election this way.
 
 </MultipleChoice>
 

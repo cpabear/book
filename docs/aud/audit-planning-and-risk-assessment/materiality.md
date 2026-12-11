@@ -253,7 +253,7 @@ The same yardstick runs through the control work. The auditor identifies signifi
 
 <MultipleChoice id="MCQ-AUD-00227">
 
-Honeycomb & Hollow LLP performs an integrated audit of Polar Inc., an issuer. It sets materiality for the annual financial statements at \$1,200,000 and tolerable misstatement for receivables at \$800,000. Polar's pretax income averages \$6,000,000 a quarter, and Honeycomb also reviews its quarterly financial information. What amount should Honeycomb use as materiality in planning the audit of internal control over financial reporting?
+Honeycomb & Hollow LLP performs an integrated audit of Polar Inc., an issuer. It sets materiality for the annual financial statements at 5% of annual pretax income, or \$1,200,000, and tolerable misstatement for receivables at \$800,000. Polar's pretax income averages \$6,000,000 a quarter, and Honeycomb also reviews its quarterly financial information. What amount should Honeycomb use as materiality in planning the audit of internal control over financial reporting?
 
 - \$0
   > Materiality still applies in the audit of internal control: the auditor uses it to identify significant accounts and to judge whether a deficiency is a material weakness.

@@ -233,7 +233,7 @@ The expected loss is likelihood × impact. Accepting the risk costs 5% × \$4,00
 
 <MultipleChoice id="MCQ-BAR-00336">
 
-Kodiak Partners estimates a 10% chance each year of a product liability claim of \$3,000,000. Its board's tolerance is that no single loss may exceed \$1,000,000. Kodiak is considering four responses:
+Kodiak Partners estimates a 10% chance each year of a product liability claim of \$3,000,000. Its management has set a tolerance that no single loss may exceed \$1,000,000. Kodiak is considering four responses:
 
 | Response | Annual cost | Effect |
 |---|---:|---|

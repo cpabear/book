@@ -168,7 +168,7 @@ Materiality for Honey Entertainment is \$500,000 of pretax income. The auditor's
 
 The \$180,000 misclassification in item 4 does not enter the income total, because it moves revenue between two lines without changing pretax income. Quantitatively, the \$255,000 overstatement of income is about half of materiality. The auditor now considers the qualitative factors below; if none applies, the uncorrected misstatements are immaterial and the opinion is not affected. Management's written representations will include a statement that management believes the effects of the uncorrected misstatements are immaterial, with this summary attached.
 
-The working paper usually also lists the misstatements management **corrected**, in a separate section with the same columns. They no longer affect the financial statements, but they show where the entity's controls failed, and auditors of issuers communicate those that might not have been detected except through the audit to the audit committee.
+The working paper usually also lists the misstatements management **corrected**, in a separate section with the same columns. They no longer affect the financial statements, but they show where the entity's controls failed. Unless everyone charged with governance also manages the entity, the auditor tells those charged with governance about the material ones that its procedures brought to management's attention; auditors of issuers tell the audit committee about every one, other than clearly trivial ones, that might not have been detected except through the audit (see [Communications with Audit Committees](./communications-with-audit-committees.md#uncorrected-misstatements)).
 
 <MultipleChoice id="MCQ-AUD-01042">
 
@@ -241,7 +241,7 @@ If uncorrected misstatements are material, individually or in the aggregate, and
 Materiality for the audit of Panda Industries, a nonissuer, is \$300,000 of pretax income. Management declines to correct misstatements totaling \$1,400,000 that the auditor has identified. They are not confined to a few accounts: they overstate revenue, receivables, inventory, and property, understate accrued liabilities, and turn what would be a net loss into reported net income. The auditor has obtained sufficient appropriate evidence. What opinion should the auditor express?
 
 - [o] An adverse opinion
-  > The misstatements are material and pervasive: they are not confined to specific accounts, and they change the reported result from a loss to income. That calls for an adverse opinion.
+  > The misstatements are material, at more than four times materiality and enough to turn a loss into income, and pervasive, because they are not confined to specific accounts but reach most of the statements. That calls for an adverse opinion.
 - A disclaimer of opinion
   > A disclaimer answers an inability to obtain sufficient appropriate evidence. The auditor has the evidence; the problem is that the statements are misstated.
 - A qualified opinion
@@ -249,7 +249,7 @@ Materiality for the audit of Panda Industries, a nonissuer, is \$300,000 of pret
 - An unmodified opinion with an emphasis-of-matter paragraph
   > An emphasis-of-matter paragraph points to a matter that is properly presented or disclosed. It cannot stand in for a modified opinion when the statements are materially misstated.
 
-If uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the auditor modifies the opinion. The form depends on pervasiveness. Misstatements whose effect is confined to a few accounts lead to a qualified opinion; misstatements that reach most of the statements, as Panda's do, are pervasive and lead to an adverse opinion. A disclaimer is for a lack of evidence, which is not the problem here.
+If uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the auditor modifies the opinion. The form depends on pervasiveness. Misstatements whose effect is confined to a few accounts lead to a qualified opinion; misstatements that reach most of the statements, as Panda's do, are pervasive and lead to an adverse opinion. Turning a loss into income shows how material the misstatements are, but it is their spread across the accounts that makes them pervasive: a misstatement of net income confined to one item can be material without being pervasive. A disclaimer is for a lack of evidence, which is not the problem here.
 
 </MultipleChoice>
 

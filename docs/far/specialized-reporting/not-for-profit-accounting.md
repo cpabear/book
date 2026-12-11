@@ -432,8 +432,8 @@ During Year 2, Bruin Community Foundation, a nongovernmental, not-for-profit ent
 | Item | Amount |
 |---|---:|
 | Letter from a living donor saying she has named Bruin in her will | \$200,000 |
-| Bequest from a donor who died in Year 1; the probate court declared the will valid in November, Year 2, and the estate will pay in Year 3 | 120,000 |
-| Signed, unconditional pledge from another donor, payable in Year 3 | 30,000 |
+| Bequest from a donor who died in Year 1; the probate court declared the will valid in November, Year 2, and the estate will pay in March, Year 3 | 120,000 |
+| Signed, unconditional pledge from another donor in December, Year 2, payable in June, Year 3 | 30,000 |
 
 Bruin expects to collect the bequest and the pledge in full. What amount, if any, should Bruin report as contribution revenue from these items for Year 2?
 
@@ -446,7 +446,7 @@ Bruin expects to collect the bequest and the pledge in full. What amount, if any
 - \$350,000
   > This also counts the letter about the living donor's will. She can change her will at any time, so the letter is an intention to give, not a promise, and is not recognized.
 
-An unconditional promise to give is recognized when it is made, even when the cash comes in a later year. A will can be changed while its maker lives, so a donor's statement that she has named Bruin in her will is only an intention to give. After a donor dies and the probate court declares the will valid, the bequest is an unconditional promise. Contribution revenue for Year 2 is \$120,000 + \$30,000 = \$150,000.
+An unconditional promise to give is recognized when it is made, even when the cash comes in a later year. A will can be changed while its maker lives, so a donor's statement that she has named Bruin in her will is only an intention to give. After a donor dies and the probate court declares the will valid, the bequest is an unconditional promise. Both promises are due within a year, so Bruin records them at the amounts it expects to collect, with no discount to present value. Contribution revenue for Year 2 is \$120,000 + \$30,000 = \$150,000.
 
 </MultipleChoice>
 
@@ -627,7 +627,7 @@ In December, Year 1, a donor gave Polar University, a nongovernmental, not-for-p
 - In the notes only, until the scholarships are awarded
   > Disclosure without recognition is for conditional promises not yet met. This gift has no conditions and has been received in cash, so Polar recognizes it.
 
-A restriction affects classification, not timing. Polar recognizes the \$300,000 as contribution revenue with donor restrictions when it receives the gift in Year 1. When it awards the scholarships in Year 2, it reports the expense in the without donor restrictions column and releases \$300,000 from restriction to cover it.
+A restriction affects classification, not timing. Polar recognizes the \$300,000 as contribution revenue with donor restrictions when it receives the gift in Year 1. When it awards the scholarships in Year 2, it releases \$300,000 from restriction to the without donor restrictions column, where the scholarships are reported. Scholarships that require no service from students are a scholarship allowance, a reduction of tuition revenue, not an expense.
 
 </MultipleChoice>
 
@@ -1029,8 +1029,8 @@ Polar University, a nongovernmental, not-for-profit entity, reports the followin
 | Item | Amount |
 |---|---:|
 | Contributions without donor restrictions | \$500,000 |
-| Contributions restricted by donors for scholarships | 150,000 |
-| Scholarships awarded from the restricted gifts, included in program services | 90,000 |
+| Contributions restricted by donors for a public lecture series | 150,000 |
+| Lecture series costs paid from the restricted gifts, included in program services | 90,000 |
 | Investment return on investments without donor restrictions | 30,000 |
 | Unrealized gain on a permanent endowment, not appropriated | 20,000 |
 | Board designation of unrestricted cash for a future building | 100,000 |
@@ -1043,13 +1043,13 @@ What amount should Polar report as the change in net assets without donor restri
 - (\$20,000)
   > This also subtracts the \$100,000 board designation. A designation earmarks net assets within the without donor restrictions class; it is not an expense and does not move them to the other class.
 - (\$10,000)
-  > This leaves out the \$90,000 released from restriction when the scholarships were awarded. The scholarship expense sits in the without donor restrictions column, so the release must be added there to cover it.
+  > This leaves out the \$90,000 released from restriction when Polar spent the gifts on the lecture series. The lecture series costs sit in the without donor restrictions column with every other expense, so the release must be added there to cover them.
 - [o] \$80,000
   > Contributions of \$500,000, investment return of \$30,000, and \$90,000 released from restrictions, less total expenses of \$540,000.
 - \$100,000
   > This adds the \$20,000 endowment gain. Unappropriated return on a donor-restricted endowment stays in net assets with donor restrictions.
 
-All expenses are reported in the without donor restrictions column, so the release of restrictions for the scholarships is added there: \$500,000 + \$30,000 + \$90,000 - \$420,000 - \$80,000 - \$40,000 = \$80,000. Net assets with donor restrictions change by \$150,000 + \$20,000 - \$90,000 = \$80,000, so total net assets increase by \$160,000. The board designation changes neither figure.
+All expenses are reported in the without donor restrictions column, so the release of restrictions for the lecture series is added there: \$500,000 + \$30,000 + \$90,000 - \$420,000 - \$80,000 - \$40,000 = \$80,000. Net assets with donor restrictions change by \$150,000 + \$20,000 - \$90,000 = \$80,000, so total net assets increase by \$160,000. The board designation changes neither figure.
 
 </MultipleChoice>
 
@@ -1229,7 +1229,7 @@ What amount should Polar report as the increase in net assets with donor restric
 - [o] \$470,000
   > Gifts of \$400,000, plus investment return of \$140,000 net of the \$10,000 fee, less the \$70,000 released when the return was spent on scholarships.
 - \$540,000
-  > This leaves out the release. Spending \$70,000 of restricted return on scholarships satisfies that much of the restriction and moves it to net assets without donor restrictions, where the scholarship expense is reported.
+  > This leaves out the release. Spending \$70,000 of restricted return on scholarships satisfies that much of the restriction and moves it to net assets without donor restrictions, where the scholarships themselves are reported.
 
 Investment return is reported net of external investment expenses: \$60,000 + \$30,000 + \$60,000 - \$10,000 = \$140,000, all with donor restrictions because the donors restricted it to scholarships. The \$70,000 spent on scholarships is released. The increase in net assets with donor restrictions is \$400,000 + \$140,000 - \$70,000 = \$470,000.
 

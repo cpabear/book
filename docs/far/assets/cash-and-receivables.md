@@ -377,12 +377,12 @@ Bear Co. sells to retailers on 30-day terms. Under the current expected credit l
   > This is the incurred loss model that CECL replaced. Waiting until a loss is probable pushes the expense past the period of the sale.
 - When the customer fails to pay, for the amount written off
   > This is the direct write-off method, which is not acceptable under GAAP when credit losses are material, because it records the expense in the wrong period.
-- When the receivable is recognized, for losses expected in the next 12 months
-  > This limits the allowance to losses expected over the next 12 months. CECL measures expected losses over the receivable's whole life.
+- When the receivable becomes past due, for its lifetime expected losses
+  > This waits for a sign of trouble, a missed due date. CECL does not: Bear records an allowance for expected losses on current accounts too, from the day it recognizes them.
 - [o] When the receivable is recognized, for its lifetime expected losses
   > CECL requires an allowance for lifetime expected credit losses from the day the receivable is recognized, so the expense falls in the period of the sale.
 
-Under CECL, the allowance covers the lifetime expected credit losses on a receivable from the day it is recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts, so the expense is recognized in the period of the sale, before any specific account goes bad.
+Under CECL, the allowance covers the lifetime expected credit losses on a receivable from the day it is recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts, so the expense is recognized in the period of the sale, before any account is past due or goes bad.
 
 </MultipleChoice>
 
@@ -743,11 +743,11 @@ Companies also raise cash from receivables before customers pay. The accounting 
 
 Under ASC 860, a transfer is a **sale** only if the transferor gives up control. All three conditions must be met: the receivables are legally isolated from the transferor (beyond the reach of its creditors, even in bankruptcy), the transferee has the right to pledge or exchange them, and the transferor does not keep effective control (for example, through an agreement to repurchase them). If any condition fails, the transfer is a **secured borrowing**: the receivables stay on the balance sheet, and the cash received is recorded as a liability.
 
-Two common borrowing arrangements are the simplest. In a **pledge**, the company uses its receivables in general as collateral for a loan. It records only the loan and discloses the pledge. In an **assignment**, specific receivables are assigned to a lender as collateral. The company records the loan, reclassifies the assigned receivables to a separate account (Accounts receivable assigned), and discloses the arrangement. Panda Industries assigns \$50,000 of receivables to its bank as collateral for a \$40,000 loan, and the bank charges a 1% finance fee:
+Two common borrowing arrangements are the simplest. In a **pledge**, the company uses its receivables in general as collateral for a loan. It records only the loan and discloses the pledge. In an **assignment**, specific receivables are assigned to a lender as collateral. The company records the loan, reclassifies the assigned receivables to a separate account (Accounts receivable assigned), and discloses the arrangement. As customers pay the assigned accounts, the company credits Accounts receivable assigned, and the cash it passes on to the lender reduces the note. Panda Industries assigns \$50,000 of receivables to its bank as collateral for a \$40,000 loan, and the bank charges a 1% finance fee, which it keeps from the cash it lends. A fee paid to the lender is a discount on the note: Panda reports the note net of the unamortized fee and amortizes the fee to interest expense over the loan's term.
 
 ```journal
 Dr. Cash[a] 39,600
-Dr. Interest expense[x] 400
+Dr. Discount on notes payable[cl] 400
     Cr. Notes payable[l] 40,000
 ```
 
@@ -766,7 +766,7 @@ If the same transfer were with recourse and the recourse obligation had a fair v
 
 :::tip[Sale or borrowing?]
 
-When an exam question describes a receivables transfer, decide first whether the seller gave up control. A sale removes the receivables and produces a gain or loss. A secured borrowing leaves the receivables on the books and adds a liability, with the bank's charges recorded as interest expense.
+When an exam question describes a receivables transfer, decide first whether the seller gave up control. A sale removes the receivables and produces a gain or loss. A secured borrowing leaves the receivables on the books and adds a liability, with the lender's charges recognized as interest expense over the term of the borrowing.
 
 :::
 
@@ -930,25 +930,24 @@ The note states no interest and the land has no established cash price, so Polar
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-FAR-00203">
+<MultipleChoice id="MCQ-FAR-00996">
 
-On November 1, Year 2, Panda Industries assigned \$70,000 of specific accounts receivable to its bank as collateral for a \$50,000 loan, and the bank charged a finance fee of 2% of the loan. Panda continues to collect the assigned accounts and pays the loan's interest monthly. At December 31, Year 2, none of the assigned accounts had been collected, and none of the loan had been repaid. What amounts should Panda report as accounts receivable assigned and as its note payable to the bank in its December 31, Year 2, balance sheet, respectively?
+On November 1, Year 2, Panda Industries assigned \$70,000 of specific accounts receivable to its bank as collateral for a \$50,000 loan. Panda continues to collect the assigned accounts and pays the loan's interest monthly. By December 31, Year 2, Panda had collected \$30,000 of the assigned accounts and paid \$25,000 of that cash to the bank to reduce the loan's principal. What amounts should Panda report as accounts receivable assigned and as its note payable to the bank in its December 31, Year 2, balance sheet, respectively?
 
 - \$0; \$0
   > This treats the assignment as a sale of the receivables. An assignment uses specific receivables as collateral for a loan, so Panda keeps the receivables and owes the bank.
-- \$20,000; \$0
-  > This nets the loan against the assigned receivables, reporting only Panda's equity in them. The receivables and the loan are reported separately, and the arrangement is disclosed.
-- \$70,000; \$49,000
-  > This records the loan net of the \$1,000 fee. Panda owes the bank the full \$50,000; the fee is a finance charge, recorded as interest expense.
-- [o] \$70,000; \$50,000
-  > Panda reclassifies the assigned receivables to Accounts receivable assigned and records the full \$50,000 it owes. The \$1,000 fee is interest expense.
+- [o] \$40,000; \$25,000
+  > The \$30,000 collected comes out of Accounts receivable assigned (\$70,000 - \$30,000), and the \$25,000 paid to the bank comes off the note (\$50,000 - \$25,000).
+- \$40,000; \$50,000
+  > This reduces the receivables for the collections but leaves the note at the amount borrowed. The \$25,000 Panda paid the bank repaid part of the loan.
+- \$70,000; \$25,000
+  > This leaves the assigned receivables at the amount assigned. Customers paid \$30,000 of them, and collections reduce Accounts receivable assigned as they would any receivable.
 
-An assignment is a secured borrowing. Panda records the loan, with the fee as interest expense, and moves the assigned receivables to a separate account:
+An assignment is a secured borrowing. Panda records the loan and moves the assigned receivables to a separate account:
 
 ```journal
 Nov 1, Year 2
-Dr. Cash[a] 49,000
-Dr. Interest expense[x] 1,000
+Dr. Cash[a] 50,000
     Cr. Notes payable[l] 50,000
 ```
 
@@ -957,6 +956,22 @@ Nov 1, Year 2
 Dr. Accounts receivable assigned[a] 70,000
     Cr. Accounts receivable[a] 70,000
 ```
+
+Collections on the assigned accounts reduce that account, and the cash paid to the bank reduces the note:
+
+```journal
+Nov to Dec, Year 2
+Dr. Cash[a] 30,000
+    Cr. Accounts receivable assigned[a] 30,000
+```
+
+```journal
+Nov to Dec, Year 2
+Dr. Notes payable[l] 25,000
+    Cr. Cash[a] 25,000
+```
+
+At December 31, Year 2, Panda reports accounts receivable assigned of \$70,000 - \$30,000 = \$40,000 and a note payable of \$50,000 - \$25,000 = \$25,000, and discloses the assignment. The \$5,000 of collections Panda kept is its own cash, and the monthly interest is expense as it accrues.
 
 </MultipleChoice>
 

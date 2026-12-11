@@ -38,7 +38,7 @@ Jamie, Pat, Sarah, and Jordan form Kodiak Partners, a general partnership. Jamie
 - [o] Jordan, who receives his interest for services
   > Section 721 applies only to contributions of money or property. A capital interest received for services is compensation, so Jordan has \$24,000 of ordinary income.
 
-Section 721 makes a contribution of money or property in exchange for a partnership interest tax free, even when the property is worth more than its basis, as Jamie's land is. Pat's net deemed distribution of \$14,000 from the debt relief does not exceed her basis, so she has no gain either. Jordan, however, contributes only services, which are not property. A fully vested capital interest received for services is taxed as ordinary income at its \$24,000 fair market value, and that amount, plus his share of partnership liabilities, is his outside basis.
+Section 721 makes a contribution of money or property in exchange for a partnership interest tax free, even when the property is worth more than its basis, as Jamie's land is. Pat's net deemed distribution of \$14,000 from the debt relief does not exceed her basis, so she has no gain either. Jordan, however, contributes only services, which are not property. A fully vested capital interest received for services is taxed as ordinary income at its \$24,000 fair market value, and that amount, plus his share of partnership liabilities, is his outside basis. (A stricter view, which no regulation has settled, also treats Kodiak as paying Jordan with 10% of its appreciated assets, which would give the other partners a small gain; the usual treatment, followed here, taxes only Jordan.)
 
 </MultipleChoice>
 

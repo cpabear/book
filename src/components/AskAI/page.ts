@@ -131,6 +131,27 @@ export function questionNear(id: string): boolean {
   return rect.bottom > from - margin && rect.top < to + margin;
 }
 
+/** How far below the reading line a question's start may sit and still
+ *  count as reached, so a small scroll back up does not count. */
+const REACHED_SLACK = 48;
+
+/**
+ * Whether the reader has reached a practice question and not gone far past
+ * it: its start is above the reading line (or just under it), and its end
+ * is on screen or within the same margin as questionNear above it. The
+ * question the panel suggests questions for keeps them while this holds,
+ * so scrolling a little past it does not take them away, but scrolling
+ * back up into the text before it does.
+ */
+export function questionReached(id: string): boolean {
+  const root = questionRoot(id);
+  if (!root) return false;
+  const { from, to } = band();
+  const margin = Math.max(120, (to - from) * 0.25);
+  const rect = root.getBoundingClientRect();
+  return rect.bottom > from - margin && rect.top < readingLine() + REACHED_SLACK;
+}
+
 function partOf(top: number, bottom: number, from: number, to: number): ViewPart {
   const startShown = top >= from;
   const endShown = bottom <= to;

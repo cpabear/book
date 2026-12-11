@@ -72,7 +72,7 @@ A review of interim financial information is substantially narrower than an audi
 
 Because a review is so much narrower than an audit, the auditor establishes an understanding with management, and with those charged with governance when appropriate, about the terms of the engagement, and documents it in writing, usually in an engagement letter. The understanding covers the objective of the engagement, management's responsibilities, the auditor's responsibilities, and the limitations of the engagement.
 
-The limitations are the part most likely to be misunderstood. A review does not provide a basis for expressing an opinion on the interim information, and it is not designed to provide assurance on internal control or to identify significant deficiencies or material weaknesses. The auditor is still responsible for communicating any significant deficiencies or material weaknesses that come to its attention. Management, for its part, is responsible for the interim information, for internal control over financial reporting, for making its records and personnel available, and for providing written representations.
+The limitations are the part most likely to be misunderstood. A review does not provide a basis for expressing an opinion on the interim information, and it is not designed to provide assurance on internal control or to identify significant deficiencies or material weaknesses. The auditor is still responsible for communicating any significant deficiencies or material weaknesses that come to its attention, to management and those charged with governance. Management, for its part, is responsible for the interim information, for internal control over financial reporting, for making its records and personnel available, and for providing written representations.
 
 **Example.** Kodiak Partners' lender wants Kodiak's quarterly statements reviewed by its auditor. The engagement letter for the review explains that the auditor will perform analytical procedures and inquiries, that the review will not result in an opinion, and that it is not designed to find control deficiencies, although any significant deficiencies or material weaknesses the auditor notices will be communicated. Kodiak's CFO signs the letter before the review begins.
 
@@ -192,7 +192,7 @@ A settlement offer recorded in the minutes, a material amount, and no liability 
 
 If the auditor believes that a material modification should be made to the interim information, the auditor tells the appropriate level of management. If management does not respond appropriately within a reasonable time, the auditor informs those charged with governance. If they also do not respond appropriately, the auditor considers whether to modify the report or withdraw from the review engagement, and whether to resign as auditor of the annual statements.
 
-The auditor also communicates to those charged with governance any fraud or noncompliance with laws and regulations that comes to the auditor's attention, and any significant deficiencies or material weaknesses in internal control identified during the review.
+The auditor also communicates any significant deficiencies or material weaknesses in internal control identified during the review to management and to those charged with governance. Noncompliance with laws and regulations that comes to its attention goes to those charged with governance unless it is clearly inconsequential. Possible fraud goes to the appropriate level of management, and directly to those charged with governance when it involves senior management or causes a material misstatement of the interim information.
 
 <MultipleChoice id="MCQ-AUD-01098">
 
@@ -457,10 +457,10 @@ During its review of the interim financial information of Bear Co., a nonissuer,
   > A review does not include tests of controls. The deficiency affects the year-end audit plan, not the procedures needed to issue the review report.
 - Add an exception for the deficiency to the conclusion in the review report
   > An exception in the conclusion is for a material departure from the framework in the interim information. A control deficiency is not a departure, and no modification is needed here.
-- [o] Report it to those charged with governance and use it in planning the audit
-  > Significant deficiencies and material weaknesses identified during the review are communicated to those charged with governance, and what the auditor learns in the review feeds the risk assessment for the year-end audit.
+- [o] Tell management and those charged with governance, and use it in planning the audit
+  > Significant deficiencies and material weaknesses identified during the review are communicated to management and those charged with governance, and what the auditor learns in the review feeds the risk assessment for the year-end audit.
 
-A review is not designed to identify significant deficiencies or material weaknesses, but the auditor communicates any that come to its attention to those charged with governance. The review report is not affected, because a deficiency in internal control is not a departure from the framework, and the review found no material modifications. The deficiency also matters for the annual audit: the auditor considers it in assessing the risk of material misstatement in cash disbursements and payables and plans its year-end procedures accordingly. A review does not include tests of controls.
+A review is not designed to identify significant deficiencies or material weaknesses, but the auditor communicates any that come to its attention to management and those charged with governance. The review report is not affected, because a deficiency in internal control is not a departure from the framework, and the review found no material modifications. The deficiency also matters for the annual audit: the auditor considers it in assessing the risk of material misstatement in cash disbursements and payables and plans its year-end procedures accordingly. A review does not include tests of controls.
 
 </MultipleChoice>
 

@@ -480,7 +480,7 @@ A C corporation's liquidation is usually the most expensive exit, because it tri
 
 > **Example:** Panda Industries, a C corporation, owns land (FMV \$500,000, basis \$200,000) and \$63,000 of cash. It liquidates. Its \$300,000 gain on the land produces \$63,000 of corporate tax (21%), which the cash pays. It then distributes the land to its sole shareholder, Dana, whose stock basis is \$150,000. Dana recognizes a \$350,000 capital gain (\$500,000 - \$150,000), and at 23.8% she owes \$83,300. The total tax on the liquidation is **\$146,300**.
 
-Loss recognition is limited. No loss is allowed on property distributed to a shareholder who owns more than 50% if the distribution is not pro rata or the property was acquired in a §351 transfer or capital contribution within the previous 5 years.
+Loss recognition is limited. No loss is allowed on property distributed to a shareholder who owns more than 50% if the distribution is not pro rata (the shareholders do not each receive their proportionate share of the property) or the property was acquired in a §351 transfer or capital contribution within the previous 5 years.
 
 **Subsidiary liquidation (§332).** When a parent corporation owns at least 80% of a subsidiary's vote and value, neither recognizes gain or loss, and the parent takes a carryover basis in the assets and inherits the subsidiary's tax attributes. Only the parent gets this treatment. On property distributed to minority shareholders, the subsidiary recognizes gain (but not loss) as in any liquidation, and the minority shareholders recognize capital gain or loss under §331.
 
@@ -915,19 +915,19 @@ Grizzly Inc., a C corporation, is owned 70% by Pat and 30% by Jordan, who are no
 - \$0
   > This treats the liquidation as tax-free to the corporation, as a partnership's would be. Grizzly recognizes gain and loss on each asset as if it sold it.
 - \$80,000
-  > This allows both losses. The \$50,000 loss on the land is disallowed, because Pat owns more than 50% and Grizzly acquired the land in a §351 exchange within 5 years.
+  > This allows both losses. The \$50,000 loss on the land is disallowed, because Pat owns more than 50%, the land goes to Pat alone, and Grizzly acquired it in a §351 exchange within 5 years.
 - [o] \$130,000
   > The \$150,000 gain on the building less the \$20,000 loss on the equipment; the \$50,000 loss on the land distributed to Pat is disallowed.
 - \$150,000
   > This disallows both losses, as in a §351 formation. In a liquidation, a loss is allowed unless a limit applies, and the equipment goes to Jordan, a 30% shareholder.
 
-Grizzly recognizes gain and loss as if it sold each asset at FMV: a \$150,000 gain on the building, a \$50,000 loss on the land, and a \$20,000 loss on the equipment. The land goes to Pat, who owns more than 50%, and Grizzly acquired it in a §351 transfer within the previous 5 years, so its loss is disallowed. Jordan owns only 30%, and the equipment was bought, so its loss is allowed. Grizzly's net gain is \$150,000 - \$20,000 = \$130,000.
+Grizzly recognizes gain and loss as if it sold each asset at FMV: a \$150,000 gain on the building, a \$50,000 loss on the land, and a \$20,000 loss on the equipment. The land goes to Pat, who owns more than 50%, so its loss is disallowed on two grounds, either of which would be enough: Pat alone receives it, so the distribution is not pro rata, and Grizzly acquired it in a §351 transfer within the previous 5 years. Jordan owns only 30% and is not related to Pat, so the loss on the equipment is allowed even though he alone receives it. Grizzly's net gain is \$150,000 - \$20,000 = \$130,000.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00532">
 
-Jordan and Riley each own half of a business with no liabilities. Its assets are \$300,000 of cash and two identical machines, each with an adjusted basis of \$60,000 and an FMV of \$150,000. In a complete liquidation, each owner receives \$150,000 of cash and one machine. Jordan's basis in his stock or partnership interest is \$120,000. What total gain does Jordan recognize if the business is an S corporation that has never been a C corporation, and if it is a partnership, respectively?
+Jordan and Riley each own half of a business with no liabilities. Its assets are \$300,000 of cash and two identical machines, each bought for \$200,000 and now with an adjusted basis of \$60,000 and an FMV of \$150,000. In a complete liquidation, each owner receives \$150,000 of cash and one machine. Jordan's basis in his stock or partnership interest is \$120,000. What total gain does Jordan recognize if the business is an S corporation that has never been a C corporation, and if it is a partnership, respectively?
 
 - \$90,000; \$30,000
   > This counts only Jordan's share of the corporation's gain on the machines. That gain raises his stock basis to \$210,000, and the \$300,000 he receives exceeds it by \$90,000 more.
@@ -938,7 +938,7 @@ Jordan and Riley each own half of a business with no liabilities. Its assets are
 - \$180,000; \$180,000
   > This applies the S corporation result to the partnership. A partnership recognizes no gain on distributing property, and the partner's gain is limited to cash in excess of basis.
 
-As an S corporation, the business recognizes \$180,000 of gain on distributing the two machines, and Jordan's half, \$90,000, passes through as ordinary depreciation recapture and raises his stock basis to \$210,000. He receives \$300,000 of cash and property and recognizes a further \$90,000 of capital gain, \$180,000 in all. As a partnership, the business recognizes no gain. Jordan's \$150,000 of cash exceeds his \$120,000 outside basis by \$30,000, which he recognizes as gain, and his machine takes a zero basis, deferring the rest of the appreciation.
+As an S corporation, the business recognizes \$180,000 of gain on distributing the two machines. Each machine's \$90,000 gain is less than the \$140,000 of depreciation taken on it, so all of the gain is §1245 recapture, and Jordan's half, \$90,000, passes through as ordinary income and raises his stock basis to \$210,000. He receives \$300,000 of cash and property and recognizes a further \$90,000 of capital gain, \$180,000 in all. As a partnership, the business recognizes no gain. Jordan's \$150,000 of cash exceeds his \$120,000 outside basis by \$30,000, which he recognizes as gain, and his machine takes a zero basis, deferring the rest of the appreciation.
 
 </MultipleChoice>
 

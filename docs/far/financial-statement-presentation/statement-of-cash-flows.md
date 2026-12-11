@@ -569,7 +569,7 @@ Dividends paid are financing, and interest paid is operating. Gains on sales of 
 
 <MultipleChoice id="MCQ-FAR-00122">
 
-Grizzly Inc. uses the indirect method. For Year 2, it reported interest expense of \$50,000, after capitalizing \$5,000 of interest on a warehouse it was building. The \$50,000 includes \$4,000 of amortization of the discount on its bonds payable. Interest payable was \$6,000 at January 1, Year 2, and \$9,000 at December 31, Year 2. What amount should Grizzly disclose as cash paid for interest, net of amounts capitalized, for Year 2?
+Grizzly Inc. uses the indirect method. For Year 2, it reported interest expense of \$50,000, after capitalizing \$5,000 of interest on a warehouse it was building, all of which it paid in cash during the year. The \$50,000 includes \$4,000 of amortization of the discount on its bonds payable. Interest payable was \$6,000 at January 1, Year 2, and \$9,000 at December 31, Year 2. What amount should Grizzly disclose as cash paid for interest, net of amounts capitalized, for Year 2?
 
 - [o] \$43,000
   > Interest expense of \$50,000, less the \$4,000 of discount amortization that used no cash, less the \$3,000 increase in interest payable, which is expense not yet paid.

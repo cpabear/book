@@ -111,9 +111,9 @@ For goods in transit, the shipping terms decide. Under free on board (FOB) terms
 
 In a **consignment**, the consignor ships goods to a consignee (often a retailer) who sells them on the consignor's behalf. The consignor keeps title until the consignee sells the goods to a third party. If Panda Industries sends goods costing \$18,000 to a retailer on consignment, Panda records no sale when it ships them and continues to report the \$18,000 as inventory, even though the goods sit on the retailer's shelves. The retailer never includes them in its own inventory.
 
-<MultipleChoice id="MCQ-FAR-00208">
+<MultipleChoice id="MCQ-FAR-00997">
 
-Bear Co.'s physical count at December 31, Year 2, found goods costing \$500,000 in its warehouse, including \$30,000 of goods that Bear holds on consignment for another company. The count did not include the following:
+Bear Co.'s physical count at December 31, Year 2, found goods costing \$500,000 in its warehouse, including \$35,000 of goods that Bear holds on consignment for another company. The count did not include the following:
 
 | Item | Cost |
 |---|---:|
@@ -124,16 +124,16 @@ Bear Co.'s physical count at December 31, Year 2, found goods costing \$500,000 
 
 What amount should Bear report as inventory in its December 31, Year 2, balance sheet?
 
-- \$500,000
-  > This leaves out the \$40,000 of goods bought FOB shipping point (\$540,000 - \$40,000). Title passed to Bear when the supplier shipped them on December 29, so they are Bear's inventory while in transit.
-- \$522,000
-  > This leaves out the \$18,000 of goods shipped to a customer FOB destination (\$540,000 - \$18,000). Title does not pass until the customer receives them, so they are still Bear's at year-end.
-- \$528,000
-  > This leaves out the \$12,000 of goods on consignment at the retailer (\$540,000 - \$12,000). A consignor keeps title, and the goods stay in its inventory, until the consignee sells them.
-- [o] \$540,000
-  > The \$500,000 count, less the \$30,000 of goods Bear holds on consignment, plus \$40,000 in transit to Bear FOB shipping point, \$18,000 in transit to a customer FOB destination, and \$12,000 out on consignment.
+- \$495,000
+  > This leaves out the \$40,000 of goods bought FOB shipping point (\$535,000 - \$40,000). Title passed to Bear when the supplier shipped them on December 29, so they are Bear's inventory while in transit.
+- \$517,000
+  > This leaves out the \$18,000 of goods shipped to a customer FOB destination (\$535,000 - \$18,000). Title does not pass until the customer receives them, so they are still Bear's at year-end.
+- \$523,000
+  > This leaves out the \$12,000 of goods on consignment at the retailer (\$535,000 - \$12,000). A consignor keeps title, and the goods stay in its inventory, until the consignee sells them.
+- [o] \$535,000
+  > The \$500,000 count, less the \$35,000 of goods Bear holds on consignment, plus \$40,000 in transit to Bear FOB shipping point, \$18,000 in transit to a customer FOB destination, and \$12,000 out on consignment.
 
-Goods belong to whoever holds title: \$500,000 - \$30,000 + \$40,000 + \$18,000 + \$12,000 = \$540,000. The \$30,000 of consigned goods in Bear's warehouse belong to the consignor, and the \$25,000 shipped FOB destination still belongs to the supplier until Bear receives it in January.
+Goods belong to whoever holds title: \$500,000 - \$35,000 + \$40,000 + \$18,000 + \$12,000 = \$535,000. The \$35,000 of consigned goods in Bear's warehouse belong to the consignor, and the \$25,000 shipped FOB destination still belongs to the supplier until Bear receives it in January.
 
 </MultipleChoice>
 

@@ -396,7 +396,7 @@ On December 30, Year 1, Bear Co. shipped goods that cost \$30,000 to a customer 
 - \$45,000
   > This restores the goods at their selling price. Inventory is carried at cost, \$30,000; the \$45,000 is revenue recorded too early.
 
-Under FOB destination terms, goods remain the seller's inventory until they are delivered. Bear's goods were in transit at year-end, so Bear still owned them: the auditor proposes adding their \$30,000 cost to inventory and reversing the \$45,000 sale and the \$30,000 cost of sales, which belong in Year 2. Until corrected, the error understates inventory by \$30,000 and overstates Year 1 gross profit by \$15,000, the kind of error that analytical procedures on gross margin can point to.
+Under FOB destination terms, goods remain the seller's inventory until they are delivered. Bear's goods were in transit at year-end, so Bear still owned them: the auditor proposes adding their \$30,000 cost to inventory and reversing the \$45,000 sale and the \$30,000 cost of sales, which belong in Year 2. Until corrected, the error understates inventory by \$30,000 and overstates Year 1 gross profit by \$15,000. Cutoff tests find this kind of error: the auditor examines the shipping documents near the last one recorded at the count and checks each shipment's terms against the period in which the sale was recorded.
 
 </MultipleChoice>
 

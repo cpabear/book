@@ -224,12 +224,12 @@ Listed property must stay above 50% business use in every year of its recovery p
 
 In March 2025, Bear Co., a calendar-year corporation, bought a new sport utility vehicle with a gross vehicle weight rating of 6,500 pounds for \$60,000. It is driven by Bear's president, who owns 60% of Bear's stock. Business use was 75% in 2025; Bear elected out of bonus depreciation for 5-year property, made no Section 179 election, and claimed \$9,000 of MACRS. The draft 2026 schedule carries the 75% forward, but the 2026 log shows 45% business use. For 5-year property under the half-year convention, the rates for the first two years are 20% and 32% under MACRS and 10% and 20% under ADS. What is Bear's 2026 depreciation deduction for the vehicle?
 
+- \$2,700
+  > This applies the first-year ADS rate (\$60,000 × 45% × 10%). The vehicle is depreciated as if ADS had applied from the start, so 2026, its second year, takes the second-year rate.
 - [o] \$5,400
   > Business use is now 50% or less, so the vehicle switches to ADS, at the second-year rate on the 2026 business-use basis: \$60,000 × 45% × 20%.
 - \$8,640
   > This keeps regular MACRS at the second-year rate (\$60,000 × 45% × 32%). Once business use is 50% or less, only ADS straight-line is allowed.
-- \$9,000
-  > This applies the ADS rate to last year's 75% business use. Each year's deduction uses that year's business-use percentage, from that year's log.
 - \$14,400
   > This is the draft's figure: regular MACRS on the 75% carried forward from 2025 (\$60,000 × 75% × 32%). The log shows 45%, which also ends MACRS.
 

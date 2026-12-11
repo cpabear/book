@@ -599,8 +599,8 @@ In Bear Co.'s order-to-cash process, which of the following steps is the authori
   > Releasing a held order approves the sale on credit. Credit approval is the authorization stage of order to cash.
 - A clerk enters the order as a sales order in the ERP
   > Entering the order in the system is recording the transaction.
-- The ERP prices the order, posts the invoice, and summarizes sales in the ledger
-  > Pricing, posting, and summarizing are the system's processing of a transaction that has already been authorized and recorded.
+- The ERP prices the order, posts the invoice, and summarizes the day's sales
+  > Pricing, posting, and summarizing are the system's processing of a transaction that has already been authorized and recorded. Its arrival in the general ledger and the statements would be reporting.
 
 Every business process has the same skeleton. A transaction is initiated (the customer's order), authorized (credit is approved), recorded (the sales order and invoice are entered), processed (the system prices, posts, and summarizes it), and reported (it reaches the general ledger, the financial statements, and the disclosures). Identifying the stage of each step tells the auditor what could go wrong there: an authorization step guards against transactions the entity should not accept.
 

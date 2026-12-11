@@ -150,7 +150,7 @@ Samples for controls that operate monthly, quarterly, or annually are small, so 
 
 Case 2 tests recovery under A1.3. The first availability criterion, A1.1, asks the entity to monitor and manage its processing capacity so it can meet demand, adding capacity when needed. A typical control sets a threshold, such as 80% of storage or processing capacity, and sends an alert when usage crosses it, so that the operations team can add capacity before it runs out.
 
-Whether that design is suitable turns on timing. The threshold buys a warning period: the time between the alert and full use, which is the headroom above the threshold divided by how fast usage grows at peak. The design works only if the warning period is longer than the time the team needs to add capacity. If it is shorter, even an alert answered the moment it arrives leaves the system full before new capacity is ready, and that is a design deficiency for A1.1. If the design is suitable, the remaining question is operation: the service auditor tests a sample of alerts for a timely response, and an alert that sat unanswered is a deviation.
+Whether that design is suitable turns on timing. The threshold buys a warning period: the time between the alert and full use, which is the headroom above the threshold divided by how fast usage grows at peak. The design works only if the warning period is longer than the time the team needs to add capacity, counting any time the control allows before work begins. If it is shorter, even an alert answered the moment it arrives leaves the system full before new capacity is ready, and that is a design deficiency for A1.1. If the design is suitable, the remaining question is operation: the service auditor tests a sample of alerts for a timely response, and an alert that sat unanswered is a deviation.
 
 **Example:** Polar Inc.'s database storage sends an alert at 80% of capacity, and at peak, usage grows 4 percentage points a day. The alert therefore comes 5 days before the storage is full: 20 points of headroom divided by 4 points a day. Polar can add storage within 3 days, so the design is suitable. If adding storage took 7 days, the alert would leave Polar 2 days short, a design deficiency.
 
@@ -173,18 +173,18 @@ The warning period is the headroom above the threshold divided by the peak growt
 
 <MultipleChoice id="MCQ-ISC-00776">
 
-Polar Inc.'s control sends an alert when storage use reaches 80% of capacity, and the on-call engineer must begin adding storage within 1 business day. At peak growth the alert gives 5 days of warning, and adding storage takes 3 days. Testing 25 of the period's 60 alerts, the service auditor finds 2 that no one acted on for 4 days, until a second engineer noticed them. Storage never reached 100%. Under which criterion does this fall, and how should the 2 alerts be classified, respectively?
+Polar Inc.'s control sends an alert when storage use reaches 80% of capacity, and the on-call engineer must begin adding storage within 24 hours. At peak growth the alert gives 5 days of warning, and adding storage takes 3 days once begun. Testing 25 of the period's 60 alerts, the service auditor finds 2 that no one acted on for 4 days, until a second engineer noticed them. Storage never reached 100%. Under which criterion does this fall, and how should the 2 alerts be classified, respectively?
 
 - A1.1; design deficiency
-  > A1.1 is the right criterion, but the design gives 5 days of warning against 3 days needed, so it is suitable. The problem is that two alerts were not acted on.
+  > A1.1 is the right criterion, but the design is suitable: up to 1 day to begin plus 3 days to add storage is 4 days, inside the 5 days of warning. The problem is that two alerts were not acted on.
 - A1.2; operating deviation
   > A1.2 covers backup and recovery infrastructure. Monitoring and managing processing capacity is A1.1.
 - [o] A1.1; operating deviation
-  > Capacity monitoring falls under A1.1, and the design is suitable. Two alerts that went unanswered for 4 days, beyond the 1-business-day requirement, are instances in which the control did not operate as designed.
+  > Capacity monitoring falls under A1.1, and the design is suitable. Two alerts that went unanswered for 4 days, beyond the 24-hour requirement, are instances in which the control did not operate as designed.
 - A1.3; design deficiency
   > A1.3 covers testing of recovery plan procedures, and the design here is suitable.
 
-Capacity monitoring addresses A1.1. With 5 days of warning against 3 days needed to add storage, the design is suitable, so the 2 unanswered alerts are operating deviations, reported in the results with the 25 alerts tested. That storage never filled up is good fortune, not a control; the service auditor evaluates the deviations against the tolerable rate and the qualitative factors in reaching a conclusion on A1.1.
+Capacity monitoring addresses A1.1. The control allows up to 1 day before work begins, and adding storage takes 3 more, so storage is added within 4 days of the alert, inside the 5 days of warning. The design is suitable, so the 2 unanswered alerts are operating deviations, reported in the results with the 25 alerts tested. That storage never filled up is good fortune, not a control; the service auditor evaluates the deviations against the tolerable rate and the qualitative factors in reaching a conclusion on A1.1.
 
 </MultipleChoice>
 

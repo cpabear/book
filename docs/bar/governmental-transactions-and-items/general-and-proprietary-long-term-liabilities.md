@@ -281,6 +281,8 @@ Year 1 interest expense is \$4,783,526 × 5% = \$239,176. The cash interest is \
 
 In a governmental fund, no long-term liability is recorded. Debt proceeds and premiums are **other financing sources** (a discount is an other financing use), and principal and interest are **expenditures** when due.
 
+There is one optional exception to "when due." If a government has provided resources to its debt service fund during the year for principal and interest due early in the next year, not more than one month after year-end, it may report that expenditure and a fund liability in the year it provided the resources ([Expenditures and Expenses](expenditures-and-expenses.md#debt-service) works an example). Without both conditions, interest that has accrued but is not yet due is recorded only government-wide.
+
 | Transaction | Governmental fund | Government-wide |
 |---|---|---|
 | Receive bond proceeds | Other financing source, bond proceeds | Bonds payable |
@@ -310,7 +312,7 @@ Bear City's fiscal year ends December 31. On April 1, Year 1, it issues \$4,000,
 - \$189,000; \$180,000
   > This accrues interest in the debt service fund. Interest on general long-term debt is a fund expenditure when it is due, so the interest accrued since October 1 is not recorded there.
 
-The discount is \$4,000,000 × 3% = \$120,000, amortized at \$1,000 a month over the 120-month term. Government-wide, interest for April through December is \$4,000,000 × 6% × 9/12 = \$180,000, plus \$9,000 of discount amortization, for interest expense of \$189,000; the \$60,000 accrued since October 1 is interest payable. The debt service fund records only the interest that came due during the year: \$4,000,000 × 6% × 6/12 = \$120,000 on October 1.
+The discount is \$4,000,000 × 3% = \$120,000, amortized at \$1,000 a month over the 120-month term. Government-wide, interest for April through December is \$4,000,000 × 6% × 9/12 = \$180,000, plus \$9,000 of discount amortization, for interest expense of \$189,000; the \$60,000 accrued since October 1 is interest payable. The debt service fund records only the interest that came due during the year: \$4,000,000 × 6% × 6/12 = \$120,000 on October 1. The option to report debt service due early in the next year does not apply, because the city provided no resources for the April 1 payment in Year 1, and that payment is due three months after year-end.
 
 </MultipleChoice>
 
@@ -335,7 +337,7 @@ A governmental fund records no bond liability. It reports the face amount of the
 
 ## Complete Worked Example {/* #complete-worked-example */}
 
-Bear City's fiscal year ends December 31. On July 1, Year 1, it issues \$10,000,000 of 5%, 10-year general obligation serial bonds at 103, for proceeds of \$10,300,000. Interest is paid each January 1 and July 1. The \$300,000 premium is amortized straight-line over 20 periods (\$15,000 each). The first \$1,000,000 principal installment is due July 1, Year 2.
+Bear City's fiscal year ends December 31. On July 1, Year 1, it issues \$10,000,000 of 5%, 10-year general obligation serial bonds at 103, for proceeds of \$10,300,000. Interest is paid each January 1 and July 1. The \$300,000 premium is amortized straight-line over 20 periods (\$15,000 each), which does not differ materially from the effective interest method. The first \$1,000,000 principal installment is due July 1, Year 2.
 
 Semiannual interest is \$10,000,000 × 5% × ½ = \$250,000 while all the bonds are outstanding. Net of \$15,000 of premium amortization, interest expense is \$235,000 for each of the first two periods. (After the first principal payment, interest is figured on the \$9,000,000 still outstanding.)
 
@@ -378,7 +380,7 @@ Cr. Cash[a] 1,000,000
 
 <MultipleChoice id="MCQ-BAR-01134">
 
-On July 1, Year 1, Bear City issued \$6,000,000 of 5%, 10-year general obligation serial bonds at 102. Interest is paid each January 1 and July 1, and principal is repaid in installments of \$600,000 each July 1, beginning July 1, Year 2. The \$120,000 premium is amortized straight-line over the 20 interest periods. The city's fiscal year ends December 31. What amount should Bear report as interest expense on the bonds in its Year 2 government-wide statement of activities?
+On July 1, Year 1, Bear City issued \$6,000,000 of 5%, 10-year general obligation serial bonds at 102. Interest is paid each January 1 and July 1, and principal is repaid in installments of \$600,000 each July 1, beginning July 1, Year 2. The \$120,000 premium is amortized straight-line over the 20 interest periods, which does not differ materially from the effective interest method. The city's fiscal year ends December 31. What amount should Bear report as interest expense on the bonds in its Year 2 government-wide statement of activities?
 
 - [o] \$273,000
   > January to June: \$150,000 - \$6,000 = \$144,000. July to December, on the \$5,400,000 still outstanding: \$135,000 - \$6,000 = \$129,000.

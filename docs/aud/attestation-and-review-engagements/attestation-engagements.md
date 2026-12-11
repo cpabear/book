@@ -153,7 +153,7 @@ The SSAEs do **not** permit a review of **prospective financial information**, *
 
 <MultipleChoice id="MCQ-AUD-01136">
 
-Panda Industries wants a CPA who is independent of it to provide limited assurance, at less cost than an examination, on one of several subject matters. Panda's historical financial statements are audited each year. On which of the following may the CPA perform a review engagement under the SSAEs?
+Panda Industries wants a CPA who is independent of it to provide limited assurance, at less cost than an examination, on one of several subject matters. Panda's historical financial statements are audited each year, as were those of a company it acquired this year. On which of the following may the CPA perform a review engagement under the SSAEs?
 
 - Panda's financial forecast for the next two years
   > Prospective financial information may be examined, compiled, or subjected to agreed-upon procedures, but the SSAEs do not permit a review of it.
@@ -161,10 +161,10 @@ Panda Industries wants a CPA who is independent of it to provide limited assuran
   > The SSAEs do not permit a review of internal control. The practitioner can examine it or perform agreed-upon procedures.
 - Panda's compliance with the covenants of its loan agreement
   > Compliance with specified requirements cannot be reviewed. Under AT-C 315, the practitioner can examine it or perform agreed-upon procedures.
-- [o] Pro forma financial information reflecting a completed acquisition
-  > AT-C 310 permits a review of pro forma financial information. Panda's historical statements are audited, so even an examination would be possible.
+- [o] Pro forma financial information reflecting the acquisition
+  > AT-C 310 permits a review of pro forma financial information. The historical statements of Panda and the company it acquired are both audited, so even an examination would be possible.
 
-AT-C 210 allows a review of most subject matters, but not of prospective financial information, internal control, or compliance with specified requirements. For those, the practitioner may perform an examination or an agreed-upon procedures engagement (and, for prospective statements, a compilation). Pro forma financial information may be examined or reviewed under AT-C 310, as long as the assurance does not exceed the assurance on the historical statements it is built on. Panda's audited statements support either engagement, so a review gives the limited assurance Panda wants.
+AT-C 210 allows a review of most subject matters, but not of prospective financial information, internal control, or compliance with specified requirements. For those, the practitioner may perform an examination or an agreed-upon procedures engagement (and, for prospective statements, a compilation). Pro forma financial information may be examined or reviewed under AT-C 310, as long as the assurance does not exceed the assurance on the historical statements it is built on. For an acquisition, that test applies to each significant part of the combined business. Panda's statements and the acquired company's were both audited, so they support either engagement, and a review gives the limited assurance Panda wants.
 
 </MultipleChoice>
 

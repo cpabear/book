@@ -672,7 +672,7 @@ A 30-day month of round-the-clock service is 720 hours of agreed service time. D
 
 <MultipleChoice id="MCQ-ISC-00082">
 
-Kodiak Corp.'s billing system has a recovery point objective of 15 minutes, and management is also worried about ransomware that encrypts every file it can reach on the network. Which design best addresses both concerns?
+Kodiak Corp.'s billing system has a recovery point objective of 15 minutes. Management is also worried about ransomware that encrypts every file it can reach on the network, and it wants a clean copy to restore from after an attack. Which design best addresses both concerns?
 
 - Real-time mirroring to a second data center
   > Mirroring meets the recovery point objective, but it copies everything at once, including the files the ransomware encrypts, so the mirror is encrypted too.
@@ -681,9 +681,9 @@ Kodiak Corp.'s billing system has a recovery point objective of 15 minutes, and 
 - Incremental backups every hour, kept on the production server
   > Hourly backups miss a 15-minute objective, and backups on the production server are within the ransomware's reach.
 - [o] Replication to a second site plus nightly immutable backups
-  > Replication keeps the second site within minutes of production for an ordinary outage, and the immutable backups give a clean copy to go back to after ransomware.
+  > Replication keeps the second site within minutes of production, which meets the 15-minute objective for an ordinary outage, and the immutable backups give a clean copy to go back to after ransomware, though only as of the last nightly backup.
 
-No single technique covers both risks. Replication or mirroring keeps a current copy for failover, which meets a 15-minute recovery point objective, but it copies the ransomware's damage as faithfully as good data. Backups that cannot be changed or deleted for a set period survive the attack, but on their own they run too seldom for the objective. Together they give Kodiak a fast failover for ordinary outages and a clean point to go back to after an attack, though a recovery from ransomware would go back to the last clean backup.
+No single technique covers both risks. Replication or mirroring keeps a current copy for failover, which meets a 15-minute recovery point objective, but it copies the ransomware's damage as faithfully as good data. Backups that cannot be changed or deleted for a set period survive the attack, but on their own they run too seldom for the objective. Together they give Kodiak a fast failover that meets the objective for ordinary outages and a clean point to go back to after an attack. After an attack the objective is not met: the replica is encrypted along with production, so recovery goes back to the last nightly backup, and up to a day of billing must be entered again. Meeting 15 minutes even then would take immutable copies at least every 15 minutes, which none of these designs offers.
 
 </MultipleChoice>
 

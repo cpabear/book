@@ -113,7 +113,7 @@ Boards license firms as well as individuals. Under the UAA approach, a firm need
 - A **simple majority** of the firm's ownership, measured by both financial interests and voting rights, must belong to CPAs licensed in some state.
 - Owners who are not CPAs must be individuals who **actively participate** in the firm or an affiliated entity. A passive investor who does not work in the firm cannot be an owner.
 
-The board also makes **peer review** a condition of renewing the permit of a firm that performs attest or compilation services. Most boards rely on the AICPA's peer review program, under which a firm is reviewed **once every three years**. A firm that performs audits, or examinations under the attestation standards, has a **system review**, which evaluates the firm's whole system for managing the quality of its work. A firm whose highest level of service is reviews or compilations has an **engagement review**, which looks at a sample of its engagements. A firm that only prepares tax returns and provides consulting needs no peer review.
+The board also makes **peer review** a condition of renewing the permit of a firm that performs attest or compilation services. Most boards rely on the AICPA's peer review program, under which a firm is reviewed **once every three years**. The AICPA sets the program's standards and oversees it, and for most firms a state CPA society administers the reviews. A firm that performs audits, or examinations under the attestation standards, has a **system review**, which evaluates the firm's whole system for managing the quality of its work. A firm whose highest level of service is reviews or compilations has an **engagement review**, which looks at a sample of its engagements. A firm that only prepares tax returns and provides consulting needs no peer review.
 
 > **Example:** Grizzly CPAs has ten owners with equal interests: seven licensed CPAs and three tax specialists who are not CPAs but work in the firm full-time. It meets the ownership rules. Because it performs audits, its peer review every three years is a system review.
 
@@ -369,11 +369,11 @@ Which of the following is a function of a state board of accountancy rather than
 - [o] Issuing and renewing the permits CPA firms need to practice
   > Boards license firms as well as individuals. A firm that performs attest services or uses the CPA title needs a permit from the board, which renews it on conditions such as peer review.
 - Administering the peer review program most boards rely on
-  > The board requires peer review, but the program most boards rely on is the AICPA's.
+  > The board requires peer review, but the program most boards rely on is the AICPA's, which sets its standards and oversees it; state CPA societies administer it for most firms.
 - Expelling members who violate the Code of Professional Conduct
   > Expulsion from membership is the AICPA's strongest sanction. A board acts on licenses and permits, not membership.
 
-A state board of accountancy is a government agency that grants and renews individual licenses and firm permits, sets the requirements for them, and disciplines licensees. The AICPA is a voluntary association: it writes the Code of Professional Conduct for its members, runs the peer review program that most boards rely on, and can expel members. Issuing and renewing firm permits is the board's job.
+A state board of accountancy is a government agency that grants and renews individual licenses and firm permits, sets the requirements for them, and disciplines licensees. The AICPA is a voluntary association: it writes the Code of Professional Conduct for its members, sets the standards for and oversees the peer review program that most boards rely on, and can expel members. Issuing and renewing firm permits is the board's job.
 
 </MultipleChoice>
 

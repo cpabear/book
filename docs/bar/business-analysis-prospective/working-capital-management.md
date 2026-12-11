@@ -252,7 +252,7 @@ Sun Bear Sporting follows a matching strategy: long-term debt and equity finance
 - Increase; decrease
   > This reverses both effects, as if the proposal moved Sun Bear toward the conservative strategy. Financing permanent assets with short-term debt is the aggressive strategy, which lowers liquidity and raises expected return.
 - Increase; increase
-  > This treats the notes as if their proceeds stayed in current assets. The proceeds repay long-term debt, so only current liabilities change, and the current ratio falls.
+  > This reads paying off \$2,000,000 of long-term debt as a gain in liquidity. Long-term debt is not part of the current ratio, but the notes that replace it are current liabilities, and current assets do not change, so the ratio falls.
 - No effect; increase
   > This sees only the lower interest cost. Moving \$2,000,000 of debt from long term to short term adds it to current liabilities, which lowers the current ratio.
 

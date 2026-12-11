@@ -200,11 +200,11 @@ A **convention** sets how much depreciation is allowed in the year an asset is p
 
 ### Half-Year Convention {/* #half-year-convention */}
 
-The default for personal property. Every asset placed in service or disposed of during the year is treated as if it happened at the **midpoint of the year**, so the first year gets half a year of depreciation.
+The default for every asset except 27.5- and 39-year real property, which uses the mid-month convention below. It covers machinery, furniture, and vehicles, and also 15-year land improvements such as a parking lot. Each such asset placed in service or disposed of during the year is treated as if it happened at the **midpoint of the year**, so the first year gets half a year of depreciation.
 
 ### Mid-Quarter Convention {/* #mid-quarter-convention */}
 
-The mid-quarter convention replaces the half-year convention for **all** personal property placed in service during the year if **more than 40%** of the year's depreciable basis in that property was placed in service in the **last quarter**. Each asset is then treated as placed in service at the midpoint of its quarter, so an asset placed in service in the first quarter gets 10.5 months of depreciation, and one placed in service in the fourth quarter gets only 1.5 months. Property expensed under Section 179 is left out of the 40% test.
+The mid-quarter convention replaces the half-year convention for **all** property placed in service during the year, other than 27.5- and 39-year real property, if **more than 40%** of the year's depreciable basis in that property was placed in service in the **last quarter**. Each asset is then treated as placed in service at the midpoint of its quarter, so an asset placed in service in the first quarter gets 10.5 months of depreciation, and one placed in service in the fourth quarter gets only 1.5 months. Property expensed under Section 179 is left out of the 40% test.
 
 > **Example:** Kodiak Inc. places \$30,000 of equipment in service in March and \$50,000 in November. Because \$50,000 ÷ \$80,000 = 62.5% of the year's basis was placed in service in the fourth quarter, more than 40%, the mid-quarter convention applies to **both** purchases.
 >
@@ -252,7 +252,7 @@ On August 20, 2026, Panda Industries buys an office building for \$1,170,000 and
 - \$11,250
   > This depreciates the land too: \$1,170,000 ÷ 39 × 4.5/12. Land is never depreciable, so the \$195,000 allocated to it comes out first.
 - \$12,500
-  > This applies the half-year convention, which is for personal property. Nonresidential real property uses the mid-month convention.
+  > This applies the half-year convention, which does not apply to 27.5- and 39-year real property. A nonresidential building uses the mid-month convention.
 
 An office building is 39-year nonresidential real property, depreciated straight-line under the mid-month convention. Only the building is depreciable: \$1,170,000 - \$195,000 = \$975,000, so a full year's depreciation is \$975,000 ÷ 39 = \$25,000. Placed in service in August, the building gets half of August plus September through December, or 4.5 months: \$25,000 × 4.5/12 = \$9,375. The furniture is 7-year personal property with its own convention and does not affect the building's deduction.
 
@@ -349,7 +349,7 @@ In 2026, Polar Co. places in service the following, all new and bought for use i
 | Asset | Cost |
 |---|---:|
 | Office furniture | \$80,000 |
-| HVAC system for its existing office building | 90,000 |
+| Rooftop HVAC unit for its existing office building | 90,000 |
 | Paved parking lot for customers | 50,000 |
 | New warehouse building | 1,500,000 |
 
@@ -358,13 +358,13 @@ Polar's taxable income from its business is well above \$1,000,000. What is the 
 - \$80,000
   > This expenses only the furniture. Section 179 also covers certain improvements to nonresidential buildings, including HVAC systems, even though they are part of the building.
 - \$130,000
-  > This applies the bonus depreciation rules: it includes the parking lot and leaves out the HVAC system. Section 179 is the reverse: it covers the HVAC system but not a land improvement such as a parking lot.
+  > This applies the bonus depreciation rules: it includes the parking lot and leaves out the rooftop unit, which is not an interior improvement and so is not qualified improvement property. Section 179 is the reverse: it covers the HVAC unit but not a land improvement such as a parking lot.
 - [o] \$170,000
-  > The furniture is tangible personal property used in the business, and an HVAC system is one of the building improvements Section 179 allows.
+  > The furniture is tangible personal property used in the business, and an HVAC unit is one of the building improvements Section 179 allows.
 - \$220,000
   > This includes the parking lot. A parking lot is a land improvement, real property rather than tangible personal property, and it is not one of the building improvements Section 179 lists.
 
-Section 179 property includes tangible personal property used more than 50% in an active business, off-the-shelf software, qualified improvement property, and roofs, HVAC, fire protection and alarm, and security systems for nonresidential buildings. The furniture (\$80,000) and the HVAC system (\$90,000) qualify, for \$170,000, well within the dollar limit and Polar's business income. The warehouse is 39-year real property, and the parking lot is a land improvement; neither is on the list, although the parking lot can take bonus depreciation instead.
+Section 179 property includes tangible personal property used more than 50% in an active business, off-the-shelf software, qualified improvement property, and roofs, HVAC, fire protection and alarm, and security systems for nonresidential buildings. The furniture (\$80,000) and the rooftop HVAC unit (\$90,000) qualify, for \$170,000, well within the dollar limit and Polar's business income. The warehouse is 39-year real property, and the parking lot is a land improvement; neither is on the list, although the parking lot can take bonus depreciation instead.
 
 </MultipleChoice>
 
@@ -597,8 +597,8 @@ The blueprint asks candidates to review a depreciation and amortization schedule
 | Topic | Key Rule |
 |---|---|
 | MACRS methods | 200% declining balance for 3- to 10-year property; 150% for 15- and 20-year; straight-line for real property |
-| Half-year convention | Default for personal property |
-| Mid-quarter convention | Required when more than 40% of the year's personal property basis is placed in service in the fourth quarter |
+| Half-year convention | Default for all property except 27.5- and 39-year real property |
+| Mid-quarter convention | Required when more than 40% of the year's basis in property other than 27.5- and 39-year real property is placed in service in the fourth quarter |
 | Mid-month convention | Real property |
 | Bonus depreciation | 100% for property acquired after January 19, 2025; no dollar or income limit; election out by class |
 | Section 179 | Elective; dollar cap with phase-out (\$2,500,000 and \$4,000,000 for 2025, then indexed); limited to business income |
@@ -652,15 +652,15 @@ ADS is required for listed property used 50% or less for business, property used
 In 2026, Panda Industries places in service \$200,000 of new 5-year equipment in May and a new office building in November. The building's basis, not counting the land, is \$1,560,000. These are Panda's only depreciable acquisitions for the year. Panda elects out of bonus depreciation for 5-year property and makes no Section 179 election. The first-year MACRS rate for 5-year property is 20% under the half-year convention and 25% under the mid-quarter convention for property placed in service in the second quarter. Computing the building's depreciation directly, what is Panda's total 2026 depreciation for the equipment and the building?
 
 - [o] \$45,000
-  > The 40% test counts only personal property, so the half-year convention applies to the equipment, \$200,000 × 20% = \$40,000. The building gets 1.5 months: \$1,560,000 ÷ 39 × 1.5/12 = \$5,000.
+  > The 40% test leaves out 27.5- and 39-year real property, so the half-year convention applies to the equipment, \$200,000 × 20% = \$40,000. The building gets 1.5 months: \$1,560,000 ÷ 39 × 1.5/12 = \$5,000.
 - \$46,667
   > This gives the building all of November and December. Under the mid-month convention, a building placed in service in November gets only half of November.
 - \$55,000
-  > This applies the mid-quarter convention to the equipment because the building went into service in the fourth quarter. The 40% test looks only at personal property; buildings are left out.
+  > This applies the mid-quarter convention to the equipment because the building went into service in the fourth quarter. The 40% test leaves out 27.5- and 39-year real property, so the building does not count.
 - \$60,000
   > This applies the half-year convention to the building, \$40,000 × 6/12. Real property uses the mid-month convention.
 
-The mid-quarter convention applies only if more than 40% of the year's depreciable basis in personal property is placed in service in the fourth quarter; the building is real property and does not enter the test. All of Panda's personal property went into service in May, so the half-year convention applies: \$200,000 × 20% = \$40,000. The building is 39-year property under the mid-month convention: a full year's depreciation is \$1,560,000 ÷ 39 = \$40,000, and half of November plus December, 1.5 months, gives \$5,000. The total is \$45,000.
+The mid-quarter convention applies only if more than 40% of the year's depreciable basis in property other than 27.5- and 39-year real property is placed in service in the fourth quarter; the building is 39-year property and does not enter the test. All of the property that does enter it, the equipment, went into service in May, so the half-year convention applies: \$200,000 × 20% = \$40,000. The building is 39-year property under the mid-month convention: a full year's depreciation is \$1,560,000 ÷ 39 = \$40,000, and half of November plus December, 1.5 months, gives \$5,000. The total is \$45,000.
 
 </MultipleChoice>
 

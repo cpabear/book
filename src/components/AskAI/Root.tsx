@@ -43,7 +43,7 @@ export default function AskAIRoot(): React.JSX.Element | null {
     // was, on a chapter.
     const restored = restoreChat();
     if (restored?.open && activeDoc && isFlagOn(ASK_AI_FLAG)) {
-      openAskAI({ focus: false });
+      openAskAI({ focus: false, keepPlace: false });
     }
     if (isFlagOn(ASK_AI_FLAG)) resumeAfterSignIn();
     // Turning Ask AI off in the reader settings closes the panel; custom.css
@@ -65,7 +65,7 @@ export default function AskAIRoot(): React.JSX.Element | null {
   useEffect(() => {
     if (pathname === lastPath.current) return;
     lastPath.current = pathname;
-    if (!activeDoc && !isAuthPage(pathname)) closeAskAI();
+    if (!activeDoc && !isAuthPage(pathname)) closeAskAI({ keepPlace: false });
   }, [pathname, activeDoc]);
 
   useEffect(() => {

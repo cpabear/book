@@ -305,7 +305,7 @@ In 2026, Robin, who files as single and takes the \$16,100 standard deduction, h
 - [o] \$13,782
   > The tentative minimum tax is 26% × \$244,500 + 28% × \$65,400 = \$81,882, which exceeds the \$68,100 regular tax by \$13,782.
 
-AMTI is \$283,900 + \$16,100 standard deduction + \$100,000 bargain element = \$400,000. That is below \$500,000, so the full \$90,100 exemption applies, and the AMT base is \$309,900. The first \$244,500 is taxed at 26% (\$63,570) and the remaining \$65,400 at 28% (\$18,312), for a tentative minimum tax of \$81,882. The AMT is \$81,882 - \$68,100 = \$13,782, and the part caused by the ISO exercise becomes a minimum tax credit for later years.
+AMTI is \$283,900 + \$16,100 standard deduction + \$100,000 bargain element = \$400,000. That is below \$500,000, so the full \$90,100 exemption applies, and the AMT base is \$309,900. The first \$244,500 is taxed at 26% (\$63,570) and the remaining \$65,400 at 28% (\$18,312), for a tentative minimum tax of \$81,882. The AMT is \$81,882 - \$68,100 = \$13,782. Without the ISO exercise, AMTI would be \$300,000 and the tentative minimum tax 26% × \$209,900 = \$54,574, below the regular tax, so all \$13,782 comes from the ISO exercise, a deferral item, and becomes a minimum tax credit for later years.
 
 </MultipleChoice>
 
@@ -555,7 +555,7 @@ To use the FEIE, the taxpayer must have a **tax home** in a foreign country and 
 
 The exclusion covers **earned income only** (wages, salaries, and self-employment income), not interest, dividends, or pensions. The maximum is indexed (\$132,900 for 2026 and \$137,300 for 2027) and is prorated for a partial qualifying year. A taxpayer can also exclude or deduct a **foreign housing amount**, the reasonable housing costs above a base amount.
 
-Two rules surprise people. First, the exclusion does not remove income from the bottom of the rate schedule. Under the **stacking rule**, the remaining income is taxed at the rates that would apply if the excluded income were still included. Second, the FEIE is an income tax rule only: self-employment tax is still due on excluded self-employment income.
+Two rules surprise people. First, the exclusion does not remove income from the bottom of the rate schedule. Under the **stacking rule**, the remaining income is taxed at the rates that would apply if the excluded income were still included. Second, the FEIE is an income tax rule only: self-employment tax is still due on excluded self-employment income. The relief from it comes from a social security (**totalization**) agreement between the United States and the other country, if there is one. Under most of these agreements, a self-employed person pays social security tax only to the country where the person lives, and a certificate of coverage from that country, attached to the U.S. return, exempts the earnings from U.S. self-employment tax. Without an agreement, a self-employed citizen living abroad can owe social security tax to both countries.
 
 > **Example:** Kodiak Partners sends Avery, a U.S. citizen, to work in Germany for all of 2026 at a salary of \$150,000. Avery meets the physical presence test and elects the exclusion (\$132,900 for 2026). Only \$17,100 of salary is taxable, but it is taxed at the rates that apply to income between \$132,900 and \$150,000, not at the 10% and 12% rates. When the foreign country's tax rate is higher than the U.S. rate, the foreign tax credit alone often eliminates U.S. tax on the salary, so the exclusion adds little.
 
@@ -564,7 +564,7 @@ Two rules surprise people. First, the exclusion does not remove income from the 
 Avery, a U.S. citizen, lives in Country X for all of 2027 and works there as a self-employed consultant, earning \$160,000 of net self-employment income. Avery also earns \$4,000 of interest from a Country X bank. The United States has no social security (totalization) agreement with Country X. Avery meets the physical presence test and elects the foreign earned income exclusion, which is \$137,300 for 2027. Which of the following statements about Avery's 2027 U.S. taxes is correct?
 
 - [o] The excluded earnings are still subject to self-employment tax.
-  > The exclusion is an income tax rule only. Self-employment tax is figured on all of Avery's net earnings, including the \$137,300 excluded from income.
+  > The exclusion is an income tax rule only. Self-employment tax is figured on all of Avery's net earnings, including the \$137,300 excluded from income, and with no totalization agreement, nothing exempts them.
 - The \$4,000 of interest is also excluded from gross income.
   > The exclusion covers only earned income, such as wages and self-employment income. Interest is investment income, so it stays taxable.
 - The \$22,700 of taxable earnings is taxed starting at the 10% rate.
@@ -572,7 +572,7 @@ Avery, a U.S. citizen, lives in Country X for all of 2027 and works there as a s
 - Country X tax on the excluded earnings is eligible for the credit.
   > No foreign tax credit is allowed for foreign tax on income that has been excluded. Only tax on income Avery does not exclude can be credited.
 
-The foreign earned income exclusion removes up to \$137,300 of Avery's consulting income from income tax, and does nothing else. The \$22,700 that remains is taxed at the rates for income above \$137,300 (the stacking rule), the bank interest is fully taxable because it is not earned income, foreign tax on the excluded income cannot also be credited, and self-employment tax still applies to all of Avery's net earnings.
+The foreign earned income exclusion removes up to \$137,300 of Avery's consulting income from income tax, and does nothing else. The \$22,700 that remains is taxed at the rates for income above \$137,300 (the stacking rule), the bank interest is fully taxable because it is not earned income, foreign tax on the excluded income cannot also be credited, and self-employment tax still applies to all of Avery's net earnings. Had the United States and Country X had a totalization agreement, Avery, who lives in Country X, would generally pay social security tax there instead.
 
 </MultipleChoice>
 

@@ -75,7 +75,7 @@ Polar Canada Ltd., a subsidiary of Bear Co., operates in Canada and keeps its bo
 - The currency in which it keeps its books
   > That is the local currency. The local and functional currencies are usually the same, but not always: a subsidiary can keep its books in one currency while its business runs in another.
 - The currency in which Bear Co. presents its consolidated statements
-  > That is the reporting currency. It is the subsidiary's functional currency only when the indicators point to the parent's currency, and the statements are remeasured into it in a highly inflationary economy.
+  > That is the reporting currency. It is the subsidiary's functional currency only when the indicators point to the parent's currency. Separately, a subsidiary in a highly inflationary economy is remeasured as if the reporting currency were its functional currency.
 - The currency in which most of its borrowings are denominated
   > Financing is only one of the indicators. No single indicator decides the functional currency; management weighs cash flows, sales prices, the sales market, expenses, financing, and intercompany transactions together.
 

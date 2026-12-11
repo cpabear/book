@@ -193,7 +193,7 @@ Key management covers generating, distributing, storing, rotating, backing up, a
 
 <MultipleChoice id="MCQ-ISC-00544">
 
-Polar Inc. encrypts its customer database under a key held in a hardware security module. Its policy rotates keys every two years, and the current key was created eight months ago. Polar then learns that a contractor who helped install the module may have copied the key before his contract ended. His access to Polar's systems was removed on his last day. What should Polar do about the key?
+Polar Inc. encrypts its customer database under a key held in a hardware security module. The key was generated on a laptop when the module was installed eight months ago and then imported into the module. Polar's policy rotates keys every two years. Polar then learns that a contractor who helped install the module may have copied the key from the laptop before his contract ended. His access to Polar's systems was removed on his last day. What should Polar do about the key?
 
 - Keep the key until its scheduled rotation in 16 months
   > The two-year schedule governs routine rotation. A suspected compromise calls for rotation at once, since anyone holding the key can read data encrypted under it.
@@ -204,7 +204,7 @@ Polar Inc. encrypts its customer database under a key held in a hardware securit
 - Rely on the removal of the contractor's access to Polar's systems
   > Removing his access keeps him out of Polar's systems, but a copied key works wherever the encrypted data turns up, such as in a stolen backup.
 
-Keys are rotated on a schedule so that each key protects a limited amount of data, and at once whenever a compromise is suspected. The contractor may hold a copy of the key, so the database's protection now depends on keeping every copy of the encrypted data away from him, which Polar cannot assure. Polar should generate a new key in the module, re-encrypt the data under it, and retire the old key. The eight months since the last rotation and the 16 months left on the schedule do not matter.
+Keys are rotated on a schedule so that each key protects a limited amount of data, and at once whenever a compromise is suspected. The contractor may hold a copy of the key, so the database's protection now depends on keeping every copy of the encrypted data away from him, which Polar cannot assure. Polar should generate the new key inside the module, so that it never exists outside it in readable form, re-encrypt the data under it, and retire the old key. The eight months since the last rotation and the 16 months left on the schedule do not matter.
 
 </MultipleChoice>
 
@@ -583,7 +583,9 @@ A legal hold suspends the retention schedule for records relevant to a lawsuit o
 
 ## SOC 2® Confidentiality and Privacy Criteria {/* #soc-2-confidentiality-and-privacy-criteria */}
 
-In a SOC 2® engagement that includes these categories, the service auditor evaluates the service organization's controls against additional criteria, on top of the common criteria.
+In a SOC 2® engagement that includes these categories, the service auditor evaluates the service organization's controls against additional criteria, on top of the common criteria. The controls over classification, retention, and disposal described above are the ones the auditor maps to them.
+
+As in every SOC 2® category, a finding is either a **design deficiency** (**Bear Co.** has no requirement at all to encrypt confidential client data at rest) or an **operating deviation** (Bear Co. requires encryption, but an administrator turned it off for three months during a system migration). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and the [confidentiality and privacy case](../soc-engagements/soc-2-control-cases.md#case-4-confidentiality-and-privacy) in SOC 2® Control Cases tests the deletion of customer data under C1.2 and P4.3.
 
 ### Confidentiality (C1) {/* #confidentiality-c1 */}
 
@@ -591,21 +593,6 @@ In a SOC 2® engagement that includes these categories, the service auditor eval
 |---|---|
 | **C1.1** | The entity identifies and maintains confidential information to meet its confidentiality objectives, including setting how long it is retained and protecting it until then |
 | **C1.2** | The entity disposes of confidential information to meet its confidentiality objectives, once its retention period ends |
-
-### Privacy (P1-P8) {/* #privacy-p1-p8 */}
-
-| Criteria | Topic | Focus |
-|---|---|---|
-| **P1** | Notice | The entity tells people about its privacy practices |
-| **P2** | Choice and consent | The entity offers choices and obtains consent where required |
-| **P3** | Collection | Personal information is collected only for the purposes identified |
-| **P4** | Use, retention, and disposal | Personal information is used only for the stated purposes, kept only as long as needed, and disposed of securely |
-| **P5** | Access | People can see and correct their personal information |
-| **P6** | Disclosure and notification | Personal information is disclosed to third parties only as permitted, and breaches are reported to the people affected |
-| **P7** | Quality | Personal information is kept accurate, complete, and relevant |
-| **P8** | Monitoring and enforcement | The entity monitors compliance and handles privacy inquiries and complaints |
-
-The controls over classification, retention, and disposal described above are the ones a service auditor maps to these criteria. As in every SOC 2® category, a finding is either a **design deficiency** (**Bear Co.** has no requirement at all to encrypt confidential client data at rest) or an **operating deviation** (Bear Co. requires encryption, but an administrator turned it off for three months during a system migration). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains the distinction and how a finding reaches the report, and the [confidentiality and privacy case](../soc-engagements/soc-2-control-cases.md#case-4-confidentiality-and-privacy) in SOC 2® Control Cases tests the deletion of customer data under C1.2 and P4.3.
 
 <MultipleChoice id="MCQ-ISC-00558">
 
@@ -623,6 +610,19 @@ Bear Co.'s SOC 2® examination includes the confidentiality category. Bear's pol
 The confidentiality category has two criteria: C1.1, identifying and maintaining confidential information, including its retention period and protection, and C1.2, disposing of it to meet the entity's objectives. Old client files that were never disposed of relate to C1.2. Because Bear has no disposal procedure at all, the finding is a design deficiency; had Bear's procedure existed but been skipped, it would be an operating deviation.
 
 </MultipleChoice>
+
+### Privacy (P1-P8) {/* #privacy-p1-p8 */}
+
+| Criteria | Topic | Focus |
+|---|---|---|
+| **P1** | Notice | The entity tells people about its privacy practices |
+| **P2** | Choice and consent | The entity offers choices and obtains consent where required |
+| **P3** | Collection | Personal information is collected only for the purposes identified |
+| **P4** | Use, retention, and disposal | Personal information is used only for the stated purposes, kept only as long as needed, and disposed of securely |
+| **P5** | Access | People can see and correct their personal information |
+| **P6** | Disclosure and notification | Personal information is disclosed to third parties only as permitted, and breaches are reported to the people affected |
+| **P7** | Quality | Personal information is kept accurate, complete, and relevant |
+| **P8** | Monitoring and enforcement | The entity monitors compliance and handles privacy inquiries and complaints |
 
 <MultipleChoice id="MCQ-ISC-00559">
 

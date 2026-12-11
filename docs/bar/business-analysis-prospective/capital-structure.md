@@ -233,18 +233,18 @@ The schedule of WACC at each level of new financing is the **marginal cost of ca
 
 <MultipleChoice id="MCQ-BAR-00275">
 
-Panda Industries' target capital structure is 30% debt, 10% preferred stock, and 60% common equity. It expects net income of \$2,500,000 this year and plans to pay 40% of it as dividends. Panda's after-tax cost of debt is 6%, and its cost of new common stock exceeds its cost of retained earnings because of flotation costs. At what amount of total new capital will Panda's weighted average cost of capital rise because it must issue new common stock?
+Panda Industries' target capital structure is 30% debt, 10% preferred stock, and 60% common equity. It expects net income of \$3,000,000 this year and plans to pay 50% of it as dividends. Panda's after-tax cost of debt is 6%, and its cost of new common stock exceeds its cost of retained earnings because of flotation costs. At what amount of total new capital will Panda's weighted average cost of capital rise because it must issue new common stock?
 
 - \$900,000
   > This multiplies the retained earnings by the equity weight, which gives the equity in \$1,500,000 of total capital. The break point is the total capital whose equity part uses up all \$1,500,000.
 - [o] \$2,500,000
-  > Retained earnings are \$2,500,000 × 60% = \$1,500,000, and \$1,500,000 ÷ 0.60 = \$2,500,000 of total capital.
+  > Retained earnings are \$3,000,000 × 50% = \$1,500,000, and \$1,500,000 ÷ 0.60 = \$2,500,000 of total capital.
 - \$3,750,000
   > This divides by 40%, the combined weight of debt and preferred stock. Retained earnings fund the common equity part of each dollar, which is 60%.
-- \$4,166,667
-  > This divides net income by the equity weight. The 40% paid as dividends is not available, so only \$1,500,000 is retained.
+- \$5,000,000
+  > This divides net income by the equity weight. The 50% paid as dividends is not available, so only \$1,500,000 is retained.
 
-Retained earnings available are net income less dividends: \$2,500,000 × (1 - 40%) = \$1,500,000. Each dollar of new capital is 60% common equity, so retained earnings cover the equity for \$1,500,000 ÷ 0.60 = \$2,500,000 of total capital: \$750,000 of debt, \$250,000 of preferred stock, and \$1,500,000 of retained earnings. Beyond \$2,500,000, Panda must issue new shares, and its WACC rises. The cost of debt does not affect where the break point falls.
+Retained earnings available are net income less dividends: \$3,000,000 × (1 - 50%) = \$1,500,000. Each dollar of new capital is 60% common equity, so retained earnings cover the equity for \$1,500,000 ÷ 0.60 = \$2,500,000 of total capital: \$750,000 of debt, \$250,000 of preferred stock, and \$1,500,000 of retained earnings. Beyond \$2,500,000, Panda must issue new shares, and its WACC rises. The cost of debt does not affect where the break point falls.
 
 </MultipleChoice>
 

@@ -11,14 +11,71 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
-- **Instant answers to suggested questions.** In the first FAR chapter, Financial Reporting Foundations, Ask AI's suggested questions about a practice question, such as "Explain why each answer choice is right or wrong", now answer at once, and they do not count toward your 10 questions a day. More chapters will follow.
+- **Corrected: rules in the BAR chapters.** Writing Ask AI's answers for every BAR, ISC, and TCP question turned up rules the book had wrong or left out, now fixed. In BAR:
+  - When collecting a lessee's payments is not probable, a lessor's operating lease income is the lesser of straight-line income and the payments collected.
+  - The 75% and 90% thresholds are one reasonable way to apply the lease classification criteria, not bright lines.
+  - The SEC's MD&A rules discuss off-balance-sheet arrangements within the broader discussion, usually under liquidity and capital resources.
+  - A defined contribution plan usually reports interest on participant loans as its own addition, not as investment income.
+  - A government's guarantee of an organization's debt makes the organization a component unit only when the government also appoints a voting majority of its board or the organization is fiscally dependent on it.
+  - A government's MD&A may describe the expected effects of decisions already made, such as a budgeted change in fund balance. Only forecasts that depend on unknown conditions stay out.
+  - GASB 103's unusual or infrequent items replace both special and extraordinary items.
+  - Shares a seller is to receive from a customer stay noncash consideration under Topic 606 until the seller's right to them is unconditional, so a rise in their value before then is not a gain on an equity investment.
+  - A share-based award that vests or pays only if the company is sold has a performance condition, and its cost is recognized once the sale is probable.
+
+  The chapters now also teach the option to report debt service due within a month after year-end as an expenditure of the current year, and when private companies may finish their hedge documentation. About forty BAR practice questions have clearer facts or explanations.
+- **Corrected: rules in the ISC chapters.**
+  - A table is in second normal form only when no nonkey column depends on part of any candidate key, so adding a surrogate key does not cure a partial dependency.
+  - A dollar batch total adds money amounts, such as invoice totals.
+  - Standard SQL rejects a grouped query that selects a column neither grouped nor aggregated. SQLite, and MySQL with its `ONLY_FULL_GROUP_BY` setting turned off, run it anyway.
+  - The description of the system in a SOC 1 Type 2 report includes relevant changes during the period, as a SOC 2 description does.
+  - A service auditor who learns of fraud, noncompliance, or uncorrected errors that may affect user entities finds out whether management has told them, and acts if it has not.
+  - A capacity alert must fire early enough to leave time for the response the control calls for.
+
+  About twenty ISC practice questions have clearer facts or explanations.
+- **Corrected: rules in the TCP chapters.**
+  - Dividends from a controlled entity stay out of an exempt organization's unrelated business taxable income. Only interest, annuities, royalties, and rents from one are taxed.
+  - The period of a §645 election ends the day before the second anniversary of the decedent's death, when no estate tax return is required.
+  - A member's short-period return after it leaves a consolidated group is due on the member's own due date, unless the group files its consolidated return by then.
+  - The §362(e)(2) limit on built-in losses compares total basis, after any gain the shareholder recognizes, with total value.
+  - Estates of deceased partners are among the partners that still let a partnership elect out of the centralized audit regime.
+  - §483 reaches payments due more than 6 months after a sale when some payment is due more than a year after it.
+  - The limit of imputed interest to net investment income on a small gift loan applies for income tax only. The gift is the full forgone interest.
+  - An HSA owner may have a direct primary care arrangement only if its fees are no more than \$150 a month (\$300 for more than one person). The REG chapters now say so too.
+  - A 401(k) loan may be as much as the lesser of \$50,000 or the greater of half the vested balance or \$10,000, in REG as well.
+  - Putting off the first required minimum distribution until April 1 of the next year also makes the second year's distribution larger, since the first is still in the account at year-end. The question on it has a new answer and a new ID, MCQ-TCP-00819.
+
+  Several chapters now teach rules their questions relied on: closing the books when half an S corporation's stock is sold, nonqualified use under the home sale exclusion, holding periods for livestock under §1231, sales to a controlled entity under §1239, when a distribution is not pro rata under §336(d), totalization agreements, work done as an investor under the material participation rules, and how an S corporation partner's shareholders count toward the 100 partners a partnership may have to elect out of the centralized audit regime. About thirty-five TCP practice questions have clearer facts or explanations.
+- **Corrected: rules in the AUD chapters.** Writing Ask AI's answers for every AUD question turned up rules the book had wrong or left out, now fixed:
+  - When management limits the audit and the possible effects are pervasive, a nonissuer's auditor may disclaim an opinion or withdraw (when practicable), at its choice. Sample Audit Reports had said withdrawal comes first, which is the international standard's rule.
+  - A nonissuer's auditor, like an issuer's, tells those charged with governance about material corrected misstatements, its views on management's consultations with other accountants, difficult or contentious matters it consulted on, and significant unusual transactions.
+  - In a review of interim information, significant deficiencies and material weaknesses go to management as well as to those charged with governance.
+  - An unreasonable refusal to allow a confirmation leads to a scope limitation only when alternative procedures fail.
+  - A component that uses a different financial reporting framework does not by itself bar the group auditor from making reference to its auditor.
+  - A successor's report on restated prior-period statements includes an emphasis-of-matter paragraph on the restatement.
+  - An examination report must carry a restricted-use alert when the criteria are available only to specified parties.
+  - The Code of Professional Conduct chapter now says the financial interest rules apply during the period of the professional engagement, and it now teaches that expert witness services for an attest client impair independence.
+
+  About thirty AUD practice questions have clearer facts or explanations. One was rewritten and has a new ID, MCQ-AUD-01253.
+- **Corrected: rules in the REG chapters.** The same review fixed these REG rules:
+  - Traditional IRA contributions count against the annual limit before Roth contributions, so an excess sits in the Roth IRA. A review question that had it the other way round now has a new answer and a new ID, MCQ-REG-00895.
+  - The half-year and mid-quarter conventions, and the 40% test, cover all property except 27.5- and 39-year real property, not just personal property.
+  - A long-term capital loss carryforward first offsets 28% gain.
+  - The full adoption credit for a special-needs child applies only to a U.S. child, in the year the adoption becomes final.
+  - Substantial authority and disclosure never reduce the accuracy-related penalty on a tax shelter item.
+  - A lender's binding commitment to lend is value for attachment of a security interest.
+  - The QSBS cap limits the gain eligible for the exclusion, before the 50%, 75%, or 100% applies.
+
+  Several chapters now teach rules their questions relied on: the net negative adjustment to AAA, closing the books when half an S corporation's stock changes hands, the medical-services exception to the tax on excess exempt organization pay, and when an LLC's 60-month election limit starts. About forty REG practice questions have clearer facts or explanations.
+- **Corrected: fees on loans secured by receivables.** Cash and Receivables now treats a fee a lender charges on a loan secured by receivables as a discount on the note, amortized to interest expense over the loan's term, as current GAAP requires, rather than as interest expense when the loan is made. The chapter's review question on assigned receivables is new, and about twenty other FAR practice questions have clearer facts or explanations.
+- **Ask AI keeps your place.** On a computer, opening or closing Ask AI narrows or widens the chapter, which used to move the text you were reading up or down the screen. Now the line you were reading stays where it was.
+- **Faster answers to suggested questions.** In every chapter, Ask AI's suggested questions about a practice question, such as "Explain why each answer choice is right or wrong", are answered ahead of time, so they come back within a few seconds, and they do not count toward your 10 questions a day.
 - **Green links.** Links, and the underlines, lines, and marks that go with them, are now green instead of ice cyan. In light mode, link text is as bright a green as stays easy to read on a white page, and the underlines and other marks are brighter still.
 - **A new top bar.** Two menus in the middle of the top bar, Textbook and Practice, take the place of the six section links. Point at one to see the six exam sections. At the right end are a switch between light and dark mode and a Sign in button, which shows your picture once you are signed in. The reader settings gear and the Ask AI button now appear only in the book's chapters, where they apply. On a phone, the menus, the switch, and Sign in are in the menu that slides in from the left. The bear in the top bar is now drawn in 3D, a little larger, with the name CPA Bear beside it. In a chapter, when the top bar scrolls away, the list of chapters on the left moves up into its place.
 - **Practice pages.** Practice in the top bar opens a page for each exam section that lists its chapters, part by part, with how many practice questions each has and a link straight to its review set.
 - **New sign-in pages.** Signing in and creating an account now happen on a card, with a slowly turning globe of bears behind it on a computer.
 - **Brighter colors in light mode.** Link underlines, the lines, marks, and bars on practice questions, the reader settings controls, and Ask AI's send button and spotlight now use brighter shades, close to how they look in dark mode. Text keeps its deeper colors, so it stays easy to read.
 - **See what Ask AI reads.** On a computer, while Ask AI is open, the chapter fades the parts Ask AI will not read with your next message, and a thin line along the edge of the Ask AI panel lights up beside the parts it will. It follows exactly what Ask AI sends: the whole section a subsection belongs to, and only as many other sections as fit.
-- **Suggested questions follow the question on your screen.** Ask AI's suggested questions now go with the multiple-choice question you are on, not only the one you opened Ask AI from. Scroll well past a question and its suggestions step aside; scroll back and they return, with the ones you already asked checked off. Asking a suggestion about another question goes on with the same chat. The Ask AI buttons now appear only in the book's chapters, where there is something for Ask AI to read.
+- **Suggested questions follow the question on your screen.** Ask AI's suggested questions now go with the multiple-choice question you are on, not only the one you opened Ask AI from. Scroll well past a question, or back up into the text before it, and its suggestions step aside; return to it and they come back, with the ones you already asked checked off. Asking a suggestion about another question goes on with the same chat. The Ask AI buttons now appear only in the book's chapters, where there is something for Ask AI to read.
 - **A new home page.** CPA Bear is a textbook and a place to practice. Try a practice question or an open-ended problem from any exam section right on the home page, then see the six sections, CPA Bear at a glance, a preview of how task-based simulations will work, what a free account adds, and answers to common questions.
 - **Ask AI reads your screen.** Ask AI now reads what is on your screen when you send a message: the sections in view and any practice questions, with your answers. So you can ask about "this table" or "question 3" without opening Ask AI from the question. Above the message box it shows what it will read first, and when you move to another section or chapter mid-chat, your next message is labeled with where you were. Your chat now survives a reload of the page, with Ask AI open again if it was, until you close the tab.
 - **Ask AI in the top bar.** A new button at the right end of the top bar opens and closes Ask AI, on a computer and on a phone. On a computer it stays in the top right corner when the top bar scrolls away, and once Ask AI is open, the same button, turned around, closes it, in the top bar and at the top of the panel. The empty chat now shows a bear waving hello.

@@ -1,11 +1,11 @@
 // Writes Ask AI's saved answers: an answer to each suggested question
 // (src/components/AskAI/presets.ts) about each multiple-choice question, kept
 // in ask-ai-answers/<section>/<question ID>.json (src/components/AskAI/saved.ts).
-// The panel plays a saved answer back at once, with no call to the API. Each
-// answer is written from the same book text a reader's question would send
-// (worker/turn.ts) and the same system prompt (worker/prompts.ts), with a
-// note that every reader who asks will get it. No suggested question depends
-// on the reader's pick, so each has one answer per question.
+// The panel plays a saved answer back like a live one, with no call to the
+// API. Each answer is written from the same book text a reader's question
+// would send (worker/turn.ts) and the same system prompt (worker/prompts.ts),
+// with a note that every reader who asks will get it. No suggested question
+// depends on the reader's pick, so each has one answer per question.
 //
 // Run `npm run build` first: the script reads the book's text from build/.
 //
@@ -366,7 +366,8 @@ function today(): string {
 }
 
 /** Adds finished answers to their questions' files. An answer whose
- *  question changed since it was sent is dropped. */
+ *  question changed since it was sent is dropped, and so is a saved answer
+ *  to a suggested question the question no longer gets. */
 function writeAnswers(
   drafts: Draft[],
   questions: Map<string, MultipleChoice>,
@@ -416,7 +417,12 @@ function writeAnswers(
       });
       written++;
     }
-    if (!question || file.answers.length === 0) continue;
+    if (!question) continue;
+    // So do answers to suggested questions it no longer gets, as when its
+    // choices become amounts. Their versions stay, so no ID is reused.
+    const offered = new Set(presetsFor(question).map((preset) => preset.id));
+    file.answers = file.answers.filter((answer) => offered.has(answer.preset));
+    if (file.answers.length === 0) continue;
     // In the order the panel offers them.
     const order = (preset: string) => PRESETS.findIndex((p) => p.id === preset);
     file.answers.sort((a, b) => order(a.preset) - order(b.preset));

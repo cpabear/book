@@ -596,7 +596,7 @@ Under ASU 2025-04 (eligible for testing starting January 1, 2027), the forfeitur
 On January 1, Year 1, Panda Industries grants employees 20,000 stock options with a grant-date fair value of \$6 each. The options cliff-vest after 4 years. Panda's history suggests that about 10% of options granted are forfeited, but Panda has elected to account for forfeitures as they occur. No employees leave in Year 1. In Year 2, employees holding 2,000 of the options leave. What amount should Panda recognize as compensation expense for the options for Year 2?
 
 - \$18,000
-  > This reverses the whole \$12,000 grant-date fair value of the forfeited options. Only the cost already recognized for them (\$3,000 in Year 1) is reversed.
+  > This recognizes a year's cost for all 20,000 options (\$30,000) and then subtracts the whole \$12,000 grant-date fair value of the 2,000 forfeited options. The forfeited options get no Year 2 cost, and only the cost already recognized for them (\$3,000 in Year 1) is reversed.
 - [o] \$24,000
   > Cumulative cost at the end of Year 2 is 18,000 × \$6 × 2/4 = \$54,000. Less the \$30,000 recognized in Year 1, Year 2 expense is \$24,000.
 - \$27,000
@@ -718,7 +718,7 @@ Partnerships and LLCs often pay employees with a **profits interest**: a right t
 | Phantom units settled in cash at the fair value of the entity's equity units when the company is sold | Yes | The cash payout is based on the price of the entity's equity, so the award is a cash-settled (liability) award |
 | Phantom units that pay 1% of the prior year's net income and share in no sale proceeds | No (ASC 710) | The payout is based on an operating metric, not on the price of equity, and can never be settled in equity |
 
-Being in scope settles only which Topic applies. An in-scope award must still be classified as equity or a liability, measured, and recognized under the rules earlier in this chapter.
+Being in scope settles only which Topic applies. An in-scope award must still be classified as equity or a liability, measured, and recognized under the rules earlier in this chapter. A sale of the company that an award needs in order to vest or pay out is a performance condition, so cost is recognized only once the sale is probable. A sale, like an IPO, is generally not considered probable until it happens, so an award that vests or pays only on a sale usually has no cost recognized before then.
 
 <MultipleChoice id="MCQ-BAR-00564">
 
@@ -892,6 +892,6 @@ Kodiak Partners LLC grants a manager phantom units. If Kodiak is sold, each phan
 - [o] A share-based liability award, remeasured at each reporting date
   > The cash payout is based on the price of Kodiak's equity, which makes the units a share-based payment under Topic 718, and cash settlement makes them a liability, remeasured at each reporting date until settled.
 
-An award is in Topic 718 if the holder receives an equity interest or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. These phantom units pay cash equal to the fair value of Kodiak's equity units, so they are share-based payments, and because they are settled in cash, they are liability-classified. A liability award is remeasured at fair value at each reporting date until it is settled.
+An award is in Topic 718 if the holder receives an equity interest or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. These phantom units pay cash equal to the fair value of Kodiak's equity units, so they are share-based payments, and because they are settled in cash, they are liability-classified. A liability award is remeasured at fair value at each reporting date until it is settled. Because the units pay only if Kodiak is sold, the sale is a performance condition: Kodiak recognizes cost only once a sale is probable, which is generally not until it happens.
 
 </MultipleChoice>

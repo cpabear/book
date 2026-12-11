@@ -973,10 +973,10 @@ Because the set is not a business, Polar accounts for an asset acquisition. Its 
 
 <MultipleChoice id="MCQ-BAR-00625">
 
-On January 1, Year 1, Kodiak Corp., a private company, pays \$3,000,000 in cash for all of the shares of Cub Entertainment. The identifiable net assets Cub has recorded have a fair value of \$2,200,000. Kodiak also identifies three intangible assets Cub never recorded: customer relationships that cannot be sold or licensed separately, with a fair value of \$300,000; a noncompete agreement, with a fair value of \$100,000; and a patent, with a fair value of \$200,000. Kodiak has elected the private company alternatives to subsume certain intangibles into goodwill and to amortize goodwill over 10 years, and goodwill is not impaired. What carrying amount of goodwill should Kodiak report in its December 31, Year 1, balance sheet?
+On January 1, Year 1, Kodiak Corp., a private company, pays \$3,000,000 in cash for all of the shares of Cub Entertainment. The identifiable net assets Cub has recorded have a fair value of \$2,200,000. Kodiak also identifies three intangible assets Cub never recorded: customer relationships that arise from Cub's contracts with its customers but cannot be sold or licensed separately, with a fair value of \$300,000; a noncompete agreement, with a fair value of \$100,000; and a patent, with a fair value of \$200,000. Kodiak has elected the private company alternatives to subsume certain intangibles into goodwill and to amortize goodwill over 10 years, and goodwill is not impaired. What carrying amount of goodwill should Kodiak report in its December 31, Year 1, balance sheet?
 
 - \$180,000
-  > This recognizes the customer relationships and the noncompete agreement apart from goodwill, as a public business entity must, which leaves goodwill of \$200,000 and \$20,000 of amortization. Under the private company alternative, both are subsumed into goodwill.
+  > This ignores the intangibles election and recognizes the customer relationships and the noncompete agreement apart from goodwill, since both arise from contracts, while still amortizing the \$200,000 of goodwill that remains (\$20,000 a year). Kodiak elected to subsume both into goodwill.
 - [o] \$540,000
   > Goodwill of \$600,000 (\$3,000,000 less the \$2,200,000 of recorded net assets and the \$200,000 patent), less a year of amortization at \$60,000.
 - \$600,000

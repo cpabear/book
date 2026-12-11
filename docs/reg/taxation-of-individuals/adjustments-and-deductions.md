@@ -33,8 +33,8 @@ Which of the following is deductible in arriving at adjusted gross income for 20
 
 - Unreimbursed travel costs of an employee on business trips
   > Unreimbursed employee business expenses were miscellaneous itemized deductions, which OBBBA permanently eliminated. They are not adjustments either.
-- Moving costs of a civilian employee who relocates for a job
-  > The moving expense deduction is repealed except for active-duty military moving under orders and certain intelligence-community employees.
+- Moving costs of a private-sector employee who relocates for a job
+  > The moving expense deduction is repealed except for active-duty military moving under orders and certain intelligence-community employees, and a private-sector employee is in neither group.
 - Alimony paid under a divorce decree executed in 2021
   > Alimony is deductible only under an instrument executed before 2019. Under a later decree it is neither deductible nor taxable.
 - [o] Interest forfeited on an early withdrawal from a bank CD
@@ -106,7 +106,7 @@ A taxpayer covered by a **high-deductible health plan (HDHP)**, and by no other 
 
 Distributions used for qualified medical expenses are tax free. A distribution used for anything else is included in gross income and, before age 65, also carries a 20% additional tax.
 
-OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care arrangement no longer disqualifies a taxpayer (its fees, up to a monthly cap, are qualified medical expenses). The rule letting an HDHP cover telehealth before the deductible is now permanent.
+OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care arrangement no longer disqualifies a taxpayer as long as its fees stay within a monthly cap (its fees are qualified medical expenses). The rule letting an HDHP cover telehealth before the deductible is now permanent.
 
 > **Example:** Jamie (age 42, self-only HDHP coverage) contributes \$4,400 to an HSA in 2026 and deducts the full amount. A \$1,200 withdrawal to pay for a dental procedure is tax free. If Jamie instead withdrew \$800 for a vacation, the \$800 would be taxable income plus a \$160 additional tax (20%).
 
@@ -270,7 +270,7 @@ Whether alimony is deductible depends on when the instrument was executed. A dec
 
 ## IRA Contributions {/* #ira-contributions */}
 
-A taxpayer with earned income may contribute to an individual retirement account (IRA) up to an indexed annual limit (\$7,500 for 2026, unchanged for 2027), plus a catch-up contribution at age 50 or older. The limit applies per person, not per account. On a joint return, a nonworking spouse may contribute to a spousal IRA based on the working spouse's earned income.
+A taxpayer with earned income may contribute to an individual retirement account (IRA) up to an indexed annual limit (\$7,500 for 2026, unchanged for 2027), plus a catch-up contribution at age 50 or older. The limit applies per person, not per account, and traditional and Roth IRAs share it. Traditional contributions count against it first: a taxpayer may put into Roth IRAs only what is left of the limit after the year's traditional IRA contributions, so when the two together run over the limit, the excess sits in the Roth IRA. On a joint return, a nonworking spouse may contribute to a spousal IRA based on the working spouse's earned income.
 
 | Type | Contributions | Distributions |
 |---|---|---|
@@ -755,7 +755,7 @@ Interest on debt secured by a **qualified residence** (the main home and one oth
 
 - Interest is deductible on up to **\$750,000** of acquisition debt (\$375,000 MFS). Debt incurred on or before December 15, 2017 keeps the older \$1,000,000 limit (\$500,000 MFS).
 - A home equity loan or line of credit is deductible only if its proceeds are used to buy, build, or substantially improve the home that secures it. Proceeds used to pay off credit cards, take a vacation, or buy a car produce nondeductible interest.
-- Starting in 2026, **mortgage insurance premiums** are again treated as qualified residence interest. The deduction is reduced by 10% for each \$1,000 of AGI over \$100,000 (\$500 and \$50,000 for MFS).
+- Starting in 2026, **mortgage insurance premiums** are again treated as qualified residence interest. The deduction is reduced by 10% for each \$1,000 of AGI over \$100,000, or part of \$1,000 (\$500 and \$50,000 for MFS).
 
 > **Example:** David and Elena bought their home with a \$400,000 mortgage. In Year 4 they borrow \$45,000 on a home equity line of credit and use all of it to remodel the kitchen and replace the HVAC system. They also take out an \$8,000 unsecured personal loan to buy computer parts for a hobby. In Year 4 they pay \$22,000 of mortgage interest, \$3,100 of HELOC interest, and \$650 of personal loan interest.
 >
@@ -1191,20 +1191,20 @@ Each item is an adjustment to income. Half of Dana's self-employment tax is \$14
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-REG-00492">
+<MultipleChoice id="MCQ-REG-00895">
 
 Nina, age 35, files single and earns \$60,000 of wages in 2026. She participates in her employer's 401(k) plan, and her MAGI is below the ranges over which the traditional IRA deduction and Roth contributions phase out. During 2026 she contributes \$3,000 to a Roth IRA and \$5,000 to a traditional IRA. For 2026, the IRA contribution limit is \$7,500. What amount may Nina deduct for her IRA contributions?
 
 - \$0
   > This denies the deduction because Nina is an active participant. Active participation only phases the deduction out over a MAGI range, and her MAGI is below it.
-- [o] \$4,500
-  > The \$7,500 limit covers all of Nina's IRAs. The Roth contribution uses \$3,000 of it, leaving \$4,500 for the traditional IRA.
-- \$5,000
-  > This applies the limit to each account separately. The \$7,500 limit applies per person, to traditional and Roth IRAs together.
+- \$4,500
+  > This lets the Roth contribution use the limit first. Traditional contributions count first, so the \$500 excess sits in the Roth IRA, not the traditional one.
+- [o] \$5,000
+  > Traditional contributions count against the \$7,500 limit before Roth contributions, so all \$5,000 fits, and Nina's MAGI is below the phase-out range.
 - \$7,500
-  > This treats the Roth contribution as deductible. Roth contributions are never deductible; only the \$4,500 that fits in the traditional IRA is.
+  > This treats the Roth contribution as deductible up to the limit. Roth contributions are never deductible, so only the \$5,000 traditional contribution is.
 
-The annual limit applies per person, not per account, so Nina's Roth and traditional contributions together cannot exceed \$7,500. The \$3,000 Roth contribution leaves room for \$4,500 in the traditional IRA, and because her MAGI is below the phase-out range, all \$4,500 is deductible even though she is an active participant. The other \$500 is an excess contribution, subject to the 6% excise tax unless she withdraws it, with its earnings, by the due date of her return.
+The annual limit applies per person, not per account, and traditional contributions count against it first. Nina's \$5,000 traditional contribution is within the \$7,500 limit, and because her MAGI is below the phase-out range, all \$5,000 is deductible even though she is an active participant. The most she may contribute to a Roth IRA is what is left of the limit, \$7,500 - \$5,000 = \$2,500, so \$3,000 - \$2,500 = \$500 of her Roth contribution is an excess contribution. It is subject to the 6% excise tax unless she withdraws it, with its earnings, by the due date of her return.
 
 </MultipleChoice>
 
@@ -1278,7 +1278,7 @@ Long-term capital gain property given to a private nonoperating foundation gener
 
 <MultipleChoice id="MCQ-REG-00497">
 
-David and Elena file a joint return for 2026, with AGI of \$104,000, and itemize. They pay \$15,000 of interest on the mortgage they used to buy their main home, which is well under the \$750,000 limit, and \$2,000 of mortgage insurance premiums on that loan. They also pay \$1,200 of interest on their credit cards. What amount may they deduct for interest for 2026?
+David and Elena file a joint return for 2026, with AGI of \$104,000, and itemize. They pay \$15,000 of interest on the mortgage they used to buy their main home, which is well under the \$750,000 limit, and \$2,000 of mortgage insurance premiums on that loan. They also pay \$1,500 of interest on their credit cards. What amount may they deduct for interest for 2026?
 
 - \$15,000
   > This leaves out the mortgage insurance premiums, as under the rule for 2022 through 2025. Starting in 2026, they are again treated as qualified residence interest.
@@ -1286,8 +1286,8 @@ David and Elena file a joint return for 2026, with AGI of \$104,000, and itemize
   > AGI is \$4,000 over \$100,000, so the \$2,000 of premiums is reduced by 40%, to \$1,200. With the \$15,000 of mortgage interest, the total is \$16,200.
 - \$17,000
   > This deducts the premiums in full. The deduction for mortgage insurance premiums is reduced by 10% for each \$1,000 of AGI over \$100,000.
-- \$17,400
-  > This adds the credit card interest. Credit card interest is personal interest, which is not deductible.
+- \$17,700
+  > This adds the \$1,500 of credit card interest. Credit card interest is personal interest, which is not deductible.
 
 Interest on acquisition debt for the main home is deductible, so the \$15,000 counts. Starting in 2026, mortgage insurance premiums are again treated as qualified residence interest, but they are reduced by 10% for each \$1,000 of AGI over \$100,000. AGI is \$4,000 over, so the premiums are reduced by 40%, from \$2,000 to \$1,200. Credit card interest is nondeductible personal interest. The total is \$15,000 + \$1,200 = \$16,200.
 

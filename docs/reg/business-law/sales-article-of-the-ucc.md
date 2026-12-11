@@ -538,7 +538,7 @@ Ava buys a pressure cooker for her kitchen from Grizzly Inc., an appliance deale
   > The warranty extends to members of the buyer's family or household who can reasonably be expected to use the goods and are injured in person, which describes Ava's son.
 - Ava's houseguest, whose laptop was destroyed but who was not hurt
   > A guest in the buyer's home is covered, but under the version most states use, only for injury to the person. A destroyed laptop is damage to property.
-- Ava's friend, burned while using the borrowed cooker in her own home
+- Ava's friend, burned while using the borrowed cooker in the friend's own home
   > The statute covers guests in the buyer's home, not people who borrow the goods and use them elsewhere.
 
 Under the version of UCC §2-318 that most states use, a seller's warranty extends to any natural person in the buyer's family or household, or a guest in the buyer's home, who can reasonably be expected to use, consume, or be affected by the goods and who is injured in person by the breach. Grizzly, an appliance dealer, gave Ava the implied warranty of merchantability, and the defect breached it. Ava's son is in her household and was injured using the cooker, so he can recover. The neighbor and the friend who borrowed the cooker fall outside the listed groups, and the houseguest suffered only property damage.

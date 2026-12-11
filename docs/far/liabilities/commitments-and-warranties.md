@@ -599,7 +599,7 @@ Read each document for the condition, the likelihood, and the amount. The injury
 
 <MultipleChoice id="MCQ-FAR-00409">
 
-While reviewing documents for Kodiak Corp.'s December 31, Year 1, financial statements, the controller finds the following about a suit over a Year 1 accident:
+While reviewing documents for Kodiak Corp.'s December 31, Year 1, financial statements, which Kodiak will issue on March 5, Year 2, the controller finds the following about a suit over a Year 1 accident:
 
 | Source | Information |
 |---|---|

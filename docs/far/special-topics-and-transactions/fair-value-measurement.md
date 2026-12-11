@@ -407,11 +407,11 @@ Disclosure grows with judgment. Every class measured at fair value is disclosed 
 
 ---
 
-## Scope Exceptions and the NAV Practical Expedient {/* #scope-exceptions-and-the-nav-practical-expedient */}
+## Scope of ASC 820 and the NAV Practical Expedient {/* #scope-exceptions-and-the-nav-practical-expedient */}
 
 Some measurements that look like fair value are outside ASC 820. Share-based payment awards (ASC 718) and lease classification and measurement (ASC 842) follow their own standards, and measurements such as net realizable value for inventory resemble fair value but are not fair value.
 
-For investments in certain funds without readily determinable fair values, such as hedge funds and private equity funds, an entity may use the fund's **net asset value (NAV) per share** as a practical expedient. Investments measured this way are **not** classified within the fair value hierarchy.
+Within its scope, ASC 820 offers one practical expedient. For investments in certain funds without readily determinable fair values, such as hedge funds and private equity funds, an entity may measure fair value at the fund's **net asset value (NAV) per share**. Investments measured this way are **not** classified within the fair value hierarchy.
 
 <MultipleChoice id="MCQ-FAR-00702">
 

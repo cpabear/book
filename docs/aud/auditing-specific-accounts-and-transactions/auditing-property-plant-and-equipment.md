@@ -334,7 +334,7 @@ The accumulated depreciation rollforward adds the year's depreciation expense an
 
 <MultipleChoice id="MCQ-AUD-00727">
 
-On January 1, Year 1, Bear Co. paid a contractor \$80,000 to replace the roof of its warehouse. The new roof extends the warehouse's useful life, but Bear charged the cost to repairs and maintenance expense. Bear depreciates building improvements straight-line over 10 years with no salvage value. Bear paid the contractor on February 10, Year 1. Ignore income taxes. By what amount is Bear's Year 1 pretax income understated?
+On January 1, Year 1, a contractor finished replacing the roof of Bear Co.'s warehouse, at a price of \$80,000. The new roof extends the warehouse's useful life, but Bear charged the cost to repairs and maintenance expense. Bear depreciates building improvements straight-line over 10 years with no salvage value. Bear paid the contractor on February 10, Year 1. Ignore income taxes. By what amount is Bear's Year 1 pretax income understated?
 
 - \$0
   > This treats the error as a matter of classification only. Expensing the cost puts the whole \$80,000 into Year 1 expense, instead of the \$8,000 of depreciation that capitalizing it would have produced.
