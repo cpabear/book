@@ -17,4 +17,5 @@ export const MEMORY_AIDS: Record<string, string> = {
   "MCQ-FAR-01037": "PUFI: the items of other comprehensive income are Pension adjustments, Unrealized gains and losses on AFS debt securities (and cash flow hedges), Foreign currency translation adjustments, and Instrument-specific credit risk; an entity with none of them, or a not-for-profit, need not report comprehensive income",
   "MCQ-FAR-01281": "OWNES: a lease is a finance lease if any one test is met: Ownership transfers, Written purchase option reasonably certain to be exercised, Net present value of payments at least substantially all (90%) of fair value, Economic life mostly used (75%), Specialized asset with no alternative use to the lessor",
   "MCQ-ISC-00452": "STRIDE: the six threat categories are Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, and Elevation of privilege",
+  "MCQ-REG-00911": "The three Es: education, examination, and experience",
 };
