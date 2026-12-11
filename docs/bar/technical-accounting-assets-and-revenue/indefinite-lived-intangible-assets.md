@@ -92,7 +92,7 @@ $$
 \text{Goodwill} = \text{Consideration Transferred} + \text{FV of Noncontrolling Interest} + \text{FV of Previously Held Interest} - \text{FV of Net Identifiable Assets}
 $$
 
-When the acquirer buys 100% in a single transaction, the middle two terms are zero, and goodwill is simply the price paid less the fair value of the identifiable net assets. Business combinations, including partial acquisitions, are covered in depth in [Business Combinations](../technical-accounting-combinations-and-reporting/business-combinations.md).
+When the acquirer buys 100% in a single transaction, the middle two terms are zero, and goodwill is simply the price paid less the fair value of the identifiable net assets. When it buys less than 100%, U.S. GAAP measures the noncontrolling interest at its acquisition-date fair value; IFRS also allows measuring it at its proportionate share of the identifiable net assets, but U.S. GAAP does not. When the acquirer already held an interest in the acquiree before gaining control (a business combination achieved in stages), it remeasures that interest to fair value on the acquisition date and recognizes the difference from its carrying amount as a gain or loss in earnings. Business combinations, including partial acquisitions, are covered in depth in [Business Combinations](../technical-accounting-combinations-and-reporting/business-combinations.md).
 
 <MultipleChoice id="MCQ-BAR-00452">
 
@@ -108,6 +108,23 @@ On July 1, Year 2, Grizzly Inc., a public business entity, paid \$4,000,000 in c
   > This adds the goodwill Grizzly generated in its own business. Internally generated goodwill is never recognized; goodwill arises only in a business combination.
 
 When an acquirer buys 100% of a business in a single transaction, goodwill is the consideration transferred less the fair value of the identifiable net assets acquired: \$4,000,000 - \$3,100,000 = \$900,000. Identifiable assets include intangibles the acquiree never recorded, such as Panda's customer list, and goodwill is only what is left over. Grizzly's own internally generated goodwill is not recognized at all.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-BAR-00453">
+
+Bear Co. has held 25% of the voting stock of Kodiak Corp. for several years and accounts for it by the equity method; the investment's carrying amount is \$800,000. On July 1, Year 2, Bear buys another 60% of Kodiak for \$2,700,000 in cash and obtains control. On that date, the fair value of Bear's original 25% interest is \$1,000,000, the fair value of the 15% noncontrolling interest is \$600,000, and the fair value of Kodiak's identifiable net assets is \$3,600,000. What amount of goodwill should Bear recognize?
+
+- \$100,000
+  > This leaves out the noncontrolling interest. Goodwill is measured for all of Kodiak, so the \$600,000 fair value of the noncontrolling interest is added to the consideration.
+- \$500,000
+  > This uses the \$800,000 carrying amount of the original 25% interest. In a business combination achieved in stages, the previously held interest is remeasured to its \$1,000,000 fair value.
+- \$640,000
+  > This measures the noncontrolling interest at its \$540,000 share of the identifiable net assets, an option under IFRS. U.S. GAAP measures the noncontrolling interest at fair value, \$600,000.
+- [o] \$700,000
+  > \$2,700,000 paid, plus \$600,000 for the noncontrolling interest and \$1,000,000 for the previously held interest, less the \$3,600,000 of identifiable net assets.
+
+Goodwill is the consideration transferred, plus the fair value of the noncontrolling interest, plus the fair value of any previously held interest, less the fair value of the identifiable net assets: \$2,700,000 + \$600,000 + \$1,000,000 - \$3,600,000 = \$700,000. Remeasuring the original interest from \$800,000 to \$1,000,000 also gives Bear a \$200,000 gain in earnings.
 
 </MultipleChoice>
 
@@ -144,23 +161,6 @@ Cr. Cash[a] 5,000,000
 The trade name and the goodwill are both indefinite-lived and will be tested for impairment. The customer relationships are finite-lived and will be amortized.
 
 If the price paid is **less** than the fair value of the identifiable net assets, the acquirer first rechecks that every asset and liability was identified and measured correctly. Any remaining excess is a **bargain purchase gain** in earnings, not negative goodwill.
-
-<MultipleChoice id="MCQ-BAR-00453">
-
-Bear Co. has held 25% of the voting stock of Kodiak Corp. for several years and accounts for it by the equity method; the investment's carrying amount is \$800,000. On July 1, Year 2, Bear buys another 60% of Kodiak for \$2,700,000 in cash and obtains control. On that date, the fair value of Bear's original 25% interest is \$1,000,000, the fair value of the 15% noncontrolling interest is \$600,000, and the fair value of Kodiak's identifiable net assets is \$3,600,000. What amount of goodwill should Bear recognize?
-
-- \$100,000
-  > This leaves out the noncontrolling interest. Goodwill is measured for all of Kodiak, so the \$600,000 fair value of the noncontrolling interest is added to the consideration.
-- \$500,000
-  > This uses the \$800,000 carrying amount of the original 25% interest. In a business combination achieved in stages, the previously held interest is remeasured to its \$1,000,000 fair value.
-- \$640,000
-  > This measures the noncontrolling interest at its \$540,000 share of the identifiable net assets, an option under IFRS. U.S. GAAP measures the noncontrolling interest at fair value, \$600,000.
-- [o] \$700,000
-  > \$2,700,000 paid, plus \$600,000 for the noncontrolling interest and \$1,000,000 for the previously held interest, less the \$3,600,000 of identifiable net assets.
-
-Goodwill is the consideration transferred, plus the fair value of the noncontrolling interest, plus the fair value of any previously held interest, less the fair value of the identifiable net assets: \$2,700,000 + \$600,000 + \$1,000,000 - \$3,600,000 = \$700,000. Remeasuring the original interest from \$800,000 to \$1,000,000 also gives Bear a \$200,000 gain in earnings.
-
-</MultipleChoice>
 
 ### Other Indefinite-Lived Intangibles {/* #other-indefinite-lived-intangibles */}
 
@@ -372,10 +372,6 @@ The unit's carrying amount is \$3,200,000 + \$500,000 = \$3,700,000, and its fai
 
 </MultipleChoice>
 
-### Example 3: No Impairment {/* #example-3-no-impairment */}
-
-Bear Co.'s tax advisory reporting unit has identifiable net assets of \$6,000,000 and goodwill of \$2,500,000, a carrying amount of \$8,500,000. Its fair value is \$9,200,000. Fair value exceeds carrying amount, so there is no impairment and no entry.
-
 <MultipleChoice id="MCQ-BAR-00459">
 
 Bear Co. tests a reporting unit's goodwill and the unit's indefinite-lived trade name for impairment on the same date each year, and it skips the optional qualitative assessment. At this year's test date, the reporting unit's carrying amounts are:
@@ -408,6 +404,10 @@ Cr. Goodwill[a] 350,000
 ```
 
 </MultipleChoice>
+
+### Example 3: No Impairment {/* #example-3-no-impairment */}
+
+Bear Co.'s tax advisory reporting unit has identifiable net assets of \$6,000,000 and goodwill of \$2,500,000, a carrying amount of \$8,500,000. Its fair value is \$9,200,000. Fair value exceeds carrying amount, so there is no impairment and no entry.
 
 ### Market Capitalization and the Control Premium {/* #market-capitalization-and-the-control-premium */}
 
@@ -630,7 +630,7 @@ Goodwill is included in the carrying amount of what is sold only when it is a bu
 
 <MultipleChoice id="MCQ-BAR-00467">
 
-On March 1, Year 1, Panda Industries acquired Cub Outfitters for \$3,000,000, recognized \$600,000 of goodwill, and assigned it to its retail reporting unit. Panda ran Cub Outfitters as a stand-alone business and never integrated it into the unit's other operations. On December 1, Year 2, Panda sold Cub Outfitters for \$3,200,000. At that date, Cub Outfitters' identifiable net assets had a carrying amount of \$2,500,000, its fair value was 40% of the retail unit's fair value, and the unit's goodwill totaled \$2,000,000, including the \$600,000 from the Cub Outfitters acquisition. Panda had recognized no goodwill impairment. What amount of gain (loss) should Panda recognize on the sale?
+On March 1, Year 1, Panda Industries, a public business entity, acquired Cub Outfitters for \$3,000,000, recognized \$600,000 of goodwill, and assigned it to its retail reporting unit. Panda ran Cub Outfitters as a stand-alone business and never integrated it into the unit's other operations. On December 1, Year 2, Panda sold Cub Outfitters for \$3,200,000. At that date, Cub Outfitters' identifiable net assets had a carrying amount of \$2,500,000, its fair value was 40% of the retail unit's fair value, and the unit's goodwill totaled \$2,000,000, including the \$600,000 from the Cub Outfitters acquisition. Panda had recognized no goodwill impairment. What amount of gain (loss) should Panda recognize on the sale?
 
 - (\$1,300,000)
   > This includes all of the reporting unit's goodwill in the carrying amount of the business sold. Only the goodwill acquired with Cub Outfitters goes with it.

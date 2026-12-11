@@ -597,7 +597,7 @@ The largest invoice in the sample is \$45,000, so `WHERE Amount > 50000` keeps n
 
 ### GROUP BY and HAVING {/* #group-by-and-having */}
 
-`GROUP BY` produces one result row per group instead of one for the whole table. Every column in the `SELECT` list must either be in the `GROUP BY` or sit inside an aggregate function. Standard SQL rejects a query that breaks this rule. A few products accept it, such as SQLite, and MySQL with its default `ONLY_FULL_GROUP_BY` setting turned off, and show a value from any one row of each group, which can mislead a reviewer, because the result looks valid.
+`GROUP BY` produces one result row per group instead of one for the whole table. Every column in the `SELECT` list must either be in the `GROUP BY` or sit inside an aggregate function. Standard SQL rejects a query that breaks this rule. A few products accept it, such as SQLite, and MySQL when its `ONLY_FULL_GROUP_BY` setting, on by default, is turned off, and show a value from any one row of each group, which can mislead a reviewer, because the result looks valid.
 
 ```sql
 SELECT CustomerID, COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
