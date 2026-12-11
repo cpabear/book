@@ -87,10 +87,15 @@ const defaults = ["docs", "practice"].map((dir) => join(ROOT, dir)).filter((dir)
 for (const file of files(args.length ? args : defaults)) {
   const source = readFileSync(file, "utf8");
   const short = relative(ROOT, file);
-  const exam = short.split("/")[1];
-  // A practice set (practice/), kept apart from the book: any number of
-  // questions may run in a row.
-  const practiceSet = short.split("/")[0] === "practice";
+  // The exam section is the folder under docs/ or practice/. A practice set
+  // (practice/), kept apart from the book, may run any number of questions
+  // in a row. Read from the path's last docs/ or practice/ folder, so a
+  // copy outside the repository, such as a set being written, checks the
+  // same way.
+  const folders = short.split("/");
+  const root = folders.findLastIndex((folder) => folder === "docs" || folder === "practice");
+  const exam = folders[root + 1];
+  const practiceSet = folders[root] === "practice";
 
   try {
     await compile(source, {
