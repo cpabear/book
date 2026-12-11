@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00745",
+  "hash": "6bd7e09bf7bb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00745.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. In an operating lease, the lessor normally recognizes lease income straight-line, but when collection is not probable, lease income is limited to the lease payments received, and Polar received the $30,000 Year 1 rent.\n\n**$0.** This treats doubtful collection as stopping all income, which is the sales-type rule, where payments become a deposit liability. In an operating lease, doubtful collection limits lease income to the cash collected; it does not eliminate it.\n\n**$30,000.** This is the answer. Collection is not probable, so Polar recognizes only the lease payments actually received in Year 1: the $30,000 rent paid on December 31, Year 1.\n\n**$40,000.** This adds the $10,000 security deposit. The deposit is refundable at the end of the lease, so it is a liability Polar must repay, not a lease payment.\n\n**$45,000.** This is straight-line income: ($30,000 + $45,000 + $60,000) ÷ 3 = $135,000 ÷ 3 = $45,000. It would apply if collection were probable. Because it is not, lease income is capped at the cash received.\n\nThe $12,000 of depreciation is there to distract. Polar still keeps and depreciates the warehouse, but depreciation is a separate expense and does not change lease income.",
+      "followups": [
+        "What would Polar report if collection became probable in Year 2?",
+        "How does Polar record the security deposit?",
+        "Why does the sales-type rule give $0 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00745.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how doubtful collection changes an operating lessor's income.\n\nThe idea: an operating lessor normally spreads the total rent evenly over the lease, even when it is billed unevenly, and records a receivable when income runs ahead of the cash. But if the lessor doubts it will be paid, building up a receivable for rent it may never see makes no sense. So it recognizes only what actually comes in.\n\nThe rules:\n\n- In an operating lease, the lessor keeps the asset, keeps depreciating it, and recognizes lease income straight-line over the lease term.\n- If collection of the payments is not probable, lease income is limited to the cash received.\n- A refundable security deposit is a liability, not lease income.\n\n| | Collection probable | Collection not probable |\n|---|--:|--:|\n| Year 1 lease income | $135,000 ÷ 3 = $45,000 | $30,000 received |\n| Receivable for accrued rent | $45,000 - $30,000 = $15,000 | None |\n\nPolar's Year 1 entry:\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 30,000\nCr. Lease Income[r] 30,000\n```\n\nThe deposit sits in liabilities until it is refunded, and depreciation of $12,000 is reported separately. Lease income is $30,000. See [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
+      "followups": [
+        "How does a sales-type lessor handle doubtful collection?",
+        "Why can't this lease be direct financing?",
+        "Where does the warehouse appear on Polar's balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00745.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the classification.** The lease is operating, so Polar keeps the warehouse and recognizes lease income rather than a net investment.\n2. **Compute normal straight-line income.** $30,000 + $45,000 + $60,000 = $135,000; $135,000 ÷ 3 = $45,000 a year.\n3. **Apply the collectibility limit.** Collection is not probable, so lease income is limited to the payments received. Polar received $30,000 in Year 1.\n4. **Exclude the deposit.** The $10,000 is refundable, so it is a liability, not lease income.\n5. **Keep depreciation separate.** The $12,000 is an expense, reported apart from lease income.\n\nThe answer is $30,000.\n\nOn the exam, read collectibility before you compute anything in a lessor question. It changes the answer in all three classifications, each in a different way.",
+      "followups": [
+        "What would Year 1 lease income be with probable collection?",
+        "What net income does Polar report from the lease in Year 1?",
+        "What if Panda paid nothing in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00745.mcq-explain-choices": 1,
+    "MCQ-BAR-00745.mcq-concept": 1,
+    "MCQ-BAR-00745.mcq-steps": 1
+  }
+}

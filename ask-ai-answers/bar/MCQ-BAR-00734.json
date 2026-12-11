@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00734",
+  "hash": "a6ef1443816e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00734.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is finance lease; operating lease. Both parties apply the same five criteria, but each discounts at its own rate, and here the rates put them on opposite sides of the 90% benchmark.\n\n**Finance lease; operating lease.** This is the answer. Panda cannot readily determine the implicit rate, so it uses its 6% incremental borrowing rate: $110,000 × 4.212364 = $463,360, or 93% of the $500,000 fair value, which is substantially all, so Panda has a finance lease. Kodiak always uses the 8% rate implicit in the lease: $110,000 × 3.992710 = $439,198, or 88%. The term is 5 of 10 years, 50%, and no other criterion is met, so the lease is not sales-type. With no residual value guarantee, the direct financing test gives the same 88%, so Kodiak has an operating lease.\n\n**Finance lease; direct financing lease.** The direct financing test differs from the sales-type test only by counting a residual guaranteed by an unrelated third party. There is no guarantee here, so the test gives the same $439,198, 88% of fair value, and fails.\n\n**Finance lease; sales-type lease.** This assumes the lessor's classification mirrors the lessee's. It usually does, but not when the two use different rates. At Kodiak's 8%, the payments are only 88% of fair value.\n\n**Operating lease; operating lease.** This has Panda discount at the 8% implicit rate. A lessee uses the implicit rate only when it is readily determinable; otherwise it uses its incremental borrowing rate, which here gives 93%.",
+      "followups": [
+        "What if Panda could readily determine the 8% rate?",
+        "How would Kodiak account for the equipment each year?",
+        "What would Panda record at commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00734.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a lessee and a lessor can classify the same lease differently.\n\nThe idea: both parties ask the same five questions about the lease, but the present value test depends on the discount rate. A lower rate gives a higher present value, so a lessee with a low borrowing rate can see \"substantially all\" of fair value where the lessor does not.\n\nThe rule: the lessor discounts at the rate implicit in the lease. The lessee uses the implicit rate only if it is readily determinable; otherwise it uses its incremental borrowing rate. The lessee then has a finance or operating lease, and the lessor a sales-type, direct financing, or operating lease.\n\n| Party | Rate | PV of payments | Share of $500,000 fair value | Classification |\n|---|---|---|---|---|\n| Panda (lessee) | 6% incremental borrowing rate | $110,000 × 4.212364 = $463,360 | 93% | Finance |\n| Kodiak (lessor) | 8% implicit rate | $110,000 × 3.992710 = $439,198 | 88% | Operating |\n\nThe other criteria give the same answer for both: the 5-year term is 50% of the 10-year economic life, and there is no ownership transfer, purchase option, guarantee, or specialized asset. Kodiak cannot rescue the lease through the direct financing test, because without a third-party guarantee that test also gives 88%. So Panda has a finance lease and Kodiak an operating lease. See [Step 3: Otherwise, Operating](/bar/technical-accounting-combinations-and-reporting/leases#step-3-otherwise-operating).",
+      "followups": [
+        "Does Panda's 6% rate also measure its lease liability?",
+        "Can both parties end up with an operating lease?",
+        "What would push Kodiak's lease into direct financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00734.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember the seesaw: **the lower the rate, the higher the present value.**\n\n| Party | Discount rate | Effect on the 90% test |\n|---|---|---|\n| Lessee without the implicit rate | Its own incremental borrowing rate | If that rate is lower, present value rises and the test is easier to pass |\n| Lessor | Always the rate implicit in the lease | Present value fixed by the lease's own terms |\n\n\"A finance lease to the lessee is usually a sales-type lease to the lessor\" is a habit, not a rule. It breaks when the two use different rates or estimates.\n\nThe trap here is assuming the classifications mirror each other. Run the present value test twice, once at each party's rate, before you choose.",
+      "followups": [
+        "When is the implicit rate readily determinable for a lessee?",
+        "Does the lease-term criterion ever differ between the two?",
+        "What does Kodiak recognize as income in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00734.mcq-explain-choices": 1,
+    "MCQ-BAR-00734.mcq-concept": 1,
+    "MCQ-BAR-00734.mcq-remember": 1
+  }
+}

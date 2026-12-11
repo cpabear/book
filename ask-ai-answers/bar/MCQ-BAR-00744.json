@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00744",
+  "hash": "4f886cc7482f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00744.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,235. The lease is direct financing, its net investment is $58,707, and the first payment on January 1, Year 1, reduces it to $44,707 before any interest accrues: $44,707 × 5% = $2,235.\n\n**$1,906.** This leaves the guaranteed residual out of the net investment and earns interest only on the payments: $14,000 × 3.723248 = $52,125, less the first $14,000, is $38,125, and $38,125 × 5% = $1,906. In a direct financing lease, the receivable includes the present value of the residual the insurer guarantees, $8,000 × 0.822702 = $6,582.\n\n**$2,235.** This is the answer. The net investment of $52,125 + $6,582 = $58,707, less the $14,000 paid at commencement, is $44,707, and 5% of that is $2,235.\n\n**$2,935.** This earns interest on the full $58,707: $58,707 × 5% = $2,935. The first payment arrives on January 1, Year 1, at commencement, so it reduces the net investment before any interest accrues.\n\n**$14,000.** This treats the lease as operating, with the payment as lease income. Counting the insurer's guarantee, the payments and residual are worth all of fair value, and collection is probable, so the lease is direct financing, and Bear earns interest instead.\n\nThe ordinary annuity factor is there to distract. Panda pays at the beginning of each year, so the payments are an annuity due.",
+      "followups": [
+        "What is Bear's Year 2 interest income?",
+        "Why isn't this lease sales-type at 89% of fair value?",
+        "What happens if the truck is worth less than $8,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00744.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two things at once: how a third-party guarantee creates a direct financing lease, and how payment timing changes the first year's interest.\n\nThe idea: Bear bought the truck to finance it for Panda. It recovers its money from Panda's payments plus a guaranteed amount at the end, and it earns interest on whatever is still outstanding. When Panda pays in advance, part of Bear's money comes back on day one.\n\nThe rules:\n\n- **Classification.** The insurer's guarantee does not count in the sales-type present value test but does count in the direct financing test.\n- **Profit.** A direct financing lease defers any selling profit. Here cost equals fair value, so there is none, and the net investment is $58,707.\n- **Timing.** When payments are due at the start of each year, the first one reduces the net investment at once, so the first year's interest is earned only on what remains.\n\n| Test | Result |\n|---|---|\n| Lease term: 4 ÷ 10 = 40% | Not met |\n| PV of payments: $14,000 × 3.723248 = $52,125, about 89% of fair value | Not met (the guarantee does not count) |\n| Direct financing: $52,125 + $8,000 × 0.822702 = $58,707, all of fair value; collection probable | Met |\n\n```journal\nJan 1, Year 1\nDr. Net Investment in Lease[a] 58,707\nCr. Truck[a] 58,707\n```\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 14,000\nCr. Net Investment in Lease[a] 14,000\n```\n\nYear 1 interest is ($58,707 - $14,000) × 5% = $2,235. See [Direct Financing Leases](/bar/technical-accounting-combinations-and-reporting/leases#direct-financing-leases).",
+      "followups": [
+        "How does the net investment end at $8,000?",
+        "What if Panda paid at the end of each year?",
+        "What would change if the truck cost Bear $55,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00744.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the payment timing.** Payments start January 1, Year 1, so use the annuity due factor.\n2. **Discount the payments.** $14,000 × 3.723248 = $52,125, about 89% of the $58,707 fair value: below the 90% benchmark. With a 40% lease term and no other criterion, the lease is not sales-type.\n3. **Add the insurer's guarantee.** $8,000 × 0.822702 = $6,582. $52,125 + $6,582 = $58,707, all of fair value, and collection is probable: direct financing.\n4. **Set the net investment.** Cost equals fair value, so there is no profit to defer: $58,707.\n5. **Apply the first payment.** $58,707 - $14,000 = $44,707.\n6. **Compute Year 1 interest.** $44,707 × 5% = $2,235.\n\nThe answer is $2,235.\n\nOn the exam, payments \"at the beginning of each year\" change two numbers: the factor you use, and the balance that earns the first year's interest.",
+      "followups": [
+        "What entry records the Year 1 interest at year-end?",
+        "Why does the insurer's guarantee count only in Step 2?",
+        "What is the net investment at the start of Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00744.mcq-explain-choices": 1,
+    "MCQ-BAR-00744.mcq-concept": 1,
+    "MCQ-BAR-00744.mcq-steps": 1
+  }
+}
