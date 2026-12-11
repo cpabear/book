@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00711",
+  "hash": "153a252c2802",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00711.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A group of probable fuel purchases that share a similar risk exposure.\" Under ASU 2025-09, forecasted transactions may be hedged as a group when their risk exposure is similar, rather than the same.\n\n**A forecasted fuel purchase that is reasonably possible but not probable.** A forecasted transaction is an eligible hedged item only if it is probable and specifically identified. Reasonably possible is a lower bar, so this purchase does not qualify.\n\n**A group of probable fuel purchases that share a similar risk exposure.** This is the answer. Each purchase is probable, and the group may now be hedged together because the purchases share a similar risk exposure; before the amendment, a group had to share the same one. Bear documented the hedge at inception and expects the swap to be highly effective, so every requirement is met.\n\n**A probable fuel purchase hedged with a swap expected to offset about 60%.** The hedge must be expected to be highly effective, which in practice means offsetting about 80% to 125%. An expected offset of 60% is well below that range.\n\n**A probable fuel purchase hedged with a fixed-rate note payable.** The hedging instrument must generally be a derivative. Only a few foreign currency hedges may use a nonderivative instrument, and a fixed-rate note has no link to fuel prices anyway.\n\nThe words \"under current U.S. GAAP\" point to the recent amendment, which relaxed the grouping rule.",
+      "followups": [
+        "What else did ASU 2025-09 change?",
+        "What if one purchase in the group became unlikely?",
+        "How is the 80% to 125% range applied?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00711.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four requirements for hedge accounting, including a change made by ASU 2025-09.\n\nHedge accounting lets a derivative's gains and losses wait in OCI, for a cash flow hedge, until the hedged transaction affects earnings. Because it overrides the default, the entity must earn it by meeting every requirement:\n\n1. **Formal designation and documentation at inception.**\n2. **An eligible hedged item.** For a cash flow hedge, a forecasted transaction must be probable and specifically identified, exposed to a risk that could affect earnings.\n3. **An eligible hedging instrument.** Generally a derivative; only a few foreign currency hedges may use a nonderivative.\n4. **Highly effective.** Expected to offset changes in cash flows from the hedged risk, in practice about 80% to 125%, at inception and on an ongoing basis.\n\nEach wrong choice breaks one requirement: the reasonably possible purchase fails the second, the fixed-rate note fails the third, and the 60% swap fails the fourth.\n\nASU 2025-09, eligible for testing from January 1, 2027, makes targeted improvements, and one is the grouping rule: a group of forecasted transactions may be hedged together if they share a **similar** risk exposure, rather than the same one. Bear's group of probable fuel purchases meets that test, so it is the relationship that qualifies. The basic mechanics of fair value and cash flow hedges do not change. See [Qualifying for Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting).",
+      "followups": [
+        "When does ASU 2025-09 take effect for public companies?",
+        "Where do the fuel swap's gains go until the purchases?",
+        "Can a forecasted sale be hedged the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00711.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Run each relationship through four words: **Paper, Probable, Derivative, Effective.**\n\n| Check | Fails it |\n|---|---|\n| Paper: documented at inception | None; Bear documented every hedge |\n| Probable: the forecasted transaction | The reasonably possible purchase |\n| Derivative: the hedging instrument | The fixed-rate note |\n| Effective: about 80% to 125% | The 60% swap |\n\nThe group of fuel purchases passes all four. The trap is the old grouping rule, which required a group to share the same risk exposure and would have knocked this group out. ASU 2025-09 relaxed it to a similar exposure, so for exams from 2027 the group qualifies.",
+      "followups": [
+        "Why must a forecasted transaction be probable?",
+        "What happens if effectiveness later drops below 80%?",
+        "Does a fair value hedge have the same requirements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00711.mcq-explain-choices": 1,
+    "MCQ-BAR-00711.mcq-concept": 1,
+    "MCQ-BAR-00711.mcq-remember": 1
+  }
+}
