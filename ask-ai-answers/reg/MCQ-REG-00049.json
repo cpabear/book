@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00049",
+  "hash": "8544833113d1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00049.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask the IRS to abate the assessment within 60 days of the notice. A math error notice lets the IRS assess without a notice of deficiency, and a timely abatement request is what puts Priya back on the normal deficiency path, which leads to the Tax Court.\n\n**Petition the Tax Court within 90 days after the math error notice.** This treats the math error notice as if it were a statutory notice of deficiency. Only a notice of deficiency opens the Tax Court, and a math error notice is not one. Priya first needs the IRS to switch to the deficiency procedures.\n\n**Request an Appeals conference within 30 days of the notice.** This borrows the 30-day window that comes with a 30-day letter after an examination. A math error is assessed directly, with no examination and no 30-day letter.\n\n**Wait for the IRS to send her a statutory notice of deficiency.** This assumes the normal procedure applies on its own. For a math error, the IRS may assess without a notice of deficiency, so if Priya waits, no such notice comes, and the IRS may collect the $2,200.\n\n**Ask the IRS to abate the assessment within 60 days of the notice.** This is the answer. A timely request makes the IRS abate the assessment and follow the normal deficiency procedures. If the IRS still believes she owes the tax, it must issue a notice of deficiency, and Priya can then petition the Tax Court without paying first.\n\nThe fact that Priya can show her son qualifies is why she wants to contest the assessment. It does not change the route she must take to do it.",
+      "followups": [
+        "What errors count as math errors after OBBBA?",
+        "What must a math error notice now explain?",
+        "What happens after the IRS abates the assessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00049.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the math error procedure, a shortcut the IRS can use instead of an audit.\n\nIn plain English, when a return has a mathematical or clerical error, the IRS does not need to examine the return or give the taxpayer a chance to go to court first. It simply corrects the tax, assesses it, and sends a math error notice. The taxpayer's protection is the right to undo the shortcut.\n\nThe rule: the taxpayer has **60 days** after the notice to ask the IRS to abate the assessment. If she does, the IRS must abate it and follow the normal deficiency procedures, which require a statutory notice of deficiency before it can assess. That notice, in turn, gives her 90 days to petition the Tax Court, the one forum that hears a case before the tax is paid.\n\n| | Math error notice | Statutory notice of deficiency |\n|---|---|---|\n| Can the IRS assess right away? | Yes | No, not until 90 days pass without a petition |\n| Taxpayer's next step | Request abatement within 60 days | Petition the Tax Court within 90 days |\n\nOBBBA widened what counts as a math error: a missing or incorrect Social Security number on a claim for the child tax credit, the education credits, or the new senior, tips, and overtime deductions. Priya's error falls in this group. To contest the $2,200 without paying first, she asks for abatement within 60 days. See [Math Error Notices](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#math-error-notices).",
+      "followups": [
+        "What if Priya never asks for abatement?",
+        "What changes for math error notices after November 2026?",
+        "Why is the Tax Court the only no-prepayment forum?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00049.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Use the 30-60-90 ladder, and match each number to the document that starts it:\n\n| Days | Starts with | What it lets the taxpayer do |\n|---|---|---|\n| 30 | 30-day letter after an examination | Ask for an Appeals conference |\n| 60 | Math error notice | Ask the IRS to abate the assessment |\n| 90 | Statutory notice of deficiency | Petition the Tax Court |\n\nA math error notice sits on the 60 rung. Climbing to the 90 rung means first getting the IRS to abate and send a notice of deficiency.\n\nThe trap is skipping rungs: going straight to the Tax Court or to Appeals from a math error notice, or waiting for a notice of deficiency that will never come unless Priya asks for abatement.",
+      "followups": [
+        "Is a math error notice the same as an audit?",
+        "Can I go to Appeals after a math error notice?",
+        "Which courts hear a case after the tax is paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00049.mcq-explain-choices": 1,
+    "MCQ-REG-00049.mcq-concept": 1,
+    "MCQ-REG-00049.mcq-remember": 1
+  }
+}
