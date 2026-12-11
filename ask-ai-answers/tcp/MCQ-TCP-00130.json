@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00130",
+  "hash": "bfa2bb101691",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00130.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the retiree who spends 800 hours a year managing his own apartment buildings. A real estate professional must meet two tests: more than 750 hours in real property trades or businesses in which he materially participates, and more than half of all his personal services in those businesses.\n\n**A retiree who spends 800 hours managing his apartment buildings.** This is the answer. His 800 hours exceed 750, and since 800 hours is also more than 500, he materially participates in the buildings. With no other work, real property is all of his personal services.\n\n**A full-time accountant who spends 900 hours managing her rentals.** She passes the hours test, but a full-time accounting practice takes most of her working time. More than half of all her personal services must be in real property businesses, and they are not.\n\n**A leasing agent who owns no stock in her employer and works 2,000 hours.** Hours worked as an employee count as real property hours only if the employee owns more than 5% of the employer. She owns none, so her 2,000 hours count for nothing toward either test.\n\n**A spouse with 400 hours while the other spouse has 500.** On a joint return, one spouse must meet both tests alone. Neither has more than 750 hours, and their hours cannot be combined to qualify. A spouse's hours still count toward material participation in a rental; they just cannot help either spouse qualify.",
+      "followups": [
+        "Does qualifying make the retiree's rentals nonpassive automatically?",
+        "What if the accountant cut back to part-time work?",
+        "Why do real estate professionals often combine their rentals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00130.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who qualifies as a real estate professional under §469(c)(7), the second exception to the rule that rental real estate is passive.\n\nIn plain English, the exception is for people whose main line of work is real estate. It asks two things: did they spend a lot of time in real property businesses, and was that most of their working time?\n\nThe rule: to qualify for the year, a taxpayer must:\n\n1. Spend more than 750 hours in real property trades or businesses in which the taxpayer materially participates, and\n2. Spend more than half of all personal services performed during the year in those businesses.\n\nThree refinements decide the other choices. Hours as an employee count only if the taxpayer owns more than 5% of the employer. On a joint return, one spouse must meet both tests alone. And qualifying is only the first step: each rental is nonpassive only if the taxpayer also materially participates in it.\n\n| Taxpayer | More than 750 hours? | More than half of services? | Qualifies? |\n|---|---|---|---|\n| Retiree, 800 hours | Yes | Yes, all | Yes |\n| Accountant, 900 hours | Yes | No | No |\n| Leasing agent, no ownership | No, none count | No | No |\n| Spouses, 400 and 500 | No, each alone | Not reached | No |\n\nOnly the retiree meets both tests. See [Exception 2: Real Estate Professionals](/tcp/passive-activity-and-at-risk-loss-limitations/#exception-2-real-estate-professionals).",
+      "followups": [
+        "How does a spouse's time count for material participation?",
+        "Would a 6% ownership stake help the leasing agent?",
+        "What if a qualifying owner does not materially participate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00130.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Think of the test as two questions: **Enough?** and **Mostly?**\n\n- **Enough:** more than 750 hours in real property businesses in which the taxpayer materially participates.\n- **Mostly:** more than half of all the taxpayer's working time.\n\nThe accountant is the trap. With 900 hours she answers \"Enough?\" with a yes, and it is tempting to stop there. But her full-time practice means real estate is not \"Mostly,\" so she fails. The retiree, with no other job, passes both easily.\n\nTwo side rules close the gaps: an employee's hours count only with more than 5% ownership of the employer, and spouses on a joint return cannot pool hours to qualify.",
+      "followups": [
+        "Does the retiree still need material participation in each rental?",
+        "What if the retiree worked 700 hours instead?",
+        "Can a spouse's hours help after the other spouse qualifies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00130.mcq-explain-choices": 1,
+    "MCQ-TCP-00130.mcq-concept": 1,
+    "MCQ-TCP-00130.mcq-remember": 1
+  }
+}
