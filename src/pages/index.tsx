@@ -1,7 +1,6 @@
 import React from "react";
 import clsx from "clsx";
 import Layout from "@theme/Layout";
-import { HtmlClassNameProvider } from "@docusaurus/theme-common";
 import { BlurFade } from "@site/src/components/magicui/blur-fade";
 import { FlickeringGrid } from "@site/src/components/magicui/flickering-grid";
 import { Highlighter } from "@site/src/components/magicui/highlighter";
@@ -100,36 +99,34 @@ function Sections() {
 
 export default function Home(): React.JSX.Element {
   return (
-    <HtmlClassNameProvider className="home-page">
-      <Layout
-        title="Free CPA Exam Textbook and Practice"
-        description="A free, open-source textbook and practice environment for all six sections of the CPA Exam: chapters to read and exam-style practice questions, kept current with the 2027 CPA Exam Blueprints."
-      >
-        <main className={clsx("landing", styles.page)}>
-          <Hero />
-          <Sections />
-          <section className={styles.section}>
-            <AnimationPauseGate>
-              <BlurFade inView>
-                <StatsBento />
-              </BlurFade>
-            </AnimationPauseGate>
-          </section>
-          <section className={styles.section}>
-            <AnimationPauseGate>
-              <SimulationPreview />
-            </AnimationPauseGate>
-          </section>
-          <section className={styles.section}>
+    <Layout
+      title="Free CPA Exam Textbook and Practice"
+      description="A free, open-source textbook and practice environment for all six sections of the CPA Exam: chapters to read and exam-style practice questions, kept current with the 2027 CPA Exam Blueprints."
+    >
+      <main className={clsx("landing", styles.page)}>
+        <Hero />
+        <Sections />
+        <section className={styles.section}>
+          <AnimationPauseGate>
             <BlurFade inView>
-              <Pricing />
+              <StatsBento />
             </BlurFade>
-          </section>
-          <section className={styles.section}>
-            <Faq />
-          </section>
-        </main>
-      </Layout>
-    </HtmlClassNameProvider>
+          </AnimationPauseGate>
+        </section>
+        <section className={styles.section}>
+          <AnimationPauseGate>
+            <SimulationPreview />
+          </AnimationPauseGate>
+        </section>
+        <section className={styles.section}>
+          <BlurFade inView>
+            <Pricing />
+          </BlurFade>
+        </section>
+        <section className={styles.section}>
+          <Faq />
+        </section>
+      </main>
+    </Layout>
   );
 }

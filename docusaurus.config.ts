@@ -7,6 +7,7 @@ import bookRefs from "./plugins/book-refs";
 import homeContent from "./plugins/home-content";
 import practicePages from "./plugins/practice-pages";
 import bearGallery, { bearGalleryEnabled } from "./plugins/bear-gallery";
+import illustrationStyles from "./plugins/illustration-styles";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
 import remarkPracticeAnswers from "./plugins/remark-practice-answers";
@@ -110,11 +111,12 @@ const config: Config = {
   ],
 
   headTags: [
-    // Favicons: the bear from the navbar logo, in the body text color.
-    // Browsers that take SVG favicons use favicon.svg, which turns light gray
-    // when the system is in dark mode; others use favicon.ico. The ICO link
-    // carries sizes="32x32" so Chrome prefers the SVG. (Docusaurus's own
-    // `favicon` option is unset, because it adds an ICO link without sizes.)
+    // Favicons: the 3D logo bear from the navbar. Browsers that take SVG
+    // favicons use favicon.svg, which holds the light and dark logos and
+    // shows the dark one (the hat with a light rim) when the system is in
+    // dark mode; others use favicon.ico. The ICO link carries sizes="32x32"
+    // so Chrome prefers the SVG. (Docusaurus's own `favicon` option is unset,
+    // because it adds an ICO link without sizes.)
     {
       tagName: "link",
       attributes: { rel: "icon", href: "/img/favicon.ico", sizes: "32x32" },
@@ -173,6 +175,9 @@ const config: Config = {
     // /dev/bears: the illustrations in brand/bears, for browsing while working
     // on the book. Left out of production builds.
     bearGallery,
+    // /dev/illustration-styles: sample illustration styles, for choosing one
+    // for the book's pictures. Left out of production builds too.
+    illustrationStyles,
     // During `npm run start`, send /api (Ask AI and sign-in) to the Worker
     // running under `npx wrangler dev` on port 8787, and /ask-ai-context
     // (the book's text for Ask AI, from the last build), which only the
@@ -204,14 +209,10 @@ const config: Config = {
     colorMode: {
       respectPrefersColorScheme: true,
     },
-    announcementBar: {
-      id: "blueprint-2027",
-      content:
-        'Updated for the 2027 CPA Exam Blueprints. Testing before January 1, 2027? <a href="/blueprint/2027#testing-in-2026">This book still applies.</a>',
-      backgroundColor: "#fef925",
-      textColor: "#1c1e21",
-      isCloseable: true,
-    },
+    // No announcement bar for now. For a change every reader should see,
+    // add `announcementBar` here with a new `id`, the lemon highlight
+    // (backgroundColor "#fef925") and dark text (textColor "#1c1e21"), and
+    // isCloseable; custom.css and src/theme/AnnouncementBar keep its styles.
     mermaid: {
       theme: { light: "neutral", dark: "dark" },
       options: {
@@ -246,6 +247,7 @@ const config: Config = {
           type: "dropdown",
           label: "Textbook",
           position: "left",
+          className: "navbar-section-menu",
           items: [
             { type: "custom-sectionLink", section: "far", kind: "textbook" },
             { type: "custom-sectionLink", section: "aud", kind: "textbook" },
@@ -259,6 +261,7 @@ const config: Config = {
           type: "dropdown",
           label: "Practice",
           position: "left",
+          className: "navbar-section-menu",
           items: [
             { type: "custom-sectionLink", section: "far", kind: "practice" },
             { type: "custom-sectionLink", section: "aud", kind: "practice" },
@@ -267,6 +270,13 @@ const config: Config = {
             { type: "custom-sectionLink", section: "isc", kind: "practice" },
             { type: "custom-sectionLink", section: "tcp", kind: "practice" },
           ],
+        },
+        // A trial of other designs for the sections in the phone drawer, in
+        // place of the two menus there (src/components/SiteNav/DrawerSections).
+        // Shows nothing on desktop.
+        {
+          type: "custom-drawerSections",
+          position: "left",
         },
         // Reader settings: text size, light or dark mode, and whether practice
         // questions and Ask AI show (src/components/ReaderSettings). Only on
@@ -301,14 +311,14 @@ const config: Config = {
       ],
       hideOnScroll: true,
     },
-    // Three columns (src/theme/Footer/Layout): the logo and the book's name
-    // with its version, then these two link columns.
+    // Three columns (src/theme/Footer/Layout): the 3D logo bear and the
+    // book's name, then these two link columns.
     footer: {
       style: "light",
       logo: {
         alt: "CPA Bear",
-        src: "img/cpabear-logo-213.svg",
-        srcDark: "img/cpabear-logo-213-dark.svg",
+        src: "img/cpabear-logo-3d.webp",
+        srcDark: "img/cpabear-logo-3d-dark.webp",
         href: "/",
         height: 24,
       },
@@ -327,9 +337,12 @@ const config: Config = {
             { label: "About", to: "/about" },
             { label: "License", to: "/license" },
             { label: "GitHub", href: repository },
-            // A development page, so only in builds that have it
+            // Development pages, so only in builds that have them
             ...(bearGalleryEnabled
-              ? [{ label: "Bear illustrations", to: "/dev/bears" }]
+              ? [
+                  { label: "Bear illustrations", to: "/dev/bears" },
+                  { label: "Illustration styles", to: "/dev/illustration-styles" },
+                ]
               : []),
           ],
         },

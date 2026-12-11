@@ -32,9 +32,35 @@ a.sectionLink.sectionLinkActive:hover {
   color: var(--ifm-link-color);
 }
 
-/* In the phone drawer, the rows keep the drawer's spacing. */
+/* In the phone drawer: the codes alone, three to a row (FAR, AUD, REG over
+   BAR, ISC, TCP), at 15px and 600. Docusaurus's Collapsible sets the
+   list's display inline, so the cells are inline blocks rather than a
+   grid. */
+.drawerSection {
+  display: inline-block;
+  width: calc(100% / 3);
+  margin-top: 0;
+  vertical-align: top;
+}
+
 :global(.menu__link).sectionLink {
-  white-space: normal;
+  font-size: 0.9375rem;
+}
+
+/* The drawer trial's "icons" design: the section's icon over its code */
+:global(.menu__link).sectionLinkIcon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.5rem;
+}
+
+.sectionIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  opacity: 0.75;
 }
 
 /* The light and dark pill, after Dataslope's .ds-theme-pill: 1.75rem tall and
@@ -294,30 +320,88 @@ a.sectionLink.sectionLinkActive:hover {
   cursor: default;
 }
 
-/* The account in the phone drawer, under the menus. */
+/* The account in the phone drawer: pinned to the drawer's bottom edge (the
+   menu fills the panel, src/css/custom.css, and this item takes the space
+   left over above it), under a hairline, on the drawer's background, so
+   it stays put while the menus scroll behind it when both are open. It
+   reaches the panel's edges, and keeps clear of a phone's home bar. */
 .drawerAccount {
-  margin-top: 0.75rem;
-  padding-top: 0.75rem;
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  margin: auto -0.5rem 0;
+  padding: 0.75rem 0.5rem max(0.75rem, env(safe-area-inset-bottom));
   border-top: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-navbar-background-color);
 }
 
+/* Signed in: the avatar, the name over the email, and a sign-out icon in a
+   2rem round button like the navbar's, at the right. */
 .drawerUser {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  padding: var(--ifm-menu-link-padding-vertical) var(--ifm-menu-link-padding-horizontal);
+  padding: 0 0.25rem 0 var(--ifm-menu-link-padding-horizontal);
+  font-family: var(--ifm-font-family-base);
+}
+
+.drawerUser .menuIdentity {
+  flex: 1;
+}
+
+.drawerAvatar {
+  width: 2.25rem;
+  height: 2.25rem;
+  font-size: 0.9375rem;
+}
+
+.drawerName {
+  overflow: hidden;
+  color: var(--ifm-font-color-base);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.drawerEmail {
+  overflow: hidden;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .drawerSignOut {
-  display: flex;
+  display: inline-flex;
+  flex-shrink: 0;
   align-items: center;
-  gap: 0.625rem;
-  width: 100%;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
   border: 0;
+  border-radius: 50%;
   background: none;
-  font: inherit;
-  text-align: left;
+  color: var(--ifm-navbar-link-color);
   cursor: pointer;
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.drawerSignOut:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.drawerSignOut:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.drawerSignOut:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
 }
 
 /* Phones: the bar keeps only search and the book's buttons; the pill is in

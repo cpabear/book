@@ -8,7 +8,9 @@ import styles from "./styles.module.css";
 
 // The account control at the right end of the navbar, after Dataslope's
 // AuthMenu: a Sign in button while signed out, and the reader's avatar with
-// a small menu (who is signed in, and Sign out) while signed in. Whether the
+// a small menu (who is signed in, and Sign out) while signed in. In the phone
+// drawer, it sits pinned to the drawer's bottom edge: Sign in, or the
+// reader's avatar, name, and email with a sign-out icon at the right. Whether the
 // reader is signed in comes from Ask AI's status (/api/ask-ai/status), which
 // the panel shares, so signing out in either place updates both. Until the
 // status arrives, a gray placeholder the button's size holds its place, so
@@ -22,12 +24,22 @@ function useSignInHref(): string {
   return here === "/" ? "/sign-in" : `/sign-in?next=${encodeURIComponent(here)}`;
 }
 
-function Avatar({ image, name }: { image: string | null; name: string }) {
+function Avatar({
+  image,
+  name,
+  className,
+}: {
+  image: string | null;
+  name: string;
+  className?: string;
+}) {
   if (image) {
-    return <img className={styles.avatar} src={image} alt="" referrerPolicy="no-referrer" />;
+    return (
+      <img className={clsx(styles.avatar, className)} src={image} alt="" referrerPolicy="no-referrer" />
+    );
   }
   return (
-    <span className={clsx(styles.avatar, styles.avatarInitial)} aria-hidden>
+    <span className={clsx(styles.avatar, styles.avatarInitial, className)} aria-hidden>
       {(name.trim()[0] ?? "?").toUpperCase()}
     </span>
   );
@@ -52,27 +64,31 @@ export default function AccountNavbarItem({ mobile = false }: { mobile?: boolean
     setSigningOut(false);
   };
 
-  // In the phone drawer: Sign in as a full-width button, or who is signed in
-  // and Sign out.
+  // In the phone drawer, pinned to its bottom edge: Sign in as a full-width
+  // button, or who is signed in, with a sign-out icon at the right.
   if (mobile) {
     return (
       <li className={clsx("menu__list-item", styles.drawerAccount)}>
         {pending ? (
           <span className={clsx(styles.skeleton, styles.skeletonWide)} aria-hidden />
         ) : user ? (
-          <>
-            <span className={styles.drawerUser}>
-              <Avatar image={user.image} name={user.name} />
-              <span className={styles.menuIdentity}>
-                <span className={styles.menuName}>{user.name}</span>
-                <span className={styles.menuEmail}>{user.email}</span>
-              </span>
+          <div className={styles.drawerUser}>
+            <Avatar image={user.image} name={user.name} className={styles.drawerAvatar} />
+            <span className={styles.menuIdentity}>
+              <span className={styles.drawerName}>{user.name}</span>
+              <span className={styles.drawerEmail}>{user.email}</span>
             </span>
-            <button type="button" className={clsx("menu__link", styles.drawerSignOut)} onClick={out} disabled={signingOut}>
-              <LogOut size={16} aria-hidden />
-              {signingOut ? "Signing out..." : "Sign out"}
+            <button
+              type="button"
+              className={styles.drawerSignOut}
+              onClick={out}
+              disabled={signingOut}
+              aria-label={signingOut ? "Signing out" : "Sign out"}
+              title="Sign out"
+            >
+              <LogOut size={18} aria-hidden />
             </button>
-          </>
+          </div>
         ) : (
           <a href={signInHref} className={clsx(styles.signIn, styles.signInWide)}>
             <LogIn size={14} aria-hidden />

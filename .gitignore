@@ -10,6 +10,8 @@
 .wrangler
 # Message Batches waiting for scripts/write-ask-ai-answers.ts --collect
 .ask-ai-batches
+content/illustration-styles/.batch.json
+content/illustration-styles/requests.jsonl
 
 # Compiled JavaScript copies of the TypeScript sources. Webpack resolves .js
 # before .tsx, so a stray copy silently overrides the real component.

@@ -14,6 +14,8 @@ import styles from "./styles.module.css";
 // The hero's "try it" card, after Dataslope's: tabs for multiple-choice
 // questions and open-ended problems, a picker for the exam section, and a
 // real question from the book (plugins/home-content.ts) over a soft ripple.
+// Multiple choice has five easy questions a section, picked with numbered
+// buttons beside the section picker.
 
 type TabId = "multipleChoice" | "problem";
 
@@ -131,8 +133,37 @@ export function RippleFrame({ children }: { children: React.ReactNode }) {
   );
 }
 
-function MultipleChoicePanel({ section }: { section: SectionId }) {
-  const question = useHomeContent().multipleChoice[section];
+/** Numbered buttons, one per question, as on Dataslope's preview. The
+ *  current one is filled in the link accent. */
+function QuestionPicker({
+  count,
+  value,
+  onValueChange,
+}: {
+  count: number;
+  value: number;
+  onValueChange: (value: number) => void;
+}) {
+  return (
+    <div className={styles.questionPicker} role="group" aria-label="Sample question">
+      {Array.from({ length: count }, (_, index) => (
+        <button
+          key={index}
+          type="button"
+          className={styles.questionPickerItem}
+          aria-current={index === value ? "true" : undefined}
+          aria-label={`Question ${index + 1} of ${count}`}
+          onClick={() => onValueChange(index)}
+        >
+          {index + 1}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function MultipleChoicePanel({ section, index }: { section: SectionId; index: number }) {
+  const question = useHomeContent().multipleChoice[section]?.[index];
   if (!question) return null;
   // The parts MultipleChoice reads, as plugins/remark-multiple-choice.ts
   // builds them in a chapter. No id: the home page has no Ask AI.
@@ -177,12 +208,15 @@ export default function HeroInteractive() {
   const content = useHomeContent();
   const [tab, setTab] = useState<TabId>("multipleChoice");
   const [section, setSection] = useState<SectionId>("far");
+  const [number, setNumber] = useState(0);
   const available = SECTIONS.map((s) => s.id).filter((id) =>
-    tab === "multipleChoice" ? content.multipleChoice[id] : content.problems[id],
+    tab === "multipleChoice" ? content.multipleChoice[id]?.length : content.problems[id],
   );
   // REG has no open-ended problems; keep the picker on a section that has
   // the tab's kind of question.
   const current = available.includes(section) ? section : available[0];
+  const count = content.multipleChoice[current]?.length ?? 0;
+  const index = Math.min(number, Math.max(count - 1, 0));
 
   return (
     <div className={styles.interactive}>
@@ -216,11 +250,22 @@ export default function HeroInteractive() {
 
       <div className={styles.panel}>
         <div className={styles.controlRow}>
-          <SectionPicker value={current} onValueChange={setSection} options={available} />
+          <SectionPicker
+            value={current}
+            onValueChange={(next) => {
+              // Another section starts at its first question.
+              setSection(next);
+              setNumber(0);
+            }}
+            options={available}
+          />
+          {tab === "multipleChoice" && count > 1 ? (
+            <QuestionPicker count={count} value={index} onValueChange={setNumber} />
+          ) : null}
         </div>
         <RippleFrame>
           {tab === "multipleChoice" ? (
-            <MultipleChoicePanel key={current} section={current} />
+            <MultipleChoicePanel key={`${current}-${index}`} section={current} index={index} />
           ) : (
             <ProblemPanel key={current} section={current} />
           )}

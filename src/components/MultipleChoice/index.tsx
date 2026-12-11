@@ -11,6 +11,15 @@ import React, {
 import { Check, RotateCcw, ScrollText, X } from "lucide-react";
 import AskAIButton from "@site/src/components/AskAI/AskAIButton";
 import { reportAnswer } from "@site/src/components/AskAI/store";
+import {
+  AskAIInline,
+  InlinePresets,
+  showsAnswerPresets,
+  showsEndButton,
+  showsEndPresets,
+  showsRetryButton,
+  useAskVariant,
+} from "./AskMore";
 import styles from "./styles.module.css";
 
 /**
@@ -118,6 +127,11 @@ export default function MultipleChoice({
   const [submitted, setSubmitted] = useState(false);
   const groupName = useId();
   const cardRef = useRef<HTMLElement>(null);
+  // More ways into Ask AI once the reader has answered (a trial: AskMore.tsx)
+  const askVariant = useAskVariant();
+  const question = id
+    ? { id, label: badge, kind: "multiple-choice" as const }
+    : null;
 
   // Ask AI tells the model whether the reader has answered, and with which
   // choice.
@@ -183,10 +197,7 @@ export default function MultipleChoice({
                 every choice or give a hint. */}
             {id ? (
               <span className={styles.headerEnd}>
-                <AskAIButton
-                  compact
-                  question={{ id, label: badge, kind: "multiple-choice" }}
-                />
+                <AskAIButton compact question={question!} />
               </span>
             ) : null}
           </div>
@@ -278,20 +289,28 @@ export default function MultipleChoice({
                           </div>
                         ) : null}
                         {option.note}
+                        {isSelected && question && showsAnswerPresets(askVariant) ? (
+                          <InlinePresets question={question} place="answer" />
+                        ) : null}
                         {/* Under the reader's own answer, where they finish
-                            reading, a way to answer again. */}
+                            reading, a way to answer again, and Ask AI. */}
                         {isSelected ? (
-                          <button
-                            type="button"
-                            className={styles.retryBtn}
-                            onClick={(event) => {
-                              event.stopPropagation();
-                              retry();
-                            }}
-                          >
-                            <RotateCcw aria-hidden />
-                            {option.correct ? "Reset question" : "Try again"}
-                          </button>
+                          <div className={styles.answerActions}>
+                            <button
+                              type="button"
+                              className={styles.retryBtn}
+                              onClick={(event) => {
+                                event.stopPropagation();
+                                retry();
+                              }}
+                            >
+                              <RotateCcw aria-hidden />
+                              {option.correct ? "Reset question" : "Try again"}
+                            </button>
+                            {question && showsRetryButton(askVariant) ? (
+                              <AskAIInline question={question} />
+                            ) : null}
+                          </div>
                         ) : null}
                       </div>
                     ) : null}
@@ -308,6 +327,15 @@ export default function MultipleChoice({
                 so a reader scrolling back up knows which question it explains. */}
             <div className={styles.overallLabel}>Explanation for {badge}</div>
             <div className={styles.overallBody}>{explanation}</div>
+          </div>
+        ) : null}
+
+        {submitted && question && showsEndPresets(askVariant) ? (
+          <InlinePresets question={question} place="end" />
+        ) : null}
+        {submitted && question && showsEndButton(askVariant) ? (
+          <div className={styles.askEnd}>
+            <AskAIInline question={question} filled />
           </div>
         ) : null}
 

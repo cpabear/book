@@ -127,7 +127,7 @@
     height: auto;
     max-height: none;
     padding-top: calc(0.75rem + 2rem + 0.5rem);
-    border-right: 1px solid var(--cpab-navbar-border);
+    border-right: 1px solid var(--cpab-hairline);
     background: var(--cpab-page-background);
     box-shadow: var(--ifm-global-shadow-md);
     visibility: hidden;

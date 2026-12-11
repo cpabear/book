@@ -9,7 +9,7 @@
 /* Page */
 
 :global(.landing).page {
-  --home-hairline: var(--cpab-navbar-border);
+  --home-hairline: var(--cpab-hairline);
   background: transparent;
   overflow-x: clip;
   font-family: var(--ifm-font-family-base);
@@ -311,7 +311,61 @@
   position: relative;
   z-index: 20;
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
+  gap: 0.75rem;
+}
+
+/* The numbered question buttons beside the section picker, as one
+   segmented row the trigger's height, after Dataslope's. The current
+   number is filled in the link accent with near-black text. */
+.questionPicker {
+  display: inline-flex;
+  /* As tall as the section picker beside it, or 2.5rem on a row of its own */
+  align-self: stretch;
+  min-height: 2.5rem;
+  overflow: hidden;
+  border: 1px solid var(--land-line);
+  border-radius: 0.5rem;
+  background: var(--cpab-page-background);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+}
+
+.questionPickerItem {
+  width: 2.5rem;
+  padding: 0;
+  border: none;
+  border-left: 1px solid var(--land-line);
+  background: transparent;
+  color: var(--ifm-color-emphasis-700);
+  font: 500 0.9375rem / 1 var(--ifm-font-family-base);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition:
+    background-color var(--ifm-transition-fast),
+    color var(--ifm-transition-fast);
+}
+
+.questionPickerItem:first-child {
+  border-left: none;
+}
+
+.questionPickerItem:hover {
+  background: var(--ifm-color-emphasis-100);
+  color: var(--ifm-font-color-base);
+}
+
+.questionPickerItem[aria-current="true"] {
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-accent);
+  font-weight: 600;
+}
+
+.questionPickerItem:focus-visible {
+  position: relative;
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: -2px;
 }
 
 /* The section picker, a Base UI Select */
@@ -388,7 +442,7 @@
   max-height: 60vh;
   padding: 0.375rem;
   overflow-y: auto;
-  border: 1px solid var(--cpab-navbar-border);
+  border: 1px solid var(--cpab-hairline);
   border-radius: 0.75rem;
   background: var(--cpab-page-background);
   box-shadow:
