@@ -707,7 +707,7 @@ function AnswerBlock({
         <Answer
           text={message.text}
           streaming={message.state === "streaming"}
-          onNavigate={phone ? closeAskAI : undefined}
+          onNavigate={phone ? () => closeAskAI() : undefined}
         />
       ) : null}
       {message.state === "stopped" ? <p className={styles.quiet}>Stopped.</p> : null}

@@ -25,6 +25,7 @@ import {
   readView,
   touchQuestion,
 } from "./page";
+import { holdReadingPlace } from "./keepPlace";
 
 // Ask AI's state, shared by the navbar button, the buttons on practice
 // questions, and the panel. It lives in this module rather than in React,
@@ -319,7 +320,14 @@ export function restoreChat(): { open: boolean } | null {
 
 const RESUME_KEY = "cpabear-ask-ai-resume";
 
-export function openAskAI(options: { focus?: boolean } = {}): void {
+/** How the panel opens or closes. Opening moves focus into it unless focus
+ *  is false. The reader's place in the chapter holds still on desktop
+ *  (holdReadingPlace) unless keepPlace is false, for an opening or closing
+ *  that comes with a page load or a page change of its own. */
+type OpenOptions = { focus?: boolean; keepPlace?: boolean };
+
+export function openAskAI(options: OpenOptions = {}): void {
+  if (!state.open && options.keepPlace !== false) holdReadingPlace();
   set({
     open: true,
     focusRequest: options.focus === false ? state.focusRequest : state.focusRequest + 1,
@@ -329,7 +337,8 @@ export function openAskAI(options: { focus?: boolean } = {}): void {
   }
 }
 
-export function closeAskAI(): void {
+export function closeAskAI(options: Pick<OpenOptions, "keepPlace"> = {}): void {
+  if (state.open && options.keepPlace !== false) holdReadingPlace();
   set({ open: false });
 }
 
@@ -590,7 +599,8 @@ export function resumeAfterSignIn(): void {
   } catch {
     // Open the panel without the attachments.
   }
-  openAskAI();
+  // returnToPlace puts the reader back where they were.
+  openAskAI({ keepPlace: false });
 }
 
 /* Saved answers */

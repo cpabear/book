@@ -2,6 +2,7 @@ import React from "react";
 import clsx from "clsx";
 import { useActiveDocContext } from "@docusaurus/plugin-content-docs/client";
 import { ASK_AI_NAME, toggleAskAI, useAskAI } from "./store";
+import { useScrollEventsForHold } from "./keepPlace";
 import PanelIcon from "./PanelIcon";
 import styles from "./buttons.module.css";
 
@@ -22,6 +23,9 @@ export default function AskAINavbarItem({
 }): React.JSX.Element | null {
   const { open } = useAskAI();
   const { activeDoc } = useActiveDocContext(undefined);
+  // Opening and closing the panel holds the reader's place in the chapter,
+  // which needs the page layout's scroll controller (keepPlace.ts).
+  useScrollEventsForHold();
   if (mobile || !activeDoc) return null;
   const label = open ? `Close ${ASK_AI_NAME}` : ASK_AI_NAME;
   return (
