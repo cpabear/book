@@ -1,47 +1,47 @@
 {
   "question": "MCQ-AUD-00917",
-  "hash": "d2e583278111",
+  "hash": "e64214d7b0c7",
   "answers": [
     {
-      "id": "MCQ-AUD-00917.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00917.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disclaim an opinion on the financial statements. AS 3105 says that when restrictions imposed by the client significantly limit the scope of the audit, the auditor generally should disclaim an opinion.\n\n**Express a qualified opinion for the possible effects on receivables.** A qualified opinion is the usual result for a limitation whose possible effects are material but not pervasive, such as one caused by circumstances like the Fjord Bear AB investment in the chapter's sample, or a nonissuer's limitation after the AU-C 705 steps. But Polar is an issuer, and its own chief financial officer imposed the restriction. For that case the PCAOB's general rule is a disclaimer.\n\n**Express an adverse opinion, because management obstructed the audit.** An adverse opinion says the statements are materially and pervasively misstated. The auditor does not know whether receivables are misstated, only that it was prevented from finding out. Obstruction is an evidence problem, and an adverse opinion is never the answer to an evidence problem.\n\n**Express an unqualified opinion and describe the restriction in a note.** Both halves fail. Without evidence about a $4,000,000 balance, an unqualified opinion has no support. And describing the scope of the audit is the auditor's responsibility, so the limitation is explained in the auditor's report, never in a note to the financial statements.\n\n**Disclaim an opinion on the financial statements.** This is the answer. A client that keeps the auditor from evidence raises the question of what it does not want the auditor to see, so the PCAOB treats such restrictions more severely than limitations caused by circumstances. The auditor generally disclaims and describes the restriction in the report.\n\nThe 12% share of total assets and the clean results elsewhere are there to distract. They would matter in judging whether possible effects are pervasive, which drives a nonissuer auditor's choice, but they do not change the PCAOB's general rule.",
+      "text": "The answer is to disclaim an opinion on the financial statements. AS 3105 is direct: when restrictions that significantly limit the scope of the audit are imposed by the client, the auditor generally should disclaim an opinion.\n\n**Express a qualified opinion for the possible effects on receivables.** This is the tempting choice, because $4,000,000 at about 12% of total assets looks material but not pervasive. A qualified opinion can fit a limitation caused by circumstances, or a nonissuer's limitation whose possible effects are not pervasive. But Polar is an issuer, and its own CFO imposed the restriction. Under PCAOB standards, the client's choice to keep the auditor from evidence leads generally to a disclaimer.\n\n**Express an adverse opinion, because management obstructed the audit.** An adverse opinion says the financial statements do not present fairly. Honeycomb & Hollow does not know whether receivables are misstated; it only knows it was prevented from finding out. Obstruction is an evidence problem, and an evidence problem never produces an adverse opinion.\n\n**Express an unqualified opinion and describe the restriction in a note.** This has two mistakes. Without evidence about a material balance, an unqualified opinion is not supportable. And AS 3105 says it is not appropriate to explain the scope of the audit in a note to the financial statements, because describing the scope is the auditor's responsibility, not the client's.\n\n**Disclaim an opinion on the financial statements.** This is the answer. The CFO blocked confirmation of a material balance, and no other procedures can substitute, so the restriction significantly limits the scope of the audit. The auditor generally disclaims and describes the restriction in its report.\n\nThe 12% share of total assets and the clean results elsewhere would matter for a nonissuer, whose auditor would judge pervasiveness: qualify if the possible effects are not pervasive, and disclaim or, where practicable, withdraw if they are. They do not change the general rule for an issuer.",
       "followups": [
-        "What would a nonissuer auditor do with the same restriction?",
-        "Could the restriction affect the auditor's fraud risk assessment?",
-        "Where would the issuer report describe the restriction?"
+        "How would the answer change if Polar were a nonissuer?",
+        "Could a client restriction affect the fraud risk assessment?",
+        "What does an issuer disclaimer leave out of the report?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00917.mcq-concept.v1",
+      "id": "MCQ-AUD-00917.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how PCAOB standards treat a scope limitation the client imposes, as opposed to one caused by circumstances.\n\nIn plain English: when records burn or a foreign affiliate will not cooperate, nobody chose to hide anything. When the client's own management forbids the auditor to confirm receivables, the client is deciding what the auditor may see. That raises questions about what it is hiding, so the limitation may also affect the auditor's assessment of fraud risks and whether to continue the engagement.\n\nThe rules differ by standard setter:\n\n| | Issuer (AS 3105) | Nonissuer (AU-C 705) |\n|---|---|---|\n| Client-imposed restriction that significantly limits scope | The auditor generally should disclaim an opinion | Ask management to remove it, tell those charged with governance, try alternative procedures |\n| If the evidence is still missing | Disclaimer | Qualified if not pervasive; if pervasive, withdraw where practicable and possible, otherwise disclaim |\n\nEither way, the limitation is described in the auditor's report, not in a note.\n\nApplied to Polar: an issuer, a CFO who forbids confirmations, no other procedures that work, and a material balance. That is a client-imposed restriction that significantly limits the scope, so under AS 3105 the auditor generally disclaims. Polar's percentages would matter in the nonissuer analysis, not here. See [Restrictions Imposed by the Client](/aud/completing-the-audit-and-reporting/sample-audit-reports#restrictions-imposed-by-the-client).",
+      "text": "This question tests how PCAOB standards treat a scope limitation that the client itself imposes.\n\nScope limitations come from two places. Some arise from circumstances the client did not choose, such as an affiliate refusing access to its records. Others are restrictions the client imposes, such as management forbidding the auditor to confirm receivables. The second kind is treated more severely. A client that limits the audit raises questions about what it does not want the auditor to see, so the restriction may also affect the auditor's assessment of fraud risks and its decision whether to continue the engagement.\n\nThe issuer and nonissuer standards handle it differently:\n\n| | Issuer (AS 3105) | Nonissuer (AU-C 705) |\n|---|---|---|\n| Rule | Generally disclaim when the client's restrictions significantly limit the scope | Ask management to remove the limitation, tell those charged with governance if it refuses, try alternative procedures |\n| Role of pervasiveness | Does not change the general rule | Material but not pervasive: qualify. Pervasive: disclaim or, where practicable, withdraw, at the auditor's choice |\n\nUnder either standard, the limitation is described in the auditor's report. AS 3105 adds that the scope of the audit is not explained in a note, because that is the auditor's job.\n\nFor Polar, the CFO, part of the client's management, forbids confirmations of $4,000,000 of receivables, and no other procedures can give the auditor evidence about them. That significantly limits the scope of an issuer audit, so the general rule applies, whatever the 12% share and the clean results elsewhere might suggest. Honeycomb & Hollow generally disclaims an opinion. See [Restrictions Imposed by the Client](/aud/completing-the-audit-and-reporting/sample-audit-reports#restrictions-imposed-by-the-client).",
       "followups": [
-        "Why is a client restriction treated more severely?",
-        "What does an issuer disclaimer leave out of the report?",
-        "What if a fire, not the CFO, blocked confirmation?"
+        "What steps does a nonissuer auditor take before modifying?",
+        "Why can't the scope be explained in a note?",
+        "How does an issuer disclaimer report differ from a nonissuer's?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00917.mcq-remember.v1",
+      "id": "MCQ-AUD-00917.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "**Who blocked the door decides the rule.**\n\n- **Circumstances** (a fire, an uncooperative affiliate): judge the possible effects. Not pervasive means qualified.\n- **The issuer's own client**, with a significant restriction: the PCAOB's answer is generally a disclaimer.\n\nA quick phrase: \"Client blocks, PCAOB disclaims.\"\n\nThe trap is the 12% of total assets and the clean audit elsewhere. Those facts pull toward a qualified opinion, because they are what you would weigh in a pervasiveness test. Under AS 3105, a client-imposed restriction that significantly limits the scope generally leads to a disclaimer, so those facts do not decide the answer.",
+      "text": "A hook: **the PCAOB punishes the choice; the AICPA weighs the effects.**\n\n- **Issuer:** the client chose to block the auditor, so when the restriction significantly limits the scope, the auditor generally disclaims, even if the possible effects look contained.\n- **Nonissuer:** the auditor works through the steps, then lets the possible effects decide: qualify if they are material but not pervasive, disclaim or withdraw if pervasive.\n\nThe trap is the stem's numbers. Twelve percent of total assets and a clean audit everywhere else point toward \"material but not pervasive\", which is the nonissuer's road to a qualified opinion. Read the setting first: \"issuer\" and \"PCAOB standards\" switch that analysis off when the client imposed the restriction.",
       "followups": [
-        "When would the 12% figure matter?",
-        "Could the auditor consider withdrawing from the engagement?",
-        "Why is a note to the statements the wrong place?"
+        "Would a fire destroying records be treated the same way?",
+        "When does a nonissuer auditor ask management to lift restrictions?",
+        "Where does the disclaimer explain the restriction?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-AUD-00917.mcq-explain-choices": 1,
-    "MCQ-AUD-00917.mcq-concept": 1,
-    "MCQ-AUD-00917.mcq-remember": 1
+    "MCQ-AUD-00917.mcq-explain-choices": 2,
+    "MCQ-AUD-00917.mcq-concept": 2,
+    "MCQ-AUD-00917.mcq-remember": 2
   }
 }

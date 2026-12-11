@@ -378,7 +378,7 @@ Each party to a SOC report has its own job. Service organization management prep
 
 ## Effect on the Auditor's Report {/* #effect-on-the-auditors-report */}
 
-If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements (for example, there is no SOC report and the service organization will not allow other procedures), the result is a **scope limitation**. Depending on how material and pervasive the possible effects are, the user auditor issues a **qualified opinion** or a **disclaimer of opinion**.
+If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements (for example, there is no SOC report and the service organization will not allow other procedures), the result is a **scope limitation**. Depending on how material and pervasive the possible effects are, the user auditor issues a **qualified opinion** or a **disclaimer of opinion**. When the possible effects are pervasive, a nonissuer's auditor may instead withdraw from the engagement, when practicable.
 
 The user auditor should **not refer** to the work of the service auditor in a report containing an unmodified opinion, unless law or regulation requires it. A reference could be misread as dividing responsibility or as a qualification. If a reference is relevant to explaining a modification of the opinion, the report should state that the reference does not diminish the user auditor's responsibility for the opinion.
 

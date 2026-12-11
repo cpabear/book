@@ -1,47 +1,47 @@
 {
   "question": "MCQ-AUD-01107",
-  "hash": "74da9da90115",
+  "hash": "18ce9c2a16c1",
   "answers": [
     {
-      "id": "MCQ-AUD-01107.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01107.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to report it to those charged with governance and use it in planning the audit. A review is not designed to identify significant deficiencies or material weaknesses, but the auditor communicates any that come to its attention to those charged with governance. And what the auditor learns in a review feeds the risk assessment for the year-end audit.\n\n**Wait until year-end, because a review is not designed to identify control deficiencies.** This turns a limitation into an excuse. The review is not designed to find deficiencies, but one that comes to the auditor's attention must still be communicated. Not looking for something is different from ignoring it once found.\n\n**Test the operating effectiveness of the vendor payment controls before reporting.** A review does not include tests of controls, and nothing about the review report depends on them. The deficiency affects the year-end audit plan, not the procedures needed to issue the review report.\n\n**Add an exception for the deficiency to the conclusion in the review report.** An exception in the conclusion is for a material departure from the framework in the interim information. A control deficiency is not a departure, and the review found no material modifications, so the conclusion is unmodified.\n\n**Report it to those charged with governance and use it in planning the audit.** This is the answer. A controller who both enters and approves vendor payments, with no one reviewing them, is a lack of segregation of duties. The auditor communicates the significant deficiency and considers it in assessing the risk of material misstatement in cash disbursements and payables at year-end.",
+      "text": "The answer is to tell management and those charged with governance, and use it in planning the audit. A review is not designed to find control deficiencies, but one that comes to the auditor's attention still has to be communicated, and it feeds the year-end audit.\n\n**Wait until year-end.** The reason given is true but leads the wrong way. A review is not designed to identify significant deficiencies or material weaknesses, and the engagement letter says so. But the auditor remains responsible for communicating any that come to its attention. Not looking for deficiencies is different from sitting on one the auditor has already found.\n\n**Test the operating effectiveness of the vendor payment controls.** A review consists mainly of analytical procedures and inquiries and does not include tests of controls. Nothing needs testing before the matter is reported, either: the auditor has already judged it a significant deficiency. Testing controls is a question for the year-end audit plan, not for issuing the review report.\n\n**Add an exception to the conclusion.** An exception in the conclusion is for a material departure from the applicable framework in the interim information, such as an unrecorded write-down or a missing disclosure. A control deficiency is not a departure, and the review found no material modifications that should be made, so the review report is not affected.\n\n**Tell management and those charged with governance, and use it in planning the audit.** This is the answer. Significant deficiencies and material weaknesses identified during the review go to management and to those charged with governance. And what the auditor learns in a quarterly review goes into the risk assessment for the annual audit. A controller who both enters and approves vendor payments, with no one reviewing them, raises the risk of material misstatement in cash disbursements and payables, so the auditor plans its year-end procedures for those areas accordingly.",
       "followups": [
-        "Would a material weakness change the review report?",
-        "What does the engagement letter say about control deficiencies?",
-        "How might the year-end audit of payables change?"
+        "Would a material weakness be handled any differently?",
+        "How does a review report change for a real departure?",
+        "What else from a review feeds the year-end risk assessment?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01107.mcq-concept.v1",
+      "id": "MCQ-AUD-01107.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines three points from the chapter: what a review is not designed to do, what the auditor must still communicate, and how a review feeds the annual audit.\n\n**The limitation.** A review is not designed to provide assurance on internal control or to identify significant deficiencies or material weaknesses, and it does not include tests of controls. The engagement letter says so.\n\n**The communication duty.** Even so, the auditor communicates to those charged with governance any significant deficiencies or material weaknesses identified during the review, along with any fraud or noncompliance with laws and regulations that comes to its attention.\n\n**The link to the audit.** What the auditor learns in each quarterly review, including control deficiencies, goes into the risk assessment for the year-end audit.\n\n| Question | Answer for Bear Co. |\n|---|---|\n| Does the deficiency change the review report? | No: it is not a departure from the framework, and no material modifications were found |\n| Must the auditor communicate it? | Yes, to those charged with governance |\n| Does it matter for the annual audit? | Yes: it raises the risk of material misstatement in cash disbursements and payables |\n\nSince April, Bear's controller has both entered and approved vendor payments with no one reviewing them, which the auditor judges a significant deficiency. So the auditor reports it to those charged with governance and considers it in planning the year-end audit, while the review report stays unmodified. See [Communications](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#communications).",
+      "text": "This question combines three ideas from the chapter: what a review is designed to do, what changes the review report, and how the review connects to the annual audit.\n\n**What a review looks for.** A review of interim financial information gives limited assurance through analytical procedures and inquiries. It is not designed to provide assurance on internal control or to identify significant deficiencies or material weaknesses, and it includes no tests of controls. But the auditor is still responsible for communicating any significant deficiencies or material weaknesses that come to its attention, to management and to those charged with governance.\n\n**What changes the report.** The review report changes for a material departure from the applicable framework in the interim information. A weakness in internal control is not a departure: the numbers can be right even when the controls over them are poor.\n\n**How the review feeds the audit.** Misstatements, control deficiencies, unusual transactions, and other findings from each quarterly review go into the risk assessment for the year-end audit.\n\n| Question | In Bear Co.'s review |\n|---|---|\n| Was the review designed to find this deficiency? | No |\n| Must the auditor communicate it anyway? | Yes, to management and those charged with governance |\n| Does it change the review report? | No, since no material modification is needed |\n| Does it matter for the annual audit? | Yes, for the risk in cash disbursements and payables |\n\nBear's controller entering and approving vendor payments with no other review is a significant deficiency the auditor noticed. So the auditor tells management and those charged with governance and uses it in planning the audit. See [Communications](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#communications).",
       "followups": [
-        "What if the deficiency had caused a material misstatement?",
-        "What other matters go to those charged with governance?",
-        "Can a control deficiency ever lead to an exception?"
+        "Does the engagement letter mention control deficiencies?",
+        "Can quarterly reviews reduce the evidence needed at year-end?",
+        "Who hears about noncompliance found during a review?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01107.mcq-remember.v1",
+      "id": "MCQ-AUD-01107.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Not looking is not the same as not telling.\n\n| | Review of interim information |\n|---|---|\n| Does the auditor search for control deficiencies? | No: the review is not designed to find them |\n| Does the auditor report the ones it notices? | Yes: significant deficiencies and material weaknesses go to those charged with governance |\n\nThen pass the finding forward to the year-end audit plan.\n\nThe trap is waiting until year-end. It quotes a true limitation of the review and draws the wrong conclusion from it.",
+      "text": "Two short lines keep this straight:\n\n- **Didn't look for it, still must tell it.** A review is not designed to find control deficiencies, but significant deficiencies and material weaknesses it comes across go to management and those charged with governance.\n- **Deficiencies go to people; departures go in the report.** The review report only changes for a material departure from the framework in the interim information.\n\nThe trap is the first choice, which starts with a true statement about what a review is designed to do and turns it into an excuse to stay silent. Add one more step: whatever the review turns up goes into planning the year-end audit.",
       "followups": [
-        "Does a review ever test controls?",
-        "Is a control deficiency a departure from the framework?",
-        "Would the auditor also report fraud it noticed?"
+        "Does a review ever include tests of controls?",
+        "What would make the review report carry an exception?",
+        "How does a review differ from an audit in procedures?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-AUD-01107.mcq-explain-choices": 1,
-    "MCQ-AUD-01107.mcq-concept": 1,
-    "MCQ-AUD-01107.mcq-remember": 1
+    "MCQ-AUD-01107.mcq-explain-choices": 2,
+    "MCQ-AUD-01107.mcq-concept": 2,
+    "MCQ-AUD-01107.mcq-remember": 2
   }
 }
