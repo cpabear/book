@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00047",
+  "hash": "70dc8711de81",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00047.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Car loan interest phases out by $200 for each $1,000, or part of $1,000, of MAGI over $100,000, so Skyler's $4,500 excess counts as 5 steps.\n\n**$3,000.** This is the answer. The $4,000 of interest is under the $10,000 limit. MAGI exceeds $100,000 by $104,500 - $100,000 = $4,500, which counts as 5 portions because a part of $1,000 counts as a whole one. The reduction is 5 × $200 = $1,000, and $4,000 - $1,000 = $3,000.\n\n**$3,200.** This counts only the 4 full thousands: 4 × $200 = $800, and $4,000 - $800 = $3,200. For car loan interest, each $1,000 or part of $1,000 counts, so the last $500 is a fifth step.\n\n**$3,500.** This counts 5 portions but uses $100 for each, the rate for the tips and overtime deductions: 5 × $100 = $500. Car loan interest phases out twice as fast, $200 for each.\n\n**$4,000.** This leaves out the phase-out. Skyler's MAGI is over the $100,000 threshold for a single filer.\n\nThe interest qualifies: the loan was taken out after 2024 to buy a new car for personal use with final assembly in the United States, it is secured by the car, and the VIN is on the return.",
+      "followups": [
+        "What if Skyler filed jointly with the same MAGI?",
+        "At what MAGI would Skyler's deduction disappear?",
+        "Would interest on a used-car loan qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00047.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the temporary deduction for car loan interest and its steeper phase-out.\n\nThe idea: for 2025 through 2028, a buyer of a new, U.S.-assembled car for personal use can deduct the interest on the purchase loan, whether or not the buyer itemizes. The deduction shrinks for higher earners faster than the tips and overtime deductions do, and any partial step counts as a full one.\n\nThe rule:\n\n- **Qualifying loan:** taken out after 2024 to buy a new personal-use vehicle with final assembly in the U.S., secured by the vehicle, with the VIN on the return.\n- **Maximum:** $10,000.\n- **Phase-out:** $200 for each $1,000, or part of $1,000, of MAGI over $100,000 ($200,000 MFJ).\n- **Placement:** after AGI, so it lowers taxable income but not AGI.\n\n| Skyler | Amount |\n|---|---:|\n| Interest paid, under the $10,000 limit | $4,000 |\n| MAGI over $100,000: $104,500 - $100,000 | $4,500 |\n| Portions of $1,000 or part | 5 |\n| Reduction: 5 × $200 | (1,000) |\n| Deduction | $3,000 |\n\nThe words \"or part\" are what make $4,500 count as 5 portions rather than 4. See [Temporary Deductions for 2025-2028](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028).",
+      "followups": [
+        "How does this phase-out compare with the senior deduction's?",
+        "Would a loan for a car assembled abroad qualify?",
+        "Does Skyler need to itemize to claim this deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00047.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the interest qualifies.** A new car for personal use, final assembly in the U.S., a loan from March 2026 (after 2024), secured by the car, and the VIN on the return.\n2. **Apply the cap.** $4,000 is under $10,000.\n3. **Measure the excess MAGI.** $104,500 - $100,000 = $4,500.\n4. **Count the portions.** Each $1,000 or part counts: $4,500 is 4 full thousands plus a part, 5 portions.\n5. **Compute the reduction.** 5 × $200 = $1,000.\n6. **Subtract.** $4,000 - $1,000 = $3,000.\n\nAnswer: $3,000.\n\nFor car loan interest, round any partial $1,000 up before you multiply by $200.",
+      "followups": [
+        "What if Skyler's MAGI were exactly $101,000?",
+        "What if Skyler had paid $12,000 of interest?",
+        "Does the deduction lower Skyler's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00047.mcq-explain-choices": 1,
+    "MCQ-TCP-00047.mcq-concept": 1,
+    "MCQ-TCP-00047.mcq-steps": 1
+  }
+}

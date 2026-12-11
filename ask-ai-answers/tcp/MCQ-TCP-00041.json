@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00041",
+  "hash": "f66ccac67e97",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00041.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $31,000. The long-term Polar Inc. stock is deductible at fair market value, the short-term Grizzly Inc. stock only at basis, and the 0.5% floor comes off the total.\n\n**$16,000.** This deducts both blocks at basis: $10,000 + $8,000 = $18,000, less the $2,000 floor. Long-term capital gain property given to a public charity is deductible at its full fair market value, so the Polar Inc. stock counts at $25,000.\n\n**$31,000.** This is the answer. Polar Inc., held 4 years, is long-term capital gain property: $25,000. Grizzly Inc., held 7 months, is ordinary income property, deductible at its $8,000 basis, which is lower than its $11,000 value. The $33,000 total is well within the AGI limits, and the floor is 0.5% × $400,000 = $2,000, so $33,000 - $2,000 = $31,000.\n\n**$33,000.** This measures both gifts correctly but leaves out the floor. Starting in 2026, itemized gifts are deductible only to the extent they exceed 0.5% of the contribution base, here $2,000.\n\n**$34,000.** This deducts the Grizzly Inc. stock at its $11,000 value: $25,000 + $11,000 - $2,000. Stock held one year or less is ordinary income property, deductible only at basis (or FMV if lower).\n\nPat's 35% bracket sets what the deduction is worth, not its size. The 2/37 limit does not reach Pat either: taxable income plus itemized deductions cannot exceed Pat's $400,000 AGI, well short of the 37% bracket.",
+      "followups": [
+        "What if Pat had waited until Grizzly Inc. was long-term?",
+        "Which AGI limit applies to the Polar Inc. stock?",
+        "How long do excess charitable deductions carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00041.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the type of property sets the measure of a charitable deduction, and the 0.5% floor that applies starting in 2026.\n\nThe idea: a donor who gives appreciated property deducts the appreciation only when it would have been long-term capital gain on a sale. Appreciation that would have been short-term, on property held one year or less, is not deducted.\n\nThe rules for gifts to public charities:\n\n- **Long-term capital gain property** (held more than 1 year): deductible at fair market value, within 30% of AGI.\n- **Ordinary income property** (inventory, or property held 1 year or less): deductible at basis, or FMV if lower, within 50% of AGI.\n- **The 0.5% floor:** starting in 2026, the year's total itemized gifts are deductible only to the extent they exceed 0.5% of the contribution base, generally AGI.\n\n| Pat's gifts | Held | Measure | Amount |\n|---|---|---|---:|\n| Polar Inc. | 4 years | FMV | $25,000 |\n| Grizzly Inc. | 7 months | Basis | 8,000 |\n| Total | | | $33,000 |\n| 0.5% floor: 0.5% × $400,000 | | | (2,000) |\n| Deduction | | | $31,000 |\n\nThe chapter's planning rule follows: give appreciated long-term property. Had Pat waited until the Grizzly Inc. stock had been held more than one year, it would have been deductible at its $11,000 value. See [Charitable Contributions of Noncash Property](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property).",
+      "followups": [
+        "What is the AGI limit for cash gifts to public charities?",
+        "When should a donor sell property rather than give it?",
+        "Why is short-term stock deductible only at basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00041.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each block.** Polar Inc., held 4 years: long-term capital gain property. Grizzly Inc., held 7 months: ordinary income property.\n2. **Measure each gift.** Polar Inc. at FMV, $25,000. Grizzly Inc. at basis, or FMV if lower: $8,000.\n3. **Total.** $25,000 + $8,000 = $33,000.\n4. **Check the AGI limits.** 30% × $400,000 = $120,000 for the Polar Inc. stock and 50% × $400,000 = $200,000 for the Grizzly Inc. stock; neither binds.\n5. **Apply the 0.5% floor.** 0.5% × $400,000 = $2,000, and $33,000 - $2,000 = $31,000.\n\nAnswer: $31,000.\n\nCheck the holding period of every asset before you choose FMV or basis. One year or less means basis, however large the gain.",
+      "followups": [
+        "What if Grizzly Inc. had been held 13 months?",
+        "What if Pat's AGI were $200,000 instead?",
+        "Does the 0.5% floor apply to each gift separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00041.mcq-explain-choices": 1,
+    "MCQ-TCP-00041.mcq-concept": 1,
+    "MCQ-TCP-00041.mcq-steps": 1
+  }
+}

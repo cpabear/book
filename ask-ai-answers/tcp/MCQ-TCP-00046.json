@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00046",
+  "hash": "25cff4d559fc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00046.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an employer's general-purpose health FSA. An HSA requires HDHP coverage and no other health coverage that pays benefits before the deductible, and a general-purpose health FSA is that kind of coverage.\n\n**A limited-purpose dental and vision FSA.** Allowed. It pays only dental and vision costs, so it does not pay the general medical costs the HDHP deductible is meant to cover, and the law permits it alongside an HSA.\n\n**Telehealth coverage before the deductible.** Allowed. Coverage of telehealth before the deductible is permanently allowed and does not affect HSA eligibility.\n\n**A direct primary care plan at $100 a month.** Allowed. Starting in 2026, a direct primary care arrangement does not disqualify the account.\n\n**An employer's general-purpose health FSA.** This is the answer. A general-purpose FSA reimburses medical costs before the HDHP deductible is met, so it is other health coverage that ends HSA eligibility. Avery would have to choose between it and the HSA, or ask whether the employer offers a limited-purpose FSA instead.",
+      "followups": [
+        "What other coverage besides an FSA ends HSA eligibility?",
+        "Do bronze exchange plans count as HDHPs now?",
+        "What if Avery could be claimed as someone's dependent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00046.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the \"no other coverage\" requirement for HSA eligibility.\n\nThe idea: an HSA is paired with a high-deductible health plan so the account holder pays early medical costs from the HSA, with pretax dollars, until the deductible is met. Other coverage that pays those same costs before the deductible would undo the design, so it ends eligibility. Coverage that stays out of that ground, or that the law expressly allows, does not.\n\n| Coverage | Effect on HSA eligibility |\n|---|---|\n| General-purpose health FSA | Disqualifies |\n| Medicare | Disqualifies |\n| Limited-purpose dental and vision FSA | Allowed |\n| Telehealth before the deductible | Allowed, permanently |\n| Direct primary care arrangement | Allowed, starting in 2026 |\n\nThe other requirements are HDHP coverage, which starting in 2026 includes bronze and catastrophic plans bought on an exchange, and not being someone else's dependent.\n\nAvery has HDHP coverage all year, so the only question is other coverage. Three of the four choices are on the allowed list. The general-purpose health FSA pays medical costs from the first dollar, so it is the one that makes Avery ineligible. See [Health Savings Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#health-savings-accounts).",
+      "followups": [
+        "Why is a limited-purpose FSA allowed alongside an HSA?",
+        "Does Medicare end eligibility even with HDHP coverage?",
+        "What are the 2026 HSA contribution limits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00046.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "One question sorts every case: does the other coverage pay general medical bills before the HDHP deductible is met? If it does, the HSA is out, unless the law names it as an exception.\n\n| Breaks the HSA | Lives with the HSA |\n|---|---|\n| General-purpose health FSA | Limited-purpose dental and vision FSA |\n| Medicare | Telehealth before the deductible |\n| | Direct primary care (from 2026) |\n\nThe trap: three choices sound like extra coverage, and the one that disqualifies looks the most ordinary. \"FSA\" alone is not the problem; \"general-purpose\" is. The fix for a client like Avery is the limited-purpose version.",
+      "followups": [
+        "Is an HSA or a general-purpose FSA better for Avery?",
+        "What does a limited-purpose FSA reimburse?",
+        "How much can Avery contribute for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00046.mcq-explain-choices": 1,
+    "MCQ-TCP-00046.mcq-concept": 1,
+    "MCQ-TCP-00046.mcq-remember": 1
+  }
+}
