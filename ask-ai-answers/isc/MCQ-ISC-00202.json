@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00202",
+  "hash": "8b887a51c222",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00202.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to move AccountDescription to an Accounts table. A table is in second normal form when every non-key field depends on the whole primary key, and AccountDescription depends on AccountCode alone, part of the key.\n\n**Move AccountDescription to an Accounts table.** This is the answer. Knowing the account code is enough to know its description; the department adds nothing. That partial dependency repeats each description on up to 40 rows, so renaming an account means changing all of them. The fix keeps (DepartmentID, AccountCode, BudgetAmount) in Budget and moves the description to an Accounts table keyed by AccountCode, with Budget.AccountCode a foreign key to it.\n\n**Move BudgetAmount to a Departments table.** BudgetAmount depends on the whole key: it takes both a department and an account to know it. It belongs in Budget. In a table keyed by department alone, the account detail would be lost.\n\n**Replace the key with a system-assigned number.** A surrogate key hides the problem without fixing it. A new label on each row does not change what the description depends on: it still depends on AccountCode alone and still repeats on up to 40 rows, so renaming an account still means editing all of them. At best the flaw changes its name, since the description would then depend on AccountCode, a non-key field.\n\n**Give each department a budget table of its own.** Forty tables would each still repeat the account descriptions, and every report across departments would have to combine them. Splitting the rows by department does nothing about a field that depends on the account.",
+      "followups": [
+        "Would Budget.AccountCode then be a foreign key?",
+        "What anomaly happens when an account is renamed?",
+        "Why does a single-field key rule out partial dependencies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00202.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests second normal form (2NF) and the partial dependency it removes.\n\nThe idea: when a table has a composite key, every other field should need the whole key to be known. A field that can be looked up from just part of the key is really a fact about that part, and it repeats on every row that shares the part.\n\nThe rule: a table is in second normal form when it is in 1NF and every non-key field depends on the whole primary key. A field that depends on only part of a composite key is a partial dependency. The chapter's test is to ask what you need to know to determine each field:\n\n| Field | Determined by | Dependency |\n|---|---|---|\n| BudgetAmount | DepartmentID and AccountCode | On the whole key |\n| AccountDescription | AccountCode alone | Partial |\n\nApplied to Polar, AccountDescription is the partial dependency. With 40 departments, each description can repeat on up to 40 rows, and renaming an account means changing every one of them, an update anomaly waiting to happen. Each partial dependency moves to a table keyed by the part it depends on, so the description goes to an Accounts table keyed by AccountCode. Budget keeps (DepartmentID, AccountCode, BudgetAmount), with AccountCode a foreign key to Accounts.\n\nThat is why the answer is to move AccountDescription to an Accounts table. A new key or more tables would leave the description depending on the account code and repeating. See [Second Normal Form](/isc/data-management/normalization-and-database-review#second-normal-form).",
+      "followups": [
+        "How did Bear Co.'s 1NF table split for second normal form?",
+        "Is the Budget table in third normal form after the fix?",
+        "Can a surrogate key ever fix a dependency problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00202.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Try the cover-up test. Cover one half of the composite key and ask whether a field can still be known:\n\n- Cover DepartmentID. AccountCode alone still gives the AccountDescription, so the description depends on part of the key and has to move.\n- Cover either half, and BudgetAmount can no longer be known, so it stays.\n\nA field that survives the cover-up is a partial dependency, and second normal form sends it to a table keyed by the half it depends on, here Accounts.\n\nThe trap is the surrogate key. Swapping (DepartmentID, AccountCode) for one system-assigned number changes the label on each row, but the description still repeats on up to 40 rows. Renaming the key does not change what a field depends on.",
+      "followups": [
+        "Does the cover-up test work on a single-field key?",
+        "Where does BudgetAmount end up after the fix?",
+        "What would 40 separate budget tables break?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00202.mcq-explain-choices": 1,
+    "MCQ-ISC-00202.mcq-concept": 1,
+    "MCQ-ISC-00202.mcq-remember": 1
+  }
+}
