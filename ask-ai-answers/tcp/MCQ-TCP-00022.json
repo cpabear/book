@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00022",
+  "hash": "49a776fe2c34",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00022.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the excluded earnings are still subject to self-employment tax. The foreign earned income exclusion is an income tax rule only, and it does nothing else.\n\n**The excluded earnings are still subject to self-employment tax.** This is the answer. Self-employment tax is figured on all of Avery's net earnings from the consulting work, including the $137,300 excluded from income tax. The stem rules out a social security (totalization) agreement with Country X, so nothing else takes those earnings out of U.S. self-employment tax.\n\n**The $4,000 of interest is also excluded from gross income.** The exclusion covers earned income only: wages, salaries, and self-employment income. Interest is investment income, so the $4,000 stays taxable, even though it comes from a Country X bank.\n\n**The $22,700 of taxable earnings is taxed starting at the 10% rate.** The $160,000 - $137,300 = $22,700 is taxed under the stacking rule, at the rates that would apply if the excluded $137,300 were still included, not from the bottom of the rate schedule.\n\n**Country X tax on the excluded earnings is eligible for the credit.** No foreign tax credit is allowed for foreign tax on income that has been excluded. Only Country X tax on income that stays in U.S. taxable income can be credited.\n\nEach wrong choice gives the exclusion a reach it does not have: to investment income, to the lowest brackets, or to a second benefit on the same income.",
+      "followups": [
+        "Could Avery also exclude a foreign housing amount?",
+        "What does the physical presence test require?",
+        "When would the foreign tax credit beat the exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00022.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limits of the foreign earned income exclusion (FEIE).\n\nThe idea: U.S. citizens are taxed on worldwide income, so a citizen working abroad could be taxed twice. The FEIE lets a qualifying taxpayer leave a set amount of foreign earned income out of income tax. It is a narrow tool, and the exam tests its edges.\n\n| Item | Effect of the FEIE |\n|---|---|\n| Foreign earned income up to the maximum ($137,300 for 2027) | Excluded from income tax |\n| Self-employment tax on those earnings | Still due |\n| Interest, dividends, pensions | Not covered; taxable |\n| Remaining taxable income | Taxed as if the excluded income were still included (stacking rule) |\n| Foreign tax on excluded income | No foreign tax credit |\n\nAvery qualifies under the physical presence test and excludes $137,300 of the $160,000 of consulting income from income tax. Self-employment tax is a separate tax on net earnings, and the exclusion does not reach it, so it is figured on all of Avery's net earnings, the excluded part included. That is why the correct statement is that the excluded earnings are still subject to self-employment tax. See [Income Earned Outside the U.S.](/tcp/individual-compliance-and-tax-planning/#income-earned-outside-the-us).",
+      "followups": [
+        "How does the stacking rule raise the tax on $22,700?",
+        "How is the exclusion prorated for a partial year?",
+        "Can Avery claim both the exclusion and the credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00022.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "The FEIE does one thing: it takes earned income out of income tax, up to the maximum. Test each statement against three words: earned, income tax, excluded.\n\n- **Earned:** only wages, salaries, and self-employment income. Interest is out.\n- **Income tax:** only income tax. Self-employment tax still applies.\n- **Excluded:** excluded income is gone for every income tax purpose. No credit for foreign tax on it, and no fresh start at the 10% bracket for what remains.\n\nThe trap is reading \"excluded\" as \"excluded from everything.\" Self-employment tax is a separate tax, and the exclusion never touches it.",
+      "followups": [
+        "Does the exclusion cover a foreign pension?",
+        "What is the bona fide residence test?",
+        "Is the maximum exclusion the same every year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00022.mcq-explain-choices": 1,
+    "MCQ-TCP-00022.mcq-concept": 1,
+    "MCQ-TCP-00022.mcq-remember": 1
+  }
+}
