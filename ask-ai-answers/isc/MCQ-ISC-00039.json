@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00039",
+  "hash": "42c9b4d406c9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00039.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a hash total. The control slip holds the sum of the 60 employee numbers, a figure that means nothing as a total and exists only to be compared before and after entry.\n\n**Check digit.** A check digit is computed by formula from the other digits of a single identification number, and it catches that one number being mistyped at entry. It works on each number by itself, not on a total for the batch, and nothing on the slip is computed from the digits of one employee number.\n\n**Record count.** A record count compares the number of documents, 60 tickets here. The slip shows the sum of the employee numbers, not how many tickets there are. And a count alone would miss a ticket keyed under the wrong employee number, since the count would still be 60.\n\n**Dollar total.** A dollar, or financial, total adds a field that has meaning as a total, such as hours or gross pay. Employee numbers mean nothing when added together, so their sum is not a financial total.\n\n**Hash total.** This is the answer. A hash total is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself. If a ticket is added, dropped, or keyed under a different employee number, the sum changes, and the difference shows up when the system compares it with the slip.\n\nThat last point is the hash total's particular strength here: it would catch a ticket charged to the wrong employee, which neither a record count nor a total of hours would reveal.",
+      "followups": [
+        "Would a record count catch a ticket keyed twice?",
+        "What do batch totals miss after the data is keyed?",
+        "Why do batch totals suit batch processing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00039.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three kinds of batch totals and what each one can catch.\n\nBatch totals compare a control figure prepared before entry with the same figure computed after entry. If they agree, the batch was keyed completely and accurately, at least as far as that figure can tell. The chapter names three kinds:\n\n| Batch total | Adds up | Catches |\n|---|---|---|\n| Record count | The number of documents | A document added or dropped |\n| Dollar (financial) total | A field with meaning as a total, such as hours or gross pay | A document added or dropped, or an amount keyed wrong |\n| Hash total | A field with no meaning as a total, such as employee numbers | A document added or dropped, or keyed under the wrong number |\n\nA hash total is the odd one. Nobody would ever use the sum of employee numbers for anything, and that is the point: it exists only so that a record added, dropped, or altered between two points changes the total and shows up.\n\nAt Panda, the control slip shows the sum of the 60 employee numbers, and the payroll system adds up the numbers keyed and compares. That is a hash total by definition. It also covers a gap the other two leave: if a ticket is keyed under the wrong employee number, the count is still 60 and the hours still agree, but the sum of employee numbers changes. See [Controls Over Processing Integrity](/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity).",
+      "followups": [
+        "Which batch total would catch a mistyped hours figure?",
+        "Where do batch totals sit among the input controls?",
+        "Can a control total be carried between processing runs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00039.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Ask one question about the field being added up: would anyone care about the total?\n\n- **Yes, it means something** (hours, gross pay): a dollar or financial total.\n- **No, it is nonsense** (employee numbers, vendor numbers): a hash total.\n- **No field at all, just counting the tickets:** a record count.\n\nThe name fits: the total is a meaningless hash of numbers, kept only to see whether it changes.\n\nThe trap is the check digit, which also deals with ID numbers. But a check digit works inside one number as it is typed, while a hash total works across the whole batch.",
+      "followups": [
+        "What is a check digit computed from?",
+        "Do batch totals work in real-time processing?",
+        "Can a hash total use vendor numbers instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00039.mcq-explain-choices": 1,
+    "MCQ-ISC-00039.mcq-concept": 1,
+    "MCQ-ISC-00039.mcq-remember": 1
+  }
+}
