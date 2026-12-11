@@ -545,7 +545,7 @@ A guarantor recognizes a liability at inception for the fair value of its obliga
 
 <MultipleChoice id="MCQ-FAR-00375">
 
-On April 1, Year 1, Bear Co. guaranteed a \$1,200,000, four-year bank loan of Polar Co., an unrelated supplier, and received an arm's-length fee of \$48,000. Polar pays only interest until the full principal is due at maturity, and it pledged equipment worth \$300,000 to Bear as collateral for any amount Bear might pay. Default is remote, and Bear reduces the guarantee liability on a straight-line basis over the term. What amounts should Bear report as its guarantee liability and disclose as the maximum potential amount of future payments, respectively, at December 31, Year 1?
+On April 1, Year 1, Bear Co. guaranteed repayment of the \$1,200,000 principal, but not the interest, of a four-year bank loan to Polar Co., an unrelated supplier, and received an arm's-length fee of \$48,000. Polar pays only interest until the full principal is due at maturity, and it pledged equipment worth \$300,000 to Bear as collateral for any amount Bear might pay. Default is remote, and Bear reduces the guarantee liability on a straight-line basis over the term. What amounts should Bear report as its guarantee liability and disclose as the maximum potential amount of future payments, respectively, at December 31, Year 1?
 
 - \$0; \$1,200,000
   > This skips the liability because default is remote. A guarantor recognizes its stand-ready obligation at fair value at inception, however unlikely payment is.

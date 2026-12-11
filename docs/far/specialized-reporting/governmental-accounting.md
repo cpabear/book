@@ -187,7 +187,7 @@ Bear City pays its general obligation bonds from a debt service fund, and its fi
 - [o] \$500,000
   > The January 10 payment is due early in the next year, and its resources were in the debt service fund at year-end, so Bear City may report it as a Year 1 expenditure and liability.
 - \$537,500
-  > This also accrues the interest on the April 1 payment, as the government-wide statements would. In the fund, the exception covers only payments due early in the next year, no more than a month after year-end.
+  > This also accrues the \$37,500 of interest on the April 1 payment that built up during Year 1. The government-wide statements accrue interest as it builds up, but in the fund the exception covers only payments due early in the next year, no more than a month after year-end.
 - \$750,000
   > This recognizes the April 1 payment because its resources were also transferred. The exception is limited to payments due no more than a month after year-end, and April 1 is three months away.
 
@@ -518,7 +518,7 @@ On July 1, Year 1, Bear City issued \$5,000,000 of 20-year general obligation bo
 - [o] \$5,150,000
   > The face amount of \$5,000,000 and the \$150,000 premium (\$5,000,000 × 3%) are both other financing sources.
 
-In a governmental fund, the face amount of debt issued and any premium are other financing sources, a discount is an other financing use, and issuance costs are debt service expenditures. The fund reports \$5,000,000 + \$150,000 = \$5,150,000 of other financing sources and \$75,000 of expenditures. The government-wide statements instead report a liability of \$5,150,000, the bonds plus the unamortized premium, amortize the premium over the 20 years, and expense the issuance costs. The interest rate does not affect the proceeds.
+In a governmental fund, the face amount of debt issued and any premium are other financing sources, a discount is an other financing use, and issuance costs are debt service expenditures. The fund reports \$5,000,000 + \$150,000 = \$5,150,000 of other financing sources and \$75,000 of expenditures. The government-wide statements instead report the bonds as a liability, \$5,150,000 at issuance including the premium, amortize the premium over the 20 years, which lowers the liability a little by year-end, and expense the issuance costs. The interest rate does not affect the proceeds.
 
 </MultipleChoice>
 

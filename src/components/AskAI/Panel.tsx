@@ -599,6 +599,20 @@ function Conversation({ state, phone }: { state: AskState; phone: boolean }): Re
     const el = scrollRef.current;
     if (el && stick.current) el.scrollTop = el.scrollHeight;
   }, [count, last?.role === "assistant" ? last.text : null, state.notice]);
+  // Anything else that makes the conversation taller while the reader is at
+  // its end keeps the end in view too: the buttons under a finished answer,
+  // the suggested questions after it, and math or a table that lays out late.
+  const intro = count === 0;
+  useEffect(() => {
+    const el = scrollRef.current;
+    const content = el?.firstElementChild;
+    if (!el || !content || typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver(() => {
+      if (stick.current) el.scrollTop = el.scrollHeight;
+    });
+    observer.observe(content);
+    return () => observer.disconnect();
+  }, [intro]);
 
   return (
     <>

@@ -460,18 +460,18 @@ Income tax basis statements use the methods of the tax return, and advance rent 
 
 <MultipleChoice id="MCQ-FAR-00812">
 
-Grizzly Inc. files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. In December, Year 2, it concluded that it would probably lose a lawsuit filed by a former customer and estimated the loss at \$80,000. It settled the claim and paid \$75,000 in March, Year 3. What amounts should Grizzly report as a loss from the lawsuit in its Year 2 and Year 3 statements of revenues and expenses (income tax basis), respectively?
+Grizzly Inc. files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. In December, Year 2, it concluded that it would probably lose a lawsuit filed by a former customer and estimated the loss at \$80,000. It settled the claim and paid \$75,000 in March, Year 3, and issued its Year 2 financial statements on April 15, Year 3. What amounts should Grizzly report as a loss from the lawsuit in its Year 2 and Year 3 statements of revenues and expenses (income tax basis), respectively?
 
 - [o] \$0; \$75,000
   > Tax law deducts a lawsuit loss when it is paid, so the income tax basis reports the \$75,000 settlement in Year 3 and nothing in Year 2.
 - \$0; \$80,000
   > This uses Grizzly's estimate. When a loss is reported on payment, the amount is what Grizzly actually paid, \$75,000.
 - \$75,000; \$0
-  > This treats the settlement as a recognized subsequent event and adjusts Year 2, as GAAP would before the statements are issued. The income tax basis reports no loss before payment.
+  > This treats the settlement as a recognized subsequent event and adjusts Year 2, as GAAP would, because Grizzly settled before it issued its statements. The income tax basis reports no loss before payment.
 - \$80,000; \$0
-  > This accrues the probable loss in Year 2, as GAAP does for a loss that is probable and can be reasonably estimated. The income tax basis reports the loss only when it is paid.
+  > This accrues the estimated loss in Year 2, as GAAP does for a loss that is probable and can be reasonably estimated (GAAP would then adjust the accrual to the \$75,000 settlement, which came before the statements were issued). The income tax basis reports the loss only when it is paid.
 
-Income tax basis statements follow the tax return, and tax law deducts a lawsuit loss only when the liability is fixed and paid. Grizzly reports no loss in Year 2, when it had only an estimate, and reports the \$75,000 it paid in Year 3. Under GAAP, by contrast, it would accrue the probable loss in Year 2.
+Income tax basis statements follow the tax return, and tax law deducts a lawsuit loss only when the liability is fixed and paid. Grizzly reports no loss in Year 2, when it had only an estimate, and reports the \$75,000 it paid in Year 3. Under GAAP, by contrast, it would accrue the probable loss in Year 2, at the \$75,000 settlement amount, because the settlement came before the Year 2 statements were issued.
 
 </MultipleChoice>
 

@@ -135,7 +135,7 @@ Bear Co.'s draft property, plant, and equipment note at December 31, Year 2, sho
 | Land | 250,000 | N/A |
 | **Total** | **\$1,750,000** | **\$500,000** |
 
-Accumulated depreciation was \$420,000 at January 1, Year 2. During Year 2, Bear sold equipment that cost \$80,000, with accumulated depreciation of \$50,000, for \$40,000 in cash. Bear had no other disposals and no impairments. What amount should Bear report in the note as depreciation expense for Year 2?
+Accumulated depreciation was \$420,000 at January 1, Year 2. During Year 2, Bear sold equipment that cost \$90,000, with accumulated depreciation of \$50,000, for \$45,000 in cash. Bear had no other disposals and no impairments. What amount should Bear report in the note as depreciation expense for Year 2?
 
 - \$30,000
   > This subtracts the \$50,000 removed on the sale: \$80,000 - \$50,000. The sale reduced accumulated depreciation, so the year's depreciation had to replace that amount as well as raise the balance by \$80,000.
@@ -143,8 +143,8 @@ Accumulated depreciation was \$420,000 at January 1, Year 2. During Year 2, Bear
   > This is the net change in accumulated depreciation, \$500,000 - \$420,000. The balance also fell by \$50,000 when the equipment was sold, so depreciation expense is larger than the net change.
 - [o] \$130,000
   > Accumulated depreciation rose by \$80,000 (\$500,000 - \$420,000) even after \$50,000 was removed for the equipment sold, so the year's depreciation was \$80,000 + \$50,000 = \$130,000.
-- \$160,000
-  > This adds back the equipment's \$80,000 cost: \$80,000 + \$80,000. Only its accumulated depreciation, \$50,000, was removed from the accumulated depreciation account.
+- \$170,000
+  > This adds back the equipment's \$90,000 cost: \$80,000 + \$90,000. Only its accumulated depreciation, \$50,000, was removed from the accumulated depreciation account.
 
 | Accumulated depreciation | Amount |
 |---|---:|
@@ -153,7 +153,7 @@ Accumulated depreciation was \$420,000 at January 1, Year 2. During Year 2, Bear
 | Removed on the sale of equipment | (50,000) |
 | **Balance, December 31, Year 2** | **\$500,000** |
 
-The \$130,000 in the note should also match depreciation expense in the income statement and the add-back in the statement of cash flows. The \$40,000 of proceeds and the \$10,000 gain on the sale do not affect accumulated depreciation.
+The \$130,000 in the note should also match depreciation expense in the income statement and the add-back in the statement of cash flows. The \$45,000 of proceeds and the \$5,000 gain on the sale do not affect accumulated depreciation.
 
 </MultipleChoice>
 

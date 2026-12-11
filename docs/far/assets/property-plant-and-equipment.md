@@ -957,7 +957,7 @@ On September 30, Year 2, Grizzly Inc. classified a machine as held for sale, mee
 - \$20,000
   > This keeps depreciating the machine for October through December (\$10,000), lowering its carrying amount to \$240,000. Depreciation stops when an asset is classified as held for sale.
 - \$25,000
-  > This is the drop in fair value since September 30 (\$270,000 - \$245,000). The machine was never written up to \$260,000; it stayed at its \$250,000 carrying amount, the lower amount, until year-end.
+  > This is the drop in fair value since September 30 (\$270,000 - \$245,000). The loss runs from the machine's \$250,000 carrying amount, which it kept on September 30, down to fair value less costs to sell at year-end, \$220,000, so the higher costs to sell count too.
 - [o] \$30,000
   > The machine stayed at its \$250,000 carrying amount on September 30 and stopped being depreciated. At year-end, fair value less costs to sell is \$220,000, so it is written down by \$30,000.
 

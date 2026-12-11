@@ -49,7 +49,7 @@ Under ASC 855, an SEC filer evaluates subsequent events through the date its fin
 Polar Co. is an SEC filer with a December 31 year-end. Its board approved its Year 1 financial statements on February 20, Year 2, and Polar filed them with the SEC in its Form 10-K on March 1, Year 2. The statements include a \$90,000 accrued liability for a lawsuit over a customer's injury in November, Year 1. On February 25, Year 2, Polar settled the lawsuit for \$140,000. What amount should Polar report as its liability for the lawsuit in its December 31, Year 1, balance sheet?
 
 - \$0
-  > This treats the settlement as a nonrecognized event because it came after year-end. The injury happened in Year 1, so the obligation existed at the balance sheet date, and the settlement is evidence of its amount.
+  > This treats the whole lawsuit as a Year 2 matter, as if Polar had no obligation until it settled. The injury happened in Year 1, so the obligation existed at the balance sheet date, and the settlement is evidence of its amount.
 - \$50,000
   > This is the adjustment Polar records, not the liability it reports. Polar increases its \$90,000 accrual by \$50,000, so the balance sheet shows the full settlement amount.
 - \$90,000
@@ -383,18 +383,18 @@ Dr. Credit loss expense[x] 60,000
 
 <MultipleChoice id="MCQ-FAR-00687">
 
-At December 31, Year 1, Bear Co. reported a \$40,000 liability for unrecognized tax benefits from a tax position it took on its Year 1 return. On February 15, Year 2, Bear settled the position with the taxing authority by agreeing to pay \$25,000. Bear issued its Year 1 financial statements on March 10, Year 2. What amount should Bear report as its liability for unrecognized tax benefits in its December 31, Year 1, balance sheet?
+At December 31, Year 3, Bear Co. reported a \$40,000 liability for unrecognized tax benefits from a tax position it took on its Year 1 return, which the taxing authority was examining. On February 15, Year 4, Bear settled the position with the taxing authority by agreeing to pay \$25,000. Bear issued its Year 3 financial statements on March 10, Year 4. What amount should Bear report as its liability for unrecognized tax benefits in its December 31, Year 3, balance sheet?
 
 - \$0
-  > This treats the position as settled at year-end. At December 31, Year 1, the position was still open, so the liability stays on the Year 1 balance sheet.
+  > This treats the position as settled at year-end. At December 31, Year 3, the examination was still open, so the liability stays on the Year 3 balance sheet.
 - \$15,000
-  > This is the reduction the settlement produces. That reduction is recognized in Year 2, the period of the settlement, not in the Year 1 balance sheet.
+  > This is the reduction the settlement produces. That reduction is recognized in Year 4, the period of the settlement, not in the Year 3 balance sheet.
 - \$25,000
   > This adjusts the liability to the settlement amount, as for a lawsuit that existed at year-end. Income taxes follow a special rule: a settlement after year-end is recognized in the period it occurs.
 - [o] \$40,000
-  > ASC 740 measures tax positions on the facts at the balance sheet date, so the February settlement does not change the Year 1 liability; Bear discloses it if significant.
+  > ASC 740 measures tax positions on the information available at the balance sheet date, so the February settlement does not change the Year 3 liability; Bear discloses it if significant.
 
-Although the tax position existed at year-end, ASC 740 requires uncertain tax positions to be measured using the information available at the reporting date and the effect of a later settlement to be recognized in the period of the settlement. The February settlement is therefore a nonrecognized subsequent event. Bear reports the \$40,000 liability at December 31, Year 1, discloses the settlement if significant, and recognizes the \$15,000 benefit in its Year 2 income tax expense.
+Although the tax position existed at year-end, ASC 740 requires uncertain tax positions to be measured using the information available at the reporting date and the effect of a later settlement to be recognized in the period of the settlement. The February settlement is therefore a nonrecognized subsequent event. Bear reports the \$40,000 liability at December 31, Year 3, discloses the settlement if significant, and recognizes the \$15,000 benefit in its Year 4 income tax expense.
 
 </MultipleChoice>
 
