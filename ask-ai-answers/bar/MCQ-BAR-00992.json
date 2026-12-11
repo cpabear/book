@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00992",
+  "hash": "5011f892a58a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00992.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As an other financing use.\" Under GAAP, a transfer between funds of the same government is reported among other financing sources (uses), after the excess of revenues over expenditures. The budget's treatment stays in the budgetary comparison schedule but does not carry into the GAAP statements.\n\n**As a debt service expenditure.** This follows the budget's treatment. The general fund is not paying principal or interest itself; it is moving $600,000 to another fund of the same government. The debt service fund reports debt service expenditures when it pays the debt.\n\n**As a reduction of revenues.** A transfer out is not a refund or an offset to revenue. The general fund reports its revenues in full, and the transfer appears below the excess of revenues over expenditures.\n\n**As an unusual or infrequent item.** Unusual or infrequent items are transactions or events that are unusual in nature or infrequent in occurrence. A routine transfer to service debt is neither.\n\n**As an other financing use.** This is the answer. The general fund reports a $600,000 transfer out among its other financing uses, and the debt service fund reports a matching transfer in among its other financing sources. Because the budgetary schedule shows the $600,000 as an expenditure, the reconciliation to GAAP moves it out of expenditures. The net change in fund balance is the same either way; only the line changes.",
+      "followups": [
+        "How does the debt service fund report the $600,000?",
+        "Does this difference change the net change in fund balance?",
+        "Where is the budget-to-GAAP reconciliation presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00992.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a transfer is classified when the budget and GAAP disagree.\n\nThe idea: a transfer moves resources from one fund of a government to another. Nothing leaves the government, so GAAP does not treat a transfer as spending on goods or services. A budget, though, may place a transfer with its expenditures or its revenues.\n\nThe rule: in governmental fund statements, transfers are reported as other financing sources (uses), after the excess of revenues over expenditures. The budgetary comparison schedule keeps the budget's classification, so actual amounts can be compared with what the budget authorized, and the budget-to-GAAP reconciliation accounts for the difference.\n\nIn the general fund, Bear City records the transfer out:\n\n```journal\nDr. Transfer Out to Debt Service Fund[ofu] 600,000\nCr. Cash[a] 600,000\n```\n\nIn the debt service fund, it records the transfer in:\n\n```journal\nDr. Cash[a] 600,000\nCr. Transfer In from General Fund[ofs] 600,000\n```\n\n| Report | Where the $600,000 appears |\n|---|---|\n| General fund budgetary comparison schedule | Expenditures, as budgeted |\n| General fund GAAP statement of revenues, expenditures, and changes in fund balances | Other financing uses |\n\nThat is why the answer is as an other financing use. See [Budgetary Basis and GAAP Basis](/bar/governmental-financial-statements/budgetary-comparison-reporting#budgetary-basis-and-gaap-basis).",
+      "followups": [
+        "How do encumbrances differ between the budget and GAAP?",
+        "What if the budget treated the transfer as a revenue reduction?",
+        "Could a budget treat a transfer in as revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00992.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Moving money from your checking account to your savings account is not spending. A transfer between funds is the same: the money stays inside the government, so GAAP keeps it out of expenditures and reports it as an other financing use, with a matching other financing source in the receiving fund.\n\n| Report | The $600,000 is |\n|---|---|\n| Budgetary comparison schedule | An expenditure, because the budget says so |\n| GAAP fund statement | An other financing use |\n\nThe trap is the stem's emphasis on the budget's treatment. The budget's label stays in the budget's schedule; it does not travel into the GAAP statement.",
+      "followups": [
+        "Where do other financing uses appear in the fund statement?",
+        "What other items commonly differ between budget and GAAP?",
+        "Why does the schedule keep the budget's classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00992.mcq-explain-choices": 1,
+    "MCQ-BAR-00992.mcq-concept": 1,
+    "MCQ-BAR-00992.mcq-remember": 1
+  }
+}

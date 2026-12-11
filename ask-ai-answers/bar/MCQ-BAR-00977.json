@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00977",
+  "hash": "dc7cc6427741",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00977.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Whether its financial position improved or worsened, and why.\" MD&A should help readers, who may know little about governmental accounting, judge whether the government's financial position improved or worsened during the year, and why, based on currently known facts.\n\n**Whether the government's spending stayed within its legal budget.** Budget compliance is shown by the budgetary comparison schedules, which are RSI presented after the notes, with significant variances explained in the notes to RSI. GASB 103 moved budget variance analysis out of MD&A.\n\n**Whether its financial position improved or worsened, and why.** This is the answer. MD&A is management's objective, easily readable analysis of the government's financial activities, comparing the current year with the prior year. Its five sections build toward that judgment: the financial summary shows the change, and the detailed analyses explain it.\n\n**Whether its auditor found significant weaknesses in internal control.** Findings on internal control appear in the auditor's reports, such as those required by Government Auditing Standards, not in management's analysis of the financial statements.\n\n**Whether the government will balance next year's budget.** MD&A is based on currently known facts, decisions, or conditions. Predicting next year's results would be a forecast, which does not belong in MD&A. Its last section may describe known decisions, such as an adopted tax increase, but it does not predict outcomes.",
+      "followups": [
+        "Who is responsible for preparing MD&A?",
+        "What are MD&A's five sections?",
+        "Where are budget variances explained now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00977.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the central purpose of MD&A.\n\nThe idea: a government's financial statements are long and technical, and most of their readers are not accountants. MD&A lets the government's financial managers, who know the transactions and conditions behind the numbers, explain in plain language what happened during the year. The single most useful thing it can tell a reader is whether the government is better or worse off than a year ago, and why.\n\nThe rule: MD&A is an objective, easily readable analysis of the government's financial activities, based on currently known facts, decisions, or conditions, comparing the current year with the prior year. It should help a reader judge whether financial position improved or worsened during the year, and why.\n\n| Reader's question | Where the annual report answers it |\n|---|---|\n| Did position improve or worsen, and why? | MD&A |\n| Did spending stay within the legal budget? | Budgetary comparison schedules and the notes to RSI |\n| Were there significant internal control weaknesses? | The auditor's reports |\n| Will next year's budget balance? | Nowhere: a forecast |\n\nThat is why the answer is whether its financial position improved or worsened, and why. See [Purpose and Nature of MD&A](/bar/governmental-financial-statements/managements-discussion-and-analysis#purpose-and-nature-of-mda).",
+      "followups": [
+        "Why must MD&A be objective rather than promotional?",
+        "What does MD&A compare the current year with?",
+        "Does MD&A cover component units too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00977.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Four words: **better or worse, and why.**\n\n\"Better or worse\" is the financial summary, this year beside last year. \"And why\" is the detailed analyses. Together they are MD&A's core.\n\nThe trap is that every choice is a reasonable question about a government. Each just has a different home: budget compliance goes to the budgetary schedule, control findings to the auditor's reports, and next year's budget to no one, because MD&A does not forecast.",
+      "followups": [
+        "How should MD&A explain why position changed?",
+        "Is MD&A covered by the audit opinion?",
+        "What tone should MD&A take?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00977.mcq-explain-choices": 1,
+    "MCQ-BAR-00977.mcq-concept": 1,
+    "MCQ-BAR-00977.mcq-remember": 1
+  }
+}

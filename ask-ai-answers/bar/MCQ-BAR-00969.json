@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00969",
+  "hash": "f2c384682c09",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00969.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Condensed government-wide data for this year and last year.\" Under GASB 103, the financial summary presents condensed information from the government-wide statements, comparing the current year with the prior year for governmental and business-type activities.\n\n**Condensed government-wide data for this year and last year.** This is the answer. From the statement of net position, the summary shows assets, deferred outflows, liabilities, deferred inflows, and net position by component. From the statement of activities, it shows program and general revenues by major source, expenses, transfers, and the change in net position. Panda City sets the current year beside the prior year for each kind of activity.\n\n**Condensed balance sheets and operating statements for each major fund.** Major funds are covered later, in the detailed analyses, which explain why each major fund's balance and results changed. The financial summary is drawn from the government-wide statements, not the fund statements.\n\n**Government-wide net position for each of the last ten years.** Ten-year trend information belongs in the statistical section of the annual report. The financial summary compares only the current and prior years.\n\n**Projected government-wide revenues and expenses for next year.** The financial summary reports what happened, this year beside last year. MD&A is based on currently known facts, decisions, or conditions, and a projection of next year's results is a forecast, which does not belong in it.",
+      "followups": [
+        "Where are the major funds analyzed in MD&A?",
+        "What belongs in the currently known facts section?",
+        "What goes in the statistical section's financial trends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00969.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the second of MD&A's five sections, the financial summary, contains.\n\nThe idea: before management explains why things changed, the reader needs the numbers. The financial summary gives them in condensed form, from the government-wide statements, with this year beside last year so the change is visible at a glance. The explanations come in the next section, the detailed analyses.\n\nThe rule: the financial summary presents condensed information derived from the government-wide statements, comparing the current year with the prior year, for governmental and business-type activities. GASB 103 lists the elements to include where applicable:\n\n| From the statement of net position | From the statement of activities |\n|---|---|\n| Total assets, separating capital assets from other assets | Program revenues and general revenues, by major source |\n| Deferred outflows of resources | Total revenues |\n| Total liabilities, separating long-term liabilities from other liabilities | Program expenses, at least by function, and total expenses |\n| Deferred inflows of resources | Contributions to endowments, transfers, unusual or infrequent items |\n| Net position by component | Beginning net position, change in net position, ending net position |\n\nEach wrong choice describes something that lives elsewhere: major fund detail in the detailed analyses, ten-year trends in the statistical section, and projections nowhere in MD&A. That is why the answer is condensed government-wide data for this year and last year. See [Section 2: Financial Summary](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-2-financial-summary).",
+      "followups": [
+        "How are total liabilities split in the financial summary?",
+        "What does the detailed analyses section add?",
+        "What does the overview of the financial statements cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00969.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Three words carry the financial summary: **condensed, government-wide, two-year.** Test each wrong choice against them:\n\n| Choice | Fails on |\n|---|---|\n| Each major fund's statements | Government-wide: fund detail belongs in the detailed analyses |\n| Ten years of net position | Two-year: long trends belong in the statistical section |\n| Next year's projections | Two-year, and actual: MD&A does not forecast |\n\nThe trap is that every choice sounds like a summary of something. Only one summarizes the government-wide statements for this year and last.",
+      "followups": [
+        "Are transfers part of the financial summary?",
+        "Does the summary show program revenues by function?",
+        "How are capital assets shown in the summary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00969.mcq-explain-choices": 1,
+    "MCQ-BAR-00969.mcq-concept": 1,
+    "MCQ-BAR-00969.mcq-remember": 1
+  }
+}

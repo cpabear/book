@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00975",
+  "hash": "b188f83d8238",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00975.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"An explanation of why the general fund's balance decreased during the year.\" MD&A is limited to topics in its five sections, and this one falls in the detailed analyses, which explain the significant changes in each major fund's balance and results. The general fund is always a major fund.\n\n**An explanation of why the general fund's balance decreased during the year.** This is the answer. The major fund analysis explains why each major fund's balance changed, including restrictions, commitments, and assignments that significantly affect the availability of its resources.\n\n**An analysis of significant variances between the final budget and actual results.** GASB 34 placed this in MD&A, but GASB 103 moved it out. Significant budget variances are now explained in the notes to RSI, next to the budgetary comparison schedule.\n\n**A projection of property tax revenues for each of the next five years.** MD&A is based on currently known facts, decisions, or conditions. A multi-year revenue forecast is speculation, which does not belong in MD&A.\n\n**A list of the city's principal officials and an organization chart.** These do not relate to any of MD&A's five sections. They belong in the introductory section of the annual comprehensive financial report, with the letter of transmittal.",
+      "followups": [
+        "Where did GASB 103 move the modified approach discussion?",
+        "What goes in the introductory section of the ACFR?",
+        "Can MD&A add detail beyond the required topics?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00975.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limits on what MD&A may contain.\n\nThe idea: GASB 103 draws a firm boundary around MD&A. Inside the boundary are the topics of its five sections, with whatever detail helps explain them. Outside are information unrelated to those topics, promotional content, speculation and forecasts, boilerplate, and needless repetition. Unrelated information is not banned from the report; it simply belongs elsewhere, such as the letter of transmittal or other supplementary information.\n\nThe rule: MD&A's information must relate to the topics in its five sections: an overview of the financial statements, a financial summary, detailed analyses, significant capital asset and long-term financing activity, and currently known facts, decisions, or conditions.\n\n| Panda City item | Where it belongs |\n|---|---|\n| Why the general fund's balance decreased | MD&A, detailed analyses |\n| Significant final budget to actual variances | Notes to RSI, beside the budgetary comparison schedule |\n| Five-year projection of property tax revenue | Nowhere in MD&A: a forecast |\n| Principal officials and organization chart | Introductory section of the ACFR |\n\nOnly the first item is within MD&A's sections, so it is the answer. See [Limits on MD&A Content](/bar/governmental-financial-statements/managements-discussion-and-analysis#limits-on-mda-content).",
+      "followups": [
+        "Can MD&A refer to an explanation in another section?",
+        "Is boilerplate language allowed in MD&A?",
+        "Where does a new bond issue belong in MD&A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00975.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Every item in the report has a home. Before putting something in MD&A, ask whether it fits one of the five sections; if not, send it home:\n\n- **Budget variances** live beside the budgetary schedule, in the notes to RSI.\n- **Officials and the organization chart** live up front, in the introductory section.\n- **Forecasts** have no home in MD&A at all.\n\nThe trap is the budget variance analysis. Older study materials list it among GASB 34's eight MD&A topics, but GASB 103's five sections leave it out.",
+      "followups": [
+        "What were the eight GASB 34 topics replaced by?",
+        "Is the letter of transmittal audited?",
+        "Which MD&A section explains major fund changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00975.mcq-explain-choices": 1,
+    "MCQ-BAR-00975.mcq-concept": 1,
+    "MCQ-BAR-00975.mcq-remember": 1
+  }
+}
