@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00164",
+  "hash": "543bffefb3c9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00164.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Polar Inc. stock with a basis of $550,000, expected to double. It moves the most expected growth out of Jordan's estate and gives up the least step-up.\n\n**Treasury bonds, expected to hold their value.** Every choice uses the same $600,000 of exclusion (less the annual exclusion), because a gift is valued when it is made. The bonds remove only their current $600,000 value. With no expected growth, nothing more leaves the estate.\n\n**Kodiak Corp. stock with a basis of $700,000, expected to rise 10%.** The stock is worth $100,000 less than its basis, and a gift wastes that loss: neither Jordan nor, in most cases, the child can deduct it. Its expected growth is also small, $600,000 × 10% = $60,000. Jordan should sell it, deduct the loss, and give cash instead.\n\n**Farmland with a basis of $100,000, expected to rise 40%.** The land would remove $600,000 × 40% = $240,000 of growth, less than the Polar Inc. stock, and it carries $600,000 - $100,000 = $500,000 of built-in gain that a step-up at death would erase.\n\n**Polar Inc. stock with a basis of $550,000, expected to double.** This is the answer. It is expected to grow by $600,000 after the gift, the most of any choice, and all of that growth stays out of Jordan's estate, which could save up to 40% × $600,000 = $240,000 of estate tax. Its built-in gain is only $600,000 - $550,000 = $50,000, so the child gives up little by taking Jordan's carryover basis.",
+      "followups": [
+        "Should Jordan sell the Kodiak stock and give the cash?",
+        "How much estate tax could the farmland gift save?",
+        "What if Jordan's estate were below the exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00164.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to choose which property to give when the goal is to shrink a donor's future estate.\n\nA gift is valued at its FMV when it is made, and everything it earns or gains afterward stays out of the donor's estate. Each of Jordan's assets is worth $600,000, so each uses the same exclusion. What differs is the growth that escapes the estate, and what the child gives up by taking a carryover basis instead of a stepped-up basis at death.\n\nThe rule is to give the property with the **highest expected appreciation**, then weigh the built-in gain that goes with it.\n\n| Asset | Expected growth removed | Built-in gain (loss) at the gift |\n|---|---:|---:|\n| Treasury bonds | $0 | $0 |\n| Kodiak Corp. stock | 60,000 | (100,000) |\n| Farmland | 240,000 | 500,000 |\n| Polar Inc. stock | 600,000 | 50,000 |\n\nThe Polar Inc. stock removes the most growth, which could save up to 40% × $600,000 = $240,000 of estate tax, and costs the least step-up. The Kodiak stock is the worst of both: little growth, and a $100,000 loss the gift would waste. See [Choosing Property to Reduce a Future Estate](/tcp/gift-taxation/#choosing-property-to-reduce-a-future-estate).",
+      "followups": [
+        "Why does each asset use the same amount of exclusion?",
+        "How do minority-interest discounts fit this strategy?",
+        "What if the farmland were expected to triple?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00164.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Give what **will** grow; keep what **has** grown; sell what has **shrunk**.\n\n- **Will grow** (high expected appreciation): the growth after the gift leaves the estate.\n- **Has grown** (low basis, large built-in gain): a step-up at death erases that gain, so hold it.\n- **Has shrunk** (worth less than basis): never give it. Sell it, deduct the loss, and give the cash.\n\nThe Polar Inc. stock passes both tests: it is expected to double, and its basis is close to its value. The trap is the farmland. Its 40% growth looks strong, but it removes less than the Polar stock, and its $500,000 built-in gain is exactly the kind of gain to hold for the step-up.",
+      "followups": [
+        "When should a donor keep low-basis property until death?",
+        "Is cash a good asset to give for estate reduction?",
+        "Does the annual exclusion change which asset to give?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00164.mcq-explain-choices": 1,
+    "MCQ-TCP-00164.mcq-concept": 1,
+    "MCQ-TCP-00164.mcq-remember": 1
+  }
+}
