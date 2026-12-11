@@ -163,7 +163,7 @@ The SEC's cybersecurity rules have two parts. Regulation S-K Item 106 requires a
 
 **MD&A** is management's explanation of the financial statements, written so that investors can see the company "through the eyes of management." Its objective is to give the information needed to understand the company's financial condition, changes in it, and results of operations, with emphasis on known trends, events, and uncertainties that are reasonably likely to affect the future. MD&A covers:
 
-- **Liquidity and capital resources**, including material cash requirements from known contractual and other obligations. Off-balance-sheet arrangements are discussed here, as part of liquidity and capital resources, rather than in a separate section.
+- **Liquidity and capital resources**, including material cash requirements from known contractual and other obligations. Off-balance-sheet arrangements no longer get a separate section: an instruction to Item 303 calls for material ones to be discussed in the broader context of MD&A, wherever they affect the company. Most such arrangements bear on cash needs and funding, so they are usually discussed here, and the capital resources discussion must consider any off-balance-sheet financing arrangements.
 - **Results of operations**, including significant components of revenue and expense, unusual events, and the reasons for material changes.
 - **Critical accounting estimates**: estimates that involve a significant level of uncertainty and have had or are reasonably likely to have a material effect, with why they are uncertain and how sensitive they are.
 
@@ -188,18 +188,18 @@ MD&A (Item 303) presents the company's financial condition and results through t
 
 <MultipleChoice id="MCQ-BAR-00778">
 
-Grizzly Inc., an SEC registrant, has material off-balance-sheet arrangements, including guarantees of its suppliers' bank loans. Under the SEC's current MD&A requirements, where in its MD&A should Grizzly discuss these arrangements?
+Grizzly Inc., an SEC registrant, has material off-balance-sheet arrangements: guarantees of its suppliers' bank loans that could require Grizzly to pay material amounts of cash. Under the SEC's current MD&A requirements, where in its MD&A should Grizzly discuss these arrangements?
 
 - In a separate off-balance-sheet section
-  > A separate section for off-balance-sheet arrangements was required before the SEC amended Item 303. They are now discussed within liquidity and capital resources.
+  > A separate section for off-balance-sheet arrangements was required before the SEC amended Item 303. They are now discussed in the broader context of MD&A, where they affect the company.
 - [o] Within liquidity and capital resources
-  > Item 303 calls for off-balance-sheet arrangements to be discussed as part of liquidity and capital resources, along with material cash requirements from known contractual and other obligations.
+  > Guarantees that could call for material cash payments bear on Grizzly's cash needs, so they belong with its material cash requirements from known contractual and other obligations.
 - Within critical accounting estimates
   > Critical accounting estimates are estimates that involve significant uncertainty and are reasonably likely to have a material effect. Arrangements that affect liquidity are discussed elsewhere.
 - In a contractual obligations table
   > The SEC's amendments to Item 303 eliminated the contractual obligations table. Material cash requirements, including those that arrangements like these guarantees could create, are discussed within liquidity and capital resources.
 
-MD&A covers liquidity and capital resources, results of operations, and critical accounting estimates. Under the current Item 303, off-balance-sheet arrangements do not get a section of their own: they are discussed as part of liquidity and capital resources, where the company explains its material cash requirements and the commitments that could affect its liquidity. Older materials that show a separate off-balance-sheet section or a contractual obligations table are out of date.
+MD&A covers liquidity and capital resources, results of operations, and critical accounting estimates. Under the current Item 303, off-balance-sheet arrangements do not get a section of their own: material ones are discussed in the broader context of MD&A, wherever they affect the company. Guarantees that could require material cash payments affect Grizzly's liquidity, so they are discussed within liquidity and capital resources, where the company explains its material cash requirements and the commitments that could affect its liquidity. Older materials that show a separate off-balance-sheet section or a contractual obligations table are out of date.
 
 </MultipleChoice>
 

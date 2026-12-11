@@ -281,7 +281,7 @@ Year 1 interest expense is \$4,783,526 × 5% = \$239,176. The cash interest is \
 
 In a governmental fund, no long-term liability is recorded. Debt proceeds and premiums are **other financing sources** (a discount is an other financing use), and principal and interest are **expenditures** when due.
 
-There is one optional exception to "when due." If a government has provided resources to its debt service fund during the year for principal and interest due early in the next year, not more than one month after year-end, it may report that expenditure and a fund liability in the year it provided the resources. Without both conditions, interest that has accrued but is not yet due is recorded only government-wide.
+There is one optional exception to "when due." If a government has provided resources to its debt service fund during the year for principal and interest due early in the next year, not more than one month after year-end, it may report that expenditure and a fund liability in the year it provided the resources ([Expenditures and Expenses](expenditures-and-expenses.md#debt-service) works an example). Without both conditions, interest that has accrued but is not yet due is recorded only government-wide.
 
 | Transaction | Governmental fund | Government-wide |
 |---|---|---|
