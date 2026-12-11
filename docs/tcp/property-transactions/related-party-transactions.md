@@ -744,12 +744,12 @@ The payment's present value is \$400,000 × 0.863838 = \$345,535, so the loan ca
 | Exception | Threshold | Condition |
 |---|---|---|
 | **Gift loans between individuals** | Total outstanding loans between the two of **\$10,000 or less** | No imputed interest, unless the loan is used to buy or carry income-producing assets |
-| **Gift loans between individuals: investment income cap** | Total outstanding loans of **\$100,000 or less** | Imputed interest is limited to the borrower's **net investment income** for the year, and is treated as **\$0** if that income is \$1,000 or less; not available if tax avoidance is a principal purpose |
+| **Gift loans between individuals: investment income cap** | Total outstanding loans of **\$100,000 or less** | For income tax, imputed interest is limited to the borrower's **net investment income** for the year, and is treated as **\$0** if that income is \$1,000 or less; the gift is still the full forgone interest. Not available if tax avoidance is a principal purpose |
 | **Compensation-related and corporation-shareholder loans** | Total outstanding loans of **\$10,000 or less** | No imputed interest, unless tax avoidance is a principal purpose |
 
 > **Example:** Morgan lends \$8,000 interest-free to his son Casey, who uses it for living expenses. Because total gift loans between them do not exceed \$10,000 and the money is not used for income-producing assets, no interest is imputed.
 
-> **Example:** Harper lends \$60,000 interest-free to her daughter Reese, whose net investment income for the year is \$750. The loan exceeds \$10,000 but not \$100,000, so imputed interest is capped at Reese's net investment income. Because that income is \$1,000 or less, it is treated as \$0, and no interest is imputed this year.
+> **Example:** Harper lends \$60,000 interest-free to her daughter Reese, whose net investment income for the year is \$750. The loan exceeds \$10,000 but not \$100,000, so imputed interest is capped at Reese's net investment income. Because that income is \$1,000 or less, it is treated as \$0, and no interest is imputed for income tax this year.
 
 <MultipleChoice id="MCQ-TCP-00802">
 
@@ -764,7 +764,7 @@ On January 1, 2027, Pat lends \$90,000 to Pat's daughter, Jamie, as a demand loa
 - \$4,500
   > This imputes the full \$3,600 of forgone interest. For a gift loan of \$100,000 or less, imputed interest is limited to the borrower's net investment income.
 
-Forgone interest is \$90,000 × (5% - 1%) = \$3,600. Because this gift loan between individuals is more than \$10,000 but not more than \$100,000, the imputed interest is limited to Jamie's net investment income of \$1,800, which is more than \$1,000, so the limit does not reduce it to zero. Pat is treated as giving Jamie \$1,800, which Jamie pays back as interest, so Pat's interest income is \$900 + \$1,800 = \$2,700.
+Forgone interest is \$90,000 × (5% - 1%) = \$3,600. Because this gift loan between individuals is more than \$10,000 but not more than \$100,000, the interest imputed for income tax is limited to Jamie's net investment income of \$1,800, which is more than \$1,000, so the limit does not reduce it to zero. Jamie is treated as paying Pat \$1,800 of interest, and Pat's interest income is \$900 + \$1,800 = \$2,700. The limit applies only for income tax: for gift tax, Pat is treated as giving Jamie the full \$3,600 of forgone interest.
 
 </MultipleChoice>
 
@@ -811,7 +811,7 @@ When a seller finances a sale with a note that carries too little interest, §12
 
 | Selling Price | Rule |
 |---|---|
-| **\$250,000 or less** | §1274 does not apply, but §483 imputes interest in much the same way on payments due more than one year after the sale |
+| **\$250,000 or less** | §1274 does not apply, but §483 imputes interest in much the same way on payments due more than 6 months after the sale, when some payment is due more than one year after it |
 | **More than \$250,000** | §1274 applies if the stated rate is below the AFR |
 
 :::danger
@@ -850,7 +850,7 @@ The note's term is 3 years, so the short-term AFR applies. Its present value is 
 On January 1, 2027, Avery sells investment land with an adjusted basis of \$80,000 to Polar Inc., a corporation she owns entirely, for \$200,000. Polar gives her a note with no stated interest, payable in a single \$200,000 payment on December 31, 2029. The short-term AFR is 4%. Which of the following is true of the note?
 
 - [o] Section 483 treats part of the \$200,000 as interest
-  > Because the price is \$250,000 or less, §1274 does not apply, but §483 imputes interest in much the same way on payments due more than one year after the sale.
+  > Because the price is \$250,000 or less, §1274 does not apply, but §483 imputes interest in much the same way, here on the single payment due 3 years after the sale.
 - Section 1274 treats part of the \$200,000 as original issue discount
   > Section 1274 applies only when the selling price is more than \$250,000. Below that line, §483 imputes the interest instead.
 - No interest is imputed, because the price is not over \$250,000
@@ -858,7 +858,7 @@ On January 1, 2027, Avery sells investment land with an adjusted basis of \$80,0
 - Section 7872 treats the forgone interest as a contribution to capital
   > This applies the below-market loan rules to seller financing. A note given for property is recast under §483 or §1274, not §7872.
 
-A seller-financed sale with too little interest is recast whatever the price. When the price is more than \$250,000, §1274 treats part of it as original issue discount; when it is \$250,000 or less, §483 imputes interest in much the same way on payments due more than one year after the sale. Avery's payment is due 3 years after the sale, so §483 treats part of it as interest, computed at the 4% short-term AFR, and only the rest is the selling price that enters her gain.
+A seller-financed sale with too little interest is recast whatever the price. When the price is more than \$250,000, §1274 treats part of it as original issue discount; when it is \$250,000 or less, §483 imputes interest in much the same way on payments due more than 6 months after the sale, when some payment is due more than one year after it. Avery's only payment is due 3 years after the sale, so §483 treats part of it as interest, computed at the 4% short-term AFR, and only the rest is the selling price that enters her gain.
 
 </MultipleChoice>
 
