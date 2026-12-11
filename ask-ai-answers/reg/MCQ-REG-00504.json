@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00504",
+  "hash": "b634a75c1fc5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00504.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Of the items on Rene's K-1, only his share of ordinary business income is qualified business income. Guaranteed payments, investment income, and distributions are all left out.\n\n**$80,000.** This is the answer. QBI is the net income from a qualified trade or business, which for a partner is the share of ordinary business income. Grizzly is a manufacturer, not a specified service trade or business, so the $80,000 counts as QBI however high Rene's taxable income is.\n\n**$82,000.** This adds the $2,000 of interest: $80,000 + $2,000. Interest that is not properly allocable to the business is investment income, and investment items that pass through on a K-1 are not QBI.\n\n**$110,000.** This adds the $30,000 of guaranteed payments: $80,000 + $30,000. Guaranteed payments to a partner are excluded from QBI by statute, much as the reasonable compensation an S corporation pays a shareholder is. Rene still reports the $30,000 as ordinary income and self-employment income; it just does not count toward the QBI deduction.\n\n**$120,000.** This adds the $40,000 of cash distributions: $80,000 + $40,000. A distribution is a withdrawal that reduces Rene's basis. It is not income at all, so it cannot be QBI.\n\nThe $5,000 net long-term capital gain is investment income too, so it never enters QBI; it goes on Schedule D. At higher incomes the W-2 wage and property limit can still cap Rene's deduction, but it does not change his QBI.",
+      "followups": [
+        "Is the $80,000 also self-employment income for Rene?",
+        "What if Grizzly were a specified service business?",
+        "Where does Rene report the guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00504.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which K-1 items count as qualified business income. The QBI deduction is figured on the owner's return, not the entity's. The K-1 supplies each business's QBI, W-2 wages, and UBIA, and the owner applies the limits.\n\nThe idea behind QBI is the profit of the business itself. Pay for a partner's services and the partner's investment returns are not that, and a distribution is not income at all:\n\n| Rene's K-1 item | QBI? | Why |\n|---|---|---|\n| Ordinary business income, $80,000 | Yes | Net income of the qualified business |\n| Guaranteed payments for services, $30,000 | No | Excluded by statute, like an S corporation shareholder's reasonable compensation |\n| Interest income, $2,000 | No | Investment income not allocable to the business |\n| Net long-term capital gain, $5,000 | No | Investment income |\n| Cash distributions, $40,000 | No | Not income; reduces basis |\n\nThe excluded items other than distributions are still taxable. The guaranteed payment goes on Schedule E and Schedule SE, the interest on Schedule B, and the capital gain on Schedule D. They just do not count toward the QBI deduction.\n\nGrizzly is not a specified service trade or business, so its income stays QBI at any income level. This question looks only at the K-1. Deductions Rene takes on his own return that come from the business, such as part of his deduction for half of self-employment tax, can reduce QBI further, but the question gives none of those amounts. From the K-1, Rene's QBI is $80,000. See [Where K-1 Items Go on Form 1040](/reg/taxation-of-individuals/pass-through-entity-reporting#where-k-1-items-go-on-form-1040).",
+      "followups": [
+        "Which owner-level deductions reduce QBI?",
+        "How is the QBI deduction itself computed?",
+        "Can the W-2 wage limit cap Rene's deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00504.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the business.** Grizzly is a manufacturer and not a specified service trade or business, so its income can be QBI whatever Rene's taxable income.\n2. **Start with ordinary business income.** $80,000.\n3. **Leave out the guaranteed payments.** The $30,000 is excluded from QBI by statute, though Rene still reports it as ordinary income and self-employment income.\n4. **Leave out the investment items.** The $2,000 of interest and the $5,000 net long-term capital gain are investment income, reported on Schedules B and D.\n5. **Leave out the distributions.** The $40,000 is not income; it reduces Rene's basis.\n6. **Total.** QBI from Grizzly = $80,000.\n\nThe answer is $80,000.\n\nOn the exam, a QBI question that lists a whole K-1 is mostly a test of what to leave out. Start from ordinary business income, then check each other line against three exclusions: guaranteed payments (or an S corporation shareholder's salary), investment income, and distributions.",
+      "followups": [
+        "What if the interest were allocable to the business?",
+        "Would an S corporation shareholder's salary count as QBI?",
+        "What if Rene also paid self-employed health insurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00504.mcq-explain-choices": 1,
+    "MCQ-REG-00504.mcq-concept": 1,
+    "MCQ-REG-00504.mcq-steps": 1
+  }
+}
