@@ -36,7 +36,7 @@ Tips and overtime are earnings like any other for these taxes. The income tax de
 
 <MultipleChoice id="MCQ-REG-00575">
 
-In 2026, Ivy earns \$160,000 of W-2 wages as an employee of Polar Co. and has \$50,000 of net profit on Schedule C from a consulting business she runs on the side. For 2026, the Social Security wage base is \$184,500. What is Ivy's self-employment tax for 2026?
+In 2026, Ivy, who files single, earns \$160,000 of W-2 wages as an employee of Polar Co. and has \$50,000 of net profit on Schedule C from a consulting business she runs on the side. For 2026, the Social Security wage base is \$184,500. What is Ivy's self-employment tax for 2026?
 
 - [o] \$4,377
   > SE earnings are \$46,175. The 12.4% tax applies only to the \$24,500 of wage base her wages leave, or \$3,038, and the 2.9% tax to all \$46,175, or \$1,339.

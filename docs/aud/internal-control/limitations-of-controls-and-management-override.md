@@ -355,7 +355,7 @@ Before running its selection criteria on Grizzly Industries' journal entries for
 - Vouching a sample of entries in the listing to their supporting documents
   > Vouching starts from entries in the listing, so it cannot find entries that were left out of it.
 - [o] Rolling opening balances forward with the listing to the trial balance
-  > If each account's opening balance plus the activity in the listing equals its closing balance in the trial balance, no entries posted to the ledger are missing from the listing.
+  > If each account's opening balance plus the activity in the listing equals its closing balance in the trial balance, the listing accounts for all of each account's net activity. Entries left out of it would show up as a difference, unless they exactly offset each other, as an entry and its reversal do.
 - Comparing the number of entries with the prior year's listing
   > A similar count in both years says little. A missing batch could easily hide in normal year-to-year variation.
 

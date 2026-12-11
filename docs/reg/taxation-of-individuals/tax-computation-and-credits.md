@@ -428,7 +428,7 @@ Qualified expenses are the \$8,000 of tuition and required fees less the \$5,000
 
 ### Adoption Credit {/* #adoption-credit */}
 
-The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, the full credit is allowed whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The rest is nonrefundable and carries forward up to 5 years. The refundable part comes first: it is paid out whether or not the taxpayer owes tax, and only the nonrefundable part is applied against the tax and carried forward.
+The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, meaning a U.S. citizen or resident whom a state has determined to have special needs, the full credit is allowed in the year the adoption becomes final, whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The rest is nonrefundable and carries forward up to 5 years. The refundable part comes first: it is paid out whether or not the taxpayer owes tax, and only the nonrefundable part is applied against the tax and carried forward.
 
 <MultipleChoice id="MCQ-REG-00566">
 

@@ -250,6 +250,8 @@ The Code names seven categories of threats. Most exam questions in this area des
 
 The same threat can come from very different services. Advocacy, for example, arises whenever the firm takes the client's side in front of others: promoting its shares in an offering, testifying as an expert witness in support of its claims in a lawsuit, or representing it in court. Self-review arises whenever the firm will later audit something its own people produced, whether a depreciation schedule, a valuation, or a system.
 
+For expert witness work, a specific interpretation settles the question. Under the forensic accounting interpretation, the advocacy threat from serving as an expert witness for an attest client cannot be reduced to an acceptable level by any safeguard, so independence is impaired. The one exception is testimony for a large group of plaintiffs or defendants that includes attest clients, if at the outset the firm's attest clients make up less than 20% of the group's members, voting interests, and claim, none of them is the lead plaintiff or defendant, and none alone can select or approve the expert.
+
 <MultipleChoice id="MCQ-AUD-00009">
 
 Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer. Kodiak Partners is suing a former supplier for breach of contract, and it asks a partner in the firm's forensic accounting practice to testify in court, as an expert witness for Kodiak Partners, about the damages it suffered. The firm would bill for the work at its standard hourly rates. Which threat to independence does this service most likely create?
@@ -263,7 +265,7 @@ Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer. Kodiak Partners is s
 - Self-review
   > Self-review arises when the firm audits the results of its own earlier work. The testimony supports Kodiak's claim against a third party; it does not put the firm in the position of evaluating work it performed.
 
-An advocacy threat is the threat that a member will promote an attest client's interests or position to the point that objectivity or independence is compromised. Serving as an expert witness for the client, like promoting its securities, places the firm on the client's side of a dispute. Naming the threat is the first step of the conceptual framework; the firm then checks whether a specific interpretation addresses the service and, if none does, evaluates the threat's significance and whether safeguards can reduce it to an acceptable level.
+An advocacy threat is the threat that a member will promote an attest client's interests or position to the point that objectivity or independence is compromised. Serving as an expert witness for the client, like promoting its securities, places the firm on the client's side of a dispute. Naming the threat is the first step; the firm then checks whether a specific interpretation addresses the service. Here one does: under the forensic accounting interpretation, no safeguard can reduce the advocacy threat from expert witness services for an attest client to an acceptable level, so taking on the engagement would impair the firm's independence for Kodiak's audit.
 
 </MultipleChoice>
 
@@ -280,7 +282,7 @@ Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. Last year, at Panda
 - Self-interest
   > A self-interest threat would arise if the firm stood to gain from the result, for example through a fee based on the value. The fee was fixed and has been paid.
 
-A self-review threat arises whenever the firm will later audit something its own people produced, such as a depreciation schedule, a valuation, or a system. Here the audit team must evaluate an intangible asset recorded at the value the firm's valuation group determined. Naming the threat is the first step; the firm then checks whether a specific interpretation addresses the service and, if not, evaluates the threat and any safeguards.
+A self-review threat arises whenever the firm will later audit something its own people produced, such as a depreciation schedule, a valuation, or a system. Here the audit team must evaluate an intangible asset recorded at the value the firm's valuation group determined. Naming the threat is the first step; the firm then checks whether a specific interpretation addresses the service, and one does. Under the interpretation on appraisal, valuation, and actuarial services, a valuation whose result is material and that involves a significant degree of subjectivity, as a business combination valuation does, impairs independence, and no safeguard can cure it.
 
 </MultipleChoice>
 
@@ -341,7 +343,7 @@ Independence can reach beyond the firm to its network. Each network firm must be
 
 #### The Period of the Professional Engagement {/* #the-period-of-the-professional-engagement */}
 
-Covered members must be independent at the right times as well as in the right ways. Independence is required during the period covered by the financial statements and during the **period of the professional engagement**. That period begins when the member signs an initial engagement letter or other agreement to perform attest services, or begins the attest work, whichever comes first. It lasts for the entire professional relationship, which can span many years, and it ends when the member or the client gives notice, formal or informal, that the relationship is over, or when the report is issued, whichever is later.
+Covered members must be independent at the right times as well as in the right ways. Most of the independence rules, including those on financial interests and loans, apply during the **period of the professional engagement**. That period begins when the member signs an initial engagement letter or other agreement to perform attest services, or begins the attest work, whichever comes first. It lasts for the entire professional relationship, which can span many years, and it ends when the member or the client gives notice, formal or informal, that the relationship is over, or when the report is issued, whichever is later. A few interpretations also reach the period the financial statements cover, such as the one on nonattest services. A covered member's stock in the client, by contrast, impairs independence only if it is held during the period of the professional engagement, so a holding sold before a new client's engagement began does not, even if it falls within the year being audited.
 
 The point candidates miss is what this means for a recurring client. The period does **not** end when one year's report is issued and start again when the next year's engagement letter is signed. As long as neither side has ended the relationship, the gap between engagements is still part of the period, and a covered member's interest acquired in that gap impairs independence just as it would in the middle of fieldwork.
 
@@ -352,7 +354,7 @@ The point candidates miss is what this means for a recurring client. The period 
 Honeycomb & Hollow LLP has audited Panda Industries, a nonissuer, every year since Year 1, and neither party has ended the relationship. The firm issued its report on Panda's Year 2 financial statements on March 10, Year 3, and signed the engagement letter for the Year 3 audit on September 1, Year 3. The engagement partner's husband bought Panda stock on May 15, Year 3, and sold it at a small gain on August 20, Year 3. The shares and the gain were immaterial to the couple. Is the firm's independence impaired?
 
 - No, because the shares were bought after Year 2, the period audited
-  > Independence is required both during the period the statements cover and during the period of the professional engagement. The second period was still running when the shares were bought.
+  > For financial interests, what matters is the period of the professional engagement, not which year's statements the firm last reported on. That period was still running when the shares were bought.
 - No, because the shares were sold before the next engagement letter
   > For a recurring client, the period of the professional engagement does not stop between one report and the next engagement letter. It runs until one side ends the relationship.
 - No, because the shares and the gain were immaterial to the couple
@@ -464,7 +466,7 @@ Before performing the service, the firm should document in writing its understan
 
 **Example:** Kodiak Partners engages its audit firm to help with bookkeeping. Independence is maintained if Kodiak Partners' controller, who has the needed accounting knowledge, reviews and approves every proposed journal entry and accepts responsibility for the records. If the firm starts approving transactions on its own, it has taken over a management responsibility and independence is impaired.
 
-Some services are addressed by specific interpretations. The **tax services** interpretation was revised (and released in July 2026) to give a principles-based framework for evaluating the self-review and advocacy threats that tax services to attest clients can create. It takes effect January 15, 2027 and, under the AICPA's policy, should become eligible for testing April 1, 2027.
+Some services are addressed by specific interpretations. The **tax services** interpretation was revised (and released in July 2026) to give a principles-based framework for evaluating the self-review and advocacy threats that tax services to attest clients can create. It takes effect December 31, 2026, with early implementation allowed, and under the AICPA's policy should become eligible for testing April 1, 2027.
 
 <MultipleChoice id="MCQ-AUD-00018">
 

@@ -33,8 +33,8 @@ Which of the following is deductible in arriving at adjusted gross income for 20
 
 - Unreimbursed travel costs of an employee on business trips
   > Unreimbursed employee business expenses were miscellaneous itemized deductions, which OBBBA permanently eliminated. They are not adjustments either.
-- Moving costs of a civilian employee who relocates for a job
-  > The moving expense deduction is repealed except for active-duty military moving under orders and certain intelligence-community employees.
+- Moving costs of a private-sector employee who relocates for a job
+  > The moving expense deduction is repealed except for active-duty military moving under orders and certain intelligence-community employees, and a private-sector employee is in neither group.
 - Alimony paid under a divorce decree executed in 2021
   > Alimony is deductible only under an instrument executed before 2019. Under a later decree it is neither deductible nor taxable.
 - [o] Interest forfeited on an early withdrawal from a bank CD
@@ -1278,7 +1278,7 @@ Long-term capital gain property given to a private nonoperating foundation gener
 
 <MultipleChoice id="MCQ-REG-00497">
 
-David and Elena file a joint return for 2026, with AGI of \$104,000, and itemize. They pay \$15,000 of interest on the mortgage they used to buy their main home, which is well under the \$750,000 limit, and \$2,000 of mortgage insurance premiums on that loan. They also pay \$1,200 of interest on their credit cards. What amount may they deduct for interest for 2026?
+David and Elena file a joint return for 2026, with AGI of \$104,000, and itemize. They pay \$15,000 of interest on the mortgage they used to buy their main home, which is well under the \$750,000 limit, and \$2,000 of mortgage insurance premiums on that loan. They also pay \$1,500 of interest on their credit cards. What amount may they deduct for interest for 2026?
 
 - \$15,000
   > This leaves out the mortgage insurance premiums, as under the rule for 2022 through 2025. Starting in 2026, they are again treated as qualified residence interest.
@@ -1286,8 +1286,8 @@ David and Elena file a joint return for 2026, with AGI of \$104,000, and itemize
   > AGI is \$4,000 over \$100,000, so the \$2,000 of premiums is reduced by 40%, to \$1,200. With the \$15,000 of mortgage interest, the total is \$16,200.
 - \$17,000
   > This deducts the premiums in full. The deduction for mortgage insurance premiums is reduced by 10% for each \$1,000 of AGI over \$100,000.
-- \$17,400
-  > This adds the credit card interest. Credit card interest is personal interest, which is not deductible.
+- \$17,700
+  > This adds the \$1,500 of credit card interest. Credit card interest is personal interest, which is not deductible.
 
 Interest on acquisition debt for the main home is deductible, so the \$15,000 counts. Starting in 2026, mortgage insurance premiums are again treated as qualified residence interest, but they are reduced by 10% for each \$1,000 of AGI over \$100,000. AGI is \$4,000 over, so the premiums are reduced by 40%, from \$2,000 to \$1,200. Credit card interest is nondeductible personal interest. The total is \$15,000 + \$1,200 = \$16,200.
 

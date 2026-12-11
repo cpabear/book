@@ -190,14 +190,14 @@ For which of the following individuals is the activity described a nonpassive ac
 
 - [o] Cora, who works 150 hours in a catering business where no one else works over 120 hours
   > Cora works more than 100 hours, and no other individual works more than she does, so she materially participates under the third test.
-- Ann, who spends 90 hours reviewing reports from a store run by a full-time manager
-  > Ann works fewer than 100 hours, and the manager participates far more than she does, so she meets none of the material participation tests.
+- Ann, a first-year owner who spends 90 hours reviewing reports from a store run by a full-time manager
+  > Ann works fewer than 100 hours, the manager participates far more than she does, and as a first-year owner she has no earlier years to count, so she meets none of the material participation tests.
 - Ben, a limited partner who works 300 hours in the partnership's business for the first time
   > A limited partner can generally meet only the 500-hour test or one of the tests based on prior years, and Ben meets neither.
 - Dov, an engineer with a full-time job who works 600 hours managing his apartment building
   > A rental activity is passive regardless of hours unless the owner is a real estate professional, which Dov's full-time engineering job rules out.
 
-Material participation turns a business activity into a nonpassive one, and any one of the seven tests is enough. Cora meets the third: more than 100 hours and not less than any other individual. Ann fails every test, Ben is a limited partner who meets none of the three tests open to him, and Dov's 600 hours do not matter because his activity is a rental. Dov may still deduct up to \$25,000 of rental losses if he actively participates and his modified AGI is low enough, but the activity remains passive.
+Material participation turns a business activity into a nonpassive one, and any one of the seven tests is enough. Cora meets the third: more than 100 hours and not less than any other individual. Ann, a first-year owner with fewer than 100 hours, fails every test, Ben is a limited partner who meets none of the three tests open to him, and Dov's 600 hours do not matter because his activity is a rental. Dov may still deduct up to \$25,000 of rental losses if he actively participates and his modified AGI is low enough, but the activity remains passive.
 
 </MultipleChoice>
 

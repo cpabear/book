@@ -132,7 +132,7 @@ Rene is a general partner in Grizzly Partners, a manufacturing business that is 
 | Net long-term capital gain | 5,000 |
 | Cash distributions | 40,000 |
 
-What amount of qualified business income from Grizzly should Rene use in computing the QBI deduction?
+Ignore any deductions on Rene's own return that are attributable to the business, such as the deduction for half of self-employment tax. What amount of qualified business income from Grizzly should Rene use in computing the QBI deduction?
 
 - [o] \$80,000
   > Only the ordinary business income is QBI. Guaranteed payments, investment income such as interest and capital gains, and distributions are all excluded.
@@ -143,7 +143,7 @@ What amount of qualified business income from Grizzly should Rene use in computi
 - \$120,000
   > This adds the cash distributions. A distribution is a withdrawal that reduces basis; it is not income, let alone QBI.
 
-QBI is the net income from a qualified trade or business, which for a partner is the share of ordinary business income: \$80,000. Guaranteed payments are excluded by statute, and so are investment items such as interest not allocable to the business and capital gains. Distributions are not income. Because Grizzly is not an SSTB, the \$80,000 is QBI however high Rene's taxable income is, although the W-2 wage and property limit can still cap the deduction at higher incomes.
+QBI is the net income from a qualified trade or business, which for a partner is the share of ordinary business income: \$80,000. Guaranteed payments are excluded by statute, and so are investment items such as interest not allocable to the business and capital gains. Distributions are not income. On a full return, Rene's own deductions attributable to the business, such as the deduction for half of self-employment tax, would also reduce QBI, as the next subsection explains; the question sets them aside. Because Grizzly is not an SSTB, the \$80,000 is QBI however high Rene's taxable income is, although the W-2 wage and property limit can still cap the deduction at higher incomes.
 
 </MultipleChoice>
 

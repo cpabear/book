@@ -34,7 +34,9 @@ This is the heart of the communication. The auditor discusses:
 - **Significant difficulties encountered**, such as long delays in getting information, an unreasonably short deadline, or management's unwillingness to provide its going concern evaluation.
 - **Disagreements with management** about accounting, the scope of the audit, or the wording of the report, **whether or not they were resolved**. A disagreement resolved in the auditor's favor still tells the committee something about how management approaches its reporting.
 - **Uncorrected misstatements** (discussed below).
-- **Other significant matters**, such as circumstances that will change the form or content of the auditor's report, the written representations the auditor is requesting, and matters discussed with management about the auditor's appointment or retention.
+- **Other significant matters**, such as circumstances that will change the form or content of the auditor's report, difficult or contentious matters on which the auditor consulted outside the engagement team, the auditor's views on significant matters on which management consulted other accountants, the written representations the auditor is requesting, and matters discussed with management about the auditor's appointment or retention.
+
+AU-C 260 requires four of these communications only when someone charged with governance does not also manage the entity: material corrected misstatements (discussed below), significant findings discussed with management, management's consultations with other accountants, and the written representations requested.
 
 Fraud and internal control deficiencies have their own communication requirements. Fraud involving management or employees with significant roles in internal control, and any other fraud that causes a material misstatement, is communicated to those charged with governance. Significant deficiencies and material weaknesses must be communicated **in writing** (see [Misstatements and Internal Control Deficiencies](./misstatements-and-internal-control-deficiencies.md)).
 
@@ -82,7 +84,7 @@ Under AU-C 260, the auditor's views about the qualitative aspects of the entity'
 
 ### Additional Communications for Issuers {/* #additional-communications-for-issuers */}
 
-AS 1301 requires a longer list for issuers. Among other items, the auditor communicates the company's **critical accounting policies and practices** and **critical accounting estimates**, its evaluation of the company's related party transactions and significant unusual transactions, difficult or contentious matters on which the auditor consulted outside the engagement team, and any consultations management had with other accountants. The auditor also provides the audit committee with a **draft of the auditor's report**, including the critical audit matters, and discusses it.
+AS 1301 requires a longer list for issuers. Among other items, the auditor communicates the company's **critical accounting policies and practices** and **critical accounting estimates** and its evaluation of the company's related party transactions. The auditor also provides the audit committee with a **draft of the auditor's report**, including the critical audit matters, and discusses it. Some items on the issuer list are not extra, though: significant unusual transactions, difficult or contentious matters on which the auditor consulted outside the engagement team, and management's consultations with other accountants are communicated under AU-C 260 as well.
 
 <MultipleChoice id="MCQ-AUD-01025">
 

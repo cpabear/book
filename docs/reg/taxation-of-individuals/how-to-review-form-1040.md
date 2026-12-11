@@ -515,7 +515,7 @@ Box 1 already treats both kinds of deferral correctly: the \$6,000 of traditiona
 
 <MultipleChoice id="MCQ-REG-00613">
 
-Eli, age 38, worked for Grizzly Inc. from January through May 2026 and for Polar Co. from June through December. His Forms W-2 show box 1 wages of \$50,000 and \$70,000 and traditional 401(k) deferrals (code D) of \$10,000 and \$17,000. The 2026 limit on elective deferrals is \$24,500, and Eli has not asked either plan to return any deferrals. The draft return reports \$120,000 of wages on line 1a. What amount of wages should Eli report for 2026?
+Eli, age 38, worked for Grizzly Inc. from January through May 2026 and for Polar Co. from June through December. His Forms W-2 show box 1 wages of \$50,000 and \$70,000 and traditional 401(k) deferrals (code D) of \$10,000 and \$17,000. The 2026 limit on elective deferrals is \$24,500, and Eli does not have either plan return any of the excess by April 15, 2027. The draft return reports \$120,000 of wages on line 1a. What amount of wages should Eli report for 2026?
 
 - \$120,000
   > This is the draft's figure, the total of box 1. Each employer applied the limit only to its own plan, so neither box 1 reflects the excess of Eli's combined deferrals over the limit.
@@ -526,7 +526,7 @@ Eli, age 38, worked for Grizzly Inc. from January through May 2026 and for Polar
 - \$147,000
   > This adds back all of the deferrals. Deferrals within the \$24,500 limit stay excluded from income.
 
-The limit on elective deferrals applies to Eli, not to each plan. His deferrals total \$10,000 + \$17,000 = \$27,000, which is \$2,500 over the \$24,500 limit, so wages are \$50,000 + \$70,000 + \$2,500 = \$122,500. Because the excess was not returned to him by April 15, 2027, it stays in the plan and will be taxed again when it is distributed.
+The limit on elective deferrals applies to Eli, not to each plan. His deferrals total \$10,000 + \$17,000 = \$27,000, which is \$2,500 over the \$24,500 limit, so wages are \$50,000 + \$70,000 + \$2,500 = \$122,500. Because the excess is not returned to him by April 15, 2027, it stays in the plan and will be taxed again when it is distributed.
 
 </MultipleChoice>
 

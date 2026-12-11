@@ -523,7 +523,7 @@ Birch & Burrow CPAs dated its review report on the Year 2 financial statements o
 - Seek to prevent further use of the review report
   > Steps to prevent use of the report come only after a subsequently discovered fact calls for revision and management fails to act. Neither condition applies.
 - Reissue the report with an emphasis-of-matter paragraph
-  > Nothing calls for a reissued report. An event that happened three months after the report date does not affect the report or the Year 2 statements.
+  > Nothing calls for a reissued report. An event that happened nearly three months after the report date does not affect the report or the Year 2 statements.
 
 The steps for subsequent discovery of facts apply when the accountant learns, after the report date, of facts that existed at that date and might have changed the report. The June fire did not exist on March 10, Year 3, let alone at December 31, Year 2, so the Year 2 statements and the review report are not affected. The accountant has no duty to keep watching for events after the report date. Kodiak will report the loss in its Year 3 statements.
 
