@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00378",
+  "hash": "111d10ce7f72",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00378.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Commission within 72 hours, and the patients without undue delay. Grizzly Health is the controller for the Irish patients' data, so it must notify the supervisory authority within 72 hours of becoming aware of the breach, and because the risk to the patients is high, it must also tell them without undue delay.\n\n**The patients within 60 days of discovery, and the Commission at the same time.** This is HIPAA's pattern for a large breach: individuals within 60 days, with notice to HHS at the same time. The GDPR sets its own deadlines, and neither of them is 60 days.\n\n**The Commission within 72 hours, and no notice to the patients.** The first half is right. But a breach likely to result in a high risk to the individuals also requires telling them, and exposed diagnoses put these patients at high risk.\n\n**The Commission within 72 hours, and the patients without undue delay.** This is the answer. Grizzly Health confirmed the breach on Tuesday at 2:00 p.m., so the Data Protection Commission must hear by 2:00 p.m. on Friday. The patients must be told without undue delay, because the risk to them is high.\n\n**The Commission within 72 hours, and the patients within 60 days.** Sixty days is HIPAA's outer limit for notifying individuals. The GDPR requires telling data subjects at high risk without undue delay, not on HIPAA's schedule.\n\nGrizzly Health's lack of an EU establishment does not take it outside the GDPR: it offers its telehealth service to people in Ireland. HIPAA's 60-day notices apply to it separately and do not replace either GDPR notice.",
+      "followups": [
+        "Does HIPAA require notice for these 60 patients too?",
+        "When could Grizzly Health skip notifying the Commission?",
+        "Must Grizzly Health have an EU representative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00378.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GDPR's breach notification rules and how they differ from HIPAA's, for an organization subject to both.\n\nThe idea: the GDPR wants the regulator to hear quickly about breaches that put people at risk, and the people themselves to hear quickly when the risk is high. Its clocks are measured in hours and in \"without undue delay,\" not in weeks.\n\n| Who notifies | Whom | Deadline | When |\n|---|---|---|---|\n| Controller | Supervisory authority | Within 72 hours of becoming aware | Unless the breach is unlikely to result in a risk to individuals |\n| Controller | Affected individuals | Without undue delay | When the breach is likely to result in a high risk |\n| Processor | Controller | Without undue delay | Any personal data breach |\n\nHIPAA, by contrast, gives a covered entity up to 60 days to notify individuals, and its notice to HHS depends on the size of the breach. When both apply, each runs its own clock; meeting one does not satisfy the other.\n\nThe GDPR reaches Grizzly Health because it offers telehealth consultations to people in Ireland, and for those patients' data it is the controller. It confirmed the breach on Tuesday at 2:00 p.m., so Ireland's Data Protection Commission must be notified by 2:00 p.m. Friday. The exposed diagnoses put the 60 patients at high risk, so they must be told without undue delay too. See [One Organization Under All Three](/isc/regulations-standards-and-frameworks/#one-organization-under-all-three).",
+      "followups": [
+        "What would encryption have changed under the GDPR?",
+        "Is health data a special category under the GDPR?",
+        "How would PCI DSS treat a breach of card numbers here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00378.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "**The GDPR counts in hours; HIPAA counts in days.**\n\n| | GDPR | HIPAA |\n|---|---|---|\n| The regulator | Within 72 hours | HHS at the same time as individuals (500 or more), or the year-end log |\n| The people | Without undue delay, when the risk is high | Without unreasonable delay, within 60 days |\n\nTwo different phrases, two different laws: \"without **undue** delay\" is the GDPR's; \"without **unreasonable** delay, within 60 days\" is HIPAA's.\n\nThe trap is borrowing a number across the border. Each wrong choice slips in HIPAA's 60 days or HIPAA's \"at the same time.\" When a question says \"under the GDPR,\" the only number in play is 72 hours.",
+      "followups": [
+        "Does the 72-hour clock start at the breach or awareness?",
+        "Must low-risk breaches be reported to the Commission?",
+        "Who tells the patients if a processor is breached?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00378.mcq-explain-choices": 1,
+    "MCQ-ISC-00378.mcq-concept": 1,
+    "MCQ-ISC-00378.mcq-remember": 1
+  }
+}
