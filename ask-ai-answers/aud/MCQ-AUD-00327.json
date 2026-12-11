@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00327",
+  "hash": "5d04bb3b6eba",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00327.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is rolling opening balances forward with the listing to the trial balance. It tests the export against the ledger's own balances, so entries left out of the listing show up as accounts that do not roll forward.\n\n**Asking the IT manager to confirm in writing that the export is complete.** A written statement from the entity is a representation, not a test of the listing. Management that wanted to hide entries would also control the export.\n\n**Vouching a sample of entries in the listing to their supporting documents.** Vouching starts from entries in the listing, so it can only examine what is there. It cannot find entries that were left out, which is the completeness question.\n\n**Rolling opening balances forward with the listing to the trial balance.** This is the answer. The trial balance reflects what was posted to the ledger. If the listing is missing a batch, the activity it shows for some account will not bridge that account's opening balance to its closing balance, and the difference points to the missing entries. In the chapter's Polar example, the roll-forward found revenue activity $410,000 short, and the missing batch was obtained before selection.\n\n**Comparing the number of entries with the prior year's listing.** A similar count in both years says little. A missing batch could easily hide in normal year-to-year variation.\n\nThe listing is information produced by the entity, so the auditor tests its completeness before running selection criteria. Journal entry testing can find an inappropriate entry only if the entry is in the population.",
+      "followups": [
+        "What if an account fails to roll forward?",
+        "Does the roll-forward catch adjustments made outside the ledger?",
+        "Why is the listing called information produced by the entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00327.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the completeness of the population for journal entry testing. Journal entry testing can find an inappropriate entry only if the entry is in the population the auditor selects from, and management that wants to hide an entry has every reason to keep it out of the listing the auditor receives.\n\nThe rule: the listing is information produced by the entity, so before selecting entries, the auditor obtains evidence that it is complete. A common test is a roll-forward. For each account:\n\nOpening balance + activity in the listing = closing balance in the trial balance\n\nAn account that does not roll forward means that entries are missing from the listing, or that the listing contains entries that never posted. The auditor obtains the missing entries before running its selection criteria.\n\nCompleteness has to be tested against something the listing should add up to, not from the listing itself. That is why the other choices fall short. Vouching from the listing tests whether listed entries are supported, but it cannot find entries that are not listed. A written statement from IT is a representation from the people who control the export. A count comparison is too blunt to notice a missing batch.\n\nFor Grizzly, the roll-forward tests the export against the ledger's own balances, so a missing batch shows up as a difference. One limit to remember: it covers the general ledger only, so adjustments made outside it, such as consolidating and top-side entries, must be gathered too. See [Finding Every Entry and Adjustment](/aud/internal-control/limitations-of-controls-and-management-override#finding-every-entry-and-adjustment).",
+      "followups": [
+        "Which adjustments live outside the general ledger?",
+        "Is vouching ever useful in journal entry testing?",
+        "What if the listing has entries that never posted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00327.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "You cannot find what is missing by looking only at what is there.\n\nThe roll-forward works like checking a bank statement: opening balance plus the transactions should equal the closing balance. If it does not, something is missing.\n\n| Procedure | Starts from | Can it find a missing entry? |\n|---|---|---|\n| Vouching | The listing | No |\n| Roll-forward | Opening and closing balances | Yes |\n\nThe trap is vouching, a familiar and detailed procedure. It starts from the listing, so it can only test entries already in it. A written confirmation from IT sounds official, but it is the entity vouching for its own export.",
+      "followups": [
+        "Why would management keep entries out of the listing?",
+        "Does the roll-forward test every account?",
+        "When does the auditor gather adjustments outside the ledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00327.mcq-explain-choices": 1,
+    "MCQ-AUD-00327.mcq-concept": 1,
+    "MCQ-AUD-00327.mcq-remember": 1
+  }
+}
