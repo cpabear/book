@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00714",
+  "hash": "0772fc1c91ed",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00714.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Under FOB destination terms, goods stay the seller's inventory until they are delivered. They were in transit on December 31, so Bear still owned them, and they go back into inventory at their cost.\n\n**$0.** This treats the goods as sold when they left the warehouse. That would be right under FOB shipping point, but under FOB destination Bear owned the goods until they arrived on January 3, Year 2.\n\n**$15,000.** This is the gross profit on the sale, $45,000 - $30,000. Inventory is restored at the goods' cost, not at the profit Bear recorded too early.\n\n**$30,000.** This is the answer. Inventory increases by the goods' $30,000 cost, and the $45,000 sale and the $30,000 cost of sales move to Year 2.\n\n**$45,000.** This restores the goods at their selling price. Inventory is carried at cost; the $45,000 is revenue Bear recorded too early and must reverse.\n\nUntil corrected, the error understates inventory by $30,000, overstates Year 1 sales by $45,000 and cost of sales by $30,000, and so overstates Year 1 gross profit by $15,000. That is the kind of error analytical procedures on gross margin can point to.",
+      "followups": [
+        "What entry should the auditor propose to fix this?",
+        "How does sales cutoff testing find errors like this?",
+        "What if the goods had arrived on December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00714.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines sales cutoff with the rule that inventory is carried at cost.\n\n**Ownership in transit.** On a sale, the shipping terms decide when the goods leave the seller's inventory:\n\n- **FOB shipping point:** the buyer owns the goods once they ship, so the seller excludes them from inventory and records cost of sales.\n- **FOB destination:** the seller owns them until they are delivered, so they remain the seller's inventory while in transit.\n\nBear shipped FOB destination on December 30, and the goods arrived on January 3, Year 2. On December 31 they were in transit and still Bear's. Recording the sale on December 30 was a cutoff error, and because the goods had left the warehouse, the count missed them too.\n\n**The partner accounts.** An inventory cutoff error always has a partner: a sale recorded in the wrong period also misstates revenue and receivables. Here the correction restores $30,000 to inventory and removes $30,000 from cost of sales, and removes the $45,000 sale and the receivable recorded with it. Year 1 gross profit falls by $15,000.\n\n**Measurement.** Goods restored to inventory go back at cost, $30,000, not at the $45,000 selling price or the $15,000 profit.\n\nSo the auditor proposes adding $30,000 to Bear's inventory. See [Cutoff and Ownership](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cutoff-and-ownership).",
+      "followups": [
+        "What if the goods had been shipped FOB shipping point?",
+        "Would a gross margin analysis show this error?",
+        "What does the auditor record at the count for sales cutoff?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00714.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the shipping terms.** FOB destination: Bear owns the goods until they are delivered.\n2. **Locate the goods at year-end.** Shipped December 30 and delivered January 3, Year 2, so on December 31 they were in transit and still Bear's inventory.\n3. **Measure them at cost.** Inventory is carried at cost, so the goods go back at $30,000, not the $45,000 price.\n4. **Propose the correction.** Reverse the early sale and restore the goods:\n\n```journal\nDec 31, Year 1\nDr. Sales revenue[r] 45,000\nDr. Inventory[a] 30,000\nCr. Accounts receivable[a] 45,000\nCr. Cost of goods sold[x] 30,000\n```\n\nThe auditor proposes adding $30,000 to inventory. Year 1 gross profit falls by $45,000 - $30,000 = $15,000.\n\nOn the exam, check the terms before the dates: a shipment before year-end leaves the seller's inventory only under FOB shipping point.",
+      "followups": [
+        "How would this error affect Year 1 net income?",
+        "Which documents would reveal this cutoff error?",
+        "Why isn't the $15,000 gross profit the adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00714.mcq-explain-choices": 1,
+    "MCQ-AUD-00714.mcq-concept": 1,
+    "MCQ-AUD-00714.mcq-steps": 1
+  }
+}
