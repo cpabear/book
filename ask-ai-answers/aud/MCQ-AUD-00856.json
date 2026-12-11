@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00856",
+  "hash": "8c9d9b363e37",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00856.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 3, Year 2. The representation letter is dated as of the date of the auditor's report.\n\n**December 31, Year 1.** This is the balance sheet date. Management also represents that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed, and a letter dated at year-end says nothing about the two months that follow.\n\n**February 24, Year 2.** This is when the controller prepared the draft. A letter dated before the report leaves a gap between February 24 and March 3, and the auditor would need an updated letter to close it.\n\n**March 3, Year 2.** This is the answer. The report date is the date through which the auditor is responsible for subsequent events, so management's representations need to run to the same date. Under AU-C 580, the letter is dated as of the report date.\n\n**March 20, Year 2.** This is when Bear issued its financial statements. The auditor is responsible for subsequent events through the report date, not the issuance date, so the letter matches the report date.\n\nThe draft date and the issuance date are there to distract. When the letter was drafted does not matter, and the statements going out later does not extend the period the report covers.",
+      "followups": [
+        "What if the auditor's report were redated after March 3?",
+        "Does the letter cover both years in comparative statements?",
+        "Why does the subsequent events representation drive the date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00856.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the date of the representation letter.\n\nThe idea is matching. The auditor dates its report once it has obtained sufficient appropriate evidence, as Honeycomb did on March 3, and that date is the date through which the auditor is responsible for subsequent events. Management's representations, including the one that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed, need to cover the same period. So the rule is that the letter is dated as of the date of the auditor's report, not the balance sheet date.\n\nA timeline shows why the other dates fail:\n\n| Date | Event | Fit |\n|---|---|---|\n| December 31, Year 1 | Balance sheet date | Too early: misses events after year-end |\n| February 24, Year 2 | Draft letter prepared | Too early: leaves a gap before the report date |\n| March 3, Year 2 | Auditor's report date | Matches |\n| March 20, Year 2 | Statements issued | Later than the period the report covers |\n\nA letter dated earlier than the report leaves a gap, and the auditor would need an updated letter. Bear's controller can prepare a draft whenever it is convenient; what has to match is the date the signed letter speaks as of.\n\nSo the letter is dated as of March 3, Year 2. See [Date and Periods Covered](/aud/completing-the-audit-and-reporting/written-representations#date-and-periods-covered).",
+      "followups": [
+        "What if the auditor dual dated the report?",
+        "Is a review representation letter dated the same way?",
+        "What happens if the signed letter is dated February 24?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00856.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Picture the letter and the report sharing one date. The letter is dated as of the auditor's report date, because that is how far the auditor's responsibility for subsequent events runs, and management's representations have to reach just as far.\n\nTwo dates tempt. The balance sheet date tempts because the statements are \"as of\" it, and the issuance date because that is when the statements go out. Neither is the date the auditor's work ends.\n\nThe draft date is a third trap: when a letter is written does not matter, only the date it speaks as of.",
+      "followups": [
+        "Which representations cover events after year-end?",
+        "Does the letter cover every period in the report?",
+        "Who signs the letter on that date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00856.mcq-explain-choices": 1,
+    "MCQ-AUD-00856.mcq-concept": 1,
+    "MCQ-AUD-00856.mcq-remember": 1
+  }
+}
