@@ -566,6 +566,8 @@ Dr. Cash[a] 300,000
 Cr. Transfer In from General Fund[tr] 300,000
 ```
 
+The transit fund's account is still a transfer, but because the subsidy is not restricted for capital assets, the transit fund's statement of revenues, expenses, and changes in fund net position reports it among the noncapital subsidies, below operating income, under GASB 103.
+
 **Transaction 4, transfer.** General Fund, then Debt Service Fund:
 
 ```journal

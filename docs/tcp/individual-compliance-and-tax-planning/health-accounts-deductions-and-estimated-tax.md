@@ -74,7 +74,7 @@ An **HSA** is a savings account the individual owns, paired with a **high-deduct
 | Requirement | Rule |
 |---|---|
 | **HDHP coverage** | Required. Starting in 2026, bronze and catastrophic plans bought on an exchange count as HDHPs. |
-| **No other coverage** | No Medicare and no general-purpose health FSA (a limited-purpose dental and vision FSA is allowed). Telehealth coverage before the deductible is permanently allowed, and starting in 2026 a direct primary care arrangement does not disqualify the account. |
+| **No other coverage** | No Medicare and no general-purpose health FSA (a limited-purpose dental and vision FSA is allowed). Telehealth coverage before the deductible is permanently allowed, and starting in 2026 a direct primary care arrangement (primary care for a fixed periodic fee) does not disqualify the account if its fees are no more than \$150 a month, or \$300 if it covers more than one person (indexed after 2026). |
 | **Not a dependent** | The account holder cannot be claimed as someone else's dependent. |
 | **Contribution limits** | Indexed (\$4,400 self-only and \$8,750 family for 2026; \$4,500 and \$9,000 for 2027), plus a \$1,000 catch-up at age 55 or older. Employer contributions count toward the same limit. |
 
@@ -443,7 +443,7 @@ Pat's AGI is \$400,000, and Pat is in the 35% bracket. What is Pat's 2027 charit
 - \$34,000
   > This deducts the Grizzly Inc. stock at its \$11,000 value. Stock held one year or less is ordinary income property, deductible only at basis.
 
-Long-term capital gain property is deductible at fair market value (\$25,000), and property held one year or less only at basis (\$8,000). The \$33,000 total is well under the AGI limits, so the only other step is the 0.5% floor: \$33,000 - \$2,000 = \$31,000. Pat is in the 35% bracket, so the 2/37 limit does not apply. Had Pat waited until the Grizzly Inc. stock had been held more than one year, it would have been deductible at its \$11,000 value.
+Long-term capital gain property is deductible at fair market value (\$25,000), and property held one year or less only at basis (\$8,000). The \$33,000 total is well under the AGI limits, so the only other step is the 0.5% floor: \$33,000 - \$2,000 = \$31,000. Pat's taxable income plus itemized deductions cannot exceed Pat's \$400,000 AGI, which is far below the start of the 37% bracket for a single filer, so the 2/37 limit does not apply. Had Pat waited until the Grizzly Inc. stock had been held more than one year, it would have been deductible at its \$11,000 value.
 
 </MultipleChoice>
 
@@ -571,11 +571,11 @@ Avery has self-only coverage under a high-deductible health plan for all of 2026
 - Telehealth coverage before the deductible
   > Coverage of telehealth before the deductible is permanently allowed and does not affect HSA eligibility.
 - A direct primary care plan at \$100 a month
-  > Starting in 2026, a direct primary care arrangement does not disqualify the account.
+  > Starting in 2026, a direct primary care arrangement does not disqualify the account if its fees for one person are no more than \$150 a month, and \$100 is within that limit.
 - [o] An employer's general-purpose health FSA
   > A general-purpose health FSA pays medical costs before the HDHP deductible is met, so it is other health coverage that ends HSA eligibility.
 
-An HSA requires HDHP coverage and no other health coverage that pays benefits before the deductible, with a few exceptions. A limited-purpose FSA for dental and vision costs, telehealth coverage, and, starting in 2026, a direct primary care arrangement are all allowed. A general-purpose health FSA is not, so Avery would have to choose between it and the HSA, or ask whether the employer offers a limited-purpose FSA instead.
+An HSA requires HDHP coverage and no other health coverage that pays benefits before the deductible, with a few exceptions. A limited-purpose FSA for dental and vision costs, telehealth coverage, and, starting in 2026, a direct primary care arrangement with fees of no more than \$150 a month (\$300 if it covers more than one person) are all allowed. A general-purpose health FSA is not, so Avery would have to choose between it and the HSA, or ask whether the employer offers a limited-purpose FSA instead.
 
 </MultipleChoice>
 
@@ -588,7 +588,7 @@ In 2026, Skyler, who files as single, pays \$4,000 of interest on a loan taken o
 - \$3,200
   > This ignores the partial \$1,000. The reduction is \$200 for each \$1,000 or part of \$1,000, so \$4,500 counts as 5.
 - \$3,500
-  > This uses the phase-out for tips and overtime, \$100 for each \$1,000. Car loan interest falls by \$200 for each \$1,000 or part.
+  > This takes \$100, the rate for tips and overtime, for each of the 5 portions. Car loan interest falls by \$200 for each \$1,000 or part.
 - \$4,000
   > This leaves out the phase-out. Skyler's MAGI exceeds the \$100,000 threshold for a single filer.
 

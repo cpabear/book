@@ -180,7 +180,7 @@ If the shareholder also receives **boot** (cash or other property), gain is reco
 |---|---|
 | **Shareholder's stock basis** | Basis of property transferred - boot received - liabilities assumed by the corporation + gain recognized |
 | **Corporation's basis in the property** | Shareholder's basis + gain the shareholder recognized |
-| **Loss property** | If the total basis of the transferred property exceeds its total FMV, the corporation's basis is generally limited to FMV (§362(e)(2)), unless the shareholder elects to reduce stock basis instead |
+| **Loss property** | If the corporation's total basis in the transferred property (the shareholder's basis plus any gain recognized) would exceed the property's total FMV, the corporation's basis is generally limited to FMV (§362(e)(2)), unless the shareholder elects to reduce stock basis instead |
 
 > **Example:** Jordan transfers equipment (FMV \$100,000, adjusted basis \$60,000) to Grizzly Inc. for all of its stock (worth \$85,000) plus \$15,000 cash. Jordan's realized gain is \$100,000 - \$60,000 = \$40,000. Jordan recognizes gain equal to the \$15,000 of boot. Jordan's stock basis is \$60,000 - \$15,000 + \$15,000 = **\$60,000**, and Grizzly's basis in the equipment is \$60,000 + \$15,000 = **\$75,000**.
 
@@ -285,7 +285,7 @@ Casey has control, so §351 applies, and gain is recognized only to the extent o
 Dana transfers land (FMV \$240,000, adjusted basis \$100,000) and equipment (FMV \$60,000, adjusted basis \$90,000) to Grizzly Inc. in exchange for Grizzly stock worth \$270,000 and \$30,000 of cash. Afterward, Dana owns 90% of Grizzly's only class of stock. She has held both assets for more than 5 years. What are Grizzly's basis in the land and its basis in the equipment, respectively?
 
 - \$124,000; \$60,000
-  > This limits the equipment's basis to its FMV. Section 362(e)(2) applies only when the total basis of all the property a shareholder transfers exceeds its total FMV, and Dana's \$190,000 total basis is below the \$300,000 total FMV.
+  > This limits the equipment's basis to its FMV. Section 362(e)(2) applies only when Grizzly's total basis in all the property Dana transfers would exceed its total FMV, and that basis, \$214,000 (Dana's \$190,000 plus her \$24,000 gain), is below the \$300,000 total FMV.
 - [o] \$124,000; \$90,000
   > Each asset takes Dana's basis plus the gain she recognizes on it: \$24,000 on the land, to which 80% of the cash is allocated, and nothing on the equipment.
 - \$130,000; \$90,000
@@ -293,7 +293,7 @@ Dana transfers land (FMV \$240,000, adjusted basis \$100,000) and equipment (FMV
 - \$240,000; \$60,000
   > This gives Grizzly FMV bases, as in a taxable purchase. Dana has control, so §351 applies, and Grizzly takes her bases, increased only by the gain she recognizes.
 
-Dana's 90% gives her control. The \$30,000 of cash is allocated by FMV: \$24,000 to the land (\$240,000 of the \$300,000 total) and \$6,000 to the equipment. On the land, Dana realizes \$140,000 of gain and recognizes \$24,000; on the equipment, she realizes a \$30,000 loss and recognizes none. Under §362(a), Grizzly's basis in each asset is Dana's basis plus the gain she recognized on it: \$100,000 + \$24,000 = \$124,000 for the land and \$90,000 for the equipment. Because the total basis transferred (\$190,000) is below the total FMV (\$300,000), §362(e)(2) does not reduce the equipment's basis. Dana's stock basis is \$190,000 - \$30,000 + \$24,000 = \$184,000.
+Dana's 90% gives her control. The \$30,000 of cash is allocated by FMV: \$24,000 to the land (\$240,000 of the \$300,000 total) and \$6,000 to the equipment. On the land, Dana realizes \$140,000 of gain and recognizes \$24,000; on the equipment, she realizes a \$30,000 loss and recognizes none. Under §362(a), Grizzly's basis in each asset is Dana's basis plus the gain she recognized on it: \$100,000 + \$24,000 = \$124,000 for the land and \$90,000 for the equipment. Because Grizzly's total basis in the two assets (\$214,000) is below their total FMV (\$300,000), §362(e)(2) does not reduce the equipment's basis. Dana's stock basis is \$190,000 - \$30,000 + \$24,000 = \$184,000.
 
 </MultipleChoice>
 
@@ -442,7 +442,7 @@ In a complete liquidation, the corporation distributes everything it owns and go
 | **Shareholder (§331)** | Treats the distribution as payment for the stock: **capital gain or loss** equal to the FMV received minus stock basis |
 | **Shareholder's basis in property received** | **FMV** |
 
-Losses are limited in two situations. No loss is allowed on a distribution to a **related shareholder** (one owning more than 50%) if the distribution is not pro rata or the property was acquired in a §351 transfer or capital contribution during the previous 5 years; in that second case the whole loss is disallowed, even the part from a decline in value after the corporation acquired the property. And built-in loss on property contributed to the corporation to generate a loss on liquidation is disallowed. Losses on distributions to other shareholders are recognized as usual.
+Losses are limited in two situations. No loss is allowed on a distribution to a **related shareholder** (one owning more than 50%) if the distribution is not pro rata or the property was acquired in a §351 transfer or capital contribution during the previous 5 years; in that second case the whole loss is disallowed, even the part from a decline in value after the corporation acquired the property. A distribution is pro rata when each asset is shared among the shareholders in proportion to their stock, as when they take it as tenants in common. Loss property that goes to the related shareholder alone, while other assets go to the other shareholders, is not distributed pro rata. And built-in loss on property contributed to the corporation to generate a loss on liquidation is disallowed. Losses on distributions to other shareholders are recognized as usual.
 
 > **Example:** Bear Co. liquidates. It distributes land (FMV \$200,000, basis \$120,000) and equipment it bought years ago (FMV \$50,000, basis \$70,000) to its sole shareholder, Dana, whose stock basis is \$100,000. Bear Co. recognizes an \$80,000 gain on the land and a \$20,000 loss on the equipment (the distribution is pro rata, and the equipment was not recently contributed). Dana recognizes a capital gain of \$250,000 - \$100,000 = **\$150,000** and takes FMV bases of \$200,000 and \$50,000.
 
@@ -455,13 +455,13 @@ Panda Industries adopts a plan of complete liquidation and distributes all of it
 - \$0
   > This treats the liquidation as tax-free to the corporation. Nonrecognition applies only to distributions to an 80% corporate parent under §332 and §337; Panda's shareholders are individuals.
 - \$15,000
-  > This allows the \$40,000 loss on the equipment. Dana owns more than 50%, and the equipment came to Panda in a §351 transfer within 5 years, so the loss is disallowed.
+  > This allows the \$40,000 loss on the equipment. Dana owns more than 50%, and the loss is disallowed on two grounds: the equipment came to Panda in a §351 transfer within 5 years, and it goes to Dana alone, so its distribution is not pro rata.
 - [o] \$55,000
   > Panda recognizes the \$70,000 gain on the land and the \$15,000 loss on the securities distributed to Jordan. The \$40,000 loss on the equipment distributed to Dana is disallowed.
 - \$70,000
   > This recognizes no loss at all, the rule for nonliquidating distributions. In a liquidation, losses are recognized unless a limit applies, and none applies to the securities distributed to Jordan.
 
-In a complete liquidation, Panda recognizes gain and loss as if it sold each asset at FMV. The land produces a \$70,000 gain and the securities a \$15,000 loss, which is allowed because Jordan is not a related shareholder. The equipment's \$40,000 loss is disallowed: Dana owns more than 50%, and the equipment is property Panda acquired in a §351 transfer during the 5 years before the distribution. The whole loss is disallowed even though the equipment lost its value after Dana contributed it. Panda's net gain is \$70,000 - \$15,000 = \$55,000.
+In a complete liquidation, Panda recognizes gain and loss as if it sold each asset at FMV. The land produces a \$70,000 gain and the securities a \$15,000 loss, which is allowed because Jordan is not a related shareholder. The equipment's \$40,000 loss is disallowed, because Dana owns more than 50% and either of two facts is enough: the equipment is property Panda acquired in a §351 transfer during the 5 years before the distribution, and it goes to Dana alone rather than to both shareholders in proportion to their stock, so the distribution is not pro rata. The whole loss is disallowed even though the equipment lost its value after Dana contributed it. Panda's net gain is \$70,000 - \$15,000 = \$55,000.
 
 </MultipleChoice>
 

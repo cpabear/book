@@ -927,7 +927,7 @@ Grizzly recognizes gain and loss as if it sold each asset at FMV: a \$150,000 ga
 
 <MultipleChoice id="MCQ-TCP-00532">
 
-Jordan and Riley each own half of a business with no liabilities. Its assets are \$300,000 of cash and two identical machines, each with an adjusted basis of \$60,000 and an FMV of \$150,000. In a complete liquidation, each owner receives \$150,000 of cash and one machine. Jordan's basis in his stock or partnership interest is \$120,000. What total gain does Jordan recognize if the business is an S corporation that has never been a C corporation, and if it is a partnership, respectively?
+Jordan and Riley each own half of a business with no liabilities. Its assets are \$300,000 of cash and two identical machines, each bought for \$200,000 and now with an adjusted basis of \$60,000 and an FMV of \$150,000. In a complete liquidation, each owner receives \$150,000 of cash and one machine. Jordan's basis in his stock or partnership interest is \$120,000. What total gain does Jordan recognize if the business is an S corporation that has never been a C corporation, and if it is a partnership, respectively?
 
 - \$90,000; \$30,000
   > This counts only Jordan's share of the corporation's gain on the machines. That gain raises his stock basis to \$210,000, and the \$300,000 he receives exceeds it by \$90,000 more.
@@ -938,7 +938,7 @@ Jordan and Riley each own half of a business with no liabilities. Its assets are
 - \$180,000; \$180,000
   > This applies the S corporation result to the partnership. A partnership recognizes no gain on distributing property, and the partner's gain is limited to cash in excess of basis.
 
-As an S corporation, the business recognizes \$180,000 of gain on distributing the two machines, and Jordan's half, \$90,000, passes through as ordinary depreciation recapture and raises his stock basis to \$210,000. He receives \$300,000 of cash and property and recognizes a further \$90,000 of capital gain, \$180,000 in all. As a partnership, the business recognizes no gain. Jordan's \$150,000 of cash exceeds his \$120,000 outside basis by \$30,000, which he recognizes as gain, and his machine takes a zero basis, deferring the rest of the appreciation.
+As an S corporation, the business recognizes \$180,000 of gain on distributing the two machines. Each machine's \$90,000 gain is less than the \$140,000 of depreciation taken on it, so all of the gain is §1245 recapture, and Jordan's half, \$90,000, passes through as ordinary income and raises his stock basis to \$210,000. He receives \$300,000 of cash and property and recognizes a further \$90,000 of capital gain, \$180,000 in all. As a partnership, the business recognizes no gain. Jordan's \$150,000 of cash exceeds his \$120,000 outside basis by \$30,000, which he recognizes as gain, and his machine takes a zero basis, deferring the rest of the appreciation.
 
 </MultipleChoice>
 

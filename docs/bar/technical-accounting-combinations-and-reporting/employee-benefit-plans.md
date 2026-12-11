@@ -528,9 +528,10 @@ A defined contribution plan presents only the two net asset statements. Its stat
 | --- | ---: |
 | **Additions** | |
 | Investment income: | |
-| Interest and dividends | \$680,000 |
+| Interest and dividends | \$655,000 |
 | Net appreciation in fair value of investments | 2,150,000 |
-| *Total investment income* | *2,830,000* |
+| *Total investment income* | *2,805,000* |
+| Interest income on notes receivable from participants | 25,000 |
 | Employer contributions | 1,500,000 |
 | Participant contributions | 3,200,000 |
 | Rollovers from other plans | 320,000 |
@@ -543,7 +544,7 @@ A defined contribution plan presents only the two net asset statements. Its stat
 | Net assets available for benefits, beginning of year | 19,300,000 |
 | **Net assets available for benefits, end of year** | **\$22,900,000** |
 
-Participant loans move money within the plan without changing net assets. When a participant borrows from his or her account, the plan sells investments and records a note receivable; when the participant repays principal, the note shrinks and the cash is reinvested. Neither step is an addition or a deduction. Only the interest participants pay on their loans is an addition, as investment income.
+Participant loans move money within the plan without changing net assets. When a participant borrows from his or her account, the plan sells investments and records a note receivable; when the participant repays principal, the note shrinks and the cash is reinvested. Neither step is an addition or a deduction. Only the interest participants pay on their loans is an addition. Because the loans are notes receivable, not investments, plans usually report it on its own line, interest income on notes receivable from participants, apart from investment income.
 
 <MultipleChoice id="MCQ-BAR-00817">
 
@@ -869,9 +870,9 @@ What amount should the plan report as total additions for Year 3?
 - \$5,710,000
   > This leaves out the \$120,000 withheld in December. Participant contributions withheld from pay are additions when withheld, even if the plan receives them after year-end.
 - \$5,800,000
-  > This leaves out the interest on participant loans. The loans themselves do not change net assets, but the interest participants pay on them is investment income.
+  > This leaves out the interest on participant loans. The loans themselves do not change net assets, but the interest participants pay on them is an addition, reported as interest income on notes receivable from participants.
 - [o] \$5,830,000
-  > Contributions of \$4,300,000, rollovers of \$200,000, and investment income of \$1,330,000 (loan interest, dividends, and net appreciation).
+  > Contributions of \$4,300,000, rollovers of \$200,000, \$30,000 of interest on notes receivable from participants, and investment income of \$1,300,000 (dividends and net appreciation).
 
 Additions are \$3,000,000 + \$1,300,000 + \$200,000 + \$30,000 + \$400,000 + \$900,000 = \$5,830,000. New loans only move money from investments to notes receivable, and transfers between investment options only change how participants' accounts are invested, so neither is an addition. Benefits paid are a deduction.
 

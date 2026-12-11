@@ -305,7 +305,7 @@ In 2026, Robin, who files as single and takes the \$16,100 standard deduction, h
 - [o] \$13,782
   > The tentative minimum tax is 26% × \$244,500 + 28% × \$65,400 = \$81,882, which exceeds the \$68,100 regular tax by \$13,782.
 
-AMTI is \$283,900 + \$16,100 standard deduction + \$100,000 bargain element = \$400,000. That is below \$500,000, so the full \$90,100 exemption applies, and the AMT base is \$309,900. The first \$244,500 is taxed at 26% (\$63,570) and the remaining \$65,400 at 28% (\$18,312), for a tentative minimum tax of \$81,882. The AMT is \$81,882 - \$68,100 = \$13,782, and the part caused by the ISO exercise becomes a minimum tax credit for later years.
+AMTI is \$283,900 + \$16,100 standard deduction + \$100,000 bargain element = \$400,000. That is below \$500,000, so the full \$90,100 exemption applies, and the AMT base is \$309,900. The first \$244,500 is taxed at 26% (\$63,570) and the remaining \$65,400 at 28% (\$18,312), for a tentative minimum tax of \$81,882. The AMT is \$81,882 - \$68,100 = \$13,782. Without the ISO exercise, AMTI would be \$300,000 and the tentative minimum tax 26% × \$209,900 = \$54,574, below the regular tax, so all \$13,782 comes from the ISO exercise, a deferral item, and becomes a minimum tax credit for later years.
 
 </MultipleChoice>
 

@@ -681,18 +681,18 @@ Once the engagement is under way, the method is not a tool for managing the opin
 
 <MultipleChoice id="MCQ-ISC-00630">
 
-Polar Inc. is preparing for a SOC 2® Type 2 examination of Polar Ledger. Two vendors are subservice organizations: a large cloud host that will not allow customers' service auditors to test its controls but issues its own SOC 2® report, and Polar Ltd., Polar's subsidiary that imports customers' bank transactions, which agrees to be tested and to provide a written assertion. How may Polar present them?
+Polar Inc. is preparing for a SOC 2® Type 2 examination of Polar Ledger. Two vendors are subservice organizations: a large cloud host that will not allow customers' service auditors to test its controls but issues its own SOC 2® report, and Polar Ltd., Polar's subsidiary that imports customers' bank transactions, which agrees to be tested and to provide a written assertion. Polar wants its report to cover the subsidiary's controls, which its customers have asked about. How should Polar present them?
 
 - [o] Carve out the host and include the subsidiary
-  > Each subservice organization gets its own method. The host's refusal to take part calls for the carve-out method, and the cooperating subsidiary can be included.
+  > Each subservice organization gets its own method. The host's refusal to take part calls for the carve-out method, and the cooperating subsidiary can be included, as Polar wants.
 - Carve out both, since one report must use one method
-  > Management chooses the method for each subservice organization separately, so one report can use both.
+  > Management chooses the method for each subservice organization separately, so one report can use both. Carving out both would be allowed, but it would leave out the subsidiary's controls, which Polar wants its report to cover.
 - Include both, since the subsidiary agrees to be tested
   > The inclusive method needs each subservice organization's cooperation. The cloud host will not allow testing or provide an assertion, so it cannot be included.
 - Neither, until the cloud host agrees to be tested
   > A subservice organization that will not take part is simply carved out. Its refusal does not stop the examination.
 
-Management chooses the inclusive or carve-out method for each subservice organization, and one report can use both. The inclusive method requires the subservice organization to cooperate: to allow its controls to be tested, to provide a written assertion and representations, and to accept the service auditor's access. Polar Ltd. agrees, so it can be included. The cloud host will not, so it is carved out: the description identifies it, describes its services, and lists the CSOCs, and users look to the host's own SOC 2® report for assurance about it.
+Management chooses the inclusive or carve-out method for each subservice organization, and one report can use both. The inclusive method requires the subservice organization to cooperate: to allow its controls to be tested, to provide a written assertion and representations, and to accept the service auditor's access. Polar Ltd. agrees, so it can be included, which puts its controls in the report as Polar wants; carving it out too would be allowed but would leave them out. The cloud host will not take part, so it is carved out: the description identifies it, describes its services, and lists the CSOCs, and users look to the host's own SOC 2® report for assurance about it.
 
 </MultipleChoice>
 
@@ -899,7 +899,7 @@ In a Type 2 engagement the service auditor has to show that each control in the 
 
 AT-C 320 states the core requirements, and the SOC 2® guide applies the same approach. Inquiry alone is never enough: the service auditor combines it with inspection, observation, or reperformance to learn how the control was applied, how consistently, and by whom or by what means. Testing covers the whole period, and evidence from prior years' examinations does not reduce it, even when combined with current evidence. If a control was replaced during the period, the service auditor also tests the old (superseded) control where it matters to the objectives. How many items to test depends mainly on how often the control operates and on how many deviations the service auditor can tolerate; firms set sample sizes in their own methodologies, so a daily control calls for a much larger sample than a quarterly one. An automated control can often be tested with a single instance, provided the general IT controls over changes to it operated effectively all period.
 
-A **deviation** is an instance in which a control did not operate as designed. The service auditor investigates the nature and cause of every deviation and then decides whether the deviations are within the expected rate and acceptable, whether more testing of that control or of other controls is needed, or whether the control did not operate effectively. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks. Whatever the conclusion, every deviation is reported in the description of tests, with the number of items tested and the number and nature of the deviations.
+A **deviation** is an instance in which a control did not operate as designed. The service auditor investigates the nature and cause of every deviation and then decides whether the deviations are within the expected rate and acceptable, whether more testing of that control or of other controls is needed, or whether the control did not operate effectively. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks. Whatever the conclusion, every deviation is reported in the description of tests, with the number of items tested and the number and nature of the deviations. In a SOC 1® engagement, AT-C 320 adds a step when the service auditor learns of fraud, noncompliance with laws or regulations, or uncorrected errors at the service organization that may affect user entities: it determines whether management has told the affected user entities, and if management has not and will not, it takes appropriate action, such as obtaining legal advice, telling those charged with governance, or modifying its opinion.
 
 **Example:** **Polar Inc.**'s operations team reviews backup job results every business day. The service auditor tests 25 days spread across the year and finds one day with no evidence of review, a deviation rate of 4% (1 of 25). The cause was a holiday on which no backup reviewer was assigned. The service auditor extends the test to 15 more days and finds no further deviations, so the rate is now 2.5% (1 of 40), and concludes that the control operated effectively. The test results still state: "For 1 of the 40 days sampled, there was no evidence of review."
 
@@ -1256,18 +1256,18 @@ Sample sizes for manual controls depend on how often the control operates and ho
 
 <MultipleChoice id="MCQ-ISC-00655">
 
-Testing Bear Co.'s control requiring a supervisor's approval before an employee's direct deposit account is changed, the service auditor finds that 2 of the 40 changes sampled carried approvals forged by a payroll clerk, who used them to redirect \$18,000 of an employer's payroll to accounts the clerk controlled. Bear Co. has since dismissed the clerk and repaid the employer. Besides reporting the deviations, what should the service auditor do?
+In Bear Co.'s SOC 1® Type 2 examination, the service auditor tests the control requiring a supervisor's approval before an employee's direct deposit account is changed and finds that 2 of the 40 changes sampled carried approvals forged by a payroll clerk, who used them to redirect \$18,000 of an employer's payroll to accounts the clerk controlled. Bear Co. has since dismissed the clerk, told the employer what happened, and repaid it. Besides reporting the deviations, what should the service auditor do?
 
 - Nothing more, since Bear Co. has dismissed the clerk
   > Dismissing the clerk does not erase deviations during the period or show that other controls were sound. Fraud calls for more than reporting.
 - Extend the sample for this control, and nothing more
   > Extending the sample addresses how often this control failed, but a deviation caused by fraud also calls into question the risk assessment and other controls the clerk could reach.
 - Report the fraud directly to Bear Co.'s user entities
-  > The service auditor does not bypass Bear Co. to notify user entities. Users learn of the deviations from the report, and the service auditor discusses the fraud with Bear Co.'s management.
+  > The service auditor determines whether management has told the affected user entities, and acts itself only if management has not and will not. Bear Co. has told the employer, and other users learn of the deviations from the report.
 - [o] Reassess the risks, including for other controls
   > A deviation caused by fraud by service organization personnel sends the service auditor back to reassess the risks, including whether other controls the clerk could affect are reliable, and to plan any further procedures that calls for.
 
-The service auditor investigates the nature and cause of every deviation. When the cause is fraud by service organization personnel, it also reassesses the risks it assessed in planning, since forged approvals suggest that other controls the clerk could reach may not have worked either, and it adjusts its procedures. The deviations, 2 of the 40 changes sampled, are reported in the results whatever the service auditor concludes, and the dismissal and the \$18,000 repayment do not remove them. Management's written representations will also address the fraud known to management.
+The service auditor investigates the nature and cause of every deviation. When the cause is fraud by service organization personnel, it also reassesses the risks it assessed in planning, since forged approvals suggest that other controls the clerk could reach may not have worked either, and it adjusts its procedures. The deviations, 2 of the 40 changes sampled, are reported in the results whatever the service auditor concludes, and the dismissal and the \$18,000 repayment do not remove them. The service auditor also confirms that the affected employer has been told, as it has here; had Bear Co. refused to tell it, the service auditor would take appropriate action. Management's written representations will also address the fraud known to management.
 
 </MultipleChoice>
 
