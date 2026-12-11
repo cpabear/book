@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00193",
+  "hash": "687c9f0b59a0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00193.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $7,065. Kodiak owes no employment taxes on payments to an independent contractor, and Dee pays both halves of Social Security and Medicare herself as self-employment tax: $50,000 × 92.35% × 15.3% = $7,065, rounded.\n\n**$0; $7,065.** This is the answer. Dee works from her own studio with her own equipment, sets her own hours, and has many other clients, so Kodiak controls only the result of her work and she is a contractor. Kodiak withholds nothing and owes no FICA or FUTA. Dee's tax base is $50,000 × 92.35% = $46,175, and her tax is $46,175 × 15.3% = $7,064.78, or $7,065.\n\n**$0; $7,650.** The first part is right, but this applies the 15.3% rate to the full $50,000: 15.3% × $50,000 = $7,650. Self-employment tax applies to only 92.35% of net self-employment earnings.\n\n**$3,825; $3,825.** This treats Dee as an employee, with Kodiak and Dee each paying 7.65% × $50,000 = $3,825. Kodiak controls only the result of her work, so she is a contractor. She pays both halves herself, and on 92.35% of her earnings, not on the full amount.\n\n**$3,825; $7,065.** This has Kodiak pay an employer's share of FICA on top of Dee's self-employment tax. A business owes no FICA on payments to a contractor. Her self-employment tax already covers what an employer's half would be, so this counts that half twice.",
+      "followups": [
+        "What must Kodiak file for its payments to Dee?",
+        "How much of her self-employment tax can Dee deduct?",
+        "What if Kodiak set Dee's hours and trained her?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00193.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: worker classification decides who pays Social Security and Medicare, and self-employment tax is how a contractor pays them.\n\nUnder the common law control test, a business that controls only the result of the work is dealing with an independent contractor. Dee works from her own studio with her own equipment, sets her own hours, and has many clients, so she is a contractor.\n\nThat decides who pays what:\n\n| | If Dee were an employee | Dee as an independent contractor |\n|---|---|---|\n| Kodiak | Withholds 7.65% and pays a matching 7.65%, plus FUTA | Owes nothing; files Form 1099-NEC |\n| Dee | 7.65% of wages, withheld | Self-employment tax: 15.3% of 92.35% of net earnings |\n\nA contractor pays both halves, but on 92.35% of net self-employment earnings rather than on the full amount, and she deducts half of the tax in computing AGI.\n\nKodiak's employment taxes are $0. Dee's tax is $50,000 × 92.35% = $46,175, and $46,175 × 15.3% = $7,064.78, or $7,065 rounded. She deducts half of the unrounded tax, $3,532, in computing AGI. So the answer is $0; $7,065. See [Why It Matters](/reg/business-law/government-regulation-of-business#why-it-matters).",
+      "followups": [
+        "What are the three categories of the control test?",
+        "What happens if Kodiak misclassifies an employee as a contractor?",
+        "Can Kodiak ask the IRS to classify Dee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00193.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify Dee.** Her own studio, her own equipment, her own hours, and many other clients show that she controls how she works. She is an independent contractor.\n2. **Find Kodiak's employment taxes.** A business withholds nothing and pays no FICA or FUTA on a contractor's pay: $0. Its only duty is to report the payments on Form 1099-NEC.\n3. **Find Dee's tax base.** $50,000 × 92.35% = $46,175.\n4. **Compute her self-employment tax.** $46,175 × 15.3% = $7,064.78, or $7,065 rounded.\n5. **Answer in the order asked.** Kodiak's taxes first, then Dee's: $0; $7,065.\n\nThe answer is $0; $7,065.\n\nOn the exam, settle the classification before you compute anything. It decides the first part of the answer outright and tells you which tax applies in the second.",
+      "followups": [
+        "What if Dee's net earnings were $80,000?",
+        "What would each party pay if Dee were an employee?",
+        "Does Dee owe any FUTA on her own earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00193.mcq-explain-choices": 1,
+    "MCQ-REG-00193.mcq-concept": 1,
+    "MCQ-REG-00193.mcq-steps": 1
+  }
+}
