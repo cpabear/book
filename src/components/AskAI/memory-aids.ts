@@ -8,6 +8,7 @@
 export const MEMORY_AIDS: Record<string, string> = {
   "MCQ-AUD-00542": "NOIR: the four levels of measurement in order, Nominal (labels), Ordinal (ranked categories), Interval (equal gaps, no true zero), and Ratio (equal gaps and a true zero)",
   "MCQ-AUD-01408": "ARC: Authorization, Recordkeeping, and Custody, each held by a different person",
+  "MCQ-AUD-01528": "NOIR: Nominal, Ordinal, Interval, and Ratio, each scale adding one property to the one before it (names, order, equal gaps, a true zero)",
   "MCQ-FAR-00068": "PUFI: the items of other comprehensive income are Pension adjustments, Unrealized gains and losses on AFS debt securities (and cash flow hedges), Foreign currency translation adjustments, and Instrument-specific credit risk; everything else goes to net income",
   "MCQ-FAR-00081": "PUFI: the I is Instrument-specific credit risk, the part of the change in fair value of a liability under the fair value option caused by the entity's own credit risk, which goes to OCI (Pension adjustments, Unrealized AFS gains and losses, Foreign currency translation, Instrument-specific credit risk)",
   "MCQ-FAR-00548": "OWNES: a lease is a finance lease if any one test is met: Ownership transfers, Written purchase option reasonably certain to be exercised, Net present value of payments at least substantially all (90%) of fair value, Economic life mostly used (75%), Specialized asset with no alternative use to the lessor",
