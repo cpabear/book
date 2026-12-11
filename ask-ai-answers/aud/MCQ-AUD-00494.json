@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00494",
+  "hash": "33a6065f995f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00494.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a sample of the monthly reconciliations, from across the year. The control operates once a month, so its population is the twelve monthly reconciliations, and the auditor samples those periods.\n\n**A sample of the monthly reconciliations, from across the year.** This is the answer. The control being relied on is the controller's review of each month's reconciliation. The auditor selects months from throughout the year and examines the evidence of the controller's review for each one, which shows how the control was applied at relevant times, how consistently, and by whom.\n\n**A sample of the checks and transfers that cleared the bank.** Individual transactions are the population for a control applied to each transaction, such as an approval of each disbursement. This control is not applied to each check; it is applied once to each month's reconciliation. The 3,000 items a month are there to pull attention toward a transaction-level sample.\n\n**The December reconciliation only.** December supports the year-end cash balance, which is a substantive purpose. The auditor plans to rely on the review for the whole year, and one month out of twelve gives no evidence that the control operated in the other eleven.\n\n**A sample of the reconciling items on the year-end reconciliation.** Testing reconciling items, such as outstanding checks and deposits in transit, is a substantive test of the cash balance. It does not test whether the controller reviewed the reconciliations during the year.",
+      "followups": [
+        "What evidence shows the controller's review was effective?",
+        "Could the auditor test this review at an interim date?",
+        "What if the controller reviewed reconciliations quarterly instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00494.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor defines the population for a test of controls.\n\nThe idea is that the auditor samples occurrences of the control, not occurrences of the transactions the control covers. Each time the control is supposed to operate is one item in the population. The chapter puts it this way: for a control that operates on every transaction, such as an approval, the auditor tests a sample of transactions; for a periodic control, such as a monthly reconciliation, it tests a sample of the periods.\n\n| Control | How often it operates | What the auditor samples |\n|---|---|---|\n| A manager approves each disbursement | Every transaction | Disbursements |\n| The controller reviews the monthly bank reconciliation | Once a month | Months |\n\nThe auditor also looks at how the control was applied at relevant times during the period, how consistently, by whom, and by what means. Since Cub's auditor relies on the review for the whole year, the months it selects come from across the year.\n\nThe 3,000 checks and transfers a month are what the reconciliation covers, not what the controller's review consists of. The December reconciliation and its reconciling items serve the year-end cash balance, a substantive purpose. So the auditor tests a sample of the monthly reconciliations from across the year. See [Evaluating Operating Effectiveness and Deviations](/aud/audit-evidence-and-procedures/tests-of-controls#evaluating-operating-effectiveness-and-deviations).",
+      "followups": [
+        "Why can't the December reconciliation support reliance for the year?",
+        "Is reviewing the reconciliation a management review control?",
+        "What would count as a deviation in this test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00494.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Ask how many times a year the control itself happens.\n\nA disbursement approval happens with every check, so its population runs into the thousands. Cub's review happens twelve times a year, so its population is twelve. Sample from those twelve, spread across the year.\n\nThe trap is the 3,000 checks and transfers a month. They are a big, concrete number, and they make a transaction sample look natural, but they are what the reconciliation covers, not what the control is. The other two choices, December alone and the year-end reconciling items, are substantive work on the cash balance dressed up as a control test.",
+      "followups": [
+        "How would the population change for a weekly control?",
+        "Does an automated daily control need a sample of days?",
+        "What makes a test substantive rather than a control test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00494.mcq-explain-choices": 1,
+    "MCQ-AUD-00494.mcq-concept": 1,
+    "MCQ-AUD-00494.mcq-remember": 1
+  }
+}

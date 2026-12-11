@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00521",
+  "hash": "a0447c07f2a2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00521.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is have Kodiak list all sales of that line since August 1 to measure the error. The cause is systematic and points to exactly which sales are affected, so the auditor measures the full misstatement rather than estimating it from a sample.\n\n**Treat the four errors as an anomaly and exclude them from the projection.** An anomaly requires a high degree of certainty, through additional procedures, that the misstatement is not representative of the population. A billing setting that has applied the wrong discount to every sale of the product line since August 1 is the opposite: the error is systematic, and every affected sale carries it.\n\n**Have Kodiak list all sales of that line since August 1 to measure the error.** This is the answer. The auditor knows the cause (the August 1 pricing update), the affected population (every sale of that product line since then), and the error on each (20% discount instead of 10%). With that, the full amount can be measured directly. The auditor also evaluates why the pricing update was not caught, as a possible control deficiency.\n\n**Project the sample's misstatement rate to all sales and take no other action.** Projection only estimates the misstatement, and spreading this error across all product lines and all months would put it where it does not belong. Here the cause shows exactly which sales are affected, so the amount can be measured, and the failed pricing update still needs evaluation.\n\n**Increase the sample size for all product lines and vouch a new sample.** A larger sample across all product lines spreads effort over sales the error does not affect and still only estimates an amount that can be measured directly.",
+      "followups": [
+        "How should the auditor verify Kodiak's list of affected sales?",
+        "Is the failed pricing update a control deficiency?",
+        "What if the cause had been one clerk's typing error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00521.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the cause of a misstatement shapes the auditor's response.\n\nFor every exception in a test of details, the auditor determines its **cause** (a one-time error, a systematic problem, or possible fraud), whether it is truly a **misstatement**, and its **amount**. The cause matters because it decides what happens next:\n\n| Cause | Typical response |\n|---|---|\n| Ordinary errors scattered through the population | Project the sample's misstatements to the population |\n| A one-time event shown, with a high degree of certainty, not to be representative | Treat as an anomaly: exclude from the projection, add back at actual amount if uncorrected |\n| A systematic problem whose affected items can be identified | Measure the full amount instead of estimating it |\n\nThe chapter's Polar example is the model: a price reduction for one customer was never entered in the price file, so the auditor asked Polar to identify every sale to that customer after the price change and measured the amount, then evaluated the failure as a possible control deficiency.\n\nKodiak's error is the same kind. Since the August 1 pricing update, the billing system has applied a 20% discount instead of the approved 10% to every sale of one product line. That error is systematic, the opposite of an anomaly, and the affected sales are easy to identify. So the auditor has Kodiak list them and measures the full misstatement, and it evaluates why the update went uncaught. See [Evaluating Exceptions in Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#evaluating-exceptions-in-tests-of-details).",
+      "followups": [
+        "Why is measuring better than projecting here?",
+        "Would possible fraud call for a different response?",
+        "What if the affected sales could not be identified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00521.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Match the response to the cause:\n\n- **Scattered:** project it.\n- **One-off, proven:** isolate it as an anomaly.\n- **Systematic, traceable:** measure it.\n\nKodiak's error is the third kind. A system setting since August 1 tells the auditor exactly where the error lives, so there is no need to estimate.\n\nThe trap is the anomaly choice. The four errors sit in one product line, which can make them feel contained. But a setting applied to every sale since August 1 is the opposite of a one-off: the error repeats wherever the setting applied.",
+      "followups": [
+        "How much evidence does an anomaly require?",
+        "Does the auditor still project any of the sample errors?",
+        "What if the setting had changed on December 1 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00521.mcq-explain-choices": 1,
+    "MCQ-AUD-00521.mcq-concept": 1,
+    "MCQ-AUD-00521.mcq-remember": 1
+  }
+}
