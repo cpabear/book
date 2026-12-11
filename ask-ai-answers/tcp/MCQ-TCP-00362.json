@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00362",
+  "hash": "7c552166fa1e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00362.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Kodiak Partners, with 40 individuals and 2 C corporations. A partnership can elect out of the centralized audit regime only if it has 100 or fewer partners and every partner is an eligible type: an individual, a C corporation, an S corporation, or an estate.\n\n**Kodiak Partners, with 40 individuals and 2 C corporations.** This is the answer. Kodiak has 40 + 2 = 42 partners, well under 100, and individuals and C corporations are both eligible types. It can elect out on its timely filed 2026 return.\n\n**Bear Partners, with 120 individual partners.** Every partner is an eligible type, but 120 is more than the 100-partner limit. The election is for small partnerships, where auditing each partner separately is practical.\n\n**Grizzly Partners, with 30 individuals and a trust.** Grizzly is small enough, but a trust is not on the list of eligible partners. One ineligible partner is enough to keep a partnership in the centralized regime.\n\n**Polar Partners, with 20 individuals and another partnership.** A partnership is not an eligible partner either. A partnership that has another partnership among its owners cannot elect out, however few partners it has.\n\nThe gross receipts of more than $5 million are there to distract. The election turns on the number and types of partners, not on the size of the business.",
+      "followups": [
+        "How often must the election out be made?",
+        "Is an S corporation an eligible partner?",
+        "What if Grizzly's trust were replaced by an estate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00362.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who may elect out of the centralized partnership audit regime.\n\nUnder the centralized regime, the IRS audits a partnership at the partnership level, and adjustments are dealt with there. Some partnerships can choose instead to be audited partner by partner. The choice is open only to a partnership with a limited number of partners, all of certain types.\n\nThe rule has three parts:\n\n1. **100 or fewer partners.**\n2. **Every partner an eligible type:** an individual, a C corporation, an S corporation, or an estate. A trust or a partnership as a partner disqualifies the partnership.\n3. **Made one year at a time,** on a timely filed return.\n\n| Partnership | Partners | 100 or fewer? | All eligible? | Can elect out? |\n|---|---|---|---|---|\n| Kodiak | 40 individuals, 2 C corporations | Yes | Yes | Yes |\n| Bear | 120 individuals | No | Yes | No |\n| Grizzly | 30 individuals, a trust | Yes | No | No |\n| Polar | 20 individuals, a partnership | Yes | No | No |\n\nOnly Kodiak meets both tests, so it is the one partnership eligible to elect out. Gross receipts play no part. See [Other Elections](/tcp/entity-tax-compliance/partnerships#other-elections).",
+      "followups": [
+        "Who makes most elections, the partnership or each partner?",
+        "Which elections belong to the partners individually?",
+        "What does electing out change about an audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00362.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Two checks, both required: **100 or fewer partners, and every partner on the \"ICES\" list.**\n\n- **I**ndividuals\n- **C** corporations\n- **E**states\n- **S** corporations\n\nAnything not on the list, most often a trust or another partnership, keeps the partnership in the centralized regime, however few partners it has.\n\nThe trap in this question is size. Gross receipts of more than $5 million sound like they should matter, and they do not; only the head count and the types of partners do. The other trap is treating a small head count as enough: Grizzly and Polar each have well under 100 partners, but one ineligible partner apiece.",
+      "followups": [
+        "What if Kodiak added a trust as a partner in 2027?",
+        "What if Bear Partners had exactly 100 partners?",
+        "Which §704(c) methods can a partnership elect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00362.mcq-explain-choices": 1,
+    "MCQ-TCP-00362.mcq-concept": 1,
+    "MCQ-TCP-00362.mcq-remember": 1
+  }
+}
