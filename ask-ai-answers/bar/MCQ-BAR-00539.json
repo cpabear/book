@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00539",
+  "hash": "be3024f9a834",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00539.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 37.5%. Grizzly is an agent for the furniture, so it reports only its $200,000 fee as revenue. Corrected revenue is $9,000,000 - $2,000,000 + $200,000 = $7,200,000, gross profit stays $2,700,000, and $2,700,000 ÷ $7,200,000 = 37.5%.\n\n**30.0%.** This is the gross margin before the correction: $2,700,000 ÷ $9,000,000. Reporting the furniture net lowers revenue without changing gross profit, so the margin rises.\n\n**35.7%.** This removes the furniture line entirely, fee included: revenue of $7,000,000 and gross profit of $2,700,000 - $200,000 = $2,500,000, so $2,500,000 ÷ $7,000,000 = 35.7%. As an agent, Grizzly still earns its fee, and the fee is revenue.\n\n**37.5%.** This is the answer. Revenue is $7,200,000. Gross profit is unchanged at $2,700,000, because the $200,000 fee was already the difference between the $2,000,000 recorded as revenue and the $1,800,000 recorded as cost of sales.\n\n**38.6%.** This removes the $2,000,000 from revenue but does not add the $200,000 fee back, while still counting the fee in gross profit: $2,700,000 ÷ $7,000,000 = 38.6%. Revenue and gross profit must treat the fee the same way.\n\nCorrected, the fourth-quarter margin of 37.5% is above the third quarter's 36%, so the drop the dashboard showed came from reporting the agency sales gross.",
+      "followups": [
+        "What cost of sales should Grizzly report after the correction?",
+        "Which facts make Grizzly an agent for the furniture?",
+        "How would the error affect other revenue ratios?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00539.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the principal-or-agent rule with ratio analysis, which is how revenue errors often surface in data.\n\nThe idea: when a company reports an agency sale gross, it inflates revenue and cost of sales by the same amount. Gross profit does not change, but any ratio with revenue in the denominator, such as gross margin, falls. A margin drop with no change in pricing or costs can therefore signal a gross-versus-net error.\n\nThe rule: an agent, which arranges for another party to provide the goods and does not control them first, reports revenue net, at its fee. The furniture suppliers set the prices, ship directly to customers, and take back returns, so they control the goods, and Grizzly is an agent for that line.\n\n| | As recorded | Correction | Corrected |\n|---|--:|--:|--:|\n| Revenue | $9,000,000 | (1,800,000) | $7,200,000 |\n| Cost of sales | 6,300,000 | (1,800,000) | 4,500,000 |\n| Gross profit | $2,700,000 | 0 | $2,700,000 |\n| Gross margin | 30.0% | | 37.5% |\n\nRevenue falls by $2,000,000 less the $200,000 fee that remains, $1,800,000, and cost of sales falls by the $1,800,000 remitted to suppliers. The correction lifts the margin from 30.0% to 37.5%, above the third quarter's 36%, so the drop on the dashboard came from reporting the furniture gross. That is why the answer is 37.5%. See [Principal or Agent](/bar/technical-accounting-assets-and-revenue/revenue-recognition#principal-or-agent).",
+      "followups": [
+        "Why doesn't reporting net change gross profit?",
+        "What would make Grizzly the principal for the furniture?",
+        "Which analytic technique flags a margin drop like this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00539.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the furniture line.** Suppliers set the prices, ship directly, and take back returns; Grizzly keeps 10%. Grizzly is an agent and reports net.\n2. **Compute the fee.** $2,000,000 × 10% = $200,000, which equals $2,000,000 - $1,800,000.\n3. **Correct revenue.** $9,000,000 - $2,000,000 + $200,000 = $7,200,000.\n4. **Correct cost of sales.** Remove the $1,800,000 remitted to suppliers.\n5. **Check gross profit.** Revenue and cost of sales each fell by $1,800,000, so gross profit stays $2,700,000.\n6. **Recompute the margin.** $2,700,000 ÷ $7,200,000 = 37.5%.\n7. **Compare with the third quarter.** 37.5% is above the third quarter's 36%, so the apparent drop came from reporting the furniture gross.\n\nThe answer is 37.5%.\n\nOn the exam, a gross-to-net correction never changes gross profit. Only the revenue denominator moves, so the margin rises.",
+      "followups": [
+        "Would the correction change Grizzly's net income?",
+        "What entry corrects the furniture revenue?",
+        "What if Grizzly's fee were 20% instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00539.mcq-explain-choices": 1,
+    "MCQ-BAR-00539.mcq-concept": 1,
+    "MCQ-BAR-00539.mcq-steps": 1
+  }
+}
