@@ -803,7 +803,7 @@ Polar Inc. owns a subsidiary in Germany whose functional currency is the euro. T
 - (\$400,000)
   > The amount is right, but the direction is reversed. The subsidiary's net assets are worth more dollars when the euro strengthens, so the adjustment is positive.
 - \$0
-  > Translation adjustments are recognized each period as rates change, in other comprehensive income. They are not deferred until the subsidiary is sold.
+  > Translation adjustments are recognized in other comprehensive income each period as rates change, not held back until the subsidiary is sold. A sale reclassifies the amount accumulated in equity into net income, as part of the gain or loss on the sale.
 - [o] \$400,000
   > The subsidiary's net assets of €10,000,000 are translated at a rate \$0.04 higher than at the start of the year, a gain of \$400,000.
 - \$640,000
@@ -860,6 +860,6 @@ Panda Industries is valuing a target company with discounted cash flows. It proj
 - \$12,000,000
   > This is enterprise value, the value of the whole business to all capital providers. To reach equity value, subtract the lenders' \$3,500,000 claim, which comes ahead of the shareholders', and add the target's cash.
 
-DCF value is the present value of the projected free cash flows plus the present value of the terminal value: \$1,100,000 × 0.909091 = \$1,000,000, \$1,210,000 × 0.826446 = \$1,000,000, and \$12,100,000 × 0.826446 = \$10,000,000, for an enterprise value of about \$12,000,000. Equity value is enterprise value less debt plus cash: \$12,000,000 - \$3,500,000 + \$500,000 = \$9,000,000. The book value of equity is an accounting figure, not a measure of what the target's future cash flows are worth, so it does not enter the valuation.
+DCF value is the present value of the projected free cash flows plus the present value of the terminal value: \$1,100,000 × 0.909091 and \$1,210,000 × 0.826446 are each about \$1,000,000, and \$12,100,000 × 0.826446 is about \$10,000,000, for an enterprise value of about \$12,000,000. Equity value is enterprise value less debt plus cash: \$12,000,000 - \$3,500,000 + \$500,000 = \$9,000,000. The book value of equity is an accounting figure, not a measure of what the target's future cash flows are worth, so it does not enter the valuation.
 
 </MultipleChoice>

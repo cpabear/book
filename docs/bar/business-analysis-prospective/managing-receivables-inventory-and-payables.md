@@ -673,7 +673,7 @@ Simple annual cost = $\frac{0.03}{0.97} \times \frac{365}{60 - 10} = 22.58\%$. B
 Sun Bear Sporting buys \$7,300,000 of goods a year, evenly, from its main supplier on terms of 2/15, net 45, and now pays on day 45. It could borrow on its bank line, at an effective annual cost of 7%, to pay on day 15 instead. Using a 365-day year, by how much would taking the discount increase Sun Bear's annual pretax income?
 
 - \$84,260
-  > This borrows for the full 45 days. Sun Bear can already pay on day 15 at no cost, so it borrows only for the 30 days by which it pays earlier.
+  > This borrows 45 days of net purchases, as if each payment moved from day 45 to the day of purchase. Paying on day 15 instead of day 45 moves each payment only 30 days earlier, so the extra borrowing is 30 × \$19,600.
 - \$104,000
   > This borrows the gross invoice amount. Sun Bear pays the net amount, \$19,600 a day, so the extra borrowing is \$588,000, not \$600,000.
 - [o] \$104,840

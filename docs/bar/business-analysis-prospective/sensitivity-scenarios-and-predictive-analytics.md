@@ -900,7 +900,7 @@ Both drivers are statistically significant, R Square is 0.85, and the standard e
 - It is the typical size of the model's prediction misses
   > That is the standard error of the estimate, 25 units. The intercept is part of the prediction itself.
 - It shows 150 units of sales that the drivers cannot explain
-  > The share of sales the model leaves unexplained is 1 - R Square, 15%. The intercept is part of the prediction, not a measure of what the model misses.
+  > The share of the variation in sales that the model leaves unexplained is 1 - R Square, 15%. The intercept is part of the prediction, not a measure of what the model misses.
 
 The intercept is the predicted value when every driver is zero: a territory with no dealers and no advertising. The territories in the data have 5 to 18 dealers, so that prediction lies far outside the range of the data and has no business meaning on its own. It matters only as part of the equation. A territory with 10 dealers and \$30,000 of advertising, for example, is predicted to sell 150 + 300 + 120 = 570 units, give or take about 50.
 

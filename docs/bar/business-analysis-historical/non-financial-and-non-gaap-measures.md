@@ -910,7 +910,7 @@ Polar Inc., a public company, reported the following, in thousands of dollars:
 Which conclusion is best supported?
 
 - Core operations improved each year, as adjusted EBITDA shows
-  > Adjusted EBITDA rose only because ever-larger restructuring charges were excluded. Before that exclusion, EBITDA fell from \$1,420,000 to \$1,360,000, and GAAP net income fell each year.
+  > Adjusted EBITDA rose only because ever-larger restructuring charges were excluded. With the charges put back, adjusted EBITDA fell from \$1,420,000 to \$1,360,000, and GAAP net income fell each year.
 - GAAP net income is distorted by one-time charges and can be set aside
   > The charges are not one-time: Polar recorded one in every year, each larger than the last. A charge that recurs is part of the cost of running the business.
 - The charges were disclosed each year, so excluding them is reliable
@@ -918,6 +918,6 @@ Which conclusion is best supported?
 - [o] Recurring charges suggest adjusted EBITDA overstates performance
   > Charges labeled non-recurring appeared in all three years and grew each year, so excluding them hides a real, ongoing cost.
 
-When GAAP net income falls while adjusted EBITDA rises, look at the nature and frequency of the excluded items. Polar's "non-recurring" restructuring charges grew from \$80,000 to \$260,000 and appeared every year, so they behave like an ongoing operating cost. Excluding them let adjusted EBITDA rise while EBITDA before the exclusion fell from \$1,420,000 to \$1,360,000 and GAAP net income fell from \$900,000 to \$700,000. In an SEC filing, Polar also could not describe the Year 3 charge as non-recurring, because similar charges occurred within the prior two years.
+When GAAP net income falls while adjusted EBITDA rises, look at the nature and frequency of the excluded items. Polar's "non-recurring" restructuring charges grew from \$80,000 to \$260,000 and appeared every year, so they behave like an ongoing operating cost. Excluding them let adjusted EBITDA rise while adjusted EBITDA with the charges put back (\$1,500,000 - \$80,000 and \$1,620,000 - \$260,000) fell from \$1,420,000 to \$1,360,000 and GAAP net income fell from \$900,000 to \$700,000. In an SEC filing, Polar also could not describe the Year 3 charge as non-recurring, because similar charges occurred within the prior two years.
 
 </MultipleChoice>

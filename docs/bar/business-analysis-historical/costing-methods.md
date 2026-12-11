@@ -961,7 +961,7 @@ Kodiak Corp. builds custom trailers and applies manufacturing overhead to jobs a
 Kodiak closes over- or underapplied overhead to cost of goods sold. What amount should Kodiak report as cost of goods sold for Year 2?
 
 - \$732,000
-  > This subtracts the \$15,000 decrease in finished goods from cost of goods manufactured. Finished goods fell because more was sold than was finished, so the decrease adds to cost of goods sold.
+  > This subtracts the \$15,000 decrease in finished goods from cost of goods manufactured and then adds the \$12,000 of underapplied overhead: \$735,000 - \$15,000 + \$12,000. Finished goods fell because more was sold than was finished, so the decrease adds to cost of goods sold.
 - \$738,000
   > This treats the \$12,000 balance as overapplied and subtracts it. Actual overhead of \$262,000 exceeded the \$250,000 applied, so overhead was underapplied.
 - \$750,000
