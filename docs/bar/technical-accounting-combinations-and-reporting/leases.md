@@ -26,6 +26,8 @@ The lessor first applies the same five criteria a lessee uses. If **any one** is
 
 Many textbooks remember these as **OWNES**: Ownership, Written purchase option, Ninety percent, Economic life, Specialized.
 
+The 75% and 90% figures are not bright lines. ASC 842 calls them one reasonable approach to judging a major part and substantially all, so a company that uses them applies them as its own policy.
+
 <MultipleChoice id="MCQ-BAR-00731">
 
 Bear Co. leases equipment to Polar Inc. The lease does not transfer ownership of the equipment, and the equipment is not specialized. Which of the following facts, by itself, would make the lease a sales-type lease for Bear?
@@ -115,7 +117,7 @@ A lessor first applies the five sales-type criteria, in which the present value 
 
 <MultipleChoice id="MCQ-BAR-00734">
 
-On January 1, Year 1, Kodiak Corp. leases equipment with a fair value of \$500,000 and a 10-year economic life to Panda Industries for five years. Panda pays \$110,000 at the end of each year. The lease does not transfer ownership, has no purchase option or residual value guarantee, and the equipment is not specialized. Collection is probable. The rate implicit in the lease is 8%, which Panda cannot readily determine, and Panda's incremental borrowing rate is 6%. Present value factors for an ordinary annuity of \$1 for five periods are:
+On January 1, Year 1, Kodiak Corp. leases equipment with a fair value of \$500,000 and a 10-year economic life to Panda Industries for five years. Panda pays \$110,000 at the end of each year. The lease does not transfer ownership, has no purchase option or residual value guarantee, and the equipment is not specialized. Collection is probable. Both companies treat 75% of economic life as a major part and 90% of fair value as substantially all. The rate implicit in the lease is 8%, which Panda cannot readily determine, and Panda's incremental borrowing rate is 6%. Present value factors for an ordinary annuity of \$1 for five periods are:
 
 | Rate | Factor |
 |---|---:|
@@ -401,7 +403,7 @@ Cr. Deposit Liability[l] 20,000
 
 The deposit liability stays until one of two things happens. If collection later becomes probable, the lessor derecognizes the asset and records the net investment and the selling profit or loss as of that date, counting the deposit among the payments it has received. If instead the contract is terminated, or the lessor repossesses the asset with no further obligation to the lessee, and the payments received are nonrefundable, the lessor removes the deposit liability and recognizes it as lease income.
 
-Compare the other two classifications. Doubtful collection keeps a lease from being direct financing at all, because probable collection is part of that test, so the lease is operating. In an operating lease, it limits lease income to the payments received. Only in a sales-type lease does it lead to a deposit liability, with no income at all until the doubt is resolved.
+Compare the other two classifications. Doubtful collection keeps a lease from being direct financing at all, because probable collection is part of that test, so the lease is operating. In an operating lease, it limits lease income to the lesser of the straight-line amount and the lease payments collected. Only in a sales-type lease does it lead to a deposit liability, with no income at all until the doubt is resolved.
 
 <MultipleChoice id="MCQ-BAR-00742">
 
@@ -412,7 +414,7 @@ On January 1, Year 1, Grizzly Inc., a dealer, leases equipment with a five-year 
 - \$8,316
   > This defers the selling profit but still earns 6% interest on a net investment of \$138,604. When collection is not probable, Grizzly records no net investment, so there is no interest income either.
 - \$40,000
-  > This applies the operating lease rule, which limits lease income to the payments received. The lease term is 80% of the economic life, so the lease is sales-type, and in a sales-type lease the payments received are a deposit liability.
+  > This applies the operating lease rule, which limits lease income to the lesser of the straight-line amount and the payments collected. The lease term is 80% of the economic life, so the lease is sales-type, and in a sales-type lease the payments received are a deposit liability.
 - \$46,920
   > This is the selling profit of \$38,604 plus interest of \$8,316, the accounting when collection is probable. Doubtful collection does not change the classification, but it stops Grizzly from derecognizing the equipment and recognizing income.
 
@@ -493,7 +495,7 @@ If the truck were worth less than \$16,000, the insurer would pay Bear Co. the s
 
 <MultipleChoice id="MCQ-BAR-00744">
 
-On January 1, Year 1, Bear Co. buys a delivery truck for \$58,707, its fair value, and leases it to Panda Industries for four years. The truck's economic life is 10 years. Panda pays \$14,000 at the beginning of each year, starting January 1, Year 1, and returns the truck at the end of the lease. An insurance company unrelated to Bear guarantees a residual value of \$8,000. The rate implicit in the lease is 5%, and collection is probable. Present value factors at 5% for four periods are:
+On January 1, Year 1, Bear Co. buys a delivery truck for \$58,707, its fair value, and leases it to Panda Industries for four years. The truck's economic life is 10 years. Panda pays \$14,000 at the beginning of each year, starting January 1, Year 1, and returns the truck at the end of the lease. An insurance company unrelated to Bear guarantees a residual value of \$8,000. The rate implicit in the lease is 5%, and collection is probable. Bear treats 90% of fair value as substantially all. Present value factors at 5% for four periods are:
 
 | Factor | Value |
 |---|---:|
@@ -520,22 +522,22 @@ The present value of the payments alone is \$14,000 × 3.723248 = \$52,125, abou
 
 ## Operating Leases {/* #operating-leases */}
 
-In an operating lease, the lessor has not given up the asset in substance, so it **keeps the asset** on its balance sheet, keeps **depreciating** it, and recognizes **lease income on a straight-line basis** over the lease term (even if the payments are uneven). Initial direct costs are deferred and expensed over the lease term. If collection of the payments is not probable, lease income is limited to the cash received.
+In an operating lease, the lessor has not given up the asset in substance, so it **keeps the asset** on its balance sheet, keeps **depreciating** it, and recognizes **lease income on a straight-line basis** over the lease term (even if the payments are uneven). Initial direct costs are deferred and expensed over the lease term. If collection of the payments is not probable, lease income to date is limited to the lesser of the straight-line amount and the lease payments collected.
 
 <MultipleChoice id="MCQ-BAR-00745">
 
 On January 1, Year 1, Polar Inc. leases a warehouse to Panda Industries for three years under an operating lease. Panda is to pay \$30,000 at the end of Year 1, \$45,000 at the end of Year 2, and \$60,000 at the end of Year 3, and at commencement it gave Polar a \$10,000 security deposit that will be refunded at the end of the lease. At commencement, Polar concludes that collection of the lease payments is not probable. Panda pays the Year 1 rent on December 31, Year 1. Polar depreciates the warehouse at \$12,000 a year. What amount should Polar report as lease income for Year 1?
 
 - \$0
-  > Doubtful collection does not stop Polar from recognizing income on the payments it actually receives. It limits lease income to the cash collected; it does not eliminate it.
+  > Doubtful collection does not stop Polar from recognizing income on the payments it actually receives. It limits lease income to the lesser of the straight-line amount and the payments collected; it does not eliminate it.
 - [o] \$30,000
-  > Because collection is not probable, lease income is limited to the lease payments received, the \$30,000 Year 1 rent.
+  > Because collection is not probable, lease income is the lesser of the \$45,000 straight-line amount and the \$30,000 of lease payments collected.
 - \$40,000
   > This adds the security deposit. A refundable deposit is a liability that Polar must repay, not a lease payment.
 - \$45,000
-  > This is straight-line income, \$135,000 over three years, which would apply if collection were probable. Because it is not, lease income is limited to the cash received.
+  > This is straight-line income, \$135,000 over three years, which would apply if collection were probable. Because it is not, lease income cannot exceed the \$30,000 of payments collected.
 
-In an operating lease, the lessor normally recognizes lease income straight-line over the lease term, here \$135,000 ÷ 3 = \$45,000 a year. When collection of the payments is not probable, lease income is limited to the lease payments actually received, so Polar recognizes \$30,000 for Year 1. The refundable deposit is a liability, and the \$12,000 of depreciation is a separate expense: Polar still keeps and depreciates the warehouse.
+In an operating lease, the lessor normally recognizes lease income straight-line over the lease term, here \$135,000 ÷ 3 = \$45,000 a year. When collection of the payments is not probable, lease income is limited to the lesser of that straight-line amount and the lease payments collected, so Polar recognizes \$30,000 for Year 1. The refundable deposit is a liability, and the \$12,000 of depreciation is a separate expense: Polar still keeps and depreciates the warehouse.
 
 </MultipleChoice>
 

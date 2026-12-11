@@ -314,7 +314,7 @@ SOC reports are commonly organized in the sections below. The numbering is conve
 |---|---|---|
 | **I** | Independent Service Auditor's Report | Scope, responsibilities, inherent limitations, and the opinion on fair presentation of the description, suitability of design, and (Type 2) operating effectiveness |
 | **II** | Management's Assertion | Management's written assertion about the description and the controls |
-| **III** | Description of the System | Services provided, classes of transactions, processing procedures, records and reports, control objectives and controls, CUECs, and subservice organizations (with CSOCs under the carve-out method) |
+| **III** | Description of the System | Services provided, classes of transactions, processing procedures, records and reports, control objectives and controls, CUECs, subservice organizations (with CSOCs under the carve-out method), and (Type 2) relevant changes to the system during the period |
 | **IV** | Control Objectives, Controls, and Tests | The control objectives and related controls; in a Type 2 report, the tests of controls and results |
 | **V** | Other Information (optional) | Information from management not covered by the opinion, such as responses to exceptions |
 
@@ -811,7 +811,7 @@ Kingfisher Industries receives both a SOC 1® Type 2 report and a SOC 2® Type 2
 - The subservice organizations used and the CSOCs assumed there
   > Both descriptions identify subservice organizations and, under the carve-out method, list the CSOCs.
 
-A SOC 1® description covers the services provided, classes of transactions, processing procedures, records and reports, control objectives and related controls, CUECs, and subservice organizations, with CSOCs under the carve-out method. A SOC 2® description covers the services, the principal service commitments and system requirements, the system components, relevant system incidents, the applicable criteria and related controls, CUECs, subservice organizations and CSOCs, and, in a Type 2 report, significant changes. Service commitments and system requirements, like system incidents, have no SOC 1® counterpart, because a SOC 1® engagement is measured against control objectives.
+A SOC 1® description covers the services provided, classes of transactions, processing procedures, records and reports, control objectives and related controls, CUECs, subservice organizations, with CSOCs under the carve-out method, and, in a Type 2 report, relevant changes to the system during the period. A SOC 2® description covers the services, the principal service commitments and system requirements, the system components, relevant system incidents, the applicable criteria and related controls, CUECs, subservice organizations and CSOCs, and, in a Type 2 report, significant changes. Service commitments and system requirements, like system incidents, have no SOC 1® counterpart, because a SOC 1® engagement is measured against control objectives.
 
 </MultipleChoice>
 
