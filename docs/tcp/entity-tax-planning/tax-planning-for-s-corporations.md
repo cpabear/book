@@ -753,8 +753,8 @@ Kim and Riley form Panda Industries, which elects S corporation status from its 
   > The \$120,000 mortgage exceeds Kim's \$80,000 basis in the land by \$40,000, which is gain. Her stock basis is \$80,000 + \$40,000 - \$120,000 = \$0.
 - \$40,000; \$40,000
   > This reduces Kim's basis by the mortgage only down to zero and then adds the gain. The full \$120,000 liability reduces basis, and the \$40,000 gain only brings it back to zero.
-- \$120,000; \$0
-  > This treats the whole mortgage as boot. A liability the corporation assumes produces gain only to the extent it exceeds the basis of the property contributed.
+- \$120,000; \$80,000
+  > This treats the whole mortgage as boot: gain is the lesser of the \$220,000 realized and the \$120,000 of boot, and basis is \$80,000 + \$120,000 - \$120,000. A liability the corporation assumes is not boot. It produces gain only to the extent it exceeds the basis of the property contributed.
 - \$220,000; \$180,000
   > This treats the exchange as taxable, as if §351 did not apply: \$180,000 of stock plus \$120,000 of debt relief, less the \$80,000 basis, with the stock taking its value as basis. Kim and Riley own all of the stock after the transfers, so the exchange is tax-free except for the excess liability.
 
