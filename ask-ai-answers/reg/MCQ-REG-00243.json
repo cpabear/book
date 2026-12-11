@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00243",
+  "hash": "222054445312",
+  "answers": [
+    {
+      "id": "MCQ-REG-00243.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Ava's son, burned while cooking dinner for the family. Under Alternative A of UCC §2-318, the version most states use, a seller's warranty extends to any natural person in the buyer's family or household, or a guest in the buyer's home, who can reasonably be expected to use, consume, or be affected by the goods and who is injured in person by the breach.\n\n**Ava's neighbor, burned while walking past the open kitchen window.** The neighbor was injured in person, but he is neither in Ava's family or household nor a guest in her home. Alternative A does not reach him. He may still have a tort claim, such as negligence or strict product liability, but not a warranty claim.\n\n**Ava's son, burned while cooking dinner for the family.** This is the answer. He is in Ava's family and household, he could reasonably be expected to use the cooker, and he was injured in person. Grizzly, an appliance dealer, gave Ava the implied warranty of merchantability, the defect breached it, and the warranty extends to him.\n\n**Ava's houseguest, whose laptop was destroyed but who was not hurt.** A guest in the buyer's home is in the covered group, but Alternative A covers only injury to the person. A destroyed laptop is damage to property, which of the three alternatives only Alternative C covers.\n\n**Ava's friend, burned while using the borrowed cooker in her own home.** The friend is not in Ava's household, and she was not a guest in Ava's home when she was hurt. Alternative A covers guests in the buyer's home, not people who borrow the goods and use them elsewhere.\n\nThe $180 price does not affect who may sue.",
+      "followups": [
+        "What if the son's only loss were ruined clothing?",
+        "Can Grizzly's contract exclude the son from the warranty?",
+        "What claims does the neighbor have instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00243.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who besides the buyer can sue for breach of warranty.\n\nA warranty is a term of the contract, so the traditional rule let only someone in privity with the seller, a party to the contract, sue for its breach. That left out the people most often hurt by defective consumer goods: the buyer's family and guests. UCC §2-318 extends warranties beyond the buyer, and states choose among three alternatives:\n\n| Alternative | Who is covered | What harm |\n|---|---|---|\n| A (most states) | Natural persons in the buyer's family or household, or guests in the buyer's home, reasonably expected to use, consume, or be affected by the goods | Injury to the person |\n| B | Any natural person reasonably expected to use, consume, or be affected by the goods | Injury to the person |\n| C | Any person, including a business, reasonably expected to use, consume, or be affected by the goods | Injury to the person and damage to property |\n\nUnder Alternative A, the seller cannot exclude or limit this extension. A person outside it may still sue in negligence or strict product liability, which are tort claims.\n\nGrizzly's state uses the most common version, Alternative A. Apply both tests, the person and the harm: the son is in Ava's household and was burned, so he passes both. The neighbor and the friend who took the cooker home are outside the covered group, and the houseguest is inside it but suffered only property damage. See [Who Can Sue for Breach of Warranty](/reg/business-law/sales-article-of-the-ucc#who-can-sue-for-breach-of-warranty).",
+      "followups": [
+        "Would the friend be covered under Alternative B?",
+        "What does privity mean in a warranty claim?",
+        "Does Alternative A cover a business that uses the goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00243.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Under Alternative A, think \"home and body.\"\n\n- **Home:** the person must belong to the buyer's home, as family, a household member, or a guest there.\n- **Body:** the harm must be injury to the person, not damage to property.\n\nBoth must be true. The son passes both. The neighbor and the friend who took the cooker home fail \"home.\" The houseguest passes \"home\" but fails \"body,\" because only a laptop was hurt.\n\nThe trap is the houseguest: guests are covered, so it is easy to stop there and forget the harm test.",
+      "followups": [
+        "Can the seller limit the extension to family members?",
+        "What harm does Alternative C cover that A does not?",
+        "Is the son's claim in contract or in tort?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00243.mcq-explain-choices": 1,
+    "MCQ-REG-00243.mcq-concept": 1,
+    "MCQ-REG-00243.mcq-remember": 1
+  }
+}
