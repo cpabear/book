@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00817",
+  "hash": "87bf07dc25a4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00817.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the principal service commitments and system requirements. They are the objectives a SOC 2® engagement measures against, so the SOC 2® description presents them. A SOC 1® description is built around control objectives instead.\n\n**The principal service commitments and system requirements.** This is the answer. In a SOC 2® report, the controls are evaluated for whether they provide reasonable assurance that the service organization's service commitments and system requirements were achieved, based on the Trust Services Criteria. The description therefore presents the principal ones. A SOC 1® engagement is measured against control objectives relevant to user entities' financial reporting, so its description has no counterpart.\n\n**The complementary user entity controls.** Both descriptions list CUECs, so that user entities and their auditors know what they must do. A SOC 1® description lists the controls a user entity must perform, such as reconciling payroll registers, just as a SOC 2® description does.\n\n**The controls designed to meet the objectives or criteria.** Both descriptions present controls. They differ only in what the controls are related to: control objectives in SOC 1®, and the applicable Trust Services Criteria in SOC 2®.\n\n**The subservice organizations used and the CSOCs assumed there.** Both descriptions identify subservice organizations and, under the carve-out method, list the complementary subservice organization controls assumed to operate there.\n\nSystem incidents also appear only in the SOC 2® description, but they are not among the choices. The three wrong choices are all things that SOC 2® questions mention often, which makes them feel like SOC 2® features. They belong to both.",
+      "followups": [
+        "What else appears only in a SOC 2® description?",
+        "What does a SOC 1® description include that SOC 2® lacks?",
+        "Why must a Type 2 description disclose significant changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00817.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests how the two descriptions of the system differ, and why.\n\nThe idea: each description is built around what its engagement measures. A SOC 1® engagement asks whether controls achieve control objectives relevant to user entities' financial reporting, so its description centers on transactions, processing, records, and control objectives. A SOC 2® engagement asks whether controls give reasonable assurance that the service organization's commitments and requirements were achieved, so its description starts with those commitments and requirements.\n\n| Item in the description | SOC 1® | SOC 2® |\n|---|---|---|\n| Services provided | Yes | Yes |\n| Classes of transactions, processing procedures, records and reports | Yes | Not as such: the five system components instead |\n| Control objectives and related controls | Yes | No: criteria and related controls instead |\n| Principal service commitments and system requirements | No | Yes |\n| Relevant system incidents | No | Yes |\n| CUECs | Yes | Yes |\n| Subservice organizations, with CSOCs under carve-out | Yes | Yes |\n\nThe items shared by both, controls, CUECs, and subservice organizations with their CSOCs, reflect how any service organization's system works with its users and vendors. The items unique to SOC 2® reflect its different yardstick.\n\nKingfisher receives both reports on its cloud ERP provider. Of the four items in the choices, three appear in both descriptions. Only the principal service commitments and system requirements appear in the SOC 2® description with no counterpart in the SOC 1® description. See [SOC 2® Report](/isc/soc-engagements/reporting-on-soc-engagements#soc-2-report).",
+      "followups": [
+        "Does a SOC 2® description list control objectives?",
+        "Why does a SOC 1® description list classes of transactions?",
+        "How do the SOC 1® and SOC 2® criteria differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00817.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "SOC 1® measures against objectives; SOC 2® measures against promises.\n\nA SOC 2® report asks whether controls gave reasonable assurance that the service organization kept its service commitments and met its system requirements. So its description has to say what those promises are. A SOC 1® description has no promises to list, only control objectives tied to financial reporting.\n\nThe trap is that CUECs, CSOCs, and controls come up constantly in SOC 2® questions. Familiar is not the same as unique: both descriptions carry all three.",
+      "followups": [
+        "Where do system incidents appear in a SOC 2® report?",
+        "Do both descriptions use the carve-out method the same way?",
+        "What criteria does a SOC 2® description follow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00817.mcq-explain-choices": 1,
+    "MCQ-ISC-00817.mcq-concept": 1,
+    "MCQ-ISC-00817.mcq-remember": 1
+  }
+}
