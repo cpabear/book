@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00082",
+  "hash": "42a5677fe64a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00082.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is replication to a second site plus nightly immutable backups. No single technique covers both concerns, and this design answers each one with the tool suited to it.\n\n**Real-time mirroring to a second data center.** Mirroring meets the 15-minute recovery point objective (RPO), since every write goes to both copies at once. But it copies everything, including the files ransomware encrypts, so the mirror would be encrypted too.\n\n**Nightly full backups to immutable cloud storage.** Immutable backups cannot be changed or deleted for a set period, so they survive ransomware. But backing up once a night can lose up to 24 hours of billing data, far beyond 15 minutes.\n\n**Incremental backups every hour, kept on the production server.** This fails both concerns. Hourly backups can lose up to an hour of data, which misses a 15-minute RPO, and backups on the production server are within the ransomware's reach.\n\n**Replication to a second site plus nightly immutable backups.** This is the answer. Replication keeps the second site within minutes of production for an ordinary outage, which meets the RPO. The immutable backups give a clean copy to go back to after ransomware, because the attack cannot encrypt them.\n\nOne limit remains: after a ransomware attack, Kodiak would go back to the last clean nightly backup, so that recovery could lose more than 15 minutes of data. The design is still the best of the four, because it is the only one with an answer to each threat.",
+      "followups": [
+        "Why does ransomware look for backups to encrypt?",
+        "Would more frequent immutable backups shrink the ransomware loss?",
+        "Does the 3-2-1 rule add anything to this design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00082.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why live copies and backups do different jobs, and why a strong design uses both.\n\n**Live copies**, mirroring and replication, keep a second system current, so it can take over quickly when the primary fails. That is how a design meets a short recovery point objective, such as Kodiak's 15 minutes. But a live copy cannot tell good data from bad: when ransomware encrypts files, the encryption is copied to the second site as faithfully as a valid invoice.\n\n**Backups** are copies taken at a point in time, and only a backup taken before an event lets the organization go back in time. To survive ransomware, though, a backup must be out of its reach: offline, or immutable, meaning it cannot be changed or deleted for a set period, because ransomware looks for backups it can reach and encrypts them too.\n\n| Threat | Live copy | Nightly immutable backup |\n|---|---|---|\n| A site or server fails (15-minute RPO) | Meets it | Runs too seldom |\n| Ransomware encrypts every file it can reach | Copies the damage | Survives as a clean copy |\n\nKodiak needs both rows covered, so it needs both tools: replication to a second site for fast failover within the 15-minute RPO, plus nightly immutable backups as a clean point to return to after an attack. A recovery from ransomware would go back to the last clean backup. See [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).",
+      "followups": [
+        "How is an immutable backup different from an offline one?",
+        "Is RAID any help against ransomware?",
+        "Why do backups belong on storage separate from production?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00082.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Two threats, two tools: **the twin and the time capsule.**\n\n- **The twin** (replication or mirroring) stands ready to take over within minutes. It copies everything, so when ransomware strikes, the twin is struck too.\n- **The time capsule** (an immutable backup) is sealed: nothing can change or delete it for a set period. It is not current, but it is clean.\n\nA fast copy fails against ransomware, and a sealed nightly copy fails against a 15-minute objective. Only the pair covers both.\n\nThe trap is a choice that solves one concern well: mirroring for the RPO, or nightly immutable backups for ransomware. Each looks strong until it is checked against the other concern.",
+      "followups": [
+        "What makes a backup immutable?",
+        "Would hourly immutable backups alone meet the RPO?",
+        "Why are backups on the production server at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00082.mcq-explain-choices": 1,
+    "MCQ-ISC-00082.mcq-concept": 1,
+    "MCQ-ISC-00082.mcq-remember": 1
+  }
+}
