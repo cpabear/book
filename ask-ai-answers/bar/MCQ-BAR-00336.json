@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00336",
+  "hash": "e5b87e9f44d2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00336.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to share the risk by buying the insurance. It is the cheapest of the responses that keep every possible loss within the $1,000,000 tolerance.\n\n| Response | Total expected cost | Largest possible loss |\n|---|---:|---:|\n| Accept | $300,000 | $3,000,000 |\n| Reduce | 250,000 | 3,000,000 |\n| Share | 365,000 | 250,000 |\n| Avoid | 500,000 | 0 |\n\n**Accept the risk and absorb any claims.** The expected cost is 10% × $3,000,000 = $300,000, but a single claim could cost $3,000,000, three times the tolerance.\n\n**Reduce the risk with the quality program.** This has the lowest expected cost: $100,000 + 5% × $3,000,000 = $100,000 + $150,000 = $250,000. That makes it tempting. But the program lowers only the likelihood. A $3,000,000 claim is still possible, outside the $1,000,000 tolerance.\n\n**Share the risk by buying the insurance.** This is the answer. Kodiak keeps only the $250,000 deductible: $340,000 + 10% × $250,000 = $340,000 + $25,000 = $365,000. That is more than accepting the risk, which is normal for insurance, since the premium must cover the insurer's expected payouts plus its own costs and profit. But it caps any single loss at $250,000, within tolerance.\n\n**Avoid the risk by dropping the product line.** This also keeps every loss within tolerance, with no loss at all, but it gives up $500,000 a year of contribution margin, $500,000 - $365,000 = $135,000 more than the insurance's expected cost.",
+      "followups": [
+        "Why does insurance cost more than accepting the risk?",
+        "What would a $1,500,000 deductible do to the answer?",
+        "Could Kodiak combine the quality program with insurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00336.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two tests COSO applies when choosing among responses. The response must bring the residual risk within the entity's appetite and tolerance, and its costs and benefits should be in proportion to the risk.\n\nIn plain English, the cheapest response on average is not the right one if it still leaves a loss the board has said it will not accept. Expected cost describes the average year; tolerance guards against the worst one.\n\nThe rule, as a two-step screen:\n\n1. **Screen on tolerance.** Drop any response whose largest possible loss exceeds the tolerance.\n2. **Compare cost.** Among the responses left, choose the one with the lowest total expected cost: annual cost + likelihood × the loss retained.\n\nApplying it to Kodiak, with no single loss allowed above $1,000,000:\n\n| Response | Largest possible loss | Within tolerance? | Total expected cost |\n|---|---:|---|---:|\n| Accept | $3,000,000 | No | $300,000 |\n| Reduce | 3,000,000 | No | 250,000 |\n| Share | 250,000 | Yes | 365,000 |\n| Avoid | 0 | Yes | 500,000 |\n\nThe quality program has the lowest expected cost, but it fails the first step. Of the two that pass, the insurance costs $365,000 against $500,000 for dropping the line. So Kodiak should share the risk by buying the insurance. See [Weighing the Costs and Benefits of a Response](/bar/business-analysis-prospective/risk-management#weighing-the-costs-and-benefits-of-a-response).",
+      "followups": [
+        "How does the insurer's premium relate to its expected payouts?",
+        "Why is dropping the product line called avoidance?",
+        "What does the deductible mean for Kodiak's retained loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00336.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Two questions, in this order:\n\n1. **Is it safe?** Does the worst single loss fit the tolerance?\n2. **Is it cheap?** Of the safe responses, which costs least on average?\n\nA response has to pass the first question before the second counts.\n\nThe trap is the quality program. With the lowest expected cost, $250,000, it looks like the efficient answer. But it only makes a claim less likely, not smaller, so a $3,000,000 loss, three times the tolerance, is still possible. Lowering likelihood never caps a loss. To cap one, a response has to limit the impact, as the insurance's deductible does, or remove the risk, as dropping the line does.",
+      "followups": [
+        "How is the insurance's expected cost computed?",
+        "When is accepting a risk the right response?",
+        "Is liability insurance a share or a reduce response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00336.mcq-explain-choices": 1,
+    "MCQ-BAR-00336.mcq-concept": 1,
+    "MCQ-BAR-00336.mcq-remember": 1
+  }
+}
