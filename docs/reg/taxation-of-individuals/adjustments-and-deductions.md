@@ -270,7 +270,7 @@ Whether alimony is deductible depends on when the instrument was executed. A dec
 
 ## IRA Contributions {/* #ira-contributions */}
 
-A taxpayer with earned income may contribute to an individual retirement account (IRA) up to an indexed annual limit (\$7,500 for 2026, unchanged for 2027), plus a catch-up contribution at age 50 or older. The limit applies per person, not per account. On a joint return, a nonworking spouse may contribute to a spousal IRA based on the working spouse's earned income.
+A taxpayer with earned income may contribute to an individual retirement account (IRA) up to an indexed annual limit (\$7,500 for 2026, unchanged for 2027), plus a catch-up contribution at age 50 or older. The limit applies per person, not per account, and traditional and Roth IRAs share it. Traditional contributions count against it first: a taxpayer may put into Roth IRAs only what is left of the limit after the year's traditional IRA contributions, so when the two together run over the limit, the excess sits in the Roth IRA. On a joint return, a nonworking spouse may contribute to a spousal IRA based on the working spouse's earned income.
 
 | Type | Contributions | Distributions |
 |---|---|---|
@@ -1191,20 +1191,20 @@ Each item is an adjustment to income. Half of Dana's self-employment tax is \$14
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-REG-00492">
+<MultipleChoice id="MCQ-REG-00895">
 
 Nina, age 35, files single and earns \$60,000 of wages in 2026. She participates in her employer's 401(k) plan, and her MAGI is below the ranges over which the traditional IRA deduction and Roth contributions phase out. During 2026 she contributes \$3,000 to a Roth IRA and \$5,000 to a traditional IRA. For 2026, the IRA contribution limit is \$7,500. What amount may Nina deduct for her IRA contributions?
 
 - \$0
   > This denies the deduction because Nina is an active participant. Active participation only phases the deduction out over a MAGI range, and her MAGI is below it.
-- [o] \$4,500
-  > The \$7,500 limit covers all of Nina's IRAs. The Roth contribution uses \$3,000 of it, leaving \$4,500 for the traditional IRA.
-- \$5,000
-  > This applies the limit to each account separately. The \$7,500 limit applies per person, to traditional and Roth IRAs together.
+- \$4,500
+  > This lets the Roth contribution use the limit first. Traditional contributions count first, so the \$500 excess sits in the Roth IRA, not the traditional one.
+- [o] \$5,000
+  > Traditional contributions count against the \$7,500 limit before Roth contributions, so all \$5,000 fits, and Nina's MAGI is below the phase-out range.
 - \$7,500
-  > This treats the Roth contribution as deductible. Roth contributions are never deductible; only the \$4,500 that fits in the traditional IRA is.
+  > This treats the Roth contribution as deductible up to the limit. Roth contributions are never deductible, so only the \$5,000 traditional contribution is.
 
-The annual limit applies per person, not per account, so Nina's Roth and traditional contributions together cannot exceed \$7,500. The \$3,000 Roth contribution leaves room for \$4,500 in the traditional IRA, and because her MAGI is below the phase-out range, all \$4,500 is deductible even though she is an active participant. The other \$500 is an excess contribution, subject to the 6% excise tax unless she withdraws it, with its earnings, by the due date of her return.
+The annual limit applies per person, not per account, and traditional contributions count against it first. Nina's \$5,000 traditional contribution is within the \$7,500 limit, and because her MAGI is below the phase-out range, all \$5,000 is deductible even though she is an active participant. The most she may contribute to a Roth IRA is what is left of the limit, \$7,500 - \$5,000 = \$2,500, so \$3,000 - \$2,500 = \$500 of her Roth contribution is an excess contribution. It is subject to the 6% excise tax unless she withdraws it, with its earnings, by the due date of her return.
 
 </MultipleChoice>
 
