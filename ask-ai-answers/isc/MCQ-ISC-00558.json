@@ -3,45 +3,45 @@
   "hash": "eef71a2d8d00",
   "answers": [
     {
-      "id": "MCQ-ISC-00558.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00558.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is C1.2; design deficiency. The gap is disposal, which is C1.2, and no disposal procedure exists, which makes the finding a design deficiency.\n\n**C1.1; design deficiency.** C1.1 covers identifying and maintaining confidential information, including setting how long it is retained and protecting it until then. Bear does all of that: it sets a retention period for each type of data and keeps the data encrypted and protected throughout. The problem starts when the period ends, which is C1.2's territory.\n\n**C1.1; operating deviation.** This gets both parts wrong. Bear's retention periods and protection work, so C1.1 is not the problem. And an operating deviation needs a control that failed to operate, but no disposal control exists to fail.\n\n**C1.2; design deficiency.** This is the answer. C1.2 covers disposing of confidential information to meet the entity's confidentiality objectives once its retention period ends. Bear has no procedure to identify or dispose of data at that point, so a needed control is missing altogether. A missing control is a design deficiency, just as having no requirement at all to encrypt data at rest would be.\n\n**C1.2; operating deviation.** The criterion is right, but the classification is not. An operating deviation is a suitably designed control that was not performed as designed, such as a scheduled deletion procedure that was skipped. Here there is nothing to perform.\n\nThe files from engagements that closed years ago are the symptom. The absence of any procedure is the cause, and the cause decides the classification.",
+      "text": "The answer is C1.2; design deficiency. The finding is about disposing of confidential information once its retention period ends, which is C1.2, and Bear has no disposal procedure at all, so a control needed to meet the criterion is missing.\n\n**C1.1; design deficiency.** The classification would fit, but the criterion does not. C1.1 covers identifying and maintaining confidential information, including setting how long it is retained and protecting it until then. Bear does both: it sets a retention period for each type of client data and encrypts and protects the data throughout that period. What fails is the step after the period ends, which is C1.2.\n\n**C1.1; operating deviation.** Both parts are wrong. Bear's retention periods and protection work, so C1.1 is not the problem. And nothing failed to operate, because there is no disposal control to fail.\n\n**C1.2; design deficiency.** This is the answer. C1.2 expects confidential information to be disposed of once its retention period ends. Bear has no procedure to identify expired client data or dispose of it, and files from engagements that closed years ago are still on its servers. A design deficiency exists when a control needed to meet a criterion is missing, which is exactly Bear's situation.\n\n**C1.2; operating deviation.** The criterion is right, but an operating deviation is an instance in which a suitably designed control was not performed as designed, such as a monthly deletion job that was skipped for a few months. Bear has no disposal control to perform, so nothing deviated from it.\n\nHad Bear's disposal procedure existed but been skipped, the same old files would point to an operating deviation under C1.2.",
       "followups": [
-        "What would turn this into an operating deviation?",
-        "What does criterion C1.1 require Bear to do?",
-        "How does privacy criterion P4 overlap with C1.2?"
+        "Would files kept under a legal hold be a C1.2 deviation?",
+        "Which privacy criterion covers disposing of personal information?",
+        "How should Bear dispose of client data stored in the cloud?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00558.mcq-concept.v1",
+      "id": "MCQ-ISC-00558.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two things every SOC 2® finding needs: the criterion it relates to, and whether it is a design deficiency or an operating deviation.\n\n**The confidentiality criteria.** In a SOC 2® examination that includes confidentiality, the service auditor evaluates controls against two criteria on top of the common criteria:\n\n| Criterion | Focus |\n|---|---|\n| C1.1 | Identifying and maintaining confidential information, including setting how long it is retained and protecting it until then |\n| C1.2 | Disposing of confidential information once its retention period ends |\n\nC1.1 runs up to the end of the retention period, and C1.2 takes over from there.\n\n**The kind of finding.** A **design deficiency** means a needed control is missing, or is built so that it could not meet the criterion even if it ran perfectly. An **operating deviation** means a suitably designed control exists but was not performed as designed. The chapter's pair of examples: no requirement at all to encrypt confidential client data at rest is a design deficiency, while a requirement that an administrator turned off for three months is an operating deviation.\n\nBear meets C1.1: retention periods are set and the data is protected until they end. But it has no procedure to identify or dispose of data afterward, and years-old files remain. That relates to C1.2, and because no disposal control exists at all, it is a design deficiency. The answer is C1.2; design deficiency. See [Confidentiality (C1)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-c1).",
+      "text": "This question tests two things at once: which confidentiality criterion a finding relates to, and whether it is a design problem or an operating one.\n\n**The criteria.** The confidentiality category has only two criteria, and they divide confidential information's life at the end of its retention period:\n\n| Criterion | Covers |\n|---|---|\n| C1.1 | Identifying and maintaining confidential information, including setting its retention period and protecting it until then |\n| C1.2 | Disposing of it to meet the entity's confidentiality objectives, once its retention period ends |\n\nThe retention schedule links them. Data should be kept long enough to meet legal, regulatory, contractual, and business needs, and no longer, because every record kept past its purpose is one more that can be breached.\n\n**The classification.** Every SOC 2® finding is either a design deficiency, where a needed control is missing or would not meet the criterion even if performed perfectly, or an operating deviation, where a suitably designed control was not performed as designed. A control that does not exist cannot be performed, well or badly.\n\n**Applied to Bear.** Bear sets retention periods and encrypts the data throughout them, so C1.1 is met. The trouble starts when a period ends: there is no procedure to find expired client data or dispose of it, and files from long-closed engagements remain. That is C1.2, and since no disposal control exists, the finding is a missing control, not a skipped one. So the answer is C1.2; design deficiency. See [Confidentiality (C1)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-c1).",
       "followups": [
-        "Where do the confidentiality criteria fit with the common criteria?",
-        "Does a legal hold excuse old files under C1.2?",
-        "Which privacy criterion covers disposal of personal information?"
+        "Why is keeping data past its retention period a risk?",
+        "What are the clear, purge, and destroy levels of sanitization?",
+        "How do the C1 criteria differ from privacy criterion P4?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00558.mcq-remember.v1",
+      "id": "MCQ-ISC-00558.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Two quick sorts, one for each half of the answer:\n\n- **Criterion: before or after the retention period ends?** Keeping and protecting data until then is C1.1 (\"one: keep it\"). Getting rid of it afterward is C1.2 (\"two: lose it\").\n- **Finding: is there a control at all?** No control is a design deficiency. A control that exists but was skipped is an operating deviation.\n\nBear protects its data during the retention period but has no disposal procedure after it. After the period, with no control: C1.2; design deficiency.\n\nThe trap is the operating deviation. Years-old files on the servers look like a control that failed to run, but nothing was ever designed to remove them.",
+      "text": "Number them by the order of a file's life: **C1.1 keeps it, C1.2 clears it out.** C1.1 sets how long confidential data stays and protects it until then; C1.2 disposes of it when the time is up.\n\nThen classify with one question: does a control exist?\n\n- No control at all: design deficiency.\n- A control that exists but was skipped or late: operating deviation.\n\nYou cannot deviate from a procedure you never had.\n\nThe trap is the word \"retention.\" Retention periods are set under C1.1, and the stem talks about them, which pulls toward C1.1. But Bear's periods and protection work. What is missing is the step after the period ends.",
       "followups": [
-        "Is a missing control ever an operating deviation?",
-        "What should Bear's disposal procedure include?",
-        "Would encryption switched off during a migration be a deviation?"
+        "What evidence would show a disposal control operated?",
+        "Is crypto-shredding an acceptable way to dispose of client files?",
+        "What do the eight privacy criteria cover?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-ISC-00558.mcq-explain-choices": 1,
-    "MCQ-ISC-00558.mcq-concept": 1,
-    "MCQ-ISC-00558.mcq-remember": 1
+    "MCQ-ISC-00558.mcq-explain-choices": 2,
+    "MCQ-ISC-00558.mcq-concept": 2,
+    "MCQ-ISC-00558.mcq-remember": 2
   }
 }

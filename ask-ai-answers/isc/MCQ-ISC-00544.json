@@ -1,47 +1,47 @@
 {
   "question": "MCQ-ISC-00544",
-  "hash": "731e5f63fa19",
+  "hash": "aa3a016f3c94",
   "answers": [
     {
-      "id": "MCQ-ISC-00544.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00544.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is replace the key now and re-encrypt the data under the new key. A suspected compromise overrides the routine rotation schedule.\n\n**Keep the key until its scheduled rotation in 16 months.** The two-year schedule governs routine rotation, which limits how much data any one key protects. It does not govern compromise. If the contractor copied the key, he can read anything encrypted under it for the next 16 months, so waiting leaves the data exposed.\n\n**Replace the key now and re-encrypt the data under the new key.** This is the answer. A key that may be in someone else's hands no longer protects the data. Polar should generate a new key in the hardware security module, re-encrypt the database under it, and retire the old key. After that, a copy of the old key no longer opens the current database.\n\n**Copy the key to a second module so that it cannot be lost.** Backups guard against losing a key, not against someone else having it. A second copy of a compromised key is still compromised.\n\n**Rely on the removal of the contractor's access to Polar's systems.** Removing his access keeps him out of Polar's systems, but a copied key does not need Polar's systems. It works wherever the encrypted data turns up, such as in a stolen backup.\n\nThe eight months since the key was created and the 16 months left on the schedule are there to distract. Once a compromise is suspected, the schedule no longer matters.",
+      "text": "The answer is to replace the key now and re-encrypt the data under the new key. Keys are rotated on a schedule, and also at once whenever a compromise is suspected. A contractor who may hold a copy of the key is a suspected compromise.\n\n**Keep the key until its scheduled rotation in 16 months.** The two-year schedule governs routine rotation, which limits how much data any one key protects. It assumes the key is still secret. Anyone holding a copy can read data encrypted under it, so waiting 16 months leaves the database open to the contractor for that long, wherever he can get at the encrypted data.\n\n**Replace the key now and re-encrypt the data under the new key.** This is the answer. A suspected compromise calls for rotation at once, and re-encrypting the data means a copy of the old key no longer opens the current database. Polar should generate the new key inside the HSM, so that it never exists outside the module in readable form, as the old key did on the laptop, then re-encrypt the data and retire the old key.\n\n**Copy the key to a second module so that it cannot be lost.** This answers a different risk. Keys are backed up securely and separately because data encrypted under a lost key cannot be recovered. The risk here is not losing the key but someone else having it, and a second copy of a compromised key is still compromised.\n\n**Rely on the removal of the contractor's access to Polar's systems.** Removing his access keeps him out of Polar's systems, but the key is not tied to them. A copied key opens the encrypted data wherever it turns up, such as in a stolen backup.\n\nThe eight months since the key was created and the 16 months left on the schedule are there to distract. A suspected compromise overrides the schedule, whatever its timing.",
       "followups": [
-        "Why rotate keys on a schedule at all?",
-        "What else does key management require besides rotation?",
-        "Who should be able to administer the new key?"
+        "Why should the new key be generated inside the HSM?",
+        "Why must key backups be stored separately from the data?",
+        "How do split knowledge and dual control protect keys?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00544.mcq-concept.v1",
+      "id": "MCQ-ISC-00544.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests key rotation: why keys are rotated on a schedule, and when the schedule gives way.\n\nEncryption is only as strong as the secrecy of its key. Anyone who holds the key can read everything encrypted under it, wherever that data turns up. Key management therefore **rotates** keys, replacing them with new ones, for two different reasons:\n\n| Trigger | Purpose | Timing |\n|---|---|---|\n| Routine schedule | Limit how much data any one key protects | As the policy sets, here every two years |\n| Suspected compromise | Stop a key someone else may hold from opening the data | At once, with the data re-encrypted under the new key |\n\nThe second trigger does not wait for the first. A compromised key keeps working for whoever holds it until the data is moved to a new key and the old one is retired.\n\nPolar learns that a contractor may have copied its database key. Removing his access to Polar's systems does not help, because the key works wherever the encrypted data goes, such as a stolen backup. Copying the key to a second module protects only against losing it. So Polar should replace the key now, in the hardware security module, and re-encrypt the data under the new key. The eight months the key has been in use and the 16 months left on the schedule do not enter into it.",
+      "text": "This question tests key rotation, one stage in a key's life. Encryption turns the problem of protecting data into the problem of protecting keys: whoever holds a key can read the data. Encrypted data is only as safe as its key is secret.\n\nKey management covers the whole life of a key:\n\n| Stage | What sound practice requires |\n|---|---|\n| Generate | Randomly, at the length the algorithm calls for |\n| Distribute | Only through protected channels |\n| Store | Apart from the data, in a key management system or an HSM |\n| Rotate | On a schedule, and at once when a compromise is suspected, re-encrypting the data |\n| Back up | Securely and separately, since data under a lost key is lost |\n| Destroy | When no longer needed, with every backup copy |\n\nThe rotation row has two triggers. A schedule limits how much data any one key protects, on the assumption that the key is still secret. A suspected compromise removes that assumption, so the key is replaced at once and the data re-encrypted under the new one.\n\nPolar's key was generated on a laptop and then imported into the HSM, so it existed outside the module in readable form, and the contractor may have copied it there. Removing his access does not help, because the key works on the encrypted data wherever a copy of that data ends up. A backup copy protects against loss, not disclosure.\n\nSo Polar should replace the key now, ideally generating the new one inside the HSM so that it never leaves in readable form, re-encrypt the database, and retire the old key. See [Key Management](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#key-management).",
       "followups": [
-        "What does re-encrypting the data accomplish?",
-        "Should the old key be destroyed after rotation?",
-        "Why keep key backups in a separate location?"
+        "Why should database administrators not control the encryption keys?",
+        "What does a hardware security module do?",
+        "Why rotate keys on a schedule at all?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00544.mcq-remember.v1",
+      "id": "MCQ-ISC-00544.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Compare the key to the locks on a house. You might change the locks every few years as routine. But if a former contractor may have copied a key, you change them today, not on the anniversary.\n\n- **Schedule:** routine housekeeping.\n- **Suspicion:** an emergency that skips the schedule.\n\nThe trap is \"His access to Polar's systems was removed on his last day.\" That shuts him out of Polar's systems, the front door, but a copied encryption key does not need the front door. It opens the data wherever a copy of the data travels.",
+      "text": "Think of the key to your front door. You might change the locks every few years anyway. But if a former contractor may have copied your key, you change them today, and taking back his visitor badge does nothing: the copy still opens the door.\n\n| Trigger | When to rotate |\n|---|---|\n| Routine | On the schedule, such as Polar's two years |\n| Suspected compromise | At once, and re-encrypt the data |\n\nThe trap is the removal of the contractor's access. It sounds as if the threat is handled, but a key is not tied to Polar's systems. It opens the encrypted data wherever a copy of that data turns up. A spare copy of the key fails for the same reason: it guards against losing the key, not against someone else having it.",
       "followups": [
-        "What does a key backup protect against?",
-        "Does a copied key work on a stolen backup?",
-        "What does retiring the old key involve?"
+        "When does crypto-shredding make data unreadable?",
+        "Why are keys stored apart from the data they protect?",
+        "What does dual control mean for key operations?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-ISC-00544.mcq-explain-choices": 1,
-    "MCQ-ISC-00544.mcq-concept": 1,
-    "MCQ-ISC-00544.mcq-remember": 1
+    "MCQ-ISC-00544.mcq-explain-choices": 2,
+    "MCQ-ISC-00544.mcq-concept": 2,
+    "MCQ-ISC-00544.mcq-remember": 2
   }
 }

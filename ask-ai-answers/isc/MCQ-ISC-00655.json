@@ -1,47 +1,47 @@
 {
   "question": "MCQ-ISC-00655",
-  "hash": "4dcfdcdc774d",
+  "hash": "01c8cf61407e",
   "answers": [
     {
-      "id": "MCQ-ISC-00655.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00655.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to reassess the risks, including for other controls. A deviation caused by fraud by service organization personnel sends the service auditor back to the risks it assessed in planning, because forged approvals suggest that other controls the clerk could reach may not have worked either.\n\n**Nothing more, since Bear Co. has dismissed the clerk.** Dismissing the clerk stops future fraud by that person. It does not erase the deviations that happened during the period, and it does not show that other controls were sound while the clerk was there.\n\n**Extend the sample for this control, and nothing more.** Extending a sample answers one question: how often this control failed. That is how the chapter's backup review example settles a deviation caused by a gap in staffing. A fraud deviation raises a bigger question, about the risk assessment and every control the clerk could affect, so a larger sample of this one control is not enough on its own.\n\n**Report the fraud directly to Bear Co.'s user entities.** The service auditor does not bypass Bear Co. to notify user entities. Users learn of the deviations from the report, and the service auditor takes up the fraud with Bear Co.'s management.\n\n**Reassess the risks, including for other controls.** This is the answer. The service auditor investigates the nature and cause of every deviation, and when the cause is fraud by personnel, it reassesses the risks and plans the further procedures that calls for, such as looking at other controls the clerk could have affected.\n\nThe dismissal and the $18,000 repayment are mitigating facts, but they came after the fraud. The deviations, 2 of the 40 changes sampled, are still reported in the results.",
+      "text": "The answer is to reassess the risks, including for other controls. A deviation caused by fraud by service organization personnel sends the service auditor back to the risks it assessed in planning: that the description is misstated and that controls were not suitably designed or did not operate effectively.\n\n**Nothing more, since Bear Co. has dismissed the clerk.** Dismissing the clerk is remediation. It does not erase the deviations during the period, and it does not show that the other controls the clerk could reach were sound. Fraud calls for more than reporting.\n\n**Extend the sample for this control, and nothing more.** Extending the sample measures how often this one control failed, which suits a deviation with an isolated cause. Fraud raises a wider question: someone willing to forge approvals may have worked around other controls too, so the risk assessment and the procedures planned for those controls need another look.\n\n**Report the fraud directly to Bear Co.'s user entities.** In a SOC 1® engagement, when the service auditor learns of fraud that may affect user entities, it determines whether management has told the affected ones, and acts itself only if management has not and will not. Bear Co. has told the employer and repaid it, and other users learn of the deviations from the report.\n\n**Reassess the risks, including for other controls.** This is the answer. The service auditor reassesses the risks, considers whether other controls the clerk could affect are reliable, and plans any further procedures that calls for.\n\nWhatever it concludes, the service auditor reports the deviations, 2 of the 40 changes sampled, in the results. The dismissal and the $18,000 repayment do not remove them, and management's written representations will also address the fraud known to management.",
       "followups": [
-        "Which risks does the service auditor assess in planning?",
-        "Will management's representations address this fraud?",
-        "How are the 2 deviations presented in the results?"
+        "What if Bear Co. had refused to tell the employer?",
+        "How should the results describe the 2 forged approvals?",
+        "What do management's written representations cover?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00655.mcq-concept.v1",
+      "id": "MCQ-ISC-00655.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what changes when a deviation turns out to be fraud.\n\nThe idea: most deviations are slips, such as a reviewer missing a day. A slip says something about one control. Fraud says something about a person, and that person may have touched more than one control. So a fraud deviation reopens the service auditor's view of the risks, not just its count of failures.\n\nThe rule: the service auditor investigates the nature and cause of every deviation, then decides whether the deviations are within the expected rate and acceptable, whether more testing of that control or other controls is needed, or whether the control did not operate effectively. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks. Whatever the conclusion, every deviation is reported in the description of tests.\n\n| Cause of the deviation | What the service auditor does |\n|---|---|\n| A slip, such as a review missed on a holiday | Investigates the cause, may extend the sample, reports the deviation |\n| Fraud by service organization personnel | All of that, plus reassesses the risks, including for other controls the person could affect |\n\nApplied to Bear Co.: 2 of the 40 direct deposit changes sampled carried approvals forged by a payroll clerk, who redirected $18,000 to accounts the clerk controlled. Beyond reporting the deviations, the service auditor reassesses the risks it assessed in planning, considers whether other controls the clerk could reach are reliable, and adjusts its procedures. The dismissal and the repayment do not remove the deviations, and management's written representations will address the fraud known to management. See [Testing Operating Effectiveness](/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness).",
+      "text": "This question tests what changes when the cause of a deviation is fraud.\n\nThe idea: the service auditor investigates the nature and cause of every deviation. Most causes are innocent, such as an absence or a system change, and the question is only whether the control still operated effectively or needs more testing. Fraud by service organization personnel is different, because it says something about a person, not just a control. A clerk who forged two approvals to redirect $18,000 may have worked around other controls within reach as well.\n\nThe rule, as the chapter sets it out from AT-C 320:\n\n- **Reassess the risks** assessed in planning, that the description is misstated and that controls were not suitably designed or did not operate effectively, and adjust the procedures for the controls the fraud could have touched.\n- **Report the deviations** in the description of tests, with the number of items tested and the number and nature of the deviations: here 2 of the 40 changes sampled. Remediation does not remove them.\n- **In a SOC 1® engagement,** when fraud may affect user entities, determine whether management has told the affected ones, and act only if management has not and will not, for example by obtaining legal advice, telling those charged with governance, or modifying the opinion.\n\nApplied to Bear Co., the employer has been told and repaid, so the service auditor confirms that and does not go to user entities itself. The dismissal ends the clerk's access from now on, but it does not show that other controls worked during the period. What remains is the step the fraud triggers: reassessing the risks, including for other controls the clerk could reach. See [Testing Operating Effectiveness](/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness).",
       "followups": [
-        "Is fraud risk part of the service auditor's planning?",
-        "Does an intentional deviation weigh more in materiality?",
-        "Which criterion asks Bear Co. to consider fraud risk?"
+        "What fraud risks does the service auditor consider in planning?",
+        "Which criterion covers management's own consideration of fraud?",
+        "What if management refuses to represent that it disclosed fraud?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00655.mcq-remember.v1",
+      "id": "MCQ-ISC-00655.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "**A slip is about a control; fraud is about a person.**\n\nWhen a control misses because someone forgot, the question is how often it missed, so the service auditor may extend the sample. When a control misses because someone forged it, the question becomes what else that person could reach, so the service auditor reassesses the risks across the controls the clerk could affect.\n\nThe trap is the cleanup in the stem. Firing the clerk and repaying the employer feel like closure, but they came after the fraud. They change neither the deviations in the period nor the doubt about other controls.",
+      "text": "**Fraud widens the lens.** A mistake is about one control; a forger is about a person, and a person can reach more than one control.\n\n| Cause of the deviation | Next step |\n|---|---|\n| Isolated mistake | Extend the sample for that control |\n| Fraud by personnel | Reassess the risks, including for every control the person could reach |\n\nFor telling users, remember **management first**: the service auditor checks that management has told the affected user entities, and steps in only if management has not and will not.\n\nThe trap is the dismissal. Firing the clerk feels like the end of the story, but it fixes the future, not the period the report covers, and it says nothing about the other controls the clerk could reach.",
       "followups": [
-        "What if management refused to represent that it disclosed fraud?",
-        "Would the forgery affect the opinion on this control?",
-        "Can a deviation within the tolerable rate still matter?"
+        "When is extending the sample the right response?",
+        "What actions can the service auditor take if management stays silent?",
+        "Does remediation ever remove a deviation from the results?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-ISC-00655.mcq-explain-choices": 1,
-    "MCQ-ISC-00655.mcq-concept": 1,
-    "MCQ-ISC-00655.mcq-remember": 1
+    "MCQ-ISC-00655.mcq-explain-choices": 2,
+    "MCQ-ISC-00655.mcq-concept": 2,
+    "MCQ-ISC-00655.mcq-remember": 2
   }
 }

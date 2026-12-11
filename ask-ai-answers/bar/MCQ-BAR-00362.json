@@ -1,47 +1,47 @@
 {
   "question": "MCQ-BAR-00362",
-  "hash": "efff01f10a01",
+  "hash": "0958e1af15a7",
   "answers": [
     {
-      "id": "MCQ-BAR-00362.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00362.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Decrease; increase.\" Refinancing $2,000,000 of long-term debt with 90-day notes adds $2,000,000 to current liabilities without adding to current assets, so the current ratio falls. With the notes 2 percentage points cheaper, interest falls by $2,000,000 × (8% - 6%) = $40,000 a year, so net income and return on equity rise.\n\n**Decrease; increase.** This is the answer. The proposal finances part of Sun Bear's permanent current assets with short-term debt, which moves it from the matching strategy toward the aggressive one, the strategy with the lowest current ratio and the highest expected return. Equity does not change, so higher net income means higher return on equity.\n\n**Increase; decrease.** This reverses both effects, as if the proposal moved Sun Bear toward the conservative strategy. Replacing long-term debt with short-term debt moves it the other way.\n\n**Increase; increase.** This treats the refinancing as improving liquidity, as if paying off debt strengthened the current position. The debt repaid is long-term, which is not in the current ratio, and the cash from the notes goes straight out to repay it, so current assets do not change. Only current liabilities rise, so the ratio falls.\n\n**No effect; increase.** This sees only the lower interest cost. Total debt stays the same, but $2,000,000 of it moves from long term to short term, and short-term debt is a current liability. Adding it to the denominator lowers the current ratio.\n\nThe price of the higher return is refinancing risk: the $2,000,000 is tied up in assets that will not turn into cash, so Sun Bear must roll the notes over every 90 days, and its interest cost will rise whenever short-term rates do.",
+      "text": "The answer is decrease; increase. Replacing $2,000,000 of long-term debt with 90-day notes moves Sun Bear from the matching strategy toward the aggressive one: part of its permanent current assets would now be financed with short-term debt that must be rolled over.\n\n**Decrease; increase.** This is the answer. The notes are current liabilities, so current liabilities rise by $2,000,000 while current assets stay the same, and the current ratio falls. Interest falls by $2,000,000 × (8% - 6%) = $40,000 a year before tax, so net income rises, and with equity unchanged, return on equity rises.\n\n**Increase; decrease.** This reverses both effects, as if the proposal moved Sun Bear toward the conservative strategy. Financing permanent assets with cheaper short-term debt is the aggressive strategy, which lowers liquidity and raises expected return.\n\n**Increase; increase.** This reads paying off $2,000,000 of long-term debt as a gain in liquidity. Long-term debt was never part of the current ratio, but the notes that replace it are current liabilities, and current assets do not change, so the ratio falls.\n\n**No effect; increase.** This sees only the lower interest cost. Total debt is unchanged, but moving $2,000,000 of it from long term to short term adds it to current liabilities, which lowers the current ratio.\n\nThe higher return comes with risks the ratio only hints at. The $2,000,000 funds assets that will not turn into cash, so Sun Bear must renew the notes every 90 days, and their cost moves with short-term rates. If rates rise or the bank declines to renew, Sun Bear must find long-term money in a hurry.",
       "followups": [
+        "What happens to working capital under the proposal?",
         "What if the yield curve were inverted?",
-        "How much would net income rise at a 25% tax rate?",
-        "Could the lower current ratio breach a loan covenant?"
+        "How could a loan covenant make this proposal risky?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00362.mcq-concept.v1",
+      "id": "MCQ-BAR-00362.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the trade-off of moving from the matching strategy toward the aggressive one.\n\nUnder matching, long-term money finances permanent needs, and short-term money finances only the seasonal build-up, which pays off its own loan when the season's sales are collected. The aggressive strategy finances part of the permanent current assets with short-term debt that must be rolled over. That is what Sun Bear's CFO proposes.\n\nSeveral things happen at once:\n\n| Effect | Why | Direction |\n|---|---|---|\n| Interest cost | Notes at 6% replace debt at 8%: $2,000,000 × 2% = $40,000 less a year | Down |\n| Return on equity | Net income rises, and equity does not change | Up |\n| Current ratio | Current liabilities rise by $2,000,000; current assets do not change | Down |\n| Refinancing and interest rate risk | The notes must be renewed every 90 days at the going rate | Up |\n\nThe saving depends on short-term rates being below long-term rates, which is normal, and that is why the question asks for the effect the proposal would \"most likely\" have. With an inverted yield curve, the proposal would add risk without the saving.\n\nThe chapter's Panda comparison ranks the strategies the same way: the aggressive plan has the highest return on equity (19.7%) and the lowest current ratio (1.11). So the answer is \"Decrease; increase.\" See [Reading the Trade-Off](/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off).",
+      "text": "This question tests the trade-off between the matching and aggressive strategies for financing working capital.\n\nThe idea: the matching (hedging) principle finances each asset with money of similar maturity. Fixed assets and **permanent current assets**, the level the business never drops below, are financed with long-term debt and equity. Only the seasonal build-up is financed short term, with borrowing that the season's sales repay. An **aggressive** strategy finances part of the permanent current assets with short-term debt too, rolled over again and again.\n\nThe rule: with a normal yield curve, short-term debt costs less than long-term debt, so moving toward aggressive financing lowers interest and raises expected return on equity. But short-term notes are current liabilities, so the current ratio and working capital fall, and the company takes on refinancing risk and interest rate risk.\n\n| Effect of the proposal | Direction | Why |\n|---|---|---|\n| Current liabilities | Up $2,000,000 | The 90-day notes are current |\n| Current assets | No change | The proceeds repay long-term debt |\n| Current ratio | Decrease | Same numerator, larger denominator |\n| Interest | Down $40,000 a year | $2,000,000 × (8% - 6%) |\n| Return on equity | Increase | Higher net income, same equity |\n\nSo the answer is decrease; increase. The saving depends on short-term rates staying below long-term rates. If the yield curve inverts, short-term debt costs more, and Sun Bear would carry the extra risk without the saving. See [Reading the Trade-Off](/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off).",
       "followups": [
-        "What happens if the bank declines to renew the notes?",
-        "How large a rate rise would erase the $40,000 saving?",
-        "Which companies can safely lean aggressive?"
+        "How does the conservative strategy finance seasonal needs?",
+        "Why does matching repay its bank line to zero each year?",
+        "How much would net income rise at a 25% tax rate?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00362.mcq-remember.v1",
+      "id": "MCQ-BAR-00362.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Picture a seesaw with liquidity on one end and return on the other. Shifting financing from long term to short term pushes return up and liquidity down; shifting it the other way does the reverse.\n\n| Move | Current ratio | Expected return | Risk |\n|---|---|---|---|\n| Toward aggressive (short-term debt for permanent needs) | Down | Up | Up |\n| Toward conservative (long-term funds for seasonal needs too) | Up | Down | Down |\n\nThe trap is thinking that repaying debt improves liquidity. The debt Sun Bear repays is long-term, which never enters the current ratio, while the new notes land in current liabilities. So the current ratio falls even though total debt is unchanged.",
+      "text": "Picture a seesaw with liquidity on one end and return on the other.\n\n| Strategy | Current ratio | Expected return | Risk |\n|---|---|---|---|\n| Conservative | Highest | Lowest | Lowest |\n| Aggressive | Lowest | Highest | Highest |\n\nAny move toward financing permanent assets with short-term debt pushes the return end up and the liquidity end down, which gives \"decrease; increase\" here.\n\nThe trap is reading \"repay long-term debt\" as good news for liquidity. Long-term debt is not in the current ratio at all, so repaying it does nothing for the ratio. What matters is the new 90-day notes, which land in current liabilities.",
       "followups": [
-        "What is the risk of rolling notes over every 90 days?",
-        "When would short-term notes not raise return on equity?",
-        "How does this move affect working capital?"
+        "Where does the matching strategy sit on the seesaw?",
+        "What is refinancing risk, exactly?",
+        "Does the aggressive strategy also hold fewer current assets?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-BAR-00362.mcq-explain-choices": 1,
-    "MCQ-BAR-00362.mcq-concept": 1,
-    "MCQ-BAR-00362.mcq-remember": 1
+    "MCQ-BAR-00362.mcq-explain-choices": 2,
+    "MCQ-BAR-00362.mcq-concept": 2,
+    "MCQ-BAR-00362.mcq-remember": 2
   }
 }

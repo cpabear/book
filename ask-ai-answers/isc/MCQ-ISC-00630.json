@@ -1,47 +1,47 @@
 {
   "question": "MCQ-ISC-00630",
-  "hash": "a901977a63d7",
+  "hash": "2b53f28cb5c5",
   "answers": [
     {
-      "id": "MCQ-ISC-00630.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00630.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to carve out the host and include the subsidiary. Management chooses the method for each subservice organization separately, and each vendor's willingness to take part decides which method can work for it.\n\n**Carve out the host and include the subsidiary.** This is the answer. The cloud host will not allow customers' service auditors to test its controls, so it is carved out: Polar's description identifies it, describes its services, and lists the CSOCs, and users look to the host's own SOC 2® report for assurance about it. Polar Ltd. agrees to be tested and to provide a written assertion, which is what the inclusive method needs, so it can be included.\n\n**Carve out both, since one report must use one method.** There is no such rule. Management chooses the method for each subservice organization, so one report can use both, and the description and the service auditor's report follow the same split. The stated reason is what makes this choice wrong.\n\n**Include both, since the subsidiary agrees to be tested.** The inclusive method needs each subservice organization's own cooperation. The subsidiary's agreement does nothing for the cloud host, which will not allow testing or provide an assertion, so the host cannot be included.\n\n**Neither, until the cloud host agrees to be tested.** A subservice organization that will not take part is simply carved out. Its refusal does not hold up the examination.",
+      "text": "The answer is to carve out the host and include the subsidiary. Management chooses the inclusive or carve-out method for each subservice organization separately, so one report can use both.\n\n**Carve out the host and include the subsidiary.** This is the answer. The inclusive method requires the subservice organization to cooperate: to allow its controls to be tested, to provide a written assertion and representations, and to accept the service auditor's access. Polar Ltd. agrees, and including it puts its controls in the report, as Polar and its customers want. The cloud host will not allow testing, so it is carved out: the description identifies it, describes its services, and lists the complementary subservice organization controls (CSOCs) Polar assumes it performs, and users look to the host's own SOC 2® report for assurance about it.\n\n**Carve out both, since one report must use one method.** The reason is wrong: the method is chosen for each subservice organization, and one report can mix them. Carving out both would be allowed, but it would leave the subsidiary's controls out of the report, which is not what Polar wants.\n\n**Include both, since the subsidiary agrees to be tested.** One subservice organization's cooperation does not carry over to another. The cloud host will not allow testing or provide an assertion, so it cannot be included.\n\n**Neither, until the cloud host agrees to be tested.** A subservice organization that will not take part is simply carved out. Its refusal does not hold up the examination; the carve-out method exists for this case, and with large cloud hosts it is far more common than the inclusive method.",
       "followups": [
-        "What does Polar's description say about the carved-out host?",
         "Must the service auditor be independent of Polar Ltd.?",
-        "Could Polar switch Polar Ltd. to carve-out midway through?"
+        "What does the service auditor test about the carved-out host?",
+        "Could Polar switch Polar Ltd. to carve-out after deviations appear?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00630.mcq-concept.v1",
+      "id": "MCQ-ISC-00630.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests that the inclusive or carve-out choice is made vendor by vendor.\n\nManagement decides how to present each subservice organization separately, so one report can use both methods. The description then makes clear which subservice organizations are carved out, with their CSOCs, and which are included, with their controls, and the service auditor's report follows the same split.\n\nWhat decides the method for each vendor is mostly cooperation. The inclusive method requires the subservice organization to:\n\n- Allow its controls to be tested.\n- Provide a written assertion and representations.\n- Accept the service auditor's access.\n\nThe service auditor must also be independent of it. A vendor that will not do these things is carved out, and users obtain assurance about it separately, usually from its own SOC report.\n\n| Vendor | Takes part? | Method |\n|---|---|---|\n| Large cloud host with its own SOC 2® report | No: will not allow customers' service auditors to test its controls | Carve-out |\n| Polar Ltd., Polar's subsidiary | Yes: agrees to be tested and to give a written assertion | Inclusive |\n\nSo Polar may carve out the host and include its subsidiary in the same SOC 2® Type 2 report. The host's refusal neither forces the subsidiary out nor stops the examination. See [Choosing and Changing the Method](/isc/soc-engagements/planning-and-performing-soc-engagements#choosing-and-changing-the-method).",
+      "text": "This question tests how a service organization presents its subservice organizations, the vendors whose controls are needed, together with its own, to meet its service commitments and system requirements.\n\nThere are two methods:\n\n| Feature | Inclusive | Carve-out |\n|---|---|---|\n| Subservice organization's controls | Described and tested | Excluded; listed as CSOCs the service organization assumes it performs |\n| Its cooperation | Required: testing, a written assertion and representations, access | Not needed |\n| Service auditor's independence of it | Required | Not required |\n| Users' assurance about it | From the same report | Usually from its own SOC report |\n\nTwo rules settle Polar's question. First, management chooses the method for each subservice organization separately, so one report can carve out one vendor and include another, and the description and the service auditor's report follow the same split. Second, the inclusive method works only with a subservice organization that cooperates, which is why it is most practical with a related company that agrees to take part, and why large cloud hosts are usually carved out.\n\nPolar's two vendors fall on opposite sides. The cloud host refuses testing but has its own SOC 2® report, the classic carve-out case. Polar Ltd. is a subsidiary that agrees to be tested and to give an assertion, the classic inclusive case, and including it is the only way to put its controls in Polar's report, as its customers have asked. So Polar should carve out the host and include the subsidiary. See [Choosing and Changing the Method](/isc/soc-engagements/planning-and-performing-soc-engagements#choosing-and-changing-the-method).",
       "followups": [
-        "Where do users get assurance about the cloud host?",
-        "What makes the inclusive method attractive to users?",
-        "Who gives written representations for Polar Ltd.?"
+        "What makes a vendor a subservice organization?",
+        "Who gives written representations under the inclusive method?",
+        "What does a carve-out description say about the host?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00630.mcq-remember.v1",
+      "id": "MCQ-ISC-00630.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Seat each vendor at its own table. The method is chosen one subservice organization at a time, so one report can mix them:\n\n| Vendor | Will it take part? | Method |\n|---|---|---|\n| Cloud host | No | Carve-out |\n| Polar Ltd. | Yes | Inclusive |\n\nThe trap is \"Carve out both, since one report must use one method.\" It sounds like a tidy consistency rule, the kind reports often have, but there is no such rule here. The other two wrong choices make the opposite mistake, letting one vendor's answer decide for the other.",
+      "text": "**Willing gets in; unwilling gets cut out.** The inclusive method needs a willing subservice organization: one that lets its controls be tested, gives an assertion, and grants access. A vendor that will not take part is carved out, and the examination goes on.\n\nAnd the decision is made **one vendor at a time**:\n\n| Vendor | Typical method |\n|---|---|\n| Cooperating affiliate, such as Polar Ltd. | Inclusive, if management wants its controls in the report |\n| Large cloud host that refuses testing | Carve-out, with CSOCs listed |\n\nThe trap is \"one report must use one method.\" It sounds tidy, but nothing requires it. Mixing methods in one report is normal, and here it is the only way to get the subsidiary's controls into Polar's report.",
       "followups": [
-        "Why can't the cloud host be included?",
-        "How does the service auditor's report show the split?",
-        "Is the carve-out method more common in practice?"
+        "When can management change the method mid-engagement?",
+        "How do CSOCs differ from CUECs?",
+        "Why is the carve-out method more common in practice?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-ISC-00630.mcq-explain-choices": 1,
-    "MCQ-ISC-00630.mcq-concept": 1,
-    "MCQ-ISC-00630.mcq-remember": 1
+    "MCQ-ISC-00630.mcq-explain-choices": 2,
+    "MCQ-ISC-00630.mcq-concept": 2,
+    "MCQ-ISC-00630.mcq-remember": 2
   }
 }

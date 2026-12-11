@@ -1,47 +1,47 @@
 {
   "question": "MCQ-BAR-00559",
-  "hash": "c34a6302c82f",
+  "hash": "51d3a20f55a1",
   "answers": [
     {
-      "id": "MCQ-BAR-00559.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00559.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $24,000. Under the as-they-occur election, Panda recognizes cost as if every option will vest and reverses the cost of an option in the period it is forfeited. Year 1 cost was 20,000 × $6 × 1/4 = $30,000. At the end of Year 2, cumulative cost for the 18,000 options still outstanding is 18,000 × $6 × 2/4 = $54,000, so Year 2 expense is $54,000 - $30,000 = $24,000.\n\n**$18,000.** This takes a full year's cost on all 20,000 options, $30,000, and then subtracts the whole $12,000 grant-date fair value of the 2,000 forfeited options (2,000 × $6): $30,000 - $12,000 = $18,000. Only the cost already recognized for those options, 2,000 × $6 × 1/4 = $3,000, is reversed. The rest of their value was never recognized.\n\n**$24,000.** This is the answer. By parts: a year's cost for the 18,000 remaining options, 18,000 × $6 × 1/4 = $27,000, less the $3,000 reversed for the forfeited options.\n\n**$27,000.** This recognizes a year's cost for the 18,000 remaining options but does not reverse the $3,000 recognized in Year 1 for the options forfeited in Year 2.\n\n**$30,000.** This ignores the forfeiture and recognizes another quarter of the full award, 20,000 × $6 × 1/4. Under the as-they-occur election, the cost of a forfeited award is reversed in the period it is forfeited.\n\nThe 10% forfeiture history is there to distract. Under the as-they-occur election, Panda does not use an estimate.",
+      "text": "The answer is $24,000. Under the as-they-occur election, Panda recognizes cost as if every option will vest until one is actually forfeited, then reverses that option's cost in the period it is forfeited. Cumulative cost at the end of Year 2 is 18,000 × $6 × 2/4 = $54,000. Less the $30,000 recognized in Year 1 (20,000 × $6 × 1/4), Year 2 expense is $24,000.\n\n**$18,000.** This recognizes a full year's cost for all 20,000 options, 20,000 × $6 × 1/4 = $30,000, then subtracts the whole $12,000 grant-date fair value of the 2,000 forfeited options (2,000 × $6). The forfeited options get no Year 2 cost at all, and only the cost already recognized for them in Year 1, 2,000 × $6 × 1/4 = $3,000, is reversed.\n\n**$24,000.** This is the answer. It equals a year's cost for the 18,000 options still outstanding, 18,000 × $6 × 1/4 = $27,000, less the $3,000 reversed for the 2,000 forfeited ones.\n\n**$27,000.** This recognizes Year 2's cost for the 18,000 remaining options but keeps the $3,000 recognized in Year 1 for the options forfeited in Year 2. Cost is recognized only for awards that vest, so that $3,000 is reversed.\n\n**$30,000.** This ignores the forfeiture and recognizes another year's cost for all 20,000 options. Under the as-they-occur election, a forfeiture is recorded in the period it happens, here Year 2.\n\nThe 10% forfeiture history is there to distract. Panda elected to account for forfeitures as they occur, so it makes no estimate.",
       "followups": [
-        "What if Panda had elected to estimate forfeitures?",
-        "What entry reverses the forfeited options' cost?",
-        "What if the employees left in Year 4 instead?"
+        "How would the answer change if Panda estimated forfeitures?",
+        "What happens to the cost if more employees leave in Year 3?",
+        "Is the forfeiture election available for awards to customers?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00559.mcq-concept.v1",
+      "id": "MCQ-BAR-00559.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how forfeitures affect compensation cost, under one of the two policies an entity may elect.\n\nThe idea: compensation cost is recognized only for awards that vest. An employee who leaves before vesting forfeits the award, so any cost already booked for it was never earned and must come back out. The only question is timing: guess at departures up front, or wait and see.\n\n| Election | During vesting | When an award is forfeited |\n|---|---|---|\n| Estimate forfeitures | Recognize cost only for awards expected to vest | True up the estimate through a cumulative catch-up |\n| As they occur | Recognize cost as if every award will vest | Reverse the cost already recognized for it, in that period |\n\nPanda chose the second. So its 10% history plays no part: in Year 1, with no departures, it recognized cost on all 20,000 options, 20,000 × $6 × 1/4 = $30,000. In Year 2, employees holding 2,000 options leave. Panda reverses the $3,000 recognized for them in Year 1 and recognizes a year's cost on the 18,000 that remain, $27,000. Year 2 expense is $27,000 - $3,000 = $24,000.\n\nThe cumulative view gives the same answer: 18,000 × $6 × 2/4 = $54,000 through Year 2, less $30,000 already recognized. See [Forfeitures](/bar/technical-accounting-assets-and-revenue/stock-compensation#forfeitures).",
+      "text": "This question tests the two policy elections ASC 718 allows for forfeitures.\n\nThe idea: employees who leave before their options vest forfeit them, and cost is recognized only for awards that vest. The question is when the entity reflects departures in its cost: it can estimate them upfront, or it can wait and record each one when it happens.\n\nThe rule: for employee and nonemployee awards, the entity elects one policy.\n\n| Election | Cost recognized each period | When departures happen |\n|---|---|---|\n| Estimate forfeitures | Based on the options expected to vest | Cumulative catch-up when the estimate changes |\n| Account for forfeitures as they occur | As if every option will vest | Cost of a forfeited award reversed in the period of the forfeiture |\n\nEither way, cumulative cost at each date equals the options counted × grant-date fair value × the portion of service completed, and each year's expense is the change in that amount.\n\nPanda chose the as-they-occur election, so its 10% history plays no part. No one left in Year 1, so Year 1 cost is 20,000 × $6 × 1/4 = $30,000. After the Year 2 departures, 18,000 options remain, and cumulative cost is 18,000 × $6 × 2/4 = $54,000. Year 2 expense is $54,000 - $30,000 = $24,000: a year's cost for the remaining options ($27,000) less the $3,000 reversed for the forfeited ones.\n\n```journal\nDec 31, Year 2\nDr. Compensation Expense[x] 24,000\nCr. Additional Paid-In Capital (Stock Options)[e] 24,000\n```\n\nSee [Forfeitures](/bar/technical-accounting-assets-and-revenue/stock-compensation#forfeitures).",
       "followups": [
-        "Does the election change the total cost at vesting?",
-        "Why does the forfeited options' Year 1 cost come back out?",
-        "How does a forfeiture differ from a missed market condition?"
+        "Why is the credit to APIC rather than a liability?",
+        "What would Year 2 expense be with no departures?",
+        "How does the forfeiture true-up work under the estimate election?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00559.mcq-steps.v1",
+      "id": "MCQ-BAR-00559.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Note the election.** Panda accounts for forfeitures as they occur, so ignore the 10% history.\n2. **Year 1 cost.** No departures: 20,000 × $6 × 1/4 = $30,000.\n3. **Options outstanding at the end of Year 2.** 20,000 - 2,000 = 18,000.\n4. **Cumulative cost through Year 2.** 18,000 × $6 × 2/4 = $54,000.\n5. **Year 2 expense.** $54,000 - $30,000 = $24,000.\n6. **Check by parts.** A year's cost for 18,000 options: $27,000. Reversal for 2,000 options: 2,000 × $6 × 1/4 = $3,000. $27,000 - $3,000 = $24,000.\n\nThe answer is $24,000.\n\nOn the exam, reverse only what was recognized for a forfeited award, never its whole grant-date value. Cumulative cost minus cost already recognized handles it automatically.",
+      "text": "1. **Note the election.** Panda accounts for forfeitures as they occur, so it ignores the 10% history and counts every option until it is actually forfeited.\n2. **Compute Year 1 cost.** No one left in Year 1: 20,000 × $6 × 1/4 = $30,000.\n3. **Count the options left at the end of Year 2.** 20,000 - 2,000 = 18,000.\n4. **Compute cumulative cost through Year 2.** 18,000 × $6 × 2/4 = $54,000.\n5. **Subtract the cost already recognized.** $54,000 - $30,000 = $24,000.\n6. **Check by parts.** A year's cost for the 18,000 remaining options is 18,000 × $6 × 1/4 = $27,000. The cost reversed for the 2,000 forfeited options is 2,000 × $6 × 1/4 = $3,000. $27,000 - $3,000 = $24,000.\n\nThe answer is $24,000.\n\nOn the exam, compute cumulative cost to date and subtract what was already recognized. The same method handles forfeitures as they occur, changes in a forfeiture estimate, and remeasured liability awards.",
       "followups": [
-        "What is the Year 3 expense if no one else leaves?",
-        "Why isn't the forfeited options' whole value reversed?",
-        "What if 2,000 more options were forfeited in Year 3?"
+        "What will Panda's Year 3 expense be if no one else leaves?",
+        "What if the 2,000 options had been forfeited in Year 1?",
+        "How would graded vesting change the cost pattern?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-BAR-00559.mcq-explain-choices": 1,
-    "MCQ-BAR-00559.mcq-concept": 1,
-    "MCQ-BAR-00559.mcq-steps": 1
+    "MCQ-BAR-00559.mcq-explain-choices": 2,
+    "MCQ-BAR-00559.mcq-concept": 2,
+    "MCQ-BAR-00559.mcq-steps": 2
   }
 }

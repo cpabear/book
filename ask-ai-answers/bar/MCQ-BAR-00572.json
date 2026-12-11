@@ -1,47 +1,47 @@
 {
   "question": "MCQ-BAR-00572",
-  "hash": "f6783a8fd68b",
+  "hash": "1edba18da04e",
   "answers": [
     {
-      "id": "MCQ-BAR-00572.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00572.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a share-based liability award, remeasured at each reporting date. The cash payout equals the fair value of Kodiak's equity units, so the award is a share-based payment under Topic 718. Because it is settled in cash, it is liability-classified, and a liability award is remeasured until it is settled.\n\n**A profit-sharing arrangement, accrued as the payout is earned.** Profit-sharing treatment under ASC 710 applies when the payout is based on an operating metric, such as net income, and can never be settled in equity. These units pay the fair value of Kodiak's equity, so they are share-based payments, even though they are never settled in units.\n\n**A share-based equity award, measured once at grant-date fair value.** The units can never be settled in equity units; Kodiak must pay cash. An award settled in cash is a liability, not an equity award.\n\n**A share-based liability award, measured once at grant-date fair value.** The classification is right, but the measurement belongs to equity awards. Because Kodiak will pay cash based on the value of its units at the sale date, the liability is remeasured at each reporting date until it is settled.\n\n**A share-based liability award, remeasured at each reporting date.** This is the answer. Being in Topic 718 settles the scope; cash settlement settles the classification; and liability classification settles the measurement.",
+      "text": "The answer is a share-based liability award, remeasured at each reporting date. Two questions decide it: is the award in Topic 718, and if it is, is it equity or a liability?\n\n**A profit-sharing arrangement, accrued as the payout is earned.** Profit-sharing treatment under ASC 710 applies when the payout is based on an operating metric, such as net income, and the award can never be settled in equity. These phantom units pay cash equal to the fair value of Kodiak's equity units, so the payout is based on the price of the entity's equity, which puts them in Topic 718.\n\n**A share-based equity award, measured once at grant-date fair value.** Being in Topic 718 settles only which guidance applies; the award must still be classified. The units can never be settled in equity units, and Kodiak must pay cash, so they are a liability, not an equity award.\n\n**A share-based liability award, measured once at grant-date fair value.** The classification is right, but measuring once at the grant date is the rule for equity-classified awards. Kodiak will pay cash based on the value of its units at the sale date, so a liability award is remeasured at each reporting date until it is settled.\n\n**A share-based liability award, remeasured at each reporting date.** This is the answer. The cash payout is based on the price of Kodiak's equity, which makes the units a share-based payment, and settlement in cash makes them a liability, remeasured until settled.\n\nOne more point affects timing, not classification. The units pay only if Kodiak is sold, so the sale is a performance condition. Kodiak recognizes cost only once a sale is probable, which is generally not until it happens.",
       "followups": [
-        "How would units paying a share of net income differ?",
-        "What if the units could be settled in equity units?",
-        "How is each period's expense measured for this award?"
+        "When would Kodiak start recognizing cost for these units?",
+        "What if the units could be settled in equity units instead?",
+        "How are cash-settled SARs remeasured each year?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00572.mcq-concept.v1",
+      "id": "MCQ-BAR-00572.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two decisions in a row: whether an award is in Topic 718 at all, and, if it is, how it is classified and measured.\n\n**Scope.** ASU 2024-01 applies the ordinary scope test to the profits interests that partnerships and LLCs grant. An award is in Topic 718 if the holder receives an equity interest, or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. Otherwise it is a profit-sharing or bonus arrangement under ASC 710.\n\n**Classification and measurement.** An in-scope award settled, or that can be required to be settled, in cash is a liability, remeasured at each reporting date until it is settled.\n\n| Phantom units that pay | In Topic 718? | Accounting |\n|---|---|---|\n| The fair value of an equity unit on a sale | Yes: the payout is based on the price of equity | Liability, remeasured each reporting date |\n| 1% of prior-year net income | No: the payout is based on an operating metric | ASC 710, accrued as earned |\n\nKodiak's phantom units hold no equity and pay only cash, but the cash equals the fair value of an equity unit, so they are share-based. Cash settlement makes them a liability, so Kodiak remeasures them at each reporting date until it pays. See [Profits Interests](/bar/technical-accounting-assets-and-revenue/stock-compensation#profits-interests).",
+      "text": "This question tests the ASC 718 scope test and the classification that follows it, as ASU 2024-01 applies them to awards that partnerships and LLCs grant.\n\nThe idea: an LLC can pay a manager in ways that look alike but are accounted for differently. What matters is what the payout tracks. If it tracks the value of the entity's equity, the award is a share-based payment. If it tracks an operating result, such as net income, it is profit sharing.\n\nThe rule comes in two steps:\n\n1. **Scope.** An award is in Topic 718 if the holder receives an equity interest, or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. Otherwise it falls under ASC 710, Compensation, General.\n2. **Classification.** An in-scope award the entity must, or can be required to, settle in cash or other assets is liability-classified, and it is remeasured at fair value at each reporting date until it is settled. An award settled in the entity's own equity is equity-classified and measured once, at grant-date fair value.\n\n| Phantom units that pay | Treatment |\n|---|---|\n| Cash equal to the fair value of equity units when the company is sold | Topic 718 liability award, remeasured each reporting date |\n| 1% of prior-year net income, with no share of sale proceeds | ASC 710 profit sharing, accrued as earned |\n\nKodiak's units pay cash equal to the fair value of its equity units at the sale date. Step 1 puts them in Topic 718, and step 2 makes them a liability, remeasured at each reporting date. Because they pay only on a sale, the sale is a performance condition, so Kodiak recognizes no cost until a sale is probable, which is generally when it happens. See [Profits Interests](/bar/technical-accounting-assets-and-revenue/stock-compensation#profits-interests).",
       "followups": [
-        "Do Class B units with an equity interest fall in Topic 718?",
-        "Could a nonpublic LLC measure these at intrinsic value?",
-        "Why doesn't \"phantom\" keep the units out of Topic 718?"
+        "How would Class B units with an equity interest be treated?",
+        "Can a nonpublic entity measure this liability at intrinsic value?",
+        "Why is a sale of the company a performance condition?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00572.mcq-remember.v1",
+      "id": "MCQ-BAR-00572.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Run two questions in order:\n\n| Question | Kodiak's phantom units | Result |\n|---|---|---|\n| 1. What sets the payout? | The fair value of an equity unit | Equity price, so Topic 718 |\n| 2. How is it paid? | Cash only | Liability, remeasured each reporting date |\n\nIf the answer to the first were an operating metric, such as net income, the analysis would stop there: ASC 710, profit sharing.\n\nThe trap is the word \"phantom.\" It suggests the units are not real equity, which is true, but Topic 718 also covers cash awards whose payout tracks the price of equity. The second trap is stopping at \"liability\" and forgetting that a liability award is remeasured, not fixed at the grant date.",
+      "text": "Ask two questions, in order: \"Paid on what?\" and then \"Paid in what?\"\n\n- **Paid on what?** Equity value puts the award in Topic 718. An operating metric, such as net income, makes it ASC 710 profit sharing.\n- **Paid in what?** Equity units make it an equity award, measured once at the grant date. Cash makes it a liability award, remeasured every reporting date.\n\nKodiak's phantom units are paid on equity value and paid in cash: Topic 718, liability, remeasured.\n\nThe trap is the word \"phantom.\" It sounds like a bonus plan, and phantom units that pay a share of net income are indeed profit sharing. What decides is the basis of the payout, not the award's name.",
       "followups": [
-        "Are cash-settled SARs classified the same way?",
-        "When does a liability award stop being remeasured?",
-        "What if Kodiak could choose to settle in units?"
+        "What makes a profits interest a share-based payment?",
+        "Why are liability awards remeasured but equity awards not?",
+        "What if the units also paid a share of annual profits?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-BAR-00572.mcq-explain-choices": 1,
-    "MCQ-BAR-00572.mcq-concept": 1,
-    "MCQ-BAR-00572.mcq-remember": 1
+    "MCQ-BAR-00572.mcq-explain-choices": 2,
+    "MCQ-BAR-00572.mcq-concept": 2,
+    "MCQ-BAR-00572.mcq-remember": 2
   }
 }

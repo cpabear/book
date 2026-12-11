@@ -1,47 +1,47 @@
 {
   "question": "MCQ-TCP-00663",
-  "hash": "18b306c40ed5",
+  "hash": "a1abe777d7c8",
   "answers": [
     {
-      "id": "MCQ-TCP-00663.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00663.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the sale must occur more than 5 years after the 2023 exchange. A home acquired in a §1031 exchange qualifies for the §121 exclusion only if it is sold more than 5 years after the exchange.\n\n**Jordan must reinvest the proceeds in another home within 2 years.** This confuses §121 with §1033, under which gain is deferred only when proceeds are reinvested. The §121 exclusion requires no reinvestment: the excluded gain is simply never taxed.\n\n**Jordan must first report the gain deferred in the 2023 exchange.** Nothing requires that. The gain deferred in the exchange stays in the house's carryover basis, so it is part of the gain on the eventual sale.\n\n**Jordan must have lived in the house for at least 5 years.** This confuses the 5-year rule for exchanged homes with the use test, which requires only 2 years of ownership and use as a principal residence during the 5 years before the sale. Jordan moved in during 2024, so the use test will be met in 2026.\n\n**The sale must occur more than 5 years after the 2023 exchange.** This is the answer. The rule stops a taxpayer from deferring gain on a rental through an exchange, moving in, and then excluding the gain. Jordan's sale can qualify only once more than 5 years have passed since the 2023 exchange, sometime in 2028. Until then, the whole gain on a sale is taxable.",
+      "text": "The answer is that the sale must occur more than 5 years after the 2023 exchange. A home acquired in a §1031 exchange qualifies for the §121 exclusion only if it is sold more than 5 years after the exchange, on top of the usual ownership and use test.\n\n**Jordan must reinvest the proceeds in another home within 2 years.** This confuses §121 with §1033, which defers gain on an involuntary conversion only to the extent the proceeds are reinvested in replacement property. The §121 exclusion requires no reinvestment: the gain it covers is simply excluded.\n\n**Jordan must first report the gain deferred in the 2023 exchange.** The gain deferred in the exchange stays in the house's carryover basis. Nothing requires it to be reported separately or first; it is simply part of the gain when the house is sold.\n\n**Jordan must have lived in the house for at least 5 years.** This mixes up two different 5-year rules. The use test requires only that Jordan owned and used the house as a principal residence for 2 of the 5 years before the sale. The 5-year rule for exchanged homes measures time since the exchange, not time lived in the house.\n\n**The sale must occur more than 5 years after the 2023 exchange.** This is the answer. The rule keeps a taxpayer from deferring gain on a rental in a like-kind exchange and then excluding that gain by moving in. Jordan, who moved in during 2024, will meet the 2-of-5-years use test in 2026, but a sale qualifies only once more than 5 years have passed since the 2023 exchange, sometime in 2028. Until then, the whole gain on a sale is taxable. Even after that, the share of the gain allocated to the time Jordan rented the house out is gain from nonqualified use, which the exclusion does not cover.",
       "followups": [
-        "What if Jordan sells the house in 2027?",
-        "Why does the law add a 5-year rule here?",
-        "Do Jordan's rental years count toward the use test?"
+        "How is the gain from nonqualified use computed?",
+        "What is the most gain Jordan, who is single, can exclude?",
+        "Does time after moving out count as nonqualified use?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00663.mcq-concept.v1",
+      "id": "MCQ-TCP-00663.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where §1031 and the §121 home sale exclusion meet.\n\nSection 1031 defers gain on a rental, and §121 excludes gain on a principal residence. Put together without a limit, they would let a taxpayer exchange a rental for a rental house, move in for 2 years, and then exclude gain that had only been deferred. The Code closes that path: a home acquired in a §1031 exchange qualifies for the exclusion only if it is sold more than 5 years after the exchange.\n\nSo two tests apply to Jordan, and both must be met:\n\n| Test | Requirement | Jordan |\n|---|---|---|\n| Ownership and use | Owned and used as a principal residence for 2 of the 5 years before the sale | Moved in during 2024; met in 2026 |\n| Exchanged home | Sold more than 5 years after the §1031 exchange | Exchanged in 2023; met in 2028 |\n\nNeither test asks Jordan to reinvest anything, and nothing makes Jordan report the 2023 deferred gain first. The condition the question asks about is the second row. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
+      "text": "This question tests how the §121 home sale exclusion interacts with a §1031 like-kind exchange.\n\nOn its own, §121 lets a taxpayer exclude up to $250,000 of gain on a principal residence ($500,000 on a joint return) if the taxpayer owned and used it as a principal residence for 2 of the 5 years before the sale. Section 1031 defers gain on an exchange of business or investment real property by carrying it into the basis of the property received.\n\nPut the two together and there is an obvious abuse: exchange a rental for another rental, deferring the gain, then move into the new property for 2 years and exclude the deferred gain along with the rest. The Code blocks this in two layers:\n\n| Rule | What it requires |\n|---|---|\n| 5-year rule for exchanged homes | A home acquired in a §1031 exchange qualifies only if sold more than 5 years after the exchange |\n| Nonqualified use | Even then, gain allocated to time after 2008 when the home was not the principal residence, such as rental years before moving in, is not excluded |\n\nThe nonqualified share is the nonqualified time divided by the whole time the home was owned.\n\nJordan exchanged into the house in 2023 and moved in during 2024. The use test will be met in 2026, but no sale qualifies until more than 5 years after the 2023 exchange, sometime in 2028. That holding requirement is the condition the question asks for, so it is the answer. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
       "followups": [
-        "What if Jordan had bought the house for cash instead?",
-        "How much gain can a single filer exclude?",
-        "Could Jordan exchange the house again under §1031 now?"
+        "How is the basis of the exchanged house figured?",
+        "What if Jordan had bought the rental house for cash?",
+        "How do §121 and §1033 combine for a destroyed home?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00663.mcq-remember.v1",
+      "id": "MCQ-TCP-00663.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Two different 5s, counted from two different events:\n\n- **5 years back from the sale:** within that window, Jordan must have owned and lived in the home for 2 years. That is the ordinary §121 use test.\n- **5 years forward from the exchange:** a home that came in through §1031 must be sold more than 5 years after the exchange.\n\nPicture what the second rule blocks: defer the gain as a rental, move in, then exclude it. The wait makes that slow.\n\nThe trap is the \"lived there 5 years\" choice. It merges the two 5s into one.",
+      "text": "Think of two separate clocks, and both must run out before the exclusion is available:\n\n| Clock | Starts | Must show |\n|---|---|---|\n| Use clock | Looks back from the sale | 2 of the last 5 years owned and used as a principal residence |\n| Exchange clock | The date of the §1031 exchange | More than 5 years held |\n\nThe trap is that both clocks involve the number 5. The use test's 5 is a look-back window, and only 2 years inside it need to be spent living in the home. The 5 that belongs to exchanged homes is a minimum holding period counted from the exchange. A choice that says \"lived in the house for at least 5 years\" blends the two into a rule that does not exist.",
       "followups": [
-        "When exactly does Jordan's 5-year wait end?",
-        "What if Jordan had moved in right after the exchange?",
-        "How does §121 apply to a home destroyed by fire?"
+        "Why does the exchange clock exist at all?",
+        "Does rental time before 2009 count as nonqualified use?",
+        "What if Jordan sold the house in 2027?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-TCP-00663.mcq-explain-choices": 1,
-    "MCQ-TCP-00663.mcq-concept": 1,
-    "MCQ-TCP-00663.mcq-remember": 1
+    "MCQ-TCP-00663.mcq-explain-choices": 2,
+    "MCQ-TCP-00663.mcq-concept": 2,
+    "MCQ-TCP-00663.mcq-remember": 2
   }
 }
