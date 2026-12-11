@@ -1,47 +1,47 @@
 {
   "question": "MCQ-REG-00057",
-  "hash": "960bd13f11e1",
+  "hash": "97669195421e",
   "answers": [
     {
-      "id": "MCQ-REG-00057.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00057.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a position that has a reasonable basis but lacks substantial authority. Disclosure on Form 8275 lowers the standard a position must meet from substantial authority to reasonable basis, so it protects exactly the positions that fall between those two rungs.\n\n**A tax shelter item that has substantial authority but is not more likely than not to be sustained.** Tax shelter positions sit on their own rung: they need a reasonable belief that they are more likely than not to be sustained, and disclosure does not help them. Substantial authority, about 40% by the chapter's rule of thumb, is not enough for a shelter item.\n\n**A deduction for travel costs that Grizzly cannot substantiate with records.** Disclosure protects a judgment call about the law, not missing evidence. It does not protect an item the taxpayer failed to substantiate or keep records for, and travel in particular needs adequate records under §274(d).\n\n**A position that is not frivolous but has no reasonable basis.** Disclosure lowers the bar to reasonable basis, not below it. A position that clears only the not-frivolous floor stays exposed to the substantial understatement penalty, disclosed or not.\n\n**A position that has a reasonable basis but lacks substantial authority.** This is the answer. Undisclosed, the position would need substantial authority to stay out of the understatement. Adequately disclosed, it needs only a reasonable basis, which it has.",
+      "text": "The answer is a position that has a reasonable basis but lacks substantial authority. For the substantial understatement penalty, an item is left out of the understatement if it has substantial authority, or if it is adequately disclosed and has a reasonable basis. Disclosure helps exactly the position that sits between those two standards.\n\n**A tax shelter item with substantial authority but not more likely than not.** A tax shelter item gets no reduction for substantial authority or for disclosure, so filing Form 8275 does not take it out of the understatement. Grizzly's only way out would be the reasonable cause and good faith defense, and for a corporation's tax shelter item that defense requires at least substantial authority and a reasonable belief that the position is more likely than not to be sustained. This item is not more likely than not to be sustained, so it does not qualify.\n\n**Travel costs Grizzly cannot substantiate with records.** Disclosure does not protect an item the taxpayer failed to substantiate or keep adequate records for. Telling the IRS about a deduction does not replace the proof the deduction requires.\n\n**A position that is not frivolous but has no reasonable basis.** Not frivolous is the floor of the ladder, a rung below reasonable basis. Disclosure lowers the standard to reasonable basis, not below it, so this position stays exposed to the penalty, disclosed or not.\n\n**A position that has a reasonable basis but lacks substantial authority.** This is the answer. Undisclosed, the position would need substantial authority and would count in the understatement. Adequately disclosed on Form 8275, it needs only a reasonable basis, which it has, so it is left out of the understatement.",
       "followups": [
-        "What does substantial authority mean, roughly?",
-        "Which form discloses a position contrary to a regulation?",
-        "What is a reportable transaction, and must it be disclosed?"
+        "When should Grizzly use Form 8275-R instead?",
+        "How is a substantial understatement measured for a corporation?",
+        "What makes a position frivolous?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00057.mcq-concept.v1",
+      "id": "MCQ-REG-00057.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what disclosure does, and does not do, for a return position.\n\nIn plain English, positions on a return are graded by how likely they are to hold up. A strong position needs no help. A weaker one can still be safe from the substantial understatement penalty if the taxpayer flags it for the IRS on **Form 8275** (or **Form 8275-R** if it is contrary to a Treasury regulation).\n\n| Standard | Rough likelihood | Role |\n|---|---|---|\n| Not frivolous | Above 5%-10% | The floor; disclosure cannot save a frivolous position |\n| Reasonable basis | About 20% | Enough for a **disclosed** position |\n| Substantial authority | About 40% | Needed for an **undisclosed** position |\n| More likely than not | More than 50% | Needed for tax shelters, where disclosure does not help |\n\nThe percentages are rules of thumb, not figures from the regulations.\n\nSo disclosure moves a position down exactly one rung, from substantial authority to reasonable basis. It does not protect three things: a position with no reasonable basis, a tax shelter position, or an item the taxpayer failed to substantiate or keep records for.\n\nOf Grizzly's four positions, only one sits in the gap that disclosure covers: reasonable basis, but not substantial authority. See [Disclosing a Position](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#disclosing-a-position).",
+      "text": "This question tests what disclosure on Form 8275 can and cannot do against the substantial understatement penalty.\n\nEach return position can be measured on a ladder of confidence, and disclosure lowers the bar by one rung. The percentages are rules of thumb, not figures from the regulations:\n\n| Standard | Rough likelihood of being sustained | Role for the taxpayer |\n|---|---|---|\n| Not frivolous | Above 5%-10% | The floor; disclosure cannot save a position that reaches only this |\n| Reasonable basis | About 20% | Enough for a disclosed position |\n| Substantial authority | About 40% | Needed for an undisclosed position |\n| More likely than not | More than 50% | Part of the reasonable cause defense for a corporation's tax shelter item or any reportable transaction |\n\nThe rule: an item is left out of the understatement if it has substantial authority, or if it is adequately disclosed and has a reasonable basis. Disclosure does not help:\n\n- a position with no reasonable basis,\n- a tax shelter item, which gets no reduction for substantial authority or disclosure at all, or\n- an item the taxpayer failed to substantiate or keep records for.\n\nOf Grizzly's four positions, only the one with a reasonable basis but no substantial authority is helped. Undisclosed, it would count in the understatement; disclosed, it does not. See [Disclosing a Position](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#disclosing-a-position).",
       "followups": [
-        "Is substantial authority an objective or subjective test?",
-        "What sources count toward substantial authority?",
-        "Does disclosure also protect the preparer?"
+        "Which sources count when weighing substantial authority?",
+        "What is the rate of the substantial understatement penalty?",
+        "Is Form 8886 the same as Form 8275?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00057.mcq-remember.v1",
+      "id": "MCQ-REG-00057.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Disclosure fixes one problem only: a position that is weaker than substantial authority but still has a reasonable basis.\n\n| Position | Does disclosure protect it? |\n|---|---|\n| Reasonable basis, short of substantial authority | Yes |\n| No reasonable basis, or frivolous | No |\n| Tax shelter item | No |\n| Item without substantiation or records | No |\n\nA way to hold it: disclosure is about honesty on questions of **law**. It tells the IRS, \"here is a debatable reading, judge it yourself.\" It cannot turn a bad legal position into a reasonable one, cannot rescue a shelter, and cannot replace missing **facts**, like the travel records Grizzly lacks.\n\nThe trap is the tax shelter item with substantial authority. Substantial authority sounds strong, but shelters play by the more-likely-than-not rule.",
+      "text": "Disclosure buys one rung on the ladder, and some items are off the ladder entirely.\n\n| Position | Disclosure helps? |\n|---|---|\n| Reasonable basis, no substantial authority | Yes: the bar drops from substantial authority to reasonable basis |\n| Below reasonable basis | No: disclosure cannot lower the bar further |\n| Unsubstantiated item | No: disclosure is not proof |\n| Tax shelter item | No: neither substantial authority nor disclosure reduces it |\n\nThe trap is the tax shelter choice. \"Substantial authority\" sounds strong enough to win, but a tax shelter item gets no reduction for it. For a corporation, only the reasonable cause defense can help, and that needs a reasonable belief that the position is more likely than not to be sustained, which this one lacks.",
       "followups": [
-        "What penalty applies to an unsubstantiated deduction?",
-        "What is the reasonable basis standard, roughly?",
-        "What is the substantial understatement penalty rate?"
+        "What does reasonable cause require for an ordinary position?",
+        "What standard does a preparer need for a tax shelter?",
+        "Why can't disclosure rescue a frivolous position?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-REG-00057.mcq-explain-choices": 1,
-    "MCQ-REG-00057.mcq-concept": 1,
-    "MCQ-REG-00057.mcq-remember": 1
+    "MCQ-REG-00057.mcq-explain-choices": 2,
+    "MCQ-REG-00057.mcq-concept": 2,
+    "MCQ-REG-00057.mcq-remember": 2
   }
 }

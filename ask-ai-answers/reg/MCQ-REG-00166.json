@@ -1,47 +1,47 @@
 {
   "question": "MCQ-REG-00166",
-  "hash": "49f39e0d855c",
+  "hash": "e7c269b17990",
   "answers": [
     {
-      "id": "MCQ-REG-00166.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00166.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Polar Bank, because it filed before Kodiak took possession. Between two perfected security interests, the first to file or perfect wins, and a filing counts from its own date, even if it comes before the loan.\n\n**Kodiak, because it perfected its interest first, on March 15.** Kodiak did perfect first: its interest was perfected by possession on March 15, while Polar Bank's was not perfected until April 10, when it attached. But the rule looks at the first to file or perfect, whichever each creditor did earlier. Polar Bank's filing on March 1 beats Kodiak's perfection on March 15.\n\n**Kodiak, because its interest attached before Polar Bank's did.** Kodiak's interest attached on March 15 and Polar Bank's on April 10, so the premise is true. But the first to attach wins only between two unperfected interests, and both of these are perfected.\n\n**Polar Bank, because filing always has priority over possession.** This reaches the right creditor for the wrong reason. Neither method of perfection outranks the other; only the dates matter. Had Kodiak taken possession before March 1, Kodiak would have priority.\n\n**Polar Bank, because it filed before Kodiak took possession.** This is the answer. Polar Bank filed on March 1, and Kodiak perfected on March 15. Polar Bank's interest attached and became perfected only on April 10, when it advanced the loan, but its priority dates from the March 1 filing.",
+      "text": "The answer is Polar Bank, because it filed before Kodiak took possession. By the time Panda defaults, both interests are perfected, and between two perfected interests the first to file or perfect wins. Polar Bank's March 1 filing comes before Kodiak's March 15 possession.\n\n**Kodiak, because it perfected its interest first, on March 15.** Kodiak's interest was perfected first: Polar Bank's was not perfected until April 10, when it gave value and its interest attached. But the rule compares the earlier of each creditor's filing or perfection, so Polar Bank's priority dates from its March 1 filing. A financing statement may be filed before the loan is made, and it counts from the day it is filed.\n\n**Kodiak, because its interest attached before Polar Bank's did.** Kodiak's interest did attach first, on March 15, against Polar Bank's April 10. But first to attach decides only a contest between two unperfected interests, and both of these are perfected.\n\n**Polar Bank, because filing always has priority over possession.** This names the right creditor for the wrong reason. Neither method of perfection outranks the other; the dates decide. Had Kodiak taken the painting before March 1, Kodiak would have won.\n\n**Polar Bank, because it filed before Kodiak took possession.** This is the answer. Polar Bank's interest attached on April 10, when it committed to and advanced the $50,000, and was perfected at that moment because its financing statement was already on file. Its priority dates from March 1. Kodiak's interest attached and was perfected by possession on March 15, two weeks later.\n\nThe loan amounts, $50,000 and $30,000, do not affect priority. Neither loan financed the painting's purchase, so the purchase money exceptions do not apply either.",
       "followups": [
-        "Why does a filing count before the loan is made?",
         "What if Kodiak had taken the painting on February 20?",
-        "Is the lobby painting equipment or consumer goods?"
+        "Would Kodiak win if Polar Bank had never filed?",
+        "Why may a lender file before it makes the loan?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00166.mcq-concept.v1",
+      "id": "MCQ-REG-00166.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the priority rule between two perfected security interests, and why a filing made before the loan can still win.\n\nThe basic priority rules are:\n\n1. Perfected beats unperfected.\n2. Between two perfected interests, the first to file or perfect wins.\n3. Between two unperfected interests, the first to attach wins.\n\nRule 2 counts a filing from the day it is made, even if the interest has not attached yet. A secured party may file a financing statement before it lends or before the debtor signs; the interest is then perfected the moment it attaches, but its place in line was fixed on the filing date. That lets a lender file first and then lend, knowing where it stands.\n\n| Creditor | First filed or perfected | Attached | Perfected |\n|---|---|---|---|\n| Polar Bank | Filed March 1 | April 10 | April 10 |\n| Kodiak | Possession March 15 | March 15 | March 15 |\n\nKodiak attached first and perfected first, but rule 2 compares the earlier of each creditor's filing or perfection. Polar Bank's March 1 filing comes before Kodiak's March 15 possession, so Polar Bank has priority in the painting. The two methods count equally; only the dates matter. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
+      "text": "This question tests the first-to-file-or-perfect rule, and why a lender's filing can count before its loan.\n\nA financing statement is public notice: it warns later creditors that someone claims the collateral. Because notice is what protects them, a secured party may file before it lends or before the debtor signs, and its priority dates from the filing. The interest is then perfected the moment it attaches.\n\nThe chapter's priority rules for competing secured creditors:\n\n1. Perfected beats unperfected.\n2. Between two perfected interests, the first to file or perfect wins.\n3. Between two unperfected interests, the first to attach wins.\n\n| Date | Polar Bank | Kodiak Lending |\n|---|---|---|\n| March 1 | Signed agreement; files | |\n| March 15 | | Lends, signed agreement, takes possession: attached and perfected |\n| April 10 | Commits and lends: attached, and perfected at once | |\n\nWhen Panda defaults, both interests are perfected, so rule 2 applies. Polar Bank filed on March 1, earlier than Kodiak's perfection on March 15, so Polar Bank has priority in the painting, even though its interest attached and became perfected after Kodiak's. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
       "followups": [
-        "When does a PMSI beat an earlier filing?",
-        "Can a lender file before the debtor signs anything?",
-        "What does perfection protect against besides other lenders?"
+        "How would a PMSI in equipment change the outcome?",
+        "What does Kodiak receive if the painting sells for $60,000?",
+        "When does a buyer take goods free of a security interest?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00166.mcq-remember.v1",
+      "id": "MCQ-REG-00166.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Think of priority as a line that forms at each creditor's first public step.\n\nA creditor's place in line is set by the earlier of two dates: the day it **filed** or the day it **perfected** (here, by taking possession). Attachment dates matter only when neither interest is perfected.\n\n- Polar Bank's first public step: filing, March 1\n- Kodiak's first public step: possession, March 15\n\nMarch 1 comes first, so Polar Bank wins, even though its loan came last.\n\nThe trap is the attachment date. Polar Bank's interest attached on April 10, latest of all, which makes it look last in line. But a filing holds a place in line before the loan is made.",
+      "text": "File first, win first, even before the money moves.\n\nFor each creditor, take the earlier of its filing date or its perfection date; the earlier of those two dates wins:\n\n| Creditor | Filed | Perfected | Priority date |\n|---|---|---|---|\n| Polar Bank | March 1 | April 10 | March 1 |\n| Kodiak | Never | March 15, by possession | March 15 |\n\nThe trap is comparing attachment or perfection dates alone. Kodiak attached and perfected first, which would matter if both interests were unperfected (first to attach) or only Kodiak's were perfected (perfected beats unperfected). Once both are perfected, a filing made before the loan reaches back to its own date.",
       "followups": [
-        "What if neither creditor had perfected?",
-        "Can possession perfect an interest in a painting?",
-        "What if Polar Bank had never filed?"
+        "Which wins between two unperfected security interests?",
+        "Does possession perfect an interest in a deposit account?",
+        "Is a painting in a business lobby equipment?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-REG-00166.mcq-explain-choices": 1,
-    "MCQ-REG-00166.mcq-concept": 1,
-    "MCQ-REG-00166.mcq-remember": 1
+    "MCQ-REG-00166.mcq-explain-choices": 2,
+    "MCQ-REG-00166.mcq-concept": 2,
+    "MCQ-REG-00166.mcq-remember": 2
   }
 }

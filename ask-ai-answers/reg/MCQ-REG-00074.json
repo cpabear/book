@@ -1,47 +1,47 @@
 {
   "question": "MCQ-REG-00074",
-  "hash": "fb55ec67ff94",
+  "hash": "7b28999d525c",
   "answers": [
     {
-      "id": "MCQ-REG-00074.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00074.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,000. There is no time limit on assessment for a fraudulent return, so the years that have passed since 2019 do not protect Bear. The IRS may assess the $40,000 of tax plus the civil fraud penalty of 75% × $40,000 = $30,000, for a total of $70,000.\n\n**$0.** This applies an ordinary assessment period. The 3-year period and even the 6-year period for a large omission have run on a 2019 return by 2027. But for a fraudulent return, the assessment period has no limit.\n\n**$40,000.** This assesses the tax but leaves out the penalty. The civil fraud penalty, 75% of the underpayment attributable to fraud, may also be assessed at any time, and the IRS can prove fraud by clear and convincing evidence, the burden the penalty requires.\n\n**$48,000.** This adds the 20% accuracy-related penalty: $40,000 + 20% × $40,000 = $48,000. Once fraud is proved, the 75% civil fraud penalty applies to the fraudulent underpayment instead, and the two penalties cannot apply to the same dollars.\n\n**$70,000.** This is the answer. The unlimited period lets the IRS assess the $40,000 of tax, and the 75% civil fraud penalty adds $30,000: $40,000 + $30,000 = $70,000. Interest also runs on the tax, but the question asks only about tax and penalty.",
+      "text": "The answer is $70,000. A fraudulent return has no assessment time limit, so the IRS may still assess the $40,000 of tax, plus a civil fraud penalty of 75% × $40,000 = $30,000.\n\n**$0.** This applies the ordinary limits. Bear filed in 2020, so the 3-year period ran out in 2023, and even the 6-year period for omitting more than 25% of gross income ran out in 2026. Neither protects Bear, because for a fraudulent return there is no limit.\n\n**$40,000.** This assesses the tax but leaves out the penalty. The civil fraud penalty of 75% of the underpayment due to fraud applies too, and like the tax, it may be assessed at any time when the return was fraudulent.\n\n**$48,000.** This adds the 20% accuracy-related penalty: $40,000 + 20% × $40,000 = $48,000. Once fraud is established for an amount, the 75% civil fraud penalty replaces the accuracy-related penalty for that amount, and the two never apply to the same dollars. All $40,000 here is due to fraud.\n\n**$70,000.** This is the answer. The IRS can prove fraud by clear and convincing evidence, the standard for the civil fraud penalty, so the penalty is 75% of the underpayment attributable to fraud: 75% × $40,000 = $30,000. The total is $40,000 + $30,000 = $70,000. Interest also runs on the underpayment, but the question asks only for the tax and the penalty.",
       "followups": [
-        "What standard does the IRS need for criminal evasion?",
-        "What if Bear had filed no return for 2019?",
-        "Can reasonable cause defeat the fraud penalty?"
+        "What if only $25,000 of the understatement were fraudulent?",
+        "What must the government prove for criminal tax evasion?",
+        "How long does the IRS have to collect once it assesses?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00074.mcq-concept.v1",
+      "id": "MCQ-REG-00074.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from different parts of the chapter: the statute of limitations and the civil fraud penalty.\n\nIn plain English, the IRS normally has a few years to look at a return, and after that the year is closed. Fraud is the exception. A taxpayer who files a fraudulent return never gets the protection of the clock, and also faces a much heavier penalty than one who was merely careless.\n\n| Rule | Detail |\n|---|---|\n| General assessment period | 3 years from the later of the due date or filing date |\n| Omission of more than 25% of gross income | 6 years |\n| Fraudulent return, or no return filed | No limit |\n| Civil fraud penalty | 75% of the underpayment attributable to fraud, proved by clear and convincing evidence |\n| Accuracy-related penalty | 20%, but never on the same dollars as the fraud penalty |\n\nBear's 2019 return was fraudulent, so the IRS may assess in 2027 even though both the 3-year and the 6-year periods have run. It can prove the fraud by clear and convincing evidence, so the 75% penalty applies to the full $40,000 underpayment, all of it due to fraud: $30,000. The total of tax and penalty is $40,000 + $30,000 = $70,000, plus interest. See [Fraud](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#fraud).",
+      "text": "This question combines two rules from the chapter: the time limit on assessment and the civil fraud penalty.\n\n**How long the IRS has to assess.**\n\n| Situation | Assessment period |\n|---|---|\n| General rule | 3 years after the later of the due date or the filing date |\n| Omission of more than 25% of gross income | 6 years |\n| Fraudulent return, or no return filed | No limit |\n\nThe limits give finality to taxpayers who file. A taxpayer who files a fraudulent return gets no such protection, however many years pass.\n\n**What fraud costs.** The civil fraud penalty is **75%** of the underpayment attributable to fraud, and the IRS must prove fraud by **clear and convincing evidence**. Once it does, the civil fraud penalty replaces the 20% accuracy-related penalty for that amount; the two never apply to the same dollars.\n\nBear filed its 2019 return in 2020, so both the 3-year and the 6-year periods had run by 2027. But the return was fraudulent, so there is no limit, and the IRS can prove the fraud to the required standard. It may assess the $40,000 of tax and a civil fraud penalty of 75% × $40,000 = $30,000, a total of $70,000, plus interest. See [Statute of Limitations](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations).",
       "followups": [
-        "How long does the IRS have to collect once assessed?",
-        "What if only part of the $40,000 were fraud?",
-        "Can a taxpayer agree to extend the assessment period?"
+        "Can Bear use reasonable cause to escape the fraud penalty?",
+        "What if Bear had filed no return for 2019?",
+        "When does the 3-year period start for an early return?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00074.mcq-steps.v1",
+      "id": "MCQ-REG-00074.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the statute of limitations.** A 2019 return examined in 2027 is outside both the general 3-year period and the 6-year period. But the return was fraudulent, so there is no time limit. The IRS may still assess.\n2. **Find the tax.** The underpayment is $40,000.\n3. **Pick the penalty.** The IRS can prove fraud by clear and convincing evidence, so the civil fraud penalty applies, not the 20% accuracy-related penalty. The two never apply to the same dollars.\n4. **Compute the penalty.** All $40,000 is due to fraud: 75% × $40,000 = $30,000.\n5. **Add tax and penalty.** $40,000 + $30,000 = $70,000.\n\nThe answer is $70,000.\n\nOn the exam, when an old year comes up, check for fraud or a missing return before you apply any limitations period. Either one keeps the year open forever.",
+      "text": "1. **Check whether the assessment period is still open.** Bear filed its 2019 return in 2020. Three years later was 2023, and six years later 2026, both before 2027. But the return was fraudulent, and a fraudulent return has no limit, so the IRS may still assess.\n2. **Start with the tax.** The understatement is $40,000.\n3. **Choose the penalty.** The IRS can prove fraud by clear and convincing evidence, and all $40,000 is due to fraud, so the 75% civil fraud penalty applies. The 20% accuracy-related penalty cannot apply to the same dollars.\n4. **Compute the penalty.** 75% × $40,000 = $30,000.\n5. **Add them.** $40,000 + $30,000 = $70,000. Interest also runs on the underpayment, but the question asks only for the tax and the penalty.\n\nOn the exam, once a question says the return was fraudulent, the 3-year and 6-year dates stop mattering: the IRS can assess at any time.",
       "followups": [
-        "What if the IRS could not prove fraud?",
-        "What if Bear's return had omitted 30% of income instead?",
-        "Does interest also run on the $40,000?"
+        "How is interest on the underpayment figured?",
+        "What if Bear had omitted income without fraud?",
+        "Would an agreement to extend have mattered here?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-REG-00074.mcq-explain-choices": 1,
-    "MCQ-REG-00074.mcq-concept": 1,
-    "MCQ-REG-00074.mcq-steps": 1
+    "MCQ-REG-00074.mcq-explain-choices": 2,
+    "MCQ-REG-00074.mcq-concept": 2,
+    "MCQ-REG-00074.mcq-steps": 2
   }
 }
