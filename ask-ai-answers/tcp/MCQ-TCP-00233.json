@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00233",
+  "hash": "1ce1e1a899c9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00233.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,000. In a complete liquidation Panda recognizes gain and loss as if it sold each asset at FMV, except that the loss on the equipment distributed to Dana is disallowed.\n\n**$0.** This treats the liquidation as tax-free to the corporation. Nonrecognition applies only to distributions to an 80% corporate parent under §332 and §337. Panda's shareholders are individuals, so Panda recognizes gain and loss under §336.\n\n**$15,000.** This allows the equipment loss: $70,000 - $15,000 - $40,000 = $15,000. Dana owns 60%, more than 50%, so she is a related shareholder, and Panda acquired the equipment in a §351 transfer within the previous 5 years. No loss is allowed on that distribution.\n\n**$55,000.** This is the answer. The land produces a gain of $100,000 - $30,000 = $70,000. The securities produce a loss of $35,000 - $20,000 = $15,000, allowed because Jordan, at 40%, is not a related shareholder. The equipment's $100,000 - $60,000 = $40,000 loss is disallowed. Net gain: $70,000 - $15,000 = $55,000.\n\n**$70,000.** This recognizes no loss at all, the rule for nonliquidating distributions. In a liquidation, losses are recognized unless a limit applies, and no limit applies to the securities distributed to Jordan.\n\nThe equipment was worth more than its basis when Dana contributed it, so its loss arose entirely while Panda held it. The whole loss is disallowed anyway: once the related-shareholder rule applies, even a decline in value after the contribution is not deductible. The $120,000 of cash produces no gain or loss.",
+      "followups": [
+        "What if Dana owned 50% instead of 60%?",
+        "What if Jordan had received the equipment instead?",
+        "How do Dana and Jordan compute their own gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00233.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a corporation is taxed when it liquidates, and the related-shareholder limit on its losses.\n\nThe idea: when a corporation distributes everything and goes out of existence, it is treated as if it sold each asset at FMV (§336). Unlike an ordinary distribution of property, where losses are never recognized, a liquidation recognizes both gains **and** losses.\n\nLosses have limits, though. No loss is allowed on a distribution to a **related shareholder**, one owning more than 50%, if the distribution is not pro rata or the property was acquired in a §351 transfer or capital contribution during the previous 5 years. In that second case the whole loss is disallowed, even the part from a decline in value after the corporation acquired the property.\n\n| Asset | Distributed to | Realized | Recognized |\n|---|---|---:|---:|\n| Land | Jordan (40%) | $70,000 | $70,000 |\n| Securities | Jordan (40%) | (15,000) | (15,000) |\n| Equipment | Dana (60%) | (40,000) | 0 |\n| Total | | $15,000 | $55,000 |\n\nJordan is not a related shareholder, so both of his assets count in full. The equipment distributed to Dana is caught: she owns more than 50%, and it came to Panda in a §351 transfer three years ago. That its value exceeded its basis at the time does not save the loss. Panda's net gain is $55,000. See [Liquidating Distributions](/tcp/entity-tax-compliance/c-corporations#liquidating-distributions).",
+      "followups": [
+        "What basis do Dana and Jordan take in the assets?",
+        "How is an 80% subsidiary's liquidation different?",
+        "Would a nonliquidating distribution allow the securities loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00233.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the regime.** Panda's shareholders are individuals, so this is a taxable liquidation: Panda recognizes gain and loss as if it sold each asset at FMV.\n2. **Compute each asset's gain or loss.** Land: $100,000 - $30,000 = $70,000 gain. Securities: $20,000 - $35,000, a $15,000 loss. Equipment: $60,000 - $100,000, a $40,000 loss. Cash: none.\n3. **Test the land.** A gain is always recognized: $70,000.\n4. **Test the securities.** Jordan owns 40%, so he is not a related shareholder, and the $15,000 loss is allowed.\n5. **Test the equipment.** Dana owns 60%, more than 50%, and Panda acquired the equipment in a §351 transfer within 5 years. The whole $40,000 loss is disallowed.\n6. **Net the recognized amounts.** $70,000 - $15,000 = $55,000.\n\nAnswer: $55,000.\n\nIn a liquidation, check every loss asset for two facts: who receives it, and how and when the corporation got it.",
+      "followups": [
+        "Does the $120,000 of cash affect Panda's gain?",
+        "What is the built-in loss rule for contributed property?",
+        "Why does it matter that Panda bought the securities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00233.mcq-explain-choices": 1,
+    "MCQ-TCP-00233.mcq-concept": 1,
+    "MCQ-TCP-00233.mcq-steps": 1
+  }
+}
