@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00099",
+  "hash": "d73f68a75d5d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00099.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,011. A sole proprietor's qualified business income is the profit less deductions attributable to the business, including the deductible half of self-employment tax: $70,000 - $4,945 = $65,055, and 20% of that is $13,011.\n\n**$12,022.** This subtracts all of the self-employment tax: 20% × ($70,000 - $9,890) = 20% × $60,110 = $12,022. Only the deductible half, $9,890 ÷ 2 = $4,945, reduces qualified business income.\n\n**$13,011.** This is the answer: 20% × $65,055 = $13,011. The 20% of taxable income limit is larger, so it does not bind, and their income is below the threshold where the wage and property limits begin.\n\n**$14,000.** This takes 20% of the $70,000 profit without subtracting the deductible half of self-employment tax, which reduces qualified business income.\n\n**$23,011.** This counts Quinn's wages as qualified business income: $13,011 + 20% × $50,000 = $23,011. Wages earned as an employee are never QBI.\n\nThe stem says Remy makes no retirement contributions and pays no health insurance premiums so that the self-employment tax deduction is the only adjustment to the profit.",
+      "followups": [
+        "Why does the deductible half of SE tax reduce QBI?",
+        "How did the Bruins' projection figure Kelly's QBI deduction?",
+        "What if their taxable income were only $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00099.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a sole proprietor's QBI deduction is figured when taxable income is below the threshold.\n\nThe idea: the QBI deduction gives owners of pass-through businesses a deduction of 20% of their business income. But the base is the business's income after the deductions that belong to it, not the bare profit. One of those deductions sits outside the business's own books: the deductible half of self-employment tax, a deduction for AGI that is attributable to the business.\n\nThe rule, below the threshold:\n\n- QBI = net profit - deductions attributable to the business, including the deductible half of self-employment tax.\n- QBI deduction = 20% of QBI, limited by 20% of taxable income.\n- Wages earned as an employee are never QBI.\n\n| Remy's bakery | Amount |\n|---|---:|\n| Net profit | $70,000 |\n| Deductible half of self-employment tax ($9,890 ÷ 2) | (4,945) |\n| Qualified business income | $65,055 |\n| QBI deduction at 20% | $13,011 |\n\nThe taxable income limit does not bind, and Quinn's $50,000 of wages add nothing to QBI. This is the same method the Bruins' projection uses for Den Cabinetry: 20% × ($100,000 - $7,065) = $18,587. That is why the answer is $13,011. See [The Baseline Projection](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-baseline-projection).",
+      "followups": [
+        "Why aren't Quinn's wages qualified business income?",
+        "Does the QBI deduction reduce AGI?",
+        "Does the QBI deduction reduce self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00099.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the deductible half of self-employment tax.** $9,890 ÷ 2 = $4,945.\n2. **Compute QBI.** $70,000 - $4,945 = $65,055. Remy has no retirement contributions or health insurance premiums to subtract.\n3. **Leave out the wages.** Quinn's $50,000 is employee wages, never QBI.\n4. **Take 20%.** 20% × $65,055 = $13,011.\n5. **Check the limits.** Taxable income is below the threshold, so the wage and property limits do not apply, and 20% of taxable income is larger than $13,011, so it does not bind.\n\nAnswer: $13,011.\n\nOn a sole proprietor's QBI question, subtract half of the self-employment tax: not all of it, and not none of it.",
+      "followups": [
+        "What would the deduction be with $100,000 of profit?",
+        "Why does $1,000 of profit add less than $1,000 of income?",
+        "Does the QBI deduction lower MAGI for the NIIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00099.mcq-explain-choices": 1,
+    "MCQ-TCP-00099.mcq-concept": 1,
+    "MCQ-TCP-00099.mcq-steps": 1
+  }
+}

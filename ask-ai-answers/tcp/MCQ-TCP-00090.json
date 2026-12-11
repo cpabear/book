@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00090",
+  "hash": "202280f9dffb",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00090.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,280. Waiting puts both RMDs, $41,000, in 2027, and $16,000 of that spills past the $25,000 band into 32%. Taking the first RMD in December keeps each year's distribution inside the 24% band.\n\n**$1,280.** This is the answer. Taken in December: 24% × $20,000 = $4,800 in 2026 and 24% × $21,000 = $5,040 in 2027, $9,840 in all. Delayed: 24% × $25,000 = $6,000 plus 32% × $16,000 = $5,120 in 2027, $11,120. The saving is $11,120 - $9,840 = $1,280, the 8-point rate gap on the $16,000 that spills over.\n\n**$1,600.** This prices the whole $20,000 at the 8-point difference: 8% × $20,000. Only $41,000 - $25,000 = $16,000 would be taxed at 32% in 2027. The rest still fits in the 24% band.\n\n**$5,120.** This is the 32% tax on the $16,000 that would spill over: 32% × $16,000. Taking the RMD in 2026 still costs 24% on that income, so the saving is only the difference in rates.\n\n**$6,400.** This prices the whole first RMD at 32%: 32% × $20,000. Taken in 2026, it is still taxed at 24%, and in 2027 only part of it would reach 32%.\n\nThe senior deduction is already fully phased out and Rory has no investment income, so neither changes the comparison; the bracket is the only effect.",
+      "followups": [
+        "What is the deadline for Rory's first RMD?",
+        "When could waiting until April 1 make sense?",
+        "What if Rory had been born in 1960?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00090.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the timing choice for the first required minimum distribution.\n\nThe idea: RMDs from a traditional IRA start at the applicable age, 73 for people born from 1951 through 1959. Each year's RMD is due by December 31, except the first, which may wait until April 1 of the next year. Waiting does not move the second RMD, which is still due by December 31 of that year, so two distributions land in one year. That bunching can push income into a higher bracket, trim the senior deduction, or make more Social Security benefits taxable. As with any income, the choice is made by projecting both years.\n\nFor Rory, born in 1953, the first RMD is for 2026:\n\n| Timing | 2026 tax | 2027 tax | Two-year tax |\n|---|---:|---:|---:|\n| Take it in December 2026 | $4,800 | $5,040 | $9,840 |\n| Wait until March 2027 | $0 | $6,000 + $5,120 = $11,120 | $11,120 |\n\nIn December, each year's RMD fits inside the $25,000 band taxed at 24%. Waiting puts $41,000 in 2027, and the $16,000 above the band is taxed at 32%. Waiting pushes the tax on the first RMD into the next year but costs $1,280 over the two years, the 8 points on that $16,000. The April 1 deadline is a choice, not a requirement, and here it costs money. See [Required Minimum Distributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions).",
+      "followups": [
+        "How is each year's RMD amount figured?",
+        "What happens if Rory misses an RMD?",
+        "Can Rory convert an RMD to a Roth IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00090.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lay out the delayed case.** Waiting until March 2027 puts $20,000 + $21,000 = $41,000 in 2027.\n2. **Split it at the band.** The first $25,000 at 24%: $6,000. The rest, $41,000 - $25,000 = $16,000, at 32%: $5,120. Total: $11,120.\n3. **Lay out the December case.** 2026: 24% × $20,000 = $4,800. 2027: 24% × $21,000 = $5,040. Total: $9,840. Each year stays inside the $25,000 band.\n4. **Compare.** $11,120 - $9,840 = $1,280.\n5. **Check with the shortcut.** Only the $16,000 that spills over changes rate, by 32% - 24% = 8 points: 8% × $16,000 = $1,280.\n\nAnswer: $1,280.\n\nOn timing questions, compute the two-year total both ways. The saving is the rate gap on the income that changes bracket, not on the full amount moved.",
+      "followups": [
+        "What if the 2027 RMD were only $5,000?",
+        "When is Rory's 2027 RMD due?",
+        "Would waiting help if 2027 income were much lower?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00090.mcq-explain-choices": 1,
+    "MCQ-TCP-00090.mcq-concept": 1,
+    "MCQ-TCP-00090.mcq-steps": 1
+  }
+}
