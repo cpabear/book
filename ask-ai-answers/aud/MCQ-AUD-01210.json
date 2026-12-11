@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01210",
+  "hash": "ce1f5343ea97",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01210.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the GAGAS report plus an opinion on compliance for each major program. Every GAGAS financial audit produces the report on internal control and compliance, and because Grizzly County expended $3,000,000 of federal awards, well above the $1,000,000 threshold, it also needs a single audit, which adds an opinion on compliance for each major program.\n\n**The GAGAS report plus an opinion on compliance for each major program.** This is the answer. The GAGAS report describes the scope of the testing, reports the significant deficiency, and gives no opinion. The single audit layers a compliance audit of the two major programs on top, so the auditor also opines on compliance for each. A single audit adds more than that one opinion, but this is the only choice that keeps both layers.\n\n**Only the GAGAS report on internal control and compliance.** That would be enough for a GAGAS audit of an entity below the single audit threshold, such as one expending $600,000. Grizzly County's $3,000,000 is three times the threshold.\n\n**An opinion on compliance for each major program instead of the GAGAS report.** The single audit is layered on top of the GAGAS financial audit; it does not replace any part of it. The GAGAS report on internal control and compliance is still issued.\n\n**Opinions on internal control over financial reporting and on compliance.** The GAGAS report gives no opinion on either. The tests were performed as part of the financial statement audit, and the significant deficiency is reported in the GAGAS report, not in an opinion.\n\nBesides the major program opinions, a single audit also brings a report on internal control over compliance, an opinion on the schedule of expenditures of federal awards in relation to the financial statements, and a schedule of findings and questioned costs.",
+      "followups": [
+        "Is the GAGAS report issued separately from the opinion?",
+        "What if Grizzly County had expended $900,000?",
+        "Does the significant deficiency need management's views in the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01210.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a single audit builds on a GAGAS financial audit. GAGAS adds reporting on internal control and compliance to every financial audit. The single audit adds another layer for entities that spend a lot of federal money, because federal agencies want assurance about their own programs.\n\n**Layer 1, every GAGAS financial audit.** Besides the opinion on the financial statements, a report on internal control over financial reporting and on compliance. It describes the scope of the testing, reports significant deficiencies, material weaknesses, and material fraud and noncompliance, and gives no opinion. It is issued even when nothing is found.\n\n**Layer 2, a single audit.** Required under the Single Audit Act and the Uniform Guidance for a non-federal entity that expends $1,000,000 or more of federal awards in its fiscal year (for fiscal years beginning on or after October 1, 2024). It adds a compliance audit of major federal programs, with:\n\n- An opinion on compliance for each major program\n- A report on internal control over compliance\n- An opinion on the schedule of expenditures of federal awards in relation to the financial statements\n- A schedule of findings and questioned costs\n\n| Grizzly County fact | Consequence |\n|---|---|\n| GAGAS financial audit | GAGAS report, with the significant deficiency, no opinion |\n| $3,000,000 of federal awards expended | Single audit required |\n| Two major programs | An opinion on compliance for each |\n\nSo the auditor issues the GAGAS report plus an opinion on compliance for each major program, along with the other single audit reports. See [Single Audits in Brief](/aud/attestation-and-review-engagements/governmental-auditing#single-audits-in-brief).",
+      "followups": [
+        "What was the single audit threshold before October 2024?",
+        "What goes in the schedule of findings and questioned costs?",
+        "Who issues the Uniform Guidance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01210.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Stack, don't swap. Each layer adds reports and never takes one away:\n\n1. **GAAS audit:** the opinion on the financial statements.\n2. **Plus GAGAS:** the report on internal control and compliance, with no opinion.\n3. **Plus a single audit**, at $1,000,000 or more of federal awards expended: an opinion on compliance for each major program and the other single audit reports.\n\nGrizzly County, at $3,000,000, reaches all three layers.\n\nThe trap is \"instead of the GAGAS report.\" The single audit's major program opinions sound like they cover compliance more fully, so dropping the GAGAS report seems tidy. But each layer sits on the one below.",
+      "followups": [
+        "Does the GAGAS report ever give an opinion?",
+        "Which law and guidance require the single audit?",
+        "Is the $1,000,000 based on awards received or expended?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01210.mcq-explain-choices": 1,
+    "MCQ-AUD-01210.mcq-concept": 1,
+    "MCQ-AUD-01210.mcq-remember": 1
+  }
+}

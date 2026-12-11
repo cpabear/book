@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01193",
+  "hash": "14279af4e8d1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01193.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified conclusion and an emphasis-of-matter paragraph. The inventory departure and the going concern doubt are separate matters, and each calls for its own response in the review report.\n\n**An unmodified conclusion and an emphasis-of-matter paragraph.** The emphasis-of-matter paragraph is right for the going concern doubt, but it does nothing about the inventory. Leaving overhead out of inventory is a material departure from GAAP that management will not correct, and that requires a modified conclusion.\n\n**A qualified conclusion and no emphasis-of-matter paragraph.** The qualified conclusion is right for the inventory, but it does not cover the going concern doubt. AR-C 90 requires an emphasis-of-matter paragraph whenever substantial doubt remains after management's plans and is adequately disclosed, whatever else the report contains.\n\n**An adverse conclusion and an emphasis-of-matter paragraph.** An adverse conclusion, stating that the statements are not in accordance with GAAP, is for a departure that is both material and pervasive. Birch & Burrow judged the inventory departure material but not pervasive.\n\n**A qualified conclusion and an emphasis-of-matter paragraph.** This is the answer. The inventory departure calls for a Basis for Qualified Conclusion section describing it and a conclusion that begins \"except for the effect of the matter described.\" The going concern doubt, adequately disclosed in Note 2, is not a departure, so it does not affect the conclusion; it calls for an emphasis-of-matter paragraph drawing attention to Note 2. The report carries both.",
+      "followups": [
+        "What would the Basis for Qualified Conclusion say here?",
+        "What if Note 2 failed to disclose the doubt adequately?",
+        "Does the emphasis paragraph say the conclusion is not modified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01193.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a review report combines two unrelated matters. Each matter is judged by its own rule, and the report carries whatever each requires. One affects the conclusion; the other only adds a paragraph.\n\n| Matter | What it is | Review report response |\n|---|---|---|\n| Inventory at material and labor cost only | Known departure from GAAP, material but not pervasive | Qualified conclusion, with a Basis for Qualified Conclusion section |\n| Substantial doubt about going concern, adequately disclosed | Not a departure | Required emphasis-of-matter paragraph pointing to the note |\n\nFor the inventory, GAAP requires inventory cost to include overhead. The pattern follows a qualified audit opinion: a Basis for Qualified Conclusion section describes the departure, and the conclusion reads \"Based on our review, except for the effect of the matter described in the Basis for Qualified Conclusion paragraph, we are not aware of any material modifications ...\" Were the departure also pervasive, the conclusion would be adverse.\n\nFor going concern, AR-C 90 requires an emphasis-of-matter paragraph, under its own heading, when substantial doubt remains after management's plans and the statements disclose it adequately. The paragraph states that the conclusion is not modified with respect to that matter. Only inadequate disclosure would turn the going concern matter into a departure.\n\nSo Birch & Burrow's report has a qualified conclusion for the inventory and an emphasis-of-matter paragraph for the going concern doubt. See [Qualified Conclusion](/aud/attestation-and-review-engagements/sample-accountant-reports#qualified-conclusion).",
+      "followups": [
+        "How does \"except for\" fit into the review conclusion?",
+        "Where does the Basis for Qualified Conclusion section go?",
+        "Would the answer change in a compilation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01193.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Sort each matter into one of two boxes before choosing:\n\n- **Wrong in the statements?** It changes the conclusion: qualified if material, adverse if also pervasive.\n- **Right in the statements but worth pointing to?** It adds an emphasis-of-matter paragraph and leaves the conclusion alone.\n\nThe inventory goes in the first box, the disclosed going concern doubt in the second, and the report carries one item from each.\n\nThe trap is picking only one response. Choices that fix one matter correctly and ignore the other look complete because each half is right.",
+      "followups": [
+        "What does an adverse review conclusion state?",
+        "Is adequately disclosed doubt ever a departure from GAAP?",
+        "Can a review report ever disclaim a conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01193.mcq-explain-choices": 1,
+    "MCQ-AUD-01193.mcq-concept": 1,
+    "MCQ-AUD-01193.mcq-remember": 1
+  }
+}
